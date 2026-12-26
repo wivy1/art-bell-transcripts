@@ -256,10 +256,10 @@ And- and- but at the time there wasn't- there- it was pretty hectic when you wer
 Well, rather than me trying to reconstruct that show, you know, those were copied by the pirates. Every single one of them went up there, so you can find that and listen to it yourself.
 
 [00:28:12] Caller 3 (Ryan):  
-Right right but the I talked to him shortly before he passed and there was quite a few UFOs seen when he was over there but I just wanted to see if you could you know it's sort of sad to see somebody like that gone because
+Right, right. But the- I talked to him shortly before he passed, and there was quite a few UFOs seen when he was over there, but I just wanted to see if you could- you know, it's sort of sad to see somebody like that gone because he's-
 
 [00:28:31] Art Bell:  
-He's very sad, and I don't know of anybody on the horizon to replace him. He, you know, he removed things from people, and I don't know of any other doctor doing that right now. I'm not saying there isn't somebody, but if there's an implant and you want it out, I'm not, you know, I don't know who to send you to now. So he's right about that. Doctor Leir is a tremendous loss. Who else is out there removing implants and treating them the right way? In other words, if it's really an implant, let's think about this. The average doctor is going to throw it in, you know, in the trash, bio trash, and nobody's ever going to look at it. Let's go to our prepper line. Dip our hand in, see what we get. Hello.
+Very sad, and I don't know of anybody on the horizon to replace him. He, you know, he removed things from people, and I don't know of any other doctor doing that right now. I'm not saying there isn't somebody, but if there's an implant and you want it out, I'm not, you know, I don't know who to send you to now. So he's right about that. Doctor Leir is a tremendous loss. Who else is out there removing implants and treating them the right way? In other words, if it's really an implant, let's think about this. The average doctor is going to throw it in, you know, in the trash, bio trash, and nobody's ever going to look at it. Let's go to our prepper line. Dip our hand in, see what we get. Hello.
 
 [00:29:25] Caller 4:  
 Hi. I guess you could say I've been kind of inadvertently a prepper since I was a little kid, but I've gotten it more focused recently. But really quickly, if I can make a quick comment before I go into that,

@@ -1301,7 +1301,19 @@ All of that.
 Things are awful.
 
 [02:00:52] Donna Good Higbee:  
-That's a whole reality, but there are those people out there who are really changing. At least I run into some. Maybe not a huge number, but there are those who are attempting to grow in their consciousness and attempting to really love other people and you know making that a real attempt and so I think if we can just get enough of those hundredth monkey kind of thing if we can just get enough of those people and in fact if people go on the internet and I don't know the exact address but if they look up the HeartMath project I believe it is or the Heart Project of the HeartMath Institute
+That's a whole reality, but there are those people out there who are really changing. At least I run into some. Maybe not a huge number, but there are those who are attempting to grow in their consciousness and attempting to really love other people and-
+
+[02:01:11] Art Bell:  
+Mm.
+
+[02:01:12] Donna Good Higbee:  
+You know, making that a real attempt. And so I think if- if we can just get enough of those- hundredth monkey kind of thing-
+
+[02:01:19] Art Bell:  
+Yes.
+
+[02:01:19] Donna Good Higbee:  
+If we can just get enough of those people. And in fact, if people go on the internet, and I don't know the exact address, but if they look up the HeartMath project, I believe it is, or the Heart Project of the HeartMath Institute-
 
 [02:01:34] Art Bell:  
 Yes.
@@ -1310,7 +1322,13 @@ Yes.
 It will tell of a project that they're doing where they are trying to get people to do a meditation and to envision the planet in this more of a compassionate type of frame of mind.
 
 [02:01:48] Art Bell:  
-Oh, now you're into yet another area and I, if you're listening to the show, you know the experiments I've done over the years. Do you?
+Oh, now y-
+
+[02:01:48] Donna Good Higbee:  
+See-
+
+[02:01:48] Art Bell:  
+Now- now you're into yet another area. And I- if you're a listener to the show, you know the experiments I've done over the years. Do you?
 
 [02:01:58] Donna Good Higbee:  
 A few, yeah.
@@ -1319,7 +1337,13 @@ A few, yeah.
 Do you? You know about them?
 
 [02:02:00] Donna Good Higbee:  
-Well, I've heard about them. Most of the time, I have to admit, I have to go to bed because I have to get up so darn early.
+Well, I've heard about them. Most of the time, I have to admit, I have to go to bed-
+
+[02:02:04] Art Bell:  
+Okay.
+
+[02:02:04] Donna Good Higbee:  
+Because I have to get up so darn early.
 
 [02:02:06] Art Bell:  
 All right. Well, you know, I don't want to run through the whole litany, but we were able on several occasions to do all kinds of interesting things, like make rain where there was none. Millions of minds concentrating, and then there was the whole Princeton recent thing with the computers they have and the what are called eggs scattered around the world spitting out random numbers, just computers, and then the mass mind affecting those computers that are documenting it, Donna, with things like graphs at the butt end of this line of computers, just suddenly going right off the chart into the ozone. I mean, just right incredible experiments, Donna.

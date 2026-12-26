@@ -140,7 +140,13 @@ Well, no, it's not. That's not even an operable document right now. What- it's b
 Yes.
 
 [00:16:39] Don Savage:  
-And what kinds of things should we do? And they came up with a blueprint looking at Earth orbiting satellites, weather satellites, communication satellites, man in space, explore the moon, explore other planets with unmanned probes, followed up by you know human exploration later. Sure. Basically, you know, kind of laid out a roadmap, which very I think you could say, you know, it was well thought out, and a lot of that has come to pass. The part that you're asking is whether this is NASA policy, and no, it is not. It was basically a think piece. Very well done, but
+And what kinds of things should we do? And they came up with a blueprint looking at Earth orbiting satellites, weather satellites, communication satellites, man in space, explore the moon, explore other planets with unmanned probes, followed up by, you know, human exploration later.
+
+[00:16:58] Art Bell:  
+Sure.
+
+[00:16:58] Don Savage:  
+Basically, you know, kind of laid out a roadmap, which very- I think you could say, you know, it was well thought out, and a lot of that has come to pass. The part that you're asking is whether this is NASA policy, and no, it is not. It was basically a think piece. Very well done, but
 
 [00:17:20] Art Bell:  
 Part of that thought piece was the suggestion that the public, even scientists, religious institutions, and so forth, should life be discovered elsewhere, that it would be extremely disruptive to them, and that that information therefore should not necessarily be revealed. Would you say that's a fair statement?
@@ -845,10 +851,10 @@ All right. The question is, how closely does NASA work with the Air Force?
 Well, it depends on the particular research you're talking about. We were just talking a few minutes ago about our looking at near Earth asteroids, and we've been very fortunate in the last few years that a number of areas of their advanced technology and detectors and sky observing systems have become available to us. We have also worked with not just the Air Force, but with DOD and the Clementine mission, in which they were testing various technologies for deep space research, and realized that there could be a scientific bonus for you know something that NASA could do using the set of instruments they were sending out into space. And we worked with them and put together a science team to look at the data and suggest things they could look at with their instruments while they were testing them for the DOD use. Obviously, we have a number of astronauts that are military. We are working with them also to fly various payloads in the future on space shuttle. And there's a- you know, there's some crossover. In the past, we have also flown Air Force and DOD missions on the space shuttle. There was a period for a few years where they, that is, the other services, the armed services, that is, determined to use Titans and Deltas and other kinds of rockets to launch their payloads rather than space shuttle.
 
 [01:59:59] Art Bell:  
-Don, one recent mission claimed- it was a very unusual news conference when they reported the discovery of water on the moon, and they said that the moon was used as a target for some of the SDI technology that was otherwise untested. So, I remember that news conference. They said it was used as a target. The moon was just a convenient target, and they located water on the moon. Where, Don, do you think that water came from? Was that commentary commentary from a comet, or could there be some other possible explanation for how water got up there? The
+Don, one recent mission claimed- it was a very unusual news conference when they reported the discovery of water on the moon, and they said that the moon was used as a target for some of the SDI technology that was otherwise untested. So, I remember that news conference. They said it was used as a target. The moon was just a convenient target, and they located water on the moon. Where, Don, do you think that water came from? Was that cometar- cometary, from a comet, or could there be some other possible explanation for how water got up there?
 
 [02:00:39] Don Savage:  
-One of the theories that I heard was that it was probably deposited by a comet because they found it deep inside a crater, there had been, I guess, hints and suggestions based on radar analysis of this area from Earth before. That that there may have been, or there there may be something in there, and the Clementine spacecraft got even better look at that area because it was, you know, its orbit allowed it to get a much cleaner look at that area, and that is one of the leading theories of how ice may have been deposited there.
+The- one of the theories that I heard was that it was probably deposited by a comet because they found it deep inside a crater, there had been, I guess, hints and suggestions based on radar analysis of this area from Earth before. That that there may have been, or there there may be something in there, and the Clementine spacecraft got even better look at that area because it was, you know, its orbit allowed it to get a much cleaner look at that area, and that is one of the leading theories of how ice may have been deposited there.
 
 [02:01:15] Art Bell:  
 Does that make possible in your minds the permanent occupation of the Moon? In other words, does the water discovered there, at least in theory, make that more realistic to have a base?

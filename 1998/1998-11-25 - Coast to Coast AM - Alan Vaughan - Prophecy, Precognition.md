@@ -2101,19 +2101,19 @@ Yes, I am.
 I have Dr. Vaughan run into a lot of people who claim psychic abilities of all kinds. Dannion Brinkley, I have seen him again and again and again and again, so many times that Dannion is not easy to be with, frankly.
 
 [02:44:16] Alan Vaughan:  
-Yeah,
+Yeah?
 
 [02:44:18] Art Bell:  
 He's constantly psychic. I mean, it's going on all the time. His story is well documented. He was struck by lightning.
 
 [02:44:27] Alan Vaughan:  
-Yeah,
+Yeah.
 
 [02:44:27] Art Bell:  
-Yeah,
+He was-
 
 [02:44:28] Alan Vaughan:  
-I'm familiar with his story.
+Yeah, it's- I'm familiar with his story. Yeah.
 
 [02:44:29] Art Bell:  
 And there are quite a few cases of that sort.

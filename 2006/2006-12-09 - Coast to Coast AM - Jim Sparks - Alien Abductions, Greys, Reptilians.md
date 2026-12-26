@@ -94,10 +94,22 @@ Matter?
 Yeah. You bet it is. Go ahead.
 
 [00:23:53] Caller 2:  
-Okay. Now when I was 16 years old, this is a very uncommon fear for a 16-year-old young man, but I used to be terrified of getting out of my bed because I was convinced that there was a presence in there. I've always been obsessed with the subject of UFOs and aliens, and more recently, I've been obsessed with the subject of what the Africans refer to as the Chitari, or what are referred to by some as the reptilians, the Anunnaki. But a recent experience that I had, a lot of these recollections appear to me almost in the form of like a memory of a dream. But in fact, what happened was I was abducted, and I was told that this has been happening repeatedly through
+Okay. Now when I was 16 years old, this is a very uncommon fear for a 16-year-old young man, but I used to be terrified of getting out of my bed because I was convinced that there was a presence in there. I've always been obsessed with the subject of UFOs and aliens, and more recently, I've been obsessed with the subject of what the Africans refer to as the Chitari, or what are referred to by some as the reptilians, the Anunnaki. But a recent experience that I had, a lot of these recollections appear to me almost in the form of like a memory of a dream. But in fact, what happened was I was abducted, and I was told that I- this has been happening repeatedly through the-
 
 [00:24:36] Art Bell:  
-The again. Back away from the phone. My question for you: I want to stop you and ask a question. Anyway, so get further away from the phone. Do you think that you had a screen memory, in essence, installed? It's kind of a false memory of what happened.
+Again, back away from the phone.
+
+[00:24:38] Caller 2:  
+I'm sorry about that.
+
+[00:24:38] Art Bell:  
+My question for you- I want to stop you and ask a question anyway, so get further-
+
+[00:24:41] Caller 2:  
+Okay.
+
+[00:24:41] Art Bell:  
+Away from the phone. Do you think that you had a screen memory, in essence, installed? It's kind of a false memory of what happened.
 
 [00:24:52] Caller 2:  
 I think that that would definitely be a possibility. But I was told that I was programmed, and I was told that I was programmed to kill myself and destroy myself in different ways. And that this-
@@ -701,7 +713,13 @@ Greys, yes.
 So so there were a couple of categories of greys, and the higher ones you're calling the true aliens.
 
 [01:32:42] Jim Sparks:  
-Yeah, the taller ones are the flesh and blood, so to speak. If it's flesh or if it's blood, like ours, I can't say. But the smaller ones that people talk about, like the ones that are three three and a half feet tall and so forth, in my experience, those are the little robots, the half biological and and they just obey commands if they're
+Yeah, the taller ones are the flesh and blood, so to speak. If it's flesh or if it's blood, like ours, I can't say. But the smaller ones that people talk about, like the ones that are three, three and a half feet tall and so forth-
+
+[01:32:56] Art Bell:  
+Mm.
+
+[01:32:56] Jim Sparks:  
+In my experience, those are the little robots, the half biological, and they just obey commands if they're-
 
 [01:33:02] Art Bell:  
 Gotcha.

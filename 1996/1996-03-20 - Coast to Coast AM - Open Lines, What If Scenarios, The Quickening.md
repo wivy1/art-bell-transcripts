@@ -864,7 +864,7 @@ I think that'd be cool. I've always wanted my own country myself.
 I mean, isn't that the way it was back there in the old days?
 
 [01:30:09] Art Bell:  
-Oh yes,
+Oh yes. Uh-
 
 [01:30:09] Caller 13:  
 You found land and you claimed it, and it was yours.
@@ -873,10 +873,10 @@ You found land and you claimed it, and it was yours.
 Absolutely.
 
 [01:30:13] Caller 13:  
-Have to fight for it, but well,
+You might- you might have to fight for it, but-
 
 [01:30:15] Art Bell:  
-You might, and I guess you could still do that. I mean, there are a lot of unoccupied islands. You, they're generally claimed as possessions of somebody or another. But you know, if you got the guts, you can go out there and plant a flag and see who comes with guns.
+Well, you might, and I guess you could still do that. I mean, there are a lot of unoccupied islands. You, they're generally claimed as possessions of somebody or another. But you know, if you got the guts, you can go out there and plant a flag and see who comes with guns.
 
 [01:30:29] Caller 13:  
 Well, I thought that'd be a good. What if? You have a good night.
