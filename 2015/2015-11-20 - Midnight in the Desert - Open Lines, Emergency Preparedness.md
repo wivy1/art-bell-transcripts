@@ -487,7 +487,7 @@ Well then, heck yeah!
 Tell me where to send it to, Art.
 
 [00:41:09] Art Bell:  
-Okay, so I am Art Bell at `KNYE.com`. That's don't get dyslexic. Everybody does. It's kilowatt Nancy Yokohama easy Art Bell at k n y e dot com.
+Okay, so I am Art Bell at `knye.com`. That's don't get dyslexic. Everybody does. It's kilowatt Nancy Yokohama easy Art Bell at k n y e dot com.
 
 [00:41:27] Caller 6 (Mr. Smith):  
 Okay, and that was very strange. Very strange, as you'll see when I send it to you. I mean, it was is bizarre.
@@ -1549,7 +1549,7 @@ Okay.
 Now, and he has a staggering knowledge of history and everything paranormal. And he's a. I would just love to hear a conversation between you and him.
 
 [01:40:53] Art Bell:  
-Okay. Sure. So you need to send that off to my producer, and it's really easy. You just send it to producer at `ArtBell.com`.
+Okay. Sure. So you need to send that off to my producer, and it's really easy. You just send it to producer at `artbell.com`.
 
 [01:41:05] Caller 19 (Howard):  
 Producer ArtBell dot com. Okay.

@@ -1189,7 +1189,7 @@ Oh, do you have a
 Do you have anything you want to write to me? You can write to me at `eddames@tiki.net`. T-I-K-I dot net.
 
 [02:23:03] Caller 8 (Terry):  
-T-I-K-I. Yeah. `Tiki.net`. Yeah.
+T-I-K-I. Yeah. `tiki.net`. Yeah.
 
 [02:23:05] Art Bell:  
 Tiki dot net. Okay,

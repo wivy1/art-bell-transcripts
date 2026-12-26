@@ -662,7 +662,7 @@ You know, maybe we're going to talk a little bit about The Quickening. Yeah, I h
 Yeah, and I haven't read yours. I've tried to figure out how to get it, but I didn't know where to actually go for it, you know?
 
 [01:13:50] Art Bell:  
-`Amazon.com`.
+`amazon.com`.
 
 [01:13:51] Stuart Wilde:  
 All right, okay. So next time I'm back home, I'll order it.

@@ -2254,7 +2254,7 @@ E f f e c t.
 H effect
 
 [02:18:24] John Hutchison:  
-At `InfiNet.net`.
+At `infinet.net`.
 
 [02:18:30] Art Bell:  
 Got it.
@@ -2263,7 +2263,7 @@ Got it.
 Ah,
 
 [02:18:31] Art Bell:  
-That's `heffect@infinet.net`. H-E-F-F-E-C-T at `InfiNet.net`, right?
+That's `heffect@infinet.net`. H-E-F-F-E-C-T at `infinet.net`, right?
 
 [02:18:38] John Hutchison:  
 Yeah. And also, there's a posting on rumor rumor mills.

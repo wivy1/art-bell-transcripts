@@ -1637,7 +1637,7 @@ Young lady, would you please contact me by email or by fax or letter or whatever
 Yes, I have email, and I'll contact you by email. And is your email number on your website?
 
 [02:49:05] Art Bell:  
-Yes, it is. Art Bell at `AOL.com`.
+Yes, it is. Art Bell at `aol.com`.
 
 [02:49:08] Caller 12 (Anna):  
 Okay, thank you very much. Have a pleasant evening, folks.

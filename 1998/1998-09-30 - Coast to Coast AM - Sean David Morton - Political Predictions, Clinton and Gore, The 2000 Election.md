@@ -2323,7 +2323,7 @@ Thank you.
 Good. Where it's going. First, I want to ask you: Would you both of you like a website that can add to what you're doing, what you're looking at?
 
 [04:26:06] Sean David Morton:  
-I think Art's pretty well set up, and I'm pretty well set up at the moment. But you know, you can send me some email. I'm at `DelphiAssociates.com`.
+I think Art's pretty well set up, and I'm pretty well set up at the moment. But you know, you can send me some email. I'm at `delphiassociates.com`.
 
 [04:26:15] Art Bell:  
 There you go. We don't really allow otherwise web addresses given out on the air.

@@ -2116,7 +2116,7 @@ I'm four hours ahead of the West Coast, so I should warn anybody. It's my toll-f
 Right.
 
 [02:50:45] Stanton Friedman:  
-I want to hear from people who know about the time sightings about the Hill case, West Virginia, Flatwoods, the shoot down, the airplanes case and Roswell, of course. My website is `www.stantonfriedman.com`. My email address is F-S as in flying saucer, P-H-Y-S as in physicist, at Rogers.com.
+I want to hear from people who know about the time sightings about the Hill case, West Virginia, Flatwoods, the shoot down, the airplanes case and Roswell, of course. My website is `www.stantonfriedman.com`. My email address is F-S as in flying saucer, P-H-Y-S as in physicist, at rogers.com.
 
 [02:51:11] Art Bell:  
 And now you're going to have to repeat that because you gave out that phone number. Yeah, you're being interrupted. So the email again?

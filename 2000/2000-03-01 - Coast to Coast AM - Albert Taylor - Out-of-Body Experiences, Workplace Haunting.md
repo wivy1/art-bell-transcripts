@@ -3550,7 +3550,7 @@ Right. All right. Hold it. We've got to hold it right there, Albert. Always wond
 It's been a pleasure.
 
 [03:31:34] Art Bell:  
-Tell everybody: go to your bookstore or go to `Amazon.com` where they sell real cheap and get his book, Soul Traveler. And soon to come, Soul Traveler Two: To Hell and Back. That'll be the summer of 2001. Right now, you want to get Soul Traveler or email Dr. Albert Taylor at Soul Traveler. That's S-O-L, common spelling traveler, at aol dot com. Albert, it's been a blast.
+Tell everybody: go to your bookstore or go to `amazon.com` where they sell real cheap and get his book, Soul Traveler. And soon to come, Soul Traveler Two: To Hell and Back. That'll be the summer of 2001. Right now, you want to get Soul Traveler or email Dr. Albert Taylor at Soul Traveler. That's S-O-L, common spelling traveler, at aol dot com. Albert, it's been a blast.
 
 [03:31:57] Albert Taylor:  
 It's been a pleasure, Art. If anybody would like to come to my website. It's `alberttaylor.com`. It's a lot easier to email me from there.

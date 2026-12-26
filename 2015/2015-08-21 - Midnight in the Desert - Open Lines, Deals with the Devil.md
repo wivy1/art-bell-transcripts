@@ -3073,7 +3073,7 @@ It's going.
 I sent you an email a moment earlier, about an hour ago.
 
 [02:06:25] Art Bell:  
-By the way, anybody who wants to send me an email, it's `ArtBell@ArtBell.com`. Easy enough.
+By the way, anybody who wants to send me an email, it's `ArtBell@artbell.com`. Easy enough.
 
 [02:06:31] Caller 35 (Scott):  
 Okay, and I wasn't sure whether to call on the I Made a Deal line because there was a deal, but it didn't involve my soul.

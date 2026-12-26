@@ -1315,7 +1315,7 @@ Right.
 At `mailexcite.com`. M a i l e x c i t e. Mailexcite.
 
 [02:24:51] Art Bell:  
-Mailexcite. Dot com. Consider it to be on the way, Richard Preston. Right. Yes. `Mailexcite.com`.
+Mailexcite. Dot com. Consider it to be on the way, Richard Preston. Right. Yes. `mailexcite.com`.
 
 [02:25:00] Richard Preston:  
 Right.

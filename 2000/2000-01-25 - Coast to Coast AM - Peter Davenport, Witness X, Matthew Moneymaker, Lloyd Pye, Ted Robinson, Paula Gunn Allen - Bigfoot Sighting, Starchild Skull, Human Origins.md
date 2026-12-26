@@ -875,7 +875,7 @@ It has all of these things that I'm about to tell you: the the large heart shape
 Where can I see a photograph of this?
 
 [01:02:03] Lloyd Pye:  
-You can go to www. Starchildproject.
+You can go to www.starchildproject.
 
 [01:02:06] Art Bell:  
 Hold it. That's a lot. Do we have a link? Yes, on our

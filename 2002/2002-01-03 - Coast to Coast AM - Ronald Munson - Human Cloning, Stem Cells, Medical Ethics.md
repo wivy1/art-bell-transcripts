@@ -674,7 +674,7 @@ Super. Which is your email? www dot.
 No, no, no. Emails are never www. My email. My email is `artbell@mindspring.com`. Or `artbell@aol.com`. Either one will work.
 
 [00:42:02] Caller 8:  
-`Mindspring.com`, got it, got it.
+`mindspring.com`, got it, got it.
 
 [00:42:05] Art Bell:  
 Uh-huh. All right, I gotta go, brother. Okay, is ending. Thank you very much. And if you do send it, I will share it. As I have the ghost photograph, the Japanese ghost photo video. Excuse me, it's awesome. This one will send the hairs on the back of your neck straight up, guaranteed. It's on my website now, `artbell.com`, under What's New. Check it out, and you let me know.

@@ -571,7 +571,7 @@ Number one.
 Number one.
 
 [00:33:24] Art Bell:  
-At `AOL.com`. Tell him that story, and I think he can help you.
+At `aol.com`. Tell him that story, and I think he can help you.
 
 [00:33:31] Caller 5 (Phil):  
 Okay.
@@ -2173,7 +2173,7 @@ Oh, Moordune.
 Moordune.
 
 [02:12:29] Art Bell:  
-Okay, that's M-O-O-R-D-U-N as in Nora, E at `AOL.com`.
+Okay, that's M-O-O-R-D-U-N as in Nora, E at `aol.com`.
 
 [02:12:35] Charles L. Moore:  
 Yes, sir.
@@ -2185,7 +2185,7 @@ You will get mail. Believe me, that's M-O-O, all lowercase.
 Yeah.
 
 [02:12:44] Art Bell:  
-M O O R D U N as in Nora, E at `AOL.com`. All right.
+M O O R D U N as in Nora, E at `aol.com`. All right.
 
 [02:12:50] Charles L. Moore:  
 Correct. Yes.

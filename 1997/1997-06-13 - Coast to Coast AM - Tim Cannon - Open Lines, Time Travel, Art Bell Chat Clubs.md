@@ -360,7 +360,7 @@ You do?
 Well, oh, I don't. Where I'm at now.
 
 [00:30:10] Art Bell:  
-Oh well, if you can do it anywhere, it's `artbell@aol.com`. `AOL.com`. Yep. Or you can write to me, or you can send me a fax. Okay. Or you can send a pigeon. Okay. All right. I'll look forward to it. Thank you very much. That was a good story. Now, that was the spirit that I'm after here. Actually, you know what? I kind of believe that story. How about you? I kind of believe it. That was told very well. Either that was very well told and thought out, or it was real. You tell me. A man, a normal hospital clerk, goes for a short elevator ride. But does he go to the floor he thinks he's going to? No, ladies and gentlemen. He goes to another time. Oh, west of the Rockies, you're on the air. Hello.
+Oh well, if you can do it anywhere, it's `artbell@aol.com`. `aol.com`. Yep. Or you can write to me, or you can send me a fax. Okay. Or you can send a pigeon. Okay. All right. I'll look forward to it. Thank you very much. That was a good story. Now, that was the spirit that I'm after here. Actually, you know what? I kind of believe that story. How about you? I kind of believe it. That was told very well. Either that was very well told and thought out, or it was real. You tell me. A man, a normal hospital clerk, goes for a short elevator ride. But does he go to the floor he thinks he's going to? No, ladies and gentlemen. He goes to another time. Oh, west of the Rockies, you're on the air. Hello.
 
 [00:31:16] Caller 3 (Fritz):  
 Hello there. This is Fritz calling from Phoenix.

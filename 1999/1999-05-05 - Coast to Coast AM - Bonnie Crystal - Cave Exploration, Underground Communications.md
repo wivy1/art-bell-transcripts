@@ -2575,7 +2575,7 @@ Well, it's certainly a good time here, and I've never reached this many listener
 By the way, can they email you on your site?
 
 [02:51:59] Bonnie Crystal:  
-Yes, you can email me at Caverwoman, C-A-V-E-R-W-O-M-A-N at `AOL.com`.
+Yes, you can email me at Caverwoman, C-A-V-E-R-W-O-M-A-N at `aol.com`.
 
 [02:52:10] Art Bell:  
 Excellent, Caverwoman.

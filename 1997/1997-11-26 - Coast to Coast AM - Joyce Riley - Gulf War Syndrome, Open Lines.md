@@ -437,7 +437,7 @@ Ah, oh, we've had a great many, not so many call-ins, but lots of email and comm
 Yes. Yeah. Well, I can send an email address. You're welcome to send stuff to. I'll be in town for a little while.
 
 [00:39:41] Art Bell:  
-Well, if you here's what you do: you send your email address. Yeah. To Keith Rowland. That's KeithR, K-E-I-T-H-R, at `PrimeNet.com`.
+Well, if you here's what you do: you send your email address. Yeah. To Keith Rowland. That's KeithR, K-E-I-T-H-R, at `primenet.com`.
 
 [00:39:51] Caller 5 (John):  
 Yeah.
