@@ -1244,10 +1244,10 @@ Magnetic properties.
 Right. Well, actually, if you do some research, you'll find that aluminum has diamagnetic properties.
 
 [01:13:53] Art Bell:  
-Right. Which
+Right. That's-
 
 [01:13:54] Caller 20 (James):  
-Means,
+And which means-
 
 [01:13:54] Art Bell:  
 Right? What I said is, it is not magnetic.
@@ -1255,8 +1255,23 @@ Right? What I said is, it is not magnetic.
 [01:13:57] Caller 20 (James):  
 No, it's not.
 
+[01:13:58] Art Bell:  
+Right.
+
 [01:13:58] Caller 20 (James):  
-But it has a diamagnetic property.
+But it has a-
+
+[01:13:59] Art Bell:  
+Diamagnetic.
+
+[01:14:00] Caller 20 (James):  
+Counter-
+
+[01:14:00] Art Bell:  
+Yes.
+
+[01:14:00] Caller 20 (James):  
+Magnetic property.
 
 [01:14:01] Art Bell:  
 Yes, that may well be so.
@@ -1427,6 +1442,12 @@ Big wuss. I'm not gonna.
 No, you're not gonna do it, huh?
 
 [01:17:13] Caller 22 (Baja):  
+No.
+
+[01:17:13] Art Bell:  
+All right. Well-
+
+[01:17:14] Caller 22 (Baja):  
 Besides, I'm in a house full of sleeping people, so it's not a good idea.
 
 [01:17:19] Art Bell:  
@@ -2735,10 +2756,10 @@ That's what I've heard too, and I think that I've heard from more than one sourc
 Well, listen, we're at the end of the time here. Do you plan, Caroline, to go back at any point? Where does your research go from here?
 
 [02:39:19] Caroline Davies:  
-I have to complete. I'm in post-production now for my British project, which means that you know I've spent quite a lot of time going backwards and forwards doing that. While I'm concurrently doing that, I have a project in the United States called Nature Sacred Temples, which I'll be focusing through the eyes of the Native Americans to work with their particular sacred sites and probably concurrently work with South America's as well. I
+I have to complete. I'm in post-production now for my British project, which means that you know I've spent quite a lot of time going backwards and forwards doing that. While I'm concurrently doing that, I have a project in the United States called Nature Sacred Temples, which I'll be focusing through the eyes of the Native Americans to work with their particular sacred sites and probably concurrently work with South America's as well. I did go there.
 
 [02:39:49] Art Bell:  
-Did go there. A lot of people have recently been talking to me about that. The sites, the pyramids, in fact, in South America, and even some Native American monuments. Do they relate in some way?
+A lot of people have recently been talking to me about that. The sites, the pyramids, in fact, in South America, and even some Native American monuments. Do they relate in some way?
 
 [02:40:03] Caroline Davies:  
 I think that they do. That goes back to my original inspiration of doing this work. That somehow we have a common denominator, and we're just not aware of it.
@@ -3473,10 +3494,16 @@ Oh man!
 My uncle used to have a dog that they'd take a flashlight and do that with, and call it squirrel, and that dog would just go nuts, take it up on the ceiling, spin it around. That dog would just gyrate like a top.
 
 [03:10:53] Art Bell:  
-Flashlights are good, but lasers are better. Believe me, because lasers don't spread out. You know, the dog will visualize. Right. Get it in
+Flashlights are good, but lasers are better. Believe me, because lasers don't spread out. You know,
+
+[03:10:58] Caller 53 (Dan):  
+Right.
+
+[03:10:58] Art Bell:  
+The dog will visualize.
 
 [03:10:59] Caller 53 (Dan):  
-A dim little dot.
+Get an intense little dot.
 
 [03:11:00] Art Bell:  
 Oh man!
@@ -3620,10 +3647,10 @@ But it does it's a lot more damaging, in my opinion, than trivializing what adul
 Yeah. Well, apparently that that this lady in North Carolina on the school board or whatever I don't know who she was, but representing the
 
 [03:13:57] Art Bell:  
-School district
+School district, yes.
 
 [03:13:59] Caller 55 (Mike):  
-Said that well we have to teach these young people at an early age what's appropriate.
+School district, said that well we have to teach these young people at an early age what's appropriate.
 
 [03:14:04] Art Bell:  
 Well, she said that. No, what she said is that the age of innocence has changed.

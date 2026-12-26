@@ -332,10 +332,10 @@ And so they wanted to construct a this temple of initiation where individuals co
 Your impression, though, is that all of this was created by beings, I guess the word is indigenous to Earth without outside help, or was there outside help?
 
 [00:45:51] Gordon-Michael Scallion:  
-The outside help that came came before the technology, which was being able to facet crystals in such a fashion, and to focus it in such a fashion, and align it in such a way that it would create incredible amounts of energy. Now that was given to them some thirty five thousand years ago by visitors who came from the Pleiades. So you know this reads like a UFO science fiction novel, but I just pass the information through as I receive it, and and in time eventually will you know will lead to whether there's any fact to this. But many of the things that I receive from those sessions have proven out so far. As more and more discoveries are coming to the surface, we begin to see it. You
+The outside help that came came before the technology, which was being able to facet crystals in such a fashion, and to focus it in such a fashion, and align it in such a way that it would create incredible amounts of energy. Now that was given to them some thirty five thousand years ago by visitors who came from the Pleiades. So you know this reads like a UFO science fiction novel, but I just pass the information through as I receive it, and and in time eventually will you know will lead to whether there's any fact to this. But many of the things that I receive from those sessions have proven out so far. As more and more discoveries are coming to the surface, we begin to see it, you know.
 
 [00:46:51] Art Bell:  
-Know. So then, are you suggesting, apparently, that what they either have already found and haven't told us about, or will find shortly, will be these control rooms?
+So then, are you suggesting, apparently, that what they either have already found and haven't told us about, or will find shortly, will be these control rooms?
 
 [00:47:03] Gordon-Michael Scallion:  
 The the they're not. I don't believe they're into the control rooms yet. I believe where they are, however, is into the chambers of science and mathematics. and history. I believe they have gained access to those. So in those hallways, those hallways lead to these archives. It's no different than what we're doing right now. We're burying time capsules all over the planet.
@@ -506,10 +506,10 @@ Which for the past 50 years has been, and when it gets to that point, it's at th
 The star track equivalent of shields down.
 
 [01:09:22] Gordon-Michael Scallion:  
-Yeah, yeah. But in that pyramid, if you look out, that there's a there's an ascending passageway and a descending passageway, and those passageways were used to calibrate, if you will, the pyramid. It would line up on a specific star, and therefore, once they had an alignment, they could then plot. They can finish building the device, but the first thing they do is they dig this long passageway into the limestone surface, going down hundreds of feet. So it's almost like a telescope, and then they can sight exactly. And then once they have that, they can continue building the structure. But they also knew that by studying a fixed star that they can tell if there was going to be a variation in the Earth's orbit. So they could tell very accurately when changes would come about, and so they left that there, And the actual angle of it is very important. Another mystery of the pyramid was why do they build these ascending and descending passageways with the same angle? It's a 26 degree angle, and the reason that I believe it is is because it indicates the offset of the Earth's axis. The Earth currently has a has an axis of 23 and a half degrees, and that varies throughout time. But if it ever reaches 26 degrees, that's the critical point. That's the point when we would see a
+Yeah, yeah. But in that pyramid, if you look out, that there's a there's an ascending passageway and a descending passageway, and those passageways were used to calibrate, if you will, the pyramid. It would line up on a specific star, and therefore, once they had an alignment, they could then plot. They can finish building the device, but the first thing they do is they dig this long passageway into the limestone surface, going down hundreds of feet. So it's almost like a telescope, and then they can sight exactly. And then once they have that, they can continue building the structure. But they also knew that by studying a fixed star that they can tell if there was going to be a variation in the Earth's orbit. So they could tell very accurately when changes would come about, and so they left that there, And the actual angle of it is very important. Another mystery of the pyramid was why do they build these ascending and descending passageways with the same angle? It's a 26 degree angle, and the reason that I believe it is is because it indicates the offset of the Earth's axis. The Earth currently has a has an axis of 23 and a half degrees, and that varies throughout time. But if it ever reaches 26 degrees, that's the critical point. That's the point when we would see
 
 [01:11:07] Art Bell:  
-Sudden flip.
+A sudden flip?
 
 [01:11:08] Gordon-Michael Scallion:  
 Yeah.
@@ -1006,10 +1006,10 @@ It is, and we're all on a ride right now. Can't you feel it? It's everywhere aro
 By the way, everybody, Gordon Michael Scallion's book, Notes from the Cosmos, is available. I would assume in stores and `Amazon.com` and all the usual places. Is that still true, Gordon?
 
 [02:09:23] Gordon-Michael Scallion:  
-It is true. And last year when I was on, all the stores, the Barnes and Nobles, everybody sold out. So this year they said that they were going to make sure they had them in in stock so they can get them to the air. And if if they're out of stock or they can't get it, they can always call my office and you know one of our staff would be happy to mail them another copy. You
+It is true. And last year when I was on, all the stores, the Barnes and Nobles, everybody sold out. So this year they said that they were going to make sure they had them in in stock so they can get them to the air. And if if they're out of stock or they can't get it, they can always call my office and you know one of our staff would be happy to mail them out a copy.
 
 [02:09:45] Art Bell:  
-Want to give out that number?
+You want to give out that number?
 
 [02:09:47] Gordon-Michael Scallion:  
 Sure. This is a Monday through Friday, 9 to 5 Eastern. The office will be closed until Monday, and it's 603-363-4164. And the royalties from this book goes to charities. My prime one is American Red Cross.
@@ -1304,11 +1304,14 @@ So in other words, you're going to find out early. You're going to find out earl
 [02:43:18] Caller 4:  
 Yeah, we'll be the first country in the world that starts their business week. As I understand it.
 
+[02:43:23] Art Bell:  
+Uh huh. Where-
+
 [02:43:23] Caller 4:  
-Uh huh. Where? I'm
+And-
 
 [02:43:23] Art Bell:  
-Sorry. Where in Israel are you?
+I'm sorry. Where in Israel are you?
 
 [02:43:25] Caller 4:  
 I'm calling from a place called Beersheva, or on the maps you'll find it as Beersheba.
@@ -1450,6 +1453,9 @@ No, I'm Harry.
 
 [02:48:43] Caller 6:  
 Right.
+
+[02:48:44] Art Bell:  
+Harry.
 
 [02:48:45] Caller 6:  
 Harry, happy New Year.
@@ -1800,7 +1806,19 @@ Happy New Year, everybody.
 Take care, my friend. And he is now about as you are in the Mountain Time Zones, nine to about seven and one half minutes away from the Millennium as it continues to flash across our continent. Not just America, but Canada and the Americas generally. It is a very exciting time, boy. I'll tell you, just nothing but good news so far. Lots of partying, no lights going out, no crashing, no terrorist actions that I can see. Absolutely nothing. I mean, a really good thing is happening, and let us all cross our fingers and see that it continues to happen. On the international line, you're on the air. Hi.
 
 [03:10:41] Caller 8 (David):  
-Hi, Art. Yes, my name is David. I'm in Osaka right now, Osaka, Japan. Yes.
+Hi, Art.
+
+[03:10:41] Art Bell:  
+Yes.
+
+[03:10:42] Caller 8 (David):  
+My name is David. I'm in Osaka right now.
+
+[03:10:44] Art Bell:  
+Osaka, Japan?
+
+[03:10:45] Caller 8 (David):  
+Yes.
 
 [03:10:46] Art Bell:  
 How you doing, David?
@@ -1812,8 +1830,12 @@ I'm doing fine. So far, so good.
 Let's see now. It's been the new millennium in Osaka for quite a while.
 
 [03:10:55] Caller 8 (David):  
-Quite a while. It's 4 p.m. or four in the afternoon now.
+Quite a while. It's 4 p.m.
 
+[03:10:58] Art Bell:  
+Four, four in the afternoon now.
+
+[03:11:00] Caller 8 (David):  
 Yes.
 
 [03:11:00] Art Bell:  
@@ -2042,10 +2064,10 @@ During this year, I guess I had as well. It's not this year here yet. Why do you
 Well, just how everything is going right now, man. Just look at it. China, us giving us back Panama Canal and
 
 [03:24:01] Caller 9 (Tyler):  
-All this,
+All this, man.
 
 [03:24:02] Art Bell:  
-Man. Well, the Panama Canal, wrenching as it was to give it up, it went smoothly. China is going to have some sort of contract to run it. I don't much like that. I'm a little concerned about Mr. Yeltsin, you know, chucking it in right at the millennium. So, all right, I'll put you down. That's clear. World War Three. On the international line, you're on the air. Hello.
+Well, the Panama Canal, wrenching as it was to give it up, it went smoothly. China is going to have some sort of contract to run it. I don't much like that. I'm a little concerned about Mr. Yeltsin, you know, chucking it in right at the millennium. So, all right, I'll put you down. That's clear. World War Three. On the international line, you're on the air. Hello.
 
 [03:24:26] Caller 10:  
 Hello, Art.
@@ -3664,19 +3686,34 @@ I have a prediction for you too.
 Yes.
 
 [04:23:26] Caller 29:  
-On the 186th day of the year 2000. Yes. I predict that all across the United States, in every state, in every city, in every little town, people will be celebrating with fireworks and picnics and eating hot dogs and
+On the 186th day of the year 2000.
+
+[04:23:30] Art Bell:  
+Yes.
+
+[04:23:31] Caller 29:  
+I predict that all across the United States, in every state, in every city, in every little town, people will be celebrating with fireworks and picnics and eating hot dogs and
 
 [04:23:44] Art Bell:  
-Fourth of July. Why do you make me? I'm not going to write that down. I'm not a
+Fourth of July.
+
+[04:23:45] Caller 29:  
+Yeah.
+
+[04:23:46] Art Bell:  
+Why do you make me- I'm not going to write that down.
 
 [04:23:49] Caller 29:  
-Prediction.
+Well, I'm sorry. I just thought-
+
+[04:23:49] Art Bell:  
+That's not a prediction.
 
 [04:23:50] Art Bell:  
-It's a sure thing.
+That's a sure thing.
 
 [04:23:51] Caller 29:  
-Well, yeah, that's the kind of predictions that...
+Well, yeah, that's the kind of predictions that people predict.
 
 [04:23:55] Art Bell:  
 You're like the guy. You know, you're like the guy who watched Boris Yeltsin resign on CNN and quickly called me last night. Said Boris Yeltsin's going to resign.
@@ -3772,22 +3809,22 @@ Those glowing red eyes will enhance your life even better and greater. And at th
 You know, I don't know about positive energy from somebody with a name like yours.
 
 [04:26:16] Caller 30 (Damien):  
-Well, there's many people with my name, and there's also exceptions to the
+Well, there's many people with my name, and there's also exceptions to-
 
 [04:26:22] Art Bell:  
-General rule that all Damians are
+To the general rule that all Damians are
 
 [04:26:25] Caller 30 (Damien):  
 Right
 
 [04:26:26] Art Bell:  
-Push old ladies downstairs
+Push old ladies downstairs and stuff?
 
 [04:26:29] Caller 30 (Damien):  
-And stuff. Yeah,
+Yeah, right.
 
 [04:26:30] Art Bell:  
-Right. All right, Damien. Well, you never know. We just might meet.
+All right, Damien. Well, you never know. We just might meet.
 
 [04:26:34] Caller 30 (Damien):  
 That's true.
@@ -4054,7 +4091,7 @@ Oh, how cool. It's a really great old version. Yeah.
 Yeah. You shouldn't have missed that one at all.
 
 [04:34:15] Caller 32:  
-No, I'm sorry. I didn't mean to take your time.
+No, I shouldn't have. I'm sorry. I didn't mean to take your time.
 
 [04:34:18] Art Bell:  
 All right, American woman. Thank you.
@@ -5038,7 +5075,13 @@ Have they ever taken you on a vacation down to Hawaii?
 Not yet.
 
 [05:04:15] Art Bell:  
-So in other words, you're Alaskan through and through. Yep. Well, you got to be hardy, because at 50 below zero, that's cold enough. You can go outside and throw liquid up into the air, and it comes down in ice crystals. Went to
+So in other words, you're Alaskan through and through.
+
+[05:04:18] Caller 42:  
+Yep.
+
+[05:04:19] Art Bell:  
+Well, you got to be hardy, because at 50 below zero, that's cold enough. You can go outside and throw liquid up into the air, and it comes down in ice crystals. Went to
 
 [05:04:30] Caller 42:  
 Hawaii or there?
@@ -5050,7 +5093,13 @@ Would you like to go to a warm place?
 Not really because I don't like the air. We have dry air here.
 
 [05:04:40] Art Bell:  
-It's like there's ice in your blood. Yeah. Okay. Well, do you want to make a prediction or what's on your mind?
+It's like there's ice in your blood.
+
+[05:04:43] Caller 42:  
+Yeah.
+
+[05:04:44] Art Bell:  
+Okay. Well, do you want to make a prediction or what's on your mind?
 
 [05:04:48] Caller 42:  
 I don't know. Just say Happy New Year to you because we couldn't get through.
@@ -5209,13 +5258,55 @@ Yes, there has.
 Oh, there was one.
 
 [05:16:34] Caller 45 (Bill):  
-We had approximately, or news were estimating, 10,000 people in the city of Anchorage. They had nine blocks, nine blocks, blocked off for the entertainment for the New Year. Right. And they at 11 o'clock, they had a bomb threat in the Performing Arts Building. Oh, brother. And they evacuated the Performing Arts and the Egan Center. And the fireworks to go were to go off at midnight. They postponed that for ten minutes after. Oh. And still did not let anyone in the building. Oh. Well, at least nothing actually happened, right? No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
+We had approximately, or news were estimating, 10,000 people in the city of Anchorage. They had nine blocks, nine blocks, blocked off for the entertainment for the New Year.
+
+[05:16:46] Art Bell:  
+Right.
+
+[05:16:47] Caller 45 (Bill):  
+And they at 11 o'clock, they had a bomb threat in the Performing Arts Building.
+
+[05:16:53] Art Bell:  
+Oh, brother.
+
+[05:16:54] Caller 45 (Bill):  
+And they evacuated the Performing Arts and the Egan Center. And the fireworks to go were to go off at midnight. They postponed that for ten minutes after.
+
+[05:17:05] Art Bell:  
+Oh.
+
+[05:17:06] Caller 45 (Bill):  
+And still did not let anyone in the building.
+
+[05:17:09] Art Bell:  
+Oh. Well, at least nothing actually happened, right?
+
+[05:17:13] Caller 45 (Bill):  
+No, nothing did. Just a just a prank. Evidently a prank call is still being investigated, and if they catch the culprit, he will be prosecuted to the fullest.
 
 [05:17:23] Art Bell:  
-Yeah, unusual to have that happen. I said earlier that Anchorage is kind of a close community. Yes, it is. It's now a bigger city than when I lived there, but still. Sorry to hear it. Anyway, welcome to the program. What's up?
+Yeah, unusual to have that happen. I said earlier that Anchorage is kind of a close community.
+
+[05:17:30] Caller 45 (Bill):  
+Yes, it is.
+
+[05:17:31] Art Bell:  
+It's now a bigger city than when I lived there, but still. Sorry to hear it. Anyway, welcome to the program. What's up?
 
 [05:17:39] Caller 45 (Bill):  
-Well, I wanted to let everyone know that I heard your call the last day when you had a lady from Fairbanks call, and why would we live in Fairbanks at 50 below? Well, she of course has lived there all her life and knows nothing other than. Well, I lived there in 1964, and my oldest son was born at 75 below. Really, 25 below when I brought him home, and thawed him out. Yes. And I stayed there until '67.
+Well, I wanted to let everyone know that I heard your call the last day when you had a lady from Fairbanks call, and why would we live in Fairbanks at 50 below? Well, she of course has lived there all her life and knows nothing other than. Well, I lived there in 1964, and my oldest son was born at 75 below.
+
+[05:18:03] Art Bell:  
+Really?
+
+[05:18:04] Caller 45 (Bill):  
+25 below when I brought him home.
+
+[05:18:07] Art Bell:  
+And thawed him out.
+
+[05:18:09] Caller 45 (Bill):  
+Yes. And I stayed there until '67.
 
 [05:18:15] Art Bell:  
 And you finally? And what drove you away finally?
@@ -5769,13 +5860,13 @@ I am into-
 How about people will become more spiritual?
 
 [05:45:20] Caller 48 (Sandra):  
-Oh well, yes, but see, I'm into natural herbs and I plant and I gather. Evelyn Paglini. When I heard her tonight, I was so excited. It
+Oh well, yes, but see, I'm into natural herbs and I plant and I gather. Evelyn Paglini. When I heard her tonight, I was so excited. It was awesome.
 
 [05:45:33] Art Bell:  
-Was awesome. Well, she's awesome.
+Well, she's awesome.
 
 [05:45:35] Caller 48 (Sandra):  
-Yes.
+She is.
 
 [05:45:36] Art Bell:  
 So, all right, fine. So people will gravitate more toward natural remedies and potions.
@@ -6112,16 +6203,22 @@ This will definitely be the year.
 But you're saying it'll be a public matter.
 
 [06:01:52] Caller 51 (Chris):  
-Yes, yes, it'll be in the pub in the public eye, but it the time has come for the people to actually see the benefits of cloning, also from a standpoint of giving people extended lives from donated organs from your from your clone. Exactly. Exactly. not a lot
+Yes, yes, it'll be in the pub in the public eye, but it the time has come for the people to actually see the benefits of cloning, also from a standpoint of giving people extended lives from donated organs
+
+[06:02:11] Art Bell:  
+From your, from your clone?
+
+[06:02:13] Caller 51 (Chris):  
+Exactly. Exactly. And-
 
 [06:02:16] Art Bell:  
-Of people consider that to be a big benefit. I mean, you do if you need a liver, for example. Well, yes,
+Not a lot of people consider that to be a big benefit. I mean, you do if you need a liver, for example. Well, yes, sure.
 
 [06:02:21] Caller 51 (Chris):  
-Sure,
+Sure.
 
 [06:02:21] Art Bell:  
-Sure. But the clone is its own individual person, even though it's identical. It will have, because of environmental considerations and everything else, it'll be a human being.
+But the clone is its own individual person, even though it's identical. It will have, because of environmental considerations and everything else, it'll be a human being.
 
 [06:02:39] Caller 51 (Chris):  
 True.
@@ -6298,19 +6395,31 @@ And I wish you a very, very good New Year.
 Thank you.
 
 [06:07:51] Caller 55 (Tony):  
-And I hope none of this bad stuff comes up for you. All good. Oh, I'll get right to it. I do believe that in this year there will be a nuclear exchange. Oh. It may only be in one direction, but there will definitely be an aggressive use of a nuclear weapon.
+And I hope none of this bad stuff comes up for you. All good. Oh, I'll get right to it. I do believe that in this year there will be a nuclear exchange.
+
+[06:08:03] Art Bell:  
+Oh.
+
+[06:08:04] Caller 55 (Tony):  
+It may only be in one direction, but there will definitely be an aggressive use of a nuclear weapon.
 
 [06:08:12] Art Bell:  
 Yeah, you've got to believe we're getting closer, and it's going to happen eventually.
 
 [06:08:16] Caller 55 (Tony):  
-It's frightening, but I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before. I
+It's frightening, but I think things are getting out of hand, and I think there's enough time, and it just seems to be running that way. It may not be major, but it'll be enough to really stir things up because it's only happened once before.
 
 [06:08:33] Art Bell:  
-Appreciate your call, sir, and that's number seventy-six. And you know, it it I I don't necessarily disagree with this caller. Probably India and Pakistan, possibly North Korea, and possibly something we don't even imagine-one of the suitcase nukes. Who knows? But with a little bit of luck, there'll be a small loss of life if it occurs, and it will remind the world again why you don't use those things. But I have a sneaky feeling the scholar is correct. East of the Rockies, you're on the air. Hi. Hi, Don. Okay, turn your radio off, please.
+I appreciate your call, sir, and that's number seventy-six. And you know, it it I I don't necessarily disagree with this caller. Probably India and Pakistan, possibly North Korea, and possibly something we don't even imagine-one of the suitcase nukes. Who knows? But with a little bit of luck, there'll be a small loss of life if it occurs, and it will remind the world again why you don't use those things. But I have a sneaky feeling this caller is correct. East of the Rockies, you're on the air. Hi.
+
+[06:09:13] Caller 56 (Sean):  
+How you doing?
+
+[06:09:14] Art Bell:  
+Okay, turn your radio off, please.
 
 [06:09:16] Caller 56 (Sean):  
-Yeah, just turn it off. I'm in. My name's Sean. I'm in Delaware.
+Yeah, I just turned it off. I'm in. My name's Sean. I'm in Delaware.
 
 [06:09:19] Art Bell:  
 Yes, sir.

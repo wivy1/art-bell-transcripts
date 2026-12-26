@@ -145,10 +145,10 @@ Just a second. Did they tell us what those signs look like, Holly? You know thos
 So he's talking about an earthquake.
 
 [00:27:16] Stan Deyo:  
-He certainly is a
+He certainly is. A big one.
 
 [00:27:17] Art Bell:  
-Big and a tsunami to follow
+And a tsunami to follow.
 
 [00:27:19] Stan Deyo:  
 And volcanoes. He ran the whole gamut of stuff like that. Of course
@@ -742,10 +742,10 @@ Wow, that's something to think about. You know, a lot of people believe, of cour
 No, the person was set up.
 
 [01:20:03] Art Bell:  
-Is that they
+Is that-
 
 [01:20:03] Edward A. Dames:  
-Were killed on foreign?
+They were killed on foreign soil.
 
 [01:20:04] Art Bell:  
 Yes, yes. Well, wherever they were killed, nevertheless, Ed, is it naive to believe that our government doesn't do that kind of thing? We know they've done it in the past. So let's get that one out of the way right away. They say they don't do it now.
@@ -1684,10 +1684,10 @@ Yes.
 Project Starman is centered around one specific event, and that's at the Ariel School, 1996 in Zimbabwe. And John Mack was there to interview the school children. They were called out somehow into the woods to confront a typical CE-3, close encounter of the third kind. That event is this. Is I want to gain contact with the agency that orchestrated that particular event. Not all of the various and sundry sightings and all those other close encounters of the second kind. Like I want those guys.
 
 [02:25:03] Art Bell:  
-The organization that orchestrated the
+The organization that orchestrated the event.
 
 [02:25:05] Edward A. Dames:  
-Event. I want the agency that orchestrated that because it was they. They sent a message to these children, these young schoolchildren. It was essentially your planet is dying and we're very sad. And all the school came back and John Mack interviewed each one in very controlled conditions and I got to see the original tape, which didn't make it out to the public. That had a big effect on me and so I'm concentrating on getting behind the orchestrators and the engineers of that particular event, only.
+I want the agency that orchestrated that because it was they. They sent a message to these children, these young schoolchildren. It was essentially your planet is dying and we're very sad. And all the school came back and John Mack interviewed each one in very controlled conditions and I got to see the original tape, which didn't make it out to the public. That had a big effect on me and so I'm concentrating on getting behind the orchestrators and the engineers of that particular event, only.
 
 [02:25:36] Art Bell:  
 Does the remote viewing that you've done, Ed, lead to the same catastrophic conclusion that our planet is dying?
@@ -1768,22 +1768,22 @@ And there would seem to be some ongoing dispute about who's the gardener.
 There may be some poker playing at another level. Who knows?
 
 [02:28:59] Art Bell:  
-Well, I'm talking about now the concept of good and evil, God and the devil and Lucifer and the
+Well, I'm talking about now the concept of good and evil, God and the devil and Lucifer and-
 
 [02:29:09] Edward A. Dames:  
-Two poker players.
+The two poker players.
 
 [02:29:10] Art Bell:  
 Yeah, the two. That's right. The two poker players. Who's got? Who's holding the winning hand?
 
 [02:29:20] Edward A. Dames:  
-Don't know. It's outside of our ken. Art.
+Don't know. It's outside of our ken, Art.
 
 [02:29:22] Art Bell:  
-I really can't.
+Yeah.
 
 [02:29:23] Edward A. Dames:  
-We really can't. That's we don't have that kind of power to know that. We're just pawn.
+We really can't. We really can't. That's we don't have that kind of power to know that. We're just pawn.
 
 [02:29:30] Art Bell:  
 But there is intelligence, and they're sending us messages about what we're doing to ourselves, right?
@@ -1876,10 +1876,10 @@ So you attach significant meaning to the end of the Mayan calendar, beyond the f
 Or they ran out of space.
 
 [02:36:50] Art Bell:  
-Well, yeah, on
+Well, yeah.
 
 [02:36:51] Edward A. Dames:  
-Their stealing.
+On their stelae.
 
 [02:36:54] Art Bell:  
 Wildcard line, you're on the air with Major Ed Dames. Hello.

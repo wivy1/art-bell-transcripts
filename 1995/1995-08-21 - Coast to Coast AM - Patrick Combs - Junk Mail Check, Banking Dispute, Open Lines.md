@@ -711,10 +711,10 @@ My guest is Patrick Combs. He put some junk mail he got into his first interstat
 Okay.
 
 [01:07:24] Art Bell:  
-If the people at the bank were cool and nice and friendly and decent people, and they were nice to you, then my inclination might be to give it back. But if they were really nasty, you
+If the people at the bank were cool and nice and friendly and decent people, and they were nice to you, then my inclination might be to give it back. But if they were really nasty,
 
 [01:07:35] Patrick Combs:  
-Got it,
+You got it.
 
 [01:07:36] Art Bell:  
 And really just coming at me, you know, head on,
@@ -765,10 +765,16 @@ But they were still clearly printed.
 Oh, of course. No, I'm just saying, you know,
 
 [01:11:38] Art Bell:  
-And again, you say the
+And again, you say the word-
 
 [01:11:39] Patrick Combs:  
-Words altered or signed or something. Yeah. It would have shown that I was trying to get their money, but I wasn't trying to get their money. They'd also have a better case too if I had spent the money, because that would show that I was trying to get their money.
+If I had altered or signed or something,
+
+[01:11:41] Art Bell:  
+Yeah.
+
+[01:11:41] Patrick Combs:  
+Then it would have shown that I was trying to get their money, but I wasn't trying to get their money. They'd also have a better case too if I had spent the money, because that would show that I was trying to get their money.
 
 [01:11:51] Art Bell:  
 So again, getting back to what you want at this point, you just want a bank vice president at least to come to you in a nice, polite way, maybe take you out to lunch. Say, look, we're we want to get this settled. We don't want any hard feelings. We're going to reopen your account for you.
@@ -2095,10 +2101,10 @@ He's going back in November and December, and he will probably unearth it, proba
 Well, yeah, I am aware of it. Thank you for the call, sir. And and here's what I would say: whether it's the Ark of the Covenant, truly an important find, or Noah's Ark on Mount Ararat, proving so many things at one time, it is going to force the world. It is going to force the world to look at the Bible afresh, wouldn't you say? To discover the Ark of the Covenant, to discover Noah's Ark. Either one of these two would cause the entire world, all religions, to review suddenly what's contained in the Bible. It would change many, many things. There would, of course, be people who would not believe anything. But for the vast majority, if it is proven to them scientifically, oh, believe me, it's going to bring on a lot of changes. East of the Rockies, you're on the air. Good morning.
 
 [02:27:18] Caller 24:  
-KSL, Salt
+KSOO, Sioux Falls.
 
 [02:27:19] Art Bell:  
-Lake City. Yes.
+Yes.
 
 [02:27:20] Caller 24:  
 Hi. I used to work in a bank, and
@@ -2665,14 +2671,8 @@ Yeah, I'm a friend of Saddam, and I would like to give some of our old atom bomb
 [02:49:20] Art Bell:  
 All right. Well, did you catch the slight whiff of anti-Semitism there? That wasn't just a whiff. That was a full-blown blow in the nose, wasn't it?
 
-[02:49:41] Caller 30:  
-Want to
-
-[02:49:42] Art Bell:  
-Give that money to Saddam so he can bomb Israel with nuclear
-
-[02:49:45] Caller 30:  
-Weapons?
+[02:49:41] Art Bell:  
+Want to give that money to Saddam so he can bomb Israel with nuclear weapons?
 
 [02:49:49] Art Bell:  
 East of the Rockies, you're on the air. Good morning. Hello there. Goodbye. On the wildcard line, you're on the air.
