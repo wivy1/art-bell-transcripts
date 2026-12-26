@@ -1943,7 +1943,7 @@ Then one would have both a logical and I would say moral responsibility to do so
 That's McMoneagle, I think.
 
 [02:34:03] Gary E. Schwartz:  
-McMoneagle. Well, I call it Monigal. Okay, McMoneagle. What Joe says to me was that he was conscious when he was outside of his body. He said that to me, so I have to deal with the fact that he is telling me that this is his experience. I have since met at least ten other people now, including doctors themselves and nurses who have had near death experiences, not just their patients. These near-death out-of-body experiences, and they all report that they are quote conscious. So, if patients or people tell me that they're conscious, and the mediums themselves report that these memories state that they're conscious, and on top of everything else, according to everything that we can tell, they behave as if they're conscious.
+McMoneagle. Well, I call it Monigal. Okay, McMoneagle. What Joe says to me was that he was conscious when he was outside of his body. He said that to me, so I have to deal with the fact that he is telling me that this is his experience. I have since met at least 10 other people now, including doctors themselves and nurses who have had near death experiences, not just their patients. These near-death out-of-body experiences, and they all report that they are quote conscious. So, if patients or people tell me that they're conscious, and the mediums themselves report that these memories state that they're conscious, and on top of everything else, according to everything that we can tell, they behave as if they're conscious.
 
 [02:34:51] Art Bell:  
 Yes, but these are still living minds.

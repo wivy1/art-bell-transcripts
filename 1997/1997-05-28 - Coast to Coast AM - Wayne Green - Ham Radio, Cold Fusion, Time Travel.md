@@ -1312,7 +1312,7 @@ Well, it does two things.
 No, no. Let me finish. How can it kill the bad guys, the viruses, without killing anything that is good?
 
 [01:24:11] Wayne Green:  
-I have a feeling that if that you probably want to do the same thing I do, and that is keep a lot of good food coming into your body, to rebuild anything that gets hurt in the process. But I have not heard of any bad effects yet from this from anybody. And my gosh, you know, after publishing two articles, and we have about a hundred thousand readers with 73, and still though that if anything bad was happening, I think I'd hear about it.
+I have a feeling that if that you probably want to do the same thing I do, and that is keep a lot of good food coming into your body, to rebuild anything that gets hurt in the process. But I have not heard of any bad effects yet from this from anybody. And my gosh, you know, after publishing two articles, and we have about 100,000 readers with 73, and still though that if anything bad was happening, I think I'd hear about it.
 
 [01:24:42] Art Bell:  
 Well, I think you would too, but it's still anecdotal.

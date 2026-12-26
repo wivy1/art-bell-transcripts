@@ -1587,7 +1587,7 @@ The individual I related to looked at me. He was white as a sheet when I related
 Yes,
 
 [01:27:26] Derrel Sims:  
-And the chief of security. This guy's boss. We're standing there with about thirty other people, and the chief of security stood up and said, "If anybody ever gets caught near this certain building," and he looks at me and says, "Tampering with those locks, or even if I think, if I think you're near that building, I promise you 40 years in prison, and no one will ever know where you're at." I looked at the chief of station, who liked me very well, and had sent a number of my items up to Langley, and noticed that he wasn't smiling at all, and I knew that guy was telling the truth. Last time I did my good turn.
+And the chief of security. This guy's boss. We're standing there with about 30 other people, and the chief of security stood up and said, "If anybody ever gets caught near this certain building," and he looks at me and says, "Tampering with those locks, or even if I think, if I think you're near that building, I promise you 40 years in prison, and no one will ever know where you're at." I looked at the chief of station, who liked me very well, and had sent a number of my items up to Langley, and noticed that he wasn't smiling at all, and I knew that guy was telling the truth. Last time I did my good turn.
 
 [01:28:01] Art Bell:  
 Yeah, how can you guys work for people like this?

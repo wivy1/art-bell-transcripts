@@ -1070,7 +1070,7 @@ I was in it, but you know what happened?
 No.
 
 [01:23:37] Aaron C. Donahue:  
-Is when they found when Ed pulled a fast one on me. It's why I cursed him. What happened is I. The thing is, by the way, it's not Ed that I cursed. Anyone who works with him is cursed, and bad things happen to them. And if anyone does anything nice for him, helps him, they get cursed. So Ed's like a bad luck McGillicuddy. Everywhere he goes, he sends bad luck out there. And I would really like to stop the curse because you know people are getting hurt now. But here's the thing, for example, someone recently decided not to put me in a book and praised Ed instead, and she lost her daughter. So that's it. I want the curse to stop. So you magicians, stop it. It's over right here. They're listening to you now. I have over a hundred magicians right now working with me. They're chaos magicians. They're hardcore.
+Is when they found when Ed pulled a fast one on me. It's why I cursed him. What happened is I. The thing is, by the way, it's not Ed that I cursed. Anyone who works with him is cursed, and bad things happen to them. And if anyone does anything nice for him, helps him, they get cursed. So Ed's like a bad luck McGillicuddy. Everywhere he goes, he sends bad luck out there. And I would really like to stop the curse because you know people are getting hurt now. But here's the thing, for example, someone recently decided not to put me in a book and praised Ed instead, and she lost her daughter. So that's it. I want the curse to stop. So you magicians, stop it. It's over right here. They're listening to you now. I have over 100 magicians right now working with me. They're chaos magicians. They're hardcore.
 
 [01:24:18] Art Bell:  
 Hardcore.

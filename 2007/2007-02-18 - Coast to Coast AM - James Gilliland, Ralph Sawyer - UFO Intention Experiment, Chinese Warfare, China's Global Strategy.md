@@ -515,7 +515,7 @@ Oh, of course, this was one of the premises of the communist movement back in th
 That's an incredible amount of money, actually, for the Chinese. Just an amazing amount of money. So I take it the Chinese have more disposable income these days.
 
 [00:46:16] Ralph Sawyer:  
-Well, that's certainly true. I mean, all of a sudden there are thirty-five billionaires in China. How many of them made their money through corrupt government connections? We won't speculate on. I have enough enemies looking to hit me in the head already. So-
+Well, that's certainly true. I mean, all of a sudden there are 35 billionaires in China. How many of them made their money through corrupt government connections? We won't speculate on. I have enough enemies looking to hit me in the head already. So-
 
 [00:46:28] Art Bell:  
 Really?

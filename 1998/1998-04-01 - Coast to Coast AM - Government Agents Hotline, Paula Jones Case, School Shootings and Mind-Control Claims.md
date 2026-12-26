@@ -796,7 +796,7 @@ The twister came from a line of severe thunderstorms that moved across Virginia 
 That man does not need to be on the streets if it's fifteen, thirty, a hundred years from now, and he's still alive. There's no doubt in my mind that he would do it again.
 
 [00:48:10] Joe Vaughn:  
-Kos is fifty-two. Four of his victims testified they were molested more than thirteen hundred times over a five-year period. The Dallas Diocese last month reached a seven and a half million-dollar settlement in a civil case filed by eleven former altar boys. You're listening to ABC News, KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+Kos is fifty-two. Four of his victims testified they were molested more than thirteen hundred times over a five-year period. The Dallas Diocese last month reached a seven and a half million-dollar settlement in a civil case filed by 11 former altar boys. You're listening to ABC News, KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [00:48:35] Eric Kirschner:  
 KOMO News Time 1:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Reaction coming in following a federal judge's decision in Little Rock, Arkansas, dismissing Paula Jones' sexual harassment case against the president. The judge said her decision was because Clinton's alleged behavior with Jones in a Little Rock motel room did not constitute harassment, but just boorish and offensive behavior. These passersby in downtown Seattle had this to say concerning the decision:

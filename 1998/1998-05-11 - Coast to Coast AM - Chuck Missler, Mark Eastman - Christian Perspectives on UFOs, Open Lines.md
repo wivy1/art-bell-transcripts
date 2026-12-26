@@ -1057,7 +1057,7 @@ Yeah.
 Ah, but it may have been planted to hurt me. Now we simply, of course, followed the trail of evidence back until we got stopped, and Courtney Brown said, "No, I won't tell you where I got it," and that's where it ended. But it smelled to high heaven of disinformation.
 
 [01:18:21] Chuck Missler:  
-Well, that's one of the impressive things about Stanton Friedman's work, is that he took the resumes of the so-called twelve prominent people, and discovered by getting into their backgrounds and building their dossiers that one of them changed and really spent his career quietly debunking UFO stories, even asserting technical cover stories that he knew were not scientifically valid. So that's one of the things you do get the impression that there has been, even as early as the late '40s, early 50s, a very, very organized disinformation to discredit or confuse the whole UFO area.
+Well, that's one of the impressive things about Stanton Friedman's work, is that he took the resumes of the so-called 12 prominent people, and discovered by getting into their backgrounds and building their dossiers that one of them changed and really spent his career quietly debunking UFO stories, even asserting technical cover stories that he knew were not scientifically valid. So that's one of the things you do get the impression that there has been, even as early as the late '40s, early 50s, a very, very organized disinformation to discredit or confuse the whole UFO area.
 
 [01:19:01] Art Bell:  
 The both of you sound like ufologists, and it seems to me that as Christians, you're slightly heretical, aren't you?

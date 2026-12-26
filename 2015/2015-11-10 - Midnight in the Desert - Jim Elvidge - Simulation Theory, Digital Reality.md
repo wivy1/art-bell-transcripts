@@ -729,7 +729,7 @@ Souls being recycled.
 I think it's probably a core part of this idea.
 
 [01:38:58] Art Bell:  
-But okay, wouldn't there have to be new souls at some point being generated to account for what the now seven billion people on the planet?
+But okay, wouldn't there have to be new souls at some point being generated to account for what the now 7 billion people on the planet?
 
 [01:39:11] Jim Elvidge:  
 Well, it could be. I mean, this big consciousness system, I'm sure, is huger than we can imagine, and probably has more space for you know as many souls as it needs. Maybe as more souls get generated, you know, each one takes up you know a different level of percentage of the global consciousness system. I don't know that it's got some limit, but one of the things that I did think was kind of interesting is the idea that you know if you take a bunch of boulders and you put a bunch of boulders together. You can fit some pebbles in between the boulders, and then you can fit grains of sand in between the pebbles. And those boulders could be like the human consciousness, and the pebbles are more like a, you know, a cat or something, and the grains of sand or insects and so forth. So, you know, the an efficient way to subdivide your big cloud of consciousness is to have different species with different levels of consciousness all the time. I know it doesn't quite go to the question about new souls forming, but you know, I think there's actually some speculation, some people who have experienced things where they their soul has actually incarnated multiple people at the same time, and so it gets to be kind of a you know an odd question, I suppose.

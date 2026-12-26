@@ -2977,7 +2977,7 @@ Well, you would need that title to go and find it on Amazon or wherever. Yeah,
 `Amazon.com`. It's been out of print for a long time. But she wrote two other books. One in 1996 called Jesus and the Apocalypse, and then the last one in '98 is the one I have in front of me here called The Book That Jesus Wrote, which is John's Gospel.
 
 [04:47:33] Art Bell:  
-All right, my friend. Thank you very much. Well, they. I don't know about Jesus writing it. If I heard everything correctly, it was about forty divinely inspired people. Wildcard line, you're on the air. Hello.
+All right, my friend. Thank you very much. Well, they. I don't know about Jesus writing it. If I heard everything correctly, it was about 40 divinely inspired people. Wildcard line, you're on the air. Hello.
 
 [04:47:50] Caller 25:  
 Hi there. Hi. You were looking a while back while I was listening last night for an explanation of definition of time. Oh yes. Well, how about very simply a progression of events. Oh, calendar or

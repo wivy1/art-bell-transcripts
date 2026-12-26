@@ -110,7 +110,7 @@ She's a great. She's beautiful. Yeah.
 Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. What really is the situation now with a small family farmer, I mean things are really changing, aren't they?
 
 [00:08:18] Willie Nelson:  
-Well, yeah. Let me give you an example of what they once were. We used to have over eight million small family farmers, and this was like 40 years ago. Now we're down to less than two million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
+Well, yeah. Let me give you an example of what they once were. We used to have over 8 million small family farmers, and this was like 40 years ago. Now we're down to less than 2 million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're everybody's losing land.
 
 [00:08:54] Art Bell:  
 Yeah.

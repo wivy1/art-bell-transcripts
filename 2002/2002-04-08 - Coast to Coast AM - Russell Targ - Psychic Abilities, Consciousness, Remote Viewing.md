@@ -659,7 +659,7 @@ My co-author Jane Katra is a healer, and in Miracles of Mind, our first book tog
 Tell me about one of them.
 
 [01:06:22] Russell Targ:  
-Was the one that my daughter Elisabeth did, where she had people pray for half of her AIDS patients, and the patients who received the prayers had much better outcomes than the ones receiving no prayers. That is, the people who were prayed for had fewer trips to the doctor, fewer opportunistic illnesses, and they that was published in the Western Medical Journal. Another study published by William Harris had almost a thousand cardiac patients at Saint Louis University, published in the Annals of Internal Medicine, and the heart patients who were prayed for had fewer interventions and fewer complications.
+Was the one that my daughter Elisabeth did, where she had people pray for half of her AIDS patients, and the patients who received the prayers had much better outcomes than the ones receiving no prayers. That is, the people who were prayed for had fewer trips to the doctor, fewer opportunistic illnesses, and they that was published in the Western Medical Journal. Another study published by William Harris had almost 1,000 cardiac patients at Saint Louis University, published in the Annals of Internal Medicine, and the heart patients who were prayed for had fewer interventions and fewer complications.
 
 [01:07:08] Art Bell:  
 Yes.

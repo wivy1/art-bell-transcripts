@@ -521,7 +521,7 @@ Well, all told, with our five team members and then our film crew and support te
 Wow!
 
 [01:21:39] Peter von Puttkamer:  
-And then we needed about close to fifty porters to get us up the mountain with our gear, and so it was a real expedition. It was a full, I would say, two weeks of hiking, camping, trekking, and caving as part of this. And now all the while, I mean, yes, we're there to explore legends of dinosaurs and ape men, and there is the cryptozoology component. There's also the animal component, which kind of intersects because, for example, the anaconda. We actually went into a swamp and pulled eighteen twenty foot anaconda out of a pool of water as a part of our expedition,
+And then we needed about close to 50 porters to get us up the mountain with our gear, and so it was a real expedition. It was a full, I would say, two weeks of hiking, camping, trekking, and caving as part of this. And now all the while, I mean, yes, we're there to explore legends of dinosaurs and ape men, and there is the cryptozoology component. There's also the animal component, which kind of intersects because, for example, the anaconda. We actually went into a swamp and pulled eighteen twenty foot anaconda out of a pool of water as a part of our expedition,
 
 [01:22:32] Art Bell:  
 Really,

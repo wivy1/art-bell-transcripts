@@ -1097,7 +1097,7 @@ I just want to relate a story you guys might find interesting.
 Sure.
 
 [01:46:04] Caller 10:  
-In 1959, my dad was in Logan, Utah, with about a hundred other guys. They were building a church. My mom was there as well. And lo and behold, they saw something flying in the sky coming their way, and it was the classic saucer-shaped craft. But it was wobbling, and it went right over their heads and towards some hills, of course the guys had some binoculars and stuff, so they started passing around. Well, the craft crashed into the side of the mountain. Oh. And they could only see it with the binoculars at first. They thought it went behind the mountain. Then when they got in the binoculars, they're like, no, it wrecked there. And they saw it roll down the mountain and into the reservoir there in Logan, Utah.
+In 1959, my dad was in Logan, Utah, with about 100 other guys. They were building a church. My mom was there as well. And lo and behold, they saw something flying in the sky coming their way, and it was the classic saucer-shaped craft. But it was wobbling, and it went right over their heads and towards some hills, of course the guys had some binoculars and stuff, so they started passing around. Well, the craft crashed into the side of the mountain. Oh. And they could only see it with the binoculars at first. They thought it went behind the mountain. Then when they got in the binoculars, they're like, no, it wrecked there. And they saw it roll down the mountain and into the reservoir there in Logan, Utah.
 
 [01:46:54] Art Bell:  
 Wow.

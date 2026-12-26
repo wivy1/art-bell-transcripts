@@ -681,7 +681,7 @@ Well, they're going to have a big fight on their hands legally because these are
 I don't mean to laugh, but they don't care.
 
 [01:11:01] David Pares:  
-Well, I understand that, but you know, I've tried to figure. Well, that's why we also are in the public venue of putting out a lot of our materials, not everything, but letting people know. We've had over seventy-five thousand people hit our site. So if we go away for some reason, there's going to be a lot of people saying, "Hey, what happened to these guys?" And you know, we're spread out all over the country. So you know,
+Well, I understand that, but you know, I've tried to figure. Well, that's why we also are in the public venue of putting out a lot of our materials, not everything, but letting people know. We've had over 75,000 people hit our site. So if we go away for some reason, there's going to be a lot of people saying, "Hey, what happened to these guys?" And you know, we're spread out all over the country. So you know,
 
 [01:11:28] Art Bell:  
 They want to come here. There's a family right now near Area 51 that's about to get kicked out of their property because the government's going to declare eminent domain, take their property, and that's end of that. They're on a hill overlooking Area 51.

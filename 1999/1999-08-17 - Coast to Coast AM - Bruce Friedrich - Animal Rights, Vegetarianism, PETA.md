@@ -2896,7 +2896,7 @@ Okay.
 So there'd have to be laws, and PETA would make them, and there would be violations for eating meat in PETA's world o' laws, and so what would those be?
 
 [02:49:20] Bruce Friedrich:  
-I can't even. You know, we're so far from that reality. A million people a year are turning vegetarian. It's a very exciting statistic, and it is the best diet for health, environment, and certainly
+I can't even. You know, we're so far from that reality. 1 million people a year are turning vegetarian. It's a very exciting statistic, and it is the best diet for health, environment, and certainly
 
 [02:49:31] Art Bell:  
 How many- how many vegetarians die every year?

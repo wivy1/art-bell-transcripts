@@ -1205,7 +1205,7 @@ Yep.
 You know, it's a lot different than Bosnia, and I think the polls for Bosnia were you know two to one against her, so we're ballpark.
 
 [01:30:00] Art Bell:  
-Well, so far so good in Bosnia, but you see, if Korea develops into a quote situation end quote, then it's going to be an immediate massive war. They've got well over a million soldiers ready to come across the DMZ, and sending hundreds of very heavily armed soldiers into the DMZ actually is an act of war. Right, it's a violation of the truce that they signed. It absolutely is. Yes. So anything could happen over there.
+Well, so far so good in Bosnia, but you see, if Korea develops into a quote situation end quote, then it's going to be an immediate massive war. They've got well over 1 million soldiers ready to come across the DMZ, and sending hundreds of very heavily armed soldiers into the DMZ actually is an act of war. Right, it's a violation of the truce that they signed. It absolutely is. Yes. So anything could happen over there.
 
 [01:30:30] Caller 14:  
 Right. We're not going to have a chance to you know take a poll. Should war break out there, there's going to be hundreds dead probably, and within the first first hour, I would say, I would think. Correct.

@@ -410,7 +410,7 @@ Interesting, interesting. You should mention Clockwork Orange. We almost have a 
 [00:50:00] Heber Jentzsch:  
 Well, I think unless we do something about the drug problems and about the moral problems in this country, which is really going to have to be borne by the churches, because government is paying billions of dollars just to keep people on drugs or give them new drugs to replace the old drugs, unless we address that problem and start getting people off of it. We are going to have some problems,
 
-and but you know we've been down there in Compton since the riots, for example. We've taken a thousand people through study technology program implemented by or created by Mr. Hubbard to deal with educational problems. We've gotten kids out of gangs. We've gotten people off the streets who were homeless who are now working. We've been able to change people's grade levels, two and three levels, with 25 hours of address.
+and but you know we've been down there in Compton since the riots, for example. We've taken 1,000 people through study technology program implemented by or created by Mr. Hubbard to deal with educational problems. We've gotten kids out of gangs. We've gotten people off the streets who were homeless who are now working. We've been able to change people's grade levels, two and three levels, with 25 hours of address.
 
 I say that those types of things, those types of capabilities, have to be spelled out in other cities.
 
@@ -613,7 +613,7 @@ All right.
 [01:06:12] Heber Jentzsch:  
 Well, I just quickly reiterate one thing: is that you know, folks can get a copy of What Is Scientology, a book which explains this. It's in number of bookstores. It's also in libraries around the country, or they can call that number 1-800-334-5433, 1-800-334-5433 for more information.
 
-But the project we have in Compton is certainly much larger than that. We, as I say, we've taken a thousand people through that, but on study technology and how to study.
+But the project we have in Compton is certainly much larger than that. We, as I say, we've taken 1,000 people through that, but on study technology and how to study.
 
 What Mr. Hubbard discovered was that there were barriers to study. A person has basic phenomena that he runs into when he doesn't know how to study.
 
@@ -1170,7 +1170,7 @@ The atom bomb we have pictures of. If anybody researches it, after the explosion
 What is your point?
 
 [01:52:08] Caller 16 (Martin):  
-The point is, if we allow the Koreans, they have a million soldiers, to develop one and get a missile, they'll probably fire it. I don't know whether they would just fire it into South Korea or they would fire it a little farther. Once that blows,
+The point is, if we allow the Koreans, they have 1 million soldiers, to develop one and get a missile, they'll probably fire it. I don't know whether they would just fire it into South Korea or they would fire it a little farther. Once that blows,
 
 [01:52:26] Caller 16 (Martin):  
 Of course, the whole North Korean force will start to move into South Korea.

@@ -533,7 +533,7 @@ No, I've got a great respect for the man, so I don't tell anyone how I do it. Al
 I'm sure.
 
 [00:48:29] Dolores Cannon:  
-And in the book, I do mention the tests that I perform with all of the people I've worked with. Incidentally, before it was over, there have been twelve different people involved, and all of the stories told in the three volumes. That's why it took three volumes. It took so many twists and turns, but each one were able to locate the same man in the same room, and continuing with the same story. He would say, "Well, I've been waiting for you. Can we get started?"
+And in the book, I do mention the tests that I perform with all of the people I've worked with. Incidentally, before it was over, there have been 12 different people involved, and all of the stories told in the three volumes. That's why it took three volumes. It took so many twists and turns, but each one were able to locate the same man in the same room, and continuing with the same story. He would say, "Well, I've been waiting for you. Can we get started?"
 
 [00:48:57] Art Bell:  
 Yes, that in itself is, and I assume you retain tapes of all of this.

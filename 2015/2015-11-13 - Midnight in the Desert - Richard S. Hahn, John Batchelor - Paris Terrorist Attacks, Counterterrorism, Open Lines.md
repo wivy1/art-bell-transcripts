@@ -38,7 +38,7 @@ Well, exactly, and at this point, there could be outstanding orders for them to 
 If you had to hazard a guess as to who did this, who would it be?
 
 [00:06:14] Richard S. Hahn:  
-Well, ISIS, of course, is is probably number one on the list, only because the motivation factor with jihadi John now, as you said, in pieces. But that doesn't eliminate Al Qaeda. It doesn't eliminate Lashkar-e-Taiba, which is the organization that pulled off the attacks in Mumbai. And I would point out that in Mumbai, we had ten attackers that also attacked six separate targets, very similar targets in that they're upscale restaurants, hotels, things like that.
+Well, ISIS, of course, is is probably number one on the list, only because the motivation factor with jihadi John now, as you said, in pieces. But that doesn't eliminate Al Qaeda. It doesn't eliminate Lashkar-e-Taiba, which is the organization that pulled off the attacks in Mumbai. And I would point out that in Mumbai, we had 10 attackers that also attacked six separate targets, very similar targets in that they're upscale restaurants, hotels, things like that.
 
 [00:06:48] Art Bell:  
 People are actually comparing this to Mumbai, and I suppose in the method of attack, it's a reasonable comparison, right?
@@ -149,7 +149,7 @@ Really?
 And yes, oh, I think so. I think we need to sit down with Assad and with the his backers, which of course would be the Iranian government, and say, look, we you know we cannot let this continue to spread. We cannot let this continue to go on. Assad, of course, is at this point believed to have used chemical weapons. I mean, this is a violation of international accords. So, but we do need to go to him and say this has to stop. And then the other thing we need to do is again have a coalition that goes to these various organizations. And if they are unwilling to speak with us and have some sort of armistice, then we just have to go completely to war with them.
 
 [00:23:08] Art Bell:  
-We sent over, I believe, fifty special forces guys here recently. Was that just the beginning of what's really to come?
+We sent over, I believe, 50 special forces guys here recently. Was that just the beginning of what's really to come?
 
 [00:23:18] Richard S. Hahn:  
 Oh, I think so. You know that if we want to resolve this problem, again, it has to be a coalition of various governments that have interest in this, including the Russians, and we have to send more than just advisors and trainers. I mean, the bottom line is we have to engage in more with those that are not willing to cooperate.

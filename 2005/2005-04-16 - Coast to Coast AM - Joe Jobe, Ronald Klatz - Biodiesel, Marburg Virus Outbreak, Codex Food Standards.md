@@ -509,7 +509,7 @@ The flu, or tuberculosis, or any or or black plague.
 So these stories we've been getting of the you know the doctors and the nurses who have been using the normal precautionary taking the normal precautions around Marburg victims, they've been getting sick.
 
 [00:54:12] Ronald Klatz:  
-Well, there there have been a number of them who have died. I believe twelve healthcare workers is what I've read.
+Well, there there have been a number of them who have died. I believe 12 healthcare workers is what I've read.
 
 [00:54:17] Art Bell:  
 Right.

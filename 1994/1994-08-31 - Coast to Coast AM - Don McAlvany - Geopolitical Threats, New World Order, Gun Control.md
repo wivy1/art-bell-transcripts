@@ -537,7 +537,7 @@ Okay. Let me - I, I - there's about seven or eight major areas of self-sufficien
 Sure.
 
 [01:01:26] Don McAlvany:  
-First, let's take financial self-sufficiency. We are moving towards a depression. A million Americans a year are already going bankrupt. About a hundred thousand corporations a year. The $15.8 trillion debt pyramid that was only $3 trillion when Ronald Reagan came to office 14 years ago or 15 years ago has more than quintupled. It's coming unglued.
+First, let's take financial self-sufficiency. We are moving towards a depression. 1 million Americans a year are already going bankrupt. About a hundred thousand corporations a year. The $15.8 trillion debt pyramid that was only $3 trillion when Ronald Reagan came to office 14 years ago or 15 years ago has more than quintupled. It's coming unglued.
 
 Get out of debt. Get liquid as rapidly as you can. You want to reduce your debt to zero if you can. You want to be liquid. Set up a savings program. Make yourself save at least 10% per month. Avoid the stock market like it was AIDS because it's the most overtime overpriced stock market in U.S. history. It's a ticking time bomb. I think it could. I think it could collapse this fall.
 

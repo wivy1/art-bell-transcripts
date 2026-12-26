@@ -2269,7 +2269,7 @@ We're highly concerned about preventing youth smoking. This is contained in our 
 But anti-smoking groups are not impressed. The American Lung Association says this move is nothing more than a cheap publicity stunt. In Southern California, attorneys have agreed to delay Buford Furrow's murder trial until the government decides whether to seek the death penalty. Furrow is charged with killing a postal worker after he allegedly opened fire at a Jewish community center. This is USA Radio News.
 
 [02:52:01] Jason Walker:  
-Thirty middle school students have been injured in a bus school bus accident in Little Rock, Arkansas. Police say the bus became wedged between a tractor trailer rig and a concrete median on a downtown freeway. Three of the kids seriously hurt. President Clinton traveling to Reddish Knob, Virginia, Wednesday, where he announced plans to place a huge portion of U.S. forests off limits to logging and development.
+30 middle school students have been injured in a bus school bus accident in Little Rock, Arkansas. Police say the bus became wedged between a tractor trailer rig and a concrete median on a downtown freeway. Three of the kids seriously hurt. President Clinton traveling to Reddish Knob, Virginia, Wednesday, where he announced plans to place a huge portion of U.S. forests off limits to logging and development.
 
 [02:52:25] Bill Clinton (recording):  
 We will ensure that our grandchildren will be able to hike up to this peak, that others like it across the country will also offer the same opportunities. We will assure that when they get to the top, they'll be able to look out on valleys like this, just as beautiful then as they are now.

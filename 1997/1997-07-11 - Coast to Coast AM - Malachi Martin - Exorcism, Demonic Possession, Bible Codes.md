@@ -86,7 +86,7 @@ No, no, no, no, no, no, no. In fact, a lot of people would like it if I were, be
 Well, that I guess I was conferring an honor upon you in a way. I fully realize you're a very conservative priest, and in that sense, in light of today's church, you are sort of a renegade.
 
 [00:16:34] Malachi Martin:  
-That's right. That's right. In that sense, yes. That the sometimes puzzles Catholics because they used to priests who are either members of religious orders or who are under a bishop in a diocese, and I'm not either of those things. And nobody, no congregation in Rome will claim authority over me, but I'm not alone in this matter. Now there are well over a thousand priests throughout the church in the same status as I occupy. But it's very hard to explain to people because once they hear that you're laicized, they say, "Oh, well, you're a layman, though, but you're not actually. We're not. I'm not."
+That's right. That's right. In that sense, yes. That the sometimes puzzles Catholics because they used to priests who are either members of religious orders or who are under a bishop in a diocese, and I'm not either of those things. And nobody, no congregation in Rome will claim authority over me, but I'm not alone in this matter. Now there are well over 1,000 priests throughout the church in the same status as I occupy. But it's very hard to explain to people because once they hear that you're laicized, they say, "Oh, well, you're a layman, though, but you're not actually. We're not. I'm not."
 
 [00:17:15] Art Bell:  
 So in every sense of the word, you are still officially a priest.
