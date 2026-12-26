@@ -679,7 +679,7 @@ No, not the majority of cases. We work with police departments from here to wher
 That's really interesting. Is it better for you, as a psychic, to be called in while the evidence is still warm, so to speak?
 
 [00:34:49] Beverly Jaegers:  
-Yes, just like it is for them. There's a golden thirty six hours.
+Yes, just like it is for them. There's a golden 36 hours.
 
 [00:34:55] Art Bell:  
 Right.

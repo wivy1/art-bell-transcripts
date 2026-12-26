@@ -1166,7 +1166,7 @@ Okay, but we was not. We was only involved in like covert operations. The United
 Well, that's pretty much true. We had a lot of CIA types down there.
 
 [02:12:17] Caller 11:  
-That's it. But no, no, no fighting there. I would never compare it in a million years to ten years of fighting communism in Southeast Asia.
+That's it. But no, no, no fighting there. I would never compare it in a million years to 10 years of fighting communism in Southeast Asia.
 
 [02:12:25] Art Bell:  
 How do you feel about Mr. Dole going along with the president on what we're about to do in Bosnia?

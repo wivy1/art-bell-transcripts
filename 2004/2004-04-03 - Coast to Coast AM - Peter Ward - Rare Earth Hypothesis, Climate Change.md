@@ -1161,7 +1161,7 @@ Yeah.
 In terms of being pessimistic, I'm afraid it's numerically just fine.
 
 [02:00:27] Peter Ward:  
-His sense is that we're always trapped in this particular system. So whether, unless of course you ask, you consign multi generations of humans to live and breed in a tin can spaceship that would go for hundreds and hundreds of years, and perhaps coming out at the other end, you have a crew which is brought up ten generations away from the one who launched it, to know how to slow the rocket down, but then your chances are you're going to enter a system which is totally dead and devoid. Now, can we send out hundreds of such endeavors with no possibility of ever coming back?
+His sense is that we're always trapped in this particular system. So whether, unless of course you ask, you consign multi generations of humans to live and breed in a tin can spaceship that would go for hundreds and hundreds of years, and perhaps coming out at the other end, you have a crew which is brought up 10 generations away from the one who launched it, to know how to slow the rocket down, but then your chances are you're going to enter a system which is totally dead and devoid. Now, can we send out hundreds of such endeavors with no possibility of ever coming back?
 
 [02:01:01] Art Bell:  
 No, no, we would not do that.

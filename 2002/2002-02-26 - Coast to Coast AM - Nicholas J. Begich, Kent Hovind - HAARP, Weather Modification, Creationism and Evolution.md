@@ -728,7 +728,7 @@ Correct. Tell them to call in. I'll straighten them out on the timeline. That wi
 Well, is there any margin in your own mind for the possibility that you could be wrong about the timeline?
 
 [00:55:41] Kent Hovind:  
-Oh, certainly. Yeah. I mean, any scientist has to keep his eyes open and say, you know, maybe I'm wrong, and it's a theory. And so far, it's been thirty some years for me studying this avidly, and I see nothing in science to contradict the clear, obvious teaching of Scripture that the Earth is six or seven thousand years old, and there was a flood about forty-five hundred years ago,
+Oh, certainly. Yeah. I mean, any scientist has to keep his eyes open and say, you know, maybe I'm wrong, and it's a theory. And so far, it's been thirty some years for me studying this avidly, and I see nothing in science to contradict the clear, obvious teaching of Scripture that the Earth is six or seven thousand years old, and there was a flood about 4,500 years ago,
 
 [00:55:59] Art Bell:  
 Right?
