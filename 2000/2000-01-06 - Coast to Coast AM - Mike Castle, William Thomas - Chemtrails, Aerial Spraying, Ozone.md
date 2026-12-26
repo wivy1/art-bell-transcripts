@@ -576,26 +576,56 @@ Yeah, I've heard that somewhere.
 [00:57:09] Art Bell:  
 Okay, first-time caller line, you're on the air with Mike Castle and Art Bell. Hello.
 
-[00:57:15] Caller 2 (Mike):  
-Hi, Art. I'm Mike. Hello. I'm on. All right. Okay. Well, I live near Glacier Park, and all summer and even this week, a couple days ago, I've seen tens of contrails. Art, I sent you pictures. Anyway, maybe they. Hopefully, it's not the water supply. We have the largest freshwater lake west of the Mississippi, right here. And maybe we could. I mean, could we even track it? Maybe by the Air Force bases. There's Malmstrom Air Force Base. Maybe by the shipping, the receiving of these chemicals, they must have to buy lots of them.
+[00:57:15] Caller 2:  
+Hi, Art. Hi, Mike.
+
+[00:57:16] Mike Castle:  
+Hello.
+
+[00:57:17] Caller 2:  
+I'm on? All right. Okay. Well, I live near Glacier Park, and all summer and even this week, a couple days ago, I've seen tens of contrails. Art, I sent you pictures. Anyway, maybe they- hopefully, it's not the water supply. We have the largest freshwater lake west of the Mississippi, right here. And maybe we could- I mean, could we even track it? Maybe by the Air Force bases. There's Malmstrom Air Force Base. Maybe by the shipping, the receiving of these chemicals, they must have to buy lots of them.
 
 [00:57:52] Art Bell:  
 Yeah, that's a good point. But it's you know that's a kind of an investigative sort of thing on the ground that would take a lot of resources. It seems to me Mike's got a pretty good idea. You know about just going up to altitude and getting a sample and analyzing it.
 
-[00:58:07] Caller 2 (Mike):  
+[00:58:07] Caller 2:  
 Well, even the towers, the when they're landing and they're leaving, and you see them in the air, you could probably catch that on the internet. You know, you can hear the towers coming in, jets coming in here and leaving, and I mean they do sound different, and they definitely have a different spray on them. I mean, I see jets in the air, and this morning the first one was. I mean, it dissipated really quick. This afternoon they stay, they fall, and then the cloud cover is amazing.
 
 [00:58:43] Art Bell:  
-I know. You are describing exactly what we all know to be true. Believe me. And what color are they?
+I know. You are describing exactly what we all know to be true. Believe me.
 
-[00:58:51] Caller 2 (Mike):  
-Well, I can tell you, she's going white. It's no, it's kind of a an off white to gray, white gray.
+[00:58:50] Mike Castle:  
+And what color are they?
+
+[00:58:51] Art Bell:  
+Well, I can tell you, she's gone.
+
+[00:58:53] Mike Castle:  
+I mean, white?
+
+[00:58:54] Art Bell:  
+But it's- no, it's kind of a- an off-white to gray.
+
+[00:58:58] Mike Castle:  
+Off-white gray.
 
 [00:58:58] Art Bell:  
-Yeah, and it's also been described as kind of when getting to the ground as kind of oily. Yeah, sort of oily. It's been described that way. Wildcard line, you're on air with Mike Castle. Hello.
+Yeah, and it's also been described as kind of when getting to the ground as kind of oily.
+
+[00:59:05] Mike Castle:  
+Yeah?
+
+[00:59:06] Art Bell:  
+Sort of oily. It's been described that way. Wildcard line, you're on air with Mike Castle. Hello.
 
 [00:59:09] Caller 3:  
-Hello. Hello. Oh, am I on here?
+Hello?
+
+[00:59:11] Art Bell:  
+Hello.
+
+[00:59:12] Caller 3:  
+Oh, am I on here?
 
 [00:59:13] Art Bell:  
 Yes, you are.

@@ -1589,10 +1589,16 @@ Well, actually, they haven't been doing too bad for you know the 30-year high. A
 Really?
 
 [02:39:21] Stan Deyo:  
-Yep.
+Yep. Yep.
 
 [02:39:23] Art Bell:  
-Yep. Wildcard line, you're on air with Stan Deyo in Perth, Australia. Hello. Hello. Yes, sir. Where are you?
+Wildcard line, you're on air with Stan Deyo in Perth, Australia. Hello.
+
+[02:39:28] Caller 14:  
+Hello?
+
+[02:39:29] Art Bell:  
+Yes, sir. Where are you?
 
 [02:39:30] Caller 14:  
 I'm in Portland, Oregon.

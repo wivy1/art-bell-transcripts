@@ -327,7 +327,13 @@ And he was really freaked out. I remember that night. I listened to the whole pr
 No, there. Okay, no, there was a follow-up. Now, that man claimed to have shot and, in fact, buried two Bigfoot. He had a map. He knew where they were buried. I did a follow-up program with him. His wife was extremely concerned. He was extremely concerned. We offered to get him counsel, to get him a lawyer, but his wife talked him out of it on the basis that he could have been charged with a crime. And I guess you have to understand that when it gets down to brass tacks, put yourself in that position. Let's say you were out hunting, and you ended up killing a couple of things that were sort of semi-human. Hairy Bigfoot, clearly not really human, but semi-human, human in form, perhaps hair covered, but human in form. You would be extremely concerned, and if you weren't, your wife or your husband or your relative, close relative, certainly would be, that you could potentially be charged with some sort of crime, and that's exactly what occurred. And she talked him out of doing any of the rest of it. Now I've got an open invitation to him, any time he'd like to change his mind. Perhaps as he gets older, he will. We would be glad to conduct an expedition to that site, do the digging, because I believed him, and I think many of the rest of you did as well, and see if the remains could be salvaged. First-time caller line, you're on the air. Hello.
 
 [00:36:33] Caller 10:  
-Oh, oh, hello. Hi. Yes. Yeah. It was the experiment Art Bell was talking about. The what is it? Watch the skies?
+Oh, oh, hello.
+
+[00:36:34] Art Bell:  
+Hi.
+
+[00:36:34] Caller 10:  
+Yes. Yeah. It was the experiment Art Bell was talking about. The- what is it? Watch the skies? And-
 
 [00:36:46] Art Bell:  
 Okay, this is Art Bell, and you're talking about the experiment we did last week, right?

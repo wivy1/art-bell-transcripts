@@ -1509,7 +1509,7 @@ Those are immune to storms. They're built to be immune to storms. At this point,
 All right, west of the Rockies, you're on the air with Howard Bloom. Good morning.
 
 [02:20:07] Caller 13:  
-Yeah. Yes. Good. Good morning, Art. Thank you for taking my call.
+Yeah. Yes, good- good morning, Art. Thank you for taking my call.
 
 [02:20:11] Art Bell:  
 Sure.
@@ -1533,7 +1533,13 @@ Well, in order to operate in a capitalistic way, you have to operate by exchange
 Got you. Thank you, gentlemen. Have a good evening.
 
 [02:21:43] Art Bell:  
-You too, sir. You're on the air, Coast to Coast AM with Howard Bloom. Good morning.
+You too, sir.
+
+[02:21:44] Caller 13:  
+Thank you.
+
+[02:21:44] Art Bell:  
+You're on the air, Coast to Coast AM with Howard Bloom. Good morning.
 
 [02:21:48] Caller 14:  
 Yes, sir. It's a pleasure talking to you finally, and you too, Howard. I wanted to talk about Howard. You said earlier you were talking about the liberal and the environmentalists not having a clue as to you know we can end our civilization as we know it, but we're not going to end the world civilization no matter what we do. And the young lady talking about global warming kind of adheres to that. But then later you said that as far as the Democratic Party, you know, if there was a platform for more alternative energy, but I don't see that platform there. And I'm much like you in that I am a longtime Democrat who is really in the wilderness right now, and I wonder if you could you know expound on your topic about the environmentalists, which is right. I mean, you know, what should we do about you know what they're saying?

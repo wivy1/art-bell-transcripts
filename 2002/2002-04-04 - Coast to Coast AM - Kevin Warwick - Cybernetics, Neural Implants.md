@@ -2096,10 +2096,16 @@ How much of a team do you have to help you out?
 Oh, right. Yeah. Well, I guess there've been something like 30 different people involved to get us where we are at the moment. But on a day-to-day basis, there's about say four or five of us in the lab. Some are looking more at the medical side, which literally what we've been talking at there, trying to map out what we're doing. And then there's a couple of guys working more on the sort of cybernetic projects. We were in a couple of weeks' time. We're hoping that I can do a demonstration from the nervous system to control some of the technology in the building here. Just get the coffee maker to come on and things like that to show what would be possible pretty soon. So there's some more on the medical side, but there's a small team on a day-to-day basis.
 
 [02:38:21] Art Bell:  
-Okay. First-time caller line, you're on the air with Professor Warwick. Hi. Hello. Yes, sir. Yes, sir.
+Okay. First-time caller line, you're on the air with Professor Warwick. Hi. Hello?
+
+[02:38:27] Caller 15:  
+Yes, Art.
+
+[02:38:28] Art Bell:  
+Yes, sir.
 
 [02:38:28] Caller 15:  
-Fascinating topic, Professor Warwick. I've talked to individuals. I'm a researcher who claim that they have implants in their brain, and they claim that there's certain unnamed government agencies, the NSA, and private contractors responsible for that. I have three quick questions. They claim that their thoughts, or maybe their subvocalizations, can be are being read using portable devices like a Walkman in real time, and that there are these real-time experiments capturing their brain waves using magnetic amplifiers and satellite uplinks. Now they also claim that the NSA is trying to access their unconscious mind. Some kind of psywar experiments.
+Fascinating topic, Professor Warwick. I've talked to individuals- I'm a researcher- who claim that they have implants in their brain, and they claim that there's certain unnamed government agencies, the NSA, and private contractors responsible for that. I have three quick questions. They claim that their thoughts, or maybe their subvocalizations, can be are being read using portable devices like a Walkman in real time, and that there are these real-time experiments capturing their brain waves using magnetic amplifiers and satellite uplinks. Now they also claim that the NSA is trying to access their unconscious mind. Some kind of psywar experiments.
 
 [02:39:13] Art Bell:  
 All right. Well, that's getting pretty far out there. But professor.

@@ -1541,7 +1541,19 @@ Planet type zero civilization, and that the odds of our making it to a type one,
 Well, yeah, one of the things that may be going on is the great historians of the local neighborhood know just what you just said and have learned that the only way to get a primitive society whose major activity is tribal warfare-that's us. To move forward is to take over and say, "Okay, guys, we've had it with you. You're good at groups of you know 1,800 different planetary systems. Here's what you have to do, and we'll make sure that you do it because we really don't want a civilization wandering around the local neighborhood with your attitudes. You guys got an answer? You can be the big guys in the sky saying, "Gee whiz, what do we have to do with these people? Why they coming here?" And I have a paper that has 26 reasons. Radio broadcast of the weekly show, idiocy in the Boondocks, but I think the reason for coming here is to make sure that we don't go out until we get our act together. I mean, if you were an alien, would you want these guys out there?
 
 [02:24:53] Art Bell:  
-No, no, I wouldn't. Wildcard line, you're on the air with Stanton Friedman. Hello. Hello. Hi. Hi. Go ahead.
+No, no, I wouldn't. Wildcard line, you're on the air with Stanton Friedman. Hello.
+
+[02:24:56] Caller 18 (Nikki):  
+Hello?
+
+[02:24:57] Art Bell:  
+Hi.
+
+[02:24:58] Caller 18 (Nikki):  
+Hi.
+
+[02:24:59] Art Bell:  
+Go ahead.
 
 [02:25:00] Caller 18 (Nikki):  
 This is Nikki from Brooklyn.

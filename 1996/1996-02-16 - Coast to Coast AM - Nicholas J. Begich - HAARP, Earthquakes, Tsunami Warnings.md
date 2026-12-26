@@ -684,16 +684,37 @@ Doctor, if there were congressional or senate hearings held on this, would you w
 Absolutely, and I would want to bring my team into the into those hearings to be able to present our side and to openly debate anyone the military wants to present in those hearings. Because I believe we can make a case to support what we've presented in our documents and in our book, and we can make a case for the kinds of things that we're asserting these technologies can do, and we can make a case for the fact that those particular technologies and uses represent extreme environmental dangers as well as dangers to the population.
 
 [02:04:44] Art Bell:  
-Gene, now why do I suspect those might not be open hearings. East of the Rockies, you're on the air with Doctor Nick Begich. Hi. Hello. Hello. Where are you, sir? Caneyville, Kentucky. All right. Extinguish your radio for us, if you would, please.
+Gee, now why do I suspect those might not be open hearings? East of the Rockies, you're on the air with Doctor Nick Begich. Hi.
+
+[02:04:52] Caller 4:  
+Hello.
+
+[02:04:53] Art Bell:  
+Hello. Where are you, sir?
+
+[02:04:54] Caller 4:  
+Caneyville, Kentucky.
+
+[02:04:56] Art Bell:  
+All right. Extinguish your radio for us, if you would, please.
 
 [02:04:58] Caller 4:  
 Yeah.
 
 [02:04:59] Art Bell:  
-Turn that off. Okay. All right. Good. Go right ahead.
+Turn that off.
+
+[02:05:01] Caller 4:  
+Okay.
+
+[02:05:02] Art Bell:  
+All right. Good. Go right ahead.
 
 [02:05:04] Caller 4:  
-All right. First thing, Doctor Begich.
+All right. First thing, Doctor-
+
+[02:05:11] Art Bell:  
+Begich.
 
 [02:05:13] Caller 4:  
 Begich. Could you tell us what HAARP stands for again? I didn't get all that. It was a high frequency.

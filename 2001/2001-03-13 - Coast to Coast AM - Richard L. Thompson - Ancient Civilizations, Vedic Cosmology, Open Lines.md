@@ -951,7 +951,16 @@ Sure.
 I guess it was burned three times. One accidentally in the time of Antony and Cleopatra, and then the Christians burned it, and the Muslims finally finished it off. So, and that library contained a vast number of ancient documents. Actually, many of us don't realize how fragmentary our knowledge of ancient times really is. A lot of references we have to ancient authors are only contained in the works of other authors, in which they just referred to them or summarized what they said, but we don't have the actual original works.
 
 [01:28:48] Art Bell:  
-All right, I'd like to go to the phones and let a few people ask questions. On the first-time caller line, hello there. You're on the air with Dr. Thompson. Hello. Hello. Yes. Hi. Hello.
+All right, I'd like to go to the phones and let a few people ask questions. On the first-time caller line, hello there. You're on the air with Dr. Thompson. Hello.
+
+[01:28:57] Caller 1 (Leslie):  
+Hello.
+
+[01:28:57] Art Bell:  
+Yes. Hi.
+
+[01:28:58] Caller 1 (Leslie):  
+Hello?
 
 [01:28:59] Art Bell:  
 Hi.
