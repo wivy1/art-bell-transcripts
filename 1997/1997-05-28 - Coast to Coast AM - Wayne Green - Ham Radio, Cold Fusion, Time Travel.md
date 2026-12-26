@@ -1432,25 +1432,49 @@ Well, now, Art, how much CB operation have you done?
 I have. I refuse to answer that question on the grounds that it would probably incriminate me because I've gone up there in years past and tortured them a little.
 
 [01:30:45] Wayne Green:  
-I have been on CB in most of the large cities in the country. I used to take a CB rig with me wherever I went, and I have not run into the bad things that people tell about CB. I've have a few tapes from people about it, but I found CB. I made some wonderful contacts with people. I found the people more helpful often than hams.
+I have been on CB in most of the large cities in the country. I used to take a CB rig with me wherever I went, and I have not run into the bad things that people tell about CB. I've have a few tapes from people about it, but I found CB. I made some wonderful contacts with people. I found the people more helpful-
 
 [01:31:14] Art Bell:  
 That's true.
 
-[01:31:15] Wayne Green:  
-That's true. And so I don't have a bad taste with CB, and I used it a lot. I've got a CB rig.
+[01:31:14] Wayne Green:  
+Often than hams.
+
+[01:31:15] Art Bell:  
+That's true.
+
+[01:31:16] Wayne Green:  
+And so I don't have a bad taste with CB, and I used it a lot.
 
 [01:31:21] Art Bell:  
-Sitting right here, Cobra.
+I've got a CB rig sitting right here, Cobra.
 
 [01:31:22] Wayne Green:  
 Right.
 
 [01:31:23] Art Bell:  
-Sit right here. No, I'm. I agree with you.
+Sitting right here. No, I- I'm-
+
+[01:31:25] Wayne Green:  
+So-
+
+[01:31:26] Art Bell:  
+I agree with you, but-
 
 [01:31:26] Wayne Green:  
-We need to have 5 or 8 million hams. After all, there's like 3 million hams in Japan now. But we have about 5 or 6 hundred thousand.
+We need to have-
+
+[01:31:27] Art Bell:  
+But-
+
+[01:31:27] Wayne Green:  
+5 or 8 million hams. After all, there's like 3 million hams in Japan now.
+
+[01:31:34] Art Bell:  
+But, Wayne-
+
+[01:31:34] Wayne Green:  
+And we have about 5 or 6 hundred thousand.
 
 [01:31:36] Art Bell:  
 Wayne, come out to Los Angeles. Listen to what's going on on the two-meter ham repeaters. And well-

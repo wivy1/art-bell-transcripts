@@ -3185,7 +3185,7 @@ But there was a semi-serious suggestion mentioning Rush as a candidate.
 Yeah, because he knows all about Clinton.
 
 [03:12:45] Art Bell:  
-He- he definitely run a hell of a campaign against Clinton. No question about that.
+He'd, he'd definitely run a hell of a campaign against Clinton. No question about that.
 
 [03:12:49] Caller 52:  
 I call him Clint Kid.

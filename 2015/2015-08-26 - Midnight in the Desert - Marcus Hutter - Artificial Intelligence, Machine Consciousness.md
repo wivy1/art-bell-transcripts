@@ -535,7 +535,7 @@ Yeah, look, you have to look at these systems and how well they work. I mean, if
 Sure.
 
 [00:57:35] Marcus Hutter:  
-Your 30,000 deaths per year autonomous car driving. Maybe we reduce it to 10,000 just to pick out some number, right? And if that's the case, Now we have sort of machines killing 10,000 people per year, it's the rational thing to do. It's still better than humans killing 30,000 people per year in car accidents, right?
+Your 30,000 deaths per year autonomous car driving. Maybe we reduce it to 10,000 just to pick out some number, right? And if that's the case, although now we have sort of machines killing 10,000 people per year, it's the rational thing to do. It's still better than humans killing 30,000 people per year in car accidents, right?
 
 [00:57:56] Art Bell:  
 Sure, sure.
