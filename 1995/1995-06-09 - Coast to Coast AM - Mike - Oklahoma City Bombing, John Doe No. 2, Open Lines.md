@@ -2274,7 +2274,7 @@ Fine.
 Art, I have a question. You know, we were talking about the guy from Iraq. I suppose- Doesn't he have a- Does- How did he get a visa? Get from Iraq to America?
 
 [02:37:47] Art Bell:  
-Sir. Sir, you're asking me a question I don't have the answer to. I, I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-
+Sir. Sir, you're asking me a question I don't have the answer to. I will tell you this. I believe that at the very beginning of the Desert Storm War, we dropped a lot of leaflets behind the lines of the Iraqi soldiers, telling them-
 
 [02:38:06] Caller 26 (Charles):  
 Yes.

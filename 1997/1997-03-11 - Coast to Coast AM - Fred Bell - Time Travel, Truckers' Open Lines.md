@@ -792,7 +792,7 @@ You see what I mean?
 Yes.
 
 [00:45:57] Fred Bell:  
-So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board and and make these coils behave in the same way as these readings we were getting during the trial?
+So you go down in line and you get a whole series of readings, but the things were highly instrumented, so they were reading practically every square inch of it. So then, what they did is they decided, well, you know, we got this freak field here, this field here, this field here. Why don't we put coils? Why don't we now go ahead and put coils on the board and make these coils behave in the same way as these readings we were getting during the trial?
 
 [00:46:19] Art Bell:  
 Yes. Well, I had Al Bielek on, and he talked to us about the coils.
@@ -1440,7 +1440,7 @@ Yeah, that's one type of propulsion system, but there's another one where we use
 Ah, there you go.
 
 [01:19:26] Fred Bell:  
-Yeah, element 115 is the propulsion. It see when a star, when a star collapses, you know, and and just as it goes into a supernova, and we talked about the first one we warped the space and time, but the second we actually supernova. When we supernova, we now have a type of matter that you know the surface of the sun down to the size of a basketball before it blows up. That matter has a very high gravity to it because obviously it can almost warp space and time.
+Yeah, element 115 is the propulsion. It see when a star, when a star collapses, you know, and just as it goes into a supernova, and we talked about the first one we warped the space and time, but the second we actually supernova. When we supernova, we now have a type of matter that you know the surface of the sun down to the size of a basketball before it blows up. That matter has a very high gravity to it because obviously it can almost warp space and time.
 
 [01:19:54] Art Bell:  
 Sure.
@@ -3344,7 +3344,7 @@ I understand. It's not easy to get.
 Yeah. Just wanted to say too that the trucker networks are always so boring. It's you know road conditions and trucker stuff. You know like motors and transmissions. Who cares? You know I just want to drive my truck and listen to you. You know, I can keep my mind going.
 
 [02:39:48] Art Bell:  
-All right, my friend, I I appreciate the support. Thank you very much. First-time caller line, you're on the air.
+All right, my friend, I appreciate the support. Thank you very much. First-time caller line, you're on the air.
 
 [02:39:54] Caller 38 (John):  
 Hi. Hey, Art.
@@ -3473,7 +3473,7 @@ I'm almost in Charlotte, North Carolina. I got to deliver loads this morning. Ye
 Yes.
 
 [02:42:28] Caller 41:  
-You know, I just heard a caller call and say that born they are born, and they've got them. They got them for a reason. They're trying to get you know news out and stuff, but it's not necessary. And and all this money, the millions of dollars you're saying they're giving to these radio stations, they ought to put it towards a lobby group. That's what they're wanting to do is try to get things done for the trucking industry.
+You know, I just heard a caller call and say that born they are born, and they've got them. They got them for a reason. They're trying to get you know news out and stuff, but it's not necessary. And all this money, the millions of dollars you're saying they're giving to these radio stations, they ought to put it towards a lobby group. That's what they're wanting to do is try to get things done for the trucking industry.
 
 [02:42:50] Art Bell:  
 Right.
@@ -4501,7 +4501,7 @@ Oh, that's true.
 All the stuff about radiant type of energy that really isn't anything like Hertzian waves.
 
 [03:20:55] Art Bell:  
-No, I know, and and a lot of what Doctor Bell said earlier rang right down that alley.
+No, I know, and a lot of what Doctor Bell said earlier rang right down that alley.
 
 [03:20:59] Caller 59:  
 Yeah, I missed that. I was sleeping, unfortunately. The question I have for you right now is: Have you heard anything from Madman? Or are you going to have Al Bielek on?

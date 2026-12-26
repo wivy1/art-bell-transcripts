@@ -1946,7 +1946,7 @@ Well, Steve has been a friend of mine for about 20, 25 years, and I would suspec
 But he's such a great read too.
 
 [02:45:07] Peter D. Ward:  
-Oh, he's good, but but just the computing power there is. Again, there's several of these people that I've met in my life, and they're just different than most of us.
+Oh, he's good, but just the computing power there is. Again, there's several of these people that I've met in my life, and they're just different than most of us.
 
 [02:45:15] Caller 9:  
 Right.

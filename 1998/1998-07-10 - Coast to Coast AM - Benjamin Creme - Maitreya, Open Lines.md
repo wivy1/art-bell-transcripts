@@ -500,7 +500,7 @@ I do.
 When are you going to have him on your show, and how can I call in and get a reading?
 
 [00:34:02] Art Bell:  
-You can't, because I don't do that on the air. I don't do that on the air. I I know who you're talking about. I'm sorry, I can't think of his name right now, but it's kind of like giving psychic readings or astrological readings. I don't do that on the air, and here's why: while it is very interesting for the person calling, and the lines light up like crazy with people trying to get readings, and most talk show hosts go, "Oh man, look at my lines! This is really cool." The trouble is, it bores the rest of the audience to death, and so I don't do it on the air. It's like you'd have to contact him. Who do you want to talk to? Who's dead?
+You can't, because I don't do that on the air. I don't do that on the air. I know who you're talking about. I'm sorry, I can't think of his name right now, but it's kind of like giving psychic readings or astrological readings. I don't do that on the air, and here's why: while it is very interesting for the person calling, and the lines light up like crazy with people trying to get readings, and most talk show hosts go, "Oh man, look at my lines! This is really cool." The trouble is, it bores the rest of the audience to death, and so I don't do it on the air. It's like you'd have to contact him. Who do you want to talk to? Who's dead?
 
 [00:34:46] Caller 3 (Jeff):  
 Well, that's a little bit of a long story. I've sort of been a psychic my whole life.

@@ -1714,7 +1714,7 @@ Well, you know, I agreed with what you were saying with regard to Haiti, I mean 
 Yeah, that's I think that's really stupid. We're going to just ruin another economy that's teetering anyway. If we're going to do this, and we might as well do it. And if we're going to do it, we ought to do it with enough force to do it without getting a lot of people hurt and get it done quickly. Having said that, I'm not in favor of doing it.
 
 [01:46:17] Caller 21 (Tony):  
-Right. Exactly. Exactly. I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean, but but that's not to say that we should do it. I mean, that's just a different question.
+Right. Exactly. Exactly. I am not in favor of it either. But the thing is, is if it's got to be done, then just do it, you know, and get it done and do it right instead of just postponing the inevitable. I mean, but that's not to say that we should do it. I mean, that's just a different question.
 
 [01:46:34] Art Bell:  
 It is.

@@ -761,7 +761,7 @@ Out of me.
 Thank God you are.
 
 [01:09:46] Edward A. Dames:  
-Yes, but but I'm not afraid that they will harm me because of my connection with God and with angels.
+Yes, but I'm not afraid that they will harm me because of my connection with God and with angels.
 
 [01:09:57] Malachi Martin:  
 Yes,

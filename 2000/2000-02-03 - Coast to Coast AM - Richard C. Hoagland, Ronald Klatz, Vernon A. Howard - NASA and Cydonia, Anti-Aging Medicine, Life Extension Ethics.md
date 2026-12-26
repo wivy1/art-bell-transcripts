@@ -322,7 +322,7 @@ That's going to be quite a hearing. That's all I. That's going to be quite a hea
 I would simply advise people, you know, leave your antennas and your ears at home, and make it very serious. In other words, there'll be a lot of media there, local media. What you might want to do is, if people do ask you the question, you know, you might connect to the McCain candidacy and simply say that it is time for elected officials at all levels, from the Congress through the President, to address this question, which has now pained us for 50 years, over half a century. We have been embroiled in this enigma. What is really going on, and why won't our elected and appointed officials tell us the truth? And I think that if people, you know, respond with serious answers to the questions of the media at this hearing, that some very interesting things can cascade in our favor.
 
 [00:29:10] Art Bell:  
-Well, what can the government do when you think about it? And and it's worth a little consideration. In other words, on the one hand, I guess they could come back and say this is nothing that they can say national security, but that carries a problem with it too. So they can say they know of no such object in our atmosphere, operated by themselves or anybody else. But that would be a problem for them too, with all the witnesses. So what do they do? What do they do, Richard?
+Well, what can the government do when you think about it? And it's worth a little consideration. In other words, on the one hand, I guess they could come back and say this is nothing that they can say national security, but that carries a problem with it too. So they can say they know of no such object in our atmosphere, operated by themselves or anybody else. But that would be a problem for them too, with all the witnesses. So what do they do? What do they do, Richard?
 
 [00:29:49] Richard C. Hoagland:  
 Well, I don't know what they do. I mean, if you look at the Area 51 case, the environmental case that was filed by Jonathan Turley some years ago, that was slapped down vigorously by the administration. In this case, you have a different scenario. You may have the visible effects of the subliminal war that we have been postulating has been going on between what we call the hangout crowd and the cover up crowd, and that this is an opportunity for the hangout crowd who understand that public policy has got to get in sync with the citizenry at some point in a republic such as ours. This may be the foil and the mechanism they're going to use to actually open the door to their version of events, because remember, there is no such thing as quote disclosure either on the ruins at Cydonia or on UFOs or black technology, or secret weapons, or you know the weird radar stuff, or the chemtrails. It is always going to be someone's version of the truth.
@@ -698,7 +698,7 @@ Well, during the during the during in the fetus, it is. They're it's the early f
 Okay.
 
 [01:03:40] Ronald Klatz:  
-And what we've just found out, which is incredibly exciting, is is that you see, we thought these stem cells just disappeared as we got older, right? And they were gone. You know, after you were a fetus, or after you were a very young child, there were no more stem cells around. They did their job, and yeah, gone. And and so you have the number of cells you have, and that's the end of it. You know, just like they said, they they taught us in medical school that you're born with so many brain cells, and you lose ten thousand or to a hundred thousand brain cells a day for the rest of your life until eventually you're a blithering idiot.
+And what we've just found out, which is incredibly exciting, is is that you see, we thought these stem cells just disappeared as we got older, right? And they were gone. You know, after you were a fetus, or after you were a very young child, there were no more stem cells around. They did their job, and yeah, gone. And so you have the number of cells you have, and that's the end of it. You know, just like they said, they they taught us in medical school that you're born with so many brain cells, and you lose ten thousand or to a hundred thousand brain cells a day for the rest of your life until eventually you're a blithering idiot.
 
 [01:04:09] Art Bell:  
 I think I can feel mine going by the day.
@@ -2048,7 +2048,7 @@ Yes.
 And that sometimes that that included guarantee of a painless or relatively painless and unburdensome and non-burdensome death.
 
 [02:56:37] Art Bell:  
-Yes, but but here we'd be facing a different question. Not so much, say, a decline in health, because you'd have that covered.
+Yes, but here we'd be facing a different question. Not so much, say, a decline in health, because you'd have that covered.
 
 [02:56:44] Ronald Klatz:  
 Yeah, you're talking about.

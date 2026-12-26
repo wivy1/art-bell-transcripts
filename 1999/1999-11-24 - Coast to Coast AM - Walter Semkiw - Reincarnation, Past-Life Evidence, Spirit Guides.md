@@ -346,7 +346,7 @@ A safe landing, and everybody lived.
 Yeah,
 
 [00:33:48] Art Bell:  
-And that's the story, and it's a true story. And but but you've got to remember that pilot, in addition to being a commercial pilot, was a glider pilot.
+And that's the story, and it's a true story. And but you've got to remember that pilot, in addition to being a commercial pilot, was a glider pilot.
 
 [00:33:57] Caller 4 (Eric):  
 Oh yeah, that's right.
@@ -589,7 +589,7 @@ No, I'm not using it now, but I'd say for local long distance.
 Oh, you're not using it now?
 
 [00:41:28] Caller 6 (Joe):  
-No, not for eight hundred, but but for long distance, local, and national, and international. I just joined the service.
+No, not for eight hundred, but for long distance, local, and national, and international. I just joined the service.
 
 [00:41:35] Art Bell:  
 All right, Joe. Here's what I would say. I know you're anxious to, you know, get the word out. So I I know, and no doubt you get a little little kickback, right? But I'll take a look. I don't believe it. $49 a month. I mean, I call over all over the world. Half of the shows I do are with people somewhere outside the country, so I will believe when I see. Coming up in a moment, a doctor who's got visual evidence of reincarnation. Should be very interesting. Coming to us from the San Francisco Bay Area, from the High Desert, where it's about 37 degrees out there right now. I'm Art Bell. Stay right there.
@@ -1904,7 +1904,7 @@ Right.
 Good for you. All right. Now, with regard to my guest, yes.
 
 [02:35:23] Caller 12:  
-Oh, I wanted to say what he's talking about is very similar to Jane Roberts' books. If you recall that author, I don't know if you know of Jane Roberts, Seth Speaks, and and the guy that she channeled through her, Seth.
+Oh, I wanted to say what he's talking about is very similar to Jane Roberts' books. If you recall that author, I don't know if you know of Jane Roberts, Seth Speaks, and the guy that she channeled through her, Seth.
 
 [02:35:47] Art Bell:  
 Okay.

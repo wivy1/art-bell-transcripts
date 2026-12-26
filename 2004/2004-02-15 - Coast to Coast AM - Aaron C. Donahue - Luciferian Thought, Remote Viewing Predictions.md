@@ -830,7 +830,7 @@ Well, that's what I meant by last drop effectively taken.
 That'll never happen.
 
 [01:00:58] Art Bell:  
-Well, I know, but but economically, I'm trying to agree with you. Economically, there's going going to come a time when it's you know it's going to be war.
+Well, I know, but economically, I'm trying to agree with you. Economically, there's going going to come a time when it's you know it's going to be war.
 
 [01:01:08] Aaron C. Donahue:  
 Yes, and the war will be the time when we, if we go to war, and what I'm seeing is an opportunity for us, which is very very interesting. We don't have to go into a global conflict, which will escalate to a nuclear exchange, absolutely between China and the United States, and then Russia gets into it. And this is all about self-preservation. And I'll give you the years for that too. But you're right that we will have a point in which the spigot is running dry, and that's because of total world social chaos, which is right around the corner. Because we're getting a one-two punch here. We're not just getting we're not just in the middle of an energy crisis. We're going to have an abrupt change in our weather soon. Your book concerning global superstorms is so scary and so right on. I'm telling people, I'm telling your audience that that book you need to read it. It's right on the mark.

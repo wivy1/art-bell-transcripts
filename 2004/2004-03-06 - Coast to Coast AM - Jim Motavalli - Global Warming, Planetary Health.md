@@ -924,7 +924,7 @@ I experienced it, and it's hard for any American to understand how really bad it
 I had that experience myself.
 
 [01:20:27] Art Bell:  
-Yes, and and so the average American doesn't understand that. So we, I guess, have made some advances, haven't we? Because Los Angeles, for example, is not as smoggy as it was, say, 15 years ago.
+Yes, and so the average American doesn't understand that. So we, I guess, have made some advances, haven't we? Because Los Angeles, for example, is not as smoggy as it was, say, 15 years ago.
 
 [01:20:41] Jim Motavalli:  
 That's definitely true, and that's because of the strongest emission laws in the country.
@@ -1502,7 +1502,7 @@ Exactly.
 That doesn't tell anybody anything. I mean, heat waves are a normal part of human history.
 
 [02:05:07] Art Bell:  
-No, but but presumably somebody could write about what happened in France, the changing weather conditions, the situation with the ocean, the air quality in China and most of Asia, and and begin to connect all of this into a. Here's what's happening. Look at all this different stuff, but they're not doing that.
+No, but presumably somebody could write about what happened in France, the changing weather conditions, the situation with the ocean, the air quality in China and most of Asia, and and begin to connect all of this into a. Here's what's happening. Look at all this different stuff, but they're not doing that.
 
 [02:05:25] Jim Motavalli:  
 Well, we did it. That's what Feeling the Heat is.
@@ -1654,7 +1654,7 @@ Yes, you're on, and let me just tell you that it's not an organized hoax. The ho
 True.
 
 [02:18:10] Jim Motavalli:  
-Yeah. And but but the thing is that the ozone layer is really a success story, and it's a model for what we can do with climate change because the world got together. There was an international agreement called the Montreal Protocol. We agreed to stop emitting CFCs or chlorofluorocarbons.
+Yeah. And but the thing is that the ozone layer is really a success story, and it's a model for what we can do with climate change because the world got together. There was an international agreement called the Montreal Protocol. We agreed to stop emitting CFCs or chlorofluorocarbons.
 
 [02:18:31] Art Bell:  
 It's true.

@@ -616,7 +616,7 @@ And again, we've been touching on mad cow disease and a lot of other things. Hey
 Right.
 
 [00:45:22] Art Bell:  
-And then from the Summer '96 Earth Island Journal, the rendering plant a floor is piled high with raw product. Thousands of dead dogs, cats, head, hooves from cattle, sheep, pigs, horses, whole skunks, rats, raccoons, all waiting to be processed in the 90 degree heat. The piles of dead animals seem to have a life of their own as millions of maggots swarm over the carcasses. And and you're telling me without naming products, we obviously can't do that.
+And then from the Summer '96 Earth Island Journal, the rendering plant a floor is piled high with raw product. Thousands of dead dogs, cats, head, hooves from cattle, sheep, pigs, horses, whole skunks, rats, raccoons, all waiting to be processed in the 90 degree heat. The piles of dead animals seem to have a life of their own as millions of maggots swarm over the carcasses. And you're telling me without naming products, we obviously can't do that.
 
 [00:45:53] Ann N. Martin:  
 No, no.
@@ -2137,7 +2137,7 @@ Yeah, but they wouldn't know, J J.
 Well, well, what was odd is that the lady knew all about it. She said, "Well, we do carry pet-free pet food." And I said, "What did you say?" And and I had her expound on it, and I couldn't believe that she knew about it.
 
 [02:19:05] Art Bell:  
-Well, apparently, thank you. Some people do know about it. Very, very few people know about it. Pet-free pet food. And and I hope after tonight, a hell of a lot more people know about it. And I hope a lot of you take the time and trouble to order that tape, spread it about, so more people know about it. And maybe, despite the fact that we're butting our heads up against probably a multi-billion-dollar industry, people will do something about it. Eventually, if the news gets out, somebody will do something about it. It's wrong. It's just wrong. You know it. I know it, and I suspect the people doing it know it.
+Well, apparently, thank you. Some people do know about it. Very, very few people know about it. Pet-free pet food. And I hope after tonight, a hell of a lot more people know about it. And I hope a lot of you take the time and trouble to order that tape, spread it about, so more people know about it. And maybe, despite the fact that we're butting our heads up against probably a multi-billion-dollar industry, people will do something about it. Eventually, if the news gets out, somebody will do something about it. It's wrong. It's just wrong. You know it. I know it, and I suspect the people doing it know it.
 
 [02:19:56] Art Bell:  
 West of the Rockies, you're on the air. Hello.
@@ -2380,7 +2380,7 @@ Yes, then. Well, I was calling regarding Regina's fax on the issue of cannibalis
 Yes.
 
 [02:30:57] Caller 26:  
-I wanted to make just two points on that. I agree with what she said, but I do think there. I want to make a distinction. I think we do need to combine our instincts with our reasoning, and and it goes they go together because our reasoning, the reason behind that instinct repulsive, the instinctive repulsion against cannibalism, is our fear that we ourselves might be eaten, or a victim of cannibalism.
+I wanted to make just two points on that. I agree with what she said, but I do think there. I want to make a distinction. I think we do need to combine our instincts with our reasoning, and it goes they go together because our reasoning, the reason behind that instinct repulsive, the instinctive repulsion against cannibalism, is our fear that we ourselves might be eaten, or a victim of cannibalism.
 
 [02:31:27] Art Bell:  
 Oh, I don't think that's the totality of it. There's there's there's no real threat of a human cannibalism right now, is there?
@@ -2593,7 +2593,7 @@ No, in other words, I had no idea.
 Oh, you let the vet take care of it?
 
 [02:39:10] Art Bell:  
-Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and and you assume that, and you know what happens when you assume broken down on a blackboard. So I've done it. I've taken several animals in and had them put to sleep.
+Yeah, the vet said, "I will take care of it for you." Oh my God! And that's how you leave it, and you assume that, and you know what happens when you assume broken down on a blackboard. So I've done it. I've taken several animals in and had them put to sleep.
 
 [02:39:27] Caller 28:  
 And like I said, my grandmother was an old Sioux Indian, and she didn't go with the cremation like the Apaches and all them people did with people. But my grandfather had a pet chicken, and she actually buried it with a walnut. Back in you know a nice meadow.
@@ -3316,7 +3316,7 @@ That the highest price stuff and the lowest price stuff share the same unfortuna
 The ingredients list reads the same.
 
 [03:16:53] Art Bell:  
-Now I, I am sure, and she did specify that there are some manufacturers of pet food that specifically will not include companion pets in their rendering process.
+Now I am sure, and she did specify that there are some manufacturers of pet food that specifically will not include companion pets in their rendering process.
 
 [03:17:08] Caller 38 (Don):  
 I'd like to find out who they are.

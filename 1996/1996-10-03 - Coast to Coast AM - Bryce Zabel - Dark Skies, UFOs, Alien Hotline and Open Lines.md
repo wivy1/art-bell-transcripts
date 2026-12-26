@@ -158,7 +158,7 @@ Last week.
 And somebody on the internet's wondering whether you went and talked to Dr. Marcel or even Jesse Marcel before his death, and in getting any approval for the series or any help?
 
 [00:16:31] Bryce Zabel:  
-I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And and you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we go one step beyond even what perhaps the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
+I wish that I well. The answer is no. Didn't talk to either of those people. I wish that I had been able to talk to Jesse Marcel before his death. And you know we simply there's lots of material out about what Jesse Marcel's story was, and I've certainly read accounts of what his son has had to say. And of course, in Dark Skies, we go one step beyond even what perhaps the theories or the accounts told. So we came up with our own interpretation of Roswell that was even you know more strikingly different than what indeed the account currently is.
 
 [00:17:09] Art Bell:  
 Indeed, I've got to ask this. Sure. There, you remember back to, *Close Encounters of the Third Kind* and the warm, fuzzy little alien.
@@ -440,7 +440,7 @@ Not particularly, no.
 Well, that's all right. You know,
 
 [00:37:00] Bryce Zabel:  
-My hard feeling was, and and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
+My hard feeling was, and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
 
 [00:37:57] Art Bell:  
 The most successful series, Star Trek, a good example. Yes. Evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies having to evolve as a series?
@@ -593,7 +593,7 @@ All right, let's go.
 In fact, are there fifty other areas before you get to Area 51? That's what we want to know.
 
 [00:46:58] Art Bell:  
-I'd like to know same thing. I have no idea. I I know there's an S four, so it's not just numbers, but it's letters and numbers, and it's all mixed up. I have no idea, Bryce. East of the Rockies, you're on the air with Bryce Zabel. Hi.
+I'd like to know same thing. I have no idea. I know there's an S four, so it's not just numbers, but it's letters and numbers, and it's all mixed up. I have no idea, Bryce. East of the Rockies, you're on the air with Bryce Zabel. Hi.
 
 [00:47:10] Caller 2:  
 Hey, good morning. Thanks for taking the call, Art.
@@ -953,7 +953,7 @@ Sure,
 Does your budget go up?
 
 [01:09:20] Bryce Zabel:  
-Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And and let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And and you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
+Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And let's face it, success is the best thing that that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
 
 [01:10:02] Art Bell:  
 Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
@@ -1256,7 +1256,7 @@ Well, I mean, I think
 You did it, Bryce.
 
 [01:27:05] Bryce Zabel:  
-No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are more convincing.
+No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I see things routinely that are more convincing.
 
 [01:27:40] Art Bell:  
 All right, first-time caller line. You're on the air with Bryce Zabel. Hi,

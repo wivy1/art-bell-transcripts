@@ -230,7 +230,7 @@ Ah, so in other words, as they refined the orbit of Hale-Bopp, it appeared to so
 Right. It was actually just a refinement of the orbit based on the data. It was really almost two weeks before Brian Marsden at the Central Bureau was able to finally get a valid, decent orbit out of the data he had. I mean, the original orbit that was published a week and a half earlier was based on almost nothing. But they wanted to get some kind of an orbit out, just to have a vague idea what this thing is doing.
 
 [00:19:00] Art Bell:  
-All right. In my lifetime, there have been a number of comets that have really been given big billing. Boy, the media just went bonkers, and this is going to be the most incredible thing you ever saw. And it poops out, and that has happened several times in my life. Hyakutake was kind of an interesting surprise, but finally we have a comet that is either meeting or exceeding the expectations, and the media, for some reason, is so silent about it, and and we'll address that bottom of the hour. That's what I want to ask you about when we come back. You remember that, folks? You remember it? It's going to be the comet of the century with these other comets, and then all of a sudden, it just sort of-it's like somebody turns the dimmer down, and it doesn't meet expectations. Well, guess what? This one does.
+All right. In my lifetime, there have been a number of comets that have really been given big billing. Boy, the media just went bonkers, and this is going to be the most incredible thing you ever saw. And it poops out, and that has happened several times in my life. Hyakutake was kind of an interesting surprise, but finally we have a comet that is either meeting or exceeding the expectations, and the media, for some reason, is so silent about it, and we'll address that bottom of the hour. That's what I want to ask you about when we come back. You remember that, folks? You remember it? It's going to be the comet of the century with these other comets, and then all of a sudden, it just sort of-it's like somebody turns the dimmer down, and it doesn't meet expectations. Well, guess what? This one does.
 
 [00:20:22] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -3519,7 +3519,7 @@ See, you know what?
 What's that?
 
 [03:06:48] Art Bell:  
-You're sounding just like Nick Begich, Doctor Nick Begich. I appreciate your call, sir, but see, why would you think he's giving out disinformation? Then proceed to mimic virtually what he's saying, and I I don't discount what he's saying. I'm simply suggesting that you sound very much like him, with some good cause. Wildcard line, you're on the air. Hello.
+You're sounding just like Nick Begich, Doctor Nick Begich. I appreciate your call, sir, but see, why would you think he's giving out disinformation? Then proceed to mimic virtually what he's saying, and I don't discount what he's saying. I'm simply suggesting that you sound very much like him, with some good cause. Wildcard line, you're on the air. Hello.
 
 [03:07:14] Caller 34 (Ed):  
 Good morning, Art. This is Ed in San Diego. Your board up.

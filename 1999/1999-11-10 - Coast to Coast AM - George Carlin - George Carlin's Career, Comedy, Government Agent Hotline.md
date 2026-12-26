@@ -1309,7 +1309,7 @@ Oh, yes.
 Yeah.
 
 [01:39:17] George Carlin:  
-And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
+And I don't know if it's a function of age or intellect. You know, all of our intellect it is to be hoped, sharpen a little bit with age, and we get our perceptions a little clearer and and what it is we need from the world clearer. But in my case, I can say it's happened that way, and I find that I'm in love now with a woman. I'm engaged to a woman, Sally, who—well, let me put it this way. Let me bring you back just a few years. I had a wonderful marriage with my wife Brenda for 35, 36 years. Well, we were together about 37 years, and Brenda died about two years ago, and now I've fallen in love with Sally, and we are kind of separate from the world. We have our own little circle of—it's like about three people.
 
 [01:40:06] Art Bell:  
 Yeah.
@@ -1402,7 +1402,7 @@ Yeah, but
 In the meantime, there's plenty of negative things we can cover.
 
 [01:45:32] George Carlin:  
-Absolutely, but but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings. I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats and little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
+Absolutely, but I think let me just try and make a pass at the positive things. I want to say this much: I don't believe very much in groups. I don't like what I call the clotting of human beings. I really love individuals. As I meet them one at a time, even a kind of an inane person or someone who's kind of goofy or is even kind of bad news. There's something interesting. Like a guy who just raped his dog is at least interesting. You look in his eyes and you kind of see something there. But it's the groups. It's when they begin to surrender the beauty of the human individual mind to a group mind and group thought. Suddenly they start having little hats and little sayings, and express you know passwords, and they have a list of things they're going to do, and they have fight songs and teen jackets and things. And I think they lose the beauty of individual humanity, which I believe in. I think we're a magnificent species.
 
 [01:46:33] Art Bell:  
 Are you not though somewhat in contradiction with yourself though? Because you earlier said that until we erase the borders, the nationalism, all the rest of it. Well, once you've done all that, you've got a bunch of people that are holding hands and you know talking about love, and that's it.
@@ -2125,7 +2125,7 @@ Yeah.
 That's quite a project. So, really, you always knew... you were always who you are now. You're just sort of a progression of what you were.
 
 [02:32:20] George Carlin:  
-That's right. When I was 11 years old in fifth grade, they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, "What do you want to be?" You know, "What about your future?" And I I still know mine. I still have it. Actually, I have the little piece of paper. It says, "I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
+That's right. When I was 11 years old in fifth grade, they said we wrote little autobiographies. I think 11 is a good year for that. And the last page was, "What do you want to be?" You know, "What about your future?" And I still know mine. I still have it. Actually, I have the little piece of paper. It says, "I want to be an actor, comedian, impersonator, disc jockey, radio announcer, or trumpet player." I always knew what I wanted, and I planned I planned my life when I was about fourteen or fifteen. I planned how I would go about it. I'd become a disc jockey, and then that would get me into comedy.
 
 [02:32:55] Art Bell:  
 Is that what you did?
@@ -2866,7 +2866,7 @@ Well, if I have to, if I have to, you know, put a ball in my head, then.
 All right. Well. All right. How about the rest of you? If if if it's really coming, the new world order, would you rather be on the inside with or the outside? We'll be right back.
 
 [03:09:47] Art Bell:  
-You know, I used to really love this song and I still do, but but now when I hear it, all I can think of is five cent telephone calls.
+You know, I used to really love this song and I still do, but now when I hear it, all I can think of is five cent telephone calls.
 
 [03:10:00] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
@@ -3087,7 +3087,7 @@ I know
 It's
 
 [03:26:07] Caller 17:  
-Great. Yep, it's something else, and and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guest suggestion. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet.
+Great. Yep, it's something else, and you know this is one of the things I like about the you know the Solar Max, you know when everything is really going up and everything like that. I have a guest suggestion. I don't know how you can get in touch with this guy, but I guess if I write you and send you this guy's letter, maybe you could get in touch with him. Send you an address. All right. His name is Allan Weiner. He's with WBCQ of the Planet.
 
 [03:26:36] Art Bell:  
 Really?

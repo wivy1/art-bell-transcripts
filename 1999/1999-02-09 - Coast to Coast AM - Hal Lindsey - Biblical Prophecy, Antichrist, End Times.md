@@ -56,7 +56,7 @@ Huh.
 Speech.
 
 [00:23:52] Art Bell:  
-Yeah, you know, I, I have no thoughts on the matter. It was an articulate, well-written fax. It freaked me out enough that I sent it to Keith, and he put it up.
+Yeah, you know, I have no thoughts on the matter. It was an articulate, well-written fax. It freaked me out enough that I sent it to Keith, and he put it up.
 
 [00:24:01] Caller 1 (Sean):  
 Absolutely. Well, thank you for putting it up. I think that it was definitely a lot to think about, and I look forward to the next hour.

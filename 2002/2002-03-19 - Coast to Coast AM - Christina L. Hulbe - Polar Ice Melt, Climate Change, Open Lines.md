@@ -888,7 +888,7 @@ What is the prognosis for your epilepsy? You say you're 27 years old now.
 It's not under complete control.
 
 [01:50:32] Art Bell:  
-So, but but at least under some control, so you can function.
+So, but at least under some control, so you can function.
 
 [01:50:35] Caller 9:  
 Some control. I take too many drugs.

@@ -764,7 +764,7 @@ Now, what does that mean? Does that mean that you're not going to be able to do 
 Well, I would presume that even Glenn Campbell must wonder. Well, does that mean that Glenn Campbell is going to be used as a flashpoint to disseminate disinformation, or just to muddy the waters out there somehow, or does it mean that Glenn Campbell has been appointed to disseminate information about what's really going on?
 
 [01:05:24] Glenn Campbell:  
-Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this person through other contacts. And but but we've we've hit it off. We get along all right. I see him every now and then.
+Well, in either case, I don't believe that I was chosen specifically. I think I sort of stumbled upon this person through other contacts. And but we've we've hit it off. We get along all right. I see him every now and then.
 
 [01:05:38] Art Bell:  
 Is he willing to go public beyond his communication with you?
@@ -898,7 +898,7 @@ And
 All right.
 
 [01:11:57] Glenn Campbell:  
-Let me let me ask you something. When you were recording this event, and and they were discussing these genetic experiments, what was Bob Lazar doing? Was he sitting in the in?
+Let me let me ask you something. When you were recording this event, and they were discussing these genetic experiments, what was Bob Lazar doing? Was he sitting in the in?
 
 [01:12:07] Caller 2:  
 He was sitting in the audience, just observing.

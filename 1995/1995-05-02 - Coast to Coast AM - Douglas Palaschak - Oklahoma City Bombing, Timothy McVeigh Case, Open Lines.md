@@ -454,7 +454,7 @@ Hello.
 Yes, go ahead.
 
 [00:29:20] Caller 5:  
-Yeah, I'm just- I, I just want to say that I believe that the young man has a right to be defended like anyone else, and I also believe that the American people can all share the fault of those, the those children and those women because we allow our government to get by with way too much, and by what our government does, it triggers these people out here to do the things that they do.
+Yeah, I'm just- I just want to say that I believe that the young man has a right to be defended like anyone else, and I also believe that the American people can all share the fault of those, the those children and those women because we allow our government to get by with way too much, and by what our government does, it triggers these people out here to do the things that they do.
 
 [00:29:49] Art Bell:  
 I'm astounded. God, I'm- It triggers?
@@ -2643,7 +2643,7 @@ So who have we got out there, huh? Do you want to go cruising along like we are 
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:39:22] Art Bell:  
-Yes, it is. By the way, by the way, I had a couple of calls and a couple of faxes, actually many, yesterday from some people who saw something in the Las Vegas Sun newspaper, which I guess was in the letters to the editor, and I am roughly paraphrasing here, but it said something like the following: If the people in Waco got what they deserved, then the people in Oklahoma City got what they deserved. Signed, Art Bell. Well, I flipped out. I flipped out. You know, I, I, of course, it was not me that that said that. Of course, that was not me, and I, I kind of wigged out when I heard it. So I quickly got a hold of the Las Vegas Sun yesterday morning and talked to the editorial chief there, and a very pleasant man, and he said, "Well, you know, it came from a valid address." His comment was- so I don't know whether that means it's validly another Art Bell. There could be somebody else named Art Bell. It's true, but my suspicion is that it was not another Art Bell. That somebody did that. Some very sick person did that for obvious reasons. At any rate, I wrote something in a fax to him, which he is going to print in this morning's Sun. And again, I can only paraphrase, but it basically says, "I am sorry that anybody with as sick an opinion as that that that person had regarding those poor people who were murdered in Oklahoma City, would share my name. That was not me," and something like that is going to be printed in the letters this morning in the Sun. And I just wanted to be sure everybody understood that clearly.
+Yes, it is. By the way, by the way, I had a couple of calls and a couple of faxes, actually many, yesterday from some people who saw something in the Las Vegas Sun newspaper, which I guess was in the letters to the editor, and I am roughly paraphrasing here, but it said something like the following: If the people in Waco got what they deserved, then the people in Oklahoma City got what they deserved. Signed, Art Bell. Well, I flipped out. I flipped out. You know, I, I, of course, it was not me that that said that. Of course, that was not me, and I kind of wigged out when I heard it. So I quickly got a hold of the Las Vegas Sun yesterday morning and talked to the editorial chief there, and a very pleasant man, and he said, "Well, you know, it came from a valid address." His comment was- so I don't know whether that means it's validly another Art Bell. There could be somebody else named Art Bell. It's true, but my suspicion is that it was not another Art Bell. That somebody did that. Some very sick person did that for obvious reasons. At any rate, I wrote something in a fax to him, which he is going to print in this morning's Sun. And again, I can only paraphrase, but it basically says, "I am sorry that anybody with as sick an opinion as that that that person had regarding those poor people who were murdered in Oklahoma City, would share my name. That was not me," and something like that is going to be printed in the letters this morning in the Sun. And I just wanted to be sure everybody understood that clearly.
 
 Next item. I want to thank Walt in Phoenix. Thank you, Walt. He sent me a Phoenix Gazette Monday story. It reads as follows: "Survivalist alleges government plot in bombing." Andrews, North Carolina, Associated Press. A right-wing survivalist and former fringe presidential candidate, has his own theory about the Oklahoma City bombing. Government agents did it as a pretext for destroying paramilitary groups. I believe this is a model that Hitler would have used to convert a country into absolute totalitarianism, according to James "Bo" Gritz. I see the signature of someone who was trained by the government, speaking to about 180 people at a quote paramilitary training session Friday. Gritz, 57, claimed the quote scumbag media end quote distorted the truth of the bombing.
 
@@ -2835,7 +2835,7 @@ Oh, his toll-free number. Yes. Uh huh. Yes.
 And you know I do the wild thing.
 
 [02:55:43] Art Bell:  
-It's 702-727-1295. I'd really rather. I'm sure that he works for another law firm. I, I don't want to give that out on the air.
+It's 702-727-1295. I'd really rather. I'm sure that he works for another law firm. I don't want to give that out on the air.
 
 [02:55:53] Caller 49:  
 Oh, one more. Hey, Art.
@@ -3066,7 +3066,7 @@ Regardless of which side of the fence you're on.
 I'm going to be an attorney. I stipulate the point. You're absolutely correct. The vast majority are not on the fringe.
 
 [03:07:20] Caller 52 (Brian):  
-And I, I say that the vast majority also do not participate in the system that's crumbling.
+And I say that the vast majority also do not participate in the system that's crumbling.
 
 [03:07:28] Art Bell:  
 That's true.

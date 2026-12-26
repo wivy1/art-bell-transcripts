@@ -169,7 +169,7 @@ Those, those are supposed to be all my questions.
 I'm sorry. How does it happen? I don't know. You see how it happens.
 
 [00:08:27] Art Bell:  
-Yeah, those are supposed to be all my questions, but but we will ask all those, and those are things we sure want to know. They came to you, and they, in essence, told you it's time to remember. Now, prior to that, you did have, or you did not have, any conscious remembrance of all this as a child, or did this come to you only when they said it's time to remember?
+Yeah, those are supposed to be all my questions, but we will ask all those, and those are things we sure want to know. They came to you, and they, in essence, told you it's time to remember. Now, prior to that, you did have, or you did not have, any conscious remembrance of all this as a child, or did this come to you only when they said it's time to remember?
 
 [00:08:50] Joy Gilbert:  
 It came to me only when they said it's time to remember.

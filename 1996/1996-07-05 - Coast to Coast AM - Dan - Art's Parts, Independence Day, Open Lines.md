@@ -1006,7 +1006,7 @@ No, that's not true. That's not true. I have verified his credentials. I simply 
 This isn't like the guy who was talking about suspect number three in the Oklahoma City bombing last.
 
 [01:17:49] Art Bell:  
-No, this man has been in communication now for some time with Linda Moulton Howe and myself, and I chose not to air anything about him until I got this business on his visit from the DIA, Defense Intelligence Agency, today, at that point, I I phoned him and I said, "Look, you're you're better off going public. You'll be safer." So I asked him to go go public. He did not ask to come on the air.
+No, this man has been in communication now for some time with Linda Moulton Howe and myself, and I chose not to air anything about him until I got this business on his visit from the DIA, Defense Intelligence Agency, today, at that point, I phoned him and I said, "Look, you're you're better off going public. You'll be safer." So I asked him to go go public. He did not ask to come on the air.
 
 [01:18:15] Caller 8 (Tim):  
 Oh yeah, yeah,
@@ -1581,7 +1581,7 @@ Yeah. It. He was a leader of a tribe, Indian tribe.
 Huh.
 
 [01:51:33] Caller 18 (Brent):  
-And and he could speak. He could talk, but he couldn't ride a horse. They couldn't find a horse big enough.
+And he could speak. He could talk, but he couldn't ride a horse. They couldn't find a horse big enough.
 
 [01:51:39] Art Bell:  
 All right. Well, I'll look forward to getting something from you on that. Sounded a little strange. East of the Rockies, you're on the air.
@@ -2435,7 +2435,7 @@ I'm sort of fifty fifty on ID4. I thought it was an exciting film, but it was it
 Of course, it didn't pretend to be anything but Hollywood.
 
 [02:28:35] Caller 31:  
-Yeah, but but it was definitely an entertaining film, and there was quite a bit of awesome special effects. The special effects were superb. But I was going to just mention about the guy that called, Dan.
+Yeah, but it was definitely an entertaining film, and there was quite a bit of awesome special effects. The special effects were superb. But I was going to just mention about the guy that called, Dan.
 
 [02:28:48] Art Bell:  
 Yes.

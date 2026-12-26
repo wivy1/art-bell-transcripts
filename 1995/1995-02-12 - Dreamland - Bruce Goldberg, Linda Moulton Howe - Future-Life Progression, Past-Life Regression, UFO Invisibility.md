@@ -862,7 +862,7 @@ Well, but so did Jesus talk about that, and so did the apostles. I mean, spirits
 Yes.
 
 [01:12:11] Bruce Goldberg:  
-And and to me, it's a clinical discipline. So to me, although I do agree and believe in the theory because I've tested clinically myself, however, my bottom line as a therapist, most angels here, is that patients come to me because they have real issues, habits, phobias. They're victims of negative projection techniques. They have all kinds of things from sexual dysfunction to various forms of psychosomatic issues. 
+And to me, it's a clinical discipline. So to me, although I do agree and believe in the theory because I've tested clinically myself, however, my bottom line as a therapist, most angels here, is that patients come to me because they have real issues, habits, phobias. They're victims of negative projection techniques. They have all kinds of things from sexual dysfunction to various forms of psychosomatic issues. 
 
 And using these techniques and energy cleansing techniques, which by the way are backed by hard science, simply helps them to resolve issues, to grow, to empower themselves. Which is my main point here is having people become independent of drugs and of people like me, even therapists, is to go on with your lives. And to me, hey, if that's evil, then you know, sign me up for it.
 
@@ -1369,7 +1369,7 @@ Right, but then again, I guess what I'm saying is that we do crave the negative,
 But you see, I think it's because society has been programmed for negativity. You see, society by definition has literally not empowered people, but made them codependent. That's the big evil word here, and and the codependency when people need like why do people need to go to a therapist every week? They don't. Why do they have to go to a chiropractor to get their back straightened out every week? They don't. Why do they have to have Coca-Cola or coffee every day or cocaine or any other drug they're using? They don't. But if they're convinced that they do and they become codependent, then that codependency marries itself to things like negative news.
 
 [01:45:15] Art Bell:  
-Fine, but but the question is which drives which. I could do a one-hour program weekly on nothing but good news. It would have, according to the ratings, about two listeners. So in other words, we don't do things like that. We do. The media does what people want.
+Fine, but the question is which drives which. I could do a one-hour program weekly on nothing but good news. It would have, according to the ratings, about two listeners. So in other words, we don't do things like that. We do. The media does what people want.
 
 [01:45:34] Bruce Goldberg:  
 Well, but but don't forget, you- Right now we're doing a talk show. This is Dreamland. The topic and the theme for the show tonight has been very, I think, uplifting. This hasn't been a negative. This hasn't been a gloom and doom show. If anything, I agree. I'm representing the opposite of the Scallions and the other predictors, I'm representing the opposite by saying that I will stake my reputation. I've said on national TV and radio before that you're not going to have these gloom and doom predictions that people are starting to brainwash the public with.

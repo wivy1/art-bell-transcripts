@@ -612,7 +612,7 @@ I've been training training since 1983, and I think it's split down down the mid
 Is there a physical, psychological price somebody pays for doing this work?
 
 [01:09:36] Edward A. Dames:  
-I think only that it changes the way you look at the world, and that does have certain ramifications. It does not empower you, but but when you app you reach a point in training where you can stick your heads metaphorically up above the cloud, and see where you've been, where you're going, and your relationship to everything else around you for the first time. That is a fairly life-changing event. So, yes, that and with regard to that, attached.
+I think only that it changes the way you look at the world, and that does have certain ramifications. It does not empower you, but when you app you reach a point in training where you can stick your heads metaphorically up above the cloud, and see where you've been, where you're going, and your relationship to everything else around you for the first time. That is a fairly life-changing event. So, yes, that and with regard to that, attached.
 
 [01:10:07] Art Bell:  
 All right. There's two sides to every story, and here's another side. Suppose I take your course. I become an all-star, and I decide that I'm going to say target the head of Disney or ABC, and I'm going to do this because I think there might be something going on, and I find out there's going to be a merger, and so I buy the right stock, and I start making a lot of money with this power. Is that an improper use of the power?
@@ -1090,7 +1090,7 @@ Huh.
 Let me let me read something here. Now, this it gets very complicated because a lot of this ties in to the psychotronics research that's going on at Los Alamos National Laboratories.
 
 [01:47:36] Art Bell:  
-Okay, but but before you do, it's a non-trivial distinction. In other words, black magic, the occult, the dark forces. To the people in the audience right now listening who are religious, and there are many.
+Okay, but before you do, it's a non-trivial distinction. In other words, black magic, the occult, the dark forces. To the people in the audience right now listening who are religious, and there are many.
 
 [01:47:49] Dr. Rod Lewis:  
 Right.

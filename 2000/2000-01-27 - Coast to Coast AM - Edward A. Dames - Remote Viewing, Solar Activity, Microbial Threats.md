@@ -769,7 +769,7 @@ Well, the sun's going on as predicted, but and this idea of of this of storms, w
 We're getting them, and
 
 [01:03:44] Edward A. Dames:  
-One more thing. So one more thing, the sun and and microbes, disease. Those two things alone, the sun and and and weather as a function of the sun's behavior, in addition to microbes, both plant pathological microbes and and human diseases, are going to be Thor's hammer.
+One more thing. So one more thing, the sun and and microbes, disease. Those two things alone, the sun and and and weather as a function of the sun's behavior, in addition to microbes, both plant pathological microbes and human diseases, are going to be Thor's hammer.
 
 That's the kind of intervention that I'm talking about. Why I say intervention? Because it appears there does appear to be, although I'm loath to say it as a professional TRV, there does appear to be an intelligence behind this event, so that this cleansing this cleansing concept appears to be real in terms of those things.
 

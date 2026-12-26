@@ -475,7 +475,7 @@ Oh yes, the one in which Truman is supposedly present.
 The camera- the cameraman says Truman was there to inspect the crash himself, and should be on this roll of film. But this roll of film has not yet been. Actually, what's wrong with it is it's stuck together. It hasn't been unstuck yet. [unclear: None way out.]
 
 [00:26:17] Art Bell:  
-Holy mackerel. Bob, here's a fax that just came in, and I'm going to deal with the question, then I'm going to let you deal with it. It says, "Please ask these questions. I'd like to know, as a tax-paying citizen, how he can justify to himself and others keeping the cameraman's identity and related info a secret." I assume here he's referring to Santilli. "If Fox or a representative intercepted a package from Santilli addressed to Shell. This is a federal crime. I'd like to know why he hasn't reported it to the authorities?" I don't know where she gets that. It's signed Rebecca. Bob, I, I have the name of the cameraman, and you do too, don't you?
+Holy mackerel. Bob, here's a fax that just came in, and I'm going to deal with the question, then I'm going to let you deal with it. It says, "Please ask these questions. I'd like to know, as a tax-paying citizen, how he can justify to himself and others keeping the cameraman's identity and related info a secret." I assume here he's referring to Santilli. "If Fox or a representative intercepted a package from Santilli addressed to Shell. This is a federal crime. I'd like to know why he hasn't reported it to the authorities?" I don't know where she gets that. It's signed Rebecca. Bob, I have the name of the cameraman, and you do too, don't you?
 
 [00:27:01] Bob Shell:  
 Of course.
@@ -2280,7 +2280,7 @@ Right now we are feeling a wind. It's just minutes after five. I haven't sleep. 
 Now where are you?
 
 [02:17:47] Caller 18:  
-I, I live in Tutu.
+I live in Tutu.
 
 [02:17:49] Art Bell:  
 Tutu.

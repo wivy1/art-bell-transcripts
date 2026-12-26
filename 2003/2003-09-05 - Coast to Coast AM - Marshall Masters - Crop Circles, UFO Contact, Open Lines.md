@@ -1582,7 +1582,7 @@ Now wait a minute here-you're really treading on sensitive territory here. I hap
 Okay, that's your opinion.
 
 [01:40:06] Art Bell:  
-Now, well, it is indeed, but but you're saying that women will lead us down the path to evil and doom and destruction, is what you're saying basically?
+Now, well, it is indeed, but you're saying that women will lead us down the path to evil and doom and destruction, is what you're saying basically?
 
 [01:40:15] Caller 17 (Mary):  
 I think that they're not aware of the effect that they have on men, and that their fathers should tell them.
@@ -2482,7 +2482,7 @@ Right?
 There's like a convergence of things happening all at the same time.
 
 [02:26:01] Art Bell:  
-Yes, but but still, that is what the Bible says about these things.
+Yes, but still, that is what the Bible says about these things.
 
 [02:26:07] Caller 29 (Tony):  
 Right,

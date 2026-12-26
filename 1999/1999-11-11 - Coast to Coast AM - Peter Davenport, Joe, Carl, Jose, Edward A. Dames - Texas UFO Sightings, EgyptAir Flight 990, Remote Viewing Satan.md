@@ -1622,7 +1622,7 @@ Well, essentially yes.
 All right, fine. It's
 
 [02:09:04] Edward A. Dames:  
-Preordained at the mass level, but not at the individual level. It's as if you can choose as an individual to participate or not, but but at the mass level, it's going to happen. It's it would be, say, equivalent, figuratively speaking, to, knowing that a bomb was going to be dropped and on a certain city, or a certain place, and with that knowledge, you could choose whether or not to be there, but many would choose to be there for their own reasons.
+Preordained at the mass level, but not at the individual level. It's as if you can choose as an individual to participate or not, but at the mass level, it's going to happen. It's it would be, say, equivalent, figuratively speaking, to, knowing that a bomb was going to be dropped and on a certain city, or a certain place, and with that knowledge, you could choose whether or not to be there, but many would choose to be there for their own reasons.
 
 [02:09:37] Art Bell:  
 Well, if evil, in the way you've described as preordained, then why should we not imagine that good, or godliness, is also preordained in the same sense. Meaning, and I understand now what you said, that our lives are not as much really in our control as we think they are. In other words, most of it is preordained.

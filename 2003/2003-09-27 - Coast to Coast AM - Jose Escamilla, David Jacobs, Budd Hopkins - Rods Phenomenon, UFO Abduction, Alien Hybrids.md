@@ -512,7 +512,7 @@ Oh, it's Chris before that.
 Yeah.
 
 [01:01:21] Budd Hopkins:  
-Well, but but Debbie was 83. Was when I got into that case. And
+Well, but Debbie was 83. Was when I got into that case. And
 
 [01:01:27] David Jacobs:  
 This was the first one, though, I think that you.
@@ -1003,7 +1003,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 Once upon a time when you were nine, I wonder if you remember in even your wildest dreams, it just sort of fit right in there. Doctor David Jacobs is my guest. We're talking about abductions of human beings, the very strange things that are being done to them, and maybe, maybe why. Guarantee you one thing: you'll never hear a discussion of this sort on the major networks, at least until some of those hybrids begin to get to be made network vice presidents or something. David, I've got a sort of a little fast blast I want to read here from K. and Birmingham, Alabama, who says, "Art, you know, the first place I'd look for any answers would be hybrids from history, the past history. The answer I keep coming back to is the account of the fallen angels recorded in the Bible, compelling evidence, in my opinion. The reason, the reason, is a case of good versus evil. Well, you know, inevitably, David, we're going to get to people with the Bible and God, and when you start talking about aliens and reproduction and manipulating human beings and hybrids, and that's creation, David, of a kind. It's like creation, and you know, people are threatened because of their religious beliefs.
 
 [01:49:58] David Jacobs:  
-Right, and and and the major religions are big enough to incorporate these kinds of events into them somewhere along the line, and but but actually, there's a way of looking at this that's a little bit different, and one of the ways of doing it is to ask the question: Is how long have abductions been going on?
+Right, and and and the major religions are big enough to incorporate these kinds of events into them somewhere along the line, and but actually, there's a way of looking at this that's a little bit different, and one of the ways of doing it is to ask the question: Is how long have abductions been going on?
 
 [01:50:19] Art Bell:  
 How long have they been going on?
@@ -1201,7 +1201,7 @@ Yes. And then she removed it, and then when she was abducted again, all she reme
 Oh my! So she was actually able to effect an apparent, I say apparent concession from her.
 
 [02:06:31] David Jacobs:  
-Well, the concession was that she would stop doing it, and then they didn't live up to their bargain, and that was. But you see, the problem is that you can't live your life like that. You can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that that your life effectively stops. So, but but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can think seriously about this subject.
+Well, the concession was that she would stop doing it, and then they didn't live up to their bargain, and that was. But you see, the problem is that you can't live your life like that. You can't do this every night. She's got a life to live, and there's other ways where people have found where they can kind of stop it a little bit, but but it, but they all intrude so much on a person's life that that your life effectively stops. So, but it gives us hope. That on an individual basis, this might be stopped in other ways, and which is why I say what we need is people who can think seriously about this subject.
 
 [02:07:02] Art Bell:  
 Okay, we're barely into it. We've got one more hour. Are you are you good to go?
@@ -1327,7 +1327,7 @@ Well, I, to tell you the truth, I think it is, and it's the reason is I think it
 Oh, I'm so glad you said that because another person fast blasted: "Look, Art, as these hybrids get older, as they mature, some of them are going to get ill. Some of them, for various reasons, are going to go to a doctor. Aren't doctors going to begin to notice a physical change that they can't explain?"
 
 [02:21:25] David Jacobs:  
-Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and I've had these things, and I've had more complex events happen with hybrids as well, but but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and and they're still relatively rare, rare enough so that I don't run across them so much, although Budd might. But that's still a rare event.
+Well, that that would happen if they're here on a fairly large scale, and I don't think that anybody would say that quite yet. The most of the time when I've seen hybrids in my own research, it's been as sort of as Budd has indicated a little bit, although he has other cases that indicate differently. But it's been primarily to abduct people, and I've had fairly complex hybrid activity here, but still surrounding the abduction of a person, taking a person from her car, having having them, having her follow them, taking them to an abandoned base outside of a military base, for example, outside Washington D.C. Yes. And and and with another hybrid and and and taking a couple of people and and abducting them there and so forth, and I've had these things, and I've had more complex events happen with hybrids as well, but I have yet to have a case. Well, I've yet to have more than one case. Let's put it this way: of a person who is obviously living here and working here. But we should have, if there were, if there were the case, we should have like many, many, many, many of these cases already, and and they're still relatively rare, rare enough so that I don't run across them so much, although Budd might. But that's still a rare event.
 
 [02:22:55] Art Bell:  
 I wonder if there's any kind of difference or development in the medical community that's been observed, but not necessarily reported on, or anything like that.

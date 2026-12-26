@@ -2494,7 +2494,7 @@ The sentence that was passed on him.
 On Malcolm X, yes, a sentence was passed on him, and he was gunned down, blown to bits in front of three little daughters, and watched it.
 
 [02:48:38] Art Bell:  
-Yes, indeed. But I, I don't know for certain that who perpetrated that. I guess you do.
+Yes, indeed. But I don't know for certain that who perpetrated that. I guess you do.
 
 [02:48:46] Emmanuel McLittle:  
 Yes, I do.

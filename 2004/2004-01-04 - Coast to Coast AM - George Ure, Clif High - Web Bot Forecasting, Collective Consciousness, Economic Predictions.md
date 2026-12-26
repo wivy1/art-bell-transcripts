@@ -1211,7 +1211,7 @@ Makes sense.
 Yes, it certainly does.
 
 [01:14:22] Clif High:  
-Okay, because see, it's not going to come back and say New York City, but we might indeed get some geographic indicators. The more data we have, the more layers we can put on there. And some words, actually, by their nature, not merely place names, but other words indicate direction and and are, for instance, primarily used in the South in form of regional dialects. So give us a geographic pointer.
+Okay, because see, it's not going to come back and say New York City, but we might indeed get some geographic indicators. The more data we have, the more layers we can put on there. And some words, actually, by their nature, not merely place names, but other words indicate direction and are, for instance, primarily used in the South in form of regional dialects. So give us a geographic pointer.
 
 [01:14:45] Art Bell:  
 All right.
@@ -1289,7 +1289,7 @@ That's where you've got pieces of information.
 That is a very good analogy. Spread spectrum is transmitting, perhaps sequentially, on many, many, many, many frequencies at once. So there's just a sort of a general rise in the noise floor if you can measure anything at all. If you happen to be listening on a scanner or something like that, I mean spread spectrum to the individual frequency is almost transparent. You just don't even know it's there.
 
 [01:19:34] George Ure:  
-Exactly, and and that's really what in a sense what Princeton's doing. They're picking up the change in the noise as a burst of spread goes by.
+Exactly, and that's really what in a sense what Princeton's doing. They're picking up the change in the noise as a burst of spread goes by.
 
 [01:19:49] Art Bell:  
 Right.
@@ -2000,7 +2000,7 @@ Unfortunately, to do that, we would have to have had the bots pretty much contin
 Yes,
 
 [02:10:35] George Ure:  
-Which is up on his website, and and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
+Which is up on his website, and one of the things that's unique about this particular run, is it focuses on immediacy. So, in other words, back to that Toronto listener's question, what seems to happen is there's the shift in language that happens, let's say 45 to 60 days before a major emotional event, and then a couple of hours before the event. As think of it as this quantum potential for an event moves forward in time, it begins to get into a non-linear curve and begins. The potential rises at an exponential rate, and at some point as it ascends this exponential probability curve, the Princeton eggs go. Yep, that's it. And then the event itself is the actual realization of the quantum change. Does it make sense?
 
 [02:11:36] Art Bell:  
 I believe so. And so potentially your method, your method of sending out these bots, would be better at longer range predictions than what Princeton has demonstrated so far. Would that be fair?
@@ -2324,7 +2324,7 @@ But guess what?
 The market went up.
 
 [02:38:29] Art Bell:  
-Yes, but but why not just go ahead and bet on the falling dollar? I mean that that's something you had down. Why not? Well,
+Yes, but why not just go ahead and bet on the falling dollar? I mean that that's something you had down. Why not? Well,
 
 [02:38:36] Clif High:  
 In essence, by buying gold, you are betting on the falling dollar.

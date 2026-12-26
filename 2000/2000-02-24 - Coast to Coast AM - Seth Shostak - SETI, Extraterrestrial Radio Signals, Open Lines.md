@@ -671,7 +671,7 @@ Wow.
 Yeah, it's a small island. This island's maybe 100 by 60 miles or something, and there's something like 3 million people, if I remember correctly, that live here in Puerto Rico. So, sure, we're in the jungles, but jungle is kind of a relative term because there are houses all around, of course.
 
 [00:50:50] Art Bell:  
-Right, right, but but still, the jungle, where the houses are not, you are in that country. It's tropical.
+Right, right, but still, the jungle, where the houses are not, you are in that country. It's tropical.
 
 [00:50:58] Seth Shostak:  
 We are. We're in a part of the country that sort of, it's sort of a pockmarked topography. A bunch of hills here. See, Puerto Rico is just a bit of limestone, some of some ocean bottom that's been tilted up because of you know tectonic activity, and so you got this sea bottom topography, if you will, that gets washed away. It's just limestone. It gets washed away by rain. So you got all these hills here, and you know about 40 years ago, somebody was flying over these hills in a private airplane. They looked down and they said, you know, there's one valley down there that's pretty much a perfect bowl, and if we just cover that bowl with chicken wire, we'd have one heck of an antenna.
@@ -1961,7 +1961,7 @@ Oh, it's really QRP if you will, but.
 That means low power.
 
 [02:13:23] Seth Shostak:  
-It's low power, but but 10 watts for us is a lot of power, of course.
+It's low power, but 10 watts for us is a lot of power, of course.
 
 [02:13:27] Art Bell:  
 Sure.
@@ -2318,7 +2318,7 @@ Then the probe sends information back to the home planet. You could imagine a sc
 You bet.
 
 [02:36:24] Seth Shostak:  
-Okay, and and so yeah, that could happen, and maybe that has happened, and maybe we're being reported on. But you know, what does that tell us? I mean,
+Okay, and so yeah, that could happen, and maybe that has happened, and maybe we're being reported on. But you know, what does that tell us? I mean,
 
 [02:36:35] Art Bell:  
 All right, that's as far. That's good. That's as far as I've heard you go. Listen, SETI is not funded by our government, as you pointed out, thanks in part to the actions of my senator here in Nevada. So, it operates, I guess, on donations from what industry, individuals. How do you guys eat?

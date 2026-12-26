@@ -3044,7 +3044,7 @@ In Oklahoma City.
 Oklahoma City. Yeah. All right.
 
 [02:18:13] Caller 13:  
-And I'm gonna, I, I have tons of questions. I mean, I could talk to this guy forever. More his, his show.
+And I'm gonna, I have tons of questions. I mean, I could talk to this guy forever. More his, his show.
 
 [02:18:19] Art Bell:  
 All right, I answer everything. All right, we'll go ahead and launch a question.
@@ -4261,7 +4261,7 @@ The transmission is pulling on the engine all the time. A lot of times, you want
 Right?
 
 [03:06:06] Caller 34:  
-And and I don't know if people in other areas do that, but it's particularly hot here. But also, they've got a gadget where when you're hitting the accelerator to go forward, there's one that you can put on that cuts out the air conditioning and other. In other words, it'll blow cold air, but the compressor's not on to cut it so the engine will not have a you know a strain on it.
+And I don't know if people in other areas do that, but it's particularly hot here. But also, they've got a gadget where when you're hitting the accelerator to go forward, there's one that you can put on that cuts out the air conditioning and other. In other words, it'll blow cold air, but the compressor's not on to cut it so the engine will not have a you know a strain on it.
 
 [03:06:34] Art Bell:  
 Yes, all right, thank you. I yeah, I don't know a lot about that, but I know it depends. I remember I used to drive some automatics. I don't like automatics. Every, as a matter of fact, every car I ever owned that had an automatic transmission had trouble. And I can remember bands slipping. You remember that, folks? Bands slipping-it's awful. And inevitably, they get into trouble. I like a standard. Just give me a good old standard transmission. Besides, I like I like shifting gears. I like that. I don't know why. I just I do. I like shifting gears. It gives me more of a feeling of the road and of what I'm doing. I like it. West of the Rockies, you're on the air. Whoops, would have been. Instead, wildcard line, you're on the air. Good morning.

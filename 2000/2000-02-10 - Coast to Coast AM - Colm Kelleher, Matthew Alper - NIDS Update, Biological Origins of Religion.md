@@ -1065,7 +1065,7 @@ Mm-hmm.
 Mm-hmm.
 
 [01:29:59] Matthew Alper:  
-And that's why I wrote this book, because not until we can recognize this as an inherent impulse in us, will be will we be able to contain the more negative aspects of that influence. And that seems to be, you know, rampant discrimination and you know, hatred among peoples, and and leading to eventually, what we see time and time again, acts of genocide and war. And until we understand this impulse as exactly just that, and look at it from a rationalistic perspective, we're going to be an animal that continues to barbarize one another.
+And that's why I wrote this book, because not until we can recognize this as an inherent impulse in us, will be will we be able to contain the more negative aspects of that influence. And that seems to be, you know, rampant discrimination and you know, hatred among peoples, and leading to eventually, what we see time and time again, acts of genocide and war. And until we understand this impulse as exactly just that, and look at it from a rationalistic perspective, we're going to be an animal that continues to barbarize one another.
 
 [01:30:40] Art Bell:  
 Do you believe that there are people who have parapsychological powers in their living brain? That do you believe that?

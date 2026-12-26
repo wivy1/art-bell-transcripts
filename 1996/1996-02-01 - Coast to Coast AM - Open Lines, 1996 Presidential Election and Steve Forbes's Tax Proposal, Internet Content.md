@@ -696,7 +696,7 @@ They don't have to be happy about it, but they follow it.
 God bless Steve Forbes. Let's hope he makes it.
 
 [00:43:30] Art Bell:  
-I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
+I thank you for the call. Yeah, that's the big news, boy. Steve Forbes is just going nuts, and it's-I guess it's karma for Bob Dole. Poor Bob Dole. George Bush did it to him in '92, and now it looks like Forbes is going to do it to him this year. And while I don't want him as the nominee, I feel sorry for him. Isn't that weird? I mean, I've been, in a way, not blasting Dole, but right along, I've been saying that I don't think he's the right man, and I still feel that. I nevertheless feel empathy for him. He has worked so hard. If there was such a thing as ascendancy by tenure, then then Bob Dole certainly has earned it. Unfortunately, or fortunately, I guess we don't have ascendancy by tenure to the presidency, and we shouldn't have. And but it still it doesn't stop me from feeling kind of sorry for him. Wildcard line, you're on the air. Good morning.
 
 [00:44:41] Caller 6:  
 Good morning, Art.
@@ -3799,7 +3799,7 @@ Well, it's the same reason why we wouldn't want them getting passed on either ei
 Right.
 
 [02:58:20] Caller 37 (Mark):  
-Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their email, and and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
+Are are actually interfacing through areas and finding out that it is a minor and then getting it loaded onto their email, and that that's really disturbing as well. But that I mean the thing with the software is one way that it can be done. I agree that you know there there can be regulation so that that that is against the law as it is with sending it through the mail or any other way.
 
 [02:58:46] Art Bell:  
 Sure.

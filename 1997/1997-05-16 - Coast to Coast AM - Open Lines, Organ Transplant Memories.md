@@ -391,7 +391,7 @@ Yeah, I, I, he's just. He's a
 One of a kind, sir.
 
 [00:34:11] Caller 6 (Wes):  
-Certainly, certainly a one of a kind. But I don't know if you've ever read any of his books. I've read several of them, and and there's there's several things that he kind of talks about, and there's a kind of a side to him and what he presents in his material that I've never heard on your show, and I've only heard him, I think, maybe twice. I—
+Certainly, certainly a one of a kind. But I don't know if you've ever read any of his books. I've read several of them, and there's there's several things that he kind of talks about, and there's a kind of a side to him and what he presents in his material that I've never heard on your show, and I've only heard him, I think, maybe twice. I—
 
 [00:34:28] Art Bell:  
 What aspect of Malachi have you not heard?
@@ -2343,7 +2343,7 @@ They have a five-and-a-half-year-old daughter, and what these
 People were going to at the hearings of the partial birth abortion.
 
 [02:19:52] Art Bell:  
-And and the five-and-a-half-year-old was going to testify to say what?
+And the five-and-a-half-year-old was going to testify to say what?
 
 [02:19:55] Caller 28:  
 Well, she wasn't allowed in. Barbara Boxer had fixed it in such a way they said, " Well, no, sir.”

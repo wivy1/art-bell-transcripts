@@ -2197,7 +2197,7 @@ Well, they lost sight of the collectivity of our society and our melting pot cul
 These—these are very important issues, and I don't, you know, I take it in the side all the time, and I don't mind somebody calling up and say, "Why do you cut this person off or cut that person off?" That's fine. In the end, I end up cutting everybody off.
 
 [02:28:34] Caller 26:  
-Exactly. I just, I, I didn't want to make an issue of it. I just wanted to say that I can appreciate that because I have that problem amongst my peers as well.
+Exactly. I just, I didn't want to make an issue of it. I just wanted to say that I can appreciate that because I have that problem amongst my peers as well.
 
 [02:28:42] Art Bell:  
 All right.

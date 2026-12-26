@@ -257,7 +257,7 @@ That's right.
 Look, a lot of people, even though we warned them and promoted your movie, don't know about Search for Grace. The Search for Grace. Tell them about your movie and about that case, Doctor.
 
 [00:25:01] Bruce Goldberg:  
-Well, one of the criticisms that not only my work but but my colleagues have had over the years is that even though the clinical cases are very dramatic and very impressive, and of course that's my main purpose, people come to my Los Angeles office not to document lives but to solve clinical issues. But they say, well, why? But can you prove it? Can you, can you substantiate with evidence?
+Well, one of the criticisms that not only my work but my colleagues have had over the years is that even though the clinical cases are very dramatic and very impressive, and of course that's my main purpose, people come to my Los Angeles office not to document lives but to solve clinical issues. But they say, well, why? But can you prove it? Can you, can you substantiate with evidence?
 
 And what I did was I had a case that was approached me by a producer who wanted to do a movie for CBS, and and I said that okay, so I went to my files, and it was a patient of mine that I worked with on the East Coast, who I regressed her into 46 lives, and number 46 was a life that she lived in Buffalo, New York, as a woman who was, shall we say, a very disturbed woman, if you will, a woman who was unhappily married, and she was having numerous affairs on her husband, and finally she met up with the wrong guy at the wrong time, and he murdered her on May 17, 1927, Buffalo. Her name was Grace Doze, and she gave me about three dozen facts and trends, which were very specific, including her last name, where she lived, her mother's maiden name, her husband's occupation, where he worked, etc.
 
@@ -1362,7 +1362,7 @@ Or suggestibility? It's a very good question, and I hear it a lot. We call that 
 The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
 
 [01:55:54] Art Bell:  
-Well, but but in a way it does, though. I mean the DNA is the messenger, but the message survives.
+Well, but in a way it does, though. I mean the DNA is the messenger, but the message survives.
 
 [01:56:00] Bruce Goldberg:  
 What the message is really what surviving though is the energy. See that's where the soul comes in. The soul is like the DNA, only the soul isn't DNA. The soul is electromagnetic radiation. Again, unless you're hung up on the term DNA, it's not it's not DNA. It's the soul's energy that survives, that carries the messages message as does the DNA in the physical body when you go through fertilization and recreation of a species.

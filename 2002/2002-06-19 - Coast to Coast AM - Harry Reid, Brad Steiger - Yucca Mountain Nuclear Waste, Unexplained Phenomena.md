@@ -461,7 +461,7 @@ It's much more than that, and it is getting through. I say, from my perspective,
 Yep.
 
 [00:46:37] Brad Steiger:  
-And and I remain a cockeyed optimist. Now I you know even even metaphysical writers get the blues, and sometimes I say you know exactly what you're saying, but then I look at the broader picture and I look. We couldn't even have been having this conversation over the radio when I wrote that book.
+And I remain a cockeyed optimist. Now I you know even even metaphysical writers get the blues, and sometimes I say you know exactly what you're saying, but then I look at the broader picture and I look. We couldn't even have been having this conversation over the radio when I wrote that book.
 
 [00:46:56] Art Bell:  
 I'm sure not.

@@ -2410,7 +2410,7 @@ So, so basically, this jubilee stuff is a bunch of wishful thinking.
 I believe the way they're teaching it, they call it the pre-tribulational rapture. I, I don't think you can support it with from scripture. No, I don't.
 
 [02:33:40] Caller 7 (Sandra):  
-Okay, I, I happen to tend to agree with that too. But basically, I've written a book called “Why 2K?” W-H-Y, 2K, question mark, and it correlates the UFOs with the event of the computer chaos of Y2K. And Art, I, I did send you a copy of this book.
+Okay, I, I happen to tend to agree with that too. But basically, I've written a book called “Why 2K?” W-H-Y, 2K, question mark, and it correlates the UFOs with the event of the computer chaos of Y2K. And Art, I did send you a copy of this book.
 
 [02:34:03] Art Bell:  
 Good book title. Great, great way to get you plugged in.

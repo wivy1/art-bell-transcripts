@@ -811,7 +811,7 @@ God.
 they backed that up by actually doing it to someone he knew well.
 
 [00:53:17] Art Bell:  
-That's right, that's right. And in fact, you've almost got to wonder if David Oates-and this is off into the area of speculation-wasn't just done in order to validate the threat to Mr. Kirkwood and and others.
+That's right, that's right. And in fact, you've almost got to wonder if David Oates-and this is off into the area of speculation-wasn't just done in order to validate the threat to Mr. Kirkwood and others.
 
 [00:53:33] Whitley Strieber:  
 Well, of course, I think I'm sure that was part of it. I really have to agree with the. I believe you. You read a fax just a moment ago.

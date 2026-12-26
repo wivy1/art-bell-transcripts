@@ -1751,7 +1751,7 @@ Well, not exactly. The closest we had, we had the. There was a case a few years 
 right?
 
 [02:30:03] Brian Shock:  
-Quite near the end of her life, and she couldn't offer all of the consent we might normally request, but she didn't. She didn't refuse, and her husband pushed this through for her, and she was suspended. And then, oh, a year or two later, her sister came forward with a will that said quite specifically that the woman did not want to be frozen; that she wanted a Christian burial. The courts decided that we had to remove her from suspension and and turn her over to the family.
+Quite near the end of her life, and she couldn't offer all of the consent we might normally request, but she didn't. She didn't refuse, and her husband pushed this through for her, and she was suspended. And then, oh, a year or two later, her sister came forward with a will that said quite specifically that the woman did not want to be frozen; that she wanted a Christian burial. The courts decided that we had to remove her from suspension and turn her over to the family.
 
 [02:30:40] Art Bell:  
 And so you did.

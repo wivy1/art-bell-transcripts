@@ -1122,7 +1122,7 @@ Well, the bad winter is a perfect example because yes, we're having a bad winter
 Oh yes.
 
 [01:14:55] Krsanna Duran:  
-And and they'll find that there'll be less violence in their sphere of activity, you know where the med where the people are meditating. So humans really do really do influence their environment, but the environment influences them, and it's not an either-or kind of deal. It's like it should be, we should be cooperating. You know, we understand that we're not the beginning and end of anything.
+And they'll find that there'll be less violence in their sphere of activity, you know where the med where the people are meditating. So humans really do really do influence their environment, but the environment influences them, and it's not an either-or kind of deal. It's like it should be, we should be cooperating. You know, we understand that we're not the beginning and end of anything.
 
 [01:15:20] Art Bell:  
 In other words, relax and enjoy it because it's going to occur. Krsanna, stay right where you are. We'll be right back to you.
@@ -2308,7 +2308,7 @@ That was a BB gun.
 Oh, oh well, I don't know the difference anyway.
 
 [02:18:25] Art Bell:  
-Well, the difference is a hole as opposed to a big dent. Yes, I did. I did. I was always into guns. As a youngster, I, I guess I got my first. When did I get my first gun? About
+Well, the difference is a hole as opposed to a big dent. Yes, I did. I did. I was always into guns. As a youngster, I guess I got my first. When did I get my first gun? About
 
 [02:18:38] Jane Bell:  
 12\. I think so. And you had to campaign for a long time before your father would let you have it.

@@ -440,7 +440,7 @@ Nine one one.
 But but not to think that I alone. What makes me think that I alone would be able to do something extraordinary?
 
 [00:31:54] Art Bell:  
-I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I've got to say, you are a serious witch. You're, you said 24 years at it.
+I understand. No, Sharon, I get it. But but my guest does. Thank you, Sharon. It was actually a good call. I thought she was headed down the road of either telling me she was a witch or that she had you know lethal weapons. So, but with witchcraft, you actually can accomplish these things, and that is what I call a serious witch. And I've got to say, you are a serious witch. You're, you said 24 years at it.
 
 [00:32:22] Debbie Anderson:  
 Yes.
@@ -602,7 +602,7 @@ Oh, you know, I say this because I was married to a witch. I think most people i
 It works because, especially for those of us who have practiced a long time, we have learned how to form intent to such a degree that we can use that interconnectedness that Nassim Haramein talked about. Where he is a theoretical physicist, we are, for all intents and purposes, applied physicists. We work with those energies, yes, and that's why it works.
 
 [00:43:14] Art Bell:  
-But to apply those energies effectively, it takes a long, long time, and and you've been at it a long, long time, so you can actually apply them. The average person can't go down to the library, pick up a book, read for a few minutes, and start casting spells with any effect. Right?
+But to apply those energies effectively, it takes a long, long time, and you've been at it a long, long time, so you can actually apply them. The average person can't go down to the library, pick up a book, read for a few minutes, and start casting spells with any effect. Right?
 
 [00:43:33] Debbie Anderson:  
 That's correct.

@@ -866,7 +866,7 @@ But every science evolves. It takes a long time for sciences to evolve, and for 
 Yeah, I agree. I really always have and do firmly believe there's some some real aspects to what you're doing. It's real, but it's not perfected. It's not a perfected science. It's far from over, and we know less about our own minds and what we're capable of than any other part of our body.
 
 [01:06:09] Edward A. Dames:  
-Granted, granted. Yeah, but but at least this breakthrough is a real start because it will put remote viewing on the map worldwide. And well, that's why I picked these really sexy big targets like the like you see the pictures on your web website of L'Oiseau blanc, which the white bird. Yes, which is our flagship project. Those kinds of things really serve will serve to put remote viewing on the map once and for all. It took a while, but like I say, we hung in there, we worked hard, and now we're gonna we're gonna reap the glory.
+Granted, granted. Yeah, but at least this breakthrough is a real start because it will put remote viewing on the map worldwide. And well, that's why I picked these really sexy big targets like the like you see the pictures on your web website of L'Oiseau blanc, which the white bird. Yes, which is our flagship project. Those kinds of things really serve will serve to put remote viewing on the map once and for all. It took a while, but like I say, we hung in there, we worked hard, and now we're gonna we're gonna reap the glory.
 
 [01:06:43] Art Bell:  
 Why do you think of all the remote viewers that came from the military program, you are virtually the only one who has chosen to look at the more dire aspects of what's ahead for mankind?
@@ -962,7 +962,7 @@ I am. It's just beyond belief. 22 years. I've never seen anything. We could not 
 All right. Well, look, an honest, straightforward question. Again, with respect to the dire things, the children, the milk, the sun's activities. How many people are going to die? Do you want to do you want to express any caution right now with respect to how quickly these things are going to happen? That you could be perhaps wrong. Do you want to correct any of the dire predictions that you've made?
 
 [01:13:03] Edward A. Dames:  
-No, no, I wouldn't have said them unless I. You know, the timelines. Of course, I agree with you. Timelines are really shaky, but at least to get the predictions, get people looking that way, looking at the sun, looking at cows being infected with mad cow disease, and and perhaps dairy cows, which has now happened. So these things these things are important. What are you going to do when you don't have milk for your baby? How are you going to feed it? Those kinds of things. Get ready. Be ready.
+No, no, I wouldn't have said them unless I. You know, the timelines. Of course, I agree with you. Timelines are really shaky, but at least to get the predictions, get people looking that way, looking at the sun, looking at cows being infected with mad cow disease, and perhaps dairy cows, which has now happened. So these things these things are important. What are you going to do when you don't have milk for your baby? How are you going to feed it? Those kinds of things. Get ready. Be ready.
 
 [01:13:36] Art Bell:  
 Soy comes to mind.

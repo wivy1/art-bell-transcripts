@@ -111,7 +111,7 @@ I live there, Michael. I know-
 [00:11:22] Michael H. Brown:  
 Branch Brook Park, and at any rate, he had got caught in this murder with several other people or a couple other people, and turned into state witness in order to himself avoid jail, and ended up ratting on over seventy of his former buddies, including a lot of heavy hitters. I mean, they used to call them stone-cold killers in the parlance.
 
-And so I kind of wrote the story, and I, you know, I, I always was in consultation with county district attorney investigators, with high-level detectives, with FBI agents, with federal marshals, and I kind of knew where I could step and where I couldn't.
+And so I kind of wrote the story, and I, you know, I always was in consultation with county district attorney investigators, with high-level detectives, with FBI agents, with federal marshals, and I kind of knew where I could step and where I couldn't.
 
 [00:12:05] Art Bell:  
 I thought for a moment when you said, "With the right consultation," perhaps, you know, you went to the equivalent of the Godfather and got his blessing to do the book.
@@ -179,7 +179,7 @@ With their hands over me, as if they were like healing me or delivering me or so
 
 And I had awakened because they had shown me this face materialize on my door, and it was this elongated face with very pointy chin, stereotypical demonic face, you know, with a goatee, you know, the classic sunken jowls and so forth, staring at me, and it was a very living face and etched face on my door, and it was the most terrifying thing I've ever seen in my life. It made anything like the mafia seem like kids' play.
 
-And I woke up, Art, and I, I paced around for a while. I went back to sleep, and a dream continued where it left off.
+And I woke up, Art, and I paced around for a while. I went back to sleep, and a dream continued where it left off.
 
 [00:16:50] Art Bell:  
 Oh, that's bad.
@@ -236,7 +236,7 @@ All right, I do a program on that kind of thing, Michael. It's called Dreamland,
 [00:23:28] Michael H. Brown:  
 Well, not all of it. I mean, for instance, you take the near-death experiences that you just alluded to, without relating to any one researcher. I think there are some cases that are extremely interesting and very valid and very uplifting and very true.
 
-We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I was to Mind Science Foundation. I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I used to investigate scientific experiments with this stuff and wrote a book about it. And I, I understand that a lot of it is valid, but a lot of it can get into occultism, and that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
+We have to be careful, Art. I mean, I I know I know parapsychology inside out. I mean, I was to Mind Science Foundation. I interviewed J. B. Rhine, who coined the expression ESP. You know, I mean, I used to investigate scientific experiments with this stuff and wrote a book about it. And I understand that a lot of it is valid, but a lot of it can get into occultism, and that degenerates very quickly into New Age and witchcraft and all of these other things that you have to be very careful about.
 
 [00:24:21] Art Bell:  
 Here's a very good- we'll get to that. A very good question for you. If I were to ask you, what is the best evidence that there really, really is a God? What would you say?
@@ -676,7 +676,7 @@ I've had experiences and out-of-body experiences, and I've had experiences that 
 All right. Well, it's a good question. Let's frame it this way: evil. Each one of us with individual evil possibilities within versus real evil. And you are convinced, Michael, there is real evil.
 
 [01:03:54] Michael H. Brown:  
-I am, and I- I think there are too many coincidences. Let's start with the word evil. What does it spell backwards? It spells the word live backwards. And I think that that's really a good definition of what evil is. It twists things around, turns them backwards.
+I am, and I think there are too many coincidences. Let's start with the word evil. What does it spell backwards? It spells the word live backwards. And I think that that's really a good definition of what evil is. It twists things around, turns them backwards.
 
 I think there's too much consistency. Whether it's with Charles Manson and all of the symbols associated with him, or going back centuries before to witches in Germany, or like I said, centuries before that to pagan times in old Egypt, a consistent symbols like the swastika that come through old Babylon right to the Nazis and to current-day skinheads who do a lot of evil deeds. I think that there's just too much consistency to say, oh, it's an artifact of our imagination. It's just a convenient way of explaining negativity, and that all we need is a positive frame of mind.
 
@@ -753,7 +753,7 @@ And he said to me something once that I've never shaken, Michael. He said that h
 I don't know. I still would feel a little more comfortable, I guess, with the light if it's holy. I think what you should do is pray. I, I, when you- there is so much phenomena going on that, you know, even these near-death experiences are fascinating, and I read them and I think, like I said before, that a lot of them are, are valid, but others, others, others you have to be careful with, because they start to get in a realm where they seem like some type of deception. So we have to be so careful in this realm. Some of the near-death experiences mimic the UFO experience.
 
 [01:11:38] Art Bell:  
-Well, and, and then there's one other aspect that we haven't touched on yet with the near-death experiences. And they're not told, Michael. They're rarely told, but there are people who have near-death experiences that don't involve the light. They don't involve a good experience. In fact, just the opposite. They involve something very frightening, Michael.
+Well, and then there's one other aspect that we haven't touched on yet with the near-death experiences. And they're not told, Michael. They're rarely told, but there are people who have near-death experiences that don't involve the light. They don't involve a good experience. In fact, just the opposite. They involve something very frightening, Michael.
 
 [01:11:58] Michael H. Brown:  
 That's right, that's right. And what do they see? They, when they have these experiences in that tunnel, instead of seeing an angel of light, they see demonic faces and beast-like claws heading towards them, and they usually come back and change their lives. Matter of fact, there's- I just read a book that's out now about a woman who had an experience that seemed like very close to hell. So there are positive and negative experiences after life, just like there are during life.
@@ -927,7 +927,7 @@ Yes, exactly. I called into a talk show about a week ago, and when I mentioned t
 
 As, as much as I don't want to sound like a preacher or what have you, I think the more you get into the Word of God, the more He reveals to you the spiritual things, those spiritual mysteries that you can begin to see spiritually the things that are happening, the things that are Antichrist.
 
-You mention evil evil demons and and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There, there may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
+You mention evil evil demons and devils. Well, there is only one devil, and he has a host of demons that he dispatches to do all of his demonic activities. Also, the angels are there to combat those. That's also a warfare going on as we speak, as we talk. There, there may be angels sitting right by you listening, and just big airway that you have or belt. It's great because he wants his word. God wants his word to get out to as many people as possible.
 
 [01:25:58] Art Bell:  
 Okay, I hope that's what we're doing. It. She touched on the Antichrist, and I meant to ask you about that, Michael. The Antichrist. Who is he? Is he around now? Is he due to be around soon? What's the deal?
@@ -1013,7 +1013,7 @@ Michael from AP down in San Diego, would you ask your guest his impression of Ha
 [01:36:28] Michael H. Brown:  
 Elizabeth Clare Prophet, from what I understand is, and I don't know anything about her, but certainly a lot of people say that it gets into this New Age stuff, and I'd like to stay away from that.
 
-And Hal Lindsey, Hal Lindsey's a Christian. He gets into a lot of biblical prophecy from the Protestant perspective or from the non-denominational perspective. I - he goes, he goes further than I do. He, he says, he says some things in a stronger way than I, I would as a journalist. Again, I, as I mentioned, I can't sit here from my vantage point and tell you that we're in the last days or that we're approaching some final coming or final judgment.
+And Hal Lindsey, Hal Lindsey's a Christian. He gets into a lot of biblical prophecy from the Protestant perspective or from the non-denominational perspective. I - he goes, he goes further than I do. He, he says, he says some things in a stronger way than I would as a journalist. Again, I, as I mentioned, I can't sit here from my vantage point and tell you that we're in the last days or that we're approaching some final coming or final judgment.
 
 But I will say that guys like Hal Lindsey are feeling some type of prophetic impulse. Something like you like you're feeling too, Art.
 
@@ -1243,11 +1243,11 @@ So anyhow, I remember at the point that I started talking about that, there was 
 All right, thank you. Michael, are the incidences of this kind of thing increasing? And I'm sure you're going to say they are. How do we document that fact?
 
 [01:54:16] Michael H. Brown:  
-Well, of course, you know, as you know, with a fax machine and telephones and TV, things can seem more more intense than they really are, and and in recorded history, because they didn't have the type of communication system we have, and because they didn't have the recording and reportage we have, we can't really compare.
+Well, of course, you know, as you know, with a fax machine and telephones and TV, things can seem more more intense than they really are, and in recorded history, because they didn't have the type of communication system we have, and because they didn't have the recording and reportage we have, we can't really compare.
 
 But it certainly seems as if this much I can tell you with Marian apparitions, apparitions of the Virgin Mary. There, I've spoken in the last two and a half years in 108, last count, 108 cities, and everywhere I go, I run into people who are having experiences like your other caller, or even stronger experiences, visually seeing things, or or hearing hearing prophecy. And so we didn't. I know that I didn't hear this three years ago, or four years ago, or 10 years ago, so something is definitely going on.
 
-Like you said, if nothing else, you can sense it. And and if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And I hope we heed the reason for this whole episode.
+Like you said, if nothing else, you can sense it. And if you talk to bishops and priests, they'll tell you that they've been around for a long time and they've never seen anything, anything approaching this. So I think there's an objective reason to think that it is increasing tremendously in frequency and intensity. And I hope we heed the reason for this whole episode.
 
 [01:55:39] Art Bell:  
 All right, you don't have to answer this. I'm going to try to pin you to the wall a little bit here. Given no change in course, and I mean no change in course, and I don't think there's going to be one. I guess I'm pessimistic here. How long do you think we have before there is a major event?
@@ -2124,7 +2124,7 @@ I don't know, there's just something about this song that soothes my soul. I do.
 
 "Hi, Art. I've always reserved the right do whatever I felt was necessary to protect me and mine from harm. The people of New Orleans should do whatever they feel is necessary, and soon."
 
-You know, I, I understand that it's a basic human right and instinct to protect yourself, and I have no problem with it. I own firearms, and I can assure you, given the necessity, I wouldn't hesitate to use them to take anybody out who was prepared to do myself or my family harm. In that, I sense that I'm like everybody else. I'm no different.
+You know, I understand that it's a basic human right and instinct to protect yourself, and I have no problem with it. I own firearms, and I can assure you, given the necessity, I wouldn't hesitate to use them to take anybody out who was prepared to do myself or my family harm. In that, I sense that I'm like everybody else. I'm no different.
 
 But isn't it something of a shame these days that in places like New Orleans, maybe everywhere now, we have to do it? I guess I feel that it is. You're right to carry a concealed weapon. If you're a legal citizen, you ought to be able to carry a concealed weapon.
 
@@ -2422,7 +2422,7 @@ You're kidding?
 [03:07:51] Caller 32:  
 No, maybe it was a different movie. That's why I asked that.
 
-Listen, I wanted to touch on this New Orleans issue that you've been bringing up. I, I really feel sorry for the people in New Orleans, but I think as with anything else, including getting rid of government and just trying to tone down government, people need to take things into their own hands a little bit. Now, I'm not saying they can cure everything, but, you know, a lot of these, like neighborhood watches, and they've been very, very successful. I'm not saying people should arm themselves and go out start shooting people.
+Listen, I wanted to touch on this New Orleans issue that you've been bringing up. I really feel sorry for the people in New Orleans, but I think as with anything else, including getting rid of government and just trying to tone down government, people need to take things into their own hands a little bit. Now, I'm not saying they can cure everything, but, you know, a lot of these, like neighborhood watches, and they've been very, very successful. I'm not saying people should arm themselves and go out start shooting people.
 
 [03:08:25] Art Bell:  
 Yeah, but sir, the trend is in the wrong direction. Look, I used to live in Anchorage. I used to live in your- you're in Anchorage?

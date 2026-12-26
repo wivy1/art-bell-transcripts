@@ -2780,7 +2780,7 @@ Well, that makes sense.
 Yeah, so he'll get along just beautifully with her.
 
 [03:45:59] Art Bell:  
-Oh, we'll see. Oh, but but I do think you're right. I think my cat is going to love it. They'll be buddies.
+Oh, we'll see. Oh, but I do think you're right. I think my cat is going to love it. They'll be buddies.
 
 [03:46:05] Caller 35:  
 How old is your Abby cat?

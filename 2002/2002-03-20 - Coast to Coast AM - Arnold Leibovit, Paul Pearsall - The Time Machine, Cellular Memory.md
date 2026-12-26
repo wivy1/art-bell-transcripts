@@ -449,7 +449,7 @@ Did you go see it? Did you see it in the theater as a kid?
 Gosh, you know, I remember seeing it so many times, Arnold, so many times that I don't even I can't even remember the first time that I saw it. I really, honestly can't. I've seen it probably 10, 12 times.
 
 [00:35:04] Arnold Leibovit:  
-Well, see, for me, it was quite indelible. I mean, I was nine years old. I remember going to a theater. See, I've dated myself, but I, you know, I saw the film and it blew me away. I said, "This is amazing," and I think it had that effect on mostly everyone. It had a real amazing effect, and I think it's part of the Pal legacy, really, of all the things that he did. And and now I want to do this remake of 7 Faces of Dr. Lao, which is another classic of his, a film about a Chinaman who comes into a small town and changes the lives of all these people. And it has fantasy and humor, but it also teaches important lessons about life.
+Well, see, for me, it was quite indelible. I mean, I was nine years old. I remember going to a theater. See, I've dated myself, but I, you know, I saw the film and it blew me away. I said, "This is amazing," and I think it had that effect on mostly everyone. It had a real amazing effect, and I think it's part of the Pal legacy, really, of all the things that he did. And now I want to do this remake of 7 Faces of Dr. Lao, which is another classic of his, a film about a Chinaman who comes into a small town and changes the lives of all these people. And it has fantasy and humor, but it also teaches important lessons about life.
 
 [00:35:49] Art Bell:  
 Well, it sounds like a DreamWorks project.

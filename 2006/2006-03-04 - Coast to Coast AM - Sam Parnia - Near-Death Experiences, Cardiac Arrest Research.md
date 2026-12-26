@@ -53,7 +53,7 @@ The answer to that is absolutely yes. Of course, it's possible.
 You think?
 
 [00:16:06] Art Bell:  
-Of course, it's possible. Now, I saw one, as you know, not more than 150 feet above my head. Now, could it have been a stealth balloon? Sure, it could have been. Sure, it could have been. And but but what would the motivation of the armed services or whoever it is be for doing that?
+Of course, it's possible. Now, I saw one, as you know, not more than 150 feet above my head. Now, could it have been a stealth balloon? Sure, it could have been. Sure, it could have been. And but what would the motivation of the armed services or whoever it is be for doing that?
 
 [00:16:25] Caller 1 (Mike):  
 Well, you see, the more of those things you see flying around. then then the less likely you are to be, what's the word? Surprised by an actual accidental sighting of a genuine top secret aircraft.
@@ -1574,7 +1574,7 @@ From Marrero, Louisiana.
 Yes, sir.
 
 [02:17:24] Caller 11 (Peter):  
-I have two questions. I guess we'll ask the first one first. How do I get involved or maybe volunteer for any kind of study to or towards what you do? And and secondly, actually the most important one, in anything that you've seen, any of your NDEs, have they seen or spoken to any of their dead family or friends?
+I have two questions. I guess we'll ask the first one first. How do I get involved or maybe volunteer for any kind of study to or towards what you do? And secondly, actually the most important one, in anything that you've seen, any of your NDEs, have they seen or spoken to any of their dead family or friends?
 
 [02:17:49] Art Bell:  
 So, in other words, sir, you're volunteering to be flatlined. Is that correct?

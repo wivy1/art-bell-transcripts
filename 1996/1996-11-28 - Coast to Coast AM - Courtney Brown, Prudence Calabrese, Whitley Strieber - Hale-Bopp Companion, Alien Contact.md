@@ -1386,7 +1386,7 @@ I'm calling only for the first part to talk about a caller you had before the la
 Yes.
 
 [01:53:57] Caller 8 (Chris):  
-And in her findings, I found them very similar to your previous show that you had, except for one interesting detail. She mentions that she was overcome with overwhelming love, and I distinctly remember Courtney Brown saying that there was a total lack of any emotion. And and and I recall because it disturbed me that there was no emotion coming from this object. It was a purely intellectual type of a deal.
+And in her findings, I found them very similar to your previous show that you had, except for one interesting detail. She mentions that she was overcome with overwhelming love, and I distinctly remember Courtney Brown saying that there was a total lack of any emotion. And I recall because it disturbed me that there was no emotion coming from this object. It was a purely intellectual type of a deal.
 
 [01:54:21] Art Bell:  
 Oh, that's a very good question, Prudence. Is that accurate? Is the remote viewing data that you have showing that there is an overwhelming lack of emotion, or what?
@@ -1554,7 +1554,7 @@ I've looked at them.
 Yeah, as do I, and everybody else involved tonight. All right, somebody just sent the following facts. Would it be possible for you to digitally manipulate the photos in order to bring down the resolution, in other words, blur them a bit, so as not to give any indications of which telescope imaged this, thus providing these images to the public while protecting the identity of the astronomer? We talked about this. I asked Prudence about this one day ago, prior to the show, and she said yes, that would be possible. But really, in the end, I think we all concluded it would be worse to do that than to hold on to the high-resolution pictures and allow the astronomer in a press conference to release them fully.
 
 [02:11:34] Whitley Strieber:  
-Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point. All right. I think he's made his commitment really by agreeing to let let us go out on the air and see and and to see this stuff and to confirm it privately, knowing that we would then go public with it.
+Well, there has to be a press conference. I think. I think he's morally obligated to do that at this point. All right. I think he's made his commitment really by agreeing to let let us go out on the air and see and to see this stuff and to confirm it privately, knowing that we would then go public with it.
 
 [02:11:55] Art Bell:  
 Well, all right. That's the question. Now, you and I had a conversation early in the day, Whitley. We've all got our necks out a little on this one, or a lot. And if a week goes by, or a week and a half, or two weeks, or whatever, and there's no news conference, and for whatever his reasons he's decided not to go public, will you?

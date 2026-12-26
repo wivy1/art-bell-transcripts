@@ -1855,7 +1855,7 @@ Were oh, I know. But that has a lot of that information in there, I believe, bec
 Mm
 
 [02:31:19] Art Bell:  
-Well, he said, "Think Mars," and I I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say, "What do you think he'd say? Probably say, he'd probably say, yeah, read that chapter. First time caller line, you're on the air.
+Well, he said, "Think Mars," and I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say, "What do you think he'd say? Probably say, he'd probably say, yeah, read that chapter. First time caller line, you're on the air.
 
 [02:31:41] Caller 8:  
 Hi. Hi. I had a question.

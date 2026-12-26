@@ -1262,7 +1262,7 @@ And then when we went further to the federal level, and I petitioned the Agency 
 All right. Well, does that all sound familiar? Oh, yeah.
 
 [01:42:14] Rodney Barker:  
-That pattern is repeated again and again. And I mean, I mean, in some respects, this is an old story, and and that that's why I think sometimes it takes a book, a catalyst for the kind of changes bringing to that national attention. I mean, this woman's story sounds very familiar, and again, I recognize the pattern. Thanks for sharing it with us.
+That pattern is repeated again and again. And I mean, I mean, in some respects, this is an old story, and that that's why I think sometimes it takes a book, a catalyst for the kind of changes bringing to that national attention. I mean, this woman's story sounds very familiar, and again, I recognize the pattern. Thanks for sharing it with us.
 
 [01:42:33] Art Bell:  
 All right, Wildcard Line, you're on the air with Rodney Barker. Hello.

@@ -401,7 +401,7 @@ All right, take a good rest. We're at the top of the hour, and we'll be back sho
 My guest is somebody you may never have heard. You probably heard of her, but in all likelihood you've not heard her. This is your chance to do so. She is Elizabeth Clare Prophet. Coming up again in a moment. All right, back now to Elizabeth Clare Prophet. Welcome back. Hi. Hi there, Elizabeth. May I ask you a little bit about the press? Now, for a long time, you did not do interviews. Now you're going to go back on the circuit again, and I'm wondering how you feel in your life. You have been treated by the press, local in Montana, national. When you have said things, when you have been in the news, how would you rate your treatment by the press?
 
 [00:43:30] Elizabeth Clare Prophet:  
-Oh, I would say it's capricious. You know, now and then you get a good article, but but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
+Oh, I would say it's capricious. You know, now and then you get a good article, but you don't always. And depending on popular opinion and how much opinion is going for you or against you, the press will follow the popular opinion. I've had very good articles in the Wall Street Journal, other international papers, and when when when people are on to you and they feel that you're weak, that you're weak, then they move against you. When they feel that you're strong, then they don't move against you. It's kind of you know, it's kind of an up and down thing. It's like the stock market, as you were saying.
 
 [00:44:10] Art Bell:  
 Well, that's right. You had an interview not too long ago with 2020, and I thought they did something of a hatchet job on you. How did you feel about that?
@@ -1586,7 +1586,7 @@ Right.
 But I think reincarnation is certainly a possibility. What about you?
 
 [02:03:25] Caller 16:  
-Well, I mean, I'm convinced there's reincarnation. I've had some interesting experiences, like with memories and, and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
+Well, I mean, I'm convinced there's reincarnation. I've had some interesting experiences, like with memories and especially other countries. You know, I had this vision, a waking vision, laying in bed, of a scene in India, and there was sitar music in my ears. You have to remember, I'm not asleep here; I'm meditating, and I see a scene in a restaurant. And I know nothing about India, but I know where I am, and I've never eaten in an Indian restaurant. That weekend, I made sure to go to one.
 
 [02:04:05] Art Bell:  
 That sounds exactly to me like thank you. What Elizabeth Clare Prophet said started her on this whole path in a sandbox when she was very young. I think what did she say? Six, and suddenly she was in Egypt. Suddenly in Egypt, you know, I don't. I wouldn't necessarily tell you that I can agree or embrace everything that she embraces, but on the other hand, what I did want to do was do what the rest of the media does not do, and that's what we do here. And that is, I'll try and really find out what a person is about, what what they really do believe. And there are several things that came through with crystal clarity, and that is that she believes in life, are not dead, and that she is not leading a group of people to a self-propelled Armageddon, as would seem to be the case with the Heaven's Gate group. We'll be right back.
@@ -1673,7 +1673,7 @@ Yes, we had occasion. Bob in Pocatello. We had occasion to visit the Church Univ
 You actually went over and visited, huh?
 
 [02:13:23] Caller 18 (Bob):  
-Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and and their ranch is oh, of course their property goes up from Gardiner to South Entrance. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
+Yeah, yeah. You know, we had made some acquaintances up in the park of some pretty sensitive and talented people, and their ranch is oh, of course their property goes up from Gardiner to South Entrance. And I might to this lady was concerned about the buffalo being killed. I might say the state of Montana is doing the killing of the buffalo. And
 
 [02:13:47] Art Bell:  
 Yeah, I know there's big fight going on about that. They just sort of wanted to lump her in with that.

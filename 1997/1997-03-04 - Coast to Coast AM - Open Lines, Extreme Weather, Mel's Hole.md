@@ -933,7 +933,7 @@ That bad? Is it that bad?
 Yeah. In other words, is it that bad out here that so many people are turning to drugs? That's kind of a commentary on the state of society or civilization.
 
 [00:44:03] Caller 10:  
-Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
+Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
 
 [00:44:48] Art Bell:  
 All right, all right. Well, that makes sense to me. That's clear. All right. Thank you. I don't agree with you. I think there is substantial reason to believe in the God of the Bible. I don't think that I necessarily believe every word in the Bible is absolutely as we as was originally said that it was recorded totally faithfully. I don't believe that, but I believe there is substantial reason to believe in the God of the Bible, as much reason or more than there is to believe that a flying saucer crashed at Roswell. I don't dismiss either possibility, and I am suspicious of people who do. There is good reason to believe the God of the Bible. Good reason, documentation. records, lots of them. More frankly than we have to sub- I'll say it substantiate an alien crash at Roswell. First-time caller line, you're on the air.
@@ -1503,7 +1503,7 @@ Yeah, that guy was real ignorant, but I really respect you for that. But the big
 What?
 
 [01:21:14] Caller 24 (Italian Stallion):  
-That is godlessness, and and a few other reasons is because our children they see the $6 trillion deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
+That is godlessness, and a few other reasons is because our children they see the $6 trillion deficit, and the kids are smart nowadays. They see that our great great grandparents and everybody have lived really good, and now we've left this big burden on these kids, and they have to pay all this money back. Right. America is really in a bad state right now. We don't realize it.
 
 [01:21:41] Art Bell:  
 Well, there is that. Thank you. As a matter of fact, our children are going to be cursing us, and their children. I mean, we're doing all kinds of things that we're not quite thinking through clearly. Have you ever read the implications of storage of high-level nuclear materials, which they plan to store somewhere near me here at Yucca Mountain? We have very short lifespans-70, 80 years, if we're lucky. Some, a very few, longer, not much. That's about it. But we are proposing to store poisonous materials that will have to stay stored and safe for tens of thousands of years. Tens of thousands of years. Can you imagine that? I can barely imagine that these materials will have to stay safe from geologic disruption and trouble for tens of thousands of years. That, my friend, is quite an undertaking and somewhat egotistical. I know they show us containers that will hold this high-level nuclear stuff, and they drop them out of cars and out of airplanes and so forth and so on. Tens of thousands of years. Boy, a lot can happen in that kind of the Rockies, you're on the air. Hi.
@@ -2709,7 +2709,7 @@ Well, they're just not
 Right here, they don't understand the sense of humor.
 
 [02:04:27] Art Bell:  
-That's right. And and I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
+That's right. And I guess they're looking for something to say, you know, something to scare people with. Art Bell is a member now of the One World Government. You can no longer trust anything he says. He's one of them.
 
 [02:04:40] Caller 41:  
 Hey, I got a newsflash for you. Yeah, what? We have a Chupacatra. My daughter has a pet Chupacatra.

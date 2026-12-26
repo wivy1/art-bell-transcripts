@@ -537,7 +537,7 @@ No way that we can find naturally. This was a anomalous spike without an industr
 Well, I was going to say right, not proof.
 
 [01:10:21] William Thomas:  
-No, but but it's pretty strong. We have seven times provincial safety limits of a material, aluminum, and also, by the way, this lab found even higher levels of quartz particulates. We're talking microscopic now, highly reflective quartz, and no one could understand where that might have come from. You know, you have to ask yourself.
+No, but it's pretty strong. We have seven times provincial safety limits of a material, aluminum, and also, by the way, this lab found even higher levels of quartz particulates. We're talking microscopic now, highly reflective quartz, and no one could understand where that might have come from. You know, you have to ask yourself.
 
 [01:10:44] Art Bell:  
 Highly reflective quartz. So, what would be the theory there? Perhaps reflecting sunlight or reflecting something?

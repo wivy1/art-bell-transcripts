@@ -520,7 +520,7 @@ We see that basically this idea of Darwinian evolution is being enforced on the 
 Well, still, it's incredible, Michael. When-
 
 [00:49:54] Michael Cremo:  
-Of course it is. That's why, that's why I, I wrote this book. It is incredible. It is shocking, and I think people need to know about it.
+Of course it is. That's why, that's why I wrote this book. It is incredible. It is shocking, and I think people need to know about it.
 
 [00:50:01] Art Bell:  
 But it is saying that all of these organizations and all of these scientists, instead of being devoted to a search for the truth, you're charging are devoted to maintaining a cover-up.

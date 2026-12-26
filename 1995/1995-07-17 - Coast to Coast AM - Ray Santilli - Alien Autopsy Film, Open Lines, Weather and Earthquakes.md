@@ -1527,7 +1527,7 @@ Okay, my third question is, I have started a lot of people listening to you, and
 Heard what?
 
 [01:33:59] Caller 20 (Rick):  
-Well, just people severely against gay people, not necessarily you, but but just callers, callers comments and stuff. And you know, I talk to them. I say, well, surely you run into some opposition, you know? And they're like-
+Well, just people severely against gay people, not necessarily you, but just callers, callers comments and stuff. And you know, I talk to them. I say, well, surely you run into some opposition, you know? And they're like-
 
 [01:34:17] Art Bell:  
 Again, sir. All right, thank you. Again, you're in San Francisco, and your perception is of being affected by where you are. You are in an area where per capita there are more gay people, arguably I suppose, than almost anywhere else in the U.S. So, everywhere is not like San Francisco. Just as earlier in your life, everywhere is not like Las Vegas. Every place is in its own way quite distinct, and when you moved from Las Vegas to San Francisco, you made a big cultural shift, and there is a big cultural shift.

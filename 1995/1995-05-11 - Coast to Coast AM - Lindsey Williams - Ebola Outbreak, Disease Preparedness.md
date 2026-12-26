@@ -1545,7 +1545,7 @@ Hi. I just wanted - there, there were a couple of points I wanted to make, and f
 Yeah, in Reston.
 
 [02:35:12] Caller 10 (Jane):  
-And, and I believe there was a man, a scientist, at the end who, who said that we needed to remember, as, as human beings, as, as people on this planet, that that the Earth does not belong to us; we belong to the Earth. And I thought that was a really profound statement. And I think situations such as this remind us that we're just all part of nature. Do you understand what I'm trying to say?
+And I believe there was a man, a scientist, at the end who, who said that we needed to remember, as, as human beings, as, as people on this planet, that that the Earth does not belong to us; we belong to the Earth. And I thought that was a really profound statement. And I think situations such as this remind us that we're just all part of nature. Do you understand what I'm trying to say?
 
 [02:35:39] Lindsey Williams:  
 And then, if we destroy nature, you're saying nature in turn reacts.

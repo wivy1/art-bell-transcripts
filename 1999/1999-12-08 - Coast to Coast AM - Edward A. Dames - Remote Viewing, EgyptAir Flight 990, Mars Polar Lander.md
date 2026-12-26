@@ -110,7 +110,7 @@ Mm.
 The event at Guyra, and the other half would be attempting to communicate with you.
 
 [00:13:26] Art Bell:  
-For sure, you're in a kind of a stress situation where you're on the air and and your mind would be on the program. So, but but you're well trained enough that you could potentially do it.
+For sure, you're in a kind of a stress situation where you're on the air and and your mind would be on the program. So, but you're well trained enough that you could potentially do it.
 
 [00:13:36] Edward A. Dames:  
 Yes, in fact, I might get that a crack tonight. That would be a fun thing for me to do because I have a lot of fun in my work too. It's a very powerful tool, but it's still it is fun. That's why this this month marks the tenth anniversary since I founded the company 10 years ago. So we're looking at what we want to do for the next 10 years, and I'd like to take the Doctor Doom hat off, although it's kind of glued to my head.
@@ -929,7 +929,7 @@ There's just been another, another school shooting, again and again and again an
 Recall, yes. That is that was the that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
 
 [01:15:45] Art Bell:  
-Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I, I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames.
+Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames.
 
 [01:16:23] Caller 1:  
 Hi. Hi, Art.

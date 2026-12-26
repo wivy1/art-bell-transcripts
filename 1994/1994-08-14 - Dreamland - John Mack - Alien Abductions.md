@@ -405,7 +405,7 @@ Hi, Dr. Mack. It's a pleasure to talk with you.
 Yeah.
 
 [00:40:58] Caller 6 (Bryce):  
-Good. I remember reading a long time ago, and I've been trying to find it. Carl Jung kind of prophesied that there'd be a big surge of flying saucer sightings and and contactees and such, and he attributed more to spiritual beings than he did to aliens.
+Good. I remember reading a long time ago, and I've been trying to find it. Carl Jung kind of prophesied that there'd be a big surge of flying saucer sightings and contactees and such, and he attributed more to spiritual beings than he did to aliens.
 
 [00:41:20] John Mack:  
 Yeah, he wrote a - this was before the abduction syndrome had been identified, but he wrote about flying saucers and saw them as as what he called psychoid phenomenon. So it was something which exists in the psycho-spiritual realm, but shows up in the physical realm and is perceived by people. So it breaks down the barrier between the spiritual, the psychological, and the physical. It's the crossover phenomenon, and I think there's a lot to that.

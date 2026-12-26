@@ -694,7 +694,7 @@ Yeah, exactly. I've heard other stories about it that were in publications, like
 A lot of what Al Bielek said made sense. The magnetic fields, the rotating RF fields, all of that made sense to me. He even talked about what frequency, VHF frequency, the fields were operating at. Does that make sense?
 
 [00:56:54] Marshall Barnes:  
-Yeah, and even some of the stranger parts of the story makes sense because there's always background information. If anyone reads like the Montauk Project books, particularly the second one, Adventures in Synchronicity, there's all this weird background stuff that's connected to the Montauk Project and and the base and the land and all this other kind of stuff that you know seems to lead credence to the idea that there was something going on. I know that the actual nature of the Montauk Project that makes total complete sense. Where you run where I run into problems in terms of being able to back anything up about it is when they start talking about aliens being involved and all that kind of stuff. Of course, because you're not going to be able to find any kind of evidence to back that up. But in terms of the concepts that they were trying to deal with, then yeah, I see those concepts popping up all the time, like I mentioned before, and in some of the even more mainstream scientific magazines like Discovery Magazine or in Scientific American.
+Yeah, and even some of the stranger parts of the story makes sense because there's always background information. If anyone reads like the Montauk Project books, particularly the second one, Adventures in Synchronicity, there's all this weird background stuff that's connected to the Montauk Project and the base and the land and all this other kind of stuff that you know seems to lead credence to the idea that there was something going on. I know that the actual nature of the Montauk Project that makes total complete sense. Where you run where I run into problems in terms of being able to back anything up about it is when they start talking about aliens being involved and all that kind of stuff. Of course, because you're not going to be able to find any kind of evidence to back that up. But in terms of the concepts that they were trying to deal with, then yeah, I see those concepts popping up all the time, like I mentioned before, and in some of the even more mainstream scientific magazines like Discovery Magazine or in Scientific American.
 
 [00:57:52] Art Bell:  
 All right, West of the Rockies, you're on the air with Marshall Barnes. Hi.
@@ -862,7 +862,7 @@ Exactly, and that's why, for example, I'll check naval records. But for example,
 Mm-hmm. Yes.
 
 [01:08:33] Marshall Barnes:  
-And and so those are the kind of things I looked at, like the stuff that I found, the photographs of like you know the German battleships and all that kind of stuff. You know, those are the kind of things I looked at in terms of records and histories and whatnot.
+And so those are the kind of things I looked at, like the stuff that I found, the photographs of like you know the German battleships and all that kind of stuff. You know, those are the kind of things I looked at in terms of records and histories and whatnot.
 
 [01:08:45] Art Bell:  
 Yeah, I think your investigative approach is a different one, and that's why I find it interesting. You came at this in a whole different way. West of the Rockies, you're on the air with Marshall Barnes. Hello.
@@ -2770,7 +2770,7 @@ Okay, listen to me for a sec. All right,
 I'm listening.
 
 [02:38:43] Caller 38 (Clay):  
-All right. First of all, the proper name of it is the shofar. It is the horn, and there's only-it's only-it's made. It's a very religious thing that the Jews do to make it. There's only one kind, you know, and and they're hard to get a hold of. But I know a guy who's got one, and I'm a sound man and a musician. I do my own recording, so I can get you I think a really good pristine one. No,
+All right. First of all, the proper name of it is the shofar. It is the horn, and there's only-it's only-it's made. It's a very religious thing that the Jews do to make it. There's only one kind, you know, and they're hard to get a hold of. But I know a guy who's got one, and I'm a sound man and a musician. I do my own recording, so I can get you I think a really good pristine one. No,
 
 [02:39:11] Art Bell:  
 I'm not. I'm not an expert in this field, but in the movies where they represent it as Gabriel's horn blowing,

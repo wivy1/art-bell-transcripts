@@ -730,7 +730,7 @@ But I think that you can do work with a ghost, and you can direct them to the li
 Really?
 
 [00:58:31] Elaine Stevens:  
-Oh yes, and and a great deal of work like that is done.
+Oh yes, and a great deal of work like that is done.
 
 [00:58:36] Art Bell:  
 Have you ever seen? I'll tell you what. Let's hold that question. We'll be right back to Elaine Stevens, and we're sort of off track right now, but it is a very interesting track, and we'll be taking telephone calls shortly. Stay right where you are.
@@ -1724,7 +1724,7 @@ That's. I did break my arms.
 Oh dear!
 
 [01:54:23] Art Bell:  
-Many years ago, but but you really are correct. I remember, of course, the occasion and the pain, but I cannot.
+Many years ago, but you really are correct. I remember, of course, the occasion and the pain, but I cannot.
 
 [01:54:30] Elaine Stevens:  
 You can't recreate it.

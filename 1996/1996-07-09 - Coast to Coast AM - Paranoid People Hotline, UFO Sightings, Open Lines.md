@@ -979,7 +979,7 @@ I did. Okay. I mean, that's all a bunch of baloney. I mean, do I care if people 
 No, I just was. I guess all of us are a little concerned about you.
 
 [00:58:30] Art Bell:  
-Well, thank you, but but that that was nonsense. I mean, it conjures up visions of people skulking about out there in the desert, crawling in fatigues with automatic weapons, closing in on me from every side. Come on, west of the Rockies, you're on the air.
+Well, thank you, but that that was nonsense. I mean, it conjures up visions of people skulking about out there in the desert, crawling in fatigues with automatic weapons, closing in on me from every side. Come on, west of the Rockies, you're on the air.
 
 [00:58:48] Caller 14 (Buzz):  
 Hello. Good morning, Art. This is Buzz the Radio Spy in Seattle.
@@ -1425,7 +1425,7 @@ You do, huh?
 Oh yeah. If if we could overhaul the system that way and have our vote be.
 
 [01:14:42] Art Bell:  
-Good Lord, sir! I mean, we're worried about vote machines with locks and all the rest of it, and and you're talking about email?
+Good Lord, sir! I mean, we're worried about vote machines with locks and all the rest of it, and you're talking about email?
 
 [01:14:49] Caller 20 (American Observer):  
 Yes, yes. I think it's a very good idea. But about that show, I. What was that guy's name? You had on as a guest.
@@ -3902,7 +3902,7 @@ I can't wait for that to come through.
 It's cool, believe me.
 
 [02:46:03] Caller 51 (Mike):  
-But I wanted to ask you. I know you're disillusioned as I am. By the way, this is Mike in Tucson. I I wanted to ask you who you would like to be running. I think we'd both agree that a third party candidate couldn't win. But in your mind, if you could pick a dream candidate for either party or for an independent party, who would you like to see run this race?
+But I wanted to ask you. I know you're disillusioned as I am. By the way, this is Mike in Tucson. I wanted to ask you who you would like to be running. I think we'd both agree that a third party candidate couldn't win. But in your mind, if you could pick a dream candidate for either party or for an independent party, who would you like to see run this race?
 
 [02:46:33] Art Bell:  
 Well, I could think of all kinds of people. Really, I could. That I'd rather have running on the right than Bob Dole. A Jack Kemp comes to mind. Bill Bennett comes to mind. Just I mean, I really could run through Sam Nunn. I think Sam Nunn would make a great president. Colin Powell, I think, would make a good president because he doesn't really want it. There's just a lot of people. I could think of tons of people that I'd rather have running than the two guys we got running now.

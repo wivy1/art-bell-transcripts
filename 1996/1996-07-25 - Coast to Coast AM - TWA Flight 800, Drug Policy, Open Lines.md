@@ -1313,7 +1313,7 @@ Yeah, I understand that. Now when I'm on vacation, they're going to replay the l
 Mm-hmm.
 
 [01:19:59] Art Bell:  
-And what I did is, Dr. Brown was wanting to launch into an area regarding our origins and the fact that extraterrestrials are here on Earth, in fact, in New Mexico and beneath the surface of Mars. And I understood where he was going, and and with regard to our origins, as you pointed out, with Adam and Eve, and I knew where he wanted to go because I know about Dr. Brown? I've, you know, I've read the book. I knew where he wanted to go. I didn't want to go there until I had laid down a sufficient foundation for the audience regarding his expertise, his credentials, how he got where he was going. He was ready to hop out there very early in the program, and I knew that if we did that without first laying down a solid base, that the audience would go, "Come on, what a bunch of total crapola." So I let him go where he wanted to go. In fact, I made him go there beginning at 2 o'clock Pacific time, and then it really got wild. I intentionally held it off so that we could all understand the basis, scientific basis for remote viewing. So you missed the cool part. I'm sorry it happened that way.
+And what I did is, Dr. Brown was wanting to launch into an area regarding our origins and the fact that extraterrestrials are here on Earth, in fact, in New Mexico and beneath the surface of Mars. And I understood where he was going, and with regard to our origins, as you pointed out, with Adam and Eve, and I knew where he wanted to go because I know about Dr. Brown? I've, you know, I've read the book. I knew where he wanted to go. I didn't want to go there until I had laid down a sufficient foundation for the audience regarding his expertise, his credentials, how he got where he was going. He was ready to hop out there very early in the program, and I knew that if we did that without first laying down a solid base, that the audience would go, "Come on, what a bunch of total crapola." So I let him go where he wanted to go. In fact, I made him go there beginning at 2 o'clock Pacific time, and then it really got wild. I intentionally held it off so that we could all understand the basis, scientific basis for remote viewing. So you missed the cool part. I'm sorry it happened that way.
 
 [01:21:27] Caller 17:  
 Well,
@@ -2609,13 +2609,13 @@ I did, indeed.
 What did you think of that?
 
 [02:15:13] Art Bell:  
-I thought it was quite incredible. I, I don't know that it explains it. I'm, I'm not sure anything does, but it makes a good stab at it.
+I thought it was quite incredible. I don't know that it explains it. I'm, I'm not sure anything does, but it makes a good stab at it.
 
 [02:15:21] Caller 34 (Phil):  
 Now I've done a lot of work on this theory, and I think I've got it down a lot better. If you got a couple minutes, I'd like to explain it to you.
 
 [02:15:29] Art Bell:  
-All right. Well, I, I can go for it. I'll tell you what. If you've got a couple of minutes and can hold on during the break, I'll bring you back.
+All right. Well, I can go for it. I'll tell you what. If you've got a couple of minutes and can hold on during the break, I'll bring you back.
 
 [02:15:36] Caller 34 (Phil):  
 Okay.

@@ -1616,7 +1616,7 @@ That's the only. It's the only way you're going to get things done.
 We really got to appreciate what Joyce is doing.
 
 [02:29:55] Art Bell:  
-All right, sir. Thank you. I also recommend you quickly go take a look at this statute. You know, this is past the point, in my opinion, of a debatable atrocity. I mean, this is so horrible that it's it's. I just, I know, if a caller had called up and said, "Hey Art, did you know there's a statute that allows our own government to experiment with biological and chemical weapons on the general U.S. population?" I, I would have responded with absolute, utter, complete disbelief. It's insanity, actual insanity. West of the Rockies, you're on the air. Going once, go on. Wildcard line, you're on the air. Good morning.
+All right, sir. Thank you. I also recommend you quickly go take a look at this statute. You know, this is past the point, in my opinion, of a debatable atrocity. I mean, this is so horrible that it's it's. I just, I know, if a caller had called up and said, "Hey Art, did you know there's a statute that allows our own government to experiment with biological and chemical weapons on the general U.S. population?" I would have responded with absolute, utter, complete disbelief. It's insanity, actual insanity. West of the Rockies, you're on the air. Going once, go on. Wildcard line, you're on the air. Good morning.
 
 [02:30:58] Caller 26:  
 Oh, good morning, Art.

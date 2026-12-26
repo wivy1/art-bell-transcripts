@@ -319,7 +319,7 @@ Many many of the detailed stories that John Lear had, he had pretty well on his 
 That's right.
 
 [00:30:13] Martin Caidin:  
-Because I knew his father very well, Bill Lear, and and I go way way back when I used to write for Air News and Air Tech magazines, and I was a war correspondent, and we got to know each other quite well, and so we told each other stories. Little by little, these things began to come out. And John,
+Because I knew his father very well, Bill Lear, and I go way way back when I used to write for Air News and Air Tech magazines, and I was a war correspondent, and we got to know each other quite well, and so we told each other stories. Little by little, these things began to come out. And John,
 
 [00:30:32] Art Bell:  
 Some of the highlights of your current book, Ghosts of the Air. What are pilots seeing? What are the majority of the sightings? Are they seeing UFOs? Are they seeing entities, or what do you think they're seeing?

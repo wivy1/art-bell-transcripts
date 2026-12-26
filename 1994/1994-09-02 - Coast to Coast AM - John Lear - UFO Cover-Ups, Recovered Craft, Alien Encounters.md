@@ -928,7 +928,7 @@ Mm.
 [01:20:55] John Lear:  
 If the government couldn't cover up Watergate, how could they cover this up for 45 years? 
 
-Well, the Watergate episode was an inside job to get Nixon out of office, just as the assassination of President Kennedy was, but with a little more, but not much more, tact. Now that doesn't mean I agree with Nixon, but but that was an inside job. The fact is, the government can cover up anything they want to if it's important enough, and I can sure assure you that if you are reasonably well informed, that you only know about 5% of what there is to know.
+Well, the Watergate episode was an inside job to get Nixon out of office, just as the assassination of President Kennedy was, but with a little more, but not much more, tact. Now that doesn't mean I agree with Nixon, but that was an inside job. The fact is, the government can cover up anything they want to if it's important enough, and I can sure assure you that if you are reasonably well informed, that you only know about 5% of what there is to know.
 
 [01:21:28] Art Bell:  
 I used to wonder about that, John, myself, but I too have joined the club of "you bet they can keep it secret." So now let's see if, if what you have to say is really true, John Lear, then why doesn't the government stop you?

@@ -734,7 +734,7 @@ Sure, I'd be happy to. There's an article that a technical article that was publ
 John, do your theories? Would you comment on whether you consider that life would be a very common thing to develop along similar lines or dissimilar lines with dissimilar conditions? Would life throughout be common, or would you think uncommon?
 
 [01:21:53] John Kierein:  
-Well, you know, if indeed the universe tends to be pretty much the same everywhere, you know. We don't have this drastic situation of a big bang where it was extremely hot at the very beginning, but but it you know pretty much the universe tends to be about the same everywhere. It would seem that the conditions for life ought to be pretty common.
+Well, you know, if indeed the universe tends to be pretty much the same everywhere, you know. We don't have this drastic situation of a big bang where it was extremely hot at the very beginning, but it you know pretty much the universe tends to be about the same everywhere. It would seem that the conditions for life ought to be pretty common.
 
 [01:22:11] Art Bell:  
 You would think so. West of the Rockies, you're on the air with John Kierein. Hi.

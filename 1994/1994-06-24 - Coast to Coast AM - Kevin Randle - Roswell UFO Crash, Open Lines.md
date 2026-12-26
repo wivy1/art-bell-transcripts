@@ -640,7 +640,7 @@ I - it's, it's again, it's an interesting theory, and I know that I used to stud
 Right.
 
 [00:52:21] Kevin Randle:  
-And, and how do you explain a nail being pulled out of a block of granite, for crying out loud, if the nail wasn't dropped as the granite was forming millions of years ago, which would be suggestive of that?
+And how do you explain a nail being pulled out of a block of granite, for crying out loud, if the nail wasn't dropped as the granite was forming millions of years ago, which would be suggestive of that?
 
 There's the tracks of the human and the dinosaur that they have in the bed, the riverbeds in Texas. And I've heard theories that seem plausible, that the dinosaur walked through the place, the area solidified. Later on, it softened up, and then a human walked through it and left his footprint. So it looks like the footprints of a human with the footprints of a dinosaur, or was another type of dinosaur that had a human-looking footprint.
 
@@ -1349,7 +1349,7 @@ Okay. Four boys. We were 10 years old, 1962. We were camping out. We were all wa
 
 We thought it was you know really crazy, but over the years I've decided that it wasn't a flying saucer, but it was something that was statically controlled. It made it it made a noise like a oh like a razor or something. It made noise and left a little trail.
 
-And and over the years we've I've read things about in Southern California, all sorts of those things were spotted.
+And over the years we've I've read things about in Southern California, all sorts of those things were spotted.
 
 [01:26:09] Art Bell:  
 All right, thank you. Would anything go horizontal, Kevin? Anything that's re-entering, particularly at what appears to be a low altitude?
@@ -1881,7 +1881,7 @@ We really aren't, tell you the truth.
 [02:13:04] Art Bell:  
 Well, that's it. And see, every time I open my alien line, what do I get? Aliens, lots of them. People claiming to be aliens, walking among us, but saying they are aliens.
 
-All right. Well, thank you very much for the call. By the way, with—get this—with regard to fax, this comes from Kinko’s of South Dakota. Kinko’s, they're a fax company, right? Art, hey friend, great idea. Art, does the Kinko’s company get any of the profits? Kinko’s South Dakota. It doesn't sound like it. In other words, this would give the people the ability to fax themselves at home for the price of a phone call. And, and you know the point I was making earlier is exactly right. You think about it-a one-minute telephone call, you can send a one-page fax in 15 seconds. 15 seconds. You can either write it out in handwriting, or you can type it out on a typewriter, or type it out on a computer and put it into a fax machine, and in 15 seconds you've sent a whole page, and you can do that for about 13¢ a minute. So figure it out for yourself. What's the cost of a stamp? How long does it take to get there? End of argument. First-time caller line. You're on the air. Hello.
+All right. Well, thank you very much for the call. By the way, with—get this—with regard to fax, this comes from Kinko’s of South Dakota. Kinko’s, they're a fax company, right? Art, hey friend, great idea. Art, does the Kinko’s company get any of the profits? Kinko’s South Dakota. It doesn't sound like it. In other words, this would give the people the ability to fax themselves at home for the price of a phone call. And you know the point I was making earlier is exactly right. You think about it-a one-minute telephone call, you can send a one-page fax in 15 seconds. 15 seconds. You can either write it out in handwriting, or you can type it out on a typewriter, or type it out on a computer and put it into a fax machine, and in 15 seconds you've sent a whole page, and you can do that for about 13¢ a minute. So figure it out for yourself. What's the cost of a stamp? How long does it take to get there? End of argument. First-time caller line. You're on the air. Hello.
 
 [02:14:30] Caller 26 (Richard):  
 Hello, Art.
@@ -1953,7 +1953,7 @@ Yes, we talked to you the other day about this. Remember?
 Ah, yes, but they never did anything about it.
 
 [02:17:31] Art Bell:  
-Well, all right. Thank you. There's no—look, I can't answer for the government. You know, you write letters, and I can't answer for the government. I'm sorry, ma'am. I, I can barely answer for myself. I can't answer for the government. So you’re going to have to continue to contact authorities who can help you out. On the wild card line, you’re on the air. Hello.
+Well, all right. Thank you. There's no—look, I can't answer for the government. You know, you write letters, and I can't answer for the government. I'm sorry, ma'am. I can barely answer for myself. I can't answer for the government. So you’re going to have to continue to contact authorities who can help you out. On the wild card line, you’re on the air. Hello.
 
 [02:17:50] Art Bell:  
 On the first-time caller line, you're on the air.

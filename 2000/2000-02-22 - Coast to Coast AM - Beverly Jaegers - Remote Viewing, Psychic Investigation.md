@@ -1147,7 +1147,7 @@ I see. Hell of a case. He cut timber on Native American land, Cherokee, I believ
 Right.
 
 [01:09:53] Art Bell:  
-And so these things go to that, but but again, in remote viewing, in this discipline as a sensitive, you don't necessarily move to that realm.
+And so these things go to that, but again, in remote viewing, in this discipline as a sensitive, you don't necessarily move to that realm.
 
 [01:10:06] Beverly Jaegers:  
 Not at all. Naturally, we're just as interested in it as you would be or anyone else.
@@ -2562,7 +2562,7 @@ Had cut my hair for seven or eight years, and we used to talk all the time.
 Sure.
 
 [02:14:00] Caller 14 (Dan):  
-But anyway, the night that she did that, something really odd was going on with me. I'd had really a crazy day at work, and my wife and I went to the casino, had a couple of drinks, and I just for some reason just got boned. I mean, just and I really didn't drink that much. I just got really, really bombed, and I remember going into the bathroom and looking at myself in the mirror, and and something just really eerie came over me. I mean, just a really odd, crazy feeling. And then after that, I don't remember anything. Don't remember nothing. And my wife said, "Yeah, you were fine. You know, we gambled a little bit, had a couple more drinks, and we went home."
+But anyway, the night that she did that, something really odd was going on with me. I'd had really a crazy day at work, and my wife and I went to the casino, had a couple of drinks, and I just for some reason just got boned. I mean, just and I really didn't drink that much. I just got really, really bombed, and I remember going into the bathroom and looking at myself in the mirror, and something just really eerie came over me. I mean, just a really odd, crazy feeling. And then after that, I don't remember anything. Don't remember nothing. And my wife said, "Yeah, you were fine. You know, we gambled a little bit, had a couple more drinks, and we went home."
 
 [02:14:43] Art Bell:  
 Yes.

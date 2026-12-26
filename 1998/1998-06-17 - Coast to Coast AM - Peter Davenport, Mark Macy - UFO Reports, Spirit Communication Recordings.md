@@ -2498,7 +2498,7 @@ Yeah. True. But it's kind of like the body is an instrument, just like a telepho
 Look, I want to be clear about this. I first of all, I don't say that channeling is bunk. All right. All I've said is that channeling could be bunk, yeah, and that there's an awful lot of room for fraud.
 
 [03:54:54] Caller 20:  
-Yeah, and but but you think in a lot of fields like UFOs or even medical fields there are frauds in those fields, and you can't say just because there are frauds in those fields that it's all you know.
+Yeah, and but you think in a lot of fields like UFOs or even medical fields there are frauds in those fields, and you can't say just because there are frauds in those fields that it's all you know.
 
 [03:55:07] Art Bell:  
 And I don't. So I don't. I don't say that all channeling is fraudulent.

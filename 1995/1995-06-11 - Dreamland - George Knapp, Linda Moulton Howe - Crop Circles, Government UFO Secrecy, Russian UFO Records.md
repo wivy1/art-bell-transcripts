@@ -511,7 +511,7 @@ And he began to get a hum at night that was vibrating his entire house. That was
 [00:49:28] George Knapp:  
 I sure have. I think the most famous one is in the Taos, New Mexico region. It's been going on for a couple of years. Some residents can't hear it, and they think the other ones who are hearing it are crazy. But it's been detected using scientific equipment, and the military, of course, denies having any knowledge of what's causing it. But it keeps going on, and it drives people crazy.
 
-The same thing was occurring at the same time in the southern Utah area when I went up there to do these recent reports about the mystery booms. Some people were not hearing the booms, but they were hearing this underground hum, and it kept them awake at night. They couldn't sleep. And and your area is the third one I've been hearing it about.
+The same thing was occurring at the same time in the southern Utah area when I went up there to do these recent reports about the mystery booms. Some people were not hearing the booms, but they were hearing this underground hum, and it kept them awake at night. They couldn't sleep. And your area is the third one I've been hearing it about.
 
 [00:50:07] Art Bell:  
 So then, what do you think? Something- the hum, something underground, obviously, or-

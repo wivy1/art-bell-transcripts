@@ -1568,7 +1568,7 @@ Yeah, exactly. I'm agreeing with you.
 I see.
 
 [01:55:03] Caller 21:  
-And, and I wanted to say one more thing, as far as not just children's eyes being glued together and such, but that the one gentleman earlier that commented on Democrats and Republicans, and he made it synonymous with socialism. I don't agree. I think he can be a Democrat and not be a socialist, and I think he can be a Republican and not be a socialist either, or the opposite of.
+And I wanted to say one more thing, as far as not just children's eyes being glued together and such, but that the one gentleman earlier that commented on Democrats and Republicans, and he made it synonymous with socialism. I don't agree. I think he can be a Democrat and not be a socialist, and I think he can be a Republican and not be a socialist either, or the opposite of.
 
 [01:55:37] Art Bell:  
 Well, I happen to agree with that. It's called the Great Middle, and I do agree with that.

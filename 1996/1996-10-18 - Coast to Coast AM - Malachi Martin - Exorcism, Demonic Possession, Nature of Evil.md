@@ -772,7 +772,7 @@ You can do that if you want to, and it's okay to do it, and it does relieve the 
 Doctor, we hear of successes at the end. The story usually ends well. Are there failures? Are there times?
 
 [01:41:16] Malachi Martin:  
-There are failures, where total failure, and that is calamitous, because then that means the person goes ahead possessed. It means that the exorcist has sacrificed something for nothing. Because let me explain something to you, Art, which is very hard to explain, but there are parallels, analogies in life that helps. When you do exorcism, you give something which you can't get back. It's like, for instance, any parent who has rear children will tell you, "Oh, I gave them so much love." Yes. And they're not talking about money or or food or. But they're thinking about what they gave of themselves. You give of yourself in love and affection and devotion and and planning, etc., etc. And you can't get it back, and no parent wants it back, really. Similarly, with an exorcism, the exorcist gives a little part of him dies, put it like that, and goes away and waits for him in heaven.
+There are failures, where total failure, and that is calamitous, because then that means the person goes ahead possessed. It means that the exorcist has sacrificed something for nothing. Because let me explain something to you, Art, which is very hard to explain, but there are parallels, analogies in life that helps. When you do exorcism, you give something which you can't get back. It's like, for instance, any parent who has rear children will tell you, "Oh, I gave them so much love." Yes. And they're not talking about money or or food or. But they're thinking about what they gave of themselves. You give of yourself in love and affection and devotion and planning, etc., etc. And you can't get it back, and no parent wants it back, really. Similarly, with an exorcism, the exorcist gives a little part of him dies, put it like that, and goes away and waits for him in heaven.
 
 [01:42:17] Art Bell:  
 Little slice of death.
@@ -1153,7 +1153,7 @@ Well, He was a Jew.
 Eva, Emma, Emma, we are out of time, and we must go. But you, I think the upshot here is seek the advice of the Church of an exorcist.
 
 [02:14:23] Caller 1 (Eva):  
-What I'm saying is that I don't eschew Yeshu. I, I just don't want to leave it on that note. I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
+What I'm saying is that I don't eschew Yeshu. I just don't want to leave it on that note. I am not. I mean, this much I accept about about Christ the Man and and what a wonderful,
 
 [02:14:35] Malachi Martin:  
 I know that.

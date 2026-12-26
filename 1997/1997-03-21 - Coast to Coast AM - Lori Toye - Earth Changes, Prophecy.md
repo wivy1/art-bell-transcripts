@@ -1016,7 +1016,7 @@ Yes, they're all in there. There's a whole table of prophecies in there, and and
 Okay, and we've got a link on our website right now. But her website, I don't know if you've talked to your web person, Lori, but it's internally hemorrhaging at the moment. So if you cannot get on, wait a day or so.
 
 [01:25:48] Lori Toye:  
-Yeah, if they wait a couple of days, they'll be able to get on there. But the Canadian prophecies are on there, the United States prophecies, the Mexican, South American prophecies are on there, the Japanese and Australian prophecies are on there, and and last but not least, the African and European prophecies.
+Yeah, if they wait a couple of days, they'll be able to get on there. But the Canadian prophecies are on there, the United States prophecies, the Mexican, South American prophecies are on there, the Japanese and Australian prophecies are on there, and last but not least, the African and European prophecies.
 
 [01:26:05] Art Bell:  
 All right, Lori. Here come a couple of calls. Let's let people ask questions. Wildcard line, you're on the air with Lori Toye. Hello. Hello there.
@@ -1184,7 +1184,7 @@ Yeah. I've kind of I don't know what you want to call it seen or known some of t
 You know that it kind of brings up a good question. Here's somebody who feels something, not exactly specific. He says he's recently beginning to understand it. Are there mass understandings out there, Lori? Do you think people who understand that something is coming, but they can't quite put it together.
 
 [01:31:25] Lori Toye:  
-All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the times himself are are helping that intuitive knowledge to emerge.
+All the time, in fact, that's what kept this office open is people calling and wondering. You know, very much like Mike. You know, they have had these types of visions, these intuitive feelings, but they have been able to all sort of synthesize it and say, "Aha! This is what it is. This is what's going on." But I feel that that's part of the process that is going on. That's part of the spiritual awakening that is happening alongside these tremendous times. I think that the times himself are are helping that intuitive knowledge to emerge.
 
 [01:31:59] Art Bell:  
 All right, question from Rancho Mirage by fax, Lori. Is the term "masters" as in ascended masters, a title that you have chosen, or is it one the masters have offered to describe themselves?

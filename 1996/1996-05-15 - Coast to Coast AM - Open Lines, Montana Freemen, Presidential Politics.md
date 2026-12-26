@@ -1387,7 +1387,7 @@ That's absolutely true.
 Yeah.
 
 [01:33:27] Caller 23 (Matt):  
-And otherwise than that, I didn't mean to come off as being chicken, but but you know that that's pretty much the way I feel. You you know you you are a citizen of this country. You are your your your only responsibility that you are given as a citizen of this country is to obey the laws of the land, and if you can't do that, I don't think that you have any right to be here.
+And otherwise than that, I didn't mean to come off as being chicken, but you know that that's pretty much the way I feel. You you know you you are a citizen of this country. You are your your your only responsibility that you are given as a citizen of this country is to obey the laws of the land, and if you can't do that, I don't think that you have any right to be here.
 
 [01:33:54] Art Bell:  
 I appreciate your call, sir. And also, again, claiming the federal government is creating money or the Fed is from nothing does not give you the right to do it. I mean, do you realize the argument that some of these people are trying to make? Well, they're only doing what the Fed's doing. Well, that's cool. No, it's not. No, it's not. If the Fed is wrong, then do something about the Fed. If there's constitutional problems with the Fed, then straighten those out. But you are not going to justify your illegal actions by citing what you believe to be the illegal actions of others. Doesn't work that way, except in the Minds of the affected. First-time caller line, you're on the air.

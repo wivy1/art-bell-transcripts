@@ -323,7 +323,7 @@ So there you are. I got a fax in response to that from Mike in Madison.
 
 Dear Art, of course by now you know I am a believer in the quickening. All of my life, my own guru has warned and prepared me for it. Tonight at eight o'clock Central Standard Time, he awakened me from my usual evening nap to tell me simply, "It's time." To me, this is what I've expected, and always the teacher has put events in a quote future scenario End quote. Kind of painting. How utterly ironic that he chose tonight to tell me what he has always prepared me for. So as I drove through the winter cold and darkness tonight, I wondered what you would report on tonight. And now you two are aware. It's no joke, no fantasy, no illusion, Art. I know you know it. Food, water, essentials, plan. Mike from Madison.
 
-And yeah, I don't necessarily deny that I may feel that, but I may be affected. You know, when I got that fax from Gordon earlier, it hit me like a sledgehammer earlier in the day, and so I've been giving it a lot of thought all day, and that may well be affecting my thinking right now. I knew that what he had predicted had thus far come down, and and you know he didn't put it in the fax, but you'll recall many of you who have listened to the show for a while. He also predicted before it began the renewed activity of Vesuvius and Etna, and said that would be a key to watch for. So, in conclusion, his letter seems to be saying this looks like it. So there you are, wildcard line. You're on the air. Good morning.
+And yeah, I don't necessarily deny that I may feel that, but I may be affected. You know, when I got that fax from Gordon earlier, it hit me like a sledgehammer earlier in the day, and so I've been giving it a lot of thought all day, and that may well be affecting my thinking right now. I knew that what he had predicted had thus far come down, and you know he didn't put it in the fax, but you'll recall many of you who have listened to the show for a while. He also predicted before it began the renewed activity of Vesuvius and Etna, and said that would be a key to watch for. So, in conclusion, his letter seems to be saying this looks like it. So there you are, wildcard line. You're on the air. Good morning.
 
 [00:48:45] Caller 7 (Mike):  
 Good morning, Art.
@@ -1452,7 +1452,7 @@ Uh huh. All right. All right.
 He's listened to focus groups, Art.
 
 [01:49:25] Art Bell:  
-All right, Doc. Thanks. Look, I know how Clinton does business. You're right. He listens to focus groups, he reads polls, and and he acts based on that. It's called the old wet finger to the wind way of doing politics, and that's our president. All right. First-time caller line, you're on the air. Hello.
+All right, Doc. Thanks. Look, I know how Clinton does business. You're right. He listens to focus groups, he reads polls, and he acts based on that. It's called the old wet finger to the wind way of doing politics, and that's our president. All right. First-time caller line, you're on the air. Hello.
 
 [01:49:52] Caller 25:  
 Hello.

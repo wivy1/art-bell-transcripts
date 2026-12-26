@@ -513,7 +513,7 @@ That is what you just said, right?
 And then for seven years he tried. He even went to medical. Was going to become a nurse to help her rehabilitate. And when he figured out that she was no longer there, then he spent 15 years to fulfill her last wish.
 
 [00:38:09] Art Bell:  
-All right. Well, that that may be. It may be. That's this is why I'm saying this is. It's never going to be over. The Schiavo case is going to be argued long after you and I have left, you know, shuffled off this earth. I think it's that big a deal. I have, I don't. Let's see. In recent memory, when was the last time? 9/11, maybe. I, I think we should check with Princeton and take a look at the whole Schiavo business. And I'm sure Princeton is doing that right now to see what the, in what way the eggs reacted. Because without a doubt, the Schiavo case was as emotional. I saw friends fighting with friends. I heard friends fighting over this, and I mean big fights over the Schiavo case and the way they felt about it. It was extremely divisive, and I'm sure that if the eggs are the real McCoy, they must have been bouncing up and down like crazy, just like 9/11, almost that much trauma. East of the Rockies, you're on the air. Hi.
+All right. Well, that that may be. It may be. That's this is why I'm saying this is. It's never going to be over. The Schiavo case is going to be argued long after you and I have left, you know, shuffled off this earth. I think it's that big a deal. I have, I don't. Let's see. In recent memory, when was the last time? 9/11, maybe. I think we should check with Princeton and take a look at the whole Schiavo business. And I'm sure Princeton is doing that right now to see what the, in what way the eggs reacted. Because without a doubt, the Schiavo case was as emotional. I saw friends fighting with friends. I heard friends fighting over this, and I mean big fights over the Schiavo case and the way they felt about it. It was extremely divisive, and I'm sure that if the eggs are the real McCoy, they must have been bouncing up and down like crazy, just like 9/11, almost that much trauma. East of the Rockies, you're on the air. Hi.
 
 [00:39:13] Caller 12:  
 Yes, hi. I heard you talk about the Terri Schiavo case, and I just heard something on another program about these judicial systems. They say they're becoming a dictatorship, and they said that we're in trouble. And they said they're even looking at laws in other countries to bring to this country. And they said we're in serious trouble, and they said we've got to the people have got to stand up and do something about this. But now I've been through this, like Terri Schiavo, my grandson was on a feeding tube and a Ventilator, and they did the same thing. They just killed him, and we never had any closure or anything on it. And this is happening to a lot of people, and it's horrible because I know God says only He can take a life, nobody else can. And her husband, I know he went through a bad time, but what he did was wrong, and only he should let God do this instead of him.
@@ -582,7 +582,7 @@ Well, it's like your book, The Quickening. Only it's the only it's the quickenin
 Maybe you could call it nano quickening.
 
 [00:49:28] Charles Ostman:  
-If you wish, but but one way to measure this process, in other words, there's different, you know, many many different people now have a vision of nanotech in their own particular realm of familiarity. But from my vantage point, I work with a lot of patent attorneys and also a lot of these are venture capitalists, and so I have to wear a very specific kind of hat. I have to measure technologies not from a gee whiz how interesting, but rather will it make money and is it legally definable as a patentable item?
+If you wish, but one way to measure this process, in other words, there's different, you know, many many different people now have a vision of nanotech in their own particular realm of familiarity. But from my vantage point, I work with a lot of patent attorneys and also a lot of these are venture capitalists, and so I have to wear a very specific kind of hat. I have to measure technologies not from a gee whiz how interesting, but rather will it make money and is it legally definable as a patentable item?
 
 [00:49:59] Art Bell:  
 Apparently.
@@ -708,7 +708,7 @@ Yes, they are. And in fact, not to plug my event too much, but we're actually sp
 And for how long then are you protected with regard to the use of that specific technology?
 
 [00:58:44] Charles Ostman:  
-Well, no, this is patent law, and I don't want to claim to be an expert in patent law, although I've certainly done my share of reading patents, but but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are 7 years and some are 15 years, and I forget which the difference is.
+Well, no, this is patent law, and I don't want to claim to be an expert in patent law, although I've certainly done my share of reading patents, but I you know you can file a provisional patent, which lasts for a year, I believe, as a kind of a placeholder, and then you actually file which a regular patent. And I think the statute limitations. Oh gosh, I'm going to get this wrong probably. Some are 7 years and some are 15 years, and I forget which the difference is.
 
 [00:59:06] Art Bell:  
 You know, there are those saying that as desperate as the world's energy situation is, these patents ought not be allowed. That all of this should be given to the world free of charge.
@@ -978,7 +978,7 @@ Well, not exactly. Actually, does a color change, but but.
 Oh really?
 
 [01:17:00] Charles Ostman:  
-Oh yeah, but but she's also working on couture gowns and things that will change with your mood.
+Oh yeah, but she's also working on couture gowns and things that will change with your mood.
 
 [01:17:06] Art Bell:  
 Well, since we're going that far, why don't we have it change pink for a girl and blue for a boy?
@@ -2485,7 +2485,7 @@ And they're available now.
 And they're available now. Nanosolar is one of the companies in existence that I know personally.
 
 [02:42:26] Art Bell:  
-All right, but but as far as paint is concerned, sir, I'm pretty sure it's available now. I'm sorry, I don't have the information.
+All right, but as far as paint is concerned, sir, I'm pretty sure it's available now. I'm sorry, I don't have the information.
 
 [02:42:32] Charles Ostman:  
 Yeah, I don't have the name of the company.

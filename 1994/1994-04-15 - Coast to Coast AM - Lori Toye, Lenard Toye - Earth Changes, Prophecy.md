@@ -1157,7 +1157,7 @@ It's a natural function, and we limit it by our labels, and like I said before, 
 All right, well, let us try another one of them here on our toll-free line. You're on the air with Lori Toye.
 
 [01:17:39] Caller 9:  
-Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and and perish?
+Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, and I was wondering if Buzz Bright, you sort of showed that the Sierra Nevada Mountains are going to become a like an island chain, like Hawaii. And if that's so, are all of these people up here going to sort of like starve to death and be out of touch and perish?
 
 [01:17:59] Art Bell:  
 I'd say probably more like drowning looking at the map, but we'll ask Lori about it. Thank you. Lori, Nevada is to be ground zero for a meteor strike, a giant one, isn't it?
@@ -1168,7 +1168,7 @@ Right, that's what the prophecy state.
 [01:18:15] Lori Toye:  
 Also, what this caller, this gentleman, was just speaking about, were the series of islands in California. The Sierra Madres forming a series of islands, as I understood it.
 
-These prophecies are real catalyzing, and and what they do, what I've noticed is that they make you afraid. There's just no two ways about it.
+These prophecies are real catalyzing, and what they do, what I've noticed is that they make you afraid. There's just no two ways about it.
 
 But what happens in the process of dealing with fear, and this has happened for me personally, is that I have moved to a place of learning to deal with fear, and also moved to a point where fear is not that big of a part of my life anymore, and that's been my experience in working with this type of material.
 
@@ -2001,7 +2001,7 @@ I think that there is a certain amount of truth in some of the things that you w
 I do. I do agree with you there. I really do agree with you there because I have run into that a lot, and I feel that we are made in the image and likeness of. But I do not personally believe as my own code. I don't believe we are greater than what created us.
 
 [01:59:14] Caller 23:  
-Well, but but you're putting us on a level of being of it, and I think it's also by saying that we as the consciousness of all can change things that are to be, is a little bit saying like, well, we're going to put God on a string and make Him do what we want versus what He has deigned for us to do.
+Well, but you're putting us on a level of being of it, and I think it's also by saying that we as the consciousness of all can change things that are to be, is a little bit saying like, well, we're going to put God on a string and make Him do what we want versus what He has deigned for us to do.
 
 [01:59:37] Art Bell:  
 Yes, all right, ma'am. Thank you. Yes, I guess there are many ways of looking at it.

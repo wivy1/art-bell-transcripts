@@ -134,7 +134,7 @@ If you show the commitment to buy a 32¢ stamp and to write a letter, that will 
 Well, believe me, we can. If I know where to go and get it, I would be glad to post it.
 
 [00:13:33] Bryce Zabel:  
-Well, you and I will make that arrangement later, and and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and says, "We'll make you a deal," and then we'll be back.
+Well, you and I will make that arrangement later, and I would think that then, it's really boiled down to the addresses now. There are certain key players that need to get snail mail, real letters in the very near future, to raise their consciousness that there are people out there that actually wanted to see the show, and would like to see it on their network next year. And once that happens, Sony goes out to those various people and says, "We'll make you a deal," and then we'll be back.
 
 [00:14:03] Art Bell:  
 All right. I'm sure that we can get it. As a matter of fact, we've got something up there right now. I'm trying to figure out what it is.
@@ -161,7 +161,7 @@ Okay.
 All right, and we will get it on the page, and then everybody can go up there and write an appropriate letter. And you're right, letters help. You can dump a big basket of them on somebody's desk,
 
 [00:14:47] Bryce Zabel:  
-And it's very impressive. Yeah, it it I think it gets their attention, and and the thing is, just we have I actually haven't whined about the reasons too much. Let me just make a couple of quick hits that people can use in their letters. We did not fail on NBC because we were a bad show and people didn't want to watch. They put us on Saturday nights, which is historically the worst viewing night in all of television. They put us on at eight o'clock, which is the worst time slot on the worst night, and they put us on in a time slot where we were inappropriate. I mean, at eight o'clock at night is not when people are watching Dark Skies or should. It's got a lot of adult material in it.
+And it's very impressive. Yeah, it it I think it gets their attention, and the thing is, just we have I actually haven't whined about the reasons too much. Let me just make a couple of quick hits that people can use in their letters. We did not fail on NBC because we were a bad show and people didn't want to watch. They put us on Saturday nights, which is historically the worst viewing night in all of television. They put us on at eight o'clock, which is the worst time slot on the worst night, and they put us on in a time slot where we were inappropriate. I mean, at eight o'clock at night is not when people are watching Dark Skies or should. It's got a lot of adult material in it.
 
 [00:15:25] Art Bell:  
 May I ask you a question?
@@ -356,7 +356,7 @@ Well, in fact, that's a that is not a simple question because when Brent Friedma
 Wow!
 
 [00:27:08] Bryce Zabel:  
-And that that was the plan, and and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from 1960 through 1967. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of 1968 all the way through the Nixon Watergate cattle mutilations, and then finally in the year that followed that we would in fact leap quickly to the present.
+And that that was the plan, and would still be the plan if I had my druthers. Now, I have to tell you there are people who would like to cut the cost of the show, and the period is a very expensive part of the show. You can imagine rounding up all those 1960s cars, and every set you shoot has to be dressed for that. So there are people who would like to say, "Ah, the the period's not important. We'll just put it in the present, and nobody'll notice." I don't happen to share that opinion, but I have to tell you that that thought's been out there. So one way or another, the show is destined to catch up with the present, and the question is when. If I had my brothers, however, though, the first season that we just finished goes from 1960 through 1967. Our final episode takes place during the summer of love in San Francisco, and the next season would take us from the that that really important year of 1968 all the way through the Nixon Watergate cattle mutilations, and then finally in the year that followed that we would in fact leap quickly to the present.
 
 [00:28:17] Caller 2 (Mark):  
 Oh, okay.

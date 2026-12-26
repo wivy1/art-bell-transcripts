@@ -738,7 +738,7 @@ But-
 It's a very exact science now.
 
 [00:47:44] Art Bell:  
-Oh, but but what I don't understand is how you could be sure that. I mean, you describe the process that gets the argon gas, but what if the argon gas got there through some other process? Is that possible?
+Oh, but what I don't understand is how you could be sure that. I mean, you describe the process that gets the argon gas, but what if the argon gas got there through some other process? Is that possible?
 
 [00:47:55] Hank Wesselman:  
 Well, what you do is you step heat the crystal so you burn off any contaminating argon.
@@ -1139,7 +1139,7 @@ Yes.
 Well, he's syncretized with Omolu, Omolu, the god of smallpox and contagious diseases. Yeah, and so this this was a very interesting place to find myself. Now, at that time, I didn't know anything about this.
 
 [01:10:42] Art Bell:  
-How how how did this happen? I mean, is it that you know, rice Christians came in and inculcated at some past time, or did the best they could to inculcate what they could into these Nigerians? And but but it didn't quite take, and somehow they made the conversions, which turned into the religion. Is that what happened?
+How how how did this happen? I mean, is it that you know, rice Christians came in and inculcated at some past time, or did the best they could to inculcate what they could into these Nigerians? And but it didn't quite take, and somehow they made the conversions, which turned into the religion. Is that what happened?
 
 [01:11:05] Hank Wesselman:  
 No, they actually did a great job, and everyone in my town, the town that I lived in for the most of the time I was there, was about 80,000 people.

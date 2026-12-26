@@ -383,7 +383,7 @@ No, but you know, I mean, the little guy really needs a little peace and quiet. 
 Yeah, well, the reason why I bring it up because I've had quite a bit of success with cats as far as getting them to come out and stuff because I've always found that a way to a cat's heart is through his stomach.
 
 [00:50:45] Art Bell:  
-It is absolutely correct. Yes, but but for now we're going to let him hide out.
+It is absolutely correct. Yes, but for now we're going to let him hide out.
 
 [00:50:50] Caller 5 (Sean):  
 All right. Well, I just thought I'd call you up and give you that little bit of advice.
@@ -1532,7 +1532,7 @@ Well, no, not really.
 Yeah, that time is our invention. That that we fix ourselves in time by the conversations we have and such. That is where you're headed, right?
 
 [02:01:48] Caller 23:  
-Well, no, but but you're kind of on the right track. We our surface consciousness we create our surface consciousness in time,
+Well, no, but you're kind of on the right track. We our surface consciousness we create our surface consciousness in time,
 
 [02:01:57] Art Bell:  
 Yeah,

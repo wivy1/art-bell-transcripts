@@ -536,7 +536,7 @@ There was a closed window. There was none of the new drugs. There was no hope.
 It was a death sentence.
 
 [00:54:08] Joel Rothschild:  
-Absolutely. And and at that time, I had already lived through pneumocystis pneumonia several times. I expected to be dead. And actually, my doctors told me that I would be dead in about a year and a half.
+Absolutely. And at that time, I had already lived through pneumocystis pneumonia several times. I expected to be dead. And actually, my doctors told me that I would be dead in about a year and a half.
 
 [00:54:18] Art Bell:  
 In what year did you contract AIDS or find out that you were positive?
@@ -775,7 +775,7 @@ All right. Well, I'll tell I'll tell you a really I've thought about these thing
 About ten times.
 
 [01:11:33] Joel Rothschild:  
-Okay, and and what does she have as proof? Only her own story. So this is the worst for me to. This is the hardest story for me to tell you, because it's the most powerful signal and the most powerful contact. And I don't have a witness. It's just myself.
+Okay, and what does she have as proof? Only her own story. So this is the worst for me to. This is the hardest story for me to tell you, because it's the most powerful signal and the most powerful contact. And I don't have a witness. It's just myself.
 
 [01:11:49] Art Bell:  
 Sure.
@@ -823,7 +823,7 @@ That contact that night gave me the hope and the courage to go on living, and to
 Well, and taken with all the rest of it, too. Why are you? Why? How are you still alive today?
 
 [01:15:29] Joel Rothschild:  
-Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and and I think a lot of it is miraculous.
+Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and I think a lot of it is miraculous.
 
 [01:16:05] Art Bell:  
 Well, at some point, yeah, but that changed. In other words, at the point when you went down to Mexico and got the stuff for suicide with your friends, you obviously had a different mental state. Right.
@@ -876,7 +876,7 @@ I'm not sure, and I tell you, I'm going-I have to tell you a little story-that's
 Sure.
 
 [01:24:36] Joel Rothschild:  
-Flip side in all of this, and and that's a really good question. I do have a philosophy, you know, on your question and and what happens afterwards, and I'm sort of putting those pieces together in my mind. But more important is the fact that is there something there, and the flip side to the negative stuff is that I get a lot of people coming forward to me and telling me their own stories. Met a book signing recently. A guy comes up to me. His wife had been killed by a drunk driver 5 years ago. He's got a six-and-a-half-year-old little girl, and his father's alive. No one else. No one else was alive in his family except for his father. His mother had died, and her parents were dead. Anyway, the father has lung cancer, and is in the hospital, expected to live for another year and a half. Goes to the hospital. This is about a month before my book signing, and the father dies. And he's dreading going home to his 6-year-old daughter and how is he going to tell the daughter who's at six years old had this much loss that now Grandpa is gone. Right, dreading seeing her face, walks into the house. She runs up to him with a huge smile, grabs him, and says, "Daddy, Grandpa came to me. Grandpa came to visit me today. He told me he's not going to be around for a real long time. I'm not going to see him for a long time. He's going to be with Grandma." The guy tells me that story. It's very, very close to the things that have happened to me. you know, this guy was also very skeptical, but you know, the six-year-old girl had no way of knowing that the grandfather had died.
+Flip side in all of this, and that's a really good question. I do have a philosophy, you know, on your question and what happens afterwards, and I'm sort of putting those pieces together in my mind. But more important is the fact that is there something there, and the flip side to the negative stuff is that I get a lot of people coming forward to me and telling me their own stories. Met a book signing recently. A guy comes up to me. His wife had been killed by a drunk driver 5 years ago. He's got a six-and-a-half-year-old little girl, and his father's alive. No one else. No one else was alive in his family except for his father. His mother had died, and her parents were dead. Anyway, the father has lung cancer, and is in the hospital, expected to live for another year and a half. Goes to the hospital. This is about a month before my book signing, and the father dies. And he's dreading going home to his 6-year-old daughter and how is he going to tell the daughter who's at six years old had this much loss that now Grandpa is gone. Right, dreading seeing her face, walks into the house. She runs up to him with a huge smile, grabs him, and says, "Daddy, Grandpa came to me. Grandpa came to visit me today. He told me he's not going to be around for a real long time. I'm not going to see him for a long time. He's going to be with Grandma." The guy tells me that story. It's very, very close to the things that have happened to me. you know, this guy was also very skeptical, but you know, the six-year-old girl had no way of knowing that the grandfather had died.
 
 [01:26:13] Art Bell:  
 Of course not. You know, you heard about the Alaska Airlines Flight 261 going down, right?
@@ -1143,7 +1143,7 @@ All right. Once again, my guest, and we are about to go to the phones here. So i
 Well, my answer to that is that ever since this happened, I've been the best Joel that I could ever be and the kindest and done more good than I've ever done in my life. So, is that what demons cause you to do?
 
 [01:43:26] Art Bell:  
-And then there's this, and and you might give an answer. After considering the question, Art, for about forty or of my fifty years, I've decided there are only two possibilities. One, once someone stays dead for an extended period, there is no way to return, no matter how badly the person wants to return or send a message. Two, the afterlife is so incredibly wonderful of an experience or existence that once we have passed over, we have no need or desire to ever return. I subscribe to the second option. It says, "Neil at Topaz Ranch, Nevada." In other words,
+And then there's this, and you might give an answer. After considering the question, Art, for about forty or of my fifty years, I've decided there are only two possibilities. One, once someone stays dead for an extended period, there is no way to return, no matter how badly the person wants to return or send a message. Two, the afterlife is so incredibly wonderful of an experience or existence that once we have passed over, we have no need or desire to ever return. I subscribe to the second option. It says, "Neil at Topaz Ranch, Nevada." In other words,
 
 [01:44:09] Joel Rothschild:  
 Got it. Great point. What if there's a great love? Yeah, really beautiful friendship, a really beautiful love between two people.

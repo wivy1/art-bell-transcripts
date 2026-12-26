@@ -1114,7 +1114,7 @@ That could have some mystical kinds of capabilities.
 Yes.
 
 [02:11:39] John B. Alexander:  
-How would you do that on a large scale? That means that you've got to have large numbers of people over long periods of time that would have access to the information, the planning, and all of those sorts of things. And it gets down to just doesn't make sense. The other problem, and I come down on the side actually of being against most classification, and for this reason, I find out I find generally the people that we fool are ourselves. Let me give you an example. I was in one of these NATO meetings, and I'll not be too specific. One of our allies came up and laid something on the table-a technology-and said, "What do you think of this?" And I did know about it and couldn't talk to him about it at all. And I can tell you, our people absolutely thought that we're the only ones in the world who had figured that out. And and the problem is, I'll give you another a totally different example. But I was meeting with General Abrahamson on a different topic. You know, he was the head of SDI at the time.
+How would you do that on a large scale? That means that you've got to have large numbers of people over long periods of time that would have access to the information, the planning, and all of those sorts of things. And it gets down to just doesn't make sense. The other problem, and I come down on the side actually of being against most classification, and for this reason, I find out I find generally the people that we fool are ourselves. Let me give you an example. I was in one of these NATO meetings, and I'll not be too specific. One of our allies came up and laid something on the table-a technology-and said, "What do you think of this?" And I did know about it and couldn't talk to him about it at all. And I can tell you, our people absolutely thought that we're the only ones in the world who had figured that out. And the problem is, I'll give you another a totally different example. But I was meeting with General Abrahamson on a different topic. You know, he was the head of SDI at the time.
 
 [02:12:56] Art Bell:  
 Yes.
@@ -1186,7 +1186,7 @@ Uh huh.
 And of course, when I said, "Oh, you mean the Amazing," he said, "I would die for Randi."
 
 [02:18:29] Caller 8:  
-Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and I just wanted to find out what what that was about and and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
+Oh, you're that guy. Yes, I heard about you. Now they're obviously very very skeptical people, and I just wanted to find out what what that was about and make sure that there was no hint of them even recognizing the possibility of remote viewing or.
 
 [02:18:50] John B. Alexander:  
 Well, what I want to talk to them about is the incident that we discussed some time ago, and that would be my challenge Randi, and by the way, his challenge is nonsense. It's absolutely unwinnable. Now, if you ever read the fine print in it, but I want to see them. We're not the magician, but a naive subject, i.e., a person that has no connection to them whatsoever, picks it up and has these spectacular spontaneous events happen again. I want to emphasize that happen sometimes. Does not happen all the time, but I've seen it happen too frequently without magicians around and without people of any motivation to be fraudulent and under close scrutiny.

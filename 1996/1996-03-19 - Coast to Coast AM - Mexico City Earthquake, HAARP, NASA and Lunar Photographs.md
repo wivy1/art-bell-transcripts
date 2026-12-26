@@ -1076,7 +1076,7 @@ Oh boy.
 However, I am a first-time caller, so this is the proper line for me.
 
 [01:16:01] Art Bell:  
-It is, but but it tells me that things are not working out quite the way we thought they would.
+It is, but it tells me that things are not working out quite the way we thought they would.
 
 [01:16:08] Caller 18 (Dale):  
 I was surfing the web today and came upon your page. What a wonderful page it is!

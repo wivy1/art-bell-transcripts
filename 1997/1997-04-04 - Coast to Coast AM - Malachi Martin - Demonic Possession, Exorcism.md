@@ -2894,7 +2894,7 @@ Hi, Father, and hi, Art. Hi. Hi. If it's easier to get, I think it's easier to g
 Well, since you've made it here, you may have a chance there. Continue. Continue.
 
 [03:21:00] Caller 16:  
-The question I had was, I was reading the book of Job, and and it mentions a Leviathan.
+The question I had was, I was reading the book of Job, and it mentions a Leviathan.
 
 [03:21:09] Malachi Martin:  
 That's a Leviathan.

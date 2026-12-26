@@ -657,7 +657,7 @@ Yes, sir. I have a question for your guest.
 All right.
 
 [00:56:18] Caller 1:  
-Okay. I was wondering if you'd ever read a book called The Rainbow Conspiracy by Brad Steiger and, and Sherry Hansen Steiger?
+Okay. I was wondering if you'd ever read a book called The Rainbow Conspiracy by Brad Steiger and Sherry Hansen Steiger?
 
 [00:56:25] Randolph Winters:  
 No, I haven't.

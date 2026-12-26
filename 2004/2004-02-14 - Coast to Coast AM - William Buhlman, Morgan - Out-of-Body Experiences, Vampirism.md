@@ -3274,7 +3274,7 @@ But I would think, actually, getting really right down to it, that administratio
 And yeah, well, plus that this is a life changing experience that could rehabilitate prisoners.
 
 [02:44:29] Art Bell:  
-That as well, but but even that aside for a second, an escape without an actual physical escape would be certainly a psychological release that would keep prisons a lot calmer than they sometimes are.
+That as well, but even that aside for a second, an escape without an actual physical escape would be certainly a psychological release that would keep prisons a lot calmer than they sometimes are.
 
 [02:44:42] William Buhlman:  
 I think it would. I think there'd be all kinds of benefits, but I couldn't. I had a whole group of prisoners in one federal institution trying to get me in there, and they wouldn't. They wouldn't go for it.

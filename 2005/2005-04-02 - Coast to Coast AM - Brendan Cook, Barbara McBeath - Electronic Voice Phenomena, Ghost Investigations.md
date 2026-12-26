@@ -1843,7 +1843,7 @@ Really? Here we go.
 Yeah. When you go in that room, that laptop's sitting on the shelf, so be careful. The mic's kind of sticking out of that little wooden thing, also.
 
 [02:21:39] Art Bell:  
-Oh. All right, no question about it. That was a child's voice, and I guess we're going to have to talk about that again. A lot of recordings of children-very disturbing, but but it's what it is.
+Oh. All right, no question about it. That was a child's voice, and I guess we're going to have to talk about that again. A lot of recordings of children-very disturbing, but it's what it is.
 
 [02:22:00] Brendan Cook (recording):  
 Yeah, when you go in that room, that laptop sitting on the shelf. So be careful. The mic's kind of sticking out of that little wooden thing, also.

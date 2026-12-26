@@ -1232,7 +1232,7 @@ Right, right. Some of them are open 24 hours.
 Sure. Oh, that's right.
 
 [01:52:00] Caller 6 (The Shadow):  
-And that should be mentioned. Although I've tried to fax you from there because I don't have a fax, and and I got a busy signal. I tried a couple times, and so I understand maybe just as difficult as calling on the phone. I don't know if that's true or not.
+And that should be mentioned. Although I've tried to fax you from there because I don't have a fax, and I got a busy signal. I tried a couple times, and so I understand maybe just as difficult as calling on the phone. I don't know if that's true or not.
 
 [01:52:13] Art Bell:  
 Well, actually, faxing is cheaper than almost anything else you can do because you can disgorge a fax across the country at this time of the morning in about 15 seconds. So the price of a one one-minute call across the country, early in the morning, is very. I mean, it's pennies. So,

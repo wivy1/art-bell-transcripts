@@ -1530,7 +1530,7 @@ Anyway, I just thought I'd mention since people are in a in an election coming u
 And so you blame yourself then. That's right. Well, I guess under those circumstances, there would be nobody else you could blame.
 
 [01:06:55] Caller 21 (Al):  
-That's right. Another comment I'd like to make: I, I just might be crazy enough to reserve myself the penthouse suite on your up and coming trip, Art.
+That's right. Another comment I'd like to make: I just might be crazy enough to reserve myself the penthouse suite on your up and coming trip, Art.
 
 [01:07:08] Art Bell:  
 Oh, you would be crazy. I would love to be in that penthouse. Have you seen pictures of the penthouse on that ship?

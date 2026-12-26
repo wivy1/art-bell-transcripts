@@ -542,7 +542,7 @@ Ah. And
 This was the power that it took to power up the Tesla coil. They were using excess power from the Canadian grid, and when they couldn't get enough there, they needed more.
 
 [00:57:51] Art Bell:  
-Okay, so in other words, we were not seeing the result of that experiment, but but rather the need for power.
+Okay, so in other words, we were not seeing the result of that experiment, but rather the need for power.
 
 [00:58:00] James McCanney:  
 Well, there were two aspects. First, it takes a lot of power to drive that Tesla coil to break through the atmosphere. So that's those were the transients moving north all afternoon.

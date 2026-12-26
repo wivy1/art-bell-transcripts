@@ -1116,7 +1116,7 @@ Everything's good, thanks. In the beginning of the program, of course, I was joy
 [01:43:06] Sean David Morton:  
 Well, we're right now in the process of trying to put the movie together. We've written the script, and we're talking to some very high level people about getting it done. The last I heard of the case, well, his son Methusalem and I are pretty good friends, and Methusalem came out and stayed with me here last year.
 
-The contacts with Semjase stopped in '86, Semjase suffered an accident. She was talking to Billy, and someone tried to break into the room where Billy was speaking to her. She got up out of a chair and tripped and stumbled and and cracked her head on a fireplace awning, and apparently suffered some very very severe brain damage. She was kind of put back together, but is has to now recuperate, and so she's gone back to wherever her planet is to recuperate.
+The contacts with Semjase stopped in '86, Semjase suffered an accident. She was talking to Billy, and someone tried to break into the room where Billy was speaking to her. She got up out of a chair and tripped and stumbled and cracked her head on a fireplace awning, and apparently suffered some very very severe brain damage. She was kind of put back together, but is has to now recuperate, and so she's gone back to wherever her planet is to recuperate.
 
 The contact, excuse me, the contact that Billy was having began again in the early part of 1992 with Semjase's father, a being named Ptaah. Yes, and.
 
@@ -1738,7 +1738,7 @@ Who who by that uncanonized book, sir, was sealed up. I now I'm not a religious 
 He was the leader of the sons, the fallen sons of God. You're exactly right.
 
 [02:14:29] Caller 12:  
-Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
+Correct. Okay. Now now, do you see where I'm getting at here? I mean, the names are so close that it's somewhat scary. You know, and I just I'm wondering where, you know, all these names, and I see these names, and I read these publications, and they're one, two, three, four letters off of the classic demon names. You know, and you know, and I'm as not a religious man. I'm a Buddhist. But you know, Pat Robertson, these other folks are claiming it's a demonic situation.
 
 [02:15:11] Art Bell:  
 All right, good. Hold it there. A demonic situation, Sean. Some people would say that what you're saying and the source of what you're saying is demonic. What do you say to them?

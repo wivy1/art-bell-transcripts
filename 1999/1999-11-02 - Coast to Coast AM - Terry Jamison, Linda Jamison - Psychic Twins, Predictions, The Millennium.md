@@ -1178,7 +1178,7 @@ We've thought of that. That has occurred to us. One time we conducted an experim
 Well, okay, then then what did you conclude from that?
 
 [01:26:49] Terry Jamison:  
-That well, it was interesting because I couldn't you know I do the same thing when I was following her, so I was the receiver clearly, but but I know I really do feel that we we both have we're getting in contact with the same guys with the same information, whatever it is. I really think we have.
+That well, it was interesting because I couldn't you know I do the same thing when I was following her, so I was the receiver clearly, but I know I really do feel that we we both have we're getting in contact with the same guys with the same information, whatever it is. I really think we have.
 
 [01:27:11] Unknown Speaker 12:  
 The proof is in the result, in the outcome, and that's what we've found to be so. People calling and saying you were right. You know, I did lose my job exactly when you said, or I did get cancer as you predicted, and so that's where we know something else is going on besides just picking up on the others.

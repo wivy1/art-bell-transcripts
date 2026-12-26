@@ -353,7 +353,7 @@ Well, I mean there'd be a common. We wouldn't be that simple, but there'd be a l
 All right, Brad in Nashville, Tennessee, faxes: How much of intelligence is genetic, and how much is environment? That retraces a little of what we've done, but again, it's a good question. How much of intelligence is genetic? How much environment?
 
 [00:48:55] Kevin FitzGerald:  
-Boy, then that is a very good question, because intelligence would be one of those things that is a very complex trait, and one of the difficulties in answering that question is that there are different ways of measuring intelligence. For instance, if you were to take a world-renowned violinist and and someone who had or a composer, let's say, okay, and and someone who had incredible musical talent, that person might not be able to you know balance his or her checkbook, and and so would you say you know which part is the intelligence? So it's very, very difficult to say exactly. But how do you measure intelligence? I mean, is it common sense? Is it mathematical ability? Musical ability? Linguistic ability? So these things are all, and there may actually be genetic, shall we say, proclivities or greater abilities, greater underlying basic trends in genetics toward one or the other. Not to say that that's how it's always going to work out, but you can see, for instance. Well,
+Boy, then that is a very good question, because intelligence would be one of those things that is a very complex trait, and one of the difficulties in answering that question is that there are different ways of measuring intelligence. For instance, if you were to take a world-renowned violinist and someone who had or a composer, let's say, okay, and and someone who had incredible musical talent, that person might not be able to you know balance his or her checkbook, and and so would you say you know which part is the intelligence? So it's very, very difficult to say exactly. But how do you measure intelligence? I mean, is it common sense? Is it mathematical ability? Musical ability? Linguistic ability? So these things are all, and there may actually be genetic, shall we say, proclivities or greater abilities, greater underlying basic trends in genetics toward one or the other. Not to say that that's how it's always going to work out, but you can see, for instance. Well,
 
 [00:50:17] Art Bell:  
 Let's try this question. If we were able to clone Einstein, would we have another Einstein potentially, or would we have just an average guy?
@@ -1818,7 +1818,7 @@ Dreamland. I don't know.
 You know I have a pitiful little radio and I strain strain on Sunday nights, trying to get you, and I can't ever do it.
 
 [02:56:54] Art Bell:  
-Well, my advice is always the same. It is pick up the phone on Monday morning, call the program director, and very politely request that he carry Dreamland. And then you've got a pretty good chance, you know. And and now that you've said it on the air, why maybe more people in Monroe will call, and before you know it, you'll have Dreamland because they really do listen to their audience.
+Well, my advice is always the same. It is pick up the phone on Monday morning, call the program director, and very politely request that he carry Dreamland. And then you've got a pretty good chance, you know. And now that you've said it on the air, why maybe more people in Monroe will call, and before you know it, you'll have Dreamland because they really do listen to their audience.
 
 [02:57:20] Caller 21 (Chris):  
 Yeah, I certainly hope so.

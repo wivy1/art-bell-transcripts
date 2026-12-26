@@ -1900,7 +1900,7 @@ The Bram House is again. This is one of those rare times. You know, keep in mind
 And
 
 [02:07:37] Jimmy Chunga:  
-Yeah, and there was a lot of kind of dark ceremony going on in there, and they were dabbling in kind of you know I black magic sounds so corny, but they were dabbling in some pretty dark stuff. And it wasn't long after they started doing this sort of thing where they started having some real problems in the home, waking up with cuts on their bodies, waking up with scratches, deep scratches, not just you know scuffs and things like that, but but scratches or cuts or drawing blood.
+Yeah, and there was a lot of kind of dark ceremony going on in there, and they were dabbling in kind of you know I black magic sounds so corny, but they were dabbling in some pretty dark stuff. And it wasn't long after they started doing this sort of thing where they started having some real problems in the home, waking up with cuts on their bodies, waking up with scratches, deep scratches, not just you know scuffs and things like that, but scratches or cuts or drawing blood.
 
 [02:08:11] Brendan Cook:  
 Well, and at one point their altar, because I mean I don't know enough about witchcraft I think but I guess they have an altar that they have to have in a certain position. They woke up one day and it was destroyed and thrown all over their living room.

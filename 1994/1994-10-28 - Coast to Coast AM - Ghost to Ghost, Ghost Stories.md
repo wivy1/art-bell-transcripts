@@ -979,7 +979,7 @@ Then I found myself making a sign of the cross with my arm. This just big, gigan
 And
 
 [01:10:25] Caller 14:  
-I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I, I thought to myself, well, did they hear Angel barking? Or you know, did they? I, I just kind of imagined that whatever this was flew over them. But that's the story.
+I just thought that whatever it was at that time had left, and then these geese, a quarter of a mile from the house, started squawking their heads off. And I, I thought to myself, well, did they hear Angel barking? Or you know, did they? I just kind of imagined that whatever this was flew over them. But that's the story.
 
 [01:10:45] Art Bell:  
 All right, sir, I thank you.
@@ -1930,7 +1930,7 @@ Okay. Well, let me run this one past you.
 Okay.
 
 [02:12:52] Caller 28:  
-I was- I- I had just come home from work. It was probably around ten. So it was- it was- it was dark outside.
+I was- I had just come home from work. It was probably around ten. So it was- it was- it was dark outside.
 
 [02:13:03] Art Bell:  
 10 o'clock at night.
@@ -1960,7 +1960,7 @@ No.
 No. No.
 
 [02:14:01] Caller 28:  
-The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and- and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
+The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
 
 [02:14:47] Art Bell:  
 I told you it was a joke. I've heard it. Thanks for the call. On the first-time caller line, you're on the air. Hi.

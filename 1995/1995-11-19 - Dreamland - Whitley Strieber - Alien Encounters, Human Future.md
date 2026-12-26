@@ -803,7 +803,7 @@ I'd like to quickly address a question one of the other callers addressed. That 
 Yeah, sure.
 
 [01:08:43] Caller 4 (John):  
-I had an experience when I was about 13. I was abducted, and and as you know, you know how that goes. So anyway, years later, through the occult, I know there's a big connection between the UFO phenomenon and the occult. It's linked very closely, and I know I've read in Whitley's books that you have you study witchcraft and the sort.
+I had an experience when I was about 13. I was abducted, and as you know, you know how that goes. So anyway, years later, through the occult, I know there's a big connection between the UFO phenomenon and the occult. It's linked very closely, and I know I've read in Whitley's books that you have you study witchcraft and the sort.
 
 [01:09:07] Whitley Strieber:  
 I went through a period of that years ago. Yeah, I looked into that some years ago to write a novel about it.
@@ -963,7 +963,7 @@ Well, it's certainly better than I visited the aliens, and all I got was this lo
 Yeah, right. Well, the three, the three, in Communion, I talked a lot about threes, and you know, Buckminster Fuller considered that the building block of the universe is a positive force and a negative force opposing each other in balance and creating a third force. So the and of course we have in our in Christianity we have the idea of the Trinity, and in some of the older religions there were different different ideas of the triune God or the triune goddess and different trinities, and this idea of the three being in in in of the two being in balance to create the third, is very fundamental to the visitor experience. I go into that in Communion.
 
 [01:22:29] Art Bell:  
-All right, look, I I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?
+All right, look, I haven't let you. I'm going to make you now. What do you want to plug? You've written so much that is available nearly everywhere. It's not like you. Or do you have numbers to get out?
 
 [01:22:41] Whitley Strieber:  
 What do I want to plug?

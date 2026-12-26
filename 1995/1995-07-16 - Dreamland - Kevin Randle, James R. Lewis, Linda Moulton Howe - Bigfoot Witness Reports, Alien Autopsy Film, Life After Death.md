@@ -345,7 +345,7 @@ Okay.
 [00:21:52] James R. Lewis:  
 Well, when I finished school back in the late '80s, I went to graduate school in religious studies at the University of North Carolina. There weren't a great number of teaching, yet regular university teaching jobs, and I just kind of found myself drifting into to writing. And I was very fortunate; I got hooked up with a reference book company that allowed me to write very interesting encyclopedias, and I've written a series.
 
-I've done one on dreams. I've done one on astrology, and and this one on afterlife. And in the fall, I have one coming out on on angels. And
+I've done one on dreams. I've done one on astrology, and this one on afterlife. And in the fall, I have one coming out on on angels. And
 
 [00:22:39] Art Bell:  
 Here we go again, boy. We've done a lot on angels lately, and so we'll talk about angels.
@@ -357,7 +357,7 @@ Okay,
 But so you've done you you began with sort of hard, tough stuff, encyclopedia type work, and even I noticed that even well it says Encyclopedia of Afterlife Beliefs and Phenomena, and it reads about like that. It just kind of moves through about everything.
 
 [00:23:05] James R. Lewis:  
-Right, right, yeah, and and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
+Right, right, yeah, and I took my background in religious studies, and a lot of the what's central to a lot of religions is afterlife beliefs, so I brought that together with a lot of the contemporary interest in the afterlife, with the kind of near-death experiences that Raymond investigates, and just tried to bring together together everything.
 
 It's - I think what's happened is that a lot of the population now, the baby boom generation, has reached a point in their lives where they're like over the hill. They're looking down the slope.
 
@@ -934,7 +934,7 @@ Well, I think that enough people have seen apparitions and enough credible peopl
 As it should be,
 
 [01:09:03] James R. Lewis:  
-Yes. But you know, enough people have reported seeing things like that that I give it credibility. I haven't, I haven't myself seen what I would call an apparition, but but I, you know, I wouldn't dismiss it out of hand.
+Yes. But you know, enough people have reported seeing things like that that I give it credibility. I haven't, I haven't myself seen what I would call an apparition, but I, you know, I wouldn't dismiss it out of hand.
 
 [01:09:17] Art Bell:  
 All right, let's try one more quick one. East of the Rockies, you're on the air with Doctor Lewis. Hello.
@@ -1227,7 +1227,7 @@ Something real. I mean, that's again talking about my personal belief system ton
 Well, that's fine because you're a guy who's studied all this more than we have.
 
 [01:28:33] James R. Lewis:  
-And, and I think that, you know, the- what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it may actually be a real experience.
+And I think that, you know, the- what you were saying is that when you see something that doesn't meet your expectations, it reinforces the sense that it may actually be a real experience.
 
 [01:28:49] Art Bell:  
 You're darn right.

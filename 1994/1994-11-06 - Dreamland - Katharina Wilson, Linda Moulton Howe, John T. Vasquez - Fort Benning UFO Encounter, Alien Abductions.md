@@ -988,7 +988,7 @@ About what they're doing? The truth about- yeah.
 [01:20:08] Katharina Wilson:  
 I would like the truth about them, regardless of what that answer is. If we're- you know, if the whole planet going to die tomorrow, or whether it's, you know, it's a wondrous thing, I would- I want the truth, and I do ask them that.
 
-You know, I do sense their presence before visit, and I try to orient myself. You know, my mind, and I try to relax, and I I try to just concentrate on the question, and and it's nine times out of ten, it's "Tell me the truth about why you're here and why you're doing this." And I've asked that question a lot.
+You know, I do sense their presence before visit, and I try to orient myself. You know, my mind, and I try to relax, and I try to just concentrate on the question, and and it's nine times out of ten, it's "Tell me the truth about why you're here and why you're doing this." And I've asked that question a lot.
 
 [01:20:44] Art Bell:  
 And you and you do. What do you get? A big silence, or-?

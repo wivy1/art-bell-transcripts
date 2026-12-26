@@ -2122,7 +2122,7 @@ Yeah, that's what I'm saying.
 [01:20:42] Art Bell:  
 All right, hold on just a moment. We'll be right back to you.
 
-All right, Michael. I- I would like your reaction to this.
+All right, Michael. I would like your reaction to this.
 
 “Art, thanks so much. I've really been tiring of hearing all the crap that's going on in the world: the dollar-yen crisis, the Iran, Russia, China nuclear crisis. Everything in the U.S. is in crisis. The O.J. crisis. It's refreshing not to have to listen to any of it at eleven o'clock tonight. No, instead you've chosen to share with all of us someone near Kansas City, my hometown, who is either truly on the cutting edge or merely yet another deranged madman. I frankly don't care if he is. It's just so nice to hear the tale of somebody's courage and following their intuition and going for their dream. Thank you, Waldo and Tarachibi.”
 
@@ -3198,7 +3198,7 @@ Oh, there's -
 I tried to call you right after I heard that.
 
 [02:18:05] Art Bell:  
-There's a whole lot of geological rumor mongering going on, and, and you know, there's something to it. I think there's something to it. Thank you very much for the call.
+There's a whole lot of geological rumor mongering going on, and you know, there's something to it. I think there's something to it. Thank you very much for the call.
 
 You know, it's just sort of a collective input. I'm getting information in faxes you guys just flat wouldn't believe regarding people who think there are- there's getting ready to be a geological upheaval of some sort. A lot of information, really.
 
@@ -3638,7 +3638,7 @@ And I wanna- I want you to first understand, I'm not trying to kid you or nothin
 Yes, sir.
 
 [02:41:07] Caller 32 (John):  
-And I was out- I, I drive a patrol car, and I finished a patrol. I- where I park- and all of a sudden something hit the back of my trunk, and it was snowing and sleeting, and I had the dome light on, and I looked back there, and here's this great big old bird sitting back there, one of those buzzards.
+And I was out- I drive a patrol car, and I finished a patrol. I- where I park- and all of a sudden something hit the back of my trunk, and it was snowing and sleeting, and I had the dome light on, and I looked back there, and here's this great big old bird sitting back there, one of those buzzards.
 
 [02:41:25] Art Bell:  
 It pooped on your patrol car?

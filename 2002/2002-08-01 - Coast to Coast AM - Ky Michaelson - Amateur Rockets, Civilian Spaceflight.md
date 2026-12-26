@@ -770,7 +770,7 @@ Yeah,
 It's kind of the same deal. Well, I dare you, and there there is a little bit of that. But I'll tell you, the stunt work, the stunts out there right now in this day and age are very well thought out and very well engineered.
 
 [01:02:38] Art Bell:  
-Yeah, but even all that said, I I still want to know. Really, is it is it that? I mean, I just cannot contemplate. Well, I have done things like that, but I was much younger, dumber. I was much dumber then, and and and I did some things like that. And and how old are you now?
+Yeah, but even all that said, I still want to know. Really, is it is it that? I mean, I just cannot contemplate. Well, I have done things like that, but I was much younger, dumber. I was much dumber then, and and and I did some things like that. And and how old are you now?
 
 [01:02:56] Ky Michaelson:  
 I'm 63, but I'm a pretty young 63-year-old man yet.

@@ -2233,7 +2233,7 @@ Subduction, we're talking inches a year at the most.
 Yeah,
 
 [02:42:12] Edward A. Dames:  
-Inches a year. Here is a alleged city at 2,200 feet sitting on the ocean floor at 2,200 feet. That's not a. That's not subduction. That's the Earth tilting on its axis, and water not just inundating a city, but but the changing what the globe looks like, the landscape of the globe.
+Inches a year. Here is a alleged city at 2,200 feet sitting on the ocean floor at 2,200 feet. That's not a. That's not subduction. That's the Earth tilting on its axis, and water not just inundating a city, but the changing what the globe looks like, the landscape of the globe.
 
 [02:42:37] Art Bell:  
 There is last time it happened. There's no scientist that I know of that's able to explain a movement of that magnitude, and I've spoken with quite a number of them.

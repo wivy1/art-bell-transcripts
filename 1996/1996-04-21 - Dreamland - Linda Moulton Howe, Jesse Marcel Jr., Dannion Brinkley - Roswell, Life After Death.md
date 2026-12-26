@@ -508,7 +508,7 @@ Yes, that that is what I want to ask you about.
 Watch this 2002 thing that they were seeing in your commercial.
 
 [00:53:48] Art Bell:  
-Oh yes, but but I would like to ask you specifically what what you saw. What you saw in terms of prophecy, what what could be, not necessarily what will be.
+Oh yes, but I would like to ask you specifically what what you saw. What you saw in terms of prophecy, what what could be, not necessarily what will be.
 
 [00:54:01] Dannion Brinkley:  
 Oh, absolutely not necessarily what will be, but because at the end of going through, you know, I went through the crystal. I went through the near death experience, panoramic life review. I went to a place I call crystal cities or cities of knowledge. I was met by thirteen beings of light. Each of these beings sent messages at me, and I would all of a sudden be living in it. You know, and a lot of people who know me, I predicted Chernobyl. I mean, in nineteen in 1975 and '76, I wrote down this hundred and seventeen things, all from Chernobyl to Desert Storm.

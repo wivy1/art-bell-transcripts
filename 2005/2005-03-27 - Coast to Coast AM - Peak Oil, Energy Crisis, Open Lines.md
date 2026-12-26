@@ -923,7 +923,7 @@ Do me a favor. Will you pass along my number? Because I want to have that person
 I will do that. But I believe that in some dark CEO boardroom, there's probably somebody with an answer saying, "Okay."
 
 [01:13:49] Art Bell:  
-Yeah, we know what it is, but let's use up all the oil first, and then we'll pull this one out of the bag. Man, I hope that's true. I know it's a popular opinion. It's very popular that there is some secret magic bullet, but it will not be employed until the very last drop of extremely expensive oil is gouged from our bleeding pockets. I hope that's true, but I, I don't know. East of the Rockies, you're on the air. Hello.
+Yeah, we know what it is, but let's use up all the oil first, and then we'll pull this one out of the bag. Man, I hope that's true. I know it's a popular opinion. It's very popular that there is some secret magic bullet, but it will not be employed until the very last drop of extremely expensive oil is gouged from our bleeding pockets. I hope that's true, but I don't know. East of the Rockies, you're on the air. Hello.
 
 [01:14:19] Caller 13 (Sla):  
 Yes. How are you, Mr. Bell? Listen -

@@ -2054,7 +2054,7 @@ What is this fourth political reason you mentioned? My radio faded out while ago
 There was a real reason we went. Number four. You want to reiterate, Craig?
 
 [02:46:07] Craig Winn:  
-Yeah. Yes. The fourth reason that any country goes to war is because it serves the politician's interest. And in this particular case, being a wartime president made George Bush very popular. I took his approval ratings up to 90%, and and Karl Rove knew that he could regain control of the Senate if he had a wartime president, and he did exactly that.
+Yeah. Yes. The fourth reason that any country goes to war is because it serves the politician's interest. And in this particular case, being a wartime president made George Bush very popular. I took his approval ratings up to 90%, and Karl Rove knew that he could regain control of the Senate if he had a wartime president, and he did exactly that.
 
 [02:46:29] Art Bell:  
 All right. I want to give you a chance because we're at the end of the program to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?

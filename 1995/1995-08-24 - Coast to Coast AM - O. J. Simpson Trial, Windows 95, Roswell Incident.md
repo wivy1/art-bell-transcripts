@@ -1160,7 +1160,7 @@ And you know, but Gingrich is. It's not only the crime bill and the assault weap
 Yeah, but that doesn't mean that I change. I would change my vote given the same conditions when NAFTA was passed. I said because of the devaluation, we ought to get the hell out of NAFTA now.
 
 [01:38:07] Caller 15 (Radio Free Oklahoma):  
-Right, and but but at the same time, Gingrich could have stopped the Mexican bailout. So I mean, you really got to wonder where he where his heart really is.
+Right, and but at the same time, Gingrich could have stopped the Mexican bailout. So I mean, you really got to wonder where he where his heart really is.
 
 [01:38:16] Art Bell:  
 No, sir, he could not have.

@@ -469,7 +469,7 @@ Well, some of them are just outrageous. For the when you sit and examine the ben
 Well, then you always have the option of saying, take this plan and shove it.
 
 [00:41:36] Caller 6 (Chuck):  
-Yeah, yeah, that's true. You know, but but if you're a person that's already having a pre-existing condition or something of that nature, and they change your health plan on you, the one that you bought before the condition come on you, now you're trapped into that plan.
+Yeah, yeah, that's true. You know, but if you're a person that's already having a pre-existing condition or something of that nature, and they change your health plan on you, the one that you bought before the condition come on you, now you're trapped into that plan.
 
 [00:41:51] Art Bell:  
 Oh, I see.

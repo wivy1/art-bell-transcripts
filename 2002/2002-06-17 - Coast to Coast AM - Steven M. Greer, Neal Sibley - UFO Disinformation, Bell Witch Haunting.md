@@ -2372,7 +2372,7 @@ There's something going on. There's something. Trust me when I tell you, there r
 No, no, you won't. You know, you won't after you get to the farm. I promise you, you will get religion. I promise you.
 
 [02:44:40] Art Bell:  
-I probably won't even get out of there alive, Neal. Thank you for being here. Thank you for telling us the story. It truly is one I had never heard, and and now I'm not sure whether I happy. I'm happy I heard it, but but you did a wonderful job, Neal.
+I probably won't even get out of there alive, Neal. Thank you for being here. Thank you for telling us the story. It truly is one I had never heard, and and now I'm not sure whether I happy. I'm happy I heard it, but you did a wonderful job, Neal.
 
 [02:44:55] Neal Sibley:  
 Well, happy birthday.

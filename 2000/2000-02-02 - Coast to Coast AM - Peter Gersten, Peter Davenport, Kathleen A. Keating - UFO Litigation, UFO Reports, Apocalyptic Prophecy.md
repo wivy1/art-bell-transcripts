@@ -3128,7 +3128,7 @@ Good morning. This is Bill in Burbank again. Art, how are you?
 Okay, Bill, you're going to have to yell at us. You're not very loud.
 
 [02:56:40] Caller 16 (Bill):  
-Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I have a problem with all of the fear and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
+Oh, I'm sorry. I'll talk a little bit louder. I've been listening with to this show with much interest, but I'm confused about the Antichrist and what Jesus the Christ might have had to say about him, because I have a problem with all of the fear and awesomeness of the whole topic tonight because I don't remember anything attributed to Jesus that was of that flavor, that tone, that left that message. If you know what I mean. In all of your years of researching this and speaking with various theologians and biblical biblical scholars, has anyone ever brought anything to your attention that could be attributed to Jesus?
 
 [02:57:24] Kathleen A. Keating:  
 Referring to the Antichrist.
@@ -3146,7 +3146,7 @@ Well, I, I don't want to seem like I'm attacking your beliefs because I've learn
 I don't take it that way at all, Bill.
 
 [02:57:57] Caller 16 (Bill):  
-But I was my first exposure to Christianity was at an early age, and and a particular variety where the Old Testament in the King James Version, as well as the New Testament, was accepted as biblical, you know, inspired truth, and we tried to follow all of the even the Levitical laws, if you can believe that. 
+But I was my first exposure to Christianity was at an early age, and a particular variety where the Old Testament in the King James Version, as well as the New Testament, was accepted as biblical, you know, inspired truth, and we tried to follow all of the even the Levitical laws, if you can believe that. 
 
 And I was taught in that particular form of Christianity that the Pope was the Antichrist. I'm sure this is not not new to you. I no longer have that that feeling or belief, but I'm just saying that because I think that Christianity is its own worst enemy, and that it's really not so much a separate, full-blown, standalone, no pre-history kind of a thing as it is just a heresy of Judaism. Because this God that's going to be doing all of these terrible things to people that are foolish enough to have backslidden or to have doubted or to have failed to turn on a TV and be saved, you know, that was the God of Abraham, who was just like the a Jewish tribal war god.
 

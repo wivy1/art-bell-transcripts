@@ -404,7 +404,7 @@ Yes, and then it just quit. You know, it wasn't something that stayed there beca
 Yeah,
 
 [00:16:43] Sonny Nestor:  
-And this wasn't the normal thing, but that was the third occasion, and I, I don't know, and I still wouldn't identify it, and only last week my girlfriend John she wanted to leave early. She got spooked, so we left early, and I I don't know, but
+And this wasn't the normal thing, but that was the third occasion, and I don't know, and I still wouldn't identify it, and only last week my girlfriend John she wanted to leave early. She got spooked, so we left early, and I I don't know, but
 
 [00:17:01] Art Bell:  
 Sounds like Lawrence has lost just about everybody close to him in his life over this thing. Is that? Well,

@@ -42,7 +42,7 @@ Downtown.
 Burbank. All right. Jordan, I don't have a bio on you. I have a little bit of information that Linda sent me. We've only got a minute before the bottom of the hour. Tell us about Jordan Maxwell. Who are you?
 
 [00:02:53] Jordan Maxwell:  
-Well, I am an author and- and a teacher and a lecturer, and I've dealt for many years on the- with the subject of the occult societies, ancient theologies, secret societies, and their influence on us today in our modern day world, and especially how it influences our theological and political concepts and belief systems. I believe that the more we change, the more we stay the same, that so much of what we believe and understand today has been around for thousands and thousands of years.
+Well, I am an author and a teacher and a lecturer, and I've dealt for many years on the- with the subject of the occult societies, ancient theologies, secret societies, and their influence on us today in our modern day world, and especially how it influences our theological and political concepts and belief systems. I believe that the more we change, the more we stay the same, that so much of what we believe and understand today has been around for thousands and thousands of years.
 
 And as you introduced me a while ago, I really wasn't interested in talking about the book necessarily, but I do have a book out with Steve Allen called "The Book Your Church Does Not Want You to Read." It's a general anthology on the- on the background of ancient, ancient religions and where a lot of the concepts and ideas have come from.
 
@@ -64,7 +64,7 @@ Well, actually, I'm not saying I know for sure, but I think that there's a lot m
 How would you go about making the case for intervention?
 
 [00:05:11] Jordan Maxwell:  
-Well, I can't do it as well as those who have written on the subject. There have been some very illuminating studies done on how the ancient creatures that we find that are rather similar to man, and- and we know that they've been around for thousands and thousands of years, and then all of a sudden, out of nowhere, pops up the human as we know it today. And the jump in evolution or the jump in the creation just cries out that someone intervened in our evolution. And I don't know that much about the particular subject, but I am inclined to believe that there has been some sort of an intervention.
+Well, I can't do it as well as those who have written on the subject. There have been some very illuminating studies done on how the ancient creatures that we find that are rather similar to man, and we know that they've been around for thousands and thousands of years, and then all of a sudden, out of nowhere, pops up the human as we know it today. And the jump in evolution or the jump in the creation just cries out that someone intervened in our evolution. And I don't know that much about the particular subject, but I am inclined to believe that there has been some sort of an intervention.
 
 Because when you read in the Old Testament that God said, "Let us make man in our image," immediately you have a problem as most Bible students with who is 'us' and 'our.' And then later on it says that man has become as one of us.
 
@@ -200,7 +200,7 @@ Still trying to understand, though. Did you hear a conversation when you were yo
 [00:19:05] Jordan Maxwell:  
 Yes, and not exactly in those words, but, but the general tenor of the conversation was that, you know, I remember my mother saying, "Don't repeat these things that you hear, you know, the men talking about."
 
-The general idea was that there, there is a priesthood or, or an order of power in the world, and these people, for instance, a classic example I can give you today is the, is that group that meets up in Northern California, the Bohemian Society. The Bohemian Society meets for a couple of weeks in July every year, and their symbol, they have a symbol and they have ceremonies in front of bonfires at 12 midnight. And, and I have pictures of this where presidents and all of the big shots in government and industry meet for two weeks out of the year, as I said.
+The general idea was that there, there is a priesthood or, or an order of power in the world, and these people, for instance, a classic example I can give you today is the, is that group that meets up in Northern California, the Bohemian Society. The Bohemian Society meets for a couple of weeks in July every year, and their symbol, they have a symbol and they have ceremonies in front of bonfires at 12 midnight. And I have pictures of this where presidents and all of the big shots in government and industry meet for two weeks out of the year, as I said.
 
 [00:19:59] Art Bell:  
 I've heard of it.

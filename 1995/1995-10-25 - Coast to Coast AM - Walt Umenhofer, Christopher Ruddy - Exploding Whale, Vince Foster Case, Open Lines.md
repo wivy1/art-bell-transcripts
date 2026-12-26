@@ -86,7 +86,7 @@ That's what they estimated.
 Oh well, I'm sure it was every bit of that. It looked. I saw people standing next to it, and they were dwarfed. I mean, this was big.
 
 [00:11:17] Walt Umenhofer:  
-So we were able to, fortunately, get down. They were kind of keeping people back, but but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and it was just it was just awful.
+So we were able to, fortunately, get down. They were kind of keeping people back, but Vern Atkinson, the air pollution guy, knew Wilbur quite well, and we were able to go right down there to actually where the whale was, and the smell you couldn't believe the smell of this thing. I don't know how long this thing was dead, but it came ashore, and it was just it was just awful.
 
 [00:11:39] Art Bell:  
 It was on its way.
@@ -188,7 +188,7 @@ It was like a picnic affair.
 Fourth of July times ten.
 
 [00:15:58] Walt Umenhofer:  
-Yeah, but but here it come, and I mean to tell you, and we were the furthest ones down, and it was starting to hit us already. And I was standing there, and I'm looking up, and I see one big piece, and it was just kind of floating around up there and flipping around up there, way up there. And that sucker, it just came to an absolute stop, and it straightened itself out, if you might say, and it came straight down.
+Yeah, but here it come, and I mean to tell you, and we were the furthest ones down, and it was starting to hit us already. And I was standing there, and I'm looking up, and I see one big piece, and it was just kind of floating around up there and flipping around up there, way up there. And that sucker, it just came to an absolute stop, and it straightened itself out, if you might say, and it came straight down.
 
 [00:16:28] Art Bell:  
 It was like a Roadrunner cartoon.

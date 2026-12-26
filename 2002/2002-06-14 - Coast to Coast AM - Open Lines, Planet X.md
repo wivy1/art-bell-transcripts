@@ -425,7 +425,7 @@ Oh, yes, Jim.
 Well, you know, if I was in charge of the government or one of the movers and shakers, I would attempt to minimize the effect of this for as long as possible, in the hopes that it really wouldn't be that bad. And I'm going to posit something to you that I don't think anybody has come up with before. Regards.
 
 [00:45:13] Art Bell:  
-Okay, but but how would you do that? Just out of curiosity, you would minimize it, even if the amateurs were beginning to see it and all the rest of it. You would start saying what?
+Okay, but how would you do that? Just out of curiosity, you would minimize it, even if the amateurs were beginning to see it and all the rest of it. You would start saying what?
 
 [00:45:21] Caller 7 (Jim):  
 Well, I'd start saying what they already did because this was done to us about three years ago, Art. I think we called it Y2K.
@@ -2744,7 +2744,7 @@ No.
 Nancy Lieder said it. Mark Hazlewood said it. A lot of people are saying it. Not me. I'm just having guests on there talking about it, and I am looking at these ABC and BBC articles and saying, gee whiz, you know, what a coincidence, huh?
 
 [02:31:24] Caller 36:  
-Well, I've been online looking at them, and the thing I was wondering is, for example, if we send a satellite to, let's say Mars, okay, it takes about six months. Now we gotta see this planet coming from outside the solar system, and and comparing the satellite going to Mars that takes six months.
+Well, I've been online looking at them, and the thing I was wondering is, for example, if we send a satellite to, let's say Mars, okay, it takes about six months. Now we gotta see this planet coming from outside the solar system, and comparing the satellite going to Mars that takes six months.
 
 [02:31:43] Art Bell:  
 Yeah, but this thing is moving much faster.

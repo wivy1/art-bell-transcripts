@@ -1769,7 +1769,7 @@ All right, so so now in America, most stops are either taped, well taped one way
 Right. Yeah. Simply because there's this, you know, the the they'll say, hey, the cop abused me, and then it's just their word against the police officers. But now, they'll have audio and video and say, hey, you know, why waste the court's time? Roll the footage. The guy's falling down. He's obviously drunk.
 
 [01:16:53] Art Bell:  
-But see, there there is an example of an entirely different kind of drunk. Right. That kind of drunk, you laugh at. I mean, they're actually funny, and they're harmless, and they're funny. I don't suppose there's anything funny about over utilizing the spirits, but but yeah, there are some people who get drunk that way, and that is funny. Yeah. The one.
+But see, there there is an example of an entirely different kind of drunk. Right. That kind of drunk, you laugh at. I mean, they're actually funny, and they're harmless, and they're funny. I don't suppose there's anything funny about over utilizing the spirits, but yeah, there are some people who get drunk that way, and that is funny. Yeah. The one.
 
 [01:17:13] Leland Gregory:  
 I mean, you got to give the guy credit.

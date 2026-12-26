@@ -687,7 +687,7 @@ Oh, I sure hope not. I sure hope not, because we've got two cats and two dogs ou
 Well, good luck.
 
 [01:02:02] Caller 17 (Buddy):  
-Yeah. Thanks. Well, and and I guess if that other lady's right, I guess I better get my emergency ham radio station ready for the communications outage. Hey.
+Yeah. Thanks. Well, and I guess if that other lady's right, I guess I better get my emergency ham radio station ready for the communications outage. Hey.
 
 [01:02:12] Art Bell:  
 You. You sure better, and that could happen too. You know, she could be right about that. All right, an increase of animal attacks on humans. It is recorded as prediction number seventeen, my friend. Thank you.

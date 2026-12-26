@@ -214,7 +214,7 @@ No, by percent. Yes, yes, of course, but by percentage again.
 Again, I don't want to make that because we truly don't know. At this point, I'd be playing into their hands by giving you a number.
 
 [00:18:22] Art Bell:  
-Yeah, that's true. All right, but but I was just trying to get a comparison or an idea if it's larger than the national average of people that go missing every year or not. What would be your guess?
+Yeah, that's true. All right, but I was just trying to get a comparison or an idea if it's larger than the national average of people that go missing every year or not. What would be your guess?
 
 [00:18:38] David Paulides:  
 Oh, I'm sure it's way less because the numbers that you read about in the newspapers and the magazines and the FBI statistics are very skewed.

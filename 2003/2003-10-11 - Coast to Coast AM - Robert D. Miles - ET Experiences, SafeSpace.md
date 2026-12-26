@@ -214,7 +214,7 @@ And yeah, and I believe this this month, 13th to this month, is the anniversary 
 Yes,
 
 [00:34:30] Caller 3 (Walter):  
-And or the spirit of Mary, and I, I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and and the power that Jesus and the saints and...
+And or the spirit of Mary, and I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and and the power that Jesus and the saints and...
 
 [00:34:47] Art Bell:  
 So you think Mary has appeared to you?
@@ -804,7 +804,7 @@ What kind of sense? Now sensations can be described. I once had the honor of bei
 Well, it felt like a rush, you know. It just felt like I was just propelled, but it's so instantaneous. It was awesome.
 
 [01:09:35] Art Bell:  
-I know it's really hard to find words for this kind of thing, but but a kind of a rush, as in, did you have a sensation of speed?
+I know it's really hard to find words for this kind of thing, but a kind of a rush, as in, did you have a sensation of speed?
 
 [01:09:45] Robert D. Miles:  
 I had a sensation of movement,
@@ -2240,7 +2240,7 @@ You sound great.
 Thank you.
 
 [02:36:13] Caller 8 (Leah):  
-And Mr. Miles, I the the safe space that you're talking about, I think you said you're going to build a ship with a safe space, and then you're going to do one on land or something. To me, it kind of sounds like the community you're talking about sounds like a socialist society. And I'd like to know if that's true, and and if it's not, what what what do you see as the differences?
+And Mr. Miles, I the the safe space that you're talking about, I think you said you're going to build a ship with a safe space, and then you're going to do one on land or something. To me, it kind of sounds like the community you're talking about sounds like a socialist society. And I'd like to know if that's true, and if it's not, what what what do you see as the differences?
 
 [02:36:42] Robert D. Miles:  
 Well, I would say it was a cooperative society,

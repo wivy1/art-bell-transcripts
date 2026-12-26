@@ -1581,7 +1581,7 @@ Oh, now I can imagine you would blow your cork over that one. Now, why in the he
 Exactly what I said.
 
 [01:47:18] Art Bell:  
-I'm sure you did. And and how did they respond?
+I'm sure you did. And how did they respond?
 
 [01:47:22] Al Bielek:  
 Well, I tell you, the whole hell broke loose. First of all, I had an ongoing-I'm not going to name names on the air because it's not going to be a public condemnation of anyone. I will face these people privately, and I'll know who did me in and why. I had an ongoing discussion with a physicist who was transferred up there after the war ended. And first it was friendly, then it became acrimonious, and eventually he considered me a threat to his career. But when I brought up the Operation Southern Cross, and the details of that are rather interesting, this was the first time I talked publicly about it at all. In fact, I only learned about it in detail about two three weeks ago. It involved rediscovery of what was going on in the Bermuda Triangle. At the bottom of the ocean there in that area, there is a clump of specially built Atlantean crystal formation, goes back to Atlantis. And when the ship sits over it, standard ship of any kind, and is excited with the appropriate RF and magnetic frequencies of energy coming from that ship, it is transported through time. They found out how to control it. I do not know how or exactly when, but that became a means for time travel using a naval ship or a commercial ship. It actually is strictly restricted to Navy.

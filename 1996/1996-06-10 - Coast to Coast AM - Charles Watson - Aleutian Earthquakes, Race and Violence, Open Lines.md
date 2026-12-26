@@ -2409,7 +2409,7 @@ Oh no.
 Oh yes.
 
 [02:16:37] Caller 25:  
-Okay, but but that's all. I was thinking of you when I asked.
+Okay, but that's all. I was thinking of you when I asked.
 
 [02:16:40] Art Bell:  
 This means a. It doesn't matter. It means for you, sir, a visitation.

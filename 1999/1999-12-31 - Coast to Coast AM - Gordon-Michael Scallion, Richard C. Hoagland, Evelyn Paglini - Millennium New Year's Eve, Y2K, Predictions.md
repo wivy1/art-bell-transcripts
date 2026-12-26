@@ -434,7 +434,7 @@ It is part of it. It's according to the American Red Cross. This is the 1999 was
 They've had a lot of work lately.
 
 [01:03:35] Gordon-Michael Scallion:  
-Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
+Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and cyclones, and you know, and then the floods we had in North Carolina, and and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
 
 [01:04:30] Art Bell:  
 I know,
@@ -760,7 +760,7 @@ And then what I do is I make sure I spend my time trying to be centered and list
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
 
 [01:37:47] Gordon-Michael Scallion:  
-I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next 24-month window, is going to be very critical. I'm hopeful that we'll just pass through it, and and the flares will not be enough to trigger it, and and we'll just
+I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next 24-month window, is going to be very critical. I'm hopeful that we'll just pass through it, and the flares will not be enough to trigger it, and and we'll just
 
 [01:38:45] Art Bell:  
 Move on. Do you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
@@ -2091,7 +2091,7 @@ Pretty good. Where are you?
 I don't know. I heard sort of half the announcement of I'm calling from Saskatchewan. I hope that's far enough.
 
 [03:24:37] Art Bell:  
-Well, I was kind of trying to hold the international line open for beyond, but but I'll take your call.
+Well, I was kind of trying to hold the international line open for beyond, but I'll take your call.
 
 [03:24:43] Caller 10:  
 Oh, well, thank you.

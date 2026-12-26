@@ -1625,7 +1625,7 @@ You want to know what happened next? Is that the question?
 I guess that'd be another way of putting it.
 
 [01:42:02] Benjamin Baruch:  
-Yeah. Yeah. Okay. Well, as I mentioned, I went back to my committee and I said, "Well, I've heard from the Lord," and they said, "Oh, really?" And I, I shared the message and they said, "Let's not tell anybody about this right away. Let's pray about it."
+Yeah. Yeah. Okay. Well, as I mentioned, I went back to my committee and I said, "Well, I've heard from the Lord," and they said, "Oh, really?" And I shared the message and they said, "Let's not tell anybody about this right away. Let's pray about it."
 
 [01:42:22] Art Bell:  
 Really.

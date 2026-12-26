@@ -948,7 +948,7 @@ This next pass will be one of those times, and that's why biblical prophets 2,50
 Saying you're saying the city off the coast of Cuba was once obviously above water, and the last pass or one of the passes put it down there.
 
 [01:16:41] Edward A. Dames:  
-That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
+That's correct. That's what we're saying. That is what that gravity, this passing space body, the gravitation, the gravitational effect of this body past this tenth planet, if if if you will, passing in the inner solar system, caused the Earth to not just precess but wobble and wobbled so badly that it inundated vast tracts of land and changed the geography tremendously. And in our lifetime, you and I will see this.
 
 [01:17:13] Art Bell:  
 Now I know timelines are the most difficult thing for remote viewers to nail down, but in this case, timeline would be really important. Do you have any help there?
@@ -1132,7 +1132,7 @@ Yeah.
 Huh.
 
 [01:34:28] Art Bell:  
-Well, I can tell everybody it is certainly extremely well produced. The reviews of Mindazzle have been right through the roof, and and so people love it. They just absolutely love it. It's good to practice with. It's good for parties. It's good. It's just fun, and it will give you an idea of what sort of talents you have in this area, and you may surprise and shock yourself. So how how do people? How much is Mindazzle, and how do they get it?
+Well, I can tell everybody it is certainly extremely well produced. The reviews of Mindazzle have been right through the roof, and so people love it. They just absolutely love it. It's good to practice with. It's good for parties. It's good. It's just fun, and it will give you an idea of what sort of talents you have in this area, and you may surprise and shock yourself. So how how do people? How much is Mindazzle, and how do they get it?
 
 [01:34:58] Edward A. Dames:  
 It's $89.95, and they can order it on a toll-free number in Canada and the United States. It's 24 hour live operators, and the same number if you want information about the workshops that I teach personally with my colleague F. M. Bonsall,

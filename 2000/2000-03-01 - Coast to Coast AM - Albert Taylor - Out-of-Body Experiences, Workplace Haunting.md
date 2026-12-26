@@ -784,7 +784,7 @@ Lockheed Skunk Works.
 Sorry, sorry about that.
 
 [00:56:17] Albert Taylor:  
-And I've always been, like I said, I I love things that fly, and I love spacecraft. So I left there and I went to the B one bomber program, right when I think President Reagan revised it.
+And I've always been, like I said, I love things that fly, and I love spacecraft. So I left there and I went to the B one bomber program, right when I think President Reagan revised it.
 
 [00:56:31] Art Bell:  
 Yes.
@@ -1504,7 +1504,7 @@ And that's exactly what inspired that title, is the Audie Murphy movie to Hell a
 Yeah.
 
 [01:30:25] Albert Taylor:  
-But the subtitle is because of our conversations and how so many people believe in a hell, and and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
+But the subtitle is because of our conversations and how so many people believe in a hell, and all of my experiences and I've had tons on the non-physical side. I haven't seen any traces of a hell, but I can say this: since my life is on both sides of the line, you would say the non-physical and the physical, the closest thing to hell that I have experienced has definite definitely been in the physical body. And art, I would say, is a definite result of my book, Soul Traveler. That's what that is all about. It is about the hell that Soul Traveler, that wonderful little diary that I started so many years ago, has really why dragged me through, so to speak.
 
 [01:31:13] Art Bell:  
 Why has it dragged you to a physical hell?
@@ -2130,7 +2130,7 @@ Not if you believe in reincarnation. I mean, that's a place to maybe regroup and
 How do you feel about the death penalty?
 
 [02:13:54] Albert Taylor:  
-Oh wow! You know, I'm glad you mentioned that, Art, because I have been getting letters from inmates on death row, and one of them I I was trying to communicate with recently was a individual who was executed about three weeks ago.
+Oh wow! You know, I'm glad you mentioned that, Art, because I have been getting letters from inmates on death row, and one of them I was trying to communicate with recently was a individual who was executed about three weeks ago.
 
 [02:14:09] Art Bell:  
 Yes,

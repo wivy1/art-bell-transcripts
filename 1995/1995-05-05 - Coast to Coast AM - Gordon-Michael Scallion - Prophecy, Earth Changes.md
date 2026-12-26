@@ -367,7 +367,7 @@ I just don't know.
 Okay, the progression then was to healing, and if you would again tell that story, you know, I guess that's is that the first thing, other than the initial visions that were shown to you, that began to manifest itself after all of this, this ability seemingly to diagnose or heal.
 
 [00:29:50] Gordon-Michael Scallion:  
-Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and and a man was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
+Yeah, for for the very next day was probably my first experience with healing, though I didn't know it for several months, and that's when I left the hospital. I saw a man who was going into the hospital, obviously for some kind of treatment, and a man was standing outside who had a dog. I remember was an Irish setter dog, and I remember seeing colors around the man that that were very muted colors, very very muted, and not a lot of life around these guys. And yet the dog was full of bright colors, and his owner, I remember, was full of bright colors. And I said, "My God, I lost my voice. Now I'm losing my vision."
 
 [00:30:33] Gordon-Michael Scallion:  
 So that was the first first kind of you know thing that indicated to me that there was something else. And I learned a couple years later that when that that ability was there all the time, it wasn't there now and then. Like the visions would come and go, but the ability to see auras happened at that time and just stayed. And after a period of time, I learned what that was about, and that my very first experience with all of the phenomena that was going on was with healing.
@@ -536,7 +536,7 @@ Wow, that's fascinating.
 [00:47:07] Gordon-Michael Scallion:  
 And and so I've learned that that what these are are the probable realities, and that's when I learned early that when I was seeing things for people in the healing modality, at about a third of the cases, either I felt that either I was totally off base, I was wrong, I misread it, I didn't understand the vision because nothing had changed.
 
-But I have since realized is that there's this thing called free will, and that we can always be told things that we should do, but how many of us really do all the things we should do, right? And and these visions were showing me was these are the possible outcomes. And-
+But I have since realized is that there's this thing called free will, and that we can always be told things that we should do, but how many of us really do all the things we should do, right? And these visions were showing me was these are the possible outcomes. And-
 
 [00:47:47] Art Bell:  
 Okay, well, early on when you began to have those kinds of visions, now obviously, or I would imagine at that time, you didn't go public. You probably watched the visions, and did you begin to keep score in your own mind? In other words, as you saw these things either occur or not occur, you must have been kind of keeping score and trying to figure out in your own mind what the right thing to look at was.
@@ -827,7 +827,7 @@ I actually saw the Golden Gate Bridge twisted like a pretzel.
 My God!
 
 [01:14:17] Gordon-Michael Scallion:  
-And I saw Mill Valley and saw and that whole region out there isolated. I saw a lot of just the infrastructure and and a major dam totally leaking, breaking, and trying to release release the water from damage. I'm not sure where that dam was, but I did see that that part of the vision. I saw most of the highway, Route 5 in particular, broken up. It was totally impassable, and and so then after the event ended, it was there was like a relief.
+And I saw Mill Valley and saw and that whole region out there isolated. I saw a lot of just the infrastructure and a major dam totally leaking, breaking, and trying to release release the water from damage. I'm not sure where that dam was, but I did see that that part of the vision. I saw most of the highway, Route 5 in particular, broken up. It was totally impassable, and so then after the event ended, it was there was like a relief.
 
 Most people said, "Well, finally, you know, the big one has occurred. We can get on with our life, and we can we can do a rebuilding program, of course."
 
@@ -1097,7 +1097,7 @@ That area, that general area, has been active. Of course, it's, you know, the Ph
 But we're in a cycle.
 
 [01:42:44] Gordon-Michael Scallion:  
-But we are definitely in a cycle. It's clearly in a cycle. So I am- I, I would say that if it completes its pattern, then within weeks we're gonna see something that's gonna probably be in the six range at least in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
+But we are definitely in a cycle. It's clearly in a cycle. So I am- I would say that if it completes its pattern, then within weeks we're gonna see something that's gonna probably be in the six range at least in the West Coast. It could be larger. So I think we're in the window window for that, and it's like a window within a window.
 
 [01:43:08] Art Bell:  
 Now, Gordon, I want to do something that I didn't do last time, even though because of the obvious massive changes coming that you've seen to the West Coast. Let's talk a little bit about the Central and East Coast, and then for ever- for whatever you do, don't let me forget to ask about Alaska and Hawaii. But right now, Central and East, what's going happen when all of this change occurs on the West Coast, and then people begin fleeing, the survivors anyway? Then what?
@@ -1230,7 +1230,7 @@ A lot of volcanism, which is is it's natural for that part of the world. Correct
 In other words, as these West Coast changes occur, obviously,
 
 [01:55:12] Gordon-Michael Scallion:  
-Not just them, but but Japan. I see I see I see Japan creating thinking of Japan creating more tidal wave damage. The West Coast too, obviously, but I was aware that what was going on in Japan really created most of the damage to the world.
+Not just them, but Japan. I see I see I see Japan creating thinking of Japan creating more tidal wave damage. The West Coast too, obviously, but I was aware that what was going on in Japan really created most of the damage to the world.
 
 [01:55:33] Art Bell:  
 All right, Alaska, Alaska, which of course has experienced a tragic earthquake in its not too distant past. What will happen there?
@@ -1562,7 +1562,7 @@ Oh, to prove what you just said, the bombing in Oklahoma City. There's a group o
 [02:25:33] Gordon-Michael Scallion:  
 I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the 10-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just don't do it.
 
-And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to a single explosion, and and and the visions that I have seen since then indicate to me that it clearly was a terrorist act.
+And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to a single explosion, and the visions that I have seen since then indicate to me that it clearly was a terrorist act.
 
 [02:26:50] Art Bell:  
 Well, yes, but my point was that as you were pointing out, a lot of people. I mean, you've made an incredible statement that by the end of the year, their presence will be known, and a lot of people will think it is the government, as they have thought it's the government in Oklahoma City. Right, that's remarkable. East of the Rockies, you're on the air with Gordon-Michael Scallion. Where are you calling from, please?

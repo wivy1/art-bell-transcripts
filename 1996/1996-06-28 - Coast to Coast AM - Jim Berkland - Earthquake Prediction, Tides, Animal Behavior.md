@@ -1717,7 +1717,7 @@ Slowly, slowly. The maximum movement we've ever had from a single earthquake hap
 Mm-hmm.
 
 [01:54:45] Jim Berkland:  
-And so major land effects can occur, but but not turning us into a series of islands.
+And so major land effects can occur, but not turning us into a series of islands.
 
 [01:54:53] Art Bell:  
 All right, I'm going to get to Stan Deyo. I meant to ask you about that, but Wildcard Line, you're on the air right now with Jim Berkland. Hi.
@@ -2480,7 +2480,7 @@ It's seldom the only bismuthinite is the only mineral I ever heard of that had b
 Well, it will be soon. There's a lot of things I can't talk about related to that right now. Okay, well, I just wanted to get your input on that. West of the Rockies, you're on the air with Jim Berkland. Hi.
 
 [02:36:59] Art Bell:  
-All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And and he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
+All right, I have a friend who's been calling me over the years, an old gentleman in Las Vegas, who's fascinated with earthquakes, Jim. He built, he hung a kind of a plumb from the ceiling on a long piece of oh I don't know something or another wire or filament of some sort or another. Put a weight down there and put a circle around it, and so that when there would be movement, this would come out and touch the edge and complete an electrical circuit and set off alarms. And he in fact is able to tell when earthquakes occur because any small amount of movement moves it to the ring. The alarms go off. He knows an earthquake's going on within hundreds of miles.
 
 [02:37:46] Jim Berkland:  
 I have one on my wall, a small device like that, set up for the Peru scare back about 15 years ago.

@@ -2502,7 +2502,7 @@ Yes.
 Now he said something about photons being able to travel at different speeds than the velocity of light.
 
 [02:27:51] Art Bell:  
-Now I am not a physicist, but but the the physics physics student that was on the phone seemed to admit that under the conditions that Stan talked about, yes, perhaps so.
+Now I am not a physicist, but the the physics physics student that was on the phone seemed to admit that under the conditions that Stan talked about, yes, perhaps so.
 
 [02:28:03] Caller 39:  
 Yeah, and that's the way they teach physics and everywhere, and it will make Stan look kind of bad because he's saying that.

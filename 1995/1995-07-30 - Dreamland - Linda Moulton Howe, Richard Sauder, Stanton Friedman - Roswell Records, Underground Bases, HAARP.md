@@ -240,7 +240,7 @@ And what is it you think they do in these?
 Well, I can tell you what I've been told.
 
 [00:33:55] Art Bell:  
-Really? You know, I was asking this in jest to get vengeance on them, but but there's really something to it, huh?
+Really? You know, I was asking this in jest to get vengeance on them, but there's really something to it, huh?
 
 [00:34:00] Richard Sauder:  
 That's absolutely true. The phone company's underground installation. Evidently, it dates back to the 1960s, when they were concerned about the communication system being disabled by a nuclear strike because of electromagnetic pulse.
@@ -462,7 +462,7 @@ And to even propose that records in 1947 were destroyed by somebody for future p
 Yes, well, I think the writer of the fax displays the refreshing naivete in her in thinking that that people like Art Bell, as powerful as you are, would have access to secret files in the Pentagon, and would be able to go in and willy-nilly wipe out entire years full of files.
 
 [00:54:11] Art Bell:  
-I'm impressed, Richard. I can't even get Congressman Schiff on the phone. What are you talking about? I'm not powerful, but but I am endlessly curious, and I would like to take some calls from people. They've got a lot of questions about underground, and by the way, everybody, you're welcome to fax those questions into. So let's pause for a second here, and we'll come to the phone when we go back.
+I'm impressed, Richard. I can't even get Congressman Schiff on the phone. What are you talking about? I'm not powerful, but I am endlessly curious, and I would like to take some calls from people. They've got a lot of questions about underground, and by the way, everybody, you're welcome to fax those questions into. So let's pause for a second here, and we'll come to the phone when we go back.
 
 When we come back, if you would like to fax me, it's area code 702-727-8499, 84-99. If you would like to call, the only number not mentioned is the East of the Rockies line. That's 1-800-825-5033. Back in a moment.
 

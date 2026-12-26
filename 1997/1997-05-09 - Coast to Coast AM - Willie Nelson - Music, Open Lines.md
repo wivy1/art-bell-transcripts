@@ -772,7 +772,7 @@ I wanted to know when you have your next farm aid.
 Farm aid, farm aid will be October the fourth in Irving Stadium, right outside of Dallas, between Dallas and Fort Worth, where the Dallas Cowboys play. We had one farm aid there before, and it went well, and they invited us back, so we'll be back in there on October fourth.
 
 [00:51:24] Art Bell:  
-And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
+And by the way, I really appreciate Willie the invitation to be part of that. But as I told you, I'm going to you know October first. I'm taking off for Egypt and Greece and all those kinds of places. I understand. And and you said something to me on the phone. You said, "Well, I'm going to Egypt too." Metaphorically, you meant it. You you got a break coming up at some point where you just sort of like disappear for a while.
 
 [00:51:46] Willie Nelson:  
 Well, I got a few days off, and I'm planning on, you know, heading to my hideout.
@@ -1299,7 +1299,7 @@ Yeah,
 I was. So marijuana takes the place of booze.
 
 [01:10:03] Willie Nelson:  
-For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, "Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I sort of switched over, and and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.
+For me, it has, and maybe it was a natural progression for me because whenever I used to get too drunk to know what I was doing, well, Paul English, my good friend and drummer, would bring me a big fat joint and say, "Here, smoke this." Next thing, next thing, you know, I'm laying on the floor. So at least I'm controllable. So that's the way I sort of switched over, and I sort of like Paul's the way Paul was handling it than the way I was handling it. I really wasn't handling alcohol that well.
 
 [01:10:37] Art Bell:  
 Yeah, what kind of drinker were you? A lot of people. Some people get happy. Some people get belligerent.
@@ -1844,7 +1844,7 @@ Oh, that's a good question.
 Well, I'm a positive thinker, so naturally, I'm thinking that the fact that you and I and are and the people who called in tonight have the ability to be here tonight and say what we're thinking and to have it being heard by millions of people all over the world. To me, that's a positive sign because if enough of us get out there thinking and talking positively, then you know the Berlin Wall fell. So, what's next?
 
 [01:30:58] Art Bell:  
-What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
+What I find is that the older I get, the easier it seems like it is for me to say what I really feel, without caring. In other words, just to say what I feel, and that's kind of recent for me. Like in the last decade or something, I sort of began to change and not care, and so I just started saying exactly what I felt without regard for the consequences. And I'm sure you've become a little. You ever listen to Barry Goldwater?
 
 [01:31:28] Willie Nelson:  
 Sure, I'm a big Barry Goldwater fan.
@@ -2083,7 +2083,7 @@ Yes, sir.
 And Mr. Nelson, I think you're the one of the coolest guys to ever walk the face of the earth, and I mean it sincerely. Even if you don't like Willie Nelson, you you know dang well you're the coolest guy. I was just wondering, though. What are some of the newer singer songwriters today that you respect or listen to, and also I want to know want to know a I one of my guys I like a lot who has a lot of respect for you is Steve Earle and if you could say a few words about him.
 
 [01:43:47] Willie Nelson:  
-Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
+Well, first of all, yeah, Steve Earle is a great writer and he's one of those younger guys that I would you know say him and Rodney Crowell and of course to me Kristofferson is still a young guy so but the real young guys I really don't know who they are. I don't know who's writing these songs these days.
 
 [01:44:10] Caller 19 (Gary):  
 Well, I saw you guys do that on Austin City Limits with Billy Joe Shaver and Kimmy Rhodes, and she was kind of new to me, and I really liked her a lot.

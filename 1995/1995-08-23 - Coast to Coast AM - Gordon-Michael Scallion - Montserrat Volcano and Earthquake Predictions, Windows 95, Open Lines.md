@@ -2903,7 +2903,7 @@ Yeah yeah
 it back to normal.
 
 [03:17:42] Art Bell:  
-No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the Space Needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the Space Needle up there. They just sort of decorated one way or the other. And I, I don't know. I sort of thought of it as Space Needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
+No, you're absolutely right. Well, I, oh, you know what's funny? We were talking about the Space Needle and the company, the company that did this, put Wheel of Fortune on the Space Needle. They sent me a fax, and they said, "Yes, we did it, and it'll be undone here in a day or two, and then done into something else." So occasionally, I guess they just, you know, they do that with the Space Needle up there. They just sort of decorated one way or the other. And I don't know. I sort of thought of it as Space Needle sacrilege, but you know, it's Seattle, so I guess as long as it doesn't bother the people of Seattle, it should not bother me. It just, I don't know. I don't. They had everything but Vanna twirling on top. East of the Rockies, you're on the air. Hello.
 
 [03:18:38] Caller 48 (Robert):  
 Hey, Art. This is Robert, murder capital of the world, New Orleans.

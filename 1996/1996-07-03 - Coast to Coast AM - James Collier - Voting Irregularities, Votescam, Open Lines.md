@@ -940,7 +940,7 @@ All right, very good, James. Hold on, we'll be back to you in a moment. We're at
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:29] Art Bell:  
-James Collier is my guest. He wrote "Votescam" along with Kenneth Collar. Collier, back now to James Collier, who wrote "Votescam." James, I I want to hit you with this. Most Americans are good Americans. The majority of Americans are good Americans. My mom worked for the League of Women Voters. I remember when I was young, and I find it very hard to believe that you would get a group like the League of Women Voters or whoever might be counting the votes to sit there and participate in this massive fraud.
+James Collier is my guest. He wrote "Votescam" along with Kenneth Collar. Collier, back now to James Collier, who wrote "Votescam." James, I want to hit you with this. Most Americans are good Americans. The majority of Americans are good Americans. My mom worked for the League of Women Voters. I remember when I was young, and I find it very hard to believe that you would get a group like the League of Women Voters or whoever might be counting the votes to sit there and participate in this massive fraud.
 
 [01:02:06] James Collier:  
 Yeah, you would think so, wouldn't you?
@@ -3783,7 +3783,7 @@ Yeah, that's what I said.
 I heard it, but I just had to tell you that that that is the definition of an oxymoron.
 
 [02:54:57] Art Bell:  
-I know mutually. I know, but but I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms, that makes no sense. Well, that's not. That's an oxymoron. Well, it may, but it makes sense at the CIA. Oh well, I don't want to get into that one. But you know, I'm right.
+I know mutually. I know, but I stand with the question: if we were to learn that that had been rigged in favor of democracy or reforms, that makes no sense. Well, that's not. That's an oxymoron. Well, it may, but it makes sense at the CIA. Oh well, I don't want to get into that one. But you know, I'm right.
 
 [02:55:20] Caller 40:  
 Right about what?
@@ -3883,7 +3883,7 @@ Oh please, don't even take me there.
 But
 
 [03:02:21] Caller 41:  
-I just called to find out about that. I've been thinking about it all night, and the book that I just read-I mean, really touched me. And and he was really, he really was a hero.
+I just called to find out about that. I've been thinking about it all night, and the book that I just read-I mean, really touched me. And he was really, he really was a hero.
 
 [03:02:31] Art Bell:  
 He really was.

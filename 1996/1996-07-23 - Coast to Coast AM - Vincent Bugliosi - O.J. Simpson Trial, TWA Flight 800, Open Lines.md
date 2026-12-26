@@ -436,7 +436,7 @@ Okay. All right. Here now. There were 14 uniformed officers that arrived at the 
 That's right.
 
 [00:54:46] Vincent Bugliosi:  
-These murders happened around. oh well, there's a division of a window, but but somewhere somewhere between 10:15 and 10:35 p.m. on the evening of June the twelfth,
+These murders happened around. oh well, there's a division of a window, but somewhere somewhere between 10:15 and 10:35 p.m. on the evening of June the twelfth,
 
 [00:54:57] Art Bell:  
 Correct.
@@ -496,7 +496,7 @@ James in Seattle.
 Yeah.
 
 [01:00:39] Vincent Bugliosi:  
-Well, he said that Manson did not participate in these murders. Hitler wasn't at Auschwitz either, but but Manson was the architect of the conspiracy murders, he was convicted of nine murders. Is believed to be responsible for 35. And I say 35 because the Manson family claims to have oft o f t e d 35 people. I've always referred to Manson as a very evil, sophisticated con man. Someone who knows Manson a lot better than I do because he lived with Manson. Said Charlie, death, death is Charlie's trip. Death is Charlie's trip. He wanted to murder as many people as he could have. If he had an opportunity, he would not have stopped.
+Well, he said that Manson did not participate in these murders. Hitler wasn't at Auschwitz either, but Manson was the architect of the conspiracy murders, he was convicted of nine murders. Is believed to be responsible for 35. And I say 35 because the Manson family claims to have oft o f t e d 35 people. I've always referred to Manson as a very evil, sophisticated con man. Someone who knows Manson a lot better than I do because he lived with Manson. Said Charlie, death, death is Charlie's trip. Death is Charlie's trip. He wanted to murder as many people as he could have. If he had an opportunity, he would not have stopped.
 
 [01:01:21] Art Bell:  
 What he seemed to say in the interviews now the charges they left the best part of him on the cutting room floor. No,

@@ -1195,7 +1195,7 @@ No, because he did have block and tackle. They just don't know how he did it him
 Yeah. Do you then think it likely or at least possible that the pyramids in Egypt were built in the same manner?
 
 [01:29:09] Edward A. Dames:  
-I'm guessing. I'm guessing that they very well could have been, except not necessarily water, but but sand and or water.
+I'm guessing. I'm guessing that they very well could have been, except not necessarily water, but sand and or water.
 
 [01:29:20] Art Bell:  
 All right, let's jump over a couple of things. I know you've got a lot on the 12th planet, and believe me, people want to hear about that. That's big news. But let's jump for a second to the terrorism. Boy, Ed, India and Pakistan even aside, right now, after 9/11, we're getting warnings all the time. Now they're going to blow this up, that up, Statue of Liberty up. They're going to poison us. They're going to have release some biological agent, or there are nuclear weapons. It is rumored in place all over America. My God, you can read anything on the internet. But surely we are in this real serious war right now with terrorists, and I would be most interested in what you know about what might be coming to us.
@@ -1870,7 +1870,7 @@ No, no, I don't think's going to pull anything with it because what we're seeing
 You know though, Ed, it's it is interesting, Ed, because I think late science news tells us that relatively small objects like asteroids, a high percentage of the time, have companions that are orbiting them. So what he's suggesting is something that mass that magnitude would probably carry with it a lot of stuff.
 
 [02:11:39] Edward A. Dames:  
-Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any physical particles, and and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
+Yeah, we're just not picking that up. Art, it's clean. It's clean. It's like radiation. When CIA used to ask us to go and check out a place that they wanted to go into and see how hot it was, and it's the way a remote viewer perceives radiation. You know, there's something dangerous there, but you can't put your finger on it. It's sort of like a green pressure or whatever. Same thing here. When we're not picking up any physical particles, and just this big gravitational pressure wave. And on the first question, our instruments now are increasingly sophisticated, so we pick up things we've never seen before, too. A good example is this soft X ray emitter, periodic emitter on Jupiter that you asked us to look at. Oh,
 
 [02:12:19] Art Bell:  
 Oh yes, yes, yes, yes.

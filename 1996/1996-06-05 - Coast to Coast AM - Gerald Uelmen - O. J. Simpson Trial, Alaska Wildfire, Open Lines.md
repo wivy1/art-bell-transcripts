@@ -1032,7 +1032,7 @@ Yeah, I get it out here in South Carolina, pretty loud and clear. Phew. And now 
 Yes, sir.
 
 [01:43:35] Caller 14 (Steve):  
-Steve. And I, I hadn't heard you much lately, but been I haven't worked nights much lately. But I tune in. I hear this thing, Chupacabra.
+Steve. And I hadn't heard you much lately, but been I haven't worked nights much lately. But I tune in. I hear this thing, Chupacabra.
 
 [01:43:46] Art Bell:  
 Yes,

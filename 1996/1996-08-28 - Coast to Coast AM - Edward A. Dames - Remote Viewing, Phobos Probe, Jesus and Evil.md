@@ -848,7 +848,7 @@ But they would have. I mean, you would have been declared a witch, a sorcerer, w
 Hi.
 
 [01:15:48] Caller 8:  
-Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And and what is the difference between scientific remote viewing and technical remote viewing?
+Hello, Major Ed Dames. I'm reading Cosmic Voyage at this time, and I get the impression through Courtney's method of remote viewing, it's rather easy and exact. And what is the difference between scientific remote viewing and technical remote viewing?
 
 [01:16:04] Art Bell:  
 All right, scientific remote viewing versus technical remote viewing. Good question, and I don't know the answer.

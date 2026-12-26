@@ -1096,7 +1096,7 @@ Yes.
 That means it's made many, many, many, many, many trips around the sun in the inner solar system before we, the human species, arrived to see it, to photograph it, to send spacecraft to it. It's an old, old, old, very changed object by virtue of this very brief period. Hale-Bopp, for example, had a period of 4,200 years, and we know it's now been changed to 2,400 by the recent pass through the inner solar system. Hyakutake had a period of 63,000 years when it tracked by the Earth last year. Kohoutek, I believe, if my numbers serve me, had a period of a million and a half years, give or take a few million. So Halley, while it was a wonderful historical object in terms of being an average representative of the class of comets that Tom and I are most interested in, which is the ones that have not been changed, it is a very poor representative of the class. First of all, anything I've said you would disagree with, Tom?
 
 [01:38:43] Tom Van Flandern:  
-No, but but on the other hand, just talking about the satellite model, I think I don't have too much doubt that there are satellites in orbit around the nucleus of Halley. On the positive side, for example, I thought thought when you mentioned period, I thought you were going to talk about the period of rotation.
+No, but on the other hand, just talking about the satellite model, I think I don't have too much doubt that there are satellites in orbit around the nucleus of Halley. On the positive side, for example, I thought thought when you mentioned period, I thought you were going to talk about the period of rotation.
 
 [01:39:03] Richard C. Hoagland:  
 No, I was thinking the orbit. But you go on to rotation. Well,
@@ -1383,7 +1383,7 @@ No,
 In Arthur's scenario, in the tradition of the future history series of 2001.
 
 [01:52:45] Art Bell:  
-I understand his science fiction presentation of it, but but it still is is within the model of it is next most likely place where life would be or might form.
+I understand his science fiction presentation of it, but it still is is within the model of it is next most likely place where life would be or might form.
 
 [01:52:55] Richard C. Hoagland:  
 Well, yes, and I can spend a whole program discussing what kind of life I really think is waiting for us there, and that gets back to why is NASA doing exactly the opposite.
@@ -1594,7 +1594,7 @@ You know,
 [02:09:14] Art Bell:  
 Sure. Well, okay, then if there is a compelling argument, I know damn well NASA is listening this morning. If there is a compelling argument against what you just said, since NASA seems inclined to write me letters, write me a letter and give me the compelling argument. 
 
-And and and you know, we are now approaching a reason for a good debate between you gentlemen and NASA with regard to Cydonia and with regard to Europa. Richard, you said they start running in the opposite direction. Well, as a average guy out here, I look at it the same way. I'm sorry, I look at it the same way. They're going the exact opposite direction. The minute they discover something really interesting, they want to go somewhere else.
+And you know, we are now approaching a reason for a good debate between you gentlemen and NASA with regard to Cydonia and with regard to Europa. Richard, you said they start running in the opposite direction. Well, as a average guy out here, I look at it the same way. I'm sorry, I look at it the same way. They're going the exact opposite direction. The minute they discover something really interesting, they want to go somewhere else.
 
 [02:09:57] Richard C. Hoagland:  
 If there's life attached to it, and that's the pattern. And remember, science begins in patterns. It was so interesting to listen to Savage and Villard on your show last night because out of their own mouths, the thinking, the raison d’être for NASA's current decision making was so obvious. And it didn't take me or Tom or anybody else to try to describe what they're doing. What they're doing is right out in the open, and it's the antithesis of what they claim they want to do.

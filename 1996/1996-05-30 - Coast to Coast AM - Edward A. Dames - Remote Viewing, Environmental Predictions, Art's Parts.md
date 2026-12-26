@@ -1481,7 +1481,7 @@ Yes, sir.
 But as far as this thought process goes, you know, the Klan's been preaching scripture with their whacked out extremism for decades.
 
 [02:32:52] Art Bell:  
-Yeah, I know. I know, but but now it's solidified into something that these apocalyptic groups, and maybe they're not wrong. I'm beginning to think the apocalypse may be close. But it's it solidified into the so-called Christian identity thing.
+Yeah, I know. I know, but now it's solidified into something that these apocalyptic groups, and maybe they're not wrong. I'm beginning to think the apocalypse may be close. But it's it solidified into the so-called Christian identity thing.
 
 [02:33:10] Caller 20 (Gene):  
 That's always been the one thing I'd love to do the most is to interview Charlie Manson and ask him what made him think he was going to start a racial war against black and white, a city whose base population is mostly Hispanic.
