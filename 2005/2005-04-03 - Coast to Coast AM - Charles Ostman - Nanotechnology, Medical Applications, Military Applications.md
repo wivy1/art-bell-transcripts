@@ -1053,7 +1053,13 @@ All right. But at least some of it's happening out here in the private sector.
 Yes, indeed so.
 
 [01:21:43] Art Bell:  
-All right. What else have you heard about that's coming? I remember someone telling me, for example, about windows or even walls that could, for example, on your wish or your command-and I don't know how that would be made-but they would suddenly go from a wall that nobody could see through to something completely clear, like a perfect window. Oh, absolutely! Virtually disappearing before your eyes.
+All right. What else have you heard about that's coming? I remember someone telling me, for example, about windows or even walls that could, for example, on your wish or your command-and I don't know how that would be made-but they would suddenly go from a wall that nobody could see through to something completely clear, like a perfect window.
+
+[01:22:08] Charles Ostman:  
+Oh, absolutely!
+
+[01:22:08] Art Bell:  
+Virtually disappearing before your eyes.
 
 [01:22:11] Charles Ostman:  
 This has already been done. In fact, there are so already
@@ -1068,10 +1074,10 @@ There are smart windows. You can buy these things if you wish. They're expensive
 Wait, what will they do?
 
 [01:22:20] Charles Ostman:  
-Well, imagine now, kind of like a smart shutter. That is, if you have, well, think back a few years ago. There used to be these. I think you can still buy them. There were glasses that you could buy that would sort of change color over time. Oh
+Well, imagine now, kind of like a smart shutter. That is, if you have, well, think back a few years ago. There used to be these. I think you can still buy them. There were glasses that you could buy that would sort of change color over time.
 
 [01:22:33] Art Bell:  
-Yes.
+Oh yes.
 
 [01:22:33] Charles Ostman:  
 And the light. Okay.
@@ -1083,7 +1089,13 @@ Oh yes.
 So now imagine dramatically accelerating that process, where it goes from completely clear to totally opaque in a millisecond or two.
 
 [01:22:42] Art Bell:  
-In a millisecond or two. Yeah. That's virtually like that.
+In a millisecond
+
+[01:22:43] Charles Ostman:  
+Yeah.
+
+[01:22:43] Art Bell:  
+Or two. That's, that's virtually like that.
 
 [01:22:46] Charles Ostman:  
 Exactly right, and it's done with electrical charge. And so again, this was dramatically increased because the efficiency or the effectiveness, I should say, was increased because of the precision with which the different layers of the material could be formed up on the surface of the plate or the carrier material, and that's really what makes a lot of this come to pass is the way that you can get a bunch of molecules to suddenly behave themselves.
@@ -1434,10 +1446,28 @@ Absolutely.
 Who, if they did have something that would target
 
 [01:44:20] Charles Ostman:  
-White people or something, you
+White people or something, you know, whatever.
 
 [01:44:21] Art Bell:  
-Know, white people, they wouldn't hesitate for a second. I know. Remember, I said extremists. Yeah, I understand that. And and and I hate to say this, but if the United States government wasn't working on a very similar,
+White people,
+
+[01:44:21] Charles Ostman:  
+Yeah, sure.
+
+[01:44:22] Art Bell:  
+They wouldn't hesitate for a second.
+
+[01:44:24] Charles Ostman:  
+I know.
+
+[01:44:25] Art Bell:  
+And remember, I, I said extremists.
+
+[01:44:27] Charles Ostman:  
+Yeah, I understand that.
+
+[01:44:28] Art Bell:  
+I- And and and I hate to say this, but if the United States government wasn't working on a very similar,
 
 [01:44:40] Charles Ostman:  
 I sense what you're getting at. Let me see if I can help this process. What I what I what I do know is this: that many people are extremely worried about this, and so we're trying to come up with remedies that is ways to predictively sense or detect things that we don't know exist yet. This is the problem with biowarfare in general. It's one thing to have a genetic library of the bad microbes you're hoping to detect and therefore somehow protect against or have some kind of remedy for.
@@ -1497,10 +1527,10 @@ I well, it's funny. I was actually at the Bio 2004 conference last year, which i
 Sure. I went to the security seminar within that conference and had a you know a few moments with some of the top security chiefs in the sort of bio defense world.
 
 [01:48:29] Art Bell:  
-And they were talking
+And they were talking about-
 
 [01:48:29] Charles Ostman:  
-About. They had this on their mind. It was not exactly a unknown topic.
+They, they had this on their mind. It was not exactly a unknown topic.
 
 [01:48:34] Art Bell:  
 All right. So, it's not just internet traffic. Those who know about these kinds of things in these fields are noting, boy, that's pretty serious, if true, that worries me. How about you? From the high desert in the middle of the night, I'm Art Bell.
@@ -1560,19 +1590,37 @@ It would make a really big blast with no radioactive signature.
 A really big blast.
 
 [01:54:58] Charles Ostman:  
-A really big blast. I mean, this would this would make a hydrogen bomb look small by comparison. And it wouldn't have a bunch of dirty materials left over as a result. Great. If you want to obliterate a portion of a continent, I guess that may be over-exaggerating, but I mean that would be sort of the context.
+A really big blast. I mean, this would this would make a hydrogen bomb look small by comparison.
+
+[01:55:03] Art Bell:  
+And it would have-
+
+[01:55:03] Charles Ostman:  
+And it wouldn't, and it wouldn't have a bunch of dirty materials left over as a result.
+
+[01:55:07] Art Bell:  
+Hmm. Great.
+
+[01:55:08] Charles Ostman:  
+If you want to obliterate a portion of a continent, I guess that may be over-exaggerating, but I mean that would be sort of the context.
 
 [01:55:14] Art Bell:  
-Without making it unusable for countless years.
+Without making it unusable for
+
+[01:55:16] Charles Ostman:  
+Correct.
+
+[01:55:16] Art Bell:  
+Countless years to come.
 
 [01:55:18] Charles Ostman:  
-Correct. That's right. Exactly. Yeah.
+That's right. Exactly. Yeah.
 
 [01:55:19] Art Bell:  
 We're having a big, big controversy right now. You may have seen some of the recent headlines with regard to Yucca Mountain.
 
 [01:55:28] Charles Ostman:  
-Oh, absolutely,
+Oh, absolutely. That's a horrible-
 
 [01:55:29] Art Bell:  
 And some of those emails are absolutely worrisome.
@@ -1599,13 +1647,19 @@ Unfortunate aspect. This is material we're going to have to keep safe for a mini
 I know, and in fact, if you want to see a good example of how bad things can go, just try visiting Chernobyl. Because I bring, I have friends that actually have been to the Ukraine and they've gone there for that very reason. Chernobyl is a kind of a very unfortunate but very viable sort of a testament, like a petri dish, to show what can happen when a lot of nuclear waste suddenly gets dumped into the
 
 [01:57:08] Art Bell:  
-Water table. What is the truth of how how how it's going at Chernobyl? I mean, I've seen specials, I've heard rumors, I've heard reports, but I've heard that the sarcophagus is disintegrating. I've heard there could be an explosion. I've heard all kinds of awful.
+What is-
+
+[01:57:08] Charles Ostman:  
+Water table.
+
+[01:57:09] Art Bell:  
+What is the truth of how how how it's going at Chernobyl? I mean, I've seen specials, I've heard rumors, I've heard reports, but I've heard that the sarcophagus is disintegrating. I've heard there could be an explosion. I've heard all kinds of awful stuff.
 
 [01:57:25] Charles Ostman:  
-I don't know about an explosion, but yeah, the concrete has a lifetime of X, and under radiation, it falls apart, as most materials do. By the
+Yeah, I don't know about an explosion, but yeah, the concrete has a lifetime of X, and under radiation, it falls apart, as most materials do, by the way.
 
 [01:57:33] Art Bell:  
-Way, yes.
+Yes.
 
 [01:57:34] Charles Ostman:  
 But that's not the real problem. The real problem has what's already happened, and it's very sad. The Ukrainian people are a wonderful people. They're very strong, very tough, and very smart, and yet they've had a horrendous Situation to deal with because this stuff has gone into the water table. It's gone to the farming situation. It's appearing in milk. It's appearing in their fruits and vegetables. You know, hundreds of miles away, they're still getting, you know, readings off the scale, and so the results are cancers and immune deficiencies like AIDS, as it were, caused by the radiation in some context.
@@ -1614,13 +1668,19 @@ But that's not the real problem. The real problem has what's already happened, a
 Well, it's been a lot of years now. Do we have any estimates, or has it all been hushed up of the reality of how many deaths it's caused, how many cancers?
 
 [01:58:15] Charles Ostman:  
-Yeah, yeah, it's a good question because it's very complicated. The politics was very complicated, and I'm not qualified to go into detail about Ukrainian politics. But there's a lot of concern about panic and about. I mean, the Ukrainian economy has had a really tough time, and so the last thing they want to do is broadcast how serious the circumstance really is because they're trying to attract investment.
+Yeah, yeah, it's a good question because it's very complicated. The politics was very complicated, and I'm not qualified to go into detail about Ukrainian politics. But there's a lot of concern about panic and about. I mean, the Ukrainian economy has had a really tough time, and so the last thing they want to do is broadcast how serious the circumstance really is because they're trying to attract investment and-
 
 [01:58:35] Art Bell:  
-And right.
+Right.
 
 [01:58:36] Charles Ostman:  
-You know, so, I mean, it's complicated. There, there is no clear answer for that. It's not good, I can say that much. And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I don't know where you could put this stuff that would be safe. You're right. We don't have a ten years in ten thousand year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
+You know, so, I mean, it's complicated. There, there is no clear answer for that. It's not good, I can say that much.
+
+[01:58:42] Art Bell:  
+It's-
+
+[01:58:42] Charles Ostman:  
+And so should we be looking at something like that here? Well, to take a place like Yucca Mountain, which is right near where you are, I know the area well, and say, okay, this is safe, there's no damage or potential or whatever, is ludicrous. I don't know where you could put this stuff that would be safe. You're right. We don't have a ten years in ten thousand year period of history where anything's been stable for that long. That's a question that I'm not sure I have an answer for.
 
 [01:59:06] Art Bell:  
 Or can give.
@@ -1632,7 +1692,13 @@ Or can give, yeah.
 All right, a few questions. We're going to start peppering you with questions. Wildcard line, you're on the air with Charles Ostman. Good morning.
 
 [01:59:17] Caller 14 (Clint):  
-Hello, Mister Bell. Hi. I just want to say that I've enjoyed your show for many years, and I really appreciate your show.
+Hello, Mister Bell.
+
+[01:59:17] Art Bell:  
+Hi.
+
+[01:59:18] Caller 14 (Clint):  
+I just want- I just want to say that I've enjoyed your show for many years, and I really appreciate your show.
 
 [01:59:22] Art Bell:  
 Thank you.
@@ -1656,7 +1722,13 @@ Michael Crichton, book *Prey*. My book. Yeah,
 I know the book all too well. Sadly.
 
 [01:59:38] Caller 14 (Clint):  
-I read the book and it's very intriguing. But I had a couple of questions. One was in regards to nanotechnology's use in medicine. He touched on it in use of pointing out or attacking certain illnesses. Can it also repair?
+I read the book and it's very intriguing. But I had a couple of questions. One was in regards to nanotechnology's use in medicine. He touched on it in use of pointing out or attacking certain illnesses.
+
+[01:59:58] Charles Ostman:  
+Well-
+
+[01:59:58] Caller 14 (Clint):  
+Can it also repair?
 
 [01:59:59] Charles Ostman:  
 Yes, that's exactly right. In fact,
@@ -1668,13 +1740,13 @@ Like an aneurysm?
 Well, let me explain a little bit further. If I may, I actually testified to the FDA last year on exactly this topic, and what I testified about was the following. In and hopefully I can answer the question directly, but here's what I'm leading up to. In current regulatory or compliance codes, as the FDA dictates, there's two very distinct but separate areas of medicine. One's to do with chemistry that has drugs, which you inoculate to hopefully change a condition. The other is in machines or devices, where nanotechnology comes in and sort of combining the two. We're now looking at very specifically sort of molecule sized things, like little machines almost, that really can go in and in fact correct for a situation before it even happens.
 
 [02:00:41] Art Bell:  
-I'm curious, Charles, if such a thing, a little machine, existed, would that little machine be classified as a pharmaceutical, or would it be classified? I, I mean, it's not a. Well, this is exactly why
+I'm curious, Charles, if such a thing, a little machine, existed, would that little machine be classified as a pharmaceutical, or would it be classified- I, I mean, it's not a chemical exactly, so-
 
-[02:00:59] Charles Ostman:  
-The FDA was having these discussions because they don't know. They're trying to figure that out as we speak.
+[02:00:57] Charles Ostman:  
+Well, this is exactly why the FDA was having these discussions because they don't know. They're trying to figure that out as we speak. That is exactly
 
 [02:01:04] Art Bell:  
-That is exactly
+Aha!
 
 [02:01:04] Charles Ostman:  
 The question that they have posed before them.
@@ -1686,16 +1758,28 @@ So they're not sure.
 Well, and they're trying to sort this out. So let me give you an example as kind of a pinprick, if you will. To
 
 [02:01:13] Art Bell:  
-Well, aneurysm. He mentioned aneurysm. Okay, aneurysm. Good question.
+Well, aneurysm. He mentioned aneurysm.
+
+[02:01:15] Charles Ostman:  
+Okay, an aneurysm.
+
+[02:01:15] Art Bell:  
+It's a good question.
 
 [02:01:17] Charles Ostman:  
 Well, I'm going to steer you towards one area of chemistry that might be sort of interesting. There's something called dendrimers, and these are large molecules which look like a large branching structure. That's why they're called dendrimers. But the reason they're interesting is because they can be packed up with lots of other materials inside them. They have an unbelievable capacity for holding other materials, and yet because of the chemistry involved, they're biologically friendly. So they look like a protein in a way, and in fact, you can coat the outside with very specific enzymes and prodrug materials so that you can go after something like an aneurysm or some other targeted region within the body and say, "Okay, go there and then do something interesting." So whether it's to open up a cell and stop it, like a cancer cell, or to change, say, blood flow in a certain region, or to modify the behavior of some physiological process, that's exactly what they're doing as we speak. In fact, there's a couple of companies who are now beginning to produce these dendrimer systems as a delivery mechanism for these kinds of problems,
 
 [02:02:18] Art Bell:  
-But still undetermined whether it's a machine and outside the purview of the FDA, or boy, what a mess that's going to be. It's not
+But still undetermined whether it's a machine and outside the purview of the FDA, or boy, what a, what a mess that's going to be for them.
 
 [02:02:30] Charles Ostman:  
-Exactly a mess, but it's a very strange new area of science. And I'll give you an example. One of the companies I happen to know quite well, they went to Australia because Australia said, "Well, we're not quite so finicky about how we're going to regulate this. We would like to see if this is even possible." So, as a kind of an end run around the somewhat slower process that we have here, they went to Australia so they could start human trials within about three or four years. Wow! Exactly, this is what's happening. In other words, the idea of medicine just being a chemical is quickly being replaced by sort of a combination of chemomechanical, I guess you might say, solutions.
+It's not exactly a mess, but it's a very strange new area of science. And I'll give you an example. One of the companies I happen to know quite well, they went to Australia because Australia said, "Well, we're not quite so finicky about how we're going to regulate this. We would like to see if this is even possible." So, as a kind of an end run around the somewhat slower process that we have here, they went to Australia so they could start human trials within about three or four years.
+
+[02:02:53] Art Bell:  
+Wow!
+
+[02:02:54] Charles Ostman:  
+But exactly, this is what's happening. In other words, the idea of medicine just being a chemical is quickly being replaced by sort of a combination of chemomechanical, I guess you might say, solutions.
 
 [02:03:07] Art Bell:  
 Chemomechanical-that's a good, good way to put it, I suppose. But so in countries where it's not quite so restricted, again, like China
@@ -1808,37 +1892,43 @@ This is Lori. How are you?
 Okay.
 
 [02:07:01] Caller 16 (Lori):  
-I guess you guys kind of covered my question a couple callers ago, but I just going back to the positive biological implications of this. It was explained to me that it's like people are working on microscopic robot-type things that can be introduced into the body, almost as an army to fight like cancer cells. Is that a good way of
+I guess you guys kind of covered my question a couple callers ago, but I just going back to the positive biological implications of this. It was explained to me that it's like people are working on microscopic robot-type things that can be introduced into the body, almost as an army to fight like cancer cells. Is that a good way of looking at it?
 
 [02:07:24] Charles Ostman:  
-Maybe not like little robots, but certainly like as I said earlier, chemomechanical devices-things mechanical.
+Maybe not like little robots, but certainly like as I said earlier, chemomechanical devices, things that-
 
-[02:07:31] Caller 16 (Lori):  
-So it's definitely it's not biological.
+[02:07:30] Caller 16 (Lori):  
+I mean, mechanical. So it's definitely it's not biological.
 
 [02:07:34] Charles Ostman:  
-Well, yes and no. It's a
+Well, yes and no. Well, it's a very fuzzy line.
 
-[02:07:35] Caller 16 (Lori):  
-Very fuzzy line between biology and machine that you guys are trying to
+[02:07:36] Caller 16 (Lori):  
+It's like, it's that difference between biology and machine that you guys are trying to debate right now.
 
 [02:07:39] Art Bell:  
-Define. Yeah, it's getting fuzzy, is right. It's getting
+Yeah, it's getting fuzzy, is right.
 
 [02:07:42] Charles Ostman:  
-Fuzzy because you know, define life. Well, this is not such an easy thing to do. People like Craig Venter, for instance, can invent life on the fly, just as a program, as a software routine. So I mean, we are at the. Let me try a different approach. This may be a little bit far out, but forgive me. If one looks at what you know, insurance companies, for instance, talk about acts of God, you know, whether natural cause of death, that kind of thing. Well, the acts of God are becoming ever further and further away from what we used to define as something belonging to out there, because now we can synthetically contrive these things at will,
+It's getting fuzzy because you know, define life. Well, this is not such an easy thing to do. People like Craig Venter, for instance, can invent life on the fly, just as a program, as a software routine. So I mean, we are at the. Let me try a different approach. This may be a little bit far out, but forgive me. If one looks at what you know, insurance companies, for instance, talk about acts of God, you know, whether natural cause of death, that kind of thing. Well, the acts of God are becoming ever further and further away from what we used to define as something belonging to out there, because now we can synthetically contrive these things at will,
 
 [02:08:16] Art Bell:  
-And
+Uh-huh.
 
 [02:08:17] Charles Ostman:  
-Contriving new life forms is becoming a roach kind of science. So you know, define life. So the theory is, if we can sort of come up with a quasi life form like thing, I'll just put it that way, that can interact with the body's immune system or in some way interact with other systems within the body to help correct for something. That's kind of where it's going. Now, how far that will go and in what context, I can only speak from the perspective of the folks I work with here in this country. Now, elsewhere in the world, all right,
+And contriving new life forms is becoming a rote kind of science. So you know, define life. So the theory is, if we can sort of come up with a quasi life form like thing, I'll just put it that way, that can interact with the body's immune system or in some way interact with other systems within the body to help correct for something. That's kind of where it's going. Now, how far that will go and in what context, I can only speak from the perspective of the folks I work with here in this country. Now, elsewhere in the world, that could go quite differently.
 
 [02:08:46] Art Bell:  
-She said. Look, she said, tiny robots in the body. That is what it boils down to, isn't it?
+All right. She said- Look, she said, tiny robots in the body. That is what it boils down to, isn't it?
 
 [02:08:52] Charles Ostman:  
-In a sense, yes. I mean, a virus is a tiny robot, so yes, it's not a machine with little gears and pistons and so forth, but it is a machine of sorts, and that's kind of where things are at as we speak.
+In a sense, yes. I mean, a virus is a tiny robot, so-
+
+[02:08:55] Art Bell:  
+Yes.
+
+[02:08:55] Charles Ostman:  
+It's not a machine with little gears and pistons and so forth, but it is a machine of sorts, and that's kind of where things are at as we speak.
 
 [02:09:01] Art Bell:  
 So that's a yes, ma'am.
@@ -1934,10 +2024,16 @@ Right.
 So there's a realm of computing called reconfigurable computing, and I won't bore with a lot of technical stuff. But the basic idea is think of it like this: in a way that memory stores data, a reconfigurable platform can temporarily store function. Now, why is that interesting? Here is the reason: because like in a Pentium, you have to hardwire all of the logic into the system. It's basically software turned into hardware. But if you go into reconfigurable architectures, now all of a sudden you're not confined by the way the system's wired up. And this kind of computing has been around for many years. People like Xilinx and Altera and so the manufacturing silicon chips to do this for quite some time. The problem, though, is that to make enough gates on a piece of silicon so that you can truly hit this plateau of parallelism that really breaks open this realm of computing, it's still been kind of expensive. So if you go to places like Hewlett Packard, for instance, where they've been working on this very very hard for a handful years, they're probably going to be the first company to come out with the kind of nano approach, if you will,
 
 [02:16:58] Art Bell:  
-To
+Mm.
 
 [02:16:58] Charles Ostman:  
-A reconfigurable architecture that happens to use, by the way, organic molecules as the switches on a sea of gates, where you by a factor of many orders of magnitude have many more gates sort of compress under the same surface. And the reason this is a big deal is because unlike a Pentium or something like it, where even a tiny percentage of gate failure means that the whole device is useless.
+To a reconfigurable architecture that happens to use, by the way, organic molecules as the switches
+
+[02:17:04] Art Bell:  
+Hmm.
+
+[02:17:04] Charles Ostman:  
+On a sea of gates, where you by a factor of many orders of magnitude have many more gates sort of compress under the same surface. And the reason this is a big deal is because unlike a Pentium or something like it, where even a tiny percentage of gate failure means that the whole device is useless.
 
 [02:17:20] Art Bell:  
 Again, this is getting very fuzzy, though. In other words, we're beginning to talk about sort of something almost not a machine, something more, or or at least maybe halfway organic and halfway machine.

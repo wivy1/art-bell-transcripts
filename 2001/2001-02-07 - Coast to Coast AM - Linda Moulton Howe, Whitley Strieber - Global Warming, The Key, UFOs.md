@@ -125,10 +125,10 @@ Oh yeah, as soon as we get full results, we'll have them up on my website, which
 `unknowncountry.com`. You see, you changed it altogether.
 
 [00:18:40] Whitley Strieber:  
-Yeah, well, if you use Whitley's World or `strieber.com`, you still get oh, you
+Yeah, well, if you use Whitley's World or `strieber.com`, you still get-
 
 [00:18:44] Art Bell:  
-Get redirected.
+Oh, you get redirected. All right.
 
 [00:18:45] Whitley Strieber:  
 You get redirects, but it's basically it's called `unknowncountry.com`, and it is very much of a news-oriented website, and it's really, I think it's great. I'm very happy with it. The webmaster, Louis Steiner, correct that has done a great job.
@@ -701,10 +701,10 @@ Right, of course. So you sound as though, at times, you're not sure. Really, you
 Well, sure. You know, when you have ultra-high-level strangeness experiences, which I've had a lot of experiences before this guy ever showed up in my life, they don't seem real after a while. They just absolutely don't because there are no references in ordinary life for them. Now he was physical enough to where there is, and the notes exist, there is no doubt in my mind that he was actually there in that room. But what bothered me were things like, "What if he didn't really say much? What if it was just a short meeting, and I'm making all of this up?" In other words, I'm wasting everybody's time. I mean, that's the kind of question I ask myself.
 
 [01:20:33] Art Bell:  
-Well, then you've got a hell of a mind, because some of this stuff just doesn't seem-it just doesn't seem possible that you would.
+Well, then you've got a hell of a mind, because some of this stuff just doesn't seem-it just doesn't seem possible that you would-
 
 [01:20:39] Whitley Strieber:  
-That's what I
+That's what Anne said.
 
 [01:20:40] Art Bell:  
 Want this from the ether, you know.

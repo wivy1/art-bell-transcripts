@@ -421,19 +421,19 @@ Yeah, so it actually did make its money. I just interviewed Kevin Costner recent
 Well, it was a actually it was a wonderful movie. I still have it. I'm a collector of movies.
 
 [00:23:17] Richard C. Hoagland:  
-But you know, sometimes these things don't come into their own until maybe a half a generation later, when there's some perspective. And it may be. I mean, I'm going to predict that regardless of the immediate reaction to the film, this film, Face Face of Mars, yeah, Mission to Mars, dealing with the face, is going to become a classic simply because nothing else has touched this on this scale up until now.
+But you know, sometimes these things don't come into their own until maybe a half a generation later, when there's some perspective. And it may be. I mean, I'm going to predict that regardless of the immediate reaction to the film, this film, Face Face of Mars, yeah, Mission to Mars, dealing with the face, is going to become a classic simply because nothing else has touched this on this scale up until now. It's the first of its kind.
 
 [00:23:40] Art Bell:  
-Well, then maybe 20 years from now, Richard, when we call NASA and get the little gal on the phone, she'll say NASA is proud to have been involved in that movie. What do you think
+Well, then maybe 20 years from now, Richard, when we call NASA and get the little gal on the phone, she'll say, "NASA's proud to have been consulted on that movie."
 
 [00:23:50] Richard C. Hoagland:  
-After after John McCain is elected into the White House?
+What do you mean, after, after John McCain is elected and cleans house? That's a whole other evening, okay? You've not heard the last of John McCain, but that's a whole other evening.
 
-[00:23:54] Art Bell:  
-That's a
+[00:23:59] Art Bell:  
+David, as-
 
-[00:23:54] Richard C. Hoagland:  
-Whole other evening. Okay, you've not heard the last of John McCain, but that's a whole other evening.
+[00:24:00] Richard C. Hoagland:  
+Look, let me-
 
 [00:24:00] Art Bell:  
 No, let me ask David, Richard, as you have gone through this, David, what is your, you know, like your final conclusion? I mean, the two trailers, the two possible endings, the nobody's talking, the no interviews from the director, NASA won't talk. I mean, what does all this probably mean?

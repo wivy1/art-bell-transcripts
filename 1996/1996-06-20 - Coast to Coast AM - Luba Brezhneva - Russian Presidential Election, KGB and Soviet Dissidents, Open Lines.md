@@ -280,16 +280,28 @@ I'm sure that would come, but also what I think would happen is there will be a 
 Yeah, that's absolutely it's possible. When three weeks ago and two weeks, I tried to explain to Americans the situation. Believe me, they were surprised. I told them that I'm really I'm not concerned about the election on June 16 because it's just the beginning. I'm concerned how will be the end of this election, and we can expect anything, even the civil war right now. And you know, my friends, some friends, American friends, just ask me, please don't scare Americans with this with this expression, civil war sounds so terrible. But I told him, no, I would like to give them the truth about the situation, and America, believe me, that we can expect even unexpected.
 
 [00:34:15] Art Bell:  
-Yes. Well, Luba, you watch our press very carefully. I know you even listen to this show because you made a funny comment before we went on the air about the chupacabra. So I know you listen, and we, our press right now, Luba, is barely, just barely reporting on what really is going on in Russia. Really, they're not reporting. We're getting just the sort of the top of the news, and these guys got fired, or those guys got fired, but nobody is explaining to the American people what it means.
+Yes. Well, Luba, you watch our press very carefully. I know you even listen to this show because you made a funny comment before we went on the air about the chupacabra. So I know you listen, and we, our press right now, Luba, is barely, just barely reporting on what really is going on in Russia. Really, they're not reporting.
+
+[00:34:39] Luba Brezhneva:  
+No.
+
+[00:34:40] Art Bell:  
+We're getting just the sort of the top of the news, and these guys got fired, or those guys got fired, but nobody is explaining
+
+[00:34:47] Luba Brezhneva:  
+Mm-hmm.
+
+[00:34:47] Art Bell:  
+To the American people what it means.
 
 [00:34:50] Luba Brezhneva:  
-So the
+Mm-hmm.
 
 [00:34:51] Art Bell:  
-American people really don't understand, and they think everything's okay.
+So the American people really don't understand, and they think everything's okay.
 
 [00:34:55] Luba Brezhneva:  
-No, no, it seems to me that if Americans think that everything is okay, it just it seems to me that they just they try, they want to be blind. That's all. Really blind people cannot see that everything is is going. What is going in Russia is wrong, just wrong. And I would like to explain to Americans why the democracies failed in Russia, because most most of Americans don't understand.
+Mm-hmm. No, no, Art, it seems to me that if Americans think that everything is okay, it just it seems to me that they just they try, they want to be blind. That's all. Really blind people cannot see that everything is is going. What is going in Russia is wrong, just wrong. And I would like to explain to Americans why the democracies failed in Russia, because most most of Americans don't understand.
 
 [00:35:28] Art Bell:  
 Well, I would like to understand that. Why is it failing?
@@ -393,10 +405,10 @@ Luba. I would like to ask you first of all a local question and one about your c
 It's almost the same. Socialism and communism both are utopia.
 
 [00:48:23] Caller 1 (Art):  
-Yeah, that's
+Yeah, that's the way I understand it.
 
 [00:48:24] Luba Brezhneva:  
-The way I understand it. It's impossible to build the perfect system. It's just impossible.
+It's impossible to build the perfect system. It's just impossible.
 
 [00:48:29] Caller 1 (Art):  
 Yeah, that's why I understand it. But I think most Americans think of communism. Oh no, we don't want to be communists. But you know, a little bit of socialism isn't too bad. And as I understand it, they're the same. And I'm glad to hear you say that.
@@ -791,16 +803,16 @@ Like in America.
 Just like in America.
 
 [01:09:53] Luba Brezhneva:  
-Come there, pay money, and take in whatever they want.
-
-[01:09:56] Art Bell:  
-That's all. It's
-
-[01:09:57] Luba Brezhneva:  
-Very simple. You know, if you have money, you are you feel comfortable.
+They just come there, pay money, and take in whatever they want. That's all. It's very simple. You know, if you have money, you are you feel comfortable.
 
 [01:10:02] Art Bell:  
-So there is much. Everywhere. There is much more available to buy now.
+So there is much-
+
+[01:10:03] Luba Brezhneva:  
+Everywhere.
+
+[01:10:03] Art Bell:  
+There is much more available to buy now.
 
 [01:10:06] Luba Brezhneva:  
 Oh, absolutely. Now, now in shopping centers they have everything, but it costs very expensive, more expensive than in America.
@@ -815,13 +827,19 @@ Yes, but the problem is, you know, I would like to add something about the peopl
 All right, I understand. Wildcard line, you're on the air with Luba Brezhnev. Hello.
 
 [01:11:48] Caller 8:  
-Hi, Art. Hi, Luba. After hearing about the nuclear stuff, it sounds really superficial. But I'll ask this: Is there any form of monarchist movement yet left and? I heard that the czar and his family were going to be reburied, and then one more question: Have you ever heard anything in your government about extraterrestrials or UFOs?
+Hi, Art. Hi, Luba.
+
+[01:11:50] Luba Brezhneva:  
+Hi.
+
+[01:11:50] Caller 8:  
+After hearing about the nuclear stuff, it sounds really superficial. But I'll ask this: Is there any form of monarchist movement yet left? And I heard that the czar and his family were going to be reburied, and then one more question: Have you ever heard anything in your government about extraterrestrials or UFOs?
 
 [01:12:13] Luba Brezhneva:  
-Oh, they talk about this a lot. I think that's
+Oh, they talk about this a lot. Yeah.
 
 [01:12:16] Art Bell:  
-A very popular subject in Russia.
+I think that's a very popular subject in, in Russia, too.
 
 [01:12:18] Luba Brezhneva:  
 Oh, yeah, that's for sure, and I know that we have in academia of of science we had a special department who take he took care of this problem, but it seems to me that it was a big secret very long time.
@@ -955,19 +973,25 @@ Yeah, sad, upset. I don't know, unhappy, miserable, poor, and I don't know. I do
 Do you want to go back to visit?
 
 [01:19:26] Luba Brezhneva:  
-I would like to, but my parents and my relatives ask to stay where they where I am, because they would like to see me if I'll get the citizenship, American citizenship, and probably I will very soon on July or in August. So I can come there as a citizen of America. Probably I'll be in touch in some way. But still, if if even if I'll have this passport, it seems to me that I cannot be safe there. I talk a lot about agents of KGB, about the Yeltsin government, and I'm not sure that are I'm welcome there and they will love me. No, I'm not sure.
+I would like to, but my parents and my relatives ask to stay where they where I am, because they would like to see me if I'll get the citizenship, American citizenship, and probably I will very soon on July or in August. So I can come there as a citizen of America. Probably I'll be in touch in some way. But still, if if even if I'll have this passport, it seems to me that I cannot be safe there. I talk a lot about
+
+[01:20:01] Art Bell:  
+Mm.
+
+[01:20:01] Luba Brezhneva:  
+Agents of KGB, about the Yeltsin government, and I'm not sure that are I'm welcome there and they will love me. No, I'm not sure.
 
 [01:20:10] Art Bell:  
-They might not love you, huh? They
+They might not love you, huh?
 
 [01:20:12] Luba Brezhneva:  
-Don't. Americans love me.
+They don't. Americans love me.
 
 [01:20:15] Art Bell:  
-Americans do seem to love you. That is true. Yeah, I
+Americans do seem to love you. That is true.
 
 [01:20:18] Luba Brezhneva:  
-Have a lot of friends here. They really love me. They give me a lot of support, moral support. I and I feel very comfortable with Americans. Very comfortable.
+Yeah, I have a lot of friends here. They really love me. They give me a lot of support, moral support. I and I feel very comfortable with Americans. Very comfortable.
 
 [01:20:28] Art Bell:  
 And not so comfortable with the Yeltsin government.

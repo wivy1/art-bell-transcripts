@@ -89,16 +89,22 @@ So something that you know, like as a kid, you'd ask your dad about?
 Yeah, yeah, of course, it had some tiny fossils in it, so that was fascinating for us as kids, you know. And I forgot all about it. And a few years ago, I had just read Graham Chapman's Fingerprints of the Gods.
 
 [00:15:02] Art Bell:  
-Graham Hancock,
+Graham Hancock.
 
 [00:15:04] Steve Smith:  
-Excuse me. Graham
+Excuse me?
 
 [00:15:05] Art Bell:  
-Hancock.
+Graham Hancock?
 
 [00:15:06] Steve Smith:  
-Yeah, Graham Hancock's right. Fingerprints of the Gods, and Randy happened to mention this tooth, and I said, "What are you talking about?" And he, "Hey, Steve, remember the tooth?" Yeah, he remembered it, you know. And well, my dad had given him the shoebox, and it was in it, and he started telling me all this, and as he did it, I started to remember playing with it as a kid, and then it just kind of hit me like a ton of bricks, you know, the implications of this.
+Yeah, Graham Hancock's
+
+[00:15:07] Art Bell:  
+Right.
+
+[00:15:08] Steve Smith:  
+Fingerprints of the Gods, and Randy happened to mention this tooth, and I said, "What are you talking about?" And he, "Hey, Steve, remember the tooth?" Yeah, he remembered it, you know. And well, my dad had given him the shoebox, and it was in it, and he started telling me all this, and as he did it, I started to remember playing with it as a kid, and then it just kind of hit me like a ton of bricks, you know, the implications of this.
 
 [00:15:35] Art Bell:  
 What you really had?
@@ -116,22 +122,34 @@ Right. And I didn't tell him what it was. I just said.
 What's this?
 
 [00:16:24] Steve Smith:  
-What is this? And he looked at me and said, "It's a child's tooth." I said, "I don't know why it's black, but it's just a child's tooth." And then I told him where it came from, and he was kind of nonplussed. I don't think it really registers.
+What is this?
+
+[00:16:25] Art Bell:  
+Uh-huh.
+
+[00:16:25] Steve Smith:  
+And he looked at me and said, "It's a child's tooth." I said, "I don't know why it's black, but it's just a child's tooth." And then I told him where it came from, and he was kind of nonplussed. I don't think it really sinks in.
 
 [00:16:40] Art Bell:  
-On some people, it does not register what it means that a tooth would come from 4,300 feet below the earth.
+Registers. On some people, it does not register what it means that a
 
-[00:16:46] Steve Smith:  
+[00:16:43] Steve Smith:  
 Yeah.
 
-[00:16:46] Art Bell:  
-Just doesn't register.
+[00:16:43] Art Bell:  
+Tooth would come from 4,300 feet below
+
+[00:16:45] Steve Smith:  
+Yeah.
+
+[00:16:45] Art Bell:  
+The earth. Yeah. Just doesn't register.
 
 [00:16:47] Steve Smith:  
-And Randy had showed it to two dentist friends of his, and they both said it was a
+And Randy had showed it to two dentist friends of his, and they both said it was a-
 
 [00:16:53] Art Bell:  
-Child's tooth.
+Child's tooth?
 
 [00:16:54] Steve Smith:  
 Yeah, I said, and I asked my dentist. I said, are you sure? Could this be simian? Could it be anything else but a human tooth? He said, no, it's a child's tooth.

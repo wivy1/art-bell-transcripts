@@ -401,7 +401,7 @@ I am a photographer, and I took the that trip over the pole with British Airways
 Ah,
 
 [00:30:53] Caller 8 (Richard):  
-And it would be kind of interesting to
+And it would be kind of interesting to, to-
 
 [00:30:57] Art Bell:  
 Take the trip again.
@@ -1802,7 +1802,13 @@ Or one of my frequent guests, Dr. Michio Kaku, he is fond of saying that the the
 I think that's very possibly true. It would be interesting when you have him on next time to ask him what he thinks about the possibility that superstring theory, which is his field of expertise, seems to allow millions and zillions of different kinds of universes, with no one of them mathematically favored, and in only a tiny fraction of which would be life-friendly. And how can that mystery be solved?
 
 [02:21:33] Art Bell:  
-And I would ask of Dr. Kaku and yourself because you're really sort of in the same. I don't know. You're over there standing there with Dr. Kaku in a lot of the ways you believe, though he may not share exactly the same beliefs, you're kind of in the
+And I would ask of Dr. Kaku and yourself because you're really sort of in the same. I don't know. You're over there standing there with Dr. Kaku in a lot of the ways you believe,
+
+[02:21:48] James Gardner:  
+Right.
+
+[02:21:48] Art Bell:  
+Though he may not share exactly the same beliefs, you're kind of in the
 
 [02:21:52] James Gardner:  
 Same ballpark.

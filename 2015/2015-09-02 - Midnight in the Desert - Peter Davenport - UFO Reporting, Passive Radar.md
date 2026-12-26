@@ -491,16 +491,22 @@ No, no, of course not. It's mind control, Peter.
 Absolutely.
 
 [01:07:47] Art Bell:  
-And it's been applied very carefully over a very long period of time because when you and I were young, Peter, we people would have taken up arms based on what's going on right now. Today, we accept it. We look at pictures of guys dressed in black cutting off heads, and we go, "Oh yeah, okay." I mean that's kind of what it comes down to.
+And it's been applied very carefully over a very long period of time because when you and I were young, Peter, we people would have taken up arms based on what's going on right now. Today, we accept it. We look at pictures of guys dressed in black cutting off heads, and we go, "Oh yeah, okay."
+
+[01:08:13] Peter Davenport:  
+Yeah.
+
+[01:08:13] Art Bell:  
+I mean that's kind of what it comes down to.
 
 [01:08:15] Peter Davenport:  
 And some of them actually are apologetic for those bad guys.
 
 [01:08:19] Art Bell:  
-I don't
+Mm-hmm.
 
 [01:08:19] Peter Davenport:  
-Understand it. The American people, in my opinion, are going to have to wake up. They're going to have to get smart. They're going to have to read the Constitution and discuss it so they understand what it says, what it does, what our government is supposed to do. There are only 14 things our constitutional specialists argue. Only 14 things that the federal government is permitted to do. The rest of it is left up to the states or the people. That's what the Constitution says. But it appears to me that our government has completely ignored. Those strictures on what the U.S. government is allowed to do. I
+I don't understand it. The American people, in my opinion, are going to have to wake up. They're going to have to get smart. They're going to have to read the Constitution and discuss it so they understand what it says, what it does, what our government is supposed to do. There are only 14 things our constitutional specialists argue. Only 14 things that the federal government is permitted to do. The rest of it is left up to the states or the people. That's what the Constitution says. But it appears to me that our government has completely ignored those strictures on what the U.S. government is allowed to do. I-
 
 [01:09:04] Art Bell:  
 And we've allowed them to do it.

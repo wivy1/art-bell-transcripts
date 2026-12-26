@@ -425,10 +425,10 @@ Right.
 Now, I'm telling you, Peter. Damn it, appeal.
 
 [00:30:55] Peter Gersten:  
-Well, the appeal takes money and it takes time, and there's different priorities now. And in order for me to file an appeal and follow through with it, and that's definite argument in California, then it takes support. And unless my membership and your listeners are behind that, there's really no reason to appeal. Because the only reason I do these things is for my constituency, for my membership, for my subscribers. And if they're not interested in me filing an appeal and supporting that, then there are other things that I can find to do, such as NASA, and that's going to be one of the
+Well, the appeal takes money and it takes time, and there's different priorities now. And in order for me to file an appeal and follow through with it, and that's definite argument in California, then it takes support. And unless my membership and your listeners are behind that, there's really no reason to appeal. Because the only reason I do these things is for my constituency, for my membership, for my subscribers. And if they're not interested in me filing an appeal and supporting that, then there are other things that I can find to do, such as NASA, and that's going to be one of the-
 
 [00:31:34] Art Bell:  
-NASA.
+NASA?
 
 [00:31:35] Peter Gersten:  
 Yeah, that's going to be one of the primary focuses of my attention in the next few months.
@@ -440,7 +440,13 @@ Is it now? What exactly are you interested in?
 Well, several areas of interest. My primary focus initially will be the re-imaging of Cydonia, since we have that opportunity with Voyager
 
 [00:31:58] Art Bell:  
-Coming up again and again,
+Coming up.
+
+[00:31:59] Peter Gersten:  
+Yes.
+
+[00:31:59] Art Bell:  
+Again and again.
 
 [00:32:00] Peter Gersten:  
 Again and again. So I don't think we should pass up that opportunity. So I think we're going to put together with Richard's help and a few others a petition drive and get thousands and thousands of signatures. We're going to do an email and fax demand type of letter to NASA, and if they do not respond accordingly, and favorably, I think we're going to go into court with a writ of mandamus. We'll find a way to do that.

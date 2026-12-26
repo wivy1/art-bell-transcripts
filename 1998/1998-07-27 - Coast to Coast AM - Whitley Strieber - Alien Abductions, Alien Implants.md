@@ -512,10 +512,10 @@ Yeah, the sun has been very active this month. You know, Ed Dames said it would 
 And as far as you know, like the winds coming down on deck and things like that
 
 [00:29:06] Art Bell:  
-happening all over.
+Happening all over.
 
-[00:29:08] Caller 6:  
-I think that's our boys playing with those physics that your guest referred to last night. I don't believe that that's anything natural.
+[00:29:07] Caller 6:  
+I think- I think that's our boys playing with those physics that your guest referred to last night. I don't believe that that's anything natural.
 
 [00:29:16] Art Bell:  
 Well, I'm with you. I don't either. We are undergoing a profound weather change, and the term is global warming. A lot of people call it global warming. I have chosen not to call it. I'm going to stop calling it global warming. Global warming comes with too much political baggage. I am going to call it climatic discontinuity. That's a new phrase. It's one that Al Gore doesn't use, so it'll probably work because most people know the weather is indeed changing. On the first-time caller line, you're on the air. Good morning.
@@ -1060,16 +1060,16 @@ Yes. And that will be really a first. I think it's going to blow a few minds whe
 Yes,
 
 [00:52:40] Whitley Strieber:  
-Is doing models and so forth, and I think we're going to have a very high level of
+Is doing models and so forth, and I think we're going to have a very high level of, of-
 
 [00:52:47] Art Bell:  
 Proof?
 
 [00:52:47] Whitley Strieber:  
-Of skill in doing the re-creations and so forth.
+Of skill in doing the re-creations and so forth. So it's-
 
 [00:52:51] Art Bell:  
-So how about a proof? In other words, is it going to be conclusive enough that it will approach confirmation?
+How about, how about a proof? In other words, is it going to be conclusive enough that it will approach confirmation?
 
 [00:52:58] Whitley Strieber:  
 Well, that's the idea of the show. I think everything in the show points in that direction. Yeah.

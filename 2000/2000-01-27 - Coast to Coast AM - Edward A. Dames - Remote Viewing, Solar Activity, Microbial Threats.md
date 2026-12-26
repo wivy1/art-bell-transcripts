@@ -447,19 +447,19 @@ You were a guy.
 Yeah, I was a guy.
 
 [00:35:05] Art Bell:  
-What do you think about this couple that I was talking about earlier?
+What do you think about this couple that I was talking about earlier, that-
 
 [00:35:09] Caller 6:  
-That I think they're weird.
+I think they're weird.
 
 [00:35:11] Art Bell:  
-Now he wants to become her, and she wants to become him. But No, if that isn't the
+Now he wants to become her, and she wants to become him. But they're going to stay together.
 
-[00:35:16] Caller 6:  
-Ultimate war, I don't. And
+[00:35:14] Caller 6:  
+No, if that isn't the ultimate war, I don't-
 
 [00:35:18] Art Bell:  
-Then I think that segued well into the snow in Israel.
+And then I think that segued well into the snow in Israel.
 
 [00:35:21] Caller 6:  
 That's kind of sick, you know. Yeah, I got that right away.
@@ -470,13 +470,29 @@ I think they're kind of sick. I, it's just, I hope they already had their kids. 
 [00:35:33] Art Bell:  
 Oh my God!
 
-It's like if they have children now. I hadn't thought about that.
+[00:35:34] Caller 6:  
+It's like-
+
+[00:35:34] Art Bell:  
+I mean, if they have children now. I hadn't thought about that.
 
 [00:35:36] Caller 6:  
-Can you imagine the woman saying, "Now I'm going to have all the power, and you're going to find out just what it's like"? You know, who gets to stay at home now?
+Can you imagine the woman saying, "Now I'm going to have all the power, and you're going to find out just what it's like"?
+
+[00:35:42] Art Bell:  
+Mm.
+
+[00:35:42] Caller 6:  
+You know, who gets to stay at home now?
 
 [00:35:44] Art Bell:  
-I think you're right, though, about explaining it to the kids. How would you do that, Johnny? I'm your dad, but I used to be your mom. Yeah, and and your mom used to be your dad.
+I think you're right, though, about explaining it to the kids. How would you do that? "Johnny, I'm your dad, but I used to be your mom."
+
+[00:35:50] Caller 6:  
+Yeah.
+
+[00:35:50] Art Bell:  
+"And and your mom used to be your dad."
 
 [00:35:53] Caller 6:  
 I really don't think they have kids. At least I hope they don't, because that's just too screwy. I think it's just some people need a lot of attention.
@@ -500,13 +516,13 @@ And now now it's going to be March until they make a decision. My God, I don't k
 Yeah, and and you know the bad thing is is you really don't hear too much from the relatives that he's staying with, and you don't know what they're telling this poor little boy. I mean, children are so impressionable.
 
 [00:36:29] Art Bell:  
-Yeah, I heard the grandmother saying he's so changed. Well, hell yes, he's changed. It's a
+Yeah, I heard the grandmother saying he's so changed. Well, hell yes, he's changed.
 
 [00:36:34] Caller 6:  
-Miracle.
+It's America.
 
 [00:36:34] Art Bell:  
-He's being pampered. He's in Walmart. He's got all things he wants.
+He's being pampered. He's in Walmart. He's got all things he wants. He's a kid.
 
 [00:36:39] Caller 6:  
 You know, the first thing that's going to change him is the fact that he was there when his mother and his stepfather died.
@@ -518,19 +534,31 @@ Yeah.
 Okay, if that isn't a change, nothing is. Now he's got to balance that with all the freedoms that he sees in America.
 
 [00:36:51] Art Bell:  
-I don't think he's thinking about freedoms. I think he's thinking about Erector sets.
+I don't think he's thinking about freedoms.
+
+[00:36:53] Caller 6:  
+Well, maybe not the freedoms-
+
+[00:36:53] Art Bell:  
+I think he's thinking about Erector sets and-
 
 [00:36:56] Caller 6:  
 Yeah, maybe not the freedoms, but
 
 [00:36:58] Art Bell:  
-Pokémon.
+Pokémon and-
 
 [00:36:59] Caller 6:  
-Maybe the standard of living.
+Maybe the standard of living, you know?
 
 [00:37:01] Art Bell:  
-The guy got Pokémon in Havana. No way.
+The guy got Pokémon in Havana?
+
+[00:37:03] Caller 6:  
+Yeah.
+
+[00:37:03] Art Bell:  
+No way.
 
 [00:37:04] Caller 6:  
 No, they don't.
@@ -1055,20 +1083,18 @@ Was that, and that is what took the aircraft down? Not a missile. Not wind shear
 Very easy. In other words, this is the kind of task that remote viewing, technical remote viewing, shines at.
 
 [01:31:46] Edward A. Dames:  
-Yes, and another one is that I'm working right now. I'm halfway done with it. The technical lead of NASA's Near Earth Asteroid Rendezvous mission. This is a spacecraft that is supposed to rendezvous next month with the Eros asteroid for the first time. A spacecraft will rendezvous an asteroid.
+Yes, and another one is that I'm working right now. I'm halfway done with it. The technical lead of NASA's Near Earth Asteroid Rendezvous mission. This is a spacecraft that is supposed to rendezvous next month with the Eros asteroid for the first time. A spacecraft will rendezvous with an asteroid.
 
-There was a technical problem with this the last time they attempted to maneuver the spacecraft, and and NASA has called PSI TECH to the rescue, and asked.
+There was a technical problem with this the last time they attempted to maneuver the spacecraft, and and NASA has called PSI TECH to the rescue, and asked, you know-
 
 [01:32:14] Art Bell:  
-So NASA NASA is employing PSI TECH.
+So NASA NASA is employing PSI TECH?
 
 [01:32:17] Edward A. Dames:  
-They have asked us. I do the in PSI TECH. I do the showpiece problems, gratis. I do not charge government agencies. I
+They have asked us. I do the- In PSI TECH, I do the showpiece problems, gratis. I do not charge government agencies money.
 
 [01:32:26] Art Bell:  
-See.
-
-All right.
+I see. All right.
 
 [01:32:27] Edward A. Dames:  
 We use the successes to sell technical remote viewing tapes. That's how the company makes its living.
@@ -1083,15 +1109,27 @@ So we work these problems like this, and it gives us a lot of credibility when a
 Of course.
 
 [01:32:40] Edward A. Dames:  
-We work for the United Nations, National Security Council, other agencies. And
+We worked for the United Nations, National Security Council, other agencies.
 
 [01:32:44] Art Bell:  
-What what is the mission at
+And what what is the mission at question here again?
 
-[01:32:45] Edward A. Dames:  
-Question here again? Mission is called the Near Earth Asteroid Rendezvous mission, and it is a spacecraft that was launched to rendezvous with a very large asteroid for the first time, and the last time they fired the rockets to maneuver this, the last time it was a burn, the spacecraft inexplicably tumbled out of control and burned up 28 kilograms of fuel, which is a lot more than than the the it a lot of fuel, and they can't afford to do this again. So they've been at their wits' end that mission to try to determine what happened and why that spacecraft tumbled.
+[01:32:46] Edward A. Dames:  
+Mission is called the Near Earth Asteroid Rendezvous mission, and it is a spacecraft that was launched to rendezvous with a very large asteroid for the first time, and the last time they fired the rockets to maneuver this, the last time there was a burn,
 
-So I remote viewed that myself. It takes a professional to work on a problem like this and determine that the spacecraft lost contact with one of its guide stars. It could not regain contact with a guide star, and so kept tumbling. All right. Now I need.
+[01:33:05] Art Bell:  
+Right.
+
+[01:33:05] Edward A. Dames:  
+The spacecraft inexplicably tumbled out of control
+
+[01:33:09] Art Bell:  
+Oh.
+
+[01:33:09] Edward A. Dames:  
+And burned up 28 kilograms of fuel, which is a lot more than than the the it a lot of fuel, and they can't afford to do this again. So they've been at their wits' end that mission to try to determine what happened and why that spacecraft tumbled.
+
+So I remote viewed that myself. It takes a professional to work on a problem like this and determine that the spacecraft lost contact with one of its guide stars. It could not regain contact with a guide star, and so kept tumbling. All right? Now I need-
 
 [01:33:44] Art Bell:  
 Or it kept firing. In other words, without the guide star for navigation, it kept firing.
@@ -1670,10 +1708,10 @@ Well, he has written the following: Greetings, Art. As one who is personally con
 Well, I'm not sure exactly what he said, but
 
 [02:21:35] Art Bell:  
-Well, he'll
+Well, he-
 
 [02:21:36] Edward A. Dames:  
-Talk to him about that.
+Maybe I'll talk to him about that.
 
 [02:21:37] Art Bell:  
 Yeah, he's working in, as it said there in the beginning, he has been working for years and years in nanotechnology, specifically nanobiotechnological areas.
@@ -1682,10 +1720,10 @@ Yeah, he's working in, as it said there in the beginning, he has been working fo
 Well, we in we in the intelligence arena had great nanotechnology held great promise for us. I'll leave that right there.
 
 [02:21:58] Art Bell:  
-Okay. All right. All right. Here we go. First-time caller line. You're on the air with Major Ed Dames.
+Okay. All right. All right. Here we go. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:22:05] Caller 11:  
-Hi. Hi. Yeah, I have a question. I was wondering if you have remote viewed God.
+Hi. Yeah, I have a question. I was wondering if you have remote viewed God.
 
 [02:22:11] Art Bell:  
 Oh.
@@ -1697,13 +1735,13 @@ And my second question is.
 Does he like us?
 
 [02:22:17] Caller 11:  
-Yeah, I liked it all that.
+Yeah, I'd like to know that.
 
 [02:22:20] Art Bell:  
 No. What was your second question,
 
 [02:22:22] Caller 11:  
-Bill? My second question was this week we had the guy on that had been to and oh noon, Doctor Noone.
+Bill? My second question was this week we had the guy on that had been to Egypt and, oh, Noone. Doctor Noone?
 
 [02:22:36] Art Bell:  
 Yes, yes.
@@ -1895,13 +1933,19 @@ It's the first time I ever called, and I'm really interested in remote viewing. 
 Like what?
 
 [02:32:06] Caller 15 (Zach):  
-A sphere. A
+A sphere.
 
 [02:32:08] Art Bell:  
-Sphere.
+A sphere.
 
 [02:32:09] Caller 15 (Zach):  
-Yeah, I went within it. Yes. And I entered into like three different pyramids within itself, and it kind of spoke to me. And
+Yeah, I went within it.
+
+[02:32:10] Art Bell:  
+Yes.
+
+[02:32:10] Caller 15 (Zach):  
+And I entered into like three different pyramids within itself, and it kind of spoke to me. And
 
 [02:32:20] Art Bell:  
 Okay, well, people have many, many, many different types of out-of-body experiences, but that's a good question by itself. Ed, these out of body experiences is is this something that you've looked into? Does it have a relationship to the realm in which one remote views?
