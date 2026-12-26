@@ -197,13 +197,13 @@ I'm sure you were.
 Yeah, I had been on the ship. I knew a lot of the people, and I had been on there for a couple of years, and having had discussions with radar operators and people that were on the bridge, and-
 
 [00:31:43] Art Bell:  
-Jim, how many men would be on the John F. Kennedy, or I'd probably in these days, in those days, was it just men, or would there, you have women?
+Jim, how many men would be on the John F. Kennedy, or I'd probably in these days, in those days, was it just men, or would there- d'you have women?
 
 [00:31:52] Caller 1 (Jim):  
 Just, just men.
 
 [00:31:53] Art Bell:  
-Just men. All right, so we talk about that.
+Just men. All right, so we can talk about that.
 
 [00:31:55] Caller 1 (Jim):  
 That's 5,000 men.

@@ -1288,10 +1288,10 @@ For our young people. Those statistics were released, I believe, by the Agency f
 Not my sponsor.
 
 [00:59:32] Caller 19 (Michael):  
-Well, I just run one of
+Well, I just run one of your, one of your stations.
 
 [00:59:35] Art Bell:  
-Your one of your stations. That could be. Uh huh.
+That could be. Uh huh.
 
 [00:59:37] Caller 19 (Michael):  
 Anyway, that organization, one of its major major contributors, is the tobacco industry, and that just kind of seems peculiar to me.

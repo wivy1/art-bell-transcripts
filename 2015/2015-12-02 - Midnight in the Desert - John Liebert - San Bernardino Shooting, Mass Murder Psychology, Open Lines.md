@@ -248,10 +248,16 @@ I also, because of your time in Asia, would and it's redundant to even say this 
 So, you apply this to this situation. How?
 
 [00:40:03] Caller 3 (Paul):  
-I believe the more sane citizens that are armed are the biggest deterrent we can have. We simply don't.
+I believe the more sane citizens that are armed are the biggest deterrent we can have. We simply don't-
+
+[00:40:13] Art Bell:  
+All right.
+
+[00:40:14] Caller 3 (Paul):  
+And nor can we-
 
 [00:40:14] Art Bell:  
-In Northland, we
+I hear- okay, that’s- okay.
 
 [00:40:15] Caller 3 (Paul):  
 Have the police.
@@ -1565,13 +1571,25 @@ Now, now let me finish my thought.
 Finish your thought.
 
 [02:19:32] Caller 17 (Steve):  
-You're in a parade and everybody is carrying concealed guns. Now you have a few terrorists in there. They start shooting. Yes. So you pull out your gun and you start shooting. Yes. Somebody else sees you and think you're one of the terrorists and they start shooting. And how many people are pulling out their guns and just shooting each other? It's not going to work.
+You're in a parade and everybody is carrying concealed guns. Now you have a few terrorists in there. They start shooting.
+
+[02:19:40] Art Bell:  
+Yes.
+
+[02:19:41] Caller 17 (Steve):  
+So you pull out your gun and you start shooting, and-
+
+[02:19:45] Art Bell:  
+Yes.
+
+[02:19:45] Caller 17 (Steve):  
+Somebody else sees you and think you're one of the terrorists and they start shooting. And how many people are pulling out their guns and just shooting each other? It's not going to work.
 
 [02:19:53] Art Bell:  
-You
+Mm-hmm.
 
 [02:19:53] Caller 17 (Steve):  
-Can't.
+You can't.
 
 [02:19:54] Art Bell:  
 So in other words, we'd kill each other. You believe?

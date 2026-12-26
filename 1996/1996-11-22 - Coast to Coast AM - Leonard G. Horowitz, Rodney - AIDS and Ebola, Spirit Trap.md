@@ -1367,10 +1367,10 @@ How long enough
 For you?
 
 [01:44:06] Caller 8:  
-Yeah. How in
+Yeah.
 
 [01:44:07] Art Bell:  
-The world? How in the world did you contract all of this?
+How in the world? How in the world did you contract all of this?
 
 [01:44:10] Caller 8:  
 I don't know.

@@ -1469,10 +1469,16 @@ Wow. So my question is: Are we de-evolving here? Because we used to, as I unders
 That's what the Bible said. Yes. Yeah.
 
 [02:44:51] Jon Beckwith:  
-Well, I yeah. So I don't have the hard scientific evidence at hand on that, so I'm not sure I would make a statement.
+Well, I yeah. So I don't have the hard scientific evidence at hand on that, so I'm not sure I would make a statement-
 
 [02:45:00] Art Bell:  
-900 year old man. Yeah, it is the promise, though, of longevity fairly close in as we consider genetic science leaping forward.
+Well, um-
+
+[02:45:02] Jon Beckwith:  
+About 900-year-old men, and-
+
+[02:45:03] Art Bell:  
+Yeah, it is the promise, though, of longevity fairly close in as we consider genetic science leaping forward?
 
 [02:45:15] Jon Beckwith:  
 I would say that's up in the air.

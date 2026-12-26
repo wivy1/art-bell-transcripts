@@ -1057,16 +1057,22 @@ That'd be great.
 And so I'm kind of a believer in all of this, but I am curious about the process, which of course, as you said, would call for speculation. I thought perhaps, since you've tracked one life to the next, that you might lean toward a conclusion based on your evidence that there is a span of time that passes between incarnations, or perhaps not. Perhaps after all, what would account, for example, for children that are here for a very short span of time? What would account for aborted children? What would account for the four-year-old that dies of cancer? Maybe these spans of time are in that arena, or maybe there's a kind of a staging area?
 
 [01:36:49] Walter Semkiw:  
-Yeah, I really don't know. You know, I don't know the specifics. I have my own personal intuitions on how it works, but one thing you know, I do really want to do is kind of separate what I know based on evidence and what speculation. Fair
+Yeah, I really don't know. You know, I don't know the specifics. I have my own personal intuitions on how it works, but one thing you know, I do really want to do is kind of separate what I know based on evidence and what's speculation on my part.
 
 [01:37:04] Art Bell:  
-Enough.
+Fair enough.
 
 [01:37:05] Art Bell:  
-Yep. Fair enough. That's good.
+Yep. Fair enough.
+
+[01:37:06] Walter Semkiw:  
+Yeah.
+
+[01:37:06] Art Bell:  
+That's good.
 
 [01:37:07] Art Bell:  
-Fair.
+Fair-
 
 [01:37:07] Walter Semkiw:  
 I'll give you. I mean, I have a kind of nice story of how karma works and why we can't know who we were before.

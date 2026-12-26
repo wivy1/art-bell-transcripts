@@ -785,7 +785,13 @@ Anyways, I wanted to mention here. We've got many many mediums of technology, an
 Yeah, that's true.
 
 [00:24:08] Caller 6 (Barry):  
-But anyways, you know maybe the way to go is to have someone lower in a sensors package you know which something that measures for noxious gases temperature and I'm sure they could focus a radar you know probably pencil thin you know and just hook it up to a endless supply of a cable and lower it down yeah be awful interesting
+But anyways, you know, maybe the way to go is to have someone lower in a sensors package, you know, which- something that measures for noxious gases, temperature. And I'm sure they could focus a radar, you know, probably pencil thin,
+
+[00:24:28] Art Bell:  
+Mm-hmm.
+
+[00:24:28] Caller 6 (Barry):  
+You know, and just hook it up to a endless supply of a cable and lower it down. Yeah, be awful interesting.
 
 [00:24:38] Art Bell:  
 Look I'd be interested even if we don't get hold of the guy from Austin to lower a camera and a light down.
