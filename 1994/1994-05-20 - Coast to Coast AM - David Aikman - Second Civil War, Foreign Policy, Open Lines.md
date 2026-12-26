@@ -2963,7 +2963,7 @@ But of course, if you took away the lower stratum of the English economic murder
 Well, I don't know about that one. That may or may not be true, but this country.
 
 [02:59:54] Caller 45 (The Conservative Nightmare):  
-You got to admit that's a pretty big if to say if you take away the.
+You got to admit that's a pretty big if to say if you take away the-
 
 [02:59:58] Art Bell:  
 Well, it's not. It's look. Poverty is a gigantic factor. There's no question about it. But it's not the only factor.
@@ -3579,7 +3579,7 @@ I was wondering what you thought of a couple of the issues that she stated in.
 Actually, I think she's almost right on with every issue. To be honest with you, there are all legitimate complaints. It is simply her conclusion and call for action I disagree with.
 
 [03:17:32] Caller 50 (Walter):  
-Right. Well, what would you suggest? Like the couple, like the.
+Right. Well, what would you suggest? Like the couple, like the-
 
 [03:17:36] Art Bell:  
 Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First-time caller line, you're on the air. Good morning.

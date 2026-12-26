@@ -1281,7 +1281,7 @@ Well,
 I listened. I listened to the Chuck Harder NAFTA hate show for months and months and months and months, and it got to the point where I thought it was absolutely ridiculous.
 
 [01:57:17] Caller 19:  
-Well, I haven't. Yeah, I haven't heard him until recently, just this week. But he did bring to my attention that piece in the Economist, and there is some major allegations in that piece. And I urge all your listeners to pick up the.
+Well, I haven't. Yeah, I haven't heard him until recently, just this week. But he did bring to my attention that piece in the Economist, and there is some major allegations in that piece. And I urge all your listeners to pick up the-
 
 [01:57:32] Art Bell:  
 Yeah, the Economist is a very reputable publication. As a matter of fact, it's all over Europe.

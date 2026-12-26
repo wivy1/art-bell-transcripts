@@ -248,7 +248,7 @@ The most livable city in the nation, and I don't care what the people in Cincinn
 That's true.
 
 [00:33:56] Caller 4:  
-Well, I have a story for you that probably won't send goosebumps up your spine. It'll probably make you go. Isn't that sweet? If that's possible, I had an aunt that I was very, very close to. Actually, a great aunt. Very close to her. She was kind of. I just always kind of looked up to her in life. She was kind of my.
+Well, I have a story for you that probably won't send goosebumps up your spine. It'll probably make you go. Isn't that sweet? If that's possible, I had an aunt that I was very, very close to. Actually, a great aunt. Very close to her. She was kind of. I just always kind of looked up to her in life. She was kind of my-
 
 [00:34:18] Art Bell:  
 Sure, mentor.

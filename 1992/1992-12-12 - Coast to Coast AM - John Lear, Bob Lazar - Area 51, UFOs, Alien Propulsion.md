@@ -1299,7 +1299,7 @@ It's possible. Are John and I building one? No, not at all. At one time, John as
 Bob, let's pause for a second. I've never had you on the air before, and now that I do, I guess the audience should be introduced to you. So I'll let you do that. Who are you, Bob? And I've heard you-you are a physicist. Is that correct?
 
 [01:59:29] Bob Lazar:  
-Yeah, that's correct. Boy, I didn't want to get into a whole big thing. I just kind of wanted to correct the.
+Yeah, that's correct. Boy, I didn't want to get into a whole big thing. I just kind of wanted to correct the-
 
 [01:59:36] Art Bell:  
 I know, but it's my job to try and get you into a whole big thing.

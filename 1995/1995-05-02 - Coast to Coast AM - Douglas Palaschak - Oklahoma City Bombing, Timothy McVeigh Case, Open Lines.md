@@ -1312,7 +1312,7 @@ No, you're talking in generalities. What
 I'm talking about the most recent.
 
 [01:15:09] Caller 21:  
-Okay, well let's talk the the.
+Okay, well let's talk the the-
 
 [01:15:10] Art Bell:  
 All right, gentlemen, hold it, hold it, hold it. He asked a specific question, Douglas. What specific points of law or legal history would you use to establish what you claim? The

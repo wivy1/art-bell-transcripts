@@ -897,7 +897,7 @@ Yes, I would.
 You are a remarkable person. You really are. I mean, a lot of people would either just plain give it back to avoid the hassle, and not get into a fight because it might end up costing you $95,000. How about legal help? Would you be your own attorney? Sounds like you could be.
 
 [01:17:02] Patrick Combs:  
-No, I wouldn't. I think that that would be that could be naive on my part. I would get. I would get a.
+No, I wouldn't. I think that that would be that could be naive on my part. I would get. I would get a-
 
 [01:17:09] Art Bell:  
 Well, you've got F. Lee Bailey, but he's busy.

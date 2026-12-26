@@ -2064,7 +2064,7 @@ Right.
 I had no way of absolutely being certain he was who he said he was, but again, I'm convinced he was, and I remain so today. All these actually now years later. So I don't know. You listened to the guy. What did you think?
 
 [02:24:51] Caller 20 (Lloyd):  
-Well, I only got two hours of him. I didn't get the.
+Well, I only got two hours of him. I didn't get the-
 
 [02:24:54] Art Bell:  
 Well, all right. That's still quite a bit.

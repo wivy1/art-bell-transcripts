@@ -2458,7 +2458,7 @@ That's it, okay. And what you were saying also that about the possibility of the
 Well, now look, it's listen to me. It's only a rumor. I wouldn't report it as more than a rumor, and that's the way the person who sent the fax reported it. So take that.
 
 [02:01:12] Caller 25:  
-I understood you say that, but that still it just irks the Dickens out of me. I mean, just the.
+I understood you say that, but that still it just irks the Dickens out of me. I mean, just the-
 
 [02:01:18] Art Bell:  
 Well, I can only imagine. Thank you for the call. At what would happen if he really did it?

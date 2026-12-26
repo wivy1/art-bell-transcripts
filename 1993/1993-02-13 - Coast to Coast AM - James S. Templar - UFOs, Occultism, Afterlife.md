@@ -1231,7 +1231,7 @@ Las Vegas.
 All right. Go ahead.
 
 [01:09:52] Caller 22:  
-I'm also a Christian, and I have a question for Mr. Templar. Is I think he's wrong on his facts about the Christians and the Christians didn't do the persecuting. The actually the pagans did. And what happened is in 300 AD, King Constantine, who was a Roman citizen, merged with the Christians, and he made like a pact with Christianity. And in doing this, the persecution that was done was done by him trying to convert the other Christians into this new belief or this new conversion that he had in 300 A.D. That's what was going on there, and so actually it was the.
+I'm also a Christian, and I have a question for Mr. Templar. Is I think he's wrong on his facts about the Christians and the Christians didn't do the persecuting. The actually the pagans did. And what happened is in 300 AD, King Constantine, who was a Roman citizen, merged with the Christians, and he made like a pact with Christianity. And in doing this, the persecution that was done was done by him trying to convert the other Christians into this new belief or this new conversion that he had in 300 A.D. That's what was going on there, and so actually it was the-
 
 [01:10:38] James S. Templar:  
 Well, I mean, you can get into history ad infinitum here, and it's a long discussion. But right now we have a religious war going on in Yugoslavia, and it's the Christians that are massacring the Muslims. There are they estimate there's 50,000 women being raped. This is what Christianity is doing. Now, if you can't say that this is untrue, that's a religious war. You better talk to the Muslims to find out who was butchered and how many so-called witchcraft.

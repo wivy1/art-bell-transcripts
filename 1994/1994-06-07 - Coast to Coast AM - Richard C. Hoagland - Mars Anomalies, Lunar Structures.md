@@ -92,7 +92,7 @@ All right. Well, my question is, without yet going into what is on the moon, how
 Let me see if I understand your your.
 
 [00:08:44] Art Bell:  
-In other words, we just took the pictures on the moon recently, and I'm asking about the.
+In other words, we just took the pictures on the moon recently, and I'm asking about the-
 
 [00:08:49] Richard C. Hoagland:  
 You mean Clementine?

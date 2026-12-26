@@ -1237,7 +1237,7 @@ Well, that's where.
 All right, document that. What is?
 
 [01:00:38] Caller 17:  
-Well, this is out of the.
+Well, this is out of the-
 
 [01:00:39] Art Bell:  
 What is the absolute despotism you're talking about?
