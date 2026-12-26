@@ -2106,7 +2106,13 @@ Okay, gotcha.
 When they found out what we were using, they thought it's the most funniest thing they had ever seen. When they found out that this
 
 [02:30:21] Art Bell:  
-Is that somebody at your door? I got the picture, sir. So you anyway, you got away with it, huh?
+Is that somebody at your door?
+
+[02:30:24] Caller 2:  
+Yeah.
+
+[02:30:26] Art Bell:  
+I got the picture, sir. So you anyway, you got away with it, huh?
 
 [02:30:30] Caller 2:  
 Actually, we had believe it or not, we only had to pay like a thousand five hundred, and we had to refund the money to the sponsors.

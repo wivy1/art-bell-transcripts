@@ -2413,16 +2413,22 @@ Okay. Yeah, and that brings up. I'm not sure that that is the same as the incest
 I think it is.
 
 [02:32:54] Caller 26:  
-There is a transmission there of. It wasn't a virus. What does she call it? Not a virus or bacteria, but something else. And I forget the term she used, but it is not. The
+There is a transmission there of. It wasn't a virus. What does she call it? Not a virus or bacteria, but something else. And I forget the term she used, but it is not
 
 [02:33:07] Art Bell:  
-Analogy is
+The analogy is...
 
 [02:33:08] Caller 26:  
-Cannibalism itself.
+the cannibalism itself
 
 [02:33:09] Art Bell:  
-Yeah, but the sure the the analogy is loose, but it's consistent in the sense that we all have instinctual understanding of the wrong of incest,
+Yeah, the...
+
+[02:33:09] Caller 26:  
+that causes it, where the incest itself...
+
+[02:33:10] Art Bell:  
+Sir, the analogy is loose, but it's consistent in the sense that we all have instinctual understanding of the wrong of incest,
 
 [02:33:21] Caller 26:  
 Right?

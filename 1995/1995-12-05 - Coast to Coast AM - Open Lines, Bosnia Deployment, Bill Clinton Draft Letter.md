@@ -630,10 +630,10 @@ Yeah.
 But
 
 [00:56:09] Art Bell:  
-In
+Yeah.
 
 [00:56:09] Caller 9 (Bob):  
-Putting in those, in putting up those, the rockets.
+In putting in those, in putting up those, the rockets.
 
 [00:56:12] Art Bell:  
 Yeah.

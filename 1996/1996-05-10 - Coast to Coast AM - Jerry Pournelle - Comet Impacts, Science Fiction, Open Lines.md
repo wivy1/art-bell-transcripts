@@ -1946,10 +1946,22 @@ Well, I was at a friend's house today. She lives in a very nice condo, and she h
 Yes.
 
 [01:54:37] Caller 20:  
-And just from earth shifting, you know. But that in itself is not bad. I mean, it's like a flagpole; it has to give. I want to ask you really quickly. I've heard you over the past few months saying, "Do you think I'm the Antichrist?" No,
+And just from earth shifting, you know. But that in itself is not bad. I mean, it's like a flagpole; it has to give. I want to ask you really quickly. I've heard you over the past few months saying, "Do you think I'm the Antichrist?"
 
 [01:54:53] Art Bell:  
-No, no, no, no, no, no, no. Well, you said somebody. No, no, no, no, no. The way it happened is Jerry. We gotta get this straight here. Okay. Some fellow called me. It's a now famous call. It's even on the internet, and called me, the devil's mouthpiece.
+No, no, no, no, no. No, no, no.
+
+[01:54:56] Caller 20:  
+Well, you said somebody...
+
+[01:54:56] Art Bell:  
+No, no, no, no, no. The way it happened is Jerry. We gotta get this straight here.
+
+[01:55:00] Caller 20:  
+Okay.
+
+[01:55:00] Art Bell:  
+Some fellow called me. It's a now famous call. It's even on the internet, and called me, the devil's mouthpiece.
 
 [01:55:08] Caller 20:  
 Hmm.

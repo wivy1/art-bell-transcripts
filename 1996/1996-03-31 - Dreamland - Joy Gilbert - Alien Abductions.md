@@ -463,13 +463,19 @@ So if the West Coast begins to shift about, the media will report it certainly a
 Exactly.
 
 [00:31:55] Art Bell:  
-But you would think of it as a joyful occurrence and simply part of what's occurring. Is that about right?
+But you would think of it as a joyful occurrence and simply part of
 
-[00:32:02] Joy Gilbert:  
-I would. And is that the loss of life? How
+[00:32:00] Joy Gilbert:  
+Yeah.
 
-[00:32:05] Art Bell:  
-Much? How much? The loss of life too.
+[00:32:00] Art Bell:  
+what's occurring. Is that about right?
+
+[00:32:01] Joy Gilbert:  
+Yes, I would. And the same for the loss of life. I mean...
+
+[00:32:03] Art Bell:  
+How much? How much? The loss of life too?
 
 [00:32:07] Joy Gilbert:  
 Yeah, exactly. It's a part of creation, just like your skin cells are dying.

@@ -1521,13 +1521,7 @@ Take care. I don't know. It's like talking about the desecration of the flag. It
 I heard stats the other day that there have been that they know of, like two or three at the most, flag burnings in the last couple of years. People are not burning a lot of flags, and so I don't know about this constitutional amendment. I mean, it sounds good, and maybe if it was a big problem, it would go through, but it really isn't. I mean, two or three flags a year by some nutball case. Just don't know if that means we need an amendment. I don't know if the size of the problem justifies the remedy being suggested.
 
 [02:21:24] Art Bell:  
-Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the air.
-
-[02:21:39] Unknown Speaker 1:  
-Hi.
-
-[02:21:40] Art Bell:  
-That's my little guy. He's- Oh, he's rubbing against the cage, kind of like he's a good kitty. He's a good kitty, and he's been eating his food, I can see, and drinking his water, and I'm sure he'd like to be out of there. And tomorrow he will be. Kitty, he's a good kitty. He's a good kitty.
+Okay, here we go. This should be interesting. I'm going to lift the- Here we go. Hello, buddy. Hi, Kitty. Now I don't know whether you can hear this guy or not. I have no idea whether it's coming over the air. Hi. That's my little guy. He's- Oh, he's rubbing against the cage, kind of like he's a good kitty. He's a good kitty, and he's been eating his food, I can see, and drinking his water, and I'm sure he'd like to be out of there. And tomorrow he will be. Kitty, he's a good kitty. He's a good kitty.
 
 [02:22:03] Art Bell:  
 Anyway, that, my friend, friends, is a Ghost, and he's got a little brown, and he's looking at me right now. He's got a little brown, and he's got a little orange in him, a little bit of white, and he's got blue eyes, and he looks like he would rather be somewhere other than where he is. But it's got to be better than under the house, huh, Ghost? So, anyway, there you have it. He's a good kitty. See, no hissing is just kind of a meow, and I guess he's hopefully he's glad. No, he doesn't like this cage. He keeps pushing against the cage like, hey, I want to get out of here. But it's not too bad, you know. He's not really wild. He's not. I think we caught him early. He's a good kitty. Good kitty.
@@ -1641,13 +1635,13 @@ It's called line noise.
 Yeah.
 
 [02:34:58] Art Bell:  
-Yep.
+Yep. Well...
 
 [02:35:00] Caller 23 (Larry):  
-Well, how can I remedy that? I
+How can I remedy that? I mean...
 
 [02:35:02] Art Bell:  
-Mean, well, you can call the phone company.
+Well, you can call the phone company.
 
 [02:35:05] Caller 23 (Larry):  
 Well, I call local lines, and I don't have that problem.
@@ -2086,16 +2080,22 @@ Well, we were worried about him getting stuck under there, and
 Yeah, well,
 
 [03:13:54] Caller 28:  
-A long, slow, lingering death of starvation.
+A long, slow, lingering death of starvation is nothing
 
-[03:13:57] Unknown Speaker 2:  
-Nothing,
+[03:13:57] Art Bell:  
+Yeah.
 
 [03:13:57] Caller 28:  
-Anything wants to go through.
+anything wants to go through.
 
 [03:13:59] Art Bell:  
-Right now, we can have a long, slow, lingering association with human beings. There you go. Sometimes, almost as painful. No doubt.
+Right. Now he can have a long, slow, lingering association with human beings.
+
+[03:14:04] Caller 28:  
+There you go. Sometimes almost as painful.
+
+[03:14:06] Art Bell:  
+Yeah, no doubt.
 
 [03:14:07] Caller 28:  
 You know, Charles always - he always gets me fired up. Being a devotee of Ayn Rand and Objectivist epistemology, you know, you know, I really, honestly believe that production is mankind's highest calling. Highest calling to be a productive individual, no matter what your field. And you know, it seems that Charles would be happy if the whole world was just one giant looters' festival that the productive were robbed.
@@ -2520,11 +2520,11 @@ Yeah, that was that was strange. I heard you interview, for example, the news di
 [03:40:29] Art Bell:  
 No, No, no, you didn't. Well, yes, you did.
 
-[03:40:31] Unknown Speaker 3:  
-Yeah,
+[03:40:31] Caller 33 (Dave):  
+Yeah.
 
 [03:40:32] Art Bell:  
-Yeah, I did.
+Yeah, I did. That's right.
 
 [03:40:32] Caller 33 (Dave):  
 A guy named Palmer.
@@ -2641,13 +2641,43 @@ My cat's name is Ghost.
 Cat's name is Spirit. Trust me.
 
 [03:43:13] Art Bell:  
-You know, I was going to read your fax because it's so demanding. I mean, it's like it's like you know I'm wrong. I do. You have you been through what I've been through? huh. And this cat's name is Spirit. I know it as well. Oh, I. Well, you you have a cat named Spirit. No, no,
+You know, I was going to read your fax because it's so demanding. I mean, it's like it's like you know I'm wrong.
 
-[03:43:32] Unknown Speaker 4:  
+[03:43:22] Caller 34 (Jackie):  
+I do.
+
+[03:43:23] Art Bell:  
+You, have you been through what I've been through?
+
+[03:43:25] Caller 34 (Jackie):  
+Uh-huh. And this cat's name is Spirit. I know it as well...
+
+[03:43:28] Art Bell:  
+Oh, I... Well, you you have a cat named Spirit?
+
+[03:43:30] Caller 34 (Jackie):  
+No.
+
+[03:43:31] Art Bell:  
+No?
+
+[03:43:32] Caller 34 (Jackie):  
 No.
 
 [03:43:33] Art Bell:  
-Well, the cat's name is Spirit. I've been here and I've been going through this. I know, but the cat's name is Spirit. Well,
+Well...
+
+[03:43:33] Caller 34 (Jackie):  
+But the cat's name is Spirit.
+
+[03:43:34] Art Bell:  
+I've been here and I've been going through this.
+
+[03:43:36] Caller 34 (Jackie):  
+I know, but the cat's name is Spirit.
+
+[03:43:38] Art Bell:  
+Well...
 
 [03:43:38] Caller 34 (Jackie):  
 Trust me,
@@ -2671,13 +2701,13 @@ They do. huh. S-sounding words. huh. Spirit. Well. Okay, you know, I mean, what 
 You could try your spirit.
 
 [03:44:10] Art Bell:  
-I'll tell you what. We'll do it in spirit.
+I'll tell you what. We'll do it in spirit. Gotta, got-
 
-[03:44:13] Unknown Speaker 5:  
-Got
+[03:44:15] Caller 34 (Jackie):  
+Yeah...
 
 [03:44:15] Art Bell:  
-Got it. I've got to run. We're not. We're not going anywhere here. Thank you.
+I've got to run. We're not. We're not going anywhere here. Thank you.
 
 We'll do it in spirit. My cat's name is Ghost. I mean, why would people want to argue with me about this? I've got a lot of faxes like this. Did I get your fax? Yes, I got your fax. And now I got your call. Now that's a very stubborn attitude. I mean, this is a cat that I've gone through hell and back for. It's a ghost. I named it Ghost. Its name is Ghost. That's all there is to it. And I don't. I don't even care if you can't say it many times in a row. That's all there is to it. It's Ghost.
 

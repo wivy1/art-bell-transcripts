@@ -3117,7 +3117,7 @@ There was a recovery made, not an attempt made. There was a recovery made of the
 What do you know about that?
 
 [03:13:11] Caller 31 (Mark):  
-Well, I know firsthand of that because what we were instructed to do again, this is about the fourth time down. We're in the third day, and we were using thrusters to remove some of the silt mud from the mid sections where we could attach equipment we had or get equipment attach to try to lift this. And the problem again is we have all types of procedures. We know if it's a particular meg model, what the weight of that vehicle is going to be. If it's under seawater, if it's full of seawater, we estimate the lift we're going to need to get that vessel moving.
+Well, I know firsthand of that because what we were instructed to do again, this is about the fourth time down. We're in the third day, and we were using thrusters to remove some of the silt mud from the mid sections where we could attach equipment we had or get equipment attach to try to lift this. And the problem again is we have all types of procedures. We know if it's a particular MiG model, what the weight of that vehicle is going to be. If it's under seawater, if it's full of seawater, we estimate the lift we're going to need to get that vessel moving.
 
 [03:13:49] Art Bell:  
 Right.
