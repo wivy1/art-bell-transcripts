@@ -119,7 +119,13 @@ They threw it away.
 There was a lot of paperwork missing on this accident, and I think that's what happened to that paperwork also.
 
 [00:17:06] Art Bell:  
-Indeed. So, meanwhile, the reactor is what begins to happen. You know, I saw. I'm not an expert in this area. I saw China Syndrome with Jane Fonda, I think it was. Wasn't Jane Fonda? Yeah, I think she was. Yeah, and and so I know. I guess a little bit about what can begin to happen, and I guess the material can get so hot with no coolant that it could literally drop through the entire containment and begin to go down, sink into the ground-a total meltdown.
+Indeed. So, meanwhile, the reactor is what begins to happen. You know, I saw. I'm not an expert in this area. I saw China Syndrome with Jane Fonda, I think it was. Well, wasn't Jane Fonda in there?
+
+[00:17:23] Scott Portzline:  
+Yeah.
+
+[00:17:23] Art Bell:  
+I think she was. Yeah, and and so I know. I guess a little bit about what can begin to happen, and I guess the material can get so hot with no coolant that it could literally drop through the entire containment and begin to go down, sink into the ground-a total meltdown.
 
 [00:17:43] Scott Portzline:  
 Yes.
@@ -1354,10 +1360,28 @@ Yeah, I got a few questions for you, Scott.
 Okay.
 
 [01:46:42] Caller 16 (Mike):  
-Did you know anything about the Sheboygan, Wisconsin, power plant,
+Did you know anything about the Sheboygan, Wisconsin, power plant, nuclear power plant?
 
 [01:46:48] Scott Portzline:  
-Nuclear power plant? Is that Point Beach? Yes, I believe that's the one. I don't know too much about it. Well, I just was informed over summer that not too long ago there was some kind of explosion there, some hydrogen explosion. Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cap. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. But what that does indicate is, if you have a commando style attack, and let's say they're doing it through stealth, someone could use a small charge to gain access to some of the locked doors, and they could blow the door open. Navy SEAL team, and this was brought up at one of the hearings, could render these locked doors useless within 15 seconds. But the NRC has recently seen fit to do away with the locked door requirements, and now players can leave their doors unlocked if they wish to. Why we seem to be going in reverse? Why is it? Money. It's always money. You have to have a certain amount of guards. You have to have a lot of time spent on security, going checking these people and using metal detectors and logging them in buildings and out of buildings, and it takes a lot of time and slows down work. They don't want to slow down work. They want to be more competitive with the other electrical generators.
+Is that Point Beach?
+
+[01:46:51] Caller 16 (Mike):  
+Yes, I believe that's the one.
+
+[01:46:53] Scott Portzline:  
+I don't know too much about it.
+
+[01:46:56] Caller 16 (Mike):  
+Well, I just was informed over summer that not too long ago there was some kind of explosion there, some hydrogen explosion.
+
+[01:47:04] Scott Portzline:  
+Oh, I think that hydrogen explosion was one of the dry cask. There was a very minor hydrogen burn. It could be classified as an explosion, and it had to do with welding the top on the cap. I'm pretty sure that's what you're referring to. There actually was a hydrogen explosion in the Three Mile Island accident, with all the release of hydrogen from the cladding as it melts. The cladding contains the fuel pellets, releases a tremendous amount of hydrogen. They thought they had a huge hydrogen bubble in there that could blow the whole thing to pieces. And it burned at the pressure of 28 pounds per square inch. So it's not much of an explosion, but it was classified as an explosion. And by the way, the control room operators heard that pump, and they thought it was a valve closing or some sort of equipment operating. They weren't sure what it was. But what that does indicate is, if you have a commando style attack, and let's say they're doing it through stealth, someone could use a small charge to gain access to some of the locked doors, and they could blow the door open. Navy SEAL team, and this was brought up at one of the hearings, could render these locked doors useless within 15 seconds. But the NRC has recently seen fit to do away with the locked door requirements, and now players can leave their doors unlocked if they wish to.
+
+[01:48:30] Art Bell:  
+Why- We seem to be going in reverse. Why is it?
+
+[01:48:34] Scott Portzline:  
+Money. It's always money. You have to have a certain amount of guards. You have to have a lot of time spent on security, going checking these people and using metal detectors and logging them in buildings and out of buildings, and it takes a lot of time and slows down work. They don't want to slow down work. They want to be more competitive with the other electrical generators.
 
 [01:48:55] Art Bell:  
 West of the Rockies, you're on the air with Scott Portzline. Hello.
@@ -2050,25 +2074,31 @@ Sir, I'm not. I don't know what you're talking about.
 Well, there there was a satellite the United States launched, and the people in New Zealand were complaining and having riots, I guess, and protesting that they were paying like millions of dollars for this satellite. And what it was was an X-ray satellite. They didn't know what it was doing.
 
 [02:26:42] Art Bell:  
-Brian, there's something about this.
+I heard something about this.
 
 [02:26:43] Caller 32 (Jerry):  
-Yeah, and it's the one that we it's replacing. This one here is like 100 times more powerful. So you know, I don't know what they want to look like. But anyway, I saw Hale Bopp through my new telescope. You did? Yes, I did. I was watching it with my binoculars for months, and all I could see was like the big halo. But with my new telescope, I could see it is just a beautiful aqua blue color, kind of a green tint to it. And it's not turning or spinning. I couldn't see any other objects behind it. But however, when I was observing it with my binoculars, I could see that it had a pulsating light, kind of like a searchlight they used during the World War II, looking for the bombers, but on a very tight pattern. And also, you were seeing something earlier tonight about the music they were playing at Waco, Texas. I believe that was contained subliminal messages to the people inside, kind of like a psychological warfare.
+Yeah, and it's the one that we it's replacing. This one here is like 100 times more powerful. So you know, I don't know what they want to look at. But anyway, I saw Hale-Bopp through my new telescope.
+
+[02:26:57] Art Bell:  
+You did?
+
+[02:26:58] Caller 32 (Jerry):  
+Yes, I did. I was watching it with my binoculars for months, and all I could see was like the big halo. But with my new telescope, I could see it is just a beautiful aqua blue color, kind of a green tint to it. And it's not turning or spinning. I couldn't see any other objects behind it. But however, when I was observing it with my binoculars, I could see that it had a pulsating light, kind of like a searchlight they used during the World War II, looking for the bombers, but on a very tight pattern. And also, you were seeing something earlier tonight about the music they were playing at Waco, Texas. I believe that was contained subliminal messages to the people inside, kind of like a psychological warfare.
 
 [02:27:43] Art Bell:  
 Well, that and the sound dying rabbits and hard metal bands and that kind of stuff. Yeah, I believe
 
 [02:27:50] Caller 32 (Jerry):  
-They're playing Tibetan music. I was watching that Waco, Texas siege live with a friend of mine who is. Well,
+They're playing Tibetan music. I was watching that Waco, Texas siege live with a friend of mine who is-
 
 [02:27:57] Art Bell:  
-None of none of that has ever worked. I mean, I've seen them try it again and again and again. It has not flushed out one bad guy yet. No, it hasn't. But I imagine they
+Well, none of none of that has ever worked. I mean, I've seen them try it again and again and again. It has not flushed out one bad guy yet.
 
-[02:28:05] Caller 32 (Jerry):  
-Get a little stressed out, though. Make it a little hard for them to think that.
+[02:28:03] Caller 32 (Jerry):  
+No, it hasn't. But I imagine they get a little stressed out, though. Make it a little hard for them to think that.
 
 [02:28:09] Art Bell:  
-Well, that may be so, but if you if they're in there holding hostages, why would you want to stress them out? It seems to me you would want to reason with them. Is that not what a hostage rescue team does? They go in and try to reason and build a relationship, not cause people who are already hear a trigger. I mean, we've heard how many gunshots down in Peru. Just about every other day, you hear a report of gunshots, and you see the teams outside scrambling around. So, putting people on edge who are already on edge. I don't know how good an idea that is. East of the Rockies, you're on the air. Hi.
+Well, that may be so, but if you if they're in there holding hostages, why would you want to stress them out? It seems to me you would want to reason with them. Is that not what a hostage rescue team does? They go in and try to reason and build a relationship, not cause people who are already hair trigger- I mean, we've heard how many gunshots down in Peru. Just about every other day, you hear a report of gunshots, and you see the teams outside scrambling around. So, putting people on edge who are already on edge. I don't know how good an idea that is. East of the Rockies, you're on the air. Hi.
 
 [02:28:50] Caller 33 (Steve):  
 Hi, Art. Steve from South Dakota.
@@ -2080,28 +2110,58 @@ Hi, Steve.
 Haven't talked to you for a couple of weeks.
 
 [02:28:54] Art Bell:  
-Yes. How are you and your school getting along?
+Yes.
 
-[02:28:58] Caller 33 (Steve):  
+[02:28:55] Caller 33 (Steve):  
+How are you and your scope getting along?
+
+[02:28:58] Art Bell:  
 Very well. We're finally beginning to get some clear skies here. As a matter of fact, this morning may be my first big opportunity.
 
-[02:29:08] Art Bell:  
-Great.
+[02:29:08] Caller 33 (Steve):  
+Great. I was out looking at the moon tonight. It's you know last quarter moon.
 
-[02:29:09] Caller 33 (Steve):  
-I was out looking at the moon tonight. It's you know last quarter moon, right? It's 3 degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil? Yes, of course. Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
+[02:29:13] Art Bell:  
+Right.
+
+[02:29:14] Caller 33 (Steve):  
+It's 3 degrees here, and you know here on South Dakota right now. So I was, you know, wasn't out too long. Do you have a pencil?
+
+[02:29:21] Art Bell:  
+Yes, of course.
+
+[02:29:22] Caller 33 (Steve):  
+Okay, write this down. Get yourself a Meade Five thirty-one electric motor drive.
 
 [02:29:30] Art Bell:  
-I I can do
+I I can do it without that.
 
-[02:29:31] Caller 33 (Steve):  
-It without that.
+[02:29:32] Caller 33 (Steve):  
+Oh, you can?
 
 [02:29:32] Art Bell:  
-Oh, you can't? Yeah, I had a chance to get a motor drive and turned it down. I don't mind adjusting it. I kind of like that actually. Okay, okay. I don't mind. Have you talked to Richard lately?
+Yeah, I had a chance to get a motor drive and turned it down. I don't mind adjusting it. I kind of like that actually.
 
-[02:29:45] Caller 33 (Steve):  
-Ah, no. Okay. Not the last couple weeks. Well, he's been real busy with his, you know, trying to get his, you know, newsletter in order here.
+[02:29:41] Caller 33 (Steve):  
+Okay, okay.
+
+[02:29:42] Art Bell:  
+I don't mind.
+
+[02:29:43] Caller 33 (Steve):  
+Have you talked to Richard lately?
+
+[02:29:45] Art Bell:  
+Ah, no.
+
+[02:29:46] Caller 33 (Steve):  
+Okay.
+
+[02:29:46] Art Bell:  
+Not the last couple weeks.
+
+[02:29:48] Caller 33 (Steve):  
+Well, he's been real busy with his, you know, trying to get his, you know, newsletter in order here.
 
 [02:29:53] Art Bell:  
 Richard will come to me when he has information he wants to get on the air.

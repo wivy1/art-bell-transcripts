@@ -2196,7 +2196,7 @@ Uh-huh. All right. Well, listen. Thank you very much.
 Okay. Thank you.
 
 [02:13:21] Art Bell:  
-Right. Take care. Yeah, it was a good movie, though. Actually, was. If you could be invisible anytime you wanted. Well, I'd know the truth about a lot of stuff that was going on in the White House. What does that tell you? Yes, sir, sir. I'd be in there, quiet as a church mouse in the Lincoln Room, just listening like a fly on the wall. And I'd be able to tell you of many things, like whether there really was an arms diversion that went through Iran. The Clinton administration. I'd be able to tell you about Whitewater and Vince Foster. I'd be able to tell you about all kinds of things that are now, no doubt, going on that we don't get to hear about. So that's what I do with it. After Shannen, first-time caller line, you're on the air. Hello.
+Right. Take care. Yeah, it was a good movie, though. Actually, was. If you could be invisible anytime you wanted. Well, I'd know the truth about a lot of stuff that was going on in the White House. What does that tell you? Yes siree, sir. I'd be in there, quiet as a church mouse in the Lincoln Room, just listening like a fly on the wall. And I'd be able to tell you of many things, like whether there really was an arms diversion that went through Iran. The Clinton administration. I'd be able to tell you about Whitewater and Vince Foster. I'd be able to tell you about all kinds of things that are now, no doubt, going on that we don't get to hear about. So that's what I do with it. After Shannen, first-time caller line, you're on the air. Hello.
 
 [02:14:27] Caller 38:  
 Art.
@@ -2973,13 +2973,19 @@ Anyway, welcome back to Shanty World. I'm Art Bell, and this is Coast to Coast A
 That ought to get your blood going. Back to the phones we go, and East of the Rockies, you're on the air. Hi.
 
 [02:58:31] Caller 51:  
-Hi, Art. How you doing? Happy. Listen, I want to tell you something about I heard about North Korea, but first, Ron Brown and his entourage met up with an untimely death, and I hope we are all prepared if we have to meet God with, you know, meet up
+Hi, Art.
+
+[02:58:32] Art Bell:  
+How you doing?
+
+[02:58:33] Caller 51:  
+Happy Easter. Listen, I want to tell you something about I heard about North Korea, but first, Ron Brown and his entourage met up with an untimely death, and I hope we are all prepared if we have to meet God with, you know, meet up with untimely-
 
 [02:58:48] Art Bell:  
-With untimely. It's called. It's called. It's called live every day as if it were your last.
+It's called. It's called. It's called live every day as if it were your last.
 
 [02:58:52] Caller 51:  
-I think so too. Anyway, I just turned on the BBC thing. 100 North Koreans moved into the demilitarized zone, and so South Korea's on alert. What do you think about this? All right, now listen off the air.
+I think so too. Anyway, I just turned on the BBC thing. 100 North Koreans moved into the demilitarized zone, and so South Korea's on alert. What do you think about this, Art? Now listen off the air.
 
 [02:59:07] Art Bell:  
 All right, I think that it could be that it could be a war. I mean, in worst at worst case, it could be a war. Now, why would North Korea move people into the DMZ? Why was the DMZ established in the first place? The war actually never ended, you know. The demilitarized zone is a strip of land between the two countries, specifically demilitarized to prevent clashes. So obviously, if they have occupied the DMZ, it's something that could lead to war, or it could just be something to heighten tensions. It could turn out to be something or nothing. I don't know. What do I think it means? It could mean trouble, and we've just got to all watch it very carefully. So I don't have an answer for you beyond that. How are we going to regard it? Probably with great concern. I mean that DMZ has existed to keep the two forces apart for a long time, without it, the probability of conflict resuming is great. That's your answer. First-time caller line, you're on the air. Hi.
@@ -3249,7 +3255,7 @@ Yes. David Duke will appear.
 How about somebody? How about somebody actually from? I mean, he's only a former Ku Klux Klan guy. Why not get a current Ku Klux Klan grand dragon?
 
 [03:09:56] Caller 54:  
-Why not? Absolutely. Yes. Excellent idea. But David Duke is more popular, so I mention him.
+Why not? Absolutely. Yes. Excellent idea. But David Duke is more popular, that's why I mention him.
 
 [03:10:03] Art Bell:  
 How about a Nazi?

@@ -125,24 +125,24 @@ Yum.
 I think the last posting we put on a paper that I had released last year on what I am calling new age dogma, in which I am really horrified to see some of what is going on out in what is known as the UFO professional speaking circuit. I was very disappointed. I resigned from the circuit and I issued a statement on the very last appearance that I made, as a matter of fact, in Phoenix, in which I suggested that there is almost a new age religion, a dogma that prohibits you from taking a position that is anti-new age, anti-UFO, etc. I, I frankly don't want to participate in the circuit any longer, and I simply am not doing that. I'm, I'm making. I've now made two appearances in a year and a half, one in Zurich and one in Los Angeles last weekend. And I do, in the new age statement, the new age dogma, I, I do issue a statement in regards to the Blue Star Kachina, and I have to tell you that's probably the, the for me the biggest reason that I left because of the blatant misuse, the falsehoods, the deceit, the pumping up of egos and self-aggrandizement without actually considering why people go to these events. They want to go. They want to hear the truth. They want to hear research. They want. They don't. I don't believe they want to know how special the speaker is or how wonderful he is. So, I issued a statement because when I started talking about Hopi prophecies on your program, I had for nearly 30 years I had been referring to a specific kachina, a figure in the Hopi world, whose proper name is Nangasohu.
 
 [00:26:09] Art Bell:  
-Nangaso
+Nangasohu.
 
 [00:26:10] Robert Morning Sky:  
-Hu. Okay, Nangasohu. Now this kachina figure, and very quickly let me let your audience know that cachinas do not represent gods. They are not cachina dolls, the misnomer that's used in the tourist market today. They are representations of figures that we see, and by we I mean the Hopi. We see them in nature everywhere. The wind has a cachina, the bear, the eagle, everything has a spirit, a breath, an essence.
+Okay, Nangasohu. Now this kachina figure, and very quickly let me let your audience know that cachinas do not represent gods. They are not cachina dolls, the misnomer that's used in the tourist market today. They are representations of figures that we see, and by we I mean the Hopi. We see them in nature everywhere. The wind has a cachina, the bear, the eagle, everything has a spirit, a breath, an essence.
 
-[00:26:40] Unknown Speaker 1:  
+[00:26:40] Art Bell:  
 Right.
 
 [00:26:40] Robert Morning Sky:  
 And this is the cachina. Now there are families of cachinas. There are animal cachinas, there are bird cachinas, there are star cachinas. In other words, several cachinas that represent the spirit of various different stars.
 
-[00:26:56] Unknown Speaker 1:  
+[00:26:56] Art Bell:  
 Okay.
 
 [00:26:57] Robert Morning Sky:  
 Years ago, I was presenting a lecture at one of the universities here in Arizona, I was presenting the stories, the mythology, the legends, the cosmology behind these figures, and it was specifically geared towards the family of Star Kachinas. I had, for example, a figure known as Iwiro, who is known as he has a black and white face. Sohu, who has a yellow face, and then there were several different Star Kachinas. And as I was explaining each one, the audience, again not versed in the Hopi names and in the cosmology, they said, "Well, which one of the Star Kachinas are you talking about? Is that the yellow paws starcucina? Is that the black and white paws starcucina?" And the figure even back then that I was talking about is Nangasohu, who represents a long-tailed star. As a matter of fact, the longest-tailed star in all of the starcucina family. He is remarkable because one, he has a blue face with an enormous four-pointed star right emblazoned on the front of the face of the cucina. The headdress that this cucina wears is astounding. It's enormous. It's like those war bonnets that you see in the old movies, and it trails all the way down to the floor. Nangasohu is properly referred to in the Hopi world as the Chasing Star or even the Meteor Kachina. However, in the lecture, I pointed to this Cachina as a what I was suggesting at that time, as I am now, a participant in prophecies, and I referred to him as the Blue Pause Star Kachina. Ah, I've got you. Okay. I came on your program, and I have to say that in my excitement to talk about the prophecies, I did not afford the audience an opportunity, the explanation, and I referred to this as the Blue Star Kachina. I've been doing this for 30 years now. I have to tell you, when I presented this lecture, actually it was about 25 years ago.
 
-[00:29:18] Unknown Speaker 1:  
+[00:29:18] Art Bell:  
 Right.
 
 [00:29:18] Robert Morning Sky:  
@@ -500,10 +500,16 @@ Okay. The first. I'm sorry. The second part of the question: Would it use a plan
 They're referring to a remote viewer named Ed Dames, who believes a plant pathogen will be emitted by a cylindrical object which has detached from Hale-Bopp. So that's where that came from.
 
 [01:23:44] Robert Morning Sky:  
-Right. I've got to say that in that regard, in some of the claims that I have heard about the comet, I find nothing in the prophecy to support it. I see nothing either in the astronomy magazines, any of the data that's coming in from the contacts we have, you know, with astronomers or with Hubble, I don't find anything to support that. However, the prophecy does not rule that out. My understanding of the plant pathogen scenario, the let me allow me to use the word crop dusting effect, does not permit you to isolate those who have the good heart, those that you don't want to exterminate. There's no way to protect them in that scenario. So I don't see that happening. I don't see that as part of prophecy. That that one's just a little too far out for me. All right. Now, in regards to the first part, can I be very specific?
+Right. I've got to say that in that regard, in some of the claims that I have heard about the comet, I find nothing in the prophecy to support it. I see nothing either in the astronomy magazines, any of the data that's coming in from the contacts we have, you know, with astronomers or with Hubble, I don't find anything to support that. However, the prophecy does not rule that out. My understanding of the plant pathogen scenario, the let me allow me to use the word crop dusting effect, does not permit you to isolate those who have the good heart, those that you don't want to exterminate. There's no way to protect them in that scenario. So I don't see that happening. I don't see that as part of prophecy. That that one's just a little too far out for me.
 
-[01:24:45] Unknown Speaker 1:  
-Yeah,
+[01:24:41] Art Bell:  
+All right.
+
+[01:24:41] Robert Morning Sky:  
+Now, in regards to the first part, can I be very specific?
+
+[01:24:45] Art Bell:  
+Yeah.
 
 [01:24:45] Robert Morning Sky:  
 I will try to in a very very brief period of time here. As a matter of fact, as I said, there is a book that we just released in Zurich, and there is one that I want to release, make it available as of this evening with you, in which we get into the prophecies. However, we also explain who and what we believe is behind the prophecies behind the comet Hale-Bopp. Let me, and and it's probably going to take some of your listeners aback here, but let me briefly say that if one goes back in time, if one studies the religions of our planet, one of the first things that suddenly looms in front of one's eyes is that the concept of a divinity as a male essence, as a male god, is relatively recent. It's only a couple of thousand years or so old. Most of the oldest religions, and I'm being very careful with the word most. So far, I haven't found one that does not suggest that the divine essence is female. For example, even in ancient Egypt, with the religions that were the precursors to the Hebrew and the Christian, even some of the names that are assigned to God in the Bible in Egypt, these names had been used for thousands of years prior in regards to a female divinity. In essence, I am saying that the concept of God have for a much longer time been professed to be a female religion as opposed to a male religion.
@@ -556,7 +562,7 @@ Oh no, that's well said. That's a good answer. All right, one more. Art, please 
 [01:30:05] Robert Morning Sky:  
 Absolutely, yes. I started to touch on it. Thank you very much for reminding me. Back a few years ago, there was a white calf, white buffalo calf, that was born. Other white buffalo calves had been born, but what was significant about this one was one. It was prophesized that the beginning of the transformation, the beginning of the end of this time, would be signaled by the arrival of a female white buffalo calf. Now, many elders did go, and many elders paid their respect. But I will, I am willing to wager that there were many elders who were standing there looking at the calf, wondering when will the second one appear. Again, I go back to the explanation that the beginning sign must appear in pairs.
 
-[01:30:56] Unknown Speaker 1:  
+[01:30:56] Art Bell:  
 Right.
 
 [01:30:56] Robert Morning Sky:  
@@ -1222,7 +1228,7 @@ You know, I would. Again, comes the answer. Any questions for Robert?
 [02:17:52] Caller 13:  
 Well, I was just wondering, in regards to the pyramids, it seems to me like most religion really begins and ends with the pyramids, and I was wondering if he has any comments about that.
 
-[02:18:06] Unknown Speaker 2:  
+[02:18:06] Art Bell:  
 Okay.
 
 [02:18:08] Robert Morning Sky:  
@@ -1271,7 +1277,13 @@ The white buffalo. Yes.
 Yeah. Are you aware of that story?
 
 [02:21:22] Art Bell:  
-Ah, yes. We've been discussing that all evening. You must have missed it. There have been two white buffalo. One that was white and then turned brown and died, and the other born then in 1995, May of that year, I believe. Is that right, Mister Robert? Yes, sir. And so everything in, why does everything seem to occur in pairs in pairs in Native American prophecy?
+Ah, yes. We've been discussing that all evening. You must have missed it. There have been two white buffalo. One that was white and then turned brown and died, and the other born then in 1995, May of that year, I believe. Is that right, Robert?
+
+[02:21:39] Robert Morning Sky:  
+Yes, sir.
+
+[02:21:40] Art Bell:  
+And so everything in- Why does everything seem to occur in pairs in Native American prophecy?
 
 [02:21:48] Robert Morning Sky:  
 Well, actually, it seems to have appeared in other cultures and other eras. I know that this may be disturbing, but there was, for example, in ancient Christian times, there was a cult, a group that believed that Jesus was in fact twins. There seems, as a matter of fact, to be some documentation to support that premise. So, even in biblical times, even in ancient Samaria and Babylonia, there seem to be pairs that appear that open the prophetic events, whatever they are. So, though it's probably a stronger tradition in Native America because we have not been totally absorbed yet by the culture around us. Other societies did have essentially the same concept that twins opened up the beginning of significant events.
@@ -1389,8 +1401,8 @@ So, are you saying that none of your prophecies? Because I'm sorry, but we do no
 [02:29:07] Robert Morning Sky:  
 In my prophecies, I've released a book in which I describe the Hopi prophecies and others.
 
-[02:29:13] Unknown Speaker 1:  
-Huh.
+[02:29:13] Caller 17:  
+Uh-huh.
 
 [02:29:13] Robert Morning Sky:  
 But again, My feeling for the and I know what you're talking about. It is not appropriate, out of respect for their position, for me to talk about it.
@@ -1552,10 +1564,10 @@ Yeah. Have you seen? Have you used one? Seen one?
 I wouldn't say it otherwise, of course.
 
 [02:40:32] Caller 19:  
-I mean, is it that much better? Yes,
+I mean, is it that much better?
 
 [02:40:34] Art Bell:  
-It is. I'll tell you what the difference is. Do you have a Sony?
+Yes, it is. I'll tell you what the difference is. Do you have a Sony?
 
 [02:40:38] Caller 19:  
 Yes.
@@ -2146,16 +2158,22 @@ Florissant, Missouri.
 Okay.
 
 [03:03:59] Caller 29 (Ronnie):  
-Okay. I think I could confirm what Sean David Morton was saying about the alien that's being pink and gray colored.
+Okay. I think I could confirm what Sean David Morton was saying about the alien that's being pink and-
+
+[03:04:10] Art Bell:  
+Oh!
+
+[03:04:10] Caller 29 (Ronnie):  
+Pinkish-gray colored.
 
 [03:04:11] Art Bell:  
-Ah, you know what? You're not the only one. Since he was on the air, and since that photograph has been on my website, I have had a cascade of people saying, you know, including Linda Moulton Howe. She'll mention it next week. We talked privately.
+Ah, you know what? You're not the only one. Since he was on the air, and since that photograph has been on my website, I have had a cascade of people saying, you know, including Linda Howe. She'll mention it next week. We talked privately.
 
-[03:04:26] Unknown Speaker 3:  
-Huh.
+[03:04:26] Caller 29 (Ronnie):  
+Uh-huh.
 
 [03:04:26] Art Bell:  
-Linda Moulton Howe said, "You know, I once had an alien described to me that was like a gray, except it had kind of pinkish skin." She said, "I was afraid to say anything about it publicly," and we'll get her to talk about it this Sunday. But a lot of people have apparently seen something like that, but haven't talked about it because the conventional wisdom, if there is such a thing, is that they're grays.
+Linda Howe said, "You know, I once had an alien described to me that was like a gray, except it had kind of pinkish skin." She said, "I was afraid to say anything about it publicly," and we'll get her to talk about it this Sunday. But a lot of people have apparently seen something like that, but haven't talked about it because the conventional wisdom, if there is such a thing, is that they're grays.
 
 [03:04:53] Caller 29 (Ronnie):  
 Right. Well, I mean, I was at work and me and some friends of mine were just looking through a magazine and the guy comes says, "Hey, look at this!" And we were like, "What the hell is it?" And then we, I mean, it was, it looked like a creature, but it looked humanoid. But but it's crazy, and we were just freaked out by it that they were putting in a basically a magazine.

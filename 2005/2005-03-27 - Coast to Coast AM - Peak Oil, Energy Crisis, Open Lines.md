@@ -402,8 +402,12 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Good morning, everybody. We're talking about oil, gas, and whether it's all coming to an end. Really, that's the first and most important question. Do you believe this whole crisis is manufactured or real? It is a crisis. Now, I think it's real. I must tell you, I do think these peak oil things are real. There's less than there was, and worldwide, the year 2005. That's what jolted me. This year, that's peak oil for the world. You know, I've had plenty of guests on about peak oil and about the crisis and the economic side of it and all the rest. None seem to fit entirely tonight, and so I told the producers, "Forget it. You know, forget it. Stop trying. We'll just go to the audience. We'll let them talk about this. That's what we're going to do." First-time caller line, you're on the air. Hello.
 
 [00:46:19] Caller 6 (Brian):  
-Hello, Art. Hi.
+Hello, Art.
 
+[00:46:20] Art Bell:  
+Hi.
+
+[00:46:20] Caller 6 (Brian):  
 My name is Brian. I'm in Tucson, Arizona.
 
 [00:46:22] Art Bell:  
@@ -419,7 +423,13 @@ Oh, well then -
 Let's take them one at a time, then.
 
 [00:46:31] Caller 6 (Brian):  
-Okay, number one. Do I believe that the oil crisis is real? Yes, sir. I do believe it. I don't necessarily agree with the predictions. I mean, you had a guest. I don't know if it was you or George the other night. Had a guest about climate change and the you know the erroneous predictions they have about the timeline of specific events. I don't necessarily know that we understand when certain things are going to come to head.
+Okay, number one. Do I believe that the oil crisis is real?
+
+[00:46:34] Art Bell:  
+Yes, sir.
+
+[00:46:35] Caller 6 (Brian):  
+I do believe it. I don't necessarily agree with the predictions. I mean, you had a guest. I don't know if it was you or George the other night. Had a guest about climate change and the you know the erroneous predictions they have about the timeline of specific events. I don't necessarily know that we understand when certain things are going to come to head.
 
 [00:47:01] Art Bell:  
 Actually, sir, I think that with the climate, just you know, stick with that for a second. Kilimanjaro is sticking its bare self up to the world right now, about 15 years before they thought it was going to happen. So if they're wrong, they seem to be wrong on the conservative side, not the other side. And anyway, you do think there is a crisis?
@@ -1716,10 +1726,28 @@ I'm Nick. Calling from Shelbyville, Indiana.
 Yes, sir.
 
 [01:57:51] Caller 21 (Nick):  
-I got a couple comments real quick, and I will get off here and let everybody else get a chance. My first comment is that I don't want to say that I'm a believer in a conspiracy theory, but absolute power corrupts absolutely. And you know, when you get people in there and they want to, you know, decide what kind of price they want to make for the gas and the oil and everything else, then you know, we as middle class or as you know, just consumers, we have to pay for the whatever they decide to do. And I just want to answer your questions.
+I got a couple comments real quick, and I will get off here and let everybody else get a chance. My first comment is that I don't want to say that I'm a believer in a conspiracy theory, but absolute power corrupts absolutely. And you know, when you get people in there and they want to, you know, decide what kind of price they want to make for the gas and the oil and everything else, then you know, we as middle class or as you know, just consumers, we have to pay for the whatever they decide to do. And I just want to answer your questions, and-
 
 [01:58:29] Art Bell:  
-Oh, do you? Okay, good. Let's go through them then, one at a time. Right? Do you believe the crisis is real?
+Oh, do you? Okay, good.
+
+[01:58:30] Caller 21 (Nick):  
+Absolutely.
+
+[01:58:31] Art Bell:  
+Let's go through them then.
+
+[01:58:32] Caller 21 (Nick):  
+Okay.
+
+[01:58:32] Art Bell:  
+One at a time. Right?
+
+[01:58:33] Caller 21 (Nick):  
+Sure.
+
+[01:58:33] Art Bell:  
+Do you believe the crisis is real?
 
 [01:58:35] Caller 21 (Nick):  
 Yes, sir.
@@ -2534,7 +2562,13 @@ And in Europe, for example, we have specific laws that do not allow cars into th
 It's incredible. I agree with you, but look again. All of this said, we're running out of oil, and so what we need to be talking about is a, I guess, more serious. All these things that you're doing, we should be doing, and even more.
 
 [02:38:15] Caller 30:  
-May I interrupt you for one moment? Yes, it's important. If I may, I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France. It was very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
+May I interrupt you for one moment?
+
+[02:38:17] Art Bell:  
+Yes.
+
+[02:38:17] Caller 30:  
+I think it's important, if I may. I understand you have a lot of listeners. We and I'm speaking generally in Europe. We have very specific R and D going into number one, minimizing the use of gas in terms of consumption. It hasn't, as you know, the lifestyle in Europe is on par with America, at least. We basically are going into alternative energy research and development. We're doing biodiesel. We're doing a mix of electrical. In fact, I just did a photo shoot this weekend for EDF, which is Electricity of France. It was very interesting. All of their service vehicles are electric. Now, I'm not saying that that's the solution. In fact, we're drawing obviously. Where do we draw our power?
 
 [02:39:10] Art Bell:  
 Energy.

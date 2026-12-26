@@ -1052,19 +1052,37 @@ I mean, everybody in the government says that, Ken.
 Yeah, well, I'll tell you what. You know, if this comes about, I'll go on your show. If they're going to remove us, they can remove both of us.
 
 [00:42:46] Art Bell:  
-Us both out.
+Take us both out, huh?
 
 [00:42:46] Ken Goddard:  
-Yeah, it's yeah. I understand the conspiracy thing. I do understand the impact that an alien culture could have on ours. And you're talking kind of the same kind of situation that we are with the viruses and disease vectors.
+Yeah, it's yeah. I understand the conspiracy thing. I do understand the impact that an alien culture could have on ours. And you're talking kind of the same kind of situation that we are with the viruses
+
+[00:43:02] Art Bell:  
+That's right.
+
+[00:43:03] Ken Goddard:  
+And disease vectors.
 
 [00:43:04] Art Bell:  
-Yes, indeed.
+Oh, yes, indeed. Indeed.
 
 [00:43:05] Ken Goddard:  
-Indeed. Except we're talking. You know, this is emotional and psychological as well.
+Except we're talking- You know, this is emotional and psychological as well.
 
 [00:43:08] Art Bell:  
-Yeah, but the difference is, you sort of told me that in the case of a virus, you wouldn't make it public. You know, in other words, sure, sure. Do you panic people? Yeah, and that's exactly what we're talking about. Well, okay. So then, how is evidence of alien presence unlike a virus in that in? Well, you know, the off answer is it's not. Yeah, thing. See, so if I stop to think about it,
+Yeah, but the difference is, you sort of told me that in the case of a virus, you wouldn't make it public. You know, in other words-
+
+[00:43:18] Ken Goddard:  
+Sure, sure. Do you panic people?
+
+[00:43:20] Art Bell:  
+Do you panic people? Okay.
+
+[00:43:20] Ken Goddard:  
+Yeah, and that's exactly what we're talking about.
+
+[00:43:22] Art Bell:  
+Well, okay. So then, how is evidence of alien presence unlike a virus in that, in- Well, you know, the off answer is it's not. Yeah, thing. See, so if I stop to think about it,
 
 [00:43:34] Unknown Speaker 1:  
 Yeah,
@@ -1073,10 +1091,16 @@ Yeah,
 Uh huh,
 
 [00:43:35] Art Bell:  
-Yeah, and when you get up there with your boss, he might say, "Now listen here, Ken, I'm sorry, but you know what we've got here is a panic situation." Sure. So you might not pick up phone call or a bell at all.
+Yeah, and when you get up there with your boss, he might say, "Now listen here, Ken, I'm sorry, but you know what we've got here-"
 
-[00:43:48] Ken Goddard:  
-Huh. Maybe I... Actually, it might make it difficult on you. Pull you into that same emotional conflict.
+[00:43:42] Ken Goddard:  
+Is a panic situation. Sure.
+
+[00:43:44] Art Bell:  
+So you might not pick up phone, call Art Bell at all. Huh!
+
+[00:43:49] Ken Goddard:  
+Maybe I... Actually, I might make it difficult on you. Pull you into that same emotional conflict.
 
 [00:43:54] Art Bell:  
 All right, west of the Rockies, you're on the air with Ken Goddard. Hi.
@@ -1197,15 +1221,36 @@ No, it's not likely. But boy, what an idea!
 What a cool question, huh? East of the Rockies, you're on the air with Ken Goddard. Hi.
 
 [00:49:54] Caller 11:  
-Hi. I was curious if you were aware that those figures that you gave on infectious diseases being up 58, 87. Yes. Uh huh. Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to 22%. At least that's what I've heard.
+Hi. I was curious if you were aware that those figures that you gave on infectious diseases being up 58%.
+
+[00:50:06] Art Bell:  
+87%. Yes. Uh huh.
+
+[00:50:10] Caller 11:  
+Well, actually, if you subtract the number of AIDS people with AIDS, it drops down to 22%. At least that's what I've heard.
 
 [00:50:21] Art Bell:  
-In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for 22% of the total figure. Oh, the total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up 87%.
+In other words, a well, no, I heard the exact opposite. That the AIDS people accounted for 22% of the total figure.
+
+[00:50:30] Caller 11:  
+Oh, I see.
+
+[00:50:30] Art Bell:  
+The total increase. So it's still horrifying, no matter which way you look at it. But the fact of the matter is, AIDS is here, and it is, and and the tot totality of the increase in disease, infectious disease deaths, is up 87%.
 
 That's a non nontrivial number.
 
 [00:50:47] Caller 11:  
-If nothing else, regardless of how someone might feel about the AIDS virus and the related sexual activities, this is something we need to stop simply because we don't know where it's going. anything else? Yes, I was wondering if Ken was aware of, or if he's heard of MHC, Major Histocompatibility Complex. No, I'm sorry, I I don't anything. It's an array of immune system genes that supposedly women can
+Um.
+
+[00:50:48] Ken Goddard:  
+If nothing else, regardless of how someone might feel about the AIDS virus and the related sexual activities, this is something we need to stop simply because we don't know where it's going.
+
+[00:51:00] Art Bell:  
+Caller, anything else?
+
+[00:51:02] Caller 11:  
+Yes, I was wondering if Ken was aware of, or if he's heard of MHC, Major Histocompatibility Complex. No, I'm sorry, I I don't anything. It's an array of immune system genes that supposedly women can
 
 [00:51:21] Caller 11:  
 Smell a difference in men. According to these genes,
@@ -1214,7 +1259,13 @@ Smell a difference in men. According to these genes,
 You got me.
 
 [00:51:27] Art Bell:  
-Yeah, you got me on that one too. I've never heard anything like that. Save perhaps the use of some specific cologne. Yeah. West of the Rockies, you're on the air with Ken Goddard. Hello. Hello there. Wildcard line, you're on the air with Ken Goddard. Good morning.
+Yeah, you got me on that one too. I've never heard anything like that. Save perhaps the use of some specific cologne.
+
+[00:51:35] Ken Goddard:  
+Yeah.
+
+[00:51:35] Art Bell:  
+West of the Rockies, you're on the air with Ken Goddard. Hello. Hello there. Wildcard line, you're on the air with Ken Goddard. Good morning.
 
 [00:51:44] Caller 12 (Pete):  
 Ding dong, Mr. Bell. This is Pete in Portland.

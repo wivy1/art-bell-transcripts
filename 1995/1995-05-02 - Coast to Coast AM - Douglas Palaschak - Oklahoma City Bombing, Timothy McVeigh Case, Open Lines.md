@@ -1188,16 +1188,22 @@ I don't think the caller is still, still there. Well,
 I'm going to assume, if you'd like me to do that, that the judge took, took some jurors off.
 
 [01:08:48] Art Bell:  
-Yes, that may be. Sort
+Yes, but that may be.
 
 [01:08:49] Douglas Palaschak:  
-Of thing that can be handled on appeal and would end up with a mistrial and a retrial.
+And that is the sort of thing that can be handled on appeal and would end up with a mistrial and a retrial.
 
 [01:08:55] Art Bell:  
 All right. East of the Rockies, you're on the air with Douglas. Good, good morning.
 
 [01:08:59] Caller 19:  
-Hey, good morning, Art. What's going on? Yeah, I just wanted to ask Doug a quick question. I was curious. I realize what McVeigh did was to try and make a point. I guess is what he did. But I was curious if Doug, in any way, shape, or form, you think this was a - I don't know how to put this without trying to be insulting toward you - but a kind of proper way of doing this.
+Hey, good morning, Art. What's going on?
+
+[01:09:02] Art Bell:  
+Wh-
+
+[01:09:02] Caller 19:  
+Yeah, I just wanted to ask Doug a quick question. I was curious. I realize what McVeigh did was to try and make a point. I guess is what he did. But I was curious if Doug, in any way, shape, or form, you think this was a - I don't know how to put this without trying to be insulting toward you - but a kind of proper way of doing this.
 
 [01:09:23] Douglas Palaschak:  
 No, I stated earlier, had McVeigh come in to ask me, should I bomb the building? I would say no. You should work within the system.
