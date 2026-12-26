@@ -1060,7 +1060,13 @@ Suspecting some kind of a urinary tract infection, which was going to supposedly
 Okay.
 
 [01:31:28] Roger Leir:  
-February the 13th, the following day, his health status diminishes and he continues to remain quite unstable. On the 14th, the officer spends a day in the hospital all day long with a fever, severe pains in his back, some difficulty breathing. They thought he had pneumonia. They didn't understand why the antibiotics weren't taking effect. February the 15th, he awakens. He's tired, fatigued. He feels generalized numbness and begins to show a subcyanosis, which is you know the skin changing color because of the lack of oxygen, and this is most characterized as what we call a bacteremia, with that means that there's bacteria that's you know circulating in the blood, and a possible septicemia. Septicemia is different than a bacteremia because septicemia means that there are toxins coming from somewhere that are circulating in his blood.
+February the 13th, the following day, his health status diminishes and he continues to remain quite unstable. On the 14th, the officer spends a day in the hospital all day long with a fever, severe pains in his back, some difficulty breathing. They thought he had pneumonia. They didn't understand why the antibiotics weren't taking effect.
+
+[01:31:54] Art Bell:  
+Hmm.
+
+[01:31:54] Roger Leir:  
+February the 15th, he awakens. He's tired, fatigued. He feels generalized numbness and begins to show a subcyanosis, which is you know the skin changing color because of the lack of oxygen, and this is most characterized as what we call a bacteremia, with that means that there's bacteria that's you know circulating in the blood, and a possible septicemia. Septicemia is different than a bacteremia because septicemia means that there are toxins coming from somewhere that are circulating in his blood.
 
 [01:32:34] Art Bell:  
 Got it.
@@ -1327,13 +1333,25 @@ So we had a common bond before the actual formal part of the interview ever bega
 Well, what brought this man to tears?
 
 [01:59:16] Roger Leir:  
-Well, he talked from the beginning the happenings of that night and how he saw increase in military personnel in the hospital, and he didn't really think that much of it because sometimes they brought in accident cases from the base and so on. But he saw something that he felt was sort of strange. The military personnel were guarding certain doorways, and the hospital and civilian personnel were not allowed to go in nor out. But he just went on doing what he usually does. At one point, he was asked by two military police officers to accompany him, and he was taken into the wing that they had cordoned off. And this part of it was the surgery suites, and he was asked to scrub for a case. And when he inquired as to what kind of a case it was, they wouldn't tell him anything. So he did, and he finished the scrub gown and then went into the surgical room. And there was a military guard on the outside on the door, and basically he was told not to come out until the job was done.
+Well, he talked from the beginning the happenings of that night and how he saw increase in military personnel in the hospital, and he didn't really think that much of it because sometimes they brought in accident cases from the base and so on. But he saw something that he felt was sort of strange. The military personnel were guarding certain doorways, and the hospital and civilian personnel were not allowed to go in nor out. But he just went on doing what he usually does. At one point, he was asked by two military police officers to accompany him, and he was taken into the wing that they had cordoned off. And this part of it was the surgery suites, and he was asked to scrub for a case. And when he inquired as to what kind of a case it was, they wouldn't tell him anything.
+
+[02:00:18] Art Bell:  
+Mm-hmm.
+
+[02:00:18] Roger Leir:  
+So he did, and he finished the scrub gown and then went into the surgical room. And there was a military guard on the outside on the door, and basically he was told not to come out until the job was done.
 
 [02:00:33] Art Bell:  
 Okay.
 
 [02:00:33] Roger Leir:  
-Not knowing what the job was supposed to be or what he was supposed to do there, so he looked at the patient on the table, and the patient was covered up with a drape sheet, and he was still doing his preparation. They had X-rays up on a view box, and he said, "Well, you know, he thought it was a child with some sort of a fracture because he is an orthopedic surgeon."
+Not knowing what the job was supposed to be or what he was supposed to do there.
+
+[02:00:37] Art Bell:  
+Uh-huh.
+
+[02:00:38] Roger Leir:  
+So he looked at the patient on the table, and the patient was covered up with a drape sheet, and he was still doing his preparation. They had X-rays up on a view box, and he said, "Well, you know, he thought it was a child with some sort of a fracture because he is an orthopedic surgeon."
 
 [02:00:55] Art Bell:  
 Okay.

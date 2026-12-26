@@ -152,9 +152,15 @@ Morning, Art. This is Marty from Oakland, New Jersey, listening to you on WPHT, 
 Hello, Marty. I'm just fine.
 
 [00:17:35] Caller 3 (Marty):  
-Art, you're getting on my nerves, pal. Everything I have ever been interested in, everything I have ever wanted, everything I love, you sell. So far, I've sent away for the clock, the Sangeans. Now let me,
+Art, you're getting on my nerves, pal. Everything I have ever been interested in, everything I have ever wanted, everything I love, you sell. So far, I've sent away for the clock, the Sangeans.
 
 [00:17:48] Art Bell:  
+Now let me...
+
+[00:17:48] Caller 3 (Marty):  
+Probably going to...
+
+[00:17:49] Art Bell:  
 Marty. Marty, slow up. Let's talk about the clock. Do you love that clock or what?
 
 [00:17:53] Caller 3 (Marty):  
@@ -173,7 +179,13 @@ And it's never, ever wrong, ever.
 Yeah, and I can't wait for this Sangeans to come. I think there's a conspiracy to bankrupt me. Art, why the hell can't you sell Tupperware or pantyhose or kitchen furniture or something?
 
 [00:18:23] Art Bell:  
-Well, Marty, you know what? I know exactly what it is that you and other people like Marty out there want. Because you know how I know that? No, because it's the same kind of stuff I want. That's that's how. Marty, I gotta go.
+Well, Marty, you know what? I know exactly what it is that you and other people like Marty out there want. Because you know how I know that?
+
+[00:18:34] Caller 3 (Marty):  
+No.
+
+[00:18:35] Art Bell:  
+Because it's the same kind of stuff I want. That's that's how. Marty, I gotta go.
 
 [00:18:40] Caller 3 (Marty):  
 Okay.

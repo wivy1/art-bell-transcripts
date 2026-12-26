@@ -663,7 +663,7 @@ How do you know that story?
 Well, I heard his brother tell him on the radio many times, and then I think I read about it in some magazine or something like that. But I did hear his brother talk about it, and as a matter of fact, his brother even said that up until that point he had no belief in anything after that. But because of that experience with Sam, he began to believe that there had to be something else going on because of the last few minutes of his life and what happened. So whatever he wasn't able to perceive in the physical, and as he began to slowly lose reality, you lose grips with the physical body and the five senses. All of a sudden, he could perceive something else there that brought him comfort and solace.
 
 [00:48:51] Art Bell:  
-Well, you're an expert on OBEs. When you are in the middle of an OBE, do you see entities that are not non-human?
+Well, you're an expert on OBEs. When you are in the middle of an OBE, do you see entities that are not- non-human?
 
 [00:49:01] Albert Taylor:  
 Oh yes, you can. It's not- It's not something that happens a lot, but definitely because we're just- we're human souls now. We're in a human experience, but this is not the- we're- I'd say souls are kind of generic and spread all over creations. We are particular. Our particular experience here, we're human souls, but that doesn't mean that we're the only souls that exist. Period. Life force. The life force is basically what the soul is made of.

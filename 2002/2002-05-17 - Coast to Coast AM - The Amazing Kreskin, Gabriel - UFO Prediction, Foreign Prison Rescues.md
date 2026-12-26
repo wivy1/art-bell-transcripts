@@ -608,7 +608,7 @@ No, not my face. They taped it up and then put a cage over it.
 Oh.
 
 [00:53:30] Gabriel:  
-And then no, my face is a mess. Thank God. I'm sure they would.
+And then, no, my face isn't a mess, thank God. I'm sure they wouldn't-
 
 [00:53:33] Art Bell:  
 You were being tortured.
@@ -1148,10 +1148,10 @@ Well, I know of some people, soldiers, that tend to like to walk up on the bodie
 Yeah,
 
 [01:13:34] Gabriel:  
-I don't particularly subscribe to that theory. I'd rather just leave and be left wondering. That doesn't bother. I'd rather leave it that way. I don't need to. I'm. I do it as purely a mechanical process. It's not nothing else than that. Somebody attacks you in a lethal manner. You see-
+I don't particularly subscribe to that theory. I'd rather just leave and be left wondering. That doesn't bother. I'd rather leave it that way. I don't need to. I'm. I do it as purely a mechanical process. It's not- nothing else than that. Somebody attacks you in a lethal manner, you-
 
 [01:13:55] Art Bell:  
-You take no thrill in killing.
+So you take no thrill in killing?
 
 [01:13:57] Gabriel:  
 No, I'm not a thrill killer. I'll be honest.

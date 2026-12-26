@@ -2188,13 +2188,13 @@ I am exactly where I want to be.
 Okay, just let me just bring up three points. What you've been talking about tonight.
 
 [02:30:17] Art Bell:  
-Sure. One,
+Sure, go ahead.
 
 [02:30:17] Caller 27:  
-Michael Hoagland.
+Number one, Michael Hoagland.
 
 [02:30:19] Art Bell:  
-Richard C. Hoagland.
+Richard Hoagland.
 
 [02:30:20] Caller 27:  
 Richard, excuse me. Ah, if someone could come in, which they can do today, and artificially inseminate what someone, especially if it was under the secrecy of dark, would you be condoning that or not? And would you be considering them a god that they could do that, and would that change your religion?
@@ -2251,19 +2251,19 @@ Number because number one, Art, if you look at your history, you are in a Christ
 Predominantly Christian,
 
 [02:32:10] Caller 27:  
-saying what you are saying.
+saying what you are saying. If
 
 [02:32:11] Art Bell:  
 Predominantly
 
 [02:32:12] Caller 27:  
-nation,
+you were in a Muslim nation,
 
 [02:32:12] Art Bell:  
 predominantly Christian.
 
 [02:32:13] Caller 27:  
-You're acting like a Christian. You could be persecuted. The reason you are on right now is because if you look at your history books, those were all Christians who created this nation.
+and you were acting like a Christian, you could be persecuted. The reason you are on right now is because if you look at your history books, those were all Christians who created this nation.
 
 [02:32:24] Art Bell:  
 You're out to lunch.

@@ -2026,7 +2026,13 @@ I know. I know this is right down your alley. I'm sure you heard me a little whi
 absolutely.
 
 [03:06:47] Art Bell:  
-Yeah, I, I didn't. I was taken aback by the defensive nature of the president's comments when asked about that. I mean, nobody's been saying the president killed Ron Brown. So what's going on here? Why would it be people who hate the president? I mean, we're talking about forensic evidence, for God's sakes. We're talking about something that would propel any normal murder like this, or alleged murder, or possible murder, into an autopsy, and this one wasn't. So
+Yeah, I, I didn't. I was taken aback by the defensive nature of the president's comments when asked about that. I mean, nobody's been saying the president killed Ron Brown. So
+
+[03:06:56] Caller 23 (Rittmeister Gerhard):  
+Well, I, I-
+
+[03:06:56] Art Bell:  
+what's going on here? Why would it be people who hate the president? I mean, we're talking about forensic evidence, for God's sakes. We're talking about something that would propel any normal murder like this, or alleged murder, or possible murder, into an autopsy, and this one wasn't. So
 
 [03:07:12] Caller 23 (Rittmeister Gerhard):  
 yeah,

@@ -1991,7 +1991,55 @@ Exactly correct. Okay, now the rest of them I'm not going to tell you. Okay.
 All right.
 
 [01:59:14] David John Oates:  
-So now we're going to run it. Here's a here's example number two. This one either says we were going too fast, they pulled out the grass, or cover the car with brass. So which one does it say? They pulled out the grass. They pulled out the grass. They pulled out the grass. Okay. I want you to tell me, and we're going to run the your forward dialogue. Baby, ow! This is hard. Before I left the other night. Oh really? Okay. And one more time. They pulled out the grass. Okay. Now here's a test number two, and this one either says you were being so catty. Who was ever the baddie? Or you were never my daddy. And which one do you think this says? And we're going to play this now. You ran never where I hid you. You ran never where I hid you. You ran never where I hid you. And here's the forward on this. It is tearing me apart because I keep this lie saying that he didn't do it, but I know he did. And Mom, I love you, and I love Robert Rachel too, but he did it. And here's the verse one more time. You ran never where I hid you. Okay, and now we're going to go to another one, and this one either says, "Hear the lie, tell me why," or "Fear the lie." And you know, in these examples, I've tried to make them all sound very similar, so they've got the same syllable count. Right. Sound very similar, you know. And this should really give a good test for reverse speech. So here it is. Hear the lie, hear the lie, hear the lie. The you that you've been, this person who dreams and isn't in reality about who your husband really was and what your marriage really was and who you really were, has to go. And here's reversal again. Hear the lie. Okay. Now.
+So now we're going to run it. Here's a here's example number two. This one either says we were going too fast, they pulled out the grass, or cover the car with brass. So which one does it say? They pulled out the grass. They pulled out the grass. They pulled out the grass. Okay. I don't want you to tell me.
+
+[01:59:40] Art Bell:  
+All right.
+
+[01:59:40] David John Oates:  
+And we're going to run the forward dialogue. Baby, ow! This is hard. Before I left the other night. Oh really? Okay. And one more time. They pulled out the grass. Okay. Now here's a test number two, and this one either says you were being so catty. Who was ever the baddie? Or you were never my daddy. And which one do you think this says? And we're going to play this now.
+
+[02:00:16] Unknown Speaker 10 (recording):  
+You ran never where I hid you. You ran never where I hid you. You ran never where I hid you.
+
+[02:00:23] David John Oates:  
+And here's the forward on this.
+
+[02:00:25] Unknown Speaker 10 (recording):  
+It is tearing me apart because I keep this lie saying that he didn't do it, but I know he did. And Mom, I love you, and I love Robert and Rachel too, but he did it.
+
+[02:00:37] David John Oates:  
+And here's the reverse one more time.
+
+[02:00:39] Unknown Speaker 10 (recording):  
+You ran never where I hid you.
+
+[02:00:41] David John Oates:  
+Okay, and now we're going to go to another one, and this one either says, "Hear the lie, tell me why," or "Fear the lie." And you know, in these examples, I've tried to make them all sound very similar, so they've got the same syllable count.
+
+[02:00:58] Art Bell:  
+Right.
+
+[02:00:58] David John Oates:  
+They sound very similar, you know. And this should really give a good test for reverse speech. So here it is.
+
+[02:01:04] Unknown Speaker 11 (recording):  
+Hear the lie, hear the lie, hear the lie.
+
+[02:01:08] David John Oates:  
+Here's the forward.
+
+[02:01:09] Unknown Speaker 11 (recording):  
+The you that you've been, this person who dreams and isn't in reality about who your husband really was and what your marriage really was and who you really were, has to go.
+
+[02:01:22] David John Oates:  
+And here's reversal again.
+
+[02:01:24] Unknown Speaker 11 (recording):  
+Hear the lie.
+
+[02:01:25] David John Oates:  
+Okay. Now.
 
 [02:01:27] Art Bell:  
 I have absolutely no problem with these at all. It's going to be interesting to see how the audience reacts. That's for sure.
@@ -2296,7 +2344,7 @@ The more beer you can drink, the more votes you can get. All right.
 [02:27:09] David John Oates:  
 But he actually ran for election this time on the basis that he that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
 
-[02:27:22] Unknown Speaker 10 (recording):  
+[02:27:22] Unknown Speaker 12 (recording):  
 Thank you, then. What is your celebration plan now?
 
 [02:27:24] Bob Hawke (recording):  

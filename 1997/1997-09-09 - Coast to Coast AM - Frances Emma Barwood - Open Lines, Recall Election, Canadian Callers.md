@@ -2348,19 +2348,49 @@ it gets to be a drag.
 Anything anything under that is is balmy. Have you ever have you ever been around when it's forty below?
 
 [02:16:10] Art Bell:  
-As a matter of fact, yes. I lived in Anchorage, so I know what it's like.
+As a matter of fact, yes.
+
+[02:16:12] Caller 27 (Mike):  
+Yeah.
+
+[02:16:12] Art Bell:  
+I lived in Anchorage, so I know what it's like.
 
 [02:16:14] Caller 27 (Mike):  
 Oh, isn't that awful?
 
 [02:16:15] Art Bell:  
-Well, I handled it by heating everything in my life. You know, I had an oil pan heater. I had a heater that heated the water in my car.
+Well, I handled it by heating everything in my life. You know,
+
+[02:16:19] Caller 27 (Mike):  
+Yeah.
+
+[02:16:20] Art Bell:  
+I had an oil pan heater.
+
+[02:16:21] Caller 27 (Mike):  
+Yeah.
+
+[02:16:21] Art Bell:  
+I had a heater that heated the water in my car.
 
 [02:16:24] Caller 27 (Mike):  
 That's right. Yeah.
 
 [02:16:24] Art Bell:  
-I had an internal car heater. I'm telling you, I heated everything that moved.
+I had an internal car heater.
+
+[02:16:25] Caller 27 (Mike):  
+Interior heater. Yeah.
+
+[02:16:26] Art Bell:  
+I'm telling you, I heated
+
+[02:16:28] Caller 27 (Mike):  
+Yeah.
+
+[02:16:28] Art Bell:  
+everything that moved.
 
 [02:16:30] Caller 27 (Mike):  
 Yeah, that's what you got to do. Yeah. In I worked up northern northern Alberta, and they never shut the vehicles off.

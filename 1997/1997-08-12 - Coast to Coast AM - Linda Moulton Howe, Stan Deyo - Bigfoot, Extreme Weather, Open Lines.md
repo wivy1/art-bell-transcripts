@@ -2618,7 +2618,19 @@ Really?
 Honest to God.
 
 [02:39:02] Art Bell:  
-Well, there may be a look. We have been talking about. I interviewed Claire Sylvia, who had the heart and lungs of a young teenage boy, and then the memory. Okay, very good. So there may be the same exact kind of thing that occurs between twins. That would make sense to me. Now, what we ought to do is get you on one coast and your twin on the other, and toss one of you a skunk. That would be a conclusive test, right?
+Well, there may be a- Look, we have been talking about- I interviewed Sylvia Claire,
+
+[02:39:09] Caller 24 (Russ):  
+Mm-hmm.
+
+[02:39:09] Art Bell:  
+who had the hearts and lungs of a young teenage boy, and then-
+
+[02:39:12] Caller 24 (Russ):  
+I heard that interview. Very good.
+
+[02:39:12] Art Bell:  
+Then the memories. Okay, very good. So there may be the same exact kind of thing that occurs between twins. That would make sense to me. Now, what we ought to do is get you on one coast and your twin on the other, and toss one of you a skunk. That would be a conclusive test, right?
 
 [02:39:31] Caller 24 (Russ):  
 Well, it's just I take everything with a grain of salt, and I hear a lot of the stories, but then when I compare it to my own experience, you know, I end up saying, " Well, you know, it could be."

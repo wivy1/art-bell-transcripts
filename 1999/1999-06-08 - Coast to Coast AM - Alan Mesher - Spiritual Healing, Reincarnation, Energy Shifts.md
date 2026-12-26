@@ -1255,7 +1255,13 @@ with a bunch of thugs who had broken into your house and they were torturing you
 I might, and I hope I never have to be in that situation, Art, because then it may be justified. But I hope I'm never in that situation.
 
 [01:55:10] Art Bell:  
-That's a Michael Dukakis-like question. You know, you didn't have to answer that. I'm going to go get into my tank in a minute. Yeah. East of the Rockies, you're on the air with Alan Mesher. Hello.
+That's a Michael Dukakis-like question. You know, you didn't have to answer that. I was just-
+
+[01:55:15] Alan Mesher:  
+Well, I'm going to go get into my tank in a minute.
+
+[01:55:18] Art Bell:  
+Yeah. East of the Rockies, you're on the air with Alan Mesher. Hello.
 
 [01:55:22] Caller 7 (Carrie):  
 Good evening, Art and Alan.

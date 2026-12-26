@@ -1097,7 +1097,13 @@ I'll tell you what, sir. I'm, I don't allow web addresses to be given out withou
 All right.
 
 [01:56:29] Art Bell:  
-All right. Good. Because I sent people inadvertently off to a couple of porno sites. So I don't do that anymore.
+All right.
+
+[01:56:30] Caller 1 (Eichos):  
+That sounds good.
+
+[01:56:31] Art Bell:  
+Because I sent people inadvertently off to a couple of porno sites. So I don't do that anymore.
 
 [01:56:36] Caller 1 (Eichos):  
 Not very good.

@@ -603,11 +603,11 @@ It amazes me.
 [00:46:24] Andrew Gause:  
 That's a good point. They force the insurers here in New Jersey. You're right. No pre-existing conditions. So if somebody has cancer, they have to insure them. I agree. But I was I witnessed a snowstorm here a few weeks ago that was of epic proportions.
 
-[00:46:37] Unknown Speaker 1:  
+[00:46:37] Art Bell:  
 Yes.
 
 [00:46:38] Andrew Gause:  
-He had 6 feet of snow, and the people were they were knocking each other down in the supermarket trying to get the groceries off the shelves. And I and I thought to myself, this is just a little snowstorm.
+We had 6 feet of snow, and the people were they were knocking each other down in the supermarket trying to get the groceries off the shelves. And I and I thought to myself, this is just a little snowstorm.
 
 [00:46:48] Art Bell:  
 Yeah.
@@ -763,13 +763,19 @@ Nashville,
 Tennessee. Yes.
 
 [00:55:07] Caller 4:  
-Good show tonight. I just wanted to tell your guest that I certainly agree with everything you said about you know stockpiling your food and all that stuff. Very important. But as far as investing, do you place any importance, sir, on investing in the book *Miss America* by Howard Stern.
+Good show tonight.
+
+[00:55:08] Art Bell:  
+Thank you.
+
+[00:55:08] Caller 4:  
+I just wanted to tell your guest that I certainly agree with everything you said about you know stockpiling your food and all that stuff. Very important. But as far as investing, do you place any importance, sir, on investing in the book *Miss America* by Howard Stern.
 
 [00:55:26] Art Bell:  
-First time callers, area 702-727-1222. Howard
+First time callers, area 702-727-1222.
 
-[00:55:34] Caller 5:  
-Strikes again.
+[00:55:34] Andrew Gause:  
+Howard strikes again.
 
 [00:55:35] Art Bell:  
 Yeah, that's right. First time caller line, you're on the air with Andrew Gause. Hi.
@@ -777,14 +783,26 @@ Yeah, that's right. First time caller line, you're on the air with Andrew Gause.
 [00:55:39] Caller 5:  
 Okay. Hello.
 
-[00:55:40] Unknown Speaker 2:  
+[00:55:40] Art Bell:  
 Hello.
 
 [00:55:41] Caller 5:  
 Two things, sir. Number one, your discussion about derivatives, I guess, is such a gross oversimplification of what they are as financial instruments.
 
 [00:55:53] Art Bell:  
-All right. Well, let's hear. That's what you need sometimes. Yeah. Let's hear. Let's hear your definition
+All right. Well, let's hear-
+
+[00:55:54] Andrew Gause:  
+That's what you need sometimes, though.
+
+[00:55:56] Art Bell:  
+Yeah. Let's hear-
+
+[00:55:56] Caller 5:  
+Well-
+
+[00:55:56] Art Bell:  
+Let's hear your definition
 
 [00:55:58] Caller 5:  
 Of what a derivative is.
@@ -1098,11 +1116,8 @@ Hi there. I wanted to ask Andrew what the situation will be with money market fu
 [01:15:43] Art Bell:  
 All right. Well, we sort of just went through that.
 
-[01:15:45] Unknown Speaker 3:  
-Just went
-
 [01:15:45] Andrew Gause:  
-Over that. Yeah, you're last in line with a money market fund. Everybody else gets paid before you do.
+Just went over that. Yeah, you're last in line with a money market fund. Everybody else gets paid before you do.
 
 [01:15:50] Caller 9:  
 Even the stocks and bonds.
@@ -1352,7 +1367,7 @@ Technology's certainly there. I can't argue with that, but I just say to people 
 [01:33:24] Art Bell:  
 Well, my mom always told me that God helps those who help themselves.
 
-[01:33:28] Unknown Speaker 4:  
+[01:33:28] Andrew Gause:  
 Indeed.
 
 [01:33:29] Art Bell:  
@@ -1368,12 +1383,15 @@ How you doing?
 Yeah, great show, Art. What are my risks on Krugs? I bought a lot of them, and I'm wondering, you know, if the government came down, they'd want them. Yeah,
 
 [01:33:49] Andrew Gause:  
-That's your primary risk on Krugerrands, Maple Leafs. Your primary risk there, there's two. One is IRS 6045B, which says basically, if you sell me Krugerrands, I have to have your social security number and I have to report it to the Treasury. The other one would be the Trading with the Enemy Act of 1917 as amended in 1934, which simply says that any time the President can outlaw the private ownership of gold bullion. In that case, Krugerrands, Maple Leafs, all of that falls under the auspices of gold bullion. So, I mean, I would urge you to trade your Krugerrands for old circulated $20 gold pieces or even low grade uncirculated $20 gold pieces. The premium difference between the two, in other words, a Krugerrand is worth about four and a quarter right now, and a $20 gold piece when it's worth circulated conditions worth about four seventy five. For that little bit of difference, you might as well go with the insurance. Right.
+That's your primary risk on Krugerrands, Maple Leafs. Your primary risk there, there's two. One is IRS 6045B, which says basically, if you sell me Krugerrands, I have to have your social security number and I have to report it to the Treasury. The other one would be the Trading with the Enemy Act of 1917 as amended in 1934, which simply says that any time the President can outlaw the private ownership of gold bullion. In that case, Krugerrands, Maple Leafs, all of that falls under the auspices of gold bullion. So, I mean, I would urge you to trade your Krugerrands for old circulated $20 gold pieces or even low grade uncirculated $20 gold pieces. The premium difference between the two, in other words, a Krugerrand is worth about four and a quarter right now, and a $20 gold piece when it's worth circulated conditions worth about four seventy five. For that little bit of difference, you might as well go with the insurance, because-
 
 [01:34:46] Caller 13:  
-Can I ask another question, Andrew?
+Right. Can I ask another question, Art?
 
-[01:34:47] Unknown Speaker 5:  
+[01:34:47] Andrew Gause:  
+Shoot.
+
+[01:34:47] Art Bell:  
 Yeah.
 
 [01:34:49] Caller 13:  
@@ -2793,7 +2811,7 @@ A lot of people sell gold. Yeah,
 [02:49:44] Caller 34 (Jim):  
 but gold is only suppose. Well, I shouldn't say this. I'm a CPA.
 
-[02:49:49] Unknown Speaker 6 (recording):  
+[02:49:49] Unknown Speaker 1 (recording):  
 Call the Wild Card Lines, area 702-727-1295.
 
 [02:49:55] Art Bell:  
@@ -3075,8 +3093,8 @@ Yes, I just had a quick question. If you had your choice, I think you might have
 [02:58:37] Art Bell:  
 What would you? All right, fine. Suppose God was there.
 
-[02:58:41] Unknown Speaker 7:  
-Huh.
+[02:58:41] Caller 39 (Steve):  
+Uh-huh.
 
 [02:58:41] Art Bell:  
 God was talking to you. God said, "Look, guy, go ahead, ask your questions." What would you ask God?

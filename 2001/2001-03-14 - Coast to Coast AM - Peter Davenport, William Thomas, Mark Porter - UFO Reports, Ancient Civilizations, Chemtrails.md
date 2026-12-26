@@ -1518,10 +1518,10 @@ That's their that's their term for it. It's going to be wild. Be in the San Fran
 Conspiracy conference, God! Why don't you just feed them the kind of headline they can really use? Now I can see lots of people jumping on that coverage of the first annual, it is the first annual, right?
 
 [02:49:05] William Thomas:  
-It is the first
+It is the first annual.
 
 [02:49:05] Art Bell:  
-first annual conspiracy conference.
+First annual conspiracy conference.
 
 [02:49:08] William Thomas:  
 I may get in a few fights because I'm not a big conspiracy believer, so we'll try to inject some reality into the proceedings.
@@ -1548,13 +1548,19 @@ Exactly.
 Listen, we are coming to the end of an hour, obviously, and I always give my guests a choice to either remain on for the final hour, or I can go into open lines and my guest can get a little extra sleep. That's up to you.
 
 [02:49:41] William Thomas:  
-I'd like to do the extra hour, and I'd like to get into some active solutions in our final hour here. How people can take action.
+I'd like to do the extra hour, and I'd like to get into some active solutions in our final hour here.
+
+[02:49:48] Art Bell:  
+You mean...
+
+[02:49:48] William Thomas:  
+How people can take action.
 
 [02:49:49] Art Bell:  
 You mean there are solutions?
 
 [02:49:51] William Thomas:  
-Absolutely. It's time to act. We've been talking about this art for two years, and now it's time to rock and roll with us.
+Absolutely. It's time to act. We've been talking about this, Art, for two years, and now it's time to rock and roll with this.
 
 [02:49:58] Art Bell:  
 Oh, so then when you let me just get a hint here. When you say solutions, I presume that what you mean is collective political action of some type.

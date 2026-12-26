@@ -1827,10 +1827,10 @@ Oh, you're definitely east of the Rockies. I'm fine.
 I listened to you. I've listened to you ever since you first came on the air down here in South Florida.
 
 [02:14:09] Art Bell:  
-WFTL. That's
+WFTL.
 
 [02:14:11] Caller 42:  
-right. You are the greatest thing that ever that I. I. I. It's just incredible. I didn't. I didn't realize that a show like yours existed out there.
+That's right. You are the greatest thing that ever that I. I. I. It's just incredible. I didn't. I didn't realize that a show like yours existed out there.
 
 [02:14:19] Art Bell:  
 Well,
@@ -1851,7 +1851,7 @@ Yes.
 I don't know. I believe I believe that people saw what they saw, and I believe that there's not being enough emphasis put on that. I think that there's something that just says, and if it is a cover up, I had to disagree with you on one thing. You were talking about there is a cover up. You said it had to be a massive cover up.
 
 [02:15:17] Art Bell:  
-Well, would have to be.
+Well, would have to be fairly massive.
 
 [02:15:17] Caller 42:  
 You know, I look at it a different way.
@@ -1869,7 +1869,13 @@ Yes.
 And so, what it would take was just a close inner circle of people, all brought together into a room, and then they just dictate all the way down the line from that point. In other words, it would only take a roomful of maybe twelve people to dictate the word coming out to the rest of us.
 
 [02:15:49] Art Bell:  
-All right, sir. All right, listen on the air. But even 12 people that would expand. But even 12 people who would sit there and agree to cover up the fact that Americans had been killed by accident or worse yet, intentionally by some faction in the military. Well, I'll tell you that takes one active imagination.
+All right, sir.
+
+[02:15:49] Caller 42:  
+You understand what I'm saying?
+
+[02:15:51] Art Bell:  
+All right, listen on the air. But even 12 people that would expand. But even 12 people who would sit there and agree to cover up the fact that Americans had been killed by accident or worse yet, intentionally by some faction in the military. Well, I'll tell you that takes one active imagination.
 
 [02:17:06] Art Bell:  
 Once again, here I am. Well, go figure. I'm always inevitably going to be wrong. I said they wouldn't show movies like this in flight. Here I am wrong. “Art, in response to your random thought, I think the other movie you were talking about was Wesley Snipes' Passenger 57.” Yup, that was it. All right. He goes on. “I thought it was amusing. You brought out the thought of playing it as an in-flight movie because my cousin came to visit us, saw it on their way up. She commented, said it wasn't exactly the kind of thing you want to be watching while you're on a plane.” I'll be a son of a gun. I, I would have bet Executive Decision, for example, or Passenger 57. Now, you just wouldn't want to see that when you're on an airplane, and I would have thought for sure that airline censors would have prevented it as an in-flight movie, but I guess not. Be like showing the Poseidon Adventure on a cruise ship experience.

@@ -1656,13 +1656,13 @@ But the other things, like his viewpoints he just said about the universe were f
 Sexist? Yeah, I am sort of.
 
 [02:28:30] Caller 29 (Crystal):  
-Yes, you are. Yeah.
+Yes, you are. Yes.
 
 [02:28:31] Art Bell:  
-I don't-I don't mind admitting it. I am.
+Oh, yeah. I don't-I don't mind admitting it. I am.
 
 [02:28:33] Caller 29 (Crystal):  
-And but I, you know, I love you too. I mean, I think that I-I think you have your wife. You're really talented and stuff. But your poor wife. She must, you know, you-you know, when you talked about the other day about this millionaire, this billionaire that you know had this relationship.
+And but I, you know, I love you too. I mean, I think that I-I think you have... You're wonderful. You're really talented and stuff. But your poor wife. She must, you know, you-you know, when you talked about the other day about this millionaire, this billionaire that you know had this relationship.
 
 [02:28:47] Art Bell:  
 Twenty-six-year-old, yeah.

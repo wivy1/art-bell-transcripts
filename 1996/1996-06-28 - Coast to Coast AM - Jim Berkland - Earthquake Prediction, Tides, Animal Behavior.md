@@ -2420,10 +2420,22 @@ Well, can't rule it out. Some very impressive minds have have dealt with that th
 Let me, as long as we're out on the edge here, take you way out on the edge. I was sent these materials purporting to be from the Roswell crash of a UFO in 1947.
 
 [02:35:43] Jim Berkland:  
-Yes, yes, I've heard about that. Following that.
+Yes, yes, I've been following that.
 
 [02:35:45] Art Bell:  
-Linda Moulton Howe, who's quite well respected as a scientific investigator, is currently working with some of this material, which is layered 20 and 30 layers of magnesium, bismuth,
+Linda Moulton Howe, who's quite well respected as a
+
+[02:35:49] Jim Berkland:  
+Yes.
+
+[02:35:49] Art Bell:  
+scientific
+
+[02:35:50] Jim Berkland:  
+Yes.
+
+[02:35:50] Art Bell:  
+investigator, is currently working with some of this material, which is layered 20 and 30 layers of magnesium, bismuth,
 
 [02:36:00] Jim Berkland:  
 yeah,
@@ -2432,7 +2444,7 @@ yeah,
 and zinc.
 
 [02:36:02] Jim Berkland:  
-Unlikely collection of
+Unlikely collection of elements.
 
 [02:36:04] Art Bell:  
 an incredibly unlikely collection, and she has now said to me, "This is the most interesting thing she has ever followed in her whole career." They've been to some of the nation's top scientists, the rare metals people, the companies that might do this kind of work, who say they haven't done this kind of work. Department of Defense. Nobody can figure out what the hell this is. What can you tell me anything at all, or do you know anything about bismuth as a as a material layered like this? Any guesses?

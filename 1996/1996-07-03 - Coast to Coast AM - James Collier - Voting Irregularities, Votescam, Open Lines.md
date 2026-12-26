@@ -838,7 +838,7 @@ Well, what I wanted to bring up was that here in Las Vegas, we videotaped some o
 Yeah.
 
 [00:57:07] Caller 1 (Tom):  
-And we videotaped the boxes coming in with the seals that are supposed to protect the boxes from being tampered with and certify that they have been tampered with. Many boxes we calculated about 20% of the boxes were coming in with broken seals or missing seals. And what they would do is they would simply ask the poll workers right in front of everybody, and we have it on videotape where they filled out new seals right in front of you, right at the election counting area, and they peeled them off and slapped them over the old broken seals, and then they took the boxes upstairs where the computers were, where they unloaded the ballots, and then they counted the ballots like there was nothing wrong.
+And we videotaped the boxes coming in with the seals that are supposed to protect the boxes from being tampered with and certify that they haven't been tampered with. Many boxes we calculated about 20% of the boxes were coming in with broken seals or missing seals. And what they would do is they would simply ask the poll workers right in front of everybody, and we have it on videotape where they filled out new seals right in front of you, right at the election counting area, and they peeled them off and slapped them over the old broken seals, and then they took the boxes upstairs where the computers were, where they unloaded the ballots, and then they counted the ballots like there was nothing wrong.
 
 [00:57:45] James Collier:  
 Right, that's done across the country. Same procedure. Maybe everything is standardized across the country as far as the fraud goes.

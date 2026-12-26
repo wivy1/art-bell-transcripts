@@ -1452,7 +1452,7 @@ I sure did.
 You did.
 
 [01:43:58] Caller 20:  
-I read it in the paper too.
+I read it in the paper too. Yeah.
 
 [01:43:59] Art Bell:  
 Yeah. Well, there you go. What do you think?
@@ -1460,32 +1460,38 @@ Yeah. Well, there you go. What do you think?
 [01:44:01] Caller 20:  
 I'm wondering if it has something to do with black budget stuff. I'm wondering if it has something to do with this human genome thing and testing things and animals and who's messing with this and why.
 
-[01:44:13] Unknown Speaker 9:  
-So
-
 [01:44:13] Art Bell:  
-You think
-
-[01:44:13] Unknown Speaker 9:  
-The government's?
+So you think the government's-
 
 [01:44:14] Caller 20:  
-I'm beginning to think there aren't that we do have one party.
+I'm beginning to think, Art, that we do have one party.
 
-[01:44:16] Unknown Speaker 9:  
-Oh
+[01:44:16] Art Bell:  
+Oh yeah.
 
 [01:44:16] Caller 20:  
-Yeah. I'm beginning to wonder if if we haven't already been invaded by something from elsewhere. I also wonder why when I watch the NASA station, whenever we have something flying up in the air and we look down see the Earth, they never show us the poles. I don't know why. Do you? It angers me.
+I'm beginning to wonder if if we haven't already been invaded by something from elsewhere. I also wonder why when I watch the NASA station, whenever we have something flying up in the air and we look down see the Earth,
+
+[01:44:29] Art Bell:  
+Right.
+
+[01:44:29] Caller 20:  
+they never show us the poles. I don't know why. Do you?
+
+[01:44:34] Art Bell:  
+No.
+
+[01:44:34] Caller 20:  
+It angers me.
 
 [01:44:35] Art Bell:  
 Must be something they don't want us to see.
 
 [01:44:36] Caller 20:  
-I believe so. Why don't they show us those polls.
+I believe so. Why don't they show us those poles?
 
 [01:44:40] Art Bell:  
-I don't know. I want to see the poll, and I want to see it now.
+I don't know. I want to see the pole, and I want to see it now.
 
 [01:44:43] Caller 20:  
 And I want to know exactly what that was up in the air. They lied about Roswell, and I don't believe this thing about high altitude radar testing leaving those weird colors and that weird shape of that white trail in the sky. Rockets go up and they come down. They don't make complex figure eights.
@@ -1717,11 +1723,14 @@ Oh God, scared me. Yeah, I'm in Houston, Texas here, and we have a problem here 
 [01:57:11] Art Bell:  
 Yes, sir.
 
-[01:57:12] Unknown Speaker 10:  
+[01:57:12] Caller 24:  
 Now.
 
+[01:57:12] Art Bell:  
+Yes, sir.
+
 [01:57:12] Caller 24:  
-Yes, sir. And it's following a pattern. Every time someone has become number one locally in this market,
+And it's following a pattern. Every time someone has become number one locally in this market,
 
 [01:57:18] Art Bell:  
 Yeah.
@@ -2542,10 +2551,10 @@ Radio show on the whole world right now at this time, and I saw that debate toni
 Dan Quayle has matured a great deal.
 
 [02:44:18] Caller 37:  
-Yeah, I think he would have done really good, and not only that, Americans shouldn't be surprised that economy's doing really good and everything like that. That's
+Yeah, I think he would have done really good, and not only that, Americans shouldn't be surprised that economy's doing really good and everything like that.
 
-[02:44:26] Unknown Speaker 11:  
-Right.
+[02:44:26] Art Bell:  
+That's right.
 
 [02:44:26] Caller 37:  
 And usually you don't switch horses in the middle of a stream.
@@ -2946,8 +2955,8 @@ Sorry. Number one, always number one.
 [03:00:57] Caller 43:  
 And then I remembered something that my dad had told me about. Now they live back in Northern Indiana, and if there's ever an expert on fishing, it's my dad.
 
-[03:01:06] Unknown Speaker 12:  
-Mm-hmm.
+[03:01:06] Art Bell:  
+Uh-huh.
 
 [03:01:08] Caller 43:  
 And he had was telling me that the fish they've been getting this year has a lump On them, I think primarily behind the dorsal fin.
@@ -3256,10 +3265,7 @@ The Animals and the plants are fighting.
 It's the revenge of the frogs.
 
 [03:13:55] Caller 48:  
-No, not the revenge of frogs. No, no, no,
-
-[03:13:58] Unknown Speaker 13:  
-No, no.
+No, not the revenge of frogs. No, no, no, no, no, no.
 
 [03:13:58] Art Bell:  
 The revenge of Mother Nature.

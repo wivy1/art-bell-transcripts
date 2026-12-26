@@ -1353,17 +1353,26 @@ And those strains of viruses, and I was kind of wondering, since they haven't be
 [01:37:41] Art Bell:  
 What a damn good question! You know, the caller is right. Ebola, they have speculated it comes from crystals and caves, and they've talked about a million different things, but they don't know. They have no idea where it keeps coming from.
 
-[01:37:53] Unknown Speaker 7:  
-Or
-
 [01:37:53] Elton Elliott:  
-AIDS,
+Or AIDS.
 
 [01:37:54] Art Bell:  
-Nor AIDS, right? Is it possible?
+Nor AIDS, right.
+
+[01:37:56] Elton Elliott:  
+Mm-hmm.
+
+[01:37:56] Art Bell:  
+Is it possible?
 
 [01:37:57] Elton Elliott:  
-I would I would say probably with biotechnology you could do the same thing. You would need to go say as far as nanotech. Okay, in other word, in other words, yeah, that could that could be that could be something that could be done with today's technology. They have already. I mean, engineering viruses. Sure, if we can do recombinant DNA with E. coli. Sure.
+I would I would say probably with biotechnology you could do the same thing. You would need to go say as far as nanotech. Okay, in other word, in other words, yeah, that could that could be that could be something that could be done with today's technology.
+
+[01:38:11] Art Bell:  
+May have already done-
+
+[01:38:12] Elton Elliott:  
+I mean, engineering viruses. Sure, if we can do recombinant DNA with E. coli. Sure.
 
 [01:38:16] Art Bell:  
 So we're already there. East of the Rockies, you're on the air with Elton Elliott. Where are you calling from, please?

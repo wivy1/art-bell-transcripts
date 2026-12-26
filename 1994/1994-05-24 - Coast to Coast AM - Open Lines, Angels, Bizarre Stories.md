@@ -3049,13 +3049,19 @@ I agree with them.
 Count me in that group too. I don't like it either, and I think it's a big, oh, great big mistake. And...
 
 [02:45:34] Caller 35 (Night Panther):  
-Yeah, yeah, I didn't hear the big blowup she did, and I understood you stalled and pondered that, and when I found out about it, I sort of just sat there for a minute and thought it...
+Yeah, yeah, I didn't hear the big blowup she did, and I understood you stalled and pondered that, and when I found out about it, I sort of just sat there for a minute and probably did the same thing.
 
 [02:45:52] Art Bell:  
-Was the same. I would say, since you didn't hear it, when she said that, I would say my reaction was one of shock and disagreement, and I told her so right away.
+Well, I would say, since you didn't hear it, when she said that, I would say my reaction was one of shock and disagreement, and I told her so right away.
 
 [02:46:04] Caller 35 (Night Panther):  
-I thought that maybe that might have been the case because I'll tell you this: wherever she's heading to, she's not going to make it. They'll probably arrest her if she tries.
+I thought that maybe that might have been the case because
+
+[02:46:07] Art Bell:  
+That was the case.
+
+[02:46:08] Caller 35 (Night Panther):  
+I'll tell you this: wherever she's heading to, she's not going to make it. They'll probably arrest her if she tries.
 
 [02:46:16] Art Bell:  
 Well, that'd be a guess, but all right, I've got to run there.

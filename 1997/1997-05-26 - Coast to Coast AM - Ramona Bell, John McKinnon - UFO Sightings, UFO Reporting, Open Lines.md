@@ -1893,16 +1893,40 @@ Well, there were people who, yes, believed that there was a companion that was a
 Well, didn't they call them Grays?
 
 [01:56:08] Art Bell:  
-Well, people have variously called them all sorts of things. I mean, who knows? First of all, it was proven to be a hoax. Second of all, second of all, who knows what color they would be?
+Well, people have variously called them all sorts of things. I mean,
+
+[01:56:11] Caller 28:  
+Well, isn't that...
+
+[01:56:11] Art Bell:  
+who knows? First of all, it was proven to be a hoax. Second of all,
+
+[01:56:15] Caller 28:  
+Oh, right.
+
+[01:56:16] Art Bell:  
+second of all, who knows what color they would be?
 
 [01:56:19] Caller 28:  
-But isn't but wasn't that one of the names that somebody did put on them?
+But isn't but wasn't that one of the names that somebody
+
+[01:56:21] Art Bell:  
+Yeah.
+
+[01:56:22] Caller 28:  
+did put on them, Grays?
 
 [01:56:22] Art Bell:  
-Yeah, they always do. Yeah.
+Oh, yeah, they always do. Yeah.
 
 [01:56:23] Caller 28:  
-And you called and you nicknamed that object Hail Mary, right? Correct. So, did you put those two together? Hail Mary, full of grace.
+And you called and you nicknamed that object Hail Mary, right?
+
+[01:56:27] Art Bell:  
+Correct.
+
+[01:56:28] Caller 28:  
+So, did you put those two together? Hail Mary, full of Grays.
 
 [01:56:35] Art Bell:  
 Stand on the wall, there, sir. Just stand against that wall. I've got to get my gun.

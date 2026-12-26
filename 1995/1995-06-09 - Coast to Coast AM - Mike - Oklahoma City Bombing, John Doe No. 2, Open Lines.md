@@ -2545,13 +2545,19 @@ I was going to say I could go in and pick out, you know, the angriest-looking, f
 No no I can't say I can't say I can't imagine the FBI would make a Shermanesque statement like they have nobody in Oklahoma under investigation under surveillance normally under surveillance normally the FBI would absolutely simply not comment on who they've got under surveillance they would say we would neither confirm nor deny anything
 
 [02:50:21] Caller 29:  
-right after this story broke see what they were saying was that the FBI said no one in Oklahoma was under surveillance they were still looking for John Doe number two but not necessarily in Oklahoma
+right after this story broke see what they were saying was that the FBI said no one in Oklahoma was under surveillance they were still looking for John Doe number two but not necessarily in Oklahoma.
+
+[02:50:32] Art Bell:  
+Mm-hmm.
+
+[02:50:33] Caller 29:  
+Um.
 
 [02:50:33] Art Bell:  
-well he's turned over they claim they've turned over all this information to the to the FBI. So,
+Well he's turned over they claim they've turned over all this information to the to the FBI. So,
 
 [02:50:41] Caller 29:  
-well, I know
+Well, I know two people-
 
 [02:50:42] Art Bell:  
 it's almost beyond it would suspend belief to believe that the FBI is not following up on this. If they're not, something's horribly wrong. I would say.
