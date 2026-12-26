@@ -2516,7 +2516,7 @@ It's like a giant pillar falling.
 I've been listening to shortwave off and on since 1972, and when I started listening again in the early most of the stations I used to listen to were the BBC and Radio Australia.
 
 [02:32:20] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:32:21] Caller 15:  
 And you know, for Pacific region, you know, Radio Australia was it. And now they're kind of a shadow of their former selves.

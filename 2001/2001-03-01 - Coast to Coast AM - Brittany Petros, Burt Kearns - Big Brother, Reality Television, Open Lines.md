@@ -2011,7 +2011,7 @@ Oh really?
 I remember poor Richard Hatch, the naked fat guy.
 
 [02:01:32] Art Bell:  
-Yeah,
+Yeah.
 
 [02:01:33] Burt Kearns:  
 He was offered the hosting role on Saturday Night Live, and they wouldn't let him do it because it was a competing network.
@@ -2560,7 +2560,7 @@ I didn't know that.
 I mean, think about like the ultimate tabloid story. Take a young man is reeling from the death of his father. He sees a ghost and he finds out that his mother is having an affair with his uncle. Right, that's Hamlet.
 
 [02:38:13] Art Bell:  
-Sure,
+Sure.
 
 [02:38:14] Burt Kearns:  
 And that's tabloid.
@@ -3720,7 +3720,7 @@ Right.
 So if you're under stress, and especially you know they tend to give flu vaccines around the holidays, and I know from my experience, from Thanksgiving to Christmas, you know you get together with your family from all over the place. Everybody just gets sick because they're swapping bugs.
 
 [03:25:30] Art Bell:  
-Yeah,
+Yeah.
 
 [03:25:31] Caller 30:  
 And so it's kind of a it's good to get a flu vaccine in October.

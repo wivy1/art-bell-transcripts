@@ -893,7 +893,7 @@ You were sent.
 Yeah, that when I was supposed to come back, I was supposed to check it to make sure I was in the right dimension.
 
 [00:29:48] Art Bell:  
-Yes,
+Yes.
 
 [00:29:49] Caller 5:  
 And it didn't match.

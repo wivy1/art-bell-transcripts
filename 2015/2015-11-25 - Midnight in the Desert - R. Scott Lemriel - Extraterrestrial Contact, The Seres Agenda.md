@@ -296,7 +296,7 @@ Lord, we could sure use you now.
 Well, I'm dear. What you said earlier, Art, on the show, you can't imagine how apropos and how timing is so precise that I'm on the show. Because before this show is over, I want to share with you and your listeners not only a way you can immediately protect yourself, but connect with and gain the protection you need to continue doing your work.
 
 [00:34:47] Art Bell:  
-Okay,
+Okay.
 
 [00:34:48] R. Scott Lemriel:  
 It's a pretty big statement.
@@ -1325,7 +1325,7 @@ Okay, no. Listen, I do. I believe you. I believe that you believe it. And Scott,
 I'm a little more discerning about that and who I talk with. And of course, when I get on a radio show, I'm going to just spill the beans.
 
 [01:49:56] Art Bell:  
-Sure,
+Sure.
 
 [01:49:57] R. Scott Lemriel:  
 I'm going to put it out there because it's for their benefit that I'm doing it.

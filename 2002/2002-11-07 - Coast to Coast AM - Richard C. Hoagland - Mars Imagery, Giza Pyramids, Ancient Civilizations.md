@@ -1843,7 +1843,7 @@ I don't think so. I think the Egyptians found Giza as the plateau, pretty much t
 But Richard, you can go to Giza, and you can go not where most people go, but to the gravesite of the workers.
 
 [01:44:00] Richard C. Hoagland:  
-Oh yeah,
+Oh yeah.
 
 [01:44:01] Art Bell:  
 I've been there.
@@ -2947,7 +2947,7 @@ Well, I know you know part of the story.
 I know enough of it.
 
 [02:22:01] Richard C. Hoagland:  
-Yeah,
+Yeah.
 
 [02:22:03] Art Bell:  
 And I shouldn't say a word, huh?

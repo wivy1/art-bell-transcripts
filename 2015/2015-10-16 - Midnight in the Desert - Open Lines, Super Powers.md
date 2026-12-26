@@ -445,7 +445,7 @@ Yeah, I know.
 Well, just one of the oh, one thing before I go. I was one of the last callers to your prediction program on terrestrial radio.
 
 [00:37:47] Art Bell:  
-Yes,
+Yes.
 
 [00:37:48] Caller 8 (Chuck):  
 I made a prediction about zombies. I'm not sure if you remember.

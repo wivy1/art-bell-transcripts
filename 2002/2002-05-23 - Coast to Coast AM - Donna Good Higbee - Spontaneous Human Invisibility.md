@@ -791,7 +791,7 @@ Right.
 Runs that whole area. The fundamental frequency for perhaps thousands of years was around 7.5 to 7.8 hertz.
 
 [01:22:24] Art Bell:  
-You're right,
+You're right.
 
 [01:22:25] Donna Good Higbee:  
 But that level is going up.

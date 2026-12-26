@@ -49,7 +49,7 @@ Yes.
 You've expressed on the air your concerns about genetically engineered the pigs that are currently being raised, where they're trying to create human heart transplants.
 
 [00:23:45] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:23:46] Caller 1 (George):  
 Remember that.
@@ -499,7 +499,7 @@ Could be. Do you think there was anything before the Garden of Eden?
 There appears in the Whitley Strieber had a guy named Robert Felix who had studied the layers of rocks in geology.
 
 [00:39:15] Art Bell:  
-Yes,
+Yes.
 
 [00:39:16] Caller 7 (Olin):  
 And apparently there's been cycles of volcanic and earthquake activity followed by ice ages, and we seem to be in a peak of earthquake and volcanic activity right now, and it seems to have started when the planets were all in alignment on May 5, 2000, a couple years ago.

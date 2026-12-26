@@ -1331,7 +1331,7 @@ But you know, we could also produce ones that are not so good. We could go aroun
 To create a human being who would be, or let's not even use the word human, to create a creature similar to a human, but who would be pleased and happy to be nothing but a slave.
 
 [01:42:07] Ronald Munson:  
-Exactly,
+Exactly.
 
 [01:42:08] Art Bell:  
 That really would be possible.

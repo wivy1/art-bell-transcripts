@@ -836,7 +836,7 @@ Oh, lay it on me. We're the home of far-out stories.
 Well, let's face it; it seems to be true that the Russians really were in a race to land on the moon before we were. Now, supposedly, they had four major boosters blow up on the pad, which we didn't hear much about.
 
 [01:08:49] Art Bell:  
-Right,
+Right.
 
 [01:08:50] Stanton T. Friedman:  
 And supposedly the reason was that the Russian aircraft were continuously trying to shoot down flying saucers.

@@ -222,7 +222,7 @@ All right. So I would assume then that long ago, your children were about what a
 When this began, my one son had just been born in 1987.
 
 [00:29:15] Art Bell:  
-Right,
+Right.
 
 [00:29:16] Deborah Moffitt:  
 And then the other two were born in 1990. They're twins.

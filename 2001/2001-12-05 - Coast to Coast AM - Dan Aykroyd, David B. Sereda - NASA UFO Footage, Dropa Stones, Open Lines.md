@@ -991,7 +991,7 @@ And I thought really hard before I went on the air, and I dragged my poor wife o
 It is changing, and you know, there's a tremendous document, the Rockefeller Report.
 
 [01:22:12] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:22:13] Dan Aykroyd:  
 And you know, of all the anecdotes, and I mean that's a first hand reference, right, right there, and you know Steven Greer's work and all of that, I think is going to open things up. There's so many people in.

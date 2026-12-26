@@ -2182,7 +2182,7 @@ Oh, now that is fortunate timing. I mean, if one were to find a telescope under 
 Oh yes, and the Moon won't quite be full, so Saturn will slip behind the Moon, rings first. And you watch it in a telescope. It's a spectacular sight because the rings just slowly disappear, then the planet, then the rest of the rings.
 
 [02:15:44] Art Bell:  
-Yes,
+Yes.
 
 [02:15:45] Caller 33:  
 December 14th, of course, the night of the 13th, 14th, is the Geminid meteor shower, which they're known for their fireballs. Not that many, you know, maybe 35, 40 if you're out in a real dark area.

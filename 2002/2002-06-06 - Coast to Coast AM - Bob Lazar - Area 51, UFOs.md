@@ -974,7 +974,7 @@ I do.
 Generally, that's real confusing because you need some moving parts in there to make things go.
 
 [00:53:18] Art Bell:  
-That's right,
+That's right.
 
 [00:53:19] Bob Lazar:  
 And it's not a ramjet, and ramjets need to be moving extremely high speed before they can produce thrust. But this is kind of a strange hybrid, and it produces thrust statically without moving.

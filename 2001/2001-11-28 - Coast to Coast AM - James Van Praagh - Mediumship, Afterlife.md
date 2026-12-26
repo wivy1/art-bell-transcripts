@@ -842,7 +842,7 @@ My firewood would have to be there, but it definitely wouldn't be. I wouldn't be
 And usually people aren't. Usually the feeling people receive and the awareness they have as soon as they leave that physical body is, oh gosh, I'm great. I'm glad I'm out of that thing. It's like a worn out pair of shoes. I don't want to go back.
 
 [00:48:45] Art Bell:  
-Yeah,
+Yeah.
 
 [00:48:46] James Van Praagh:  
 But and that's why they would do that. They would, but there have been people who, or also they've done that where there are other spirits looming around who would not come into that body. They've done it for that reason.

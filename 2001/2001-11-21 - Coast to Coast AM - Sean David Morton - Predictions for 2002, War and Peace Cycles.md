@@ -191,7 +191,7 @@ The South Side. All right.
 All right. And I used to listen to you over in that Ridgecrest, China Lake, California area for a long time.
 
 [00:21:01] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:21:02] Caller 3 (Slim Jim):  
 And by golly, it's great to have a station here. And my son has made a big fan out for me for you. He was over in Maui and enjoys you over there too.

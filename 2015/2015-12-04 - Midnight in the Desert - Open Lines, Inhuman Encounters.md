@@ -2131,7 +2131,7 @@ Well, do you think that if, for example, I hate to say this, but let's say you'r
 That could very well be. In fact, I had an experience once where a guy ran a red light. We should have collided, but somehow we had both managed. Our cars had turned to avoid collision.
 
 [01:57:52] Art Bell:  
-Yes,
+Yes.
 
 [01:57:53] Caller 23 (Cynthia):  
 It was like really strange.

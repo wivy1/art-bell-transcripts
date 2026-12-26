@@ -1514,7 +1514,7 @@ Okay.
 Okay, and they were moving. What- the structure existed. Now everything you can see through it and watch it, and it's built of light like bricks, and you're- you know, it has all the things that you would normally want to relate to understand it by, but it really wasn't the most important part of the place.
 
 [01:48:01] Art Bell:  
-Yeah,
+Yeah.
 
 [01:48:02] Dannion Brinkley:  
 And when I moved into it, this is when I looked at myself again. I looked at my right hand again. I'm left-handed, but I looked at my right hand again.

@@ -1792,7 +1792,7 @@ Headless men.
 Two headless men dressed in black suits, probably like undertakers, is the picture I have in my mind.
 
 [01:29:18] Art Bell:  
-Yeah,
+Yeah.
 
 [01:29:19] Caller 18 (Scott):  
 Walking across this field straight toward him, just totally, you know, scared him out of his pants.

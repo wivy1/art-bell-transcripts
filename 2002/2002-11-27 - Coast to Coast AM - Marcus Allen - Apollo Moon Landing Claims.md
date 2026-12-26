@@ -983,7 +983,7 @@ So you have to avoid this.
 So, are you saying all their film would have been zapped?
 
 [01:14:18] Marcus Allen:  
-Yes,
+Yes.
 
 [01:14:19] Art Bell:  
 But it wasn't.
@@ -1322,7 +1322,7 @@ Yeah, they'd be dead. They'd be dead.
 They'd be very dead. They're not. The Apollo 16 astronauts are not. So these, this is one of the points that if you look at the records of solar flare activity, yeah, which surprisingly have been extremely difficult to get hold of, I know quite a few people have tried because this is an obvious avenue of research.
 
 [01:25:00] Art Bell:  
-Sure,
+Sure.
 
 [01:25:02] Marcus Allen:  
 And it is very very difficult to get accurate figures.

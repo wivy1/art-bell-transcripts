@@ -1967,7 +1967,7 @@ Okay. Well, it's at the website at `wacky911.com`. You can go down to the bottom
 Yes, stupidity is worldwide.
 
 [01:50:39] Leland Gregory:  
-Yeah,
+Yeah.
 
 [01:50:40] Art Bell:  
 There's no limit to stupidity. It's in every area of life: American life, German life, French life.

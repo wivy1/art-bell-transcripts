@@ -1298,7 +1298,7 @@ Oh God, Chief. You know, we didn't really get these stories. I mean, the stories
 Yeah, I know. It's well, we were the only survivors out of both. You know, out of I won't say we're the only survivors. We're the only survivors that were actually in the buildings when they collapsed. Either tower, I don't think anyone survived from the South Tower.
 
 [01:45:06] Art Bell:  
-I understand,
+I understand.
 
 [01:45:07] Richard Picciotto:  
 And the North Tower was just a group of us.

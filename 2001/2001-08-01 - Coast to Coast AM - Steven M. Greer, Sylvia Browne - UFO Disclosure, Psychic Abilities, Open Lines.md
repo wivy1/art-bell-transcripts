@@ -1354,7 +1354,7 @@ Now let me ask you this, and this is certainly not to validate myself, but as we
 Well, I'm sitting here on a pack of ice.
 
 [02:03:04] Sylvia Browne:  
-Yeah,
+Yeah.
 
 [02:03:05] Art Bell:  
 And that's actually, I my whole back is numb. It's so cold. That's the only thing I found that really seems to help is freezing my back.

@@ -665,7 +665,7 @@ Which implies cellular transference.
 Exactly, but there you've got the direct transplant. But in these cases, you don't. You've got someone being born as an infant.
 
 [01:09:43] Art Bell:  
-Yeah,
+Yeah.
 
 [01:09:44] Brian L. Weiss:  
 And there is no transmission of genetic material only from the parents, but the memories come from way different sources. So it's not that it's got to be something beyond that.
@@ -815,7 +815,7 @@ Now, what do you say to those folks? I mean, there is the Bible.
 There is the Bible, but of course, if you were born in India or Japan or China, and you had other holy books which espouse reincarnation, you would believe something completely different. But there is the Bible, and what I've done, what I've of course debated many, many religious people, and there are two approaches I take to it. One, and I'm not a religious scholar, but I have read carefully the New Testament, the Old Testament, and I point people to Jesus talking about, do you recognize that John the Baptist is Elijah returned? Elijah lived 900 years before John the Baptist. How did he return in John the Baptist?
 
 [01:20:56] Art Bell:  
-Yes,
+Yes.
 
 [01:20:57] Brian L. Weiss:  
 And many other examples in the New Testament of Jesus talking about reincarnation. Now I'm not talking about what the church did 600 years later.

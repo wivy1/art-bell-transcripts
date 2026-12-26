@@ -1024,7 +1024,7 @@ Yeah, it probably is. I mean, is it roughly the same in Australia as a matter of
 Oh, one of the greatest allies of George Bush is the Australian Prime Minister John Howard.
 
 [02:02:36] Art Bell:  
-Yes,
+Yes.
 
 [02:02:38] Ted Bryant:  
 And they're probably very similar in some of their thinking, and their perspective on the world. Yeah.

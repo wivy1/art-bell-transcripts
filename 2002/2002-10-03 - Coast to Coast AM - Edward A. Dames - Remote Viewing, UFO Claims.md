@@ -1072,7 +1072,7 @@ Wouldn't that sort of an unfair advantage?
 I would say so.
 
 [01:29:30] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [01:29:31] Edward A. Dames:  
 I would say so. So I mean, I don't teach ethics. I talk about ethics, but I don't teach it. It's not part of the course. If I teach you how to use a gun or drive a car, ethics is not part of that course. It's just learning how to use the tool. That's what I teach.

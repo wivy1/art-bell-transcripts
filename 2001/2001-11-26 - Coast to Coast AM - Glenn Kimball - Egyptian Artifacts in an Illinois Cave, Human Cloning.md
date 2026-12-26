@@ -1181,7 +1181,7 @@ Yeah, how far geographically around the town were these artifacts sold?
 2,000 miles?
 
 [01:22:44] Glenn Kimball:  
-Yes,
+Yes.
 
 [01:22:45] Art Bell:  
 That's two thirds of America.

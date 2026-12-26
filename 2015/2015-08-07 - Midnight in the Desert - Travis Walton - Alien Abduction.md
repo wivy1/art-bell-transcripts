@@ -738,7 +738,7 @@ There's definitely some strange things that have become apparent.
 All right. Let me get again. So you were in this hangar-like place.
 
 [01:07:29] Travis Walton:  
-Yeah,
+Yeah.
 
 [01:07:30] Art Bell:  
 I want to know how you got back to, I don't know, Earth or.

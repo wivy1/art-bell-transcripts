@@ -887,7 +887,7 @@ Oh my!
 They were pretty small.
 
 [00:49:22] Art Bell:  
-Yeah,
+Yeah.
 
 [00:49:23] Pamela Reynolds:  
 Pretty small.

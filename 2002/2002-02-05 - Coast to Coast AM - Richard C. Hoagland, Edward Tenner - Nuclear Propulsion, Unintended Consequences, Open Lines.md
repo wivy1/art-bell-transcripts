@@ -305,7 +305,7 @@ I know, but when gas combusts, it doesn't produce radiation.
 And no, no, no, no, no, no, no. But what I mean the designs were you'd have this massive thick pusher plate where the bombs would go off behind it.
 
 [00:22:27] Art Bell:  
-Yes,
+Yes.
 
 [00:22:28] Richard C. Hoagland:  
 And the plate would absorb the radiation.

@@ -809,7 +809,7 @@ All right. One moment, please. Okay. Does it in any way sound like this? Now tha
 All right. Let me tell you what happened to me. I had deduced after having studied it for some time that there was an area where I could go and I might have a chance of intercepting a sort of a travel route that they might use.
 
 [00:53:15] Art Bell:  
-Yes,
+Yes.
 
 [00:53:16] Rob Riggs:  
 I went out to in the deep woods, and it was a pipeline right-of-way that cut through the woods.

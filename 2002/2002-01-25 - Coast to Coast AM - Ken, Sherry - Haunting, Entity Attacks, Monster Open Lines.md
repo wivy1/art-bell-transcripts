@@ -2663,7 +2663,7 @@ But I know any knife coming through the air in a restaurant would ruin my meal.
 Well, there's a little area next to the counter where you place your order and everything, and right there beside it is this little you know the standard little cafeteria knife and fork dispenser thing.
 
 [02:23:48] Art Bell:  
-Yes,
+Yes.
 
 [02:23:49] Caller 13 (Shane):  
 And there's you know sharp sharp knives. They're not really like real sharp, but little serrated edge knives.
@@ -2883,7 +2883,7 @@ So you are absolutely certain these people were lifted up vertically?
 Well, how easily could you jump straight up with somebody else beside you, both of you in one motion, jump straight up, and then go backwards without any visible effort? Could you do that?
 
 [02:35:12] Art Bell:  
-No,
+No.
 
 [02:35:13] Caller 14:  
 I couldn't either.

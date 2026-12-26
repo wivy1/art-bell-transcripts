@@ -247,7 +247,7 @@ I think they believe it because they know the orca extremely well. They've been 
 You know, I wonder really how important whales are. Do you remember a Star Trek movie? I think it was where there was this horrible machine of destruction on its way to Earth, and the only thing that was going to prevent it was the sound a whale's sound.
 
 [00:30:52] Randall L. Eaton:  
-Yes,
+Yes.
 
 [00:30:53] Art Bell:  
 And it kept looking for this whale sound. Minus the whale sound, this alien race had decided that there was no further reason for Earth to exist; that it had failed.

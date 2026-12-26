@@ -2747,7 +2747,7 @@ You did miss it. Yes. Once you get 6 feet down, the temperature remains a very i
 This is different than that. This house is above the ground completely. It's an ordinary looking tract house.
 
 [02:53:49] Art Bell:  
-Yes,
+Yes.
 
 [02:53:50] Caller 25 (Roan):  
 But it has no pumps in it.

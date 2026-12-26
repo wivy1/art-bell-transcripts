@@ -1148,7 +1148,7 @@ Well, the protection of love, or some kind of sustenance from outside, or the in
 And here you are, in the middle of nowhere, with nothing.
 
 [01:25:19] Robert Cougar:  
-Yeah,
+Yeah.
 
 [01:25:20] Art Bell:  
 That really would be frightening to be so completely all alone.

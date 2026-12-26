@@ -675,7 +675,7 @@ When you think, yeah, when you think back on that time, do you think it was mont
 Oh, what I could see, comprehend, and understand.
 
 [00:44:29] Art Bell:  
-Yeah,
+Yeah.
 
 [00:44:30] Dannion Brinkley:  
 I could understand what in that physical life it would have taken me three years to figure out what I knew in only minutes about the life of the physical world that we now live in. And over the next 28 minutes, I could comprehend centuries. You know, I could comprehend and understand things and how they developed. And once the boxes of knowledge came into play, you know.
@@ -1380,7 +1380,7 @@ Okay.
 Okay, and they were moving. What the structure existed. I mean, everything you can see through it and watch it, and it's built of light like bricks, and you're you know, it has all the things that you would normally want to relate understand it by, but it really wasn't the most important part of the place.
 
 [01:34:34] Art Bell:  
-Yeah,
+Yeah.
 
 [01:34:35] Dannion Brinkley:  
 And when I moved into it, this is when I looked at myself again. I looked at my right hand again. I'm left-handed, but I looked at my right hand again.

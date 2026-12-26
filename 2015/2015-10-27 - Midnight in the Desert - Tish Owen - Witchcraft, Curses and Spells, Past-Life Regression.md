@@ -119,7 +119,7 @@ A soup of who? I'm sorry.
 A soup of who? A soup of who?
 
 [00:14:36] Art Bell:  
-Yeah,
+Yeah.
 
 [00:14:38] Tish Owen:  
 Tiny tender babies. But we only use organic local.

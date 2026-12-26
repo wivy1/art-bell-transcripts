@@ -578,7 +578,7 @@ Well, there's lots of things we can do. Fortunately, let's. It's a good news, ba
 Oh my God!
 
 [01:03:34] Donald Wulfinghoff:  
-Yeah,
+Yeah.
 
 [01:03:35] Art Bell:  
 You mean down 10% or 20%, or do you mean down to 10% or 20% of present?
@@ -623,7 +623,7 @@ All right, we'll try and try this out for size. We're near Death Valley. Summer 
 Absolutely. And the key to cooling is insulation and shading. Those two things more than anything else. Now, if you've got an existing house, what can you do?
 
 [01:06:00] Art Bell:  
-Right,
+Right.
 
 [01:06:01] Donald Wulfinghoff:  
 Insulate the attic. Insulation is extremely important, and most houses you can upgrade the attic insulation. Unfortunately, wall insulation, your walls may already be insulated.

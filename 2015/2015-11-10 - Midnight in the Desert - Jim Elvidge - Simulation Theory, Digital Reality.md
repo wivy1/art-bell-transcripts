@@ -1122,7 +1122,7 @@ Not that many light years, but yes.
 But whatever, you know, long ways away.
 
 [02:01:11] Art Bell:  
-Yes,
+Yes.
 
 [02:01:12] Caller 11 (John):  
 But they don't have to be like giant objects. They could be very small.
@@ -1149,7 +1149,7 @@ Black holes absorb everything that comes near them, and I don't know if individu
 Well, what I was thinking was there's an event horizon on the black hole.
 
 [02:02:01] Art Bell:  
-Yes,
+Yes.
 
 [02:02:03] Caller 11 (John):  
 And that you could navigate that somehow. Whoever we are can navigate forward and backward in time, associating with other black holes, who are individuals.

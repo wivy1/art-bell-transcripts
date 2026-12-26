@@ -50,7 +50,7 @@ Well, they know exactly who I am, and next thing you know, I've got three or fou
 And well, how do you get them to believe you? I once was out in my - I've got an RV, Mel.
 
 [00:03:01] Mel Waters:  
-Yeah,
+Yeah.
 
 [00:03:02] Art Bell:  
 And we talked to truckers on CB. You know, that's real handy when you're on the road. And I encountered some truckers. My wife and I did, and we were running with them. You know, you do that. You kind of run in a pack, and they wouldn't believe it was me. I said, they said, your name is Art. You're from probably. Are you Art Bell? I said, yes, I'm Art Bell. They said, no, you're not.
@@ -3518,7 +3518,7 @@ Red Elk. Yes.
 And he talked about these things. They're called rock flyers, and that's what he described them at. But he described these seals. He's like a Native Indian kind of Native American sort of guy.
 
 [02:27:09] Art Bell:  
-Yes,
+Yes.
 
 [02:27:10] Mel Waters:  
 And he described these things as being rock flyers.

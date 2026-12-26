@@ -1154,7 +1154,7 @@ Virtually everybody was either Christian or Muslim in that town, but when it cam
 Isn't that interesting?
 
 [01:11:54] Hank Wesselman:  
-Yeah,
+Yeah.
 
 [01:11:55] Art Bell:  
 And so in- but how did the mixture occur? I mean, you gave me these equivalents. How did that come to pass?
@@ -1714,7 +1714,7 @@ And it's getting worse.
 Well, half the world's population. You know, we passed the six billion mark.
 
 [01:49:44] Art Bell:  
-Yes,
+Yes.
 
 [01:49:45] Hank Wesselman:  
 Half the world's population endures life ways in which starvation and you know abject poverty is just part of their given on a daily basis.

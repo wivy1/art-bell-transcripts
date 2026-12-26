@@ -1175,7 +1175,7 @@ Exactly. Exactly. Exactly. So maybe he was right, and you have to ask yourself: 
 I would be exceedingly cautious and very reluctant.
 
 [01:26:50] Art Bell:  
-Yeah,
+Yeah.
 
 [01:26:51] Brad Steiger:  
 Exceedingly cautious.

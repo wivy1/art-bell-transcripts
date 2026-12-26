@@ -2494,7 +2494,7 @@ That's what it looked like.
 Well, that's interesting. So you saw a shadow person craft.
 
 [03:01:58] Caller 15:  
-Yes,
+Yes.
 
 [03:01:59] Art Bell:  
 I don't know how you could exactly know that shadow people are inside.

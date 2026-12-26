@@ -1349,7 +1349,7 @@ Well, yeah.
 Well, that's surprising. One of my favorite shows on TV is Law and Order. I think it's a wonderful program.
 
 [01:20:59] Candice DeLong:  
-Yes,
+Yes.
 
 [01:21:00] Art Bell:  
 They occasionally slap people around.

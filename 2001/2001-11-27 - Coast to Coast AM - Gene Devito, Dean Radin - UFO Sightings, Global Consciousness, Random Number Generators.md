@@ -1580,7 +1580,7 @@ No, nothing has changed, and in terms of how human beings and especially groups 
 Any new very powerful force, whether it would be atomic energy or you know we could consider many, seems to have some beneficial aspects and some negative aspects.
 
 [01:53:44] Dean Radin:  
-Yes,
+Yes.
 
 [01:53:46] Art Bell:  
 And one might imagine that that would apply to this as well.

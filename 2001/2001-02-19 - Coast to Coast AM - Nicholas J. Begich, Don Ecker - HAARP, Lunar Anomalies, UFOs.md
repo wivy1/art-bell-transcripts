@@ -1988,7 +1988,7 @@ It was in Finland, as a matter of fact.
 Finland, that was it, right?
 
 [03:00:31] Don Ecker:  
-Yeah,
+Yeah.
 
 [03:00:32] Art Bell:  
 A pulse detonation engine.

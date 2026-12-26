@@ -569,7 +569,7 @@ Yeah, I've always been an inventor, and I spent the earlier years, right out of 
 So that's how you made your money.
 
 [00:51:00] Brian Walker:  
-Yes,
+Yes.
 
 [00:51:01] Art Bell:  
 That was the practical part of Brian Walker's life.
@@ -1790,7 +1790,7 @@ All right, I'm looking at another photograph now. This one shows part of the cap
 Okay, those are the eight. There's eight 55-pound thrust motors in the nose of the capsule.
 
 [02:01:13] Art Bell:  
-Right,
+Right.
 
 [02:01:14] Brian Walker:  
 And that's what those little bumps. If you see in the background, you see the nose of the capsule. You can see those little bumps.
@@ -2816,7 +2816,7 @@ Well, can you tell the difference? In other words, if you, for example, go with 
 Oh, I get. Yeah, I do. Actually, I get very few emails of people that I think are, you know, waiting to watch a disaster. I get a small number of some pretty weird ones, just from some pretty strange people.
 
 [02:48:43] Art Bell:  
-Yeah,
+Yeah.
 
 [02:48:44] Brian Walker:  
 But that's a tiny. I'm sure you're familiar with that.

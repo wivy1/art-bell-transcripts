@@ -1655,7 +1655,7 @@ Now, let's get science fictiony, I guess, for a moment. Maybe you can project th
 Well, let's take that one at a time. What is learning? Learning is change of your synapses.
 
 [01:37:56] Art Bell:  
-Yes,
+Yes.
 
 [01:37:57] Bart Kosko:  
 These are the wires. If you took a brain and cut it open, you see a lot of gray matter. That's basically wires. The neurons are largely on the outside, that convoluted surface of neocortex.

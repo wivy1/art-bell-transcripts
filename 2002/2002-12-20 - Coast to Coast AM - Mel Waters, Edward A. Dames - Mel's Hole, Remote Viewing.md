@@ -653,7 +653,7 @@ Red Elk, yes.
 And he talked about these things. They're called rock flyers, and that's what he described them at. But he described these seals. He's like a Native Indian kind of Native American sort of guy.
 
 [00:27:47] Art Bell:  
-Yes,
+Yes.
 
 [00:27:48] Mel Waters:  
 And he described these things as being rock flyers.

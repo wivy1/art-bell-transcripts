@@ -377,7 +377,7 @@ All right, good. So we were talking about getting the thread from geosync down t
 Initially, no. But as we transition in closer to Earth, of course, the effect of gravity increases. The tough part of the maneuver is the last hundred thousand feet, because now you're dealing with wind, atmosphere, potential storms, and part of the drama in my book is they're dealing with the potential of thunderstorms in the area.
 
 [00:48:29] Art Bell:  
-Of course,
+Of course.
 
 [00:48:30] William R. Forstchen:  
 They're doing the final descent down to the surface of the Earth.

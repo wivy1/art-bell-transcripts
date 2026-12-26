@@ -61,7 +61,7 @@ Okay, that's right. You have ships. We have trucks.
 True, true. I was at your website and looking at the Ed Dames illustration.
 
 [00:24:40] Art Bell:  
-Yes,
+Yes.
 
 [00:24:41] Caller 1 (Max):  
 Just looks like he's got it down to a pinpoint accuracy.
@@ -432,7 +432,7 @@ Oh, absolutely! They should definitely be awarded the highest medal of honor.
 Medal of Honor, I think.
 
 [00:50:57] Caller 5 (Damian):  
-Yeah,
+Yeah.
 
 [00:50:58] Art Bell:  
 I appreciate your call.
@@ -1315,7 +1315,7 @@ Yeah, but you know, to do the kind of damage that they did in New York, there, y
 I well, yeah, and I'm not even saying that we need to retaliate in kind as far as damage. I'm saying that what needs to be done for this kind of war is that we're going to have to go in on the ground. Bombing is fine, and we'll probably do that.
 
 [01:59:28] Art Bell:  
-Yes,
+Yes.
 
 [01:59:29] Caller 17 (Jean):  
 But it will have to be on the ground. These people are known to hide in villages behind innocent children.

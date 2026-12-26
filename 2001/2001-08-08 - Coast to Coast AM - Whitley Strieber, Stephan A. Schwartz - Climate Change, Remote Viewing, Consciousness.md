@@ -1438,7 +1438,7 @@ Yes, actually, caller, you can go up to my website. I wrote an article about the
 All right, Stephan, I would like to ask you a question. I have inside information, and I know for an absolute fact that there is going to be a gigantic announcement in the future about a sunken city off the coast of Cuba.
 
 [02:29:13] Stephan A. Schwartz:  
-Oh yeah,
+Oh yeah.
 
 [02:29:14] Art Bell:  
 There are many who believe, in fact, it may be Atlantis. But I'm telling you right now, I'm hearing that a lot of the information, the initial information we had, is accurate, and there may even be more. I mean, there's going to.

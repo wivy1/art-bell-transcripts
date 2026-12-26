@@ -1301,7 +1301,7 @@ A tiny fraction. Even better. Okay. Better yet, a tiny fraction. So in the rest 
 You've asked a really good technical problem. For the most part, people will well, they're speaking in English because they're speaking through their current body.
 
 [01:22:56] Art Bell:  
-Yes,
+Yes.
 
 [01:22:57] Gregory Paxson:  
 It's very rare for somebody to revert so deeply into a past life that they're actually speaking as that person so profoundly that they're actually speaking the original language.

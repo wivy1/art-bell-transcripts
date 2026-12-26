@@ -818,7 +818,7 @@ Well, but let's tell the truth. There's two ways, right? Fetal stem cells, and t
 You can take adult stem cells.
 
 [00:52:08] Art Bell:  
-Yes,
+Yes.
 
 [00:52:09] Ronald Klatz:  
 You can take stem cells from amniotic fluid.

@@ -64,7 +64,7 @@ So, so in a way, then you're thinking you are unbreakable, but by virtue of some
 Yes, sir. And in fact, I'll make this brief by saying that I had a couple other experiences later on in life where literally I saw literally the people that were watching me. In fact, one night as I spoke to you about a story, and I remember, and I know a lot of callers or listeners to your show that have listened to your Ghost to Ghost story.
 
 [00:26:56] Art Bell:  
-Yes,
+Yes.
 
 [00:26:57] Caller 1 (Dean):  
 I told you the story of Clarity.

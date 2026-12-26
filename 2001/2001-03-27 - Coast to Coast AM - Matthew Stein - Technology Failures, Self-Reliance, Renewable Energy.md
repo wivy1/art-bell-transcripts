@@ -1763,7 +1763,7 @@ That's right.
 Yeah, I called you the first day you came on to Denver. I remember a long time ago.
 
 [02:16:47] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:16:49] Caller 12:  
 It was good to talk to you then as it is now. I have two quick questions.
@@ -2927,7 +2927,7 @@ Every time we find it, it disappears. Now, why would they care if it's so encryp
 Why would they? Why would they move?
 
 [02:52:06] Art Bell:  
-Yes,
+Yes.
 
 [02:52:07] Caller 25 (John):  
 I don't know what you mean.

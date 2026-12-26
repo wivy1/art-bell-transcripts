@@ -847,7 +847,7 @@ They're still trying to figure out, but in the meantime, the all the countries o
 You mean the United Nations is fascist?
 
 [00:56:28] Caller 7 (Mister Smith):  
-Yeah,
+Yeah.
 
 [00:56:29] Art Bell:  
 I've never much liked them, and a lot of people in the U.S. have never much liked them. So, and they never, frankly, had much power back here in 2015. So, you're telling me by 2085, the United Nations has pulled it together, sort of, and now is powerful?

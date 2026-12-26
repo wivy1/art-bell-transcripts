@@ -562,7 +562,7 @@ Friends, distant friends, like a call every now and then, maybe a Christmas card
 Yeah, exactly. A few years later, we were doing something, and just randomly, I had a little cut on my hand. We don't know where it came from.
 
 [00:35:14] Art Bell:  
-Yes,
+Yes.
 
 [00:35:15] Caller 5 (Phantom):  
 And it just started bleeding, just a little hole in the back of my hand. It has since healed, but it left a very slight scar.

@@ -332,7 +332,7 @@ Well, I'll tell you what. The first time I heard it, I was totally spooked out. 
 It could be. Yeah, it does except for the screams now.
 
 [00:40:32] Caller 7 (Kevin):  
-Yeah,
+Yeah.
 
 [00:40:33] Art Bell:  
 I don't know about those.

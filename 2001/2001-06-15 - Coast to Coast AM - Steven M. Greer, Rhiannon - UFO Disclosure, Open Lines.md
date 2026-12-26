@@ -1643,7 +1643,7 @@ Right.
 And I definitely saw something that would have defied imagination at that time. I knew what I was seeing. It literally lit the sky up. There was no moon. I was actually in a place that was very, very secluded. The closest town was 15 miles away. It was a little town called Georgetown.
 
 [02:20:22] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:20:23] Caller 16:  
 You're familiar with the area, then.

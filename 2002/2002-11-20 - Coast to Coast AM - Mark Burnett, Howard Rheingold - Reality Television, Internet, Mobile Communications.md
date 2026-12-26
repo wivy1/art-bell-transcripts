@@ -437,7 +437,7 @@ Well, I know they're just smart. They're getting stories week in, week out. Why 
 So the reason they haven't done it is because they think their readers would be angry.
 
 [00:38:06] Mark Burnett:  
-Yes,
+Yes.
 
 [00:38:07] Art Bell:  
 That's excellent. What about the contestants themselves? I mean, when they get home, you just know that family and friends are hounding them, absolutely hounding them. Now I can understand they're probably warned six ways from Sunday with a million lawyers and 50,000 documents and all the rest of it. We've heard stories about that.

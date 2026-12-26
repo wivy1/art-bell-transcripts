@@ -1973,7 +1973,7 @@ Well, we studied people that had near-death experiences, and we found that their
 Well, all it devalues is the concept of consciousness continuing.
 
 [02:16:11] Melvin Morse:  
-Sure,
+Sure.
 
 [02:16:12] Art Bell:  
 That's all. I'm not in any way devaluing the experience itself. I'm sure it's very spiritual, very wonderful, comforting, eases death, and does all of that. But heightens your psychical abilities, activates the areas of the brain. All of that. All of that. Yes. Listen. Since he brought that up, electrocution. Did you hear the story I read in the first hour before you got on the air?

@@ -1126,7 +1126,7 @@ Probably would have been a poor idea.
 Well, I don't know. But anyway, I mean, I can't describe it because I've never seen anything like it before. It wasn't flying. I'm a pilot, so I have a little bit of knowledge about what it takes to keep something airborne.
 
 [02:01:45] Art Bell:  
-Yes,
+Yes.
 
 [02:01:46] Mark:  
 But it wasn't flying. It was just kind of floating.

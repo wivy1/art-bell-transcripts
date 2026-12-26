@@ -1301,7 +1301,7 @@ Because many my colleagues in the industry, I come from the world of science, ae
 Now, one might ask, though, Gregg, if the ancients had this knowledge, which translates to power, power, power to change, right?
 
 [01:34:07] Gregg Braden:  
-Certainly,
+Certainly.
 
 [01:34:08] Art Bell:  
 Change things in the world, if not the universe as we know it. Then how come they're gone and their text is dust, and we're here?

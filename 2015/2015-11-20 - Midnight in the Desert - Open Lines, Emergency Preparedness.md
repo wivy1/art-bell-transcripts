@@ -904,7 +904,7 @@ So there's a sort of like a if it's really loud, oh.
 And if there's somebody at the door, he goes absolutely freaking nuts.
 
 [01:11:26] Art Bell:  
-Okay,
+Okay.
 
 [01:11:27] Caller 13:  
 Sorry about the language.
@@ -1531,7 +1531,7 @@ Who actually, you know, does that? But sure, go ahead.
 Okay. Have you ever heard of Lionel Fanthorpe?
 
 [01:40:08] Art Bell:  
-No,
+No.
 
 [01:40:10] Caller 19 (Howard):  
 You haven't. He's been an occasional guest on the other program that you started.

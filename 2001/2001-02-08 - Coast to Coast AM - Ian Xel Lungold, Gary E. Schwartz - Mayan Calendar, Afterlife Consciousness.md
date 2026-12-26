@@ -2618,7 +2618,7 @@ All right, doctor.
 Well, a prior caller mentioned what's called the Monroe Institute.
 
 [03:20:30] Art Bell:  
-Yes,
+Yes.
 
 [03:20:31] Gary E. Schwartz:  
 And they have a formal training program.

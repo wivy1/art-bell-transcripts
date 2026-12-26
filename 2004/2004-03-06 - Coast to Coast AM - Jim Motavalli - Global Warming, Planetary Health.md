@@ -97,7 +97,7 @@ Well, I'm glad.
 Can I express to you a theory that I have that I think explains your theory of the quickening?
 
 [00:27:02] Art Bell:  
-Sure,
+Sure.
 
 [00:27:03] Caller 1:  
 I have. Okay, imagine a little. Let's call it like a macro universe. Let's say it's inside of like a little bit of like a molecule of ink inside of a page of a book sitting on your desk, right?
