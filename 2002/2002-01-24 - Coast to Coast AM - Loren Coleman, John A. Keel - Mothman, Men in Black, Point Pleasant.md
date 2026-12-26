@@ -1778,7 +1778,7 @@ Another gigantic coincidence.
 It's unbelievable.
 
 [02:21:06] Art Bell:  
-Listen, I know they've been bleeding you dry, John, but I have one hour left, and I would like to take this moment to ask you whether you know all my guests at this point have a choice to either go to bed if they're tired, because I know you're on the East Coast. Let's see, it's almost four o'clock in the morning there. Or if you want to stick around for one hour, you can answer questions of the audience. I know they'd love to talk to you, but it's your choice.
+Listen, I know they've been bleeding you dry, John, but I have one hour left, and I would like to take this moment to ask you whether you know all my guests at this point have a choice to either go to bed if they're tired, because I know you're on the East Coast. Let's see, it's almost 4 o'clock in the morning there. Or if you want to stick around for one hour, you can answer questions of the audience. I know they'd love to talk to you, but it's your choice.
 
 [02:21:31] John A. Keel:  
 I'll stay with it.

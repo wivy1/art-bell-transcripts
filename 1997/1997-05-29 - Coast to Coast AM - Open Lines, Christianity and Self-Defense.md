@@ -1897,7 +1897,7 @@ They carry it from eleven till four.
 Wow!
 
 [01:56:18] Caller 26 (Mark):  
-Except, and they also carry Dreamland. Except on Friday, they don't join till one o'clock. And so we missed like half of Victor last week. I and I phoned and I encourage more listeners to.
+Except, and they also carry Dreamland. Except on Friday, they don't join till 1 o'clock. And so we missed like half of Victor last week. I and I phoned and I encourage more listeners to.
 
 [01:56:34] Art Bell:  
 Well, that's still that's pretty good carriage. They've increased the hours. Yeah.
@@ -2455,13 +2455,13 @@ Excellent.
 Yeah. And you're going to be on with Murphy this morning from in KCMO.
 
 [02:16:52] Art Bell:  
-Mike Murphy at seven o'clock. Let's see, it's seven.
+Mike Murphy at 7 o'clock. Let's see, it's seven.
 
 [02:16:56] Caller 31:  
-Nine o'clock local.
+9 o'clock local.
 
 [02:16:57] Art Bell:  
-Nine nine o'clock local, right? Seven o'clock my time.
+Nine nine o'clock local, right? 7 o'clock my time.
 
 [02:16:59] Caller 31:  
 And might I say, it's about time.
@@ -2779,7 +2779,7 @@ There are there are issues, all right. They're personal, important, relevant iss
 You know what you're listening to right now, don't you? This is Cusco, and do you know what they're coming out with? The third, a point of the triangle. They're coming out with a new album called "Return to Native America," and I've heard it. It's killing me. It's absolutely killing me. You'll hear it oh in July, or maybe a little before if I can talk them into it. But it is unbelievably good.
 
 [02:35:15] Art Bell:  
-Well, I'm going to be on the air this morning at seven o'clock my time with Mike Murphy, who is kind of a talk radio soulmate of mine over in Kansas City on KCMO. Fifty thousand watts of sincere attitude. So we'll do that nine o'clock Kansas City time.
+Well, I'm going to be on the air this morning at 7 o'clock my time with Mike Murphy, who is kind of a talk radio soulmate of mine over in Kansas City on KCMO. Fifty thousand watts of sincere attitude. So we'll do that 9 o'clock Kansas City time.
 
 Hey, Art, here is a thought I would like your comment on, as well as the audience's comments. There is no question that the government is losing credibility. Each day, more and more people say flat out that they don't believe anything they hear from the government. The question is, what are they going to do about it? Do you think the powers that be-that's in quotes-will sit back and allow the people to label them as irrelevant liars, or will we be-in quotes-made to believe what they say? I remember an episode of Star Trek where Captain Picard is captured and held in a dark room and shown three lights. An ominous Big Brother voice continuously asks him how many lights there are, and tortures him until he answers two instead of three. In essence, they insist that he believe their lie. How long will we be allowed to say "I don't believe you" to the government? Let me repeat that last line: How long will we be allowed to say "I don't believe you" to the government? Rob, listening to KFYI.
 
@@ -3352,7 +3352,7 @@ Yeah, we got them all the time.
 Yep. Well, keep your eyes on the skies, sir.
 
 [03:08:14] Caller 45:  
-And oh, I don't get the honors. Oh, Jesus! It's almost four o'clock.
+And oh, I don't get the honors. Oh, Jesus! It's almost 4 o'clock.
 
 [03:08:18] Art Bell:  
 No, not close enough.

@@ -2175,7 +2175,7 @@ Oh, Charlotte, hot and lousy. Oh, I've got a comment and a question.
 All right.
 
 [02:14:48] Caller 16 (Morgan):  
-I'm all. I lose you at five o'clock, so I haven't heard the current conversation. However, as regards to the group effort to make wonderful things happen.
+I'm all. I lose you at 5 o'clock, so I haven't heard the current conversation. However, as regards to the group effort to make wonderful things happen.
 
 [02:15:03] Art Bell:  
 Yes.

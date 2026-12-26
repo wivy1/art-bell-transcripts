@@ -695,7 +695,7 @@ Yes,
 I really want to see this. Do you know what time it's due to air on Animal Planet?
 
 [01:38:48] Peter von Puttkamer:  
-Yes, I believe it's eight o'clock. It's in prime time Sunday Showcase on Animal Planet.
+Yes, I believe it's 8 o'clock. It's in prime time Sunday Showcase on Animal Planet.
 
 [01:38:56] Art Bell:  
 How long is it? Is it one hour? Two hours?

@@ -410,7 +410,7 @@ John, we've got to pause right there. Okay, hold a- hold on quatrain 20. We'll b
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:44:12] Art Bell:  
-Good morning. Welcome back, or into the program, if you are one of those just joining us at this hour. We are honored to have with us, surprise, surprise, everybody, John Hogue, who is none other than the world's leading authority on Nostradamus. He is also the man who will, if not be the anchor for, certainly the main authority for the Ancient Prophecies television show coming up at, we believe, eight o'clock in all time zones this Friday evening.
+Good morning. Welcome back, or into the program, if you are one of those just joining us at this hour. We are honored to have with us, surprise, surprise, everybody, John Hogue, who is none other than the world's leading authority on Nostradamus. He is also the man who will, if not be the anchor for, certainly the main authority for the Ancient Prophecies television show coming up at, we believe, 8 o'clock in all time zones this Friday evening.
 
 John Hogue, and we're talking about, no surprise there, prophecy, predictions, soothsayers, our past and our future, and we'll get back to him in just a moment.
 
@@ -630,7 +630,7 @@ Well, we can follow that.
 Yeah, we're going to have to follow that. We're going to have to break here. We'll follow. We'll be right back. My guest, the world's expert on Nostradamus, John Hogue.
 
 [01:05:20] Art Bell:  
-My guest is John Hogue. John Hogue can be seen on the Ancient Prophecies television program this coming Friday evening on NBC. I suspect eight o'clock or so. Check your local listings, but we believe eight o'clock in most time zones.
+My guest is John Hogue. John Hogue can be seen on the Ancient Prophecies television program this coming Friday evening on NBC. I suspect 8 o'clock or so. Check your local listings, but we believe 8 o'clock in most time zones.
 
 He is indeed the world's expert on Nostradamus, and I suspect many other prophets, soothsayers, and that's what we're talking about. We'll get back to him in just a moment. You're listening to America's largest, fastest-growing all-night talk show. This is Coast to Coast AM.
 
@@ -849,7 +849,7 @@ All right, John. Let's hold it right there. I need to get to the top of the hour
 Okay.
 
 [01:25:34] Art Bell:  
-All right. John Hogue is my guest. I suspect you're getting a lot more this morning than you will get this Friday evening. Nevertheless, don't miss John on Ancient Prophecies, eight o'clock, we are led to understand, in most, if not all, time zones.
+All right. John Hogue is my guest. I suspect you're getting a lot more this morning than you will get this Friday evening. Nevertheless, don't miss John on Ancient Prophecies, 8 o'clock, we are led to understand, in most, if not all, time zones.
 
 [01:26:21] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
@@ -859,7 +859,7 @@ This is kind of the final wave of the stations joining us at this hour. If you a
 
 Who's John Hogue? John Hogue is none other than the world's leading authority on Nostradamus. He's got several books published. We'll tell you all about them shortly. We've been talking about the nature of, well, I guess a lot. Nostradamus, soothsayers' prediction, the nature of time, near-death experiences, and you'll get the taste of it in just a moment. We're about to open up the telephone lines.
 
-I do want to once again promo the fact that you will see John Hogue this Friday on Ancient Prophecies on the NBC Television Network, eight o'clock p.m., most time zones, if not all. Check your local television guide. John is the technical expert and will be seen frequently on. As a matter of fact, a lot of his books are the basis for that television program. We'll get back to John Hogue in just a moment.
+I do want to once again promo the fact that you will see John Hogue this Friday on Ancient Prophecies on the NBC Television Network, 8 o'clock p.m., most time zones, if not all. Check your local television guide. John is the technical expert and will be seen frequently on. As a matter of fact, a lot of his books are the basis for that television program. We'll get back to John Hogue in just a moment.
 
 [01:27:47] Art Bell:  
 If you all are ready, let us bring back once again John Hogue. John?

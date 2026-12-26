@@ -286,7 +286,7 @@ Phoenix. We go off the air at four.
 Four.
 
 [00:12:47] Art Bell:  
-I don't know that for sure. I think four o'clock.
+I don't know that for sure. I think 4 o'clock.
 
 [00:12:49] Caller 5:  
 Yeah, five hours. Hey, that's good. The beer baron did something good for once. We lost two really okay talk show hosts just because. Well, this is my own head. I don't believe in coincidence. We lost two really good talk show hosts supporting Linda Thompson and what she's doing. I would like to see everyone call into Thompson and tell her, "I stand behind you if you'll give up the gun part."
@@ -1687,7 +1687,7 @@ Oh, I think you're wrong. I think KPNW is carrying it.
 Are they really now? What time does that air?
 
 [01:19:25] Art Bell:  
-Seven to ten o'clock on Sunday night.
+7 to 10 o'clock on Sunday night.
 
 [01:19:27] Caller 22 (Conrad):  
 Okay, seven to ten. Okay, Sam, new your your show here, and I assumed that it was during the same time period.
@@ -3126,7 +3126,7 @@ I'm just heading for the hills myself. I'm staying out of it. Her deal.
 All right, off to the hills with you. Thank you very much for the call, and we'll be back. This is Coast to Coast AM.
 
 [02:12:34] Art Bell:  
-Good morning, everybody. A little bit after three o'clock in the morning on the East Coast. Don't know what it is where you are, but it's the middle of the night here, and the moon is full, and we can feel it. And on the wild card line, you're on the air. Hello.
+Good morning, everybody. A little bit after 3 o'clock in the morning on the East Coast. Don't know what it is where you are, but it's the middle of the night here, and the moon is full, and we can feel it. And on the wild card line, you're on the air. Hello.
 
 [02:12:49] Caller 41 (Sean):  
 Yeah. Good morning, Art. This is Sean calling from Last Best Place,

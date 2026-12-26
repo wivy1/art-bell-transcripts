@@ -44,7 +44,7 @@ Which is the, as I understand it, the only rail crossing south of Chattanooga, I
 Why in the world? Why in the world have you stayed?
 
 [00:11:54] Caller 1 (Scott):  
-My parents opted to stay. My dad did anyway. My mom was actually on her way out with one of the people that lived down the street from them, and they got as far as Kenner, as about maybe four o'clock, and curfew was going to end up being 5 or 6 p.m. So they actually had to turn around and come back home. Their neighbor, which actually live a mile away from me, exactly from my driveway to their driveway, their neighbor is a guy who's a contractor, and he had to come back too. So at least there's somebody there to look after them. There's only one other family on the street here, and me and my buddy, and that's it.
+My parents opted to stay. My dad did anyway. My mom was actually on her way out with one of the people that lived down the street from them, and they got as far as Kenner, as about maybe 4 o'clock, and curfew was going to end up being 5 or 6 p.m. So they actually had to turn around and come back home. Their neighbor, which actually live a mile away from me, exactly from my driveway to their driveway, their neighbor is a guy who's a contractor, and he had to come back too. So at least there's somebody there to look after them. There's only one other family on the street here, and me and my buddy, and that's it.
 
 [00:12:30] Art Bell:  
 What are your expectations as you see this monster headed toward you? I'm wondering what your.
@@ -602,7 +602,7 @@ No, no, I'm still doing it full-time, Art. I'm not in semi-retirement yet. Ah, I
 What does full time mean for you? Reporting
 
 [00:59:49] Lyn Whitlake:  
-On the reader. Well, we run a normal schedule from seven o'clock in the morning to five o'clock in the afternoon, and then of course, besides this, whenever something's going on, such as the case today.
+On the reader. Well, we run a normal schedule from 7 o'clock in the morning to 5 o'clock in the afternoon, and then of course, besides this, whenever something's going on, such as the case today.
 
 [00:59:59] Art Bell:  
 Yes.
@@ -836,7 +836,7 @@ Well for the whole thing for tornadoes or the storm surge because you're on the 
 And you're way to the west of it, and good for you. What are you going to do? Are you going to try and get a little bit of sleep before the day of reporting begins for you? You begin normally reporting on the radio about the weather when?
 
 [01:18:15] Lyn Whitlake:  
-At seven o'clock in the morning, yes. But I get up about five o'clock to start assimilating information. You know.
+At 7 o'clock in the morning, yes. But I get up about 5 o'clock to start assimilating information. You know.
 
 [01:18:21] Art Bell:  
 Yes. So you've got to get up actually shortly, and I'm going to let you go, Lyn. And thank you, just thanks a million times, buddy. And I will never, ever in my life forget the times we spent together.
@@ -1484,7 +1484,7 @@ I have no idea. I do know that National Guard has slowly made its way into parts
 Well, you know, in my mind, when I hear mandatory evacuation, I think, well, okay, the National Guard is going to swarm in. People are going to be going, you know, National Guard going door to door, making people leave. But there probably wasn't time for that kind of thing, was there?
 
 [02:17:58] Caller 4:  
-No, there wasn't. At three o'clock, when I actually had the ability to leave the city, it was. I got right on the interstate and I sat there and parked the car for an hour before there was any flow of traffic. It was very difficult leaving, and some people, I think, really just thought this was going to be a very strong storm, but did not realize that there is an enormous amount of water that can breach the levee, mainly from the lake, and it's becoming more and more frightening. I've tried to get in touch with friends in New Orleans and tell them this for hours. I'm hearing mainly through, luckily through talk radio, that this really could be something frightening. With
+No, there wasn't. At 3 o'clock, when I actually had the ability to leave the city, it was. I got right on the interstate and I sat there and parked the car for an hour before there was any flow of traffic. It was very difficult leaving, and some people, I think, really just thought this was going to be a very strong storm, but did not realize that there is an enormous amount of water that can breach the levee, mainly from the lake, and it's becoming more and more frightening. I've tried to get in touch with friends in New Orleans and tell them this for hours. I'm hearing mainly through, luckily through talk radio, that this really could be something frightening. With
 
 [02:18:43] Art Bell:  
 I wonder. I also wonder how many people are going to be caught on the highways.
@@ -2465,7 +2465,7 @@ Well, I don't know. Last time I talked to them, they hadn't even got in. They we
 When did you? When did you last speak to them?
 
 [03:19:09] Caller 20:  
-Oh, gee, that was at eleven o'clock last night. They left at around seven, so it was five hours, and they hadn't even made. Usually, from my house to LaPlace is like a - I don't know - 30-minute drive.
+Oh, gee, that was at 11 o'clock last night. They left at around seven, so it was five hours, and they hadn't even made. Usually, from my house to LaPlace is like a - I don't know - 30-minute drive.
 
 [03:19:19] Art Bell:  
 Oh my God!

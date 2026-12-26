@@ -554,7 +554,7 @@ How y'all doing tonight? All right. My name's Pete. I'm calling from Woodby Isla
 Yes.
 
 [00:55:28] Caller 6 (Pete):  
-There has been an extreme amount of activity today. I don't know too much about what the planes are, but I know that there has been a lot of fighters, been a lot of really big, big planes. And it started about 9:30 this morning, and about ten o'clock, the clouds moved in, so I couldn't really see anymore. But there was still activity up in high-level space. You know what I mean?
+There has been an extreme amount of activity today. I don't know too much about what the planes are, but I know that there has been a lot of fighters, been a lot of really big, big planes. And it started about 9:30 this morning, and about 10 o'clock, the clouds moved in, so I couldn't really see anymore. But there was still activity up in high-level space. You know what I mean?
 
 [00:56:02] Art Bell:  
 You're talking about military activity?
@@ -737,7 +737,7 @@ Hi, Art. This is Steve in Riverside, California.
 Yes, sir.
 
 [01:08:22] Caller 9 (Steve):  
-And my brother is a truck driver. He drives a milk tank truck between Riverside here and Arizona, and he leaves in the afternoon. So he's out there during the night, and he gets home about three or four in the morning. He called me this morning. He was really excited about some things he saw last night out there around the California Arizona line. And when I heard some of the things that Peter was saying, I just had to call in. It's really nothing new, but it blew me away when I heard. Well, he was right around the state line coming back west. It was about 9:45, and he said there were five, not really bright white, but pinkish lights up in the sky in a line, a perfectly neat line, no landing lights or any other kind of lights. And he said that he watched them, and there's no place to pull off when the trucker you get a ticket for it. But he was doing the best he could. He said then they two of them disappeared, and then the other three disappeared, and then they all came back on. And when they came back on, they shot. He couldn't see the beam, but he said he looked to the right up on the mountain range, and there was a huge circle, like a great big red spotlight of infrared light. That lit up. He could. He was estimating the size; had to be probably four or five miles across from where he was at. And he said it was just a perfect red circle. They went out again. They came back on again. The white lights in the sky, and then the two that were furthest from him shot off to the left, and then the other three just went out. But what blew me away was when Peter was talking about the red spotlights had been sighted, and I just thought, oh, and there was also a lot of bombers coming into the Marine base down there that tonight that was not there last night. So anyhow, just something is for sure going on. I just wanted to reiterate my story there.
+And my brother is a truck driver. He drives a milk tank truck between Riverside here and Arizona, and he leaves in the afternoon. So he's out there during the night, and he gets home about 3 or 4 in the morning. He called me this morning. He was really excited about some things he saw last night out there around the California Arizona line. And when I heard some of the things that Peter was saying, I just had to call in. It's really nothing new, but it blew me away when I heard. Well, he was right around the state line coming back west. It was about 9:45, and he said there were five, not really bright white, but pinkish lights up in the sky in a line, a perfectly neat line, no landing lights or any other kind of lights. And he said that he watched them, and there's no place to pull off when the trucker you get a ticket for it. But he was doing the best he could. He said then they two of them disappeared, and then the other three disappeared, and then they all came back on. And when they came back on, they shot. He couldn't see the beam, but he said he looked to the right up on the mountain range, and there was a huge circle, like a great big red spotlight of infrared light. That lit up. He could. He was estimating the size; had to be probably four or five miles across from where he was at. And he said it was just a perfect red circle. They went out again. They came back on again. The white lights in the sky, and then the two that were furthest from him shot off to the left, and then the other three just went out. But what blew me away was when Peter was talking about the red spotlights had been sighted, and I just thought, oh, and there was also a lot of bombers coming into the Marine base down there that tonight that was not there last night. So anyhow, just something is for sure going on. I just wanted to reiterate my story there.
 
 [01:10:06] Art Bell:  
 Any questions, Peter?
@@ -1373,7 +1373,7 @@ Okay, on that particular night, I received a telephone call to come check out a 
 Okay, this was directly or over Phoenix or what?
 
 [01:44:51] Bill Hamilton:  
-This no, this was behind. Now this is what I have put together on all of these events that night. At least four different events, and that's the event I call Event Three. It happened around ten o'clock that night. The first event, which occurred, oh, sometime between eight fifteen and eight thirty, were these lights that Peter Davenport was talking about.
+This no, this was behind. Now this is what I have put together on all of these events that night. At least four different events, and that's the event I call Event Three. It happened around 10 o'clock that night. The first event, which occurred, oh, sometime between eight fifteen and eight thirty, were these lights that Peter Davenport was talking about.
 
 [01:45:18] Art Bell:  
 Okay,
@@ -1900,7 +1900,7 @@ Absolutely. And Art, one last thing.
 Yes, ma'am.
 
 [02:21:19] Caller 22 (Susan):  
-Love your show. I'm a college student and a single mom, and I stay up every night until four o'clock and listen to your show. And I'm still an honors student.
+Love your show. I'm a college student and a single mom, and I stay up every night until 4 o'clock and listen to your show. And I'm still an honors student.
 
 [02:21:28] Art Bell:  
 Well, that's great.

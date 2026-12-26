@@ -1876,7 +1876,7 @@ Yes.
 And they've been very, very secretive about what's going on in that arena. I suspect that there is some work in that regard, though specifically to beat aging. You see, aging is not a magic bullet kind of technology, and it's not a technology that you can wrap your hands around right now. So I don't think that there's a Manhattan Project on aging, though there should be.
 
 [02:39:52] Art Bell:  
-All right, doctors, we are approaching the last hour of the program. It's about four o'clock. I almost in Chicago, and about five o'clock back where you are, Doctor Howard.
+All right, doctors, we are approaching the last hour of the program. It's about 4 o'clock. I almost in Chicago, and about 5 o'clock back where you are, Doctor Howard.
 
 [02:40:03] Vernon A. Howard:  
 That's correct.

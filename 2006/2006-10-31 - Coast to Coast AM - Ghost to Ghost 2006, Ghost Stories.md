@@ -635,7 +635,7 @@ Our family lived in Toronto. This is one very cold winter. Around 11, 11:30 at n
 Oh my God!
 
 [01:29:13] Caller 13 (Rob):  
-But the problem was that she had done it around nine o'clock at night.
+But the problem was that she had done it around 9 o'clock at night.
 
 [01:29:19] Art Bell:  
 So obviously, that call was made from elsewhere.
@@ -1188,7 +1188,7 @@ Yes. Okay. I didn't hear the first part. Anyway, I have a good story. This happe
 Okay.
 
 [02:35:11] Caller 30:  
-I live in this small apartment, one bedroom apartment, with my wife. And, see, I'm a truck driver. I drive overnight usually, and then I'm home the next day. And this happened to be a Saturday, and I was staying up. My wife went to bed because she had to be at work the next day. And it's about two o'clock in the morning. I'm sitting at the computer, and where I'm sitting, I can see the bedroom door. It's closed. My wife likes to sleep with the door closed. Well, as I'm browsing the internet and looking at Coast to Coast online, I out of the corner of my eye, this apparition appears right in front of my door, and I feel this chill run down my spine. The hair on my hand stands up, and when I go to look, it just quickly disappears. I feel this strong intention from this, you know, like somebody's really peering at you, not just having a glance at you.
+I live in this small apartment, one bedroom apartment, with my wife. And, see, I'm a truck driver. I drive overnight usually, and then I'm home the next day. And this happened to be a Saturday, and I was staying up. My wife went to bed because she had to be at work the next day. And it's about 2 o'clock in the morning. I'm sitting at the computer, and where I'm sitting, I can see the bedroom door. It's closed. My wife likes to sleep with the door closed. Well, as I'm browsing the internet and looking at Coast to Coast online, I out of the corner of my eye, this apparition appears right in front of my door, and I feel this chill run down my spine. The hair on my hand stands up, and when I go to look, it just quickly disappears. I feel this strong intention from this, you know, like somebody's really peering at you, not just having a glance at you.
 
 [02:36:08] Art Bell:  
 Sure.

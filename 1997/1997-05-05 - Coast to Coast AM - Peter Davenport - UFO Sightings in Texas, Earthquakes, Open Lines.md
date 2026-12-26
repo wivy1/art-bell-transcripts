@@ -188,7 +188,7 @@ Flight path.
 That's exactly right. All right. What is the phone number up there?
 
 [00:16:58] Peter Davenport:  
-The phone number here is area code 206-722-3000, and we prefer to take calls from eight a.m. to midnight. If it's an emergency, if people see aliens coming out of a ship, they may call us at any time, any night or day.
+The phone number here is area code 206-722-3000, and we prefer to take calls from 8 a.m. to midnight. If it's an emergency, if people see aliens coming out of a ship, they may call us at any time, any night or day.
 
 Any other area code 206-722-3000.
 
@@ -2124,7 +2124,7 @@ That's as 25 years ago. Thank
 God. This little CNN factoid did not specify whether these were married men, husbands, or single men, or anything else. It simply said, at one time or another in their life, 58% of all men admit that they made love to a woman they actively disliked.
 
 [02:09:07] Caller 40 (She Eagle Light):  
-Well, anyway, the other thing I have to tell you: after I listen to you till four in the morning, go to sleep for a while, then I go out in the world, I feel like a stranger in a strange land. Nobody knows what the hell I am talking about. But I've gotten several people listen to you.
+Well, anyway, the other thing I have to tell you: after I listen to you till 4 in the morning, go to sleep for a while, then I go out in the world, I feel like a stranger in a strange land. Nobody knows what the hell I am talking about. But I've gotten several people listen to you.
 
 [02:09:27] Art Bell:  
 Is that right?
@@ -2438,7 +2438,7 @@ And it smells like Vietnam, and they're like burning like medical waste and ever
 Yeah.
 
 [02:23:06] Caller 43 (Lady of Knik):  
-Yeah, and like tomorrow they got this meeting down the borough assembly at six o'clock in Palmer.
+Yeah, and like tomorrow they got this meeting down the borough assembly at 6 o'clock in Palmer.
 
 [02:23:10] Art Bell:  
 Right.
@@ -3494,7 +3494,7 @@ Ah.
 And I was just curious if if there's anybody listening now, or if you have any idea what's happened to it since then. They had had plans at one point to possibly sell it to Disney for some type of theme park or. Yeah,
 
 [02:59:27] Art Bell:  
-See, you should have called a little bit earlier because we went off the air at six a.m. Philadelphia time. That was about 20 minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
+See, you should have called a little bit earlier because we went off the air at 6 a.m. Philadelphia time. That was about 20 minutes ago. Ah. So what you want to do is call back tomorrow at an earlier hour.
 
 [02:59:39] Caller 61:  
 Okay, I'm sorry to bother you.

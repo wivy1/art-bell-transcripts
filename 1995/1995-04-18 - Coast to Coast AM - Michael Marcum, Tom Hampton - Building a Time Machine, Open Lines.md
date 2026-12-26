@@ -798,7 +798,7 @@ Yeah, now I got the cops snooping around. So-
 And they just happened to see this incredible rig on your porch.
 
 [00:30:07] Michael Marcum:  
-No, they came. That, that happened at roughly- I can't remember. This was, this was- heck. This was back into end of January. That happened around noon or- noon or one o'clock or something like that. And they came by. They came by with a search warrant at eleven o'clock at night.
+No, they came. That, that happened at roughly- I can't remember. This was, this was- heck. This was back into end of January. That happened around noon or- noon or one o'clock or something like that. And they came by. They came by with a search warrant at 11 o'clock at night.
 
 [00:30:27] Art Bell:  
 So obviously they had seen it then, and they decided-

@@ -2360,7 +2360,7 @@ And they even had a computer graphic, like generated from an Amiga computer, sho
 Now, was this on the CBS network or your affiliate?
 
 [02:57:25] Caller 23 (Pete):  
-That was on the ABC affiliate locally at the six o'clock hour.
+That was on the ABC affiliate locally at the 6 o'clock hour.
 
 [02:57:28] Art Bell:  
 Okay.

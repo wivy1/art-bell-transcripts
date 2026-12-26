@@ -866,7 +866,7 @@ There was another really strange thing that I thought that happened in my neck o
 Military sir, military or civilian?
 
 [01:00:30] Caller 3 (Scott):  
-I have no idea. By that time it was about nine o'clock at night, and all I could see were lights.
+I have no idea. By that time it was about 9 o'clock at night, and all I could see were lights.
 
 [01:00:34] Art Bell:  
 Well, listen, you too should contact Frances Barwood.
@@ -2731,7 +2731,7 @@ you have.
 I have it on tape.
 
 [02:49:21] Caller 26 (Don):  
-Well, just as you were coming on the air, which was one o'clock our time this morning, one of the local TV stations was showing this, and I had you on the radio, and I had to turn you down for a little. I had never seen this movie, and I was fascinated by it. And of course, this is not the first movie ever made about time travel, but I noticed it was made back in 1980, and a very, very well-made motion picture: Kirk Douglas, Martin Sheen, Charles Durning, some major characters, and really, really well made. And I'm sure you remember the premise,
+Well, just as you were coming on the air, which was 1 o'clock our time this morning, one of the local TV stations was showing this, and I had you on the radio, and I had to turn you down for a little. I had never seen this movie, and I was fascinated by it. And of course, this is not the first movie ever made about time travel, but I noticed it was made back in 1980, and a very, very well-made motion picture: Kirk Douglas, Martin Sheen, Charles Durning, some major characters, and really, really well made. And I'm sure you remember the premise,
 
 [02:49:57] Art Bell:  
 Of course. And I will have Terence McKenna on tomorrow night. We're going to be talking about the nature of time. You don't want to miss that one. Okay. All right.

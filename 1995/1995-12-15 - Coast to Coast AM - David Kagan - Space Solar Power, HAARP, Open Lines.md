@@ -2423,7 +2423,7 @@ It pays all this. Not only does it do that, but when I sell one piece for $10, i
 No, I've got the idea. What you need to do is go down to your city council and scream and yell and jump up and down and get and talk to people in your community and get the sucker voted down. That's how you do that.
 
 [02:49:54] Caller 18 (Russell):  
-Well, that's one reason I was calling because they're having a vote on this Monday morning at nine o'clock, and they're doing it Monday morning at nine o'clock, so everybody will be at work and there won't be that many people. Yeah, they do.
+Well, that's one reason I was calling because they're having a vote on this Monday morning at 9 o'clock, and they're doing it Monday morning at 9 o'clock, so everybody will be at work and there won't be that many people. Yeah, they do.
 
 [02:50:06] Art Bell:  
 They do that kind of thing.
@@ -2447,7 +2447,7 @@ In Bristol right
 It was on the air in Bristol, Tennessee? Well, anyway, everybody in Bristol, Tennessee, should go down to the meeting Monday morning.
 
 [02:50:38] Caller 18 (Russell):  
-Nine o’clock, and it is gonna be held at the Blountville courthouse.
+9 o’clock, and it is gonna be held at the Blountville courthouse.
 
 [02:50:38] Art Bell:  
 Nine o’clock… help this guy out. Yeah. Okay. I’m trying to see here in Bristol, Tennessee. Let me see. No, we don’t have anything. Bristol, 980? 980? No, we don’t have 980. So anyway, somehow or another we’re getting to Bristol. It’s good to hear. Good luck to you, sir.
@@ -3213,7 +3213,7 @@ I just I've never been that groggy myself.
 Definitely would wake you up.
 
 [03:18:32] Caller 26 (Mike):  
-That that would wake me up, by golly. Hey, am I close enough to the five o'clock hour to get the honors?
+That that would wake me up, by golly. Hey, am I close enough to the 5 o'clock hour to get the honors?
 
 [03:18:39] Art Bell:  
 Oh,

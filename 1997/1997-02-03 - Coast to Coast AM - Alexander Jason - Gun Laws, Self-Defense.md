@@ -1706,7 +1706,7 @@ Yes, I am.
 All right.
 
 [02:17:24] Caller 13 (Rick):  
-I have first a favor, a couple of quick comments, and then a question. The favor is, I watched your feed at five o'clock, so if you could keep me on, so I could hear his answer.
+I have first a favor, a couple of quick comments, and then a question. The favor is, I watched your feed at 5 o'clock, so if you could keep me on, so I could hear his answer.
 
 [02:17:33] Art Bell:  
 All right.

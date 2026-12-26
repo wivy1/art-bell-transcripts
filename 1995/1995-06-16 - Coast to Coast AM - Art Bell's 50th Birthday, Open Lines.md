@@ -2769,7 +2769,7 @@ In a nutshell.
 That's just how it is.
 
 [02:35:27] Art Bell:  
-And you were dead asleep when they did the big production that I played just after one o'clock.
+And you were dead asleep when they did the big production that I played just after 1 o'clock.
 
 [02:35:32] AJ:  
 That's right. They called me in the middle of the night. Well, middle of the night for me, and I fell right back asleep. And

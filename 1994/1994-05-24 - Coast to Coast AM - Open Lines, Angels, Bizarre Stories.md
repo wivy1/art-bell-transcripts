@@ -1768,7 +1768,7 @@ But I honestly don't believe that it's gone far enough, which is what the proble
 Well, isn't that like saying the end justifies the means, Charlie?
 
 [01:49:09] Caller 22 (Charlie Liberal):  
-In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at six o'clock in the evening, and you're basically a prisoner in your own home. You don't have freedom to begin with.
+In that situation, yes, these people don't have freedom anyway. You can't go if you're afraid to go outside your house at 6 o'clock in the evening, and you're basically a prisoner in your own home. You don't have freedom to begin with.
 
 [01:49:22] Art Bell:  
 Gee, no, Charlie. I'm curious. Why would you say the end justifies the means here? But when you look at something like support of the contras and anti-communist activity, Then all of a sudden, why the end does not justify the means? Because the means is anti-communist.
@@ -2184,7 +2184,7 @@ Of course.
 All right, in Denver, stand by, and we'll come back to you. We'll come back to you all. The man I've got holding, though I don't do this frequently, I'm in Denver. I'm going to continue to have you hold. It would not be fair to pick you up now, So you will be the first customer after the news at the top of the hour, which I might add is coming up immediately. So lots and lots to talk about this morning. Angels, police searches, new diseases, trouble in Haiti, and you can tell that one's escalating towards some sort of a crisis, and I think very soon now, so we're going to blockade the Dominican Republic, choke them off too. Great idea.
 
 [02:04:19] Art Bell:  
-Good morning. Don't forget this Friday night, Saturday morning. Friday night, actually, at eleven o'clock Pacific time. We'll have Preston Nichols here, Preston Nichols of the Montauk Project or the Philadelphia Experiment Part Two. You're not going to want to miss that. Eleven o'clock. Your radio station doesn't yet carry the program at eleven. You might make a polite, discreet inquiry and see if they're going to be able to do so.
+Good morning. Don't forget this Friday night, Saturday morning. Friday night, actually, at 11 o'clock Pacific time. We'll have Preston Nichols here, Preston Nichols of the Montauk Project or the Philadelphia Experiment Part Two. You're not going to want to miss that. Eleven o'clock. Your radio station doesn't yet carry the program at eleven. You might make a polite, discreet inquiry and see if they're going to be able to do so.
 
 Going back now quickly to a gentleman in Denver, and then I've got a couple of hot faxes here for you. See, hot talk. A lot of stations calling it hot talk these days. These are hot faxes. We'll get to them in just a moment. In Denver, you're on the air. Thank you for waiting, sir.
 

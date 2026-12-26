@@ -363,7 +363,7 @@ Well, I'll take judgment on that after you've listened for about a week.
 Okay.
 
 [00:39:23] Caller 4 (Casey):  
-Is it two o'clock Eastern time now? I don't know if you're on.
+Is it 2 o'clock Eastern time now? I don't know if you're on.
 
 [00:39:28] Art Bell:  
 Well, no, it's coming up on midnight, the actual beginning of Halloween where I am. So I'm on Pacific time, and I believe in Detroit, even though it doesn't seem like you guys ought to be. You're on Eastern time, right?
@@ -372,7 +372,7 @@ Well, no, it's coming up on midnight, the actual beginning of Halloween where I 
 Oh, you got it.
 
 [00:39:43] Art Bell:  
-So it's coming up on three o'clock in the morning there.
+So it's coming up on 3 o'clock in the morning there.
 
 [00:39:46] Caller 4 (Casey):  
 Yep.
@@ -885,7 +885,7 @@ And then he stopped breathing, and the guy was foaming at the mouth. And that...
 What would you say? Would you think he was possessed, or was he being beaten by some outside force?
 
 [01:09:21] Caller 8 (Jeff):  
-Well, all I can say is there, there were voices coming out of his body when his eyes were rolled back and he was foaming at the mouth. Mouth. He was writhing on the floor, and sometimes it sounded like one person talking. Sometimes it sounded like five, four, you know, whatever talking. And so I gave him the CPR. They took him off, and then that was about 11 o'clock at night. And then about four in the morning, they let him out of ER, and he came back to my apartment. And I said, "Get out of here! I don't want to talk to you. Get leave, go now."
+Well, all I can say is there, there were voices coming out of his body when his eyes were rolled back and he was foaming at the mouth. Mouth. He was writhing on the floor, and sometimes it sounded like one person talking. Sometimes it sounded like five, four, you know, whatever talking. And so I gave him the CPR. They took him off, and then that was about 11 o'clock at night. And then about 4 in the morning, they let him out of ER, and he came back to my apartment. And I said, "Get out of here! I don't want to talk to you. Get leave, go now."
 
 And then about five months after that, I met him in a parking lot of a shopping center, and I said, "You know, do you realize what's going on? Do you do you understand?" And he said, "Yeah. Do you can you imagine what those cops did to my apartment?" I said, "The, the cops didn't do anything. You did that."
 
@@ -1635,7 +1635,7 @@ We were on the floor of the camper. We just couldn't move. We didn't know if one
 Oh no! You see, that sounds realistic to me. That's where I'd be, floor of the camper. You betcha.
 
 [01:57:20] Caller 17 (Scott):  
-And we were armed to the teeth. Let me tell you, and I was ready for anything, and this went on for three hours, and it was about like four thirty in the morning, and the sun started coming up, and we're all looking at each other, going, "Thank God!"
+And we were armed to the teeth. Let me tell you, and I was ready for anything, and this went on for three hours, and it was about like 4:30 in the morning, and the sun started coming up, and we're all looking at each other, going, "Thank God!"
 
 [01:57:31] Art Bell:  
 Yeah.
@@ -2043,7 +2043,7 @@ Yes, yes, and I, you know, and I don't know that I really believed that he was a
 So there was a curiosity factor. Yeah,
 
 [02:14:05] Caller 21:  
-And so we decided we were going to go. And this was back during the time when the dorms were locked at eleven o'clock, and the women were not allowed to be out of the dorms, and you know, back in the dark ages. And so I chickened out at the last minute and decided I wasn't going to go because if I'd gotten you know caught out of the dorm, I could have been expelled, and I'd worked too hard to get to college to take the risk.
+And so we decided we were going to go. And this was back during the time when the dorms were locked at 11 o'clock, and the women were not allowed to be out of the dorms, and you know, back in the dark ages. And so I chickened out at the last minute and decided I wasn't going to go because if I'd gotten you know caught out of the dorm, I could have been expelled, and I'd worked too hard to get to college to take the risk.
 
 [02:14:27] Art Bell:  
 Right.

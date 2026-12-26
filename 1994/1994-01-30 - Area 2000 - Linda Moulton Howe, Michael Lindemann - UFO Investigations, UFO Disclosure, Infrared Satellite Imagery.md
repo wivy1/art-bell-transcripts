@@ -321,7 +321,7 @@ Right.
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:26:45] Art Bell:  
-Good evening, everybody. I'm Art Bell. This is Area 2000. Linda Moulton Howe is here in the studio with us this evening, and I've just told you, and I'll tell you again about the big, big book giveaway beginning at nine o'clock in the morning and going until we've given away fifty of her brand new books. Glimpses of Other Realities.
+Good evening, everybody. I'm Art Bell. This is Area 2000. Linda Moulton Howe is here in the studio with us this evening, and I've just told you, and I'll tell you again about the big, big book giveaway beginning at 9 o'clock in the morning and going until we've given away fifty of her brand new books. Glimpses of Other Realities.
 
 All right, Linda. Indeed, we've got Michael Lindemann coming up in just a moment. So, go ahead. I think he's got a way of introducing himself.
 
@@ -347,7 +347,7 @@ Santa Barbara actually is where he is, and we're about to go there. But you're n
 All right, good deal.
 
 [00:29:06] Art Bell:  
-Here's the pen to use, and that's right, folks. I'm getting a book right now. And if you want one, you're going to have to call at nine o'clock in the morning. The Bigelow Foundation at area code 702-456-1606, and I think you'll find it indeed very rewarding. This is a fabulous book. There's a lot of documentation in it. A lot of times, people complain that authors writing in this area do a great deal of speculation and very little documentation, and this book is full of documentation. So, if you want to get a good glimpse of another reality and a wonderful book, then be on that telephone at nine o'clock in the morning.
+Here's the pen to use, and that's right, folks. I'm getting a book right now. And if you want one, you're going to have to call at 9 o'clock in the morning. The Bigelow Foundation at area code 702-456-1606, and I think you'll find it indeed very rewarding. This is a fabulous book. There's a lot of documentation in it. A lot of times, people complain that authors writing in this area do a great deal of speculation and very little documentation, and this book is full of documentation. So, if you want to get a good glimpse of another reality and a wonderful book, then be on that telephone at 9 o'clock in the morning.
 
 Michael Lindemann was born in Milwaukee, Wisconsin, in 1949. He became a conscientious objector as a university student during the Vietnam War. Developed a lifelong interest in arms control, foreign affairs and government policy. He earned a B.A. degree in psychology from Antioch University, followed by two years of study at the Graduate Theological Union in Berkeley. He later combined his political and psychological interests as an educator, social analyst, and futurist. First as executive director of the Peace Resource Center of Santa Barbara, then as founding director of the 2020 Group, which is a private research organization studying forces that shape the future.
 
@@ -635,9 +635,9 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 [00:53:47] Art Bell:  
 Good evening, everybody. Welcome back to the second to the last Area 2000, the series. We will begin beginning February 27th. brand new series of programs. this time syndicated to be called Dreamland, and we're all very much looking forward to the beginning of that.
 
-I want to remind everybody that Linda Moulton Howe's book is going to be up for grabs in the morning, beginning at nine o'clock, nine a.m. sharp. And if you call the Bigelow Foundation and you're one of the first fifty, you walk away with a $39.95 beautiful copy of Glimpses of Other Realities by Linda Moulton Howe.
+I want to remind everybody that Linda Moulton Howe's book is going to be up for grabs in the morning, beginning at 9 o'clock, 9 a.m. sharp. And if you call the Bigelow Foundation and you're one of the first fifty, you walk away with a $39.95 beautiful copy of Glimpses of Other Realities by Linda Moulton Howe.
 
-The number to call at nine a.m. and not before is area code 702-456-1606. That's area code 702-456-1606. Please be careful with your dialing. Back now Michael Lindemann. Michael,
+The number to call at 9 a.m. and not before is area code 702-456-1606. That's area code 702-456-1606. Please be careful with your dialing. Back now Michael Lindemann. Michael,
 
 [00:54:46] Michael Lindemann:  
 Yes.

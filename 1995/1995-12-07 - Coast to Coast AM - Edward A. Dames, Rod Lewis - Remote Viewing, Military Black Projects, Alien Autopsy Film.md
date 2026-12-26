@@ -814,7 +814,7 @@ This morning, as, as you know.
 I know.
 
 [01:27:42] Dr. Rod Lewis:  
-I was, uh, asleep until about one o'clock our time, so I'm still a little groggy.
+I was, uh, asleep until about 1 o'clock our time, so I'm still a little groggy.
 
 [01:27:48] Art Bell:  
 Right. Well, when you get a chance, grab a cup of coffee.
@@ -1438,7 +1438,7 @@ You bet. Doctor, I was wondering if you're familiar with the Clear Lake Nassau B
 Yes.
 
 [02:13:58] Caller 11 (Billy):  
-Do you know of any remote viewing or psychic activity being used since we got all the major players? And you know, it's a shame KTRH drops it at four o'clock, so everybody that could possibly get some use out of this is not going to be able to hear it.
+Do you know of any remote viewing or psychic activity being used since we got all the major players? And you know, it's a shame KTRH drops it at 4 o'clock, so everybody that could possibly get some use out of this is not going to be able to hear it.
 
 [02:14:11] Dr. Rod Lewis:  
 Well, I know that John Alexander and Ed Dames have been to Houston and they have been at NASA.

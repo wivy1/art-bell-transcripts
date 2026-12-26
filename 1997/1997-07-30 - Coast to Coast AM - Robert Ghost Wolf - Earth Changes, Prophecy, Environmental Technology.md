@@ -67,7 +67,7 @@ No, it won't.
 Be honest with people.
 
 [00:08:28] Robert Ghost Wolf:  
-But then again, I won't have to stay up until three o'clock in the morning hand assembling them.
+But then again, I won't have to stay up until 3 o'clock in the morning hand assembling them.
 
 [00:08:32] Art Bell:  
 Yeah. Oh, that's true. Oh, God, you do good work, man. You hand

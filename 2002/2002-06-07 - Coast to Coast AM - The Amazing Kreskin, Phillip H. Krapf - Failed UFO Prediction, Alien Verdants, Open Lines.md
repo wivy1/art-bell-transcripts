@@ -2584,7 +2584,7 @@ Oh yeah, this happened back in 1993. About about three days after I did an India
 I'm betting it would.
 
 [02:36:31] Caller 27:  
-Might have. I woke up about six o'clock one morning. Just getting daylight outside, and I felt something kind of pushing on the side of my bed. And I thought it was my dog.
+Might have. I woke up about 6 o'clock one morning. Just getting daylight outside, and I felt something kind of pushing on the side of my bed. And I thought it was my dog.
 
 [02:36:46] Art Bell:  
 Right.

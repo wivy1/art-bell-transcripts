@@ -152,7 +152,7 @@ All right, Peter Davenport, hold tight. Peter Davenport of the National UFO Repo
 While midnight sweeps across America, you've found an oasis for the mind. To call Midnight in the Desert, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:26:56] Art Bell:  
-My guest is Peter Davenport, and since he was very very young, he has been incredible. He has been taking UFO reports, cataloging them, working along with MUFON actually in some in many cases I guess, and it's a hell of a job. I know Peter likes it best when you report these things between two and five in the morning, right, Peter?
+My guest is Peter Davenport, and since he was very very young, he has been incredible. He has been taking UFO reports, cataloging them, working along with MUFON actually in some in many cases I guess, and it's a hell of a job. I know Peter likes it best when you report these things between 2 and 5 in the morning, right, Peter?
 
 [00:27:23] Peter Davenport:  
 Thanks a lot for that, Art. They can report it to the answering service during those hours. Yes, yes.

@@ -2774,10 +2774,10 @@ I'm from Bloomie. I'm from Minnesota, and I'm 12 years old.
 Yeah.
 
 [03:01:59] Art Bell:  
-In Minnesota, let's see. In Minnesota, it's got to be like after four o'clock in the morning.
+In Minnesota, let's see. In Minnesota, it's got to be like after 4 o'clock in the morning.
 
 [03:02:07] Caller 26 (Felicia):  
-I know. It is four o'clock in the morning.
+I know. It is 4 o'clock in the morning.
 
 [03:02:09] Art Bell:  
 So what are you doing up so late? Early.

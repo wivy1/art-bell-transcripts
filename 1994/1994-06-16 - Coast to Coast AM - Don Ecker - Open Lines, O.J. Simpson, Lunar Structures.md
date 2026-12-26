@@ -157,7 +157,7 @@ Our listener from KFYI. Oh, heavens yes. That's a great publication, and Bob fre
 On the toll-free line, you're on the air. Hello.
 
 [00:26:55] Caller 3:  
-Hi, Art. You know, I tried to get in till four in the morning last night, and it just was so frustrating. I'm so glad I got in earlier, so-
+Hi, Art. You know, I tried to get in till 4 in the morning last night, and it just was so frustrating. I'm so glad I got in earlier, so-
 
 [00:27:01] Art Bell:  
 I'm glad you're here.
@@ -3693,7 +3693,7 @@ Is there any indication at all? Did anybody see her? Did anybody see anything?
 [02:56:39] Caller 40 (Jim):  
 No, nobody saw anything. She just apparently just vanished. Because I'm right up- I don't know if you're familiar with Reno, but I'm right by the university, and I guess that's where this woman's house is.
 
-And they had just been combing the fields with that helicopter. They stopped about one o'clock, I guess, to call it off for the night, for the night, but I think I'm going to go help in the morning. They have, I guess, 80 officers working on it right now. And-
+And they had just been combing the fields with that helicopter. They stopped about 1 o'clock, I guess, to call it off for the night, for the night, but I think I'm going to go help in the morning. They have, I guess, 80 officers working on it right now. And-
 
 [02:57:03] Art Bell:  
 I'll tell you something. There's a lot of people, and I'm one of them, and I'm fed up with this. I've had it.

@@ -26,7 +26,7 @@ Mary.
 Mary. Okay, Mary. You know what this is all about now. You have had actual physical contact, Mary, with an alien?
 
 [00:11:52] Caller 1 (Mary):  
-Well, many times, but this is something that's very unusual. Hi. About two months ago, I had an alien actually enter into my body while I was fully awake, seven o'clock at night. My family around. My husband saw me. It was bizarre.
+Well, many times, but this is something that's very unusual. Hi. About two months ago, I had an alien actually enter into my body while I was fully awake, 7 o'clock at night. My family around. My husband saw me. It was bizarre.
 
 [00:12:20] Art Bell:  
 When this event occurred, Mary, were you conscious of what was happening to you?
@@ -1859,7 +1859,7 @@ Oh, sorry.
 That's all right. Just do the-
 
 [01:46:28] Caller 16 (Pat):  
-I had an experience August 18, 1988. I was going to get some cough medicine for my child at about ten o'clock at night. I discovered that I didn't have any more, and he had a cold. I had gone downstairs, and I went outside, and I noticed that there was a mist. Well, for some reason or another, while observing the mist, I happened to look up, and I saw something that is to this day the most beautiful thing that I've ever seen in my life.
+I had an experience August 18, 1988. I was going to get some cough medicine for my child at about 10 o'clock at night. I discovered that I didn't have any more, and he had a cold. I had gone downstairs, and I went outside, and I noticed that there was a mist. Well, for some reason or another, while observing the mist, I happened to look up, and I saw something that is to this day the most beautiful thing that I've ever seen in my life.
 
 [01:46:56] Art Bell:  
 This is in the middle of New York City, Pat?

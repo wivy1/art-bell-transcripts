@@ -388,7 +388,7 @@ Well, it doesn't come in like a hundred foot wall of water. If you're talking ab
 Well, I'm sure we'll get to all that. Anyway, where are you right now? What time is it roughly?
 
 [00:44:24] Ted Bryant:  
-It is four o'clock in the afternoon.
+It is 4 o'clock in the afternoon.
 
 [00:44:27] Art Bell:  
 In the afternoon.
@@ -1099,7 +1099,7 @@ We do, yeah. After the horses bolted from the barn, we would put up one, but it'
 How much time do you have at that point?
 
 [02:10:55] Ted Bryant:  
-Well, you would probably have five hours with the U.S. East Coast, but goodness, the thing occurs at twelve o'clock at night and it reaches the U.S. about sunrise, and you're not going to evacuate many people in the middle of night. Of course, these things always happen, and the best time they would never happen on Christmas Day, and we've had in Australia some very bad disasters happen on Christmas Day, and on public holidays. But that's the nature of hazards, and it would be unfortunate if something like that happened when we least expected it and when we least wanted to know about it.
+Well, you would probably have five hours with the U.S. East Coast, but goodness, the thing occurs at 12 o'clock at night and it reaches the U.S. about sunrise, and you're not going to evacuate many people in the middle of night. Of course, these things always happen, and the best time they would never happen on Christmas Day, and we've had in Australia some very bad disasters happen on Christmas Day, and on public holidays. But that's the nature of hazards, and it would be unfortunate if something like that happened when we least expected it and when we least wanted to know about it.
 
 [02:11:27] Art Bell:  
 Certainly would. West of the Rockies, you're on the air with Ted Bryant in New South Wales. Where are you, please? Oh, wait a minute. I got to press the button. West of the Rockies. Now you're on the air. Where are you, please?

@@ -291,7 +291,7 @@ Exactly. No, no, this was like.
 Well, you said they had said they were going to take your head the next day.
 
 [00:33:19] Greg Williams:  
-Yeah, but what happened? What this conversation I had with the translator actually happened a couple days before that. And what I didn't know is during that conversation, when we were challenging each other about our religious beliefs, somehow his mind changed. And so it was after that that they brought Remy to me and chopped his head off, and I was in great despair. Of course, I had no idea this guy was going to come back, but for some reason during our conversation it touched him, and he came back. And I'd just gone to sleep. Must have been like four or five in the morning, and he came back, and the guard was passed out. Got the keys, unlocked us, and he had grown up as a child in those caves. He knew there was a back entrance out of there, a small little air shaft that someone thin could squeeze through. And
+Yeah, but what happened? What this conversation I had with the translator actually happened a couple days before that. And what I didn't know is during that conversation, when we were challenging each other about our religious beliefs, somehow his mind changed. And so it was after that that they brought Remy to me and chopped his head off, and I was in great despair. Of course, I had no idea this guy was going to come back, but for some reason during our conversation it touched him, and he came back. And I'd just gone to sleep. Must have been like 4 or 5 in the morning, and he came back, and the guard was passed out. Got the keys, unlocked us, and he had grown up as a child in those caves. He knew there was a back entrance out of there, a small little air shaft that someone thin could squeeze through. And
 
 [00:34:13] Art Bell:  
 By then you were thin.
@@ -1128,13 +1128,13 @@ Yeah.
 Yeah, it was him. Did he look in any way less than fully visibly human? Was there anything ghostly about him?
 
 [01:24:21] Caller 4 (Gene):  
-No, not at all. He looked just like anybody else. And the clue was he was a big guy. He was over 6 feet, very obese. The clothes he was wearing: a Hawaiian shirt and white pants and sandals. And I mean, I put two and two together, and you know, I went. The doc and I went up to the cafeteria. This is you know two o'clock in the morning, and he told me he sees people all the time too.
+No, not at all. He looked just like anybody else. And the clue was he was a big guy. He was over 6 feet, very obese. The clothes he was wearing: a Hawaiian shirt and white pants and sandals. And I mean, I put two and two together, and you know, I went. The doc and I went up to the cafeteria. This is you know 2 o'clock in the morning, and he told me he sees people all the time too.
 
 [01:24:46] Art Bell:  
 My God, if that happened to me, I'd be the one needing CPR.
 
 [01:24:49] Caller 4 (Gene):  
-Absolutely, and I was so freaked out. I left there, and I'm-I didn't even bother cleaning myself up. I'm still covered with this guy's, you know, blood. And I wasn't living at home. I had an apartment. I went to my mom and dad's house because I was so freaked out. And three o'clock in the morning, they answer the door. I'm covered with blood. They think I'm in an accident.
+Absolutely, and I was so freaked out. I left there, and I'm-I didn't even bother cleaning myself up. I'm still covered with this guy's, you know, blood. And I wasn't living at home. I had an apartment. I went to my mom and dad's house because I was so freaked out. And 3 o'clock in the morning, they answer the door. I'm covered with blood. They think I'm in an accident.
 
 [01:25:08] Art Bell:  
 Sure.

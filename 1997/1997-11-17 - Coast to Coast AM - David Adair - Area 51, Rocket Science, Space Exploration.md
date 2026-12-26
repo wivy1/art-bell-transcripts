@@ -2441,7 +2441,7 @@ Hi, my name is Scott, and I'm calling from the Bronx, New York.
 All right, Scott.
 
 [02:36:06] Caller 9 (Scott):  
-Nice to be on with you, and I can tell you, you know, I love your. I've heard you for the last three hours, and I think you're great. And I'm going to call the station tomorrow, and I think they should put you on Saturday night. They have dead air from about midnight to six in the morning.
+Nice to be on with you, and I can tell you, you know, I love your. I've heard you for the last three hours, and I think you're great. And I'm going to call the station tomorrow, and I think they should put you on Saturday night. They have dead air from about midnight to 6 in the morning.
 
 [02:36:20] Art Bell:  
 Dead air.
@@ -3449,7 +3449,7 @@ Yeah, hold on, California Mart. And I'll be talking at 11 o'clock. Excuse me, on
 Great.
 
 [03:18:23] David Adair:  
-And I'll be doing a two programs on Sunday, one at eleven o'clock and one at twelve o'clock.
+And I'll be doing a two programs on Sunday, one at 11 o'clock and one at 12 o'clock.
 
 [03:18:30] Caller 24 (Gabriel):  
 Okay. Another question. Nanotechnology. You talked about this engine sort of being alive and organic. Now our bodies are like, you know, made up of cells.

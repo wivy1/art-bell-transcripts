@@ -221,7 +221,7 @@ I'm in Colorado, Denver.
 And what time was it?
 
 [00:32:04] Caller 3 (Bobby):  
-Oh, it was about ten o'clock, about three weeks ago.
+Oh, it was about 10 o'clock, about three weeks ago.
 
 [00:32:09] Art Bell:  
 Okay, and it just sped across the sky or what?
@@ -2382,7 +2382,7 @@ All right. Listen, ladies, it has been wonderful.
 Been a joy.
 
 [02:09:23] Art Bell:  
-I want to give your number out, and it's good until what? Ten o'clock Pacific time.
+I want to give your number out, and it's good until what? 10 o'clock Pacific time.
 
 [02:09:28] Unknown Speaker 60:  
 10 p.m. Oh yeah.

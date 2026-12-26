@@ -708,7 +708,7 @@ Now this was all at about what time of night?
 I would say probably about two thirty.
 
 [00:53:52] Art Bell:  
-Two thirty in the morning. All right. So that was at the end of what occurred that night.
+2:30 in the morning. All right. So that was at the end of what occurred that night.
 
 [00:53:58] Caller 11 (Bugs):  
 Right. We didn't. We didn't do any more looking for him that night because you know this thing is bigger than both of us put together nearly.
@@ -1035,13 +1035,13 @@ I got a couple questions.
 Yes, sir.
 
 [01:10:04] Caller 13 (Ron):  
-Why? My understanding on this guy with the Bigfoot issue is they were out at two o'clock in the morning.
+Why? My understanding on this guy with the Bigfoot issue is they were out at 2 o'clock in the morning.
 
 [01:10:09] Art Bell:  
 Yep.
 
 [01:10:09] Caller 13 (Ron):  
-When they first saw this, why are they hunting at two o'clock in the morning?
+When they first saw this, why are they hunting at 2 o'clock in the morning?
 
 [01:10:12] Art Bell:  
 Well, they were hunting for money.
@@ -1316,10 +1316,10 @@ We know. We're on KVI and KOMO.
 Yeah.
 
 [01:18:23] Art Bell:  
-Well, at one o'clock in the morning during the week, we switch over to KOMO.
+Well, at 1 o'clock in the morning during the week, we switch over to KOMO.
 
 [01:18:29] Caller 17 (Jim):  
-Oh, I think you start at eleven o'clock on both channels, don't you?
+Oh, I think you start at 11 o'clock on both channels, don't you?
 
 [01:18:33] Art Bell:  
 On well, maybe that's right. Now maybe they have changed that. I'm not exactly sure. Thank you very much. No, I think it was live. When we are live, they carry us live, and then of course, on the weekends there are some repeats. West of the Rockies, you're on the air. Hello.

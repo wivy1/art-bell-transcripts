@@ -850,7 +850,7 @@ That's their reason, and it's not a good one because the translation from digita
 And what time is Mister Hoagland on tomorrow night?
 
 [00:50:38] Art Bell:  
-First hour, eleven o'clock Pacific.
+First hour, 11 o'clock Pacific.
 
 [00:50:40] Caller 12:  
 First hour, okay. I'll be prepared for it.

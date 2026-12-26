@@ -3518,7 +3518,7 @@ I wanted to tell you, well, I guess this has been a while back. I've only discov
 No, that's one city I have never been in, sir.
 
 [02:38:57] Caller 41 (Mark):  
-Okay, so I was wondering if you were familiar, like, with the area, that's all. Well, to the, like the far- Let me just simplify it. In a part of the city that's like to the outskirts of the city, close to a lake called Lake Pontchartrain, one night just walking around exercising late, late at night, maybe one in the morning, it was cloudy, not like rain clouds or nothing, but like white rolling clouds, a little bit of wind, like earlier this year, maybe March, something like that.
+Okay, so I was wondering if you were familiar, like, with the area, that's all. Well, to the, like the far- Let me just simplify it. In a part of the city that's like to the outskirts of the city, close to a lake called Lake Pontchartrain, one night just walking around exercising late, late at night, maybe 1 in the morning, it was cloudy, not like rain clouds or nothing, but like white rolling clouds, a little bit of wind, like earlier this year, maybe March, something like that.
 
 [02:39:23] Art Bell:  
 Yes.
@@ -4113,6 +4113,6 @@ Yep.
 [03:08:33] Art Bell:  
 All right, sir. Thank you very much for the call.
 
-Again, I want to take a moment to remind everybody that this is quite an occurrence. Coming up on the Fox Network Monday evening at eight o'clock our time here on the West Coast, there will be a very special program. I can't guarantee the quality of the presentation or anything else, but it is one that you don't want to miss. And I know that a lot of you will hear this on early Monday morning. Don't miss it. Check your listings, Fox. About eight o'clock, I suspect in most time zones, but that may not always be the case. In the Rocky Mountains, they kind of get things skewed a little sometimes. So I don't know. Might be seven o'clock, nine o'clock, or something there.
+Again, I want to take a moment to remind everybody that this is quite an occurrence. Coming up on the Fox Network Monday evening at 8 o'clock our time here on the West Coast, there will be a very special program. I can't guarantee the quality of the presentation or anything else, but it is one that you don't want to miss. And I know that a lot of you will hear this on early Monday morning. Don't miss it. Check your listings, Fox. About 8 o'clock, I suspect in most time zones, but that may not always be the case. In the Rocky Mountains, they kind of get things skewed a little sometimes. So I don't know. Might be seven o'clock, nine o'clock, or something there.
 
 Well, it has been a most enjoyable evening and a most enjoyable week. I will be here Sunday with Norio Hayakawa, who's going to be talking about Area 51. It's going to be a very interesting program, and don't forget, it begins in San Antonio this coming Sunday, and a number of other markets. Then back Monday night, Tuesday morning, with the regular syndicated program. So, for now, from the clear, beautiful, warm high desert, good night, America.

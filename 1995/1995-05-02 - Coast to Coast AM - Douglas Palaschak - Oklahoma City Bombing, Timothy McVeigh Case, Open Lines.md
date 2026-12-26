@@ -1892,7 +1892,7 @@ Then there's another point I'd like to cover in a minute, dealing with something
 Okay, there's another point here though that really has been bothering me for some time here as I've heard this case, and I really wanted to get through on this thing. This issue of the well, not only the Waco and the kids there, but McVeigh. It seems to me that when he went to the place there and and and bombed it and so forth. I don't think that he knew that there were kids involved. Now this is an issue that I don't think has really been raised or addressed. But if you stop and think about it, first of all, I've been to a lot of federal buildings. I know.
 
 [01:44:29] Art Bell:  
-Right, right. We're not going anywhere with this argument. My contention would be McVeigh knew exactly how to kill as many people as possible. Whether or not he knew there were children, he knew damn well that at nine o'clock in the morning, in the middle of Oklahoma City, he was going to kill a lot of people. And I see no argument the other way. East of the Rockies, you're on the air with Douglas.
+Right, right. We're not going anywhere with this argument. My contention would be McVeigh knew exactly how to kill as many people as possible. Whether or not he knew there were children, he knew damn well that at 9 o'clock in the morning, in the middle of Oklahoma City, he was going to kill a lot of people. And I see no argument the other way. East of the Rockies, you're on the air with Douglas.
 
 [01:44:55] Caller 32:  
 Yes, calling from St. Louis.

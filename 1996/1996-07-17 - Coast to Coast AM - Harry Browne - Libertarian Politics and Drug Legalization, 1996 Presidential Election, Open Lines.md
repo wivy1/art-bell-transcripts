@@ -985,7 +985,7 @@ Right? Some one way or another would get here and people would start dying of ov
 A lot of logic there. Right back with Harry Browne.
 
 [02:12:35] Art Bell:  
-The one thing we don't have to ask Harry Browne about is a health issue. We're testing that this morning, a little after five o'clock in New York.
+The one thing we don't have to ask Harry Browne about is a health issue. We're testing that this morning, a little after 5 o'clock in New York.
 
 [02:16:38] Art Bell:  
 I really like asking hard questions and getting straight answers. That's what Harry Browne has been doing.

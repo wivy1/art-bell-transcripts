@@ -1979,7 +1979,7 @@ Do they? Well, you know what they can do. They can pick up some of our prefeeds,
 Oh, great!
 
 [02:21:47] Art Bell:  
-Beginning at seven o'clock Pacific or ten o'clock your time.
+Beginning at 7 o'clock Pacific or 10 o'clock your time.
 
 [02:21:51] Caller 12 (Bob):  
 I'm just curious, how does one go about learning to remote view?

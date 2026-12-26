@@ -376,7 +376,7 @@ All right, stay right where you are. Chad Deetken is my guest. The subject: crop
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 
 [00:53:55] Art Bell:  
-It's Sunday evening, and so here we are, as we are every Sunday between eight o'clock and ten o'clock Pacific Standard Time. I'm Art Bell.
+It's Sunday evening, and so here we are, as we are every Sunday between 8 o'clock and 10 o'clock Pacific Standard Time. I'm Art Bell.
 
 My guest is Chad Deetken. The subject: crop circles, and a fascinating one it is. Chad, are you still there?
 

@@ -1061,7 +1061,7 @@ Yeah, very thin air.
 Yeah, indeed.
 
 [02:04:36] Caller 6 (Ann):  
-It was about eleven thirty at night. Had been visiting some friends in Breckenridge and was on my way home in my four-wheel drive truck. Right. It was a very quiet evening. No moonlight yet. Nice fresh snowfall. You know how quiet it gets in the mountains or the desert after a rain or a snow.
+It was about 11:30 at night. Had been visiting some friends in Breckenridge and was on my way home in my four-wheel drive truck. Right. It was a very quiet evening. No moonlight yet. Nice fresh snowfall. You know how quiet it gets in the mountains or the desert after a rain or a snow.
 
 [02:04:50] Art Bell:  
 I do indeed.

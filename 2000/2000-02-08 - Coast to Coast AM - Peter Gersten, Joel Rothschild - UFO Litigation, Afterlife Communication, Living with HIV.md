@@ -781,7 +781,7 @@ Okay, and and what does she have as proof? Only her own story. So this is the wo
 Sure.
 
 [01:11:50] Joel Rothschild:  
-The night he died, I got home and it's about two o'clock in the morning. It's a hot California night. I had the air conditioning on. The blinds were drawn. I had blackout shades. My room was pitch black, and I know this is going to sound like a typical life after life story, but there was a light. There was a veiled, dim light above my bed, and he says to me, "You know it's me, don't you?" And I was frozen, absolutely frozen. And in that moment, I was ready to take my life because I had lost my best friend. I had lost all faith, all hope. And he says to me, "I couldn't even move. I couldn't even acknowledge."
+The night he died, I got home and it's about 2 o'clock in the morning. It's a hot California night. I had the air conditioning on. The blinds were drawn. I had blackout shades. My room was pitch black, and I know this is going to sound like a typical life after life story, but there was a light. There was a veiled, dim light above my bed, and he says to me, "You know it's me, don't you?" And I was frozen, absolutely frozen. And in that moment, I was ready to take my life because I had lost my best friend. I had lost all faith, all hope. And he says to me, "I couldn't even move. I couldn't even acknowledge."
 
 [01:12:35] Art Bell:  
 At the point that this happened, one of the possibilities that you would have to consider is that this was coming from your own mind,

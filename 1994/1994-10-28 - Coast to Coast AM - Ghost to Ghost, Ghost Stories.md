@@ -1179,7 +1179,7 @@ You- yeah, that's right. You see, spirits that lose their lives unexpectedly, as
 [01:18:21] Caller 17:  
 Well, the second story has to do with a place in Tennessee called Cookeville, and that happened this summer. We moved into a trailer park into a little trailer, and it was really clean. It was a nice little trailer. No air conditioning, though.
 
-It was when it was real hot. And the first night, I got up to go to the restroom. It was about 1 or 2 in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about two in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my friend about it,
+It was when it was real hot. And the first night, I got up to go to the restroom. It was about 1 or 2 in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about 2 in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my friend about it,
 
 [01:18:58] Art Bell:  
 Right?
@@ -1820,7 +1820,7 @@ The first one, I was about 16 years old, and I had just moved up to Seattle to l
 Sure.
 
 [02:06:19] Caller 26 (Therese):  
-And we kind of had our little disagreements and whatever. And one night, I heard someone call my name, and I woke up and I thought I was hearing things. And I looked at the clock, and it was two o'clock in the morning. And I laid back down, and I heard it again. And I looked up, and there was my grandma, and it was like she was coming down out of the ceiling.
+And we kind of had our little disagreements and whatever. And one night, I heard someone call my name, and I woke up and I thought I was hearing things. And I looked at the clock, and it was 2 o'clock in the morning. And I laid back down, and I heard it again. And I looked up, and there was my grandma, and it was like she was coming down out of the ceiling.
 
 [02:06:40] Art Bell:  
 Yes.
@@ -1933,7 +1933,7 @@ Okay.
 I was- I- I had just come home from work. It was probably around ten. So it was- it was- it was dark outside.
 
 [02:13:03] Art Bell:  
-Ten o'clock at night.
+10 o'clock at night.
 
 [02:13:03] Caller 28:  
 Okay. Yeah. Well, I- my room is about 16 feet from the garage door. And that's from the inside. And I was just getting ready to go to bed, and I heard something- a loud crash in the garage. And I went out there, and we had a workbench out there.

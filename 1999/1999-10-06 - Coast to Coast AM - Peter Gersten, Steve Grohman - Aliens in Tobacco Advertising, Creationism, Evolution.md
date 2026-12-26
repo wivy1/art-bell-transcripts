@@ -2666,7 +2666,7 @@ No, it really ticked me off. It was due to go Friday.
 Uh huh.
 
 [02:25:59] Art Bell:  
-And I we stood out and watched for it on Friday at seven o'clock Pacific time.
+And I we stood out and watched for it on Friday at 7 o'clock Pacific time.
 
 [02:26:04] Caller 14 (Jeff):  
 Yeah.

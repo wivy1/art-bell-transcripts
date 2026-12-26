@@ -1924,7 +1924,7 @@ Yes, it's like you really touch something that you don't touch in the static of 
 And I think there's more to it than yes, there's a lot going on during the day and business and normality and phones ringing and all that, but there's something even beyond that.
 
 [02:57:49] John Hogue:  
-Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at three in the morning. You get up out of bed and you hum for 30 minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
+Oh yeah, it's like, it's like it's a you know the many many mystical groups. That's when they do their meditations. I mean, one time I did a Tibetan meditation called Nada Brahma, which is usually done at 3 in the morning. You get up out of bed and you hum for 30 minutes, and then do this hand exercise, and then you go back to bed. And when you go back to bed, you don't really completely fall asleep. You actually are able to watch your dreams, and then it kind of changes your whole day after that. I did it every night for six months.
 
 [02:58:23] Art Bell:  
 Did you really?
@@ -2341,7 +2341,7 @@ Oh, but I'm just laying in my bed looking up, and I've seen some pretty strange 
 It's true. People just don't spend a lot of time looking at the sky. So if an event comes along that gets them looking at the sky, the reports absolutely skyrocket. There's a lot of stuff flying in our sky that shouldn't be flying like that, no doubt about it.
 
 [03:26:15] John Hogue:  
-Yeah. I once thought I saw a flock flock of Canadian geese coming right over my place at about three a.m. and I'm laying there in bed, but I thought, well, you know, Canadian geese you should have wings, and they don't usually reflect the street lights, the orange street lights, in a metallic way.
+Yeah. I once thought I saw a flock flock of Canadian geese coming right over my place at about 3 a.m. and I'm laying there in bed, but I thought, well, you know, Canadian geese you should have wings, and they don't usually reflect the street lights, the orange street lights, in a metallic way.
 
 [03:26:36] Art Bell:  
 No, not at all. Not at all. So you saw one of those, huh?

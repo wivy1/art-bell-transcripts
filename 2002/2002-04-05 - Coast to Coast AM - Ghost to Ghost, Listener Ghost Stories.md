@@ -2230,7 +2230,7 @@ Hi, you have a wonderful program.
 Now, thank you. It has indeed the sun now gone down.
 
 [03:30:16] Caller 22:  
-Ah, yes, it's about seven o'clock here now.
+Ah, yes, it's about 7 o'clock here now.
 
 [03:30:18] Art Bell:  
 And you have joined the rest of us.

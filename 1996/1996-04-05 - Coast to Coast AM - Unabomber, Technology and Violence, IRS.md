@@ -3479,7 +3479,7 @@ She had two heads.
 I don't believe you.
 
 [03:15:10] Caller 57:  
-Well, I've been listening to you since about two o'clock this morning.
+Well, I've been listening to you since about 2 o'clock this morning.
 
 [03:15:13] Art Bell:  
 All right, all right. Could both heads speak?

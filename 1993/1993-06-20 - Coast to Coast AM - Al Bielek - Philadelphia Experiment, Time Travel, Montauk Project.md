@@ -1627,7 +1627,7 @@ How are you doing tonight?
 Fine.
 
 [02:33:25] Caller 22:  
-I laid down to go to sleep at one o'clock and put your show on and last as long as I could and I'm wide awake. Let me tell you.
+I laid down to go to sleep at 1 o'clock and put your show on and last as long as I could and I'm wide awake. Let me tell you.
 
 [02:33:31] Art Bell:  
 Uh huh.

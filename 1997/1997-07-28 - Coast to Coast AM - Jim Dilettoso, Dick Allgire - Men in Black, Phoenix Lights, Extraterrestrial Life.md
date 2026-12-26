@@ -2015,7 +2015,7 @@ So the paradox here is that the more reliable the witness, the more intense the 
 That's right.
 
 [02:04:34] Jim Dilettoso:  
-So the benefit in all of this is that, and I use the word again: critical thinking is being developed in people. You know, I've been in labs two o'clock in the morning where they listen to the Art Bell show. They don't have '60s radio. They don't have '80s radio. They have the Art Bell show, and these are places that we all hear about. These are government labs with 90% of the people at night weren't even born when the Roswell incident happened.
+So the benefit in all of this is that, and I use the word again: critical thinking is being developed in people. You know, I've been in labs 2 o'clock in the morning where they listen to the Art Bell show. They don't have '60s radio. They don't have '80s radio. They have the Art Bell show, and these are places that we all hear about. These are government labs with 90% of the people at night weren't even born when the Roswell incident happened.
 
 [02:05:11] Art Bell:  
 Right.

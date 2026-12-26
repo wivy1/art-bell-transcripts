@@ -1393,7 +1393,7 @@ I understand.
 I mean, they may have it a different time of the evening.
 
 [01:51:03] Art Bell:  
-Or it may be eight o'clock in all time zones, right?
+Or it may be 8 o'clock in all time zones, right?
 
 [01:51:05] Caller 19 (Ellen):  
 Right.
@@ -2427,7 +2427,7 @@ Well, because you know, if there's eight million, let's say there's eight millio
 Oh, I'm glad of that, and I'm staying up all night listening to you. And my wife goes to sleep every night. Does your wife keep any sort of hours to match your schedule, or do you?
 
 [02:36:24] Art Bell:  
-Ah, it's kind of a combination. At the moment, she's thanks for the call. She's sleeping very soundly. Many times she stays up and listens to the program, makes it say halfway through, or even all the way through, and because of the nature of the work that I do in the hours that I keep, it is all very erratic. Sometimes I will sleep a little bit in the morning. and times not. Sometimes I will sleep at one or two in the afternoon, or sometimes I get barely any sleep at all. It's not a healthy sleep schedule, you know. There's no question about it. I do not have a healthy sleep schedule, and it is because of events. I'm driven to monitor events, and the O.J. Simpson trial has disrupted my life now for a long time. And I, for one, will be very glad from a life point of view when it's over, so that I can get a little bit of sleep. I'm magnetically drawn to it. I know that you can watch the little 30-minute summaries they give or were giving on CNN every night, but it's not enough. I am fascinated enough with it, drawn to it enough that I make it a point to get a little nap so I can get up to watch the O.J. Simpson trial until my eyes can't stand it anymore, and then I drop back off to sleep again. So that's typical, and my wife sort of mirrors that. East of the Rockies, you're on the air. Hi.
+Ah, it's kind of a combination. At the moment, she's thanks for the call. She's sleeping very soundly. Many times she stays up and listens to the program, makes it say halfway through, or even all the way through, and because of the nature of the work that I do in the hours that I keep, it is all very erratic. Sometimes I will sleep a little bit in the morning. and times not. Sometimes I will sleep at 1 or 2 in the afternoon, or sometimes I get barely any sleep at all. It's not a healthy sleep schedule, you know. There's no question about it. I do not have a healthy sleep schedule, and it is because of events. I'm driven to monitor events, and the O.J. Simpson trial has disrupted my life now for a long time. And I, for one, will be very glad from a life point of view when it's over, so that I can get a little bit of sleep. I'm magnetically drawn to it. I know that you can watch the little 30-minute summaries they give or were giving on CNN every night, but it's not enough. I am fascinated enough with it, drawn to it enough that I make it a point to get a little nap so I can get up to watch the O.J. Simpson trial until my eyes can't stand it anymore, and then I drop back off to sleep again. So that's typical, and my wife sort of mirrors that. East of the Rockies, you're on the air. Hi.
 
 [02:38:04] Caller 35:  
 Good morning, Art. How are you this morning?
@@ -2556,10 +2556,10 @@ I understand you. Yes.
 Good, good. I'm glad to understand the. I think it sounds terrible too, but the receiver part sounds good. Anyway, I was wondering about the Monday night thing. What time is it going to be on?
 
 [02:42:36] Art Bell:  
-Eight o'clock Pacific.
+8 o'clock Pacific.
 
 [02:42:37] Caller 36:  
-Eight o'clock.
+8 o'clock.
 
 [02:42:38] Art Bell:  
 That's what the lady said. Yeah.

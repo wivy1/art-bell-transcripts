@@ -2593,7 +2593,7 @@ Right.
 [02:36:13] Caller 9 (Julia):  
 I got in my car with my ex-husband, and he and I started riding up the road. And I counted 42 triangular craft, and they did have a. There was a central light on underneath it. It looked Well, you would think of jet propulsion, actually, but it was totally silent. There was not a sound. Right. 
 
-Well, right after that, I was in my bedroom at about three o'clock in the morning, and this pink light came through the window, and it went over me. Well, it startled me. I opened my eyes, apparently seeing some form of light. It was in the corner of the room. It only went over me, and I-I mean, I was terrified. I threw my blankets over my head, and something suddenly told me just be peaceful. I and I-I stayed there for I could not tell you how long, and it drifted out of the window. Well, out of the window there was a circular-I-I-I couldn't tell you the circumference, but underneath there was a pink light. It was hitting the earth, and there were figures underneath it. Okay, nothing happened. 
+Well, right after that, I was in my bedroom at about 3 o'clock in the morning, and this pink light came through the window, and it went over me. Well, it startled me. I opened my eyes, apparently seeing some form of light. It was in the corner of the room. It only went over me, and I-I mean, I was terrified. I threw my blankets over my head, and something suddenly told me just be peaceful. I and I-I stayed there for I could not tell you how long, and it drifted out of the window. Well, out of the window there was a circular-I-I-I couldn't tell you the circumference, but underneath there was a pink light. It was hitting the earth, and there were figures underneath it. Okay, nothing happened. 
 
 In 1991, I was miraculously healed in a Catholic hospital, and they had told me that I had terminal pancreatitis. It was acute, and I would be dead within seven days. And a blinding white light came to me, and all I saw was a tunnel, and at the end of the tunnel was a figure which moved to the right.
 
@@ -3364,7 +3364,7 @@ Hi, my name is Marla, and I'm from Spokane, Washington.
 Welcome.
 
 [03:07:42] Caller 20 (Marla):  
-And I can't believe I'm still up. I'm usually petered out about one o'clock. I'm what you would call a traditional Catholic. I've been going to Latin masses since I was a little girl, and I've been hearing about the rain of fire and three days of darkness and all since I was a little girl. And I guess I've always dealt with it as you know, like the big earthquake that's going to come, and it
+And I can't believe I'm still up. I'm usually petered out about 1 o'clock. I'm what you would call a traditional Catholic. I've been going to Latin masses since I was a little girl, and I've been hearing about the rain of fire and three days of darkness and all since I was a little girl. And I guess I've always dealt with it as you know, like the big earthquake that's going to come, and it
 
 [03:08:04] Caller 20 (Marla):  
 Never quite comes. And so I guess that's why I've been up listening to this. It's like, gee, my mother's been telling me this for years, and it's interesting to Address the alien issue because I've always had a hard time trying to decide. Okay, because it sounds like as I listen to Art Bell as I drive home from work, that they may come to a point real soon that they're going to say, yes, they definitely are aliens.

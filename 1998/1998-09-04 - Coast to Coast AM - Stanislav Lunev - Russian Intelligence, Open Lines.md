@@ -1766,7 +1766,7 @@ So, what then? Tell me, Stan. What would you tell the American people? What woul
 Thank you for this opportunity. First of all, I would like to ask American people: do not believe very old Soviet propaganda. Unfortunately, I understand that until now this propaganda is still effective and influence over some people in America. And for this country, I think is necessary to know what danger is before this country and what is the most dangerous trend which could affect American way of life, and of course to try to do something to protect America, because if something happened with America, it will happen with fortress of democracy in the world, and America need to pay attention for their national security. I don't call you guys to spend much more money to recruit much more soldiers or to increase build up of your military machine. No, I'd like to ask you guys to improve your national security. In this country, you have very powerful intelligence and counterintelligence community, and these people they real professionals. They actually they sacrifice their life trying to protect America from all possible threats. But they do not have enough people, money, and possibilities to protect everything in this country.
 
 [02:53:43] Art Bell:  
-All right, Stan. It has been a wonderful interview. Thank you for staying up so late. I know you're on the East Coast. It's almost five o'clock. So, my friend, thank you.
+All right, Stan. It has been a wonderful interview. Thank you for staying up so late. I know you're on the East Coast. It's almost 5 o'clock. So, my friend, thank you.
 
 [02:53:52] Stanislav Lunev:  
 Thank you very much, sir.

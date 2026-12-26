@@ -1347,7 +1347,7 @@ Well, our moon, besides being egg shaped, the you know, crust on the far side se
 Right. Yes, the reason for why it keeps the same face towards the Earth today? Why the particular side that faces us does it? Probably also has to do with the history of planetary explosions throughout the four and a half billion year age of our solar system. We mentioned before that, in particular, there was probably one way back at the beginning, a gas giant planet that apparently exploded and gave rise to what astronomers call the early heavy bombardment, which is largely responsible for the huge cratering and the Mare, or so-called seas, the dark areas on the visible side of the Moon, and that would have preferentially hit one face of the Moon over the other, and probably gave rise to the big impacts and the huge outflows that occurred on the side that faces Earth, and that's why that side now faces us constantly, because it actually has these mass concentrations just beneath the surface.
 
 [02:42:37] Art Bell:  
-Doctor, we are at the top of the hour. I have one more hour of program left, but it is five o'clock where you are, and my presumption is that you need to get some sleep.
+Doctor, we are at the top of the hour. I have one more hour of program left, but it is 5 o'clock where you are, and my presumption is that you need to get some sleep.
 
 [02:42:48] Tom Van Flandern:  
 I'm sorry to say that's true, although this has been a delight.

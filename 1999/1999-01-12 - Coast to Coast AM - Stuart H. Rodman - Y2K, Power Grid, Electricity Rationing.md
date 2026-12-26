@@ -1769,13 +1769,13 @@ Yes, and actually, not only Tampa, the entirety of Hillsborough County, Pinellas
 For how long?
 
 [01:42:16] Stuart H. Rodman:  
-Through Christmas Eve, all the way through Christmas Day, probably into the wee hours of the 26th. And I remember it very vividly. We, if I can just digress slightly here, we had plans like most people, I suppose, for Christmas Day, and one of our plans included making a turkey. And we were going to wake up early in the morning on Christmas. We already had this turkey, and we were going to. It was a small turkey. We thought maybe we'll put this in about 10 o'clock in the morning, and that way we'll be able to have lunch early in the afternoon. Well, it was about ten o'clock that night before our turkey was finally cooked.
+Through Christmas Eve, all the way through Christmas Day, probably into the wee hours of the 26th. And I remember it very vividly. We, if I can just digress slightly here, we had plans like most people, I suppose, for Christmas Day, and one of our plans included making a turkey. And we were going to wake up early in the morning on Christmas. We already had this turkey, and we were going to. It was a small turkey. We thought maybe we'll put this in about 10 o'clock in the morning, and that way we'll be able to have lunch early in the afternoon. Well, it was about 10 o'clock that night before our turkey was finally cooked.
 
 [01:42:51] Art Bell:  
 You were cooking her an hour at a time,
 
 [01:42:54] Stuart H. Rodman:  
-Exactly. And I know you're a cat lover, so you might appreciate this. At ten o'clock in the night, when we finally took the turkey out of the oven, we decided that after a rough sampling, it that probably the only person or being in our home that would really appreciate it was the cat. So that's what happened to our Christmas.
+Exactly. And I know you're a cat lover, so you might appreciate this. At 10 o'clock in the night, when we finally took the turkey out of the oven, we decided that after a rough sampling, it that probably the only person or being in our home that would really appreciate it was the cat. So that's what happened to our Christmas.
 
 [01:43:11] Art Bell:  
 I understand. All right, that's an interesting story. First time caller line, you're on the air with Stuart Rodman. Hello, are you a power company employee?

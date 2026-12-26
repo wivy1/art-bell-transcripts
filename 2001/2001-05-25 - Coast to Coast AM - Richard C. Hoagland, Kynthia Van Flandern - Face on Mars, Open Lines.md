@@ -482,7 +482,7 @@ We were very fortunate in the original Viking data that the spacecraft, which wa
 Yes.
 
 [00:45:50] Richard C. Hoagland:  
-About six o'clock in the evening in Martian summer at Cydonia.
+About 6 o'clock in the evening in Martian summer at Cydonia.
 
 [00:45:55] Art Bell:  
 Right.

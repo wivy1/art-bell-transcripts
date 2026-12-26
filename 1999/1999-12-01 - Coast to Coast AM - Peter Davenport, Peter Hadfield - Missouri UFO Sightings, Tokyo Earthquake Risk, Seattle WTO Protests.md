@@ -68,7 +68,7 @@ Yes, sir.
 All right, Martha. What happened tonight?
 
 [00:23:52] Martha George:  
-Well, I was at the patio glass door looking at it around ten o'clock tonight, and from the west I seen this bright light, and my guest seemed staring out the glass door and happened to see the same bright light. It was quite close, so he went out the back door and I followed him, and so did my daughter. Whatever it was came directly over us. No sound.
+Well, I was at the patio glass door looking at it around 10 o'clock tonight, and from the west I seen this bright light, and my guest seemed staring out the glass door and happened to see the same bright light. It was quite close, so he went out the back door and I followed him, and so did my daughter. Whatever it was came directly over us. No sound.
 
 [00:24:16] Art Bell:  
 No sound.
@@ -422,7 +422,7 @@ Obviously, if anybody else in Columbia, Missouri has seen this, we'd love to hav
 The address is P. O. Box four five six two three four five six two three University Station, Seattle, Washington, and our zip code is nine eight one four five. And our telephone number, Art. Our UFO reporting hotline is area code two zero six seven two two three thousand. Again, that is area code two zero six seven two two three thousand.
 
 [00:35:33] Art Bell:  
-That operates from eight a.m. to midnight most days. All right, Peter. Bless your heart. Thank you for bringing this report to us tonight.
+That operates from 8 a.m. to midnight most days. All right, Peter. Bless your heart. Thank you for bringing this report to us tonight.
 
 [00:35:40] Peter Davenport:  
 Thank you, Art.
@@ -1021,7 +1021,7 @@ Believe you me, you know what it's like to be in an earthquake. We were prepared
 And?
 
 [01:50:16] Caller 4:  
-And we did. We pulled our resources on. We pulled our resources on our block and in our whole neighborhood, and we did come through it okay. But it was frightening. I mean, four o'clock in the morning.
+And we did. We pulled our resources on. We pulled our resources on our block and in our whole neighborhood, and we did come through it okay. But it was frightening. I mean, 4 o'clock in the morning.
 
 [01:50:32] Art Bell:  
 Oh, I know. And that-that was Northridge, indeed. But you know, there's a, depending on the magnitude and the area of destruction of an earthquake, I think you'll get a very different social, kind of reaction. In other words, if you turn on the radio or the television and you realize it's a limited area and there's going to be help for you coming quickly. That's one thing. If you turn on the radio and you realize that for 150 miles around you there's nearly total destruction, that's something else entirely, and I think you get a different kind of social reaction. What do you think, Peter?
@@ -1216,7 +1216,7 @@ It is now illegal to buy a gas mask in Seattle. You will be fined $500 and put i
 Really?
 
 [02:17:08] Caller 5:  
-You are yes, sir. You are told that you can't be downtown past seven o'clock.
+You are yes, sir. You are told that you can't be downtown past 7 o'clock.
 
 [02:17:14] Art Bell:  
 I was aware of the curfew. yes.

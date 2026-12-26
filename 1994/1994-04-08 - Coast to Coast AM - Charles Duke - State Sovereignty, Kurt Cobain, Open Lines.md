@@ -1064,7 +1064,7 @@ First-time callers, area code 702-727-1222. The wildcard direct dial lines are a
 Yes, I am.
 
 [01:28:21] Art Bell:  
-Good. I appreciate your being with us. I know it's a little after two o'clock in the morning now in Colorado.
+Good. I appreciate your being with us. I know it's a little after 2 o'clock in the morning now in Colorado.
 
 [01:28:26] Charles Duke:  
 Oh, it's all right. I can't sleep anyway when I'm talking about this subject, it is just for me. It's exciting, and you know, it's stimulating. So I'll have to. It'll take me a while to slow down after I hang up. Anyway,

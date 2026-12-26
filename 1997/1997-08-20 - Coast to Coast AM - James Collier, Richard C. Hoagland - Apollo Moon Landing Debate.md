@@ -1330,7 +1330,7 @@ I'm going to be there. I don't normally go to demonstrations. I'm going to go to
 Okay.
 
 [01:31:27] Richard C. Hoagland:  
-Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about seven o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this 15-year quest to find out what the heck NASA is really up to.
+Now the second event is going to be that evening at the DoubleTree Hotel in the nice part of Pasadena, about a mile away from JPL, we're putting on a five hour intensive that evening, starting at about 7 o'clock. And Ron Nicks, who is our geologist on the project, one of them, and Ken Johnston, who's been on your program many times, former NASA expert, test pilot, currently at Boeing, will join me, and we may have a couple of surprise guests. And our discussion for the evening is going to be pretty groundbreaking because we have been since our last program several weeks ago looking intensively at the Pathfinder imagery. We have had some major breakthroughs in this 15-year quest to find out what the heck NASA is really up to.
 
 [01:32:14] Art Bell:  
 And that'll be all presented.

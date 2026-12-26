@@ -2095,7 +2095,7 @@ Yeah, yeah.
 Was that repeated in the three o'clock hour?
 
 [02:46:09] Caller 17:  
-See, I've been on hold. You know, I've been. I have. I didn't listen to the three o'clock hour.
+See, I've been on hold. You know, I've been. I have. I didn't listen to the 3 o'clock hour.
 
 [02:46:14] Art Bell:  
 All right. We'll try and get some confirmation from others in the audience on this.

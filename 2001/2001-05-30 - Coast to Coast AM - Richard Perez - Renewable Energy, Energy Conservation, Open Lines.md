@@ -3254,7 +3254,7 @@ hey, good.
 You're safe at least for a couple of days.
 
 [03:15:25] Art Bell:  
-I think that whoever introduced this device wouldn't live until noon. I mean, they'd introduce it like at nine o'clock in the morning or something. Big press conference, right? And by noon, they'd have a heart attack or a stroke.
+I think that whoever introduced this device wouldn't live until noon. I mean, they'd introduce it like at 9 o'clock in the morning or something. Big press conference, right? And by noon, they'd have a heart attack or a stroke.
 
 [03:17:53] Art Bell:  
 Ah, 'tis. Good morning, everybody. Yes, there'd be a press conference by nine o'clock in the morning. So in a pinstripe suit, would get up and he'd unveil, pull this veil off this free energy machine, and by noon he'd be out of it. He'd be dreaming permanently. Also, his body would be thrown in a mass burial pit along with the guy who invented the water-using carburetor and a couple. A couple of other guys that have gone the same way. East of the Rockies, you're on the air. Hello.

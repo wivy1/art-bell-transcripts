@@ -607,7 +607,7 @@ Yes, I have a. This is Mark from Anderson, California.
 Hi, Mark.
 
 [00:55:04] Caller 10 (Mark):  
-Yeah, I had a situation happen a couple years ago. I was sitting at a friend's house, and it was about one o'clock in the morning. And this, we were sitting there talking about you know people that we've known throughout our lives. And I was sitting in a chair, and all of a sudden, I bent over in extreme pain. I mean, it took me to the floor, out of the chair, onto the floor on my right side. Then I kind of got a headache, and we were just, for some reason, my friend Craig and I both noted the time.
+Yeah, I had a situation happen a couple years ago. I was sitting at a friend's house, and it was about 1 o'clock in the morning. And this, we were sitting there talking about you know people that we've known throughout our lives. And I was sitting in a chair, and all of a sudden, I bent over in extreme pain. I mean, it took me to the floor, out of the chair, onto the floor on my right side. Then I kind of got a headache, and we were just, for some reason, my friend Craig and I both noted the time.
 
 [00:55:37] Art Bell:  
 Right.
@@ -1442,7 +1442,7 @@ Yeah. All right. Okay. So me and my best friend Lance, it's like you know we alw
 Right.
 
 [01:50:08] Caller 24 (Alan):  
-And was always wondering why this was happening and everything. And one night, about three o'clock in the morning, all these dogs in the neighborhood started barking. You know, we was wondering what was going on, so we walked outside and looked around and couldn't see nothing. All of a sudden, we looked up in this tree and there was these red glowing eyes. It was real freaky.
+And was always wondering why this was happening and everything. And one night, about 3 o'clock in the morning, all these dogs in the neighborhood started barking. You know, we was wondering what was going on, so we walked outside and looked around and couldn't see nothing. All of a sudden, we looked up in this tree and there was these red glowing eyes. It was real freaky.
 
 [01:50:31] Art Bell:  
 Red glowing eyes.
@@ -2421,7 +2421,7 @@ How are you doing, Art?
 Okay.
 
 [02:50:13] Caller 42:  
-I got a story about my uncle who died about three years ago. He died about two o'clock in the morning. So we all go to the hospital and you know condole my aunt, and then it was you know getting pretty early in the morning. So we all went home for a few hours, and then we came back, and as we all come back in the morning to her house, there's this dog that has just parked itself outside the front of the house, and every time somebody got out of the car who was part of the immediate family, the dog came up to them, sat there until you petted it, and then walked away, and as soon as the whole immediate family who was there? You know, came to the house. The dog went away, and we never saw the dog again.
+I got a story about my uncle who died about three years ago. He died about 2 o'clock in the morning. So we all go to the hospital and you know condole my aunt, and then it was you know getting pretty early in the morning. So we all went home for a few hours, and then we came back, and as we all come back in the morning to her house, there's this dog that has just parked itself outside the front of the house, and every time somebody got out of the car who was part of the immediate family, the dog came up to them, sat there until you petted it, and then walked away, and as soon as the whole immediate family who was there? You know, came to the house. The dog went away, and we never saw the dog again.
 
 [02:51:06] Art Bell:  
 Son, what? What do you do? You have any idea what dog this was, or

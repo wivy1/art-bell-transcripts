@@ -276,7 +276,7 @@ And I went to bed one night.
 Uh-huh.
 
 [00:41:07] Caller 5:  
-And I remember having a really weird dream, like I was I don't know, just being poked and prodded and just some really weird stuff and I tried waking up I really did and I couldn't and I finally woke up and it was like ten o'clock in the morning and I didn't feel like I had got any sleep at all is that possible at all or
+And I remember having a really weird dream, like I was I don't know, just being poked and prodded and just some really weird stuff and I tried waking up I really did and I couldn't and I finally woke up and it was like 10 o'clock in the morning and I didn't feel like I had got any sleep at all is that possible at all or
 
 [00:41:33] Art Bell:  
 Yes, it is possible, sir. Look, you stand as a prime example. In other words, you may have been abducted, all right? Maybe you weren't. Maybe you just had a bad dream, or on the other hand, maybe you were abducted, and only some sort of regressive hypnosis or something of that heroic nature is going to determine which is true. But you now know why I'm hesitant to conduct an experiment. I tell you, abductions, probeings, these are not necessarily friendly things. Or maybe they're just neither good nor bad. Maybe they're just doing it.

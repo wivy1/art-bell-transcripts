@@ -2990,7 +2990,7 @@ Ah, boy, I'm ready to run, just like you. A lot of these stories, I'd be gone, j
 Ah, that's right.
 
 [02:30:52] Caller 33 (Pat):  
-Teenager, Golden Gate Park, a place called, well, maybe the kids called it Dark Valley. Used to ride our bikes through there in the evening. Of course, on the streets it'd be much lighter, but down amongst the trees, there was a nice road we used to love to take. It dipped down, and then we pedaled like hell to get to the other end. I'd have to say Grim Reaper, whether man in a costume or, I have no idea. Pedaling down about five in the evening, mighty dark.
+Teenager, Golden Gate Park, a place called, well, maybe the kids called it Dark Valley. Used to ride our bikes through there in the evening. Of course, on the streets it'd be much lighter, but down amongst the trees, there was a nice road we used to love to take. It dipped down, and then we pedaled like hell to get to the other end. I'd have to say Grim Reaper, whether man in a costume or, I have no idea. Pedaling down about 5 in the evening, mighty dark.
 
 [02:31:27] Art Bell:  
 Oh yes.

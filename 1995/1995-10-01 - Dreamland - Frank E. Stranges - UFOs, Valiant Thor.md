@@ -1295,7 +1295,7 @@ Tonight.
 Oh really.
 
 [01:23:55] Art Bell:  
-Tonight. Yeah, at eleven o'clock. There are many radio stations you'd be able to hear it on.
+Tonight. Yeah, at 11 o'clock. There are many radio stations you'd be able to hear it on.
 
 [01:24:05] Frank E. Stranges:  
 Yes.

@@ -2486,7 +2486,7 @@ PEAR Inc.
 Right.
 
 [03:17:50] Art Bell:  
-Okay. There has not been enough time, and we are going to have to do this again sometime. I'm sure you did not anticipate being up to five o'clock in the morning there.
+Okay. There has not been enough time, and we are going to have to do this again sometime. I'm sure you did not anticipate being up to 5 o'clock in the morning there.
 
 [03:18:00] John E. Haaland:  
 It's been a lot of fun,

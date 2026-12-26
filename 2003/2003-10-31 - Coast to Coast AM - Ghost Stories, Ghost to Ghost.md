@@ -1117,7 +1117,7 @@ And he had promised, you know, at the time he was driving for a trucking firm, a
 Okay. All right.
 
 [01:08:11] Caller 10 (Elizabeth):  
-Well, on August 5, 1995, I had worked night shift, and you know, so I didn't get to bed till like about five o'clock that morning. And at about 11:20,
+Well, on August 5, 1995, I had worked night shift, and you know, so I didn't get to bed till like about 5 o'clock that morning. And at about 11:20,
 
 [01:08:26] Art Bell:  
 You've got your radio on, don't you?
@@ -1498,7 +1498,7 @@ Well, I was cutting my teeth on the night shift there one night on the second fl
 George?
 
 [01:29:30] Caller 14 (Bill):  
-Says George. I said, yeah, George. He used to be a resident here. He was wheelchair-bound, and he wiled away his hours going up and down the elevator all day until his bedtime, and when he died, that elevator just started doing that. Usually he does it in the wee hours of the morning. Oh yeah, right, okay. I've been- yeah, I've heard this before. Well, day after day, I just kept the mental tally. Around one a.m. in the morning that elevator started kicking in and I would go in there and I check the switches because I'm a geek like you, being a ham. Yep. I want to see what's going on here.
+Says George. I said, yeah, George. He used to be a resident here. He was wheelchair-bound, and he wiled away his hours going up and down the elevator all day until his bedtime, and when he died, that elevator just started doing that. Usually he does it in the wee hours of the morning. Oh yeah, right, okay. I've been- yeah, I've heard this before. Well, day after day, I just kept the mental tally. Around 1 a.m. in the morning that elevator started kicking in and I would go in there and I check the switches because I'm a geek like you, being a ham. Yep. I want to see what's going on here.
 
 [01:30:05] Art Bell:  
 Sure.
@@ -1558,7 +1558,7 @@ All right. So, my dad, he was kind of obsessed with death, and he passed away Ja
 Right.
 
 [01:33:01] Caller 15 (Darrell):  
-And so I'm headed home one night. I work second shift, and it's like three o'clock in the morning. And I lived way out in the middle of nowhere. And I'm going down the road, and I'm just feeling very frustrated. And I'm doing about a hundred miles an hour going down this road, this back road in the middle of nowhere. And I just let go the steering wheel, and I just threw my hands up in the air, and I go, "What?" Because I just had this feeling like somebody was trying to tell me something, and I just wasn't getting it or whatever.
+And so I'm headed home one night. I work second shift, and it's like 3 o'clock in the morning. And I lived way out in the middle of nowhere. And I'm going down the road, and I'm just feeling very frustrated. And I'm doing about a hundred miles an hour going down this road, this back road in the middle of nowhere. And I just let go the steering wheel, and I just threw my hands up in the air, and I go, "What?" Because I just had this feeling like somebody was trying to tell me something, and I just wasn't getting it or whatever.
 
 [01:33:31] Art Bell:  
 At a hundred miles an hour, you throw your hands off the wheel and say what?

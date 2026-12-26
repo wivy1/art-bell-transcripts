@@ -1492,7 +1492,7 @@ Well, that's what it is. You got your toy.
 Well, no, you really don't. At least you're going to have to explain me how. In other words, eventually the friction of air will cause the Levitron to slow, as standard physics suggests.
 
 [01:33:38] Richard C. Hoagland:  
-Oh, sure, but no, no. What you have to do is, if you spin the thing at nine o'clock in the morning, by 9:30 or ten o'clock, you got to put on one of those little washers or take one of those little washers off because you can't make it spin the way it spun at nine.
+Oh, sure, but no, no. What you have to do is, if you spin the thing at 9 o'clock in the morning, by 9:30 or 10 o'clock, you got to put on one of those little washers or take one of those little washers off because you can't make it spin the way it spun at nine.
 
 [01:33:51] Art Bell:  
 That's right.

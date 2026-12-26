@@ -2372,7 +2372,7 @@ But in the time it takes to reload, you're not able to fire at who would at that
 [02:06:14] Art Bell:  
 All right, gentlemen, I've got to break in because we have a time restraint. You both did very very well here, though. Thank you, and we'll do another one of those into the next hour. You're listening to Coast to Coast AM and the best in live overnight talk radio. I'm Art Bell. Stay right where you are.
 
-Well, good morning. Welcome back to the best talk radio in the night time. And if you're in Eugene, Oregon, surprise, surprise, we're still on the air. KPNW will be carrying us now until five o'clock in the morning, from eleven o'clock at night till five o'clock in the morning. Thank you, and love to hear from some people up in the Eugene, Oregon area listening to KPNW.
+Well, good morning. Welcome back to the best talk radio in the night time. And if you're in Eugene, Oregon, surprise, surprise, we're still on the air. KPNW will be carrying us now until 5 o'clock in the morning, from 11 o'clock at night till 5 o'clock in the morning. Thank you, and love to hear from some people up in the Eugene, Oregon area listening to KPNW.
 
 And I'll tell you what-you know what else I want to hear from? For the next 10 minutes, guys, give me 10 minutes, will you please? I'm dying of curiosity when I get affiliates that I didn't even know were on the air. It kills me. I don't know how it happens, but I want to find out if KUGR in Green River, Wyoming, is actually on the air.
 

@@ -1058,7 +1058,7 @@ Yeah, and just I mean, total chaos. I tried to call my wife, couldn't get throug
 How long did you stay there?
 
 [00:53:24] Leland Gregory:  
-I stayed in the studio until ten o'clock.
+I stayed in the studio until 10 o'clock.
 
 [00:53:26] Art Bell:  
 Wow.
@@ -1076,7 +1076,7 @@ And I thought you know this is not going to happen, but I'll go with you anyway.
 Sure.
 
 [00:54:19] Leland Gregory:  
-So at ten o'clock, when I know you know, I need to get home. My body was saying get home.
+So at 10 o'clock, when I know you know, I need to get home. My body was saying get home.
 
 [00:54:25] Art Bell:  
 Yeah.
@@ -3306,7 +3306,7 @@ Did you has anybody called you this week about seeing the Northern Lights from O
 Oh yes. As I've been telling my audience, sir, the sun is going totally bananas. The northern lights have been coming very far south. We've been having intense, incredible geomagnetic storms, very severe geomagnetic storms. So, I've got some photographs of it, and it was a blood red sky.
 
 [02:25:48] Caller 14 (Matt):  
-Yeah, I was. I went out hunting about five o'clock in the morning. The entire north sky was just beet red.
+Yeah, I was. I went out hunting about 5 o'clock in the morning. The entire north sky was just beet red.
 
 [02:25:53] Art Bell:  
 Yep.

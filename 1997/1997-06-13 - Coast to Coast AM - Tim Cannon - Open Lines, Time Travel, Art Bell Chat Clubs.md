@@ -1809,7 +1809,7 @@ Yes,
 Which lie across Craters of the Moon, and then go into INEL. And it was a full moon. There wasn't anybody on this old road, state highway, and I have to excuse me.
 
 [01:49:51] Art Bell:  
-It's all right. No, that's right. Listen, I am a big believer in the power of a full moon. I, for years and years and years, I have found that on the radio, people have an utterly, completely, totally different attitude during periods of the full moon, and that's why I'm next week. We're going into a full moon as I begin doing the show an hour earlier, and synchronistically, Richard Hoagland comes on Tuesday night at ten o'clock. Anyway, continue your story.
+It's all right. No, that's right. Listen, I am a big believer in the power of a full moon. I, for years and years and years, I have found that on the radio, people have an utterly, completely, totally different attitude during periods of the full moon, and that's why I'm next week. We're going into a full moon as I begin doing the show an hour earlier, and synchronistically, Richard Hoagland comes on Tuesday night at 10 o'clock. Anyway, continue your story.
 
 [01:50:23] Caller 21:  
 Well, I'm going through, and out there you really can't get much on the radio. And it was probably ten thirty, eleven o'clock at night, and so I wasn't surprised to get nothing on FM. Well, I switched over to AM. I wasn't getting anything.

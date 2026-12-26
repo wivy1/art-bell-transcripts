@@ -1900,7 +1900,7 @@ Yeah, yeah. It was a.
 You mean like they suspected you of something?
 
 [02:06:39] Caller 29 (Sam):  
-No, no, no, no. What happened was that one of the concourses, the employees failed to plug in the metal detector at seven o'clock.
+No, no, no, no. What happened was that one of the concourses, the employees failed to plug in the metal detector at 7 o'clock.
 
 [02:06:48] Art Bell:  
 Oh,

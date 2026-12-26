@@ -737,7 +737,7 @@ There is not so much. You know, after it's happened to you a couple of times, th
 So you thought you actually thought you had it.
 
 [00:52:37] Seth Shostak:  
-Well, I was. I have to say, I personally had seen something similar about a year earlier, so I was a little more skeptical, perhaps, than some of my colleagues. But I was sitting there all night long till eight in the morning, along with everybody else. We were just crowded around those terminals, getting quite excited. And you know, an interesting thing happened. All right, about eight or nine in the morning, I got a phone call from one of the science writers for the New York Times, who called up to say, "Hey, Seth, I understand you guys are following an interesting signal. There, you want to tell me about it?" And my first reaction was, "Well, how the heck do you know?"
+Well, I was. I have to say, I personally had seen something similar about a year earlier, so I was a little more skeptical, perhaps, than some of my colleagues. But I was sitting there all night long till 8 in the morning, along with everybody else. We were just crowded around those terminals, getting quite excited. And you know, an interesting thing happened. All right, about 8 or 9 in the morning, I got a phone call from one of the science writers for the New York Times, who called up to say, "Hey, Seth, I understand you guys are following an interesting signal. There, you want to tell me about it?" And my first reaction was, "Well, how the heck do you know?"
 
 [00:53:11] Art Bell:  
 Oh, yes, right.

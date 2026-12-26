@@ -152,7 +152,7 @@ Coast to coast.
 That's right. All right. When I get off the air at 4 a.m. Pacific time on coast, the adrenaline's pumping. You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night, and so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business. Right. I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares, frankly. Mm-hmm. and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
 
 [00:15:29] Bruce Goldberg:  
-Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed eleven o'clock and maybe drinking coffee at nine p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way to sleep. But your problem here is you're only getting what two or three hours of sleep.
+Well, also because of the latency. More importantly than that, yes, that's true. But that would be equivalent to somebody on a more normal, quote, normal or regular life cycle who maybe goes to bed eleven o'clock and maybe drinking coffee at 9 p.m. or something and then goes to bed two hours later. But your problem here isn't so much the chemicals, although I don't recommend those as the ideal way to sleep. But your problem here is you're only getting what two or three hours of sleep.
 
 [00:15:52] Art Bell:  
 Well, that's right. Yes. Right.
@@ -1324,7 +1324,7 @@ Okay, now insomnia is a big issue, and there is a tape I have, which is also on 
 Well, once I go to sleep, I can sleep. But like I said, it takes me an hour.
 
 [01:48:19] Bruce Goldberg:  
-Right, it shouldn't take you more than 20 minutes. If it takes more than 20 minutes to fall asleep, then you have type one insomnia. If you wake up in the middle of the night or every hour and a half or two hours during your REM cycle, that's called type two. And if you wake up at three or four in the morning and you can't get back to sleep, that's the worst type. That's type three. Those are all very negative to your emotional growth.
+Right, it shouldn't take you more than 20 minutes. If it takes more than 20 minutes to fall asleep, then you have type one insomnia. If you wake up in the middle of the night or every hour and a half or two hours during your REM cycle, that's called type two. And if you wake up at 3 or 4 in the morning and you can't get back to sleep, that's the worst type. That's type three. Those are all very negative to your emotional growth.
 
 [01:48:34] Art Bell:  
 Boy, I've been all three of those.

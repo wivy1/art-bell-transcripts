@@ -1668,7 +1668,7 @@ I have lupus. I've had it for years and years and years, and you are the most ma
 Well, that's. I'm glad we keep you company.
 
 [02:13:45] Caller 25:  
-Yes, you do every night, every night, and I wish we got you till five o'clock, but we don't.
+Yes, you do every night, every night, and I wish we got you till 5 o'clock, but we don't.
 
 [02:13:54] Art Bell:  
 Where Where are you actually?

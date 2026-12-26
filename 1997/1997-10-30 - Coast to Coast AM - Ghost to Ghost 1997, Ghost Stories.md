@@ -100,7 +100,7 @@ It's a truck driver. It's an honor and a privilege to talk to you.
 Glad to have you. Do you have a ghost story for us?
 
 [00:37:04] Caller 2 (Howard):  
-Yes, I do. Back when I was a youngster, my grandfather was very ill. The whole family went down to Missouri to see things through. He was in the hospital at the time. We knew he didn't have much time left. Now I was 12, and my older brother, me and him both, were sitting out on the concrete bench out in front of the house, it was about nine o'clock at night. This is a bench where, as kids, we'd sit out there with Grandpa,
+Yes, I do. Back when I was a youngster, my grandfather was very ill. The whole family went down to Missouri to see things through. He was in the hospital at the time. We knew he didn't have much time left. Now I was 12, and my older brother, me and him both, were sitting out on the concrete bench out in front of the house, it was about 9 o'clock at night. This is a bench where, as kids, we'd sit out there with Grandpa,
 
 [00:37:38] Art Bell:  
 Sure,
@@ -355,7 +355,7 @@ Right.
 I did the night shift, and I'm not particularly a night person. Although, since listening to your show, I've somewhat become one. Nonetheless, I found that generally between the hours of 2:00 a.m. and 5:00 a.m., I wasn't a particularly sociable person.
 
 [01:08:48] Art Bell:  
-Kind of like the hours you've got back there right now. It's a little after two o'clock in the morning there now.
+Kind of like the hours you've got back there right now. It's a little after 2 o'clock in the morning there now.
 
 [01:08:53] Caller 5 (Bob):  
 Yes. And usually I would sort of run out of steam because, as I say, I was essentially a day person.
@@ -1420,7 +1420,7 @@ The lumber was older than the house itself.
 Understood.
 
 [02:46:06] Caller 16 (Terry):  
-Got up the next morning and on the way to do whatever I would do in the summertime, looked down and the pants had been creased like someone had been sitting in the chair. And that's one thing. Another thing was about seven years later, I was getting ready to go to work, and the bathroom was near the front of the house where we could see the driveway. We had a circular driveway, and it was gravel. And my mother was in the back of the house where the TV was. She heard the same sound I did. It was the sound of a horse clip-clopping into the driveway, like someone was riding into our driveway. Well, a horse is not unusual out in the country where we lived, right? But at ten o'clock at night, it is quite unusual. Looked out the window immediately. We had a outdoor light out there. Saw nothing. Went out on the front porch after I got dressed and saw, even you know, nothing out there at all. But my mother even heard the sound with the TV going in the very back part of the house.
+Got up the next morning and on the way to do whatever I would do in the summertime, looked down and the pants had been creased like someone had been sitting in the chair. And that's one thing. Another thing was about seven years later, I was getting ready to go to work, and the bathroom was near the front of the house where we could see the driveway. We had a circular driveway, and it was gravel. And my mother was in the back of the house where the TV was. She heard the same sound I did. It was the sound of a horse clip-clopping into the driveway, like someone was riding into our driveway. Well, a horse is not unusual out in the country where we lived, right? But at 10 o'clock at night, it is quite unusual. Looked out the window immediately. We had a outdoor light out there. Saw nothing. Went out on the front porch after I got dressed and saw, even you know, nothing out there at all. But my mother even heard the sound with the TV going in the very back part of the house.
 
 [02:47:11] Art Bell:  
 Well, I appreciate the story, sir, and I. I don't know that I could have done that. I don't know that if I felt a definite presence that I could sit there frozen for two hours doing nothing about it. I don't think that I could do that. I think that I would be so filled with terror and that it would build as time went on that I would be forced to turn around or flee, one of the two. But when I was 13 years old, my dad was listening to a ball game and eating popcorn. And I remember very distinctly the way a shadow looked on the wall of a man eating popcorn and smoking a cigar. Instead of looking at my dad directly, I was watching his shadow. He said out of the blue that I would make it to America, and that he would join me there on his sixty-sixth birthday. Well, he died when he was forty-six. When I met a young stockbroker from America, married her, and moved to America ten years ago, some friends of mine had a Ouija board at a party, and when I put my hand on it, they spelled out the word "dad," D-A-D. Thirteen years later, in the year which would have been my dad's sixty-sixth birthday. I woke up at 13:01 hour on my dad's birthday, and went to the kitchen for a glass of water. I had a heart attack when I turned around, and saw the shadow of my dad eating popcorn and smoking a stogie. My wife was out of town, and when she got to the hospital where I was in intensive care, she demanded, "That's what you get for eating popcorn and smoking cigars in the house while I'm away." We never have popcorn, and by the way, I don't smoke. She smelled popcorn and cigar smoke when she got home three days later. I never told her what I had seen that have prompted my heart attack. In fact, I've never told anyone until now. That's from Jim in Kentucky. West of the Rockies, you're on the air. Hi.
@@ -1874,7 +1874,7 @@ Oh yeah. A story I got. One of my father told me that happened to him when he wa
 Sure.
 
 [03:42:19] Caller 23 (Scotty):  
-When he was living in Canada growing up, him and his couple of his sisters, they were in bed, asleep, two o'clock in the morning, something like that, and all of a sudden, his one sister took an elbow to his ear. Hey, look at this! Look at the foot of the bed. And he looked up, and there was this figure standing at the foot of the bed, looking at him.
+When he was living in Canada growing up, him and his couple of his sisters, they were in bed, asleep, 2 o'clock in the morning, something like that, and all of a sudden, his one sister took an elbow to his ear. Hey, look at this! Look at the foot of the bed. And he looked up, and there was this figure standing at the foot of the bed, looking at him.
 
 [03:42:41] Art Bell:  
 Mm hmm.
@@ -2207,10 +2207,10 @@ Right. Thirteen. Well, no, no, no. Thirteen times would be thirteen hundred.
 Right. Thirteen hundred hours.
 
 [04:19:43] Art Bell:  
-Well, okay, that would be one o'clock in the afternoon.
+Well, okay, that would be 1 o'clock in the afternoon.
 
 [04:19:45] Caller 27:  
-Okay, one o'clock. Okay. So what happened was this little thing happened again, same time, same smell. Everything was almost the same. So at this time, I'm like, this is not, you know, a dream. So I told my mother, and they thought it was not. My sister comes over that night with her boyfriend, as a policeman, and they sat there, and all of a sudden, ten after eleven, it came through again. Only the light bulb. Now, you had people call about light bulbs.
+Okay, 1 o'clock. Okay. So what happened was this little thing happened again, same time, same smell. Everything was almost the same. So at this time, I'm like, this is not, you know, a dream. So I told my mother, and they thought it was not. My sister comes over that night with her boyfriend, as a policeman, and they sat there, and all of a sudden, ten after eleven, it came through again. Only the light bulb. Now, you had people call about light bulbs.
 
 [04:20:13] Art Bell:  
 Yes.

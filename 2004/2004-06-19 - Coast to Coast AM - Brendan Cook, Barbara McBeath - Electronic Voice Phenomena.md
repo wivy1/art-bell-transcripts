@@ -1284,7 +1284,7 @@ We do, and I'm glad you brought that up.
 Which must
 
 [01:37:08] Brendan Cook:  
-Don't want people going out there, you know, into a cemetery at twelve o'clock in the morning, and you know, because you are going to have problems with law enforcement being in there at that time.
+Don't want people going out there, you know, into a cemetery at 12 o'clock in the morning, and you know, because you are going to have problems with law enforcement being in there at that time.
 
 [01:37:18] Barbara McBeath:  
 We have been traveling through places, and we've actually flagged down the police officer to see if there would be a problem if we go to the cemetery in the town.

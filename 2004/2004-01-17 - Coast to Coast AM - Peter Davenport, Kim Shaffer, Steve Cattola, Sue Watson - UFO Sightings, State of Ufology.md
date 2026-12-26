@@ -983,7 +983,7 @@ It was monstrous. Yes, monstrous. In fact, either that object or one somewhat si
 We live now in a different era. The era changed after 9/11. You know, the world changed, and now we have homeland security. We have radar sweeping our skies. We are alert to almost every airliner's path, or we're trying to be. I mean, they're just totally freaked out on the subject, and rightfully so. So you would think that any object that, for example, would be seen on radar, if they're seen on radar, would be would get really quick scrutiny from the Air Force, you know, and people with the shoulder-fired missiles and whatever. All I'm hearing, they're doing all kinds of wild stuff now. So, the world should change out there a little bit with regard to UFOs, shouldn't it? I mean, they're going to be regarded as at least hostile and dangerous to American interests.
 
 [01:19:03] Peter Davenport:  
-Absolutely, and in fact, this happened over Washington D.C. I believe I remember the date. It was July 26, 2002, about one o'clock in the morning. Our four F-16 fighters went out of Andrews Air Force Base, which is just as you know, about 20 miles or so east or southeast of Washington D.C.
+Absolutely, and in fact, this happened over Washington D.C. I believe I remember the date. It was July 26, 2002, about 1 o'clock in the morning. Our four F-16 fighters went out of Andrews Air Force Base, which is just as you know, about 20 miles or so east or southeast of Washington D.C.
 
 [01:19:24] Art Bell:  
 Right you are.

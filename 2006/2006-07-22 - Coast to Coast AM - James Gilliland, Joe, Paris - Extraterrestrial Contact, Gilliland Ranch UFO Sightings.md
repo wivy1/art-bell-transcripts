@@ -1374,7 +1374,7 @@ Oh, we've got the - we have the Science, Spirit, and World Transformation Confer
 All right. And there is a phone number, which is area code 509-395-2092. Correct?
 
 [02:42:08] James Gilliland:  
-Yes, and it'd be good to call us, you know, on Pacific Standard Time, sometime after nine o'clock, and later the better, so we can catch up with all the other.
+Yes, and it'd be good to call us, you know, on Pacific Standard Time, sometime after 9 o'clock, and later the better, so we can catch up with all the other.
 
 [02:42:16] Art Bell:  
 All right, you've been great, buddy. We're out of time. That's it. I've got to go.

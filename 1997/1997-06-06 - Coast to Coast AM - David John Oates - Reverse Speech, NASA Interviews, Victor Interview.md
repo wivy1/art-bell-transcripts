@@ -2366,7 +2366,7 @@ Well, I'm glad you asked that question. I suggest that first of all you get a ho
 Okay. How much is a machine?
 
 [03:03:10] David John Oates:  
-We have three models available. One starts at $17. That's what's called a Yak Bak. It's a little toy, and it goes right up to the top of the line machine, which is $225, and that's the top of the line Aiwa. It is their best model that records in perfect stereo. It has a speed control, so you can slow it down and speed it up. My staff, my office will be manned as of five o'clock this morning. I was anticipating a fairly bit, but that's 5 o'clock California time, so one times, so one hour from now, I was anticipating a fair a rush after this broadcast. So,
+We have three models available. One starts at $17. That's what's called a Yak Bak. It's a little toy, and it goes right up to the top of the line machine, which is $225, and that's the top of the line Aiwa. It is their best model that records in perfect stereo. It has a speed control, so you can slow it down and speed it up. My staff, my office will be manned as of 5 o'clock this morning. I was anticipating a fairly bit, but that's 5 o'clock California time, so one times, so one hour from now, I was anticipating a fair a rush after this broadcast. So,
 
 [03:03:51] Art Bell:  
 In other words, at 5 o'clock, in about an hour and seventeen minutes, your office will be open.

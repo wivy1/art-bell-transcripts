@@ -1058,7 +1058,7 @@ Yeah. And I think properly so, because we do not know what that object was. We d
 Well, the aircrew member just said it'd be such a terrible waste of space. Peter, we're out of time. You're the National UFO Reporting Center. You are supported by donations. The address, if you would like to make some, and we would love that, is P. O. Box 45623, University Station, Seattle, Washington, a zip code of 98145. I'll give that again. The National UFO Reporting Center, P. O. Box Four Five Six Two Three University Station, Seattle, Washington Zip Code Nine Eight One Four Five, and there is an emergency twenty four hour hotline. If something is happening right now, you can call area code two zero six seven two two three thousand. That's two zero six seven two two three thousand twenty four hours a day. One hell of a report, Peter. Thank you.
 
 [01:15:27] Peter Davenport:  
-Yeah, thank you, Art. I'd like to say on those hours, prefer eight a.m. to midnight. And this has been a 17 hour day for me. So if it's non emergency tonight, I'd ask that people delay their calls until a later day if they could.
+Yeah, thank you, Art. I'd like to say on those hours, prefer 8 a.m. to midnight. And this has been a 17 hour day for me. So if it's non emergency tonight, I'd ask that people delay their calls until a later day if they could.
 
 [01:15:41] Art Bell:  
 In other words, unless you've got a saucer 20 feet away, Peter wants to get some sleep tonight.

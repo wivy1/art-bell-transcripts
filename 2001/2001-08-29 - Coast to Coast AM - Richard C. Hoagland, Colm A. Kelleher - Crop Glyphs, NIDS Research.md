@@ -864,7 +864,7 @@ Okay, and well, the second question is for your guest. I am from Great Falls, Mo
 As you point out, a search engine will bring it up.
 
 [01:29:01] Caller 5 (Mark):  
-Yeah, but what I wanted to ask your guest was, I'm in Great Falls, Montana, like I said, and we are home of Malmstrom Air Force Base, and lately in the past couple days there have been a lot of helicopter activity here, and it's been really late that I've been hearing choppers flying around. You know, I'm talking about eleven or twelve at night, and I just wanted to ask your guest: Do you think the government knows what's going on, and do you think they might be trying to catch whoever's doing this, or do you think there's some concern? I guess that's about it.
+Yeah, but what I wanted to ask your guest was, I'm in Great Falls, Montana, like I said, and we are home of Malmstrom Air Force Base, and lately in the past couple days there have been a lot of helicopter activity here, and it's been really late that I've been hearing choppers flying around. You know, I'm talking about 11 or 12 at night, and I just wanted to ask your guest: Do you think the government knows what's going on, and do you think they might be trying to catch whoever's doing this, or do you think there's some concern? I guess that's about it.
 
 [01:29:39] Art Bell:  
 Oh no, well that is a good question, actually. If they are not, in fact, the perpetrators, are they trying to catch them, or are they monitoring them?

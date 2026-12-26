@@ -418,7 +418,7 @@ And it's raining here. Oh.
 Yeah.
 
 [00:44:20] Caller 6 (Michael):  
-Anyway, what I wanted to tell you is I had a couple of weird things happen to me when I was in the military in 1970. One of them concerned the UFOs, but I'll get to the first little story right first. I was at Fort Polk in 1970, going through training, and we'd just about finished our training. Everybody, you know, was just about headed for Vietnam. They took us at three o'clock in the morning out in the woods with all half sleep, and they had us sit on these bleachers, and they had a podium there, you know, with the sergeants, some officers, and they was telling us don't trust, you know, anything you see or hear.
+Anyway, what I wanted to tell you is I had a couple of weird things happen to me when I was in the military in 1970. One of them concerned the UFOs, but I'll get to the first little story right first. I was at Fort Polk in 1970, going through training, and we'd just about finished our training. Everybody, you know, was just about headed for Vietnam. They took us at 3 o'clock in the morning out in the woods with all half sleep, and they had us sit on these bleachers, and they had a podium there, you know, with the sergeants, some officers, and they was telling us don't trust, you know, anything you see or hear.
 
 And they had a North Vietnamese soldier come out in the middle there, you know, between the bleachers, and was talking and stuff. And the sergeant walked up to him, waved his hand to him, and he disappeared.
 
@@ -681,7 +681,7 @@ It really is, because and in that answer, I received the main message of what tu
 You know, I've read Conversations with God, and it's remarkable. More importantly, it's your soul, and for you to be able to conceive of that, and to be able to let so many other people share that, and as you said, you didn't do it with the intent of having the entire world seen that. How did that? Anybody seeing it anyway at all? What happened at that stage as your life is beginning to change? At that very moment, how did you decide, or when did you decide to share that?
 
 [01:19:20] Neale Donald Walsch:  
-A very good question. About one third of the way into what became Book 1, which for me was, let me explain that this dialogue that I was having went on for the entire night. It was for the next four hours or so. It was eight thirty in the morning on a Saturday morning. This began on a Friday in the Friday Saturday morning time, and by Saturday morning at eight thirty, I had been sitting there for four hours writing.
+A very good question. About one third of the way into what became Book 1, which for me was, let me explain that this dialogue that I was having went on for the entire night. It was for the next four hours or so. It was 8:30 in the morning on a Saturday morning. This began on a Friday in the Friday Saturday morning time, and by Saturday morning at eight thirty, I had been sitting there for four hours writing.
 
 And you know, ordinarily, if I was writing a letter to someone, my hand would get tired after about 20 minutes.
 
@@ -711,7 +711,7 @@ Around nine o'clock in the morning, people were starting to get up. It was a Sat
 
 I went back to bed, and I got up around twelve o'clock, and typical of how things are in most casual households, the pad of paper and the pencil were right there where I left them. Nobody even bothered to disturb them or move them, and or for that matter, read them. They were just you know there, and so I just kind of carefully moved them back into my den, into my little office that I had in the house where they were.
 
-The next night, when at four twenty in the morning I was awakened, literally awakened out of a sound sleep.
+The next night, when at 4:20 in the morning I was awakened, literally awakened out of a sound sleep.
 
 [01:22:55] George Noory:  
 Again, hold that thought, hold that thought. Neale Donald Walsch, my guest. I'm George Noory. Conversations with God.
@@ -728,7 +728,7 @@ Welcome back to Coast to Coast. I'm George Noory. Neale Donald Walsch, my guest,
 [01:34:00] Neale Donald Walsch:  
 Well, you see, I wasn't trying to write a book, right? Even at that time, when it said this will one day become a book, I did not think of it in those terms. I did not think, okay, now I'm writing a book. I just thought what I'm writing will one day become a book. So because that's true, I did not think of it in those kinds of quantities or with that kind of quality. Therefore, I never had an experience of oh, the book is ending, and now it's time to write a new one.
 
-My only experience was that I was receiving this information, and I was having this conversation, ongoingly in my life, virtually every night for the first three and a half weeks, and then following that, about two or three times a week, I would be awakened again by the same process, almost as if someone was tugging at my nightshirt in the middle of the night, just like "wake up, wake up, it's time to get back." And so I would go back to the yellow legal pad, almost always between four fifteen and four thirty in the morning.
+My only experience was that I was receiving this information, and I was having this conversation, ongoingly in my life, virtually every night for the first three and a half weeks, and then following that, about two or three times a week, I would be awakened again by the same process, almost as if someone was tugging at my nightshirt in the middle of the night, just like "wake up, wake up, it's time to get back." And so I would go back to the yellow legal pad, almost always between 4:15 and 4:30 in the morning.
 
 By the way, the time was almost always in that 15 minute period. Four thirty, or pretty darn close to it.
 

@@ -2099,7 +2099,7 @@ Now, this was all at about what time of night?
 I would say probably about two thirty.
 
 [01:37:53] Art Bell:  
-Two thirty in the morning. All right. Mm hmm. So that was at the end of what occurred that night.
+2:30 in the morning. All right. Mm hmm. So that was at the end of what occurred that night.
 
 [01:37:59] Caller 14 (Bugs):  
 Right. We didn't. We. We didn't do any more looking for him that night because you know this thing is bigger than both of us put together, nearly.

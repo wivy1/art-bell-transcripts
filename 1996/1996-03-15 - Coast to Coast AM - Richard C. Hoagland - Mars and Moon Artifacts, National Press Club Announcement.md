@@ -669,7 +669,7 @@ Yes,
 It's taken them 30 years to get around to destroying them.
 
 [00:57:04] Art Bell:  
-And so everybody understands these people, these inside people, are going to appear with you at nine o'clock in the morning, March 21st, at the National Press Club, and they're going to stand up, and they're going to tell the truth.
+And so everybody understands these people, these inside people, are going to appear with you at 9 o'clock in the morning, March 21st, at the National Press Club, and they're going to stand up, and they're going to tell the truth.
 
 [00:57:17] Richard C. Hoagland:  
 Yep.
@@ -1218,7 +1218,7 @@ Yeah, we freaked out, and the policy people said, "Holy fill in the blank."
 Yep.
 
 [01:33:03] Richard C. Hoagland:  
-This is exactly what Brookings warned us against. Oh my God! The New York Times told us we're going to destroy civilization, and so they sat on it and they took great pains to construct a mechanism so they could release a version of the data publicly that passes casual inspection. But they did not release the really interesting information, and it's only by the grace of God and technology that we are now able to, with a few honest men and women from the inside, retrace the steps and figure out what really happened, and to demonstrate what we really retrieved from the Apollo program. And we're going to present that Thursday morning, March twenty-one at nine a.m.
+This is exactly what Brookings warned us against. Oh my God! The New York Times told us we're going to destroy civilization, and so they sat on it and they took great pains to construct a mechanism so they could release a version of the data publicly that passes casual inspection. But they did not release the really interesting information, and it's only by the grace of God and technology that we are now able to, with a few honest men and women from the inside, retrace the steps and figure out what really happened, and to demonstrate what we really retrieved from the Apollo program. And we're going to present that Thursday morning, March twenty-one at 9 a.m.
 
 [01:33:44] Art Bell:  
 What do you think will happen to these people after they stand and tell what they're going to tell?

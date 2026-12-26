@@ -185,7 +185,7 @@ Well, they pulled him over. It was a routine traffic stop, and the license came 
 When was this?
 
 [00:33:01] Caller 4:  
-Nine o'clock Denver time tonight.
+9 o'clock Denver time tonight.
 
 [00:33:03] Art Bell:  
 No kidding.

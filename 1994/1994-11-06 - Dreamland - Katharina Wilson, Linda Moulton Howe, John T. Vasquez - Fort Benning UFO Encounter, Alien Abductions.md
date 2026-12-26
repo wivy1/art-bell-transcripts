@@ -1531,7 +1531,7 @@ San Diego. Missing time.
 [01:53:50] Katharina Wilson:  
 Well, missing time is a phenomenon that's often associated with an abduction, and generally, you know, people will be going about their normal activities and will suddenly realize an hour or two, sometimes more, has passed, and you it only feels like a minute, you know, has gone by. And a lot of times, there's just no memory.
 
-You know, you're washing dishes at the sink. It's one o'clock, and all of a sudden, you're standing at the sink, and there are the dishes, and it's four o'clock, and you have no memory. Some people have memory of, you know, being with aliens and on their craft, and but that's kind of it in a nutshell.
+You know, you're washing dishes at the sink. It's 1 o'clock, and all of a sudden, you're standing at the sink, and there are the dishes, and it's 4 o'clock, and you have no memory. Some people have memory of, you know, being with aliens and on their craft, and but that's kind of it in a nutshell.
 
 I asked somebody here in Portland, a friend of mine, who, you know, I- the last thing I would expect him to say is that he's involved in this. And I said, "Well, you know, have you ever been doing something, you know, driving along or, you know, working in your house or something, and then all of a sudden notice that a lot of time went by that you couldn't account for?" And just out of the blue, I mean, this person just about broke down into tears and started talking about, "Well, I was at this flashing yellow light and I was going to turn right, and I was at a flashing yellow light, and the next thing I know, I'm on Mount St. Helens in my car, you know, up at the visitor center."
 

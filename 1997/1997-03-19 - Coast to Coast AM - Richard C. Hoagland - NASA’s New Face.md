@@ -2030,7 +2030,7 @@ So remember our favorite place in the solar system that we have done a lot of ho
 That's right.
 
 [02:27:04] Richard C. Hoagland:  
-We know that Tranquility was deemed incredibly important. We know that the whole Apollo program now was fiddled around to pick that piece of real estate on the Moon on that afternoon of July 20th, which has incredible significance for Orion and Sirius, and that what's called the duat. Refer you back to Graham and Hancock. All right. Sure. So I'm sitting here, and we're in the show in one of our breaks, and I thought, wonder if. So I calculated if I'm standing at Tranquility at the moment that this comet two nights from now passes closest to the Earth, which is about a little after one o'clock in the morning Greenwich time on the 23rd, but on the evening of the 22nd for us here in New York.
+We know that Tranquility was deemed incredibly important. We know that the whole Apollo program now was fiddled around to pick that piece of real estate on the Moon on that afternoon of July 20th, which has incredible significance for Orion and Sirius, and that what's called the duat. Refer you back to Graham and Hancock. All right. Sure. So I'm sitting here, and we're in the show in one of our breaks, and I thought, wonder if. So I calculated if I'm standing at Tranquility at the moment that this comet two nights from now passes closest to the Earth, which is about a little after 1 o'clock in the morning Greenwich time on the 23rd, but on the evening of the 22nd for us here in New York.
 
 [02:27:48] Art Bell:  
 Right.

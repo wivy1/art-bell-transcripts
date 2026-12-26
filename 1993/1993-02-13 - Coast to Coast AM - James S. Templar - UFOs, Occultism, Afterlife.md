@@ -658,7 +658,7 @@ I lived in India quite a while and got very familiar with their magic.
 When is that phone line open, please, Mr. Templar?
 
 [00:36:04] James S. Templar:  
-That will be open after right after the show, whenever we. I'm assuming after six o'clock.
+That will be open after right after the show, whenever we. I'm assuming after 6 o'clock.
 
 [00:36:08] Art Bell:  
 I mean, is it normally open 24 hours, or—

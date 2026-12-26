@@ -119,7 +119,7 @@ Right.
 Crash or have trouble or whatever.
 
 [00:08:55] Deek Richards:  
-I knew exactly what I wanted to do because up there in one of our cornfields, a guy got stuck there one night, and I had to go out there at two o'clock in the morning to get him out of there because if this- if my father found this guy in our cornfield, he would have had, well, a butt full of buckshot.
+I knew exactly what I wanted to do because up there in one of our cornfields, a guy got stuck there one night, and I had to go out there at 2 o'clock in the morning to get him out of there because if this- if my father found this guy in our cornfield, he would have had, well, a butt full of buckshot.
 
 [00:09:10] Art Bell:  
 I hear you.

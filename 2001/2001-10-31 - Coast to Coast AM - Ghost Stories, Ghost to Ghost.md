@@ -277,7 +277,7 @@ I mean, he was. Absolutely, and people, when I tell this story, people always sa
 Gotcha.
 
 [00:15:45] Caller 3 (John):  
-So it's kind of strange. Well, anyway, he walked through the hallway, and there was a door open on one corner of the living room, and that's where I saw him. And I was so convinced that it was him. And it was about nine thirty at night. You know, what would he be doing coming home at nine thirty at night? He hadn't lived there four or five months. You don't think of that right then.
+So it's kind of strange. Well, anyway, he walked through the hallway, and there was a door open on one corner of the living room, and that's where I saw him. And I was so convinced that it was him. And it was about 9:30 at night. You know, what would he be doing coming home at 9:30 at night? He hadn't lived there four or five months. You don't think of that right then.
 
 [00:16:05] Art Bell:  
 Of course not.
@@ -979,7 +979,7 @@ Right. That's what makes it easy to remember.
 Sure.
 
 [00:48:07] Caller 10 (Paul):  
-My wife, she was working that night, so her car was gone. There shouldn't have been anybody home. I came home for a dinner break about three o'clock in the morning or so, and I walked in the door, came in the house through the kitchen. As I come in the kitchen, I see the silhouette of a person standing there by the kitchen sink, and remember, and I was on duty. Of course, the first thing I did, seeing a strange person in my house, was to draw my pistol and point it at this person and tell them to show me their hands.
+My wife, she was working that night, so her car was gone. There shouldn't have been anybody home. I came home for a dinner break about 3 o'clock in the morning or so, and I walked in the door, came in the house through the kitchen. As I come in the kitchen, I see the silhouette of a person standing there by the kitchen sink, and remember, and I was on duty. Of course, the first thing I did, seeing a strange person in my house, was to draw my pistol and point it at this person and tell them to show me their hands.
 
 [00:48:32] Art Bell:  
 I'm sure.
@@ -1429,7 +1429,7 @@ Sometimes the drums were right on the other side of our number ten canvas wall.
 And so you lived through the night.
 
 [01:07:19] Caller 13 (Ann):  
-Yes. About five o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
+Yes. About 5 o'clock, I suddenly got really tired. Five o'clock in the morning, I fell asleep with a roaring fire in the candle lantern lit. 30 minutes later, I woke up, Art, to a cold, dark tepee, and the canvas door was gone. I shook my husband, said, "My God, wake up!" He got up and looked outside the lodge, and the tepee door was twisted and leaning up against the wall of the tepee. Now that doesn't make any sense. There was no wind, and I had a heavy dowel on the bottom of that tepee door. There was no way that that thing lifted up, twisted, and was leaning against there. But the really spooky part, Art, was the fire was out. The fire was out and completely cold.
 
 [01:08:00] Art Bell:  
 No, I've got you. Bad night. Thank you.
@@ -2077,7 +2077,7 @@ I wasn't in bed, so they thought maybe I'd gotten up to you know go downstairs a
 And you weren't there?
 
 [01:46:41] Caller 22 (Mike):  
-No, till one in the morning. My father finally happened to look up. I was sitting on the roof of the house, and you know, there was no way I could get up on the roof. You know, there was no ladders around or anything. I was just sitting there.
+No, till 1 in the morning. My father finally happened to look up. I was sitting on the roof of the house, and you know, there was no way I could get up on the roof. You know, there was no ladders around or anything. I was just sitting there.
 
 [01:46:54] Art Bell:  
 What do you think happened to you?
@@ -2671,7 +2671,7 @@ I said, "Move the handles on this shopping bag." And all of a sudden it moves th
 Oh my!
 
 [02:14:17] Caller 29 (Rosemary):  
-I thought, well, maybe I'll run back downstairs. But I went out into the hall. I looked into the stairwell, and there was something that looked like from Scooby-Doo, an orb, an orb-like- just glowing on the wall. I ran back into the bedroom, and I waited till one o'clock. And one o'clock on the dot, she pulled in that driveway. I ran down those stairs through that orb so fast.
+I thought, well, maybe I'll run back downstairs. But I went out into the hall. I looked into the stairwell, and there was something that looked like from Scooby-Doo, an orb, an orb-like- just glowing on the wall. I ran back into the bedroom, and I waited till 1 o'clock. And one o'clock on the dot, she pulled in that driveway. I ran down those stairs through that orb so fast.
 
 [02:14:39] Art Bell:  
 Through the orb?

@@ -745,7 +745,7 @@ She did, yes.
 [01:04:47] Bruce Goldberg:  
 Right now, most people will grow out of it. 
 
-However, some people have other remnants of that. For example, I used to date this young lady who would call me at three o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She was very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me at three o'clock?" And she goes, "I didn't call you at three o'clock. I swear I didn't call you." She would swear in a Bible that she didn't call me, and in fact she did. 
+However, some people have other remnants of that. For example, I used to date this young lady who would call me at 3 o'clock in the morning. Sometimes I was actually up, and she wouldn't have any idea what the call was about. She had no. She would talk and very intelligent. She was very bright. She was very articulate, and she would say, "Listen, I'll see you tomorrow." And then I would say, "See, how come you called me at three o'clock?" And she goes, "I didn't call you at three o'clock. I swear I didn't call you." She would swear in a Bible that she didn't call me, and in fact she did. 
 
 So this is a form of an adult form of somnambulism, as they would call it. 
 

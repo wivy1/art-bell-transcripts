@@ -786,7 +786,7 @@ Mm-hmm. Yeah. May I tell you what? That's something else.
 I wish I could say that that sounds like so much black magic and baloney, but I'm sorry. Everything, every feeling inside of me tells me to not be surprised at what the major said.
 
 [01:34:06] Caller 9:  
-Yeah, it is kind of depressing and discouraging, but heck, you know, it's bound to happen. Hopefully, it won't, but I think it probably will. But anyway, I want to thank you for having your show. I wish WKY here in Oklahoma City would carry you for more into six a.m. like they used to.
+Yeah, it is kind of depressing and discouraging, but heck, you know, it's bound to happen. Hopefully, it won't, but I think it probably will. But anyway, I want to thank you for having your show. I wish WKY here in Oklahoma City would carry you for more into 6 a.m. like they used to.
 
 [01:34:27] Art Bell:  
 Well, give them a call.
@@ -1036,13 +1036,13 @@ Haven't talked to you for a little while.
 Kray Company, a country rather, K R A E. Yep,
 
 [02:06:16] Caller 14 (Mike):  
-Fourteen eighty Kray. Yes, sir. I wanted to let you know that your new affiliate there in Cleveland was on here loud and clear at one o'clock. So they definitely got the power.
+Fourteen eighty Kray. Yes, sir. I wanted to let you know that your new affiliate there in Cleveland was on here loud and clear at 1 o'clock. So they definitely got the power.
 
 [02:06:26] Art Bell:  
 You were hearing Cleveland in Wyoming?
 
 [02:06:30] Caller 14 (Mike):  
-Yeah, when you mentioned them at one o'clock, I flipped over there and they were loud and clear.
+Yeah, when you mentioned them at 1 o'clock, I flipped over there and they were loud and clear.
 
 [02:06:35] Art Bell:  
 Oh, man!

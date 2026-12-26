@@ -1647,7 +1647,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 [02:06:25] Art Bell:  
 It is indeed. My guest is Bonnie Crystal. For shortwave listeners or hams out there, will be on 3830, 75-meter band following the program tonight. We've talked her into that, so that should be kind of fun for a little while. In the meantime, we've got another hour ahead of us. We're going to begin taking questions from you on the phone for Bonnie Crystal in just a few minutes, so you know the numbers. We give 'em out all the time. If you've got a question, that's what we're here for.
 
-Well, all right, we're going to have to attempt to get Bonnie Crystal back on the phone. Sorry about that. The phone company, I think it comes to about one o'clock in the morning, and what they do is just dump everything. They make some change out there, and all lines die. So I'm terribly sorry about that. Let's first get Bonnie back, and then we'll sort of go from there. Here we go. See if we can get a
+Well, all right, we're going to have to attempt to get Bonnie Crystal back on the phone. Sorry about that. The phone company, I think it comes to about 1 o'clock in the morning, and what they do is just dump everything. They make some change out there, and all lines die. So I'm terribly sorry about that. Let's first get Bonnie back, and then we'll sort of go from there. Here we go. See if we can get a
 
 [02:07:23] Bonnie Crystal:  
 Hello.

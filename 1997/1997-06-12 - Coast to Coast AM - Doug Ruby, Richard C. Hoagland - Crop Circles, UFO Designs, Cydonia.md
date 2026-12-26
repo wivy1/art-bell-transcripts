@@ -1599,10 +1599,10 @@ I like I run in about.
 All right then do do this for me. I don't know whether in Reno they repeat the first portion of the show.
 
 [02:46:30] Caller 11 (Scott):  
-Usually at four o'clock, I think they do.
+Usually at 4 o'clock, I think they do.
 
 [02:46:32] Art Bell:  
-At four o'clock, all right then.
+At 4 o'clock, all right then.
 
 [02:46:33] Caller 11 (Scott):  
 Yeah, but only till five. Do you think that'll cover it or?
@@ -1650,7 +1650,7 @@ Well, as I listened to really the two hours, I would guess of explanation at the
 Well, thank you. I really appreciate it.
 
 [02:50:06] Art Bell:  
-Doug, I've kept you up. It's got to be com—coming up on six o'clock in Florida.
+Doug, I've kept you up. It's got to be com—coming up on 6 o'clock in Florida.
 
 [02:50:11] Doug Ruby:  
 Richard's in bed. Can I go to bed now, Art?

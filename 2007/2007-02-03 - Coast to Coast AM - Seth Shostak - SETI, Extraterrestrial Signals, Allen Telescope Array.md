@@ -197,7 +197,7 @@ Hi, Art.
 Hi.
 
 [00:27:40] Caller 5 (Kay):  
-I'm calling because the other morning, after one of the shows, I was still up at five in the morning, so I turned on the Discovery Channel and didn't realize it was a teaching tape that was on about the moon. Now it's said that the moon, of course, is a regulator, and it regulates the tilt of our Earth. There's, I guess, a symbiotic kind of thing between us and the moon.
+I'm calling because the other morning, after one of the shows, I was still up at 5 in the morning, so I turned on the Discovery Channel and didn't realize it was a teaching tape that was on about the moon. Now it's said that the moon, of course, is a regulator, and it regulates the tilt of our Earth. There's, I guess, a symbiotic kind of thing between us and the moon.
 
 [00:28:05] Art Bell:  
 That's correct.

@@ -1690,10 +1690,10 @@ Las Vegas.
 Yeah.
 
 [02:21:30] Art Bell:  
-Well, I guarantee you, I interviewed her from eleven to one o'clock.
+Well, I guarantee you, I interviewed her from 11 to 1 o'clock.
 
 [02:21:34] Caller 25:  
-Well, that must have been one o'clock when I woke up.
+Well, that must have been 1 o'clock when I woke up.
 
 [02:21:36] Art Bell:  
 There. Yeah, must have been, sir. Thank you. You woke up at one. Yes, we did a two-hour interview With Luba Brezhnev, the niece of Leonid Brezhnev, about Russia, it's worth hearing. West of the Rockies, you're on the air. No. Yes, there you are. Are you there?

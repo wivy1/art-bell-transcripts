@@ -2409,7 +2409,7 @@ Not intentionally.
 Well, okay, fine. As an error, then.
 
 [02:38:07] Caller 6:  
-Right. Okay. It's almost five o'clock in the morning.
+Right. Okay. It's almost 5 o'clock in the morning.
 
 [02:38:11] Art Bell:  
 In Jupiter, Florida, I'm sure it is.

@@ -521,7 +521,7 @@ You know, Art, I have something I need to share with you because sometimes we do
 I'm listening.
 
 [00:38:35] Albert Taylor:  
-Back in 1996, when I did quit my job on the space station, I decided to start my own publishing company, and the first product was, of course, my self-published version of Soul Traveler. Well, shortly after that, I got some really bad news from my distributor who went bankrupt with about $100,000 of my money, and that was all my money I needed to pay bills and really support myself. A couple months after that, I was literally sitting on the edge of my bed at two o'clock in the morning, with an eviction notice in my hand, with a repo man. The repo man was looking for my car, and all my utilities in my house were going to be cut off in about a week.
+Back in 1996, when I did quit my job on the space station, I decided to start my own publishing company, and the first product was, of course, my self-published version of Soul Traveler. Well, shortly after that, I got some really bad news from my distributor who went bankrupt with about $100,000 of my money, and that was all my money I needed to pay bills and really support myself. A couple months after that, I was literally sitting on the edge of my bed at 2 o'clock in the morning, with an eviction notice in my hand, with a repo man. The repo man was looking for my car, and all my utilities in my house were going to be cut off in about a week.
 
 [00:39:14] Art Bell:  
 Brother.
@@ -2251,7 +2251,7 @@ Well, you can induce it, and in my book, in chapter 10, it teaches you there's f
 Let's rock! Do it right now. Go ahead.
 
 [02:06:05] Albert Taylor:  
-Okay. Well, what you do is eat before six o'clock because the body uses energy to process food. Go to bed about ten o'clock and set your alarm clock to wake you up about 1:30 in the morning. When the alarm clock goes off, get out of bed. You can't just hit the sleep button. Get out of bed and stay up for about maybe two hours. Then go back to bed and when you go back to bed, lay perfectly still. Get all your scratching and itching out of the way and lay perfectly still and stay there and just focus on that little area above your lip where the breath is coming out. Because what you're doing is you're trying to recreate a time when you and everybody has experienced this when you've been on the freeway and you're real sleepy and tired, and for that brief second you nod out.
+Okay. Well, what you do is eat before 6 o'clock because the body uses energy to process food. Go to bed about 10 o'clock and set your alarm clock to wake you up about 1:30 in the morning. When the alarm clock goes off, get out of bed. You can't just hit the sleep button. Get out of bed and stay up for about maybe two hours. Then go back to bed and when you go back to bed, lay perfectly still. Get all your scratching and itching out of the way and lay perfectly still and stay there and just focus on that little area above your lip where the breath is coming out. Because what you're doing is you're trying to recreate a time when you and everybody has experienced this when you've been on the freeway and you're real sleepy and tired, and for that brief second you nod out.
 
 [02:06:50] Art Bell:  
 Yes.

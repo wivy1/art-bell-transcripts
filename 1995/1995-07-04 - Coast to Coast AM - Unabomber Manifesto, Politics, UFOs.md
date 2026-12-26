@@ -662,7 +662,7 @@ Okay.
 Okay.
 
 [01:14:57] Art Bell:  
-Thank you. Because we have several main groups that come in. So, in order not to have to say it too many times, I'll just I'll retell the story at one o'clock, and that should take care of matters. So, if you're dying of curiosity to hear the cat story, I'll tell it one more time at one a.m. I may even provide a demonstration. We'll see. I've been thinking about that.
+Thank you. Because we have several main groups that come in. So, in order not to have to say it too many times, I'll just I'll retell the story at one o'clock, and that should take care of matters. So, if you're dying of curiosity to hear the cat story, I'll tell it one more time at 1 a.m. I may even provide a demonstration. We'll see. I've been thinking about that.
 
 West of the Rockies, you're on the air.
 
@@ -1243,7 +1243,7 @@ I see.
 Because where they are. Congratulations on your cat. I'm really been paying attention. That it's been really a fun story to listen to.
 
 [01:47:29] Art Bell:  
-Well, you may get to hear more after one o'clock. I'm. Thank you. I'm. I I may. I may bring him in here. I mean, he's only 10 feet away, and I want to see how he's doing anyway. So I may bring him in here, and if recent history is any teacher, you'll certainly be able to hear him.
+Well, you may get to hear more after 1 o'clock. I'm. Thank you. I'm. I I may. I may bring him in here. I mean, he's only 10 feet away, and I want to see how he's doing anyway. So I may bring him in here, and if recent history is any teacher, you'll certainly be able to hear him.
 
 West of the Rockies, you're on the air. Hi.
 
@@ -1355,7 +1355,7 @@ All right. Thank you very much for the call. How low can you go? We'll be back a
 [02:00:46] Art Bell:  
 And for all of you who are just joining us, good morning. Good to be with you. I'm Art Bell, and there are a lot of stations in the last couple of hours that came online. By now, everybody who's going to be there pretty much is there. So I feel obligated to tell this story one more time. I got my cat, folks. As you know, yesterday morning the trap had not worked, and we had chicken, actually barbecued chicken in there. I mean, we're talking good chicken here. Chicken I would like to have, but it didn't work. He didn't come out, and didn't come out, and didn't come out, and didn't come out, and even after the show, I would keep checking about every half hour. It was useless.
 
-Finally, at eleven o'clock in the morning, he wasn't even talking to us. Right at eleven o'clock in the morning, we brought the trap inside, and what we did is we smeared a little Port Chatham tuna juice at the beginning of the trap, and then put a full can of tuna at the rear of the trap. That was at about eleven o'clock in the morning. Well, I slept until about seven, I think, this evening. Got up shortly before seven, actually, about quarter to seven, and about five minutes before I got up, quap, the door shuts and we've got Ghost. Now, quite a victory, I would say. I'm exceptionally pleased about this.
+Finally, at 11 o'clock in the morning, he wasn't even talking to us. Right at 11 o'clock in the morning, we brought the trap inside, and what we did is we smeared a little Port Chatham tuna juice at the beginning of the trap, and then put a full can of tuna at the rear of the trap. That was at about 11 o'clock in the morning. Well, I slept until about seven, I think, this evening. Got up shortly before seven, actually, about quarter to seven, and about five minutes before I got up, quap, the door shuts and we've got Ghost. Now, quite a victory, I would say. I'm exceptionally pleased about this.
 
 Ghost is now still in the trap. What we did is we brought, you know, the trap has a handle. It's good, big trap, and so we brought the trap in, and laid down a whole bunch of newspaper on the bathroom floor, which is carpeted here, and put the trap on top of that, which, and then put a food, food and water bowl in the trap, and Ghost will remain in the trap until morning, about seven or eight o'clock. As soon as I can get hold of a veterinarian, Ghost will be going to the vet, where Ghost will get examined, cleaned, given shots, given tests. All the things that you've got to get done for a cat will get done, and then Ghost will be free of the trap and in the house. But not until then.
 
@@ -1581,7 +1581,7 @@ So that that did come through, huh?
 Oh yes, very well. She just sounds so sweet, and she's rubbing up against the cage. Did you put your finger finger in there?
 
 [02:34:02] Art Bell:  
-No, no, no, no. I haven't done that yet. You know, I mean, after all, he or she, whatever, has been living under the house, and who knows? So to the vet early in the morning, eight o'clock, and then, and then we'll see.
+No, no, no, no. I haven't done that yet. You know, I mean, after all, he or she, whatever, has been living under the house, and who knows? So to the vet early in the morning, 8 o'clock, and then, and then we'll see.
 
 [02:34:16] Caller 22 (Barb):  
 Okay. I'll be listening tomorrow night to find out.

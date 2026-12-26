@@ -2483,7 +2483,7 @@ And there was a company here in Silicon Valley that was making up a bunch of the
 But it does work, doesn't it?
 
 [02:38:06] Jim Berkland:  
-Oh, it quite. It plus the light, a red light flashes, and this little collar touches. Now I have three just hanging pendulums in my in my home, the bedroom, and in fact, we're three over three hundred miles from Northridge, and I got a call in the middle of the night, four thirty a.m., when the Northridge quake hit, four and a half hours late for my window. My window ended at midnight that night. So when the quake hit, I got a call. “Jim, we just had a big quake here,” and I said, "Oh, it sounds like must have been at least a six." And I opened up, turned on the light, and I saw my pendulum swaying about an inch way up here.
+Oh, it quite. It plus the light, a red light flashes, and this little collar touches. Now I have three just hanging pendulums in my in my home, the bedroom, and in fact, we're three over three hundred miles from Northridge, and I got a call in the middle of the night, 4:30 a.m., when the Northridge quake hit, four and a half hours late for my window. My window ended at midnight that night. So when the quake hit, I got a call. “Jim, we just had a big quake here,” and I said, "Oh, it sounds like must have been at least a six." And I opened up, turned on the light, and I saw my pendulum swaying about an inch way up here.
 
 [02:38:38] Art Bell:  
 So it works, Jim. All right, well you've gone this far, you might as well go the whole way. There, why not? Rest, and we'll be back to you shortly. Retired geologist Jim Berkland is with us. He's our guest, and we'll be back.

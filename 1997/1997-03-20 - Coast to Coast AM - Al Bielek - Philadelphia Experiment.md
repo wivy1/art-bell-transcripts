@@ -1335,7 +1335,7 @@ So at this point, we said, well, maybe the old man is right. Maybe we are in 198
 Yeah.
 
 [01:30:41] Al Bielek:  
-Well, daylight. We arrived at about two a.m. in the morning, and we didn't know where or when we were informed that it was the 12th of August, 1983. And with the daylight hours, we did get a small tour of the upstairs above surface base, but not long. We were not allowed off base, and then Doctor von Neumann put it to us. He says, "We got a real problem, gentlemen. We can shut off our equipment here, but we can't control what's going on in the Eldridge. So the Eldridge is in hyperspace. You jumped over and arrived here, how we don't know. But you've got to go back to the Eldridge and shut off the equipment so it can return to its normal location.
+Well, daylight. We arrived at about 2 a.m. in the morning, and we didn't know where or when we were informed that it was the 12th of August, 1983. And with the daylight hours, we did get a small tour of the upstairs above surface base, but not long. We were not allowed off base, and then Doctor von Neumann put it to us. He says, "We got a real problem, gentlemen. We can shut off our equipment here, but we can't control what's going on in the Eldridge. So the Eldridge is in hyperspace. You jumped over and arrived here, how we don't know. But you've got to go back to the Eldridge and shut off the equipment so it can return to its normal location.
 
 [01:31:26] Art Bell:  
 Why did he think that you could get back to the Eldridge?

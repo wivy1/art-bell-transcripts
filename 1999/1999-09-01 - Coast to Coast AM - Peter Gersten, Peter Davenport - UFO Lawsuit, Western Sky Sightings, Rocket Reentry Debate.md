@@ -1076,7 +1076,7 @@ Definitely, and it's definitely cause for concern. It's a major event that shoul
 How are they going to explain U-turns?
 
 [01:19:04] Peter Gersten:  
-Well, they can't explain it. They don't try to explain it. All they need is a cover story. Cover story: Russian booster. People that don't believe in UFOs will believe Russian boosters, and the people that are familiar with what's going on in the skies will know that it's something other than a Russian booster. And everybody go back to work nine o'clock in the morning. Come home five o'clock in the morning.
+Well, they can't explain it. They don't try to explain it. All they need is a cover story. Cover story: Russian booster. People that don't believe in UFOs will believe Russian boosters, and the people that are familiar with what's going on in the skies will know that it's something other than a Russian booster. And everybody go back to work 9 o'clock in the morning. Come home 5 o'clock in the morning.
 
 [01:19:23] Art Bell:  
 An explosion, impact. Wouldn't we expect to see some military teams out? And even at this hour, they've still got jets up. Now that doesn't make sense. If they have positively identified this as a Russian booster reentering, they're sure not going to waste the fuel having F-15s up even right now.
@@ -1130,7 +1130,7 @@ Yeah, I'm not sure what it is, but I work at the post office, and we're right at
 Okay, and you normally would not get this kind of traffic at this time of the morning?
 
 [01:22:34] Caller 1 (Chad):  
-No, no. Normally they do morning type runs about six o'clock in the morning.
+No, no. Normally they do morning type runs about 6 o'clock in the morning.
 
 [01:22:38] Art Bell:  
 I appreciate your report. Thank you.

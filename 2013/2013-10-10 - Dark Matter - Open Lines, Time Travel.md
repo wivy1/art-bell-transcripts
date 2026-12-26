@@ -864,7 +864,7 @@ I was in New Mexico, going between Santa Rosa and Las Vegas. I was headed up the
 All right. Describe the dude.
 
 [01:02:56] Caller 18:  
-Well, he was a big, tall guy. I don't know how tall. About eight foot, I guess. And there wasn't really a whole lot I could see. It's about three o'clock in the morning, and
+Well, he was a big, tall guy. I don't know how tall. About eight foot, I guess. And there wasn't really a whole lot I could see. It's about 3 o'clock in the morning, and
 
 [01:03:07] Art Bell:  
 Was the dude covered with hair?
@@ -2281,7 +2281,7 @@ Yeah. Yes, I was walking.
 And you skipped it somehow.
 
 [02:44:56] Caller 48:  
-Yeah, somehow I lost an hour. It was like nine o'clock, and I was should have been there at eight.
+Yeah, somehow I lost an hour. It was like 9 o'clock, and I was should have been there at eight.
 
 [02:45:02] Art Bell:  
 Boy, that's weird.

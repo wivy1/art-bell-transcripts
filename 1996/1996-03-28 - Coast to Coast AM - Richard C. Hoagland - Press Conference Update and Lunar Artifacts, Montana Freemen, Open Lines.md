@@ -166,7 +166,7 @@ That C-SPAN waffled and waffled and waffled, and finally at four no five p.m. la
 To the distress of many of us.
 
 [00:13:48] Richard C. Hoagland:  
-At nine o'clock the next morning, apparently an awful lot of people around the country turned on C-SPAN, expecting to see us live.
+At 9 o'clock the next morning, apparently an awful lot of people around the country turned on C-SPAN, expecting to see us live.
 
 [00:13:56] Art Bell:  
 You bet.

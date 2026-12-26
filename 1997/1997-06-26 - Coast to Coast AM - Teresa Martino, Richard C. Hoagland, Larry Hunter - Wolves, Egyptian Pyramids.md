@@ -2015,7 +2015,7 @@ Well, the names are. I'm a little tired here right now.
 They're probably plus about eight or nine hours, so that could actually be occurring nearly as we speak, or have already
 
 [02:38:27] Larry Hunter:  
-Occurred because when I left there, it was at about ten o'clock that I talked to the general. Went directly to the airport and got on a plane for ten hours to New York and then New York to L.A. And then in that time frame, they would have woken up and gone and done their investigation into what we were reporting to them. But on the afternoon of the 25th, we sent three people up there again, and the rocks had been removed, but not before, like I say, we had evidences of those rocks out of those bags and in our hands, and we had them photographed copies up to the police and to the press, and then discovering that they had indeed been removed on the 25th.
+Occurred because when I left there, it was at about 10 o'clock that I talked to the general. Went directly to the airport and got on a plane for ten hours to New York and then New York to L.A. And then in that time frame, they would have woken up and gone and done their investigation into what we were reporting to them. But on the afternoon of the 25th, we sent three people up there again, and the rocks had been removed, but not before, like I say, we had evidences of those rocks out of those bags and in our hands, and we had them photographed copies up to the police and to the press, and then discovering that they had indeed been removed on the 25th.
 
 [02:39:06] Art Bell:  
 Well, one thing's for damn sure, they cannot remove the tunnel if it has been dug.

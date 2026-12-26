@@ -347,7 +347,7 @@ Yeah.
 I've had a couple of them happen. I'm not going to rehash them, but they do send you into a state of shock. And so I completely understand that you sort of shut down for a while, but eventually it works on you, and you want to be able to talk about what happened to you.
 
 [01:01:53] Tobias McGriff:  
-Mm-hmm. I was always very comfortable documenting other people's stories. That's why I was down there. You know, I wasn't looking for my own stories. And then this just hit me. You know, just it just came to me. And you know, for and this is somebody who is looking for it, wanting it to happen, open to it. Never, I mean, I've had one or two odd things happen, you know, before that, but nothing of this magnitude, and then it just comes up to you. It didn't happen in a basement of an old house at two o'clock in the morning with investigation equipment. It happens in broad daylight while you're sitting on a bench looking at a free map.
+Mm-hmm. I was always very comfortable documenting other people's stories. That's why I was down there. You know, I wasn't looking for my own stories. And then this just hit me. You know, just it just came to me. And you know, for and this is somebody who is looking for it, wanting it to happen, open to it. Never, I mean, I've had one or two odd things happen, you know, before that, but nothing of this magnitude, and then it just comes up to you. It didn't happen in a basement of an old house at 2 o'clock in the morning with investigation equipment. It happens in broad daylight while you're sitting on a bench looking at a free map.
 
 [01:02:27] Art Bell:  
 You know, just all right. In all the time you had to dissect what you saw, did you come to sort of any conclusion about what had happened?

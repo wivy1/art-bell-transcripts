@@ -808,7 +808,7 @@ Of course, during the time when they've got to produce, of course. Now, wait a m
 That's right.
 
 [01:00:46] Art Bell:  
-But it's... It still costs per kilowatt hour. It should cost the same thing at midnight or at six a.m. And in reality, for consumers, it does, correct?
+But it's... It still costs per kilowatt hour. It should cost the same thing at midnight or at 6 a.m. And in reality, for consumers, it does, correct?
 
 [01:01:00] Harry Braun:  
 No, it doesn't. There's different rates in the middle of the night than there are in the daytime. It's off peak or on peak.

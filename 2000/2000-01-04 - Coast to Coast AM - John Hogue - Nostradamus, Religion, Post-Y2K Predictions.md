@@ -172,7 +172,7 @@ Okay. Well, it says it has an entire synopsis basically of the flight when he to
 Yes.
 
 [00:28:04] Caller 2:  
-It was three thirty in the afternoon. It was on a sunny midwinter day in January.
+It was 3:30 in the afternoon. It was on a sunny midwinter day in January.
 
 [00:28:09] Art Bell:  
 Right.

@@ -1277,7 +1277,7 @@ Can people get tickets during the day? Does it require tickets or what?
 Yes, the $7 admission charge, quite reasonable. You can get all seven bucks. You can get it at the door. Right.
 
 [01:34:00] Art Bell:  
-And they can come and listen to you at eight o'clock.
+And they can come and listen to you at 8 o'clock.
 
 [01:34:02] Al Bielek:  
 Yes. Tonight there will be some of the speakers, and I'm one of them. There'll be a $5 additional charge for the seminar.

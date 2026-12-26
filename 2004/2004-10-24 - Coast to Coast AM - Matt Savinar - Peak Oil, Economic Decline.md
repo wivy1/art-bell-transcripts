@@ -107,7 +107,7 @@ No, no, I wasn't referring to that guy, but it's something along those lines.
 All right,
 
 [00:24:35] Caller 1:  
-Okay. A friend of mine was up in the middle a couple weeks ago, was playing an online video game and listening to music on TV, and at nine o'clock at night, it's dark, and all of a sudden he loses the internet connection and the TV because they're both cable.
+Okay. A friend of mine was up in the middle a couple weeks ago, was playing an online video game and listening to music on TV, and at 9 o'clock at night, it's dark, and all of a sudden he loses the internet connection and the TV because they're both cable.
 
 [00:24:51] Art Bell:  
 Right.

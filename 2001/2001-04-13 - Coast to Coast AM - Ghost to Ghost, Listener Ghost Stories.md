@@ -322,7 +322,7 @@ I was stationed at F.E. Warren Air Force Base the last few months I was in, and 
 That really is old.
 
 [00:27:51] Caller 6:  
-Yeah, quite a nice base. But as I was sitting there, it must have been about three in the morning. I had a Buffalo Soldier report in, and-
+Yeah, quite a nice base. But as I was sitting there, it must have been about 3 in the morning. I had a Buffalo Soldier report in, and-
 
 [00:28:01] Art Bell:  
 A Buffalo Soldier?

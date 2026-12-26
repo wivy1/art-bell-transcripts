@@ -1082,7 +1082,7 @@ Hi, I live here in Las Vegas.
 Right.
 
 [01:41:26] Caller 9:  
-And one morning at nine o'clock, my son and I were going out to take the trash out, and over a junior high school on the western side of town, we saw an object that was somewhat triangular and hovering, and it hovered for 39 minutes. It changed its attitude a number of times. It shined bright lights on us, and it changed its color a couple of times. It went up, it went down, it went diagonal back again. We watched it for a long time. I had two radio towers, two airplane towers on the. I had two phone lines in the house, and these fellows said, "I wish I could see it." They wanted to see it. They couldn't, but and I could see North Las Vegas Tower from my home. I told this story to a couple of people. Oh, two of which were in the Air Force, and they both cautioned me never to tell the story to anyone again.
+And one morning at 9 o'clock, my son and I were going out to take the trash out, and over a junior high school on the western side of town, we saw an object that was somewhat triangular and hovering, and it hovered for 39 minutes. It changed its attitude a number of times. It shined bright lights on us, and it changed its color a couple of times. It went up, it went down, it went diagonal back again. We watched it for a long time. I had two radio towers, two airplane towers on the. I had two phone lines in the house, and these fellows said, "I wish I could see it." They wanted to see it. They couldn't, but and I could see North Las Vegas Tower from my home. I told this story to a couple of people. Oh, two of which were in the Air Force, and they both cautioned me never to tell the story to anyone again.
 
 [01:42:23] Art Bell:  
 Whoa.

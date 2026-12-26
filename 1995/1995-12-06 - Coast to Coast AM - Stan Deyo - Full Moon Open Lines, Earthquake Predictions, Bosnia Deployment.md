@@ -203,7 +203,7 @@ Good morning, Art. Hi, Tim in Denver. How are you doing this morning?
 Just fine, Tim.
 
 [00:33:27] Caller 4 (Tim):  
-Great. I want to make two comments. First of all, the same morning that you watched Apollo 13, I also had rented it and watched it as soon as I got off work at six in the morning. And I wanted to go back to the point they made when everything was kind of breaking down, and one of the gentlemen says in NASA control how things were just falling apart, things couldn't be any worse than that. And the other gentleman says, on the contrary, I think this will be not NASA's finest hour. Do you remember that part?
+Great. I want to make two comments. First of all, the same morning that you watched Apollo 13, I also had rented it and watched it as soon as I got off work at 6 in the morning. And I wanted to go back to the point they made when everything was kind of breaking down, and one of the gentlemen says in NASA control how things were just falling apart, things couldn't be any worse than that. And the other gentleman says, on the contrary, I think this will be not NASA's finest hour. Do you remember that part?
 
 [00:34:03] Art Bell:  
 Well, you got it a little wrong. He said, on the contrary, I don't think things are falling apart. I think it will be NASA's finest hour.

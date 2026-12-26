@@ -235,7 +235,7 @@ Hi. Yes, Art. This is Brooke, and I'm calling from Rhode Island.
 Welcome, Brooke.
 
 [00:27:31] Caller 7 (Brooke):  
-I'm so glad to speak to you. I can practically hug you. For three weeks before the tsunami, I heard the hum. 24 hours a day, including during the daytime, when there was a building next door to me being renovated, and the construction workers working on it to eight o'clock at night, and trucks and cars were coming in.
+I'm so glad to speak to you. I can practically hug you. For three weeks before the tsunami, I heard the hum. 24 hours a day, including during the daytime, when there was a building next door to me being renovated, and the construction workers working on it to 8 o'clock at night, and trucks and cars were coming in.
 
 [00:27:59] Art Bell:  
 Well, do you think this hum that you're talking about was related to the earthquake or the whole just the whole thing? I mean, what do you imagine it might be?
@@ -2656,7 +2656,7 @@ Right. Or go to `learnrv.com`. Art, do you have a telescope? There's a beautiful
 Oh, I- I do.
 
 [02:52:33] Edward A. Dames:  
-Comet Machholz, below the Pleiades, in your neck of the woods, about ten o'clock every night. And I know you still have that ink-pot dark sky out there, although Pahrump's growing.
+Comet Machholz, below the Pleiades, in your neck of the woods, about 10 o'clock every night. And I know you still have that ink-pot dark sky out there, although Pahrump's growing.
 
 [02:52:43] Art Bell:  
 I'll take a look for it, buddy. We're still in a dark part of it. All right. Thank you, and we'll see you next time, Ed.

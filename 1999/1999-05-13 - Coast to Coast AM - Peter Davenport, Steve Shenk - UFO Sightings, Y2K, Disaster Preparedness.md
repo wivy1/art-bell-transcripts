@@ -377,10 +377,10 @@ But unfortunately, the minority of the population still does. So, let's do two t
 Yep, our mailing address in Seattle, Washington, is P.O. Box 45623. The next line is University Station. That's the name of our post office, and the third line is Seattle, Washington, zip code 98145, and our hotline telephone number is area code 206-722-3000, and it usually operates from about seven or eight o'clock in the morning to midnight.
 
 [00:38:35] Art Bell:  
-All right. Have you ever been awakened at about two or three in the morning with just a cascade of calls from something hot going on somewhere?
+All right. Have you ever been awakened at about 2 or 3 in the morning with just a cascade of calls from something hot going on somewhere?
 
 [00:38:45] Peter Davenport:  
-Regrettably, I have, Art, and I wish it were not the case. To be honest, I usually turn the phone off about midnight or one o'clock in the morning. I was beginning to suffer severely from sleep deprivation, and we prefer to take calls between about 8 a.m. and midnight, if people can arrange it.
+Regrettably, I have, Art, and I wish it were not the case. To be honest, I usually turn the phone off about midnight or 1 o'clock in the morning. I was beginning to suffer severely from sleep deprivation, and we prefer to take calls between about 8 a.m. and midnight, if people can arrange it.
 
 [00:39:05] Art Bell:  
 So if something were to come down and eat Hoboken at 3 a.m., we might not hear about it till the next day.

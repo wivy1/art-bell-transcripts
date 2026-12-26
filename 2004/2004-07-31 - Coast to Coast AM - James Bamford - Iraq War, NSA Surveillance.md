@@ -1355,7 +1355,7 @@ Okay, he's wrong. He's absolutely wrong. I saw the video played before the secon
 Well, I'm sorry, it isn't there. Well, even the 9/11 Commission agrees that there was no video before. He couldn't possibly have seen that video before he went in to talk to the second grade class.
 
 [02:12:18] Caller 10:  
-Yes, he could have because I saw it, and I'm out in California. You know what? You know what? I was up at five o'clock, and I got a phone call from the East Coast to put the television on.
+Yes, he could have because I saw it, and I'm out in California. You know what? You know what? I was up at 5 o'clock, and I got a phone call from the East Coast to put the television on.
 
 [02:12:28] Art Bell:  
 Yeah, I think that could be right.
@@ -1412,7 +1412,7 @@ Yeah, sure. I mean, they showed the building on fire with all the smoke coming o
 That might be right.
 
 [02:13:57] James Bamford:  
-Before nine o'clock, I mean, it was impossible.
+Before 9 o'clock, I mean, it was impossible.
 
 [02:13:58] Art Bell:  
 Maybe that's right. Yeah, I don't know. We're going to have to check. Wildcard line, you're on the air with James Bamford. Hi.

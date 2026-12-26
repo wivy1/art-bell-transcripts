@@ -307,7 +307,7 @@ Hi, this is Eric from Windsor.
 Hello, Eric.
 
 [00:33:26] Caller 5 (Eric):  
-And I wanted to tell you guys about a time when I was 18 and I just graduated from high school in 1973. Me and some friends got in this camper truck and we went down to Arroyo Seco River, and that was we went up this fire road about 22 miles up, and we found this campground. There was nobody there. It was deserted. We fished for a while in the river, and then it got dark, and we started to eat our fish and make a fire. And then, at about eight or nine o'clock, we started hearing this howling noise. Just an unbelievable howling. It wasn't a cat. It wasn't a woman. It wasn't none of those things. And it was coming from one direction. Then pretty soon it started coming from different directions. And it was after about 10 or 15 minutes. It was coming from all different directions.
+And I wanted to tell you guys about a time when I was 18 and I just graduated from high school in 1973. Me and some friends got in this camper truck and we went down to Arroyo Seco River, and that was we went up this fire road about 22 miles up, and we found this campground. There was nobody there. It was deserted. We fished for a while in the river, and then it got dark, and we started to eat our fish and make a fire. And then, at about 8 or 9 o'clock, we started hearing this howling noise. Just an unbelievable howling. It wasn't a cat. It wasn't a woman. It wasn't none of those things. And it was coming from one direction. Then pretty soon it started coming from different directions. And it was after about 10 or 15 minutes. It was coming from all different directions.
 
 [00:34:16] Art Bell:  
 In other words, you were totally surrounded.

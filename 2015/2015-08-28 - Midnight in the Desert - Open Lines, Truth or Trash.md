@@ -666,7 +666,7 @@ That's it. That well, that's pretty much it. Three days. I'm up looking up at th
 I understand.
 
 [00:29:18] Caller 15 (Pete):  
-Unfortunately, but the cat actually finally did come down, and it was odd. It was one o'clock in the morning. I was waiting up all night long, and it started raining. It started storming. The lights went out, and I swear to you, the lights went out, and there was a flash of lightning, and I'm out there with a laundry basket with a towel in it.
+Unfortunately, but the cat actually finally did come down, and it was odd. It was 1 o'clock in the morning. I was waiting up all night long, and it started raining. It started storming. The lights went out, and I swear to you, the lights went out, and there was a flash of lightning, and I'm out there with a laundry basket with a towel in it.
 
 [00:29:44] Art Bell:  
 Yes.

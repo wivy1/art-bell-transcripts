@@ -1986,9 +1986,9 @@ All right. It started in a dream. I kept seeing this young girl with long dark h
 All right, you've got your radio on in the background, or your whatever. Gotta have that off.
 
 [01:43:16] Caller 18 (James):  
-I apologize. Anyway, me and my friend were coming home one night from this dance place I used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about two o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
+I apologize. Anyway, me and my friend were coming home one night from this dance place I used to frequent, and we were getting ready to pass by this church. Now we used to take the side road right before we get to the church, and yeah, this is going to sound really weird, but it was about 2 o'clock in the morning, and there's this extremely large African American man on a unicycle going down the road.
 
-After that, we got to the church, and my friend who was sitting next to me asked me if what we were seeing at the church was really there. And what happened to be there was a young girl standing on the front porch of the steps at about two o'clock in the morning. And there's no houses around this place. The place is completely empty.
+After that, we got to the church, and my friend who was sitting next to me asked me if what we were seeing at the church was really there. And what happened to be there was a young girl standing on the front porch of the steps at about 2 o'clock in the morning. And there's no houses around this place. The place is completely empty.
 
 [01:44:15] Art Bell:  
 Okay.
@@ -2012,7 +2012,7 @@ I was just rambling on there, and you kind of caught me off guard. Okay. Okay.
 But now here you are, so you've got to finish up your story.
 
 [01:45:17] Caller 18 (James):  
-Okay. Well, this girl, she seemed to try to warn me to stay off this road, to stay away from the church. And now that we're actually seeing this little girl that was from my nightmares standing on the porch of this abandoned church, flailing around at two or three o'clock in the morning when there are no houses in the area. There's no houses on this road. It's just a little side road that this church happens to reside on now. What is a five or six year old girl who just- It's just unnatural.
+Okay. Well, this girl, she seemed to try to warn me to stay off this road, to stay away from the church. And now that we're actually seeing this little girl that was from my nightmares standing on the porch of this abandoned church, flailing around at 2 or 3 o'clock in the morning when there are no houses in the area. There's no houses on this road. It's just a little side road that this church happens to reside on now. What is a five or six year old girl who just- It's just unnatural.
 
 And as we're going down the road, my friend asked me if I'm seeing the same thing that he's seeing. I said I don't know. I'm too terrified to look over in that direction. So I, as we're going down the road, a huge owl swoops down at our car, almost smashing our windshield. Needless to say, we never went down that road ever again. But my friends who did happen to travel down that road said that it's always an eerie feeling whenever they stop at the church. You know, the church just happened to be a stopping point to get a spooky feeling.
 
@@ -2152,7 +2152,7 @@ Okay, quick story for you. I want to tell you the story of the most scary event 
 Okay.
 
 [01:52:26] Caller 20 (James):  
-It was probably about two o'clock in the morning. All the lights were off in the house, and I came out to get a glass of water. And in the hallway, I saw something, a figure, a silhouette, probably about four and a half feet tall. And oh dear God, I was completely freaking out from this silhouette. Looked like it had mass to it. I couldn't make out a head or anything, but I just had to fight the urge to reach out and touch it. And after about 30 seconds, I just finally had to reach out. Looked at what I thought was an arm. I touched it. It felt dark and scaly. It felt like a snakeskin.
+It was probably about 2 o'clock in the morning. All the lights were off in the house, and I came out to get a glass of water. And in the hallway, I saw something, a figure, a silhouette, probably about four and a half feet tall. And oh dear God, I was completely freaking out from this silhouette. Looked like it had mass to it. I couldn't make out a head or anything, but I just had to fight the urge to reach out and touch it. And after about 30 seconds, I just finally had to reach out. Looked at what I thought was an arm. I touched it. It felt dark and scaly. It felt like a snakeskin.
 
 [01:53:00] Art Bell:  
 Oh, brother!
@@ -2900,7 +2900,7 @@ I'm on the air now, or-
 Yes.
 
 [02:28:01] Caller 26:  
-Okay. Well, let's see. My story is when I, back when I was in college, I woke up around three o'clock in the morning one morning and there was a woman standing next to my bed and I remember exactly what she was wearing. She was wearing a like you know like a black dress and she had a navy blue polka dotted apron on, and she was holding like she was you know she had rubber gloves on, and she was like she was holding a towel in her hands, and-
+Okay. Well, let's see. My story is when I, back when I was in college, I woke up around 3 o'clock in the morning one morning and there was a woman standing next to my bed and I remember exactly what she was wearing. She was wearing a like you know like a black dress and she had a navy blue polka dotted apron on, and she was holding like she was you know she had rubber gloves on, and she was like she was holding a towel in her hands, and-
 
 [02:28:42] Art Bell:  
 Only a woman would remember the fashion statement made by the entity. But go ahead.

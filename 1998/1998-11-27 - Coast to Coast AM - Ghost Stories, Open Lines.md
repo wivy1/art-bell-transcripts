@@ -133,7 +133,7 @@ Shortly after my family and I took occupancy of the home, certain events started
 Like what?
 
 [00:15:54] Caller 2 (Greg):  
-Well, just to paraphrase you, also at this time, on around March 10th, we adopted a German shepherd-beagle mix. That it made my wife feel a lot better, of course, because I work late at night, sometimes till two or three o'clock in the morning.
+Well, just to paraphrase you, also at this time, on around March 10th, we adopted a German shepherd-beagle mix. That it made my wife feel a lot better, of course, because I work late at night, sometimes till 2 or 3 o'clock in the morning.
 
 [00:16:10] Art Bell:  
 Like me?
@@ -895,7 +895,7 @@ After a quick turkey break.
 All right, sir. From here in eerie Pahrump, what have you?
 
 [01:02:14] Caller 8 (Alan):  
-Well, back in 1983, I was a young married father, and I took my wife and little baby. We moved to California to Long Beach. I had a rather low-paying job, and I had an uncle that offered us an apartment in his apartment building if we managed it, so it was for free. It was a little one-bedroom apartment, and we were so poor we didn't own a bed yet. We had a fold-out couch, so we put the baby in his crib in the one bedroom, and we slept out on the couch until we could get a bed. Every night, usually about nine or ten o'clock, the baby would wake up just screaming, hysterical. We'd bring him out, and as soon as we brought him out, he would calm down and go to sleep. And it got to the point for about a month where we wound up having him sleep with us every night. We finally got a bed, excuse me, and switched rooms. We put him out in the front room in his crib, and we slept in the bedroom.
+Well, back in 1983, I was a young married father, and I took my wife and little baby. We moved to California to Long Beach. I had a rather low-paying job, and I had an uncle that offered us an apartment in his apartment building if we managed it, so it was for free. It was a little one-bedroom apartment, and we were so poor we didn't own a bed yet. We had a fold-out couch, so we put the baby in his crib in the one bedroom, and we slept out on the couch until we could get a bed. Every night, usually about 9 or 10 o'clock, the baby would wake up just screaming, hysterical. We'd bring him out, and as soon as we brought him out, he would calm down and go to sleep. And it got to the point for about a month where we wound up having him sleep with us every night. We finally got a bed, excuse me, and switched rooms. We put him out in the front room in his crib, and we slept in the bedroom.
 
 [01:03:03] Art Bell:  
 Sure.

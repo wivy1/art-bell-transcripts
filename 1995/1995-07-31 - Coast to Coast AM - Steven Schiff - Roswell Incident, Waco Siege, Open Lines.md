@@ -601,7 +601,7 @@ All right, stay right there. Congressman Steven Schiff, New Mexico's. We'll be b
 Call Art Bell toll-free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:44:23] Art Bell:  
-My guest, and I do have one, welcome, everybody, is Congressman Steven Schiff from Washington. That's right. Where it's now probably a little bit after three o'clock in the morning, and so we're really imposing and we're holding him over.
+My guest, and I do have one, welcome, everybody, is Congressman Steven Schiff from Washington. That's right. Where it's now probably a little bit after 3 o'clock in the morning, and so we're really imposing and we're holding him over.
 
 We've spent an hour talking about Roswell, how he came to investigate it, and what has come from that investigation. This particular congressman also happens to be on the Waco committee, and so I'm going to ask him about that and much more in a moment. Then we're going to open the phone lines. So get ready. Welcome back, sir.
 
@@ -1956,7 +1956,7 @@ What do you think?
 As I understand it, though, in this hearing, can't the Republicans circumvent that? Isn't there another procedure for calling for a special prosecutor?
 
 [02:31:07] Art Bell:  
-Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at seven o'clock Pacific time.
+Well, I suppose there could be. If you'll recall back to the Nixon years, that was done. But I doubt that it's going to come to that. I think, though, you're going to see some going for the jugular today in the hearing. So don't miss it. They beginning, I think, at 7 o'clock Pacific time.
 
 [02:31:31] Caller 18 (Libertarian Nationalist):  
 Well, very good. I hope Doc Democrat is bitterly disappointed.
@@ -2510,7 +2510,7 @@ Why wasn't James Bovard, who we might want to have on your program someday, the 
 Did you hear Congressman Schiff earlier?
 
 [02:57:37] Caller 26 (Woody):  
-Yes, I did. And also, you know, they still haven't asked any of these agents about the missing infrared video, the missing audio recordings, and the missing ATF video. Also, you know why a Parkland hospital was notified, you know, at six o'clock in the morning, how many burn units they had in their hospital, yet there weren't any. There weren't any fire trucks there.
+Yes, I did. And also, you know, they still haven't asked any of these agents about the missing infrared video, the missing audio recordings, and the missing ATF video. Also, you know why a Parkland hospital was notified, you know, at 6 o'clock in the morning, how many burn units they had in their hospital, yet there weren't any. There weren't any fire trucks there.
 
 [02:58:05] Art Bell:  
 Okay. Well, we've all heard this so many times, sir. We kind of know what wasn't, what hasn't been testified to so far.

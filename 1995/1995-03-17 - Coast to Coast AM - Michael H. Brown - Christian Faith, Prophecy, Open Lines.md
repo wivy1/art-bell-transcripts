@@ -167,7 +167,7 @@ No, I mean I wasn't. I wasn't.
 Not that fast.
 
 [00:15:28] Michael H. Brown:  
-I was. I may have had a couple drinks that night. I, I went to sleep, and I, I woke up, oh, middle of the night. I, I didn't look at the clock. I don't- or at least I don't remember. It was probably the first time around three o'clock in the morning, and I woke up because I had a very startling dream.
+I was. I may have had a couple drinks that night. I, I went to sleep, and I, I woke up, oh, middle of the night. I, I didn't look at the clock. I don't- or at least I don't remember. It was probably the first time around 3 o'clock in the morning, and I woke up because I had a very startling dream.
 
 I dreamt that I was on this, like a hospital gurney, and there were these luminous entities, for lack of better terminology, around me,
 

@@ -619,13 +619,13 @@ To shore.
 Yes.
 
 [00:45:13] Caller 3 (Michael):  
-Which we did, and it was kind of scary, but we did our job. And our ship, our APA, carried a second wave across. And by the time we finished that day, we got back to the ship and hoisted the LCVPs aboard the ship, and we finally hit the sack about close to midnight. Well, this is where my ghost story begins. About three o'clock in the morning, you know, we were all tired as hell, and I think when my head hit the pillow, I fell asleep immediately, and about three o'clock in the morning. I know it was around three o'clock because I looked at my watch when it happened. Nothing startled me. There was no noise. I just woke up, sat up in my bunk, and it was- Oh, I forgot to preface something. One thing I hated about the airfield, I couldn't handle the smell of the diesel exhaust. God, that nauseated me.
+Which we did, and it was kind of scary, but we did our job. And our ship, our APA, carried a second wave across. And by the time we finished that day, we got back to the ship and hoisted the LCVPs aboard the ship, and we finally hit the sack about close to midnight. Well, this is where my ghost story begins. About three o'clock in the morning, you know, we were all tired as hell, and I think when my head hit the pillow, I fell asleep immediately, and about 3 o'clock in the morning. I know it was around 3 o'clock because I looked at my watch when it happened. Nothing startled me. There was no noise. I just woke up, sat up in my bunk, and it was- Oh, I forgot to preface something. One thing I hated about the airfield, I couldn't handle the smell of the diesel exhaust. God, that nauseated me.
 
 [00:46:13] Art Bell:  
 Yes.
 
 [00:46:13] Caller 3 (Michael):  
-I never got seasick, but I just couldn't handle that odor. Well, anyway, I woke up that morning about three o'clock. I woke up to this sweet perfume smell, and I, you know, what the hell is going on here? One of these guys must have taken a bottle of perfume and dropping it or some damn thing, but then I realized, God, that smell is familiar. You remember how your old aunt or your grandmother used to splash that body powder over them, the bathing powder after they took a shower?
+I never got seasick, but I just couldn't handle that odor. Well, anyway, I woke up that morning about 3 o'clock. I woke up to this sweet perfume smell, and I, you know, what the hell is going on here? One of these guys must have taken a bottle of perfume and dropping it or some damn thing, but then I realized, God, that smell is familiar. You remember how your old aunt or your grandmother used to splash that body powder over them, the bathing powder after they took a shower?
 
 [00:46:48] Art Bell:  
 I do.
@@ -805,7 +805,7 @@ And he had to advance the film manually in between exposures when I would cue hi
 Gotcha.
 
 [00:53:22] Caller 5 (Patrick):  
-And this particular night, it was about four o'clock in the morning, and I could actually hear two people snoring over the intercom. Mike had fallen asleep himself.
+And this particular night, it was about 4 o'clock in the morning, and I could actually hear two people snoring over the intercom. Mike had fallen asleep himself.
 
 [00:53:34] Art Bell:  
 Bad.
@@ -2271,7 +2271,7 @@ And one morning, very early, I had to go and I was supposed to meet someone to g
 Yes.
 
 [02:15:04] Caller 18 (Pat):  
-So I walked into the building around three o'clock in the morning, and there was no one else in the building. And I started getting all my stuff together to head out, waiting for the other person to show up.
+So I walked into the building around 3 o'clock in the morning, and there was no one else in the building. And I started getting all my stuff together to head out, waiting for the other person to show up.
 
 [02:15:18] Art Bell:  
 Sure.
@@ -2496,7 +2496,7 @@ We'd gone shopping that day, and I don't know. What was it, about 3 or 4 in the 
 Oh gosh, no, it was about- close to five o'clock.
 
 [02:28:44] Art Bell:  
-Five o'clock in the morning.
+5 o'clock in the morning.
 
 [02:28:44] Ramona Bell:  
 It was my birthday.
@@ -3171,7 +3171,7 @@ And so, because of fire code, they had to put a door from our apartment into my 
 Right.
 
 [03:06:16] Caller 26 (Sterling):  
-So people could pass through if there was a fire. Well, this door was right adjacent to a classroom, and my, you know, I so I'd lay down. Oh, I don't know, one o'clock or so at night. You know, you'd be sitting there listening to the radio or whatever. You know, like this, and all of a sudden you'd hear just tables and chairs and stuff just being thrown all over the place. Sound like somebody was demolitioning the room. You know, so you'd go like this. I'd go over to the door, and I'd open up the door, and you'd look, and you'd think you're just you're losing your mind.
+So people could pass through if there was a fire. Well, this door was right adjacent to a classroom, and my, you know, I so I'd lay down. Oh, I don't know, 1 o'clock or so at night. You know, you'd be sitting there listening to the radio or whatever. You know, like this, and all of a sudden you'd hear just tables and chairs and stuff just being thrown all over the place. Sound like somebody was demolitioning the room. You know, so you'd go like this. I'd go over to the door, and I'd open up the door, and you'd look, and you'd think you're just you're losing your mind.
 
 [03:06:50] Art Bell:  
 Yes.

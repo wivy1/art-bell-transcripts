@@ -3183,7 +3183,7 @@ Mountain time.
 Mountain time. All right.
 
 [03:01:07] Caller 47 (Michael):  
-I took a break at four o'clock.
+I took a break at 4 o'clock.
 
 [03:01:08] Art Bell:  
 I see.

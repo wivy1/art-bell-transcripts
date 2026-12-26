@@ -1580,7 +1580,7 @@ I guess that's the truth of the matter.
 Amazing book and a lot of really well detailed, high quality images in the book too. They didn't spare. They didn't skimp. Yeah, they really didn't skimp. In a lot of books, you can never get anywhere close to these kind of color images.
 
 [02:29:23] Michael Horn:  
-One last thing you should know: on Meier's website, they have a video that was done in 1981. If anybody doubts that Meier is taking pictures of real spaceships, this will do it for him. So I just say they can get there through `andyettheyfly.com`. Come on down, we're dealing here. I don't know. It's two in the morning on the West Coast, and you've been gracious to host my conversation with you.
+One last thing you should know: on Meier's website, they have a video that was done in 1981. If anybody doubts that Meier is taking pictures of real spaceships, this will do it for him. So I just say they can get there through `andyettheyfly.com`. Come on down, we're dealing here. I don't know. It's 2 in the morning on the West Coast, and you've been gracious to host my conversation with you.
 
 [02:29:46] Art Bell:  
 Well, Michael, it has been an absolute pleasure having you on the program, and I would love to have you back again. Perhaps after you do your speaking circuit, we'll get you back on the air. How about that? Because it sounds like we barely scratched the surface. All right, take care, Michael.

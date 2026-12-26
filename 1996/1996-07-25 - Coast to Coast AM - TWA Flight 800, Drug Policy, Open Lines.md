@@ -1238,10 +1238,10 @@ I hear it on WODT in New Orleans.
 So how much of the program did you hear?
 
 [01:19:27] Caller 17:  
-I heard it until five o'clock.
+I heard it until 5 o'clock.
 
 [01:19:30] Art Bell:  
-Five o'clock. All right. That would be two o'clock here. All right. That answers the question. And I'm going to tell you right now why I did what I did and what happened after you stopped listening. Okay. Now stop.
+5 o'clock. All right. That would be 2 o'clock here. All right. That answers the question. And I'm going to tell you right now why I did what I did and what happened after you stopped listening. Okay. Now stop.
 
 Yeah, I understand that. Now when I'm on vacation, they're going to replay the last part of the segment of the Dr. Brown interview, the 2 hours that you missed. Okay.
 

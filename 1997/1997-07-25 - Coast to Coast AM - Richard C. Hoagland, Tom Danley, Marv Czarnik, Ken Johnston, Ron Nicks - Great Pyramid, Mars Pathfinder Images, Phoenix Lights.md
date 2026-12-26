@@ -206,7 +206,7 @@ Well, the same producer, Boris, called me and asked me if I could take measureme
 Oh, you poor guy.
 
 [00:26:46] Tom Danley:  
-Yeah. Well, I was sitting, in fact, on the floor with my equipment at one thirty in the morning, thinking about my kids back home going trick-or-treating.
+Yeah. Well, I was sitting, in fact, on the floor with my equipment at 1:30 in the morning, thinking about my kids back home going trick-or-treating.
 
 [00:27:00] Art Bell:  
 So you probably felt a little like a modern Indiana Jones.

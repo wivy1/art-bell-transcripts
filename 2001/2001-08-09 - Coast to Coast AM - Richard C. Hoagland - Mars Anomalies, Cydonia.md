@@ -446,7 +446,7 @@ So you will be successful with that, and as a matter of fact, I was very amazed 
 This is why we have archives. If you have a computer, you can dig back.
 
 [00:22:46] Caller 6:  
-I see. Well, anyway, in spite of that, I did catch a couple of your shows or three, and they are very captivating. And of course, it's kind of tough for people who have to be up at six o'clock in the morning.
+I see. Well, anyway, in spite of that, I did catch a couple of your shows or three, and they are very captivating. And of course, it's kind of tough for people who have to be up at 6 o'clock in the morning.
 
 [00:23:02] Art Bell:  
 Oh, I know.
@@ -455,7 +455,7 @@ Oh, I know.
 To get your three and four o'clock in the morning.
 
 [00:23:05] Art Bell:  
-Especially back near the nation's capital, gee, I don't even come on till about one o'clock in the morning.
+Especially back near the nation's capital, gee, I don't even come on till about 1 o'clock in the morning.
 
 [00:23:10] Caller 6:  
 That's right, exactly.
@@ -782,7 +782,7 @@ What about Murder in Small Town X?
 That I have not seen.
 
 [00:33:21] Caller 11 (Laura):  
-That's on Fox on. Let me see. What is it? Tuesdays at nine o'clock.
+That's on Fox on. Let me see. What is it? Tuesdays at 9 o'clock.
 
 [00:33:26] Art Bell:  
 Reality TV.
@@ -3275,7 +3275,7 @@ That's all a matter of the politics. If people out there really demand that ther
 Sure.
 
 [02:29:16] Richard C. Hoagland:  
-It's kind of like when Playboy used to be so avant-garde; people would take it home in a brown paper wrapper. Can you imagine three o'clock in the morning, various planetary science guys tiptoeing down to their dens and logging onto Enterprise and downloading the paper?
+It's kind of like when Playboy used to be so avant-garde; people would take it home in a brown paper wrapper. Can you imagine 3 o'clock in the morning, various planetary science guys tiptoeing down to their dens and logging onto Enterprise and downloading the paper?
 
 [02:29:29] Art Bell:  
 Sure.

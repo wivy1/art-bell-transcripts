@@ -891,7 +891,7 @@ Right.
 So you're right. I was a zombie.
 
 [00:43:00] Caller 12:  
-I saw you at eight o'clock, and you two were just wonderful to the public.
+I saw you at 8 o'clock, and you two were just wonderful to the public.
 
 [00:43:05] Art Bell:  
 We were like wet noodles at that point.
@@ -1635,10 +1635,10 @@ That's what I've heard.
 Well, you have heard correctly, and obviously, if you look at my airtime, I'm on late.
 
 [01:13:31] Caller 24:  
-Yep, but I could see him eleven o'clock Pacific time coming on with you.
+Yep, but I could see him 11 o'clock Pacific time coming on with you.
 
 [01:13:37] Art Bell:  
-If he was on the Pacific Coast, maybe, but I think he's even in bed before that. Yeah, and eleven o'clock is one o'clock in Dallas.
+If he was on the Pacific Coast, maybe, but I think he's even in bed before that. Yeah, and 11 o'clock is 1 o'clock in Dallas.
 
 [01:13:44] Caller 24:  
 He's a good old boy. He's to bed on time, that boy. But you're disenfranchised with him now. You're not too crazy about him, I take it.

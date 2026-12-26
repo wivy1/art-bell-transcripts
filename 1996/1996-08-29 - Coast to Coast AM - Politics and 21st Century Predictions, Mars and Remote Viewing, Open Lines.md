@@ -1361,7 +1361,7 @@ There was no explosion, but the garage was damaged.
 Why, I imagine it would be.
 
 [01:34:45] Caller 29 (Ron):  
-It was the strangest thing, you know, and I didn't catch all the details. I was in another room when this thing was on, and I was just sort of really listening hard, so I didn't see the photos. But it was on CTV News, the evening news at eleven o'clock.
+It was the strangest thing, you know, and I didn't catch all the details. I was in another room when this thing was on, and I was just sort of really listening hard, so I didn't see the photos. But it was on CTV News, the evening news at 11 o'clock.
 
 [01:34:58] Art Bell:  
 Did it show like a hole in the garage roof or what?

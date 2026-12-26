@@ -1967,7 +1967,7 @@ Okay. Well, I think you do on CFUN.
 Okay.
 
 [02:05:49] Art Bell:  
-All right. Check CFUN Sunday evenings at about six o'clock.
+All right. Check CFUN Sunday evenings at about 6 o'clock.
 
 [02:05:53] Caller 24:  
 I see. I see.

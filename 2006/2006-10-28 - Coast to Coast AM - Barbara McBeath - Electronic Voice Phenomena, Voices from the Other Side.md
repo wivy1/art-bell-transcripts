@@ -277,7 +277,7 @@ I am here.
 Oh, it's great to have you. I guess Brendan. Brendan is what down with the flu?
 
 [00:38:41] Barbara McBeath:  
-He called me at about seven tonight, and he said, "I'm sorry, but there is just no way I can do this tonight." He did come over here earlier today, and I hope I haven't caught it from him.
+He called me at about 7 tonight, and he said, "I'm sorry, but there is just no way I can do this tonight." He did come over here earlier today, and I hope I haven't caught it from him.
 
 [00:38:55] Art Bell:  
 I hope not too. I've been battling these viruses over here since my arrival, and I hope that I'm now sort of on the downside of the very last one. And anyway, Barbara, let's take a moment before we play anything, and sort of let people know what we're doing. And by the way, the reference I made earlier to the live talk was the George Meek stuff. I know you know all about that. I would recommend to anybody listening tonight that they go to the web and put in George Meek.

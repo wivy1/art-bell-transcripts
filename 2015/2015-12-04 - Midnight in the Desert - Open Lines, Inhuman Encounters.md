@@ -2179,7 +2179,7 @@ And thankfully, I have had you to keep me company for all these years. I was in 
 Right.
 
 [01:58:50] Caller 18 (Larry):  
-I had been by the ocean that evening. Decided I was going to go home. Stay at the nicest hotel there in Trivandrum called the Mascot Hotel. So I fall asleep with the lights on around 12:30 a.m. and approximately two in the morning, I wake up like someone had shoved me. And I thought, well, I just woke myself up. I kicked in my sleep, but I noticed I'd left the lights on and the television. So I sit up in bed and I reach over to turn the lamp off, and there starts to be this brownout. And India electricity sometimes is inconsistent.
+I had been by the ocean that evening. Decided I was going to go home. Stay at the nicest hotel there in Trivandrum called the Mascot Hotel. So I fall asleep with the lights on around 12:30 a.m. and approximately 2 in the morning, I wake up like someone had shoved me. And I thought, well, I just woke myself up. I kicked in my sleep, but I noticed I'd left the lights on and the television. So I sit up in bed and I reach over to turn the lamp off, and there starts to be this brownout. And India electricity sometimes is inconsistent.
 
 [01:59:23] Art Bell:  
 I understand.

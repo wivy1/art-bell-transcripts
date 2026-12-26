@@ -439,7 +439,7 @@ Hi, how's it going?
 Listen, before I lose track of things here, what have you got going on this weekend? Where is it? What is it?
 
 [00:39:15] Kevin Randle:  
-Well, we're giving a lecture on what we've learned about Roswell, including some of the new testimony that we've developed in the last two or three weeks to corroborate some of the things we found, at the Red Lion Lloyd Center in downtown Portland, Oregon. It starts at two o'clock on Sunday afternoon.
+Well, we're giving a lecture on what we've learned about Roswell, including some of the new testimony that we've developed in the last two or three weeks to corroborate some of the things we found, at the Red Lion Lloyd Center in downtown Portland, Oregon. It starts at 2 o'clock on Sunday afternoon.
 
 [00:39:33] Unknown Speaker 1:  
 Ah.
@@ -1367,7 +1367,7 @@ No, that would be at a much higher altitude, and I would, I believe, the dynamic
 All right. Well, listen, I we are running now very short on time, and I want to wish you luck this weekend. We'll do it one more time. You are going to be where and when?
 
 [01:26:52] Kevin Randle:  
-Okay, it's the Red Lion Lloyd Center in Portland, Oregon. It's for ticket information. Then call 224-8499. It's Don Schmitt. It's Michael Lindemann, and it's me talking about various aspects of the UFO phenomena. It begins at two o'clock.
+Okay, it's the Red Lion Lloyd Center in Portland, Oregon. It's for ticket information. Then call 224-8499. It's Don Schmitt. It's Michael Lindemann, and it's me talking about various aspects of the UFO phenomena. It begins at 2 o'clock.
 
 [01:27:08] Art Bell:  
 Excellent. And your book, your book that is, and Donald Schmitt's book. How do they get hold of this book?
@@ -3420,7 +3420,7 @@ And what you heard the president do yesterday with regard to the Republicans, th
 
 A couple of notes here, very quickly. Time is rapidly escaping, I'm sorry to say, and this program is nearly over. I will be back Sunday, this coming, on many of these same stations, with Dreamland, and this Sunday's Dreamland features Doctor Bruce Maccabee, who is one of the greats when it comes to scientific investigation of UFO evidence. So don't you dare miss that, Doctor Bruce Maccabee, coming this Sunday on Dreamland. It'll be a hot one, beginning at seven o'clock Pacific time.
 
-If your station does not yet have Dreamland, call and be nice when you do it, and ask your station manager or program director if, if it wouldn't be possible to take Dreamland. Now, it does not always have to air at the time that it airs Sunday, seven to ten. A lot of stations have obligations; they can record it off the network and replay it. And by the way, the network replays Dreamland every Saturday afternoon between five and eight p.m. Five and eight o'clock Pacific time. So there are plenty of opportunities. You can tape it. You can play it back one way or the other. I would just like to see it get to the audience. A lot of people want it.
+If your station does not yet have Dreamland, call and be nice when you do it, and ask your station manager or program director if, if it wouldn't be possible to take Dreamland. Now, it does not always have to air at the time that it airs Sunday, seven to ten. A lot of stations have obligations; they can record it off the network and replay it. And by the way, the network replays Dreamland every Saturday afternoon between 5 and 8 p.m. 5 and 8 o'clock Pacific time. So there are plenty of opportunities. You can tape it. You can play it back one way or the other. I would just like to see it get to the audience. A lot of people want it.
 
 When you call your radio station, be nice. Be polite. I've got some people out there so desperate to get it, they call these radio stations and they say something like this. "You know, what you've got on the air is really a bunch of crap. What a bunch of crappy programming! Why don't you get Dreamland?" Well, there's just a great introduction and way to get Dreamland on the air. You insult the person that you're talking to. Don't do that. You know, one person's trash is another person's treasure, and it may be that if it's some sports show or something, there's a lot of people out there treasuring it, could care less about Dreamland. So be nice, and just express your wish and ask nicely, and say thank you. That's the way to deal with people. You get, what is it, more, more flies with honey than vinegar or something? Not to compare radio station ownership as flies, but you want to be nice to them if you can. So please do.
 

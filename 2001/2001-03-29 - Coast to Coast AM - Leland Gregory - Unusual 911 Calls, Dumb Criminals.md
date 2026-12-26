@@ -2303,7 +2303,7 @@ There's a lot of people that have been using that as a real 911 call, when in re
 Really, really.
 
 [02:09:16] Caller 1 (Don):  
-The individual that made the call was the computer rep. About one o'clock in the morning, we had been live on the new system for about an hour. Everybody's saying good night, congratulating each other. We're on live. Everything's not a hitch. He walks out, and all of a sudden I get the call.
+The individual that made the call was the computer rep. About 1 o'clock in the morning, we had been live on the new system for about an hour. Everybody's saying good night, congratulating each other. We're on live. Everything's not a hitch. He walks out, and all of a sudden I get the call.
 
 [02:09:37] Art Bell:  
 And this is what, you were a dispatcher in Houston?

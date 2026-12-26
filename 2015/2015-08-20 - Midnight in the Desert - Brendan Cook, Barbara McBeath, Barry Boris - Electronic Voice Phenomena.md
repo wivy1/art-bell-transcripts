@@ -266,7 +266,7 @@ You can record any time of day. Some of the best voices that we've ever recorded
 Well, that and it was quieter,
 
 [00:17:25] Barbara McBeath:  
-And it was more quiet. It wasn't as noisy, you know, traffic noise, and you know, like if you're out in a cemetery, and you know, there's not so much activity going on at one o'clock in the morning compared to twelve noon.
+And it was more quiet. It wasn't as noisy, you know, traffic noise, and you know, like if you're out in a cemetery, and you know, there's not so much activity going on at 1 o'clock in the morning compared to twelve noon.
 
 [00:17:41] Art Bell:  
 Now, the average person would say that there's probably a better chance of getting a ghost in a cemetery for whatever reason. Would they be right?
@@ -2361,7 +2361,7 @@ About four months ago, we had a disembodied voice come to our front door.
 Oh.
 
 [01:51:28] Caller 3 (Michelle):  
-Basically, it was around four o'clock in the afternoon, and I was expecting one of the parents to come and pick up their child. And the child's only like 14 months. Anyway, so we're I was just washing my hands, and I heard this "Hello!" like this.
+Basically, it was around 4 o'clock in the afternoon, and I was expecting one of the parents to come and pick up their child. And the child's only like 14 months. Anyway, so we're I was just washing my hands, and I heard this "Hello!" like this.
 
 [01:51:47] Art Bell:  
 Yes.

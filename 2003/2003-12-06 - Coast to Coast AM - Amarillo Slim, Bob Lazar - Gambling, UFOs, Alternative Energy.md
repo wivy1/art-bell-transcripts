@@ -698,7 +698,7 @@ And, you know, this was causing problems with my wife at the time because I woul
 Sure.
 
 [00:49:49] Bob Lazar:  
-And, you know, here eleven or twelve o'clock at night, I get this call and I disappear. And you know, and this happens time and time again. And
+And, you know, here 11 or 12 o'clock at night, I get this call and I disappear. And you know, and this happens time and time again. And
 
 [00:49:58] Art Bell:  
 Where are you going, honey? I'm sorry, I can't talk about that.

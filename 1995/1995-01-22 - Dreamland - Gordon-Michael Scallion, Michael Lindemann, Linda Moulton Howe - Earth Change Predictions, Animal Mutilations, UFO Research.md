@@ -882,7 +882,7 @@ Well, there will be several things that have to be taken into account. What we'v
 Yes.
 
 [01:29:35] Michael Lindemann:  
-But the- but I, being 100 miles from the epicenter of the Northridge quake, was thrown out of bed at four in the morning. I was quite stunned. I had no idea. I really thought the thing had happened down, down the street. I did. I was quite shocked to learn it happened 100 miles away.
+But the- but I, being 100 miles from the epicenter of the Northridge quake, was thrown out of bed at 4 in the morning. I was quite stunned. I had no idea. I really thought the thing had happened down, down the street. I did. I was quite shocked to learn it happened 100 miles away.
 
 The first thing I learned, however, was that I was flat broke because I hadn't had the good sense to pull any money out of my ATM. You know, the day before.
 

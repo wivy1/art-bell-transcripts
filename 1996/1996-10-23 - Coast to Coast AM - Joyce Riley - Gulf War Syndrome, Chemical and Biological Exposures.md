@@ -1382,7 +1382,7 @@ Yes, I do. I want everyone to have this, and please make plenty of copies of it.
 What has this done to your life?
 
 [01:55:13] Joyce Riley:  
-My life is not like it used to be. I can assure you. This is my obsession. This is my passion right now, and it is not easy. I will tell you that the phone starts ringing at six o'clock in the morning, and it doesn't end until the wee hours of the morning. There are Gulf War veterans that are sick and have no one to turn to. Here is the problem, is that they are now learning how sick they are.
+My life is not like it used to be. I can assure you. This is my obsession. This is my passion right now, and it is not easy. I will tell you that the phone starts ringing at 6 o'clock in the morning, and it doesn't end until the wee hours of the morning. There are Gulf War veterans that are sick and have no one to turn to. Here is the problem, is that they are now learning how sick they are.
 
 [01:55:35] Art Bell:  
 Yeah.

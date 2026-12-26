@@ -2418,4 +2418,4 @@ Oh, fine. That's fine. The president right now said that in the last decade, int
 The inevitable result it will pull the whites down because you see, look around you. Everything the ham radio that you love so well, and your computer, and your carpet, and your desk. Those were invented by white people, mainly white men.
 
 [02:54:19] Art Bell:  
-Oh, you're just an ignorant person. I'm sorry that you like my show, and I can't imagine why you do. That's very sad. You sir are an ignorant person. Have a good morning. Have a nice day. Anyway, we'll be back tomorrow at 10 o'clock Pacific, one a.m. East Coast time. I'm Art Bell from the High Desert. Good night.
+Oh, you're just an ignorant person. I'm sorry that you like my show, and I can't imagine why you do. That's very sad. You sir are an ignorant person. Have a good morning. Have a nice day. Anyway, we'll be back tomorrow at 10 o'clock Pacific, 1 a.m. East Coast time. I'm Art Bell from the High Desert. Good night.

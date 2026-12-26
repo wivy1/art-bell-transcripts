@@ -2969,7 +2969,7 @@ Hello.
 Hello.
 
 [02:46:11] Caller 49:  
-Good grief! I've been dialing since twelve o'clock.
+Good grief! I've been dialing since 12 o'clock.
 
 [02:46:13] Art Bell:  
 Oh my!
@@ -3502,7 +3502,7 @@ Yeah.
 “The Chase,” the chase theme, the chase music?
 
 [03:03:43] Art Bell:  
-Well, the music I play every, every night at eleven o'clock when I come on the air.
+Well, the music I play every, every night at 11 o'clock when I come on the air.
 
 [03:03:47] Caller 56 (Michael):  
 Okay. I guess that's it, then.

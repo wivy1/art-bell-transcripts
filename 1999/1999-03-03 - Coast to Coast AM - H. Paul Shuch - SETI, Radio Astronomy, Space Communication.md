@@ -2794,7 +2794,7 @@ But so would a D4 TV receiver encrypt this?
 I've heard people say that they've had digital receivers that have been able to receive it. I don't know what kind they are, and I wish somebody would tell me because I'd love to get one.
 
 [03:25:00] Caller 19 (Steve):  
-Well, gee, I'd sure like to find out. And if you ever do, I'd love it if you tell us because it'd be great to get your feed after six in the morning. I work graveyard, so sometimes I miss the first couple hours of your show.
+Well, gee, I'd sure like to find out. And if you ever do, I'd love it if you tell us because it'd be great to get your feed after 6 in the morning. I work graveyard, so sometimes I miss the first couple hours of your show.
 
 [03:25:09] Art Bell:  
 All right, sir. I appreciate it. Thank you. And yeah, I'd like to know myself. We I transmit, I uplink from here, Doctor, on Ku band.

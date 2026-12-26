@@ -1181,7 +1181,7 @@ Well, then you can't listen.
 Well, can we like go outside and like help or something?
 
 [01:52:48] Art Bell:  
-Like call them down. Call me after one o'clock about that tomorrow. In the meantime, you're through to Professor Dixon. Do you have a question?
+Like call them down. Call me after 1 o'clock about that tomorrow. In the meantime, you're through to Professor Dixon. Do you have a question?
 
 [01:52:55] Caller 12 (Curtis):  
 Yes, I was going to ask the people that are doing these things in Switzerland and Chicago, are they private people? Are they federally funded? Am I paying? Are my tax dollars paying for this study?

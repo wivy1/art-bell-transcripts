@@ -14,7 +14,7 @@ All the way through it.
 All the way through it.
 
 [00:00:40] Ramona Bell:  
-Absolutely, from four o'clock in the morning when I got up to get us packed and ready to go, we were on the move. And believe it or not, ladies and gentlemen, this poor man did not sleep for more than 24 hours. It had-I think it was 28 altogether-by the time he did finally go to bed. And it-it was-it was an experience. More than anything else, we had no idea that it would be like this. At first, when we got to the airport, the report was there were 50 people in front of the convention center, and we figured, oh well, this will be very very easy, and we can work our way through it.
+Absolutely, from 4 o'clock in the morning when I got up to get us packed and ready to go, we were on the move. And believe it or not, ladies and gentlemen, this poor man did not sleep for more than 24 hours. It had-I think it was 28 altogether-by the time he did finally go to bed. And it-it was-it was an experience. More than anything else, we had no idea that it would be like this. At first, when we got to the airport, the report was there were 50 people in front of the convention center, and we figured, oh well, this will be very very easy, and we can work our way through it.
 
 [00:01:17] Art Bell:  
 Even that estimate was low. A lady called us at 91 at 10 o'clock, so they had that one alone.

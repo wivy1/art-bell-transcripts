@@ -275,7 +275,7 @@ Yeah, there were several years ago. I was associated with just one talk radio pr
 It is. A tremendous amount of it. You said 10 to 12 hours a day of programming, national programming, and that is an awesome amount of responsibility to all of America and frankly beyond this continent. And I just you know a lot of people would say that's too much. That that you're really doing too much. And yet I want to tell everybody in the audience that not one time ever, not even once, has Premiere told me what I can or can't say on the air. Everybody imagines that because it's such a large monolith that there's a control of the media, it's a popular conspiracy-type belief. But the fact of the matter is, nobody has ever told me one time what to say on the air, not once. And I'm certain that's true of the others as well.
 
 [00:24:13] Kraig Kitchin:  
-Yes, it is. It is. There is something very magical that happens when you walk into your studio every night. I think the day that I suggest to you what you might say, or say to Rush what he might say or not, or even suggest it, is the day that second guessing goes on and others. And in a lot of ways, Art, I feel I work for you, and I work for Rush, and I work for Laura, and others. And it is certainly not the other way around because it truly takes a talent. And I think most people, if they really sat down in a room, any room of their house, tonight at one a.m. in the morning, if they're on the East Coast, and just talked until six a.m., they would truly realize that's a lot of hard work.
+Yes, it is. It is. There is something very magical that happens when you walk into your studio every night. I think the day that I suggest to you what you might say, or say to Rush what he might say or not, or even suggest it, is the day that second guessing goes on and others. And in a lot of ways, Art, I feel I work for you, and I work for Rush, and I work for Laura, and others. And it is certainly not the other way around because it truly takes a talent. And I think most people, if they really sat down in a room, any room of their house, tonight at 1 a.m. in the morning, if they're on the East Coast, and just talked until 6 a.m., they would truly realize that's a lot of hard work.
 
 [00:24:57] Art Bell:  
 You know what I've always wondered about? What I just said is absolutely true about never having been told. A lot of people aren't going to believe it, no matter what I say, but it is the truth. On the other hand, I think of your position out there, wondering what we're going to say next. Sitting out there, going, "Oh man, are we hanging out there?"
@@ -2237,7 +2237,7 @@ Yeah, yeah. It's emphasized. It's got a lot of well. It's ecumenical. It covers 
 Good enough. East of the Rockies, you're on the air with Brad Steiger and Art Bell. Top of the morning.
 
 [02:41:18] Caller 16 (Mike):  
-Hi, Brad. Hi, Art. Glad to get a hold of you tonight. Especially since our local affiliate WGVA in Geneva, New York, cuts out at five a.m.
+Hi, Brad. Hi, Art. Glad to get a hold of you tonight. Especially since our local affiliate WGVA in Geneva, New York, cuts out at 5 a.m.
 
 [02:41:25] Art Bell:  
 Well, they have morning shows over there.

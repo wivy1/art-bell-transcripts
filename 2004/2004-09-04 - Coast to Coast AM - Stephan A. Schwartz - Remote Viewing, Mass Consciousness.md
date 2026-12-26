@@ -393,7 +393,7 @@ No kidding.
 So it's funny.
 
 [00:26:10] Art Bell:  
-And not funny at the same time. If you lose power in Florida, you're in a very humid. Well, dark right now, and kind of scary environment. I mean, you've got to put yourself-you can only put yourself in the shoes of the people that we're hearing. I mean, this is this thing is raging around you in the middle of the night. It's what going on two o'clock in the morning in Florida, and that's really frightening. It's a frightening situation. East of the Rockies, you're on the air. Hello.
+And not funny at the same time. If you lose power in Florida, you're in a very humid. Well, dark right now, and kind of scary environment. I mean, you've got to put yourself-you can only put yourself in the shoes of the people that we're hearing. I mean, this is this thing is raging around you in the middle of the night. It's what going on 2 o'clock in the morning in Florida, and that's really frightening. It's a frightening situation. East of the Rockies, you're on the air. Hello.
 
 [00:26:41] Caller 9:  
 Yes, I'm over here by 95, by Palm City over here.
@@ -558,7 +558,7 @@ Yeah.
 Well, that might not be the best job in the world to have right now. Being alone in a little tiny shack in the middle of that.
 
 [00:33:56] Caller 12:  
-Well, I've got to come back. This is Sunday now. I've got to come back at eight o'clock tonight, and it will probably be raining cats and dogs when was it my shift?
+Well, I've got to come back. This is Sunday now. I've got to come back at 8 o'clock tonight, and it will probably be raining cats and dogs when was it my shift?
 
 [00:34:07] Art Bell:  
 Oh, I would think there's that definite possibility, sir.

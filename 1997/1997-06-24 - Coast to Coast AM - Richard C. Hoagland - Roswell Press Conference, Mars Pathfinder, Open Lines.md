@@ -1720,7 +1720,7 @@ Oh, that'll get your attention.
 Yes, it felt like somebody rammed a car into my house, and my windows were all rattling. And I've lived in California long enough to recognize them. It scared quite a few people.
 
 [02:10:24] Art Bell:  
-Yeah, this earthquake was predicted by Mr. Berkland. I mean, right on the nose. So anyway, listen, I want to thank you, and I want to thank CFUN particularly for beginning us at ten o'clock and putting a squash to that rumor.
+Yeah, this earthquake was predicted by Mr. Berkland. I mean, right on the nose. So anyway, listen, I want to thank you, and I want to thank CFUN particularly for beginning us at 10 o'clock and putting a squash to that rumor.
 
 [02:10:40] Caller 25 (Juanita):  
 Well, I'm sure they'll be glad it got on the air. As I say, they probably got a lot of calls.
@@ -2706,7 +2706,7 @@ And me and my wife had already booked a passage, you know, for your Alaska tour,
 Oh, I'm sorry.
 
 [02:51:43] Caller 40:  
-And now I'm trying to work out with your tour for a group to take my son, but that's neither here nor there. Anyway, we are going to leave here about five o'clock in the afternoon. Fly from Las Vegas to San Francisco,
+And now I'm trying to work out with your tour for a group to take my son, but that's neither here nor there. Anyway, we are going to leave here about 5 o'clock in the afternoon. Fly from Las Vegas to San Francisco,
 
 [02:52:03] Art Bell:  
 And then on over.

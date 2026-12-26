@@ -1519,7 +1519,7 @@ Okay.
 That I when when November comes, I'm gonna I'm gonna follow
 
 [01:19:27] James Collier:  
-Videotape votes somewhere. Videotape the whole election from seven o'clock at night on when the polls close and follow your ballot if it's a computer ballot there in Houston. I think
+Videotape votes somewhere. Videotape the whole election from 7 o'clock at night on when the polls close and follow your ballot if it's a computer ballot there in Houston. I think
 
 [01:19:37] Art Bell:  
 That's a fair challenge.
@@ -2402,7 +2402,7 @@ They own the polls. The media owns the polls. Check it out. It's ABC poll, NBC p
 Well, look.
 
 [01:52:57] James Collier:  
-They own the exit polls, and they own the what comes after seven o'clock. They
+They own the exit polls, and they own the what comes after 7 o'clock. They
 
 [01:53:03] Art Bell:  
 Own the exit polls. All right, they own the polls. They own the polls. But if you, for example, go to Gallup. And
@@ -2588,7 +2588,7 @@ Yeah, he did. Well, listen, James, we're at the end of it. It has been a pleasur
 Well, that's what got Rodney King there. That's the beginning. I tell you, video cameras are going to level this country. The people have a weapon in their hands.
 
 [01:59:28] Art Bell:  
-They do. It's true. And I want to thank you for being my guest. It's got to be what just about five o'clock back there in New York.
+They do. It's true. And I want to thank you for being my guest. It's got to be what just about 5 o'clock back there in New York.
 
 [01:59:36] James Collier:  
 It is. The sun is coming up.

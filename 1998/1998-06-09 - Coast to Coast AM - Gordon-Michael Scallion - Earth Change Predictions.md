@@ -799,7 +799,7 @@ I'm starting to get those headaches that I talked about a year ago. I don't want
 All right. No, I understand. Actually, doing what you do has taken so much of a toll on you at times that you have just sort of gone away for like six months at a time, haven't you?
 
 [01:56:35] Gordon-Michael Scallion:  
-Ah, I've never been able to do that. I have. I think I started publishing the newsletter. We haven't had a vacation. Our days are typically from five in the morning until about twelve at night.
+Ah, I've never been able to do that. I have. I think I started publishing the newsletter. We haven't had a vacation. Our days are typically from 5 in the morning until about 12 at night.
 
 [01:56:49] Art Bell:  
 Oh, brother! All right, hold on right there. Gordon-Michael Scallion is my guest. To get a copy of this program, the one you're hearing now, you can call 1-800-917-4278. That's 1-800-917-4278. Twenty-four hours a day. We'll take a break and be right back. This is Coast to Coast AM.

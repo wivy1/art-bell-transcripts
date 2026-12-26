@@ -1580,7 +1580,7 @@ No, I didn't. I was. I'm probably about 20 miles from where it happened.
 Huh.
 
 [01:52:14] Caller 13:  
-And of course, something woke me up. I work nights, and I'm usually dead asleep at six o'clock in the morning. I don't get off at four, which is just pretty
+And of course, something woke me up. I work nights, and I'm usually dead asleep at 6 o'clock in the morning. I don't get off at four, which is just pretty
 
 [01:52:23] Art Bell:  
 Big wake up call for people in South Carolina. You don't have a lot of earthquakes there, do you?

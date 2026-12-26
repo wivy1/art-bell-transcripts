@@ -1323,7 +1323,7 @@ His driveway is about a half a mile from the highway.
 Mm-hmm.
 
 [01:33:22] Caller 19:  
-And I see this dark object. It's about six o'clock, and there's still daylight, but the sun had gone down behind the mountain. And this dark object with a bright light, probably about 400 feet up in the air, was shining down on a cow in the pasture.
+And I see this dark object. It's about 6 o'clock, and there's still daylight, but the sun had gone down behind the mountain. And this dark object with a bright light, probably about 400 feet up in the air, was shining down on a cow in the pasture.
 
 [01:33:40] Art Bell:  
 Mm-hmm.

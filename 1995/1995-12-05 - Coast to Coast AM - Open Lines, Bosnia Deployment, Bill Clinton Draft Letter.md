@@ -1599,7 +1599,7 @@ That's right. KFH.
 Yes, I'm wondering how we can hear you longer. We get you from 1 to 4 in the morning.
 
 [01:52:05] Art Bell:  
-Well, what do they do at four o'clock?
+Well, what do they do at 4 o'clock?
 
 [01:52:08] Caller 24:  
 Well, have somebody else come on.
@@ -1854,10 +1854,10 @@ Well, I'm about to lose you here.
 Well, all right, you give them a call.
 
 [01:58:48] Caller 25 (John):  
-I'm about to lose you in about 10 minutes because WOAI and I think WJR both go off the air. Take you off the air four o'clock, I think.
+I'm about to lose you in about 10 minutes because WOAI and I think WJR both go off the air. Take you off the air 4 o'clock, I think.
 
 [01:58:57] Art Bell:  
-Well, WJR is on East Coast time. You see, so it's five o'clock almost back there, and yes, that's when they begin their morning show.
+Well, WJR is on East Coast time. You see, so it's 5 o'clock almost back there, and yes, that's when they begin their morning show.
 
 [01:59:05] Caller 25 (John):  
 Yeah, it's it. They're an hour ahead of me,
@@ -2259,7 +2259,7 @@ On. Well, I'm really, I'm really glad that you put on the air the earthquake and
 What's going on.
 
 [02:19:09] Caller 32 (Judy):  
-Yeah, that's great. And I don't know, since I don't get you past five o'clock.
+Yeah, that's great. And I don't know, since I don't get you past 5 o'clock.
 
 [02:19:15] Art Bell:  
 Where are you? Where? Where? When?

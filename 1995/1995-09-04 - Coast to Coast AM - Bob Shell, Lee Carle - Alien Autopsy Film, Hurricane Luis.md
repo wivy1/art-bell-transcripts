@@ -2086,7 +2086,7 @@ In the meantime, you're not hawking any books or selling any videotapes, are you
 I'm not selling anything except my consulting service.
 
 [02:04:05] Art Bell:  
-Well, you are indeed a very, very brave man to come on to five o'clock in the morning with me, which it is coming up on now, where you are in Washington, D.C., Bob Shell, it has been a pleasure.
+Well, you are indeed a very, very brave man to come on to 5 o'clock in the morning with me, which it is coming up on now, where you are in Washington, D.C., Bob Shell, it has been a pleasure.
 
 [02:04:20] Bob Shell:  
 I'm happy to be here.
@@ -2802,7 +2802,7 @@ at the map up there to figure out, you know, who was how close and where she's a
 Right, but KFAR in Fairbanks is on 660 on the dial with ten with ten thousand watts. Oh,
 
 [02:49:46] Caller 22:  
-by the way, that's the thing I really enjoyed about it. I was tuning at about nine o'clock Saturday night.
+by the way, that's the thing I really enjoyed about it. I was tuning at about 9 o'clock Saturday night.
 
 [02:49:52] Art Bell:  
 Yes, sir.
@@ -2862,7 +2862,7 @@ Yeah, Art, this is Randy from Tacoma.
 Hello, Randy.
 
 [02:50:54] Caller 23 (Randy):  
-Hey, the other night, as a matter of fact, it was a Wednesday morning, one thirty in the morning.
+Hey, the other night, as a matter of fact, it was a Wednesday morning, 1:30 in the morning.
 
 [02:50:58] Art Bell:  
 Yes, sir.
@@ -3119,7 +3119,7 @@ Well, no, they carry it from 11 o'clock at night to 3 in the morning, sir.
 Right, and then they're supposed to carry Dreamland on.
 
 [03:02:27] Art Bell:  
-Okay, they had a technical problem. They were going to carry it at ten o'clock Sunday, but they had a technical problem. Guaranteed, it'll be on next week.
+Okay, they had a technical problem. They were going to carry it at 10 o'clock Sunday, but they had a technical problem. Guaranteed, it'll be on next week.
 
 [03:02:36] Caller 26:  
 Okay, that is the information I got from the guy when I called him last night.
@@ -3152,7 +3152,7 @@ Archaeolog— [unclear]
 Yeah, they might do that. I and I and I don't know. All I know is, sir, we're damn glad to be on an affiliate there in Las Vegas that carries us from the beginning of the program.
 
 [03:03:31] Caller 26:  
-Right. Well, I was on the assumption that he was going to broadcast until you know your whole show until four o'clock.
+Right. Well, I was on the assumption that he was going to broadcast until you know your whole show until 4 o'clock.
 
 [03:03:39] Art Bell:  
 No, no, until three.

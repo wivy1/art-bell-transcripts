@@ -1501,7 +1501,7 @@ KCMO 810.
 Oh, that's a big signal.
 
 [01:17:59] Caller 19 (Wendy):  
-Yeah, well it usually is, and I have to pick you up through WOAI, which goes off at four o'clock here.
+Yeah, well it usually is, and I have to pick you up through WOAI, which goes off at 4 o'clock here.
 
 [01:18:06] Art Bell:  
 That's right. Yes.

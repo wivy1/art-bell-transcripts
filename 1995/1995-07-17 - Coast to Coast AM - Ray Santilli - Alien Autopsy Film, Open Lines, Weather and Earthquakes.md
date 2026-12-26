@@ -1373,7 +1373,7 @@ How's that?
 Oh, that's great, and that's sometime this week.
 
 [01:22:35] Art Bell:  
-Yeah, of course he's in London, so I think it's just coming up around nine o'clock or so in the morning in London or before it. And I didn't reach him this last break, but I'll call him in the next break and we'll line it up for tomorrow or something.
+Yeah, of course he's in London, so I think it's just coming up around 9 o'clock or so in the morning in London or before it. And I didn't reach him this last break, but I'll call him in the next break and we'll line it up for tomorrow or something.
 
 [01:22:47] Caller 19 (Roy):  
 Okay. Can I add one more thing, really quick?
@@ -2844,7 +2844,7 @@ Yes, we brought in a good team of people. You know, I because I'm not an expert 
 What time is it now in England, Ray?
 
 [02:43:24] Ray Santilli:  
-It's eleven o'clock. It's a cold, wet, miserable day, and probably a lot warmer where you are.
+It's 11 o'clock. It's a cold, wet, miserable day, and probably a lot warmer where you are.
 
 [02:43:31] Art Bell:  
 In other words, normal.

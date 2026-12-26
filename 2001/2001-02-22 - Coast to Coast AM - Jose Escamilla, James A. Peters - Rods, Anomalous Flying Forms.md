@@ -560,7 +560,7 @@ And we were staying in one of those old aluminum trailers,
 Right?
 
 [00:40:38] Caller 5:  
-And something about three o'clock in the morning tore down about 10 feet of fence, jumped on top of the trailer, dented it, ran the whole length of it, and took off. It was making grunting, squealing kind of noises.
+And something about 3 o'clock in the morning tore down about 10 feet of fence, jumped on top of the trailer, dented it, ran the whole length of it, and took off. It was making grunting, squealing kind of noises.
 
 [00:41:00] Art Bell:  
 So you're thinking you had a close encounter of the skunk ape kind?
