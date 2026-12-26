@@ -2575,10 +2575,16 @@ Sure.
 The real victims are the people that are left.
 
 [02:07:27] Caller 33:  
-Yeah,
+Yeah.
 
 [02:07:28] Art Bell:  
-They're the victims. The people that are gone, they're gone.
+They're the victims.
+
+[02:07:29] Caller 33:  
+Sure.
+
+[02:07:30] Art Bell:  
+The people that are gone, they're gone.
 
 [02:07:33] Caller 33:  
 Yeah, well, you know, and the other thing is, is he was having a news conference and they broadcasted on CNN, and he was just being so thankful to the governor and appreciative for all he had done. And then someone was there from the Port Authority, and I was just amazed at what he said. He said, first of all, you know, the Port Authority is great. No airport in the world has ever had to deal with something this major. That's right. I think of the folks at Dallas Fort Worth Airport that in the late '80s had two crashes on their airport within a year or so. But then he said he was just complimenting them on the wonderful job they have done, and I think that may be a little premature because certainly a bomb may have been on an airplane that left a Port Authority-controlled airport. I just think that he needs to quiet down a little bit on the issue.

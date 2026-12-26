@@ -2558,10 +2558,10 @@ All right. Well, actually, that's very comforting to know. I wish we had more ti
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:37:08] Art Bell:  
-Good morning, everybody. We have been talking with time travelers, or not, depending on how you feel about it. But if just one of them was the real McCoy, well, what I think bothered me was that a lot of them seem to have just about the same thing to say. Did you notice that? All right, here we go to the international line this time. You're on the air.
+Good morning, everybody. We have been talking with time travelers, or not, depending on how you feel about it. But if just one of them was the real McCoy, well, what I think bothered me was that a lot of them seem to have just about the same thing to say. Did you notice that? All right, here we go to the international line this time. You're on the air. Hi.
 
 [02:37:41] Caller 24:  
-Hi, Mister Bell.
+Mister Bell.
 
 [02:37:43] Art Bell:  
 Mister Caller.
@@ -2573,31 +2573,43 @@ How's it going?
 It's going.
 
 [02:37:46] Caller 24:  
-All right. Actually, I wanted to get your box number. I got a prompt from you.
+All right. Actually, I wanted to get your box number.
+
+[02:37:50] Art Bell:  
+Uh-
+
+[02:37:50] Caller 24:  
+I got Pahrump from you.
 
 [02:37:52] Art Bell:  
 Oh, you called earlier?
 
 [02:37:54] Caller 24:  
-Yeah,
+Yeah, but-
 
 [02:37:54] Art Bell:  
-But you're only allowed to call one time.
+You're only allowed to call one time.
 
 [02:37:56] Caller 24:  
 I'm sorry. I wanted your zip code or some such.
 
 [02:37:59] Art Bell:  
-Well, 89041.
+Well, 89041. Okay?
 
-[02:38:05] Caller 24:  
-Okay. Thanks a lot. See you. Thanks a lot.
+[02:38:06] Caller 24:  
+Thanks a lot.
+
+[02:38:07] Art Bell:  
+See you.
+
+[02:38:08] Caller 24:  
+Thanks a lot.
 
 [02:38:09] Art Bell:  
-You're welcome. 89041. West of the Rockies. You're on the air.
+You're welcome. 89041. West of the Rockies, you're on the air. Hi.
 
 [02:38:13] Caller 25:  
-Hi. Sacramento, the third.
+Yeah, Art. Sacramento, the third.
 
 [02:38:17] Art Bell:  
 Yes, sir.

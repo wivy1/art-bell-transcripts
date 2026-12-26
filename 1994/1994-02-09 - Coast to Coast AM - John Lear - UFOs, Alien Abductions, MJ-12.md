@@ -1928,10 +1928,10 @@ Yeah.
 Under that gray hair.
 
 [02:01:49] John Lear:  
-Yeah,
+Yeah, I see.
 
 [02:01:50] Art Bell:  
-I see. John, what about Air America? You did. Can you talk about that at all?
+John, what about Air America? You did- can you talk about that at all?
 
 [02:01:55] John Lear:  
 Sure. I worked for CASI, which was Continental Air Services, Inc., a wholly owned subsidiary of Continental Airlines.

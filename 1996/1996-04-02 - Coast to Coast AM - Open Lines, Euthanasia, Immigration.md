@@ -579,13 +579,13 @@ Got through so fast.
 Yes, sir.
 
 [00:48:32] Caller 8 (Robert):  
-Yeah, I was just calling to talk about this Montana thing.
+Yeah, hi. I was just calling to talk about this Montana thing.
 
 [00:48:35] Art Bell:  
-Okay,
+Okay.
 
 [00:48:36] Caller 8 (Robert):  
-That's the subject you're talking about.
+I don't know if that's the subject you're talking about.
 
 [00:48:38] Art Bell:  
 These are open lines, partner.

@@ -2078,22 +2078,52 @@ Would they believe me?
 If they're a good priest, they'll believe you, and they'll know what I know from what you say.
 
 [02:22:38] Caller 13:  
-Because I have been to a couple of therapists and just mentioned this, you know, about my past.
+Because I have been to a couple of therapists and just mentioned this, you know,
+
+[02:22:43] Malachi Martin:  
+Oh, yeah, well-
+
+[02:22:43] Caller 13:  
+About my past.
 
 [02:22:44] Malachi Martin:  
-Yeah,
+Yeah. No, they-
 
 [02:22:45] Caller 13:  
 And they tried to turn it into something else. It was like they didn't believe me.
 
 [02:22:49] Malachi Martin:  
-I know they don't. Yeah, you know the difficulty is this: it's not therapy you need; it's healing. Does a big difference. Therapy consists of a mixture of conversation and logic and pharmacology. Yeah, that's therapy, but that that merely makes you viable. You know, you can carry on, but it doesn't heal the soul. Only the grace of our Lord Jesus does that.
+I know. They don't.
+
+[02:22:50] Caller 13:  
+Yeah.
+
+[02:22:51] Malachi Martin:  
+You know, the difficulty is this: it's not therapy you need; it's healing. It does a big difference. Therapy consists of a mixture of conversation and logic and pharmacology.
+
+[02:23:07] Art Bell:  
+Mm-hmm.
+
+[02:23:07] Caller 13:  
+Mm, yeah.
+
+[02:23:08] Malachi Martin:  
+That's therapy, but that- that merely makes you viable. You know, you can carry on.
+
+[02:23:14] Art Bell:  
+Uh-huh.
+
+[02:23:14] Malachi Martin:  
+But it doesn't heal the soul. Only the grace of our Lord Jesus does that.
 
 [02:23:21] Caller 13:  
 You're making me cry.
 
-[02:23:22] Malachi Martin:  
-Well, that's clear though. Tears are very, very salvific, darling.
+[02:23:22] Art Bell:  
+Well, that's clear, though.
+
+[02:23:23] Malachi Martin:  
+Well, it's good. Tears- tears are very, very salvific, darling.
 
 [02:23:28] Caller 13:  
 Uh-huh.

@@ -703,19 +703,28 @@ Well, since we don't have any way of encouraging aliens to do that, and it's obv
 Well, it sort of sounds when you know, for the most part, people seem to think that the government is controlling alien access to Earth.
 
 [01:03:13] Don Berliner:  
-No, I think that people feel the government is controlling access to government-held information, but not to. I don't think the government has a whole lot of control over the aliens.
+No, I think that people feel the government is controlling access to government-held information.
+
+[01:03:19] Art Bell:  
+Ah.
+
+[01:03:21] Don Berliner:  
+But not to- I don't think the government has a whole lot of control over the aliens.
 
 [01:03:26] Caller 3:  
-Yeah,
+Yeah.
+
+[01:03:26] Art Bell:  
+Well-
 
 [01:03:26] Don Berliner:  
 I don't see evidence of it.
 
 [01:03:28] Caller 3:  
-So, what do you think of the possibility of, say, instead of relying on the government, what do you think of the possibility of a spacecraft one day?
+So, what do you think of the possibility of, say, instead of relying on the government, what do you think of the possibility of a spacecraft one day-
 
 [01:03:37] Art Bell:  
-Right, caller, it's a good question. Let me rephrase it for Don and listen on the air, please, Don. Let's try it from this point of view. What do you think might happen if an alien spacecraft actually did come down and just hang above a city where it was obvious nobody could deny it, everybody covered it. CNN rushed over. There it is, an alien spacecraft. How do you think that our society, the world, would react?
+All right, caller, it's a good question. Let me rephrase it for Don and listen on the air, please, Don. Let's try it from this point of view. What do you think might happen if an alien spacecraft actually did come down and just hang above a city where it was obvious nobody could deny it, everybody covered it. CNN rushed over. There it is, an alien spacecraft. How do you think that our society, the world, would react?
 
 [01:04:02] Don Berliner:  
 Oh boy! By asking that question, you're giving me far more credit than I deserve. I think some people would insist that it wasn't happening. I think some people would panic, and I think other people would find it a very interesting event. And if it did not appear to be directly threatening to them probably wouldn't bother the majority of people. People become blasé pretty quickly.

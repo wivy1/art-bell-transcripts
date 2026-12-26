@@ -815,10 +815,10 @@ Yes, it's a definite reality, and specifically, it's in a specific area of the b
 Remember, they used to do lobotomies, right?
 
 [00:43:58] Neil Slade:  
-Yes,
+Yes. And-
 
 [00:43:58] Art Bell:  
-And they did lobotomies. What did they do?
+When they did lobotomies, what did they do?
 
 [00:44:00] Neil Slade:  
 What they did is they severed the connections between the frontal lobes and the rest of the brain. And there are connections between that part of your brain and the rest of the less advanced part of the brains. When they cut that off, they that's how they discovered what the frontal lobes did. And it was people like Alexander Luria, a Russian neurosurgeon, who did experiments many, many years ago. And to his surprise, now we do use our frontal lobes to a small degree, and you know there's a trickle of activity that happens up in the frontal lobes. But the astonishing discoveries of people like Alexander Luria and others who really examined the frontal lobes found that for the most part, the frontal lobes were dormant. That even when you did a frontal lobotomy on a person, you changed very surface types behaviors, and you had some mood alteration, but in general, the person could still function, and that the changes in general behavior of a human being pretty much stayed the same.

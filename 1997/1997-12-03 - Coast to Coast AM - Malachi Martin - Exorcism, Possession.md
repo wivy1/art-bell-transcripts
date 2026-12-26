@@ -1663,22 +1663,28 @@ He's about ten.
 Ah.
 
 [01:38:14] Caller 4 (Alex):  
-And you know when kids are about ten, you know how they have like invisible play friends and stuff like that. But I have a strange feeling that God is telling me to like kind of help this boy.
+And you know when kids are about ten, you know how they have like invisible play friends and stuff like that.
+
+[01:38:18] Malachi Martin:  
+Sure.
+
+[01:38:19] Caller 4 (Alex):  
+But I have a strange feeling that God is telling me to like kind of help this boy.
 
 [01:38:26] Malachi Martin:  
-Yes,
+Yes, as-
 
 [01:38:27] Caller 4 (Alex):  
 And I don't really like know whether to like you know get like some sort of help on exorcism or anything like that.
 
 [01:38:34] Malachi Martin:  
-Yeah, I do not know the bishop down there if there's an official exorcist in that diocese of El Paso, in which El Paso is. Tell me, do you know anything else about the boy? Does he? Does he?
+Yeah, I do not know the bishop down there if there's an official exorcist in that diocese of El Paso, in which El Paso is. Tell me, do you know anything else about the boy? Is- does he- does he-
 
 [01:38:48] Caller 4 (Alex):  
-He does himself like kind of strange.
+He bends himself like kind of strange.
 
 [01:38:49] Malachi Martin:  
-Does he speak about a companion?
+Does he speak about a- does he speak about a companion?
 
 [01:38:52] Caller 4 (Alex):  
 Well, he tells me that he's talking to the person on the wall.

@@ -2425,10 +2425,16 @@ The problem I had was that he was saying Mr. McVeigh is a prisoner of war. That 
 Well, if, if, if the wall that he backpedaled into was made of lathing and foam, he would have had foam all over him. He would have gone right through the plaster.
 
 [02:25:30] Art Bell:  
-Okay,
+Yeah.
 
 [02:25:32] Caller 43:  
-I also have a little bit of law enforcement education. Okay, okay, this is where I'm talking from. Also, you had military vets calling talking about psychological warfare, right?
+Okay, I also have a little bit of law enforcement education, okay?
+
+[02:25:36] Art Bell:  
+Okay.
+
+[02:25:36] Caller 43:  
+This is where I'm talking from. Also, you had military vets calling talking about psychological warfare, right?
 
 [02:25:44] Art Bell:  
 Yes.
@@ -2616,13 +2622,13 @@ Yeah, the these people talking about the you're I'm with you a hundred percent t
 You know, I really think that's true. I honestly believe it is. I'm getting ready to go back to the Far East, and I've been to Europe and South America and all over the world, and I've seen a lot of countries. Some of them actually very nice countries, but none of them, none of them, with the freedoms that we enjoy, they have no idea what they're risking.
 
 [02:34:12] Caller 45:  
-No, they don't. And you know, most of these people that are complaining, all they have to do is go get a job. There's hundreds of jobs in the newspaper for them to work in Europe and in the other countries. There's no no opportunities that they have.
+No, they don't. And you know, most of these people that are complaining, all they have to do is go get a job. There's hundreds of jobs in the newspaper for them to work. In Europe and in the other countries, there's no, no opportunities that they have.
 
 [02:34:30] Art Bell:  
-Yeah,
+Yeah.
 
 [02:34:31] Caller 45:  
-They can go to school. They can get an education.
+And they can go to school. They can get an education.
 
 [02:34:34] Art Bell:  
 Well, I'll tell you what. Part of it is, ma'am. Aside from the conspiracy business, there are a lot of people who, when they fail in life, you know, or fail in business, or fail on a personal basis, they need someone to blame and be angry at. And the government is just that entity, you know. So it's so easy to blame things on the government.

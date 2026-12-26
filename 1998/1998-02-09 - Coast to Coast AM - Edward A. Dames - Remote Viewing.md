@@ -95,10 +95,10 @@ No, I'm not. I'm not concerned about the Russians in that regard. In the short t
 You located gas canisters in Iraq. How about suitcase nukes? How can you do those?
 
 [00:17:23] Ed Dames:  
-Suitcase nukes are quite easy, as a matter of fact. We went after on another pro one of your programs. I mentioned that the way that we looked at the next use of a nuclear weapon was the reason that impelled us to do that. We were concerned about the Russian announcement that there were backpack nukes, special atomic demolition munitions. These usually come in the form of a large rectangular case or two cases carried together by special forces or Russian spetsnaz. And America are the only ones that have anything like this, although they're very saleable items, as you might know, the Russian mafia could make a lot of money by selling them to foreign countries.
+Suitcase nukes are quite easy, as a matter of fact. We went after on another pro one of your programs. I mentioned that the way that we looked at the next use of a nuclear weapon was the reason that impelled us to do that. We were concerned about the Russian announcement that there were backpack nukes, special atomic demolition munitions. These usually come in the form of a large rectangular case or two cases carried together by special forces or Russian spetsnaz. Russia and America are the only ones that have anything like this, although they're very saleable items, as you might know, the Russian mafia could make a lot of money by selling them to foreign countries.
 
 [00:18:11] Art Bell:  
-Oh yes,
+Oh, my, yes.
 
 [00:18:12] Ed Dames:  
 And we can find them. A team of remote viewers can find them because they are so unique in terms of their pattern in the collective unconscious. All things exist as a pattern of information. That's what we're doing as remote viewers. We're going into this pattern in a very consistent, disciplined, rigorous manner, and we're pulling out these patterns and we're putting them back together into forms of sketches and words on a piece of paper.
@@ -338,13 +338,13 @@ No, we have not. We did not remote view that object, but we wondered if it might
 Something that would eventually spread and kill all green growing things.
 
 [00:47:09] Ed Dames:  
-We don't know if it's all green growing things. We know it doesn't affect algae. That's why. Well, that's right.
+We don't know if it's all green growing things. We know it doesn't affect algae. That's why I say-
 
 [00:47:15] Art Bell:  
-Yes,
+Well, that's right. That's right.
 
 [00:47:16] Ed Dames:  
-It doesn't affect algae though that plant life, but it does affect. We've we know that it affects palm trees, evergreen trees, conifers, palm trees, many shrubs. So we and we're not sure how it is doing that. If it's going after the nitrogen fixing parts of the plants, roots, or what? We are not sure yet, but we know it is killing. It will kill plants worldwide.
+Yes. It doesn't affect algae, though, that plant life, but it does affect- we've- we know that it affects palm trees, evergreen trees, conifers, palm trees, many shrubs. So we and we're not sure how it is doing that. If it's going after the nitrogen fixing parts of the plants, roots, or what? We are not sure yet, but we know it is killing. It will kill plants worldwide.
 
 [00:47:45] Art Bell:  
 All right. Again, we have these incredible photographs up on the website of Mexico City of this object flying, this saucer flying. They seem indisputable to me. It passes behind a building. It's part of a sequenced video shot, and while you have not yet remote viewed that, you obviously have remote viewed photographs, similar photographs of UFOs in the past. What have you found?

@@ -1199,7 +1199,7 @@ Now this is defective from a Y2K perspective, right?
 Yeah, it was defective at the hardware level. The thing that people need to keep in mind about their PCs is that you can have problems at about four different levels. Actually, Microsoft is now quoting seven levels. But the first question is whether the hardware works correctly, and then the second level is whether the operating system works correctly. Windows 3.1, for example, is not compliant. Windows 95 is sort of compliant. The Mac operating system has always been compliant. Then there's a third level of application programs. If you're running an old version of Quicken, it may not be any good, even if the hardware is okay.
 
 [02:04:57] Art Bell:  
-Oh yeah,
+I am. Damn.
 
 [02:04:58] Edward Yourdon:  
 The fourth level on top of that is stuff that you may have written. For example, in the spreadsheet program, maybe you're doing your own kind of stock market portfolio analysis. There's nobody necessarily preventing you from creating your own year 2000 problems. But anyway, the stuff that's come out of the PC hardware companies has been they recycle the parts from older machines, so that you may have a nice vintage 1998 PC, but it might have some old stuff inside, disk drives, BIOS chips, and so forth.

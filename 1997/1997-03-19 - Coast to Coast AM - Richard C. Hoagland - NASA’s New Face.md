@@ -959,13 +959,19 @@ Okay, well I'm glad that we got a chance to address that. Now back to Hale-Bopp 
 Okay, Mr. Cooper.
 
 [01:17:48] Richard C. Hoagland:  
-Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning. why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same for 50 years, right?
+Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning. why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same-
 
-[01:18:39] Art Bell:  
-Okay,
+[01:18:37] Art Bell:  
+Yep.
+
+[01:18:37] Richard C. Hoagland:  
+For 50 years, right?
+
+[01:18:38] Art Bell:  
+Yep, yep, yep, yep.
 
 [01:18:39] Richard C. Hoagland:  
-Ostensibly a document then surfaces decades later on a piece of film given to Jaime Shandera, right? The 35-millimeter cassette of film.
+Okay. Ostensibly a document then surfaces decades later on a piece of film given to Jaime Shandera, right? The 35-millimeter cassette of film.
 
 [01:18:50] Art Bell:  
 Yes, sir.
@@ -977,16 +983,34 @@ Which is called the Majestic 12 document,
 Right?
 
 [01:18:54] Richard C. Hoagland:  
-Relating to 12 people, the creme de la creme of policymakers gathered around President then Truman. I know. That decide how to handle this and to create a kind of a sub rosa government.
+Relating to 12 people, the creme de la creme of policymakers gathered around President then Truman-
+
+[01:19:02] Art Bell:  
+I know.
+
+[01:19:03] Richard C. Hoagland:  
+That decide how to handle this and to create a kind of a sub rosa government.
 
 [01:19:09] Art Bell:  
-I know. I got. Well, I'm
+I know. I got-
 
 [01:19:11] Richard C. Hoagland:  
-Just.
+Well, I'm just-
 
 [01:19:11] Art Bell:  
-I got. I got to play the part of one of those guys in Dark Skies. I know all about Majestic.
+I got. I got to play the part of one of those guys in Dark Skies.
+
+[01:19:14] Richard C. Hoagland:  
+That's true, that's-
+
+[01:19:14] Art Bell:  
+I know all-
+
+[01:19:15] Richard C. Hoagland:  
+Okay.
+
+[01:19:15] Art Bell:  
+About Majestic.
 
 [01:19:16] Richard C. Hoagland:  
 Bill's insightful communication, which I think frankly was absolutely honest, was that we all these years, those of us that have followed this, have not got what the real code name for this secret secret project was and is. It was not and is not Majestic Twelve. It was and is Magic Twelve.

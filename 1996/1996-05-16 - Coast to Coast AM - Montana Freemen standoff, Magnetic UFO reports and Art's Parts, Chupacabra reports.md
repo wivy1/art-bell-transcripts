@@ -2237,10 +2237,10 @@ Yeah.
 Well, just the fact that they want to hold themselves up in some compound way out in the middle of the sticks somewhere.
 
 [02:38:19] Caller 39 (Kevin):  
-Do you have any evidence that they're a compound?
+Do you have any evidence that they're in a compound?
 
 [02:38:22] Caller 40 (Matt):  
-Okay,
+Okay.
 
 [02:38:23] Caller 39 (Kevin):  
 I mean, in Waco, we had a bunch of people living in a community church.

@@ -2197,13 +2197,13 @@ And we've had other occasions to comment on Zahi, and not once can I recall was 
 Yeah, so when I got that, I kind of freaked out. You know, the Cayce, and I don't understand why, if we're looking exclusively for the Hall of Records here, if that's what the goal is, why they're digging in the pyramid? Because the Cayce readings, I mean, this is the Shore expedition, and all of that. That's involved with the ARE. Is that correct?
 
 [02:53:09] Art Bell:  
-Yes,
+Yes, I believe so.
 
 [02:53:09] Caller 26 (Brian):  
-I believe so. All right, and these are probably the people doing the secret dig.
+Yeah. All right, and these are probably the people doing the secret dig.
 
 [02:53:12] Art Bell:  
-Well, the answer is though that there was a room, which apparently they put could have been accessed, but they put metal bars up, and there was no way that Zahi or anybody else could get to it. And the only way to get to it was to come to it from above. So that's what I've heard. I mean, that's you know that's what Richard Hoagland had on the air, and we've got photographs indicating that's true. Do you have access to the web?
+Well, the answer- the answer is, though, that there was a room which apparently they put- could have been accessed, but they put metal bars up, and there was no way that Zahi or anybody else could get to it. And the only way to get to it was to come to it from above. So that's what I've heard. I mean, that's you know that's what Richard Hoagland had on the air, and we've got photographs indicating that's true. Do you have access to the web?
 
 [02:53:40] Caller 26 (Brian):  
 Yeah, I'm on it now. By the way, you it's a very nice shirt you got on.

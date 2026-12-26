@@ -1127,31 +1127,58 @@ I know they are.
 And they don't. They don't know what they're dealing with.
 
 [01:40:53] Malachi Martin:  
-No, they don't, and they end up in the ditch, as we say, figuratively speaking. And there's also behind it all, too, ma'am. There's this fact that there has been let loose upon us some other forces that help dream weaving of an evil kind.
+No, they don't, and they end up in the ditch, as we say, figuratively speaking. And there's also behind it all, too, ma'am. There's this fact that there has been let loose upon us some other forces that help dream weaving-
+
+[01:41:15] Caller 3:  
+Mm-hmm.
+
+[01:41:15] Malachi Martin:  
+Of an evil kind.
 
 [01:41:16] Caller 3:  
-Yeah,
+Yeah.
 
 [01:41:17] Malachi Martin:  
-And we're trying to combat that, and that's very difficult. It's very difficult. Yeah, and it comes. It comes for an awful lot of insomnia. It comes for an awful lot of disorder in families and disruptions and divorces. It comes for a terrific amount of damage.
+And we're trying to combat that, and that's very difficult. It's very difficult.
+
+[01:41:23] Caller 3:  
+Yeah, and I've also-
+
+[01:41:24] Malachi Martin:  
+It accounts- it accounts for an awful lot of insomnia. It accounts for an awful lot of disorder in families-
+
+[01:41:28] Caller 3:  
+Mm-hmm.
+
+[01:41:29] Malachi Martin:  
+And disruptions and divorces. It accounts for a terrific amount of damage.
 
 [01:41:34] Caller 3:  
 Oh yes, and I've also noticed there's a lot of imps running around lately.
 
-[01:41:39] Art Bell:  
-Yes, pardon me. Imps. What are those?
+[01:41:39] Malachi Martin:  
+Yes.
+
+[01:41:40] Art Bell:  
+Pardon me?
+
+[01:41:42] Caller 3:  
+Imps.
+
+[01:41:43] Art Bell:  
+Imps. What are those?
 
 [01:41:45] Caller 3:  
-Ah, one of a better definition, minor devils that are mischievous.
+Ah, for want of a better definition, minor devils that are mischievous.
 
-[01:41:51] Art Bell:  
-Yes,
+[01:41:51] Malachi Martin:  
+Yes, it's-
 
 [01:41:53] Caller 3:  
-That's the closest definition I can come to. Yeah,
+I mean, that's the closest definition I can come to it.
 
 [01:41:55] Malachi Martin:  
-It's a good way of putting it. They are mischievous or mischievous, as you say. They are devils. They belong to the middle plateau for the present moment. That's their plane of activity, and they can be called poltergeists if you want to call them there. They behave like poltergeists at times. There are a lot of those, but I think that's all part of this avalanche that's been let loose upon us. I can't, I don't know why, but that's the way things have gone. And as you said, it did coincide with the disruption of the Catholic tradition. I don't know why.
+Yes, it's a good way of putting it. They are mischievous or mischievous, as you say. They are devils. They belong to the middle plateau for the present moment. That's their plane of activity, and they can be called poltergeists if you want to call them there. They behave like poltergeists at times. There are a lot of those, but I think that's all part of this avalanche that's been let loose upon us. I can't, I don't know why, but that's the way things have gone. And as you said, it did coincide with the disruption of the Catholic tradition. I don't know why.
 
 [01:42:36] Art Bell:  
 Wildcard line, you're on the air with Father Malachi Martin. Good morning.
@@ -2584,17 +2611,29 @@ Giants.
 [03:02:27] Caller 16 (Nick):  
 To giants, and you know that I was wondering exactly who the Nephilim are, and also if I imagine they're entities, or it refers to them as the true sons of God.
 
+[03:02:48] Malachi Martin:  
+Uh-huh.
+
+[03:02:49] Caller 16 (Nick):  
+And-
+
 [03:02:49] Malachi Martin:  
-They, yeah, they, Nick, the. We touched on this in an earlier hour with another caller.
+They- yeah, they- Nick, the- we touched on this in an earlier hour with another caller.
 
 [03:02:55] Caller 16 (Nick):  
-Yes,
+Yes, uh-huh.
 
 [03:02:56] Malachi Martin:  
-And you probably heard that part of it. Yes, it's again, it's the analysis of what really happened in the beginning.
+And you probably heard that part of it.
+
+[03:02:59] Caller 16 (Nick):  
+Yes.
+
+[03:03:00] Malachi Martin:  
+It's- again, it's the analysis of what really happened in the beginning.
 
 [03:03:05] Caller 16 (Nick):  
-Right
+Right.
 
 [03:03:06] Malachi Martin:  
 In the beginning, and as I said to Art and the caller, then we have no names. You see, look, when you and I want to describe something, even when we talk about, say, the men from Mars or little green men landing in Roswell, New Mexico, in 1947, we always configure them with legs and arms and a nose and eyes, some sort of body like ours. You know,
