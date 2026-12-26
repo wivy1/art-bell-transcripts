@@ -567,10 +567,22 @@ I know, but we're talking about people's lives.
 I know, I know, but sometimes that doesn't matter. Look at wartime. Look at look at sending people into Bosnia. You know, it's often people have the power and so they have to use it. They just feel impelled to use it.
 
 [00:38:04] Art Bell:  
-Well, if you get, I mean, I understand that your windows are regular windows and predictable windows, but if you get additional information like lost pets, very high percentage of lost pets, other indicators from the other people you stay in contact with like Charlotte King and others. Yeah, I sure would appreciate a call from you. You've got my private number.
+Well, if you get, I mean, I understand that your windows are regular windows and predictable windows, but if you get additional information like lost pets,
+
+[00:38:16] Jim Berkland:  
+Mm.
+
+[00:38:17] Art Bell:  
+very high percentage of lost pets, other indicators from the other people you stay in contact with like Charlotte King and others,
+
+[00:38:26] Jim Berkland:  
+Yeah.
+
+[00:38:27] Art Bell:  
+I sure would appreciate a call from you. You've got my private number.
 
 [00:38:31] Jim Berkland:  
-Finally, do yeah. Uh huh.
+I finally do, yeah. Uh huh.
 
 [00:38:32] Art Bell:  
 And

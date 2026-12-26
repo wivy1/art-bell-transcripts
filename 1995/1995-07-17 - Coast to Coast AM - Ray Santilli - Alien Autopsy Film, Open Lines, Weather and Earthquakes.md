@@ -1196,10 +1196,10 @@ Oh yes, uh huh.
 Yeah, it's been shaking a little bit.
 
 [01:16:29] Art Bell:  
-I've been getting a lot of reports. Yeah,
+I've been getting a lot of reports.
 
 [01:16:32] Caller 17 (Clifford):  
-What are you on the GSA news group or something?
+Yeah, what are you on the GSA news group or something?
 
 [01:16:37] Art Bell:  
 Yes, for one, I get daily earthquake reports. Yes.

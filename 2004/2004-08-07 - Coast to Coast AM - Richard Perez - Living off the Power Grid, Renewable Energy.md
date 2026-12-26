@@ -427,13 +427,28 @@ I would say somewhere in between. I wouldn't say that I'm really psychic, but of
 Well, better to dig and nothing to happen than you to be above ground saying, "Damn, I sure wish I dug that hole."
 
 [00:32:38] Caller 8 (Mark):  
-You know, I kind of feel that way. Mm-hmm.
+You know, I kind of feel that way.
+
+[00:32:41] Art Bell:  
+Mm-hmm.
 
 [00:32:43] Art Bell:  
 Well, then dig it, sir. I mean, follow your, you know, follow your feelings. If you think you should dig a hole, then dig a hole. What are you going to put on top of it? Boards, dirt?
 
 [00:32:52] Caller 8 (Mark):  
-It's probably steel. Steel. You know, I'm getting older, Art. Digging a hole was a lot of hassle.
+It's probably steel.
+
+[00:32:54] Art Bell:  
+Steel.
+
+[00:32:54] Caller 8 (Mark):  
+But you know, I'm getting older, Art.
+
+[00:32:55] Art Bell:  
+So you-
+
+[00:32:55] Caller 8 (Mark):  
+Digging a hole was a lot of hassle.
 
 [00:32:57] Art Bell:  
 It's going to be a lot of work, yeah.

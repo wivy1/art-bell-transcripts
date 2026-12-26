@@ -2986,19 +2986,19 @@ Yeah, well, you know, I believe I've heard that even no one had even actually se
 Is that right?
 
 [02:37:00] Caller 32:  
-That's what I've heard. I I'm you know I'm no expert on it, but no one had actually captured a gorilla before the or you know there were legends of the gorilla, and it was sort of like you know disproven before the early twentieth century, like 1910 something. Mm-hmm.
+That's what I've heard. I I'm you know I'm no expert on it, but no one had actually captured a gorilla before the or you know there were legends of the gorilla, and it was sort of like you know disproven before the early twentieth century, like 1910 something.
 
 [02:37:18] Art Bell:  
-Well, we're going to have another expert on Sasquatch on Dreamland.
+Mm-hmm. Well, we're going to have another expert on Sasquatch on Dreamland.
 
 [02:37:22] Caller 32:  
 Yeah.
 
 [02:37:23] Art Bell:  
-All right. Well, you
+All right.
 
 [02:37:24] Caller 32:  
-Know, if you get you know if you're over in Germany, ask around about you know, ask about the Black Forest.
+Well, you know, if you get you know if you're over in Germany, ask around about you know, ask about the Black Forest.
 
 [02:37:32] Art Bell:  
 I'll also ask about Hansel and Gretel.

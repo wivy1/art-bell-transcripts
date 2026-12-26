@@ -1898,7 +1898,7 @@ Contrail capital.
 Oh yes. It's been going on for three months now, but in particular April 27th was a very monumentous day. There was three aircraft all at once, crisscrossing, going back and forth, back and forth. The skies at the beginning of the day were blue. No forecast of clouds, anything like you in the high desert here. We do not have fog. We do not have low clouds like you find in some valleys.
 
 [03:04:58] Art Bell:  
-The only time we get any sort of mist or obscured sky here is when there are large raging forest fires somewhere here in the West. That occurs every now and then. Otherwise, uh huh.
+The only time we get any sort of mist or obscured sky here is when there are large raging forest fires somewhere here in the West. That occurs every now and then. Otherwise, uh-uh.
 
 [03:05:10] Caller 14 (Kathy):  
 Right, right, because we have high winds all the time.

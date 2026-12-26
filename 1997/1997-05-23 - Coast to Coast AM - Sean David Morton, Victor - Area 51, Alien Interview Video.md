@@ -988,13 +988,28 @@ Do you mean by the far end? You mean in relation to the personnel elevators or
 The personnel elevators? Did you actually stay at S-4? I mean, did they fly you up there?
 
 [01:41:44] Victor:  
-No, no, no. The at Groom Lake there are military personnel who sleep at the base, but at S-4 the staff is- daily basis. Mm-hmm.
+No, no, no. The at Groom Lake there are military personnel who sleep at the base, but at S-4 the staff is bused in and out on a daily basis.
+
+[01:42:05] Art Bell:  
+Mm-hmm.
 
 [01:42:06] Sean David Morton:  
-And you were busing in and out and then flown in and out.
+And you were busing in and out and then flown in and out?
 
 [01:42:08] Victor:  
-Yes. Well, yes. Right. Yes. In a sense, let us say metaphorically speaking that that covers it. I didn't want to make comments about-
+Yes.
+
+[01:42:09] Art Bell:  
+Um-
+
+[01:42:09] Victor:  
+Well, yes. Right. Yes.
+
+[01:42:12] Art Bell:  
+Bob-
+
+[01:42:12] Victor:  
+In a sense, let us say metaphorically speaking that that covers it. I didn't want to make comments about-
 
 [01:42:20] Art Bell:  
 All right, Bob Lazar. Bob Lazar was or claimed to be working in essence as a subcontractor, a civilian employed to back engineer these craft that you talked about at S-4.

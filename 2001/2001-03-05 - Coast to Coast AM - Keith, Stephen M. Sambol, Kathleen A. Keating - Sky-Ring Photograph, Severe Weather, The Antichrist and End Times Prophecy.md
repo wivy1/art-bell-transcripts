@@ -449,10 +449,22 @@ The south.
 Right. And at that point in time, we have another little storm system in the southern branch of the jet stream. We'll call it. And these two storms connect, and you get one powerful storm.
 
 [00:18:35] Art Bell:  
-Isn't that really what happened in the Perfect Storm? I don't know if you saw the movie or not. Yeah. You remember the weather phenomena, anyway. It was a hurricane, I think, and a cold front, or something like that, coming together.
+Isn't that really what happened in the Perfect Storm? I don't know if you saw the movie or not, but
+
+[00:18:40] Steven M. Sambol:  
+Yeah.
+
+[00:18:41] Art Bell:  
+you remember the weather phenomena, anyway. It was a hurricane, I think, and a cold front, or something like that, coming together.
 
 [00:18:46] Steven M. Sambol:  
-Yeah, there was a cold front. There was a right. There was a cold front, and you had the storm, the extratropical storm, actually retrograding again, moving westward, and combining with the northward-moving Hurricane Grace.
+Yeah, there was a cold front. There was a- right. There was a cold front, and you had the storm, the extratropical storm, actually retrograding again, moving westward, and combining with the northward-moving Hurricane Grace.
+
+[00:19:06] Art Bell:  
+Hmm.
+
+[00:19:08] Steven M. Sambol:  
+And-
 
 [00:19:08] Art Bell:  
 And so there are similarities then between what is happening now and what happened then.
@@ -464,10 +476,16 @@ Yeah, I think there are similarities. Uh huh.
 Then we've got a big storm on the west coast as well.
 
 [00:19:24] Steven M. Sambol:  
-Mm.
+Mm-hmm.
 
 [00:19:24] Art Bell:  
-Flooding, all that sort of thing. Right. Do you think that something unusual is occurring with our weather?
+Flooding, all that sort of thing.
+
+[00:19:26] Steven M. Sambol:  
+Right.
+
+[00:19:28] Art Bell:  
+Do you think that something unusual is occurring with our weather?
 
 [00:19:32] Steven M. Sambol:  
 I think the weather is getting more severe and more volatile.

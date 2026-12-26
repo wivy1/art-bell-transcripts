@@ -1495,10 +1495,16 @@ So fairly prolific, then.
 So they are not rare. Mars and Mars meteorites are a small fraction of those, right? But there are large number of meteorites from the asteroid belt, in particular that are found in Antarctica.
 
 [02:05:42] Art Bell:  
-So Mars meteorites, at least, are fairly rare. Mm-hmm.
+So Mars meteorites, at least, are fairly rare.
 
 [02:05:46] Harold Levison:  
-Okay. Top. You know, they number in the few to tens, right? They don't. I'm not exactly sure of the number, but they are certainly not in the thousands.
+Mm-hmm.
+
+[02:05:47] Art Bell:  
+Okay.
+
+[02:05:47] Harold Levison:  
+Mm-hmm. You know, they number in the few to tens, right? They don't. I'm not exactly sure of the number, but they are certainly not in the thousands.
 
 [02:05:55] Art Bell:  
 Okay. First time caller line. You're on the air with Dr. Levison. Good evening. Morning, actually.

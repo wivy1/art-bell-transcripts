@@ -615,10 +615,10 @@ Yeah, he says there will be no more Florida in about two years. The whole southe
 Talk about a rogue wave!
 
 [00:55:04] Randolph Winters:  
-Well, interestingly enough, Meier said the same thing 20 years ago. He was asking them about the future, and they told him the same thing, that by around the turn of the century that the hurricanes would increase tremendously, and so would the earthquakes. And now they seem to be stepping up the contact, saying that ninety-five is the year we start really paying attention because they really step up. Mm-hmm.
+Well, interestingly enough, Meier said the same thing 20 years ago. He was asking them about the future, and they told him the same thing, that by around the turn of the century that the hurricanes would increase tremendously, and so would the earthquakes. And now they seem to be stepping up the contact, saying that ninety-five is the year we start really paying attention because they really step up.
 
 [00:55:24] Art Bell:  
-Well, Gordon did make a prediction with regard to hurricanes in Florida.
+Mm-hmm. Well, Gordon did make a prediction with regard to hurricanes in Florida.
 
 [00:55:28] Randolph Winters:  
 Did he?
@@ -989,7 +989,10 @@ I'm calling from eastern Oklahoma.
 Okay.
 
 [01:19:53] Caller 8:  
-Two questions. One, are you aware of any of the ETs that are not, say, friendly with the Pleiadians? And two, I do believe there is an outpost up there and Mount Shasta, and some of them are mingling with the people. Mm-hmm.
+Two questions. One, are you aware of any of the ETs that are not, say, friendly with the Pleiadians? And two, I do believe there is an outpost up there and Mount Shasta, and some of them are mingling with the people.
+
+[01:20:11] Randolph Winters:  
+Mm-hmm.
 
 [01:20:11] Art Bell:  
 All right, thank you. Yes, we hear a lot of stories about Shasta. Are there ETs or variations of them that are not friendly with the Pleiadians, or for that matter, would not be considered our friends?

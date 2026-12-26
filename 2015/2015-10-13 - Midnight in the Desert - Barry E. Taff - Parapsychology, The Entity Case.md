@@ -1641,10 +1641,10 @@ Yes, sir. That gave me an explanation, you know, as to what this, you know, this
 Right. An obsession, I guess you would call it. Is it? Is that a fair word? Obsession.
 
 [02:17:44] Caller 12:  
-I guess you could say that. Uh-huh.
+I guess you could say that.
 
 [02:17:45] Art Bell:  
-I did. All right. Well, thank you very much. Very interesting, and I would like to say something. I and by the way, we've lost the doctor. I can't really dial him back up right now in the middle of a show or in the middle of the last minutes of a show, but I am very, very interested in the possibility of past lives. I have no idea whether it could be or is, but I have this feeling that there is something to it, and I've sort of looked into it more than you know, and it's something I would like to get some guests on. Let's go to Fallon, Nevada. You're on the air. Hello.
+Uh-huh. I did. All right. Well, thank you very much. Very interesting, and I would like to say something. I and by the way, we've lost the doctor. I can't really dial him back up right now in the middle of a show or in the middle of the last minutes of a show, but I am very, very interested in the possibility of past lives. I have no idea whether it could be or is, but I have this feeling that there is something to it, and I've sort of looked into it more than you know, and it's something I would like to get some guests on. Let's go to Fallon, Nevada. You're on the air. Hello.
 
 [02:18:31] Caller 13:  
 Hello, Art. How you doing?

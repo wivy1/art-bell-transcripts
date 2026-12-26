@@ -200,13 +200,19 @@ Well, I saw. This is I have two. I have two incidents, and you know what? This i
 Yes.
 
 [00:18:00] Caller 3:  
-Okay. Well, we'll talk about later some of the call. Now Wednesday, about three or four weeks ago, you were talking to this couple, these men and lady, talking about those orange lights and Phoenix, Mexico City, and all those places.
+Okay. Well, we'll talk about later, some other call. Now Wednesday, about three or four weeks ago, you were talking to this couple, these men and lady, talking about those orange lights and Phoenix, Mexico City, and all those places.
 
 [00:18:12] Art Bell:  
 Yes. Uh huh.
 
 [00:18:13] Caller 3:  
-Okay. At the time you went to a break and you were going to talk to this fella that out of Van Nuys, remember that he saw these lights behind the sun and all that. Oh yes. You went to the break, and then I turn on my CB radio. I'm a trucker, and I turn on the CB radio to see what's going on. And these two guys, they're saying, "What the hell is that?" And the other guy says, "What?" I says, "Well, that that ball of fire coming out of the sky." And you know, what's going on? You know, I'm trying to look at the mirrors and all these stuff. Now, when I was going north in Sanella, there was a CHP cap, so it's not just me.
+Okay. At the time you went to a break and you were going to talk to this fella that out of Van Nuys, remember that he saw these lights behind the sun and all that?
+
+[00:18:23] Art Bell:  
+Oh yes.
+
+[00:18:23] Caller 3:  
+You went to the break, and then I turn on my CB radio. I'm a trucker, and I turn on the CB radio to see what's going on. And these two guys, they're saying, "What the hell is that?" And the other guy says, "What?" I says, "Well, that that ball of fire coming out of the sky." And you know, what's going on? You know, I'm trying to look at the mirrors and all these stuff. Now, when I was going north in Sanella, there was a CHP cap, so it's not just me.
 
 [00:18:54] Art Bell:  
 Oh no! Look, these thank you. These objects, these things in our skies, are being seen by people all over the place, and it is becoming a daily occurrence. Isn't there something about things in our skies to watch for in the final days? Mm hmm. I believe there is. This is CBC.

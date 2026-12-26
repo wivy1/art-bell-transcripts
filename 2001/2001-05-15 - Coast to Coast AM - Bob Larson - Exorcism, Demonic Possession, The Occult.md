@@ -1253,13 +1253,31 @@ Yeah, I'm sure that an individual could suggest that. I happen to believe that C
 All right, Wildcard Line, you're on the air with Reverend Larson. Hello.
 
 [01:48:33] Caller 2:  
-Hello there. Hi, Bob. Hello. Yeah, I know something about this generational stuff. Edgar Cayce is one of my distant, distant relatives, and my family's had Spiritism and everything in this line for forever, and by the time I was in sixth grade, I was regularly praying to be possessed by spirits and manifesting, developing my ESP and all kinds of things. Unfortunately, God saved me from this life of utter darkness when I was fifteen. And I've been getting together with the gal that you just recently delivered in Anchorage here.
+Hello there. Hi, Bob.
+
+[01:48:35] Bob Larson:  
+Hello.
+
+[01:48:36] Caller 2:  
+Yeah, I know something about this generational stuff. Edgar Cayce is one of my distant, distant relatives, and my family's had Spiritism and everything in this line for forever, and by the time I was in sixth grade, I was regularly praying to be possessed by spirits and manifesting, developing my ESP and all kinds of things. Unfortunately, God saved me from this life of utter darkness when I was fifteen. And I've been getting together with the gal that you just recently delivered in Anchorage here.
 
 [01:49:08] Bob Larson:  
 Oh, really?
 
 [01:49:09] Caller 2:  
-At the Baptist Temple for discipleship and prayer, and you did two two deliverance services with her, little blonde gal. You probably remember. Lisa.
+At the Baptist Temple for discipleship and prayer, and you did two two deliverance services with her,
+
+[01:49:16] Bob Larson:  
+Mm-hmm.
+
+[01:49:16] Caller 2:  
+little blonde gal. You probably remember.
+
+[01:49:18] Bob Larson:  
+Mm-hmm.
+
+[01:49:18] Caller 2:  
+Lisa.
 
 [01:49:19] Bob Larson:  
 Yes, I do remember Elisa. Uh huh.

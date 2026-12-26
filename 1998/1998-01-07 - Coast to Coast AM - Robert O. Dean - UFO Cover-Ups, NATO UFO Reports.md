@@ -2352,7 +2352,7 @@ Well, if they haven't lost patience with that bunch, I'm a bit surprised because
 Well, it's going to be a wild year if that's true. East of the Rockies, you're on the air with Robert O. Dean. Hello.
 
 [02:18:40] Caller 14 (Marty):  
-All right. Good morning.
+Art, good morning.
 
 [02:18:41] Art Bell:  
 Good morning. Where are you?
@@ -2394,13 +2394,22 @@ They got it apart. The British Engineer Battalion that retrieved this. The incid
 Mm-hmm.
 
 [02:19:46] Robert O. Dean:  
-And back in those days, the British Army had the authority in that section of Germany, and their engineer battalion took the damn thing apart. And indications were that it was sent to a large U.S. facility in Ohio. Uh huh.
+And back in those days, the British Army had the authority in that section of Germany, and their engineer battalion took the damn thing apart. And indications were that it was sent to a large U.S. facility in Ohio.
+
+[02:20:01] Caller 14 (Marty):  
+Uh huh.
 
 [02:20:03] Caller 14 (Marty):  
 Okay, thanks a lot.
 
 [02:20:04] Art Bell:  
-You bet. Then of course there's Roswell. There's crashes that I know have occurred in South Africa.
+You bet.
+
+[02:20:05] Robert O. Dean:  
+Art-
+
+[02:20:05] Art Bell:  
+Then of course there's Roswell. There's crashes that I know have occurred in South Africa.
 
 [02:20:11] Robert O. Dean:  
 We're running out of storage space.
@@ -2445,7 +2454,7 @@ I have no idea. But I my name is Robert Dean and my middle initial is O. But you
 Well, most of the people who have faxed me and emailed me, all use Robert O. Dean. Now that's right. It's your middle initial. I knew that.
 
 [02:21:08] Robert O. Dean:  
-Correct. Uh huh.
+That's correct. Uh huh.
 
 [02:21:09] Art Bell:  
 So just because everybody refers to you that way, I've been doing it too.

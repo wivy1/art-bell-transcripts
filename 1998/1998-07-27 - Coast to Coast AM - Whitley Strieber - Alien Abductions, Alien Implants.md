@@ -74,10 +74,10 @@ There was a program on Science Fiction Channel. I can't remember what the title 
 I think probably I have, and I think I recall it, and I think it's at least one possibility.
 
 [00:14:40] Caller 1 (Fred):  
-It's plausible. It's plausible. Mm-hmm.
+It's plausible. It's plausible.
 
 [00:14:42] Art Bell:  
-All right. Well, listen, I very much appreciate your call.
+Mm-hmm. All right. Well, listen, I very much appreciate your call.
 
 [00:14:45] Caller 1 (Fred):  
 Well, I'll tell you what. Keep going with the two days off, and have a good time in those two days.

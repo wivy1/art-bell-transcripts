@@ -1268,7 +1268,7 @@ Oh yes, uh huh.
 And he's coming up with some pretty good stuff. I hope, you know, you can get some of these people he's interviewing on, like Reed. Great, great interview with him.
 
 [01:57:00] Art Bell:  
-Think Harder's over the edge and has been for quite a while.
+I think Harder's over the edge and has been for quite a while.
 
 [01:57:03] Caller 19:  
 You do, huh?

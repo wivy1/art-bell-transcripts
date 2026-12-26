@@ -1173,6 +1173,9 @@ It's a steady burst, but the one unusual aspect is the strongest when the sun is
 [01:15:30] Art Bell:  
 That's interesting. Mm hmm.
 
+[01:15:32] Charlie Plyler:  
+Mm-hmm.
+
 [01:15:33] Charlie Plyler:  
 And it peaks around noontime.
 
@@ -1186,7 +1189,7 @@ Exactly.
 Exactly. That was my thought.
 
 [01:15:40] Art Bell:  
-Okay. So it peaks with the sun. It's at 0.045 and how strong is the signal?
+Okay. So it peaks with the sun. It's at 0.045 hertz and how strong is the signal?
 
 [01:15:48] Charlie Plyler:  
 About the noise level to about 150 millivolts, high enough above the noise level, so it's very distinct.

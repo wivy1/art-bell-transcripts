@@ -2746,10 +2746,22 @@ Something like you can have the kids, but honey, leave me alone.
 I've wondered about that myself.
 
 [02:19:41] Art Bell:  
-Huh. Uh huh.
+Uh-huh.
 
 [02:19:42] Caller 25 (Tim):  
-And I've got one other question for you, and that is from time to time when you have the time traveler on, yes, traveler line, yes, you've often wondered about a time traveler appearing in a location where a building or a structure has been placed.
+Uh-huh. And I've got one other question for you, and that is from time to time when you have the time traveler on,
+
+[02:19:50] Art Bell:  
+Yes.
+
+[02:19:51] Caller 25 (Tim):  
+traveler line,
+
+[02:19:52] Art Bell:  
+Yes.
+
+[02:19:52] Caller 25 (Tim):  
+you've often wondered about a time traveler appearing in a location where a building or a structure has been placed.
 
 [02:20:02] Art Bell:  
 Correct. In other words, you wouldn't want to turn up inside a cement wall or something, of course.

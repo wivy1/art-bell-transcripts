@@ -4089,16 +4089,16 @@ Well, it was worth it though, wasn't it?
 Yeah, that was neat. You know, I heard Mona on the radio.
 
 [03:23:04] Art Bell:  
-Oh, you did. Uh-huh.
+Oh, you did?
 
 [03:23:04] Caller 65:  
-It was really neat. You know why? Because I don't think my radio station regularly carries that show.
+Uh-huh. It was really neat. You know why? Because I don't think my radio station regularly carries that show.
 
 [03:23:09] Art Bell:  
 Oh.
 
 [03:23:09] Caller 65:  
-They always put some other people on, or so I don't know. That's on. I was just about to tune in Bill Watterson, and I said, "I know that voice. Who is that?" And so she did really good. I felt like she was really nervous, though.
+They always put some other people on, or so I don't know. That's on. I was just about to tune in Bill Wattenburg, and I said, "I know that voice. Who is that?" And so she did really good. I felt like she was really nervous, though.
 
 [03:23:21] Art Bell:  
 Yeah, she was. Well, when you only do it once every few months, you know, you get very nervous.

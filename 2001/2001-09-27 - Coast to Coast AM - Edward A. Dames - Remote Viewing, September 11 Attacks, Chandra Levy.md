@@ -1709,7 +1709,13 @@ Okay. One more quick question. Also, the word theory has been used several times
 There is no question; it is a product and business.
 
 [02:08:31] Edward A. Dames:  
-Yeah, it is. That is how I. That is one of the ways I draw my livelihood is by selling that kit. I get royalties on that kit. That's true. Capitalizing on other people's grief and catastrophe. Uh huh.
+Yeah, it is. That is how I. That is one of the ways I draw my livelihood is by selling that kit. I get royalties on that kit. That's true.
+
+[02:08:41] Caller 18:  
+Well-
+
+[02:08:41] Edward A. Dames:  
+Capitalizing on other people's grief and catastrophe? Uh-uh.
 
 [02:08:45] Caller 18:  
 Well, as far as you know, this is going to be such a scale of an attack that you're talking about. I guess that would be kind of pointless at this point.
@@ -1718,10 +1724,10 @@ Well, as far as you know, this is going to be such a scale of an attack that you
 What would be pointless?
 
 [02:08:55] Caller 18:  
-Making money off of this. It seems like a lot of callers, but several.
+Making money off of this. It seems like a lot of callers, but several-
 
 [02:09:00] Art Bell:  
-No, no, no. Wait a minute. Now this is not some new introduction since 9/11. This is you've been selling this kit for what at about six or eight months or even longer. Okay.
+Well, no, no, no. Wait a minute. Now this is not some new introduction since 9/11. This is you've been selling this kit for what at about six or eight months or even longer. Okay.
 
 [02:09:12] Caller 18:  
 What do you? I guess what is he trying to accomplish? And I appreciate your show. I've listened to your show before, but I guess what is he trying to accomplish with this show tonight as far as what's happening around and around the country? And I'm only simple.

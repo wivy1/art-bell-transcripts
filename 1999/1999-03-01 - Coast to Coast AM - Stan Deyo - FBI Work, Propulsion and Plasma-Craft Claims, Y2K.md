@@ -1104,13 +1104,13 @@ Is that Sandy, Utah?
 Yes. Uh huh.
 
 [02:04:11] Art Bell:  
-All right.
+Okay. All right.
 
 [02:04:12] Caller 7 (Lynn):  
 And I would like to ask him how he thinks shipping or food or whatever. It seems nice and warm. I wouldn't freeze, but how would the food supply work on the two larger islands?
 
 [02:04:24] Art Bell:  
-In other words, with the changes that may be coming, Stan, would you move to Australia? Excuse me. You did move to Australia to Hawaii.
+In other words, with the changes that may be coming, Stan, would you move to Australia? Excuse me. You did move to Australia. To Hawaii?
 
 [02:04:33] Stan Deyo:  
 Ah, well, I don't want to be a scaremonger, but I certainly wouldn't choose that myself. No, reason being that it is an island built on volcanic stuff that's still very active. Certainly a lot more active than these things I've got here that have got tons of dirt and sediment piled on top of them. If it were at all possible, I would choose some other place where I've got a lot more dirt around me and maybe some high ground that's very old and fairly stable. I guess you know I can only say I chose to stay here where we are because of that reason. I don't have good news for you.
