@@ -3826,7 +3826,7 @@ You know, Phil in Downey, California.
 Yes, Phil.
 
 [03:17:20] Caller 51 (Phil):  
-I was trying to figure out this pyramid thing, and a thought occurred to me of like an ant hill. Why couldn't like a hundred thousand slaves carry up two fixed in position molds that were already set? You know, a hundred thousand slaves pouring concrete mixture into the molds, let layer number one dry, and then put some more molds on top of the first layer, and so on, clear on up up to the top. Instead of you know dragging 100-ton slabs along, you know, like the movies show it to be, I was thinking.
+I was trying to figure out this pyramid thing, and a thought occurred to me of like an ant hill. Why couldn't like 100,000 slaves carry up two fixed in position molds that were already set? You know, 100,000 slaves pouring concrete mixture into the molds, let layer number one dry, and then put some more molds on top of the first layer, and so on, clear on up up to the top. Instead of you know dragging 100-ton slabs along, you know, like the movies show it to be, I was thinking.
 
 [03:17:59] Art Bell:  
 Well, I believe that these are cut and carved stones, sir, not poured.

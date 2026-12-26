@@ -449,7 +449,7 @@ Yes, and it's feeding on ignorance, unemployment. You know, any place you got lo
 We've moved a little more toward asymmetrical. I mean, we've got the drones and so forth, right?
 
 [01:07:47] Charles Faddis:  
-We are, you know, we are gradually evolving, or have been gradually evolving, toward recognizing that this is a conflict that needs to be fought with intelligence officers and special operations personnel, and not by sending a hundred thousand guys to Afghanistan, occupying countries, nation building. We are slowly working our way there. But you're going to be doing this for a long time. I mean, you know, look at Africa. Look what just happened in Kenya. This situation in Somalia. Half of Nigeria has gone up in flames. North Africa is a mess. You know, Syria's devolving. Libya almost has no central government now. Yeah, you're going to be doing this for a very long time, fighting these brushfires.
+We are, you know, we are gradually evolving, or have been gradually evolving, toward recognizing that this is a conflict that needs to be fought with intelligence officers and special operations personnel, and not by sending 100,000 guys to Afghanistan, occupying countries, nation building. We are slowly working our way there. But you're going to be doing this for a long time. I mean, you know, look at Africa. Look what just happened in Kenya. This situation in Somalia. Half of Nigeria has gone up in flames. North Africa is a mess. You know, Syria's devolving. Libya almost has no central government now. Yeah, you're going to be doing this for a very long time, fighting these brushfires.
 
 [01:08:37] Art Bell:  
 How do you feel about the use of drones?

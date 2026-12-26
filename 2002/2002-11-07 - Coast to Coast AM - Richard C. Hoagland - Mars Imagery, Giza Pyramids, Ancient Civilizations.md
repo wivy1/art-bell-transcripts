@@ -545,7 +545,7 @@ Well, it was because I could have been killed.
 Yeah, absolutely, absolutely.
 
 [00:37:34] Caller 10:  
-And so the train was clacking right next to me, and I just wanted to get on that train. That was all I was thinking. At one point, the universe just opened. I saw a starscape and a grid pattern, and it was flashing all these. I was taking in about a hundred thousand frames a second, and I think the whole thing lasted about two seconds. But I understood that the universe was okay as it was. It was okay. There was an equal amount of good and an equal amount of bad going on.
+And so the train was clacking right next to me, and I just wanted to get on that train. That was all I was thinking. At one point, the universe just opened. I saw a starscape and a grid pattern, and it was flashing all these. I was taking in about 100,000 frames a second, and I think the whole thing lasted about two seconds. But I understood that the universe was okay as it was. It was okay. There was an equal amount of good and an equal amount of bad going on.
 
 [00:38:04] Art Bell:  
 Probably true. Yeah, that's a good thing because we're sure not going to change it.

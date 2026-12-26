@@ -281,7 +281,7 @@ Yeah. I was called a clown. I was called a clown by leading light at the U.S. Ge
 Oh.
 
 [00:26:23] Jim Berkland:  
-You'll see on my website, I have a special called "Send in the Clowns." These experts haven't done so well. So, about time to send in the clowns. By the way, I do have a website, and today we've got a link to it. By the way, on my page, I topped a hundred thousand finally today. You know, it's like 10 minutes of your web action, but I'm very, very pleased to see that. And we've also opened up a chat room and getting all kinds of interesting chats in the last just month.
+You'll see on my website, I have a special called "Send in the Clowns." These experts haven't done so well. So, about time to send in the clowns. By the way, I do have a website, and today we've got a link to it. By the way, on my page, I topped 100,000 finally today. You know, it's like 10 minutes of your web action, but I'm very, very pleased to see that. And we've also opened up a chat room and getting all kinds of interesting chats in the last just month.
 
 [00:26:53] Art Bell:  
 Well, since my website at this moment is more or less crippled because everybody's rushing up there for the new stuff we've got, give out your website. They can go to it directly or go through our links if they come to my site.
