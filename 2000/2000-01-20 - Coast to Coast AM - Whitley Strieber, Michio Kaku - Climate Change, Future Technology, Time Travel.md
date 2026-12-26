@@ -400,7 +400,7 @@ If they can make the transition, any nation that sees this transition could grab
 Well, do you think that we can develop all this technology? Obviously, the brain power is coming from here, and keep it and market it, or will the Chinese take it and market it and do us in like the Japanese did for a time?
 
 [00:32:04] Michio Kaku:  
-There's a problem in Asia. The problem is that they don't have creativity. They're very good at mimicking. They're very good at making things run better, but idea generation is the problem. in the school system? It's quite rigid. You know, in the West there's the expression "the squeaky wheel gets the grease."
+There's a problem in Asia. The problem is that they don't have creativity. They're very good at mimicking. They're very good at making things run better, but idea generation is the problem. In their school system, it's quite rigid. You know, in the West there's the expression "the squeaky wheel gets the grease."
 
 [00:32:21] Art Bell:  
 That's right.

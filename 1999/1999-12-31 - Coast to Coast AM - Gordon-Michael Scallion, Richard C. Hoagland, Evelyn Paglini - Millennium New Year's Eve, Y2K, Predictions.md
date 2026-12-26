@@ -233,7 +233,7 @@ They went through several levels of changes. The time period that of the of its 
 That's a lot of land.
 
 [00:36:05] Gordon-Michael Scallion:  
-Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atlantis were parts of the Florida Straits, parts of New England, parts of Virginia. So, and then the Mississippi kind of divided the United States. There was a large inland sea there at one time. Then Atlantis went through several destructions. The first two destructions were caused by the technology they were using. This was some 30,000 years ago, when they literally used the tech. they had developed in such a way as it released or it ignited large gas pockets underneath the plate that supported the whole little continent, and that blew it apart.
+Yeah, so it was a very large landmass. In fact, at one time, the lowlands of Atlantis were parts of the Florida Straits, parts of New England, parts of Virginia. So, and then the Mississippi kind of divided the United States. There was a large inland sea there at one time. Then Atlantis went through several destructions. The first two destructions were caused by the technology they were using. This was some 30,000 years ago, when they literally used the technology they had developed in such a way as it released or it ignited large gas pockets underneath the plate that supported the whole little continent, and that blew it apart.
 
 [00:36:59] Art Bell:  
 You know, you know, Gordon. There are stories that Tesla himself actually caused earthquakes. It was able to cause earthquakes. Now, you never. It's hard to separate myth from fact when you research Tesla, but it is said, and there were witnesses to the fact that he did that. And that's the same energy you're talking about, isn't it?

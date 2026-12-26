@@ -214,7 +214,7 @@ And what?
 The individual who did it. It takes so much energy that physical energy that it eventually ended up with the individual not being with us anymore, or with them. So it was. It was a. At the time, it was a something to slam the door down on.
 
 [00:11:08] Art Bell:  
-Well, that almost sounds a little like, you know, three times three times three. little bit of witchcraft and karma. In other words, you stop another's heart, and your heart might stop itself.
+Well, that almost sounds a little like, you know, three times three times three. A little bit of witchcraft and karma. In other words, you stop another's heart, and your heart might stop itself.
 
 [00:11:22] Beverly Jaegers:  
 I don't think it's a recommended skill. But that that cut off the flow of information for a long time. It was very difficult to go on without special help from other directions.
@@ -607,7 +607,7 @@ And if you've ever been around a deadly accident like that, then you might have 
 I know.
 
 [00:30:26] Beverly Jaegers:  
-When you can see something like that, you don't want yourself to be a part of it. It isn't important to feel the pain. And the kind of thing that we're usually called in on is homicides. So almost all of our work in that area is a traumatic in the extreme. in the extreme.
+When you can see something like that, you don't want yourself to be a part of it. It isn't important to feel the pain. And the kind of thing that we're usually called in on is homicides. So almost all of our work in that area is a traumatic in the extreme.
 
 [00:30:47] Art Bell:  
 Yeah, I mean, you said, did did you say you were a cop once?

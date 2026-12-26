@@ -1942,7 +1942,7 @@ We really are,
 And other civilizations nearer to the galactic core might have evolved more rapidly because the stellar density is higher. This suggests to me that very likely the other civilizations that are out there are older than us, may be wiser than us, may be communicative. There is always the problem of whether they are still communicative. Let's assume that there's a civilization that's a thousand light years away, and they no longer use radio. They found something better. Well, that's okay. If they were using radio a thousand light years a thousand years ago, their photons are falling on our heads even as we speak.
 
 [02:40:00] Art Bell:  
-Nevertheless, how would it affect you personally, Doctor, if you did conclude, at some point, that that's it? We've had our look. is no signals. We must reluctantly conclude there are none.
+Nevertheless, how would it affect you personally, Doctor, if you did conclude, at some point, that that's it? We've had our look. There is no signals. We must reluctantly conclude there are none.
 
 [02:40:17] H. Paul Shuch:  
 That would turn me and you and everybody else into concerned environmentalists. I think we would be inclined to protect our fragile planet a little more vigorously.

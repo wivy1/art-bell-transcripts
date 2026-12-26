@@ -284,18 +284,19 @@ Well, if it is Earth time, then it should have been done in six Earth days.
 The Hebrew word for day, yom, can mean a long period of time, 24 hours or approximately 12 hours. All three are listed there in the Hebrew lexicon. Also in Biblical Hebrew, there is no word for a long period of time except that word day. As in English, we have several dozen options for describing a long period of time. In Biblical Hebrew, your only option is that word yom, that's translated day in most of our English translations.
 
 [00:30:15] Art Bell:  
-If there was, and I'm still struggling with this prior to the Big Bang thing, if there was no time and matter and space, well, there must have been space. You're going to get silly layman's questions.
+If there was, and I'm still struggling with this prior to the Big Bang thing, if there was no time and matter and space, well, there must have been space. You're going to get silly layman's questions from me, but-
 
 [00:30:30] Hugh Ross:  
 It doesn't have to be space.
 
 [00:30:32] Art Bell:  
-Doesn't have to be space
+Doesn't have to be space.
 
-[00:30:36] Art Bell:  
+[00:30:36] Hugh Ross:  
 Or time.
 
-Or time. Then there was that. That's impossible to contemplate. Where there is. is an absence, there is, as I understand it, space.
+[00:30:37] Art Bell:  
+Or time. Then there was- That- that's impossible to contemplate. Where there is an absence, there is, as I understand it, space.
 
 [00:30:51] Hugh Ross:  
 Well, it doesn't mean that there was nothing. I mean, what you see in the Book of Hebrews is that the universe that we can detect was made from that which we cannot detect. While we're capable of making measurements within length, width, height, time, six more dimensions now, and matter and energy. That's not where the universe came from, according to the Bible. That's not where it came from, according to the space-time theorem of general relativity. So what that tells us is there's something beyond matter, energy, and ten space-time dimensions, and that something is the possibility of cause and effect activity.
@@ -1049,7 +1050,7 @@ Interesting. So it's deliverance from paradise as opposed to restoration to.
 Exactly. I mean, all you got to do is look at the last two chapters of the Bible, Revelation 21 and 22. You discover that there's radically different laws of physics, radically different dimensionality. We're not going to be confined in time like we are now, and so it's going to be possible for us to have a level of relationship and intimacy that is impossible even without sin here in this universe.
 
 [01:59:11] Caller 5 (Sherry):  
-So Jesus Christ would have had to have come. not Adam and Eve eaten the fruit, because the creation, God's creation, was not perfect.
+So Jesus Christ would have had to have come had not Adam and Eve eaten the fruit, because the creation, God's creation, was not perfect.
 
 [01:59:24] Hugh Ross:  
 God's creation was not perfect. It was the perfect creation, given the existence of evil in God's creation system. In other words, the laws of physics that we see, the ten spacetime dimensions, that's really the perfect situation for dealing with evil. But once evil is dispensed with, we have to look forward to a new creation that is far superior to anything we see in our ten spacetime dimensions.

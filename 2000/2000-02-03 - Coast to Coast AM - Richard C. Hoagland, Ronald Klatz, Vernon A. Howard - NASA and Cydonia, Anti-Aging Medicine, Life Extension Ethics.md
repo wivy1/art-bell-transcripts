@@ -1111,7 +1111,7 @@ Well, no matter how long that would be, you live in a really idyllic world. If t
 I agree with you as a matter of politics and reality. But I'm just trying for the sake of this argument, let's not talk about immortality for a second. Let's talk about cancer. Who would tolerate? Who would tolerate having the knowledge that there was a company that had the cure for cancer, and they were not going to release it to everyone? They were only going to give it to their friends and to the guys in Washington and their buddies at the FDA. But the rest of us poor mortals would have to suffer because, you know, if we eliminate cancer, there might be a population explosion. There certainly would be a ding in the bank account of the powers that you know live off the cancer industry.
 
 [01:37:26] Art Bell:  
-At the very least, and that would be a what a multi. multi-billion-dollar hit.
+At the very least, and that would be a- what, a multi-billion-dollar hit.
 
 [01:37:34] Ronald Klatz:  
 Yes, it would, but you see what I'm saying. It's inconceivable, or at least I hope it's inconceivable, to you that a company could withhold the cure for cancer. But you know, in the same breath, we're talking about withholding the cure to not just cancer, but heart disease, diabetes, Alzheimer's disease, et cetera, et cetera. It's a hundred times more pernicious to withhold the cure to aging, because aging's a disease, just as cancer is a disease.

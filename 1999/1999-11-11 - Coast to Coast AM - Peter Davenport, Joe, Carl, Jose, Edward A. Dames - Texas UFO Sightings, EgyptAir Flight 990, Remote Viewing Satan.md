@@ -526,7 +526,7 @@ Well, that's why I asked Joe whether there was any official channel for him to g
 Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:39:56] Art Bell:  
-Good morning, everybody. Ed Dames is coming up shortly, but before that, we have a little radio history to make. I don't think this has ever happened before. In the skies of Texas, high above the skies of Texas, there was a UFO spotted by two commercial airline crews. We have members of both of those crews on the line. In addition, we have Peter Davenport, the man to whom the report was made by the FAA. We had Joe, the FAA controller, on in the last hour. hour. So coming up in a moment, something I think you've never heard on commercial radio before. Don't touch that dial. All right, welcome back everybody. As I mentioned, we've got two members of two airline crews, both of which saw and reported the same thing. From the National UFO Reporting Center in Seattle. Once again, here is Peter Davenport. It happened in the skies over Texas. When, Peter?
+Good morning, everybody. Ed Dames is coming up shortly, but before that, we have a little radio history to make. I don't think this has ever happened before. In the skies of Texas, high above the skies of Texas, there was a UFO spotted by two commercial airline crews. We have members of both of those crews on the line. In addition, we have Peter Davenport, the man to whom the report was made by the FAA. We had Joe, the FAA controller, on in the last hour. So coming up in a moment, something I think you've never heard on commercial radio before. Don't touch that dial. All right, welcome back everybody. As I mentioned, we've got two members of two airline crews, both of which saw and reported the same thing. From the National UFO Reporting Center in Seattle. Once again, here is Peter Davenport. It happened in the skies over Texas. When, Peter?
 
 [00:41:03] Peter Davenport:  
 It was on Tuesday morning, just about a little over two weeks ago. Tuesday morning, 26th of October, 1999. I think the first call was made at about 02:38 hours on the morning of that Tuesday.
@@ -663,7 +663,7 @@ We were at 37,000 feet that night, and the three lights that we saw appear to be
 Sure. Are you convinced, Captain, that what you saw were three separate aircraft, or is it possible you were seeing one craft of some type?
 
 [00:47:02] Captain Carl:  
-Well, I saw I saw the write up on Mr. Davenport's website, and it implied that there were that there was one object with three lights on it, a sizable object. That was not my impression. Having done lots of night air refueling and joined up on one or more tankers in formation, who had their lights on, that was my first impression. It appeared to be a flight of three tankers, if you will, Air Force tankers. And back in the days when I used to do that, we would often approach each other head on at altitude, and the tankers would be 1,000 feet higher than we would be, and they would have other lights illuminate, of course, for visibility to aid us in spotting the tankers for the rejoin, and then at about 9 miles or so, they would be at co-speed, generally in the neighborhood of 250 to 260 knots, and they would start a 180-degree turn, and we would join up behind them. That is again my first impression of what I saw: three large transport category airplanes with landing lights on. However, these lights were, I'd say, 30 to 40% brighter than what I was normally used to seeing, and that led me to believe that these airplanes, if they were in fact airplanes, were closer and certainly close enough for radar to have picked them up. when they just turned and disappeared at three thirty in the morning my time or three forty in the morning my time, it's something you have a little time to talk about. So I thought I'd ask the center what they had out there just out of curiosity.
+Well, I saw I saw the write up on Mr. Davenport's website, and it implied that there were that there was one object with three lights on it, a sizable object. That was not my impression. Having done lots of night air refueling and joined up on one or more tankers in formation, who had their lights on, that was my first impression. It appeared to be a flight of three tankers, if you will, Air Force tankers. And back in the days when I used to do that, we would often approach each other head on at altitude, and the tankers would be 1,000 feet higher than we would be, and they would have other lights illuminate, of course, for visibility to aid us in spotting the tankers for the rejoin, and then at about 9 miles or so, they would be at co-speed, generally in the neighborhood of 250 to 260 knots, and they would start a 180-degree turn, and we would join up behind them. That is again my first impression of what I saw: three large transport category airplanes with landing lights on. However, these lights were, I'd say, 30 to 40% brighter than what I was normally used to seeing, and that led me to believe that these airplanes, if they were in fact airplanes, were closer and certainly close enough for radar to have picked them up. And when they just turned and disappeared at three thirty in the morning my time or three forty in the morning my time, it's something you have a little time to talk about. So I thought I'd ask the center what they had out there just out of curiosity.
 
 [00:49:01] Art Bell:  
 You said a left turn.
@@ -1007,7 +1007,7 @@ That.
 Well, that's kind of interesting hearing that. You know, I think it'd be kind of kind of difficult at that time.
 
 [01:09:36] Captain Carl:  
-Well, the only reason I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because. a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
+Well, the only reason I just discount that theory. I mean, I brought it up because I'm just looking for possibilities. But the reason I discount that theory is because on a nice, clear, cold night like that, I don't think any kind of inversion layer would exist, and the upper altitude winds would certainly destroy it. But I just have absolutely no other explanation. And again, the thing that still lingers to pique my curiosity is the fact that we all saw it. The lights were very bright. They should have been very close, and there was nothing on radar at all. Exactly.
 
 [01:10:12] Jose:  
 I would go the same way and think with that whole situation. It does awaken me a little bit more. I never thought I would see anything like that whatsoever. I've heard people say things, and you're very skeptic about what they say and what you see, and what they would do, but you just never know. And now you fly with a different perspective. You really do. You have a lot of fun. Actually, look up out there at night, especially at night now.
@@ -1259,13 +1259,19 @@ Yes. Yes.
 Yes.
 
 [01:35:08] Edward A. Dames:  
-Absolutely. Not just for about viral infections, but bacterial infections too. will ravage us.
+Absolutely. Not just for about viral infections, but bacterial infections too. Diseases will ravage us.
 
 [01:35:19] Art Bell:  
 The environment seems to be producing, getting harsher and harsher. We surely the weather has changed. It's not just changing; it has changed, Ed. And we can talk about why that's happened. The sun is going nuts right now. I just looked at it a few minutes ago. We've got 320 rounded sunspots, and we're just really cranking up toward the peak. CNN has been running, Ed, a story saying the other Y2K problem, and they've been doing a lot on the sun. It's like
 
 [01:35:52] Edward A. Dames:  
-Oh, they actually said forget Y two K, prepare for the solar maximum. They actually, PsiTech's been saying for two and a half years.
+Oh, they actually said forget Y2K, prepare for the solar maximum.
+
+[01:35:55] Art Bell:  
+They actually-
+
+[01:35:55] Edward A. Dames:  
+Which is what PsiTech's been saying for two and a half years.
 
 [01:35:58] Art Bell:  
 You're dead right, Ed.

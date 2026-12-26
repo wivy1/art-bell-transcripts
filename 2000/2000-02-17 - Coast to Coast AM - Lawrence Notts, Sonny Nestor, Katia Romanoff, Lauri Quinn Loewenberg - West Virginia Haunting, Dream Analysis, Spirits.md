@@ -2498,7 +2498,7 @@ Oh, hello, Art.
 Hi.
 
 [02:29:45] Caller 5:  
-Yeah, I have a couple couple statements I'd like to make. One on the man in West Virginia. didn't ask permission before he went and cut down the trees and did all the you know desecrating of the graves and everything like that.
+Yeah, I have a couple couple statements I'd like to make. One on the man in West Virginia. He didn't ask permission before he went and cut down the trees and did all the you know desecrating of the graves and everything like that.
 
 [02:30:03] Art Bell:  
 Right.
