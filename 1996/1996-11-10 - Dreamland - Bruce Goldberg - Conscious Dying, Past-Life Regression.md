@@ -1556,22 +1556,43 @@ But let's talk about the Helen Keller syndrome here, okay?
 All right.
 
 [01:20:36] Bruce Goldberg:  
-When you're when the soul leaves the body, it will now retain all the senses, if you will, that you had on the Earth plane, whether or not it had it or not. It will be able to see here, feel, taste, touch, smell everything, even if those senses were destroyed by somebody getting their head blown up in a bomb explosion. The souls, the astral body, will experience everything, including the bouquet of the wine on the table.
+When you're when the soul leaves the body, it will now retain all the senses, if you will, that you had on the Earth plane, whether or not it had it or not. It will be able to see, hear, feel, taste, touch, smell everything, even if those senses were destroyed by somebody getting their head blown up in a bomb explosion. The souls, the astral body, will experience everything, including the bouquet of the wine on the table.
 
 [01:20:58] Art Bell:  
 Very good. East of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.
 
 [01:21:01] Caller 9:  
-Hi. It's been discovered that if an electrode is placed above and behind the right ear on that part of the skull, that the electrode causes an out of body experience into the spirit world. So, guest, are you in
-
-[01:21:19] Caller 9:  
-Favor of arranging to have hospitals to make this a common practice? I
+Hi. It's been discovered that if an electrode is placed above and behind the right ear on that part of the skull, that the electrode causes an out of body experience into the spirit world. So, guest, are you in favor of arranging to have hospitals to make this a common practice?
 
 [01:21:23] Bruce Goldberg:  
-Don't know what you're referring to. That technique you're referring to is really, if you're referring to certain deep places of the brain, a certain electrical stimulation. It doesn't have to be the right lobe; it could be anywhere. But I would not. I don't believe in artificiality to stimulate out of body experience. All right, caller,
+Well, I don't know what you're referring to.
+
+[01:21:24] Art Bell:  
+Wait a m-
+
+[01:21:24] Bruce Goldberg:  
+That technique you're referring to is really, if you're referring to certain deep places of the brain, a certain electrical stimulation.
+
+[01:21:30] Art Bell:  
+Yeah.
+
+[01:21:30] Bruce Goldberg:  
+It doesn't have to be the right lobe; it could be anywhere.
+
+[01:21:32] Caller 9:  
+Well-
+
+[01:21:32] Bruce Goldberg:  
+But I would not. I don't believe in artificiality to stimulate elec- out of body experiences.
+
+[01:21:37] Art Bell:  
+All right, caller, caller,
+
+[01:21:39] Bruce Goldberg:  
+Yeah.
 
 [01:21:39] Art Bell:  
-Caller, caller, where are you?
+Caller, where are you?
 
 [01:21:40] Caller 9:  
 Boston, Massachusetts.

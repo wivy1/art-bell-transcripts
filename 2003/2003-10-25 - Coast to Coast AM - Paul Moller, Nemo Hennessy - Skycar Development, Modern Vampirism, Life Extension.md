@@ -1289,7 +1289,13 @@ So you end up doing what's called a Fourier analysis, picking up the dominant fr
 Okay.
 
 [01:56:31] Paul Moller:  
-You won't get rid of all the noise unless you have an infinite number, almost an infinite number of microphones. But that's right. Necessary, as you know, sound is a logarithmic thing, so most of the energy is carried in very few frequencies.
+You won't get rid of all the noise unless you have an infinite number, almost an infinite number of microphones. But that's-
+
+[01:56:35] Caller 11:  
+Right.
+
+[01:56:35] Paul Moller:  
+Necessary. As you know, sound is a logarithmic thing, so most of the energy is carried in very few frequencies.
 
 [01:56:41] Caller 11:  
 Right.
@@ -1310,7 +1316,7 @@ Cardioid polar pattern, or something?
 I'm not an expert in that, but I have people around me who are, and I've got consultants who I work with who would do this, and they certainly would know more about it than I. So I'm sorry I can't answer that specific question.
 
 [01:56:59] Art Bell:  
-Yes. So, necessity, you're really involved in actually actual development of a lot of different technologies to achieve this, aren't you?
+Yes. So, necessity, you're really involved in actually the actual development of a lot of different technologies to achieve this, aren't you?
 
 [01:57:08] Paul Moller:  
 That's correct. We're involved as you know. We do all our own software. We develop all our own computer boards. We have them printed outside, but we assemble them in house. We build our own aircraft frames, all the fiberglass. We do all our own machining. So, and we build our own engines. So, in a sense, we're pretty broad in what we take on.

@@ -1226,10 +1226,13 @@ Well, I can say this: that we know that probably 1% of the population has schizo
 Yes.
 
 [01:25:41] Rama P. Coomaraswamy:  
-Usually, one or two people would go absolutely berserk, and want to attack the priest. In
+Usually, one or two people would go absolutely berserk, and want to attack the priest.
+
+[01:25:49] Art Bell:  
+Uh-huh.
 
 [01:25:49] Rama P. Coomaraswamy:  
-Cases like that, one had to say that perhaps these were possessed people rather than schizophrenic.
+In cases like that, one had to say that perhaps these were possessed people rather than schizophrenics.
 
 [01:25:56] Art Bell:  
 Got it.

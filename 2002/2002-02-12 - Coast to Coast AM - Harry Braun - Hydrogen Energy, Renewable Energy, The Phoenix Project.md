@@ -687,13 +687,25 @@ It's about right. And we already have too many in many respects. If you look at 
 Well, when I remember when I was eighteen, Harry, I was really in a reproductive mode. Now, if we all get to go back to a physiological eighteen, we're going to be like a bunch of bunnies. And if there are six billion of us already, and we've got polluted cities, we've got piles of awful stuff hanging over the cities because of the cars we burn and the fuel we use, the fossil fuel we use. What's going to happen if we stop dying and continue multiplying, just out of curiosity?
 
 [00:52:03] Harry Braun:  
-Yeah, you can't do one without the other, and there's no question that if you switch off the biological mechanisms of aging and allow cells and organisms to continue to regenerate, then you're also going to have to switch off the reproductive components of the DNA until such time as we're off the Earth and heading off into space somewhere on large spacecraft that can accommodate large numbers of
+Yeah, you can't do one without the other, and there's no question that if you switch off the biological mechanisms of aging and allow cells and organisms to continue to regenerate, then you're also going to have to switch off the reproductive components of the DNA until such time as we're off the Earth and heading off into space somewhere on large spacecraft that can accommodate large numbers of people in space.
 
 [00:52:30] Art Bell:  
 You say now switch off the biological ability to reproduce.
 
 [00:52:35] Harry Braun:  
-Yes, that is what you said, right? There's just a few genes that you can switch off, and then you can have all the sex you want, and you won't be reproducing.
+Yeah. Oh, yes.
+
+[00:52:36] Art Bell:  
+That is-
+
+[00:52:36] Harry Braun:  
+That's exactly-
+
+[00:52:36] Art Bell:  
+That is what you said, right? Mm-hmm.
+
+[00:52:37] Harry Braun:  
+There's just a few genes that you can switch off, and then you can have all the sex you want, and you won't be reproducing.
 
 [00:52:46] Art Bell:  
 Boy, where was that when I was 18? Anyway, so if you do that, well, then you would get to the point. Of course, there would be so many people that such a gene switch would be, I guess, would have to be mandatory. If you wanted the rest of the genetic benefits, is that what you see occurring?

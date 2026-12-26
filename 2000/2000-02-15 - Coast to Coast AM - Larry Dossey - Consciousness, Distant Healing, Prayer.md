@@ -227,19 +227,34 @@ This is one of the most hotly debated questions in the area of prayer and intent
 Right.
 
 [00:33:48] Larry Dossey:  
-Others want to go farther and say this is mediated by a superior being, God, goddess, Allah, or some other term. I can't imagine a scientific experiment art that would clarify this question. So I think we may be in the dark for an awful long time to come before we understand how this is mediated and what variables underlie it.
+Others want to go farther and say this is mediated by a superior being, God, goddess, Allah, or some other term. I can't imagine a scientific experiment, Art, that would clarify this question. So I think we may be in the dark for an awful long time to come before we understand how this is mediated and what variables underlie it.
 
-[00:34:14] Larry Dossey:  
-Well, if if you had a large body of Christian people praying for an outcome, and you had a positive outcome, and then you had a large body of Buddhist people praying for a certain outcome, and you got that outcome. What would that say? Well, if I may, let me go back to that experiment at Duke by Dr. Mitchell Krucoff in the cardiac cath lab there and the hospital. They've actually recruited to be part of that prayer group many religions, and they've done that to prevent certain religions from claiming if the experiment works, claiming credit for it. In other words, they want a big mix. They want to prevent exactly what you just suggested, because already there have been claims made since the experimental evidence for prayer has been coming on board. There have been prayers, claims made by specific religions that they sort of have a monopoly on this stuff.
+[00:34:14] Art Bell:  
+Well, if if you had a large body of Christian people praying for an outcome, and you had a positive outcome, and then you had a large body of Buddhist people praying for a certain outcome, and you got that outcome. What would that say?
+
+[00:34:34] Larry Dossey:  
+Well, if I may, let me go back to that experiment at Duke by Dr. Mitchell Krucoff and the
+
+[00:34:39] Art Bell:  
+Please.
+
+[00:34:39] Larry Dossey:  
+Cardiac cath labs there and the hospital. They've actually recruited to be part of that prayer group many religions, and they've done that to prevent certain religions from claiming if the experiment works, claiming credit for it. In other words, they want a big mix. They want to prevent exactly what you just suggested, because already there have been claims made since the experimental evidence for prayer has been coming on board. There have been prayers, claims made by specific religions that they sort of have a monopoly on this stuff.
 
 [00:35:17] Art Bell:  
 They were the ones who did it.
 
 [00:35:18] Larry Dossey:  
-That's right, and so they're interestingly have developed some turf wars already in this area, and so most of the researchers out there doing this work will bend over backwards to sort of circumvent that sort of thing. So I must say, I hope we never see that sort of prayer contest that you just well or just proposed.
+That's right, and so they're interestingly have developed some turf wars already in this area, and so most of the researchers out there doing this work will bend over backwards to sort of circumvent that sort of thing. So I must say, I hope we never see that sort of prayer contest that you just-
+
+[00:35:37] Art Bell:  
+Well, or-
+
+[00:35:38] Larry Dossey:  
+That you just proposed.
 
 [00:35:39] Art Bell:  
-Well,
+Well-
 
 [00:35:39] Larry Dossey:  
 But it's possible; it could be done. I'll grant you that.

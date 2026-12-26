@@ -4036,10 +4036,10 @@ And believe.
 Wow. What? That's that's amazing. Gosh.
 
 [02:38:16] Art Bell:  
-That's
+That's-
 
 [02:38:16] Caller 84:  
-so many stories here.
+Have so many stories here.
 
 [02:38:17] Art Bell:  
 We don't screen calls, so you just boom, come on the air like that.
@@ -4228,13 +4228,13 @@ That's a horrid little story.
 Yeah, and I mean, to this day, people that know me all these years, they still bring that up, and you know, I'll never live it down.
 
 [02:45:18] Art Bell:  
-Do they call you? Why
+Do they call you Gino, or-
 
 [02:45:20] Caller 86 (Gino):  
-you got stuck in the trash can?
+The boy who got stuck in the trash can, yeah.
 
 [02:45:22] Art Bell:  
-Who's stuck? So it's a true story.
+The boy who's stuck in- So it's a true story.
 
 [02:45:25] Caller 86 (Gino):  
 It's a true story.

@@ -911,16 +911,43 @@ And then the critical thing is what happens at the next step. Now we've seen, as
 How do you feel, doctor, about the advance of science with regard to, for example, computers? I mean, it does seem the speed at which computers are improving will. I mean, you could project a time certainly when they will, I guess I can't say become sentient, but I don't know why not.
 
 [01:14:24] Brian Greene:  
-Sure.
+Sure. But, you know-
 
 [01:14:25] Art Bell:  
 Do you?
 
 [01:14:25] Brian Greene:  
-To tell you the truth, since it's late at night, I'm willing to speculate a little bit here. You know, I do think that consciousness is nothing but a biological computer. I mean, the brain inside our head, to my mind, is nothing but a very sophisticated, very fast
+To tell you the truth, since it's late at night, I'm willing to speculate a little bit here. You know, I do think that consciousness is nothing but a biological computer. I mean, the brain inside our head, to my mind, is nothing but a very sophisticated, very fast-
+
+[01:14:44] Art Bell:  
+Computer.
 
 [01:14:44] Brian Greene:  
-computer. So I can imagine. I can imagine, way beyond the technology that we currently have, that one might be able to build a computer whose processing powers would rival that, and perhaps give rise to something similar to what we have been able to create through evolution.
+Computer.
+
+[01:14:45] Art Bell:  
+Mm.
+
+[01:14:45] Brian Greene:  
+So I can imagine. I can imagine, way beyond the technology that we currently have, that one might be able to build a computer
+
+[01:14:54] Art Bell:  
+Mm-hmm.
+
+[01:14:54] Brian Greene:  
+Whose processing powers would rival that, and perhaps
+
+[01:14:57] Art Bell:  
+Eventually.
+
+[01:14:58] Brian Greene:  
+Give rise
+
+[01:14:58] Art Bell:  
+Yes.
+
+[01:14:58] Brian Greene:  
+To something similar to what we have been able to create through evolution.
 
 [01:15:04] Art Bell:  
 If we were to create a being intellectually far greater than ourselves, would we have done a wise thing?

@@ -176,22 +176,34 @@ Yes. Basically, I have more comments and comments and questions to for J. C.
 Yeah, go ahead.
 
 [00:05:45] Caller 1 (Cynthia):  
-J. C., I'm a Christian.
+J. C., I'm a Christian too, and-
 
-[00:05:47] J. C.:  
-I'm a Christian too.
+[00:05:48] J. C.:  
+How are you?
 
-[00:05:48] Caller 1 (Cynthia):  
-And how are you? And I look at Art's show as a great open forum to discuss.
+[00:05:49] Caller 1 (Cynthia):  
+And I look at Art's show as a great open forum to discuss-
 
-[00:05:55] Art Bell:  
-Please obviously interrupted, Lester.
+[00:05:55] J. C.:  
+You've obviously been corrupted.
 
-[00:05:57] Caller 1 (Cynthia):  
-I don't agree with everything that comes on, comes on the air, and I think you just agree with some
+[00:05:56] Caller 1 (Cynthia):  
+Well, sir, I don't agree with everything that comes on,
+
+[00:06:00] J. C.:  
+Mm-hmm.
+
+[00:06:00] Caller 1 (Cynthia):  
+Comes on the air, and I think-
+
+[00:06:01] J. C.:  
+You just-
+
+[00:06:02] Caller 1 (Cynthia):  
+You mentioned some of the-
 
 [00:06:03] J. C.:  
-Of the satanic stuff, and and you you just casually agree with Satan. Well, you know, I don't agree with everything Satan does. I don't agree with the fact that Satan inhabits the bodies of serial killers and tortures people. But now, you know, some of the things that Satan does is all right. Is that what you are saying?
+You just agree casually with some of the satanic stuff, and and you you just casually agree with Satan. Well, you know, I don't agree with everything Satan does. I don't agree with the fact that Satan inhabits the bodies of serial killers and tortures people. But now, you know, some of the things that Satan does is all right. Is that what you are saying?
 
 [00:06:17] Caller 1 (Cynthia):  
 No, sir.

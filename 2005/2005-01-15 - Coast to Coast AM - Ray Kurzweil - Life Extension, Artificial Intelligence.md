@@ -1596,10 +1596,13 @@ And they haven't destroyed the effectiveness of it. And we live with both the pr
 Even though - okay, let's - right, nuclear weapons. That's definitely a category. But that aside for a moment, you referred to the fact that I've written a book or two or four actually, and one of them I'm very concerned about, Ray, and that is, if you look at the environmental state of the world, I'm actually far more concerned about that than you know an irrational act of destruction. But you can't rule that out. I'm concerned about I don't know the melting of the North Pole and the changes that are going on right now on our globe. I'm very concerned about that. That's part of the race, you know.
 
 [02:27:20] Ray Kurzweil:  
-All of that is sort of industrial-era pollution. This third stage that we talk about in Fantastic Voyage, nanotechnology, will actually enable us to reverse a lot of that. For example, we'll be able to create solar panels that can actually create all of the energy we need. If we converted 0.07% of the sunlight that falls on the Earth, we could meet all of our energy needs. We can't do that today because solar panels are heavy, expensive, and inefficient. Nanotechnology will enable us to create very inexpensive, very efficient
+All of that is sort of industrial-era pollution. This third stage that we talk about in Fantastic Voyage, nanotechnology, will actually enable us to reverse a lot of that. For example, we'll be able to create solar panels that can actually create all of the energy we need. If we converted 0.07% of the sunlight that falls on the Earth, we could meet all of our energy needs. We can't do that today because solar panels are heavy, expensive, and inefficient. Nanotechnology will enable us to create very inexpensive, very efficient-
+
+[02:27:55] Art Bell:  
+Solar panels.
 
 [02:27:56] Ray Kurzweil:  
-solar panels. We will be able to store the energy in nano-engineered fuel cells, and actually meet our energy needs in a renewable way without pollution. There are ways that we can use nanotechnology to reverse the pollution that industrialization has created.
+Solar panels. We will be able to store the energy in nano-engineered fuel cells, and actually meet our energy needs in a renewable way without pollution. There are ways that we can use nanotechnology to reverse the pollution that industrialization has created.
 
 [02:28:12] Art Bell:  
 And Ray, do you think this will occur?
