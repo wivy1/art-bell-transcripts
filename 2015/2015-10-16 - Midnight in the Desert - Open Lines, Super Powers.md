@@ -2146,7 +2146,7 @@ Is that me?
 It's you.
 
 [01:59:33] Caller 31:  
-Oh hi. Hi. Long time listener, love the show.
+Oh hi. Hi. Long-time listener, love the show.
 
 [01:59:36] Art Bell:  
 You've never called before?
@@ -2380,7 +2380,7 @@ No, no, I don't remember anything.
 All right, so maybe that's how it works. Maybe that's how reincarnation works. You walk the plank. You buzz around some lights. You're in the womb again. This time as who knows what. Let's go to our superpowers line and say hello. You're on the air.
 
 [02:09:21] Caller 33:  
-Hello, Art. Oh my goodness, what a pleasure to talk to you. Anyway, I've been a long time listener and a first-time caller. I've remembered that the first time I listened to the show when a guy was flying over Area 51 and got shot down.
+Hello, Art. Oh my goodness, what a pleasure to talk to you. Anyway, I've been a long-time listener and a first-time caller. I've remembered that the first time I listened to the show when a guy was flying over Area 51 and got shot down.
 
 [02:09:41] Art Bell:  
 Oh, a long time ago.
@@ -2539,7 +2539,7 @@ Hello, sir.
 Hi.
 
 [02:15:39] Caller 35:  
-I am such a long time listener that I remember when you threw a party for yourself in your studio for your 50th affiliate.
+I am such a long-time listener that I remember when you threw a party for yourself in your studio for your 50th affiliate.
 
 [02:15:52] Art Bell:  
 Yeah, we're just about to round that corner, actually. Again,

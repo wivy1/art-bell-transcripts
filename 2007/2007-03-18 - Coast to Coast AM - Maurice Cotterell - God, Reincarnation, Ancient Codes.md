@@ -1020,7 +1020,7 @@ Thank you.
 Okay, here comes Barbara from Memphis, Tennessee. You're on with Maurice.
 
 [02:17:01] Caller 14 (Barbara):  
-Hi, Art. Long time listener, like 13 years. First-time caller.
+Hi, Art. Long-time listener, like 13 years. First-time caller.
 
 [02:17:06] Art Bell:  
 Yes, ma'am.
@@ -1122,7 +1122,7 @@ Well, on the website, Art, I did read on the Linda Moulton Howe report that is h
 And interestingly, Maurice, here in Nevada, it's not happening. But we are one of just a very few states where it's not happening. So, I don't know. We've got to keep looking for clues to this one because it's pretty ominous. Dee Dee in California, you're on with Maurice.
 
 [02:27:13] Caller 19 (Dee Dee):  
-Yes, Art. I love your show, long time listener. I wanted to ask a question back from the beginning of the show. Maurice, you stated that at the time of the Big Bang and in the creation of the material, that at that point in time, evil was created. God is everything. I believe that you know, even subatomic particle physics, that there's that zero point, where you know God is everything. Once you become in the material, of course, there is not anything that is perfect. But please explain to me how simply because something is material makes it inherently evil.
+Yes, Art. I love your show, long-time listener. I wanted to ask a question back from the beginning of the show. Maurice, you stated that at the time of the Big Bang and in the creation of the material, that at that point in time, evil was created. God is everything. I believe that you know, even subatomic particle physics, that there's that zero point, where you know God is everything. Once you become in the material, of course, there is not anything that is perfect. But please explain to me how simply because something is material makes it inherently evil.
 
 [02:28:07] Maurice Cotterell:  
 Sure, no problem at all, Dee Dee. What's happening is if we look at Einstein's equation, E equals MC squared, then what Einstein's saying is if you take energy and squash it with a hammer, it turns into mass, and if you take mass and bang it with a hammer, it turns into energy, and the explosion that comes off the atomic explosion is very large because the equation contains c squared, which is light squared, which is a big number. So all he's saying is, if you convert energy, if you get a big bang from it. What I'm saying is, going back to high school algebra at the age of 10 years old, if God is energy, let's pretend God is a hundred volts positive. If God is a hundred volts positive and he sacrificed a piece of himself, God must have sacrificed, for example, five volts positive. So that means the five volts positive crossed the equation to become m. Now, when anything crosses an equation, it changes from positive to negative, which tells us that everything on one side of the e equals MC squared is God positive, but everything on the other side of the equation must be opposite to God, which is negative. Which means that everything to do with mass in the physical universe must be the opposite of God, and therefore the opposite of heaven. Which means that we must be in hell. It's not a question of opinion. It's not a question of view. If the atom bomb explodes, then this equation holds true.

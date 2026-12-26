@@ -47,7 +47,7 @@ Neanderthals may have given the modern humans who replaced them a priceless gift
 I think the life cycle is all backwards. By the way, those of you who commented that I look pretty good on the webcam-that was just a real quick webcam shot yesterday. Thank you very much. Perhaps there is something here that suits me. I don't know. Anyway, when you think about it, our life cycle is all in reverse, or it could be better the other way around. In other words, you should begin, start out dead, just get it right out of the way. You wake up in a senior care facility where you begin to feel better every day, and finally you get kicked out of there for you know just being too healthy. You go collect your pension. Then, when you finally do start work, you get a gold watch on your first day. You work 40 years until you're young enough to enjoy your retirement. You drink alcohol, you party, you're generally promiscuous, and you get ready for high school. After high school, you go to primary school. You become a kid. You play or you nap all day. You have no responsibilities. Then you become a baby, with no cares whatsoever. Then you spend your last nine months floating peacefully with luxuries like central heating, spa treatments, room service on tap, larger living quarters, and you finish off as an orgasm. Now there would be a life cycle. Dave in San Diego, California, you are on the air.
 
 [00:23:34] Caller 2 (Dave):  
-Oh, excellent! How's it going, Art? First-time caller, but long time listener.
+Oh, excellent! How's it going, Art? First-time caller, but long-time listener.
 
 [00:23:38] Art Bell:  
 Yes, sir.

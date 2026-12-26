@@ -4059,7 +4059,7 @@ Oh, of course, of course. And let's see here. I wanted to know, have you ever he
 That is a familiar name.
 
 [02:44:06] Caller 62 (Pat):  
-Yeah, he's the one that started me on late night radio, and when I was young and impressionable.
+Yeah, he's the one that started me on late-night radio, and when I was young and impressionable.
 
 [02:44:12] Caller 62 (Pat):  
 And now that I've just turned 40, I-
@@ -4293,7 +4293,7 @@ Okay.
 Thank you very much. Personally, I think they would have not told Jimmy Carter a thing. Now, would you have told Jimmy Carter anything? You know, this is in celebration of the falling '57 Chevy or whatever it was. Here we go. Place where there's a restaurant called the Chupacabra.
 
 [02:52:13] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:53:46] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

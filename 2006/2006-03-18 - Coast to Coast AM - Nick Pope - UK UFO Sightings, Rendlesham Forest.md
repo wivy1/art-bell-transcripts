@@ -2128,7 +2128,7 @@ Good morning, right, gentlemen?
 Yes.
 
 [02:13:17] Caller 13:  
-It's a pleasure to be on your show, Art. I've been a long time listener, first-time caller from Winnipeg, Canada.
+It's a pleasure to be on your show, Art. I've been a long-time listener, first-time caller from Winnipeg, Canada.
 
 [02:13:23] Art Bell:  
 Yes, sir.
