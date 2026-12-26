@@ -615,7 +615,7 @@ And barely be able to see any of the topography or geology involved.
 Looks like they dropped a flare.
 
 [01:08:12] Glenn Steckling:  
-Yeah, well, a flare that would illuminate - well, shall we say, conservatively, conservatively perhaps twenty-five square miles would be quite a flare. So we're looking at a shot that's taken. This is a Hasselblad picture, so it's a high-quality, high-definition picture.
+Yeah, well, a flare that would illuminate - well, shall we say, conservatively, conservatively perhaps 25 square miles would be quite a flare. So we're looking at a shot that's taken. This is a Hasselblad picture, so it's a high-quality, high-definition picture.
 
 [01:08:28] Art Bell:  
 It is indeed.

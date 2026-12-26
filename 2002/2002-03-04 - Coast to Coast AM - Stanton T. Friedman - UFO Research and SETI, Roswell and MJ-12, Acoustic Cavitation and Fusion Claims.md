@@ -1601,7 +1601,7 @@ Yeah, and all but five had the self-addressed stamped envelope, and there were a
 Oh, you're kidding?
 
 [02:05:40] Stanton T. Friedman:  
-No, on the Canadian Space Channel, made by a group called Red Star Films down in Halifax, Nova Scotia. Matter of fact, they've told me I've seen an advance copy, not quite in TV format, but this will be. It should be on late March, early April. An hour show on the Space Channel-that figures, doesn't it? Red Star Films, Post Office Box 2514, Halifax Central, Halifax, Nova Scotia, Canada, B3J 35, and it's $16 plus $4, $20. And if you're a Canadian, get it for $20 Canadian instead of $20 U.S. But I have to tell-postage to Canada is sixty cents from the U.S. It's not the same as it is within the United States. Sorry about that.
+No, on the Canadian Space Channel, made by a group called Red Star Films down in Halifax, Nova Scotia. Matter of fact, they've told me I've seen an advance copy, not quite in TV format, but this will be. It should be on late March, early April. An hour show on the Space Channel-that figures, doesn't it? Red Star Films, Post Office Box 2514, Halifax Central, Halifax, Nova Scotia, Canada, B3J 35, and it's $16 plus $4, $20. And if you're a Canadian, get it for $20 Canadian instead of $20 U.S. But I have to tell-postage to Canada is 60¢ from the U.S. It's not the same as it is within the United States. Sorry about that.
 
 [02:06:42] Art Bell:  
 All right. Well, that's way it is. It's way it is.

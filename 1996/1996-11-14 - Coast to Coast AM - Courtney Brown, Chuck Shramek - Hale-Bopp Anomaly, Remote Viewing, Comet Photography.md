@@ -857,7 +857,7 @@ Yes.
 Okay.
 
 [01:27:06] Chuck Shramek:  
-I can digitally measure the with with sixteen-bit resolution. I can digitally measure each pixel, and across the front of that, every lit portion on there is fifty seven thousand, fifty seven thousand. It's very evenly lit, unlike the comet, which is which has a gradient to it from the center of the comet outward.
+I can digitally measure the with with 16-bit resolution. I can digitally measure each pixel, and across the front of that, every lit portion on there is fifty seven thousand, fifty seven thousand. It's very evenly lit, unlike the comet, which is which has a gradient to it from the center of the comet outward.
 
 [01:27:27] Art Bell:  
 And this object, when was the last time you observed Hale-Bopp, other than this this evening, this last evening,

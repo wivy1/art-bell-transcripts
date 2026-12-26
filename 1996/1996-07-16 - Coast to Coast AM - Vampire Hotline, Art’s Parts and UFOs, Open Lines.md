@@ -3211,7 +3211,7 @@ Yes. Did you
 Say a twenty-eight eight is the best thing to use? The fourteen four is it quick enough to download it all?
 
 [02:48:56] Art Bell:  
-No, you can use fourteen four. There's still a lot of people out there with twelve hundred baud modems, that kind of thing. That's a no-no.
+No, you can use fourteen four. There's still a lot of people out there with 1,200 baud modems, that kind of thing. That's a no-no.
 
 [02:49:04] Caller 40 (Glenn):  
 Yeah, and just one other quick question. You know, with Clinton and the presidential pardons and all that stuff.

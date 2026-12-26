@@ -869,7 +869,7 @@ Yeah. And
 Then these rotating magnetic fields. By now, you're using a lot of power.
 
 [00:50:51] Michael Marcum:  
-Lot of power. Yeah, I mean, basically, I couldn't. I mean, the warehouse had, if I remember right, the red. The warehouse had four hundred amp three three three phase 480 available, but even that wasn't couldn't do it all by itself. So, so
+Lot of power. Yeah, I mean, basically, I couldn't. I mean, the warehouse had, if I remember right, the red. The warehouse had 400 amp three three three phase 480 available, but even that wasn't couldn't do it all by itself. So, so
 
 [00:51:08] Art Bell:  
 Didn't you at some point think? Look, I'm work. What I'm working with here is not just a little dangerous. It's kill me dead dangerous.

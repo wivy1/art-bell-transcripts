@@ -1932,7 +1932,7 @@ No, I was thinking about the well, that that would open a new issue. Just very b
 I asked them last night if we were living on Mars and had an object orbiting Earth, you know, a spacecraft orbiting Earth at the same distance that one orbits Mars, and took photographs of Giza. Would we be able to resolve sufficiently to understand that they were artificial objects at Giza? And they said no.
 
 [02:31:11] Tom Van Flandern:  
-Yeah, it would of course depend on the resolution involved. But if you had the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have two thousand pixels. And that that implies that each pixel will be of the order of a meter.
+Yeah, it would of course depend on the resolution involved. But if you had the kind of resolution available on the Mars Global Surveyor, the answer is definitely yes, because Mars Global Surveyor at high resolution is able to to it will have 2,000 pixels. And that that implies that each pixel will be of the order of a meter.
 
 [02:31:41] Art Bell:  
 Uh huh. So it would settle this great question, no question about it, about Cydonia. Dr. Van Flandern, I really want to thank you for being here this morning.

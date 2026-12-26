@@ -1775,7 +1775,7 @@ People call me Spirit Walker.
 All right.
 
 [02:12:29] Caller 38 (Spirit Walker):  
-And I haven't done it in a long time, but the gift that I have for everybody that I've learned in my time travels is that if you take a solar cell, you know how everybody needs extra energy now. If you take a solar panel, solar cells, and you bounce out, you make it as big as you want, round, like a record player, and you spin that at thirty-six thousand RPMs, the power would begin to suck into the cell instead of laying there lazily.
+And I haven't done it in a long time, but the gift that I have for everybody that I've learned in my time travels is that if you take a solar cell, you know how everybody needs extra energy now. If you take a solar panel, solar cells, and you bounce out, you make it as big as you want, round, like a record player, and you spin that at 36,000 RPMs, the power would begin to suck into the cell instead of laying there lazily.
 
 [02:13:07] Art Bell:  
 Wow! Let's roll over this again. You said a solar cell. You build a solar cell or a group of cells into a round, round affair,

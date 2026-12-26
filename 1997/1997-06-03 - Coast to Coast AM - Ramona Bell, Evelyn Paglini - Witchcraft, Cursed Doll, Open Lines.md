@@ -1703,7 +1703,7 @@ Yes.
 Over wherever he's listening, turn over to twelve hundred because we're getting a really.
 
 [01:57:59] Art Bell:  
-Well, he yeah, but he doesn't need to. You don't understand. He's sitting right in the middle of a fifty-thousand-watter in Orlando listening. He doesn't.
+Well, he yeah, but he doesn't need to. You don't understand. He's sitting right in the middle of a 50,000-watter in Orlando listening. He doesn't.
 
 [01:58:05] Caller 16:  
 No, no, I mean the fellow for Walton earlier.

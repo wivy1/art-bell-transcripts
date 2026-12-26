@@ -329,7 +329,7 @@ Now please do. Again, I say, folks, picture it in your mind. Submarine off the F
 This is the next voice we'll hear is that of Mr. Danny Racine. He's allowed us to identify him. He lives in Vero Beach, Florida. That's right on the east coast, north of Miami. It's sort of northeast of Lake Okeechobee. He and his wife live in a home there that is very, very close to the shore. They were looking due east Saturday night, the 7th of March, due east, and this is what Mr. Racine has to describe. He and his wife witnessed Saturday night. Here we go. It's about oh a minute or a minute and a quarter. Okay.
 
 [00:35:07] Danny Racine (recording):  
-Both were pretty much going the same speed and direction. We didn't. No sound was coming from the lights or anything. And then the one on the right, the lower right hand side, it almost it looked like it turned a little bit, like a pivot, like a ninety-degree pivot.
+Both were pretty much going the same speed and direction. We didn't. No sound was coming from the lights or anything. And then the one on the right, the lower right hand side, it almost it looked like it turned a little bit, like a pivot, like a 90-degree pivot.
 
 [00:35:25] Peter Davenport (recording):  
 Going back to what you said, you think the objects were coming straight at you, and you were in Vero Beach, correct?

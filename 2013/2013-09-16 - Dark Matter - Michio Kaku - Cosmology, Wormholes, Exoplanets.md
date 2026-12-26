@@ -998,7 +998,7 @@ Oh yeah, the Russians can do it as well, right? They have physicists there as we
 All right, humor me then. Without giving me classified information, how many, how powerful in I don't know kilotons, megatons, could a device that would fit in a briefcase be?
 
 [02:04:09] Michio Kaku:  
-Probably the sub-megaton region. I mean, probably in the order of well, Hiroshima bomb would be definitely possible. The order of maybe twenty kilotons of TNT.
+Probably the sub-megaton region. I mean, probably in the order of well, Hiroshima bomb would be definitely possible. The order of maybe 20 kilotons of TNT.
 
 [02:04:20] Art Bell:  
 Wow. That's so. That's a whole city.

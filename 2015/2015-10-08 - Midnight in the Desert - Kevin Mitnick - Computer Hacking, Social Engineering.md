@@ -50,7 +50,7 @@ Actually, like how I got started with computer hacking was for my love of magic.
 Right.
 
 [00:11:38] Kevin Mitnick:  
-And this is kind of the predecessor to hacking. And you know, not only was I involved in this, but if you recall, Steve Jobs and Steve Wozniak back in the mid '70s were also involved in phone freaking a little bit differently. They built these boxes called blue boxes. What blue boxes? It's a it's just a device that emits a certain frequency tones called multi-frequency, and in twenty-six hundred hertz was you know the initial tone that you would use before you use the blue box. Actually,
+And this is kind of the predecessor to hacking. And you know, not only was I involved in this, but if you recall, Steve Jobs and Steve Wozniak back in the mid '70s were also involved in phone freaking a little bit differently. They built these boxes called blue boxes. What blue boxes? It's a it's just a device that emits a certain frequency tones called multi-frequency, and in 2,600 hertz was you know the initial tone that you would use before you use the blue box. Actually,
 
 [00:12:07] Art Bell:  
 Officer, it's just a blue box, officer. That's all it is.

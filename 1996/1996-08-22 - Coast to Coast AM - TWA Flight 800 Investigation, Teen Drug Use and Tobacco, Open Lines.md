@@ -331,7 +331,7 @@ Baton Rouge. All right. Welcome to the program.
 I was wondering if I can get the numbers on the dial for Georgia, around Atlanta.
 
 [00:34:39] Art Bell:  
-Well, we have nothing specifically in Atlanta just yet. We're all over Georgia. Otherwise, Albany, Gainesville, Dalton, Macon, Jasper, Moultrie. So you'll have to find us somewhere else, or listen on one of our big fifty-thousand-watters that do cover that area.
+Well, we have nothing specifically in Atlanta just yet. We're all over Georgia. Otherwise, Albany, Gainesville, Dalton, Macon, Jasper, Moultrie. So you'll have to find us somewhere else, or listen on one of our big 50,000-watters that do cover that area.
 
 [00:34:58] Caller 4:  
 Do you have the numbers?

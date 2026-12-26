@@ -633,7 +633,7 @@ And natural selection is now giving way to our ability to manipulate our genetic
 Harry, how fast are we really going in that direction? I mean, what you're projecting here is pretty incredible. That this could happen in the next 10 or 20 years, that's absolutely incredible. That gives me great hope.
 
 [00:48:34] Harry Braun:  
-Well, Art, let me give you a quick analogy. The progress in medicine and biology right now is accelerating exponentially, and to give you a kind of feel for exponentials, and our listeners a feel for exponentials. If you just arithmetically add a penny a day, at the end of the month you have thirty-one cents.
+Well, Art, let me give you a quick analogy. The progress in medicine and biology right now is accelerating exponentially, and to give you a kind of feel for exponentials, and our listeners a feel for exponentials. If you just arithmetically add a penny a day, at the end of the month you have 31¢.
 
 [00:48:53] Art Bell:  
 Right.

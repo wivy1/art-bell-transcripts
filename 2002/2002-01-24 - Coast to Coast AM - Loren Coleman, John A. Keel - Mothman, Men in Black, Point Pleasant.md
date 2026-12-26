@@ -503,7 +503,7 @@ A cat with wings.
 Yes, and this cat was named. He named it Thomas, and it became a celebrity. And he charged 10¢ to look at this cat. So all of the people in the area were paying 10¢ to take a look at this winged cat.
 
 [00:59:59] Art Bell:  
-Well, I'd sure pay ten cents.
+Well, I'd sure pay 10¢.
 
 [01:00:01] John A. Keel:  
 Yeah. Well, I went there. I did a story for a magazine. I think it was a magazine called Coronet. You probably don't remember that.
@@ -527,7 +527,7 @@ So they.
 And that ruined the kid's business.
 
 [01:00:39] Art Bell:  
-Yeah, I'm sure that was the end of the ten cents.
+Yeah, I'm sure that was the end of the 10¢.
 
 [01:00:43] John A. Keel:  
 There was a lot more to the story. A woman in the neighborhood claimed that Thomas was her cat, and then when the wings fell off, she lost interest in it. She took the boy to court before the wings fell off.

@@ -1094,10 +1094,10 @@ That's right.
 That 60 cycle wave, or that 60 hertz frequency, was bequeathed to us by Nikola Tesla as a vital clue that, in fact, his alternating current and the physics and the technology he produced was, in fact, ultimately hyperdimensional. Why? Because the key number sixty is the code key to hyperdimensional physics.
 
 [01:17:10] Art Bell:  
-All right, that's where we'll pick up when the news ends and we begin once again. number sixty, as in sixty cycles, as in here comes a break and we'll be right back. This is
+All right, that's where we'll pick up when the news ends and we begin once again. number sixty, as in 60 cycles, as in here comes a break and we'll be right back. This is
 
 [01:18:29] Art Bell:  
-Good morning, here I am. Good morning, everybody. Richard C. Hoagland is here, Angstrom Science Award winner, science advisor to Walter Cronkite. We're talking about tetrahedral physics and the number sixty. Back now to Richard C. Hoagland. Richard, the number sixty important, as in sixty cycles, which is the frequency we have in our AC current.
+Good morning, here I am. Good morning, everybody. Richard C. Hoagland is here, Angstrom Science Award winner, science advisor to Walter Cronkite. We're talking about tetrahedral physics and the number sixty. Back now to Richard C. Hoagland. Richard, the number sixty important, as in 60 cycles, which is the frequency we have in our AC current.
 
 [01:18:53] Richard C. Hoagland:  
 That's right.

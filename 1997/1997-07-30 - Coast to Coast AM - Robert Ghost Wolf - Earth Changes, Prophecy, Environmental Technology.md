@@ -2037,7 +2037,7 @@ You live in the Pacific Northwest, is that correct?
 Yes. Sometimes. Sometimes I'm in Arizona.
 
 [04:48:56] Caller 21:  
-Yeah, the prairies of the state park just north of my hometown of Luverne, Minnesota, is really nice. There's a rare prairie orchid that still grows there, and it's something like I think twelve hundred acres of pure untouched prairie. Yeah.
+Yeah, the prairies of the state park just north of my hometown of Luverne, Minnesota, is really nice. There's a rare prairie orchid that still grows there, and it's something like I think 1,200 acres of pure untouched prairie. Yeah.
 
 [04:49:16] Robert Ghost Wolf:  
 Something you might be interested in looking up, because it might ring a lot of bells. There is, if you look under geological formations, you'll find out that that area, especially as you go toward the Black Hills, glacial is is literally no, it's literally the oldest land here. Like going back when all the continents were together. Mm-hmm. It's the original earth that was part of this turtle.

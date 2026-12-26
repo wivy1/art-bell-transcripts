@@ -2215,7 +2215,7 @@ He's right in that, and and when Ted said that, I think he meant just in general
 Right.
 
 [02:51:04] Lloyd Pye:  
-So that's those are the averages, and indeed the Starchild has a 1,600 cubic centimeter brain capacity. So it is, as he said, two hundred cubic centimeters larger than average human.
+So that's those are the averages, and indeed the Starchild has a 1,600 cubic centimeter brain capacity. So it is, as he said, 200 cubic centimeters larger than average human.
 
 [02:51:17] Caller 4:  
 Yeah, that's more than a little bit suspicious.

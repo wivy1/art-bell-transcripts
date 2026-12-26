@@ -125,7 +125,7 @@ Essentially correct. I think he may have missed some items and some of the point
 One thing that I've found, as I've interviewed a lot of people who talk about time travel, talk about alien spacecraft and the way space might be warped and the way it might be jumped across, in fact, and the technologies that they're talking about are strikingly similar to the one that Al Bielek told us about.
 
 [00:08:00] Preston Nichols:  
-Well, again, we're discussing here what happens when you pulse a magnetic field to extremely strong levels. It's well known in the quantum physics world that if you pulse a magnetic field beyond, I believe it's a thousand Tesla field strength, it is highly possible to bend space and time.
+Well, again, we're discussing here what happens when you pulse a magnetic field to extremely strong levels. It's well known in the quantum physics world that if you pulse a magnetic field beyond, I believe it's a 1,000 Tesla field strength, it is highly possible to bend space and time.
 
 Now, if you can control this, it is theoretically possible to gain control of space and the time continuum, which would lead to the ideas that all this stuff you hear coming out of the UFO legends has some scientific basis behind this, behind it.
 

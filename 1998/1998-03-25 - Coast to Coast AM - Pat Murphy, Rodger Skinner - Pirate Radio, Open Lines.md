@@ -2934,7 +2934,7 @@ One of them, as I said before, I think Skinner's proposal is probably the best. 
 All right. I have over the years I have sold a gazillion shortwave radios, the Sangean line of shortwave radios. You know, people have portables out there, and they can listen to shortwave. Now, you mentioned a frequency earlier, and I want to mention it again: 6.955,
 
 [02:26:05] Pat Murphy:  
-6.955 kilohertz, and I would say within within ten kilohertz up and down. That's the center frequency. You'll hear the most pirates. You'll hear them on 6950. You'll hear them on 6960, but usually 6955. Any weekend.
+6.955 kilohertz, and I would say within within 10 kilohertz up and down. That's the center frequency. You'll hear the most pirates. You'll hear them on 6950. You'll hear them on 6960, but usually 6955. Any weekend.
 
 [02:26:22] Art Bell:  
 What kind of stuff? Oh, mostly on the weekend.

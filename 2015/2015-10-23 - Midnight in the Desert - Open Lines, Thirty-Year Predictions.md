@@ -2519,7 +2519,7 @@ Outside of Lebanon, Tennessee.
 No, no, not where. How much power do you run?
 
 [02:20:06] Caller 35:  
-Oh, hundred, one hundred thousand watts is what we run out of our transmitter.
+Oh, hundred, 100,000 watts is what we run out of our transmitter.
 
 [02:20:09] Art Bell:  
 100,000 watts. And you, all right, and you carry our show five nights a week, right?

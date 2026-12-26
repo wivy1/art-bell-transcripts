@@ -509,7 +509,7 @@ But the energy that is coming down is sort of discordant with those tornadoes in
 That's kind of a reach, brother.
 
 [00:23:31] Caller 9 (Blair):  
-Okay, but anyway, I'm just going to leave it at that and just see what happens. And you know, the glancing blow that hit Deep Impact probably saved us from all of the big stuff. If you look at the NASA website, we hit the third target, which is down toward the leg, and there are no photos. NASA's embargoing the photos. We can't see what's going on afterwards. Three hundred thirty million bucks.
+Okay, but anyway, I'm just going to leave it at that and just see what happens. And you know, the glancing blow that hit Deep Impact probably saved us from all of the big stuff. If you look at the NASA website, we hit the third target, which is down toward the leg, and there are no photos. NASA's embargoing the photos. We can't see what's going on afterwards. 330 million bucks.
 
 [00:23:53] Art Bell:  
 All right, brother. 75 is your number, and we'll see how you do this year. He predicts mass communication outages, that sort of thing. Satellites disappearing, and he didn't argue when I said, "You mean zapped out of the sky?" Well, yes. East of the Rockies, you're on the air. Hi.

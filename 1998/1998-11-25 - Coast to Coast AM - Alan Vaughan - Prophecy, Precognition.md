@@ -2158,7 +2158,7 @@ Well,
 In fact, he christened my first child in the name of the Father, the Son, and the Holy City. I thought, well, that's close enough, you know, for somebody who's not even supposed to be able to talk.
 
 [02:47:30] Art Bell:  
-Here's a good analogy for you: if your brain were compared to a computer, and the computer operated on an everyday basis using more than not less or not more than say a gigabyte of memory, but the hard drive was actually ten gigabytes, and something came along and ruined nine gigabytes, but left you with that one gigabyte, you would continue to function well, though nine tenths of your capacity was gone. You would function as you all have.
+Here's a good analogy for you: if your brain were compared to a computer, and the computer operated on an everyday basis using more than not less or not more than say a gigabyte of memory, but the hard drive was actually 10 gigabytes, and something came along and ruined nine gigabytes, but left you with that one gigabyte, you would continue to function well, though nine tenths of your capacity was gone. You would function as you all have.
 
 [02:48:00] Alan Vaughan:  
 Yeah, well, but that there's evidence that the brain functions holographically. You know that information is spread out all over, although there are certain centers identified with certain specialties. But nonetheless, I think there is a good analogy there that the random information that was throughout the drive, it's not just located in one spot.
