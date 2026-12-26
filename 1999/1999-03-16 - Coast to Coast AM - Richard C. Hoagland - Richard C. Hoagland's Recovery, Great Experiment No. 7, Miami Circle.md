@@ -26,13 +26,25 @@ Oh, it was major.
 I know. What- How did this come on you? What happened?
 
 [00:01:14] Richard C. Hoagland:  
-Saturday morning, and I can, you know, time it because I, you know, had a watch and clocks and stuff because we were on such a schedule that I had to be awakened. And when you're in a hotel, they, you know, leave messages, so we know now to the minute. At about 8:15, I had a remarkable dream, kind of like, you know how you have these big metaphysical-type dreams where there's big stuff being discussed, or you're involved in something really, really big.
+Saturday morning, and I can, you know, time it because I, you know, had a watch and clocks and stuff because we were on such a schedule that I had to be awakened. And when you're in a hotel, they, you know, leave messages, so we know now to the minute. At about 8:15, I had a remarkable dream, kind of like, you know how you have these big metaphysical-type dreams where there's big stuff being discussed, or you're involved in something really, really-
 
 [00:01:43] Art Bell:  
-Sure. Sure.
+Sure.
+
+[00:01:43] Richard C. Hoagland:  
+Big.
+
+[00:01:44] Art Bell:  
+Sure.
 
 [00:01:44] Richard C. Hoagland:  
-I was having one of those, and it had to do with fear. Fear. And it was remarkable because that's one of the things that I have fought, you know, against a lot over much of my professional career, and needless to say, the kinds of things that I've gotten involved in that we discuss on this show. And in the middle of this kind of exploration of how fear is used as a weapon, as a tool, as an agent of suppression, I became aware in this dream that I really didn't feel very well.
+I was having one of those, and it had to do with fear.
+
+[00:01:49] Art Bell:  
+Fear.
+
+[00:01:49] Richard C. Hoagland:  
+And it was remarkable because that's one of the things that I have fought, you know, against a lot over much of my professional career, and needless to say, the kinds of things that I've gotten involved in that we discuss on this show. And in the middle of this kind of exploration of how fear is used as a weapon, as a tool, as an agent of suppression, I became aware in this dream that I really didn't feel very well.
 
 [00:02:16] Art Bell:  
 Now, I was told on the phone, Richard, that you had what was called a precognitive dream.
@@ -41,7 +53,7 @@ Now, I was told on the phone, Richard, that you had what was called a precogniti
 There is a technology. There's a whole dialogue that I've gotten into in the last day or so that I was unaware that kind of precurses these. It is a tip-off as to what's going on.
 
 [00:02:34] Art Bell:  
-So you slept- In other words, you were asleep. You were definitely dreaming, and-
+So you slept- In other words, you were asleep. You were definitely dreaming, and you-
 
 [00:02:38] Richard C. Hoagland:  
 Absolutely asleep. Sleep of the just.
@@ -56,7 +68,7 @@ From this dream where I was exploring with other figures the concept of fear use
 Sure.
 
 [00:03:07] Richard C. Hoagland:  
-And I open my eyes, you know, in this darkened hotel room, and I'm lying there, and it's radiating down my arms, basically my left arm, and the bottoms of my thumbs, the base of the ball of my hand on both arms was very painful, and I can hardly move, and I realize there's no doubt in my mind: I am having a classic coronary. And the first thought was, "Shit, I've got too much left to do." So you kind of reject these things, you deny, you know you don't want to go there. So I got up and I took a little ginger because I thought maybe I had indigestion or something. And ginger is an excellent natural, you know, way to, you know, relieve acid and stuff like that.
+And I open my eyes, you know, in this darkened hotel room, and I'm lying there, and it's radiating down my arms, particularly my left arm, and the bottoms of my thumbs, the base of the ball of my hand on both arms was very painful, and I can hardly move, and I realize there's no doubt in my mind: I am having a classic coronary. And the first thought was, "Shit, I've got too much left to do." So you kind of reject these things, you deny, you know you don't want to go there. So I got up and I took a little ginger because I thought maybe I had indigestion or something. And ginger is an excellent natural, you know, way to, you know, relieve acid and stuff like that.
 
 [00:03:54] Art Bell:  
 Sure.
@@ -128,7 +140,7 @@ I'm having this heart attack, and this woman is standing over me, asking me abso
 Right. Your Social Security number, your billing address, please.
 
 [00:06:41] Richard C. Hoagland:  
-No, it was- I was thinking to myself, "Lady, I'm having a heart attack. Do something!"
+Oh, it was- I was thinking to myself, "Lady, I'm having a heart attack. Do something!"
 
 [00:06:46] Art Bell:  
 Yeah, right. She obviously was. I think you're right. She probably was asking you these questions to distract you because, you know, half of the danger during a heart attack is the fact that you worsen it with your own panic.
@@ -158,7 +170,7 @@ Yep.
 So the paramedics, what- Did they try to treat you there, or just slam you on the gurney?
 
 [00:07:47] Richard C. Hoagland:  
-No, no, no, no. They gave me oxygen and they gave me nitroglycerin under the tongue.
+Well, no, no, no, no. They gave me oxygen and they gave me nitroglycerin under the tongue.
 
 [00:07:51] Art Bell:  
 Ah.
@@ -185,7 +197,13 @@ And I thought, "Oh, it's just angina," because my grandfather had severe angina,
 Well, he was 95 when he died many years ago.
 
 [00:08:09] Art Bell:  
-Well, you always die of something at 95.
+Well, you always die of something-
+
+[00:08:12] Richard C. Hoagland:  
+Yeah.
+
+[00:08:13] Art Bell:  
+At 95.
 
 [00:08:13] Richard C. Hoagland:  
 Yep.
@@ -275,7 +293,7 @@ They cut you loose about when?
 I escaped at about 2:00.
 
 [00:10:54] Art Bell:  
-2:00 in the afternoon. All right. And I want my audience to understand, Art Bell did not drag Richard C. Hoagland on the air tonight. You called me earlier today, and you said you would-
+2:00 in the afternoon. All right. And I want my audience to understand, Art Bell did not drag Richard Hoagland on the air tonight. You called me earlier today, and you said you would-
 
 [00:11:04] Richard C. Hoagland:  
 I called you because I really feel that somewhere in this kind of delirium of, you know, IVs and drips and incisions and catheters and this progression of things you go through, I heard rumors that you had started doing a series of shows on my situation.
@@ -302,10 +320,16 @@ But the reason I wanted to do something tonight, A, because I'm kind of historic
 Of course.
 
 [00:11:55] Richard C. Hoagland:  
-Is because this audience, the people who are listening to us right now, deserve an enormous amount of credit. It's not often that you get to participate in one of these hyperdimensional experiments, but I can tell you categorically, from being on the receiving end, that the literally millions of people thinking good wishes and prayers and uplifting thoughts and white light and bubbles and however you perceive that this process works, and it is a scientific process.
+Is because this audience, the people who are listening to us right now, deserve an enormous amount of credit. It's not often that you get to participate in one of these hyperdimensional experiments, but I can tell you categorically, from being on the receiving end, that the literally millions of people thinking good wishes and prayers and uplifting thoughts and white light and bubbles and however you-
+
+[00:12:23] Art Bell:  
+Yep.
+
+[00:12:24] Richard C. Hoagland:  
+You perceive that this process works, and it is a scientific process.
 
 [00:12:29] Art Bell:  
-It does work.
+It does work, Richard.
 
 [00:12:30] Richard C. Hoagland:  
 It's working. I can feel it working, and I'll tell you how I know. Because you started it Monday night, which was two nights after the heart attack.
@@ -341,7 +365,7 @@ You could feel a shift.
 I could feel a shift. Yep. And it's very, very obvious that this system, this physics we're all exploring, this technology, this hyperdimensional consciousness aspect of the hyperdimensional technology is real. It's demonstrable. It's palpable. And frankly, it's helping.
 
 [00:14:04] Art Bell:  
-Richard, I wasn't going-
+Richard, I wasn't going to-
 
 [00:14:06] Richard C. Hoagland:  
 Don't let up, guys. Please don't let up. It's making a very substantive difference.
@@ -443,7 +467,7 @@ Mm-hmm.
 And I read that on the air because it seemed rather appropriate. Now, there are certain people running around saying, "Well, Richard had a coronary bypass. Richard has only Richard to blame for this because of poor, whatever, eating habits, no exercise, no sleep, whatever. Only has Richard to blame for this, and that probably all his arteries were indeed clogged up from fat, and that's why he had the heart attack." Well, I wasn't so sure that that's why you had the heart attack. And earlier tonight, you talked to me a little bit about what the doctors told you about your heart. Why don't you tell everybody what you told me?
 
 [00:21:57] Richard C. Hoagland:  
-That was my initial assumption too. I mean, I don't want to avoid blame here. And yes, I don't lead the most aggressive lifestyle in terms of, you know, rafting canoes and bungee jumping over the Orinoco River and stuff like that. But I do live at 7,000 feet in New Mexico, which means most of the atmosphere is below me in terms of partial pressure of oxygen.
+Well, that was my initial assumption too. I mean, I don't want to avoid blame here. And yes, I don't lead the most aggressive lifestyle in terms of, you know, rafting canoes and bungee jumping over the Orinoco River and stuff like that. But I do live at 7,000 feet in New Mexico, which means most of the atmosphere is below me in terms of partial pressure of oxygen.
 
 [00:22:17] Art Bell:  
 Sure.
@@ -485,7 +509,7 @@ In the winter in Miami,
 Sure.
 
 [00:23:21] Richard C. Hoagland:  
-I had no pains, I had no problems, I slept well, except for when, you know, the schedule wouldn't let me. I had no side effects that would, you know, be any kind of precursors.
+I had no pains, I had no problems, I slept well, except for when, you know, the schedule wouldn't let me. I had no side effects that wouldn't, you know, be any kind of precursors.
 
 [00:23:33] Art Bell:  
 You've never had a heart attack or a heart- prior to this?
@@ -515,7 +539,10 @@ And then they inject dye, and I'm lying there, kind of at an angle, 19.5, lookin
 Sure.
 
 [00:24:14] Richard C. Hoagland:  
-And the amount of constriction. And what was very interesting was just below where three main arteries come together in the heart, right where the juncture point is, anyway.
+And the amount of constriction. And what was very interesting was just below where three main arteries come together in the heart, right where the-
+
+[00:24:24] Art Bell:  
+The juncture point is, anyway.
 
 [00:24:25] Richard C. Hoagland:  
 I forget exactly what the name of the point is, but people can't see it on the web, so no point in describing it. Anyway, it's a critical, critical point. It was as if you had taken a wire cutters and crimped one of my arteries. It's like if you move that point a couple of millimeters up and to the left, it would have hit the major junction of all three of these arteries,
@@ -554,7 +581,19 @@ The real, you know, payoff in terms of science, in terms of numerical science, c
 Mm-hmm.
 
 [00:25:29] Richard C. Hoagland:  
-And what they do is they take you and put you on a machine called a sonar scattergram or something like that. It basically does Doppler studies of the blood flow in your veins, in your arteries, and it prints them out on a screen in multiple colors. So the blood flow coming down the line is one color, and the blood flow going up the line is the other color. And there's numerical information as to the rate of blood flow and the elasticity of the veins and the arteries. All the kind of neat stuff that would allow a doctor to look at this and say, "This man is days away from having a problem," or-
+And what they do is they take you and put you on a machine called a sonar scattergram or something like that.
+
+[00:25:37] Art Bell:  
+Mm-hmm.
+
+[00:25:38] Richard C. Hoagland:  
+It basically does Doppler studies of the blood flow in your veins, in your arteries,
+
+[00:25:44] Art Bell:  
+Right.
+
+[00:25:45] Richard C. Hoagland:  
+And it prints them out on a screen in multiple colors. So the blood flow coming down the line is one color, and the blood flow going up the line is the other color. And there's numerical information as to the rate of blood flow and the elasticity of the veins and the arteries. All the kind of neat stuff that would allow a doctor to look at this and say, "This man is days away from having a problem," or-
 
 [00:26:08] Art Bell:  
 Right.
@@ -572,7 +611,7 @@ So I'm driven inexorably that, you know, this is not- This is beginning to have 
 Right.
 
 [00:26:56] Richard C. Hoagland:  
-Then I started getting phone calls from the Native American community who are very plugged in, and I met a lot of very wonderful people when I was here with Robert, you know, a few weeks ago. People like Standing Elk from, you know, South Dakota, and many, many others. And the switchboard was inundated at the hospital, so that it took them a while to kind of sort out phone calls. They said they had an obscene number of calls.
+Then I started getting phone calls from the Native American community who are very plugged in, and I met a lot of very wonderful people when I was here with Robert, you know, a few weeks ago. People like Standing Elk from, you know, South Dakota, and many, many others. And the switchboard was inundated at the hospital, so that it took them a while to kind of sort out phone calls. They said they had an obscene number of calls from-
 
 [00:27:19] Art Bell:  
 Well, I never, never told anybody.
@@ -629,7 +668,7 @@ Oh, more than that. Then I got one from a pilot who has burn marks on-
 Yes, I heard that one.
 
 [00:29:40] Art Bell:  
-Everywhere his headsets were. Yeah, I've had-
+Everywhere those headsets were. Yeah, I've had-
 
 [00:29:43] Richard C. Hoagland:  
 It's all part of the same puzzle. It's part of the same technology, and I'm not going to quit now. Why can I be so brazen and say that? Because we're in the middle of the seventh Art Bell experiment, folks. You have the power to keep things from happening, to make them happen in the right way. I have no doubt, the way I'm sitting here feeling, which is pretty damn good, given what's happened to me in the last week, that without your thoughts and prayers and your, you know, being held in your consciousness, things would take a very different turn. But the fact that we've gone on for years and you want to find out what's going on, you want to know the truth. You understand that I will pursue it wherever it leads, whatever rock I have to turn over. I feel confident that if enough people stay attached, if they stay focused, if they stay conscious, there isn't a technology that has been designed that can do what was done remotely. Because that's what this is. This is a cowardly weapon. This is a very sophisticated scalar technology using the physics of your experiment on the downside to basically try to take somebody out, and the tip-off, which was remarkable to me, Art, was the dream. Remember the dream I was having?
@@ -683,7 +722,7 @@ Systemic problem. Yeah, your physician told you that, didn't he?
 Yes, he did.
 
 [00:32:55] Art Bell:  
-I want to be really clear for everybody out there on this that of course there are the naysayers out there, Richard, saying that, again, "Nobody's to blame for this but Richard. It was a thing that took years to develop, blah, blah, blah, blah." Well, the fact is, it didn't take years to develop. Your cardiovascular system otherwise is in proper condition with young, elastic veins that are not otherwise clogged.
+I want to be really clear for everybody out there on this that of course there are the naysayers out there, Richard, saying that, again, "Nobody's to blame for this but Richard. It was a thing that took years to develop, blah, blah, blah, blah." Well, the fact is, it didn't take years to develop. Your cardiovascular system otherwise is in proper condition with young, elastic veins that are not otherwise clogged. This was a-
 
 [00:33:24] Richard C. Hoagland:  
 Oh, the technicians were forced to comment on the youth and elasticity and the rebound properties, and there are certain numbers-
