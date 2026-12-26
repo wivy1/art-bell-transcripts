@@ -2032,7 +2032,7 @@ Well, it might have happened because there is some. He's a bit perplexed when he
 Are there any modern day prophets that you are following and consider to be worthy of following? I guess I'll put it that way.
 
 [03:07:55] John Hogue:  
-Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people. Who who get in contact with me? Is it give me give me some prophecies for the coming year? And if you got 75% accuracy,
+Well, you know, it's the problem is with time, Art. It's there are many case studies I'm observing, and what I usually tell people who who get in contact with me is, "Give me, give me some prophecies for the coming year." And if you got 75% accuracy,
 
 [03:08:13] Art Bell:  
 Yes,

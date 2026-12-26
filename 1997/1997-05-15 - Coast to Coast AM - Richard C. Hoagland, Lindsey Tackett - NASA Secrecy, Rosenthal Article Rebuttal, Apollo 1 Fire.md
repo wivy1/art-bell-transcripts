@@ -675,22 +675,19 @@ That's my opinion.
 What did he say? What did he say?
 
 [01:09:04] Lindsey Tackett:  
-Well, he the the bottom line with him it seems was I'm trying to get. What
+Well, he the the bottom line with him it seems was I'm trying to get-
 
 [01:09:10] Richard C. Hoagland:  
-I want you to be is a dispassionate reporter,
+But what- what I want you to be is a dispassionate reporter,
 
 [01:09:12] Lindsey Tackett:  
-Right?
-
-[01:09:13] Lindsey Tackett:  
-I'm
+Right, I'm trying to-
 
 [01:09:13] Richard C. Hoagland:  
-Obviously Mr. Rosenthal
+which obviously Mr. Rosenthal is not.
 
 [01:09:16] Lindsey Tackett:  
-Is not. Well, I'm trying to think of exact quotes because there are so many of them. My God, it was just incredible. I'm trying to think of quotes for you. With regard to you, he was just saying all of your work seems to be for nothing because all you're doing is running on on not tirades. That wasn't the word he used, but you're running against pipe. He didn't use pipe dreams, but that was in essence what he was saying. All the work that you're doing and all these astronauts who are coming, working with you-they're all nutcases.
+Well, I'm trying to think of exact quotes because there are so many of them. My God, it was just incredible. I'm trying to think of quotes for you. With regard to you, he was just saying all of your work seems to be for nothing because all you're doing is running on on not tirades. That wasn't the word he used, but you're running against pipe. He didn't use pipe dreams, but that was in essence what he was saying. All the work that you're doing and all these astronauts who are coming, working with you-they're all nutcases.
 
 [01:09:48] Art Bell:  
 And Edgar Mitchell, he said, was.
@@ -714,7 +711,7 @@ That's right, and and I said, I could not believe it. I mean, all of these peopl
 What about Gordon Cooper?
 
 [01:10:29] Lindsey Tackett:  
-I mentioned Gordon Cooper. I I said, well, if you don't like Doctor Mitchell, then what do you have against Gordon Cooper? Is it Colonel? Is he a Colonel? A Major.
+I mentioned Gordon Cooper. I I said, well, if you don't like Doctor Mitchell, then what do you have against Gordon Cooper? Is it Colonel or Cap- is he a Colonel or Major?
 
 [01:10:40] Richard C. Hoagland:  
 I don't remember his military rank.
@@ -723,10 +720,46 @@ I don't remember his military rank.
 All right,
 
 [01:10:43] Richard C. Hoagland:  
-I do know that he was an astronaut. Right. Who who was at one point on the fast track to becoming Chairman of the Joint Chiefs of Staff. This is not generally known, but if Cooper had minded his P's and Q's, right, if he'd not, you know, sponsored some of the things he did at the UN in terms of Decision Four Seventy Eight and all that. In fact, in the '70s, he would have ultimately wound up, or probably as Chairman of the Joint Chiefs.
+I do know that he was an astronaut.
 
-[01:11:10] Art Bell:  
-That's right. I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
+[01:10:45] Lindsey Tackett:  
+Right.
+
+[01:10:45] Richard C. Hoagland:  
+Who who was at one point-
+
+[01:10:48] Lindsey Tackett:  
+He was go-
+
+[01:10:48] Richard C. Hoagland:  
+on the fast track to becoming Chairman of-
+
+[01:10:50] Lindsey Tackett:  
+That's right.
+
+[01:10:51] Richard C. Hoagland:  
+the Joint Chiefs of Staff. This is not generally known, but if Cooper had minded his P's and Q's,
+
+[01:10:55] Lindsey Tackett:  
+Right.
+
+[01:10:55] Richard C. Hoagland:  
+if he'd not, you know, sponsored some of the things he did at the UN in terms of Decision Four Seventy Eight and all that,
+
+[01:11:03] Lindsey Tackett:  
+Yes, sir.
+
+[01:11:03] Richard C. Hoagland:  
+back in the '70s, he would have ultimately wound up, or probably as Chairman of the Joint Chiefs.
+
+[01:11:10] Lindsey Tackett:  
+That's right.
+
+[01:11:11] Richard C. Hoagland:  
+That's how bright-
+
+[01:11:11] Art Bell:  
+I'll be damned! I didn't know that. So anyway, what did Mr. Rosenthal have to have to say about Gordon Cooper?
 
 [01:11:16] Lindsey Tackett:  
 Well, I mentioned his experiences and and and I said, well and and this is where it started to get violent. Not you know not violent, violent, but he started to show his weakness, withholding his composure, not Richard. he he said, let me use exact words here. I mentioned well well if you don't like Dr. Mitchell, Mr. Mr. Rosen Rosenthal, then what about Gordon Cooper? What do you have against Gordon Cooper? And then there were little chuckles after he said Gordon Cooper, and but there wasn't the guffaws it was with Dr. Mitchell, and he said well well what what does Dr. What does Edgar I mean Gordon Cooper have to do with anything? And I said well you don't know about his was it the UN? Did he go to the UN and talk about?

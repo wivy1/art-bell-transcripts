@@ -1583,10 +1583,10 @@ And that was all in this manuscript.
 Well, now the manuscript.
 
 [01:58:16] Art Bell:  
-In other words, the the. Revealed
+In other words, the the-
 
 [01:58:17] Neal Sibley:  
-Everything. It's a wonderful book.
+It revealed everything. It's a wonderful book.
 
 [01:58:20] Art Bell:  
 It revealed and it revealed even this. This in the manuscript, it revealed this the molestation that occurred.

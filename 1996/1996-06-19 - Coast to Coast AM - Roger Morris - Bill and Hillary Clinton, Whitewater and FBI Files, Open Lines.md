@@ -1490,7 +1490,13 @@ Yes. Now you've worried apart with this Armageddon.
 Yes, what about it?
 
 [01:54:49] Caller 23 (Ray):  
-Well, what if this is one of those things, Mickey? Go. What? What? What if if all the armies of the world are gathering, gathering together, just like in the movie Independence that's coming out, Independence Day, to fight against aliens?
+Well, what if- this is one of those things to make you go, "Hmm."
+
+[01:54:54] Art Bell:  
+Hmm.
+
+[01:54:54] Caller 23 (Ray):  
+What, what, what if if all the armies of the world are gathering, gathering together, just like in the movie Independence that's coming out, Independence Day, to fight against aliens?
 
 [01:55:06] Art Bell:  
 Well, what if they do?

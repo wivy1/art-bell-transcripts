@@ -1105,16 +1105,22 @@ Rave. R A V E.
 What do they do at rave parties?
 
 [01:16:25] Caller 17 (Matt):  
-Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why it doesn't get busted. How how
+Well, they seems it's a band of individuals that go and they rent out certain spaces, and basically they play this type of music that's called techno music, and they do a lot of the ecstasy kind of drugs there, a lot of acid, and what it comes down to is that there's a little problem that's happening, and it's a lot of these kids are starting to flip on some of the drugs that they're serving here at the rave parties, and it seems like none of the authorities around here seem to catch on to a lot of this, and it's so highly publicized, I just don't understand why it doesn't get busted.
 
 [01:17:09] Art Bell:  
-Old are
+How, how old are you?
 
-[01:17:09] Caller 17 (Matt):  
-You? Excuse me. How old are you? I'm 23 years
+[01:17:10] Caller 17 (Matt):  
+Excuse me?
 
-[01:17:12] Art Bell:  
-Old. 23. have you been invited to these parties? I mean, you're really aware of them.
+[01:17:11] Art Bell:  
+How old are you?
+
+[01:17:12] Caller 17 (Matt):  
+Well, I'm 23 years old.
+
+[01:17:13] Art Bell:  
+23. Have you been invited to these parties? I mean, you're really aware of them, that kind of thing.
 
 [01:17:17] Caller 17 (Matt):  
 It's at one time I had went last year, and what I saw there was something that it was just incredible because when I went there, I went there with a group of friends that had asked me to go, and we received an underground flyer. And when I went in, it seemed like you know everybody was decked out in the punk rock type of look, and the whole party was just completely dark. It had just this one tempo going throughout the party, and everybody was pretty much mesmerized by the beat of the music. I know it sounds sounds off the wall, but And everybody was was popping, you know, their drugs and whatnot, and they seem to be ranging from the ages of fifteen to, at least to even thirty, forty year old people, and it's just like a real big drug mecca.

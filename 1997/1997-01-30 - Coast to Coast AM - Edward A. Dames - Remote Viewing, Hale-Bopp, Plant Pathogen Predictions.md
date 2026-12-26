@@ -1042,10 +1042,10 @@ That's correct. And you're taught how to do that in these tapes, and we teach ou
 And why is there such a temptation for Courtney or anybody else who might have attended your school to modify, change, and cherry pick these protocols?
 
 [01:38:41] Ed Dames:  
-I think the excitement, the absolute-it's such an incredible thing. About day three or four of the course, people are-it's oh my god, this is real-syndrome starts to happen. It's such an exciting thing; it's so incredible that they they start students begin to lose their balance immediately, and then, if they want to commercialize this, and Psi Tech, there's no prescriptions on what our students do with this technology. We have a large group that put together an enterprise in Europe, but they're being careful about their protocols. They, I think, they're concerned that Psi Tech protocols will be what that will sue them, or or will claim copyright infringement or something else like that. And in fact, that's not the case. So they could have maintained the rigor of technical remote viewing. If I would have dropped in on the Farsight Institute and seen that my erstwhile students were using the same protocols, I would have been glad to put the Psi Tech stamp of approval on that and say the Farsight Institute is using technical remote viewing protocols in a kosher way, but in fact they threw them out because I think that Professor Brown was concerned that I he wanted to call it his own. We see this time and again. How how
+I think the excitement, the absolute-it's such an incredible thing. About day three or four of the course, people are-it's oh my god, this is real-syndrome starts to happen. It's such an exciting thing; it's so incredible that they they start students begin to lose their balance immediately, and then, if they want to commercialize this, and Psi Tech, there's no prescriptions on what our students do with this technology. We have a large group that put together an enterprise in Europe, but they're being careful about their protocols. They, I think, they're concerned that Psi Tech protocols will be what that will sue them, or or will claim copyright infringement or something else like that. And in fact, that's not the case. So they could have maintained the rigor of technical remote viewing. If I would have dropped in on the Farsight Institute and seen that my erstwhile students were using the same protocols, I would have been glad to put the Psi Tech stamp of approval on that and say the Farsight Institute is using technical remote viewing protocols in a kosher way, but in fact they threw them out because I think that Professor Brown was concerned that I he wanted to call it his own. We see this time and again. There are others out there.
 
 [01:39:59] Art Bell:  
-Far how far out were they thrown?
+How, how far, how far out were they thrown?
 
 [01:40:02] Ed Dames:  
 They were. They threw out the baby with the bathwater. It was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full-blown problem. They if they were working a 45-minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
@@ -2452,10 +2452,10 @@ Good morning, Art, and good morning, Major Ed Dames. How are you?
 Fine, thank you.
 
 [03:06:24] Caller 25:  
-Yes, I have a couple questions here, so don't hang up on me, Art. After I get done with the first one, it strikes me as odd that with all your remote viewing that you have not remote viewed the inside of our most popular paranormal paranormal objects such as UFOs and the ones here on Earth that is And real quick, if you could answer that, then I got another question. Okay, which which
+Yes, I have a couple questions here, so don't hang up on me, Art. After I get done with the first one, it strikes me as odd that with all your remote viewing that you have not remote viewed the inside of our most popular paranormal paranormal objects such as UFOs and the ones here on Earth, that is. And real quick, if you could answer that, then I got another question. And if you have ans-
 
 [03:06:48] Ed Dames:  
-UFOs are you referring to?
+Okay, well, which, which UFOs are you referring to?
 
 [03:06:51] Caller 25:  
 The ones here on Earth, the ones we see every day.

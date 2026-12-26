@@ -2587,11 +2587,20 @@ Then what would what what would what would key this man, this antichrist, toward
 [03:06:07] Malachi Martin:  
 Ah, his parentage. His parentage.
 
-[03:06:13] Malachi Martin:  
-His parentage. Yes, he's not. That's why when when one of our callers spoke about his being born, I said, No, I'm not saying that.
+[03:06:13] Art Bell:  
+His parentage.
+
+[03:06:14] Malachi Martin:  
+Parentage, yes. He's not. That's why when when one of our callers spoke about his being born, I said, No, I'm not saying that.
 
 [03:06:23] Art Bell:  
-Yeah, he's alive. Yeah, that he is simply alive now.
+Yeah, that he-
+
+[03:06:24] Malachi Martin:  
+That he's alive, yes.
+
+[03:06:25] Art Bell:  
+That he is simply alive now.
 
 [03:06:26] Malachi Martin:  
 He's alive. Born is something else, but his parentage is such that he cannot but know who he is.
