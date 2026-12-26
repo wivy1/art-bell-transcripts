@@ -981,13 +981,19 @@ All right. What do you think about that idea?
 A, it cannot happen because you'll remove an individual's soul. And
 
 [01:12:34] Art Bell:  
-Wait a
+Wait a minute.
 
 [01:12:35] Caller 16:  
-Minute. No. Wait a minute. No. More than soul. Well,
+Spirit. No, well,
 
-[01:12:39] Art Bell:  
-Look, our soul is not only our violent nature. It might. I think it'd be more accurate to say it might remove some of our soul.
+[01:12:36] Art Bell:  
+Now wait a minute.
+
+[01:12:36] Caller 16:  
+More than soul, spirit.
+
+[01:12:37] Art Bell:  
+Wait, well, look, our soul is not only our violent nature. It might. I think it'd be more accurate to say it might remove some of our soul.
 
 [01:12:48] Caller 16:  
 Okay, spirit was the word I meant to use there.

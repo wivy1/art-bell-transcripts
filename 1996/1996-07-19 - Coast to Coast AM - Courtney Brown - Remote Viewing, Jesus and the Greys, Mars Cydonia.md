@@ -624,10 +624,10 @@ Are you
 and they have no secrets.
 
 [01:32:59] Art Bell:  
-Yes. Are you sure they are? Well, there are no in your world there are no secrets. Any there are no longer any secrets. That's a frightening prospect. Are you sure they are ETs? I know many have seen beings of light, different beings. How can you be sure these are really extraterrestrials in the very purest form of the meaning? They are living on or have been on other planets in other systems. Good
+Yes. Are you sure they are? Well, there are no in your world there are no secrets. Any there are no longer any secrets. That's a frightening prospect. Are you sure they are ETs? I know many have seen beings of light, different beings. How can you be sure these are really extraterrestrials in the very purest form of the meaning? They are living on or have been on other planets in other systems.
 
 [01:33:29] Courtney Brown:  
-Question. Mark, there's no ambiguity about this. With the exact same procedures that are used to put men and women's lives at stake on the battlefield, and the military had a minimum 85% accuracy, 85% of the time. That was better, by the way, than some of their normal spy stuff. Because you know, when you get physical spies out there, a lot of the physical spies are given disinformation. Not everything you get is correct.
+Good question. Mark, there's no ambiguity about this. With the exact same procedures that are used to put men and women's lives at stake on the battlefield, and the military had a minimum 85% accuracy, 85% of the time. That was better, by the way, than some of their normal spy stuff. Because you know, when you get physical spies out there, a lot of the physical spies are given disinformation. Not everything you get is correct.
 
 [01:33:53] Art Bell:  
 Yes.

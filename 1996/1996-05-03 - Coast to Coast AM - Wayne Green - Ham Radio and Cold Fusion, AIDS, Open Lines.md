@@ -2366,12 +2366,33 @@ I say that it does not generate those neutrons.
 Do the calculations. Run the numbers.
 
 [01:58:23] Wayne Green:  
-I know. I have published very scientific articles on this with all of the calculations. It doesn't matter where you publish it. If you're proving just exactly how this works, you could publish it in a rag that is.
+I know. I have published very scientific articles on this with all of the calculations.
+
+[01:58:28] Caller 9:  
+It doesn't matter. It doesn't matter where you publish it.
+
+[01:58:28] Wayne Green:  
+I've published them in... Fusion.
+
+[01:58:31] Caller 9:  
+If your peers-
+
+[01:58:32] Wayne Green:  
+Showing just exactly how this works, with-
+
+[01:58:33] Caller 9:  
+You could publish it in a rag that is-
 
 [01:58:35] Art Bell:  
-Look, look, look! Caller, caller!
+Look, look, look!
 
-[01:58:38] Wayne Green:  
+[01:58:37] Caller 9:  
+You, you-
+
+[01:58:37] Art Bell:  
+Caller, caller!
+
+[01:58:38] Caller 9:  
 Yeah.
 
 [01:58:39] Art Bell:  

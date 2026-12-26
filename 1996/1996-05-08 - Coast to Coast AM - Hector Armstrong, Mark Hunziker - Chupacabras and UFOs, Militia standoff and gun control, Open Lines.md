@@ -2510,10 +2510,10 @@ Was he a theologian?
 Yes, sir.
 
 [02:28:24] Caller 29 (Charlie):  
-I don't believe that. What religion do theologians belong to?
+I don't believe he was a theo-
 
 [02:28:25] Caller 27 (Jay):  
-I am done with this man because he has that.
+What religion do theologians belong to? Art, I'm done with this man because he has absolutely no idea what he's talking about.
 
 [02:28:31] Caller 29 (Charlie):  
 Let me just say, here's the problem. You should not go around saying this is a problem that I have.

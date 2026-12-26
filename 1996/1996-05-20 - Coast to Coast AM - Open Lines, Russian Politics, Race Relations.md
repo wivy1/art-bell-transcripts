@@ -1407,7 +1407,13 @@ Art, your premise was should blacks
 Answer the question?
 
 [01:30:30] Art Bell:  
-Yeah, no, it is fair that he asked that question. I think it's a reasonable place to go with this discussion. What about the issue? No, I think that it is a fair question.
+Yeah, no, it is fair that he asked that question. I think it's a reasonable place to go with this discussion. What about the Asi-
+
+[01:30:37] Caller 23 (Douglas):  
+You want to change the issue?
+
+[01:30:38] Art Bell:  
+No, I think that it is a fair question.
 
 [01:30:41] Caller 23 (Douglas):  
 Oh, but it's a change in the issue. If you say I'll change the issue,
