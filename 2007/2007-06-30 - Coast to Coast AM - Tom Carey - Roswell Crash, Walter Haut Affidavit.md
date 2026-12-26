@@ -788,7 +788,13 @@ Loaned around?
 Yes, to various military bases that had facilities to examine them further. One being one that I'm aware of is Randolph Air Force Base near San Antonio, Texas. We had a story from a fellow who was a civilian there back in 1964. That's back when I was in the Air Force. That he saw one there, and Randolph has an Aero Medical Facility, which is a, you know, a medical facility, and he saw one there in 1964. We have reports of one or more being in Florida. There's three bases that I know of: Homestead, Eglin, and MacDill. I don't know which one, but certainly reports there. We know one of the flights went there out of Roswell. Well, we know one of the flights went to Florida. Whether it took one of the bodies, we don't know, but we can speculate.
 
 [01:32:14] Art Bell:  
-All right, Tom. Here's another speculative question. This was a long time ago now, 60 years ago now. Tom, do we think we understand why the government, the military, why our leaders felt it necessary for this amount of time to keep this? You know, I mean, it's the biggest story in the world. There is not a bigger story if we've been visited by beings from elsewhere. Why they felt it necessary to keep this secret for 60 years?
+All right, Tom. Here's another speculative question. This was a long time ago now, 60 years ago now. Tom,
+
+[01:32:25] Tom Carey:  
+Hard to believe.
+
+[01:32:26] Art Bell:  
+Do we think we understand why the government, the military, why our leaders felt it necessary for this amount of time to keep this? You know, I mean, it's the biggest story in the world. There is not a bigger story if we've been visited by beings from elsewhere. Why they felt it necessary to keep this secret for 60 years?
 
 [01:32:55] Tom Carey:  
 We don't believe there's any logical reason today to keep it to keep it secret, because of the discoveries of other planets in the universe.
@@ -800,13 +806,25 @@ That's right.
 A small number of which seem to resemble Earth. There's no good reason today, in my opinion.
 
 [01:33:19] Art Bell:  
-Just the perpetuation of secrecy. In other words, once you've told a lie, then I suppose you know we all know how lies go. You've got
+Just the perpetuation of secrecy. In other words, once you've told a lie, then I suppose you know we all know how lies go. You've got-
 
 [01:33:28] Tom Carey:  
-Keeping it. We believe that's what's keeping the secret today, is or the cover up, is that the perpetuation of a lie. But back in 1947, there were good logical reasons to keep the secret. They didn't know at first. They thought it was Russian. Then they realized it wasn't Russian, and it became with the dawn of the Cold War that we have to keep this secret from the Russians. Perhaps we can exploit its technology, and let's let's keep it secret from.
+And that's what's keeping it. We believe that's what's keeping the secret today, is or the cover up, is that the perpetuation of a lie. But back in 1947, there were good logical reasons to keep the secret. They didn't know at first. They thought it was Russian. Then they realized it wasn't Russian, and it became with the dawn of the Cold War that we have to keep this secret from the Russians. Perhaps we can exploit
+
+[01:33:53] Art Bell:  
+Okay.
+
+[01:33:54] Tom Carey:  
+Its technology, and let's keep it secret from the Russians.
 
 [01:33:58] Art Bell:  
-Okay, then you know that's understandable. I mean, it really is. But the Soviet Union is gone. No more. No more. It seems to me this sealed affidavit blows it all wide open. Now there's going to have to be some answers. I mean, there's going to have to be a response to this, Tom.
+Okay, then you know that's understandable. I mean, it really is. But the Soviet Union is gone.
+
+[01:34:04] Tom Carey:  
+No more.
+
+[01:34:05] Art Bell:  
+No more. It seems to me this sealed affidavit blows it all wide open. Now there's going to have to be some answers. I mean, there's going to have to be a response to this, Tom.
 
 [01:34:15] Tom Carey:  
 You would think.
