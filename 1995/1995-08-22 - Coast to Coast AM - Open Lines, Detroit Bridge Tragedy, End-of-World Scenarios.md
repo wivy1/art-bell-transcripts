@@ -456,13 +456,19 @@ I should have said the American people aren't well informed, and but now they're
 I see.
 
 [00:49:05] Caller 7:  
-Okay, this like your Newt Gingrich, you know, this family values man and everything. Boy, he's so hypocritical. He's so so smug in his morality, but it turns out he's having all these affairs on his first wife-not one or two, but several. You know, I
+Okay, this like your Newt Gingrich, you know, this family values man and everything. Boy, he's so hypocritical. He's so so smug in his morality, but it turns out he's having all these affairs on his first wife-not one or two, but several. You know,
 
 [00:49:22] Art Bell:  
-don't know Several. I've heard of the
+I don't know of several. I've heard of-
 
 [00:49:24] Caller 7:  
-Vanity Fair article said he had several.
+The Vanity Fair article
+
+[00:49:25] Art Bell:  
+One.
+
+[00:49:25] Caller 7:  
+said he had several.
 
 [00:49:27] Art Bell:  
 Well, maybe he did.
@@ -501,10 +507,16 @@ Yeah, anytime day. In other words, highest ratings at KCMO.
 You wasted my call. Patting yourself on the back.
 
 [00:50:35] Art Bell:  
-I broke my arm off. Well, no, you can't get two calls. But what you can do is hold on. All
+I broke my arm off.
+
+[00:50:35] Caller 7:  
+I think I should get two calls tonight.
+
+[00:50:37] Art Bell:  
+Well, no, you can't get two calls. But what you can do is hold on.
 
 [00:50:41] Caller 7:  
-right, I'll do you that favor.
+All right, I'll do you that favor.
 
 [00:50:43] Art Bell:  
 Oh well, well, thank you. We'll be right back.
@@ -525,10 +537,10 @@ I think you do have a good format from a call.
 I'm just kidding. Go ahead with your usual bashing.
 
 [00:52:03] Caller 7:  
-No, I'm not going to bash you. I am going to praise your setup here from a caller's point of view. We can get through. You don't screen us. And that
+No, I'm not going to bash you. I am going to praise your setup here from a caller's point of view. We can get through. You don't screen us. And-
 
 [00:52:15] Art Bell:  
-is true.
+That is true.
 
 [00:52:16] Caller 7:  
 Basically, I think you're fair. You know, I think you're prejudiced and you're all wet in your philosophy and your outlook. But
@@ -765,19 +777,19 @@ Yeah, it's true. And we had a police officer killed here in Phoenix. I'm calling
 Yes.
 
 [01:03:00] Caller 10:  
-A few a few days ago, and a couple kids got hit by lightning Sunday night. Lightning. Yeah, they were walking their two dogs in a storm here. But yeah, we've been having some real downpours in Phoenix. Have you heard that?
+A few a few days ago, and a couple kids got hit by lightning Sunday night.
+
+[01:03:06] Art Bell:  
+Lightning!
+
+[01:03:07] Caller 10:  
+Yeah, they were walking their two dogs in a storm here. But yeah, we've been having some real downpours in Phoenix. Have you heard that?
 
 [01:03:16] Art Bell:  
-Well, now that's the first thing that does not sound unusual. After all, this is monsoon time. That's
+Well, now that's the first thing that does not sound unusual. After all, this is monsoon time, is it-
 
 [01:03:21] Caller 10:  
-right. It
-
-[01:03:22] Art Bell:  
-certainly is,
-
-[01:03:22] Caller 10:  
-and we're getting a good season. It's really fun, actually, but it can be dangerous. But you know your thing with the nicotine patches.
+That's right. It certainly is, and we're getting a good season. It's really fun, actually, but it can be dangerous. But you know your thing with the nicotine patches.
 
 [01:03:31] Art Bell:  
 Yes.
@@ -2366,10 +2378,16 @@ Yes.
 The sun holds magnetic balance of everything, as I understand it.
 
 [02:35:33] Art Bell:  
-Well, yes. And if
+Well, yes.
 
 [02:35:36] Caller 33:  
-the sun compensates for something coming in, throwing that balance up. It maybe not stop it in orbit, into its own orbit?
+And if the sun compensates for something coming in, throwing that balance up,
+
+[02:35:43] Art Bell:  
+Yeah.
+
+[02:35:43] Caller 33:  
+would it maybe not stop it in orbit, into its own orbit?
 
 [02:35:48] Art Bell:  
 Well, I don't think so. It's been around. They say Hale-Bopp has been around before, every two to three thousand years or something.

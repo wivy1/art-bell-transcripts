@@ -105,22 +105,22 @@ everybody always freaks about whether something is a foreshock.
 Yeah,
 
 [00:13:25] Art Bell:  
-There there are foreshocks, Jim. How freak—how, how common are foreshocks? Well,
+There there are foreshocks, Jim. How freak—how, how common are foreshocks?
 
 [00:13:29] Jim Berkland:  
-you had one the day before your quake. That's that's
+Well, you had one the day before your quake.
 
 [00:13:32] Art Bell:  
-true.
+That's, that's true.
 
 [00:13:32] Jim Berkland:  
-Yes, about about a about a four magnitude, three point eight, I think. Same, practically same epicenter. Very shallow epicenter, a foreshock too, but no, but
+Yes, about about a about a four magnitude, three point eight, I think. Same, practically same epicenter. Very shallow epicenter, foci too, or hypocenter.
 
 [00:13:42] Art Bell:  
-Nobody said, "Oh my God, it's a foreshock! Look
+But no, but no, nobody said, "Oh my God, it's a foreshock! Look out!
 
 [00:13:46] Jim Berkland:  
-out!
+No, no.
 
 [00:13:46] Art Bell:  
 Look out tomorrow!"
@@ -354,10 +354,10 @@ Yeah.
 But you think December twenty second.
 
 [00:27:20] Jim Berkland:  
-Oh, excuse me, 22nd to the 29th. That’s, that’s, 22nd
+Oh, excuse me, 22nd to the 29th. That’s, that’s the real thing.
 
 [00:27:23] Art Bell:  
-through the 29th.
+22nd through the 9th.
 
 [00:27:24] Jim Berkland:  
 Yeah, that's right. In fact, that's the very same time frame, October 22nd to 29th, that happened back in 1976 when I went public for the second time.
@@ -414,10 +414,10 @@ Well, I think we're due for a pretty good jolt here. I think that five magnitude
 Of course, a good friend of mine is Bob Crane in Fortuna, California, and he monitors what goes on very carefully. And when a long period of time goes by, and there are not a lot of minor little shakers around him, he gets real worried.
 
 [00:30:32] Jim Berkland:  
-That's logical. They usually say the longer it's been since the last big one, the nearer we are to the next
+That's logical. They usually say the longer it's been since the last big one, the nearer we are to the next one.
 
 [00:30:39] Art Bell:  
-one.
+Hmm.
 
 [00:30:40] Jim Berkland:  
 And if you're in any earthquake-prone area, that's a truism.
@@ -501,7 +501,13 @@ what about
 the animals?
 
 [00:34:39] Art Bell:  
-The animals, yeah, that's what I was asking about.
+The animals, yeah, that's what
+
+[00:34:41] Jim Berkland:  
+Yeah.
+
+[00:34:41] Art Bell:  
+I was asking about.
 
 [00:34:42] Jim Berkland:  
 Well, there were several things that that happened down there. I had a friend down in San Diego that sent me a fax, but I can hardly read it. Animals, wild and captive, gave warning. They apparently had some military sonic instruments with recorders in the Pacific off San Diego.

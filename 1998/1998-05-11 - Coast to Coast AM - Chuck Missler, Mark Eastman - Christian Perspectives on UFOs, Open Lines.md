@@ -1849,10 +1849,10 @@ Art, one of the things about working with Chuck on this book is that he is reall
 Well, it's interesting that in Daniel two. Well, I don't want to get to lose our audience by getting too technical on the prophecies, but if if we understand Daniel two, makes it quite clear that these mixtures with the seed of men are going to be a major part of the political constituency in the final world empire. It's a very bizarre passage in Daniel two, verse forty three, for those that are familiar with Daniel. But the point is, what startled me as we got into this is this angel view of Genesis six is not just a view; it turns out to be an essential prerequisite to really understand most of the Old Testament prophecies, and has a huge impact on our perception perspective of the New Testament.
 
 [02:34:34] Art Bell:  
-Well, again, again, though, gentlemen, what I see or what I come away from this with is that there was an ancient attempt to mix genetically with man that produced a nephilim that was somehow a mistake, and somebody wiped it out. And today, with the encounters that we have, abductions-they're
+Well, again, again, though, gentlemen, what I see or what I come away from this with is that there was an ancient attempt to mix genetically with man that produced a nephilim that was somehow a mistake, and somebody wiped it out. And today, with the encounters that we have, abductions-
 
 [02:34:53] Chuck Missler:  
-trying again.
+They're trying again.
 
 [02:34:54] Art Bell:  
 They're trying again, but a more modern method. Thank you very much. More antiseptic. Thank you very much. But you know, it seems to lead to both conclusions. Well, anyway, west of the Rockies, you're on the air with Chuck Missler and Dr. Mark Eastman. Hello.
@@ -1915,10 +1915,10 @@ Not yet.
 You don't at all. You
 
 [02:37:12] Art Bell:  
-not yet. I don't
+Not yet.
 
 [02:37:13] Caller 11:  
-grasp anything about. Okay, let's see.
+don't grasp anything about- Okay, let's see.
 
 [02:37:16] Art Bell:  
 You said you operate on intuition.

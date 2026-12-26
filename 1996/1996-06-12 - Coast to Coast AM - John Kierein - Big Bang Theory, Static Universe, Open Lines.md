@@ -1100,10 +1100,10 @@ Well,
 about Major Dames. Every time he comes on, he doesn't come on.
 
 [01:55:48] Art Bell:  
-I know you end up missing it somehow. All I can say is, you guys in Arizona have got to get your time straightened out. That's what causes this. You see, half the year we're on one time, half the year we're on another time, because Arizona doesn't shift along with the rest of the nation, and so it's
+I know you end up missing it somehow. All I can say is, you guys in Arizona have got to get your time straightened out. That's what causes this. You see, half the year we're on one time, half the year we're on another time, because Arizona doesn't shift along with the rest of the nation, and so-
 
 [01:56:10] Caller 19 (Lloyd):  
-very confusing.
+Right, I know, it's very confusing.
 
 [01:56:10] Art Bell:  
 It is very confusing, and it's very hard on program directors and radio stations that are trying to schedule things and have contracts to carry shows. They have to then shift it twice a year, and it just it's very very difficult. So I don't know how that's going to be resolved, but maybe people down in Arizona could call KFYI and see what—ask them to. But I don't know what they can do.

@@ -1839,13 +1839,13 @@ I mean, who are we to believe? That's my biggest problem. Is that you listen to 
 Well, in my opinion,
 
 [01:25:18] Caller 28:  
-everybody says the
+But then everybody says the-
 
 [01:25:20] Art Bell:  
-sir.
+Sir.
 
 [01:25:20] Caller 28:  
-You can't believe the papers.
+You can't believe the papers, and-
 
 [01:25:21] Art Bell:  
 Sir, in my opinion, they're both right.
@@ -2058,13 +2058,19 @@ And I yes, I had somebody on about vote fraud, and there is some of that going o
 Yeah, but if you punch in none of the, punch in nothing for president there.
 
 [01:31:45] Art Bell:  
-Mm-hmm. That's what I'm going. That's
+Mm-hmm. That's what I'm going- That's what-
 
 [01:31:47] Caller 31:  
-what. Just leave it blank. That gives them a chance to do voting fraud and punch in.
+And just leave it blank. That gives them a chance to
+
+[01:31:48] Art Bell:  
+No.
+
+[01:31:49] Caller 31:  
+do voting fraud and punch in
 
 [01:31:49] Art Bell:  
-No, sir.
+No, sir. I- It's not-
 
 [01:31:50] Caller 31:  
 Somebody you don't want on your ballot.
@@ -2262,10 +2268,10 @@ There was a caller that called in talking about how sad it was that a military a
 Yes.
 
 [01:39:12] Caller 34:  
-And Mike said that he said that he ridiculed President Clinton's what he called a token raise for military. And he said that that is causing some military wives to go into prostitution. I couldn't believe that he said that. I was just astounded by that
+And Mike said that he said that he ridiculed President Clinton's what he called a token raise for military. And he said that that is causing some military wives to go into prostitution. I couldn't believe that he said that. I was just astounded by that statement.
 
 [01:39:40] Art Bell:  
-statement. Well, I've not heard any such story.
+Well, I've not heard any such story.
 
 [01:39:42] Caller 34:  
 Well, that's just-it's ridiculous. He said he was driving to and from work and somewhere where he worked at, and on his way in and out, he saw prostitutes on the street that were wives of military men overseas. Now, how would he know that?
@@ -2334,16 +2340,16 @@ Okay.
 And in a truck. Anyhow, I think they should test the welfare recipients before they touch anything about kids on pot. Anyhow, the election. How many? I don't know percentage. What kind of percentage would you say people are voting on wanting to vote for a winner opposed to voting for a loser and coming up with the polls coming out the way they are?
 
 [01:45:39] Art Bell:  
-Has absolutely no bearing on my vote. I
+Has absolutely no bearing on my vote. I don't know.
 
 [01:45:43] Caller 35:  
-realize now that, and on on people that pay attention, but the people that just vote, you know, they say, " Well, I don't want to vote for a loser." You know, I think there's a high percentage of that, or higher, not not high over 50% or something like that, but you know, 30 or 40%, which throw the election.
+Oh, I realize that, and on on people that pay attention, but the people that just vote, you know, they say, " Well, I don't want to vote for a loser." You know, I think there's a high percentage of that, or higher, not not high over 50% or something like that, but you know, 30 or 40%, which throw the election.
 
 [01:46:01] Art Bell:  
-Well, it seems to me the people know what they're voting for. You heard that survey I read a little bit earlier. Yeah,
+Well, it seems to me the people know what they're voting for. You heard that survey I read a little bit earlier.
 
 [01:46:08] Caller 35:  
-that's kind of what I mean. Is people know what they're voting for, and they're saying, " Well, I don't want to let Clinton's going to win, so I got to vote for him."
+Yeah, that's kind of what I mean. Is people know what they're voting for, and they're saying, " Well, I don't want to let Clinton's going to win, so I got to vote for him."
 
 [01:46:17] Art Bell:  
 I would hope that wouldn't be true. I hope it's not true.
