@@ -226,19 +226,31 @@ Top of the morning, everybody. Ever really want to know what happened with the P
 Back now to Marshall Barnes in Ohio. Marshall, I'm going to tell you a little story about a fellow named Mad Man Marcum, and you tell me whether you think he's so mad because this relates. As a young fellow in or near Kansas City, Missouri, that I interviewed, I don't know, a couple of years ago now, and this young fellow had built a Jacob's ladder, a small scale model of a Jacob's ladder, you know, voltage running up, and he took a little screw, just a little metal screw, and he threw it through the center of this Jacob's ladder, and he claimed the little screw disappeared for a second, and then reappeared, actually going invisible for a second, and so the madman part of Marcum said, "Aha!" And he went out and appropriated, stole giant transformers from the power company. And he was in the middle of hooking these transformers up to the main line voltage coming in off the. He actually hooked it up and dimmed out the whole city. Well, they caught him for stealing the transformers, and he went to the pokey. And that's where the madman part of this comes from. But could such a thing occur?
 
 [00:23:01] Marshall Barnes:  
-Maybe. You know, I'd love to see somebody try it again. I mean, that's one of the things that that I did. I didn't. I haven't messed around with like actual electrical voltages or anything like that. But what I did do I tested the theory about refraction of light because the key to the whole Philadelphia experiment thing for me that I found where I made my major breakthrough was this one portion of the book where the scientist talks about that if they didn't do it correctly they'd end up with an unsteady mirage effect and an uneven refraction of light
+Maybe. You know, I'd love to see somebody try it again. I mean, that's one of the things that- that I did. I didn't- I haven't messed around with, like, actual electrical voltages or anything like that. But what I did do is I tested the theory about refraction of light because the key to the whole Philadelphia Experiment thing for me that I found, where I made my major breakthrough, was this one portion of the book where the scientist talks about that if they didn't do it correctly, they'd end up with an unsteady mirage effect and an uneven refraction of light.
 
 [00:23:35] Art Bell:  
 Right.
 
 [00:23:35] Marshall Barnes:  
-So that told me two important things one that they were going for a mirage effect and number two that if it worked properly they'd have even refraction of light and so it would work
+So that told me two important things. One, that they were going for a mirage effect, and number two, that if it worked properly, they'd have even refraction of light-
+
+[00:23:44] Art Bell:  
+Mm.
+
+[00:23:44] Marshall Barnes:  
+And so it would work.
 
 [00:23:45] Art Bell:  
 So what-
 
 [00:23:46] Marshall Barnes:  
-So that made me think, well, I need to start seeing if- does refracted light cause weird optical effects? And so, through one of these weird coincidences called synchronicity, it just so happens that the lenses for a special kind of glasses that went with a videotape I produced, which was a psychoactive rock music video album- these, the lenses in these glasses, caused strange optical illusions. And it turned out that what the lenses were called was- they were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we tested it inside, outside, daytime, nighttime, little objects, large objects. We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
+So that made me think, well, I need to start seeing if- does refracted light cause weird optical effects? And so, through one of these weird coincidences called synchronicity, it just so happens that the lenses for a special kind of glasses that went with a videotape I produced, which was a psychoactive rock music video album- these, the lenses in these glasses, caused strange optical illusions. And it turned out that what the lenses were called was- they were made of a material called diffraction film, and we started doing experiments with this diffraction film, and we started coming up with the same optical effects associated with the Philadelphia experiment, which proved that it is possible to make a solid object look like it's transparent or invisible. When we tested it inside, outside, daytime, nighttime, little objects, large objects.
+
+[00:24:37] Art Bell:  
+Really?
+
+[00:24:38] Marshall Barnes:  
+We even did it on a replica of a ship called the Santa Maria that you know the Christopher Columbus used.
 
 [00:24:45] Art Bell:  
 Sure.

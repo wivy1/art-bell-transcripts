@@ -470,7 +470,19 @@ It was pretty tough. Can you imagine? You know, like all your listeners going in
 Only I can imagine that after an extremely spicy dinner. Otherwise,
 
 [00:37:26] Kevin Mitnick:  
-But I am telling. I mean, it was pretty horrific. I'm. I wonder how that actually affected me today. But the idea that you're just locked in this you know the cell 23 out of 24 hours a day for a year is like it was just an incredible amount of like how you know to my I asked myself today how did I get through such an ordeal and I just did you just adapt
+But I'm telling- I mean, it was pretty horrific. I'm- I wonder how that actually affected me today. But the idea that you're just locked in this, you know, the cell 23 out of 24 hours a day-
+
+[00:37:41] Art Bell:  
+Yeah.
+
+[00:37:41] Kevin Mitnick:  
+For a year-
+
+[00:37:42] Art Bell:  
+Yep.
+
+[00:37:43] Kevin Mitnick:  
+Is like- it was just an incredible amount of, like, how, you know, to my- I asked myself today, "How did I get through such an ordeal?" And I just did. You just adapt.
 
 [00:37:53] Art Bell:  
 Right. Well, what did you do? I mean, did you sit in your cell and just sort of think? Did you think about computers? Did you think about women? Did you think- what did you think about?
@@ -1568,7 +1580,13 @@ Sure.
 For such recommendations? That'd be really appreciated.
 
 [01:49:46] Kevin Mitnick:  
-Yeah, just do an email. There's also some courses you can take. You know, there's Offensive Security. I think their URL is, you know, `offensive-security.com`. They have some- you know, I haven't taken the courses personally, but I have some friends that are security experts that have and say that they're very well done. So you might want to look at you know taking some of these online courses that help you know get familiar with you know how to you know for example doing an external. A perimeter test against a network, you know, trying to learn more about you know how to exploit wireless networks or applications. So there's definitely a lot of resources out there. There's a- there's even a website that has a lot of videos.
+Yeah, just do an email. There's also some courses you can take. You know, there's Offensive Security. I think their URL is, you know, `offensive-security.com`. They have some- you know, I haven't taken the courses personally, but I have some friends that are security experts that have and say that they're very well done. So you might want to look at, you know, taking some of these online courses that help you, you know, get familiar with, you know, how to- you know, for example, doing an external- a perimeter test against a network, you know, trying to learn more about, you know, how to exploit wireless networks or applications. So there's-
+
+[01:50:23] Art Bell:  
+Mm-hmm.
+
+[01:50:24] Kevin Mitnick:  
+Definitely a lot of resources out there. There's a- there's even a website that has a lot of videos.
 
 [01:50:29] Art Bell:  
 All right. So anyway, he-

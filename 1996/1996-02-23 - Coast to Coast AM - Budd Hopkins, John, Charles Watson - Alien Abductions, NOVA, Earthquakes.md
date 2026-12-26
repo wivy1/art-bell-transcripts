@@ -1021,7 +1021,7 @@ Yeah, yeah. And if you're in a building or you have things around you that can f
 Really scary. Understates what I felt. Now, to you, you study it. If you're in the middle of it, it's the word you use is exhilarating.
 
 [01:45:57] Charles Watson:  
-Well, for example, I was in I was working in the Tampa Bay area when the Morgan Hill earthquake happened, and that was a five nine to six one earthquake. And I felt the ground starting to tremble. Was the P wave come through, and I knew exactly what what it was.
+Well, for example, I was in- I was working in the San Francisco Bay Area when the Morgan Hill earthquake happened, and that was a five nine to six one earthquake. And I felt the ground starting to tremble, the P wave come through, and I knew exactly what- what it was going to be.
 
 [01:46:15] Art Bell:  
 Wait, wait, wait, wait. What's a P wave?

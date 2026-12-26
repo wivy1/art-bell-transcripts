@@ -3470,7 +3470,7 @@ Or anything like that.
 Yes.
 
 [03:23:54] Caller 37:  
-and but at the same time I'm very open to that I completely believe in like using Reiki energy to help heal people or to redirect negative energy flow and everything
+And- but I- at the same time I'm very open to that. I completely believe in, like, using Reiki energy to help heal people or to redirect negative energy flow and everything
 
 [03:24:02] Art Bell:  
 They probably don't go for that in Kansas.

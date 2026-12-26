@@ -479,7 +479,25 @@ You can fax us at 201-271-1703. We now have an enterprise email up on the web, w
 Well, I've got my website will take them to many places, including your website as well at `www.artbell.com`. so you don't think, you really don't think that the reason they don't want to go is because they think or they know that life is there. In other words, you really think that this has more to do with an embarrassment quotient?
 
 [00:48:38] Richard C. Hoagland:  
-No, I think it has more to do with other things falling out of the closet. I think it has to do with Cydonia with what the moon is in other words once you give credence that there's life in the solar system once you have moved from science fiction to science once you have made it a science once exobiology is really another discipline then people will view people like us this investigation in a radically different perspective than they have up till now and because of the politics of this and we're not dealing with science art we are dealing with politics driving the system only politics which makes some pretty stupid decisions you know just turn on CNN can be driving a decision to say that Europa is boring
+No, I think it has more to do with other things falling out of the closet. I think it has to do with Cydonia, with what the moon is. In other words, once you give credence-
+
+[00:48:46] Art Bell:  
+Yeah, 's true.
+
+[00:48:47] Richard C. Hoagland:  
+That there's life-
+
+[00:48:48] Art Bell:  
+I see.
+
+[00:48:48] Richard C. Hoagland:  
+In the solar system, once you have moved from science fiction to science, once you have made it a science, once exobiology is really another discipline, then people will view people like us, this investigation, in a radically different perspective than they have up till now. And because of the politics of this, and we're not dealing with science, Art, we are dealing with politics driving the system. Only politics-
+
+[00:49:17] Art Bell:  
+Yeah.
+
+[00:49:17] Richard C. Hoagland:  
+Which makes some pretty stupid decisions, you know, just turn on CNN, can be driving a decision to say that Europa is boring!
 
 [00:49:26] Art Bell:  
 Boring.

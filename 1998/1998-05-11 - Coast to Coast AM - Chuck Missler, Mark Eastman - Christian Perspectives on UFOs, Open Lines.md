@@ -1624,7 +1624,7 @@ I think it's important for us as individuals to prepare for ourselves and our fa
 Does that mean food and survival stuff and that sort of thing?
 
 [02:14:07] Chuck Missler:  
-That's it can go that far it's really first of all a question of getting a feeling for what it really involves and then we do have time to make some kind of preparations and that's something that at such a time is convenient for you Art Colin who's our general manager of our operation and also Gordon McDonald who's also a major researcher we are network with most of the principals in the world, not just the U.S. on this topic, and we'd be glad to be at your disposal on another evening.
+That's- it can go that far. It's really, first of all, a question of getting a feeling for what it really involves, and then we do have time to make some kind of preparations. And that's something that, at such a time is convenient for you, Art, Colin, who's our general manager of our operation, and also Gordon McDonald, who's also a major researcher- we are network with most of the principals in the world, not just the U.S. on this topic, and we'd be glad to be at your disposal on another evening.
 
 [02:14:36] Art Bell:  
 All right, we will do that. A couple of other areas that I wish to ask you, gentlemen, about: one, the soul. We have a soul, correct?

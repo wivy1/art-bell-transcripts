@@ -903,7 +903,13 @@ I think you have a couple of my awards there, where it says that I personally ch
 With the kind of thing that you say on this program, or sort of things you say on this program, a lot of people get angry, and I'm wondering if any of the people at the higher levels of government, when you told them, I mean, you weren't giving good news, Ed, did they ever respond with anger?
 
 [01:03:00] Edward A. Dames:  
-The the generals did generals predominantly and some did but for a reason it might be surprising to you the reason was that when you when you present based upon your intelligence work these conclusions that a threat country has now developed something that you have to when you're confronted with the information there's a responsibility now that you have to defend against or help prevent that type of threat from killing your own force
+The generals did.
+
+[01:03:04] Art Bell:  
+Yeah.
+
+[01:03:04] Edward A. Dames:  
+Generals predominantly, and some did, but for a reason it might be surprising to you. The reason was that when you- when you present, based upon your intelligence work, these conclusions that a threat country has now developed something that you have to- when you're confronted with the information, there's a responsibility now that you have to defend against or help prevent that type of threat from killing your own forces.
 
 [01:03:33] Art Bell:  
 And so their anger then was from?
