@@ -284,13 +284,19 @@ Oh, really?
 And just since 1964, it's taken 40 of that percentile.
 
 [00:25:07] Art Bell:  
-Wow, so it's increasingly magnetic. 240% stronger.
+Wow.
+
+[00:25:08] David Wilcock:  
+So it's increasingly magnetic.
+
+[00:25:11] Art Bell:  
+240% stronger.
 
 [00:25:12] David Wilcock:  
-230% stronger since 1901.
+230% stronger just since 1901.
 
-[00:25:15] Art Bell:  
-Since 1901, that's incredible. That's incredible. Now, I had always understood that planets made their orbits about the sun and were kept in position because of the magnetic attraction or whatever of the sun, that the planets were held in their rotation by the sun. So if we had a 230% increase in the magnetic attraction of the sun, my gosh, shouldn't we all be falling into it?
+[00:25:14] Art Bell:  
+30%, I'm sorry. Since 1901, that's incredible. That's incredible. Now, I had always understood that planets made their orbits about the sun and were kept in position because of the magnetic attraction or whatever of the sun, that the planets were held in their rotation by the sun. So if we had a 230% increase in the magnetic attraction of the sun, my gosh, shouldn't we all be falling into it?
 
 [00:25:49] David Wilcock:  
 Well, there's a- you know, magnetism is going to have more to do with the energetic flux of a planet, and that has to do with like the ionosphere, which would be more like your radio broadcasts and so forth. Okay. Now the gravitational model of the sun is also flawed because the sun contains 99.86% of the total mass in the solar system.

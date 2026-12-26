@@ -103,11 +103,11 @@ That's what I was about to ask.
 [00:18:50] Joseph McMoneagle:  
 Never has been.
 
-[00:18:51] Unknown Speaker 2:  
-No, let's be nice.
+[00:18:51] Paul H. Smith:  
+No, Lyn, let's be nice.
 
 [00:18:54] Lyn Buchanan:  
-If you can find someone who can do it 100 of the time, I will believe that the aliens are on the earth because they're not human.
+If you can find someone who can do it 100% of the time, I will believe that the aliens are on the earth because they're not human.
 
 [00:19:02] Art Bell:  
 Well, all right. Then what would the three of you say with regard to percentage of obviously people? I suppose could approach 50 50 on certain things. How far above that does remote viewing go?
@@ -346,11 +346,8 @@ Good morning, everybody. If you are just joining us, you're not going to believe
 [00:45:34] Art Bell:  
 Once again, all three gentlemen gathered around their old home within miles of Washington D.C. One way or the other, Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen, welcome back. Who would like to try and describe the difference, if possible, between technical remote viewing, so-called, and controlled remote viewing?
 
-[00:45:57] Unknown Speaker 3:  
-I.
-
 [00:46:00] Lyn Buchanan:  
-This is Lyn. I have talked to many of Ed Dames' students. Structure-wise, I don't think there is that much of a difference. Ed, of course, sticks to the sticks pretty closely to the Ingo Swann structure and retains the terminology that Ingo used.
+I- This is Lyn. I have talked to many of Ed Dames' students. Structure-wise, I don't think there is that much of a difference. Ed, of course, sticks to the sticks pretty closely to the Ingo Swann structure and retains the terminology that Ingo used.
 
 [00:46:33] Art Bell:  
 All right. So in other words, there is not a lot of difference.
@@ -430,7 +427,7 @@ Okay, Paul.
 [00:50:01] Paul H. Smith:  
 That's actually not completely correct, and it's no fault of Joe's because they didn't overlap. Ed came in on the scene long after Joe was gone. Ed actually did indeed do did participate in some operational remote viewing projects.
 
-[00:50:17] Unknown Speaker 4:  
+[00:50:17] Art Bell:  
 Okay.
 
 [00:50:18] Paul H. Smith:  
@@ -1984,7 +1981,7 @@ Oh no. As far as you know, the disciplines for parapsychology. If you're trying 
 [02:57:49] Art Bell:  
 Uh huh. All right, and I want to tell everybody once again that on my website www.artbell.com there are now a multitude in the guest area a multitude of links to the various remote viewing sites that have been mentioned tonight. So back now to the phones we go, and the first-time caller li-
 
-[02:58:14] Unknown Speaker 5 (recording):  
+[02:58:14] Unknown Speaker 2 (recording):  
 First-time callers call area 702-727-1222.
 
 [02:58:20] Caller 10 (Aaron):  

@@ -2852,7 +2852,7 @@ That's what I heard.
 Really? How did they do it?
 
 [03:00:33] Caller 38 (Mark):  
-I don't know. He said he had called the computer managing place up there, and they said that it was so that they had like 98 of their computers fixed.
+I don't know. He said he had called the computer managing place up there, and they said that it was so that they had like 98% of their computers fixed.
 
 [03:00:45] Art Bell:  
 All over Penn. You mean in the entire state?

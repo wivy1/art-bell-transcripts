@@ -860,19 +860,37 @@ The environmental religion, and there would be a Russian that would come forth a
 Sure.
 
 [00:57:11] Dannion Brinkley:  
-Logs four and five. You know, you've been hearing that crap forever, and I've been saying it for 20 years. Yesterday's paper, Israel is suffering its worst drought in 160 years. There, they have cut off 50 of the water going to the West Bank, and they're trying to figure out how to truck water for drinking.
+Box four and five. And you know, you've been hearing that crap forever, and I've been saying it for 20 years. Yesterday's paper, Israel is suffering its worst drought in 160 years.
+
+[00:57:23] Art Bell:  
+Mm-hmm.
+
+[00:57:24] Dannion Brinkley:  
+There, they have cut off 50% of the water going to the West Bank, and they're trying to figure out how to truck water for drinking.
 
 [00:57:35] Art Bell:  
-Oh, the weather is Dan. The weather is changing. The drought, not a little bit. It's changing a lot. We are now experiencing in the middle of a global climate change period,
+Oh, the weather is- Dan, the weather is changing.
+
+[00:57:39] Dannion Brinkley:  
+The drought-
+
+[00:57:40] Art Bell:  
+Not a little bit. It's changing a lot. We are now experiencing in the middle of a global climate change period,
 
 [00:57:47] Dannion Brinkley:  
 Sounds like a good time to bring on an environmental religion. If there were people who knew these ancient traditions and properties and prophecies, the same that know that maybe there is extraterrestrial life, should be a good time to bring on an environmental religion and blame it on everything that we're doing, as opposed to really knowing that it is unfolding. The changes come, and the storms, and what happens when these eras come that you just wrote about with your book with Whitley.
 
 [00:58:18] Art Bell:  
-Yeah. No golly, art. Then who are you know talking about? Indigenous people is kind of a misnomer. Period, isn't it? I mean, what's indigenous?
+Yeah. Now-
+
+[00:58:19] Dannion Brinkley:  
+So, golly, Art.
+
+[00:58:20] Art Bell:  
+Then who are- You know, talking about indigenous people is kind of a misnomer, period, isn't it? I mean, what's indigenous? What-
 
 [00:58:30] Robert Ghost Wolf:  
-What? That's what we're finding out. That-that's what this is all about. That's what we're finding out is-is who were the indigenous people.
+That's what we're finding out. That-that's what this is all about. That's what we're finding out is-is who were the indigenous people.
 
 [00:58:40] Art Bell:  
 Well, in America we say the American natives. We say indigenous, original to this land, right?

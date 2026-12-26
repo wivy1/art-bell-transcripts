@@ -2333,16 +2333,19 @@ You mean you mean he owns? All right, he owns the actual voting machines. Is tha
 He owns the company.
 
 [01:49:20] Caller 19:  
-As far as I know, the people who own the Omaha World-Herald are different from the people that own American Information. I got
+As far as I know, the people who own the Omaha World-Herald are different from the people that own American Information.
 
 [01:49:28] James Collier:  
-Right here in front of me the names of both. I got the stockholder list. There's five people. Why
+I got right here in front of me the names of both. I got the stockholder list. There's five people.
+
+[01:49:33] Caller 19:  
+Mm-hmm. Okay.
 
 [01:49:34] Art Bell:  
-Is that? Why is that, though? Necessarily?
+Why is that? Why is that, though, necessarily?
 
 [01:49:37] James Collier:  
-Well, because if the news media owns more than 10 of the voting precincts in this country, how many we don't know. You know, we just found that out, and it took a long time to find that out. When news media owns the voting machines,
+Well, because if the news media owned more than 10% of the voting precincts in this country, how many we don't know. You know, we just found that out, and it took a long time to find that out. When news media owns the voting machines,
 
 [01:49:52] Art Bell:  
 Yes,
@@ -2351,16 +2354,16 @@ Yes,
 I don't think that's good.
 
 [01:49:54] Art Bell:  
-Well, it may or may not be good, or I know, but it may or may not be bad. Either, but
+Well, it may or may not be good, or it may not be bad either.
 
-[01:49:57] James Collier:  
-It should be made public.
+[01:49:56] James Collier:  
+I know, but it may or may not be good, but it should be made public.
 
 [01:49:59] Art Bell:  
-Okay, west of the Rockies. You're on the air with James Collier. Thank
+Okay, west of the Rockies. You're on the air with James Collier. Hi.
 
 [01:50:02] Caller 20:  
-You for calling from San Francisco.
+Thank you. Calling from San Francisco.
 
 [01:50:04] Art Bell:  
 Yes, sir.

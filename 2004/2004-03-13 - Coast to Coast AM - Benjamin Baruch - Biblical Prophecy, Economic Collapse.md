@@ -2386,7 +2386,7 @@ Well, everybody's situation is personal, so there's no blanket answer. But this 
 Yeah, I got all that. You gave us all that earlier.
 
 [02:24:10] Benjamin Baruch:  
-So, you know, that being the case, I would suggest that you move to a more defensive position, and you should allocate some of your money in your 401(k) to more conservative fund options, either short-term bonds, perhaps some precious metal mining, gold stocks would be appropriate. I would not have 100 of my retirement funds allocated to equities at this time. I think that would be a serious mistake.
+So, you know, that being the case, I would suggest that you move to a more defensive position, and you should allocate some of your money in your 401(k) to more conservative fund options, either short-term bonds, perhaps some precious metal mining, gold stocks would be appropriate. I would not have 100% of my retirement funds allocated to equities at this time. I think that would be a serious mistake.
 
 [02:24:40] Caller 16:  
 Would you say just get out of it?
@@ -2407,7 +2407,7 @@ Benjamin. For people in her general financial condition, which is a lot of peopl
 Well, I would say the answer is yes. Get out.
 
 [02:25:15] Art Bell:  
-Okay.
+Okay. That's blunt.
 
 [02:25:15] Benjamin Baruch:  
 And here's the reason why. After we've had a 20-year bull market, and there's been three of them in the last 100 years, the next 10 years have produced negative real returns. So here you are today. The market has recovered substantially from the lows a year ago, but the prospects going forward are for very mediocre single-digit returns, and that's the bullish case. So you're taking tremendous risk of the bear market resuming, and in my opinion, the bear is not done, and we're going to create new lows before it's over. And for assuming that risk, all you're getting is an expected single-digit return. It's just not a it's not a prudent risk and return trade that I would make today. I would sell the majority of my equities now. There's always exceptions. I like the energy stocks. I like the gold stocks, but I would not be 100% allocated to stocks.
