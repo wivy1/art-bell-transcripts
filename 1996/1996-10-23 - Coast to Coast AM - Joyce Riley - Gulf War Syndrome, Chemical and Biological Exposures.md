@@ -1307,7 +1307,7 @@ Okay, I would tell you that you can call this one eight hundred number. It's the
 Yes, yes, I already did that. Okay, she's been registered for months, ma'am.
 
 [01:46:22] Joyce Riley:  
-Okay, well, we're finding, and and if you will look in the special investigation that was done by Life Magazine, it tells about the Gulf War babies that have been born deformed. It's a color picture on the front that shows a child with no arms, no legs, and in there they discuss the babies that were born with some of their organs in the wrong place and something's missing. So, other than that, I really can't say. But you know, this has got to stop. You know, the experimentation that has gone on with our military is costing lives and costing heartache that most Americans know nothing about.
+Okay, well, we're finding, and if you will look in the special investigation that was done by Life Magazine, it tells about the Gulf War babies that have been born deformed. It's a color picture on the front that shows a child with no arms, no legs, and in there they discuss the babies that were born with some of their organs in the wrong place and something's missing. So, other than that, I really can't say. But you know, this has got to stop. You know, the experimentation that has gone on with our military is costing lives and costing heartache that most Americans know nothing about.
 
 [01:46:53] Caller 12 (Lori):  
 You're absolutely right, and I commend you for what you're doing. All right, thank you.

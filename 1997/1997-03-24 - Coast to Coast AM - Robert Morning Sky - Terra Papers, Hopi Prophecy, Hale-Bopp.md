@@ -344,7 +344,7 @@ That's correct.
 So what did you mean?
 
 [00:54:33] Robert Morning Sky:  
-All right, returning back to the prophecy, and and this is an amazing prophecy. It forms the heart of the research work that that my family and I've been doing. The prophecy tells us that. Let me backtrack for a moment and give you the basic of the prophecy, so you'll understand the terms that I'm going to use. All
+All right, returning back to the prophecy, and this is an amazing prophecy. It forms the heart of the research work that that my family and I've been doing. The prophecy tells us that. Let me backtrack for a moment and give you the basic of the prophecy, so you'll understand the terms that I'm going to use. All
 
 [00:54:51] Art Bell:  
 Right.
@@ -437,7 +437,7 @@ Well, remains to be seen. It's been fun talking to them. When I get to talk to t
 That's correct.
 
 [01:09:43] Art Bell:  
-And so yes, I am. I'm very honored. And I, you know, some people will say, well, you can be so open-minded, your brains fall out. I think that you should be so open-minded that you listen to all sides. And I, for example, let me give you another example. Maybe this is brains falling out, but there has been this big argument between people who believe that God created us, and and other people who believe that God had not a thing to do with it, that it was evolution that we crawled up out of the muck, and came along and finally became modern man. Well, I've always felt that why couldn't God have had a hand in evolution?
+And so yes, I am. I'm very honored. And I, you know, some people will say, well, you can be so open-minded, your brains fall out. I think that you should be so open-minded that you listen to all sides. And I, for example, let me give you another example. Maybe this is brains falling out, but there has been this big argument between people who believe that God created us, and other people who believe that God had not a thing to do with it, that it was evolution that we crawled up out of the muck, and came along and finally became modern man. Well, I've always felt that why couldn't God have had a hand in evolution?
 
 [01:10:28] Robert Morning Sky:  
 Absolutely.
@@ -974,7 +974,7 @@ Yes, thank you. I was just up at the High Desert this weekend, up by Joshua Tree
 Yes.
 
 [01:56:35] Caller 7:  
-And I was, you know, I had heard something about the comet on your on our show before about, you know, the prophecy, but I've never heard it related like from the Hopi, the way Morning Sky has presented it. And it was really, really weird because right after we went up into this high little valley and there's this one gentleman that was 10 acres and it's just all natural and it's completely secluded and I felt like it was like a I got a really spiritual experience from it, but the main thing was, is this little raven, like you know, circled and and just I was kind of feeling just that great energy. And this little raven came on the rock right next to me, and he just like looked at me, and then he flew like right up. And I had just observed the comet that you know all weekend long. I've seen it like three, four times, but I swear he flew right up at the sky, and then I kind of caught like a shadow of the comet again, and I got a sense of peace. And then I flashed on the Ixtlan the Carlos Castaneda about birds being able to see like a bird would see without being learned without having everything that had been taught to you
+And I was, you know, I had heard something about the comet on your on our show before about, you know, the prophecy, but I've never heard it related like from the Hopi, the way Morning Sky has presented it. And it was really, really weird because right after we went up into this high little valley and there's this one gentleman that was 10 acres and it's just all natural and it's completely secluded and I felt like it was like a I got a really spiritual experience from it, but the main thing was, is this little raven, like you know, circled and just I was kind of feeling just that great energy. And this little raven came on the rock right next to me, and he just like looked at me, and then he flew like right up. And I had just observed the comet that you know all weekend long. I've seen it like three, four times, but I swear he flew right up at the sky, and then I kind of caught like a shadow of the comet again, and I got a sense of peace. And then I flashed on the Ixtlan the Carlos Castaneda about birds being able to see like a bird would see without being learned without having everything that had been taught to you
 
 [01:57:36] Art Bell:  
 Seeing

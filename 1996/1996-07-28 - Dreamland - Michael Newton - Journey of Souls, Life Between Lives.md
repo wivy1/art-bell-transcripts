@@ -239,7 +239,7 @@ I mean, the, the fact that it's not, it's not. It's- we are measured by our cond
 All right, you have taken many, many people back into past lives, regressed them. So it is a fair question for you: What do you know about the nature of death? What does it feel like to die?
 
 [00:22:24] Michael Newton:  
-Well, the first thing that happens when a person dies is that as they pass up out of their bodies, they look back, and depending on the experience of that soul, they're either shocked or it's very pleasurable. The shock soon becomes pleasurable for the more inexperienced soul because they're still rather new at dying, and and reverting back into their original form.
+Well, the first thing that happens when a person dies is that as they pass up out of their bodies, they look back, and depending on the experience of that soul, they're either shocked or it's very pleasurable. The shock soon becomes pleasurable for the more inexperienced soul because they're still rather new at dying, and reverting back into their original form.
 
 [00:22:50] Art Bell:  
 Yes,
@@ -298,7 +298,7 @@ Walking around time is what is not real. So there are a lot of scientific theori
 Oh yes,
 
 [00:29:04] Michael Newton:  
-And quantum mechanics is very much now in the news as a way of describing an alternate, if you will, to the Big Bang, and and that you could have an expanding and contracting universe, but that it is continuous, and that you know quantum mechanics. Really, we're talking about particles of energy in action, and this new field you know investigates subatomic movement. And they the idea here is, I think that the physicists that are involved with quantum mechanics want to eventually come up with a unified field theory. So, the way I describe it is this: if you were flying in a helicopter over a valley and you saw three cars down below you, and they were going over a hill, the cars could not see each other if they were rather far apart. The car that was in the lead, of course, would come down into the valley, and the first car would be starting up the hill, and the other car, the middle car, would be at the top. You and the helicopter could see all three cars, and they represent past, present, and future. But the cars couldn't see each other, so that's kind of like what we're talking about in terms of a spirit that's overhead. They can see it all, and everything really is laid out for them in a way in which they can see future time for them to make decisions on how they want to join with certain bodies.
+And quantum mechanics is very much now in the news as a way of describing an alternate, if you will, to the Big Bang, and that you could have an expanding and contracting universe, but that it is continuous, and that you know quantum mechanics. Really, we're talking about particles of energy in action, and this new field you know investigates subatomic movement. And they the idea here is, I think that the physicists that are involved with quantum mechanics want to eventually come up with a unified field theory. So, the way I describe it is this: if you were flying in a helicopter over a valley and you saw three cars down below you, and they were going over a hill, the cars could not see each other if they were rather far apart. The car that was in the lead, of course, would come down into the valley, and the first car would be starting up the hill, and the other car, the middle car, would be at the top. You and the helicopter could see all three cars, and they represent past, present, and future. But the cars couldn't see each other, so that's kind of like what we're talking about in terms of a spirit that's overhead. They can see it all, and everything really is laid out for them in a way in which they can see future time for them to make decisions on how they want to join with certain bodies.
 
 [00:30:30] Art Bell:  
 So time is a way of ensuring that everything doesn't occur at once.
@@ -319,7 +319,7 @@ Fine, let let me then ask you specifically about your research in your regressiv
 Yes. Aha!
 
 [00:31:53] Michael Newton:  
-Let me explain how that comes about. First of all, my technique is to take everybody into the spirit world in a natural way. I want them to go through the doorway. We talk about friends who come to meet them. We talk about spirit guides, and we talk about a lot of things. And and once I get them into the spirit world, I then take them to the place where they live. And we all have our own special place up there. A lot of it depends on our advancement. During the course of my session with a client, after we really get rolling and we're in the middle of it, then I'm going to ask them about their prior experiences. And one of those experiences that I ask about is, have you ever lived as a being in another dimension or on other planets in a physical form? And they, many of them, will say yes. And I will ask them to describe those experiences. So, yes, Art. In answer to your question, I do hear a lot about life on other worlds and in other dimensions.
+Let me explain how that comes about. First of all, my technique is to take everybody into the spirit world in a natural way. I want them to go through the doorway. We talk about friends who come to meet them. We talk about spirit guides, and we talk about a lot of things. And once I get them into the spirit world, I then take them to the place where they live. And we all have our own special place up there. A lot of it depends on our advancement. During the course of my session with a client, after we really get rolling and we're in the middle of it, then I'm going to ask them about their prior experiences. And one of those experiences that I ask about is, have you ever lived as a being in another dimension or on other planets in a physical form? And they, many of them, will say yes. And I will ask them to describe those experiences. So, yes, Art. In answer to your question, I do hear a lot about life on other worlds and in other dimensions.
 
 [00:32:54] Art Bell:  
 All right. Let Let us address the technique for a second. Hypnotic regression itself, it has been suggested - good word, I guess - that people are prone to flights of fantasy while under hypnosis.
@@ -544,7 +544,7 @@ Is there an endless supply of souls?
 Yes. Art, this is a question that I'm asked at almost every lecture that I give.
 
 [00:53:04] Michael Newton:  
-Of course. And and it makes sense that you would ask such a question because, after all, let's let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
+Of course. And it makes sense that you would ask such a question because, after all, let's let's just put this into specifics. If if, for example, you know, we have If we go back to like the first century A.D., we had perhaps somewhere between 100 million, 200 million souls on Earth in human bodies.
 
 [00:53:24] Art Bell:  
 Exactly.
@@ -907,7 +907,7 @@ It. Is so? It is. Is it the same lessons that you have to keep working on, or is
 I think it was probably like school, where you have to keep taking the test until you finally pass.
 
 [01:15:45] Michael Newton:  
-That's it, and and the lesson may take different forms. And of course, remember you're in a new stage play and a new life with each lesson, with a new cast of characters. But if you haven't learned the lesson and you keep repeating your mistakes, you're going to have to keep working on them until you get them right. That's true.
+That's it, and the lesson may take different forms. And of course, remember you're in a new stage play and a new life with each lesson, with a new cast of characters. But if you haven't learned the lesson and you keep repeating your mistakes, you're going to have to keep working on them until you get them right. That's true.
 
 [01:16:02] Art Bell:  
 Okay.

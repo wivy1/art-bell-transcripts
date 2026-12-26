@@ -1439,7 +1439,7 @@ Well, they're-
 They're afraid I'm going like turn myself into fried bacon or something.
 
 [00:55:32] Art Bell:  
-Well, of course, and, and you may.
+Well, of course, and you may.
 
 [00:55:33] Michael Marcum:  
 Yeah.

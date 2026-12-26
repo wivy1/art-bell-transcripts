@@ -680,7 +680,7 @@ Velikovsky claimed that the great plagues of Egypt, the plagues of the Exodus, a
 And directly associated with Moses in the migration through the desert.
 
 [01:12:03] Dave Talbott:  
-Yes, and, and he claimed that there was an event remembered as the parting of the Red Sea that was caused by the tidal forces of Venus and, and the plagues of Egypt, the great wind and the earthquake and so on, and perhaps even the descent of vermin were related to this Venus cometary catastrophe.
+Yes, and, and he claimed that there was an event remembered as the parting of the Red Sea that was caused by the tidal forces of Venus and the plagues of Egypt, the great wind and the earthquake and so on, and perhaps even the descent of vermin were related to this Venus cometary catastrophe.
 
 Now I'm in a little bit of an ambiguous position here because my own research led a little in a different direction, and I tended to reinterpret some of these things on a in a non Velikovskyan way, well Velikovskyan in the fundamental sense, but not Velikovskyan in the specific sense that he was interpreting those stories, so I think, out of respect for Velikovsky, we need to acknowledge that it was he who claimed that manna had descended from a-
 
@@ -1078,12 +1078,12 @@ We've got. I've got a question, and I'm sorry I missed part of the show tonight.
 Well, I'm very interested in pyramids as a global phenomenon because the pyramid as a symbolic form does not have any reference to anything that we experience in the sky today, and yet there are surprisingly similar forms. And yes, the pyramid does figure very prominently in my own research, but I would then have to make sense of that. I would have to begin talking about the world mountain or cosmic mountain, and on every continent, really, the pyramid was a symbol of what was remembered as the world mountain. But that's a subject that is hard to approach without covering other ground first.
 
 [01:41:32] Caller 16 (Jamie):  
-So it didn't- didn't you- didn't actually cover a lot of maybe what the universe used to look like, and and the pyramid somehow tied into that.
+So it didn't- didn't you- didn't actually cover a lot of maybe what the universe used to look like, and the pyramid somehow tied into that.
 
 [01:41:40] Dave Talbott:  
 The pyramid does tie in very directly with what I believe that the solar system once looked like. We experienced the cosmic mountain, even Mount Olympus and Mount Zion, but every cosmic mountain of every ancient culture was a phenomenon experienced. It was seen. It was a visible stream of literal material stretching between the earth and a body in the polar sky. So it rises along the world axis. It appears as the axle of the turning sky. It's very literal. It's very visible, and I think it's an inescapable concept once you see the concurrence of the myths around the world.
 
-You can explore that myth in great detail and see that it was not just regarded as a mountain, but as a stream of life, a river of a luminous river of fire, the north wind or south wind welling up beneath the land of the gods, which was the entire preoccupation of ancient man, and then that's why the words for mountain will merge with the words for north wind or south wind. It just depends on the nature of the respective languages, which means below, and and it will mean also pillar, wind and water basically are the concepts, and it's the wind, river, mountain, pillar.
+You can explore that myth in great detail and see that it was not just regarded as a mountain, but as a stream of life, a river of a luminous river of fire, the north wind or south wind welling up beneath the land of the gods, which was the entire preoccupation of ancient man, and then that's why the words for mountain will merge with the words for north wind or south wind. It just depends on the nature of the respective languages, which means below, and it will mean also pillar, wind and water basically are the concepts, and it's the wind, river, mountain, pillar.
 
 Etymologically, the words are inseparably tied to each other in in more than one language, and that's because mythically they were attaching different symbols to the same celestial phenomenon.
 
@@ -1124,7 +1124,7 @@ Have you seen Generations yet?
 No, not yet.
 
 [01:44:18] Dave Talbott:  
-Well, Art, he just mentioned the concept of alignment, and and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The myth is that the planets stood in line during the mythical Golden Age.
+Well, Art, he just mentioned the concept of alignment, and there is an ancient mythical concept that is very crucial here, and it's fundamental to the entire reconstruction that I'm offering, and that is the myth of the Great Conjunction. The myth is that the planets stood in line during the mythical Golden Age.
 
 There was an alignment or conjunction of planets of a different sort than we see today. Today it's a very tentative and ephemeral alignment, and very remote from us. But the planetary system that I am proposing we experienced so dramatically just a few thousand years ago involved a sustained conjunction of Saturn and Jupiter. The two bodies were moving on synchronous orbit, so we could not even see Jupiter.
 

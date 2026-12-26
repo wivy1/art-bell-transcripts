@@ -1314,7 +1314,7 @@ Of course, of course, my God, you must have been. Let me ask you: during this ti
 Yes, we were taking it in accurately. We're biologically we're okay at that point because we hadn't been exposed to the fields long enough.
 
 [01:30:18] Art Bell:  
-In other words, you just came up out of the deck, and and how long were you on deck before you jumped? Can you?
+In other words, you just came up out of the deck, and how long were you on deck before you jumped? Can you?
 
 [01:30:24] Al Bielek:  
 About, I would say not over one minute.

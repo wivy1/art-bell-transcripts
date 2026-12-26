@@ -605,7 +605,7 @@ So I'm reflective about it, and I think it has a good side and a bad side. On ba
 Right?
 
 [00:57:59] Art Bell:  
-And I'm not blind to it. And I'm, you know, I'm watching it. And since I'm right in the middle of it, it's a little hard to watch. I mean, here I am in the middle of video conferencing technology. Somebody's sitting here watching me right now, telling me to put out my cigarette. Anyway, we can do that. We can go on the internet. We can talk to people all around the world. Good or bad? Mostly good, but with a downside. And and I'm, you know, so I'm thoughtful about it. That's the only answer I can give you.
+And I'm not blind to it. And I'm, you know, I'm watching it. And since I'm right in the middle of it, it's a little hard to watch. I mean, here I am in the middle of video conferencing technology. Somebody's sitting here watching me right now, telling me to put out my cigarette. Anyway, we can do that. We can go on the internet. We can talk to people all around the world. Good or bad? Mostly good, but with a downside. And I'm, you know, so I'm thoughtful about it. That's the only answer I can give you.
 
 [00:58:28] Caller 9 (Eric):  
 Oh well, thanks. Yeah, I mean, I just I tend to run run to run into a lot of people here at this university. I'm a student here, who who were kind of on the downfall of it, and I tend to disagree. I mean, I think it's interesting, and it's just kind of nice to you know talk to somebody about and think of.
@@ -734,7 +734,7 @@ It's
 An unsolved murder.
 
 [01:09:29] Art Bell:  
-Unsolved murder. And and to this day, you think it's possible?
+Unsolved murder. And to this day, you think it's possible?
 
 [01:09:34] Caller 11 (Craig):  
 It's possible. There there was other signs. I remember my mother caught my brother making strange phone calls. He would take my sister's high school annual. Look up pretty girls in the annual, and call them and make. I don't know if he was making obscene phone calls or, or if he was just calling to talk to them. But, you know, like I say, I was fairly young at the time. The thought crossed my mind. You know, maybe he had something to do with it. And then, being my brother, I said, "No, you know, I know him better than that. He's not going to get involved in anything like that." And I, to this day, I've never told anybody about it. And I don't know if they'd still have evidence around if they collected any evidence at the time. My brother has since disappeared.
@@ -935,7 +935,7 @@ No, it's true.
 Yeah.
 
 [01:21:43] Art Bell:  
-But there is a valid argument, don't you think, to be or at least a controversy to be chewed through, about how fast we move, whether we're going too fast, and and there is a downside to it. I mean, I'm in the middle of it, and I know that.
+But there is a valid argument, don't you think, to be or at least a controversy to be chewed through, about how fast we move, whether we're going too fast, and there is a downside to it. I mean, I'm in the middle of it, and I know that.
 
 [01:21:57] Caller 14 (Brett):  
 Sure, I think it's evolutionary. You know, we must evolve to adapt to keep up with what's going on, and, um, I think it's just a response to the society and changings of the human body and things like that.

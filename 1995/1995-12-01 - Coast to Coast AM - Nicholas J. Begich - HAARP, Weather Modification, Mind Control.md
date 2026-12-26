@@ -509,7 +509,7 @@ They sold that Congress on this counter-proliferation, non-proliferation applica
 Maybe, maybe. But you know, these kind of projects seem to find a way and a route and funding somehow or another through some black project.
 
 [01:07:46] Nicholas J. Begich:  
-That's- and that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book.
+That's- and that's true. And let's talk about that real briefly because the corporate chain on this project is really interesting when you talk about black projects. APTI was this little bitty subsidiary of ARCO, Atlantic Richfield, and what they were was a twenty. They reported five million a year in annual sales, and yet the initial HAARP project was $30 million. That was the construction contract that they won, and they won it based on the proprietary or the special patents that they owned, which were these twelve we describe in the book.
 
 [01:08:18] Art Bell:  
 Mm-hmm.
@@ -1299,7 +1299,7 @@ All right, we're we're all Right.
 We're very short on time. You had a second part.
 
 [02:23:16] Caller 15:  
-Yeah, I work in the mental health industry, or I used to, and and I'm wondering if the if a lot of crazy people aren't like the canaries in the mine in this situation because I noticed when I was working in a group home for retarded adults that after they turned ELF on, a lot of them just started acting stranger and stranger, and I always wondered if it had anything to do with that. And I'm just wondering if there's just a level of resistance that certain people have to this. And I'll get off.
+Yeah, I work in the mental health industry, or I used to, and I'm wondering if the if a lot of crazy people aren't like the canaries in the mine in this situation because I noticed when I was working in a group home for retarded adults that after they turned ELF on, a lot of them just started acting stranger and stranger, and I always wondered if it had anything to do with that. And I'm just wondering if there's just a level of resistance that certain people have to this. And I'll get off.
 
 [02:23:38] Nicholas J. Begich:  
 Yeah, each each person you can look at each person as a transducer, something that changes energy from one form to another, and each of us is unique and different. So how we each individually handle energy is unique and different. It's like in Maui, four out of ten people hear the thing, and the rest, the other six don't. It's because their physiology is such, biochemically and electromagnetically, they're more sensitive in certain areas. Likewise, I think a lot of mental illness, and what we're finding in a lot of it's so new. I mean, it's just leading edge. But what they're finding is that by manipulating brain frequencies deliberately and with understanding, they can change brain states and make unhealthy people healthy, and vice versa. So there's a lot going
@@ -1350,7 +1350,7 @@ Yes, indeed.
 With input, and I'm sure you want input from other people.
 
 [02:26:25] Nicholas J. Begich:  
-You bet. If people call that number and and get our mailing address off of that message message system, we sure would like to hear from you. If you have something out there that you believe we need to know about, we sure would like to have it, and we'll get it out to the American people.
+You bet. If people call that number and get our mailing address off of that message message system, we sure would like to hear from you. If you have something out there that you believe we need to know about, we sure would like to have it, and we'll get it out to the American people.
 
 [02:26:38] Art Bell:  
 Doctor Begich, it has been a pleasure. Thank you.

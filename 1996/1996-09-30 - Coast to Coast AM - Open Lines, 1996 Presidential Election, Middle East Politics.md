@@ -1015,7 +1015,7 @@ Sure. I think once you've had a crash, just about any name you've got associated
 Well.
 
 [01:11:52] Caller 15:  
-When you fly for a living and and you put one on the ground, you could probably never take away the negative stimulus associated.
+When you fly for a living and you put one on the ground, you could probably never take away the negative stimulus associated.
 
 [01:11:59] Art Bell:  
 Well, when you're calling ValuJet, that's true. But I mean, TWA has not, as yet that I know of, suffered any passenger drop as a result of the crash they had.
@@ -3183,7 +3183,7 @@ And all of a sudden, I heard a roar, and I just thought of floating, and I lifte
 I've had a lot of people fall asleep while they're listening to this show, and I'm getting damn tired of it. I'm going to- Wake up out there!
 
 [02:45:32] Caller 44 (Joe):  
-But at that experience, I was floating around, and and I it's all thought responsive, and everything is connected. All that you're talking about about the Sphinx and about quantum physics, everything is just. Every our reality is based on our thoughts.
+But at that experience, I was floating around, and I it's all thought responsive, and everything is connected. All that you're talking about about the Sphinx and about quantum physics, everything is just. Every our reality is based on our thoughts.
 
 [02:45:49] Art Bell:  
 Yes, sir.

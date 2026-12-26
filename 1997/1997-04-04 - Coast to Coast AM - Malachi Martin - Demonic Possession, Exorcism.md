@@ -593,7 +593,7 @@ And you know the name, and he said, "Well, then, why are you torturing this youn
 Yes.
 
 [00:53:14] Malachi Martin:  
-As such, but the idea was that well, he has become an instrument of real degradation for physical love and for the love of his parents and and the love of his brothers.
+As such, but the idea was that well, he has become an instrument of real degradation for physical love and for the love of his parents and the love of his brothers.
 
 [00:53:30] Art Bell:  
 Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the symptoms this man had between a true psychological difficulty and something that goes a step beyond that that required that you be called in?

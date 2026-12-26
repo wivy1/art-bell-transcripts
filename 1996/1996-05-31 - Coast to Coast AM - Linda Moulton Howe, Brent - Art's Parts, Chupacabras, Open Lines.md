@@ -728,7 +728,7 @@ In presenting this piece by piece by piece, so people may understand what it see
 Right?
 
 [01:19:33] Art Bell:  
-And I think we've done that in the last couple of hours. Now I have promised the audience, right, you know, that they could ask questions, but I wanted them to understand exactly where we are, and I think you've been very careful and plodding and meticulous in describing where we are with all of this, and and how strange it really is.
+And I think we've done that in the last couple of hours. Now I have promised the audience, right, you know, that they could ask questions, but I wanted them to understand exactly where we are, and I think you've been very careful and plodding and meticulous in describing where we are with all of this, and how strange it really is.
 
 [01:19:55] Linda Moulton Howe:  
 Right, I hope so because this is what we should never overstate. In we have a mystery, and we need to do good science as best we can, and that's what we're trying to do.
@@ -851,7 +851,7 @@ I'm just jumping to the, if I may, the chupacabra photo. Right. I have some info
 Yeah, but you know, I've had at least 10 or 12 people say that they saw a creature that looked like this or that, and it looked like this movie or that movie, and none of them have been the same. It's like everybody has seen their own little movie, and they say, "No, it's from that movie." Well, I don't know for sure that it's from any movie, and nobody has supplied any evidence yet that it's from any specific movie. It's easy to call up and say, "Well, it looks like the creature in such and such a movie," until we have evidence or a film clip to go by. I don't think that is proven.
 
 [01:28:19] Linda Moulton Howe:  
-I would agree, and art often meaning not you art, but the field of art, film, and and so forth.
+I would agree, and art often meaning not you art, but the field of art, film, and so forth.
 
 [01:28:26] Art Bell:  
 Yes,
@@ -2758,7 +2758,7 @@ You know, we've played around way too long, gotten way out of control, and now w
 Really? Sort of an apocalyptic jam.
 
 [03:22:32] Caller 48 (Mike):  
-Yeah, right. We'll get all the music together, and we'll all get together, and maybe have open Bibles and and maybe other texts. Little prayer,
+Yeah, right. We'll get all the music together, and we'll all get together, and maybe have open Bibles and maybe other texts. Little prayer,
 
 [03:22:41] Art Bell:  
 Little prayer sessions, possibly.

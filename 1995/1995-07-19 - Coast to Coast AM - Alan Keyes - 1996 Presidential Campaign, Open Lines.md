@@ -2350,7 +2350,7 @@ I have.
 Okay. I've gotten really, really angry, yeah.
 
 [02:44:59] Art Bell:  
-But look, I admitted there have been a couple times in my life I flat lost it, and, and so I'm thoughtful on the matter.
+But look, I admitted there have been a couple times in my life I flat lost it, and so I'm thoughtful on the matter.
 
 In other words, I because I can remember at those times I probably could have killed, I probably could have done anything, I probably could have committed suicide. I lost it about twice, and I think it's happened to a lot of people, and so.
 
@@ -2542,7 +2542,7 @@ I want to talk about this 14-year-old girl and her situation of making the accus
 Yes, huh.
 
 [02:52:11] Caller 29:  
-To my knowledge, and and I'd like to put this out to you. There was absolutely no evidence that this ever happened. Correct? In other words, they didn't have, i.e., semen samples, or pictures, or that.
+To my knowledge, and I'd like to put this out to you. There was absolutely no evidence that this ever happened. Correct? In other words, they didn't have, i.e., semen samples, or pictures, or that.
 
 [02:52:21] Art Bell:  
 No, no, no, no.

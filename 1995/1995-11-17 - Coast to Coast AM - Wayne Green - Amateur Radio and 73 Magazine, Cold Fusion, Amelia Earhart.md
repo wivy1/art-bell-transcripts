@@ -819,7 +819,7 @@ Wow!
 And I just I can't help doing these things because somebody needs to do it.
 
 [00:55:47] Art Bell:  
-Well, somebody does need to do it, and there are not enough Wayne Greens around, and that's what's wrong. The question is why, and I guess the answer is bent genes. Bent genes, and and a school system, educational system that has literally reached out and grabbed and embraced mediocrity, and now we're moving beyond that to even even if you're not in the mediocre class, why what you're doing is okay, outcome based.
+Well, somebody does need to do it, and there are not enough Wayne Greens around, and that's what's wrong. The question is why, and I guess the answer is bent genes. Bent genes, and a school system, educational system that has literally reached out and grabbed and embraced mediocrity, and now we're moving beyond that to even even if you're not in the mediocre class, why what you're doing is okay, outcome based.
 
 [00:56:17] Wayne Green:  
 Well, there's a nice book out by John Taylor Gatto, the prize-winning teacher in New York, New York State, New York City, and so forth. It's called Dumbing Us Down.

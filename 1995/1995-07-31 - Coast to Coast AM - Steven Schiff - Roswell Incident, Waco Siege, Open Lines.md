@@ -196,7 +196,7 @@ And go looking for this. I said, you know, if you have other requests that someo
 As you can get it done, yes.
 
 [00:15:35] Steven Schiff:  
-Exactly. And that brings us to the, I suppose, to the other end now, to yesterday, as a matter of fact, or Friday, excuse me, Friday. The GAO gave me their report, and under under their regulations, I had 30 days to keep it secret, essentially, while I, you know, to do whatever I wanted to do with it, and and before it became public,
+Exactly. And that brings us to the, I suppose, to the other end now, to yesterday, as a matter of fact, or Friday, excuse me, Friday. The GAO gave me their report, and under under their regulations, I had 30 days to keep it secret, essentially, while I, you know, to do whatever I wanted to do with it, and before it became public,
 
 [00:16:00] Art Bell:  
 Right.
@@ -931,7 +931,7 @@ Congressman, I first want to applaud you for your tenacity in approaching any of
 All right.
 
 [01:13:45] Steven Schiff:  
-Well, first, thank you for that compliment. As indicated earlier, when I first was asked about the Roswell incident and decided to get involved, I took a deep breath because obviously it was a subject matter that at least potentially opened up anyone for ridicule. My view is people have a right to information on any subject and and not subject to someone else's arbitrary view of whether it's important or not.
+Well, first, thank you for that compliment. As indicated earlier, when I first was asked about the Roswell incident and decided to get involved, I took a deep breath because obviously it was a subject matter that at least potentially opened up anyone for ridicule. My view is people have a right to information on any subject and not subject to someone else's arbitrary view of whether it's important or not.
 
 I- to answer your specific question, the GAO was unable to find any other records, and they have they've said they've exhausted all the possibilities they have, and so when you say is there something and is it being guarded somewhere, I can't prove a negative. I can't say something isn't the case. I can only say that the GAO I think did a very thorough search for records, and as I've indicated, perhaps most important thing they found the records I would have regarded as key were destroyed, and no one can tell you why or by whom. But that's where we're at. So I can't. If there's something still in existence, there is no paper trail the GAO can find to lead you there.
 
@@ -1042,7 +1042,7 @@ To testify that she had been sexually assaulted, raped by David Koresh
 At ten.
 
 [01:22:49] Steven Schiff:  
-And at ten, that's right. And I found her testimony believable. But the point is, why was it there? David Koresh was not being investigated by the Bureau of Alcohol, Tobacco, and Firearms for child rape, outrageous as that offense is. The BATF was investigating him and was putting together this search warrant and this raid for firearms violation, and I believe that testimony was introduced, and particularly with no effort made to conceal the child's identity, which is normally the case in a child abuse trial. I think to dominate the media, and and it worked like a charm. I'm sorry the media was so predictable, but the headlines.
+And at ten, that's right. And I found her testimony believable. But the point is, why was it there? David Koresh was not being investigated by the Bureau of Alcohol, Tobacco, and Firearms for child rape, outrageous as that offense is. The BATF was investigating him and was putting together this search warrant and this raid for firearms violation, and I believe that testimony was introduced, and particularly with no effort made to conceal the child's identity, which is normally the case in a child abuse trial. I think to dominate the media, and it worked like a charm. I'm sorry the media was so predictable, but the headlines.
 
 [01:23:36] Art Bell:  
 Actually, I thought it started the several days before that, the day before the hearings began, or actually the Friday night before they began. NBC did a big show on Waco that I thought, in balance, was quite pro-government, and so there was a big media drive and a very. I must actually, in a way, compliment the Democrats for getting that young lady up there from a public relations point of view, did exactly what they wanted to do.

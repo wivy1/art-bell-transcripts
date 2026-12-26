@@ -318,7 +318,7 @@ Does the name Peter Arnett ring a bell with you?
 Oh, yes, it does.
 
 [00:33:45] Art Bell:  
-It does. Well, Peter Arnett stood up on top of a building in Baghdad, Iraq, describing the incredible attack as it occurred all around him. And if somebody will do that, I guarantee you, and and that they will go into Zaire.
+It does. Well, Peter Arnett stood up on top of a building in Baghdad, Iraq, describing the incredible attack as it occurred all around him. And if somebody will do that, I guarantee you, and that they will go into Zaire.
 
 [00:34:02] Lindsey Williams:  
 Well, let me stick my neck way out. I see that you would like us to be honest tonight.

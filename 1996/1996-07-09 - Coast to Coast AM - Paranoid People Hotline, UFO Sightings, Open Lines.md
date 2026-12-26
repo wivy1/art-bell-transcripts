@@ -2218,7 +2218,7 @@ You absolutely are, or they will restrain you, handcuff you, and put you behind 
 Yet I pay for their existence in every paycheck.
 
 [01:44:02] Art Bell:  
-You do. You do. And and you see, I have a different view of it, though. My view is that we pay good tax money to people like that to protect us against people like you, you
+You do. You do. And you see, I have a different view of it, though. My view is that we pay good tax money to people like that to protect us against people like you, you
 
 [01:44:16] Caller 29:  
 See, there's a thing. I pay, yet I don't have the ability to hire, fire, or evaluate performance. I have to sit there and watch. For instance, and be a victim.

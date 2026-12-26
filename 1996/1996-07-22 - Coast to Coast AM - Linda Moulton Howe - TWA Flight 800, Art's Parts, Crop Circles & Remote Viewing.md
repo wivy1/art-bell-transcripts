@@ -2551,7 +2551,7 @@ I wanted to make a couple of comments in reference to the TWA crash and specific
 Yes.
 
 [02:06:05] Caller 33:  
-And I think he did a lot of positive things in supporting the families, but I was really disappointed in his comments to the media. Number one, that he was making so many comments, but there were a couple of specific things. Being the first, being so critical of the airline, I thought it was extremely unfair, and and particularly, of course, you know the real victims were the people on the plane and their families, but you know the employees of an airline, I'm sure, take something like this very personally.
+And I think he did a lot of positive things in supporting the families, but I was really disappointed in his comments to the media. Number one, that he was making so many comments, but there were a couple of specific things. Being the first, being so critical of the airline, I thought it was extremely unfair, and particularly, of course, you know the real victims were the people on the plane and their families, but you know the employees of an airline, I'm sure, take something like this very personally.
 
 [02:06:36] Art Bell:  
 The real, as a matter of fact, about 25% of those on that aircraft were TWA employees.

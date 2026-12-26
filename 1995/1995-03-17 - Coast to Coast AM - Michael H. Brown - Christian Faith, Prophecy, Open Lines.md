@@ -82,13 +82,13 @@ Well, there had been reports for a couple years about PCBs. You know, that's a t
 I know PCB is used in transformers, electrical transformers, or used to be.
 
 [00:08:37] Michael H. Brown:  
-It's a coolant. That's right, and also used in the manufacture of - was used in the manufacture of certain plastics and, and so forth. Very similar to DDT, and as far as a family of chemicals.
+It's a coolant. That's right, and also used in the manufacture of - was used in the manufacture of certain plastics and so forth. Very similar to DDT, and as far as a family of chemicals.
 
 And, and then in 1978, they - there was a memo that I got my hands on, it showed that benzene, which is a human cancer-causing agent, was in the air of some of the homes near Love Canal.
 
 And then I went in there and I did kind of an informal health survey in May of 1978. And I was really nonplussed by how many people were claiming that their dogs were going bald, losing their fur, developing tumors allegedly, and all these ailments they were claiming from dizziness to epilepsy and breast cancer that seemed to afflict them once they moved near this place known as Love Canal, an old hydroelectric channel that has been filled up with, like I said, chlorinated material from years gone by.
 
-And, and, and I told the health department about this. The health department was planning, or from or Hennepin did plan to have a health survey of its own, which a couple months after that turned up rather hard scientific indications of miscarriages, high rates of miscarriage, and, and perhaps even birth deformities, and some liver enzyme indicators among those living closest to the chemicals, and issued an order of evacuation.
+And, and, and I told the health department about this. The health department was planning, or from or Hennepin did plan to have a health survey of its own, which a couple months after that turned up rather hard scientific indications of miscarriages, high rates of miscarriage, and perhaps even birth deformities, and some liver enzyme indicators among those living closest to the chemicals, and issued an order of evacuation.
 
 [00:10:21] Art Bell:  
 So, as you investigated, it was one of those things that sort of, sort of slowly became apparent and dawned, and the magnitude of it became apparent-
@@ -117,7 +117,7 @@ And so I kind of wrote the story, and I, you know, I, I always was in consultati
 I thought for a moment when you said, "With the right consultation," perhaps, you know, you went to the equivalent of the Godfather and got his blessing to do the book.
 
 [00:12:13] Michael H. Brown:  
-No, I, I - what I did is I took the other approach. I took the approach that the Godfather was a lot of hot air, and that these people really are basically just scum of the earth. And, and I got on shows like, like Kathie Lee and Regis show back when it was just a local New York show, and said as much.
+No, I, I - what I did is I took the other approach. I took the approach that the Godfather was a lot of hot air, and that these people really are basically just scum of the earth. And I got on shows like, like Kathie Lee and Regis show back when it was just a local New York show, and said as much.
 
 [00:12:32] Art Bell:  
 Mm-hmm. And, and lived.
@@ -175,7 +175,7 @@ I dreamt that I was on this, like a hospital gurney, and there were these lumino
 Really?
 
 [00:16:00] Michael H. Brown:  
-With their hands over me, as if they were like healing me or delivering me or something. And and my feet were towards the door of my apartment. I lived on Ninetieth and Third on a 12th floor of a luxury apartment building.
+With their hands over me, as if they were like healing me or delivering me or something. And my feet were towards the door of my apartment. I lived on Ninetieth and Third on a 12th floor of a luxury apartment building.
 
 And I had awakened because they had shown me this face materialize on my door, and it was this elongated face with very pointy chin, stereotypical demonic face, you know, with a goatee, you know, the classic sunken jowls and so forth, staring at me, and it was a very living face and etched face on my door, and it was the most terrifying thing I've ever seen in my life. It made anything like the mafia seem like kids' play.
 
@@ -331,7 +331,7 @@ I've heard of him.
 [00:31:36] Art Bell:  
 You've heard of him. He predicts a series of earthquakes this year, Michael, that will culminate with some nine-point earthquakes, Palm Springs, California, going on up the coast toward Seattle and so forth. And I mean tremendous, gigantic earth changes. He may have even been on the Ancient Prophecies program, I believe he may have been.
 
-And, and there are so many prophets predicting the same sort of thing, you know, California breaks off and falls off and the whole thing. How do you react to that sort of prophecy?
+And there are so many prophets predicting the same sort of thing, you know, California breaks off and falls off and the whole thing. How do you react to that sort of prophecy?
 
 [00:32:13] Michael H. Brown:  
 Something is happening in California. Los Angeles, since 1992, has only has gone at the most six months without being declared a disaster area. You've had, of course, floods, and you've had fires, and you've had riots, and you've had earthquakes.
@@ -399,7 +399,7 @@ Ah. So, how much of what's going on right now do you think is that? How much is 
 [00:37:36] Michael H. Brown:  
 Well, you know, a lot of it is millennial madness. A lot of it is psychological. I don't associate it with the year 2000 so much as a change of era that could occur after the year 2000 or before. It could occur tomorrow for all we know. We have to be careful because these are human time frames and things don't work like that in the supernatural.
 
-There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And and so I don't put too much stock in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless things change very rapidly.
+There are - if you hear a prophecy that gives specific dates, usually it turns out to be a joke, something wrong, kind of a deception. And so I don't put too much stock in the year 2000, but I do believe that in the next few years or few decades, we are really going to see some enormous events, unless things change very rapidly.
 
 [00:38:22] Art Bell:  
 All right, you actually went to the physical locations and investigated some of these events regarding the Virgin Mary that the rest of us, Michael, have only heard rumors and talk and stories about. Was it real?
@@ -943,7 +943,7 @@ Now, this sounds preposterous to a lot of people, and in fact, if you look histo
 All right, economically, politically, I would say the new world order is on the way, Michael. Anybody with any common sense looks at how things develop, and they develop first economically, and we are now hooked up economically, without any doubt, if not interdependent, and the political changes inevitably follow that. So we're headed, you know, toward a one world something. Does it have to be, in your opinion, evil?
 
 [01:28:24] Michael H. Brown:  
-Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
+Well, certainly it doesn't have to be. Or will it be? It's very, very dangerous. Art, I got to be honest with you. I'm wary of the, I'm wary a lot of times of the United Nations and what they propagate. Indeed. Because if if you put if you have anything that can control a world from a single source, you have to be wary that that single source is going to end up being evil.
 
 Throughout history, the world has never been united as as one world, and and you're right. There are movements in that direction. There are some frightening things that when you look at what's happening in Brussels with unifying Europe, when you look at the trade agreements and so forth.
 
@@ -1089,7 +1089,7 @@ Yes.
 Let's tell him how to get your book. I guess, I guess you can't walk into any bookstore and get it.
 
 [01:41:39] Michael H. Brown:  
-Well, you can in some, but you can order it through Walden's, the Christian bookstores, the Catholic bookstores, and - but in some parts of the country, there's a problem because the secular stores don't often carry some of the Christian prophecies, even though the books sell as much as what they do carry, but there is an 800 number that's available Monday morning, and, and they can call that and get the book also.
+Well, you can in some, but you can order it through Walden's, the Christian bookstores, the Catholic bookstores, and - but in some parts of the country, there's a problem because the secular stores don't often carry some of the Christian prophecies, even though the books sell as much as what they do carry, but there is an 800 number that's available Monday morning, and they can call that and get the book also.
 
 [01:42:07] Art Bell:  
 All right. Let's give it to them. I'm going to try and say it here. You tell me if I'm wrong. I've got 1-800-576-6477.
@@ -1128,7 +1128,7 @@ Well, certainly, if you look at the Book of Revelation and you see the reference
 Yes.
 
 [01:43:26] Michael H. Brown:  
-A place, you know, where all of the merchants of the earth came and had all these luxuries and all of these jewels and precious stones and pearls and linen and purple and silk and all this other stuff, and also was into sensuality and all kinds of promiscuity and and so forth, perversions. And of course, we know what happened to Babylon; it was destroyed. So maybe it pertains - the fall of Babylon pertains to what's going on in American cities these days, especially New York and Los Angeles, San Francisco.
+A place, you know, where all of the merchants of the earth came and had all these luxuries and all of these jewels and precious stones and pearls and linen and purple and silk and all this other stuff, and also was into sensuality and all kinds of promiscuity and so forth, perversions. And of course, we know what happened to Babylon; it was destroyed. So maybe it pertains - the fall of Babylon pertains to what's going on in American cities these days, especially New York and Los Angeles, San Francisco.
 
 [01:44:03] Art Bell:  
 Michael, how do you view AIDS?
@@ -2438,7 +2438,7 @@ And before I even left Anchorage, sir, things began changing, and, and the peopl
 [03:09:04] Caller 32:  
 Well, I think the trend is going the way, that way, but it's also gonna- going to start reversing, and the reason it is is because people are starting to look more towards their own individual selves instead of more towards government for help.
 
-And I really think that the people in New Orleans need to band together and, and look to themselves for the help. They cannot- there's no way that the police can take care of the problems down there. And, and the people of New Orleans, the National Guard is not going to be able to come in there and save them. That's, that's just not going to happen because they're going to be in the same boat as they were before. You're going to have a guardsman standing on the corner. That's not going to cure the problem. You already got police standing there that are not being paid as much as the drug smugglers are.
+And I really think that the people in New Orleans need to band together and look to themselves for the help. They cannot- there's no way that the police can take care of the problems down there. And the people of New Orleans, the National Guard is not going to be able to come in there and save them. That's, that's just not going to happen because they're going to be in the same boat as they were before. You're going to have a guardsman standing on the corner. That's not going to cure the problem. You already got police standing there that are not being paid as much as the drug smugglers are.
 
 [03:09:50] Art Bell:  
 Well, I think your advice is good, and Michael Brown's was good.

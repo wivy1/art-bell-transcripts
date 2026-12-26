@@ -26,7 +26,7 @@ Yeah, I think I can agree that's poppycock.
 I think I can agree too.
 
 [00:00:54] Art Bell:  
-All right, so we start on a point of agreement. Otherwise, what I'd like to do is let this be fairly freewheeling and and let you two have what Doctor, you did receive the photographs Richard sent, correct?
+All right, so we start on a point of agreement. Otherwise, what I'd like to do is let this be fairly freewheeling and let you two have what Doctor, you did receive the photographs Richard sent, correct?
 
 [00:01:08] Edgar Mitchell:  
 Yes, I sent. I received the computer disk. I have run them through my computer and want to hear Richard describe what he has there.

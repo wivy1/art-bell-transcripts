@@ -1974,7 +1974,7 @@ To begin doing these things, the reason and the thinking behind it at the time w
 Right,
 
 [01:45:10] Art Bell:  
-And frankly, that's a fairly sound concept. Now, constitutionally, strictly, they're very much against that, and and they are contending that look, if the Fed can do this and create money virtually out of nothing, and it's not constitutional, then we can do that too. Ah. And we can be a law unto ourselves.
+And frankly, that's a fairly sound concept. Now, constitutionally, strictly, they're very much against that, and they are contending that look, if the Fed can do this and create money virtually out of nothing, and it's not constitutional, then we can do that too. Ah. And we can be a law unto ourselves.
 
 [01:45:33] Caller 28 (Mark):  
 Okay.

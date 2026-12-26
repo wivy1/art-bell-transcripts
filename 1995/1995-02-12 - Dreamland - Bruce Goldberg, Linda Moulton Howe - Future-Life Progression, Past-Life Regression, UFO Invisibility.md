@@ -657,7 +657,7 @@ I have a question about nightmarish dreams. The question is that when someone ha
 Wait a minute, caller. I have a question. When you say continues on, you have the same dream again, or the dream actually continues where it left off?
 
 [01:01:17] Caller 2 (John):  
-Well, what what this dream I had in a nightmarish dream is that it happened in a nighttime and and it has to do with things with the army.
+Well, what what this dream I had in a nightmarish dream is that it happened in a nighttime and it has to do with things with the army.
 
 [01:01:29] Art Bell:  
 Okay, I repeat, caller. I don't need to know the content of the dream, but does it continue or does it repeat?
@@ -848,9 +848,9 @@ Mm-hmm.
 Etc. etc. You know.
 
 [01:10:55] Bruce Goldberg:  
-Well, you have to understand. You know, to me, I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and and I can tell you that they're not going to happen. 
+Well, you have to understand. You know, to me, I don't like the word wrong here. I prefer that everybody's entitled to their belief system. And the Bible, of course, has made certain predictions which are supposed to occur in the next four or five years, and those will be either right or wrong. I can tell you that, and I can tell you that they're not going to happen. 
 
-But but basically, you know, you have to determine your own faith. See, the spiritual aspects of metaphysics really fits very nicely in any form of religion, if if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And and the do unto others is really a karmic principle, not just a Christian principle. So I don't think it's incompatible.
+But but basically, you know, you have to determine your own faith. See, the spiritual aspects of metaphysics really fits very nicely in any form of religion, if if you want to call it that, if you will. But to me, the point is not what you believe in, not whether you're Jewish, Christian, Buddhist, Islamic, or whatever it is, is what you do with it. And the do unto others is really a karmic principle, not just a Christian principle. So I don't think it's incompatible.
 
 [01:11:39] Art Bell:  
 Yes, but doctor, a lot of Christians out there would say the things you deal with regressions, progressions, you talk of spirits, you talk of spirit levels, and all of that to the average Christian is evil stuff.

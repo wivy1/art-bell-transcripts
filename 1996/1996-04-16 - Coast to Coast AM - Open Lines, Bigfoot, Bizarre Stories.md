@@ -1858,7 +1858,7 @@ Well, you know, here's the deal. Not not entirely.
 I mean, he offered me the opportunity to go out there if I wanted to.
 
 [01:49:13] Caller 28 (Herb):  
-Yeah, but see, that's not going to get the job done. This if this actually happened, and and I have reason to believe that maybe it did.
+Yeah, but see, that's not going to get the job done. This if this actually happened, and I have reason to believe that maybe it did.
 
 [01:49:21] Art Bell:  
 Yeah,
@@ -2178,7 +2178,7 @@ No, but it was 150 feet long, 50 feet wide. What am I incorrect in what I heard?
 Well, look, he went in. We're going to have to play the thing again tomorrow night. Oh,
 
 [02:01:42] Caller 33 (Ron):  
-Okay. Well, this just just just quickly though, if he. basically, when you're doing this, and I understand why he was, and I have nothing against it. I mean, well, I do morally about hunting at night and so forth. But logically, it seems like they would have walked together around the perimeter of this to check it out. I mean, it only would make sense. That would be my first instinct. Is let's all walk together in a group, obviously very close together, so in case anything happened, all the fire would go the same direction. Okay, that's one thing. The second thing is is when backing up in the beginning of the story, is when he's when they sight this thing. It seems logical that this animal being of that nature to hear a motor and and the headlights coming when it's dark, Art. You can see headlights miles away out there.
+Okay. Well, this just just just quickly though, if he. basically, when you're doing this, and I understand why he was, and I have nothing against it. I mean, well, I do morally about hunting at night and so forth. But logically, it seems like they would have walked together around the perimeter of this to check it out. I mean, it only would make sense. That would be my first instinct. Is let's all walk together in a group, obviously very close together, so in case anything happened, all the fire would go the same direction. Okay, that's one thing. The second thing is is when backing up in the beginning of the story, is when he's when they sight this thing. It seems logical that this animal being of that nature to hear a motor and the headlights coming when it's dark, Art. You can see headlights miles away out there.
 
 [02:02:31] Art Bell:  
 Well, he said he had a. They had a very very bright light. They were doing professional hunting.

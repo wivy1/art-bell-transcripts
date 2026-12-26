@@ -2962,7 +2962,7 @@ I thought we already established that, buddy boy. You aren't creating money out 
 Oh, so you think you think that more government is better government? Is that what you're trying to tell me?
 
 [02:39:59] Caller 32 (Socialist from Kansas City):  
-Government is the only way that we can buffer the savageness of these predators that are capitalists. We've had experiences with it in the past. You know that. Look what they used to work the child and and talk about unsafe conditions. The fatality on the workplace would be tenfold if it wasn't for government stepping in. In some respects, yes,
+Government is the only way that we can buffer the savageness of these predators that are capitalists. We've had experiences with it in the past. You know that. Look what they used to work the child and talk about unsafe conditions. The fatality on the workplace would be tenfold if it wasn't for government stepping in. In some respects, yes,
 
 [02:40:21] Caller 33 (Ben):  
 But it's not all.

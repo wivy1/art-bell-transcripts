@@ -88,7 +88,7 @@ It was. had full consciousness. I don't know if you've had this experience or no
 Well, wait a minute. Were you asleep at night when you had this dream, or was this a daytime occurrence?
 
 [00:07:45] Lori Toye:  
-I was asleep at night, and then I had this experience that was real. And and what happened in the dream, or what I would call now a vision. As I study these things, I've learned there's a big difference between a dream and a vision.
+I was asleep at night, and then I had this experience that was real. And what happened in the dream, or what I would call now a vision. As I study these things, I've learned there's a big difference between a dream and a vision.
 
 [00:08:02] Art Bell:  
 Right.
@@ -523,7 +523,7 @@ And for listeners out there, we'll talk about that later in more detail so you u
 So that is what I-that is where I have arrived after six years of study with this and working with people, mailing maps out, talking on phones, traveling all over the United States with this. I have arrived at this very simple place: our choices will make the difference and determine the outcome. We can circumvent the cataclysm and disaster if we'll just simply love.
 
 [00:38:19] Art Bell:  
-Well, a lot of the audience is going to mix this up with religion, and I'm not sure that they're wrong because religion, most of it, preaches roughly the same thing: love, not hatred. And and so, do you view it the same way?
+Well, a lot of the audience is going to mix this up with religion, and I'm not sure that they're wrong because religion, most of it, preaches roughly the same thing: love, not hatred. And so, do you view it the same way?
 
 [00:38:38] Lori Toye:  
 Well, of course, I view it.
@@ -534,7 +534,7 @@ You're coming at this from sort of a new age perspective.
 [00:38:43] Lori Toye:  
 I truly am, and I'm probably coming at it in a in in working at a blend of philosophy and science, and then also spirituality. I wouldn't call it religion; I call it spirituality.
 
-It's kind of interesting. I've had to work so many different angles with this to reach people with the message, and and one way when we start talking about love, in this it's a whole other place for people to view the planet, and and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
+It's kind of interesting. I've had to work so many different angles with this to reach people with the message, and one way when we start talking about love, in this it's a whole other place for people to view the planet, and they're thinking, gosh, I mean, if I just start loving, you know, my neighbor and that kind of stuff, but we can start changing collective consciousness. Well, yes, you certainly can, and I think that this is something that is an evolution.
 
 For instance, now I'm not going to get into Darwin, although we could get into it later, but years and years and years ago, and I'm going to share a little bit of what what is our what is myth or storytelling, as I understand it from the background that I have, is that mankind was asexual. And mankind was like this primal glob ooze.
 
@@ -604,7 +604,7 @@ Everyone's saying the same thing. It's just how it's said.
 
 You know, everyone has an ear that can only hear things a certain way. and and with New Age, it's just said to reach a group of people, and it seems like right now it's enjoying a time where people can hear hear it that way, whereas before, like you know, in the year one thousand, people were hearing the message of the Crusade.
 
-it just depends on the it's the language it's whatever it is, and and what we're talking about there, and I'm gonna put some more New Age stuff out there.
+it just depends on the it's the language it's whatever it is, and what we're talking about there, and I'm gonna put some more New Age stuff out there.
 
 We're talking about sattva, and sattva in the Tibetan Buddhist tradition means
 
@@ -1848,7 +1848,7 @@ Hello, John.
 I've got a question for Lori, and I didn't hear the very first part of the show, so I don't know. I'm wondering what she sees in the polar shift. Is she seeing the Earth crust shifting, or just a magnetic change?
 
 [01:52:26] Art Bell:  
-It is a good question, and and let's listen, Lori. What will happen when the polar when we get a polar shift?
+It is a good question, and let's listen, Lori. What will happen when the polar when we get a polar shift?
 
 [01:52:34] Lori Toye:  
 Yeah, John. That's a great question because that's an important part of the prophecy. In the prophecies, it was stated that there would be three polar shifts and that they would occur only a few years apart.

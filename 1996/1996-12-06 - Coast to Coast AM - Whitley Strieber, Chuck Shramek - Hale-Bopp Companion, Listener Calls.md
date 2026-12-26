@@ -109,7 +109,7 @@ The exposure would have made the image grow larger and larger as the pixels sort
 Yes,
 
 [00:05:20] Chuck Shramek:  
-With the length of exposure. And and another thing I noticed, this is it's really something to see my to see, NASA and JPL actually go out of their way to debunk an amateur astronomer in Houston, Texas. I mean,
+With the length of exposure. And another thing I noticed, this is it's really something to see my to see, NASA and JPL actually go out of their way to debunk an amateur astronomer in Houston, Texas. I mean,
 
 [00:05:34] Whitley Strieber:  
 Yeah. To me, that was incidentally when NASA and JPL got in on it. That was the tip off that I saw the the old the old cover up. We must not let the public know there's anything unusual in the universe coming into play because as soon as I thought to myself, my lord, how must he feel? I mean, here's an amateur astronomer with a very legitimate and straightforward discovery who finds instead that the whole that that that that he's he's they're they're all throwing dynamite at him for no apparent reason? It must be a very weird experience.

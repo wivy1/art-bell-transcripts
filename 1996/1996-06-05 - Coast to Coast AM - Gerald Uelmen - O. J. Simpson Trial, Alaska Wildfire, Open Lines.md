@@ -95,7 +95,7 @@ Every issue that that we talk about in courses in criminal law, criminal procedu
 Toward that end, was there any precedent, legal precedent established, do you think, in that trial?
 
 [00:12:26] Gerald Uelmen:  
-Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this new technology of DNA that's going to really have tremendous impact on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and and realize if you're going to use this technology, you've got to gear up so that you can do it right.
+Well, you know, precedent is established when an appellate court writes an opinion that will be followed by future courts. So, from the you know the standpoint of the technical meaning of precedent, no. But from the standpoint of how this case will affect the behavior of participants in the criminal justice system in the future. I think it's going to have enormous impact, and some of the impact will truly be positive. I mean, we have seen a real increase in the number of police laboratories seeking accreditation. I think police are going to do a better job of training their personnel, and especially as we're kind of on the verge of this new technology of DNA that's going to really have tremendous impact on the future of criminal justice. So it was really good, I think, for everyone to get a wake up call and realize if you're going to use this technology, you've got to gear up so that you can do it right.
 
 [00:13:31] Art Bell:  
 Can you discuss? Well, are you representing O.J. Simpson in any way in the civil matter that's presently underway, wrongful death suit?
@@ -137,7 +137,7 @@ Not really. I am still convinced that this was the right verdict, and that OJ tr
 How close did the defense team come to putting O.J. Simpson on the stand?
 
 [00:19:23] Gerald Uelmen:  
-Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on June 11th or June 12th, and and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on the attempt to kind of demonize Simpson as a wife batterer and and to kind of keep the case in that posture.
+Well, if you listened carefully to Johnnie Cochran's opening statement, you would have bet money that O.J. was going to testify. That's right, and that was certainly our intention at the time. As the case developed, we realized we were succeeding in focusing the jury's attention on June 11th or June 12th, and away from all of the 17-year prior relationship. And that's where the prosecution wanted to focus the jury's attention. I mean, they started out and they never let up on the attempt to kind of demonize Simpson as a wife batterer and to kind of keep the case in that posture.
 
 [00:20:12] Art Bell:  
 Mistake and strategy, I take
@@ -205,7 +205,7 @@ Yes. Yeah. Actually, Cochran's closing argument was was a wonderful, like a symp
 The attorneys on your side were so very different. You took a very quiet academic approach, Shapiro, Bailey, very different. Barry Scheck, different again. Johnnie Cochran, yet different again. It is amazing to me that the defense team, with such differences in style, held together so well, seemingly.
 
 [00:28:47] Gerald Uelmen:  
-Well, you know that the difference in style, in part, reflected the different roles that that were assigned to everyone. I never addressed the jury. My role entirely was to write the motions and argue the motions with respect to what evidence would be admitted and kept out, and and to prepare the jury instructions and argue those. So you know the approach I took was the one that I believe would be most persuasive with the judge, whereas Cochran and Scheck had the task of persuading the jurors and and getting them to come to together to be of one mind. And I thought the coordination of their closing argument was really the high point in terms of the team working together. I thought that between the two of them, they really captured the hearts and minds of the jurors. I think I thought we won the case in the closing argument.
+Well, you know that the difference in style, in part, reflected the different roles that that were assigned to everyone. I never addressed the jury. My role entirely was to write the motions and argue the motions with respect to what evidence would be admitted and kept out, and and to prepare the jury instructions and argue those. So you know the approach I took was the one that I believe would be most persuasive with the judge, whereas Cochran and Scheck had the task of persuading the jurors and getting them to come to together to be of one mind. And I thought the coordination of their closing argument was really the high point in terms of the team working together. I thought that between the two of them, they really captured the hearts and minds of the jurors. I think I thought we won the case in the closing argument.
 
 [00:29:57] Art Bell:  
 All right. Well, again, the motion, though, to dismiss: were you surprised that did not succeed on the Fourth Amendment violation grounds?
@@ -307,7 +307,7 @@ That
 That
 
 [00:35:17] Gerald Uelmen:  
-Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and and it's what's most interesting is that the concentration of DNA in that blood spot was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
+Blood was removed from the gate three weeks after the murder, after the crime scene had been washed down, and it's what's most interesting is that the concentration of DNA in that blood spot was higher than any other blood sample that that they found, and there was traces of EDTA in that blood spot. So that was a very very suspicious.
 
 [00:35:49] Art Bell:  
 You think it was planted?
@@ -491,7 +491,7 @@ Yeah.
 It should have been done instantly because it's that dry.
 
 [01:16:06] Art Bell:  
-Well, to be fair to them, though, they were fooled. They actually thought they had it under control, and and then suddenly the wind came up.
+Well, to be fair to them, though, they were fooled. They actually thought they had it under control, and then suddenly the wind came up.
 
 [01:16:13] Caller 3:  
 Well, see, the wind was already out there, and you, you can anybody with brains has lived up here long enough can tell. Our humidity's even been crazier.

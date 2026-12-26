@@ -471,7 +471,7 @@ He's one of the most intriguing individuals.
 Who is Texe Marrs?
 
 [00:26:25] Caller 6 (Michael):  
-Well, who is Texe Marrs? Ask the question, ask the callers, and and listen to the responses you get.
+Well, who is Texe Marrs? Ask the question, ask the callers, and listen to the responses you get.
 
 [00:26:30] Art Bell:  
 I'm asking you.
@@ -2310,7 +2310,7 @@ Okay.
 All right.
 
 [01:53:31] Caller 34 (Ben):  
-Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and and the other, many of them, was in New Mexico. And but what I called about is the cloning business.
+Okay. I have seen some crazy stuff out there, and had weird feelings, but not like that other driver talked about. In my whole life, I've seen two UFOs. One was in San Diego, and the other, many of them, was in New Mexico. And but what I called about is the cloning business.
 
 [01:53:52] Art Bell:  
 Yes.
@@ -3550,7 +3550,7 @@ Well, it was like I've been. I haven't been with a woman for quite a while.
 So it could have been hormonal.
 
 [02:33:50] Caller 51:  
-Yeah, maybe, but I don't think so because I've been real careful. I've been, you know, really looking for a certain person, and and I don't know. Well, maybe
+Yeah, maybe, but I don't think so because I've been real careful. I've been, you know, really looking for a certain person, and I don't know. Well, maybe
 
 [02:34:00] Art Bell:  
 This this may be it
@@ -4459,7 +4459,7 @@ But a lot of times when I go and I order, they put cheese on. That really makes 
 Why?
 
 [02:58:26] Art Bell:  
-I will drive back 8 miles, and and demand to see the manager, and I don't settle for the cheese being scraped off either.
+I will drive back 8 miles, and demand to see the manager, and I don't settle for the cheese being scraped off either.
 
 [02:58:36] Caller 64 (Chris):  
 Well, why is that?

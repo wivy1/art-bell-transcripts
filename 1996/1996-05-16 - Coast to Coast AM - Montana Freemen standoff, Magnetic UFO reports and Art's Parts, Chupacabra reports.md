@@ -2647,7 +2647,7 @@ And I was wondering if there was any chance you might could do us a favor. There
 Yes.
 
 [03:08:26] Caller 44 (Joe):  
-But we never get enough of it. So what my idea is, why don't you make a a compilation, a tape or a CD or whatever you prefer, of all of your bumper music and and then you could put on the air and we could all play those songs all the way through.
+But we never get enough of it. So what my idea is, why don't you make a a compilation, a tape or a CD or whatever you prefer, of all of your bumper music and then you could put on the air and we could all play those songs all the way through.
 
 [03:08:42] Art Bell:  
 Well, the problem with that is that each one of those songs is in itself copyrighted, obviously, and it would be a nightmare trying to get releases on all the copyrights. It's not impossible, but it would be quite a you know a job.

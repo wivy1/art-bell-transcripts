@@ -296,7 +296,7 @@ Yeah. Well, I just I had a funny story. I wanted to let you know about it. I'm o
 What was it?
 
 [00:30:56] Caller 3 (Joe):  
-Well, the local sports team was down in Dallas, and they were doing coverage of the Green Bay Packers from Texas Stadium, and they had kind of a dual split screen broadcast of the people down in Texas Stadium and and the anchors back in Milwaukee,
+Well, the local sports team was down in Dallas, and they were doing coverage of the Green Bay Packers from Texas Stadium, and they had kind of a dual split screen broadcast of the people down in Texas Stadium and the anchors back in Milwaukee,
 
 [00:31:14] Art Bell:  
 Right?
@@ -3817,7 +3817,7 @@ Almost on every place that I've been on.
 Well, these responsible net citizens will have nothing to fear from a law that prevents the passage of porn to children.
 
 [02:59:07] Caller 37 (Mark):  
-Yeah, I agree with that, and and the thing about it though is the
+Yeah, I agree with that, and the thing about it though is the
 
 [02:59:11] Art Bell:  
 And and wait a minute, it goes beyond that. So it is a conscious distribution of porn to children or intentional child intentional. That's right. That means you know what you're doing.

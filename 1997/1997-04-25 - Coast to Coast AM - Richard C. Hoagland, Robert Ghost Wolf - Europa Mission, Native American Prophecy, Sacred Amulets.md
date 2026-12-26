@@ -1272,7 +1272,7 @@ There's a lot more connection between the way we think and the way we feel and t
 Oh, I don't think the world is going to end, but I think that our place here on it is far more tenuous.
 
 [02:50:32] Robert Ghost Wolf:  
-The world, the world is definitely not going to end. Yes, we're in jeopardy, and and we're in jeopardy because of our own lack of wanting to understand. Let's go back to what Richard said in the beginning of your show. We have to start caring. We have to start taking an active role. We have to start saying why. It's a very simple but powerful word. And when everybody starts saying why, someone's going to have to come up with an answer.
+The world, the world is definitely not going to end. Yes, we're in jeopardy, and we're in jeopardy because of our own lack of wanting to understand. Let's go back to what Richard said in the beginning of your show. We have to start caring. We have to start taking an active role. We have to start saying why. It's a very simple but powerful word. And when everybody starts saying why, someone's going to have to come up with an answer.
 
 [02:50:59] Art Bell:  
 Right.
@@ -2626,7 +2626,7 @@ My question is, man. Okay. The quickening. The part I want to speak about the qu
 All right. Well, let's ask. Yeah. A lot of people talk about California cracking off, falling off, all the rest of it. Is there any a prophecy you know of that supports that, Robert?
 
 [04:50:14] Robert Ghost Wolf:  
-Well, I have quite a few in my book, but let's try. But basically, you know, just on a geophysical fact, the shoreline of California is moving northward. Everything from L.A. is moving up to Point Reyes, and and that fault line, that San Francisco, that that San Andreas fault line, goes right up to the San Juan Islands off Washington State. As a matter of fact, it ends right off Orcas Island out there. And the premonitions about it falling into the ocean, there's a strong possibility that could happen. I don't see catastrophic earth changes happening until after the year 2003, and I see a lot of warnings coming up, you're going to start to see volcanoes not acting singularly, but in groups, especially around the Pacific Rim. But I think the main thing to be concerned about in San Francisco along the California coastline is the tsunamis. It's the tidal waves.
+Well, I have quite a few in my book, but let's try. But basically, you know, just on a geophysical fact, the shoreline of California is moving northward. Everything from L.A. is moving up to Point Reyes, and that fault line, that San Francisco, that that San Andreas fault line, goes right up to the San Juan Islands off Washington State. As a matter of fact, it ends right off Orcas Island out there. And the premonitions about it falling into the ocean, there's a strong possibility that could happen. I don't see catastrophic earth changes happening until after the year 2003, and I see a lot of warnings coming up, you're going to start to see volcanoes not acting singularly, but in groups, especially around the Pacific Rim. But I think the main thing to be concerned about in San Francisco along the California coastline is the tsunamis. It's the tidal waves.
 
 [04:51:14] Art Bell:  
 All right, we are coming to the end of the program. So Robert, one more time, give us clearly the numbers, the two numbers where people can get Last Cry.

@@ -715,7 +715,7 @@ Goes right through the switch. Or I can feel it, but I can't move it. I haven't 
 You can feel it.
 
 [01:12:57] Albert Taylor:  
-Oh yeah, you can definitely feel it. And and like I shared with you before, it's not like feeling with the hand that you have now. You feel every little imperfection of the object you touch, every little fiber, every little plastic bump. I mean, you're extremely sensitive. Well,
+Oh yeah, you can definitely feel it. And like I shared with you before, it's not like feeling with the hand that you have now. You feel every little imperfection of the object you touch, every little fiber, every little plastic bump. I mean, you're extremely sensitive. Well,
 
 [01:13:15] Art Bell:  
 It must be, or I guess I'll ask: Is it frustrating to be able to feel an object like that and yet not be able to affect it?

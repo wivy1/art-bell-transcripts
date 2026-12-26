@@ -1731,7 +1731,7 @@ Really, well, it'll be interesting then to see how far they push term limits.
 Now that they're in there, that's right. I said the same thing not an hour ago.
 
 [01:45:33] Caller 29 (Bill):  
-And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and and because that's what's best for the country. It's not a question of us versus you. Ha ha ha ha ha.
+And and oh, and and something else too. I really do hope, and and all this all this partisan bickering is kind of fun actually, but I really do hope, and in all sincerity, that they can get together and work things out, and because that's what's best for the country. It's not a question of us versus you. Ha ha ha ha ha.
 
 I think that they're the Republicans are hurting the country if they bring up Whitewater if they try to crucify.
 

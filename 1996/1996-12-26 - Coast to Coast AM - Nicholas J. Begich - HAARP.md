@@ -746,7 +746,7 @@ Yeah, and you know, this is the whole situation with the community that's in thi
 Sure.
 
 [02:01:12] Nicholas J. Begich:  
-More importantly, and and not to discount that, but when you think about the ionosphere as a global system, not something regionally unique, but something important to all of us, and the fact that these systems are designed to grow consistently over the years, and when you look at the whole scheme of how weapons programs advance, you know before you know it, it's got a major initiative tied to it, and then it's you know then the game is over. It's too late to really start to look at it, and much has gone down the road. I think in this case, you have a system that needs that scrutiny. It's certain to get that scrutiny, and we're finally seeing political bodies that have the power to make a difference start to take a look at it.
+More importantly, and not to discount that, but when you think about the ionosphere as a global system, not something regionally unique, but something important to all of us, and the fact that these systems are designed to grow consistently over the years, and when you look at the whole scheme of how weapons programs advance, you know before you know it, it's got a major initiative tied to it, and then it's you know then the game is over. It's too late to really start to look at it, and much has gone down the road. I think in this case, you have a system that needs that scrutiny. It's certain to get that scrutiny, and we're finally seeing political bodies that have the power to make a difference start to take a look at it.
 
 [02:01:51] Art Bell:  
 Are there any of these civilian scientists on staff that have had questions that they've had the guts to vocalize?

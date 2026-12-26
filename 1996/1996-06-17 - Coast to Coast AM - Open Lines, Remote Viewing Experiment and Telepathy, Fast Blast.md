@@ -489,7 +489,7 @@ How How do you know that doesn't might not mean that you're not perfect?
 I'm not.
 
 [00:36:17] Art Bell:  
-I mean, I could be perfect, and and the areas of disagreement that we have could merely point toward your imperfection.
+I mean, I could be perfect, and the areas of disagreement that we have could merely point toward your imperfection.
 
 [00:36:24] Caller 6 (Gale):  
 I well, nobody on this earth is perfect, and you are just making this life on this earth tolerable.
@@ -1310,7 +1310,7 @@ Hi, Art.
 Hi.
 
 [01:06:01] Caller 15:  
-To finish where we were, the concepts of monsters and and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. For me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the emotions attached to something that you would see, simply are attached to a specific time or place or event.
+To finish where we were, the concepts of monsters and things are emotional concepts. It's not what it actually looks like. It's what you associate with it. For me in particular, it's the sense of falling. If I were to run from a monster in a dream, it would be I'm running from the monster, but I'm scared to death. I'm going to fall. And most of the things that kids associate with monsters are things that are in fact associated, and not the look. It's the sound of Godzilla. It's the person who grabs you from behind. Crunch, crunch. Right. The jaws music, those kind of things. So the emotions attached to something that you would see, simply are attached to a specific time or place or event.
 
 [01:06:51] Art Bell:  
 All right, I think I've got it, and we'll get-I'm sure-additional confirmation of that. But I really want to thank you.

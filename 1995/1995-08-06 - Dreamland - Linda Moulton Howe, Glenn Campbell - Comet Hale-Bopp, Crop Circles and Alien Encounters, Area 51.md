@@ -1193,7 +1193,7 @@ That's it. You're on the air. No screeners. Go ahead.
 Okay. My question to Glenn is what he thinks about Phil Klass. Some people feel as though he is actually a tool of the government in the fact that he refuses to believe in there is any kind of activity and is very adamant in saying the government is not hiding or covering up anything as far as UFOs.
 
 [01:24:50] Art Bell:  
-Oh, it's a very good question. And and on the Larry King show the other night, once again they brought forth the specter of Mr. Klass, who, Glenn, I would almost I've had him on the show and we've done debates. I would almost put him in the category of the cult of non-believers.
+Oh, it's a very good question. And on the Larry King show the other night, once again they brought forth the specter of Mr. Klass, who, Glenn, I would almost I've had him on the show and we've done debates. I would almost put him in the category of the cult of non-believers.
 
 [01:25:09] Glenn Campbell:  
 Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very, very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
@@ -1251,7 +1251,7 @@ Townsend. Yeah, that's the one. And he had developed some kind of a capacitor, w
 I mean, you just need a bunch of energy is all it is. It's just basically a capacitor, a positive and a negative plate. And you know this this sounds like one way to simply do this. Now I don't know if you've run into that or not. I guess they-
 
 [01:27:32] Glenn Campbell:  
-Well, this is very similar to the explanations that are given by Bob Lazar and and my source Jarod.
+Well, this is very similar to the explanations that are given by Bob Lazar and my source Jarod.
 
 [01:27:39] Caller 9 (Bob):  
 Oh, really?
@@ -1597,7 +1597,7 @@ No.
 Yo. Well. Okay. Well. Maybe you're - well, this -
 
 [01:43:28] Glenn Campbell:  
-This is a - this is certainly a plausible theory that the aliens need some sort of mineral from Earth, and and that's why they're coming here. And one one mineral I've heard of from Mr. Jarod is boron. Boron. So invest in boron.
+This is a - this is certainly a plausible theory that the aliens need some sort of mineral from Earth, and that's why they're coming here. And one one mineral I've heard of from Mr. Jarod is boron. Boron. So invest in boron.
 
 [01:43:44] Art Bell:  
 Well, I you know I like that idea a lot better than humans as nutritional value.

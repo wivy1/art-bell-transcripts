@@ -611,7 +611,7 @@ Right.
 But the ozone problem was extreme the last three days. They had ozone alerts.
 
 [00:58:24] Art Bell:  
-Well, this runs us into another pet theory, and that is, as you well know. Linnault-How investigates them all the time. We have animal mutilations, mutilations of cows, that are just mind-boggling, done with high heat and precision. Certain parts of these animals removed, generally reproductive organs, that sort of thing. And generally, these are associated with UFO reports. Even, even to the degree of cows seen rising by eyewitnesses in beams of light, that kind of thing. Now, the following question presents itself: If you were going to be monitoring this planet for its ecological state, you would need samples like this, and you would, and in the reproductive organs of cows, you would find satisfactory samples to monitor where we are ecologically, and we may well be on the brink of something, and and so there is a theory that one of the reasons they, in quotes, are here is to monitor where we are and when we're about to go over the bridge, ecologically. Makes sense.
+Well, this runs us into another pet theory, and that is, as you well know. Linnault-How investigates them all the time. We have animal mutilations, mutilations of cows, that are just mind-boggling, done with high heat and precision. Certain parts of these animals removed, generally reproductive organs, that sort of thing. And generally, these are associated with UFO reports. Even, even to the degree of cows seen rising by eyewitnesses in beams of light, that kind of thing. Now, the following question presents itself: If you were going to be monitoring this planet for its ecological state, you would need samples like this, and you would, and in the reproductive organs of cows, you would find satisfactory samples to monitor where we are ecologically, and we may well be on the brink of something, and so there is a theory that one of the reasons they, in quotes, are here is to monitor where we are and when we're about to go over the bridge, ecologically. Makes sense.
 
 [00:59:46] Brit Elders:  
 Yeah, makes a lot of sense.
@@ -1199,7 +1199,7 @@ Hi. I just wanted to go back to what gentleman called in a minute ago about why 
 Sure.
 
 [01:34:55] Caller 5 (Tom):  
-And I heard a gentleman about a year ago, and I cannot recall his name. You would know him? He's been he claims still worked for different companies in the area of physics and and whatnot. Anyway, he claimed that the reason a big cover up would be was that nationality is the only game in town, and as soon as anyone reveals with any certainty that UFOs exist, then we would be considered Earthlings rather than Americans, Russians, et cetera, et cetera.
+And I heard a gentleman about a year ago, and I cannot recall his name. You would know him? He's been he claims still worked for different companies in the area of physics and whatnot. Anyway, he claimed that the reason a big cover up would be was that nationality is the only game in town, and as soon as anyone reveals with any certainty that UFOs exist, then we would be considered Earthlings rather than Americans, Russians, et cetera, et cetera.
 
 [01:35:28] Art Bell:  
 The one world thing,

@@ -600,7 +600,7 @@ The NASA explanation for that STS 48 video, which was downlinked live from the s
 [01:03:55] Art Bell:  
 Violate.
 
-Right. Let me stop you there and and see if I understand. In STS-48, the argument is made that the movement that should physically possible of these objects that we see is accounted for because of the shuttle. Shuttle was changing, not the objects.
+Right. Let me stop you there and see if I understand. In STS-48, the argument is made that the movement that should physically possible of these objects that we see is accounted for because of the shuttle. Shuttle was changing, not the objects.
 
 [01:04:16] Richard C. Hoagland:  
 No, it would have been the puff of gas from the thrusters, basically.

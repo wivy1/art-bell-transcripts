@@ -2980,7 +2980,7 @@ Well, when major newspapers
 Until until somebody is convicted of something, a violation of the law, until there is actually conviction, then they are allegations. Unless you have some definition of that that word that I'm not aware of.
 
 [03:04:20] Caller 43:  
-Well, what about Waco and and Randy Weaver? Those were allegations until they were proven.
+Well, what about Waco and Randy Weaver? Those were allegations until they were proven.
 
 [03:04:27] Art Bell:  
 Allegations until they're proven. I don't understand what you mean. Well, you mean. Certainly, I understand what the deal is with Randy Weaver, and there are yet to be charges brought against some of the federal agents that were there.

@@ -955,7 +955,7 @@ Yeah. Well. Okay. Well, here's one last thing. Then I mean, why isn't something 
 Yes. Yes. Yes.
 
 [01:15:58] Caller 7 (Gordon):  
-And you know, still we they have favored nation status, favored nation status, and and people wanted taken away because there are human rights violations. And Clinton and and the administration and really I guess Congress, everybody's to blame in the government that you know is in that part of that the foreign affairs type thing. I guess that would be the administration, wouldn't it?
+And you know, still we they have favored nation status, favored nation status, and people wanted taken away because there are human rights violations. And Clinton and and the administration and really I guess Congress, everybody's to blame in the government that you know is in that part of that the foreign affairs type thing. I guess that would be the administration, wouldn't it?
 
 [01:16:19] Art Bell:  
 Yeah.
@@ -1509,13 +1509,13 @@ I think because well, I really like sci fi films. I used to be a member of the S
 And.
 
 [01:47:15] Caller 17 (Pat):  
-I wanted to really like it, and and the you know the buildup was great and everything, and the special effects were just literally awesome. But it was such a letdown when.
+I wanted to really like it, and the you know the buildup was great and everything, and the special effects were just literally awesome. But it was such a letdown when.
 
 [01:47:30] Art Bell:  
 Now don't don't tell the end.
 
 [01:47:31] Caller 17 (Pat):  
-No, no, I won't tell any any part of it. But it was such a letdown when, like certain roles, like you expect a pilot to be act a certain way, even even when he's, I mean, besides being off duty, but in certain official capacities, you act you expect him to act a certain way, and when they're acting like they do on Fresh Prince or any TV show, you know that that's like comedy. You know it's not realistic, and and it's like oh man, there's no way they would do that. There's no way they would do that. Even in a movie like Star Wars, which is total fantasy, you go okay. Perhaps this is believable. Perhaps that's believable.
+No, no, I won't tell any any part of it. But it was such a letdown when, like certain roles, like you expect a pilot to be act a certain way, even even when he's, I mean, besides being off duty, but in certain official capacities, you act you expect him to act a certain way, and when they're acting like they do on Fresh Prince or any TV show, you know that that's like comedy. You know it's not realistic, and it's like oh man, there's no way they would do that. There's no way they would do that. Even in a movie like Star Wars, which is total fantasy, you go okay. Perhaps this is believable. Perhaps that's believable.
 
 [01:48:14] Art Bell:  
 Star Wars was not meant to be believable.

@@ -508,7 +508,7 @@ Well, maybe one could suggest, Doctor, there's not enough evidence to support th
 What do you mean?
 
 [00:52:12] Art Bell:  
-Well, in other words, that we are alone, that we are the only intelligence. That's an egotistical sort of protective sort of view, and there's really not enough evidence to support that either. And and rarely do I hear it challenged that way.
+Well, in other words, that we are alone, that we are the only intelligence. That's an egotistical sort of protective sort of view, and there's really not enough evidence to support that either. And rarely do I hear it challenged that way.
 
 [00:52:28] John Mack:  
 I think that's well put. In other words, that the burden of proof is always put on the-
@@ -873,7 +873,7 @@ I mean, it. I mean, the whole thing is very elusive. It's very complex. It is my
 Tell me something. If you could do it all over again and not take this road and not begin investigating these things, would you? Would you? Would you avoid the road?
 
 [01:25:21] John Mack:  
-No, I wouldn't. I mean, I think it's the most interesting story going on on the planet right now, and I guess I often wonder why more people don't jump in. I suppose it's because it is so elusive, and it, it doesn't, you know, doesn't conform to the requirements of the physical sciences in a way that satisfies people. It cuts across disciplines, and, and yet, I mean, if we are, in fact, being reached by some other kind of intelligence, I mean, what could be more more interesting than that?
+No, I wouldn't. I mean, I think it's the most interesting story going on on the planet right now, and I guess I often wonder why more people don't jump in. I suppose it's because it is so elusive, and it, it doesn't, you know, doesn't conform to the requirements of the physical sciences in a way that satisfies people. It cuts across disciplines, and yet, I mean, if we are, in fact, being reached by some other kind of intelligence, I mean, what could be more more interesting than that?
 
 [01:25:55] Art Bell:  
 What could indeed? Doctor, we're out of time. Tell us one more time the name of your book, and generally where we can get it.

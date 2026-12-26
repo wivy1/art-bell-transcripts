@@ -800,7 +800,7 @@ Well, no respect for life itself.
 Something like that.
 
 [01:12:16] Lori Toye:  
-Very much, and and I thought it was another part of the prophecies. You know, this all sort of fits in. I mean, when you kind of get the overall perspective on it. You can see how this fits in at this time. I just mentioned people are even more polarized. In the teachings, they speak about you know that we have a good side and a dark side, and if we don't face our dark side that is inside of us and begin to own that and understand that and mold and shape that dark towards good through our choices, that that we will not then be able to move on into the new world.
+Very much, and I thought it was another part of the prophecies. You know, this all sort of fits in. I mean, when you kind of get the overall perspective on it. You can see how this fits in at this time. I just mentioned people are even more polarized. In the teachings, they speak about you know that we have a good side and a dark side, and if we don't face our dark side that is inside of us and begin to own that and understand that and mold and shape that dark towards good through our choices, that that we will not then be able to move on into the new world.
 
 [01:12:52] Art Bell:  
 But the dark side is winning. I mean, if it's a battle that can be defined as a winner and a loser, the good and the bad.
@@ -1655,7 +1655,7 @@ Well, let me look at an I AM America map. Okay, Minneapolis is is that near the 
 Ah, yes, it is.
 
 [01:55:51] Lori Toye:  
-Well, of course, you're going to see the breaking of Lower Lake Michigan, which is going to, of course, flood out Chicago and and that area. But
+Well, of course, you're going to see the breaking of Lower Lake Michigan, which is going to, of course, flood out Chicago and that area. But
 
 [01:56:00] Caller 10:  
 It's north of that.
@@ -1928,7 +1928,7 @@ Yes, I Raj from River Forest, Illinois. I was wondering if there was any direct 
 Oh, I know exactly where he's coming from, Lori. In other words, and call it correct. You stop me if I'm wrong, but ancient ruins. In other words, there are many.
 
 [02:14:54] Lori Toye:  
-You've got it. Well, there are some correlations. Although these aren't prophecies from the masters, these are just things that I have found out after the fact. The seven cities of Cibola cover most of the area that is the Gobean vortex. I thought that was sort of interesting. And and I don't remember the name of the ancient city, but the mound builders. That a lot of those ancient ruins exist in the Indiana Illinois vortex area. David Hatcher Childress. Some of his work is pretty incredible, and that might be a really good source book for someone to pick up any of his work if they're interested in exploring
+You've got it. Well, there are some correlations. Although these aren't prophecies from the masters, these are just things that I have found out after the fact. The seven cities of Cibola cover most of the area that is the Gobean vortex. I thought that was sort of interesting. And I don't remember the name of the ancient city, but the mound builders. That a lot of those ancient ruins exist in the Indiana Illinois vortex area. David Hatcher Childress. Some of his work is pretty incredible, and that might be a really good source book for someone to pick up any of his work if they're interested in exploring
 
 [02:15:39] Caller 15 (Raj):  
 That, that may have been the book that I was paging through, and I noticed that, and it just clicked together what you had mentioned in that area, and I felt that because of the energy created, possibly by in in those ruined areas.

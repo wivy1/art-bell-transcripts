@@ -558,7 +558,7 @@ Yeah, but you remember the movie? They threw pictures of the women and children 
 That's right. And you guys decide: Do you set up something equivalent to martial law to try to stop the spread, or do you not? Let's hope we're not put in those situations. Those those are terrifying.
 
 [00:24:28] Art Bell:  
-Well, how would you, as a scientist, what would I do? Well, how would you even in a you you take Phoenix for example, spread out, sprawling city? Well, you're going to find problems right there, and and to try to create a military force that would be around it to contain it, forget it. You can't. No. Somebody and the natural human thing is to flee, to run from something that's threatening him. You're damn right. And the more security they put up, the more people try to run. Absolutely. So it's self defeating. So we're talking, we're talking elimination of the city if that behavior is contained by a continent.
+Well, how would you, as a scientist, what would I do? Well, how would you even in a you you take Phoenix for example, spread out, sprawling city? Well, you're going to find problems right there, and to try to create a military force that would be around it to contain it, forget it. You can't. No. Somebody and the natural human thing is to flee, to run from something that's threatening him. You're damn right. And the more security they put up, the more people try to run. Absolutely. So it's self defeating. So we're talking, we're talking elimination of the city if that behavior is contained by a continent.
 
 [00:25:07] Ken Goddard:  
 Except people get on airplanes.

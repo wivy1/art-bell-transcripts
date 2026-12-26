@@ -789,7 +789,7 @@ Well, for one thing, there's a big difference between a lot of times what people
 Oh, for sure. It's just I've just been amazed by the ability to do the wrong thing that the Clinton administration has such an absolute gift for.
 
 [01:08:11] Art Bell:  
-Yes, they do. And and then when when it when they are called on it, as the author over the weekend said, they also have this unique ability, whether or not they are guilty, to look guilty as sin.
+Yes, they do. And then when when it when they are called on it, as the author over the weekend said, they also have this unique ability, whether or not they are guilty, to look guilty as sin.
 
 [01:08:24] Caller 13 (Paul):  
 Yeah, they have an absolute rare gift for putting the worst face on everything.

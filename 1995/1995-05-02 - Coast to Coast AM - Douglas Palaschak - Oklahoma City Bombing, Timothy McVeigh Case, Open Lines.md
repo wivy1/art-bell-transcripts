@@ -398,7 +398,7 @@ I just think this guy's doing an honorable thing by defending this man. He has a
 He does. It's true. Yes,
 
 [00:27:16] Caller 4:  
-Absolutely. And and it's a shame that these people in Oklahoma had to be killed. But but no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
+Absolutely. And it's a shame that these people in Oklahoma had to be killed. But but no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
 
 [00:27:30] Art Bell:  
 I keep hearing that again and again, as though one justifies the other. It doesn't justify it. Why do we still have to live in this? Then why do you say it? Either one of you.
@@ -2497,7 +2497,7 @@ That- okay, McVeigh is not going to get a fair trial because the way that the me
 Well, then why do you say he won't get a fair trial if there is a mountain of evidence that convicts him and he is convicted on the evidence? Then he had a fair trial.
 
 [02:27:58] Caller 43:  
-Because of since O.J. Simpson and this is the first time I've seen so much evidence thrown over the media, and and everybody watches TV.
+Because of since O.J. Simpson and this is the first time I've seen so much evidence thrown over the media, and everybody watches TV.
 
 [02:28:06] Art Bell:  
 Well,

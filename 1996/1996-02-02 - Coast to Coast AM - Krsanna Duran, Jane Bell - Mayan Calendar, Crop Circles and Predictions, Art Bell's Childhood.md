@@ -558,7 +558,7 @@ Okay, but just let me. I'm going to quickly just zoom through a number here. Hal
 Right.
 
 [00:46:50] Krsanna Duran:  
-Okay. So the year 2000 starts the last 13-year cycle of the calendar, and we have a major lineup occurring in May of 2000, where José Argüelles believes and, and Edgar Cayce concurs that we're having a huge set of astronomical events that will very likely cause a pole shift. Now, when we talk pole shift, we're not talking about the planet falling over or you know going out of orbit. We're talking about a magnetic shift.
+Okay. So the year 2000 starts the last 13-year cycle of the calendar, and we have a major lineup occurring in May of 2000, where José Argüelles believes and Edgar Cayce concurs that we're having a huge set of astronomical events that will very likely cause a pole shift. Now, when we talk pole shift, we're not talking about the planet falling over or you know going out of orbit. We're talking about a magnetic shift.
 
 [00:47:27] Art Bell:  
 I understand that, but I have talked with several guests who suggest a pole shift does not occur slowly. It occurs almost instantly, actually, and when it occurs, you could expect winds in the order of 800 miles an hour.
@@ -3883,7 +3883,7 @@ You really delight my evenings.
 Oh.
 
 [03:01:59] Art Bell:  
-Well, thank you, my friend, and take care. I still want to know that, guys. There was that was an important second question. Was it something? The frankness of the book, and and then there was something else, and it's going to plague me. Well, oh,
+Well, thank you, my friend, and take care. I still want to know that, guys. There was that was an important second question. Was it something? The frankness of the book, and then there was something else, and it's going to plague me. Well, oh,
 
 [03:02:14] Jane Bell:  
 I. It had something to do with your birth.

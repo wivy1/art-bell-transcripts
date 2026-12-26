@@ -543,7 +543,7 @@ But anyway, I was calling because that same night you were talking about Amtrak 
 That's correct.
 
 [00:38:14] Caller 7 (Tim):  
-And the thing is, I'd like to make a point over the nationwide airwaves that I think the Clinton administration is making a mistake on allowing the high-speed rail not to be developed. I think that's a technology we really need to explore and and develop.
+And the thing is, I'd like to make a point over the nationwide airwaves that I think the Clinton administration is making a mistake on allowing the high-speed rail not to be developed. I think that's a technology we really need to explore and develop.
 
 [00:38:33] Art Bell:  
 Yeah, I really got to agree with you. I don't understand why the U.S. has not proceeded with high technology transportation. We have just sort of stopped.

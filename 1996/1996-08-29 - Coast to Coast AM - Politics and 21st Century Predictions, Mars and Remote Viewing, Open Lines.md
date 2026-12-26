@@ -118,7 +118,7 @@ Hello, Art. I'm calling from Baton Rouge, Louisiana.
 Yes, sir.
 
 [00:26:54] Caller 3:  
-First time. I want to have something from yesterday. You talked about Mars, about under surface civilization and and life.
+First time. I want to have something from yesterday. You talked about Mars, about under surface civilization and life.
 
 [00:27:02] Art Bell:  
 Yes.
@@ -1172,7 +1172,7 @@ Okay.
 And I know nothing about it. I was wondering if you could refer me to a good book, periodical, or source that I could find something. I looked in the yellow pages under ham, under shortwave, nothing.
 
 [01:22:39] Art Bell:  
-Okay. There will be a multitude of ham clubs in Denver, and rather than referring you to some book immediately, I recommend that you locate a ham club in Denver, and I can tell you, if no other way, what you can do is just go around and look for ham antennas. I used to do that when I was a kid, And go Up and knock on a door and find out if that person's a ham, and if they are, ask them to help you out. I did that when I was. That's how I got into ham radio. I used to drive my mother crazy Every time there'd be an antenna, I'd say stop, and I'd go knock on the door. Now, failing that, there are other ways. For example, I bet there's a ham store in Denver where they sell ham equipment. Call them; they'll tell you where the local clubs are, and and you can get into it that way. I would rather have you go to a club or a person than to try to get a book.
+Okay. There will be a multitude of ham clubs in Denver, and rather than referring you to some book immediately, I recommend that you locate a ham club in Denver, and I can tell you, if no other way, what you can do is just go around and look for ham antennas. I used to do that when I was a kid, And go Up and knock on a door and find out if that person's a ham, and if they are, ask them to help you out. I did that when I was. That's how I got into ham radio. I used to drive my mother crazy Every time there'd be an antenna, I'd say stop, and I'd go knock on the door. Now, failing that, there are other ways. For example, I bet there's a ham store in Denver where they sell ham equipment. Call them; they'll tell you where the local clubs are, and you can get into it that way. I would rather have you go to a club or a person than to try to get a book.
 
 [01:23:43] Caller 25 (Forrest):  
 Okay. And as far as your question goes, I'd rather go forward in time if

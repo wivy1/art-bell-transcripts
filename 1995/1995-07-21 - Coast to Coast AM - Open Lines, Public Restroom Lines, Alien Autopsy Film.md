@@ -2624,7 +2624,7 @@ This is Carol from Decatur, Alabama.
 Decatur. Yes, sir. Yeah.
 
 [03:04:27] Caller 38 (Carol):  
-It's come up, you know, in the Waco investigation about, you know, the child molestation and, and stuff like that.
+It's come up, you know, in the Waco investigation about, you know, the child molestation and stuff like that.
 
 [03:04:34] Art Bell:  
 Yes.

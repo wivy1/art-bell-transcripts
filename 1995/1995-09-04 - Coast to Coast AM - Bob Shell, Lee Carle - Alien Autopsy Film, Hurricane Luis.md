@@ -1629,7 +1629,7 @@ With buttons in the palm and buttons in the fingertips, plus two rows of buttons
 In other words, this is some sort of control that was designed for somebody with six fingers. Good Lord!
 
 [01:37:17] Bob Shell:  
-It's a device of some sort, and, and the speculation is it's a computer of some sort, and the hand imprints are actually the input part of the device.
+It's a device of some sort, and the speculation is it's a computer of some sort, and the hand imprints are actually the input part of the device.
 
 [01:37:28] Art Bell:  
 Well, that would seem to blow right out the window. The speculation that this is- and I cannot recall the medical name for those who have- Occasionally, there's somebody born with six fingers or six toes. Rarely, you know, on both hands and both feet, if ever. But that would blow that right away. In other words, the device was designed for somebody with six, right?

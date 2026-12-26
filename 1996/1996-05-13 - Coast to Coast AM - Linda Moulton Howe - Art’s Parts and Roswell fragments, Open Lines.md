@@ -1427,7 +1427,7 @@ Okay. I called the other night, and I want to apologize for not saying who I was
 Well, just give it your best shot, sir. Go ahead and say what you want to say.
 
 [01:48:52] Caller 31 (Loren):  
-Okay, as far as the UFOs and the Roswell incident and stuff, I've watched stuff on the radio or on the TV and and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
+Okay, as far as the UFOs and the Roswell incident and stuff, I've watched stuff on the radio or on the TV and I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
 Why Why do you believe that?

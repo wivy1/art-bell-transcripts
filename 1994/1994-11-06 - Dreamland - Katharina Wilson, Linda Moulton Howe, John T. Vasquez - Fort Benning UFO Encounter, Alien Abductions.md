@@ -440,7 +440,7 @@ Right.
 You know, I said, "Well, hospitals are always losing people's babies." Where, where did I get that idea? You know.
 
 [00:40:05] Katharina Wilson:  
-And so I went to another room and there was a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in her box, and and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
+And so I went to another room and there was a woman, a human woman, lying in a bed. And there was another glass box, you know, 2 to 3 feet square. And she had a child in her box, and I picked him up. He had blonde, white hair, and I picked him up and he opened his eyes and they were gold, golden eyes.
 
 [00:40:26] Art Bell:  
 Wow.
@@ -1567,7 +1567,7 @@ I think the hardest thing is the mental wounds. You know, the anxiety, the const
 Yes.
 
 [01:58:01] Katharina Wilson:  
-You know, the best we can, even though all this other stuff is going on. And and the people that are successful at getting beyond that, like like myself and a lot of other people, shouldn't be blamed or looked upon with suspicion because we've gotten through it. You know, we should, I think we should, you know, be commended for our strength and that we're willing to move on and willing to share our information.
+You know, the best we can, even though all this other stuff is going on. And the people that are successful at getting beyond that, like like myself and a lot of other people, shouldn't be blamed or looked upon with suspicion because we've gotten through it. You know, we should, I think we should, you know, be commended for our strength and that we're willing to move on and willing to share our information.
 
 [01:58:24] Art Bell:  
 Have you been abducted since your book?

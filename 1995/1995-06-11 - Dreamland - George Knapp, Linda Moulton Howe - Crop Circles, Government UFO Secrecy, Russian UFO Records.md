@@ -807,7 +807,7 @@ It seems to me, especially within the last 10 years, like we've almost been in a
 [01:06:36] George Knapp:  
 Well, I'd agree with you, and Art and I discussed it a little bit earlier. That, whether or not there really is a program like that, it sure seems like it.
 
-And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and and they don't know what to do with it.
+And and you know, the more research I've done into this, is the more sympathetic I become to the government's position. I mean, I don't appreciate some of the tactics that they've used over the years, but it could very well be they're in possession of some really sensitive information about a phenomenon that that really would disrupt society, that would really shake us right to our bones, our roots, or whatever, and they don't know what to do with it.
 
 [01:07:07] Art Bell:  
 You would think this would be a matter of gigantic international contention. In other words, if there are weapons possibilities in the technology, and you have to imagine there would be a big race between the U.S. and any other power to get hold of and develop that technology.

@@ -1322,7 +1322,7 @@ Yes.
 Yes. About the entertainment industry, I kind of think that the far right uses the entertainment industry the way the left uses gun control. It's kind of like one of those superfluous issues that's only used there to push hot buttons.
 
 [01:53:56] Art Bell:  
-Well, then, then my only question would be: then, if that's true, how come the far right makes absolutely no progress against the entertainment industry, and and the left gets guns banned?
+Well, then, then my only question would be: then, if that's true, how come the far right makes absolutely no progress against the entertainment industry, and the left gets guns banned?
 
 [01:54:06] Caller 24 (Dan):  
 Because the media, the media is really biased, and the thing is, when the far right talks, they're just talking; they don't try and push legislation. The far left pushes a lot of legislation, and it, you know, which really gets to me. I don't, you know, I don't take it too seriously when the left talks about entertainment industries. Now, if they tried to censor, that would really get to me. You know, and you know what I'm saying?

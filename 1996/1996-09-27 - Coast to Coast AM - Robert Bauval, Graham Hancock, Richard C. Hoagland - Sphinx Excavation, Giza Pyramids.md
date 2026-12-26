@@ -152,7 +152,7 @@ Let me make a couple of points. One of the things that I was apprehensive of con
 All right, Richard. I asked Graham and Robert about John Anthony West. Why he was given the big boot? Now let me ask you why.
 
 [00:26:17] Richard C. Hoagland:  
-Well, I have some personal knowledge here, and and I don't want to tell tales out of school, so I'm going to frame my words very carefully. And Graham, please allow me to frame my own words, okay? John, I
+Well, I have some personal knowledge here, and I don't want to tell tales out of school, so I'm going to frame my words very carefully. And Graham, please allow me to frame my own words, okay? John, I
 
 [00:26:30] Graham Hancock:  
 I can't frame your words for you, Richard.

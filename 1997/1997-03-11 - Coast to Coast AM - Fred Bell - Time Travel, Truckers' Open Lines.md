@@ -633,7 +633,7 @@ Yeah, that was the first experiment. In the second experiment, we got it going. 
 Nothing.
 
 [00:35:50] Fred Bell:  
-And I could only do this for a short period of time because I was using batteries, and and I didn't have the next time I would do something like this. I'm going to use a turbine like we use in a helicopter, to create more power. You know, I needed about four or five hundred horsepower to really do what I wanted, and I had to be you know disconnected from the electricity of the power lines and that because it wouldn't work that way. So this this was the experiment that we were able to do based on all my research.
+And I could only do this for a short period of time because I was using batteries, and I didn't have the next time I would do something like this. I'm going to use a turbine like we use in a helicopter, to create more power. You know, I needed about four or five hundred horsepower to really do what I wanted, and I had to be you know disconnected from the electricity of the power lines and that because it wouldn't work that way. So this this was the experiment that we were able to do based on all my research.
 
 [00:36:17] Art Bell:  
 All right. So what happened with the city of Laguna Beach?
@@ -645,7 +645,7 @@ Well, we we have we have we're in a kind of a elite area here, and we have very 
 You brought the mayors of Laguna Beach?
 
 [00:36:40] Fred Bell:  
-Yeah, up to the house, and and then therefore they go down and tell the city it's okay. This is only temporary. This is a very interesting experiment going on. But finally, after four generations, you know, four different mayors in town, I couldn't do my political thing anymore, and they made me tear it down. They wouldn't. You know, you can't get a zoning permit for a time machine.
+Yeah, up to the house, and then therefore they go down and tell the city it's okay. This is only temporary. This is a very interesting experiment going on. But finally, after four generations, you know, four different mayors in town, I couldn't do my political thing anymore, and they made me tear it down. They wouldn't. You know, you can't get a zoning permit for a time machine.
 
 [00:36:59] Art Bell:  
 I understand.
@@ -768,7 +768,7 @@ Yeah, that's what they did, and this was the beginning of our stealth technology
 Right. I understand. Yes.
 
 [00:45:13] Fred Bell:  
-Yeah. So they they they and Newport News is an area where they would where they where they end up degaussing them, and and the Philadelphia shipyard was another area.
+Yeah. So they they they and Newport News is an area where they would where they where they end up degaussing them, and the Philadelphia shipyard was another area.
 
 [00:45:23] Art Bell:  
 So
@@ -4226,7 +4226,7 @@ Oh, I never saw that one.
 Oh yeah, you got to look at the 50-foot cat.
 
 [03:14:00] Caller 56 (Rob):  
-Okay, I'll do that. But anyway, I go through like the first, first five or six, and I'm skipping every other one, just look at the ones with the clever names, and and everyone's good. And then I went back to you know the first ten, and and they're all great. It's amazing. give any give any thought to the year 1999, everything is going to be brown. There's going to be like no greens. It's all going to be brown, browns and grays.
+Okay, I'll do that. But anyway, I go through like the first, first five or six, and I'm skipping every other one, just look at the ones with the clever names, and everyone's good. And then I went back to you know the first ten, and they're all great. It's amazing. give any give any thought to the year 1999, everything is going to be brown. There's going to be like no greens. It's all going to be brown, browns and grays.
 
 [03:14:23] Art Bell:  
 Well, sounds like you've been listening to Major Dames.

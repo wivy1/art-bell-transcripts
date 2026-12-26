@@ -424,7 +424,7 @@ So the only difference between that and Montauk is the technology to actually ma
 Mm-hmm.
 
 [00:39:13] Marshall Barnes:  
-You know, or a physical connection. That's the only difference, and that see, I've already I already know of experiments that have been done where you do like what they call psychotronic, use psychotronic technology, and you can bend reality, you can make synchronicities happen, and and that's just like a lower level version of what these guys at Montauk were trying to do. But that in and of itself is is like you know is far out. I mean Jacques Vallée, who doesn't believe any of this stuff, who I personally have a lot of problems with anyway, he though believes that remote viewing is real. He thinks it's real important. Even when he was dogged in the Philadelphia experiment, the same article he was trying to say, yeah, but remote viewing is real. Remote viewing is real. But he even raised questions like, you know, if we live in an associative universe, and you know, consciousness is the thing that makes everything work. And if that's the case, then traversing space and time, and all of the kind of stuff, would be normal. And the key is to figure out what states of consciousness allow you to do that. And that's what psychotronics is all about. So you know, you've got all these different scientific breakthroughs coming through. You've got more and more scientists who believe in parallel universes, and they're admitting it, like Stephen Hawking and people like that.
+You know, or a physical connection. That's the only difference, and that see, I've already I already know of experiments that have been done where you do like what they call psychotronic, use psychotronic technology, and you can bend reality, you can make synchronicities happen, and that's just like a lower level version of what these guys at Montauk were trying to do. But that in and of itself is is like you know is far out. I mean Jacques Vallée, who doesn't believe any of this stuff, who I personally have a lot of problems with anyway, he though believes that remote viewing is real. He thinks it's real important. Even when he was dogged in the Philadelphia experiment, the same article he was trying to say, yeah, but remote viewing is real. Remote viewing is real. But he even raised questions like, you know, if we live in an associative universe, and you know, consciousness is the thing that makes everything work. And if that's the case, then traversing space and time, and all of the kind of stuff, would be normal. And the key is to figure out what states of consciousness allow you to do that. And that's what psychotronics is all about. So you know, you've got all these different scientific breakthroughs coming through. You've got more and more scientists who believe in parallel universes, and they're admitting it, like Stephen Hawking and people like that.
 
 [00:40:25] Art Bell:  
 Yes.
@@ -1315,7 +1315,7 @@ I was actually talking to him.
 We
 
 [01:33:10] Caller 14:  
-Were talking. We had a number sequence we went through, and and when we went when we got to twelve and a half, I looked over and he was not there.
+Were talking. We had a number sequence we went through, and when we went when we got to twelve and a half, I looked over and he was not there.
 
 [01:33:20] Art Bell:  
 The number sequence, I take it, was part of

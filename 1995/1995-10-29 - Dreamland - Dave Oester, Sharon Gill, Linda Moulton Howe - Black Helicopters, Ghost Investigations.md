@@ -353,7 +353,7 @@ That would be great.
 And we could just do a direct transfer.
 
 [00:25:46] Dave Oester:  
-That'd be fine, and, and we in fact we can get some copies made and send them to Art.
+That'd be fine, and we in fact we can get some copies made and send them to Art.
 
 [00:25:50] Art Bell:  
 That'd be good too.
@@ -1232,7 +1232,7 @@ Well, there's one area and one of the towns that is located next to a funeral ho
 Right.
 
 [01:28:07] Dave Oester:  
-And just above a funeral home, and we often wonder whether or not the entities and, and apparitions that come to those people have come from the funeral home or just that's a coincidence.
+And just above a funeral home, and we often wonder whether or not the entities and apparitions that come to those people have come from the funeral home or just that's a coincidence.
 
 [01:28:20] Art Bell:  
 Interesting. Is there any difference? This is kind of a wild question, but I'm going to ask it anyway. In the hauntings that occur in cases where bodies are buried somewhere versus cremation,
@@ -1360,7 +1360,7 @@ Yes, it is. I just keep when you start it. Have an open mind and don't be judgme
 Boy, isn't that so?
 
 [01:34:48] Dave Oester:  
-You know, and that's one of the first things you have to learn. And, and I think they can sense that if you're not coming on a judgmental attitude, but an openness to understand, I think it opens the doors for you. I really do.
+You know, and that's one of the first things you have to learn. And I think they can sense that if you're not coming on a judgmental attitude, but an openness to understand, I think it opens the doors for you. I really do.
 
 [01:35:00] Art Bell:  
 Or and then you also stressed attitude. In other words, be respectful, be reverential, do not insult the entity.

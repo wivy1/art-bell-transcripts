@@ -246,7 +246,7 @@ Yes, exactly. They're like huge city blocks moving down a shipping channel.
 That's right.
 
 [00:14:18] Bill Miller:  
-Exactly, and and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. Twenty three Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
+Exactly, and yet they almost collided head on. In fact, the tanker's anchor dropped on the side of the buoy tender, and after all the anchor chain ran out, the anchor line came tight, and it caused the buoy tender to capsize. Twenty three Coast Guardsmen died in that disaster, the largest peacetime Coast Guard disaster in the nation's history.
 
 [00:14:39] Art Bell:  
 There must have been an official investigation.
@@ -426,7 +426,7 @@ Right.
 We're not flammable, particularly. So it's just flat impossible. Do you have any ideas? I mean, I thought I would ask you what you think could do that.
 
 [00:31:35] Bill Miller:  
-Well, the FBI came in and examined the case, and and they their finding was that it was unusual and improbable. They determined that no known chemical agents were involved. It wasn't smoking.
+Well, the FBI came in and examined the case, and they their finding was that it was unusual and improbable. They determined that no known chemical agents were involved. It wasn't smoking.
 
 [00:31:47] Art Bell:  
 Unusual and improbable is that the actual.

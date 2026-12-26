@@ -268,7 +268,7 @@ Remember, during his show, he was talking about the Sphinx.
 Yes.
 
 [00:31:42] Caller 4 (Steve):  
-And and he was mentioning about the duot. Yes. The two constellations of Leo and and Orion. Well, that's the lion man, and that's what the Sphinx is. And Mr. Hoagland, in his video, the terrestrial connection mentions the feline hominid for the Sphinx.
+And and he was mentioning about the duot. Yes. The two constellations of Leo and Orion. Well, that's the lion man, and that's what the Sphinx is. And Mr. Hoagland, in his video, the terrestrial connection mentions the feline hominid for the Sphinx.
 
 Sort of interesting, you know. You know, sort of like an interesting, you know, little comparison there. I thought they'd be fun to have on together, wouldn't they?
 
@@ -3284,7 +3284,7 @@ That's right.
 To you know, to throw every the book at him.
 
 [02:33:57] Art Bell:  
-Which is what they're threatening to do over the remaining 2,000 documents. And and imagine this: if they gave up those thousand documents, and that was in them, imagine what's in the next two thousand.
+Which is what they're threatening to do over the remaining 2,000 documents. And imagine this: if they gave up those thousand documents, and that was in them, imagine what's in the next two thousand.
 
 [02:34:08] Caller 58:  
 But my thing is, I think they have enough on him now, because the simple fact is, the thousand documents that he has given up.

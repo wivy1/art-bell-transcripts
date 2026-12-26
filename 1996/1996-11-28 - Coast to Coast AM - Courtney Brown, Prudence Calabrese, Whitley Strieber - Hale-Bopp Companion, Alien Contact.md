@@ -604,7 +604,7 @@ Oh,
 Absolutely amazing!
 
 [01:01:04] Prudence Calabrese:  
-It is amazing. Although, if you look at the whole body of evidence for all sorts of strange objects and and UFOs and and similar things, there have been a lot of secrets kept in this country, and this is just one of those secrets that's being kept right now. Although, it seems to me that the evidence for this is growing and growing, and considering that it's an object that's that large, under some apparent intelligent control, and it's headed our way, this is something that the public needs to know about.
+It is amazing. Although, if you look at the whole body of evidence for all sorts of strange objects and UFOs and similar things, there have been a lot of secrets kept in this country, and this is just one of those secrets that's being kept right now. Although, it seems to me that the evidence for this is growing and growing, and considering that it's an object that's that large, under some apparent intelligent control, and it's headed our way, this is something that the public needs to know about.
 
 [01:01:42] Art Bell:  
 Well, I couldn't agree more. You are not a social scientist, so I guess I won't ask you what kind of reaction you think there will be among the public. We'll do that with Whitley Strieber, who will be on later, and who, by the way, has independently, with his own investigation, determined who this professor is.
@@ -925,7 +925,7 @@ I, well, I talked with Dr. Brown and with Whitley at length about all this, and 
 How did your family advise you?
 
 [01:26:02] Prudence Calabrese:  
-Oh well, we've been interested in remote viewing and and on all sorts of things for some time, so we thought that that this was a fine thing to do, considering, you know, that that that my you know my career is with the Farsight Institute at this point, so there really is no career question for me, and.
+Oh well, we've been interested in remote viewing and on all sorts of things for some time, so we thought that that this was a fine thing to do, considering, you know, that that that my you know my career is with the Farsight Institute at this point, so there really is no career question for me, and.
 
 [01:26:24] Art Bell:  
 And for Professor Brown.

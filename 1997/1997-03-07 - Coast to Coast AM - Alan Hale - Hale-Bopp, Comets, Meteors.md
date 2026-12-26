@@ -2221,7 +2221,7 @@ No, I'm not.
 I don't want to see you on television.
 
 [02:28:49] Art Bell:  
-I don't really want to be there, but you know, the the I'll tell you the reason that I didn't issue a no to CNN, and and the reason was because it was going to be a kind of a crossfire deal between myself and James Randi, and I would really, really, really enjoy that. You know, I mean, be
+I don't really want to be there, but you know, the the I'll tell you the reason that I didn't issue a no to CNN, and the reason was because it was going to be a kind of a crossfire deal between myself and James Randi, and I would really, really, really enjoy that. You know, I mean, be
 
 [02:29:09] Caller 14:  
 Good at it.
@@ -2979,7 +2979,7 @@ Hey, Art. Hey, I just want to say I love what you're doing on the show. And numb
 Yeah.
 
 [02:50:01] Caller 24:  
-Okay. And the main reason I called though was I don't know if I've only been listening since about November, and I was wondering, pet wise, and their psychic ability. I had an experience where I have a cocker spaniel, and and one time he was a bad, and so we put him into the cage, which is in the basement of our house.
+Okay. And the main reason I called though was I don't know if I've only been listening since about November, and I was wondering, pet wise, and their psychic ability. I had an experience where I have a cocker spaniel, and one time he was a bad, and so we put him into the cage, which is in the basement of our house.
 
 [02:50:29] Art Bell:  
 Ooh, that sounds cruel.

@@ -74,7 +74,7 @@ And we were, by the way, we're also trying to, we were going to promote a port r
 Well, sure. Why not?
 
 [00:10:32] Walt Umenhofer:  
-So we drove on out there. It's quite a ways out there, and it was a large paved parking lot. And you can't see the ocean because there's a very a huge dune between the parking and the ocean itself. Ah. So we pulled into the parking lot, and there was just happened to be one spot left. So we pulled the car in there, and and we proceeded to walk and go up over top of this dune. When we got to the top of the dune, you could you looked down at the water's edge, and sure enough, there he was. It was a 20-ton sperm whale. 20
+So we drove on out there. It's quite a ways out there, and it was a large paved parking lot. And you can't see the ocean because there's a very a huge dune between the parking and the ocean itself. Ah. So we pulled into the parking lot, and there was just happened to be one spot left. So we pulled the car in there, and we proceeded to walk and go up over top of this dune. When we got to the top of the dune, you could you looked down at the water's edge, and sure enough, there he was. It was a 20-ton sperm whale. 20
 
 [00:11:07] Art Bell:  
 Tons.

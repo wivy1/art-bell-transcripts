@@ -212,7 +212,7 @@ Stealing them all, and then went up to Broward County and stole them all. Went u
 Well, what did you do? Walk in like the burglars at Watergate and rifle drawers and safes, or how'd you get them?
 
 [00:16:50] James Collier:  
-We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
+We did that in Dade County and in Broward County. We went up to the counter and asked for them, and they took them out, and then we just walked out with them. In the same in Palm Beach County, we just walked out with them. And when we got them home, it's a great scene in the book. We get them home. I throw them on my pool table in my living room, and we look at them, and we're convinced that these are forgeries, and we take them to the police department in De Kalb County, the organized crime bureau, and the cop there, Sergeant Blue Walter Blue, he takes us into the lab and he puts it under a microscope and the pencil that they use, they like the kind they use at racetracks, floated right over the top. Not a fiber was broken on the paper,
 
 [00:17:43] Art Bell:  
 And
@@ -1942,7 +1942,7 @@ All right.
 How long is it going to take to correct this?
 
 [01:29:40] James Collier:  
-As fast as the American public wakes up. I mean, I just got on Art Bell's show. I've been doing lesser shows. I did a few fifty thousand watt, but it's just gotten to Art Bell, and and if you understand what that means, it's the grassroots are growing, and when the American public, this next primaries around the country, I'd like to see a million people with video cameras out there, and you'll all see what I'm saying. Don't take my word for anything. Check out your own elections, and there's not one of you except paper ballot people who will come away with anything other than saying he was absolutely true. And then there's going to be a revolution.
+As fast as the American public wakes up. I mean, I just got on Art Bell's show. I've been doing lesser shows. I did a few fifty thousand watt, but it's just gotten to Art Bell, and if you understand what that means, it's the grassroots are growing, and when the American public, this next primaries around the country, I'd like to see a million people with video cameras out there, and you'll all see what I'm saying. Don't take my word for anything. Check out your own elections, and there's not one of you except paper ballot people who will come away with anything other than saying he was absolutely true. And then there's going to be a revolution.
 
 [01:30:17] Caller 13 (Cliff):  
 That brings my next question: You wonder why the militias are all pissed off?
@@ -2868,7 +2868,7 @@ Oh man, really?
 Yes, I am. I'm in a little village called Ofterschwang. It's a sound of music country. I can see Austria from my window.
 
 [02:21:05] Art Bell:  
-Wow, that that sounds really neat. And and how does the RealAudio come over there fairly well?
+Wow, that that sounds really neat. And how does the RealAudio come over there fairly well?
 
 [02:21:10] Caller 28:  
 Indeed, I'm listening on WOAI, and they seem to be the only one that really comes in well. That's my experience. Salt Lake City station and the other station don't really work particularly well.

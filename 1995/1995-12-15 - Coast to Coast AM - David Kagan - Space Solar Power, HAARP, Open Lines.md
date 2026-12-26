@@ -1889,7 +1889,7 @@ Tonight was another good example of that. yeah. But you know, for six months we 
 Huh.
 
 [02:27:52] Caller 11 (Dave):  
-And but at that time we thought there is, and and I don't know the probability, but there is a chance that there is a violent strain that could come from this that we don't know of yet. That's
+And but at that time we thought there is, and I don't know the probability, but there is a chance that there is a violent strain that could come from this that we don't know of yet. That's
 
 [02:28:05] Art Bell:  
 Right.

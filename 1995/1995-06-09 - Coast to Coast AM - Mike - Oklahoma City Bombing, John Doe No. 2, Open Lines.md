@@ -316,7 +316,7 @@ All right. Before we move on, let me ask you this: Why are you talking to me ton
 I don't think it's a- I don't think it's a matter of refusing to or not being allowed to. I think it's a matter. Art is. We live here in this town. We want this to go. We want it to go right. The reason I'm calling you is I wanted to clear some things up. I had heard comments. I've- some comments made on your show last night, I believe. I have a list of the people that I'm aware of. You know, I guess there were some questions on why isn't it going public? Why isn't it going national? It is going public. It is going national. Just for instance, WNBC, the NBC.
 
 [00:26:43] Art Bell:  
-Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and and get it out accurately. And and I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
+Okay, but Mike, before we go on again, you haven't really exactly answered my question. The question is kind of, why is Jayna not doing interviews now? Is it just her personal choice? She just doesn't want to do interviews. In other words, it's her story, and it's your story, I guess. And you would think that she would want to get it out and and get it out accurately. And I'll accept that as your reason for being here. I'm just asking, why isn't Jayna?
 
 [00:27:10] Mike:  
 I, I do not really know. Jayna is still employed by the news channel. The story isn't completely over. We're kind of looking for a finish to the story. We, we like a resolve. The big question in our mind is, once this is resolved, with a yes, it could be him, or yes, we've arrested him, or yes, we've cleared him, we've questioned him, then it's over. It can go either way.
@@ -414,7 +414,7 @@ That. Well, yeah, I understand the political pressure. Now, what do you think? A
 Yes, sir.
 
 [00:33:18] Art Bell:  
-This is a big story, Mike. There's no question about it. And Channel Four ran it, and then nobody else, nobody else, picked it up, with the exception of this program early on, with questions and, and to this moment, with some few exceptions on the fringe, it still hasn't been picked up by the networks.
+This is a big story, Mike. There's no question about it. And Channel Four ran it, and then nobody else, nobody else, picked it up, with the exception of this program early on, with questions and to this moment, with some few exceptions on the fringe, it still hasn't been picked up by the networks.
 
 Earlier in the day, when I spoke with the general manager of Channel Four, I said, I would presume you fed the network on this, didn't you? And he said, well, look, I just got back from a trip or something, so yes, I would certainly presume we did. Do you know whether they did feed the net? And do you- can you answer why it hasn't been picked up?
 
@@ -443,7 +443,7 @@ Yes, sir.
 It sure did break slowly, Mike, very interesting, and I wonder if some of the same forces are at work here in the media as are at work, or I suspected were at work in the FBI's hesitation to go ahead and arrest this man, and that is the media's reluctance to, in effect, say, "Oops." Follow me? I
 
 [00:35:09] Mike:  
-Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and, and with definite, you know, definition in their number one standing.
+Follow you. I, the, the, you know, I- all I can say from my experience in this is it takes, it takes a lot of nerve. It takes both from an individual all the way up to news channel, news station. You know, KFOR-TV in Oklahoma City, the NBC affiliate, just swept number one across the board in Oklahoma, in the Oklahoma City market, so they're number one without a question, and with definite, you know, definition in their number one standing.
 
 So it took a lot of nerve, and it- and the detail that had to go into this, the second sourcing, it is- it's remarkable. And, and the majority of the witnesses we have, both you know on camera and the ones that just are too scared to go even with their voices and face, you know, in disguise, have- a number of them have been, have been interviewed by the FBI.
 
@@ -1551,7 +1551,7 @@ Oh, I tell you what. I take that back. We made one witness-
 One witness.
 
 [01:55:53] Mike:  
-Aware. We've gotten real close with one witness and one of the primary witnesses that just put us on the road to this direction, and and we've made that person aware that, look, you know, if this breaks, it's here. The other ones, they have no idea. And to be honest, I'd rather keep them out of that knowledge.
+Aware. We've gotten real close with one witness and one of the primary witnesses that just put us on the road to this direction, and we've made that person aware that, look, you know, if this breaks, it's here. The other ones, they have no idea. And to be honest, I'd rather keep them out of that knowledge.
 
 [01:56:08] Art Bell:  
 Well, you just you want to try to be sure, I suppose, that you don't have a monetary consideration for testimony.

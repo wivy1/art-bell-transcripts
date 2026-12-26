@@ -756,7 +756,7 @@ They can see the hot flame of a missile, and they can see other things that are 
 Right,
 
 [01:24:51] Edward A. Dames:  
-Signatures and and footprints of the type of activity that would lead to the signature, the setting up of the missile, the things that are associated with that kind of a thing. Now we have a problem though, because once a missile is launched, it is extremely difficult to interdict that missile.
+Signatures and footprints of the type of activity that would lead to the signature, the setting up of the missile, the things that are associated with that kind of a thing. Now we have a problem though, because once a missile is launched, it is extremely difficult to interdict that missile.
 
 [01:25:09] Art Bell:  
 Right,
@@ -876,7 +876,7 @@ Yeah, yeah, that was one of ours. That was one of our prototypes, and that was t
 There's a fellow down in Australia, Stan Deyo. I don't know if you know of Stan or have heard of him, but Stan says a lot of things about our craft, just like you're saying, that we have these things and have had them for a long time.
 
 [01:36:50] Edward A. Dames:  
-We take them off from one place and we land them somewhere else, just like we used to do with the SR-71. But we continue to buy in as a populace to these conspiracy theories. I mean, I and and my vice president announced at a UFO Congress in Germany that the Santilli alien is a hoax. It's a bag filled under pressure with a pump inside. Pressure's there so that when you cut it open, it looks like fluids are oozing out. You notice that there was no sound on the tapes. Actually, I have not seen these tapes. There's no sound because if there were, you hear the pump, the little pump that's pumping that keeping that bag pumped up.
+We take them off from one place and we land them somewhere else, just like we used to do with the SR-71. But we continue to buy in as a populace to these conspiracy theories. I mean, I and my vice president announced at a UFO Congress in Germany that the Santilli alien is a hoax. It's a bag filled under pressure with a pump inside. Pressure's there so that when you cut it open, it looks like fluids are oozing out. You notice that there was no sound on the tapes. Actually, I have not seen these tapes. There's no sound because if there were, you hear the pump, the little pump that's pumping that keeping that bag pumped up.
 
 [01:37:28] Art Bell:  
 Huh. Fascinating.
@@ -1212,7 +1212,7 @@ I think a couple may be and are already, but others like Stan Spill, Turner, for
 So, in other words, the old saying is operative: live every day as though it was your last.
 
 [01:58:54] Edward A. Dames:  
-It's close. And and if I do have to go soon, then I want to go out in style. I do want one of those Art Bell watches.
+It's close. And if I do have to go soon, then I want to go out in style. I do want one of those Art Bell watches.
 
 [01:59:01] Art Bell:  
 Watches. All right. Well, I will see to it, Major. And I want to thank you for being here this morning.

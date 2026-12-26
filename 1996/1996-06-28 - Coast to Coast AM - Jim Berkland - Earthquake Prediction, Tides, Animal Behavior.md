@@ -599,7 +599,7 @@ And I had tickets for the next day for my son and I, and we got to go what 10 da
 How close are we, do you think, to what everybody calls the big one for California?
 
 [00:35:32] Jim Berkland:  
-Well, for Northern California, I think we're 20 or 30 years away. The last major quake on the Loma Prieta area was 1865, and it took 41 years before the big one. But in Southern California, they are for far more overdue. Their last big one was 1857, another 50 years further back in time. And and that when that earthquake occurred, it was on the day of the full moon, January 9th, 1857. And the ground moved 30 feet. That's why I say I'd like not to be straddling the fault line.
+Well, for Northern California, I think we're 20 or 30 years away. The last major quake on the Loma Prieta area was 1865, and it took 41 years before the big one. But in Southern California, they are for far more overdue. Their last big one was 1857, another 50 years further back in time. And that when that earthquake occurred, it was on the day of the full moon, January 9th, 1857. And the ground moved 30 feet. That's why I say I'd like not to be straddling the fault line.
 
 [00:36:09] Art Bell:  
 30 feet.
@@ -1193,7 +1193,7 @@ Well, I'm not a geophysicist nor a seismologist, and I'm willing to accept that 
 Right.
 
 [01:22:01] Jim Berkland:  
-Well, I think it actually began with the heat, the convection driving up and creating the ridges. Well, then the Earth's lithosphere, the upper mantle and the crust, can accept an awful lot of compression, and and through a few million years, even 1,000 feet of plate can accept this compression, and then it has to go somewhere, and so then a trench must be initiated, if this is the right order,
+Well, I think it actually began with the heat, the convection driving up and creating the ridges. Well, then the Earth's lithosphere, the upper mantle and the crust, can accept an awful lot of compression, and through a few million years, even 1,000 feet of plate can accept this compression, and then it has to go somewhere, and so then a trench must be initiated, if this is the right order,
 
 [01:22:29] Art Bell:  
 Right.
@@ -2129,7 +2129,7 @@ Yes, well, Doctor Tony Fraser-Smith at Stanford is one. He was working with the 
 Yes,
 
 [02:16:43] Jim Berkland:  
-and the BART electric stations here and the industry create a lot of static, and and they have to have extremely high power, extremely low frequency to get through to a submarine a couple hundred feet below the surface.
+and the BART electric stations here and the industry create a lot of static, and they have to have extremely high power, extremely low frequency to get through to a submarine a couple hundred feet below the surface.
 
 [02:16:55] Art Bell:  
 That's right.
@@ -2222,7 +2222,7 @@ We Are the Earthquake Generation.
 Yep.
 
 [02:23:06] Caller 14 (John):  
-And one of the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And and I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
+And one of the theories that Dr. Goodman put forth was that earthquakes happened around the globe in a reciprocal fashion. In other words, when we had something happen in Japan, a short time later, essentially on the other side of the globe, perhaps Europe or Africa, something would happen, and then next thing you knew, something in Siberia would happen, and then it would jump back over to the other side, and something would happen in the United States. And I'm sure I'm not doing the man justice in explaining it this way, but that was that's the core of what I remember. I was wondering if you subscribe to that or saw any substantiation to that in your research.
 
 [02:23:53] Jim Berkland:  
 Well, the problem is with the Ring of Fire having 80% of our major quakes and happening about once a month. You're always bouncing around the Ring of Fire, and you can always say, "Aha, that one was a result of this one."
@@ -2489,7 +2489,7 @@ I have one on my wall, a small device like that, set up for the Peru scare back 
 Yes,
 
 [02:37:53] Jim Berkland:  
-And there was a company here in Silicon Valley that was making up a bunch of these. They hoped to sell down there, but they—I got the prototype, and and they didn't do much of a market. And the quakes never happened.
+And there was a company here in Silicon Valley that was making up a bunch of these. They hoped to sell down there, but they—I got the prototype, and they didn't do much of a market. And the quakes never happened.
 
 [02:38:05] Art Bell:  
 But it does work, doesn't it?

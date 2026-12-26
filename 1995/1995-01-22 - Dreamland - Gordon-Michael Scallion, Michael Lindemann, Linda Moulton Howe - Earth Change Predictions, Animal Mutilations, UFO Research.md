@@ -115,7 +115,7 @@ I can imagine.
 [00:09:34] Gordon-Michael Scallion:  
 Yeah. So he gave me some encouragement, and we did a lot of talking for the next week or so, but the phenomena got so strong that I just couldn't deal with it.
 
-I had a lot of early-life religious background growing up, very strong religious background, and, and I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and went back to New England, and it did stop for about two months.
+I had a lot of early-life religious background growing up, very strong religious background, and I just felt that maybe the problem was that I was having too good a time in life, and, and I-in every guilt feeling in my body started to come out, and I just decided that I just had to leave the area. I just couldn't. I figured if I went-if I moved away, it would-the phenomena would stop, and so I packed up everything and went back to New England, and it did stop for about two months.
 
 [00:10:16] Art Bell:  
 Your steps are logical, and I think anybody in your position would have done exactly the same thing: change your life, change the phenomenon, and so then it was quiet for a couple of months.
@@ -129,7 +129,7 @@ Yes.
 [00:10:48] Gordon-Michael Scallion:  
 And so every time I would do that, I would end up with these severe headaches that would literally put me in bed for, you know, a good part of the day.
 
-And so over the period of the next month, I was seeing all kinds of things that I now know are auras. I would see them on everything, and, and then I started noticing a pattern that certain colors seem to indicate certain things.
+And so over the period of the next month, I was seeing all kinds of things that I now know are auras. I would see them on everything, and then I started noticing a pattern that certain colors seem to indicate certain things.
 
 [00:11:12] Art Bell:  
 Gordon, you may be more of a student than I am, but I seem to recall that Nostradamus and others also suffered severe headaches.
@@ -380,7 +380,7 @@ I really believe the we're not talking about the San Andreas fault now flipping.
 For example?
 
 [00:35:41] Gordon-Michael Scallion:  
-I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and and we would, you know, if all of a sudden we start seeing on the news that this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
+I've been predicting for two years that we're going to have a birth of a new volcano in California, Mammoth Lakes. There's indications now that something is going on there. There's enough geologists working in that area right now trying to figure out what's causing all the trees to die and things that are going on. If that should become a reality, that's a signal, and we would, you know, if all of a sudden we start seeing on the news that this volcano is beginning to break the ground, starting to come out with some venting and some steaming, then then within probably within weeks we would see the quake.
 
 Another warning sign I've been given kind of a sequence scenario. The scenario was that a quake would hit in Japan first. This would be within a period of about two weeks. We would see four quakes in the world in specific places with magnitudes that would be greater than seven. The sequence was that it would happen first in Japan. The next sequence would be is that we would see something that would occur in the Indian Ocean, someplace. The third sequence would be is it would go back to Japan, and then the fourth sequence is is that it would hit the west coast of the United States, and specifically here, I've targeted Palm Springs, but I really see this almost as a fracture in the ground. So I see it much larger than that.
 
@@ -575,7 +575,7 @@ I did what I could do, but I know that the possibilities are that when something
 What about the way man will treat man during this time, Gordon? In other words, with even minor disturbance, Los Angeles generally breaks into riots and people are doing each other harm and violence. With the kind of changes you're talking about, what will the social implications be?
 
 [00:58:16] Gordon-Michael Scallion:  
-In many cities, we're going to see martial law. We'll all we'll see the National Guard first, and and then next, then we'll see the military, and this will occur.
+In many cities, we're going to see martial law. We'll all we'll see the National Guard first, and then next, then we'll see the military, and this will occur.
 
 We're also going to see the best of people. We're going to see people do extraordinary things, and people open their doors. We're going to see the best and the worst of us during these conditions.
 

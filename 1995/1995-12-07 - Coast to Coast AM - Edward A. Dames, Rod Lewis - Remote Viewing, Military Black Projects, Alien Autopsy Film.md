@@ -582,7 +582,7 @@ Ingo Swann is alive and kicking as of this morning.
 Well then, I don't know where he got this. Were there any killed in the early early projects?
 
 [01:05:43] Edward A. Dames:  
-There were. There was one death, but it was a heart attack. One of the remote viewers, the person using an altered state, had a weak heart and and keeled over in an operation. That was the only death that the project could record.
+There were. There was one death, but it was a heart attack. One of the remote viewers, the person using an altered state, had a weak heart and keeled over in an operation. That was the only death that the project could record.
 
 [01:06:02] Art Bell:  
 All right. From Variety magazine, there was a soldier featured recently who had been shot in the head. Do you know about this man? Apparently, shot in the head and developed psychic abilities after that. Worked on Saddam Hussein for a while, then I guess. In fact, he was used against Saddam Hussein. They said during the Gulf War, and his conscience conscience began to bother him. Do you know anything about this?
@@ -1291,7 +1291,7 @@ Right, but weather modification was one of the. In fact, they called local weath
 Well, you know, I talked to Alaskans. We're on the air all over Alaska right right now, and the Alaskans are telling me it's cold as hell. That's normal, but there's no snow on the ground. There's no snow virtually in Fairbanks and Anchorage and all the places where there ought to be snow, there isn't.
 
 [02:00:50] Dr. Rod Lewis:  
-Well, there's no doubt about it, Arthur. The world, the global weather situation is changing, and and I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.
+Well, there's no doubt about it, Arthur. The world, the global weather situation is changing, and I'm not sure why people are so surprised at this. I think what it was is for the last 50 years, historically we've had relatively stable weather. I mean, the Earth's climate is very, very variable and extremely variable and unpredictable. And I think what we experienced from about 1940 to 1990, roughly, was a fairly stable period in the Earth's climate. And this is abruptly coming to an end. And we're seeing changes in weather.
 
 [02:01:28] Art Bell:  
 We are.
@@ -1834,7 +1834,7 @@ That's a good possibility. That is a real good possibility. That and that's what
 I had a guest last Sunday on my Dreamland program, Moira Timms, and she actually, she got angry, or on the edge of anger. She said there was on that night the report of an eight-point earthquake north of Japan, very very large earthquake. And I reported it. And she said, "Why are you telling people that?" And I said, "Well, because it's news." I said, "We only have about one a year of these, right?" And of course, this is in the predicted cycle of Gordon Scallions. And so I said that, and she said, "Yes, but that will put people in a mode of thinking that will drive what becomes the reality, which is exactly what we're talking about right now."
 
 [02:34:59] Dr. Rod Lewis:  
-Exactly. And and again, I think this is what there's kind of a Manhattan Project going on right now at Los Alamos National Laboratories, as we discussed, and it has to do with parapsychology. And I think this is one thing that they are very concerned about: is that if the belief system becomes so prevalent and so dominant, that this may actually lead to the reality that we're fearing. One interesting note, Art, is I've talked to a number of people that talk about Time Seems to be compressed, time flying by. Now I know you know people have said you know as you get older, time does go by faster.
+Exactly. And again, I think this is what there's kind of a Manhattan Project going on right now at Los Alamos National Laboratories, as we discussed, and it has to do with parapsychology. And I think this is one thing that they are very concerned about: is that if the belief system becomes so prevalent and so dominant, that this may actually lead to the reality that we're fearing. One interesting note, Art, is I've talked to a number of people that talk about Time Seems to be compressed, time flying by. Now I know you know people have said you know as you get older, time does go by faster.
 
 [02:35:36] Art Bell:  
 It does,

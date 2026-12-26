@@ -23,7 +23,7 @@ You introduced me earlier at seven by saying, "Why would anybody want to conscio
 That's right.
 
 [00:02:19] Bruce Goldberg:  
-First, let me define it, and I'll give you some very specific reasons and very compelling reasons as to why people actually do like to do it and and have been doing it for years.
+First, let me define it, and I'll give you some very specific reasons and very compelling reasons as to why people actually do like to do it and have been doing it for years.
 
 [00:02:27] Art Bell:  
 Well, I guess maybe we ought to define it first. When you say consciously die, what do you mean?
@@ -390,7 +390,7 @@ Yeah, but that doesn't mean a hell because according to the theory of hell, you 
 Okay, but wait a minute. If you're going to suggest that the bad experiences are a result of drugs or some other external influence, then you've got to imagine the same thing for the positive influences.
 
 [00:29:17] Bruce Goldberg:  
-But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near-death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and and we all know from the literature, and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
+But that's not what I'm saying. What I'm saying is that the, for example, if a person has, I'm talking about people who die of overdoses, clinically die of an overdose of heroin or a bad trip with LSD or PCP or some of the others. Those are a very small percentage of near-death experiences. Most of the NDEs, just like this case of Richard, who was on the Richard Base show, his name was Rich Daniel, was are heart attacks or people who die of or clinically die of respiratory or other things. Sure. Sure. They, the only drugs they're given, if they're given them at all, are general anesthetics, and we all know from the literature, and I describe this very intimately in Soul Healing, that the drugs themselves could not recreate the actual panorama of experiences, especially the futuristic, the precognition, nor the new lease on life that near-death experiences report-you cannot get that from giving somebody sodium pentothal. It doesn't happen. Nor does the carbon dioxide buildup occur during the general anesthesia. What you get is oxygen, not carbon dioxide.
 
 [00:30:14] Art Bell:  
 Has anybody done a study of people who have led, by our standards, bad lives?

@@ -1034,7 +1034,7 @@ Attend to the letter I already read. A letter, I guess, a news article by Mrs. G
 Then on AM 1500 KSTP.
 
 [01:44:05] Art Bell:  
-I'm Art Bell, and it's great to be here. My guest is Richard C. Hoagland. You've heard him many times, but never say what he just said. So we're going to explore this a little further. Betty Grissom talked about a cover up. She accused NASA of a cover up, in her words, from the very beginning. Richard C. Hoagland has taken it far beyond that, and and we're going to explore that in a moment. He virtually suggested that what may have happened to those three astronauts was not an accident, but was murder. That's strong stuff. We'll explore it more in a moment.
+I'm Art Bell, and it's great to be here. My guest is Richard C. Hoagland. You've heard him many times, but never say what he just said. So we're going to explore this a little further. Betty Grissom talked about a cover up. She accused NASA of a cover up, in her words, from the very beginning. Richard C. Hoagland has taken it far beyond that, and we're going to explore that in a moment. He virtually suggested that what may have happened to those three astronauts was not an accident, but was murder. That's strong stuff. We'll explore it more in a moment.
 
 [01:44:53] Art Bell:  
 Back to Richard C. Hoagland in Manhattan, where as usual it's getting pretty late in the morning. Into that's a very, very, very, very serious allegation that you've made.

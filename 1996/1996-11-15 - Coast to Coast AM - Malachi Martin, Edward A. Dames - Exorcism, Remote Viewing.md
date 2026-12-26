@@ -680,7 +680,7 @@ Well, quasi channeling is as good as channeling. Once you have something has its
 That's right.
 
 [01:05:01] Edward A. Dames:  
-And that that is why one sees begins to see a behavioral change. Frenetic. Want these individuals become frenetic, lose their balance, make statements that appear incoherent, and as you well know, and and that is one that kind of behavioral change is a red flag. Something has happened.
+And that that is why one sees begins to see a behavioral change. Frenetic. Want these individuals become frenetic, lose their balance, make statements that appear incoherent, and as you well know, and that is one that kind of behavioral change is a red flag. Something has happened.
 
 [01:05:24] Malachi Martin:  
 Yes, that's right. Something has happened. All right. Have you identified what that happening was? What did happen? Or have you any? Yes, yes,
@@ -2438,7 +2438,7 @@ Yes.
 Oh,
 
 [02:37:16] Caller 10:  
-But this was after. I'm a handicap person, and this happened after I was 21. Well, I'm calling from Albuquerque, New Mexico, and they just recently had a thing for people to call in that needed help, and a friend of mine, he's a pathological liar and and I don't know he steals and then he's just really confusing. And when I told him about my problem, we used to live together and then he kicked me out. And he went to the church and his law his lover is a lawyer, and they went and sued and won. And he told me he goes, well, I already know like I'm gonna go to hell, so it don't matter anyway. And when I tried to convince the sister case who's looking over the case about my situation, she said, well, because you're over 21, when it happened, there's nothing we could do. Oh yeah, my friend.
+But this was after. I'm a handicap person, and this happened after I was 21. Well, I'm calling from Albuquerque, New Mexico, and they just recently had a thing for people to call in that needed help, and a friend of mine, he's a pathological liar and I don't know he steals and then he's just really confusing. And when I told him about my problem, we used to live together and then he kicked me out. And he went to the church and his law his lover is a lawyer, and they went and sued and won. And he told me he goes, well, I already know like I'm gonna go to hell, so it don't matter anyway. And when I tried to convince the sister case who's looking over the case about my situation, she said, well, because you're over 21, when it happened, there's nothing we could do. Oh yeah, my friend.
 
 [02:38:19] Malachi Martin:  
 She's not correct. You can, by the way, try and contact Father John Fitzgerald at the Queen of Heaven Church, on Claremont Avenue.

@@ -839,7 +839,7 @@ Indeed, it's a very good point.
 Yes, sure. And you have the Institute of Noetic Sciences. You have many individual scholars who are courageously investigating these things. So I see that there is, and it may sound like a cliché to say it, but there is a paradigm shift underway, and I think it's making a lot of progress.
 
 [01:08:53] Art Bell:  
-Well, I thought so too. But hearing about Professor Mack makes me wonder, and maybe you're underestimating the resistance that the traditional scientific community will put up. It will be stiff, it will be strong, and it will virtually ridicule people like yourself and, and John Mack and others.
+Well, I thought so too. But hearing about Professor Mack makes me wonder, and maybe you're underestimating the resistance that the traditional scientific community will put up. It will be stiff, it will be strong, and it will virtually ridicule people like yourself and John Mack and others.
 
 [01:09:14] Michael Cremo:  
 Well, these are the standard tactics. The first line of defense is to try to ignore something. When you can no longer try to ignore something, then you ridicule it.

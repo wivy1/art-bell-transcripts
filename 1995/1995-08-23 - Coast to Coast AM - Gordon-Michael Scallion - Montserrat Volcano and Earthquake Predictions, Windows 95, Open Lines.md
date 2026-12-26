@@ -2037,7 +2037,7 @@ And make money and reduce the deficit.
 Yeah.
 
 [02:44:06] Art Bell:  
-God, that's great. And and let me add to it. As long as we're going to do that, then I live here in a state where prostitution, you know, is legal.
+God, that's great. And let me add to it. As long as we're going to do that, then I live here in a state where prostitution, you know, is legal.
 
 [02:44:15] Caller 34 (Robert):  
 Yeah.

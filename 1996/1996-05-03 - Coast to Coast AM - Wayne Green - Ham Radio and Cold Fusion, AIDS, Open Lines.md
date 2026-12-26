@@ -1499,7 +1499,7 @@ You leave a depression, but you don't leave footprints.
 Not a-
 
 [01:32:53] Wayne Green:  
-And these pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and and so forth all under them, showing that there's never been any
+And these pictures show clear footprints. Now they showed pictures of the limb when it landed. They were using the retro rockets, and yet when you look at the pictures, there's no hole under them. There's dirt and so forth all under them, showing that there's never been any
 
 [01:33:12] Art Bell:  
 Disturbance.

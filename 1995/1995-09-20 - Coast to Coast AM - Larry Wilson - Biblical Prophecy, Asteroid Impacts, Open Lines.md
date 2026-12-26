@@ -368,7 +368,7 @@ That seems unreasonable. In other words, it may might it not be true that the Ea
 Right?
 
 [00:32:13] Art Bell:  
-We have hills and valleys and and Grand Canyons and who knows impact areas that simply are not recognized any longer as impact areas.
+We have hills and valleys and Grand Canyons and who knows impact areas that simply are not recognized any longer as impact areas.
 
 [00:32:26] Larry Wilson:  
 Well, David Morrison calculates. David Morrison is the director out at the Ames Research Center.

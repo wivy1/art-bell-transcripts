@@ -283,7 +283,7 @@ Well, the interesting thing is I've talked to a number of doctors who've seen th
 All right, well, let's do that. I'm going to be speaking apparently with Mr. Santilli. Other than who photographed it, what else would you most like to ask Ray if you could ask him?
 
 [00:17:05] Kevin Randle:  
-What I would like to do, I think what's critical is we get a number of experts in there, and and you spoke of one, a pathologist, to see if the procedures are proper for an autopsy.
+What I would like to do, I think what's critical is we get a number of experts in there, and you spoke of one, a pathologist, to see if the procedures are proper for an autopsy.
 
 [00:17:15] Art Bell:  
 But I mean, any other questions for Ray Santilli?
@@ -295,7 +295,7 @@ I think we need to establish the precise date, the precise location of the crash
 All right, we'll ask.
 
 [00:17:45] Kevin Randle:  
-I would like to see, and and of course, it's not a question that you can ask, but I would like to see some of the film stock analyzed because I understand that Kodak can tell when the image was laid on the film. So if we have film from 1947, but the image was laid down in 1990, clearly, we have a problem.
+I would like to see, and of course, it's not a question that you can ask, but I would like to see some of the film stock analyzed because I understand that Kodak can tell when the image was laid on the film. So if we have film from 1947, but the image was laid down in 1990, clearly, we have a problem.
 
 [00:18:02] Art Bell:  
 All right, my friend. Listen, we're out of time.
@@ -1377,7 +1377,7 @@ Have you ever heard of a fellow named by the name of Aidan Kelly?
 Yeah. Well, she's gone.
 
 [01:37:09] James R. Lewis:  
-Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would- I would say my, my direct contact with the movement has been at one time in my life was very extensive. I haven't really done much in that area for quite a few years.
+Oh, okay. So I used to work with the one of the people who founded one of the witchcraft traditions, and it's kind of complex to explain traditions, but he, you know, I used to attend his circle on a regular basis, and I'd also go with him to larger Neopagan festivals, and so I would- I would say my, my direct contact with the movement has been at one time in my life was very extensive. I haven't really done much in that area for quite a few years.
 
 [01:37:52] Art Bell:  
 But was the nature of your study academic, or did it become for you personal? In other words, did you begin to enter the realm?

@@ -1470,7 +1470,7 @@ This is Paul from Green Bay.
 Yes, Paul.
 
 [02:55:47] Caller 7 (Paul):  
-Yeah. Hi. Super show, by the way. The early hours of March 1st in Southern California near Palm Springs, I had a very deeply religious experience, and it's the second time I've had such an experience. I wanted to ask your guest, and he mentioned that certain individuals could prevent earthquakes through Prayer and and that type of thing. Yeah. I want to ask them if it's possible that they could go the other way that certain individuals through religious experience could actually cause some type of manifestation, i.e. weather.
+Yeah. Hi. Super show, by the way. The early hours of March 1st in Southern California near Palm Springs, I had a very deeply religious experience, and it's the second time I've had such an experience. I wanted to ask your guest, and he mentioned that certain individuals could prevent earthquakes through Prayer and that type of thing. Yeah. I want to ask them if it's possible that they could go the other way that certain individuals through religious experience could actually cause some type of manifestation, i.e. weather.
 
 [02:56:30] Art Bell:  
 Oh. Oh. I would imagine I could answer that if if if individuals are able to cause a tragedy, then no doubt they can prevent it or go the other way. Isn't that true?

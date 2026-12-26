@@ -313,7 +313,7 @@ Well, so then why are we so far out of our minds that we're allowing these indus
 Of course we are, and I think that there's a few positive things that have been happening. California and Arizona, you know, came with some initiatives that passed, and the people there are beginning to really snap to what's going on and the big conspiracy over the last 50 years, the wool that they pulled over everyone's eyes, just to protect the petrochemical industry. Everything that was made out of hemp is now being made out of plastic.
 
 [00:26:07] Art Bell:  
-Yeah, that's right. I guess that's a lot of money. You know, I sort of figured years ago. I remember they sort of toyed with the idea of legalizing marijuana, and then we had several Republican administrations, and marijuana got lumped right back in there with all the other hard drugs. And I always thought Willie, that was the most dangerous thing in the world, because some little kid somewhere, 12, 13 years old, smokes a joint. He finds out he doesn't go out on a rampage. He finds out his brain is not fried eggs. He finds out he was lied to, and so then this little guy, lied to once, finds it pretty easy to try the next thing up the ladder, and and then he's in trouble.
+Yeah, that's right. I guess that's a lot of money. You know, I sort of figured years ago. I remember they sort of toyed with the idea of legalizing marijuana, and then we had several Republican administrations, and marijuana got lumped right back in there with all the other hard drugs. And I always thought Willie, that was the most dangerous thing in the world, because some little kid somewhere, 12, 13 years old, smokes a joint. He finds out he doesn't go out on a rampage. He finds out his brain is not fried eggs. He finds out he was lied to, and so then this little guy, lied to once, finds it pretty easy to try the next thing up the ladder, and then he's in trouble.
 
 [00:26:50] Willie Nelson:  
 That I'm sure that's happened. Just because he was lied to and he couldn't believe what he'd been told anymore.
@@ -349,7 +349,7 @@ You think it'd be a different country right now?
 I think it'd be. Oh well.
 
 [00:28:49] Art Bell:  
-Yeah, yeah. So maybe it'll happen eventually. I don't know what what it takes. I think, is people speaking the truth about it, and combating the image that they put on TV and and everywhere else, and at least telling the truth. That's all I ask is tell the truth.
+Yeah, yeah. So maybe it'll happen eventually. I don't know what what it takes. I think, is people speaking the truth about it, and combating the image that they put on TV and everywhere else, and at least telling the truth. That's all I ask is tell the truth.
 
 [00:29:09] Willie Nelson:  
 Well, you know, it's such a politically suicidal issue, politicians. believe that they don't want to take a stand on it. That's the reason that I'm sure our president doesn't admit that he might have inhaled because at the time he felt like it might have cost him an election. And there's a lot of other politicians out there who would not come out of the closet for the same reason. They don't want to lose voters.
@@ -1212,7 +1212,7 @@ But everything is relative. You know, there's. I used to have this saying: of al
 How do you handle it mentally? Once, once you got to the point where I mean, there was a breakout in your career. All of a sudden, you know, you were known nationally. I mean, everybody began to know you, and it's a pressure, isn't it?
 
 [01:07:17] Willie Nelson:  
-Well, I guess it is. You know, I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and and I take that very seriously.
+Well, I guess it is. You know, I don't think about it. I really don't think about it. There's a. I know there's a responsibility to keep the music going. I know. have a responsibility to Faron Young and to Little Jimmy Dickens and to Hank Williams and I take that very seriously.
 
 [01:07:41] Art Bell:  
 You gonna you gonna ever stop? You gonna ever go fishing, or are you gonna keep singing till you drop?

@@ -541,7 +541,7 @@ That smaller than a sheet of paper?
 Yes.
 
 [00:40:26] Art Bell:  
-4 pounds, and and how much power is packed into that something that size,
+4 pounds, and how much power is packed into that something that size,
 
 [00:40:31] Brian Hammerstein:  
 Well, Compaq just came out with one called the Aero that looks pretty nice. Has an 80-megabyte hard drive,
@@ -643,7 +643,7 @@ Yes,
 Yes.
 
 [00:43:39] Caller 8 (Dan):  
-And I'm wondering what might be the number of that or description and and its source.
+And I'm wondering what might be the number of that or description and its source.
 
 [00:43:48] Brian Hammerstein:  
 Oh, I don't know offhand, but I'm sure that if you went to a dealer, they could possibly tell you, or even better, a local Macintosh Users Group.
@@ -1160,7 +1160,7 @@ He come back at her. Well, excuse me, madam. Thanks to people like you and your 
 Well, I don't need Christiane Amanpour of CNN to convince me that he has flip flopped and really has no foreign policy because it is the truth. I don't even think he likes foreign policy, and I'm willing to bet you his advisors had to prod him to do this.
 
 [01:17:28] Caller 13 (Pagan Plinton):  
-Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and and Jane there in the room with him, and
+Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and Jane there in the room with him, and
 
 [01:17:36] Art Bell:  
 You mark my words. And if I if I bet man, and under some circumstances I might be, I would bet money, perhaps a pretty good chunk, that this man will get us involved in a terrible war before it's over. If he stays in office long enough, he will stumble and bumble away our way into a war. You mark my words.
@@ -4139,7 +4139,7 @@ I doubt the credibility of those. But I'd like if excuse me for butting in. But 
 Sure.
 
 [03:19:50] Caller 57 (Charles):  
-One other thing is we've got to stop calling them assault weapons. They are defensive in nature. There is nothing assaultive about them, and and it's a wrong definition because the ones they're talking about are not select fire, and that's what an assault weapon is a machine gun.
+One other thing is we've got to stop calling them assault weapons. They are defensive in nature. There is nothing assaultive about them, and it's a wrong definition because the ones they're talking about are not select fire, and that's what an assault weapon is a machine gun.
 
 [03:20:05] Art Bell:  
 Yes.

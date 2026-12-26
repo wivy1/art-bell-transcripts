@@ -2168,7 +2168,7 @@ Oh, absolutely.
 I listen to my hunches, and it's worked for me.
 
 [01:59:54] Caller 28 (Ken):  
-Absolutely. She's always had dreams like this, and, and I listen. I listen to him more than she does.
+Absolutely. She's always had dreams like this, and I listen. I listen to him more than she does.
 
 [02:00:01] Art Bell:  
 Last place you want the devil's in your bedroom.

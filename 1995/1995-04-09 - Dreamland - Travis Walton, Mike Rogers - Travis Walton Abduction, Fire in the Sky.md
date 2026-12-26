@@ -410,7 +410,7 @@ Yeah, dark again.
 [00:17:45] Mike Rogers:  
 Right. And yeah, we're standing there in the dark, and it was even a moonless light. There was a sliver of a moon just about to go down on the horizon, just, just a sliver, and it was really getting quite dark there.
 
-And so after a little bit of a hectic discussion, a wild and crazy attempt to explain what had happened to each other, just- there was no sense going on there at all. Really, the only sensible thing was that Travis is still back there, and we don't know what happened to him. We don't know what's happening to him. We need to go back. It wasn't very brave of us to leave, and we need to go back. And- and finally, we just made the decision. At least Ken Peterson and I made the decision that we had to go back.
+And so after a little bit of a hectic discussion, a wild and crazy attempt to explain what had happened to each other, just- there was no sense going on there at all. Really, the only sensible thing was that Travis is still back there, and we don't know what happened to him. We don't know what's happening to him. We need to go back. It wasn't very brave of us to leave, and we need to go back. And finally, we just made the decision. At least Ken Peterson and I made the decision that we had to go back.
 
 Unlike the movie, where in the movie they had the guys stand there by the road. That's one difference there. In reality, everybody elected to get back in the truck and go back rather than stand there in the dark.
 
@@ -444,7 +444,7 @@ Mile away.
 Quarter of a mile away, and you saw it lift up and streak away at this point?
 
 [00:19:58] Mike Rogers:  
-Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this light a quarter of a mile away raise up and- and streak away.
+Right. It was- it was so fast, and, you know, you couldn't see it clearly because you're looking through the trees. Remember, these trees right next to us are reaching to the sky, and there wasn't any way that, that you can see anything clearly. But you can- you can see through the foliage. You can see this light a quarter of a mile away raise up and streak away.
 
 [00:20:17] Art Bell:  
 Wow.
@@ -907,7 +907,7 @@ But you know, these lie detector tests, it's not just like they ask you a series
 Oh boy!
 
 [00:45:45] Mike Rogers:  
-So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way.
+So, you know, you really get grilled, and so you don't just go through the thing one time. What happened is Allen had gone through like two run-throughs of this thing, and somewhere along the line, and more or less in the middle of the testing series, something happened between him and the examiner where Allen got mad, thought that indeed this guy was bought off by the government for some reason, and that in combination, that feeling because of something that the examiner had said to him, and so he gets up and he pulls himself loose from the machine and he stomps out of the room and and came back and I think he was like the second one tested. There was one before him, and he had drawn the straw for second, I'd drawn straws for like fifth or something like that. So at that point, I volunteered to go in ahead of my schedule, fifth place in line and went next after Allen, because I figured that somebody needed to cool the situation down. I knew that we couldn't just all get up and walk out, but because of Allen's anger, because knowing Allen's personality, I figured that his reaction there was more his personality than anything, and we didn't want to have this thing end that way.
 
 So I went in next, and the examiner kind of explained a little bit of what happened with Allen, but he wouldn't tell me a whole lot. He just said, well, you know, he thought I was the next one in. Only those guys knew who was in order because we'd drawn straws among us to go, you know, in order.
 
@@ -1428,7 +1428,7 @@ All right. Right at the end of the movie, Mike, this is for you. They, they roll
 [01:10:45] Mike Rogers:  
 Well, there were only three of us that took these- this new series of tests.
 
-What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just, just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and, and he was trying to get Tracy to cease the movie to chop it off because he said that, you know, this, this whole thing is a hoax.
+What happened was there was a fellow by the name of Jerry Black who caught wind of the movie being made, just, just as the movie was beginning to be filmed, yeah, back in the summer of 1992. And Jerry Black approached the screenwriter Tracy Tormé on the phone at first, and he was trying to get Tracy to cease the movie to chop it off because he said that, you know, this, this whole thing is a hoax.
 
 Jerry Black was a personal friend of some major skeptics, although he himself is a believer in the UFO phenomena, and that was his first initial approach to this thing.
 

@@ -1672,7 +1672,7 @@ And
 Use a use a very large key. It's going to keep those government Cray computers cranking for many millions of years
 
 [01:16:01] Art Bell:  
-Before they decode it. Really? Yeah. Well, I guess the government does not like the idea that its citizens, and and frankly, John, I understand a little of it. In other words, we got nutball cases, not like you who's just having fun with the phone company, but nutball cases out there. You know, it's become a very serious. John, it's become a very serious world.
+Before they decode it. Really? Yeah. Well, I guess the government does not like the idea that its citizens, and frankly, John, I understand a little of it. In other words, we got nutball cases, not like you who's just having fun with the phone company, but nutball cases out there. You know, it's become a very serious. John, it's become a very serious world.
 
 [01:16:22] John Draper:  
 It's a double-edged sword.
@@ -5346,7 +5346,7 @@ Captain, would you say that somebody that claims to be on the cutting edge of th
 Oh, now, now, now, see, don't, don't respond.
 
 [03:10:53] John Draper:  
-I decline to answer that in respect for AOL and and and making them look like fools.
+I decline to answer that in respect for AOL and making them look like fools.
 
 [03:10:59] Art Bell:  
 Yeah, don't, obviously, don't do that. Let me tell you, there are internet snobs, and AOL is a. I like AOL. I don't care what anybody says. I have an AOL account. I like it. It's easy, and it brings a lot of people into the net who otherwise wouldn't beginners who going through some sort of other provider would be totally lost. So it's got its uses.

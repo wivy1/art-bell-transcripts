@@ -359,7 +359,7 @@ Well, I don't think it's a time for suicide. On the other hand, I'm sure some pe
 No, no, no, no, no! I wasn't arguing for suicide. It will bring with it many changes.
 
 [00:42:37] Robert Morning Sky:  
-Absolutely, and and we are, I believe, already beginning to witness these changes. I bow to the words of a gentleman who I have a tremendous amount of respect for, who calls it the quickening.
+Absolutely, and we are, I believe, already beginning to witness these changes. I bow to the words of a gentleman who I have a tremendous amount of respect for, who calls it the quickening.
 
 [00:42:51] Art Bell:  
 Yeah.

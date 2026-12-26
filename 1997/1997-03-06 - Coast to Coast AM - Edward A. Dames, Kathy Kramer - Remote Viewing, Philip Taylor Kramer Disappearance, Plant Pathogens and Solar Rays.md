@@ -322,7 +322,7 @@ That is the kind of thing I mean, as well as others, and that I don't want to go
 That makes sense, Kathy.
 
 [00:30:30] Kathy Kramer:  
-In in in a in a logical way, it does. But the last you know, each response we get from them, they change their story. And and my brother, I don't know. See, I don't know. There's so many ways that this can go. That's one of the things that's so tormenting about it, because of my brother's involvement in different things, because of the reference to O.J. Simpson and the 911 call, because of being in Iron Butterfly, because of the number of business involvements that he had, and because of his behavior the last few weeks before he disappeared, was it mental illness? It's enough to drive you crazy. And so, you know, what you're saying, I I just it's a curious thing to me that that you know the level of clearance that he had is irrelevant. I worked over right near LAX, and you could go to lounges over there and hear people talking about this stuff.
+In in in a in a logical way, it does. But the last you know, each response we get from them, they change their story. And my brother, I don't know. See, I don't know. There's so many ways that this can go. That's one of the things that's so tormenting about it, because of my brother's involvement in different things, because of the reference to O.J. Simpson and the 911 call, because of being in Iron Butterfly, because of the number of business involvements that he had, and because of his behavior the last few weeks before he disappeared, was it mental illness? It's enough to drive you crazy. And so, you know, what you're saying, I I just it's a curious thing to me that that you know the level of clearance that he had is irrelevant. I worked over right near LAX, and you could go to lounges over there and hear people talking about this stuff.
 
 [00:31:31] Edward A. Dames:  
 Well, let's get back to the basics. The basics are that that your brother was involved in a relationship. He knew the people he knew. He knew the people that were in the van with him, and one of those people pulled the trigger on him in his own car, transported the body to Montana. That is what we stand. My company stands by. We have other information, but the information will have to pass to you as and and law enforcement officials privately.
@@ -508,7 +508,7 @@ Then Hale-Bopp, the comet, is as we all know now quite visible in the sky. On my
 It's not necessarily. It was not necessarily a cylinder. It's a cylindrical area on something that was embedded into the comet and that detached. and is no longer associated with the comet, and it's heading towards Earth.
 
 [00:51:50] Art Bell:  
-In other words, it has already broken away from the comet, and and she's on the way.
+In other words, it has already broken away from the comet, and she's on the way.
 
 [00:51:56] Edward A. Dames:  
 That's correct.
@@ -1752,7 +1752,7 @@ I might not have quite said it that way, but that is basically what's going on r
 It's a Mad Max scenario, Art. I'm afraid.
 
 [02:38:37] Art Bell:  
-Mad Max. All right. So you're going to pick a Polynesian island where you have internet access and some sort of satellite phone, so you can get back to me and and actually be on the air and be on the internet and still communicate with the world, albeit not from Los Angeles.
+Mad Max. All right. So you're going to pick a Polynesian island where you have internet access and some sort of satellite phone, so you can get back to me and actually be on the air and be on the internet and still communicate with the world, albeit not from Los Angeles.
 
 [02:38:57] Edward A. Dames:  
 That's correct.

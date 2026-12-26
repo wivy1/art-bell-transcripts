@@ -2801,7 +2801,7 @@ Mm-hmm.
 And he loves to play. In fact, he engages me more than he should, and so this kitten will be great for Abby. I mean, it's going to keep Abby really occupied.
 
 [03:46:33] Caller 35:  
-Great playmate, and and female cats are just so fun. I think you're really going to enjoy her.
+Great playmate, and female cats are just so fun. I think you're really going to enjoy her.
 
 [03:46:38] Art Bell:  
 Thanks for the call.

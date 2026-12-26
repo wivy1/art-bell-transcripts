@@ -125,7 +125,7 @@ We were the Russians asked us to in as a tactic a tactic of desperation. Their t
 All right, I'm trying to recall, Major. There, you pointed out, there they had seen something-some object headed toward it, or some object close by. What was the deal?
 
 [00:09:07] Edward A. Dames:  
-It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are what you find in that report, I think I fired you off a draft copy of that the other night.
+It was a- Again, it appeared as an object, an elongated, bright object that was between the spacecraft and Phobos, allegedly coming up in in over over the planet Mars, between the spacecraft and Mars. What PSI TECH did was to do a full-blown research project on that using that particular photo, that anomalous photo, as a start point and develop all of the details around the demise of the spacecraft. What went wrong? And the results are what you find in that report, I think I fired you off a draft copy of that the other night.
 
 [00:09:52] Art Bell:  
 You did, and said that I couldn't use it because it was not yet released. Do you want to give a synopsis of that now?
@@ -1172,7 +1172,7 @@ You have to be able to recognize when your imagination is present and overlaying
 Isn't not a worry of yours? You mentioned that you've got 10% rogue students-students that go out there and either don't finish the course or take off in their own direction. Isn't that a danger for the entire reputation, not of your company, but of remote viewing in general? In other words, as more and more students pass through, that 10% number begins to grow-the actual numerical number of those who are out there, in effect, doing harm to the reputation of remote viewing.
 
 [01:38:45] Edward A. Dames:  
-It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to clairvoyant and ESP techniques, and yet there were so many charlatans that began to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the field of psychometry at all. And it took another 35 years before parapsychology could come along and be resurrected. This was in the 1920s in Europe primarily, and and begin to build a new reputation.
+It's extremely disturbing for me. It reminds me of the situation vis-a-vis clairvoyance in the late eighteen hundreds, where psychometry was recognized. There was something to psychometry. That is, it's psychometry similar to clairvoyant and ESP techniques, and yet there were so many charlatans that began to spring up around the idea of this very real phenomenon that they tainted the whole field to the point where the public no longer trusted anyone in the field of psychometry at all. And it took another 35 years before parapsychology could come along and be resurrected. This was in the 1920s in Europe primarily, and begin to build a new reputation.
 
 [01:39:37] Art Bell:  
 What was Nostradamus doing?

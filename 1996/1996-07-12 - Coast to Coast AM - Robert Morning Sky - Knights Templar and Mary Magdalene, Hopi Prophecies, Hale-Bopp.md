@@ -688,7 +688,7 @@ I suppose actually I would like to find out from your listeners, and we just rec
 I'm sure.
 
 [01:03:52] Robert Morning Sky:  
-And I will say that yes, effectively, the knights were supposed to have been disbanded, supposed to have disappeared in the 1400s, but in fact, the evidence shows that the family behind the Templars, those who created and and benefited by their existence, that family is alive and well. And again, most obviously connected with the Priory de Sion, the one in France. And so, though the Templars per se may not exist, in fact, the power behind them, the actual real life human beings behind them, are in existence. They are alive and well, and they are extraordinarily powerful.
+And I will say that yes, effectively, the knights were supposed to have been disbanded, supposed to have disappeared in the 1400s, but in fact, the evidence shows that the family behind the Templars, those who created and benefited by their existence, that family is alive and well. And again, most obviously connected with the Priory de Sion, the one in France. And so, though the Templars per se may not exist, in fact, the power behind them, the actual real life human beings behind them, are in existence. They are alive and well, and they are extraordinarily powerful.
 
 [01:04:31] Art Bell:  
 Okay, in America we have the First Amendment, sort of, Robert. But I'll tell you, I wrote a little book about my life, very by comparison, believe me, very tame, to what you're contemplating. And I had one lady, a Christian lady, sent it back to me, said I can't have this kind of thing on my coffee table. It was fairly tame. Your book, your book, when it comes out on this topic, if there is going to be a book banning in America, this is going to be the one. So it's not going to be an easy publish. No,
@@ -760,7 +760,7 @@ Hey, yeah. So there is not, in your mind, conflict with all your years of resear
 Not at all.
 
 [01:14:39] Art Bell:  
-Prophecy, and and you find this fits actually right in.
+Prophecy, and you find this fits actually right in.
 
 [01:14:42] Robert Morning Sky:  
 Oh, absolutely.
@@ -2011,7 +2011,7 @@ My understanding. There are several writings, and I writings I mean books. Appar
 And does he say anything about Christ's relationship with Buddhism when he was there?
 
 [02:36:39] Robert Morning Sky:  
-Yes, as a matter of fact, it appears that many of his teachings were very similar to Buddhism, and that's why even now, I mean, Buddha, yeah, do hold Christ in high esteem as a teacher. Exactly, and I believe that part of what has happened, and and with great apologies to the church, I think it's been self serving as opposed to self empower the church by, I believe, twisting what was actually said, which were much more Buddhist in their inclination than is portrayed, you know, even to this day. For example, apparently in the earliest of writings, Jesus did believe in incarnation, which is obviously a very Buddhist thought, but that did not make it into the Bible. I'm sure people can come up with numerous stories of the count of Council of Nicaea and and others who rewrote the Bible in order to perpetuate the myth, and so I apologize. I don't recall the author's name. If you want to call the office in the next couple of days, we can look up the individual who wrote the book on the teachings of Issa, remarkable man who lived in India just after the-
+Yes, as a matter of fact, it appears that many of his teachings were very similar to Buddhism, and that's why even now, I mean, Buddha, yeah, do hold Christ in high esteem as a teacher. Exactly, and I believe that part of what has happened, and with great apologies to the church, I think it's been self serving as opposed to self empower the church by, I believe, twisting what was actually said, which were much more Buddhist in their inclination than is portrayed, you know, even to this day. For example, apparently in the earliest of writings, Jesus did believe in incarnation, which is obviously a very Buddhist thought, but that did not make it into the Bible. I'm sure people can come up with numerous stories of the count of Council of Nicaea and others who rewrote the Bible in order to perpetuate the myth, and so I apologize. I don't recall the author's name. If you want to call the office in the next couple of days, we can look up the individual who wrote the book on the teachings of Issa, remarkable man who lived in India just after the-
 
 [02:37:44] Caller 39:  
 This is I-S-S-A?
@@ -2047,7 +2047,7 @@ Sparkster's a very good friend, someone who was actually very instrumental in my
 Absolutely.
 
 [02:38:33] Robert Morning Sky:  
-And if if if you, if your listeners, if anybody out there has a way, and and certainly aren't the possibility of a truly demented publisher who would be willing to take these works and to put them in print so that I could pack away. You know, if anyone is is from someone, please, and I really could use the help. But at this point, this argument with this automobile is awfully persuasive that I need to at least as I am doing now get out of the public eye. I'm going to continue to write so long as public support is there. But you know, it's-
+And if if if you, if your listeners, if anybody out there has a way, and certainly aren't the possibility of a truly demented publisher who would be willing to take these works and to put them in print so that I could pack away. You know, if anyone is is from someone, please, and I really could use the help. But at this point, this argument with this automobile is awfully persuasive that I need to at least as I am doing now get out of the public eye. I'm going to continue to write so long as public support is there. But you know, it's-
 
 [02:39:11] Art Bell:  
 Well, let me tell you this. There, I interviewed a man who wrote a book called The Turner Diaries.
@@ -2098,7 +2098,7 @@ Sure.
 All right. Thank you very much. And Robert, what to say to you, my friend? You're embarking, obviously, on a new life. Your life is going to change. If you're careful, it will continue. Thank you.
 
 [02:41:35] Robert Morning Sky:  
-Yes, fine. That's the consideration again. My family, my daughter, and and of course others that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
+Yes, fine. That's the consideration again. My family, my daughter, and of course others that I care about, and I will do what I can. This program has gone. I mean, it's played no small part in convincing me that you know my estimation of mankind is true. That that we really are a compassionate race. We really do want the truth, and we're tired of the garbage that we've been fed. And I thank you very, very much. You you really were the first phone call that I accepted this morning, and I'm so pleased to be able to talk with you and to share with you. And you do the same. Take care and be very careful. Thank you very, very much from both me and my family.
 
 [02:42:13] Art Bell:  
 Take care, Robert, and all of you. Be safe. That's Robert Morning Sky, and that's a wrap for thirty or whatever it is you say.

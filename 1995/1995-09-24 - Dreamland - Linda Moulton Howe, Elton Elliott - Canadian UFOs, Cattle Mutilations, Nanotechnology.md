@@ -566,7 +566,7 @@ No.
 You mean something that's self-aware.
 
 [00:44:54] Art Bell:  
-Well, I'm. Let's get into it this way. I'm going to ask you the same question I asked him: As processing gets faster, storage gets more massive. Faster and faster and faster and faster we go. At some point, is it not likely that we will create something that is creative? That's the only way I can put it. Creative and and then perhaps aware.
+Well, I'm. Let's get into it this way. I'm going to ask you the same question I asked him: As processing gets faster, storage gets more massive. Faster and faster and faster and faster we go. At some point, is it not likely that we will create something that is creative? That's the only way I can put it. Creative and then perhaps aware.
 
 [00:45:25] Elton Elliott:  
 The question, the question is, I think, I think it's, I think there are at least two different ways to go, and I suspect human beings, being human beings, will use both. I think we'll probably create what would be termed artificial intelligences. Okay, there. There's been a lot of effort on that in computers anyway. At the same time, we're going to do something else. We're going to add intellectually and otherwise physically augment ourselves.

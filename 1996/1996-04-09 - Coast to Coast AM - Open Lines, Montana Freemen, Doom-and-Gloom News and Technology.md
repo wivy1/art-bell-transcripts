@@ -824,7 +824,7 @@ I got a second one for you-one that's is equally bad, and this is one that I inf
 All right.
 
 [00:56:33] Caller 11:  
-The snooze alarm. Every night, Americans make a commitment to themselves to wake up at six o'clock the next morning, and and every morning at six o'clock they decide it'll be six fifteen instead.
+The snooze alarm. Every night, Americans make a commitment to themselves to wake up at six o'clock the next morning, and every morning at six o'clock they decide it'll be six fifteen instead.
 
 [00:56:45] Art Bell:  
 That's true.

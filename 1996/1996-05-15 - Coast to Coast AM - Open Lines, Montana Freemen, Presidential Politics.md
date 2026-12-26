@@ -3346,7 +3346,7 @@ Okay.
 What I said is, why don't you start now and spew a little chupacabra repellent? In other words, tell the truth.
 
 [03:07:48] Caller 52:  
-Well, the truth is that people believe anything, but you got to look a little deeper. And and when you consider they haven't even trapped one, it's pretty hard to get all excited about them. Just like those Bigfoots, they haven't even got a femur bone on it.
+Well, the truth is that people believe anything, but you got to look a little deeper. And when you consider they haven't even trapped one, it's pretty hard to get all excited about them. Just like those Bigfoots, they haven't even got a femur bone on it.
 
 [03:08:06] Art Bell:  
 Well, Bigfoot hasn't been killing a bunch of things.

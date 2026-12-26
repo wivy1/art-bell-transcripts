@@ -140,7 +140,7 @@ Well, probably.
 All right, Jordan. You talk a great deal about symbols and mythology.
 
 [00:13:41] Jordan Maxwell:  
-Yes, that is actually the subject, which I am most interested in is the influence of secret societies and fraternal orders on us today, and, and how they affect us, and that's the thing that I have been very interested in for some time.
+Yes, that is actually the subject, which I am most interested in is the influence of secret societies and fraternal orders on us today, and how they affect us, and that's the thing that I have been very interested in for some time.
 
 If you go back into the occult symbols that are used in religion and the secret societies, the fraternal orders, you will find that we're using the same symbols today.
 
@@ -745,7 +745,7 @@ But but, Jordan, of course they have the Catholic- The bishops, I think, just ma
 [01:02:35] Jordan Maxwell:  
 Absolutely, but I'm saying it is even involved on a far more esoteric level. It's a far more deeper level. Has the Vatican been involved in the politics of Europe? It has engaged itself in the murder and the violence in the Europe in revolutions. We know that the Jesuits are guilty of all sorts of intrigue and government. I am sure there's a lot of blood that has been shed during the Middle Ages, during the Reformation, the Inquisitions.
 
-As a matter of fact, I believe that the Catholic Church became, and I didn't bring the Catholic Church up, but since it's been brought up, let me say this: I believe that the Catholic Church is a very wealthy organization. It is a very prominent theological institution in the world, for the very reason that at a time, a certain periods in history, you had to be a Catholic or you were beheaded, you were put to death on the stake and burned at the stake, and and until such time as we find out how these great religious institutions got to be great and large, because of violence and bloodshed and murder, there is nothing holy about how the Catholic Church got to be a great empire, it's got to be that way by being-
+As a matter of fact, I believe that the Catholic Church became, and I didn't bring the Catholic Church up, but since it's been brought up, let me say this: I believe that the Catholic Church is a very wealthy organization. It is a very prominent theological institution in the world, for the very reason that at a time, a certain periods in history, you had to be a Catholic or you were beheaded, you were put to death on the stake and burned at the stake, and until such time as we find out how these great religious institutions got to be great and large, because of violence and bloodshed and murder, there is nothing holy about how the Catholic Church got to be a great empire, it's got to be that way by being-
 
 [01:03:48] Art Bell:  
 Yeah, Jordan, you seem to be angry at religion?
@@ -1122,7 +1122,7 @@ Oh, I know.
 [01:28:42] Caller 16 (Randy):  
 And it just, you know, I just wish I would have finished my schooling and became a lawyer. But you know, one person can't fight the whole system, you know.
 
-And and the whole O.J. trial was a complete sham, you know. Depending, I mean, I'm more for the defense just for the fact that I've seen on all the I've never missed 20/20 or, like, Dateline or any of the stuff. And there's so many prosecutors, persecutors. I consider them persecutors because they're putting so many people in jail. And my brother was a DA locally and all this in New Orleans, and he said they're all in it for the money. They want to make a name for themselves and get a paycheck. You know.
+And the whole O.J. trial was a complete sham, you know. Depending, I mean, I'm more for the defense just for the fact that I've seen on all the I've never missed 20/20 or, like, Dateline or any of the stuff. And there's so many prosecutors, persecutors. I consider them persecutors because they're putting so many people in jail. And my brother was a DA locally and all this in New Orleans, and he said they're all in it for the money. They want to make a name for themselves and get a paycheck. You know.
 
 [01:29:16] Art Bell:  
 All right, sir. Thank you. Of course, that's New Orleans, Louisiana, which, by the way, has probably more murders and more crime right now than any other city in the nation per population.

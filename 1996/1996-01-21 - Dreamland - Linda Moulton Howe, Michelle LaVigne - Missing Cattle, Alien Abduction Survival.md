@@ -874,7 +874,7 @@ Hi.
 Hi. This is Mark in Honolulu, and I'm on line with the IRC people. And one of the questions we'd like to know is what kind of changes in Michelle's spirituality has occurred from the beginning to now, relevant to her experiences.
 
 [01:00:09] Art Bell:  
-All right, it's a good question, and and let's even expand it. Are you of any specific religion, Michelle?
+All right, it's a good question, and let's even expand it. Are you of any specific religion, Michelle?
 
 [01:00:16] Michelle LaVigne:  
 Not any longer. I was raised Catholic, and my family had several religious changes into different Christian religions as I was growing up. None of which I followed very, very closely. And as I got more and more into the understanding of my own experiences, I started asking harder questions. You know, it's not easy to accept the box answers when you've seen outside the box, when you realize that that wait a minute, this is probably not the complete truth that they're selling me here, and you start to ask the bigger questions.

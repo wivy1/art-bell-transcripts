@@ -44,7 +44,7 @@ It was very concrete. It was as simple as sand flowing between your fingers. I w
 Yes, a lot of talk about it now, soul travel. So that began an obvious change for you?
 
 [00:06:00] Elizabeth Clare Prophet:  
-Well, I then decided. Well, I have to find a church. I have to find out about God. I have to find out what Jesus wants me to do because I know I have a mission in this life. And so, I went to every church in town, and I found that much of what was being said was like a milksop. It really wasn't getting to the core of inner communion with God as a mystical path, as something we live every day of our lives. And I was finding a Christianity that I knew was not right. I knew in my own heart that that Jesus taught the mysteries and that He gave them to the inner circle and then to the wider circle of the other seventy, and that somehow, world religion today or or Protestantism and and Christianity itself, Catholicism, were simply not willing to tell the truth about the message of Jesus Christ, and it became a fire that would burn in me that I could not put out. I had to follow that fire until I would have all the answers.
+Well, I then decided. Well, I have to find a church. I have to find out about God. I have to find out what Jesus wants me to do because I know I have a mission in this life. And so, I went to every church in town, and I found that much of what was being said was like a milksop. It really wasn't getting to the core of inner communion with God as a mystical path, as something we live every day of our lives. And I was finding a Christianity that I knew was not right. I knew in my own heart that that Jesus taught the mysteries and that He gave them to the inner circle and then to the wider circle of the other seventy, and that somehow, world religion today or or Protestantism and Christianity itself, Catholicism, were simply not willing to tell the truth about the message of Jesus Christ, and it became a fire that would burn in me that I could not put out. I had to follow that fire until I would have all the answers.
 
 [00:07:03] Art Bell:  
 You are convinced that there is a big missing part of Christianity, not told that involves the teachings of reincarnation. Is that about right?
@@ -116,7 +116,7 @@ Well, Paul says, "God is not mocked; whatsoever a man soweth, that shall he also
 Oh,
 
 [00:13:27] Elizabeth Clare Prophet:  
-And they come to an end, and that's why John the Baptist went out into the wilderness and and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
+And they come to an end, and that's why John the Baptist went out into the wilderness and called them a generation of vipers. Who hath warned you, you know, to to come out here when you have done all these these evil wrongs? So John the Baptist was challenging them all the way. But what what the children of God have to become is sons of God, and to look for the empowerment of God to ultimately challenge these fallen ones who move in our midst to control the monies of our institutions of our countries and do manipulate society.
 
 [00:14:06] Art Bell:  
 Is there a war going on now?
@@ -128,7 +128,7 @@ There are wars within our members. Like I could have a warring within my member 
 No, I meant on a spiritual plane. In other words, you mentioned like Armageddon in another dimension.
 
 [00:14:30] Art Bell:  
-No, just a very strong present conflict between what whatever it is that creates evil now on Earth and and our Creator. It seems like there's a war going on, and I sometimes think the dark forces are winning.
+No, just a very strong present conflict between what whatever it is that creates evil now on Earth and our Creator. It seems like there's a war going on, and I sometimes think the dark forces are winning.
 
 [00:14:46] Elizabeth Clare Prophet:  
 Well, the war has been going on a long time. Aliens arrived on planet Earth, according to Zechariah's vision, about half a million years ago. And there's a certain group of people in this world who who will never say die? They will always be engaged in some type of war, and also in the desire to amass wealth and territory.
@@ -335,7 +335,7 @@ So you're concerned that might be a soulless being.
 Absolutely. I mean, who's going to create a soul for that body? Where's that soul going to come from? It's going to come from nowhere. It might as well be an animal. It might as well be some kind of a human animal.
 
 [00:35:36] Art Bell:  
-Well then, and and perhaps it would be. Until we do it, I guess we will not know. Then, what about the process of reincarnation itself? The age-old question that I might as well ask you. There are consistently more people on Earth, and more people on Earth, and more people on Earth, and the obvious question is, where are all these souls coming from? Previously, previous incarnations, or what? What is the answer to that one?
+Well then, and perhaps it would be. Until we do it, I guess we will not know. Then, what about the process of reincarnation itself? The age-old question that I might as well ask you. There are consistently more people on Earth, and more people on Earth, and more people on Earth, and the obvious question is, where are all these souls coming from? Previously, previous incarnations, or what? What is the answer to that one?
 
 [00:36:09] Elizabeth Clare Prophet:  
 The answer is that over many thousands of years, even ten thousands of years, people have continued to reincarnate on Earth. They haven't had the world teachers, the great mentors, so they don't know how to get out of this human existence. So they make karma. We all make karma unless we're very fastidious about it. We have to keep our harmony. We have to love God, love one another. I mean, attaining union with God is a challenge, and so here we are with many, many people being born, and then many, many people who don't attain union with God, so now there's this weight on planet Earth of people who should have gone on in their evolutionary chain, who have not gone on because they have not passed the certain test they should have passed in entering into or merging their soul with their Holy Christ self, and ultimately becoming one with God and never returning again in this physical octave.

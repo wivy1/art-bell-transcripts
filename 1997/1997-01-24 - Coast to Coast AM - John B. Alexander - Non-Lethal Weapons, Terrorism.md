@@ -1589,7 +1589,7 @@ All right, Doctor, we're at the end of the show here, and I want to thank you fo
 Institute.
 
 [02:48:14] Art Bell:  
-Yes, at the institute and and the council. Okay. Take care, Dr. John Alexander. A pleasure. That is Dr. John Alexander from Las Vegas, Nevada. God, I love doing it.
+Yes, at the institute and the council. Okay. Take care, Dr. John Alexander. A pleasure. That is Dr. John Alexander from Las Vegas, Nevada. God, I love doing it.
 
 [02:48:35] Art Bell:  
 We're going to break here at the top of the hour, and we'll come back and do one hour of utterly open lines. Anything anybody wants to do is fair game. I'm Art Bell, and you, of course, are listening to the CBC Radio Network, and I'll give you a little outline of what's coming up next week. It's going to be very interesting.

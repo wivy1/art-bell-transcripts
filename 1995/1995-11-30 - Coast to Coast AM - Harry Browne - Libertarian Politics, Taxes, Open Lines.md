@@ -185,7 +185,7 @@ Oh, I mean with respect to everything. Oh, all crime is local. Every crime takes
 And this would even apply to crimes, for example, the building blown up or that was attempted to be blown up in New York City, where foreigners are involved.
 
 [00:30:44] Harry Browne:  
-It took place in New York City, and if the New York City police needed help, they could get it from any police department in the country, and they would undoubtedly be agencies that would be developed not by the federal government, but by the states themselves or by private enterprises to assist in things that cross state lines and tracking down fugitives. We have that today. The only difference is that when private companies track down fugitives, they can't abuse anybody's rights the way the federal government can. But having the federal government involved with such things as the BATF and and the DEA and the FBI and all of these things is just asking for trouble. It's asking for things like Waco and Ruby Ridge and places like that.
+It took place in New York City, and if the New York City police needed help, they could get it from any police department in the country, and they would undoubtedly be agencies that would be developed not by the federal government, but by the states themselves or by private enterprises to assist in things that cross state lines and tracking down fugitives. We have that today. The only difference is that when private companies track down fugitives, they can't abuse anybody's rights the way the federal government can. But having the federal government involved with such things as the BATF and the DEA and the FBI and all of these things is just asking for trouble. It's asking for things like Waco and Ruby Ridge and places like that.
 
 [00:31:25] Art Bell:  
 Yeah, actually, I agree with a lot of that. Let me take a jump though. If you don't want the FBI, what about the CIA? That's a question that comes closer to the military in a lot of ways. Would you maintain a CIA?
@@ -215,7 +215,7 @@ But realize that this is that if I were elected, it would be an earthshaking eve
 Hmm.
 
 [00:35:24] Harry Browne:  
-And believe me, I would veto. I would veto as Ronald Reagan never did. I would veto as George Bush never did, and Bill Clinton never has, and and Richard Nixon never did. I would veto everything that didn't conform to the program of getting the government cut in half the first year and continue continue to whittle it down from there until we were down to it was doing nothing but what the Constitution says it's supposed to do.
+And believe me, I would veto. I would veto as Ronald Reagan never did. I would veto as George Bush never did, and Bill Clinton never has, and Richard Nixon never did. I would veto everything that didn't conform to the program of getting the government cut in half the first year and continue continue to whittle it down from there until we were down to it was doing nothing but what the Constitution says it's supposed to do.
 
 [00:35:47] Art Bell:  
 Harry, of the presidents we've had in your lifetime, who do you favor most?
@@ -239,7 +239,7 @@ And there were only seven other bills, non-budget bills, that were passed withou
 True,
 
 [00:37:17] Harry Browne:  
-And that's all that's going on. And when the Republicans are running like Phil Graham and and Robert Dole and Pat Buchanan today, they run, they campaign as though they were libertarians. But once they are elected, they govern as though they're Democrats, and there is not, as you said, a dime's worth of difference between them, as George Wallace said.
+And that's all that's going on. And when the Republicans are running like Phil Graham and Robert Dole and Pat Buchanan today, they run, they campaign as though they were libertarians. But once they are elected, they govern as though they're Democrats, and there is not, as you said, a dime's worth of difference between them, as George Wallace said.
 
 [00:37:34] Art Bell:  
 Well, there may be about a dime's worth of difference when you're talking about Buchanan. He seems pretty ideologically grounded, and while I may not agree with his isolationist tendencies or yours, I think that he is a sincere individual and would be, in another world, a pretty pretty rough running mate for Clinton.
@@ -809,7 +809,7 @@ Right, but I'm talking about the existing tariffs and excises that that exist no
 All right. As you talk about that source of revenue as the only one for the government, along with asset sales, how do you deal with the debt?
 
 [01:36:10] Harry Browne:  
-By selling off these assets and using it to pay down the debt. If if the assets of the federal government and and in the book I list a whole slew of them that exist. If those assets will bring $12 trillion being sold over a six-year period, then we can do as I said earlier: get private annuities for everybody who's dependent on Social Security today, and get the government completely out of Social Security, and pay off the entire $5 trillion federal debt that exists today, which would wipe out the interest expense that we pay every year that now costs you and me, your wife, my wife, and every individual in this country $1,000 a year just for the interest. That's it's necessary to get rid of the debt just to get the budget down, because $270 billion a year is going to interest expense alone, and plus the fact that there shouldn't be any debt. The federal government should not be carrying debt from year to year, and I would gladly see a constitutional amendment that prohibited the federal government from ever going into debt for any purpose whatsoever.
+By selling off these assets and using it to pay down the debt. If if the assets of the federal government and in the book I list a whole slew of them that exist. If those assets will bring $12 trillion being sold over a six-year period, then we can do as I said earlier: get private annuities for everybody who's dependent on Social Security today, and get the government completely out of Social Security, and pay off the entire $5 trillion federal debt that exists today, which would wipe out the interest expense that we pay every year that now costs you and me, your wife, my wife, and every individual in this country $1,000 a year just for the interest. That's it's necessary to get rid of the debt just to get the budget down, because $270 billion a year is going to interest expense alone, and plus the fact that there shouldn't be any debt. The federal government should not be carrying debt from year to year, and I would gladly see a constitutional amendment that prohibited the federal government from ever going into debt for any purpose whatsoever.
 
 [01:37:13] Art Bell:  
 Harry, remember those millionaires, billionaires that left the country, renounced their citizenship, and took their money with them. Do you have sympathy with them?

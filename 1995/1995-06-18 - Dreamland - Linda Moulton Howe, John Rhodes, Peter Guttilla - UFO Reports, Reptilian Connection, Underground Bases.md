@@ -131,7 +131,7 @@ I know it is. I think it is too. Now let me see.
 It's one of those kinds of things that you know that if you met whatever was making that sound, you're going to die.
 
 [00:12:58] Linda Moulton Howe:  
-Well, and that's the interesting thing is that Guttilla actually encountered, and maybe one of these nights on Dreamland, I'll play that because it's a long story- how he actually came face to face in the dark with what he considered to be about a 12-foot-long creature, a high creature, and, and there seemed to be some kind of a force field that he could not walk through. It's a whole other story, but there's- but he's never felt harm, and the other people said they've not been harmed, but they've been associated with animal mutilations.
+Well, and that's the interesting thing is that Guttilla actually encountered, and maybe one of these nights on Dreamland, I'll play that because it's a long story- how he actually came face to face in the dark with what he considered to be about a 12-foot-long creature, a high creature, and there seemed to be some kind of a force field that he could not walk through. It's a whole other story, but there's- but he's never felt harm, and the other people said they've not been harmed, but they've been associated with animal mutilations.
 
 [00:13:31] Art Bell:  
 It's very strange.
@@ -456,7 +456,7 @@ Earthquake in the Sierra Nevada between Nevada and California of about 4.5. And 
 That the low magnitude earthquakes between 1982 and 1993. Some of them, like I think it's from 2 to 3, 2 to 2.9, had increased over 8,000% frequency. So when you start looking at something laid out in a graphics form as as telling you how often these earthquakes are happening and how how much more they're happening every year, it tends to make one sit back and worry a little bit.
 
 [00:42:40] Art Bell:  
-Yes, that's what I've been doing, and and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000%?
+Yes, that's what I've been doing, and I've been doing, John, talk radio a long time now, and it is to the point now where I'm reporting one or two earthquakes a day most times. So you say there's an 8,000%?
 
 [00:42:57] John Rhodes:  
 In some cases it is. The larger magnitude earthquakes have not increased in frequency. There's beginning to, but overall the lower magnitude earthquakes have over a 10-year period or 12-year period. This shows that it's building up for massive energy release because it's got to snap somewhere along the line.

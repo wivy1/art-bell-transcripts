@@ -1047,7 +1047,7 @@ I lived it. We go, we go running over there and feed them, and we feed them to t
 [01:40:20] John Hogue:  
 Yes, you see, it's like we do things halfway, and it's very much a symptom of unconscious reactions to things. Even even when people in their hearts and in their sincerity reach out to help, it's like we have there's because we are not fully conscious of the consequences of our responsibilities. It seems that we, in our good, there's a hidden curse, and sometimes in our evil actions there may be a hidden virtue.
 
-It's, it's- I guess I've lived too long in the East, and I basically have lived quite a lot of my time in India in the last decade, and and Thailand and other places in the East, and I feel when living with the people in the East that they have a very different way of looking at things. More, I wouldn't say amoral because we've attributed that word to be negative. I would say more transmoral. There's certain where you kind of the watcher of good and evil, but not the good and evil.
+It's, it's- I guess I've lived too long in the East, and I basically have lived quite a lot of my time in India in the last decade, and Thailand and other places in the East, and I feel when living with the people in the East that they have a very different way of looking at things. More, I wouldn't say amoral because we've attributed that word to be negative. I would say more transmoral. There's certain where you kind of the watcher of good and evil, but not the good and evil.
 
 [01:41:27] Art Bell:  
 Mentioned- you mentioned Thailand. Bangkok, John, is in the process, according to a lot of people that I've talked to, of self-destruction with regard to AIDS.
@@ -2158,7 +2158,7 @@ Well, this is actually happening with both books. It's like the poor printers ca
 You can go down to B- B. Dalton, or whatever, and or-
 
 [03:02:32] John Hogue:  
-Any any bookstore that has a computer access to any warehouse of books, and and you can back order them. They're- you know they're rushing as fast as they can to keep them in print, to- in the bookstores, that is. But if you follow the 1-800 number, you're sure to get one on order.
+Any any bookstore that has a computer access to any warehouse of books, and you can back order them. They're- you know they're rushing as fast as they can to keep them in print, to- in the bookstores, that is. But if you follow the 1-800 number, you're sure to get one on order.
 
 [03:02:53] Art Bell:  
 All right, good. You have not seen the television program you're going to be on this Friday, correct?

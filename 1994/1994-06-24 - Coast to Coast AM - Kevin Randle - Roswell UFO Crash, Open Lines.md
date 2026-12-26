@@ -774,7 +774,7 @@ I went - as a matter of fact, a few years ago when I was back home, I looked for
 [01:00:35] Kevin Randle:  
 Later fifties. And, yeah, that magazine exists. I know they have it at the University of Iowa Libraries.
 
-I think one of the first things I'm going to do next week is, is go down there and, and take a look at the issues and see if I can find that. I haven't heard that, and I would think that if something like that had happened prior to this point, somebody would have mentioned it and would have come forward.
+I think one of the first things I'm going to do next week is, is go down there and take a look at the issues and see if I can find that. I haven't heard that, and I would think that if something like that had happened prior to this point, somebody would have mentioned it and would have come forward.
 
 [01:00:57] Art Bell:  
 All right, but it certainly is -

@@ -2632,7 +2632,7 @@ Well, Art, you live in Pahrump.
 I do.
 
 [01:51:47] Caller 75 (Rich):  
-Well, I took off in a sailplane out of Pahrump one time, and I headed north, and and I was trying to go for a distance.
+Well, I took off in a sailplane out of Pahrump one time, and I headed north, and I was trying to go for a distance.
 
 [01:51:59] Art Bell:  
 Now it's one of those things where a prop plane, a little prop plane, takes you up and then releases you.

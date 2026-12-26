@@ -329,7 +329,7 @@ Well, what it is, a stage hypnotist is really a very skilled hypnotist, and what
 I have, yes.
 
 [00:33:06] Elaine Stevens:  
-Generally, they ask for volunteers from the audience. Maybe 30 people will go up on stage, and they can talk with them, and they can talk in what's known as sort of a voice role, and they can be sort of suggesting things and, and just seeing how suggestible those people are. 
+Generally, they ask for volunteers from the audience. Maybe 30 people will go up on stage, and they can talk with them, and they can talk in what's known as sort of a voice role, and they can be sort of suggesting things and just seeing how suggestible those people are. 
 
 There are very quick things you can do to determine someone's suggestibility level. You could ask everyone to stand with their hands out in front of them, walk down the row, push on their hands. Those who offer the least resistance would be the most suggestible, and you would eliminate any people in a stage show who were not extremely suggestible. 
 

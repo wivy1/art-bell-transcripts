@@ -224,7 +224,7 @@ And just east of the Barringer Crater.
 So you're talking to a lot of Navajo folk right now when you say that.
 
 [00:29:29] Richard C. Hoagland:  
-Okay. Well, a code is only valuable if the people who are not privy to it don't get it, and those who are privy to it can understand it and and use it.
+Okay. Well, a code is only valuable if the people who are not privy to it don't get it, and those who are privy to it can understand it and use it.
 
 [00:29:43] Art Bell:  
 Sure.

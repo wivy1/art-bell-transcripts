@@ -424,7 +424,7 @@ Sure.
 [00:27:59] Richard C. Hoagland:  
 When he kind of joined our effort, he came to this completely independent. Now, science is supposed to be, you know, scientists look at stuff, they make some bold speculations, they hypothesize, and then they're supposed to gather more data to try to prove themselves wrong or right. In that process, other scientists are supposed to kind of stand on the sidelines, like a referee, you know, at halftime at the an Oakland Raiders game, be it played in L.A. or in Oakland, and they're supposed to referee. They're supposed to decide if the field is level, if the playing field is level, if the players are playing by the rules. That's what Stan McDaniel did in terms of our independent investigation, looking at our stuff and looking at NASA's response.
 
-He was and and still is the former chairman of the Department of Philosophy at Sonoma State University in Northern California. By the way, you know we've never met to this day. We have not met. I've not met Stan McDaniel face to face.
+He was and still is the former chairman of the Department of Philosophy at Sonoma State University in Northern California. By the way, you know we've never met to this day. We have not met. I've not met Stan McDaniel face to face.
 
 [00:28:52] Art Bell:  
 Really?
@@ -1646,7 +1646,7 @@ Well, let me just tell you the facts, and you can draw your own conclusions.
 Sure.
 
 [01:38:18] Richard C. Hoagland:  
-Given that we have figured this scenario out, and given all the intriguing things that don't fit, including the inability to use the laser to even let us know Mars rover is still out there, and, and given the fact that it's inconceivable that Hubble could really have been broken, given that that mirror was the reason for sending it up in the first place, and these are people who pulled so many technical chestnuts out of the fire. I mean NASA, that it just boggles the mind that you would make an error that huge when that was what you're supposed to be worrying about.
+Given that we have figured this scenario out, and given all the intriguing things that don't fit, including the inability to use the laser to even let us know Mars rover is still out there, and given the fact that it's inconceivable that Hubble could really have been broken, given that that mirror was the reason for sending it up in the first place, and these are people who pulled so many technical chestnuts out of the fire. I mean NASA, that it just boggles the mind that you would make an error that huge when that was what you're supposed to be worrying about.
 
 [01:38:51] Richard C. Hoagland:  
 You begin to add up these inconsistencies, and it gets a little weird.

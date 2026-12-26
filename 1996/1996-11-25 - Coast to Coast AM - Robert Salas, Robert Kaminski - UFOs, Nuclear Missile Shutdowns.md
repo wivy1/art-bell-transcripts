@@ -32,7 +32,7 @@ I was in the Air Force up until 1971.
 Until 71.
 
 [00:01:48] Robert Salas:  
-Had a voluntary separation, resigned, and and so I'm not. I haven't been in the Air Force since 19.
+Had a voluntary separation, resigned, and so I'm not. I haven't been in the Air Force since 19.
 
 [00:01:57] Art Bell:  
 Okay, you were an Air Force what officer?
@@ -245,7 +245,7 @@ Right?
 And they were seeing lights.
 
 [00:10:02] Robert Salas:  
-They were seeing some very strange lights, and they didn't believe they were airplanes. And so he was just wanted to report that, and and I didn't pay give it much attention, although he sounded very serious. He didn't sound like he was joking at all, and but we hung up, and then about five ten minutes later, he called back, and this time he was very frightened. I can tell by his voice he was very frightened, agitated. He said there was a UFO directly in front of the gate, the main gate of this facility upstairs.
+They were seeing some very strange lights, and they didn't believe they were airplanes. And so he was just wanted to report that, and I didn't pay give it much attention, although he sounded very serious. He didn't sound like he was joking at all, and but we hung up, and then about five ten minutes later, he called back, and this time he was very frightened. I can tell by his voice he was very frightened, agitated. He said there was a UFO directly in front of the gate, the main gate of this facility upstairs.
 
 [00:10:51] Art Bell:  
 That would get your attention.
@@ -457,7 +457,7 @@ Position of the Air Force, even in 1991.
 Now, you've had a lot of time, obviously, since this occurred, to reflect on this. A UFO, 15 missiles shutting down, ICBMs. Any any thoughts on what the message was, if there was one?
 
 [00:24:46] Robert Salas:  
-Yes. To me, the message seemed clear that basically, stay away from nuclear weapons, or or at least try to get rid of your nuclear weapons. That seemed to be the message because that that was the only direct impact from these sightings. They shut these missiles down, and and that was about it.
+Yes. To me, the message seemed clear that basically, stay away from nuclear weapons, or or at least try to get rid of your nuclear weapons. That seemed to be the message because that that was the only direct impact from these sightings. They shut these missiles down, and that was about it.
 
 [00:25:16] Art Bell:  
 All right. Well, I'm going to raise there on the back of your neck right now because in a similar time frame, about two years ago, 20/20 ran a story on a Russian ICBM missile silo, an incident in which a UFO hovered over that facility and put some of their missiles into launch mode. It actually began to go into launch mode all by itself. And after the incident, it did not. It ended up not launching. The Russians had the whole, you know, all the consoles torn apart. They tore apart the entire facility and never found anything that was wrong. But this thing went into launch sequence. Now, the time frame, if not exactly the same, was very similar. And it's blood curdling enough to think about our missiles shutting down, but it's even a little more worrisome to worry about our shutting down while theirs go into launch sequence.

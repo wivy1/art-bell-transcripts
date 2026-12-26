@@ -261,7 +261,7 @@ It was like a switch. It, it- the mist and all the symbols that were floating im
 
 And that sphere moved from where it was several feet from the end of my bed and moved onto the bed, about two or three feet above my feet, and slowly started moving towards me.
 
-And, and then once again, I really you know I really dug in. I dug my heels in, and just drew back, and the IV bottles once more began to swing, and I can remember trying to scream, having totally forgotten why I was even in the hospital. I could just remember just trying to scream, and nothing came out.
+And then once again, I really you know I really dug in. I dug my heels in, and just drew back, and the IV bottles once more began to swing, and I can remember trying to scream, having totally forgotten why I was even in the hospital. I could just remember just trying to scream, and nothing came out.
 
 [00:21:28] Art Bell:  
 I think a kid would have gone under the covers. Something happened like that to me. I'd pull the covers over me. The-
@@ -550,7 +550,7 @@ Yes.
 [00:48:28] Gordon-Michael Scallion:  
 And if I saw that person six months later, the amazing thing to me was that the the whatever I whatever discussion we had six months before would be instant recall, and I would look at the screens again.
 
-And and many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is always that possibility of free will that that we can change our destiny, change our path if we choose.
+And many times the screens would change. In other words, the screen that was the most probable one, which indicated that somebody was going to, you know, be disabled, all of a sudden changed, and that one became a gray screen, and then their vitality was healthy. So I watched the screens change, and so that told me that that there's no such thing as that everything is going to happen. That there is always that possibility of free will that that we can change our destiny, change our path if we choose.
 
 [00:49:13] Art Bell:  
 Well, just as a matter of curiosity, at what percentage of the time would you say that what you consider to be the most probable reality, based on what you were seeing, changed to something else? I mean, was it more often than not, or-
@@ -972,7 +972,7 @@ In three stages, as I have been shown in these visions, yeah. And and this whole
 Not much time. Well, there would be millions and millions and millions of people dead.
 
 [01:32:12] Gordon-Michael Scallion:  
-Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and and a larger number of people are listening within. They're starting to listen, and and they're just a lot of people. I've had so many letters of people who said, you know, something told me to move here or move there, and I didn't know why.
+Ah, there can be, and it can be reduced. I think- if- I think as things begin to happen, there's another magical thing going on now that I observe. At the same time that this Earth is doing doing its changes, I'm noticing a major shift in consciousness. I'm noticing because that's all I do all the time is work with vision and with other people who see vision, is that people are coming more intuitive every day, and a larger number of people are listening within. They're starting to listen, and they're just a lot of people. I've had so many letters of people who said, you know, something told me to move here or move there, and I didn't know why.
 
 [01:32:54] Art Bell:  
 Yes.
@@ -1050,7 +1050,7 @@ Yeah, the- I do not see civil war based on a revolt or the Constitution. That ha
 Would this follow the major Earth changes we've just covered? So, in other words, we would form as colonies again, literally.
 
 [01:38:50] Gordon-Michael Scallion:  
-It would be several states joining together, and it's mostly because of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and and it's going to force states to pull their resources together, and and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-
+It would be several states joining together, and it's mostly because of Earth changes and economic collapse, which I believe we're about to begin. I believe both those things are going to occur this year, and it's going to force states to pull their resources together, and share fire departments, share police departments, schools, things of this nature and resources, and also I believe we'll go back to a gold standard and a commodities standard as a way of commerce and-
 
 [01:39:25] Art Bell:  
 Well, we'll be- well, we'll be a much smaller country.
@@ -1198,7 +1198,7 @@ The one saving thing of- for me personally. Living with this every day is diffic
 Yes,
 
 [01:52:52] Gordon-Michael Scallion:  
-It truly is what I see. And I remember from my religious training, you know about the you know the coming and and the next millennium of peace and things of this nature. And I never really understood it, but I actually see it now, and I see it clearly. It's more rural, especially in the southeast part of country,
+It truly is what I see. And I remember from my religious training, you know about the you know the coming and the next millennium of peace and things of this nature. And I never really understood it, but I actually see it now, and I see it clearly. It's more rural, especially in the southeast part of country,
 
 [01:53:16] Art Bell:  
 I could imagine a new respect for Mother Earth, a new understand Mother Earth after events of those magnitudes.
@@ -1244,7 +1244,7 @@ So if you were to- you were to look at what you see for the future of this count
 [01:56:30] Gordon-Michael Scallion:  
 Well, I'm there. I could live anywhere in the world, and I've chosen this area. The reason, and there's many, there's many areas in my Future Map of the United States. If you look at the contours, and I suggest that people take about a 50- to 100-mile radius inside of that of the lines that I put, what the new coastline is, like and find places in there.
 
-The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
+The southeast portion of the United States is excellent, some of the best portions of Ohio, West Virginia, Virginia, North Carolina, and South Carolina, mostly, again away from the coastline, those are good areas. Good portions. So that's a dynamic area. Portions of Pennsylvania are dynamic areas. Nebraska and Kansas are going to be very significant, as as will Iowa. You can almost- New Mexico itself is an area that is probably going to expand, and in many ways, it's going to become the new entertainment capital very soon. In fact, Hollywood will move there. And
 
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
@@ -1341,7 +1341,7 @@ Interesting question.
 [02:06:16] Gordon-Michael Scallion:  
 I've seen extensive visions on the United States, as I said earlier, on the geopolitical structure, and and I have I've never seen a vision- most of the chaos and and the disruption that I have seen comes from within our country, and not from without our country.
 
-The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
+The rest of the world is going to have problems much more severe than we are, even though the changes I'm speaking of is obviously unbelievable and dramatic, cataclysmic. The rest of the world actually has a much harder time. So they're going to be dealing with their own their own the war that that I believe has begun in Europe, which will then spread to the Middle East and throughout Africa. So I don't see that. I have never seen a vision where there were foreign troops in here, but I do see crisis in our own country and divisions in our country. I do see that.
 
 [02:07:14] Art Bell:  
 That may be starting now, Gordon. Because of your accuracy record, because of the amount of respect you have, and because you're saying the kinds of things you're saying now, you feel you must really have terrible, terrible struggles. I mean, to go public with this must have been a gut wrencher.

@@ -1168,7 +1168,7 @@ Yeah, watch for it, because this light has been described by occasional readers 
 So in other words, boy, you see a lot of things on both sides confirming and denying. Yeah,
 
 [01:20:36] Whitley Strieber:  
-Well I do, and and that's not unusual, Art, because you know the whole structure of the close encounter experience, in fact of the whole UFO experience, is to lead mankind deeper and deeper, not into a moment of catharsis, but deeper and deeper into question, and it is constantly putting us in the position of facing questions that we can't stand, but that we also can't answer, and it is amazing that questions like that almost they make the mind grow. It's almost as if there's someone out there trying to induce a sort of psychological evolution in humankind or a kind of breakthrough.
+Well I do, and that's not unusual, Art, because you know the whole structure of the close encounter experience, in fact of the whole UFO experience, is to lead mankind deeper and deeper, not into a moment of catharsis, but deeper and deeper into question, and it is constantly putting us in the position of facing questions that we can't stand, but that we also can't answer, and it is amazing that questions like that almost they make the mind grow. It's almost as if there's someone out there trying to induce a sort of psychological evolution in humankind or a kind of breakthrough.
 
 [01:21:23] Art Bell:  
 Yeah,

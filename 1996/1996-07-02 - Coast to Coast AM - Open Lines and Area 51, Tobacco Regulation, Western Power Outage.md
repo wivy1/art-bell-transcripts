@@ -1969,7 +1969,7 @@ Anyway, ID4 sure were good. What the guy was saying with the word clichés or wh
 To say the least.
 
 [02:04:18] Caller 36 (the Shadow):  
-Yeah, and it should be have really good effects, and it was good effects. And what you know, it's for July the fourth, and and I thought was very good for that as well.
+Yeah, and it should be have really good effects, and it was good effects. And what you know, it's for July the fourth, and I thought was very good for that as well.
 
 [02:04:29] Art Bell:  
 All right.

@@ -2676,7 +2676,7 @@ And people should sit back and read our Constitution, especially a lot of Americ
 Well, what I think is some people want a race war is what I'm beginning to conclude.
 
 [02:27:31] Caller 29 (Italian Stallion):  
-Yeah, and that's really scary. I've heard people talking about that a while back, about two or three years ago. And I kind of thought it was, you know, far fetched, but now it looks like to me it's believable. And and the Freemen deal, I think the Freemen better just pretty much give up because that's you know that's a very dangerous situation. And and you know how you know why I think our government is having so many problems is because our government is like turkeys. You know the you know our government's represented by the American eagle and you ever looked at an eagle, Art?
+Yeah, and that's really scary. I've heard people talking about that a while back, about two or three years ago. And I kind of thought it was, you know, far fetched, but now it looks like to me it's believable. And the Freemen deal, I think the Freemen better just pretty much give up because that's you know that's a very dangerous situation. And and you know how you know why I think our government is having so many problems is because our government is like turkeys. You know the you know our government's represented by the American eagle and you ever looked at an eagle, Art?
 
 [02:28:14] Art Bell:  
 Occasionally,
@@ -3475,7 +3475,7 @@ In my life, my grandfather never did believe there was a Holocaust. He was a Ger
 Well, when you believe it, when you when you embrace it, when you believe it, then you have to accept some genetic shame, I guess, and so the inclination is not to do that.
 
 [03:11:44] Caller 43 (Edward):  
-Yes, and you know, having having seen my father involved, both as you know, he was a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
+Yes, and you know, having having seen my father involved, both as you know, he was a good American as far as most things went, very active politically. But then I also saw him involved. I mean, I met Joe Clark in Denver, you know, the sheriff that stopped the civil rights march, and Barry Goldwater and all kinds of people. But those things all blended together in those days. But there were still a lot of people that didn't, you know, a lot of old people that could not accept things. Now I think it's a different problem because I think that most of the population should be a lot more educated about.
 
 [03:12:29] Art Bell:  
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.

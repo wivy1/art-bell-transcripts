@@ -1126,7 +1126,7 @@ I see. Well, that's good to know.
 So that's all I can say right now.
 
 [01:33:33] Caller 16:  
-Yes, I enjoy your show immensely, and you know, it seems like you're the only person doing your kind of work on the radio. And you know, it's a wonderfully unique and and an exciting operation.
+Yes, I enjoy your show immensely, and you know, it seems like you're the only person doing your kind of work on the radio. And you know, it's a wonderfully unique and an exciting operation.
 
 [01:33:47] Art Bell:  
 It is different, and I appreciate
@@ -1444,7 +1444,7 @@ So I would consider just you know, heterosexual relationships is is is not reall
 These same Christian talk shows that you're talking about. What do they say about abortion?
 
 [02:09:51] Caller 20 (Joseph):  
-Well, it's the same thing. I've changed my mind on abortion too. I, I had a lady friend, and you know, we were living together for like 14 years, and and she had an abortion, our first and only child we ever conceived.
+Well, it's the same thing. I've changed my mind on abortion too. I, I had a lady friend, and you know, we were living together for like 14 years, and she had an abortion, our first and only child we ever conceived.
 
 [02:10:06] Art Bell:  
 Did you agree to it?
@@ -1828,7 +1828,7 @@ Thank you.
 Thank you.
 
 [02:28:37] Caller 25 (Lou):  
-And I continue to listen, and and I'm curious as to how you will resolve this for yourself.
+And I continue to listen, and I'm curious as to how you will resolve this for yourself.
 
 [02:28:43] Art Bell:  
 Yeah, so am I.

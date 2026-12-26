@@ -476,7 +476,7 @@ Picked dry, huh?
 I have on this thing, yes. Yeah.
 
 [00:27:09] Art Bell:  
-If I'm thinking of myself as your dad, and if I had found one thing, and and apparently when your dad came home, was he really excited?
+If I'm thinking of myself as your dad, and if I had found one thing, and apparently when your dad came home, was he really excited?
 
 [00:27:18] Jesse Marcel Jr.:  
 Yeah, that I do recall. He was excited, and obviously you know he was excited enough to go a little bit out of his way to go by the house and wake us up. So yes, he was enthusiastic over this thing.
@@ -1720,7 +1720,7 @@ So I don't know. I.
 Well, are you asking whether I would shoot somebody over a tailgate? No.
 
 [01:37:21] Caller 13 (Tim):  
-No, no, no. I'm talking. Would you just drive away and and what would you do if he followed you? For for an amount.
+No, no, no. I'm talking. Would you just drive away and what would you do if he followed you? For for an amount.
 
 [01:37:28] Art Bell:  
 You know, I mean, if somebody look, if somebody came after me,
@@ -3075,7 +3075,7 @@ Or
 Just
 
 [02:36:00] Art Bell:  
-I know, and and probably President Clinton is going to get a Nobel Peace Prize for what he has done. And my question at this point would be, when all hell breaks loose, can they take it back?
+I know, and probably President Clinton is going to get a Nobel Peace Prize for what he has done. And my question at this point would be, when all hell breaks loose, can they take it back?
 
 [02:36:13] Caller 30 (Russell):  
 Yeah, exactly. And same, let's look at Haiti and Northern Ireland. I mean, this is all. It's this Clinton is just an amazing thing. It's just imagery, you know. It's all. It seems like that's all this guy's interested in is delaying the inevitable

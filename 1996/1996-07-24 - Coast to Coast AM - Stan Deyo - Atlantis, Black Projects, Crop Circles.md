@@ -1039,7 +1039,7 @@ Wow, boy, that's a whoever that is has done his homework. Yes, he's talking abou
 Stan, I've had this material for some time now. Unfortunately, I've managed before it got too public to get it scattered geographically and in various scientific hands, the question I've got for you is: What do you think they in quotes? How do you think they in quotes are going to react to this breaking story as it continues?
 
 [01:19:01] Stan Deyo:  
-Art, I'm not sure that they are going to be that unhappy about it. Really, I've maintained for some time that when the announcement does come of what's been covered up, it's going to have to be done in a manner to avoid, you know, the plebs picking up their pitchforks and storming on Washington. It's got to be done in a manner that they will accept the fact that they haven't been told for so long, as whatever excuse put forward is is is acceptable. And I think perhaps they may protest a bit. They may protest loudly, but I think they will let it come out in that respect and let the people think they've won the battle and and feel justified or vindicated from it.
+Art, I'm not sure that they are going to be that unhappy about it. Really, I've maintained for some time that when the announcement does come of what's been covered up, it's going to have to be done in a manner to avoid, you know, the plebs picking up their pitchforks and storming on Washington. It's got to be done in a manner that they will accept the fact that they haven't been told for so long, as whatever excuse put forward is is is acceptable. And I think perhaps they may protest a bit. They may protest loudly, but I think they will let it come out in that respect and let the people think they've won the battle and feel justified or vindicated from it.
 
 [01:19:40] Art Bell:  
 Another question, Stan, might be: I wonder if they, in in our quotes, are the ones who sent it to me.
@@ -1120,7 +1120,7 @@ Yes, the waves hit the south end of Tahiti, and a little five a little girl was 
 Wow!
 
 [01:24:03] Caller 14 (Jan):  
-The hospital was flooded. The one of the hotels, the Sofitel Ia Ora, was destroyed. Several of the overwater bungalows that they were building, the overwater restaurant and pier on the island of Huahine, there was a lot of damage to hotels and homes, and of course roads being swept away. And the island of Bora Bora, we've had quite a bit of damage there. One hotel, which is one of our top hotels, international class hotels, the Moana Beach Bora Bora, will be closed now for until maybe November. They had just added 10 overwater bungalows. This is a five-star hotel, and and Maupiti, Raiatea, all of these little these islands suffered some damage. The Leeward Society Islands and the Windward Islands of the Societies.
+The hospital was flooded. The one of the hotels, the Sofitel Ia Ora, was destroyed. Several of the overwater bungalows that they were building, the overwater restaurant and pier on the island of Huahine, there was a lot of damage to hotels and homes, and of course roads being swept away. And the island of Bora Bora, we've had quite a bit of damage there. One hotel, which is one of our top hotels, international class hotels, the Moana Beach Bora Bora, will be closed now for until maybe November. They had just added 10 overwater bungalows. This is a five-star hotel, and Maupiti, Raiatea, all of these little these islands suffered some damage. The Leeward Society Islands and the Windward Islands of the Societies.
 
 [01:25:04] Art Bell:  
 All right, Jan, that is very serious.
@@ -2700,7 +2700,7 @@ Look a scenario given to us last night. I thought was the good one. Let's let's 
 Yeah, I want to make a comment about the lady the other night that was really getting on your case about the defense missile system. Yeah, really. I think that I'm a man of peace, but I'm fully aware that men of peace must be fully prepared for war, because men of war always destroy the peace. And
 
 [02:35:41] Art Bell:  
-Well, they do. And and what I was trying to tell her, and she didn't want to hear me, was that you can't translate being ready and strong to being a war monger. I'm not a war monger, but I'm in favor of being ready and being strong, and baby, that's what keeps you free. And anybody who doubts that, all they've got to do is look around the world.
+Well, they do. And what I was trying to tell her, and she didn't want to hear me, was that you can't translate being ready and strong to being a war monger. I'm not a war monger, but I'm in favor of being ready and being strong, and baby, that's what keeps you free. And anybody who doubts that, all they've got to do is look around the world.
 
 [02:36:04] Caller 41 (Jim):  
 Sure.

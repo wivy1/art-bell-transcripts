@@ -1510,7 +1510,7 @@ In my class, and and let me say this: our as most teachers, the way our system i
 Right.
 
 [01:57:57] Caller 21 (Beth):  
-And and let me say this: one of the first things that we notice is that they have the most predominant drug, as such, being used is cigarettes. That's almost like a rite of passage. The first thing they want to do is is smoke cigarettes, and they're very easy to obtain, right out of mom's purse or dad's jacket pocket, whatever. And so I think sometimes when we say that cigarettes are the gateway drug, I think they truly are. They're very easy, and I'm just as concerned about beer and and and alcohol that may be in the home and may be easy to get right out of the refrigerator. And and for too long society has just well we've glamorized all these things. These kids, heroes, their videos, everything that they watch, there is either cigarette smoking going on, marijuana smoking going on, and they're invulnerable to it. You know, it's not going to hurt me. It's going to hurt somebody else.
+And and let me say this: one of the first things that we notice is that they have the most predominant drug, as such, being used is cigarettes. That's almost like a rite of passage. The first thing they want to do is is smoke cigarettes, and they're very easy to obtain, right out of mom's purse or dad's jacket pocket, whatever. And so I think sometimes when we say that cigarettes are the gateway drug, I think they truly are. They're very easy, and I'm just as concerned about beer and and and alcohol that may be in the home and may be easy to get right out of the refrigerator. And for too long society has just well we've glamorized all these things. These kids, heroes, their videos, everything that they watch, there is either cigarette smoking going on, marijuana smoking going on, and they're invulnerable to it. You know, it's not going to hurt me. It's going to hurt somebody else.
 
 [01:59:03] Art Bell:  
 Well, I do not disagree with you, ma'am, and I thank you for your call. Can you think of much that is sadder than what she just said? 60% of a classroom at any given time, high on some drug or another. That's hard to even contemplate. Now, when I was in school, there were drugs. They were rare. People thought of heroin addicts as, you know, gutter people in the street. That's that was the image then. And even if it's just marijuana, I mean, can you imagine in your mind six out of ten students sitting there stoned out of their mind? Can you imagine? Yikes!
@@ -1684,7 +1684,7 @@ We we cannot trust.
 Citing, but yeah, but citing a couple of aberrant, terrible things that occurred don't make the argument to stop all laws against drugs. I mean, please, please, police make, sir, police make mistakes. All right, in the enforcement of all kinds of laws, they're human; they make mistakes. But citing a couple of aberrant things does not make a case for getting rid of the laws.
 
 [02:13:59] Caller 24 (BJ):  
-Well, Art, you want to stay on the side of the issue that has proven unworkable, and and that is our war on drugs.
+Well, Art, you want to stay on the side of the issue that has proven unworkable, and that is our war on drugs.
 
 [02:14:08] Art Bell:  
 I didn't say I want

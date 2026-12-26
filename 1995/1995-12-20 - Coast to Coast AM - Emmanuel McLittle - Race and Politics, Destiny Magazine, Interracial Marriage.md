@@ -1150,7 +1150,7 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and and I, you know, I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
+Oh well, okay. I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in some of your responses, and I, you know, I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
 
 [01:25:46] Emmanuel McLittle:  
 The best of luck to you, lady.
@@ -1360,7 +1360,7 @@ Mm-hmm. Mm-hmm.
 Yes.
 
 [01:39:08] Art Bell:  
-Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in his views regarding interracial marriage and and that sort of thing. So I'm not sure if that's a sidetrack.
+Well, I do agree with that. I do agree with that. I the the sidetracked areas that we've been into occur in his views regarding interracial marriage and that sort of thing. So I'm not sure if that's a sidetrack.
 
 [01:39:25] Caller 5:  
 I have a- I have a divergent view from yours, Emanuel. I think that black, particularly black males, have a benefit. Rodney King notwithstanding, when it comes to women, particularly black women, black women are a universe of diversity, ranging from ebony, beautiful, black women to women who look like Marilyn Monroe, who are black. Were you aware of that, Art?
@@ -1781,7 +1781,7 @@ It's not a culture.
 No, I don't think. Culture is what people eat and the way they think and the way they dress and where they go to church and what that's culture. This tendency towards indoctrinating people to believe, and I think I'm not trying to take all of the responsibility for where blacks are in the world today, but there was a lot of it that came from manipulating liberals, and liberals is a nice word for what these people who cannot live without controlling other people have done to this group, and there's one thing that might be a little bit different in terms of my way of speaking. That what I don't see, and I'm happy that I don't see it amongst my people, is we do commit serious crimes against each other and whites, but we are not committing the biggest crimes. We're not in any of those planning sessions that take place behind closed doors in the UN and Switzerland and The Hague and on some of those submarines where more meetings are held than you can shake a stick at, and we are not amongst those people who want to manipulate an entire world and to a form that is politically expedient for a very few people. We are not committing the largest of the crimes.
 
 [02:03:56] Art Bell:  
-You are suggesting there is a kind of a cabal of high-powered people in high-powered places that are setting the agenda for the world and much of our agenda and and for blacks along with everybody else. Blacks,
+You are suggesting there is a kind of a cabal of high-powered people in high-powered places that are setting the agenda for the world and much of our agenda and for blacks along with everybody else. Blacks,
 
 [02:04:16] Emmanuel McLittle:  
 Yes, and blacks is merely a tool to make it happen in the United States. And our instability is no coincidence. Nobody that loves his country will allow just in the area of TV alone, to have transmitted those messages that have been transmitted to the minds, especially baby boomers like you and I, are in our child. Nobody could allow that to happen unless they had bad designs on the country.

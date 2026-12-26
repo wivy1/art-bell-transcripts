@@ -233,7 +233,7 @@ Yeah.
 I interviewed Dr. Deutsberg.
 
 [00:20:06] Leonard G. Horowitz:  
-Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS. Do
+Yeah. Well, see, Dr. Deutsberg, I can tell you some fascinating things about Dr. Deutsberg's early research, because he developed numerous AIDS-like viruses with Dr. Robert Gallo and under NCI contract. In fact, Dr. Duesberg was, and I show you his contract in Emerging Viruses, AIDS, and Ebola. I show you his specific contract. He was taking type C animal cancer viruses and doing the same types of studies with these viruses that Dr. Gallo was working with monkeys with written biodynamics researchers. Duesberg was doing it in chickens, and even at one point, you know, Duesberg is claiming to this day he's the doctor for most of your listeners who may not know Duesberg. He's the doctor that's been claiming that HIV does not cause AIDS. Do
 
 [00:20:51] Art Bell:  
 You agree with him?
@@ -661,7 +661,7 @@ How does it get in there?
 Because the manufacturer, the vaccine is manufactured as it was in the '50s in monkey kidney tissues that are fully contaminated with simian virus forty, simian cytomegaloviruses, herpes viruses, Epstein-Barr viruses, all in the monkeys.
 
 [00:49:37] Art Bell:  
-Good Lord, and and we're injecting this into our children.
+Good Lord, and we're injecting this into our children.
 
 [00:49:40] Leonard G. Horowitz:  
 Yes, indeed. And what's worse than that is that the FDA and the authorities have known this, and they've known since the '60s that this was a potential cancer risk.
@@ -1915,7 +1915,7 @@ Oh my god, I haven't thought of that. So you don't have portable power?
 No, I don't.
 
 [02:08:33] Art Bell:  
-That's very serious. Just an instant of loss of power, and and Everett's gone.
+That's very serious. Just an instant of loss of power, and Everett's gone.
 
 [02:08:39] Rodney:  
 Right.
@@ -2023,7 +2023,7 @@ So you're sparing them. You're really not telling them.
 Right, right.
 
 [02:11:35] Art Bell:  
-I don't blame you. And and you've really got a constant since you put the thermometer in there. It's been eight, what 8 degrees colder?
+I don't blame you. And you've really got a constant since you put the thermometer in there. It's been eight, what 8 degrees colder?
 
 [02:11:43] Rodney:  
 Right, seven to eight.
@@ -2356,7 +2356,7 @@ Not unless she gets up onto the platform and instantly. This is how I really bel
 And she can see it and hear it and everything. Right. She's in like that.
 
 [02:19:24] Rodney:  
-Now, now, now, she may be pulling my leg, but I mean, we have a temperature difference here, and that's one of the main things I'm going on. And knowing my wife and and trusting her. Well,
+Now, now, now, she may be pulling my leg, but I mean, we have a temperature difference here, and that's one of the main things I'm going on. And knowing my wife and trusting her. Well,
 
 [02:19:33] Caller 12 (Dan):  
 Have you have you or anybody other than your wife sensed it in any other way, personally?

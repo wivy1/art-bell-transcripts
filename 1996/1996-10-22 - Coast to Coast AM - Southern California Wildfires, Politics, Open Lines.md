@@ -660,7 +660,7 @@ Yeah, but you know you put down the first guy. The second time, no, I didn't
 Put him down. I did not put anybody down, sir. I corrected him.
 
 [00:33:53] Caller 8:  
-That's it. And and then when it came to the guy who was calling about the white supremists, you you were rude and patronizing to the poor guy. You know, he was just. He asked
+That's it. And then when it came to the guy who was calling about the white supremists, you you were rude and patronizing to the poor guy. You know, he was just. He asked
 
 [00:34:02] Art Bell:  
 Me whether I thought the white supremists were going to take over the country, and I said no.
@@ -1488,7 +1488,7 @@ Why do I think?
 Yes, sir.
 
 [01:04:24] Caller 20 (Ed):  
-I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and and NBC, I think they have a very big bias. And I know there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
+I think too many people don't really rely on their instincts and don't look enough into a candidate to really figure out who the man is, and they rely on TV. and network TV, as far as ABC, CBS, and NBC, I think they have a very big bias. And I know there's all kinds of newspapers and there's all all kinds of different media and all that, but most people, I mean, there's all kinds of polls that also say that most people do get their news from TV and they believe what they see on TV.
 
 [01:05:04] Art Bell:  
 That is true,
