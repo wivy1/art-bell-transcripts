@@ -2296,7 +2296,13 @@ Right per month. I make $604 a month, so I'm not entitled to medical coupons. I 
 Boy.
 
 [03:12:11] Caller 27 (Christie):  
-So what I'm saying here is, is I got into a big dispute with the welfare department because they were telling me that basically, you know, that the people that are on welfare get medical coupons, need it more than I do because I make more money. But in fact, I pay rent, whereas the people on welfare get housing, right? Right. Okay, so they get their housing paid for. They get their electricity paid for. They get hundreds of dollars of food stamps a month. I pay that out of my pocket. Well, they're telling me that I have a spend down program, which basically every three months I have to pay a deductible of $350.
+So what I'm saying here is, is I got into a big dispute with the welfare department because they were telling me that basically, you know, that the people that are on welfare get medical coupons, need it more than I do because I make more money. But in fact, I pay rent, whereas the people on welfare get housing, right?
+
+[03:12:36] Art Bell:  
+Right.
+
+[03:12:36] Caller 27 (Christie):  
+Okay, so they get their housing paid for. They get their electricity paid for. They get hundreds of dollars of food stamps a month. I pay that out of my pocket. Well, they're telling me that I have a spend down program, which basically every three months I have to pay a deductible of $350.
 
 [03:12:52] Art Bell:  
 All right, listen, dear. I'm we're gonna have to end it. I'm sorry. The clock is the clock.

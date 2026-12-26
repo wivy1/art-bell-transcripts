@@ -206,7 +206,13 @@ There, whether there is now, is a question. There is going to be an antichrist, 
 All right.
 
 [00:31:48] Malachi Martin:  
-Because he may already be in existence. For me to say he is in existence would immediately provoke the questions: Where is he, and what is he doing? Yes. Now I want to avoid that.
+Because he may already be in existence. For me to say he is in existence would immediately provoke the questions: Where is he, and what is he doing?
+
+[00:31:57] Art Bell:  
+Yes.
+
+[00:31:57] Malachi Martin:  
+Now I want to avoid that.
 
 [00:31:59] Art Bell:  
 Yes.
@@ -326,13 +332,31 @@ The destruction of that individual's soul to such a point that it must end up in
 Is this a fight, Doctor, between an individual's will and that of the demon.
 
 [00:42:02] Malachi Martin:  
-Well, usually, are to be more accurate, it's a fight between the will of the exorcist and the will of the demon.
+Well, usually, Art, to be more accurate, it's a fight between the will of the exorcist and the will of the demon.
 
 [00:42:09] Art Bell:  
-Well, I, I guess I meant before you or somebody like yourself has met up with this possessed individual. Yes. As the process of takeover is underway. Yes. Is it a fight between the person's? Yes. Yes. Yes,
+Well, I guess I meant before you or somebody like yourself has met up with this possessed individual.
+
+[00:42:16] Malachi Martin:  
+Yes.
+
+[00:42:16] Art Bell:  
+As the process of takeover is underway.
+
+[00:42:19] Malachi Martin:  
+Yes.
+
+[00:42:19] Art Bell:  
+Is it a fight between the person's-
+
+[00:42:21] Malachi Martin:  
+Yes.
+
+[00:42:21] Art Bell:  
+In- yes.
 
 [00:42:23] Malachi Martin:  
-It is between the person's will and the demon intending to possess. Usually, the tendency or the attempt to possess is through deception. For instance, I we have in the northeast corner of America since 1975, we've had a huge increase in the following type of possession: a young man, say thirty something, forty something. A young woman will come and say, " Look, when I was in college, when I was studying, when I took up a residence as a doctor, a lawyer, wherever it was, I made a pact with the devil. I needed money. I needed a position, and I asked him to help me, and he did. But he took over my will and my mind. Now I want to get rid of it. How do I get rid of it?
+Yes, it is between the person's will and the demon intending to possess. Usually, the tendency or the attempt to possess is through deception. For instance, I we have in the northeast corner of America since 1975, we've had a huge increase in the following type of possession: a young man, say thirty something, forty something. A young woman will come and say, " Look, when I was in college, when I was studying, when I took up a residence as a doctor, a lawyer, wherever it was, I made a pact with the devil. I needed money. I needed a position, and I asked him to help me, and he did. But he took over my will and my mind. Now I want to get rid of it. How do I get rid of it?
 
 [00:43:09] Art Bell:  
 Well,
@@ -452,7 +476,13 @@ All right, let me tell you a little bit about Dr. Malachi Martin. For those of y
 Yes. Yes. Let me explain that. It's not that that possession is passed on with semen, passed on with genes. No, no, no. It's that the same demon inhabits the members of the same family for generations, consentingly, consensually. He is nourished by them and kept by them and satisfied with them. The children are trained in it, and they perpetuate it in their children. It has gone on for generations. It's generational, and sometimes unwillingly. We have cases in hand, for instance, of daughters to whom their mother attached her familiar, her evil spirit, and then we have the job of ridding them of that, and it takes time, and it's painful, and anguishing.
 
 [01:07:35] Art Bell:  
-How how does a person how does a person know? Does a person know? Is in the in the mind or the soul of the possessed? Yes. Is there always knowledge of that possession?
+How does a person know? Does a person know? Is- in the mind or the soul of the possessed,
+
+[01:07:45] Malachi Martin:  
+Yes.
+
+[01:07:46] Art Bell:  
+Is there always knowledge of that possession?
 
 [01:07:49] Malachi Martin:  
 There is, but it can be limited knowledge, and can also be inhibited knowledge. Some of them can't even tell you about it. Some of them can. It depends on the particular type of demon. There are many types of demons. Some of them are quite intelligent. Some of them are very stupid. Most of them are specialized in one thing and one thing only, and that's all they can do. And it's a reflection of some gift as angels, which they had, now distorted as demons. And in these matters, as in everything connected with it, go to the expert. Don't try and do it yourself. And then do not a big confusion out, which we should clear up for everybody. And it's this: there are many healers and deliverance experts, and many people will undergo lengthy prayers and incensings and various ceremonies. But the truth is this: the horrible truth is this, that if there is a demon in your life, and he dictates your behavior at least in one province of life, one area of life, he can only be expelled by direct confrontation, by somebody with authority to expel him. So when I say him, of course, spirits have no sex; they're not male or female. I just use him in the generic sense of the English word. But it's the confrontation. It's not a prayer. Chief, was it was a prayer to be very simple to get rid of them.
@@ -499,7 +529,13 @@ To get this man. To get this woman.
 Yes.
 
 [01:13:43] Malachi Martin:  
-See, for instance, if I could do this now, I want to take the following example, but with great care. Do you remember Susan Smith? Yes. Brought her two children.
+See, for instance, if I could do this now, I want to take the following example, but with great care. Do you remember Susan Smith?
+
+[01:13:52] Art Bell:  
+Yes.
+
+[01:13:52] Malachi Martin:  
+Drowned her two children?
 
 [01:13:53] Art Bell:  
 Of course.
@@ -1351,34 +1387,85 @@ I am in the Bay Area, California.
 Yes, sir.
 
 [02:39:14] Caller 4:  
-I have two questions for. Is it Father Martin? Yes. I am, Art, I'm an attorney, and I've also been a Christian for right around 17 years. Yes. I've been studying demonology almost as long.
+I have two questions for-
 
-[02:39:29] Unknown Speaker 4:  
+[02:39:16] Malachi Martin:  
+Sir.
+
+[02:39:16] Caller 4:  
+Is it Father Martin?
+
+[02:39:18] Malachi Martin:  
+Yes.
+
+[02:39:20] Caller 4:  
+I am- Art, I'm an attorney, and
+
+[02:39:21] Malachi Martin:  
+Yes.
+
+[02:39:22] Caller 4:  
+I've also been a Christian for right around 17 years.
+
+[02:39:25] Malachi Martin:  
+Yes.
+
+[02:39:26] Caller 4:  
+I've been studying demonology almost as long.
+
+[02:39:29] Art Bell:  
+Ah.
+
+[02:39:29] Malachi Martin:  
 Yes.
 
 [02:39:29] Caller 4:  
-And I have two questions for the father and a couple comments, if I could.
+And I have two questions for the father
 
-[02:39:34] Unknown Speaker 4:  
+[02:39:32] Malachi Martin:  
+Yes.
+
+[02:39:32] Caller 4:  
+And a couple comments, if I could.
+
+[02:39:34] Art Bell:  
 Go.
 
+[02:39:34] Malachi Martin:  
+Yes.
+
 [02:39:34] Caller 4:  
-First is, what is the? Well, let me preface this and say you have mentioned a couple of times that it's when you do exorcisms, there's a conflict of the wills and driving the spirit out, primarily the wills. Yes. So, what is the basis of your authority to cast out a demon?
+First is, what is the? Well, let me preface this and say you have mentioned a couple of times that it's when you do exorcisms, there's a conflict of the wills and driving the spirit out.
+
+[02:39:45] Malachi Martin:  
+Primarily the wills.
+
+[02:39:46] Caller 4:  
+Yes. So, what is the basis of your authority to cast out a demon?
 
 [02:39:50] Malachi Martin:  
 Christ.
 
 [02:39:51] Caller 4:  
-Okay. Yeah, you've been a little bit weak in referencing that, and I would go beyond. No, I didn't mean to be weak at all. Blood of Jesus is what.
+Okay. Yeah, you've been a little bit weak in referencing that, and I would go beyond-
+
+[02:39:55] Malachi Martin:  
+No, I didn't mean to be weak at all.
+
+[02:39:55] Caller 4:  
+Not only Christ, but the blood of Jesus is what-
 
 [02:39:58] Malachi Martin:  
 I didn't mean to be weak at all. It's Jesus Christ.
 
-[02:40:00] Malachi Martin:  
-Okay,
+[02:40:00] Caller 4:  
+Okay, that's good. The second question is, I am denominationally speaking more of the Protestant tradition, and
 
-[02:40:02] Caller 4:  
-That's good. The second question is, I am denominationally speaking more of the Protestant tradition, and I would ask you, can a non-Catholic, without the Pope's authorisation, do exorcism?
+[02:40:09] Malachi Martin:  
+Yes.
+
+[02:40:09] Caller 4:  
+I would ask you, can a non-Catholic, without the Pope's authorisation, do exorcism?
 
 [02:40:15] Malachi Martin:  
 I've never come across one yet.
@@ -2086,13 +2173,76 @@ But that's only my own assessment. I'm not an astronomer.
 First-time caller line, you're on the air with Dr. Malachi Martin. Hi.
 
 [03:37:45] Caller 8:  
-Hello, Dr. Martin. Yes. Yes. About five years ago, I had a in a weak moment.
+Hello, Dr. Martin.
 
-[03:37:54] Unknown Speaker 5:  
+[03:37:46] Malachi Martin:  
+Yes.
+
+[03:37:47] Caller 8:  
+Yes. About five years ago, I had a- in a weak moment,
+
+[03:37:54] Malachi Martin:  
 Yes.
 
 [03:37:54] Caller 8:  
-I had a suicide attempt. Yes. It seemed like there were forces in the house that saved me. Uh huh. Okay. where are you, sir? I'm in Vancouver, Vancouver, Canada. All right. Yes. Okay. Now about six months before that, we were doing a bunch of not Ouija, but the same sort of thing. Yeah. Yeah. And it seemed as though there were forces.
+I had a suicide attempt.
+
+[03:37:57] Malachi Martin:  
+Yes.
+
+[03:37:59] Caller 8:  
+It seemed like there were forces in the house
+
+[03:38:03] Malachi Martin:  
+Uh-huh.
+
+[03:38:03] Caller 8:  
+That saved me.
+
+[03:38:05] Malachi Martin:  
+Uh-huh.
+
+[03:38:06] Caller 8:  
+Okay.
+
+[03:38:07] Malachi Martin:  
+Uh-huh.
+
+[03:38:08] Art Bell:  
+Where are you, sir?
+
+[03:38:09] Caller 8:  
+I'm in Vancouver, Canada.
+
+[03:38:11] Art Bell:  
+Vancouver, Canada.
+
+[03:38:12] Malachi Martin:  
+Okay.
+
+[03:38:12] Art Bell:  
+All right.
+
+[03:38:12] Caller 8:  
+Yes.
+
+[03:38:13] Malachi Martin:  
+Okay.
+
+[03:38:13] Caller 8:  
+Now about six months before that, we were doing a bunch of not Ouija, but the same sort of thing
+
+[03:38:22] Malachi Martin:  
+Yes.
+
+[03:38:22] Caller 8:  
+In the house.
+
+[03:38:23] Malachi Martin:  
+Yes.
+
+[03:38:24] Caller 8:  
+And it seemed as though there were forces.
 
 [03:38:27] Malachi Martin:  
 Yes.

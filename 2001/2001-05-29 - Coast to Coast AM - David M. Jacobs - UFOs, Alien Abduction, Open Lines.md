@@ -155,10 +155,10 @@ It's perfectly awful in those terms, and that's true. And now we look at it that
 Is that why you think they have that attitude?
 
 [00:25:40] David M. Jacobs:  
-Well, there's a lot of reasons for it. I think that's probably one of the major reasons. It's it certainly is better to feel that you're part of a grand-
+Well, there's a lot of reasons for it. I think that's probably one of the major reasons. It's it certainly is better to feel that you're part of a grand- project.
 
 [00:25:48] Art Bell:  
-Are they necessarily? Yeah. Are they necessarily wrong? In other words, Doctor Jacobs, you don't have the power to stop what's happening to them, right?
+Are they necessarily- Yeah. Are they necessarily wrong? In other words, Doctor Jacobs, you don't have the power to stop what's happening to them, right?
 
 [00:25:59] David M. Jacobs:  
 Well, not really. We can slow it down a little bit. We can stop it at certain times, but basically the answer is no. We don't have the power.

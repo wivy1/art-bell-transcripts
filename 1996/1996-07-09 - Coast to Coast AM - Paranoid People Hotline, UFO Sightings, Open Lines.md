@@ -2174,8 +2174,8 @@ Well, Art, listen, it's great talking to you.
 [01:40:00] Art Bell:  
 And to you as well, sir. Take care.
 
-[01:40:03] Caller 28 (Joe):  
-Bye.
+[01:40:01] Caller 28 (Joe):  
+Thank- Bye-bye.
 
 [01:40:03] Art Bell:  
 And stay, stay alert. There. We'll be right back.

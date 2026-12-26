@@ -739,10 +739,10 @@ Yeah.
 It's like water.
 
 [01:04:28] Dannion Brinkley:  
-It's doing- it's not creating enough pressure to pump through it, and since I had had an open heart surgery, the biggest problem that they were worried about is when you have this, your brain clots, and when your brain clots, those clots move through the bloodstream, and if they get into my valve, it kills me right off the bat. I'm dead. So how many clots are forming in my brain from these hematomas, and how much pressure?
+It's doing- it's not creating enough pressure to pump through it, and since I had had an open heart surgery, the biggest problem that they were worried about is when you have this, your brain clots, and when your brain clots, those clots move through the bloodstream, and if they get into my valve, it kills me right off the bat. I'm dead. So how many clots are forming in my brain from these hematomas, and how much pressure? And then-
 
 [01:04:54] Art Bell:  
-And the real rock in the hard place. In other words, here you are bleeding to death in your own brain, and they're having to clot it. They're having to stop that bleeding, and the very stopping of the bleeding is causing clots.
+The real rock in the hard place. In other words, here you are bleeding to death in your own brain, and they're having to clot it. They're having to stop that bleeding, and the very stopping of the bleeding is causing clots.
 
 [01:05:05] Dannion Brinkley:  
 And the-
