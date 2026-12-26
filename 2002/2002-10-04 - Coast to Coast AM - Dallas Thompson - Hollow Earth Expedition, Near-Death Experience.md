@@ -341,7 +341,19 @@ Masturbation is the greatest and most stingiest of all sins. It is the root of a
 No, the Soviet Union doesn't exist anymore.
 
 [00:31:16] Caller 3:  
-You see, you are a sucker, Mr. Bell, because you have been suckered. But you had a mouthpiece for the Soviet Union and the Red Canadian Alliance and the Canadian Alliance. You want to let me to have my say?
+You see, you are a sucker, Mr. Bell, because you have been suckered. But you had a mouthpiece for the Soviet Union-
+
+[00:31:23] Art Bell:  
+So-
+
+[00:31:23] Caller 3:  
+And the Red Canadian Alliance.
+
+[00:31:24] Art Bell:  
+I'm a mouth- And the Canadian Alliance.
+
+[00:31:26] Caller 3:  
+You want to let me to have my say?
 
 [00:31:29] Art Bell:  
 Are you-
