@@ -576,7 +576,7 @@ All right, well I want to talk to you about Heaven's Gate, and I want to talk to
 [00:55:41] Art Bell:  
 Don't touch that dial.
 
-[00:55:43] Ross Mitchell (recording):  
+[00:55:59] Ross Mitchell (recording):  
 Eight two five five. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:56:11] Art Bell:  

@@ -3179,7 +3179,7 @@ Hold no fear.
 Hold it, hold it right there, Mel. Here's this thing on the ground now. Not moving around much, but carefully studying each and every one of them, who by now retreated to a safe distance. That's where we'll pick up when we get back. I'm Art Bell.
 
 [02:25:24] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. On the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:25:59] Art Bell:  
 Well, I knew that Mel had found another hole, but I didn't know anything about all of this. This is incredible. Pretty freaky stuff. A number of questions for Mel. We'll try and get to the phones in this last half hour. Everybody, stay right where you are. I'm Art Bell. This is Coast to Coast AM. Once again, Mel Waters. So here is this thing staring at each and every one of you, examining you. Obviously intelligent in some way, and it looks like a seal, not like a sheep at all. Something like a sheep. Yeah. So that came out of this godforsaken tumor that was in this thing. What did you? What happened?

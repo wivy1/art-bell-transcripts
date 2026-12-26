@@ -80,7 +80,13 @@ And it's being, like, just, uh, uh, it wasn't— it was being dragged, not in th
 Okay, now when you say sideways, do you mean that its back-
 
 [00:08:33] Larry Gardea:  
-The back was going towards the the ground. The front part of the cow.
+The back was going towards the sound.
+
+[00:08:36] Linda Moulton Howe:  
+And-
+
+[00:08:37] Larry Gardea:  
+The front part of the cow.
 
 [00:08:38] Linda Moulton Howe:  
 Okay.
@@ -89,20 +95,24 @@ Okay.
 It get up, but it couldn't get up.
 
 [00:08:41] Linda Moulton Howe:  
-Okay, now what you mean is it's literally lying on the ground, moving sideways. Right.
+Okay, now what you mean is it's literally lying on the ground, moving sideways.
 
-[00:08:49] Larry Gardea:  
-Yeah.
+[00:08:47] Larry Gardea:  
+Yeah. Right.
 
 [00:08:49] Linda Moulton Howe:  
-Did you see tracks on the ground where that animal had been dragged?
+Now, did you see tracks on the ground where that animal had been dragged?
 
 [00:08:54] Larry Gardea:  
 There were no tracks.
 
 [00:08:57] Linda Moulton Howe:  
-And at that point, he lifted up his .30-06 rifle. he said, maybe out of instinct, and shot at the sound, or shot toward the sound, and the sound stopped and the animal stopped moving. Wow!
+And at that point, he lifted up his .30-06 rifle. He said, maybe out of instinct, and shot at the sound, or shot toward the sound, and the sound stopped and the animal stopped moving.
 
+[00:09:12] Art Bell:  
+Wow!
+
+[00:09:13] Linda Moulton Howe:  
 And at that point, this man was upset, and he turned around and he said he had one thing on his mind was to get other people out there to take a look at the situation and to call the sheriff. And he ran back to a trailer where he was camped, made the phone calls. He said it took him about 15 minutes to get to the trailer, made the calls to the sheriff and to the other people, ran back, and maybe 30 minutes max had elapsed.
 
 And when he got back there, he couldn't believe his eyes that the cow that had been being dragged towards the sound and the other animal that he thought was dead but not cut were gone. They were not there anywhere, and the only animal in the pasture was the first mutilated animal that he came across. To make this even more mysterious is that when some of the sheriff and these other people got to the scene, they all looked for signs of the animal that was being dragged and for the signs of the other animal and for signs of trouble. And the ground was damp from a recent rain, but as this eyewitness said, it was so strange to him because he had watched this with his own eyes. But they couldn't find evidence of this. It was as if somebody had come along and vacuumed the grass, or something, the way he put it, because there should have been some tracks there.

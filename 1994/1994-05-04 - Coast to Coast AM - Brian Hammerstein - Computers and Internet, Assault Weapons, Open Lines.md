@@ -3656,11 +3656,17 @@ Hey, that's deba- Hey! Nonsense. That's debatable, and I don't care-
 [03:03:19] Caller 51 (Charlie):  
 That's not debatable.
 
-[03:03:20] Caller 50 (Doctor Democrat):  
-Constitutional scholars argue that point.
+[03:03:19] Caller 50 (Doctor Democrat):  
+Some of the best constitutional scholars argue that point.
 
 [03:03:22] Caller 51 (Charlie):  
-They don't argue that point. Every why do you got guys like Bork? Bork, who by no means is a liberal, believes that basically it's a states' rights issue. He's by no means a liberal.
+They don't argue that point. Every si-
+
+[03:03:24] Caller 50 (Doctor Democrat):  
+Oh, they certainly do.
+
+[03:03:24] Caller 51 (Charlie):  
+Why do you got guys like Bork? Bork, who by no means is a liberal, believes that basically it's a states' rights issue. He's by no means a liberal.
 
 [03:03:34] Caller 50 (Doctor Democrat):  
 Yeah, that's right. Bork has a narrow interpretation of the Constitution.
