@@ -300,10 +300,16 @@ That's right.
 [00:22:24] Steven Schiff:  
 In a nutshell, the story said that I concluded that the crashed vehicle was this new Air Force explanation of a detection device for Soviet nuclear testing. Absolutely not true. What I did say was I never believed the original weather balloon story, which does not convert into accepting the new story at face value. That was the creation of the author.
 
-And further, just the the subheadlines reads in the Albuquerque Journal: ‘The GAO report backs the balloon story.’ Now that's a subjective interpretation, but it's not mine. I think the GAO was careful not to back any any particular conclusion. I don't think that report at all.
+And further, just the the subheadlines reads in the Albuquerque Journal: ‘The GAO report backs the balloon story.’ Now that's a subjective interpretation, but it's not mine. I think the GAO was careful not to back any, um-
+
+[00:23:05] Art Bell:  
+Well, I-
+
+[00:23:05] Steven Schiff:  
+Any particular conclusion. I don't think that report at all.
 
 [00:23:08] Art Bell:  
-I read the entire report and I saw no conclusion reached.
+I- Yeah, I read- I read the entire report and I saw no conclusion reached.
 
 [00:23:12] Steven Schiff:  
 I don't think they - I think they were very careful, as I've been not to not to offer one. So, thank you for letting me get all that out there. That have to correct that.

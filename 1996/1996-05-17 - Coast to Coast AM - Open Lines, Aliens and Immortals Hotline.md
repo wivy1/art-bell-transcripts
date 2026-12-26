@@ -736,34 +736,46 @@ In his approach. He,
 As a matter of fact, both of them, with regard to their previous statements, took several steps back.
 
 [00:48:25] Caller 11 (Mitch):  
-Yeah, right. I have a feeling that that neither one of them really wanted to attack the other, and they just wanted to kind of like make their own points, but wisely so. Had one tactful, yes.
+Yeah, right. I have a feeling that that neither one of them really wanted to attack the other, and they just wanted to kind of like make their own points, but-
+
+[00:48:34] Art Bell:  
+Wisely so. Had one-
+
+[00:48:36] Caller 11 (Mitch):  
+And very tactful and-
 
 [00:48:38] Art Bell:  
-Had had one gone off the deep end and attacked the other, they would have immediately lost in the mind of the listening public.
+Yes. Had had one gone off the deep end and attacked the other, they would have immediately lost in the mind of the listening public.
 
 [00:48:45] Caller 11 (Mitch):  
-Yeah, they could have gotten protective of their own territory, and and much less might have been said. But are you going to set up another meeting with those two on the air?
+Yeah, they could have gotten protective of their own territory, and-
+
+[00:48:48] Art Bell:  
+Mm-hmm.
+
+[00:48:49] Caller 11 (Mitch):  
+And much less might have been said. But are you going to set up another meeting to- with those two on the air?
 
 [00:48:58] Art Bell:  
 Sure.
 
 [00:48:59] Caller 11 (Mitch):  
-Yeah, I hope you can do that sometime soon because there was much left. Well, I
+Yeah, I hope you can do that sometime soon because there was much left unsaid.
 
 [00:49:03] Art Bell:  
-Don't want it too close on top of what we just did.
+Well, I don't want it too close on top of what we just did.
 
 [00:49:06] Caller 11 (Mitch):  
-Yeah,
+Yeah, right.
 
 [00:49:06] Art Bell:  
-Right. And I want a little time for Edgar Mitchell to reflect on the materials that I know Mr. Hoagland is sending down, and then it would be productive indeed to have another meeting.
+And I want a little time for Edgar Mitchell to reflect on the materials that I know Mr. Hoagland is sending down, and then it would be productive indeed to have another meeting.
 
 [00:49:19] Caller 11 (Mitch):  
-Yeah, this could end up being a very fruitful collaboration, I'm
+Yeah, this could end up being a very fruitful collaboration, I'm sure.
 
 [00:49:23] Art Bell:  
-Sure.
+Mm-hmm.
 
 [00:49:24] Caller 11 (Mitch):  
 Well, thanks for the show.

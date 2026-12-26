@@ -319,19 +319,25 @@ Oh well, that's funny. People think there's a conspiracy or something, but what 
 Oh.
 
 [00:22:15] James Hughes:  
-Well, so it was ten million dollars and reduced by ten percent to nine million, which is strange.
+Well, so it was $10 million and reduced by 10%-
+
+[00:22:18] Art Bell:  
+Oh, so- Oh, so you-
+
+[00:22:18] James Hughes:  
+To 9 million, which is strange.
 
 [00:22:20] Art Bell:  
-Oh, so you originally asked ten million, but you had to reduce it 10%.
+Oh, so you originally asked 10 million, but you had to reduce it 10%. Now-
 
 [00:22:25] James Hughes:  
-Now listen, I don't, I'm, I don't know how they.
+Yes, and I don't, I'm, I don't know how they-
 
 [00:22:28] Art Bell:  
-Radical.
+Pretty radical.
 
 [00:22:29] James Hughes:  
-You know, don't know how they arrived at the reduction by 10%.
+You know, I don't know how they arrived at the reduction by 10%.
 
 [00:22:34] Art Bell:  
 Now, is that every week they reduce it that much?
