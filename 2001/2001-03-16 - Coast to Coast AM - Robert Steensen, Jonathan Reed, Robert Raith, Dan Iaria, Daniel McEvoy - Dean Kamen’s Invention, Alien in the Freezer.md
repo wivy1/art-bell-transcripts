@@ -1724,7 +1724,7 @@ Gotcha, and it may have flown off when you whacked him.
 Either that, or when Susie was in combat.
 
 [02:24:25] Art Bell:  
-Yeah, one of the two. One of the two, sure. All right. I had another photograph. I don't know whether it's up here or not. I don't. Oh yes, here it is. When did you take the photograph of the alien with all of the obvious head trauma. I mean, this alien, its skull is cracked open and red stuff is coming out, blood, I guess. And-
+Yeah, one of the two. One of the two, sure. All right. I had another photograph. I don't know whether it's up here or not. I don't. Oh yes, here it is. When did you take the photograph of the alien with all of the obvious head trauma? I mean, this alien, its skull is cracked open and red stuff is coming out, blood, I guess. And-
 
 [02:24:51] Jonathan Reed:  
 That was taken at home after I had brought it home.

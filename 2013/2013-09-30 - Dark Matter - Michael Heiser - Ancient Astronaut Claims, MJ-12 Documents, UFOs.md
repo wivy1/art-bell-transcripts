@@ -86,7 +86,7 @@ At least you didn't hear me when you were nine. All right, let's get started. I 
 Oh yeah, I've heard them and I've read the shall I'll be charitable here the conflicting accounts of the story of the photos surfacing and boy, this is just gonna this is gonna be a big fight. I mean, it's already been a big fight, but it's gonna be a big fight.
 
 [00:23:58] Art Bell:  
-What would you say, Mike. This is just a sort of a what if, but if they released these Roswell photographs, they were authenticated, and it was proven that we were visited by these creatures. That you know, who knows? Probably were at Area 51 for a while, or disposed of in some manner, or are still alive. Whatever. In other words, real creatures. If it's proven, what will you say?
+What would you say, Mike? This is just a sort of a what if, but if they released these Roswell photographs, they were authenticated, and it was proven that we were visited by these creatures. That you know, who knows? Probably were at Area 51 for a while, or disposed of in some manner, or are still alive. Whatever. In other words, real creatures. If it's proven, what will you say?
 
 [00:24:28] Michael Heiser:  
 Well, I would say I'm not terribly surprised. You know, personally, I don't have any.
@@ -668,7 +668,7 @@ Okay, so the being could be God, or it could be an alien, or some other.
 Well, in terms of an alien, I mean, if again, we I think we have to be on the same page here. I kind of think we are. I define the alien as an extraterrestrial life form that is the product of evolution, and so that's quite different than God. So there's a disconnect there. You'd have to I'd have to hear what you thought about that.
 
 [02:04:05] Caller 1:  
-Okay, because in terms of other civilizations or God or Adam and Eve, I mean, I look at the Bible and it depends. You take some passages as literal, some as metaphoric, and again, you went back to the author, the writers of the Bible. How can you prove that what they've written in the Bible itself is literal or metaphoric, or you know what's what. What do you think about that?
+Okay, because in terms of other civilizations or God or Adam and Eve, I mean, I look at the Bible and it depends. You take some passages as literal, some as metaphoric, and again, you went back to the author, the writers of the Bible. How can you prove that what they've written in the Bible itself is literal or metaphoric, or you know what's what? What do you think about that?
 
 [02:04:40] Michael Heiser:  
 Well, on one level, I don't care because I think the point of the Bible is not to teach us science. Now, I think creation is something that we should study. Something that God would expect us to study. Science is just as much of a worthy endeavor as you know pastoring a church or something like that. It's about a set of ideas, and I think the ideas, not just with the Bible, but you know other ancient texts, are coherent. We didn't put creation here; the creation we experience and see. We're not responsible for it, so somebody else must be. Okay, that takes you into this idea of a creator, and I think that's a reasonable assumption. It didn't make itself.

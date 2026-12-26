@@ -752,7 +752,7 @@ And you know, look at Mick Jagger, you know, running around on stage at age 60.
 It's true. It's true. I mean, it really is true that some of these people don't seem to age, or for certainly defy our traditional views of aging,
 
 [01:17:00] Ronald Klatz:  
-And they're accomplishing that not simply by you know leading a good lifestyle, but by employing the technologies that we're talking about in anti-aging medicine. You know, the kind of things that we have. Have you seen my new book, *The New Anti-Aging Revolution*, Art.
+And they're accomplishing that not simply by you know leading a good lifestyle, but by employing the technologies that we're talking about in anti-aging medicine. You know, the kind of things that we have. Have you seen my new book, *The New Anti-Aging Revolution*, Art?
 
 [01:17:15] Art Bell:  
 I have.
@@ -1705,7 +1705,7 @@ Right.
 We need to do a radio telethon to raise the money to create a hospital based or university based center of excellence for clinical anti aging medical research to really move this profession into the mainstream. And you're the guy who can do it, Art. You can be the patron saint of anti aging medicine. I want your listeners to send you letters and you know kind of encourage you in that direction, or at least if not that, to send Bill Gates or Michael Dell or one of those guys to the academy. Do you think you can help out?
 
 [02:17:57] Art Bell:  
-Well, I don't know. What do you say to 10 to 15 years. You clip that off, we'll talk.
+Well, I don't know. What do you say to 10 to 15 years? You clip that off, we'll talk.
 
 [02:18:03] Ronald Klatz:  
 We could clip off 10 years right now.

@@ -2102,7 +2102,7 @@ Publicly,
 Publicly, of course.
 
 [03:20:10] Art Bell:  
-Now, do you think that Zahi privately has more of a metaphysical outlook on it. In other words,
+Now, do you think that Zahi privately has more of a metaphysical outlook on it? In other words,
 
 [03:20:16] Boris Said:  
 Do I personally think that?

@@ -192,7 +192,7 @@ I am back.
 Okay. So yeah, you have to walk through the bat guano before you know. Then you got to go up the rattan ladders, which are so narrow they're only about maybe six to eight inches wide. And you know, I'm pretty small, so it was pretty easy for me. But it was still difficult. I'm thinking how these grown men getting up here. And then it was just hell from there on.
 
 [00:11:44] Art Bell:  
-Boy, you know, I don't even know how anybody finished the race. To be honest with you, anybody at all. I looked at it and said I said a lot of things that I can't repeat here. But there's no way that I would ever do that. Why did you all even consider doing this in the first place. I just can't imagine it.
+Boy, you know, I don't even know how anybody finished the race. To be honest with you, anybody at all. I looked at it and said I said a lot of things that I can't repeat here. But there's no way that I would ever do that. Why did you all even consider doing this in the first place? I just can't imagine it.
 
 [00:12:03] Jennifer LaVoie:  
 This is Jenny again. It was for me. It was a great opportunity. I think it was a great opportunity for all of us. We've been, you know, doing adventure races for three years now, and okay, so we went right from, you know, we jumped in headfirst. I mean, we went from doing 4- to 5-hour adventure races to doing the Eco-Challenge. I think we had planned on doing at least a 24-hour race before doing the Eco, but it just didn't happen that way. And I mean, this was our opportunity to do the, you know, the world championship Eco-Challenge. It was a great year for us, and we did it.

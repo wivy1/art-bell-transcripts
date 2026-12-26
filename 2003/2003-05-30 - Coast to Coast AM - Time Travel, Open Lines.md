@@ -672,7 +672,7 @@ They did not seem happy or sad, either way.
 And at the time, see, I was not; I hadn't yet been enlightened. At the end, I would start to understand. I thought they were just ghosts, so my attitude was very rude and disrespectful because I thought it was all very boring. I didn't realize what was taking place was real, and it was in the future. And I, when I, when you die,
 
 [00:48:42] Art Bell:  
-Are you suggesting then that the future you saw, in the future you saw, everyone was dead. That's what you're telling me.
+Are you suggesting then that the future you saw, in the future you saw, everyone was dead? That's what you're telling me.
 
 [00:48:50] Caller 6 (Nunnehi):  
 No, no, no. I don't. No, at the time of my death, this was at the time of my death.

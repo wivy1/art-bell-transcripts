@@ -958,7 +958,7 @@ Now this is like asking for a political spot survey. I mean, at the moment, whic
 Numerically, as far as human beings are concerned, Satan is winning.
 
 [01:09:44] Art Bell:  
-Really. All right. Thank you, Leonard. So the devil is winning. What do you think the score is, folks. Is it halftime, or is it past halftime? Is it like thirty-one to three in the third quarter, the devil, or have we not yet reached halftime? If there is a battle, as Leonard suggests, there is. What do you think the score is right now? We'll be right back.
+Really. All right. Thank you, Leonard. So the devil is winning. What do you think the score is, folks? Is it halftime, or is it past halftime? Is it like thirty-one to three in the third quarter, the devil, or have we not yet reached halftime? If there is a battle, as Leonard suggests, there is. What do you think the score is right now? We'll be right back.
 
 [01:10:37] Art Bell:  
 West of the Rockies, you're on the air. Hello.

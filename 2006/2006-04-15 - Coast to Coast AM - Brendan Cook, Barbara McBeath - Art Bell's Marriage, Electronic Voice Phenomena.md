@@ -1582,7 +1582,7 @@ Or how about where are you? Where are you?
 That's that. I mean, I'd also like to know: Are they even aware? I mean, are they aware that they've passed on? That they're not physically here anymore?
 
 [01:30:37] Art Bell:  
-Oh, that's an awfully good question. And is there much to suggest in all of your EVPs that these people are aware they're dead. I mean, I remember a couple of EVPs where they actually said, "I'm dead" or something like that.
+Oh, that's an awfully good question. And is there much to suggest in all of your EVPs that these people are aware they're dead? I mean, I remember a couple of EVPs where they actually said, "I'm dead" or something like that.
 
 [01:30:52] Brendan Cook:  
 Yeah, there was a lady that said, "I'm completely dead."

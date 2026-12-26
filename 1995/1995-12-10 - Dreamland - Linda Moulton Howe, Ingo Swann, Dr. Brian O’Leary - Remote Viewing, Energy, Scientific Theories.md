@@ -887,7 +887,7 @@ Yes, this is Doug in Spring Valley, and I have two questions and a comment.
 Yes.
 
 [01:26:53] Caller 8 (Doug):  
-Okay, two questions. Is this power system related to the Tesla system that was supposedly wireless power transmission. And well, okay, go ahead.
+Okay, two questions. Is this power system related to the Tesla system that was supposedly wireless power transmission? And well, okay, go ahead.
 
 [01:27:04] Dr. Brian O'Leary:  
 Yeah, yeah. Well, that's basically true. And Tesla came up with one design, and there have been just literally hundreds of different designs of the kinds of systems that can pluck this energy out of the vacuum. So some of it is transmission that was in Tesla's time, but now I think we need to bring the context up to date and talk about it in terms of contemporary inventions that are coming along, and that includes solid state devices, cold fusion devices, rotating magnet devices, and certain Tesla devices.

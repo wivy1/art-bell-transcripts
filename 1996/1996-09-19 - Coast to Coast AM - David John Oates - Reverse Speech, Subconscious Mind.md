@@ -311,7 +311,7 @@ Oh, there's no doubt about it.
 And that's fairly clear too. And that is fairly logical expression of his thought at the time as he stepped on the surface of the moon. He's obviously thinking about the future of humanity in space.
 
 [00:20:12] Art Bell:  
-Can I? Can I? May I, David, ask you to do one, make a request, special request. Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
+Can I? Can I? May I, David, ask you to do one, make a request, special request? Neil Armstrong made a statement in the White House, right? I think about a year ago, which was a very famous, very intriguing statement about going to places that will amaze us when the veil of true, when the false veils are lifted.
 
 [00:20:37] David John Oates:  
 Oh yes, I've been trying to get hold of that speech actually.

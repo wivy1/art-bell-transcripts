@@ -1262,7 +1262,7 @@ One in particular was a woman who held that belief, and unfortunately, or fortun
 But yeah, Art, it's it's. I'm not here to change anyone's beliefs about anything, and if you choose to believe that there are demons out there, I would say that it's in some ways very similar to choosing to believe that the earth is flat, and that if you sail too far from the shore, you'll fall into the great abyss.
 
 [01:35:10] Art Bell:  
-Do you think? Do you think, Bruce, that we are meant to speak with the dead. Do you think that Mother Nature or the creative force, or whatever you want to call it, wants these two planes to interact, or will allow these two planes to interact? A lot of people feel whatever we call the veil is dropping, and more and more people are communicating with the other side. And eventually, it'll be an open, kind of like a, you know, an open meeting place, and the living and the dead will speak all the time.
+Do you think? Do you think, Bruce, that we are meant to speak with the dead? Do you think that Mother Nature or the creative force, or whatever you want to call it, wants these two planes to interact, or will allow these two planes to interact? A lot of people feel whatever we call the veil is dropping, and more and more people are communicating with the other side. And eventually, it'll be an open, kind of like a, you know, an open meeting place, and the living and the dead will speak all the time.
 
 [01:35:50] Bruce Moen:  
 I agree with that, and I would say that I see that as part of the Earth changes.

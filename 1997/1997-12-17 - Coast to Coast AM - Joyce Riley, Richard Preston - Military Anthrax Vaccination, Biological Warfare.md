@@ -1519,7 +1519,7 @@ This is Dan. I'm in Virginia, not too far from Reston, and I know the labs that 
 Well, I'm willing to try anything, but what I would try first would be antibiotics and vaccines.
 
 [02:36:04] Art Bell:  
-Yeah. There is that. Does that sound more like a myth to you than it does reality. Essential oils, I don't know what they are.
+Yeah. There is that. Does that sound more like a myth to you than it does reality? Essential oils, I don't know what they are.
 
 [02:36:13] Richard Preston:  
 Well, they're not tested that I know of. They haven't been subjected to any kind of, you know, any kind of scientific testing. So I guess we don't know. But my inclination would be to say that viruses are very clever little creatures. They're very good, extremely good at evading the human immune system. And if they work at that level, I'm not sure that any oil could work on them.

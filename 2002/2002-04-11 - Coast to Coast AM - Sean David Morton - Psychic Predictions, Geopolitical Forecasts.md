@@ -1013,7 +1013,7 @@ That's a lot.
 I made a prediction that you know I mean I thought he was dead.
 
 [01:31:21] Art Bell:  
-Well, based on all, all right. So now you're saying he's not dead, and you've you told us where he is. Would you say the dogs of war are outside our house and they're barking right now and we can hear them. Are they that close?
+Well, based on all, all right. So now you're saying he's not dead, and you've you told us where he is. Would you say the dogs of war are outside our house and they're barking right now and we can hear them? Are they that close?
 
 [01:31:35] Sean David Morton:  
 Indeed, they are.

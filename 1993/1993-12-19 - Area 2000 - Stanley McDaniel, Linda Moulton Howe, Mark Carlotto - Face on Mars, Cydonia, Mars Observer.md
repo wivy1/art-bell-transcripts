@@ -530,7 +530,7 @@ I'm afraid I have to say I do think it could be the case. With our atmosphere to
 But there are an awful lot of people still who believe that the Earth was created 6,000 years ago. So it would impact them rather heavily, I think.
 
 [00:59:40] Art Bell:  
-What about the social impact? And I love to ask this of my guests. But if somehow you got hold of irrefutable photographs that would show these objects were artificial, would you hesitate before you published? Would you hesitate at all? Would you think, sit down, and think through the social implications. Forget your fellow, your colleagues, but the social implications.
+What about the social impact? And I love to ask this of my guests. But if somehow you got hold of irrefutable photographs that would show these objects were artificial, would you hesitate before you published? Would you hesitate at all? Would you think, sit down, and think through the social implications? Forget your fellow, your colleagues, but the social implications.
 
 [01:00:04] Stanley McDaniel:  
 Well, it's the business of science to put forward the truth, and that information would impact many scientific theories about the nature of the universe, including physics and planetary science. And so, it would be a scientific sin, if I may put it, to withhold such information. We're committed.

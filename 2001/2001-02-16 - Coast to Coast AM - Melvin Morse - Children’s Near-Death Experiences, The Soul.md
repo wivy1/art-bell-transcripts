@@ -1250,7 +1250,7 @@ Objective evidence. Okay, objective evidence.
 You know, this is you know, well, it's one. I mean, my belief system would be you know, you believe in things like life after death, etc. But what does the science tell us? Yeah, sure. I think that the science tells us that we get so far, and then we don't know what's after that.
 
 [01:33:41] Art Bell:  
-How do you feel about the concept of we're actually perhaps getting close in the next 100 years or so to not dying. It may well be that science will develop a way for us to remain essentially alive forever, barring some.
+How do you feel about the concept of we're actually perhaps getting close in the next 100 years or so to not dying? It may well be that science will develop a way for us to remain essentially alive forever, barring some.
 
 [01:34:02] Melvin Morse:  
 Well, I think we're certainly going to be living to at least 100 or 120. I think you know people who are born today are most likely going to live to be 100 or 110 or 120. I agree.

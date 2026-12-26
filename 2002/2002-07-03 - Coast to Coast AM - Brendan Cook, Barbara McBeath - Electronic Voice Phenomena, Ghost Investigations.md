@@ -1238,7 +1238,7 @@ Okay. I tried to get up, huh? Huh? I hear. I hear clearly. I tried. I'm not sure
 Oh, I hear "I tried to get up." That's what I hear.
 
 [01:20:56] Art Bell:  
-Huh. Do you ever wonder whether with something like that, you you're just you're eventually making yourself hear something. You know, your brain is forcing you to put it in some logical order because your brain is expecting it in some logical order. So after you've listened to it the millionth time, your brain wires itself, and you hear exactly that.
+Huh. Do you ever wonder whether with something like that, you you're just you're eventually making yourself hear something? You know, your brain is forcing you to put it in some logical order because your brain is expecting it in some logical order. So after you've listened to it the millionth time, your brain wires itself, and you hear exactly that.
 
 [01:21:25] Brendan Cook:  
 Yeah, well, that's human nature-is to try and discern voices,

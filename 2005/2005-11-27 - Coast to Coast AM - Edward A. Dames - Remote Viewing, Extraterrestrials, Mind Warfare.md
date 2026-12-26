@@ -1563,7 +1563,7 @@ For example,
 Well, I'm going to give you a little exercise. I'll show you a little exercise here that's akin to the use of remote interference, which the Chinese are developing, and which my team is attempting to master.
 
 [01:42:40] Art Bell:  
-How much do you know about the depth and the breadth of the Chinese program in this area. I am really quite curious about that.
+How much do you know about the depth and the breadth of the Chinese program in this area? I am really quite curious about that.
 
 [01:42:50] Edward A. Dames:  
 They're using children because children, I think it's fun. So you remember the movie long ago, Village of the Damned?

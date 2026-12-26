@@ -638,7 +638,7 @@ Absolutely.
 It still amazes me why it didn't happen. It still amazes me, but nonetheless, it didn't.
 
 [01:17:07] Art Bell:  
-Now, Dannion, before we continue, is it possible? Do you think that everybody comes back with their own particular experience. In other words, there are many who have experienced your death who tell a somewhat different story. Even some who come back and tell of hell.
+Now, Dannion, before we continue, is it possible? Do you think that everybody comes back with their own particular experience? In other words, there are many who have experienced your death who tell a somewhat different story. Even some who come back and tell of hell.
 
 [01:17:25] Dannion Brinkley:  
 About 3% do that.

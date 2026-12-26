@@ -518,7 +518,7 @@ I'm sorry, this is what I missed. I had no idea.
 Oh yes, yeah, 1974 Bridgeport, the one of the police officers came into the house. Stuff was flying around. He backed down the sidewalk, sat in the cruiser, wouldn't come out. In 1998, I was doing a book signing for Faces at the Window, and a young woman came up to me and said, "You know, my grandfather was a, or rather, my father was a firefighter in Bridgeport at that time, and we couldn't find him for three days. He had been to the house, was so frightened, he went into the apartment above the garage and wouldn't come out." So this really shook people up. The woman in the house, Mrs. Goodin, her name was, was injured by a flying television set as well. Her toe was broken, and she just when I was arriving, she just was arriving from the hospital.
 
 [00:57:41] Art Bell:  
-And can you back up on this story a little bit because I haven't heard it. I don't know why and how I've not heard about it before, but I'd kind of like to know how this began and hear more about it in detail.
+And can you back up on this story a little bit because I haven't heard it? I don't know why and how I've not heard about it before, but I'd kind of like to know how this began and hear more about it in detail.
 
 [00:57:56] Paul F. Eno:  
 Sure. Okay. Well, if I knew then what I think I know now, I'd say it started this way. There are entities that I refer to as parasites. Okay, these are not human, not nice entities, whom I believe live in other parts of the multiverse, if you will, and who literally live by sucking our energy. What are the earliest traditions of vampires? I mean, way back, ancient China, ancient Middle East. There, there, and this is an actual translation from the ancient Babylonian life sucking ghosts.

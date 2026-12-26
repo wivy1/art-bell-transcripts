@@ -56,7 +56,7 @@ I heard it's madness. Yes.
 Well, I thought maybe I should elaborate a little bit on some of the description that Linda gave because there's definitely more details to be filled in here about this material. And I didn't catch everything she said, but the main element here. There's five elements involved.
 
 [00:13:28] Art Bell:  
-All right. May I stop you, Paul, and ask you a question. This the larger piece of material, not the one you had tested. I assume you have a larger.
+All right. May I stop you, Paul, and ask you a question? This the larger piece of material, not the one you had tested. I assume you have a larger.
 
 [00:13:35] Paul Davids:  
 Well, no, the piece is about one and a half inches long, and very small portion of that at first was broken off. We're talking like a pencil tip.

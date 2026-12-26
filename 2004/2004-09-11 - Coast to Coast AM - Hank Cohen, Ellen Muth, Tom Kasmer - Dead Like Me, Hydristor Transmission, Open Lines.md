@@ -272,7 +272,7 @@ There's one show that really, really sticks out in my mind. I was at the time re
 Yeah, that was funny.
 
 [00:16:23] Art Bell:  
-Do you ever have any input, Ellen, into how your character plays out her role. I mean, do you ever like sort of, I don't know, in the middle of the set, say, "Hey, what? I wouldn't do that, or I would do that, or let's do this."
+Do you ever have any input, Ellen, into how your character plays out her role? I mean, do you ever like sort of, I don't know, in the middle of the set, say, "Hey, what? I wouldn't do that, or I would do that, or let's do this."
 
 [00:16:40] Ellen Muth:  
 I really have no limits as far as you know, like what happens to George, because it's not as though she's alive and she has control over what happens. You know, a lot happens that she has no control over because either her boss controls her, or which would be Mandy Patinkin, or the gravelings control her, or Delores Herbig. Brown eyes. Yeah. So, yeah, that's basically how I feel about you know what goes on around her? She really has no control over. But that's true in everyday life as well.

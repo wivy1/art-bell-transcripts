@@ -1130,7 +1130,7 @@ That's Varginha, Brazil?
 Varginha, Brazil. It's in the state of Minas Gerais. It's a bit north and to the east of São Paulo, about an hour and a half by air.
 
 [01:32:12] Art Bell:  
-Can you give us the version the witnesses gave. I mean, obviously, a craft either crashed or landed, and then we've got live beings. That's there's got to be a big story there.
+Can you give us the version the witnesses gave? I mean, obviously, a craft either crashed or landed, and then we've got live beings. That's there's got to be a big story there.
 
 [01:32:22] Roger Leir:  
 Yeah, big big story. Investigated by numerous Brazilian investigators. Stan Friedman was down there, but he did not do any investigation on the case. He found out about it and looked at some of the data. John Mack was there not too long after it happened and interviewed three girls who were eyewitness to one of the beings.

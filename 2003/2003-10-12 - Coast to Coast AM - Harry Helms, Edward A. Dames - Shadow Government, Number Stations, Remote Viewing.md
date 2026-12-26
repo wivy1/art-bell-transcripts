@@ -1415,7 +1415,7 @@ You think that if we found out they killed our wheat, we'd respond with nuclear 
 Yes, I do, because I know what U.S. policy is. It's stated. Check. You can actually find that in policy. Any country that we use a weapon of mass destruction like that,
 
 [01:42:41] Art Bell:  
-And actually, what would happen? What would you project would occur if all the wheat across America died. The results of that would be
+And actually, what would happen? What would you project would occur if all the wheat across America died? The results of that would be
 
 [01:42:50] Edward A. Dames:  
 Economically or in terms of militarily,

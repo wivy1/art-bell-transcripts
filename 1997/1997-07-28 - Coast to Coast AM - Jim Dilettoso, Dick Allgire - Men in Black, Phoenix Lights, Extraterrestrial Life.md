@@ -1592,7 +1592,7 @@ All right, let us go now to Tempe, Arizona, where apparently there has been an o
 I'm in the world famous village labs.
 
 [01:30:39] Art Bell:  
-Would you fill the audience in, please, on who you are, just in case you know some are not aware. This dates back to the March 13th light event over Phoenix.
+Would you fill the audience in, please, on who you are, just in case you know some are not aware? This dates back to the March 13th light event over Phoenix.
 
 [01:30:49] Jim Dilettoso:  
 I'm the president of a company called Village Labs. We've been in business for about 25 years, primarily under two names: Computer Graphics Lab, a computer graphics design company, and the Village Recorder, a world-famous rock and roll recording studio.

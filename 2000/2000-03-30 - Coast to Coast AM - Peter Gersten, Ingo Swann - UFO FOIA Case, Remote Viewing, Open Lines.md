@@ -1232,7 +1232,7 @@ Oh, sure.
 That's it's not the same today, but back then it was. That was it. And in fact, the greatest worry of the executives that took the decision to support our program was how they could cover their asses against this accusation of dealing in irrationality. So we had to produce the evidence that it worked right from the start, and it was only that evidence that can explain the long investment of the various agencies that kicked in money for it.
 
 [01:32:56] Art Bell:  
-What do you think explains the sudden Nightline program and the revelation of the whole program to begin with. In other words, was this about to leak out anyway? Was there some threat that was looming that caused them to come forward and say, "Guess what we've been doing," and now we're not doing it? What brought that on?
+What do you think explains the sudden Nightline program and the revelation of the whole program to begin with? In other words, was this about to leak out anyway? Was there some threat that was looming that caused them to come forward and say, "Guess what we've been doing," and now we're not doing it? What brought that on?
 
 [01:33:18] Ingo Swann:  
 The CIA has only volunteered to go public on something three times in their history, and the discrediting of remote viewing was one time, and it was completely unexpected at that time.

@@ -1609,7 +1609,7 @@ Yeah.
 It's not what's holding the clusters of galaxies together. That's dark matter, which is some other particles. Dark energy. But this dark energy just pervades all of space. It's very low density. It's like ten to the minus twenty nine grams per cubic centimeter. It's just very tiny. But it's enough to give a cosmic repulsion and to cause the universe again to start a new epoch of accelerated expansion.
 
 [01:58:28] Art Bell:  
-So do you believe then that eventually we'll be lonely here. In other words, all other systems, stars, and everything will move away from us, and we'll be essentially by ourselves.
+So do you believe then that eventually we'll be lonely here? In other words, all other systems, stars, and everything will move away from us, and we'll be essentially by ourselves.
 
 [01:58:40] J. Richard Gott III:  
 Yes.

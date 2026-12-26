@@ -119,7 +119,7 @@ Though you do live in Central California,
 I live in Southern California.
 
 [00:16:21] Art Bell:  
-Southern California. Excuse me, even closer. So, do you think that the that conditions have improved or not since the riots, with respect to what caused them. Which is another way of asking the same question you didn't want to answer.
+Southern California. Excuse me, even closer. So, do you think that the that conditions have improved or not since the riots, with respect to what caused them? Which is another way of asking the same question you didn't want to answer.
 
 [00:16:39] Phillip H. Krapf:  
 Yeah, I would hope. I would hope that things are gradually getting better. If we not if we're not evolving towards something better, then maybe we're regressing. But yes, I would hope that things are getting better. That's best I can do on that.
