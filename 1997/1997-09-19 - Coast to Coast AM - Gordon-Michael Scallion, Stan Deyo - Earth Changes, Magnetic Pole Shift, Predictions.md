@@ -1295,7 +1295,13 @@ And then lastly, I wanted to know there is something I think with respect to Nos
 Caller, caller, caller. 2005 is the planetary alignment, I believe, and these events are forecast now to occur far before that. But let's go back to a couple of the earlier ones, Gordon. The crop circles are amazing. They have become more complex and incredibly more frequent. Any comment on the crop circles?
 
 [02:33:32] Gordon-Michael Scallion:  
-The crop circles tie in with Earth changes very specifically, and a shift in consciousness. I felt it was so important that I devoted a whole chapter in my book Notes from the Cosmos on it, and basically, what these crop circles are messages for us. They're we study them, and I also want to say that there's a percentage of those things, and which may be as high as 20, that are fraudulent. They're just boguses.
+The crop circles tie in with Earth changes very specifically, and a shift in consciousness. I felt it was so important that I devoted a whole chapter in my book Notes from the Cosmos on it, and basically, what these crop circles are, are messages for us. They're... we study them, and I also want to say that there's a percentage of those things, and which may be as high as 20%,
+
+[02:33:59] Art Bell:  
+Mm-hmm.
+
+[02:33:59] Gordon-Michael Scallion:  
+That are fraudulent. They're just boguses.
 
 [02:34:01] Art Bell:  
 I'm sure.

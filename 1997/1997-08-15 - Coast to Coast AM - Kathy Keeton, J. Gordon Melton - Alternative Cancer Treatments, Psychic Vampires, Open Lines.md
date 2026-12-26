@@ -938,7 +938,7 @@ The oxygen therapy.
 Oxygen therapy, you mean?
 
 [00:39:30] Caller 9 (Mark):  
-Kathy, this is. I'm a little bit nervous. Let me tell you something about this. Hydrogen peroxide, miracle, by William Campbell Douglass, M.D. I've been drinking. Food grade hydrogen peroxide, 35. It is rocket fuel too.
+Kathy, this is. I'm a little bit nervous. Let me tell you something about this. Hydrogen peroxide, medical miracle, by William Campbell Douglass, M.D. I've been drinking food-grade hydrogen peroxide, 35%. It is rocket fuel too.
 
 [00:39:51] Art Bell:  
 What do you have, sir?

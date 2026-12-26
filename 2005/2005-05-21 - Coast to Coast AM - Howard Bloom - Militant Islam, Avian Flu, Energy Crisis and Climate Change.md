@@ -1641,10 +1641,10 @@ That's an interesting idea,
 And the waste product that we get back is water.
 
 [02:30:40] Howard Bloom:  
-I think it's a very good idea. I was very skeptical about hydrogen power, because in my experience, it takes burning coal, burning oil, and burning traditional fuels, and it takes nuclear power in order to make hydrogen. So it's just a matter of moving the mess someplace else. But in the work that I've been reviewing over the last two weeks, it's become obvious that there are more and more alternative energy forms or ways of using alternative energy to produce hydrogen. And that's one of the things that you're pointing at, and I am behind you 100 on that.
+I think it's a very good idea. I was very skeptical about hydrogen power, because in my experience, it takes burning coal, burning oil, and burning traditional fuels, and it takes nuclear power in order to make hydrogen. So it's just a matter of moving the mess someplace else. But in the work that I've been reviewing over the last two weeks, it's become obvious that there are more and more alternative energy forms or ways of using alternative energy to produce hydrogen. And that's one of the things that you're pointing at, and I am behind you 100% on that.
 
 [02:31:13] Caller 16:  
-And my question is also, my feeling is that the hybrid vehicles that we're currently seeing now are at best a stopgap measure and at worst just a hoodwinking of us by the auto companies and the oil companies.
+Okay. And my question is also, my feeling is that the hybrid vehicles that we're currently seeing now are at best a stopgap measure and at worst just a hoodwinking of us by the auto companies and the oil companies.
 
 [02:31:29] Howard Bloom:  
 Well, I tend to agree with you on that too, because it's going back to oil, and I would much rather see something that's produced by alternative energy. And your idea of using alternative energy to produce hydrogen, and then using hydrogen to produce to power cars and so in, well, actually the cells that we're using these days are not terribly efficient, as you know, but nonetheless, using fuel cells or using any other form of power that depends on, for example, solar or that depends on biomass, I'm all for it. I'm behind you 100%.

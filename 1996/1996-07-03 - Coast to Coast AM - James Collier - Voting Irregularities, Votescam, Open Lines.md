@@ -2624,13 +2624,13 @@ And it blew our minds.
 Yep, yep. I too, I voted for Perot. Everybody I knew voted for Perot,
 
 [01:58:48] James Collier:  
-And I tell you, whole cities, everybody voted for Perot. But they said he'd get 19, and he got it schematically across the board.
+And I tell you, whole cities, everybody voted for Perot. But they said he'd get 19%, and he got it schematically across the board.
 
 [01:58:56] Art Bell:  
-Well, up to 25, 26. Yeah, but so they averaged
+Well, up to 25, 26% in a few states.
 
-[01:59:00] James Collier:  
-It. 19. He got it. They said he wouldn't. He did.
+[01:58:59] James Collier:  
+Yeah, but so they averaged it. 19. He got it. They said he wouldn't. He did.
 
 [01:59:03] Art Bell:  
 Yeah, he did. Well, listen, James, we're at the end of it. It has been a pleasure having you on. It's, if nothing else, it'll give people a lot to think about. I suspect you will launch many a video camera into many a polling place across the country.

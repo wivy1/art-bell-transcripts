@@ -462,7 +462,7 @@ No, I would never say that because again, we've got an ensemble of elements that
 I know, but what if it doesn't come to pass? What you're still saying the rest of it will?
 
 [00:38:04] Edward A. Dames:  
-I'm saying that with the what you're calling a confluence of events, these particular elements. Yes, I still hang my hat on the 85 likelihood that we're in the beginning of this massive series that I've called a kill shot.
+I'm saying that with the what you're calling a confluence of events, these particular elements. Yes, I still hang my hat on the 85% likelihood that we're in the beginning of this massive series that I've called a kill shot.
 
 [00:38:19] Art Bell:  
 Okay, but if the shuttle is not forced to earth by meteors, would you come on in a couple weeks and say, "Thank God, I was wrong," or what?

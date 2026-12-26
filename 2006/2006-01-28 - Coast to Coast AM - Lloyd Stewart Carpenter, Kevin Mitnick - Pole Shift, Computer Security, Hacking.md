@@ -530,7 +530,7 @@ It's always prone to error. And unfortunately, is back in the day when you know 
 All right, but look, there's going to be another operating system just over the horizon. In fact, I think there's a name for it, Longhorn. Longhorn. There you go. So now that they know about all of these security holes, when Longhorn comes out, it should be absolutely flawless, right?
 
 [00:45:47] Kevin Mitnick:  
-No, no. There's always going to be security vulnerabilities. Humans develop computer programs, and there's always going to be problems. The thing that we need to do is, you know, be aware that these systems aren't 100 perfect, and then develop a defense-in-depth model. So you have to presume that any computer that's connected to the internet could be compromised. But then, knowing this in the back of your mind, what can you do to limit the damage? And that's really how you have to think. Now, think about all these companies that are out there with these firewalls and like over the internet, like for e-commerce, for example,
+No, no. There's always going to be security vulnerabilities. Humans develop computer programs, and there's always going to be problems. The thing that we need to do is, you know, be aware that these systems aren't 100% perfect, and then develop a defense-in-depth model. So you have to presume that any computer that's connected to the internet could be compromised. But then, knowing this in the back of your mind, what can you do to limit the damage? And that's really how you have to think. Now, think about all these companies that are out there with these firewalls and like over the internet, like for e-commerce, for example,
 
 [00:46:28] Art Bell:  
 Right?
