@@ -655,7 +655,19 @@ Yes, well, I saw mine close up. Went straight over our heads. Ramona and I just 
 Nick, as I mentioned, we eat our young here in the U.S. I have never seen anything like it here in the U.S. The internet is bad enough on any given day. If you go into a chat room or something like that, matters quickly go from bad to worse. The very best intended subject ends up with people fighting. Just horrible things go on in these chat rooms. For that reason, I don't go to them. In the world of ufology, it seems as though that's true times ten. These people shred each other. True in Britain also?
 
 [01:41:08] Nick Pope:  
-Absolutely true. Yes, there are two problems I think with the internet now, I'm actually a fan of the internet. Oh, has mine? It's done many many good things, of course. But the two problems, which will be familiar to you and all your listeners, I'm sure. Firstly, is just the you know the signal to noise ratio, the amount of just bogus information, false claims, forged documents, etc., etc. It's just phenomenal. And secondly, as you say, just the hatred, the abuse, the jealousy. The trouble is that the internet has given a voice to people who previously would never and should never have been published, and you know everyone can be king of the castle, or so they think.
+Absolutely true. Yes, there are two problems I think with the internet now, I'm actually a fan of the internet.
+
+[01:41:18] Art Bell:  
+Oh, as am I.
+
+[01:41:18] Nick Pope:  
+It's done many, many good things, of course. But the two problems, which will be familiar to you and all your listeners, I'm sure. Firstly, is just the you know the signal to noise ratio, the amount of just bogus information, false claims, forged documents, etc., etc. It's just phenomenal. And secondly, as you say, just the hatred, the abuse, the jealousy. The trouble is that the internet has given a voice to people who previously would never and should never have been published, and you know everyone can be king of the castle, or so they think.
+
+[01:42:05] Art Bell:  
+Mm-hmm.
+
+[01:42:06] Nick Pope:  
+And-
 
 [01:42:06] Art Bell:  
 Yeah, and given an opportunity to write something nasty without having to sign your own name to it.

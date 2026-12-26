@@ -1307,7 +1307,13 @@ That's correct. It's got to work. If you build the bridge, the bridge is not all
 Okay. Well, let's say we embark on an immediate program. That means going back to government subsidies for alternative energy, heavy government subsidies, so people will find it financially attractive to do it, even if it's not really economically attractive. Our government can make it economically attractive. We've done that before.
 
 [01:53:02] Donald Wulfinghoff:  
-I've had very long conversations about this, for example, with Denis Hayes, who's the head of the Earth Day program. Yeah. Very very brilliant man. He is very much in favor of a massive program to say we are going to spend $1 million on photovoltaics.
+I've had very long conversations about this, for example, with Denis Hayes, who's the head of the Earth Day program.
+
+[01:53:10] Art Bell:  
+Yes.
+
+[01:53:10] Donald Wulfinghoff:  
+Very, very brilliant man. He is very much in favor of a massive program to say we are going to spend $1 million on photovoltaics.
 
 [01:53:22] Art Bell:  
 And you?

@@ -214,13 +214,31 @@ How many hours had you been on the road?
 Well, I thought you were going to say that quite a bit, but I wasn't delusional. It really did happen.
 
 [00:31:38] Art Bell:  
-Okay, so you're really really sure of what you saw?
+Okay, so-
+
+[00:31:39] Caller 4 (Frank):  
+It scared the heck out of me.
+
+[00:31:40] Art Bell:  
+You're really, really sure of what you saw?
 
 [00:31:43] Caller 4 (Frank):  
-Odd, I have never forgotten it. It was 3 years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads. Yeah. Running another road in the backwoods, I heard a couple truckers yelling on the CB. Did you see that? And the other driver said, "I don't believe what I saw, but yeah, I saw it." And then I lost it. Wave with them. I came up. I saw what looked like a werewolf, but it was a dog type.
+Art, I have never forgotten it. It was 3 years ago. I've never seen anything like it again. I hope I never do. And to confirm this a little more, a month or so later, maybe twenty something miles from that area, because I would constantly go up there and pick up loads.
+
+[00:32:01] Art Bell:  
+Yeah.
+
+[00:32:02] Caller 4 (Frank):  
+Running another road in the backwoods, I heard a couple truckers yelling on the CB. Did you see that? And the other driver said, "I don't believe what I saw, but yeah, I saw it."
+
+[00:32:14] Art Bell:  
+Huh.
+
+[00:32:14] Caller 4 (Frank):  
+And then I lost the wave with them. I came up. I saw what looked like a werewolf, but it was a dog type.
 
 [00:32:22] Art Bell:  
-A werewolf? That's what you're thinking? You saw was a werewolf?
+A werewolf? That's what you're thinking you saw was a werewolf?
 
 [00:32:27] Caller 4 (Frank):  
 The second time. The first time was more like you see in these horror movies.
