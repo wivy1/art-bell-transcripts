@@ -713,10 +713,16 @@ With its curled up around the arm of the skeleton.
 Right.
 
 [00:55:20] Art Bell:  
-Man, I'd be out of there so fast. I
+Man, I'd be out of there so fast. I mean-
 
 [00:55:22] Lloyd Pye:  
-Mean, well, apparently the girl had a little more nerve than than I. You're right. I agree with you. But maybe she did the first time, but realized that it wasn't alive and wasn't going to get her. But you know, maybe too that at that time, sixty seventy years ago, she was a little more used to seeing death around her than than we are today.
+Well, apparently the girl had a little more nerve than- than... would have had.
+
+[00:55:25] Art Bell:  
+Than I. Yeah.
+
+[00:55:26] Lloyd Pye:  
+You're right. I agree with you. But maybe she did the first time, but realized that it wasn't alive and wasn't going to get her. But you know, maybe too that at that time, sixty seventy years ago, she was a little more used to seeing death around her than than we are today.
 
 [00:55:40] Art Bell:  
 Yes, of course. Is this-

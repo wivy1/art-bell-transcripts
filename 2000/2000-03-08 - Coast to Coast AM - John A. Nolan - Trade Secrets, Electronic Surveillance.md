@@ -1024,17 +1024,23 @@ Today is your 31st happy anniversary, Jim. This would be a very poor day for you
 [01:08:19] John A. Nolan:  
 Oh, probably not.
 
-[01:08:21] Art Bell:  
-Okay,
+[01:08:20] Art Bell:  
+Uh-huh. Okay.
 
 [01:08:21] John A. Nolan:  
-Probably not, and I certainly wouldn't with some of my friends anyway. Who know that my wife is a nurse and she works with sharp objects? I
+Probably not, and I certainly wouldn't with some of my friends anyway,
+
+[01:08:28] Art Bell:  
+Just want to make-
+
+[01:08:28] John A. Nolan:  
+Who know that my wife is a nurse and she works with sharp objects and-
 
 [01:08:32] Art Bell:  
-See
+I see. Well, I just, you know, I want to-
 
 [01:08:32] John A. Nolan:  
-Why she knows. She knows all about John Wayne Bobbitt and stuff.
+She knows. She knows all about John Wayne Bobbitt and stuff.
 
 [01:08:34] Art Bell:  
 I wanted to be clear on that, and I'm clear now.
@@ -1265,16 +1271,16 @@ Holy crap!
 But he could buy it from the Russians who have got everything for sale. So that's the scary thing, as far as I'm concerned. Not whether the American government.
 
 [01:18:23] Art Bell:  
-I agree. Holy, good Lord! That's I
+I agree. Holy, good Lord! That's-
 
 [01:18:28] John A. Nolan:  
-Mean, that's what these fellows have advised me is available, and I have no reason to disbelieve them because they provided this all. Oh,
+I mean, that's, that's what these fellows have advised me is available, and I have no reason to disbelieve them because they provided us all manner-
 
 [01:18:38] Art Bell:  
-I have no reason to disbelieve it either. Other stuff.
+Oh, I, I have no reason to disbelieve it either, John.
 
-[01:18:41] John A. Nolan:  
-Other.
+[01:18:40] John A. Nolan:  
+Of other stuff. Other-
 
 [01:18:41] Art Bell:  
 Hold on, John. That's a real oh my god item. So if you want to buy information on your corporate enemy and you have enough money in the right path, the spooks listen and tell you.
@@ -2460,13 +2466,25 @@ And what I'm talking about are the guys who run down to their local Spies R Us a
 Oh, there you'll get clicks,
 
 [02:15:53] John A. Nolan:  
-And and there you get all kinds of interference. You get all kinds of demodulation. Sure. Sure. All kinds of problems.
+And, and there you get all kinds of interference.
+
+[02:15:55] Art Bell:  
+Yeah.
+
+[02:15:55] John A. Nolan:  
+You get all kinds of demodulation.
+
+[02:15:58] Art Bell:  
+Sure.
+
+[02:15:58] John A. Nolan:  
+And you get all kinds of problems.
 
 [02:15:59] Art Bell:  
-Sure. And
+Sure.
 
 [02:16:00] John A. Nolan:  
-Recognizable.
+And recognizable
 
 [02:16:01] Art Bell:  
 Sure.

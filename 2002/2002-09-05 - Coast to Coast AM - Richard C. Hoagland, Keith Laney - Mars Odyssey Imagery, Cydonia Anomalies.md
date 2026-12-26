@@ -2066,22 +2066,22 @@ Well, maybe somebody hates you enough to feed this to you to go to enough troubl
 But don't you understand that this will backfire because according to the codes and headers on the image, government property was used to prepare this hoax if it is a hoax.
 
 [01:29:13] Art Bell:  
-You can prove it.
+You can- you can pro-
 
 [01:29:14] Richard C. Hoagland:  
-Government time refused.
+Government time was used.
 
 [01:29:15] Art Bell:  
-Stop. You can prove that.
+You, you- Richard, stop. You can prove that.
 
 [01:29:17] Richard C. Hoagland:  
 Huh? Yes.
 
 [01:29:18] Art Bell:  
-Yes. Absolutely.
+Yes, you can prove th-
 
-[01:29:19] Richard C. Hoagland:  
-And that you know there are such things as what are called Unix codes on images made by certain you know machines with certain software.
+[01:29:18] Richard C. Hoagland:  
+Absolutely. And that you know there are such things as what are called Unix codes on images made by certain you know machines with certain software.
 
 [01:29:27] Art Bell:  
 Yes.

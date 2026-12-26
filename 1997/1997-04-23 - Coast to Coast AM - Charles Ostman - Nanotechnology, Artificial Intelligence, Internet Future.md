@@ -844,7 +844,7 @@ I remember the last time you had me on. One of the guys had called. Actually, th
 Actually, his writings. If you read his writings, they're very thoughtful.
 
 [01:23:04] Charles Ostman:  
-Sure, I understand. I can appreciate. I'm not putting someone down for having an alternative perspective. Quite the opposite. And I might point out as well that up until recently, or one time ago actually, there was a group called the Assembled Multitude, founded by a gentleman by the name of Ted Kaler, who's a very wonderful, extraordinarily bright guy.
+Sure, I understand. I can appreciate. I'm not putting someone down for having an alternative perspective. Quite the opposite. And I might point out as well that up until recently, or one time ago actually, there was a group called the Assembler Multitude, founded by a gentleman by the name of Ted Kaler, who's a very wonderful, extraordinarily bright guy.
 
 [01:23:22] Art Bell:  
 Okay, well, listen, we're moving a little bit away from your question. Okay. The answer, I think, ma'am, are you still there?
@@ -1426,7 +1426,7 @@ Yeah, no, I hear.
 Are you going down that path, wherever it may lead?
 
 [01:51:13] Charles Ostman:  
-Well, this is why I brought up the December multitude that we saw with Ted Kaler, because this was the reason. This was on the Stanford campus. This is why we did this. We'd get together every few weeks, and it was mostly biophysics guys and people from Genentech and Chiron and from all the different labs. We'd sort of sit around and have coffee and do these kinds of talks.
+Well, this is why I brought up the Assembler Multitude that was found by Ted Kaler, because this was the reason. This was on the Stanford campus. This is why we did this. We'd get together every few weeks, and it was mostly biophysics guys and people from Genentech and Chiron and from all the different labs. We'd sort of sit around and have coffee and do these kinds of talks.
 
 [01:51:30] Art Bell:  
 Yeah.

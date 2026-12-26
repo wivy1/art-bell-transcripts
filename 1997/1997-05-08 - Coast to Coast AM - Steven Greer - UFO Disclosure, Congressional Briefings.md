@@ -293,10 +293,16 @@ Well, what's interesting is that this man also testified that the admiral in cha
 Are there any particular representatives? You know, I mean, we can concentrate our efforts. Well,
 
 [00:49:02] Steven Greer:  
-I think that everyone has their own representatives and senators. And I think, in addition to that, I would be particularly think it important for people to contact, for example, the Government Oversight Committee, the House Government Oversight Committee, and Congressman Dan Burton, who who is chairman of that. I would have them also recommend that they contact the House Science and Technology Bill Luther from Minnesota. There, I would have them recommend that they contact the current chairperson of the Senate Intelligence Committee and the House National Security Committees. I think it's, but but it really, you know, I've had meetings with Intel. I've had meetings with senior counsel for Senate Appropriations. I've had meetings with people on the Senate Foreign Relations. There's almost no committee that this thing isn't relevant to. Even if you get into the area of appropriations, it's relevant because there are tens of billions of dollars in black budget funds going into this stuff. So almost anywhere you look, almost every one senator or representative is on a committee where this could be brought up. Well, that's one place. Of
+I think that everyone has their own representatives and senators. And I think, in addition to that, I would be particularly think it important for people to contact, for example, the Government Oversight Committee, the House Government Oversight Committee, and Congressman Dan Burton, who who is chairman of that. I would have them also recommend that they contact the House Science and Technology Bill Luther from Minnesota. There, I would have them recommend that they contact the current chairperson of the Senate Intelligence Committee and the House National Security Committees. I think it's, but but it really, you know, I've had meetings with Intel. I've had meetings with senior counsel for Senate Appropriations. I've had meetings with people on the Senate Foreign Relations. There's almost no committee that this thing isn't relevant to. Even if you get into the area of appropriations, it's relevant because there are tens of billions of dollars in black budget funds going into this stuff. So almost anywhere you look, almost everyone's senator or representative is on a committee where this issue could be brought up.
 
-[00:50:18] Art Bell:  
-Course, you can follow it. Is the money, but in black budget, and and so how do you follow that kind of money?
+[00:50:17] Art Bell:  
+Well, that's one place, of course, you can follow it, is the money.
+
+[00:50:20] Steven Greer:  
+That's right, and-
+
+[00:50:20] Art Bell:  
+But it's black budget, and, and so how do you follow that kind of money?
 
 [00:50:26] Steven Greer:  
 Well, I had a conversation with senior counsel in the Senate Appropriations a couple of years ago, about three years ago now. And what this gentleman told me, who by the way had a top secret clearance and subpoena power on behalf of the Senate-

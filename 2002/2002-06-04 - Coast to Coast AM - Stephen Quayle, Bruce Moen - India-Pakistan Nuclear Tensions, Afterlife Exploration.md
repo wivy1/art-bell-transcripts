@@ -803,10 +803,10 @@ Certainly not all.
 Well, I mean, the people who knocked our buildings down with airplanes think they're going to a place with 72 virgins or something or another.
 
 [01:11:59] Bruce Moen:  
-You
+Mm-hmm.
 
 [01:12:00] Art Bell:  
-Think probably they do.
+You think probably they do?
 
 [01:12:02] Bruce Moen:  
 Well, it's possible. It's also possible that the real belief system that they are involved with is one in which such horrific acts of terrorism are part of their belief system.

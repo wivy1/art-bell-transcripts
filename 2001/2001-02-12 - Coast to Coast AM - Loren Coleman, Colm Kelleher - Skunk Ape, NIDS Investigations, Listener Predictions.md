@@ -1526,10 +1526,10 @@ You have a radio on, don't you?
 Well, yes. Way at the other end.
 
 [03:05:39] Art Bell:  
-Oh, all right. You
+Oh, all right.
 
 [03:05:39] Caller 3:  
-want me to turn it off for a minute?
+Want me to turn it off for a minute?
 
 [03:05:41] Art Bell:  
 Well, no, that's right. It's too far to go. I'll just take this down. Cold fusion becomes reality. You know, the problem has been that cold fusion sometimes works and sometimes doesn't work. Some universities have tested it and they've had great success with it, while others have not and then have sort of walked away from it, and as you know, the two who developed it had to leave the country. So wouldn’t it be nice to, uh, uh, see it take off and go? Certainly agree with that. We certainly need it, don't we? Need some kind of energy. International line, you're on the air. Good morning.

@@ -2966,10 +2966,10 @@ Like one might have the foreskin clipped,
 Similar.
 
 [03:18:03] Art Bell:  
-You
+Mm-hmm. Do you-
 
 [03:18:04] Caller 40:  
-Have the scars on my little fingers, as do my brothers and sisters.
+Um... have the scars on my little fingers, as do my brothers and sisters.
 
 [03:18:08] Art Bell:  
 Send me a picture of your scars.
