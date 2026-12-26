@@ -1086,7 +1086,7 @@ The Senate began debating the spending bill Wednesday, and a vote is expected Th
 Officials from Russia's intelligence service have come to America to spy on U.S. military installations. U.S.A.'s Alastair Wanklyn has more from Moscow.
 
 [02:56:24] Alastair Wanklyn:  
-There are a group of politicians and officers from Russia's secret intelligence service, and they'll be photographing some of America's highest security installations. It's a symbol of goodwill before both sides sign an open skies agreement, in which NATO and former communist countries will be able to fly over each other's land and check that neither side is preparing for war. Today, the Russians are at the Wright Patterson Air Force Base. Later, they'll fly over the Robins Air Force Base in Georgia and in Florida. Alastair Wanklyn, U.S.A. Radio News, Moscow.
+There are a group of politicians and officers from Russia's secret intelligence service, and they'll be photographing some of America's highest security installations. It's a symbol of goodwill before both sides sign an open skies agreement, in which NATO and former communist countries will be able to fly over each other's land and check that neither side is preparing for war. Today, the Russians are at the Wright-Patterson Air Force Base. Later, they'll fly over the Robins Air Force Base in Georgia and in Florida. Alastair Wanklyn, U.S.A. Radio News, Moscow.
 
 [02:56:58] Heather Fraley:  
 Israel vowed on Thursday to re-enter areas it handed over to the Palestinians in order to seize terrorists. If Palestinian President Yasser Arafat's forces fail to do the job, the decision comes a day after two bombings killed 13 people. This is USA News.

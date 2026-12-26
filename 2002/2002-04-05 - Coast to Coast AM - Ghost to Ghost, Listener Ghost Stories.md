@@ -73,7 +73,7 @@ And it's funny because the people that are that live around here, if they're lis
 Well, I'd rather just kind of get to what happened.
 
 [00:35:51] Caller 1:  
-Okay. Well, we sneak. We go behind VFW Hall, which is back behind this place, and we got to go a roundabout way to sneak over the fence and this that and the other, and it's kind of like right out of an X Files episode, you know, going through sugar tankers in the middle of the night, standing too high, and all this stuff. We get into the house finally, and I'd like to say that we didn't really destroy anything except like a little eight-inch board trying to get in, but we get into this place and it's huge, and there's like eight rooms on the bottom floor, and so we start making our way around, and we're looking for a staircase, and you have to imagine that we're not supposed to be there. We're.
+Okay. Well, we sneak. We go behind VFW Hall, which is back behind this place, and we got to go a roundabout way to sneak over the fence and this that and the other, and it's kind of like right out of an X-Files episode, you know, going through sugar tankers in the middle of the night, standing too high, and all this stuff. We get into the house finally, and I'd like to say that we didn't really destroy anything except like a little eight-inch board trying to get in, but we get into this place and it's huge, and there's like eight rooms on the bottom floor, and so we start making our way around, and we're looking for a staircase, and you have to imagine that we're not supposed to be there. We're.
 
 [00:36:34] Art Bell:  
 I understand that you did this voluntarily. So anyway, what happened?

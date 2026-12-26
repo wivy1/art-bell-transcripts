@@ -840,7 +840,7 @@ Thank you, Art.
 Let's see, where were we? We were talking about the bomb at Nagasaki and Hiroshima and all we've done, and you know what they might be doing, whether they might be observing us for some reason and not contacting us directly for some reason, but sort of giving us the slowly dispersing medicine that will eventually come to some sort of crescendo of realization. That as I was pointing out, even presidents have been unable to get information on what's going on.
 
 [01:23:05] George Zeiler:  
-You know, I had to laugh about that because you know Barry Goldwater when he was the chairman of the Armed Services Committee and he was running for president, right? 1960. And on top of that, he was, you know, an Air Force general. Oh yes. And I have discovered copies of his memorandums, which were numerous. But of particular interest, when he went to Wright Patterson Air Force Base, and you know, General LeMay told him, "Look, don't even go there. You don't have a high enough clearance. We're not going to tell you."
+You know, I had to laugh about that because you know Barry Goldwater when he was the chairman of the Armed Services Committee and he was running for president, right? 1960. And on top of that, he was, you know, an Air Force general. Oh yes. And I have discovered copies of his memorandums, which were numerous. But of particular interest, when he went to Wright-Patterson Air Force Base, and you know, General LeMay told him, "Look, don't even go there. You don't have a high enough clearance. We're not going to tell you."
 
 [01:23:43] Art Bell:  
 I have audio tape of his saying that. By the way.

@@ -14,7 +14,7 @@ Right.
 Good. We've got you. I. You know what I think, Dr. I think I should allow you to introduce Colonel Corso, if you would, and tell this audience. Now we had the Colonel, of course, on Dreamland, but this audience is larger. Many people will not know who Colonel Corso is. They might know he's got a book called *The Day After Roswell*, and that might be about all they know. What would you say of Colonel Corso beyond that?
 
 [00:04:05] John B. Alexander:  
-Well, I first met Colonel Corso about a year ago, and he came to us with a very unusual story, and that had to do, of course, with alien technology and the things that he has written about in his book. One of the things that struck us, of course, was his credentials, and of course, sometimes people fake them. So I spent a week in Washington checking out his background, and I went to the Pentagon, the National Archives, the Army, military history. I also went to the Army War College because a key person in all the things that he talks about is a Lieutenant General Art Trudeau. And Trudeau, in the Army and military and all, was a legend. In fact, he was so well known that when the Army started doing their oral histories, he was one of the first eight people to be interviewed. Now, where this gets important is that during this interview, Phil Corso sat in every session with the general. So here it is, 20 years after they both retired, and they still remained very close friends. And one of the stories is he actually got his boss fired at one time, which is not usually career enhancing, but survived that and remained to be very close friends. So what I can say is when Phil says he was in the National Security Council, he was in this foreign technology division in the Pentagon. This should not be confused with the thing at Wright Patterson. This was a small Army thing. Basically, it was Phil and a position that he held until he retired, looking at foreign material, and of course he claims that this, some of it at least, was from the crash saucer.
+Well, I first met Colonel Corso about a year ago, and he came to us with a very unusual story, and that had to do, of course, with alien technology and the things that he has written about in his book. One of the things that struck us, of course, was his credentials, and of course, sometimes people fake them. So I spent a week in Washington checking out his background, and I went to the Pentagon, the National Archives, the Army, military history. I also went to the Army War College because a key person in all the things that he talks about is a Lieutenant General Art Trudeau. And Trudeau, in the Army and military and all, was a legend. In fact, he was so well known that when the Army started doing their oral histories, he was one of the first eight people to be interviewed. Now, where this gets important is that during this interview, Phil Corso sat in every session with the general. So here it is, 20 years after they both retired, and they still remained very close friends. And one of the stories is he actually got his boss fired at one time, which is not usually career enhancing, but survived that and remained to be very close friends. So what I can say is when Phil says he was in the National Security Council, he was in this foreign technology division in the Pentagon. This should not be confused with the thing at Wright-Patterson. This was a small Army thing. Basically, it was Phil and a position that he held until he retired, looking at foreign material, and of course he claims that this, some of it at least, was from the crash saucer.
 
 [00:06:12] Art Bell:  
 So it would be fair to say the colonel is a former army intelligence officer.
@@ -326,7 +326,7 @@ Coming through Route 40.
 Right.
 
 [00:32:07] Philip J. Corso:  
-And they were heading for the Air Force Base in Ohio, Wright Patterson, and the soldiers told them that's where they were going.
+And they were heading for the Air Force Base in Ohio, Wright-Patterson, and the soldiers told them that's where they were going.
 
 [00:32:17] Art Bell:  
 All right. Do you think that anybody else, the soldiers accompanying these caskets or whatever they were, also saw these beings?
@@ -1295,7 +1295,7 @@ Say, Art.
 Yes, John.
 
 [01:34:28] John B. Alexander:  
-On FTD, and again, this was an army, small army organization, not the one at Wright Patterson with the Air Force. And one of the things I was able to confirm is that when Phil came to the Pentagon, this unit was created, and right after he left, it disappears. If you follow what I did, is go through the phone books for that period in the Pentagon.
+On FTD, and again, this was an army, small army organization, not the one at Wright-Patterson with the Air Force. And one of the things I was able to confirm is that when Phil came to the Pentagon, this unit was created, and right after he left, it disappears. If you follow what I did, is go through the phone books for that period in the Pentagon.
 
 [01:34:55] Art Bell:  
 So you were able to confirm that division at that time.
@@ -1340,10 +1340,10 @@ Yeah.
 Was Goldwater unknowingly referring to your room?
 
 [01:37:29] Philip J. Corso:  
-No, he was referring to Wright Patterson.
+No, he was referring to Wright-Patterson.
 
 [01:37:31] Art Bell:  
-Wright Patterson, where those bodies went, and where you presume?
+Wright-Patterson, where those bodies went, and where you presume?
 
 [01:37:34] Philip J. Corso:  
 I knew Goldwater. I used to go up his office and talk to him.
@@ -1649,7 +1649,7 @@ An integral part of it.
 He was a propulsion system, an integral part of it. This is what we're talking about now.
 
 [01:58:49] Art Bell:  
-Do you think those bodies are still at Wright Patterson?
+Do you think those bodies are still at Wright-Patterson?
 
 [01:58:51] Philip J. Corso:  
 No, because the labs said that they faded very fast. Their composition, I think, we didn't study it enough. Really, we should have, and that was partially I blame myself for because I could have carried that on and I didn't do it.

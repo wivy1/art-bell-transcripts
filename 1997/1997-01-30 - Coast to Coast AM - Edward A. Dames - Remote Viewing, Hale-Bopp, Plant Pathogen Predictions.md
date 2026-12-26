@@ -616,7 +616,7 @@ All right, not all with Hale-Bopp is quite as every normal comet is, is it, Ed?
 No, not at all.
 
 [01:00:12] Art Bell:  
-All right, so we're going to come back and talk about Hale Bopp in a moment, and we'll issue another warning because it's going to get a little grim here. This is CBC.
+All right, so we're going to come back and talk about Hale-Bopp in a moment, and we'll issue another warning because it's going to get a little grim here. This is CBC.
 
 [01:00:21] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -1843,7 +1843,7 @@ Well, that sure does sound Native American. But I've always rather embraced it m
 Good evening, Art. This is Dale from Billings. I have a couple questions. Sure. And unrelated. The first is, Mr. Dames talked about remote viewing. For Mr. Kramer, I was wondering if he locates his body. Is there any way he can locate his soul? And on the other hand, I'm a farmer too, and I'm curious as to after this virus or whatever it is plays itself out, will the seeds I still have in storage storage will they still be viable?
 
 [02:27:55] Art Bell:  
-Oh, that's a good question. Seeds in storage, Ed. We better roll over it one more time. There is an object attached, you say, to Hale Bopp.
+Oh, that's a good question. Seeds in storage, Ed. We better roll over it one more time. There is an object attached, you say, to Hale-Bopp.
 
 [02:28:07] Ed Dames:  
 Attached or fixed? It doesn't look like it. It may not be there any longer. It may have been. It may have already separated. But it appears to be. It at a point it will either degrade and and a split off, or it will separate in its entirety and enter the Earth's atmosphere as micro particulate matter. will essentially a meteor shower associated with the comet.

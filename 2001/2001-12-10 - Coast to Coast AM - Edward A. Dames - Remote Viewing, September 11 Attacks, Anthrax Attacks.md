@@ -113,7 +113,7 @@ Hi. I just have a quick little story. Speaking of cats, well, think outside the 
 Okay. That would be outside the cat box.
 
 [00:35:06] Caller 2 (Lindsay):  
-The cat box, yes. Okay. My boyfriend had a cat named Trixie. That awesome cat, gray, really cute. Anyways, Trixie died. She was like eight, and went on to heaven or whatever. Anyways, like three days later, we're like sitting in the living room watching, I don't know, some show, X Files or something. Yeah. It's late. It's like almost eleven, and we see this little shadow cat figure. Jump out from behind the couch and then like just disappeared. It kind of made a little noise and disappeared into the couch.
+The cat box, yes. Okay. My boyfriend had a cat named Trixie. That awesome cat, gray, really cute. Anyways, Trixie died. She was like eight, and went on to heaven or whatever. Anyways, like three days later, we're like sitting in the living room watching, I don't know, some show, X-Files or something. Yeah. It's late. It's like almost eleven, and we see this little shadow cat figure. Jump out from behind the couch and then like just disappeared. It kind of made a little noise and disappeared into the couch.
 
 [00:35:35] Art Bell:  
 Well, if there can be shadow people, then why not shadow cats?

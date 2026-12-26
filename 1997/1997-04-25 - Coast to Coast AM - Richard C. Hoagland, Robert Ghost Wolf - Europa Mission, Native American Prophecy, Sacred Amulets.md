@@ -861,7 +861,7 @@ All right.
 Hold that thought. Hold that thought. We're here at the bottom of the hour, so take a break, and we'll be right back. You've got to see these stones. You tell me what you think they look like. It's at `www.artbell.com`. Bottom of the hour from the high desert. This is CBC.
 
 [01:23:32] Art Bell:  
-This is Art Bell. Find out what they don't want you to know: government conspiracies, UFOs, aliens, coverups-all these things and more on the Art Bell show. Yes, it's offbeat, it's original, it's always entertaining. In fact, if you like shows like X Files and Unsolved Mysteries, you're going to like this. So, if you can't sleep, stay up late with me, Art Bell.
+This is Art Bell. Find out what they don't want you to know: government conspiracies, UFOs, aliens, coverups-all these things and more on the Art Bell show. Yes, it's offbeat, it's original, it's always entertaining. In fact, if you like shows like X-Files and Unsolved Mysteries, you're going to like this. So, if you can't sleep, stay up late with me, Art Bell.
 
 [01:24:25] Art Bell:  
 This week on Dreamland, Brad Steiger, author of Totems and co-author of Mother Mary Speaks to Us, it examines two areas of human experience at the edge: is there life after death, and are we alone in the universe? I'm Art Bell. The program is-

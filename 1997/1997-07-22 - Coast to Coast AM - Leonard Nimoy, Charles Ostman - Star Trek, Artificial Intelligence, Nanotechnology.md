@@ -83,7 +83,7 @@ That's right.
 Well, I guess you've really already answered this, but with respect to your answer on contact. But otherwise, other television programs, movies, and so forth, has anything come close to the genre of Star Trek?
 
 [00:07:05] Leonard Nimoy:  
-Well, what an interesting question. I saw some a few episodes of Outer Limits that I thought were very interesting. I think X Files has a great kind of internal life going on. Yes. It has a certain kind of style and it has an attitude. It has an attitude, and I think that's very important. I think Babylon 5 has an attitude that that works at times. That's pretty much it as far as I'm concerned. So I mean, in my you know in my range of experience,
+Well, what an interesting question. I saw some a few episodes of Outer Limits that I thought were very interesting. I think X-Files has a great kind of internal life going on. Yes. It has a certain kind of style and it has an attitude. It has an attitude, and I think that's very important. I think Babylon 5 has an attitude that that works at times. That's pretty much it as far as I'm concerned. So I mean, in my you know in my range of experience,
 
 [00:07:42] Art Bell:  
 A very trivial question, but important to me nevertheless. In the early episodes, many years actually of Star Trek, the women, the ensigns, all had these wonderful uniforms that in later years changed to pants. Who did that?

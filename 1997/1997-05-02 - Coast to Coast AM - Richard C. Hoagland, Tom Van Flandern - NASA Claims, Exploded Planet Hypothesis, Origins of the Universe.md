@@ -1118,7 +1118,7 @@ The other problem is that with a short period comet, and people probably think t
 All right. One of the questions that I asked the two NASA gentlemen last night was if the equivalent of Shoemaker-Levy nine were coming toward Earth. Could we have done anything about it? And they paused and they thought and they basically said, Nope. You know, we might have done something to a piece of it or pieces of it, but basically we would have been impacted. And if we'd been hit by pieces like that, it would have ended all life. You gentlemen agree?
 
 [01:40:52] Tom Van Flandern:  
-I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker Levy Nine had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
+I would like to say first an answer to that that Jupiter makes its own problems in this regard. It's like a giant vacuum cleaner out there. Jupiter's gravity gravity is so intense that it grabs everything. If Shoemaker-Levy Nine had come by Earth at the same distance, that's approximately the same distance as Hale-Bopp. Now we'd hardly have
 
 [01:41:20] Art Bell:  
 Noticed. However, it is possible that something could be on a trajectory that would hit Earth.
@@ -1140,7 +1140,7 @@ That was that was in 1908,
 [01:41:36] Tom Van Flandern:  
 Wasn't it?
 
-Yeah, I'm not speaking of Tunguska. I'm talking about our Shoemaker Levy Nine here on Earth, which happened in 1913.
+Yeah, I'm not speaking of Tunguska. I'm talking about our Shoemaker-Levy Nine here on Earth, which happened in 1913.
 
 [01:41:43] Richard C. Hoagland:  
 Oh, the Cyrilids.
@@ -1155,7 +1155,7 @@ I don't know.
 No one knows about them. Tell our. Yes,
 
 [01:41:48] Tom Van Flandern:  
-It was a streak of meteorites that came one after the other over a period of 5 or 10 minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
+It was a streak of meteorites that came one after the other over a period of 5 or 10 minutes from northwest Canada Canada down across the the Midwest, the the Northwest U.S. down the Atlantic coast, and they finally plopped into the ocean off the coast of South America. It was one right after the other, and it was a puzzle for a long time how that could be so many synchronized objects. But now that we have the Shoemaker-Levy 9 model, it's quite clear that again it was a case of something making a prior pass, breaking apart into a number of objects in a line.
 
 Yeah, in a line. By the way, when I'm using the expression breaking apart loosely,
 
@@ -1300,7 +1300,7 @@ All right.
 In other words, every piece of data we've got is telling us that Tom could be right, and the tragedy is that the guys in charge of the big instrument that could have told us have decided it's not important.
 
 [01:47:54] Art Bell:  
-Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker Levy Nine. If something the size of Shoemaker Levy Nine plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
+Well, they would say it wasn't worth the risk. They did say that. That's what they said. Again, I just before leaving Shoemaker-Levy Nine. If something the size of Shoemaker-Levy Nine plowed into Earth, or whatever pieces we couldn't blow out of their trajectory toward Earth, plowed into Earth, what would have happened, Tom?
 
 [01:48:17] Tom Van Flandern:  
 Well, we would have had a scenario such as the happened supposedly to end the dinosaurs and 70% of the species on Earth at the KT boundary. I think that event was an earlier planetary explosion, the probably the parent planet of Mars. In fact, and we were we got hit here on Earth with quite a number of chunks of debris right around the same time, but whatever the cause, it was pretty catastrophic for the biology on the surface

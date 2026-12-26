@@ -195,7 +195,7 @@ Nothing happened in 999.
 How ever? Okay. I really urge ants to read my book, The Quickening, because the center contention, the reason I wrote that book, is because everybody said, "Look, it's a matter of mass communication. There's more going on now. We hear about it quickly, if not instantly, when tragedies occur. And so that explains what you, Art, call The Quickening." So I wrote the book in order to prove that that was incorrect. That there really is a quickening going on, and there is. So read the book, and then call me back, and we'll have a discussion about that, about whether it's real or whether it's just some sort of millennial madness.
 
 [00:31:43] Caller 2 (Paul):  
-All right, Art. If I could say one more thing, there was a lot of fear and apprehension about the Hale-Bopp comet and the companion object that was supposedly flying along with Hale Bopp.
+All right, Art. If I could say one more thing, there was a lot of fear and apprehension about the Hale-Bopp comet and the companion object that was supposedly flying along with Hale-Bopp.
 
 [00:31:58] Art Bell:  
 Yes.

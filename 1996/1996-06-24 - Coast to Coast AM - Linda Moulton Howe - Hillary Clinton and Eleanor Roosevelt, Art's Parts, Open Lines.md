@@ -1431,7 +1431,7 @@ Well, let's also about the comet Hale-Bopp coming. Hale-Bopp.
 Hale-Bopp.
 
 [01:28:16] Caller 26 (David):  
-Hale Bopp.
+Hale-Bopp.
 
 [01:28:17] Art Bell:  
 Yes.

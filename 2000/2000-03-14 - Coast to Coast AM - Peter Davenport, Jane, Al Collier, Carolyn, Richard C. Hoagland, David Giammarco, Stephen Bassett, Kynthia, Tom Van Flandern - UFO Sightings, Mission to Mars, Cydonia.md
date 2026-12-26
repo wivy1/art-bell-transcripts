@@ -944,7 +944,7 @@ Well, I would love to see David Giammarco get on the trail of who actually produ
 Well, I'm sort of with Dick on it. By the way, that if Brian De Palma has gone underground and he certainly has disappeared, the best explanation I can think of is that when after that trailer went out, he went underground because he simply wasn't going to take Dan Goldin's phone calls. I think that's a pretty good shot.
 
 [01:10:22] Richard C. Hoagland:  
-And we know that that trailer was aired on X Files on the evening of the 27th of February, which was simultaneous ours.
+And we know that that trailer was aired on X-Files on the evening of the 27th of February, which was simultaneous ours.
 
 [01:10:28] Art Bell:  
 Let me tell you why I disagree with all this. I'll tell you why I disagree with all this. Because Brian De Palma doesn't have to take NASA's calls. If NASA wanted to show that they were angry, they would call up Touchstone Disney at a higher level and say, "You guys have just burned your bridge to NASA." They wouldn't have to call De Palma. That's what I think.

@@ -149,7 +149,7 @@ Okay.
 Which is just about time because we're going to talk a lot about Orion among other things.
 
 [00:15:45] Art Bell:  
-Can Hale Bopp still be seen?
+Can Hale-Bopp still be seen?
 
 [00:15:48] Richard C. Hoagland:  
 Oh sure, with the naked in the southern hemisphere.

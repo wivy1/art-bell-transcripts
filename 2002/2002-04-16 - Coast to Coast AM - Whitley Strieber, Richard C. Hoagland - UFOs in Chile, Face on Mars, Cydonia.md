@@ -1406,7 +1406,7 @@ They're the roosters,
 And they're the bean counters.
 
 [01:41:03] Richard C. Hoagland:  
-Come from our dear friend, you know, who did X Files,
+Come from our dear friend, you know, who did X-Files,
 
 [01:41:06] Art Bell:  
 And there's rooster bean counters.

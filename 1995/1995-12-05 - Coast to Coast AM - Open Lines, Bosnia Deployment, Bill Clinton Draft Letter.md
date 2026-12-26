@@ -2268,7 +2268,7 @@ The red sun?
 Ah, yes, sir. I have. I have a photograph of it, actually.
 
 [02:17:21] Caller 31 (James):  
-Do you think it has any connection with Hale Bopp or the
+Do you think it has any connection with Hale-Bopp or the
 
 [02:17:24] Art Bell:  
 No.

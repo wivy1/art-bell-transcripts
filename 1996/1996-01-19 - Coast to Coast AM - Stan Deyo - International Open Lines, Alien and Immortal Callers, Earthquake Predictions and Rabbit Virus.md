@@ -3343,7 +3343,7 @@ Thank you. Take care. That's the only book signing I'm ever going to do. It is. 
 How do you do, Mr. Bell? I've got a question. Have you read the new? Excuse me, the new Astronomy Magazine regarding Hale Bopp?
 
 [02:51:00] Art Bell:  
-No, I've not yet got a copy, but I've heard it's got a picture of Hale Bopp right on the front.
+No, I've not yet got a copy, but I've heard it's got a picture of Hale-Bopp right on the front.
 
 [02:51:05] Caller 31:  
 Yeah, it's pretty weak. From what I was hearing, I think was Holden was telling you about how many degrees he'd see in the sky and whatnot.
@@ -3355,7 +3355,7 @@ Yes.
 They're saying this is going to be pretty much a fizzle. I mean, they're not saying it's going to be a fizzle, but compared to what I've heard, it's going to be pretty much a fizzle.
 
 [02:51:20] Art Bell:  
-Well, you know what? I don't think they know. That's what I think. Every time I hear about Hale Bopp, there's a new estimation about its size, a new estimation about how close it will pass to Earth or where it will cross Earth's path, whether it will be a big show or a fizzle. So I don't think they know, and I don't even. I mean, we're talking about people who don't even know whether beta carotene is good for you or bad for you?
+Well, you know what? I don't think they know. That's what I think. Every time I hear about Hale-Bopp, there's a new estimation about its size, a new estimation about how close it will pass to Earth or where it will cross Earth's path, whether it will be a big show or a fizzle. So I don't think they know, and I don't even. I mean, we're talking about people who don't even know whether beta carotene is good for you or bad for you?
 
 [02:51:49] Caller 31:  
 Yeah, I'm glad I quit eating that stuff.

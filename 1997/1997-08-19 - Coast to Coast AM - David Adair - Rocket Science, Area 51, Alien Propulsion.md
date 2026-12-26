@@ -866,7 +866,7 @@ Well, his parents lived in Mount Vernon, Ohio, where I lived, and you can look u
 Where did you build this thing?
 
 [01:09:07] David Adair:  
-The big machine shop that I had. Okay. That my dad retired from all the from the racing enterprises. Okay. So when he was injured, he retired. We left Charlotte, North Carolina, Charlotte Motor Speedway. We moved to Ohio, and we took our big machine shop with us up there. I see. So there. So okay. So there is a facility, and the technical expertise was pouring through my little head, and the machine expertise was coming through Dad and some other friends, and the funding came from the congressman, and the authorization clearance came from the congressman and Lemay in the Air Force, which primarily really did get involved in this thing pretty heavy. So we ended up going to Wright Patterson Air Force Base in Dayton, Ohio, and there they loaded the rocket me on a C-141 Starlifter, and off we went to White Sands in Mexico. We get there, and oh, another person that was a significant player in all this was one Wernher von Braun, and he was helpful because he would send us technical data. I got a lot with the funding I got; I could buy off-the-shelf stuff, which was really nice. State of the art at the time, I could get the altimeters, I could get the jet vectors, thrust vanes. I could go on and on, just all the stuff that goes inside a rocket. But the difference this thing was the cyclotron detonator area, which was basically the heart of this engine.
+The big machine shop that I had. Okay. That my dad retired from all the from the racing enterprises. Okay. So when he was injured, he retired. We left Charlotte, North Carolina, Charlotte Motor Speedway. We moved to Ohio, and we took our big machine shop with us up there. I see. So there. So okay. So there is a facility, and the technical expertise was pouring through my little head, and the machine expertise was coming through Dad and some other friends, and the funding came from the congressman, and the authorization clearance came from the congressman and Lemay in the Air Force, which primarily really did get involved in this thing pretty heavy. So we ended up going to Wright-Patterson Air Force Base in Dayton, Ohio, and there they loaded the rocket me on a C-141 Starlifter, and off we went to White Sands in Mexico. We get there, and oh, another person that was a significant player in all this was one Wernher von Braun, and he was helpful because he would send us technical data. I got a lot with the funding I got; I could buy off-the-shelf stuff, which was really nice. State of the art at the time, I could get the altimeters, I could get the jet vectors, thrust vanes. I could go on and on, just all the stuff that goes inside a rocket. But the difference this thing was the cyclotron detonator area, which was basically the heart of this engine.
 
 [01:10:36] Art Bell:  
 David, how was all this funding managed? Did it just dump into a bank account for you?
@@ -884,7 +884,7 @@ And then the congressman jumped in. He was really helpful in that area, and so h
 But so you went to White Sands.
 
 [01:11:33] David Adair:  
-Yeah, we end up at White Sands. We land there. Von Braun told me be careful of some people I might run into, and he kind of gave me some warnings about some things. And even LeMay stayed back at Wright Patterson. He told me if be careful. He said, "Boy, you're getting in some very touchy areas. He said you could be in trouble. What I do wrong? Actually, you did nothing wrong, but it's what you're building that could be a real problem. So it started getting a little. I could sense something was not right. So I had told my dad previously that he always smoked a pipe, and I said, "If anything goes bad, I call you. Tell you just light your pipe, take it easy. I want you to burn everything in the shop, in the lab, everything. Tear up the models, the prototypes, just crush nothing left.
+Yeah, we end up at White Sands. We land there. Von Braun told me be careful of some people I might run into, and he kind of gave me some warnings about some things. And even LeMay stayed back at Wright-Patterson. He told me if be careful. He said, "Boy, you're getting in some very touchy areas. He said you could be in trouble. What I do wrong? Actually, you did nothing wrong, but it's what you're building that could be a real problem. So it started getting a little. I could sense something was not right. So I had told my dad previously that he always smoked a pipe, and I said, "If anything goes bad, I call you. Tell you just light your pipe, take it easy. I want you to burn everything in the shop, in the lab, everything. Tear up the models, the prototypes, just crush nothing left.
 
 [01:12:26] Art Bell:  
 Yeah.
@@ -1094,7 +1094,7 @@ And all the workshop bay doors were closed when I was going through there. So I 
 Yes.
 
 [01:30:08] David Adair:  
-There was two of them built. One crashed. The other one now is in the museum in Wright Patterson. It was this one was one of them sitting there. There was a couple other experimental aircraft. I just didn't recognize. They looked like a teardrop, and the front blunt part of the teardrop would be the forward section that would be moving forward through the air. And I've never really seen anything quite like that since. But we went on down through there, and when we got to this one big set of doors, it's like a work bay area. They got out and turned the dials, and the thing unlocked, and the doors slid open, and I thought, "Well, this is going to be interesting. I guess whatever it is they want to show me, it's in here."
+There was two of them built. One crashed. The other one now is in the museum in Wright-Patterson. It was this one was one of them sitting there. There was a couple other experimental aircraft. I just didn't recognize. They looked like a teardrop, and the front blunt part of the teardrop would be the forward section that would be moving forward through the air. And I've never really seen anything quite like that since. But we went on down through there, and when we got to this one big set of doors, it's like a work bay area. They got out and turned the dials, and the thing unlocked, and the doors slid open, and I thought, "Well, this is going to be interesting. I guess whatever it is they want to show me, it's in here."
 
 [01:30:51] Art Bell:  
 Yes.
@@ -1310,7 +1310,7 @@ Finally, it's ruckus out in the hallway. Door opens up, and it is a big silhouet
 Yeah.
 
 [01:53:28] David Adair:  
-Named Curtis LeMay. LeMay came from Wright Patterson Air Force Base. When he lost track of me in White Sands, he then figured out he pressed some people and found out where the rocket was downloaded at. So he shows up there, and wasn't for LeMay, I was still probably in Independence Day movie with Brent Spiner.
+Named Curtis LeMay. LeMay came from Wright-Patterson Air Force Base. When he lost track of me in White Sands, he then figured out he pressed some people and found out where the rocket was downloaded at. So he shows up there, and wasn't for LeMay, I was still probably in Independence Day movie with Brent Spiner.
 
 [01:53:49] Art Bell:  
 Huh. You know, if we don't get out much around here, that was a really uncomfortable statement for me. I could have been. Well, how did you get out?
@@ -1322,7 +1322,7 @@ I mean, LeMay took me home. You understand where LeMay's at. He's the former hea
 That's right.
 
 [01:54:03] David Adair:  
-And head and so from Wright Patterson, it has jurisdiction over Groom Lake, and he put everybody in their positions before he left. So he may be a civilian at that moment, but he's still a four-star general that's really pissed off at this moment. So he's coming in there ranting and raving, and he's just pushing colonels physically out of the way, get out of the way. And so he puts me on his jet, and we go home. Once we get back to Wright Patterson, he drives me with the driver all the way back to my house in Mount Vernon, Ohio, where his parents are and my parents.
+And head and so from Wright-Patterson, it has jurisdiction over Groom Lake, and he put everybody in their positions before he left. So he may be a civilian at that moment, but he's still a four-star general that's really pissed off at this moment. So he's coming in there ranting and raving, and he's just pushing colonels physically out of the way, get out of the way. And so he puts me on his jet, and we go home. Once we get back to Wright-Patterson, he drives me with the driver all the way back to my house in Mount Vernon, Ohio, where his parents are and my parents.
 
 [01:54:37] Art Bell:  
 Wow.

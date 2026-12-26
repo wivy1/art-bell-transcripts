@@ -339,7 +339,7 @@ How much heat? How much heat have you taken over it? This
 Last tour, I took a lot of heat, and we'll get to it later in the show, of course. But free energy is a concept that's coming along a lot more rapidly than many people will acknowledge, and this is really, in a sense, independent but somewhat overlapping with the UFO phenomenon. The people are producing energy devices now that produce virtually unlimited electricity, and this is popping up all over the world. Well, the UFO credibility rating, according to Gallup polls, as we know, is in about the 60% range publicly in America. The free energy credibility rating is much lower, even. And so, what we're doing here is actually we're creating a new paradigm. We're really in a, I think, in the middle of a scientific revolution.
 
 [00:33:15] Art Bell:  
-All right, doctor, I'm going to have to ask you to hold it right there. We've got news coming at the top of the hour. I want to ask you about zero point energy. I also want to ask you when we come back, since you're have a since you've got a PhD in astronomy, about Hale Bopp, and we'll do that when we come back in a moment.
+All right, doctor, I'm going to have to ask you to hold it right there. We've got news coming at the top of the hour. I want to ask you about zero point energy. I also want to ask you when we come back, since you're have a since you've got a PhD in astronomy, about Hale-Bopp, and we'll do that when we come back in a moment.
 
 [00:33:36] Art Bell:  
 E now, and Doctor Brian O'Leary, Doctor, can you tell us anything at all about this comet, this Hale-Bopp?
