@@ -2909,7 +2909,7 @@ All right, sir. Thank you very much for the call. I don't know where we're going
 Good morning. If you find Doc, I'd like to debate him.
 
 [02:58:41] Art Bell:  
-All right, fine. I'm putting you on hold. Can you stand standby?
+All right, fine. I'm putting you on hold. Can you stand by?
 
 [02:58:44] Caller 44:  
 Sure.
@@ -3251,19 +3251,25 @@ He tried to overthrow the U.S. Constitution.
 It was ran across the news that this man did every single thing wrong that was allowed. I mean, you people convicted him.
 
 [03:10:06] Caller 47 (Nick the Radical):  
-He tried to overthrow the Constitution. He went against his own.
+He tried to overthrow the Constitution. He went against his own-
 
-[03:10:09] Caller 48:  
-Why was he not convicted of anything? The man was not convicted of any crime
+[03:10:08] Caller 48:  
+He did? Why, why was he not convicted of anything? The man was not convicted of any crime.
 
 [03:10:17] Caller 47 (Nick the Radical):  
-Because a deal was struck. But that's a separate case.
+Because a deal was struck.
+
+[03:10:17] Caller 48:  
+And you still will hold against him.
+
+[03:10:18] Caller 47 (Nick the Radical):  
+But that's a separate case. A deal was struck.
 
 [03:10:21] Caller 48:  
-A deal was struck. And this man, you know darn well, this Rostenkowski, you know that what he did is wrong.
+And this man, you know darn well, this Rostenkowski, you know that what he did is wrong.
 
 [03:10:27] Caller 47 (Nick the Radical):  
-That doesn't mean he should be taken out of office. the people don't you believe the people are the boss? Don't you believe?
+That doesn't mean he should be taken out of office. The people- Don't you believe the people are the boss? Don't you believe-
 
 [03:10:35] Caller 48:  
 You know he did something wrong. He should stay.
@@ -3356,7 +3362,13 @@ No, they just think that because he's Clinton's buddy, he's going to get off jus
 Well, then you couldn't serve.
 
 [03:12:02] Caller 48:  
-But Oliver North and Nixon and every other Republican. You tell me what you? Oh, you just I can't believe how you sit there and say that it's okay for your side, the people on your side. I'm on the side of it. It wasn't a bad crime, but it wasn't that bad of a crime. It was wrong.
+It's okay. But Oliver North and Nixon and every other Republican, you tell me what- You- Oh, you just- I can't believe how you sit there and say that it's okay for your side, the people on your side.
+
+[03:12:15] Caller 47 (Nick the Radical):  
+I'm on the side of the people.
+
+[03:12:16] Caller 48:  
+You sit there and say it's okay. It wasn't a bad crime, but it wasn't that bad of a crime. It was wrong.
 
 [03:12:23] Caller 47 (Nick the Radical):  
 I thought you said anything wrong, they should be kicked out.
@@ -3416,7 +3428,19 @@ Wait, wait a minute. He hasn't been convicted of nothing, right?
 You're taking us down the road to a dictatorship.
 
 [03:13:26] Caller 48:  
-But neither was Oliver North, and you just said that he tried to overthrow the Constitution of the United States, and I mean, how could you sit there and say that, and then yet stand up and stick up for this man when you know darn well what he's done wrong?
+But neither was Oliver North, and you just said-
+
+[03:13:30] Caller 47 (Nick the Radical):  
+That's okay.
+
+[03:13:30] Caller 48:  
+You meant- he tried to overthrow the Constitution of the United States, and I mean, how could you sit there and say that, and then yet stand up and stick up for this man
+
+[03:13:39] Caller 47 (Nick the Radical):  
+No. No, no.
+
+[03:13:39] Caller 48:  
+when you know darn well what he's done wrong?
 
 [03:13:41] Caller 47 (Nick the Radical):  
 Oliver North has the right to run for senator in that state, Virginia, wherever.
