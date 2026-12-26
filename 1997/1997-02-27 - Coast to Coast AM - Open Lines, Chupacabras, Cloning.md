@@ -12,10 +12,10 @@ General Schwarzkopf, Norman, Iraqi War, Schwarzkopf, says he doubts that U.S. tr
 [00:21:00] Art Bell:  
 Is there a special woman in your life? If so, then she could sure use a bit of extra help around the house. I'm sure. Absolutely fresh clones is the answer. See your woman's eyes light up when she receives the Magunga shipment of fresh clones in a large triangular crate. More clones than she's ever seen. At Absolutely Fresh Clones, all they grow are clones. As far as the eye can see, they are a clone farm in Southern California. And when you call, they go out and harvest fresh clones. They place a huge selection of the best clones in a large triangular crate, which is then FedExed to you at the very next opportunity. all this for $399.95, which includes shipping and handling. Absolutely fresh clones guarantees their clones will be the freshest and largest shipment of clones that you can get. Their clones, the best workers money can buy. If their clones don't perform to your expectations, return them for a full refund, no questions asked. So, what are you waiting for? Get your special someone out there, out of the house, away from work, and give her clones. Smart guys know that when she has free time, they benefit. Call 24 hours a day, one eight hundred two clone. That's one eight hundred two clones. Ha ha. We'll probably be right back. This is CBC.
 
-[00:22:49] Ross Mitchell (recording):  
+[00:22:49] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:23:14] Ross Mitchell (recording):  
+[00:23:24] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell
 
 [00:23:48] Art Bell:  
@@ -337,7 +337,10 @@ Bye. Wild card line, you're on the air. Good morning.
 Hey, how you doing?
 
 [00:36:26] Art Bell:  
-I'm all right. Radio down there. Everybody, turn your radio down.
+I'm all right.
+
+[00:36:27] Caller 6 (Derek):  
+Radio down there. Everybody, turn your radio down.
 
 [00:36:29] Art Bell:  
 That's right.
@@ -475,12 +478,18 @@ And so what the guy seems to have is like a wet version of one of these things. 
 Well, look, for one thing, a lot of the audience will not have heard what you're talking about. This is a man who called last night who said he's developed this incredible artificial ground slash noise filter. It's a two gallon bucket full of salt water, which would be a natural artificial ground to some degree. And then he's put two large permanent magnets, opposite polarity, at the bottom of the thing, and drops a ground wire in, and it cuts down interference, cuts down radio frequency, spurious emissions, that sort of thing, and I think that the guy is on to something. And it took a little while to get out last night, but it was absolutely fascinating. So we'll talk some more about it, sir.
 
 [00:42:12] Caller 7:  
-Yeah, but you know, the ocean with the magnetic lines of force of the Earth running through it has really the same effect, and it'll only pass very, very low frequency radio waves. That's how we communicate with submarines.
+Yeah, but you know, the ocean with the magnetic lines of force of the Earth running through it has really the same effect, and it'll only pass very, very low frequency radio waves.
+
+[00:42:25] Art Bell:  
+That's correct.
+
+[00:42:25] Caller 7:  
+That's how we communicate with submarines.
 
 [00:42:26] Art Bell:  
 That's correct. All right, sir. Thank you very much. It's very much like the whales with their low frequencies talking to each other. Take a break. We'll be right back. This is CBC.
 
-[00:43:40] Ross Mitchell (recording):  
+[00:43:40] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:44:56] Ross Mitchell (recording):  
@@ -720,13 +729,19 @@ That is my question to you. Do you have any sources? I am. I am a letter writer,
 [01:05:17] Art Bell:  
 Well, obviously, begin, thank you, by contacting your state representatives. It's something that can be done, I believe, at the state level, to begin with. Then it may have to travel up the courts. But I've thought this for a very long time. You see, our civil system can be used to literally terrorize somebody financially, because you can charge anybody just about with anything, and they are then, of course, forced to defend themselves, unless they are without means, and then, of course. somebody of a lesser quality will be appointed to defend them. No, I think that the loser in these kinds of things ought to have to pay. And then, if you're really sure you've got a civil case of harm, you're going to bring a case. If you're really sure. But if you're not sure, or if it is frivolous in some manner, then you're not going to bring it because if you lose, you're going to have to cough up the money. And there is a case of somebody what having to cough up $21,000, which for the average person would force them to do exactly what she's doing, and that is put their house on the market, and it would ruin their lives. Now, you all think about it out there. Isn't that a good idea? Sure, bring a case. But if you lose, and the person is declared to be innocent, then you pay. Instead of just hoping you get a judgment, if you don't, well, you terrorize them with legal fees. Does not seem fair to me, and our justice system is about... supposed to be about being fair, right?
 
-[01:07:26] Ross Mitchell (recording):  
+[01:07:26] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:07:35] Art Bell:  
-Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night. Art Bell interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland. This is Art Bell. If human beings only use a small portion of our brains, what makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
+[01:07:35] Art Bell (recording):  
+Hi, I'm Art Bell. Survey says people love it, and I think you will too. We don't do your cookie cutter style talk radio. We don't sit here and bash for hours on end. Instead, we explore interesting, intriguing, strange, even bizarre topics. I'll tell you what, it's a lot of fun. It's different, and it's right here in the middle of the night.
 
-[01:08:40] Ross Mitchell (recording):  
+[01:08:06] Unknown Speaker 2 (recording):  
+Art Bell interviews Dr. John Haaland, president of PEAR Incorporated, on psychokinesis. That's this weekend on Dreamland.
+
+[01:08:15] Art Bell (recording):  
+This is Art Bell. If human beings only use a small portion of our brains, what makes us think we know it all? Just because we can't prove it yet does not mean it may not be so. Dreamland.
+
+[01:09:04] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:09:28] Art Bell:  
@@ -925,13 +940,16 @@ Skinned?
 Yeah, from head to toe, head to feet. So, I just wanted to say if anybody in Seattle knows anything about it, community society, that really freaks me out.
 
 [01:19:47] Art Bell:  
-Ah, thank you for the call. I, I, who would do a thing like that? Who would do a thing like? Well, you know, I understand that it is irrational, but there's been a little bit of that going on here. People cutting off cats' tails, that kind of thing, and I know that it's irrational because people call to say, "Well, they're just animals," and I know there are people out there killing people. But I tell you, if I caught somebody doing that to an animal, cutting its tail off, or killing or skinning a dog alive, or something like that, I'd probably go to jail because I'd probably do them in on the spot. I really think I would, and that's irrational because I know people call to say they're just animals. I don't understand how human beings can treat animals that way. To me, that's so sick that a person that sick doesn't belong walking around, just like the people that kill people, for no reason, they don't belong walking around on the street either. That's, for my taste, that's too much irreverence for life. West of the Rockies, you're on the air. Hello. All right.
+Ah, thank you for the call. I, I, who would do a thing like that? Who would do a thing like? Well, you know, I understand that it is irrational, but there's been a little bit of that going on here. People cutting off cats' tails, that kind of thing, and I know that it's irrational because people call to say, "Well, they're just animals," and I know there are people out there killing people. But I tell you, if I caught somebody doing that to an animal, cutting its tail off, or killing or skinning a dog alive, or something like that, I'd probably go to jail because I'd probably do them in on the spot. I really think I would, and that's irrational because I know people call to say they're just animals. I don't understand how human beings can treat animals that way. To me, that's so sick that a person that sick doesn't belong walking around, just like the people that kill people, for no reason, they don't belong walking around on the street either. That's, for my taste, that's too much irreverence for life. West of the Rockies, you're on the air. Hello.
+
+[01:21:12] Caller 13 (Mike):  
+Art?
 
 [01:21:12] Art Bell:  
 Yes.
 
 [01:21:13] Caller 13 (Mike):  
-Mike in Portland.
+This is Mike in Portland.
 
 [01:21:14] Art Bell:  
 Hello, Mike.
@@ -1142,13 +1160,10 @@ Is this Art?
 [01:28:22] Art Bell:  
 Yes.
 
-I'm the only one here.
+I'm the only one here. Could only be me.
 
 [01:28:25] Caller 15:  
-Are you kidding me?
-
-[01:28:27] Art Bell:  
-Yeah, there's no screener or nothing.
+Are you kidding me? Yeah, there's no screener or nothing?
 
 [01:28:31] Art Bell:  
 Yes,
@@ -1272,7 +1287,7 @@ And that sheriff said the worst thing they can do to these people, they might be
 [01:31:40] Art Bell:  
 Well, I said it earlier, and I really mean it. I'd be in jail, or I'd be up for murder, because if I caught somebody doing something like that, I'd probably-and I know it's irrational-but I'd probably on the spot take their life and go to jail, and then be charged with murder. I, the sick, sick, sick, sick. Those are really sick people, and I think they ought not be walking around. And if it was me they met up with when they were doing one of these deeds, they wouldn't be walking around anymore. All right, we're going to break here at the top of the hour, and welcome back and do more of whatever it is you want to do, it's called open lines. This is the American CBC network.
 
-[01:32:38] Ross Mitchell (recording):  
+[01:32:38] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:33:54] Ross Mitchell (recording):  
@@ -1338,7 +1353,7 @@ If I was a dictator, I would take the energy spent in sports activities across t
 [01:40:35] Art Bell:  
 So you mean you'd take people like the Dallas Cowboys and you'd send them out to clean up the drugs in America?
 
-[01:40:42] Art Bell (recording):  
+[01:40:42] Unknown Speaker 3 (recording):  
 Call toll free, 1-800-618-8255.
 
 [01:40:48] Art Bell:  
@@ -1384,7 +1399,10 @@ Why? Why? Why is it good?
 Well, he had some visions when he was young, about nine years old, about the death of the nation, breaking of the hoop, and looked like we did a pretty good job of breaking their hoop, didn't?
 
 [01:41:50] Art Bell:  
-Well, look, I'm thinking about our own hoop right now. So you didn't play the game either. Let me try once more. Just one more time here. East of the Rockies, you're on the air. Hello. All right.
+Well, look, I'm thinking about our own hoop right now. So you didn't play the game either. Let me try once more. Just one more time here. East of the Rockies, you're on the air. Hello.
+
+[01:42:07] Caller 22 (Tom):  
+Hello, Art?
 
 [01:42:08] Art Bell:  
 Yes.
@@ -1776,11 +1794,17 @@ Double pain of death, of course.
 [01:53:04] Art Bell:  
 Pain of death. All right. Family values.
 
-[01:53:06] Art Bell (recording):  
+[01:53:06] Unknown Speaker 3 (recording):  
 First-time callers, call area 702-727-1222.
 
 [01:53:13] Art Bell:  
-Zap. First-time caller line, you're on the air. Yeah, all right. Hello.
+Zap. First-time caller line, you're on the air.
+
+[01:53:17] Caller 40 (Bob):  
+Yeah, Art?
+
+[01:53:18] Art Bell:  
+Hello.
 
 [01:53:18] Caller 40 (Bob):  
 Hi, this is Bob in Dallas.
@@ -1851,10 +1875,10 @@ Has to pay all expenses, and the other person gets to come and go whenever they 
 [01:54:17] Art Bell:  
 Huh. I think he's had a bad experience. What do you folks think? This is CBC.
 
-[01:54:30] Ross Mitchell (recording):  
+[01:54:30] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[01:54:44] Ross Mitchell (recording):  
+[01:55:04] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:55:29] Art Bell:  
@@ -1945,9 +1969,12 @@ Yeah.
 I've just begun to contemplate the use of domestic nuclear weapons for nuclear weapons for domestic policy enforcement.
 
 [01:59:41] Art Bell:  
-Anyway, you called for a reason, sir.
+Anyway, you called for a reason, I'm sure.
 
-[01:59:43] Caller 43:  
+[01:59:42] Caller 43:  
+You could only use it one-
+
+[01:59:43] Art Bell:  
 Pardon?
 
 [01:59:44] Caller 43:  
@@ -2091,6 +2118,9 @@ Maui.
 
 [02:05:30] Art Bell:  
 See, you're not even smart enough to know that Maui is not the Big Island. So you're immediately disqualified as well. Not good liars. Maui is a separate island altogether. I'm talking about the island of Hawaii itself, the big one. On my Big Island line, you're on the air. Hello.
+
+[02:05:56] Caller 50:  
+Art?
 
 [02:05:56] Art Bell:  
 Are you on the Big Island?
@@ -2326,12 +2356,18 @@ Yeah.
 It's going to be some pretty wild weather, huh?
 
 [02:14:36] Caller 57:  
-Yes, it's very very cold.
+Yeah, it's very very cold up there.
 
 [02:14:38] Art Bell:  
-I've got you. Yeah, I've been up on Haleakalā. It's really a secret. All right, well listen, great hearing from you. Thank you for making my night. Okay. See you later. Now if I were a dictator, what do you think I would have done with all those callers who weren't even paying attention to what I was trying to do, huh? Shredded. That's what with prejudice.
+I've got you. Yeah, I've been up on Haleakalā. It's really a neat place. All right, well listen, great hearing from you. Thank you for making my night.
 
-[02:15:32] Ross Mitchell (recording):  
+[02:14:46] Caller 57:  
+Welcome.
+
+[02:14:46] Art Bell:  
+See you later. Now if I were a dictator, what do you think I would have done with all those callers who weren't even paying attention to what I was trying to do, huh? Shredded. That's what with prejudice.
+
+[02:15:32] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:17:07] Ross Mitchell (recording):  
@@ -2416,6 +2452,9 @@ And if the Chicago Tribune doesn't start spending more money on their baseball t
 
 [02:20:34] Art Bell:  
 Really?
+
+[02:20:35] Caller 59 (Tom):  
+Yeah.
 
 [02:20:35] Art Bell:  
 You feel that strongly about baseball?
@@ -2639,7 +2678,10 @@ Okay.
 And what's been happening here is the storm. We had sheet lightning.
 
 [02:27:38] Art Bell:  
-Sheet lightning.
+Sheet lightning?
+
+[02:27:40] Caller 62:  
+All last night.
 
 [02:27:40] Art Bell:  
 Boy, that is scary stuff.
@@ -2843,12 +2885,12 @@ Yeah. So I and I did a little bit of asking around, like students and all that s
 Can you can you hold during our break?
 
 [02:35:07] Caller 64 (JJ):  
-Sure.
+Sure. Sure.
 
 [02:35:08] Art Bell:  
 All right then, stay right there. Austin, Texas. Once again, boy, we're lighting up Austin. Good morning, everybody. This is CBC.
 
-[02:35:14] Ross Mitchell (recording):  
+[02:35:59] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:36:48] Ross Mitchell (recording):  
@@ -3068,7 +3110,7 @@ Yeah. Well, keep up the good work.
 All right. Thank you, my friend. That's Mexico. Yeah, you can hear us pretty much all over Mexico, but it's very hard to call from Mexico. It really is. It's very hard. I think that Mexico should be added to the international line. And I, by the way, I never give out the number. What's the matter with me? If you're out there internationally, internationally, let me give you the number. Here's how you would call us. You dial... Well, you call the AT&T operator, or you get the country code of the AT&T USA Direct country code, and then dial 800-893-0903. Try right now. It's free from anywhere in the world. Anywhere, Europe, Asia, South America, Greenland, anywhere. It's free, free, free, free, free. Get the AT&T operator on the line and have her call 800-893-0903, and I'll try and watch that line. First-time caller line on the air. Hi.
 
 [02:45:09] Caller 67:  
-Hey, sir.
+Hey, Art?
 
 [02:45:10] Art Bell:  
 Yes, hello.
@@ -3080,7 +3122,7 @@ Yes, sir. I'm calling from Minneapolis.
 All right.
 
 [02:45:14] Caller 67:  
-I'm looking through your first. Oh, sorry, the dictator.
+I'd like to answer your question, as a dictator?
 
 [02:45:18] Art Bell:  
 Yes.
@@ -3088,20 +3130,23 @@ Yes.
 [02:45:19] Caller 67:  
 If you know the origin of the word dictator.
 
-[02:45:24] Art Bell:  
-Not exactly.
+[02:45:22] Art Bell:  
+Um, not exactly.
 
-[02:45:26] Art Bell (recording):  
+[02:45:26] Caller 67:  
+I was-
+
+[02:45:26] Unknown Speaker 3 (recording):  
 Do the wild thing. It's 702-727-1295.
 
-[02:45:32] Unknown Speaker 1:  
+[02:45:32] Caller 67:  
 Here.
 
 [02:45:32] Art Bell:  
-Yeah. Well, no, thank you. See, I've heard that before. You know, he was just calling up to say something foul, and it didn't get on the air, and you wasted your call. Plus, you're a jerk. And now I know your voice. So it's too bad. People like that. Wild card line, you're on the air.
+Yeah. Well, no, thank you. See, I've heard that before. You know, he was just calling up to say something foul, and it didn't get on the air, and you wasted your call. Plus, you're a jerk. And now I know your voice. So it's too bad. People like that. Wild card line, you're on the air. Hi.
 
 [02:45:56] Caller 68 (Christine):  
-Hi. Hi. Good morning, Art.
+Hi. Good morning, Art.
 
 [02:45:58] Art Bell:  
 Good morning to you.
@@ -3146,7 +3191,10 @@ What would... Give me an example of what kind of test. What would be in the test
 I think you'd have to maybe know the person for a certain amount of time.
 
 [02:47:26] Art Bell:  
-Well, now that's... No, that's a requirement. That's not a test. I mean, you're talking about a test for marriage here. A test.
+Well, now that's... No, that's a requirement. That's not a test. I mean, you're talking about a test for marriage here.
+
+[02:47:31] Caller 68 (Christine):  
+A test.
 
 [02:47:32] Art Bell:  
 Yeah.
@@ -3408,7 +3456,7 @@ Love you.
 [02:56:45] Art Bell:  
 See you later. That'll do it. At least for this hour, and for some of you altogether. So if you've got to go, goodbye. For the rest of you, we'll be back shortly from the High Desert. This is CBC.
 
-[02:56:59] Ross Mitchell (recording):  
+[02:57:13] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:58:29] Ross Mitchell (recording):  
@@ -3883,10 +3931,10 @@ Yes.
 [03:13:52] Art Bell:  
 What is? Well, I can't ask your last name. You're not the Shannon, though.
 
-[03:13:57] Art Bell:  
-I'm glad you called.
+[03:13:57] Caller 82 (Shannon):  
+No, I'm a brand-new caller.
 
-[03:13:58] Caller 82 (Shannon):  
+[03:13:59] Art Bell:  
 Okay.
 
 [03:14:01] Caller 82 (Shannon):  
@@ -3991,10 +4039,10 @@ Yeah, I am. I was completely caught off guard.
 [03:17:27] Art Bell:  
 All right, well I've got to run. Thank you, and I'll leave your name at the front desk. Will you somehow picture him at the controls of a seven forty-seven?
 
-[03:17:38] Art Bell:  
+[03:17:43] Art Bell:  
 All right, we've got a break here at the bottom of the hour, and we'll be right back from the High Desert, where it's finally dry again. Did a lot of raining yesterday. This is the American CBC Radio Network.
 
-[03:18:08] Ross Mitchell (recording):  
+[03:18:08] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:18:44] Ross Mitchell (recording):  
@@ -4009,8 +4057,8 @@ It was incredible.
 [03:19:26] Art Bell:  
 Ah well.
 
-[03:19:30] Art Bell:  
-I can reach back and nearly come up with an endless supply of bumper music and things that you haven't heard in years and years. Somebody has done it. They've sent me a marriage test for men. Now, I would think there ought to be one for women too, but I'm going to read you the one that I've got for men. A marriage test for men. Are you ready, guys? You can take this test and score yourself at the end. Here it comes. Circle the answer which most applies to you.
+[03:19:33] Art Bell:  
+Oh, listen. I can reach back and nearly come up with an endless supply of bumper music and things that you haven't heard in years and years. Somebody has done it. They've sent me a marriage test for men. Now, I would think there ought to be one for women too, but I'm going to read you the one that I've got for men. A marriage test for men. Are you ready, guys? You can take this test and score yourself at the end. Here it comes. Circle the answer which most applies to you.
 
 One. Your wife is suffering from PMS. Do you? a. Hide in a corner and hope she doesn't notice you. B. Go about your day as if nothing is wrong, casually dodging the various flying objects. Or C. Demand that she quit crying and get you a beer.
 
@@ -4250,7 +4298,19 @@ Don't try to call until about, let's say to be careful, mid-April, about tax tim
 Okay.
 
 [03:28:10] Art Bell:  
-The number is 1-800-864-7991.
+The number is 1-800-
+
+[03:28:12] Caller 86:  
+Mm-hmm.
+
+[03:28:13] Art Bell:  
+864-
+
+[03:28:15] Caller 86:  
+Mm-hmm.
+
+[03:28:15] Art Bell:  
+7991.
 
 [03:28:18] Caller 86:  
 Okay. Perfect. And one more thing.
