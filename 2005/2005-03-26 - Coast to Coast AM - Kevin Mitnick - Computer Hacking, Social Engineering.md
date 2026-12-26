@@ -572,19 +572,25 @@ Mid twenties.
 Mid twenties, man! What a life.
 
 [00:55:54] Kevin Mitnick:  
-Yeah, you
+Yeah.
 
 [00:55:55] Art Bell:  
-Know, fortunately
+You know, running-
 
-[00:55:56] Kevin Mitnick:  
-That fortunately that that that portion of my life's over. And
+[00:55:55] Kevin Mitnick:  
+You know, fortunately that, fortunately that that that portion of my life's over. And-
 
 [00:55:59] Art Bell:  
-Okay, let's be clear though you never you never actually compromised the security of the United States government. You never went into CIA, if I no, no, or the FBI or any government agency.
+Okay, let's be clear though you never you never actually compromised the security of the United States government. You never went into CIA, if I-
 
-[00:56:13] Kevin Mitnick:  
-I never wrote worms and viruses. Never hacked into government computers. My my my crimes were you know stealing source code. Even though my purpose was to look look for vulnerabilities, it still was theft nonetheless. And that, and that was my-
+[00:56:08] Kevin Mitnick:  
+No, no, no, no.
+
+[00:56:09] Art Bell:  
+Or the FBI or any government agency.
+
+[00:56:10] Kevin Mitnick:  
+Never stole credit card numbers, never wrote- I never wrote worms and viruses. Never hacked into government computers. My my my crimes were you know stealing source code. Even though my purpose was to look look for vulnerabilities, it still was theft nonetheless. And that, and that was my-
 
 [00:56:26] Art Bell:  
 Well, you must have had a- Did you have any goal? Any goal?
@@ -596,7 +602,19 @@ Yeah, my goal was become the best at circumventing security. At my best at knowi
 Gotcha. And by having the source code, you would know all the holes.
 
 [00:56:40] Kevin Mitnick:  
-Well, all the ones that I could possibly identify. Don't don't forget, you could have the blueprint right there, and some could be so obscure or difficult to identify that you know I might not see it. But it's kind of like the blueprint. It's like the secret recipe to the Orange Julius. And what's strange these days is a lot of the source code, except for like Microsoft Windows, which I wasn't interested in at the time. You know, it's pretty much one open source. So now anybody can get the source for free.
+Well, all the ones that I could possibly identify. Don't don't forget, you could have the blueprint right there, and some could be so obscure or difficult to identify that you know I might not see it. But it's kind of like the blueprint. It's like the secret recipe to the Orange Julius.
+
+[00:56:56] Art Bell:  
+Sure.
+
+[00:56:56] Kevin Mitnick:  
+And what's strange these days
+
+[00:56:57] Art Bell:  
+Sure.
+
+[00:56:58] Kevin Mitnick:  
+Is a lot of the source code, except for like Microsoft Windows, which I wasn't interested in at the time. You know, it's pretty much one open source. So now anybody can get the source for free.
 
 [00:57:08] Art Bell:  
 Well, there's so many holes in a lot of what Microsoft, of course, they've been. My God, I think I have actually more patches for my operating system than I do megabytes of operating system. Well, I'm serious. You got to see the patch. You know, when you do a defrag, you can see it. You can see all the patches down there. My God, it's bigger than the operating system. So there must be a lot of holes in Microsoft stuff. Has that code ever, ever been stolen? Or I mean, has anybody? Otherwise, how do they know about all these codes or backdoors and you know secret ways to get in?

@@ -622,10 +622,22 @@ Well, but what that does is put you behind the eight ball at the beginning of th
 Well, how about extraordinary failures demand extraordinary investigation?
 
 [00:57:11] Richard C. Hoagland:  
-It should, it should. But but if if if I make a claim and you say, oh wait a minute, that's an extraordinary claim, Hollywood, you must come at me now with extraordinary evidence. What you have done is inject into a supposedly objective scientific discussion a qualitative, emotional, psychological hurdle that I can never climb over. Sure. Because every time I present evidence, you can say, and all you have to do is read the Enterprise Mission Conference to see there's a lot of folks over there that are playing by these weird daffy rules. Oh, but your evidence is not extraordinary enough.
+It should, it should. But but if if if I make a claim and you say, oh wait a minute, that's an extraordinary claim, Hoagland, you must come at me now with extraordinary evidence. What you have done is inject into a supposedly objective scientific discussion a qualitative, emotional, psychological hurdle that I can never climb over.
+
+[00:57:34] Art Bell:  
+Sure.
+
+[00:57:35] Richard C. Hoagland:  
+Because every time I present evidence, you can say, and all you have to do is read the Enterprise Mission Conference to see there's a lot of folks over there that are playing by these weird daffy rules. Oh, but your evidence is not extraordinary enough.
 
 [00:57:46] Art Bell:  
-Well, go back there, get more. Yeah, they keep moving the goalposts.
+Well, they just-
+
+[00:57:47] Richard C. Hoagland:  
+Go back, sir, get more.
+
+[00:57:47] Art Bell:  
+They just- Yeah, they keep moving the goalposts.
 
 [00:57:49] Richard C. Hoagland:  
 They keep moving the goalposts, and it is designed that way. It is a specious argument. Carl should have been ashamed of himself because what we really ought to be doing is looking at all evidence as equal.

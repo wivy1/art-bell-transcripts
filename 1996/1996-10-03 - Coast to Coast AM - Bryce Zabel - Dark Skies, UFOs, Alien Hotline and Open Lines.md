@@ -956,10 +956,22 @@ Does your budget go up?
 Hopefully, a little bit. Right now, we're having trouble meeting our exact budget, and we're going out a little high. And let's face it, success is the best thing that you can have going. I've talked to some people who are on successful shows, and basically they'll tell you off the record. Well, basically, there is no budget. We write the script, and and they go try to shoot it, and that is clearly not what's happening with us right now. We have a healthy budget for a one-hour drama, but we are hardly unlimited. And you know, once you get on the air, people are. I mean, we have an accountant who's literally got an office in our building, and his job is to worry to worry about things.
 
 [01:10:02] Art Bell:  
-Hey, listen. You mentioned you worked on the Superman thing. Sure. Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
+Hey, listen. You mentioned you worked on the Superman thing.
+
+[01:10:06] Bryce Zabel:  
+Sure.
+
+[01:10:07] Art Bell:  
+Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
 
 [01:10:13] Bryce Zabel:  
-Well, you know, in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years. Exactly. Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
+Well, you know, in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years.
+
+[01:10:32] Art Bell:  
+Exactly.
+
+[01:10:34] Bryce Zabel:  
+Is it a mistake? I don't think it's a mistake because you have to grow or die in this business, and they're simply doing with their characters what I think that we've, you know, are we're planning to do, which is to let people grow up and change. And Superman, by the way, is no longer quite the character that all of us grew up with. I mean, he's got long hair now, and he gets angry, and he you know he has a whole lot of human like foibles for an alien from Krypton.
 
 [01:11:03] Art Bell:  
 I mean, domestic abuse for Lois would be a horror.

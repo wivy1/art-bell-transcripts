@@ -1969,7 +1969,7 @@ No, not Sergeant. That's a big demotion. He's Major Ed Dames.
 Major Ed Dames. When 80% of the population dies, now would... You guys were talking about these nuclear plants and stuff. Who would keep those up in order for the rest of the population?
 
 [02:32:54] Ed Dames:  
-Nobody. And in fact, in Bulgaria right now, they're breaking. Cooling rods are breaking. So if you can expect some mini Chernobyls any day, the old reactors in Bulgaria and and places around
+Nobody. And in fact, in Bulgaria right now, they're breaking. Cooling rods are breaking. So if you can expect some mini Chernobyls any day, the old reactors in Bulgaria and and places around that environment.
 
 [02:33:08] Art Bell:  
 Cooling. Wait a minute, wait a minute. Slow up. Cooling rods are breaking.

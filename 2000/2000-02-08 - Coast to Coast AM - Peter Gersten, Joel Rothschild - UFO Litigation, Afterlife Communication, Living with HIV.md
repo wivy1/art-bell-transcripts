@@ -1490,13 +1490,31 @@ I thought you missed the perfect opportunity for a bumper bumper song by Queen. 
 Well, you're right. I got twenty five twenty five in there, but I didn't get that. You can't do it all.
 
 [02:05:45] Caller 5 (Jim):  
-No. Well, my question for him, for Josh's Joel. Joel. Joel is is is the process or what he's going through right now? Is it healthy for his grieving process, or is it extending maybe the grieving for this person? I know I'm married to my soulmate, and we've made kind of a similar pact, and I've been concerned, you know, that maybe it'll extend the pain. Whether then let it just go.
+No. Well, my question for him, for Josh, is-
+
+[02:05:50] Art Bell:  
+Joel.
+
+[02:05:50] Caller 5 (Jim):  
+Or Joel.
+
+[02:05:51] Art Bell:  
+Joel.
+
+[02:05:51] Caller 5 (Jim):  
+Joel is is is the process or what he's going through right now? Is it healthy for his grieving process, or is it extending maybe the grieving for this person? I know I'm married to my soulmate, and we've made kind of a similar pact, and I've been concerned, you know, that maybe it'll extend the
+
+[02:06:15] Art Bell:  
+Yeah.
+
+[02:06:15] Caller 5 (Jim):  
+Pain. Whether then let it just go.
 
 [02:06:17] Art Bell:  
-Yeah, that's really old. Boy, is that a good point?
+Yeah, that's really- Oh boy, is that a good point!
 
 [02:06:19] Joel Rothschild:  
-I'm way past the grieving period myself. And what a clinical social worker said to me, who called me on another show, is that in some cases these type experiences are written off to grieving, to people's grief, grief hallucinations.
+Well, I'm way past the grieving period myself. And what a clinical social worker said to me, who called me on another show, is that in some cases these type experiences are written off to grieving, to people's grief, grief hallucinations.
 
 [02:06:39] Art Bell:  
 Sure.

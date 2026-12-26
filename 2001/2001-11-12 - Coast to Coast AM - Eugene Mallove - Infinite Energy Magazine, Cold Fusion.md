@@ -1749,19 +1749,19 @@ Hi there. It's wonderful to hear you. And you. Good.
 I'm glad you're not an MIT physicist.
 
 [03:02:03] Caller 24 (Harvey):  
-No, no, I'm just a working stiff. I, I, you, you, you're, you're, your, your, your conversation has definitely expands your mind if you really think about the things you talk about. I appreciate In nineteen oh, about twenty twenty years ago, I invented a an ocean powered generator that produced huge amounts of amperage, as compared to solar power or
+No, no, I'm just a working stiff. I, I, you, you, you're, you're, your, your, your conversation has definitely expands your mind if you really think about the things you talk about. I appreciate In nineteen oh, about twenty twenty years ago, I invented a an ocean powered generator that produced huge amounts of amperage, as compared to solar power or-
 
 [03:02:30] Eugene Mallove:  
-So. I used wave energy.
+So you used wave energy?
 
 [03:02:32] Caller 24 (Harvey):  
 No, no, wave energy doesn't produce huge amounts of amperage.
 
 [03:02:36] Eugene Mallove:  
-Okay, well,
+Okay, well, how did-
 
 [03:02:36] Caller 24 (Harvey):  
-How did because because it's it's the wave energy is the lap of the wave,
+Because because it's it's the wave energy is the lap of the wave,
 
 [03:02:41] Eugene Mallove:  
 Mm-hmm.

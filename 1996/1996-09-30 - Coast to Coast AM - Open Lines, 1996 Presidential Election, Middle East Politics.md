@@ -1534,10 +1534,16 @@ Oh yes, I did.
 Oh good. There's no way I can receive your broadcast in Malaysia. I get your tapes from a friend in Kirkland.
 
 [01:42:41] Art Bell:  
-In in in oh Kirkland Washington. Washington? Yes, uh huh.
+In in in oh, Kirkland, Washington?
+
+[01:42:43] Caller 24 (Foon Yen):  
+In Washington?
+
+[01:42:44] Art Bell:  
+Yes, uh huh.
 
 [01:42:45] Caller 24 (Foon Yen):  
-Washington.
+Washington. Yeah.
 
 [01:42:46] Art Bell:  
 If you have a do, do people in Malaysia have the internet?
