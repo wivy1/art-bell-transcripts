@@ -1246,16 +1246,43 @@ Butterfly man. Okay, this is a very interesting caller from Utah, and we're not 
 [01:01:30] Art Bell:  
 Okay, well, gee, you know, I get any number of calls like that, but let's listen.
 
-[01:01:38] 911 Call (recording):  
-Okay, mostly you people are a bunch of bulls**t, but if you'd like I could do something that's really worthwhile, get it on TV, onto the TV news stations at 6 o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough? Butterflies? Yes. Where did they come from? Where did they come from? Do you have a problem that police officers can help you with, sir? What's that?
+[01:01:38] Unknown Speaker 1 (recording):  
+911 emergency.
 
-Hell no. I just want to know, and so does everybody else, where did all the butterflies come from today? Do you know? Little butterflies that fly through the air.
+[01:01:40] Unknown Speaker 2 (recording):  
+Okay, mostly you people are a bunch of bulls**t, but if you'd like to do something that's really worthwhile, get it on TV, onto the TV news stations at 6 o'clock and let the public know where in the hell all these butterflies came from today. Is that clear enough?
 
+[01:02:05] Unknown Speaker 1 (recording):  
+Butterflies?
+
+[01:02:06] Unknown Speaker 2 (recording):  
+Yes.
+
+[01:02:07] Unknown Speaker 1 (recording):  
+Where did they come from?
+
+[01:02:09] Unknown Speaker 2 (recording):  
+Where did they come from?
+
+[01:02:11] Unknown Speaker 1 (recording):  
+Do you have a problem that police officers can help you with, sir?
+
+[01:02:14] Unknown Speaker 2 (recording):  
+What's that?
+
+[01:02:15] Unknown Speaker 1 (recording):  
+Do you have a problem the police officers can help you with?
+
+[01:02:19] Unknown Speaker 2 (recording):  
+Hell no. I just want to know where all, and so does everybody else, where did all the butterflies come from today? Do you know, little butterflies that fly through the air?
+
+[01:02:32] Unknown Speaker 1 (recording):  
 I have no idea, sir.
 
+[01:02:34] Unknown Speaker 2 (recording):  
 Well, get on TV news people and tell them they're supposed to know. But try and get in. Try and get into a news station. You can't do it. You can't do it. Goodbye.
 
-[01:02:39] Leland Gregory:  
+[01:02:51] Leland Gregory:  
 I wonder why they don't let someone like that into a TV news station now, don't you, Art?
 
 [01:02:55] Art Bell:  
@@ -1327,8 +1354,53 @@ Yeah, I think a lot of them are fairly self-explanatory.
 [01:05:11] Art Bell:  
 All right, here we go.
 
-[01:05:12] 911 Call (recording):  
-Dispatch. Oh, are you an officer? I'm a dispatcher. Oh, how are you tonight? I'm fine. Good. Don't laugh at me if I ask you a question. Okay. This is kind of stupid. But my friend wanted to know if she could take one of the homeless men off the street and live with him. Would it be against the law? If it would be against the law. Uh huh. No, it's not. If they had sex, would it be against the law? No. It wouldn't. Uh huh. Unless they both agree. Oh, that's great, right?
+[01:05:12] Unknown Speaker 3 (recording):  
+Dispatch.
+
+[01:05:13] Unknown Speaker 4 (recording):  
+Oh, are you an officer?
+
+[01:05:16] Unknown Speaker 3 (recording):  
+I'm a dispatcher.
+
+[01:05:17] Unknown Speaker 4 (recording):  
+Oh, how are you tonight?
+
+[01:05:18] Unknown Speaker 3 (recording):  
+I'm fine.
+
+[01:05:19] Unknown Speaker 4 (recording):  
+Good. Don't laugh at me if I ask you a question.
+
+[01:05:24] Unknown Speaker 3 (recording):  
+Okay.
+
+[01:05:26] Unknown Speaker 4 (recording):  
+This is kind of stupid. But my friend wanted to know if she could take one of the homeless men off the street and live with him. Would it be against the law?
+
+[01:05:42] Unknown Speaker 3 (recording):  
+If it would be against the law?
+
+[01:05:43] Unknown Speaker 4 (recording):  
+Uh huh.
+
+[01:05:44] Unknown Speaker 3 (recording):  
+No, it's not.
+
+[01:05:45] Unknown Speaker 4 (recording):  
+If they had sex, would it be against the law?
+
+[01:05:48] Unknown Speaker 3 (recording):  
+No.
+
+[01:05:49] Unknown Speaker 4 (recording):  
+It wouldn't?
+
+[01:05:50] Unknown Speaker 3 (recording):  
+Uh-uh. Not if they both agree.
+
+[01:05:52] Unknown Speaker 4 (recording):  
+Oh, that's great. Bye.
 
 [01:05:55] Art Bell:  
 I could perhaps understand somebody of the very liberal persuasion deciding to go live with a homeless person, but where did the sex part come from?
@@ -1849,11 +1921,191 @@ This is one of the calls from a lady who, when she calls, they all know her name
 [01:38:15] Art Bell:  
 Mean neighbors. Yeah, a lot of people get in trouble with neighbors. Here we go.
 
-[01:38:21] 911 Call (recording):  
-911\. Really? Not the side of my property needs to be stopped. What stuff needs to be stopped? These people are harming me on my property. What people are bothering you? The people I used to live next door that moved out. What are they doing? Nine one. You should see the hole ripped in the side of my foot again. They put a hole in the side of your foot? Yes, they did. Mmm. How did they do that? The lasers are being out here. They pop electricity and laser beams all the time. They're shooting laser beams out here. Yes. They've been hitting me now too. Listen, I want these people arrested because they cannot harm my body. What kind of equipment are they using that they pop at it? I say, they have a laser beam. Ah. They have a thing that they had around the leg of the table that has small bulbs on it. They attach it and that's how they pop electricity around. He said they have small bulbs or balls around it. B-U-L-P. Ah. And then that has a laser beam attached to it, and that's what they're shooting at your foot. Yes. So they hit me in the ass too. In your ass too. Oh. Sitting on my table, I reported they've been hitting me in the ass, but they're hitting my knees. Well, I barely walk because he's not too hung. You see the size of the hole they put him inside of my foot when I go to bed at night. They keep shooting that beam at me while I'm in my bed. My bed, hitting my foot, and I can't even go to bed right away. Go to sleep right away. Where there's no place in the house you can go that the beams can't reach you. No, there isn't. I'm in the family room. I'm in my bedroom, and that night is dark out at night. And when your neighbors are doing this to you, they used to be in our house. They moved in to cause trouble. They moved out. They're still causing the trouble. They don't live with you anymore. They never did live with me. No, they lived. I don't know the people. They moved in next door to cause harm to me for that tramp that was after my husband. Oh. Is your husband dead, right? He died. Yes, he is. And he's dead since. Okay. Okay. Well, we're talking for eleven years or so. Okay. He told these people to stop bothering us all. He told them to stop bothering him. That's how he had the cancer. Mm-hmm. Okay. Because he had these laser beams on him, too? Yes. Mm-hmm. They don't listen to nobody. Okay. They're on drugs. Okay. They're on drugs. Okay. And they think they're very wealthy. Okay. Well, Well, we will tell them to stop it. Okay. I'm arrested because I have my assault and battery charges. Okay. Yeah, assault and battery is yes, I should do. Well, the police are supposed to arrest people for assault and battery. Okay. Well, we will. We'll go there and look for him. Yeah, we'll make sure you come out. You're arrested. All right.
+[01:38:21] Unknown Speaker 5 (recording):  
+911\.
+
+[01:38:22] Unknown Speaker 6 (recording):  
+Really? Not the side of my property needs to be stopped.
+
+[01:38:24] Unknown Speaker 5 (recording):  
+What stuff needs to be stopped?
+
+[01:38:27] Unknown Speaker 6 (recording):  
+These people are harming me on my property.
+
+[01:38:29] Unknown Speaker 5 (recording):  
+What people are bothering you?
+
+[01:38:31] Unknown Speaker 6 (recording):  
+The people I used to live next door that moved out.
+
+[01:38:34] Unknown Speaker 5 (recording):  
+Hmm. What are they doing?
+
+[01:38:35] Unknown Speaker 6 (recording):  
+Nine one. You should see the hole they put in the side of my foot again.
+
+[01:38:39] Unknown Speaker 5 (recording):  
+They put a hole in the side of your foot?
+
+[01:38:41] Unknown Speaker 6 (recording):  
+Yes, they did.
+
+[01:38:42] Unknown Speaker 5 (recording):  
+Mmm. How did they do that?
+
+[01:38:44] Unknown Speaker 6 (recording):  
+They have a laser beam out here. They pop electricity and laser beams all the time.
+
+[01:38:49] Unknown Speaker 5 (recording):  
+They're shooting laser beams out here?
+
+[01:38:51] Unknown Speaker 6 (recording):  
+Yes. They've been hitting me in the ass too. Listen, I want these people arrested because they cannot harm my body.
+
+[01:38:57] Unknown Speaker 5 (recording):  
+What kind of equipment are they using that they pop at it?
+
+[01:39:00] Unknown Speaker 6 (recording):  
+Like I say, they have a laser beam.
+
+[01:39:02] Unknown Speaker 5 (recording):  
+Oh.
+
+[01:39:03] Unknown Speaker 6 (recording):  
+They have a thing that they had around the leg of the table that has small bulbs on it. They attach it and that's how they pop electricity around.
+
+[01:39:13] Unknown Speaker 5 (recording):  
+You said they have small bulbs or balls around it?
+
+[01:39:17] Unknown Speaker 6 (recording):  
+Bulbs. B-U-L-B-S.
+
+[01:39:19] Unknown Speaker 5 (recording):  
+Oh. And then that has a laser beam attached to it, and that's what they're shooting at your foot?
+
+[01:39:24] Unknown Speaker 6 (recording):  
+Yes. They've been hitting me in the ass too. Sitting at my table...
+
+[01:39:26] Unknown Speaker 5 (recording):  
+In your ass too? Oh.
+
+[01:39:29] Unknown Speaker 6 (recording):  
+Sitting at my table, I reported they've been hitting me in the ass, but they're hitting my knees. Well, I barely walk because he's not too hung. You should see the size of the hole that they put in the side of my foot. When I go to bed at night...
+
+[01:39:42] Unknown Speaker 5 (recording):  
+Mm-hmm.
+
+[01:39:43] Unknown Speaker 6 (recording):  
+They keep shooting that beam at me while I'm in my bed, and hitting my foot, that I can't even go to bed right away.
+
+[01:39:48] Unknown Speaker 5 (recording):  
+Yeah.
+
+[01:39:49] Unknown Speaker 6 (recording):  
+Go to sleep right away.
+
+[01:39:50] Unknown Speaker 5 (recording):  
+So there's no place in the house you can go that the beams can't reach you?
+
+[01:39:54] Unknown Speaker 6 (recording):  
+No, there isn't. I sit in the family room. I'm in my bedroom, and that night is dark out at night. And when...
+
+[01:40:00] Unknown Speaker 5 (recording):  
+And your neighbors are doing this to you?
+
+[01:40:02] Unknown Speaker 6 (recording):  
+They used to be in our house. They moved in to cause trouble. They moved out. They're still causing the trouble.
+
+[01:40:08] Unknown Speaker 5 (recording):  
+They don't live with you anymore?
+
+[01:40:10] Unknown Speaker 6 (recording):  
+They never did live with me.
+
+[01:40:11] Unknown Speaker 5 (recording):  
+Oh, they lived...
+
+[01:40:12] Unknown Speaker 6 (recording):  
+I don't know the people. They moved in next door to cause harm to me for that tramp that was after my husband.
+
+[01:40:18] Unknown Speaker 5 (recording):  
+Oh. Is your... Your husband's dead, right? He died?
+
+[01:40:22] Unknown Speaker 6 (recording):  
+Yes, he is. Been dead since...
+
+[01:40:27] Unknown Speaker 5 (recording):  
+Okay. Okay. Well, we're talking...
+
+[01:40:29] Unknown Speaker 6 (recording):  
+Been dead for eleven years or so.
+
+[01:40:30] Unknown Speaker 5 (recording):  
+Oh, okay.
+
+[01:40:31] Unknown Speaker 6 (recording):  
+He told these people to stop bothering us all. He told them to stop bothering him. That's how he had the cancer.
+
+[01:40:36] Unknown Speaker 5 (recording):  
+Mm-hmm. Okay. Because he had these laser beams on him, too?
+
+[01:40:40] Unknown Speaker 6 (recording):  
+Yes.
+
+[01:40:40] Unknown Speaker 5 (recording):  
+Mm-hmm.
+
+[01:40:41] Unknown Speaker 6 (recording):  
+They don't listen to nobody.
+
+[01:40:43] Unknown Speaker 5 (recording):  
+Okay. All right.
+
+[01:40:44] Unknown Speaker 6 (recording):  
+They're on drugs.
+
+[01:40:45] Unknown Speaker 5 (recording):  
+Okay.
+
+[01:40:46] Unknown Speaker 6 (recording):  
+They're on drugs.
+
+[01:40:47] Unknown Speaker 5 (recording):  
+Okay.
+
+[01:40:47] Unknown Speaker 6 (recording):  
+And they think they're very wealthy.
+
+[01:40:49] Unknown Speaker 5 (recording):  
+Okay. Well, we will tell them to stop it, okay?
+
+[01:40:53] Unknown Speaker 6 (recording):  
+I want them arrested because I have my assault and battery charges.
+
+[01:40:57] Unknown Speaker 5 (recording):  
+Okay.
+
+[01:40:58] Unknown Speaker 6 (recording):  
+You know what assault and battery is?
+
+[01:40:59] Unknown Speaker 5 (recording):  
+Yes, I sure do.
+
+[01:41:00] Unknown Speaker 6 (recording):  
+Well, the police department's supposed to arrest people for assault and battery.
+
+[01:41:04] Unknown Speaker 5 (recording):  
+Okay. Well, we will. We'll go out there and look for them.
+
+[01:41:07] Unknown Speaker 6 (recording):  
+Yeah, well, make sure you come out here and arrest them.
+
+[01:41:10] Unknown Speaker 5 (recording):  
+All right. Thank you.
 
 [01:41:12] Art Bell:  
-Thank you. She was saying they were on drugs.
+She was saying they were on drugs.
 
 [01:41:14] Leland Gregory:  
 Yeah. I like they put a hole inside of my foot. Shot me in the ass too.
@@ -1999,8 +2251,104 @@ Yes.
 [01:48:38] Art Bell:  
 Yeah, neighbors. Here we go.
 
-[01:48:40] 911 Call (recording):  
-Listen, I'm going to transfer you a super call, okay? Oh no, you're not. I know what you're doing. What? I know you're sneaky. Let me tell you something. What? This lady believes that the people downstairs are cooking a human being. What? Are cooking a human being? That's one of the trouble. Okay. Okay, and I know what. Transfer the call for you. Well, let me transfer this one first, okay? Uh huh. But she would like for us to send somebody out to check behind the cheap things, that a teenager disappeared and they may be cooking him. Okay. Okay. Huh. Bye. May I help you? Yeah. What's going on is my neighbor downstairs, she lives downstairs, is labor downstairs. Uh huh. My neighbor downstairs is about two or three months. Yeah, regular food. It doesn't smell like that food. What do you think it is? Well, we thought about it. Maybe, I mean, our instincts, for some reason, tell us maybe they're cooking something. But cooking that food. Okay. No, very little right downstairs. Okay, we'll check it out for you. We'll check it out.
+[01:48:40] Unknown Speaker 7 (recording):  
+Listen, I'm going to transfer you a super call, okay?
+
+[01:48:43] Unknown Speaker 8 (recording):  
+Oh no, you're not.
+
+[01:48:44] Unknown Speaker 7 (recording):  
+Yes, I...
+
+[01:48:45] Unknown Speaker 8 (recording):  
+I know what you're doing.
+
+[01:48:46] Unknown Speaker 7 (recording):  
+What?
+
+[01:48:47] Unknown Speaker 8 (recording):  
+I know, you're sneaky.
+
+[01:48:49] Unknown Speaker 7 (recording):  
+Let me tell you something.
+
+[01:48:50] Unknown Speaker 8 (recording):  
+What?
+
+[01:48:51] Unknown Speaker 7 (recording):  
+This lady believes that the people downstairs...
+
+[01:48:53] Unknown Speaker 8 (recording):  
+Uh-huh.
+
+[01:48:54] Unknown Speaker 7 (recording):  
+Are cooking a human being.
+
+[01:48:56] Unknown Speaker 8 (recording):  
+A what?
+
+[01:48:57] Unknown Speaker 7 (recording):  
+Are cooking a human being.
+
+[01:48:58] 911 Call (recording):  
+That's one of the trouble.
+
+[01:49:01] Unknown Speaker 8 (recording):  
+Okay.
+
+[01:49:02] Unknown Speaker 7 (recording):  
+Okay, and I know what.
+
+[01:49:03] Unknown Speaker 8 (recording):  
+Brenda, this call's for you.
+
+[01:49:04] Unknown Speaker 7 (recording):  
+Well, let me transfer this one first, okay?
+
+[01:49:06] Unknown Speaker 8 (recording):  
+Uh huh.
+
+[01:49:07] Unknown Speaker 7 (recording):  
+But she would like for us to send somebody out to check behind, because she thinks that a teenager disappeared and they may be cooking him.
+
+[01:49:14] Unknown Speaker 8 (recording):  
+Okay.
+
+[01:49:14] Unknown Speaker 7 (recording):  
+Okay?
+
+[01:49:15] Unknown Speaker 8 (recording):  
+Uh-huh.
+
+[01:49:15] Unknown Speaker 7 (recording):  
+Bye.
+
+[01:49:16] Unknown Speaker 8 (recording):  
+May I help you?
+
+[01:49:17] Unknown Speaker 9 (recording):  
+Yeah. What's going on is my neighbor downstairs, she lives downstairs.
+
+[01:49:24] Unknown Speaker 8 (recording):  
+Your neighbor downstairs? Uh-huh.
+
+[01:49:26] Unknown Speaker 9 (recording):  
+My neighbor downstairs is about two or three months. They cook something about between 10:30 to 11 o'clock at night. They're cooking right now. It smells... It doesn't smell like a regular food. It doesn't smell like that food.
+
+[01:49:41] Unknown Speaker 8 (recording):  
+What do you think it is?
+
+[01:49:43] Unknown Speaker 9 (recording):  
+Well, we thought about it. Maybe, I mean, our instincts, for some reason, tell us maybe they're cooking something. But cooking that food.
+
+[01:49:53] Unknown Speaker 8 (recording):  
+Okay.
+
+[01:49:54] Unknown Speaker 9 (recording):  
+No, they live right downstairs.
+
+[01:49:56] Unknown Speaker 8 (recording):  
+Okay, we'll check it out for you. We'll check it out.
 
 [01:50:00] Art Bell:  
 Now again, maybe it's my ears, but I had a hard time hearing that. Something about cooking.
@@ -2238,8 +2586,122 @@ Yeah.
 [02:01:57] Art Bell:  
 Here we go.
 
-[02:01:58] 911 Call (recording):  
-Hi, ma'am. Can I help you? Yes. Would you tell me how to put batteries in my little fan here? It says I have a double A battery, but on here says one double A plus, and then the bottom says plus double A one. Do that? Well, did you open up the back? Where the batteries go in? I can hear you. Did you open it up where the batteries go in? Yeah. Okay. Is there any directions as far as which one? Because you see where the plus is. I see where it's a little round wires. Okay. Now hold on one second. Okay. Okay. Plug in major today. Okay. Are you having trouble putting them in the right way? Yes, I am. I don't know how to put them in. Okay. Well, why don't you try putting them in? Make sure that the see the part where the bump is. Right. That should be where it says plus. Right. Yeah. It says plus, that should be where the bump is. Okay. And the cat one says one double A plus. Okay. Does it take one or two batteries? Two. Two batteries? Yes. And the one at the bottom says plus double A one. And the battery has a plus on it, and the other battery has a plus on it. Well, the plus is referring to the side of the battery, like the top part where the bump is. I see. Okay. Put them in the same way. Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works. Okay. Okay. Thank you, ma'am. Well, you're welcome. God bless you. Okay. God bless you too. Okay. Bye bye. Bye bye.
+[02:01:58] Unknown Speaker 10 (recording):  
+Hi, ma'am. Can I help you?
+
+[02:02:00] Unknown Speaker 11 (recording):  
+Yes. Would you tell me how to put batteries in my little fan here? It says I have a double A battery, but on here says one double A plus, and then the bottom says plus double A one.
+
+[02:02:15] Unknown Speaker 10 (recording):  
+Okay.
+
+[02:02:16] Unknown Speaker 11 (recording):  
+How do I, how do I do that?
+
+[02:02:17] Art Bell:  
+Ay yi yi.
+
+[02:02:18] Unknown Speaker 10 (recording):  
+Well, did you open up the back where the batteries go in?
+
+[02:02:23] Unknown Speaker 11 (recording):  
+I didn't hear you.
+
+[02:02:24] Unknown Speaker 10 (recording):  
+Did you open it up where the batteries go in?
+
+[02:02:26] Unknown Speaker 11 (recording):  
+Yeah.
+
+[02:02:27] Unknown Speaker 10 (recording):  
+Okay. Is there any directions as far as which one? Because do you see where the plus is?
+
+[02:02:32] Unknown Speaker 11 (recording):  
+I see where it's a little round wires.
+
+[02:02:37] Unknown Speaker 10 (recording):  
+Okay, ma'am, hold on one second, okay?
+
+[02:02:39] Unknown Speaker 11 (recording):  
+Okay.
+
+[02:02:40] Unknown Speaker 12 (recording):  
+Plug in major today.
+
+[02:02:43] Unknown Speaker 10 (recording):  
+Okay. Are you having trouble putting them in the right way?
+
+[02:02:46] Unknown Speaker 11 (recording):  
+Yes, I am. I don't know how to put them in.
+
+[02:02:49] Unknown Speaker 10 (recording):  
+Okay. Well, why don't you try putting them in? Make sure that the... See the part where the bump is?
+
+[02:02:55] Unknown Speaker 11 (recording):  
+Right.
+
+[02:02:55] Unknown Speaker 10 (recording):  
+That should be where it says plus.
+
+[02:02:58] Unknown Speaker 11 (recording):  
+Right.
+
+[02:02:58] Unknown Speaker 10 (recording):  
+Yeah. So wherever it says plus, that should be where the bump is.
+
+[02:03:02] Unknown Speaker 11 (recording):  
+Okay. And the top one says one double A plus.
+
+[02:03:08] Unknown Speaker 10 (recording):  
+Okay. Does it take one or two batteries?
+
+[02:03:10] Unknown Speaker 11 (recording):  
+Two.
+
+[02:03:10] Unknown Speaker 10 (recording):  
+Two batteries?
+
+[02:03:11] Unknown Speaker 11 (recording):  
+Yes. And the one at the bottom says plus double A one. And the battery has a plus on it, and the other battery has a plus on it.
+
+[02:03:23] Unknown Speaker 10 (recording):  
+Well, the plus is referring to the side of the battery, like the top part where the bump is.
+
+[02:03:29] Unknown Speaker 11 (recording):  
+I see.
+
+[02:03:29] Unknown Speaker 10 (recording):  
+Okay.
+
+[02:03:29] Unknown Speaker 11 (recording):  
+Put them in the same way?
+
+[02:03:31] Unknown Speaker 10 (recording):  
+Put them in exactly the same way. If that doesn't work, take them out and switch them around and see if that works.
+
+[02:03:35] Unknown Speaker 11 (recording):  
+Okay.
+
+[02:03:36] Unknown Speaker 10 (recording):  
+Okay.
+
+[02:03:36] Unknown Speaker 11 (recording):  
+All right. Thank you, ma'am.
+
+[02:03:37] Unknown Speaker 10 (recording):  
+Well, you're so welcome.
+
+[02:03:38] Unknown Speaker 11 (recording):  
+God bless you.
+
+[02:03:39] Unknown Speaker 10 (recording):  
+Okay. God bless you too.
+
+[02:03:40] Unknown Speaker 11 (recording):  
+Okay. Bye bye.
+
+[02:03:41] Unknown Speaker 10 (recording):  
+Bye bye.
 
 [02:03:42] Art Bell:  
 That lady deserves a medal.
@@ -2340,8 +2802,188 @@ Yes.
 [02:05:43] Art Bell:  
 Here we go. Snake in hand.
 
-[02:05:44] 911 Call (recording):  
-Number one, got my son and she won't let go. So is it a snake? Yes. And around your son, she's got his thumb, his finger, and she keeps wrapping around him, and I can't get her off of him. I can't get her to release her hold. Okay. So it's a python and he's got a hold of the hand and it's around the rest of the boy. She's on his index finger. Okay, he keeps wrapping around his arm and as soon as I get part of her off of him. So do you just need Jimmy paramedics or just need some big strong men to help you? I can't get her to release her hold. Okay, is she hurting his finger? Yes, she's got a good grip on. We're going to need some business. Yeah, real big. How old's the boy? He's 16. Okay, hang on just a minute. Okay. How big is the snake? She's about 5 feet long. Okay. What did you do? You just put your hand in there and she got you. You should know better than to try to get her when she's I can't. I don't know how. Ma'am, is he just on the arm? The snake. It's not on any other part of his body. On his finger. On his finger, and it's wrapped around his arm. Uh huh. Okay, we do have them on the waist. It's bad. She's swallowing my finger. Oh. Oh, she. Yeah, she's got him pretty good. Is that him I can hear? Yeah. I told you we should sell her. So funny. I'm not laughing. They're sending the paramedics to get her off of you. He just fed her. And he reached in to pick her up. Has it ate lately? Yeah. He just fed her. He ate just barely. Yeah, and that's why because she's she won't eat. Only eating mice. Uh huh. She normally eats. She can eat five or six of them at a time. Uh huh. And he only fed her one. Oh, but she's still hungry. She's yes. She's very hungry. He stuck his hand in the tank and she reached up and got him. I see. She's got a good hold on him. I can't pry her mouth loose. Oh. Try to relax. Try to. You can't feed her just one mouse. Gotta wait until we've got more. Okay, they are on their way. Is she releasing at all? Not releasing at all. I can't get her mouth off of him. She's just. She's. They're on their way. She's clamped on. She's released. She's off him. Yeah. Oh, good. Okay, they should be getting real close. Yeah, they're here. Okay, I'll go ahead and let you go. Okay, thanks. Bye, bye.
+[02:05:44] Unknown Speaker 13 (recording):  
+911\.
+
+[02:05:45] Unknown Speaker 14 (recording):  
+Got my son and she won't let go.
+
+[02:05:47] Unknown Speaker 13 (recording):  
+So is it a snake?
+
+[02:05:49] Unknown Speaker 14 (recording):  
+Yes.
+
+[02:05:49] Unknown Speaker 13 (recording):  
+And is it around your son?
+
+[02:05:51] Unknown Speaker 14 (recording):  
+She's got his thumb, his finger, and she keeps wrapping around him, and I can't get her off of him. I can't get her to release her hold.
+
+[02:05:59] Unknown Speaker 13 (recording):  
+Okay. So it's a python and he's got a hold of the hand and it's around the rest of the boy?
+
+[02:06:03] Unknown Speaker 14 (recording):  
+She's on his index finger.
+
+[02:06:07] Unknown Speaker 13 (recording):  
+Okay.
+
+[02:06:07] Unknown Speaker 14 (recording):  
+And she keeps wrapping around his arm and as soon as I get part of her off of him...
+
+[02:06:12] Unknown Speaker 13 (recording):  
+So do you just need, do you need paramedics or do you just need some big strong men to help you out?
+
+[02:06:17] Unknown Speaker 14 (recording):  
+Big strong... I can't get her to release her hold.
+
+[02:06:20] Unknown Speaker 13 (recording):  
+Okay, is she hurting his finger?
+
+[02:06:22] Unknown Speaker 14 (recording):  
+Yes, she's got a good grip on...
+
+[02:06:24] 911 Call (recording):  
+We're going to need some business. Yeah, real big.
+
+[02:06:27] Unknown Speaker 13 (recording):  
+How old's the boy?
+
+[02:06:28] Unknown Speaker 14 (recording):  
+He's 16.
+
+[02:06:30] Unknown Speaker 13 (recording):  
+Okay, hang on just a minute.
+
+[02:06:32] Unknown Speaker 14 (recording):  
+Okay.
+
+[02:06:33] Unknown Speaker 13 (recording):  
+How big is the snake?
+
+[02:06:34] Unknown Speaker 14 (recording):  
+She's about 5 feet long.
+
+[02:06:36] Unknown Speaker 13 (recording):  
+Okay.
+
+[02:06:38] Unknown Speaker 14 (recording):  
+What did you do? You just put your hand in there and she got you? You should know better than to try to get her when she's just fed. I can't. I don't know how.
+
+[02:06:47] Unknown Speaker 13 (recording):  
+Ma'am, is he just on the arm? The snake. It's not on any other part of his body?
+
+[02:06:51] Unknown Speaker 14 (recording):  
+It's on his finger.
+
+[02:06:52] Unknown Speaker 13 (recording):  
+It's on his finger, and it's wrapped around his arm?
+
+[02:06:54] Unknown Speaker 14 (recording):  
+Uh huh.
+
+[02:06:55] Unknown Speaker 13 (recording):  
+Okay, we do have them on the way. It's...
+
+[02:06:56] Unknown Speaker 14 (recording):  
+Okay.
+
+[02:06:57] Unknown Speaker 15 (recording):  
+She's swallowing my finger. Oh.
+
+[02:07:00] Unknown Speaker 14 (recording):  
+Oh, she... Yeah, she's got him pretty good.
+
+[02:07:03] Unknown Speaker 13 (recording):  
+Is that him I can hear?
+
+[02:07:04] Unknown Speaker 14 (recording):  
+Yeah. I told you we should sell her.
+
+[02:07:09] Unknown Speaker 15 (recording):  
+Not funny.
+
+[02:07:10] Unknown Speaker 14 (recording):  
+I'm not laughing. They're sending the paramedics to get her off of you. He just fed her. And he reached in to pick her up.
+
+[02:07:20] Unknown Speaker 13 (recording):  
+Has it ate lately?
+
+[02:07:22] Unknown Speaker 14 (recording):  
+Yeah. He just fed her.
+
+[02:07:23] Unknown Speaker 13 (recording):  
+He... it just barely ate?
+
+[02:07:24] Unknown Speaker 14 (recording):  
+Yeah, and that's why because she's... She won't eat... She's only eating mice.
+
+[02:07:31] Unknown Speaker 13 (recording):  
+Uh huh.
+
+[02:07:32] Unknown Speaker 14 (recording):  
+She normally eats. She can eat five or six of them at a time.
+
+[02:07:35] Unknown Speaker 13 (recording):  
+Uh huh.
+
+[02:07:36] Unknown Speaker 14 (recording):  
+And he only fed her one.
+
+[02:07:38] Unknown Speaker 13 (recording):  
+Oh, so she's still hungry.
+
+[02:07:39] Unknown Speaker 14 (recording):  
+She's... Yes. She's very hungry. He stuck his hand in the tank and she reached up and got him.
+
+[02:07:44] Unknown Speaker 13 (recording):  
+I see.
+
+[02:07:44] Unknown Speaker 14 (recording):  
+She's got a good hold on him. I can't pry her mouth loose.
+
+[02:07:48] Unknown Speaker 15 (recording):  
+Oh.
+
+[02:07:50] Unknown Speaker 14 (recording):  
+Try to relax.
+
+[02:07:51] Unknown Speaker 15 (recording):  
+I can't relax.
+
+[02:07:53] Unknown Speaker 14 (recording):  
+Try to. You can't feed her just one mouse. Gotta wait until we've got more.
+
+[02:08:09] Unknown Speaker 13 (recording):  
+Okay, they are on their way. Is she releasing at all, or...?
+
+[02:08:12] Unknown Speaker 14 (recording):  
+Not releasing at all. I can't get her mouth off of him. She's just... She's... They're on their way. She's clamped on. She's released.
+
+[02:08:23] Unknown Speaker 13 (recording):  
+She's off him?
+
+[02:08:23] Unknown Speaker 14 (recording):  
+Yeah.
+
+[02:08:24] Unknown Speaker 13 (recording):  
+Oh, good. Okay, they should be getting real close.
+
+[02:08:28] Unknown Speaker 14 (recording):  
+Yeah, they're here.
+
+[02:08:29] Unknown Speaker 13 (recording):  
+Okay, I'll go ahead and let you go.
+
+[02:08:31] Unknown Speaker 14 (recording):  
+Okay, thanks.
+
+[02:08:32] Unknown Speaker 13 (recording):  
+Uh-huh. Bye-bye.
+
+[02:08:32] Unknown Speaker 14 (recording):  
+Bye.
 
 [02:08:33] Art Bell:  
 You could hear this poor kid in the background. Oh.
@@ -2395,7 +3037,97 @@ I guess so.
 Okay, let's see. I, with some hesitance, press the button.
 
 [02:09:49] 911 Call (recording):  
-You're calling PT one eight six eight to receive, Officer. Hey, silly blonde, how you doing tonight? All right. Good, good. Hey, I need to know about the savings that I get on your emergency plan, there. All right. Want to know, sir? Can you speak into the phone? Talk to me. I can't understand you. Okay, what is the information that you want to know? Well, on your emergency plan, you know that I need to know the savings on that there. 10-10-911. You know, for savings on the emergency calls. 10-10-911. Yeah, for savings on all my emergency calls. What's the savings on that? We're calling what, 911? Yeah, it's savings for 911 calls. I don't understand. So 911 is already free. So why do you want to use the line? It's not free. Damn it! It's 75 cents a charge. 911? Yep. Who are you calling? Damn it. Huh? Who are you calling? Damn it. You, you silly blonde. So how much can I save? You cannot save nothing, sir. Excuse me? Yes. You can't save nothing. No. So your guy's thing is worthless. Hello. Yeah, there. Okay, so what? Do I call another company or something? Yes, sir. They'll stick into 75 cents a charge. I want it for free.
+You're calling PT one
+
+[02:09:50] Unknown Speaker 16 (recording):  
+Eight six eight, this is... May I help you?
+
+[02:09:52] Unknown Speaker 17 (recording):  
+Hey, you silly blonde, how you doing tonight?
+
+[02:09:54] Unknown Speaker 16 (recording):  
+Good.
+
+[02:09:55] Unknown Speaker 17 (recording):  
+Good, good. Hey, I need to know about the savings that I get on your emergency plan, there.
+
+[02:10:01] Unknown Speaker 16 (recording):  
+All right. Want to know, sir?
+
+[02:10:05] Unknown Speaker 17 (recording):  
+Can you speak into the phone? Talk to me. I can't understand you.
+
+[02:10:08] Unknown Speaker 16 (recording):  
+Okay, what is the information that you want to know?
+
+[02:10:11] Unknown Speaker 17 (recording):  
+Well, on your emergency plan, you know that I need to know the savings on that there. 10-10-911. You know, for savings on the emergency calls.
+
+[02:10:21] Unknown Speaker 16 (recording):  
+10-10-911?
+
+[02:10:22] Unknown Speaker 17 (recording):  
+Yeah, for savings on all my emergency calls. What's the savings on that?
+
+[02:10:30] Unknown Speaker 16 (recording):  
+For calling what, 911?
+
+[02:10:32] Unknown Speaker 17 (recording):  
+Yeah, it's savings for 911 calls.
+
+[02:10:36] Unknown Speaker 16 (recording):  
+I don't understand, sir. 911 is already free, sir. Why you want to use our...
+
+[02:10:40] Unknown Speaker 17 (recording):  
+It's not free. Damn it! It's 75 cents a charge.
+
+[02:10:43] Unknown Speaker 16 (recording):  
+911?
+
+[02:10:44] Unknown Speaker 17 (recording):  
+Yep.
+
+[02:10:46] Unknown Speaker 16 (recording):  
+Who are you calling damn it?
+
+[02:10:47] Unknown Speaker 17 (recording):  
+Huh?
+
+[02:10:48] Unknown Speaker 16 (recording):  
+Who are you calling damn it?
+
+[02:10:49] Unknown Speaker 17 (recording):  
+You, you silly blonde. So how much can I save?
+
+[02:10:55] Unknown Speaker 16 (recording):  
+You cannot save nothing, sir.
+
+[02:10:58] Unknown Speaker 17 (recording):  
+Excuse me?
+
+[02:10:59] Unknown Speaker 16 (recording):  
+Yes.
+
+[02:11:01] Unknown Speaker 17 (recording):  
+You can't save nothing?
+
+[02:11:02] Unknown Speaker 16 (recording):  
+No.
+
+[02:11:04] Unknown Speaker 17 (recording):  
+So your guy's thing is worthless. Hello?
+
+[02:11:11] Unknown Speaker 16 (recording):  
+Yeah, I'm there.
+
+[02:11:12] Unknown Speaker 17 (recording):  
+Yeah. Okay, so what? Do I call another company or something?
+
+[02:11:20] Unknown Speaker 16 (recording):  
+Yes, sir.
+
+[02:11:21] Unknown Speaker 17 (recording):  
+You'd best check into it. 75 cents a charge. I want it for free.
 
 [02:11:26] Leland Gregory:  
 You were talking about prank phone calls, so we thought...
