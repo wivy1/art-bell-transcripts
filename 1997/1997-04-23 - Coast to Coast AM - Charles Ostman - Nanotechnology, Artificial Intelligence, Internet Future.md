@@ -17,10 +17,10 @@ You really have your plate kind of full there, don't you?
 It's brimming over. But in a way, this is a very good metaphor to symbolically represent the world we're about to be thrust into. Very much in kind of the same way that you picked this process that you referred to as the quickening, where the compression in the temporal domain. I'm looking at compression and convergence in the functionality domain.
 
 [00:05:03] Art Bell:  
-Meaning that that's a big mouthful. I take that to mean a compression and convergence of a
+Meaning that that's a big mouthful. I take that to mean a compression and convergence of-
 
 [00:05:11] Charles Ostman:  
-Very wide plethora of different types of industries, scientific disciplines, and even social, economic systems, which up until fairly recently were still relatively autonomous, self-contained process engines that would produce some kind of product, service, and/or scientific discipline-oriented results as part of a development stream that resided within their own autonomous realm, that does not exist anymore. Everything is becoming ever more interconnected.
+A very wide plethora of different types of industries, scientific disciplines, and even socioeconomic systems, which up until fairly recently were still relatively autonomous, self-contained process engines that would produce some kind of product, service, and/or scientific discipline-oriented results as part of a development stream that resided within their own autonomous realm, that does not exist anymore. Everything is becoming ever more interconnected.
 
 [00:05:39] Art Bell:  
 Interconnected, yes.
@@ -131,19 +131,19 @@ Correct.
 What are these? What do you mean by that?
 
 [00:16:26] Charles Ostman:  
-Okay, this goes back again. I'm going to have to back out just ever so slightly. Again, mostly financed by the military, there was an interest, and it still is, of course. There's a language called SOR, S-O-A-R, which is an artificial intelligence paradigm, which I won't go into details about. But the point is, SOR and other protocols of this nature were deployed to create synthetic environments that could be populated with autonomous agent entities. This way, they could simulate the behavior of soldiers in the field in a battlefield situation, because a battlefield commander, by today's standards, the timeline between decision boundaries, where you have multiple threads of information streaming constantly, and the decision loops are measured in a matter of some. I
+Okay, this goes back again. I'm going to have to back out just ever so slightly. Again, mostly financed by the military, there was an interest, and it still is, of course. There's a language called SOR, S-O-A-R, which is an artificial intelligence paradigm, which I won't go into details about. But the point is, SOR and other protocols of this nature were deployed to create synthetic environments that could be populated with autonomous agent entities. This way, they could simulate the behavior of soldiers in the field in a battlefield situation, because a battlefield commander, by today's standards, the timeline between decision boundaries, where you have multiple threads of information streaming in constantly, and the decision loops are measured in a matter of, in some cases, seconds.
 
 [00:17:11] Art Bell:  
-Think I better ask you to define sentient.
+I think I better ask you to define sentient.
 
 [00:17:13] Charles Ostman:  
-Okay, in its ultimate form is self-awareness. You really become an autonomous entity. You are now aware that you exist, and you begin to adopt the mannerisms that would determine that you, on your own, can learn, adapt, function, and decide willingly that you want to divorce yourself from whoever created you and sort of do your own thing. As plain as possible.
+Okay. Sentience in its ultimate form is self-awareness. You really become an autonomous entity. You are now aware that you exist, and you begin to adopt the mannerisms that would determine that you, on your own, can learn, adapt, function, and decide willingly that you want to divorce yourself from whoever created you and sort of do your own thing, to put it as plainly as possible.
 
 [00:17:37] Art Bell:  
 Now, would these sentient entities be a creation, or are they going to be a byproduct of just some critical mass moment that we reach with regard to the net?
 
 [00:17:50] Charles Ostman:  
-Both, and that's where the. And thank you for having put it in that phrase, because there's a lot of trivia that I have to explain.
+Both, and that's where the- And thank you for having put it in that phrase, because that's- that way, there's a logic tree there that I have to explain.
 
 [00:17:57] Art Bell:  
 All right, all right, and explain it, you shall. We're at a break point. Relax. You're going about 100 miles an hour. We could use we could use about 70. Stay right where you are. It pours forth from him, doesn't it? Charles Ostman is an expert in something called nanotechnology. Sit down, put on your thinking cap, and I think you're going to be surprised at what's coming. I'm Art Bell.
@@ -580,19 +580,25 @@ Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east
 It is, and I feel a little like a three eighty six trying to listen to a pendulum. Charles Ostman races right ahead. We're going to try and slow him down a little bit here for you folks, and talk a little bit about nanotechnology. It is fascinating. All right, back now to Charles Ostman. Charles, let's try and slow it down, and let's give them an idea of what nanotechnology is. We've been through a pretty heavy duty session here on where the net may be going.
 
 [01:00:42] Charles Ostman:  
-Okay, and the two do connect to each other, and that's why we've been talking. All
+Okay, and the two do connect to each other, and that's why we spent so much time-
 
 [01:00:46] Art Bell:  
-Right. Well, let's
+All right. Well, let's-
 
 [01:00:46] Charles Ostman:  
-Understand that perhaps we should back away now. Just look at nanotechnology. Right. In its autonomous.
+But I understand that perhaps we should back away now. Just look at nanotechnology.
+
+[01:00:49] Art Bell:  
+Right.
+
+[01:00:49] Charles Ostman:  
+In its autonomous-
 
 [01:00:50] Art Bell:  
-What is nanotechnology? It's
+What is nanotechnology?
 
 [01:00:53] Charles Ostman:  
-Probably one of the most misunderstood. I'm being a bit coy, but it's probably one of the most misunderstood terms and probably most poorly connected to the reality of what it actually is, because it is such a diffuse and broad ranged concept. It's not just a single science or a single thing to do. It covers almost every aspect of chemistry, physics, computing, material science, medicine. It's so enormous that it's very difficult to capture. But I will try to offer a one sentence glimpse as a branching node from which you can then extrapolate different applications.
+It's probably one of the most misunderstood. I'm being a bit coy here, but it's probably one of the most misunderstood terms and probably most poorly connected to the reality of what it actually is, because it is such a diffuse and broad ranged concept. It's not just a single science or a single thing to do. It covers almost every aspect of chemistry, physics, computing, material science, medicine. It's so enormous that it's very difficult to capture. But I will try to offer a one sentence glimpse as a branching node from which you can then extrapolate different applications.
 
 [01:01:30] Art Bell:  
 All right,
@@ -1195,34 +1201,40 @@ Well, you can create gold, but not this way directly. But let me explain. At Law
 Yes,
 
 [01:40:39] Charles Ostman:  
-Where the cost of the energy drops to virtually zero, and those superconductors are fabricated with materials that were nanotechnology created substances. You see how that works. I you wouldn't use the nanotech to directly make. I
+Where the cost of the energy drops to virtually zero, and those superconductors are fabricated with materials that were nanotechnology created substances. You see how that link works?
+
+[01:40:53] Art Bell:  
+I do.
+
+[01:40:53] Charles Ostman:  
+You wouldn't use the nanotech to directly make the gold.
 
 [01:40:56] Art Bell:  
-Understand.
+I understand.
 
 [01:40:56] Charles Ostman:  
-But you use nanotech to make the superconducting power supply that would drive the machine that makes.
+But you use nanotech to make the superconductive power supply that would drive the machine that makes the gold.
 
 [01:41:01] Art Bell:  
 So energy to accomplish the goal would no longer be part of the equation.
 
 [01:41:05] Charles Ostman:  
-That's correct. Then all of a sudden, gold would be like paper. You got it.
+That's correct. Then all of a sudden, gold would be like beach sand. You got it.
 
 [01:41:08] Art Bell:  
 Yeah, gold worthless. So the entire monetary system changes.
 
 [01:41:12] Charles Ostman:  
-That's what I was trying to lead you before.
+That's what I was trying to allude to before.
 
 [01:41:14] Art Bell:  
-All right, here's a question I don't understand. I'm going to ask you because you deserve a question.
+All right, here's a question I don't understand. I'm going to ask you because you deserve a question like this.
 
 [01:41:18] Charles Ostman:  
-All right,
+By all means.
 
 [01:41:19] Art Bell:  
-Here it comes. The Pauli exclusion principle claims no two electrons in an atom may possess the same four quantum numbers. Since these numbers determine the behavior of electrons in an atom, the principle is used to establish the number of arrangements of electrons in the atomic structure. Good God! Are the event horizons going to be connected to said atomic structure? Since scalar propulsion technology can fold or flip magnetic fields inside out, unfolding a space-time structure.
+All right, here it comes. The Pauli exclusion principle claims no two electrons in an atom may possess the same four quantum numbers. Since these numbers determine the behavior of electrons in an atom, the principle is used to establish the number of arrangements of electrons in the atomic structure. Good God! Are the event horizons going to be connected to said atomic structure? Since scalar propulsion technology can fold or flip magnetic fields inside out, unfolding a space-time structure.
 
 [01:41:54] Charles Ostman:  
 Well, I'm going to say that this is not the area of physics I could claim to be a specialist. Now we're crossing these so-called hyperdimensional domains, and we're talking about. Now I have friends that do this kind of. This is their theoreticians, and this is their cup of tea, and they'll talk about things like right now us creatures, us here in the domain that we're familiar with, we are equipped, cognitively and sort of interstitial fabric of awareness, we can see three spatial and one temporal dimension. That's what we know about. That's what we're designed to interact with. Right. Doesn't mean there aren't others out there, and in fact, right here at UC Berkeley, every year a bunch of physicists get together. They're the kind of folks that probably would answer this question, and they say, "Well, have we resolved special relativity yet? No, we're getting closer though. We're throwing a dimension at it, so right now they're up to twenty-three or twenty-four spatial dimensions and some number of temporal ones. I don't
@@ -1273,25 +1285,31 @@ So in other words, we're going to be like slowly boiling frogs. The technology i
 That's correct. All right, and there will always be a three-tiered system, sort of with the same political model offered before, only the technology model, right now you have the consumer level stuff that you and I or anyone can have. Clicking a button, buy. You have the military level, which is like supposedly it's always been around 10 to 12 years out from where the consumer level is. Then above that you have the sort of the black level, which is stuff that only a few key people really know about and is fed under extremely controlled conditions to certain key.
 
 [01:44:35] Art Bell:  
-Yeah, they're the ones that I'm worried about. First-time caller line, you're on the air with Charles Ostman. Hi. I can barely hear you, sir.
+Yeah, they're the ones that I'm worried about. First-time caller line, you're on the air with Charles Ostman. Hi.
+
+[01:44:40] Caller 7 (Tom):  
+Good evening.
+
+[01:44:41] Art Bell:  
+I can barely hear you, sir.
 
 [01:44:42] Caller 7 (Tom):  
-Can you hear me out?
+Can you hear me now?
 
 [01:44:43] Art Bell:  
-That's
+That's better.
 
 [01:44:43] Charles Ostman:  
-Better. Yeah, a little bit.
+Well, yeah, a little bit.
 
 [01:44:44] Caller 7 (Tom):  
-Tom from Denver.
+This is Tom from Denver.
 
 [01:44:45] Art Bell:  
 Yes.
 
 [01:44:46] Caller 7 (Tom):  
-And I don't know. I'm a very new listener. I've only been listening about two months now, and I think this is the best program you've had on.
+And I don't know. I'm a fairly new listener. I've only been listening for about two months now, and I think this is the best program you've had on.
 
 [01:44:52] Art Bell:  
 Glad you enjoyed it.
@@ -1300,16 +1318,28 @@ Glad you enjoyed it.
 It's wonderful.
 
 [01:44:55] Caller 7 (Tom):  
-My question is, I've been listening to you. To as Charles, I think, expanded your reality concepts and all of our reality concepts, is that I just wondered: Have you ever thought maybe this is a natural evolution? That this has happened before? That we have absolutely believe that?
+My question is, I've been listening to you. To- or as Charles, I think, Art, expanded your reality concepts and all of our reality concepts, is that I just wondered: Had he ever thought maybe this is a natural evolvement? That this is- that this has happened before? That would be-
 
 [01:45:11] Charles Ostman:  
-Yes. Oh, I'm sure we do believe
+Yes.
+
+[01:45:11] Art Bell:  
+Oh, I'm sure he-
+
+[01:45:12] Charles Ostman:  
+Absolutely.
 
 [01:45:12] Art Bell:  
-That. Yes.
+He believes that. Yes.
 
 [01:45:13] Charles Ostman:  
-This is a completely common model. This was brought as building blocks, and a whole bunch of critters out there throughout the known universe got sort of close to this and failed. A few went beyond this point, but this is like one of the great test marker points in a continuum of evolutionary steps that we go through. Have other organisms go through as well?
+This is a completely common model. This was brought as building blocks, and a whole bunch of critters out there throughout the known universe got sort of close to this and failed. A few went beyond this point, but this is like one of the great test marker points in a continuum of evolutionary steps that we go through.
+
+[01:45:27] Art Bell:  
+Uh-huh.
+
+[01:45:28] Charles Ostman:  
+And other organisms go through as well.
 
 [01:45:29] Art Bell:  
 West of the Rockies, you're on the air with Charles Ostman. Hi.
@@ -1564,28 +1594,40 @@ And that's the one fifty quintillion dollar question, and I know precisely. Beli
 Oh yes, of course.
 
 [01:58:21] Charles Ostman:  
-And of course, what killed them was monsters of the earth.
+And of course, what killed them was monsters of the id.
 
 [01:58:24] Art Bell:  
-That's Krell. That's
+That's right.
+
+[01:58:24] Charles Ostman:  
+The Krell.
+
+[01:58:25] Art Bell:  
+That's right.
 
 [01:58:25] Charles Ostman:  
-Right. They had invented this giant machine that was 20 cubic miles. It could fetch up anything on demand that you think of. That's right. And what happened was the subliminal conscious came up with all these horrible monsters, and everybody got eaten alive by these creatures. Okay, fine. Now I'm not saying that's exactly going to happen here, but
+They had invented this giant machine that was 20 cubic miles. It could fetch up anything on demand that you think of.
+
+[01:58:30] Art Bell:  
+That's right.
+
+[01:58:30] Charles Ostman:  
+And what happened was the subliminal conscious came up with all these horrible monsters, and everybody got eaten alive by these creatures. Okay, fine. Now I'm not saying that's exactly what's going to happen here, but-
 
 [01:58:40] Art Bell:  
 But it could.
 
 [01:58:42] Charles Ostman:  
-We could. But it
+We could, and-
 
 [01:58:42] Art Bell:  
-Could. In other words, we could literally create monsters from the Charles. Hold on, you good for another hour?
+But it could. In other words, we could literally create monsters from the id. Charles, Hold on, you good for another hour?
 
 [01:58:48] Charles Ostman:  
 Oh, absolutely.
 
 [01:58:49] Art Bell:  
-All right. I don't know if I am, but we'll try. Monsters from me. In other words, once you can manipulate at the molecular level anything you want. Imagine our minds conceive of things sometimes that are not so good. Suppose one of those got built.
+All right. I don't know if I am, but we'll try it. Monsters from the id. In other words, once you can manipulate at the molecular level anything you want. Imagine our minds conceive of things sometimes that are not so good. Suppose one of those got built.
 
 [01:59:38] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
@@ -2014,7 +2056,7 @@ Good morning.
 Morning. Not an hour ago, you had a caller from inside the Beltway, who was just gloom and doom. He was frightened to death by these things. I think that's a reflection of where he's located and possibly his job. You know, a lot of these concepts have been covered in science fiction previously. The Stardance trilogy by Spider and Jeanne Robinson comes clearly to mind. The opposite of a terrorist is a raptureist. the The opposite of someone who would use these technologies for destruction is someone who would blithely use them to make everybody rich and make everybody happy. And that's a sign of higher intelligence, as far as I'm concerned.
 
 [02:30:32] Charles Ostman:  
-Well, in a sense, I think you're right. And the people that come to my class, I've given a number of lectures, and I travel around, go to other conferences and so on. And when I give one of my talks, what interests me is this really broad and diverse range of people that come from really completely seemingly unrelated aspects of life, from serious scientists to social workers to people that you know just do ordinary daily work, but they have a particular philosophy that seems to match and connect well with this vision. And what you're saying kind of makes sense. I.e., if we weren't interfered with by powers that be that don't like their apple cart being upset, yes, this could be the implementation path. But this is kind of where the end and the end of this whole process comes in. Technically, is it possible to enrich the daily life of the average person via this technology matrix? Absolutely. I'd love to do that, but will we be allowed to? well, there is a bit of an.
+Well, in a sense, I think you're right. And the people that come to my class, I've given a number of lectures, and I travel around, go to other conferences and so on. And when I give one of my talks, what interests me is this really broad and diverse range of people that come from really completely seemingly unrelated aspects of life, from serious scientists to social workers to people that you know just do ordinary daily work, but they have a particular philosophy that seems to match and connect well with this vision. And what you're saying kind of makes sense. I.e., if we weren't interfered with by powers that be that don't like their apple cart being upset, yes, this could be the implementation path. But this is kind of where the end and the end of this whole process comes in. Technically, is it possible to enrich the daily life of the average person via this technology matrix? Absolutely. I'd love to do that, but will we be allowed to? Well, there is a bit of an- And Art used the word "war." That could be a little strong, but yes, I kind of see-
 
 [02:31:31] Art Bell:  
 I don't think so.
@@ -2023,25 +2065,73 @@ I don't think so.
 It could be a serious one. Yes.
 
 [02:31:39] Art Bell:  
-All right. West of the Rockies, you're on the air with Charles Ostman.
+All right. West of the Rockies, you're on the air with Charles Ostman. Hi.
 
 [02:31:43] Caller 16 (Cassandra):  
-Hi. Hi. I'm calling from the Weimar on the Willamette up here in Portland. Yes. My name is Sandra.
+Hi. I'm calling from the Weimar on the Willamette up here in Portland.
+
+[02:31:50] Art Bell:  
+Yes.
+
+[02:31:50] Caller 16 (Cassandra):  
+My name is Sandra.
 
 [02:31:52] Art Bell:  
 Yes, Sandra.
 
 [02:31:53] Caller 16 (Cassandra):  
-Cassandra. Yes. Judging from what's come out of Berkeley in the past, like you know, the nuclear testing, the plutonium stuck up the Black Porter's leg. You know that he had to live with. We didn't even check up on him for, you know, 25 years. He worked with it and finally died. I had this ice label from Lawrence Livermore Lab on Hazel O'Leary's hearings. You know the black lady, his daughter was on there saying, you know she doesn't want to hear how this guy was a hero for the Cold War, and then her exiting statement there was, he sure was a hero of the Cold War. This is what you people do. Nothing has ever good has ever come out of Berkeley or Stanford. If you look into the background of who those people, who those institutions are named for, your new spiritualism is sickening. Your the curriculums that have come out of Stanford are totally sickening.
+Cassandra. Yes. Judging from what's come out of Berkeley in the past, like you know, the nuclear testing, the plutonium you stuck up the Black porter's leg, you know, that he had to live with. You didn't even check up on him for, you know, 25 years. He lived with it and finally died.
+
+[02:32:11] Charles Ostman:  
+I don't know- Hold on, I had nothing to do with any of that stuff at all.
+
+[02:32:11] Caller 16 (Cassandra):  
+And you had this ice lady from Lawrence Livermore Lab on Hazel O'Leary's hearings. You know the black lady, his daughter was on there saying, you know she doesn't want to hear how this guy was a hero for the Cold War, and then her exiting statement there was, he sure was a hero of the Cold War. This is what you people do. Nothing has ever good has ever come out of Berkeley or Stanford. If you look into the background of who those people, who those institutions are named for, your new spiritualism is sickening. Your- The curriculums that have come out of San- of Stanford are totally sickening.
 
 [02:32:55] Art Bell:  
-All right, I
+All right, give him a-
 
 [02:32:55] Caller 16 (Cassandra):  
-Don't know who you think your new little god is. That-
+And I don't know-
+
+[02:32:56] Art Bell:  
+Ma'am, ma'am, hold on.
+
+[02:32:57] Caller 16 (Cassandra):  
+Who you think-
+
+[02:32:57] Art Bell:  
+Ma'am, ma'am.
+
+[02:32:58] Caller 16 (Cassandra):  
+You think you're new little gods-
 
 [02:32:59] Art Bell:  
-Ma'am, ma'am, ma'am, ma'am. This is Art. This is Art, ma'am. Would you, ma'am? I'm going to turn you down until you pause. I don't want to hang up on you. Will you pause for a moment, please?
+Ma'am, ma'am.
+
+[02:32:59] Caller 16 (Cassandra):  
+With that nuclear religion-
+
+[02:33:02] Art Bell:  
+Hey, ma'am.
+
+[02:33:03] Caller 16 (Cassandra):  
+You're-
+
+[02:33:03] Art Bell:  
+Ma'am, ma'am.
+
+[02:33:04] Caller 16 (Cassandra):  
+You can't even-
+
+[02:33:05] Art Bell:  
+Listen. Ma'am, this is Art.
+
+[02:33:05] Caller 16 (Cassandra):  
+Of what you're saying.
+
+[02:33:06] Art Bell:  
+This is Art. Ma'am, would you- Ma'am! I'm going to turn you down until you pause. I don't want to hang up on you. Will you pause for a moment, please?
 
 [02:33:14] Caller 16 (Cassandra):  
 Yes.
@@ -2050,37 +2140,70 @@ Yes.
 All right. I think you got a lot out. Let him respond.
 
 [02:33:19] Charles Ostman:  
-Well, I'm very sorry. I mean, in a very, very broad, generalized sense, I can sort of get the sense of the emotional sort of off the edge kind of ethic of it. Oh yes, but off the
+Well, I'm very sorry. I mean, in a very, very broad, generalized sense, I can sort of get the sense of the emotional sort of off the edge kind of aspect to it.
+
+[02:33:29] Caller 16 (Cassandra):  
+Oh yes, I'm on the edge-
+
+[02:33:29] Charles Ostman:  
+But, but-
 
 [02:33:30] Caller 16 (Cassandra):  
-Edge, right?
+Right?
 
 [02:33:30] Charles Ostman:  
 But you have you have no idea who I am personally. You have no idea what I've done.
 
 [02:33:35] Caller 16 (Cassandra):  
-Where? Where? Rockefeller Institute or Lytton? Lytton's the one that popularized that synergism crap to prove that two and two is five. I'm reading it right here in the sovereign state of I.T.T. I'm reading all these books. You know, I missed out on the '60s. I was, you know, I was blissed out or something. But I'm going over this whole Earth catalog, this new millennium edition, and every horrible, you know, this facilitator and groupthink and everything is-is this whole religion you're putting out?
+Where? Where?
 
-[02:34:15] Art Bell:  
-I'm not putting out anything. You're never saying the world. You're not going to do it.
+[02:33:35] Charles Ostman:  
+Cannot conditionalize my world.
 
-[02:34:19] Art Bell:  
-I'm not putting out anything.
+[02:33:36] Caller 16 (Cassandra):  
+Are you Rockefeller Institute or Lytton? Lytton's the one that popularized that synergism crap to prove that two and two is five. I'm reading it right here in the sovereign state of I.T.T. I'm reading all these books. You know, I missed out on the '60s. I was, you know, I was blissed out or something. But I'm going over this whole Earth catalog, this new millennium edition, and every horrible, you know, this facilitator and groupthink and everything is-is this whole religion you're putting out.
+
+[02:34:15] Charles Ostman:  
+I'm not putting out- I'm not putting out-
+
+[02:34:15] Caller 16 (Cassandra):  
+Like you're going to save the world.
+
+[02:34:16] Charles Ostman:  
+The only thing I can say is-
+
+[02:34:17] Caller 16 (Cassandra):  
+You've never saved the world. You're not going to do it.
+
+[02:34:19] Charles Ostman:  
+I'm not putting out anything. I'm simply-
 
 [02:34:20] Caller 16 (Cassandra):  
-The whole Earth fascist.
+You're the whole Earth fascist.
 
 [02:34:22] Art Bell:  
 Ma'am, look, I'm leaving. Ma'am, I'm leaving you on. At least let it be a conversation. Please let it be a conversation, ma'am. I don't want to have to hang up on you. Pause every now and then.
 
 [02:34:32] Charles Ostman:  
-I can only say that I feel sorry for the caller because I think that she's just so overwhelmed, perhaps, by an incredibly diverse range of stuff that she's suddenly absorbed. That, in other words, it's difficult to argue with anyone if a there's a lack of logical logic, if you will, and b people have to.
+I can only say that I feel sorry for the caller because I think that she's just so overwhelmed, perhaps, by an incredibly diverse range of stuff that she's suddenly absorbed. That, in other words, it's difficult to argue with anyone if A, there's a lack of cohesive logic, if you will, and B, people have to be-
 
 [02:34:52] Caller 16 (Cassandra):  
-You are so intelligent. You are the virus. You are the cancer.
+Oh, you are so intelligent.
+
+[02:34:53] Charles Ostman:  
+People have to be-
+
+[02:34:55] Caller 16 (Cassandra):  
+You are the virus. You are the cancer.
 
 [02:34:59] Art Bell:  
-Well, now there she said something. Charles, have you thought about that?
+Well, now there she said something.
+
+[02:35:02] Charles Ostman:  
+Well-
+
+[02:35:02] Art Bell:  
+Charles, have you thought about that?
 
 [02:35:05] Charles Ostman:  
 Actually, my response might be as follows, and I can't talk if she's going to blast me in the ear.
@@ -2233,46 +2356,70 @@ At the edge of theory, yes. And who knows? I mean, I mean, wormholes and all the
 All right, wildcard line. You're on the air with Charles Ostman. Good morning.
 
 [02:41:55] Caller 17 (Doug):  
-Hello, Charles.
+Hello, Charles. Hello, Art.
+
+[02:41:56] Charles Ostman:  
+Hello.
 
 [02:41:56] Art Bell:  
-Hello,
+Hi.
 
-[02:41:56] Caller 17 (Doug):  
-Art. Hi. I'm Doug, the G-Man from Clovis, California.
+[02:41:57] Caller 17 (Doug):  
+I'm Doug, the G-Man from Clovis, California.
 
 [02:42:00] Art Bell:  
 Yes, sir.
 
 [02:42:00] Caller 17 (Doug):  
-I was kind of a little upset, especially the way that one caller, whatever her name was, lost control. Because I really know what she's talking about, and I, I don't. Well, forget about all that. Well, I have a question. Sure. See, because I believe that nanotechnology is a reality. In certain flavors, it's already being done. Yes. So, considering if that is a reality, do you realize what we have done?
+I was kind of a little upset, especially the way that one caller, whatever her name was, lost control. Because I really know what she's talking about, and I, I don't. Well, forget about all that. Well, I have a question.
+
+[02:42:16] Charles Ostman:  
+Sure.
+
+[02:42:16] Art Bell:  
+All right.
+
+[02:42:17] Caller 17 (Doug):  
+See, because I believe that nanotechnology is a reality. So-
+
+[02:42:22] Charles Ostman:  
+In certain flavors, it's already being done, yes.
+
+[02:42:24] Caller 17 (Doug):  
+So, considering if that is a reality, do you realize what we have done?
 
 [02:42:33] Art Bell:  
-Yeah, I think he does. Or what we. That's
+Yeah, I think he does. Or what we can do.
 
-[02:42:35] Charles Ostman:  
-Why she got so upset.
+[02:42:35] Caller 17 (Doug):  
+That's why she got so upset.
 
 [02:42:36] Art Bell:  
 Yeah, I know.
 
-[02:42:37] Charles Ostman:  
-It's your book, Art. The Quickening. Let's get ding ding ding.
+[02:42:37] Caller 17 (Doug):  
+It's, it's, it's your book, Art, The Quickening.
+
+[02:42:40] Art Bell:  
+I know.
+
+[02:42:40] Caller 17 (Doug):  
+Let's give ding, ding, ding.
 
 [02:42:42] Art Bell:  
 I know.
 
-[02:42:44] Charles Ostman:  
-Your book is the horn, Art, because well, if you want to comment, or if you want me to,
+[02:42:44] Caller 17 (Doug):  
+Your book is the horn, Art, because, well, if you want to comment, or if you want me to- If you'd just comment, I'd be glad to stay on and ask another question.
 
-[02:42:52] Caller 17 (Doug):  
-If you just comment on the question.
+[02:42:55] Art Bell:  
+No, I'll- Yeah, I'm- Well, I'm glad to comment. No, my book is the horn. I know that, but I don't know what it is that we're blowing to warn about. I'm not sure whether it's this or something else. I don't come to those conclusions. I'm just a talk show host. So yeah, yeah, that's what my book is. But I don't have the answers. I'm smart enough to know I don't have the answers. Anyway, you've got another question?
 
-[02:42:56] Art Bell:  
-Well, I'm glad to comment. No, my book is the horn. I know that, but I don't know what it is that we're blowing to warn about. I'm not sure whether it's this or something else. I don't come to those conclusions. I'm just a talk show host. So yeah, yeah, that's what my book is. But I don't have the answers. I'm smart enough to know I don't have the answers. Anyway, you've got another question.
+[02:43:20] Caller 17 (Doug):  
+Well, I would just comment on that to say that it's a call to reality, no matter what you believe.
 
-[02:43:20] Charles Ostman:  
-Well, I would just comment on that to say that it's a call to reality, no matter what you believe. My purpose for trying to communicate this stuff at all, because I'll tell you, slide out. Most of the people I work with and/or have become familiar with, they don't talk at all. They just, I mean, they see me as being kind of out there because I'm willing to try. I feel compelled to want to try because I feel it's an obligation to do so. I feel like I'm coming from other worlds, almost like Marco Polo or something, some other domain, and I bring little trinkets back and say, "Well, look at this little thing that I fetch up as a kind of a symbolic reference to this other realm out there that you might want to know about." I don't necessarily have to do this, but I feel if I've been allowed the privilege to have been experienced all these different parallel development streams, and there's a handful of folks that sort of have this kind of broad-based, multi-threaded. technical background, but at the same time, feel the desire and perhaps have the I don't know the sense of articulating to bring it out into the outside world. If I've been allowed that gift or whatever you want to call it, then I feel like it's my obligation to try to use it.
+[02:43:27] Charles Ostman:  
+My purpose for trying to communicate this stuff at all, because I'll tell you this flat out. Most of the people I work with and/or have become familiar with, they don't talk at all. They just, I mean, they see me as being kind of out there because I'm willing to try. I feel compelled to want to try because I feel it's an obligation to do so. I feel like I'm coming from other worlds, almost like Marco Polo or something, some other domain, and I bring little trinkets back and say, "Well, look at this little thing that I fetch up as a kind of a symbolic reference to this other realm out there that you might want to know about." I don't necessarily have to do this, but I feel if I've been allowed the privilege to have been experienced all these different parallel development streams, and there's a handful of folks that sort of have this kind of broad-based, multi-threaded. technical background, but at the same time, feel the desire and perhaps have the I don't know the sense of articulating to bring it out into the outside world. If I've been allowed that gift or whatever you want to call it, then I feel like it's my obligation to try to use it.
 
 [02:44:30] Art Bell:  
 Well, I'm glad you're here. If that's what it comes down to, east of the Rockies, you're on the air with Charles Ostman. Hi.
@@ -2443,13 +2590,25 @@ Well, I don't know about that. Suppose, for example, you're working on a manipul
 That's the upside.
 
 [02:52:55] Art Bell:  
-The possible downside could be something that would race around the globe in a day or two, and literally knock everybody off. And so do you go to work? Do you go into a level four environment and begin work on that kind of thing, or do you say no? I don't want anything
+The possible downside could be something that would race around the globe in a day or two, and literally knock everybody off. And so do you go to work? Do you go into a level four environment and begin work on that kind of thing, or do you say no, I don't want anything to do with that?
 
 [02:53:10] Charles Ostman:  
-To do with that. I'll tell you what scares me about that kind of a scenario, and that's not that far off in the kind of scenario I personally have my trepidations about. Here in this country, or let's say in most sort of stabilized Western countries, where you have some modicum of everyone within the community sort of knows each other, there's a sense of community, sort of more or less in that domain. Probably not. It would definitely be something where somebody might be playing inside of a secure facility, but they would just play and get that far. But in some other country, perhaps where the standards weren't quite that tightly maintained, where the interstitial bureaucracy that deals with this kind of
+I'll tell- I'll tell- Yeah, no. I'll tell you what scares me about that kind of a scenario, and that's not that far off in the kind of scenario I personally-
+
+[02:53:16] Art Bell:  
+I'm sure.
+
+[02:53:16] Charles Ostman:  
+Have my trepidations about. Here in this country, or let's say in most sort of stabilized Western countries, where you have some modicum of everyone within the community sort of knows each other, there's a sense of community, sort of more or less in that domain. Probably not. It would definitely be something where somebody might be playing inside of a secure facility, but they would just play and get that far. But in some other country, perhaps where the standards weren't quite that tightly maintained,
+
+[02:53:46] Art Bell:  
+Mm-hmm.
+
+[02:53:46] Charles Ostman:  
+Where the interstitial bureaucracy that deals with this kind of stuff-
 
 [02:53:51] Art Bell:  
-Iraq, for example,
+Iraq, for example.
 
 [02:53:52] Charles Ostman:  
 Yeah, or whatever. God help us.
@@ -2458,28 +2617,40 @@ Yeah, or whatever. God help us.
 Yeah.
 
 [02:53:54] Charles Ostman:  
-In that environment, I could see a biohazard suddenly popping up where they don't particularly care if the results are benign or not. You know, maybe they just kind of want to make a go of it and see how it turns out. That to me is really, you know, we have enough. Yeah, you want to get scared about something right now? We have from the former Soviet bloc, especially from the Uzbekistan and Kazakhstan areas of that nature. There's unbelievable flood of nuclear components and former nuclear scientists, and I mean the Pandora's. Talk about Pandora's box. We've gone way beyond that edge, and this is really frightening. And I think that you have any number of tin horn dictators and/or their cohorts that even now, you know, they've got some stuff smashed away. If they wanted to make a bomb, they probably could under duress.
+In that environment, I could see a biohazard suddenly popping up where they don't particularly care if the results are benign or not. You know, maybe they just kind of want to make a go of it and see how it turns out. That to me is really, you know, we have enough. Yeah, you want to get scared about something right now? We have from the former Soviet bloc, especially from the Uzbekistan and Kazakhstan areas of that nature. There's unbelievable flood of nuclear components and former nuclear scientists, and I mean the Pandora's. Talk about Pandora's box. We've gone way beyond that edge, and this is really frightening. And I think that you have any number of tin horn dictators and/or their cohorts that even now, you know, they've got some stuff stashed away, and if they wanted to make a bomb, they probably could under duress.
 
 [02:54:36] Art Bell:  
-Bad
+Bad-
 
 [02:54:37] Charles Ostman:  
-Biological.
+Biologicals.
 
 [02:54:38] Art Bell:  
 Bad guys with oil money.
 
 [02:54:40] Charles Ostman:  
-Bad guys with oil money, and so you're trying to think biologicals in that picture. That's where something really bad could happen.
+Bad guys with oil money, and so you translate biologicals in that picture. That's where something really bad could happen.
 
 [02:54:46] Art Bell:  
 Yeah,
 
 [02:54:47] Charles Ostman:  
-That's my personal take on it.
+That's my personal take on that whole-
 
 [02:54:49] Art Bell:  
-What about treaties? Useless, huh? They're talking about a chemical ban. Oh come on! Right now, it's ridiculous.
+Uh-huh. What about treaties? Useless, huh?
+
+[02:54:51] Charles Ostman:  
+Useless.
+
+[02:54:51] Art Bell:  
+They're talking about a chemical ban-
+
+[02:54:53] Charles Ostman:  
+Oh, come on. You've got to be kidding.
+
+[02:54:54] Art Bell:  
+Right now. It's ridiculous.
 
 [02:54:56] Charles Ostman:  
 It's so ridiculous. All I mean, it's not only ridiculous, but it kind of. How am I going to phrase this carefully? It shows how inept we are at even understanding what's at stake.
