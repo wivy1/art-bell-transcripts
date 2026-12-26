@@ -953,13 +953,13 @@ And actually we're part of the Pathfinder, the modems that actually transmit the
 They had trouble with those modems.
 
 [01:17:44] Caller 6 (Scott):  
-Not today. Well, I don't know. I don't know anything about them other than that they're a subsidiary of Motorola Canada and whatever.
+Not today. Well, I don't know. I don't know anything about them other than that they're a subsidiary of Motorola Canada and whatever. Okay, what I wanted to take to task with you about-
 
-[01:17:51] Art Bell:  
-Okay.
+[01:17:53] Art Bell:  
+Sure.
 
-[01:17:51] Caller 6 (Scott):  
-What I wanted to take to task with you about was the attitude your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that plutonium falls-
+[01:17:54] Caller 6 (Scott):  
+Was the attitude your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that plutonium falls-
 
 [01:18:03] Art Bell:  
 No, no, no. We said that. We said that. That you know, we talk about Paris and London and it could come down anywhere.
@@ -1775,13 +1775,13 @@ And actually, we're part of the Pathfinder. The modems that actually transmit th
 They had trouble with those modems.
 
 [01:59:55] Caller 16 (Scott):  
-Not today. Well, I don't know. I don't know anything about them other than that they're a subsidiary of Motorola Canada, and whatever.
+Not today. Well, I don't know. I don't know anything about them other than that they're a subsidiary of Motorola Canada, and whatever. Okay, what I wanted to take to task with you about-
 
-[02:00:02] Art Bell:  
-Okay,
+[02:00:04] Art Bell:  
+Sure.
 
-[02:00:02] Caller 16 (Scott):  
-What I wanted to take to task with you about was the attitude of your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that plutonium falls-
+[02:00:04] Caller 16 (Scott):  
+Was the attitude of your discussion about putting plutonium and making it sound like it is the American people have a right to know. What happened to the rest of the world? You know, that plutonium falls-
 
 [02:00:14] Art Bell:  
 No, no, no. We said that. We said that. That you know, we talked about Paris and London and it could come down anywhere.
