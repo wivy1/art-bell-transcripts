@@ -1592,13 +1592,13 @@ Yeah, this is not anything that I've ever run to from anybody that would ever ha
 And you say that you think probably about 15% of NDEs are of this sort.
 
 [02:05:45] Jeffrey Long:  
-Nothing as graphic where you actually encounter like a grandmother or grandfather of hell. Of the population of frightening near-death experiences, most are different from this quite a bit. In fact, one of the most common types of near-death experiences that I've run into that are perceived as frightening are people that have seemingly pleasant experiences, but because it's so unfamiliar to them and they feel out of control, they're frightened. I had a very graphic near-death experience where somebody got into a car wreck and the ambulance picked them up, and the ambulance was taking them off. And a lot of near-death experiences involve ambulance trips because that's where they code or
+Nothing as graphic where you actually encounter like a grandmother or grandfather of hell. Of the population of frightening near-death experiences, most are different from this quite a bit. In fact, one of the most common types of near-death experiences that I've run into that are perceived as frightening are people that have seemingly pleasant experiences, but because it's so unfamiliar to them and they feel out of control, they're frightened. I had a very graphic near-death experience where somebody got into a car wreck and the ambulance picked them up, and the ambulance was taking them off. And a lot of near-death experiences involve ambulance trips because that's where they code or-
 
 [02:06:24] Art Bell:  
-Sure
+Sure.
 
 [02:06:24] Jeffrey Long:  
-Or die.
+Or die, and-
 
 [02:06:25] Art Bell:  
 Sure.
@@ -1687,16 +1687,16 @@ I hope you can answer these. Kind of remind me. He did. He said there was a 13-y
 That's correct. Yes.
 
 [02:24:18] Caller 2 (Michael):  
-Okay, and he also said that it happened on his third one happened on September 17th
+Okay, and he also said that it happened on- his third one happened on September 17th.
 
 [02:24:23] Art Bell:  
-of 1987, I believe.
+Of 1987, I believe.
 
 [02:24:25] Caller 2 (Michael):  
-And it was followed. The following September 17th was when he came across the story of Inanna, the
+And it was followed- the following September 17th was when he came across the story of Inanna, the Sumerian book?
 
 [02:24:34] Art Bell:  
-Sumerian. I think that's correct. Yeah, I think that's what he said.
+I think that's correct. Yeah, I think that's what he said.
 
 [02:24:37] Caller 2 (Michael):  
 Okay, what I find interesting is that Dannion Brinkley was struck on September 17th, 1975.
@@ -1918,34 +1918,76 @@ Okay. My name is Jonathan.
 Yes, John.
 
 [02:41:41] Caller 7 (Jonathan):  
-And actually, I had a quick question for you. If you look at states, there probably aren't a whole heck of a lot that are better for solar power than Arizona.
+And actually, I had a quick question for you. If you look at states, there probably aren't a whole heck of a lot that are better for solar power than Arizona, right?
 
 [02:41:50] Art Bell:  
 Ah, right.
 
 [02:41:51] Caller 7 (Jonathan):  
-I'm just wondering if you can give me. See, I know absolutely nothing about solar power. If you can give me a real quick, maybe a couple resources, I've looked around the internet a little bit, and there's you know a lot of companies that sell the products and things like that. They don't tell you a lot about how to apply it to your house, whether you're trying to power your entire household or what. If you can actually give me a few references and
+I'm just wondering if you can give me- See, I know absolutely nothing about solar power. If you can give me a real quick, maybe a couple resources. I've looked around the internet a little bit, and there's, you know, a lot of companies that sell the products and things like that. They don't tell you a lot about how to apply it to your house, whether you're trying to power your entire household or what. If you can actually give me a few references and-
 
 [02:42:13] Art Bell:  
-Well, generally, you buy solar panels in 100-watt individual panels, and you put them together in arrays. And you can either cause those to track the sun, or just put them at roughly the right angle to the sun, and get what you get. And then you can also put up wind generators, and all of this output goes into a battery bank of some sort. In most cases, or you can run it directly into your grid. Is that or you can you can install inverters? A lot of good companies like Trace make really make very nice, yeah. Lots of make good inverters, and you can either feed that into the grid after consulting with your power company, yeah, or you can use it to augment or completely take care of the power you use in your house.
+Well, generally, you buy solar panels in 100-watt individual panels, and you put them together in arrays.
+
+[02:42:24] Caller 7 (Jonathan):  
+Mm-hmm.
+
+[02:42:24] Art Bell:  
+And you can either cause those to track the sun, or just put them at roughly the right angle to the sun-
+
+[02:42:32] Caller 7 (Jonathan):  
+Mm-hmm.
+
+[02:42:32] Art Bell:  
+And get what you get. And then you can also put up wind generators, and all of this output goes into a battery bank of some sort in most cases.
+
+[02:42:47] Caller 7 (Jonathan):  
+Mm-hmm. Or you can run it directly into your grid. Is that also true?
+
+[02:42:50] Art Bell:  
+Or you can install inverters.
+
+[02:42:53] Caller 7 (Jonathan):  
+Mm-hmm.
+
+[02:42:53] Art Bell:  
+A lot of good companies like Trace make really-
+
+[02:42:57] Caller 7 (Jonathan):  
+T-R-A-C-E?
+
+[02:42:58] Art Bell:  
+Make very nice, yeah, lots of- make good inverters.
+
+[02:43:01] Caller 7 (Jonathan):  
+Mm-hmm.
+
+[02:43:02] Art Bell:  
+And you can either feed that into the grid after consulting with your power company-
+
+[02:43:06] Caller 7 (Jonathan):  
+Yeah.
+
+[02:43:06] Art Bell:  
+Or you can use it to augment or completely take care of the power you use in your house.
 
 [02:43:11] Caller 7 (Jonathan):  
-Depending on how many solar panels you can afford, and
+Mm-hmm. Depending on how many solar panels you can afford and fit on your roof or wherever.
 
 [02:43:14] Art Bell:  
 That's right, but it's something you can begin and then slowly add to.
 
 [02:43:18] Caller 7 (Jonathan):  
-Okay, so I mean, it's is it completely feasible in a state like Arizona between
+Okay, so I mean, is it completely feasible in a state like Arizona between-
 
 [02:43:23] Art Bell:  
-Yes
+Yes.
 
 [02:43:23] Caller 7 (Jonathan):  
-a little bit of both to power your entire house?
+A little bit of both to power your entire house?
 
 [02:43:26] Art Bell:  
-Yes,
+Yes.
 
 [02:43:26] Caller 7 (Jonathan):  
 Really, because I mean, what I was thinking is, you know, at the minimum, if I can use put some solar panels up to power my AC throughout the day, you know, which probably draws the most power of anything in my house throughout the day. Living in Arizona, I mean, it's been 107 degrees already anyway.
@@ -2116,16 +2158,22 @@ Hello, it's Keith from Hamilton, Ontario.
 Yes, sir.
 
 [02:49:19] Caller 10 (Keith):  
-I wanted to ask you about daily coincidences. To give you just a couple of quick examples, my hobby is collecting sports cards. Yes. I was correlating a 600-card set of baseball cards, and I have a game on the background. I pull out one card out of the 600, and I hear in the background, "Great catch by Magglio Ordóñez." What card am I holding? Magglio Ordóñez. And also, before I turn into your show today, I was thinking about the song "Let the Good Times Roll" by the Cars, which is you know an '80s song, and you don't think they're going to play it. I just click on the stereo. There it was. The stuff like this happens to me about five, six, seven times a day. Saying a word, and then the TV says it. Is it a sign? Society is getting closer to something, or
+I wanted to ask you about daily coincidences. To give you just a couple of quick examples, my hobby is collecting sports cards.
+
+[02:49:28] Art Bell:  
+Yes.
+
+[02:49:29] Caller 10 (Keith):  
+I was correlating a 600-card set of baseball cards, and I have a game on the background. I pull out one card out of the 600, and I hear in the background, "Great catch by Magglio Ordóñez." What card am I holding? Magglio Ordóñez. And also, before I turn into your show today, I was thinking about the song "Let the Good Times Roll" by the Cars, which is you know an '80s song, and you don't think they're going to play it. I just click on the stereo. There it was. The stuff like this happens to me about five, six, seven times a day. Saying a word, and then the TV says it. Is it a sign society is getting closer to something, or-
 
 [02:50:09] Art Bell:  
-well, you're
+You're- well, you're-
 
 [02:50:10] Caller 10 (Keith):  
-certain people, or-
+Or certain people, or foresight?
 
 [02:50:12] Art Bell:  
-You're you're talking about synchronicity.
+Yeah, you're talking about synchronicity.
 
 [02:50:13] Caller 10 (Keith):  
 Yeah.

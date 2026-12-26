@@ -451,13 +451,19 @@ What? What about?
 Do you think that would be a good idea? Do you think I'd be sacrificing too much of my privacy, which has already been totally sacrificed?
 
 [00:41:09] Art Bell:  
-Well, give me an idea of what you mean by hooking up live on the internet. You mean putting
+Well, give me an idea of what you mean by hooking up live on the internet. You mean putting a, like a-
 
 [00:41:14] Caller 9:  
-A like a some person with money that could come and park a big RV in my front yard and keep the cameras trained on what's going on in that big development over there on the adjoining property and see whether or not they're really tunneling down underground and oh well, why
+Oh, some person with money that could come and park a big RV in my front yard and keep the cameras trained on what's going on in that big development over there on the adjoining property and-
+
+[00:41:26] Art Bell:  
+Oh.
+
+[00:41:26] Caller 9:  
+See whether or not they're really tunneling down underground and perhaps-
 
 [00:41:30] Art Bell:  
-Don't you just you know just put a webcam out there on the on you know the corner of your house pointed that way with a zoom lens and put it up on the net.
+Well, why don't you just, you know, just put a webcam out there on, you know, the corner of your house pointed that way with a zoom lens and put it up on the net.
 
 [00:41:40] Caller 9:  
 Would there be any way of finding out how far down this might have sunk? Because I'm thinking perhaps that's what they're doing over there. They might be tunneling down.
@@ -1360,19 +1366,25 @@ And is that soul harboring or is lodged in that soul some sort of resentment tow
 Well, the minute you head into the darkness and it was wrong, you'd be resentful as all hell.
 
 [01:56:48] Zeph Daniel:  
-I just don't think there's a mistake in that situation. I think that maybe you know the other wherever that confirmation of what I had seen came from, maybe that's where their soul track is leading, where mine is. So we have a confirmation, and perhaps a lot of people won't agree, and they want to go to that light, and they want that love from their relatives. Who I mean, wouldn't it be logical that we would want the love and the connection and the spiritual blessing of being connected in an eternal state and in a spiritual state with our lost loved ones to know that it's not just
+I just don't think there's a mistake in that situation.
+
+[01:56:52] Art Bell:  
+Mm-hmm.
+
+[01:56:52] Zeph Daniel:  
+I think that maybe, you know, the other- wherever that confirmation of what I had seen came from, maybe that's where their soul track is leading, where mine is. So we have a confirmation, and perhaps a lot of people won't agree, and they want to go to that light, and they want that love from their relatives. Who- I mean, wouldn't it be logical that we would want the love and the connection and the spiritual blessing of being connected in an eternal state and in a spiritual state with our lost loved ones to know that it's not over?
 
 [01:57:26] Art Bell:  
-Some of them, yes, yeah.
+To some of them, yes, yeah.
 
 [01:57:27] Zeph Daniel:  
-Okay, well, anyway, for some of us, we're not going that way. That's all, and people are going to make their own decisions. And
+Okay, well, anyway, for some of us, we're not going that way. That's all, and people are going to make their own decisions, and-
 
 [01:57:36] Art Bell:  
-All right, well,
+All right, well, this is-
 
 [01:57:37] Zeph Daniel:  
-I don't think I don't. I just don't think there's a mistake necessarily. But if you know the knowledge, if this rings true in your spirit, and then you go against what you know. If this makes sense to you, what I'm saying to go to the dark in that particular situation, then you violate that and go to the light and you know suffer. Well, you know you knew better, and then you went against what you knew.
+I just don't think there's a mistake necessarily. But if you know the knowledge, if this rings true in your spirit, and then you go against what you know. If this makes sense to you, what I'm saying to go to the dark in that particular situation, then you violate that and go to the light and you know suffer. Well, you know you knew better, and then you went against what you knew.
 
 [01:58:02] Art Bell:  
 All right, God, that's incredible. All right, soul travel-the ability to travel in with your soul outside the body, astral travel. I also have interviewed endless numbers of really good people on this subject, and they claim absolutely soul travel, astral travel is real. And you agree with that? It's real, right?
@@ -2092,25 +2104,49 @@ Hello. Yeah, no. Thanks for the program. What, taking my call? I'm listening in 
 Yes, sir.
 
 [02:40:59] Caller 16:  
-And yeah, I have a little personal interest in this right here, where during the Thailand Vietnam War, I have about a six-week block of erased memory. There's no memory whatsoever
+And yeah, I have a little personal interest in this right here, where during the tail end Vietnam War, I have about a six-week block of erased memory. There's no memory whatsoever.
 
 [02:41:17] Art Bell:  
-During which war? Was it Vietnam?
+During the- which war was it?
 
 [02:41:18] Caller 16:  
-Vietnam. Yeah. And I was just going back to the nuts and bolts, Mr. Daniel, about the mind control and what how they administered it. Was it drug light? Was it implantation? Was it just sexual abuse? I just
+Vietnam.
+
+[02:41:19] Art Bell:  
+Vietnam.
+
+[02:41:20] Caller 16:  
+Yeah. And I was just going back to the nuts and bolts, Mr. Daniel, about the mind control and what- how they administered it. Was it drug, light? Was it implantation? Was it just sexual abuse? I just-
 
 [02:41:41] Art Bell:  
 All right, fair question. Sure, okay. The mind control administered in what ways?
 
 [02:41:45] Zeph Daniel:  
-Mind control. You know, beginning at when you're talking about satanic ritual abuse, you are talking about some pretty horrific things. You're talking about sexual molestation, torture. You're talking about human sacrifice for the and to have children participate in it and I'm not going to go into too much about my personal involvement just to say this that I was removed from the this situation at an early age because I fought back but then they mind controlled me in a different way I.e. putting you know counselors and people around me to convince me that I didn't see what I had seen and now what I want to ask the caller is this you have
+Mind control. You know, beginning at- when you're talking about satanic ritual abuse, you are talking about some pretty horrific things. You're talking about sexual molestation, torture. You're talking about human sacrifice for the- and to have children participate in it. And I'm not going to go into too much about my personal involvement, just to say this: that I was removed from this situation at an early age because I fought back. But then they mind-controlled me in a different way, i.e., putting, you know, counselors and people around me to convince me that I didn't see what I had seen.
+
+[02:42:27] Art Bell:  
+Mm-hmm.
+
+[02:42:28] Zeph Daniel:  
+And now what I want to ask the caller is this: You have a long-
 
 [02:42:32] Art Bell:  
-He hasn't called her anything she's gone
+You can't ask the caller anything. She's gone.
 
 [02:42:35] Zeph Daniel:  
-Oh well there was a long time of missing of just a blank which signifies some kind of trauma something, yeah, something. Something happened there
+Oh, well, he- well, there was a long time of missing, of just a blank, which signifies-
+
+[02:42:42] Art Bell:  
+Yeah.
+
+[02:42:42] Zeph Daniel:  
+Some kind of trauma.
+
+[02:42:43] Art Bell:  
+Something, yeah, something.
+
+[02:42:44] Zeph Daniel:  
+Something happened there.
 
 [02:42:45] Art Bell:  
 All right. While we have the chance, international line, you're on the air with Zeph Daniel. Hello.
