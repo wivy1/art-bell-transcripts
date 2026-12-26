@@ -1277,7 +1277,7 @@ You mean at the site of the World Trade Towers?
 No, no, no, no, no, no. This guy, this guy found this passport a couple blocks away. So this airplane crashes into World Trade Centers. World Trade Centers fall down in their own footprint, and he finds this passport a couple blocks away. And you know, doesn't it seem like there ought to be a little memorial? You know, like you go to Gettysburg or something, they got little memorials all over the place.
 
 [02:32:03] Art Bell:  
-Well, of course, again, there is a there is of course a memorial for at the World Trade Center point. I guess it was such a tragic, gigantic. mess that you can't have memorials everywhere for every part of that event. Or I think there probably is one in Pennsylvania where that flight went down. I would imagine so. You know, I don't know that for sure. And perhaps something at the Pentagon. I don't know. Let's go to Chuck in Illinois. Hi, Chuck.
+Well, of course, again, there is a there is of course a memorial for at the World Trade Center point. I guess it was such a tragic, gigantic mess that you can't have memorials everywhere for every part of that event. Or I think there probably is one in Pennsylvania where that flight went down. I would imagine so. You know, I don't know that for sure. And perhaps something at the Pentagon. I don't know. Let's go to Chuck in Illinois. Hi, Chuck.
 
 [02:32:37] Caller 31 (Chuck):  
 Hi, Art. I'm glad I got through with you, and I consider it a huge privilege. Listen to you for quite some time.

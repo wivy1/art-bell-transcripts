@@ -56,7 +56,7 @@ You think?
 Of course, it's possible. Now, I saw one, as you know, not more than 150 feet above my head. Now, could it have been a stealth balloon? Sure, it could have been. Sure, it could have been. And but what would the motivation of the armed services or whoever it is be for doing that?
 
 [00:16:25] Caller 1 (Mike):  
-Well, you see, the more of those things you see flying around. then then the less likely you are to be, what's the word? Surprised by an actual accidental sighting of a genuine top secret aircraft.
+Well, you see, the more of those things you see flying around, then then the less likely you are to be, what's the word? Surprised by an actual accidental sighting of a genuine top secret aircraft.
 
 [00:16:46] Caller 1 (Mike):  
 What do you think?

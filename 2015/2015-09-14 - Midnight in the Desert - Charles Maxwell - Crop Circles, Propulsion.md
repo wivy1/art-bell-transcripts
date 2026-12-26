@@ -410,7 +410,7 @@ Right, right.
 And but the real trouble was getting the magnets to rotate the secondary disc when we couldn't actually figure out a mount a mounting technique. So, when the film, you'll see us testing the ignition system. We're bench testing it. It's not actually in the hasn't been fully integrated into the design yet because we wanted to bench test it first.
 
 [00:47:48] Art Bell:  
-You know, everybody. It seems to me, Charles, everybody who tries to design these drives actually does take a very similar route to yours or some variation thereof. generally with rotating magnetics and something like a Jacob's ladder or what have you in the center, and sometimes modulated or kicked off with lasers. You know, so I've heard this from many different guests.
+You know, everybody. It seems to me, Charles, everybody who tries to design these drives actually does take a very similar route to yours or some variation thereof, generally with rotating magnetics and something like a Jacob's ladder or what have you in the center, and sometimes modulated or kicked off with lasers. You know, so I've heard this from many different guests.
 
 [00:48:16] Charles Maxwell:  
 Yeah.

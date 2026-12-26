@@ -365,7 +365,7 @@ And then as you're going through this dark, dark woods where it's very easy to g
 It just for a lot of the audience, it doesn't sound reasonable for this to be so in New Jersey. But I can assure the audience, it is in fact the case. There's a lot of wild New Jersey. It sounds crazy because you think of Jersey, you think of I don't know Newark, Paterson, yeah, you know the cities. But there is an area of New Jersey just as Peter is describing. And if you want to prove it to yourself, be my guest.
 
 [00:58:20] Peter von Puttkamer:  
-The locals don't like to go out at night in Leeds Point, which is Jersey Devil Central. We talked to several people. They don't like to wander the streets. the roads, the rural roads at night.
+The locals don't like to go out at night in Leeds Point, which is Jersey Devil Central. We talked to several people. They don't like to wander the streets, the roads, the rural roads at night.
 
 [00:58:35] Art Bell:  
 Peter, the other thing is this is it's not just New Jersey. It's not just the American Northwest. It's, for example, I'm here in the Philippine Islands right now, and there are many creatures. For example, we have something called the Aswang, half human, half animal, winged animal, and I can assure you, this is no joke here, Peter. These people not only believe in it; they absolutely know it's true. It's an article of faith. They simply know it's true, and you might tend to chuckle at this belief every now and then, but I'm starting to think that it's worldwide that there is absolutely nowhere, Peter, without this kind of lore of this kind of creature.

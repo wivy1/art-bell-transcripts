@@ -728,7 +728,7 @@ Basically, it's well, in simple terms, this thing looks like a basically a plasm
 How do you form a plasma tornado? Well,
 
 [00:46:36] Michael Marcum:  
-Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal.
+Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. Basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal.
 
 [00:47:00] Art Bell:  
 So. Okay, but again, what formed it?
@@ -1106,7 +1106,7 @@ I can. Yeah, I hear you fine. It just eliminates the popping. Okay. All right. S
 Yeah, I mean, yeah, I mean, the low power tests-they were actually, well, they weren't just stopping once, like disappear in the center of the tornado and reappear, like nearby right away. Sometimes they would disappear for a minute, sometimes two minutes. So,
 
 [01:05:01] Art Bell:  
-Well, when did you begin considering? I remember interviewing you, and you were considering yourself. you were considering trying this thing yourself, and that's how kind of what I last remember, and that's why I thought you were dead.
+Well, when did you begin considering? I remember interviewing you, and you were considering yourself, you were considering trying this thing yourself, and that's how kind of what I last remember, and that's why I thought you were dead.
 
 [01:05:24] Michael Marcum:  
 Yeah, I mean, well, I mean, I got pretty confi-I mean, I got pretty bold and confident after so many successful tests. There was one test where I tried a grapefruit or an orange-I can't remember what it was. It was something similar to that, some citrus fruit, and that was never retrieved. So I don't know if it ended up in space, disintegrated, or what. So, but I tossed-if I remember right-I tossed in like 200 objects, animals altogether. There was like 200 some odd tests. So,
@@ -1845,7 +1845,7 @@ That's incredible, Mike. You would think that some government agency, DARPA, som
 Yeah, I mean, you'd think. Yeah, you'd think. Yeah, Department of Energy or DARPA. Yeah, really, actually, DARPA, because basically, they're. I mean, they fund all sorts of strange things. So yeah, you'd think they would be coming, like knocking on my door, checking hand. But nope, didn't happen.
 
 [01:57:42] Art Bell:  
-If they were to come to you now. what would you would you cooperate with them or not?
+If they were to come to you now, what would you would you cooperate with them or not?
 
 [01:57:53] Michael Marcum:  
 Usually I mean the thing with DARPA. Well, I don't have firsthand experience with them, but I'm willing to bet they try to militarize every. I mean, basically the check isn't free and clear. There's always strings attached.
@@ -2370,7 +2370,7 @@ No, there was actually a new tenant there. So
 Yeah, that's what I meant. Yeah, I knew it.
 
 [02:29:49] Michael Marcum:  
-I mean, if there was anything, basically, with the well, where my the the main contraption was, I guess you could call it the main. vortex generator, or whatever you want to call it, where that was, there was a bunch of pallets stuck there, just like stacked there. So a bunch of was dragging. If there was skid marks or whatever, they were covered up.
+I mean, if there was anything, basically, with the well, where my the the main contraption was, I guess you could call it the main vortex generator, or whatever you want to call it, where that was, there was a bunch of pallets stuck there, just like stacked there. So a bunch of was dragging. If there was skid marks or whatever, they were covered up.
 
 [02:30:14] Art Bell:  
 So another tenant. Very quickly, you're on the air with Madman Marcum coming up in a break. Hi.

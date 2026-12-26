@@ -760,7 +760,7 @@ I have never heard of that, and I'd have to see that.
 Okay, I'll arrange that.
 
 [01:34:45] John B. Alexander:  
-I would. I would like that. If you get back to even when we were doing simple things like remote viewing and psychokinesis work, we always had what was called a human use board. Now we're all aware of certain misapplications that have been done in testing in the past, but my experience was that these boards were terribly conservative, and you really had to demonstrate to both technically sophisticated people and lay people. what you were going to do, and that anybody who was involved understood the risks. That's why I'd be really surprised if you were going to do it on any large-scale population.
+I would. I would like that. If you get back to even when we were doing simple things like remote viewing and psychokinesis work, we always had what was called a human use board. Now we're all aware of certain misapplications that have been done in testing in the past, but my experience was that these boards were terribly conservative, and you really had to demonstrate to both technically sophisticated people and lay people what you were going to do, and that anybody who was involved understood the risks. That's why I'd be really surprised if you were going to do it on any large-scale population.
 
 [01:35:35] Art Bell:  
 Well, let's say we wanted to understand the implications of exposure to plutonium on pregnant women. This conservative panel that you talked about at some point must have okayed that because they did it.

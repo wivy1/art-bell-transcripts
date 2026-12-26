@@ -2850,7 +2850,7 @@ We know where Beagle landed, and it's nowhere near Gale Crater.
 Okay,
 
 [02:51:46] Richard C. Hoagland:  
-It's actually photographed from orbit, from Mars orbit, with the HiRISE camera on the Mars Reconnaissance Orbiter spacecraft. the smash of debris of poor little Beagle, as it hit the ground.
+It's actually photographed from orbit, from Mars orbit, with the HiRISE camera on the Mars Reconnaissance Orbiter spacecraft, the smash of debris of poor little Beagle, as it hit the ground.
 
 [02:51:58] Art Bell:  
 Young lady, I listen. Obviously, you've seen number nine, right?

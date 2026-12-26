@@ -1307,7 +1307,7 @@ That is a true statement. I'm not sure what could possibly lead us from what oth
 I agree. Preaching to the choir.
 
 [01:33:33] Art Bell:  
-Yeah, except contact. That that very well might do it, but it would have to be a benign, teaching, fatherly mentor kind of con. And and and then too, if information that they were our creators came with this, Ed, I just I'm not so comfortable that it would be digested without a great deal of violence and disruption. Frankly. Guarantee at some point here, we will open the phone lines, which are ringing off the hook. for Ed Dames, and it's always a pretty volatile, it's generally a pretty volatile session. I would expect that tonight. Ed, welcome back.
+Yeah, except contact. That that very well might do it, but it would have to be a benign, teaching, fatherly mentor kind of con. And and and then too, if information that they were our creators came with this, Ed, I just I'm not so comfortable that it would be digested without a great deal of violence and disruption. Frankly. Guarantee at some point here, we will open the phone lines, which are ringing off the hook for Ed Dames, and it's always a pretty volatile, it's generally a pretty volatile session. I would expect that tonight. Ed, welcome back.
 
 [01:34:23] Edward A. Dames:  
 Thank you.

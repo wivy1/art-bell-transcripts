@@ -910,7 +910,7 @@ It does indeed.
 Albert Einstein published his first paper on the special theory of relativity in 1905. What did he contribute to the history of noise?
 
 [01:36:17] Bart Kosko:  
-You know, at the same year, that famous year, he put forth the first real mathematical description of what we now call Brownian motion, or the heat diffusion equation. The modern science of noise begins with it. If Einstein had done nothing else, if he just published a noise paper and died, he would be one of the great names in physics because of that. And right up, it's also tied into the very. It's the bridge from classical physics through quantum mechanics to where we are now. But gets little credit for it. but in the book, I in the back trying to lay out some of the very detailed endnotes, but not in the text itself to give you some sense of his accomplishment and an incredible year of 1905 when he published that and many other things.
+You know, at the same year, that famous year, he put forth the first real mathematical description of what we now call Brownian motion, or the heat diffusion equation. The modern science of noise begins with it. If Einstein had done nothing else, if he just published a noise paper and died, he would be one of the great names in physics because of that. And right up, it's also tied into the very. It's the bridge from classical physics through quantum mechanics to where we are now. But gets little credit for it. But in the book, I in the back trying to lay out some of the very detailed endnotes, but not in the text itself to give you some sense of his accomplishment and an incredible year of 1905 when he published that and many other things.
 
 [01:36:58] Art Bell:  
 Can you reduce that to English for me? You know, the first part.

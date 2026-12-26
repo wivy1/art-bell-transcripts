@@ -314,7 +314,7 @@ Yes, we. There's a. It's basically what I call the syndrome of propaganda. It's 
 Maybe that's the way the world will end, John, in a big misunderstanding.
 
 [00:58:08] John Hogue:  
-Well, it definitely trying, and there's groups of people very consciously aiming to take their misunderstanding, call it truth, and destroy half the world. But what will happen? And I feel very strongly about this that the 21st century, if these things start happening, people are going to find that they're not being carried up into the sky into clouds. They're not. having somebody save them from themselves. When no one comes to save them, they're going to have to grow up and snap out of these childishnesses.
+Well, it definitely trying, and there's groups of people very consciously aiming to take their misunderstanding, call it truth, and destroy half the world. But what will happen? And I feel very strongly about this that the 21st century, if these things start happening, people are going to find that they're not being carried up into the sky into clouds. They're not having somebody save them from themselves. When no one comes to save them, they're going to have to grow up and snap out of these childishnesses.
 
 [00:58:40] Art Bell:  
 John, we all know that the Middle East is probably where you know will begin. It we know it is where everything began, and we also know biblically that it's where it will end. Now, the Middle East has flared up many times, only to then simmer down again. What makes you think that this war, this conflict, this particular conflict, has arrived and will continue to escalate and stay and become World War Three?

@@ -925,7 +925,7 @@ Well, they had a choice between two different groups, and one group said they wo
 All right. Well, that's certainly been the theme of many motion pictures and television shows. That that is what they want from us: our genetics, our capacity to love and have emotion. And you're saying that's all really true.
 
 [01:58:18] James Gilliland:  
-From my understanding and what I've been told, it's pretty much true. But you know, we can actually block this and stop this if we get in touch with our own. higher self from within, we can actually set some very firm boundaries and stop any of the negativity.
+From my understanding and what I've been told, it's pretty much true. But you know, we can actually block this and stop this if we get in touch with our own higher self from within, we can actually set some very firm boundaries and stop any of the negativity.
 
 [01:58:38] Art Bell:  
 Do you consider tampering with our genetics to be negative?

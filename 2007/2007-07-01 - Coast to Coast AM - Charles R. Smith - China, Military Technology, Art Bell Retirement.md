@@ -149,7 +149,7 @@ There you go.
 But yeah, we're really going to miss you. I hope you can come back sometime.
 
 [00:29:10] Art Bell:  
-Well, as I mentioned, thank you very much. I, as I mentioned, my connection with the. the network will continue to the degree that you know. Every now and then, I'll come fill in or something of that order. Wildcard line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Good morning.
+Well, as I mentioned, thank you very much. I, as I mentioned, my connection with the, the network will continue to the degree that you know. Every now and then, I'll come fill in or something of that order. Wildcard line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Good morning.
 
 [00:29:34] Caller 5:  
 Art.

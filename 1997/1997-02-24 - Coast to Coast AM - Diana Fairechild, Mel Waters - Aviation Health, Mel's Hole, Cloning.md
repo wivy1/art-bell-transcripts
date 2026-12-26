@@ -3435,7 +3435,7 @@ And it's go it goes much faster, and there's a lot of electromagnetic and gravit
 There's a lot of scientific mainstream thinking now that backs that up. By the way, I don't know about the UFO part of it, but about the rotational difference at the center of the Earth.
 
 [03:15:17] Caller 34 (John):  
-Yeah, and what I've heard is that they use this they use this force. I won't get into what they use it for, but there also there are several of these holes across the Earth. There's supposedly one in the Andes, one in Tibet. one in the southwest. The Native Americans talk about these.
+Yeah, and what I've heard is that they use this they use this force. I won't get into what they use it for, but there also there are several of these holes across the Earth. There's supposedly one in the Andes, one in Tibet, one in the southwest. The Native Americans talk about these.
 
 [03:15:37] Art Bell:  
 Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First-time caller line, you're on the air. Hello. All right. Yes, turn your radio off, please.

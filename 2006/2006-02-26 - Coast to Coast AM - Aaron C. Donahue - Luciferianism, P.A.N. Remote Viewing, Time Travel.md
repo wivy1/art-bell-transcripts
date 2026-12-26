@@ -590,13 +590,13 @@ Yes, this is a base remote viewing. Have to remember, is a base program. We have
 Does PAN have the same kind of strict? I don't know oversight in a way. In other words, is there a way to have oversight on what you're doing with PAN?
 
 [00:45:49] Aaron C. Donahue:  
-Very strict. We have a strict set of protocols, which are a lot different than the protocols you'd find in remote viewing. These protocols cannot be broken so easily as they are in remote viewing. Now these protocols. what they do is they allow you to work faster, more efficiently, because you see, if I'm talking to you about something, my mind is thinking much faster than I can speak.
+Very strict. We have a strict set of protocols, which are a lot different than the protocols you'd find in remote viewing. These protocols cannot be broken so easily as they are in remote viewing. Now these protocols, what they do is they allow you to work faster, more efficiently, because you see, if I'm talking to you about something, my mind is thinking much faster than I can speak.
 
 [00:46:14] Art Bell:  
 Right.
 
 [00:46:15] Aaron C. Donahue:  
-That often presents a problem. When you're reading something, you're really bogged down. And with remote viewing, this is the analogy. Remote viewing has a set of protocols which hold you back. It allows imagination, and when you're doing the analysis of your work, it allows more problems to enter into the arena of analysis and your data. So what you want to do, you want to speed things up, and that's where we have PAN. You're going as fast as you can go, and you're getting more and more information outside of normal awareness. We have this ritual, of course. that is similar to that of say throwing your consciousness a bone. Here, go fetch, get out of the way. If consciousness is busy, then the important things can happen. And I realize that's a simple way of explaining this, but we have a soundbite we have to deal with this.
+That often presents a problem. When you're reading something, you're really bogged down. And with remote viewing, this is the analogy. Remote viewing has a set of protocols which hold you back. It allows imagination, and when you're doing the analysis of your work, it allows more problems to enter into the arena of analysis and your data. So what you want to do, you want to speed things up, and that's where we have PAN. You're going as fast as you can go, and you're getting more and more information outside of normal awareness. We have this ritual, of course, that is similar to that of say throwing your consciousness a bone. Here, go fetch, get out of the way. If consciousness is busy, then the important things can happen. And I realize that's a simple way of explaining this, but we have a soundbite we have to deal with this.
 
 [00:47:04] Art Bell:  
 Well, I know. In no, we've got a lot of time. This is long-form talk radio. Now, in traditional remote viewing, you want to keep your ego out of the whole mix and your imagination. How does PAN additionally do this? It's a big problem.

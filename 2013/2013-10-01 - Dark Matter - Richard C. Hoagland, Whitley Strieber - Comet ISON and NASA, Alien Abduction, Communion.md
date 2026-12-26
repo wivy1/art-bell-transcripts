@@ -494,7 +494,7 @@ Let me save that until we get because it's two images down. Okay. So if you like
 Okay, takes me a second. Numbers is all on `artbell.com`. If you're just joining the show, go to `artbell.com`. Richard C. Hoagland images. He's got a bunch of them. Number six looks like
 
 [00:41:49] Richard C. Hoagland:  
-This is the view, simulated view of what ISON should look like if Curiosity was able to send us images. But because of the comet of the comet of the government shutdown. which coincidentally happened the night ISON flies by Mars, we're not going to see anything for we don't know how long. Now I am praying that the JPL folks actually pre-programmed Curiosity.
+This is the view, simulated view of what ISON should look like if Curiosity was able to send us images. But because of the comet of the comet of the government shutdown, which coincidentally happened the night ISON flies by Mars, we're not going to see anything for we don't know how long. Now I am praying that the JPL folks actually pre-programmed Curiosity.
 
 [00:42:14] Art Bell:  
 Jim McCanney sent me a bunch of information, Richard. He thinks they're hiding data on purpose, and he thinks they're doing it because there's an electrical connection forming to Mars that they don't want everybody to know about.

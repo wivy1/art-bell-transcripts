@@ -821,7 +821,7 @@ I mean, again, this man was on the inside. He saw a lot. He was the right hand m
 That's right. No, that's exactly right. This really blows it open. Ah, you, you describe these beings three and a half, four feet tall, 40 pounds, perhaps frail, very frail, large heads, slightly slanted eyes, tear shaped eyes, arms that extended down below their knees. I think it's time that our government and our military gave it up. Obviously, they've got these bodies. It's time, Tom.
 
 [01:35:48] Tom Carey:  
-You would think, you would think, especially the, you know, I think people are accepting. I mean, it's not the days of remember the old. science fiction movies with the Earth versus the flying saucers, that sort of stuff.
+You would think, you would think, especially the, you know, I think people are accepting. I mean, it's not the days of remember the old science fiction movies with the Earth versus the flying saucers, that sort of stuff.
 
 [01:36:07] Art Bell:  
 Of course, yes.

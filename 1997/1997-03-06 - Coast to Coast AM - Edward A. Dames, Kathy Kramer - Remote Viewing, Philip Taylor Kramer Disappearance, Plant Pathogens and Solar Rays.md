@@ -505,7 +505,7 @@ Let Me reiterate.
 Then Hale-Bopp, the comet, is as we all know now quite visible in the sky. On my last program, Ed said there was a cylinder with some sort of how did you put it, Ed? Brown, guck, or
 
 [00:51:34] Edward A. Dames:  
-It's not necessarily. It was not necessarily a cylinder. It's a cylindrical area on something that was embedded into the comet and that detached. and is no longer associated with the comet, and it's heading towards Earth.
+It's not necessarily. It was not necessarily a cylinder. It's a cylindrical area on something that was embedded into the comet and that detached and is no longer associated with the comet, and it's heading towards Earth.
 
 [00:51:50] Art Bell:  
 In other words, it has already broken away from the comet, and she's on the way.

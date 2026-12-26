@@ -29,7 +29,7 @@ Okay, and your master's in physics?
 Yeah, that's from the United States Arms Forces Institute, the Staffing Institute.
 
 [00:03:41] Art Bell:  
-These are pretty touchy, strange subjects. both of them. I'm going to begin by asking you what you know about time travel. Is time travel possible?
+These are pretty touchy, strange subjects, both of them. I'm going to begin by asking you what you know about time travel. Is time travel possible?
 
 [00:03:56] Fred Bell:  
 It's possible. You got to understand a couple things. A lot of people don't understand exactly how time works. You need to understand the nature of time itself.
@@ -1953,7 +1953,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. E
 Ha ha ha. Good morning. Well, what did you think of Dr. Fred Bell? I'm getting all manner of reactions. Messing around with music, it definitely, definitely puts you in an altered state. Doesn't? That's one of the places this man was coming from.
 
 [01:43:11] Art Bell:  
-We may do more. Daryl in Rancho Mirage nails it. I think. He says you can almost refer into Dr. Bell. You could almost hear his frontal lobe processing at the level of a partially controlled fusion reaction. I'll bet his IQ is off scale. This is the kind of genius that makes the breakthroughs. And then he gives me good marks on the interview. Thank you. You know that that is that is correct. I think that's right. There are a lot of people you listen to, and they're right off on the edge. And sometimes it's a little difficult to tell. But Daryl is right. You could hear the man's brain racing along, and sometimes so quickly that it was difficult to keep up with. And so I kept trying to slow him down a little bit. so that you could grasp what he was saying. But I recognized an awful lot of what he was saying as in concert with the kind of technology that was described in the Philadelphia experiment, the kind of technology that was described by Bob Lazar, who is said to have engineered or back engineered alien craft at an area near me called Dreamland. So, a very, very interesting interview. East of the Rockies, you're on the air. Hi.
+We may do more. Daryl in Rancho Mirage nails it. I think. He says you can almost refer into Dr. Bell. You could almost hear his frontal lobe processing at the level of a partially controlled fusion reaction. I'll bet his IQ is off scale. This is the kind of genius that makes the breakthroughs. And then he gives me good marks on the interview. Thank you. You know that that is that is correct. I think that's right. There are a lot of people you listen to, and they're right off on the edge. And sometimes it's a little difficult to tell. But Daryl is right. You could hear the man's brain racing along, and sometimes so quickly that it was difficult to keep up with. And so I kept trying to slow him down a little bit so that you could grasp what he was saying. But I recognized an awful lot of what he was saying as in concert with the kind of technology that was described in the Philadelphia experiment, the kind of technology that was described by Bob Lazar, who is said to have engineered or back engineered alien craft at an area near me called Dreamland. So, a very, very interesting interview. East of the Rockies, you're on the air. Hi.
 
 [01:44:46] Caller 10:  
 Hey, good morning, Art.

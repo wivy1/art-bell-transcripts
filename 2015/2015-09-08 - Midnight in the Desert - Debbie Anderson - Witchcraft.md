@@ -578,7 +578,7 @@ I would say yes. In a way, I mean, I cannot compare you and Father Martin, or pe
 I think that's a fair assessment, yes.
 
 [00:41:07] Art Bell:  
-Yeah, it is. People won't like it, you know, making that that analogy. But I think it's a fitting one, and so you're the real thing, and it's a little hard for me to know what to ask a witch. You know, it's funny when Sharon called when we had the trouble. Every phone line in this place lit up people with questions, and so I'm tempted to open the phone lines really early and let people ask questions. if if if that wouldn't bother you,
+Yeah, it is. People won't like it, you know, making that that analogy. But I think it's a fitting one, and so you're the real thing, and it's a little hard for me to know what to ask a witch. You know, it's funny when Sharon called when we had the trouble. Every phone line in this place lit up people with questions, and so I'm tempted to open the phone lines really early and let people ask questions, if if if that wouldn't bother you,
 
 [00:41:38] Debbie Anderson:  
 Not at all. Oh no, I'd be glad to. Whatever I can do to serve,
@@ -1501,7 +1501,7 @@ All right. So the conscious, the unconscious. He was asking a question before th
 Yes. I was very confused by his question, quite honestly.
 
 [01:34:24] Art Bell:  
-Well, I think he was asking if a witchcraft is a combination of both. used together, I guess.
+Well, I think he was asking if a witchcraft is a combination of both, used together, I guess.
 
 [01:34:34] Debbie Anderson:  
 Well, we're certainly all.

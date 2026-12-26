@@ -1131,7 +1131,7 @@ Well, there's many different ways of preparing stem cells. It's not just one way
 Okay.
 
 [01:45:39] Ronald Klatz:  
-So you're looking for, and then there's then there's just like the the general. you know, shotgun approach is being attempted right now, where people are taking placental tissue, the afterbirth,
+So you're looking for, and then there's then there's just like the the general, you know, shotgun approach is being attempted right now, where people are taking placental tissue, the afterbirth,
 
 [01:45:54] Art Bell:  
 Yes,
