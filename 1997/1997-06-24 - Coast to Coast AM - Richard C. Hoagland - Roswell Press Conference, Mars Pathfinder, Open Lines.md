@@ -983,19 +983,31 @@ Okay, and another question: When are you going to be on a real channel in Michig
 Well, we're of course on WCHR in near Detroit, yeah, and they're going to be increasing power radically shortly, and then we are we're in discussions which I can't talk about with another big station up there. So,
 
 [01:25:55] Caller 13 (Phil):  
-Well, that'll be good. We're getting you out of Chicago and Rochester, New York, and all kinds of places. Hither and yon, really fuzzy.
+Well, that'll be good. We're getting you out of Chicago and Rochester, New York, and all kinds of places.
+
+[01:26:00] Art Bell:  
+Hither and yon.
+
+[01:26:01] Caller 13 (Phil):  
+Really fuzzy, so.
 
 [01:26:02] Art Bell:  
-So, uh huh.
+Uh huh.
 
 [01:26:03] Caller 13 (Phil):  
 All right. Well, thanks a lot.
 
 [01:26:04] Art Bell:  
-All right, sir. Thank you very much for the call and take care. West of the Rockies, you're on the air. Hi. How about what?
+All right, sir. Thank you very much for the call and take care. West of the Rockies, you're on the air. Hi.
+
+[01:26:10] Caller 14 (Dennis):  
+Hello, Art.
+
+[01:26:11] Art Bell:  
+Hi.
 
 [01:26:11] Caller 14 (Dennis):  
-Hi. How are you, my good man?
+How are you, my good man?
 
 [01:26:13] Art Bell:  
 Just fine.

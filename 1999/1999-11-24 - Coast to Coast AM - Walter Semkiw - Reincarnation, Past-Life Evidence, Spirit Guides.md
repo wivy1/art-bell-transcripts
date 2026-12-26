@@ -2209,13 +2209,19 @@ They had the stone over there that had. They found it. It was on that special, t
 Oh, I remember that. Yes. Uh huh.
 
 [02:48:40] Caller 18 (Keith):  
-Yeah, I was just wondering. Do you think?
+Yeah, I was just wondering. Do you think-
 
-[02:48:42] Caller 18 (Keith):  
-I don't know that they were Apaches, but I mean they they looked like helicopters flying right. I
+[02:48:42] Art Bell:  
+I don't know that they were Apaches, but I mean they they looked like helicopters, flying machines.
+
+[02:48:46] Caller 18 (Keith):  
+Right.
+
+[02:48:46] Art Bell:  
+Yeah.
 
 [02:48:47] Caller 18 (Keith):  
-Was just wondering if you think maybe back then they had remote viewers and they were just looking into the future like we do.
+I was just wondering if you think maybe back then they had remote viewers and they were just looking into the future like we do.
 
 [02:48:54] Art Bell:  
 What a pretty good idea!

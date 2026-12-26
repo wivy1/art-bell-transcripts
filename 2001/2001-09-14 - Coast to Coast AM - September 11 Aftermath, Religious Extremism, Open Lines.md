@@ -428,10 +428,16 @@ Yeah, and something that occurred to me is that you know, thanks to some unwise 
 Well, we know what'll happen. We went through that once before. You remember?
 
 [00:27:07] Caller 8:  
-Vaguely, I was about five or six at the time. Mm-hmm.
+Vaguely, I was about five or six at the time.
 
-[00:27:11] Art Bell:  
-And I remember, you know, really long lines. Do you remember that?
+[00:27:10] Art Bell:  
+Mm-hmm.
+
+[00:27:11] Caller 8:  
+And I remember, you know,
+
+[00:27:13] Art Bell:  
+Really long lines. Do you remember that?
 
 [00:27:15] Caller 8:  
 Yeah.

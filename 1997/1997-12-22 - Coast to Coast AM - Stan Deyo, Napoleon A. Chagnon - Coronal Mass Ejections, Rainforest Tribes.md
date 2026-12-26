@@ -170,10 +170,16 @@ Right, and the changes that were going to be made, you know, in California.
 Yes.
 
 [00:24:41] Caller 2 (Kitty):  
-And they were talking about this thing about mono.
+And they were talking about this thing about Mono.
 
 [00:24:45] Art Bell:  
-About what? Mono Lake, the volcano. Oh yes, yes, uh-huh.
+About what?
+
+[00:24:46] Caller 2 (Kitty):  
+Mono Lakes, the volcano.
+
+[00:24:47] Art Bell:  
+Oh yes, yes, uh-huh.
 
 [00:24:49] Caller 2 (Kitty):  
 Okay, and we're talking about the winds.

@@ -289,10 +289,16 @@ No.
 Ah, you would face a court-martial first, eh?
 
 [00:29:05] Caller 5:  
-Yes. Mm-hmm.
+Yes.
 
-[00:29:07] Art Bell:  
-Well, in that case, my suggestion to you would be: don't join the service.
+[00:29:06] Art Bell:  
+Mm-hmm. Well,
+
+[00:29:08] Caller 5:  
+Definitely.
+
+[00:29:08] Art Bell:  
+In that case, my suggestion to you would be: don't join the service.
 
 [00:29:11] Caller 5:  
 I was already in for eight years.
@@ -3002,10 +3008,16 @@ I'm all right.
 The thing about that Bigfoot thing,
 
 [02:56:20] Art Bell:  
-Yes, mm-hmm.
+Bigfoot. Yes, mm-hmm.
 
 [02:56:20] Caller 46:  
-Yeah, the Bigfoot thing is that the only way he can really prove it is to come up with the facts.
+Yeah, the Bigfoot thing
+
+[02:56:22] Art Bell:  
+Yes.
+
+[02:56:22] Caller 46:  
+Is that the only way he can really prove it is to come up with the facts.
 
 [02:56:29] Art Bell:  
 That's what he's offering.

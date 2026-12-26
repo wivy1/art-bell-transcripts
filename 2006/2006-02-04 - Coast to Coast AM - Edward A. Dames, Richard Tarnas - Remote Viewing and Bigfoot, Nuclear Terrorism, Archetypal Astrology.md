@@ -488,16 +488,22 @@ In the- oh, The ESP Affair?
 Yeah.
 
 [00:30:03] Art Bell:  
-Really? Huh. So, in other words, the real premise is going to be somewhat fictional, then?
+Really?
+
+[00:30:04] Edward A. Dames:  
+Uh-huh.
+
+[00:30:05] Art Bell:  
+So, in other words, the real premise is going to be somewhat fictional, then?
 
 [00:30:09] Edward A. Dames:  
 Correct, correct. Uh-huh.
 
 [00:30:12] Art Bell:  
-Okay, I'm sure that several young pretty ladies out there just went, "Well..."
+Okay, I'm sure that several young pretty ladies out there just went, "Whew!"
 
 [00:30:20] Edward A. Dames:  
-Somewhat fictional.
+Well, somewhat fictional.
 
 [00:30:24] Art Bell:  
 Okay, Ed, give me the real bottom line. What would be possible?

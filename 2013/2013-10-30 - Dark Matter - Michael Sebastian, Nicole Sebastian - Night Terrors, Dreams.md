@@ -643,10 +643,16 @@ Good. So I'm curious, though, what did this criminal say to you?
 It was sexual in nature, to be quite honest with you.
 
 [01:19:45] Art Bell:  
-Oh.
+Oh. Oh.
 
 [01:19:45] Nicole Sebastian:  
-Yeah, yeah. Uh huh.
+Yeah. Yeah.
+
+[01:19:46] Art Bell:  
+Oh.
+
+[01:19:46] Nicole Sebastian:  
+Uh huh. It was not-
 
 [01:19:47] Art Bell:  
 Well, then I won't ask. That's all right.

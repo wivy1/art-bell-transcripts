@@ -2368,7 +2368,13 @@ Forty-seven, really?
 Yeah, and I got it for $100.
 
 [02:40:48] Art Bell:  
-Well, I used to have. I used to own a couple of National transceivers. You know, transmitter and receiver. Yes. Uh huh.
+Well, I used to have. I used to own a couple of National transceivers. You know, transmitter and receiver.
+
+[02:40:52] Caller 22:  
+Did you?
+
+[02:40:52] Art Bell:  
+Yes. Uh huh.
 
 [02:40:53] Caller 22:  
 Well, this one's got the top. You open up, and it's got nine tubes inside.

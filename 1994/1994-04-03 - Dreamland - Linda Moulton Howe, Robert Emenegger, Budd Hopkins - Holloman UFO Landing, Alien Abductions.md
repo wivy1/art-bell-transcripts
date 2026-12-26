@@ -407,13 +407,13 @@ We got to take some calls tonight.
 Yes, we are.
 
 [00:36:10] Budd Hopkins:  
-If you are interested in that.
+I'm very interested in that.
 
 [00:36:10] Art Bell:  
-Yes. Well, they're coming up in the next hour, Budd. Uh huh.
+Yes. Well, they're coming up in the next hour, Budd.
 
 [00:36:13] Budd Hopkins:  
-Good.
+Uh huh. Good.
 
 [00:36:14] Art Bell:  
 Absolutely. Are these friendly beings, or are they? What are they? In other words, we see one of these things. What would you advise a person walk up and offer your hand, or run like hell?

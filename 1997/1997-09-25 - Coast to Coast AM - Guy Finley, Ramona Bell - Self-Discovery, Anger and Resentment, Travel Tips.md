@@ -1826,7 +1826,13 @@ I was listening to your guest before. I was trying to get through with Guy Finle
 Yes. Uh-huh.
 
 [02:12:58] Caller 9 (Jim):  
-And I think there was just some confusion. There was just a different level of where he was coming from. You know, you were coming from, and you know, as we all do, like you know, from the world level, and he was talking on a spiritual level. Uh-huh. I'm trying to give you a concrete example, which is what you were asking him for all the time.
+And I think there was just some confusion. There was just a different level of where he was coming from. You know, you were coming from, and you know, as we all do, like you know, from the world level, and he was talking on a spiritual level.
+
+[02:13:15] Art Bell:  
+Uh-huh.
+
+[02:13:16] Caller 9 (Jim):  
+I'll try to give you a concrete example, which is what you were asking him for all the time.
 
 [02:13:22] Art Bell:  
 Well, it was just-it's very difficult to have a discussion in complete generality. So I was trying to.
@@ -2229,10 +2235,22 @@ Hi. Hello, Mr. Bell. Yes, all in Fresno, California.
 Hi there.
 
 [02:51:56] Caller 16:  
-Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and it had plenty of meaning in it. Mm-hmm.
+Hi there. I find that your guest, Mr. Finley, had plenty of good content. I mean, I like just the content. If I could read it on paper, I'd say it was great. But his presentation was lacking, and I think he can improve on it. By that I mean his speaking style, his tone. It was just a little. He had a little sharp tone, so it looked. It sounded like he was scolding us. But I really do think he knows what he's talking about, and it had plenty of meaning in it.
 
-[02:52:31] Art Bell:  
-It is, of course, the spiritual way. There's no question. I mean, he was on the righteous side of things. Yeah. And that is what Jesus preached, and that is to turn the other cheek and all the rest of it. However, I guess I would offer up the fact that he also seemed to go after the money changers with some diligence.
+[02:52:29] Art Bell:  
+Mm-hmm. Well, it is, of course, the spiritual way. There's no question. I mean, he was on the righteous side of things.
+
+[02:52:39] Caller 16:  
+Yes.
+
+[02:52:39] Art Bell:  
+And that is what Jesus preached, and that is to turn the other cheek and all the rest of it.
+
+[02:52:46] Caller 16:  
+Mm-hmm.
+
+[02:52:46] Art Bell:  
+However, I guess I would offer up the fact that he also seemed to go after the money changers with some diligence.
 
 [02:52:57] Caller 16:  
 I see. I just what I thought, perhaps on your part, Mr. Bell, and a few other callers, is they reacted very negatively to his tone of voice and really couldn't get the value of his message because his oral presentation was just.

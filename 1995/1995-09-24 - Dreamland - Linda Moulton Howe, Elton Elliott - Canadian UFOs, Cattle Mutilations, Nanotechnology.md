@@ -370,8 +370,8 @@ Yeah, no, I have nothing of that sort. What I have is what I described, sir. I h
 [00:26:21] Caller 2:  
 Oh. Uh huh.
 
-[00:26:23] Art Bell:  
-Yes, indeed. All right. Thank you very much for the call. And again, because this is so fresh and so immediate, I want to take a second out to tell you, as soon as I'm off the air, and I'm about to be off the air, I'm going to quickly arrange to send these photographs to the bulletin board and John Meyer, and he is going to get them up there immediately for you. My guess is this process will take about 30 minutes. The phone number for our bulletin board, and you can begin calling about 30 minutes from now, is 702-727-1709. If you have a computer now, if you would like to subscribe to our newsletter or get a copy of the incredible, incredible Bob Shell interview, you can call right now 1-800-917-4278.
+[00:26:22] Art Bell:  
+Uh huh. Yes, indeed. All right. Thank you very much for the call. And again, because this is so fresh and so immediate, I want to take a second out to tell you, as soon as I'm off the air, and I'm about to be off the air, I'm going to quickly arrange to send these photographs to the bulletin board and John Meyer, and he is going to get them up there immediately for you. My guess is this process will take about 30 minutes. The phone number for our bulletin board, and you can begin calling about 30 minutes from now, is 702-727-1709. If you have a computer now, if you would like to subscribe to our newsletter or get a copy of the incredible, incredible Bob Shell interview, you can call right now 1-800-917-4278.
 
 [00:27:26] Art Bell:  
 One of, as you say, from bulk to get something smaller and functional, a machine. Nanotechnology starts at the bottom at the molecular level and builds up and builds up. Kind of like as it's sort of like nature.

@@ -609,7 +609,13 @@ But looking at some minor points, there's one spot in Gospel of Matthew, chapter
 Yes, uh-huh.
 
 [00:47:30] James W. Deardorff:  
-And then the prophet without a country- without honor in his own country. Well, it's always been a little bit strange to some scholars. Well, I just mentioned that he went to his own country and taught. The Talmud of Jmmanuel says he went to Nazareth and taught, and this is what every scholar has inferred- inferred must have been meant there because they know that's where he is said to have grown up, his own hometown.
+And then the prophet without a country- without honor
+
+[00:47:34] Art Bell:  
+Right.
+
+[00:47:34] James W. Deardorff:  
+In his own country. Well, it's always been a little bit strange to some scholars. Well, I just mentioned that he went to his own country and taught. The Talmud of Jmmanuel says he went to Nazareth and taught, and this is what every scholar has inferred- inferred must have been meant there because they know that's where he is said to have grown up, his own hometown.
 
 So, just a few verses past there, there's another spot beginning in chapter 14 in Matthew where it mentions that at that time Herod the Tetrarch heard about the fame of Jesus and and then proceeds on with the story of the beheading of John the Baptist. Well, in the Talmud of Jmmanuel, it's a little bit different, saying that at the time that Emmanuel dwelled in Nazareth, this is when that happened. The time he visited Nazareth, visited Nazareth, and by leaving that one word Nazareth out there in the Gospel of Matthew, it's always been a puzzle to Gospel scholars whether this whole episode is a flashback or not, because it says it occurred at that time, but there wouldn't have been time for this to have occurred if you go over the chronology of the story and the way it's situated there.
 

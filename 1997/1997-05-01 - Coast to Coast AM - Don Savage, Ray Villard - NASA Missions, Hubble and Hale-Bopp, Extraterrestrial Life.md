@@ -1472,34 +1472,35 @@ I also heard that.
 I thought that that was the most the credibility lending factor about it. His voice, there was something that you know seemed a little staged. But when he said, "Hang on, we're going to this turn here," and you could hear, you know, actually almost feel the engines pulling to the right or the left, whichever way.
 
 [02:42:57] Art Bell:  
-Well, there was also one other thing that I would like to note for the technical people out there, and that is that I heard what seemed to be a squelch system in his audio. In other words, do you notice? Well,
-
-[02:43:13] Art Bell:  
-You know what I mean by squelch.
+Well, there was also one other thing that I would like to note for the technical people out there, and that is that I heard what seemed to be a squelch system in his audio. In other words, do you know what a squel- You know what I mean by squelch?
 
 [02:43:13] Caller 15 (Jess):  
-Not technically.
+Not technically, no, but-
 
 [02:43:14] Art Bell:  
 Okay.
 
-In other words, when he was not speaking, there was a silencing mechanism. I
+In other words, when he was not speaking, there was a
+
+[02:43:18] Caller 15 (Jess):  
+Oh.
+
+[02:43:18] Art Bell:  
+Silencing mechanism.
 
 [02:43:20] Caller 15 (Jess):  
-See.
+I see.
 
 [02:43:21] Art Bell:  
-So that any ambient noise would not be overwhelming, and I and I and I could hear that taking effect effect every time he would speak and
+So that any ambient noise would not be overwhelming, and I and I and I could hear that taking effect every time he would speak and stop.
 
-[02:43:32] Art Bell:  
-Stop. Mm-hmm.
+[02:43:33] Caller 15 (Jess):  
+Mm-hmm. And-
 
-[02:43:35] Caller 15 (Jess):  
-And doesn't mean it's real,
+[02:43:36] Art Bell:  
+Doesn't mean it's real, but-
 
 [02:43:37] Caller 15 (Jess):  
-But
-
 No. But but if if everybody could hear it, like we've probably heard it, they may change their ideas if they think it's they're convinced it's a hoax. I'm not convinced it's a hoax. the some of those engines, a split second before and after every word, quite a bit of credibility in my opinion, especially in surround.
 
 [02:43:57] Art Bell:  

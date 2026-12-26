@@ -1701,13 +1701,13 @@ Well, we've gotten a couple of different occasions where it's responded, where a
 Uh huh. Well, you take my point, though, don't you?
 
 [02:35:29] Barbara McBeath:  
-Yes. Uh huh.
+Yes.
 
 [02:35:30] Art Bell:  
-All right, number twenty-one. All right.
+Uh huh. All right, number twenty-one.
 
 [02:35:34] Brendan Cook:  
-This one was recorded in the basement of Fort Douglas, which was that military museum that we had been called to, and it was recorded by GIS member Barry. And if I can remember right, he says, "Can you tell us your name?" Although I don't think you're going to hear that on this clip, but he had asked, "Can you tell us your name?" And this voice says, "Maybe if you got it."
+All right. This one was recorded in the basement of Fort Douglas, which was that military museum that we had been called to, and it was recorded by GIS member Barry. And if I can remember right, he says, "Can you tell us your name?" Although I don't think you're going to hear that on this clip, but he had asked, "Can you tell us your name?" And this voice says, "Maybe if you got it."
 
 [02:35:59] Art Bell:  
 "Maybe if you got it." All right. Let's see. You know, I get something else out of that. "You got it" is clear at the end, but I'm not sure about the first part. Let's listen again. Well, it's as good a guess as any because I can't make it out if it's not that. But the last part is very clear.
