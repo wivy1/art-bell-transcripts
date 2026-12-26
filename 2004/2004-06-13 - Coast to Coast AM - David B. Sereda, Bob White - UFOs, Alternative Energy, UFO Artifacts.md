@@ -2450,10 +2450,10 @@ Wow.
 What dates are you looking at?
 
 [02:39:23] Caller 3 (Tammy):  
-I'm looking on the 5th. Actually, it was the 6th.
+I'm looking on the 5th. Actually, it was the 6th, okay? It was-
 
 [02:39:26] David B. Sereda:  
-Okay. Of what?
+Of what?
 
 [02:39:27] Caller 3 (Tammy):  
 Of this month. It was last week.
@@ -2465,16 +2465,16 @@ Of this month. It was last week.
 Yes.
 
 [02:39:31] Art Bell:  
-She said a week ago. And
+She said a week ago.
 
 [02:39:32] Caller 3 (Tammy):  
-I'm sorry, Art. Go ahead.
+And I've- I'm sorry, Art. Go ahead.
 
 [02:39:34] Art Bell:  
 No, I'm just saying you said a week ago. Virtually, when I was doing this program, actually.
 
 [02:39:39] Caller 3 (Tammy):  
-You? Yeah. Well, yes, it was you, and you were talking to the astronaut. That's when the star, the stars were all lining up.
+You? Yeah. Well, yes, it was you, and you were talking to the astron- That's when the star, the stars were all lining up.
 
 [02:39:49] Art Bell:  
 Yes.

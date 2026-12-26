@@ -427,16 +427,40 @@ Well, I wanted to call about the. I didn't understand if you were asking about t
 Well, I was in Europe in Russia while the Republicans had their convention, so I don't know what the media coverage was like. I just know that last night when I watched NBC, Mr. Brokaw spent the entire thirty-minute newscast covering what there was to cover of the Democrats' convention, and I was wondering if the Republicans got equal treatment.
 
 [01:00:23] Caller 13 (Marion):  
-No, indeed. We only get ABC, but there was very little about the Republican convention on the news. Really? Really. And when we tried to watch the convention itself, we got to see Peter Jennings and the whole cast of ABC a whole lot more than we got to see any of the politicians.
+No, indeed. We only get ABC, but there was very little about the Republican convention on the news.
+
+[01:00:33] Art Bell:  
+Really?
+
+[01:00:34] Caller 13 (Marion):  
+Really. And when we tried to watch the convention itself, we got to see Peter Jennings and the whole cast of ABC a whole lot more than we got to see any of the politicians.
 
 [01:00:50] Art Bell:  
-Well, at least at least with the Republicans, there was a little bit of the unknown. I mean, we had just found out who was going to be the vice presidential candidate. It's not like we don't know who the candidates are for the Democrats, right? Right. So there was little, little tension there. We got find out about the 15% tax cut that Bob Dole wanted to give. We're not getting much new from the president, though. Maybe Thursday night will change all of that. So so far, if the Republican convention was boring, this one is.
+Well, at least at least with the Republicans, there was a little bit of the unknown. I mean, we had just found out who was going to be the vice presidential candidate. It's not like we don't know who the candidates are for the Democrats, right?
+
+[01:01:05] Caller 13 (Marion):  
+Right.
+
+[01:01:06] Art Bell:  
+So there was little, little tension there. We got find out about the 15% tax cut that Bob Dole wanted to give. We're not getting much new from the president, though. Maybe Thursday night will change all of that. So so far, if the Republican convention was boring, this one is-
 
 [01:01:22] Caller 13 (Marion):  
-Republican convention was
+Republican convention was very interesting.
 
-[01:01:23] Art Bell:  
-Very interesting. Oh well. I understand, but the likes of Ted Koppel thought it boring and left. Oh yeah, sure. There wasn't anything he thought was new. Well, listen, my dear, I thank you for the call from Maryland.
+[01:01:25] Art Bell:  
+Oh well.
+
+[01:01:26] Caller 13 (Marion):  
+I thought-
+
+[01:01:26] Art Bell:  
+I understand, but the likes of Ted Koppel thought it boring and left.
+
+[01:01:30] Caller 13 (Marion):  
+Oh yeah. Well, sure. There wasn't anything he thought was new.
+
+[01:01:34] Art Bell:  
+Well, listen, my dear, I thank you for the call from Maryland.
 
 [01:01:35] Caller 13 (Marion):  
 Thank you.
@@ -820,34 +844,64 @@ Well, they're going to cut taxes, so everybody will work harder, and then they'l
 Not necessarily depends on how the money is used. Let's get down to basics here. Do you believe or do you not believe that a tax cut will produce more revenue for the government?
 
 [01:20:37] Caller 18:  
-No, it's absolute absurdity. It's called supply side theory, or whatever trickle down voodoo economics. And in fact, out of eighteen thousand economists who are members of the American Economic Association, only fourteen say that it's even a theory. Well,
+No, it's absolute absurdity. It's called supply side theory, or whatever trickle down voodoo economics. And in fact, out of eighteen thousand economists who are members of the American Economic Association, only fourteen say that it's even a theory.
 
 [01:20:53] Art Bell:  
-It is. It is a theory. I mean, no, it's not. Yeah, of course it is.
+Uh-huh. Well, it is. It is a theory. I mean-
+
+[01:20:56] Caller 18:  
+No, it's not.
+
+[01:20:57] Art Bell:  
+Yeah, of course it is.
 
 [01:20:58] Caller 18:  
-Trickle down? No, that's the biggest monstrous joke they've ever played on.
+Trickle down? No, that's the biggest monstrous joke they've ever played on you.
 
 [01:21:01] Art Bell:  
 Actually, I'll go even farther than that. It's like a law of nature.
 
 [01:21:06] Caller 18:  
-Only fourteen professional economists say that that is true, and yet eighteen thousand say it is
+Only fourteen professional economists say that that is true, and yet eighteen thousand-
 
 [01:21:12] Art Bell:  
-Not true. Sir,
+Sir, sir-
+
+[01:21:12] Caller 18:  
+Say it is not true.
+
+[01:21:13] Art Bell:  
+Sir.
 
 [01:21:13] Caller 18:  
-Yes.
+Yeah?
 
 [01:21:15] Art Bell:  
-Let us imagine. Close your eyes and picture a rainforest. Can you do that? Sure. Heavy canopy overhead, right? Right. Okay. At the base of the rainforest, there are little plants growing. Okay, little big plants.
+Sir. Let us imagine. Close your eyes and picture a rainforest. Can you do that?
+
+[01:21:20] Caller 18:  
+Sure.
+
+[01:21:21] Art Bell:  
+Heavy canopy overhead, right?
+
+[01:21:23] Caller 18:  
+Right.
+
+[01:21:24] Art Bell:  
+Okay. At the base of the rainforest, there are little plants growing. Okay, little big plants.
 
 [01:21:30] Caller 18:  
 Yeah.
 
 [01:21:30] Art Bell:  
-They need water, right? Right. When it rains, if it rains, and we'll think of the rain as money, but when it rains, the rain initially goes to the top of the canopy and is absorbed by the trees. But as it continues to rain, eventually there is drip down, and the plants down at the bottom, they get watered.
+They need water, right?
+
+[01:21:33] Caller 18:  
+Right.
+
+[01:21:34] Art Bell:  
+When it rains, if it rains, and we'll think of the rain as money, but when it rains, the rain initially goes to the top of the canopy and is absorbed by the trees. But as it continues to rain, eventually there is drip down, and the plants down at the bottom, they get watered.
 
 [01:21:58] Caller 18:  
 Sure.
@@ -982,19 +1036,37 @@ Well, they had another thing on the radio, or some type of rumor saying that on 
 All right, thank you. Well, I don't know about that one. Every time somebody is killed, somebody wants to blame it on the president. This president is not my favorite person, as you know, but I don't give a lot of weight to those rumors. I don't think this president is having people killed. I don't think this president is actively involved or even was in bringing drugs in. I don't buy into that stuff. My arguments with the presidents, with the presidents, with this president, is a political one, and I think that that is the way. If Bob Dole is to be successful, very unlikely possibility, in running against this president, it isn't going to be with that kind of material. It's going to be with the issues, not allegations and accusations and rumors. And I think that conservatives opposed to the president are best served by not forwarding that kind of baloney, because that is not what's going to take him out of office. It's going to be a battle on the issues. It may be that a lot of people see the issues as not a battle that Bob Dole can win, and so they say this sort of thing. Well, there were a couple of guys on there who had the real goods on Clinton, you know, and they had 800 taken down because of that. Well, come on.
 
 [01:38:51] Art Bell:  
-East of the Rockies, you're on the air. Hi, hello. Going once. Is this Art Bell? Yes, it is. Turn that radio off. hello. Hello. Turn that radio off, sir.
+East of the Rockies, you're on the air. Hi, hello. Going once.
+
+[01:38:57] Caller 21 (Kevin):  
+Is this Art Bell?
+
+[01:38:58] Art Bell:  
+Yes, it is. Turn that radio off. Hello.
+
+[01:39:03] Caller 21 (Kevin):  
+Hello?
+
+[01:39:03] Art Bell:  
+Turn that radio off, sir.
 
 [01:39:05] Caller 21 (Kevin):  
-All right, top buddy. This is Kevin in Leavenworth. Leavenworth, Kansas. Yeah.
+All right, top buddy. This is Kevin in Leavenworth.
+
+[01:39:08] Art Bell:  
+Leavenworth, Kansas.
+
+[01:39:09] Caller 21 (Kevin):  
+Yeah.
 
 [01:39:10] Art Bell:  
 Uh huh. Home of the containment facility.
 
 [01:39:13] Caller 21 (Kevin):  
-Yeah, pretty close to all of
+Yeah, pretty close to all of them.
 
 [01:39:16] Art Bell:  
-It. Yes.
+Yes.
 
 [01:39:17] Caller 21 (Kevin):  
 Yeah, I got on the radio the other night, Jerry Brown.
@@ -1024,7 +1096,25 @@ How does he know that?
 I don't know. I believe that's what I heard him saying.
 
 [01:39:40] Art Bell:  
-Well, I've thought about that a lot. Let's take the case of the young gang member that's selling drugs. Okay. Uh huh. And let's think about it for a moment. We legalize drugs. Oh no! Now he has no product to peddle on the streets, right? Right. Now, ask yourself this: Is this young, enterprising gang member going to say, "Oh no, that's the end of my career. Let me quickly go get a job at Burger King because that's all. Because that's all that's left to me. Or is he going to begin doing something else, most likely against the law, to continue to live in the style to which he has become accustomed?
+Well, I've thought about that a lot. Let's take the case of the young gang member that's selling drugs. Okay?
+
+[01:39:49] Caller 21 (Kevin):  
+Uh huh.
+
+[01:39:50] Art Bell:  
+And let's think about it for a moment. We legalize drugs. Oh no! Now he has no product to peddle on the streets, right?
+
+[01:39:58] Caller 21 (Kevin):  
+Right.
+
+[01:39:59] Art Bell:  
+Now, ask yourself this: Is this young, enterprising gang member going to say, "Oh no, that's the end of my career. Let me quickly go get a job at Burger King because that's all-
+
+[01:40:13] Caller 21 (Kevin):  
+No, I doubt that.
+
+[01:40:14] Art Bell:  
+Because that's all that's left to me." Or is he going to begin doing something else, most likely against the law, to continue to live in the style to which he has become accustomed?
 
 [01:40:26] Caller 21 (Kevin):  
 Exactly. I mean, it's so destructive. Drugs are anyway, so I can't even fathom the thought of some ass wanting to make them legal.

@@ -962,7 +962,13 @@ All right.
 Ah, I was wondering if Mr. Wilson had any comments on the new movie coming out, Conspiracy Theory, and if he had any other videos that he might recommend.
 
 [01:09:36] Robert Anton Wilson:  
-Yeah. I haven't seen the. You mean the new movie with Mel Gibson? Yeah. I haven't seen that yet, so I don't know.
+Yeah. I haven't seen the- You mean the new movie with Mel Gibson?
+
+[01:09:41] Caller 9 (Andrew):  
+Yeah.
+
+[01:09:41] Robert Anton Wilson:  
+I haven't seen that yet, so I don't know.
 
 [01:09:43] Caller 9 (Andrew):  
 I don't think it's out yet. I've just seen a couple of videos.
@@ -1633,7 +1639,7 @@ And he had that deal with the remote viewing tapes, you know, the correspondence
 Yes.
 
 [01:50:45] Caller 22 (Mike):  
-And I was wondering if anyone had gotten those and if they worked.
+And I was wondering if anyone had gotten those and if they worked, or-
 
 [01:50:48] Art Bell:  
 Yeah, I've got it.
@@ -1642,7 +1648,31 @@ Yeah, I've got it.
 Oh, really?
 
 [01:50:50] Art Bell:  
-Yeah. So I guess they shipped out. I've got mine, but you know, he sent me. He did. It's funny you should mention that. He's he, you know. They're shrink wrapped. You know. You get a video cassette and you have a cover for it, and then you get shrink wrap over it, right? And on the shrink wrap, he wrote, "To Art Bell, number one of X number of thousands." Right, number one. I got number one. How about that? And so, I'll be damned if I'm going to wrap. I'm not going to take the shrink wrap off it. Now he should have written that obviously inside before he shrink wrapped it, and so now it's a historic item, and I don't want to take the shrink wrap off. All right, you can tell me, huh? Yeah. So I don't know what to do about that. It's a problem, quite a dilemma. Yeah, it is dilemma. Thank you very much. I don't know what to do about that. One, number one, it's historic, and I'm dying to see it, but I don't want to take the shrink wrap off. It's a real problem. Wildcard line, you're on the air. Hello.
+Yeah. So I guess they shipped out. I've got mine, but you know, he sent me. He did. It's funny you should mention that. He's he, you know. They're shrink wrapped. You know. You get a video cassette and you have a cover for it, and then you get shrink wrap over it, right?
+
+[01:51:09] Caller 22 (Mike):  
+Right.
+
+[01:51:10] Art Bell:  
+And on the shrink wrap, he wrote, "To Art Bell, number one of X number of thousands." Right, number one. I got number one.
+
+[01:51:20] Caller 22 (Mike):  
+How about that?
+
+[01:51:21] Art Bell:  
+And so, I'll be damned if I'm going to wrap. I'm not going to take the shrink wrap off it. Now he should have written that obviously inside before he shrink wrapped it, and so now it's a historic item, and I don't want to take the shrink wrap off. All right?
+
+[01:51:38] Caller 22 (Mike):  
+You can tell me, huh?
+
+[01:51:39] Art Bell:  
+Yeah. So I don't know what to do about that. It's a problem.
+
+[01:51:43] Caller 22 (Mike):  
+Quite a dilemma.
+
+[01:51:44] Art Bell:  
+Yeah, it is a dilemma. Thank you very much. I don't know what to do about that. One, number one, it's historic, and I'm dying to see it, but I don't want to take the shrink wrap off. It's a real problem. Wildcard line, you're on the air. Hello.
 
 [01:51:58] Caller 23 (Paula):  
 Yeah, this is Paula in Kansas City.
@@ -2410,7 +2440,7 @@ Well, I appreciate the call, and I'm sure we'll hear from you again.
 Take care.
 
 [02:49:25] Art Bell:  
-There's a time traveler. Ask and ye shall receive. I don't know what to make of these people. Could it be? It could be. Yes, it could be. Reject it all out of hand? No. Could be. It sounded pretty sincere, didn't he? You know, interestingly, the method that he talked about-that brought about time travel. Really, we have the genesis of that right now. You may choose to believe that what he said was total bull, but the fact of the matter is, IBM really is working on teleportation. Did you know that? There are a number of articles you can read about it, and how big a jump from teleportation would it be to time travel? Wouldn't the technology that leads to one lead to the other? House meeting. East of the Rockies. You're on the air. Hi.
+There's a time traveler. Ask and ye shall receive. I don't know what to make of these people. Could it be? It could be. Yes, it could be. Reject it all out of hand? No. Not me. Could be. He sounded pretty sincere, didn't he? You know, interestingly, the method that he talked about-that brought about time travel. Really, we have the genesis of that right now. You may choose to believe that what he said was total bull, but the fact of the matter is, IBM really is working on teleportation. Did you know that? There are a number of articles you can read about it, and how big a jump from teleportation would it be to time travel? Wouldn't the technology that leads to one lead to the other? Fascinating. East of the Rockies. You're on the air. Hi.
 
 [02:50:28] Caller 27 (Josie):  
 Hi, Art. It's Josie from Richmond, Virginia.

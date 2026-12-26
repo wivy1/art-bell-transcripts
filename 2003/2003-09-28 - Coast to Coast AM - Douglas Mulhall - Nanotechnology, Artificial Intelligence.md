@@ -611,7 +611,19 @@ What?
 It becomes invisible. And in fact, today a number of cosmetics manufacturers have already incorporated invisible particles, invisible to the eye, of zinc oxide, and that's what provides the sunscreen in cosmetics now.
 
 [01:00:05] Art Bell:  
-Wow, already, huh? Yes. And then there's other invisibility on the horizon, so to speak, with nanotechnology. For example, I remember, perhaps it was you, with regard to windows. One day, I'm told, with nanotechnology manipulated the correct way, an entire wall of your house could simply be made to be invisible, thusly turning it into a wide expanse, beautiful view of the outdoors. But in fact, physically, in some manner, that wall remains there, stopping the wind and the weather and whatever all else. But it just simply becomes invisible. Is that true?
+Wow.
+
+[01:00:06] Douglas Mulhall:  
+So that's-
+
+[01:00:06] Art Bell:  
+Already, huh?
+
+[01:00:07] Douglas Mulhall:  
+Yeah, and-
+
+[01:00:07] Art Bell:  
+You know, and then there's other invisibility on the horizon, so to speak, with nanotechnology. For example, I remember, perhaps it was you, with regard to windows. One day, I'm told, with nanotechnology manipulated the correct way, an entire wall of your house could simply be made to be invisible, thusly turning it into a wide expanse, beautiful view of the outdoors. But in fact, physically, in some manner, that wall remains there, stopping the wind and the weather and whatever all else. But it just simply becomes invisible. Is that true?
 
 [01:00:47] Douglas Mulhall:  
 Yeah, that's called in the trade that's called utility fog, and it's basically a substance that you can you can actually that you can walk through, but will stop the weather from coming in. And if you look at the primitive precursors of that, art is really interesting. You should say that. And you started off by asking about the hurricanes. Look at the hurricane-proof windows that are being developed now. It's really interesting. For example, here in Bahamas and in Florida also, you've got houses that now have these hurricane-proof windows that can take an impact of 200 miles per hour. Like that's a two by four flying at a window at 200 miles per hour. Now, these this is the beginning of nanostructured materials. These super strong materials. And two years ago, at the university, actually just just after I was on the show last time, at the University of Missouri, they invented something called aerogels that are 100 times stronger than previous aerogels. Aerogels have been around for years, and you know a lot of people have used them. But the problem is they've been too brittle, and so they haven't been good for manufacturing applications. Well, it turns out now that with nanoscale manipulation, they have managed to make aerogels super strong and super flexible, and these are now being incorporated into substances such as window panes. to make them super strong. Now, so this is the first primitive step in practically showing what it is that you're talking about. Except of course, what you're talking about is a whole lot more sophisticated and involves something that is known as molecular nano manufacturing.
@@ -1673,7 +1685,13 @@ Remember old time callers now in Detroit. Oh, real quick. If they build the elev
 What?
 
 [02:35:34] Caller 13 (Greg):  
-Want to take a ride? Yeah. I've got two quick questions. Number one, if they can merge this technology with the human brain, doesn't that provide for the possibility for an absolute super intellect? And if that be the case, can they also possibly implant into, say, chimpanzees to make their IQ high enough to be able to communicate with us better? That's question one.
+Want to take a ride?
+
+[02:35:37] Art Bell:  
+Yeah.
+
+[02:35:38] Caller 13 (Greg):  
+I've got two quick questions. Number one, if they can merge this technology with the human brain, doesn't that provide for the possibility for an absolute super intellect? And if that be the case, can they also possibly implant into, say, chimpanzees to make their IQ high enough to be able to communicate with us better? That's question one.
 
 [02:36:00] Douglas Mulhall:  
 Well, the as I mentioned, once you have super fast computing merged with organic matter such as the human brain, then you obviously have possibilities to merge it with the brains of other species. So you could foreseeably see that you have this upgrade happening with these different species. But I need to emphasize something. We're not talking about now when we're saying that. What we're doing is extrapolating from the development of these various technologies that will allow us to do super computing in a very small space and interface with the human brain. So this is some time off. But what you're saying has merit in that direction.

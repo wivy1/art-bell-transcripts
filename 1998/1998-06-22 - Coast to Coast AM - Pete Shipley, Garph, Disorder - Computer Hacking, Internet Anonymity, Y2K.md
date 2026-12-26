@@ -497,7 +497,19 @@ Not an or not in an organized way. For example, you heard the caller from Florid
 No.
 
 [00:44:06] Art Bell:  
-They? Oh, you didn't? No. Oh. Well, they need rain desperately in Florida. huh. And it's tempting to try an experiment. So that's something I'll do. If I wasn't going on vacation, I would do it soon. But I will do it. We'll try a mass experiment. What do you think?
+They- Oh, you didn't?
+
+[00:44:07] Caller 7 (Santos):  
+No.
+
+[00:44:07] Art Bell:  
+Oh. Well, they need rain desperately in Florida.
+
+[00:44:11] Caller 7 (Santos):  
+Uh-huh.
+
+[00:44:12] Art Bell:  
+And it's tempting to try an experiment. So that's something I'll do. If I wasn't going on vacation, I would do it soon. But I will do it. We'll try a mass experiment. What do you think?
 
 [00:44:25] Caller 7 (Santos):  
 I think it could work. But I mean, there are there researchers out there that have been doing this for a long time ever since what's his name Wilhelm Reich initiated this kind of discovery.
@@ -2210,7 +2222,22 @@ That's true. That's another subject, by the way. Names do mean very little. Ther
 Correct.
 
 [02:21:16] Disorder:  
-Yeah. You can, and that's one of those little side parlor tricks that every newbie hacker does. They think it's just God's gift to hacking, and it's not. Who's that? Who's that woman that talks about that? Yeah. There is. There's this wannabe hacker lady that talks about email forging like it's her bible. It's no big deal. I mean, it's something that we quit doing 15 years ago.
+Yeah. You can, and that's one of those little side parlor tricks that every newbie hacker does. They think it's just God's gift to hacking, and it's not.
+
+[02:21:26] Pete Shipley:  
+Who's that? Who's that woman that talks about that too much?
+
+[02:21:28] Disorder:  
+Yeah. There is. There's this wannabe hacker-
+
+[02:21:31] Pete Shipley:  
+What's her name?
+
+[02:21:31] Disorder:  
+Lady that talks about email forging like it's her bible. It's no big deal. I mean, it's something that we quit doing 15 years ago.
+
+[02:21:41] Art Bell:  
+I hear you.
 
 [02:21:41] Pete Shipley:  
 It's like pulling a quarter out of your ear.
@@ -2270,31 +2297,88 @@ Okay, sounds like everybody's here. I'm here. Let's take some calls now. One cal
 Yes, I am, Art.
 
 [02:33:13] Art Bell:  
-When I said I was going to bring you on, they said, "Oh."
+When I said I was going to bring you on, they said, "Uh-oh."
 
 [02:33:17] Disorder:  
 Hey, what's your password?
 
 [02:33:19] Keith Rowland:  
-Oh yeah, it's
+Oh yeah, it's A, B, C.
 
 [02:33:21] Disorder:  
 Well, everyone's expecting us to ask that, so.
 
 [02:33:27] Keith Rowland:  
-Yeah, I think that people ought to be aware that a lot of the security problems are certainly based around inadequate password changing and stuff. Yes, they are. Just like that one backdoor method with the guy typing in to fix the printer. I mean, it's always the safer way. I'm sorry. Do you use a POP? I'm sorry. I can't hear him very well.
+Yeah, I think that people ought to be aware that a lot of the security problems are certainly based around inadequate password changing and stuff.
+
+[02:33:38] Disorder:  
+Yes, they are.
+
+[02:33:39] Keith Rowland:  
+Just like that one backdoor method with the guy typing in to fix the printer. I mean, it's always the favorite way.
+
+[02:33:43] Pete Shipley:  
+I've got a question for you.
+
+[02:33:45] Keith Rowland:  
+I'm sorry?
+
+[02:33:45] Pete Shipley:  
+Do you use a POP?
+
+[02:33:48] Keith Rowland:  
+I'm sorry. I can't hear him very well.
 
 [02:33:50] Art Bell:  
 He said he asked if you used a POP.
 
 [02:33:52] Keith Rowland:  
-Well, I have a POP server on our web server, and it's only for a couple different people. Art does not have his mail on there. I do not have my mail on there. I only have a small client that uses it, and so it's not a real. It should be a little bit louder now. I'm sorry. Do you hear me better? Yes, I can. Okay. And so what we do on our web server is we run secure shell. We do. We do all of our file transfers and logins through that. Probably another thing people ought to know is that when they use their FTP programs, that they're sending also their username and password in the clear. You can actually fix that with something called S/Key. Really? Yeah. Well, I guess what I'm saying is I'm aware, making aware that most of the people that are out there on the internet using their computers out there when they use FTP.
+Well, I have a POP server on our web server, and it's only for a couple different people. Art does not have his mail on there. I do not have my mail on there. I only have a small client that uses it, and so it's not a real heavily used thing.
+
+[02:34:06] Pete Shipley:  
+Okay, it should be a little bit louder now.
+
+[02:34:07] Keith Rowland:  
+I'm sorry?
+
+[02:34:08] Pete Shipley:  
+Can you hear me better?
+
+[02:34:09] Keith Rowland:  
+Yes, I can.
+
+[02:34:10] Pete Shipley:  
+Okay.
+
+[02:34:12] Keith Rowland:  
+And so what we do on our web server is we run secure shell.
+
+[02:34:18] Pete Shipley:  
+We know.
+
+[02:34:18] Keith Rowland:  
+We do all of our file transfers and logins through that. Probably another thing people ought to know is that when they use their FTP programs, that they're sending also their username and password in the clear.
+
+[02:34:30] Pete Shipley:  
+You can actually fix that with something called S/Key.
+
+[02:34:34] Art Bell:  
+Really?
+
+[02:34:34] Keith Rowland:  
+Well- Yeah, well, I guess what I'm saying is I'm aware, making aware that most of the people that are out there on the internet using their computers out there when they use FTP.
 
 [02:34:42] Disorder:  
-We're quite proud of you using SSH. That was a very good sign. Good boy. Oh yeah.
+We're quite proud of you using SSH. That was a very good sign.
+
+[02:34:48] Pete Shipley:  
+Good boy.
+
+[02:34:49] Keith Rowland:  
+Well, thanks.
 
 [02:34:50] Art Bell:  
-I wish I knew what all this meant.
+Oh yeah. I wish I knew what all this meant.
 
 [02:34:52] Disorder:  
 Well, we're still running FTP, SSH, SMTP, web server, POP, and off. As far as the lower ports, we're running Apache 1.2.5, which one of our friends says upgrade.
@@ -2612,13 +2696,37 @@ Said something like you had performed an illegal operation.
 Yeah, I think it was because we had been on it so quickly. Actually, I thought it was a crime. Like it was my friend's computer, and he showed me. Like I said, could you load this for me? And sure enough, he did. And I saw the cats, cats, cats, and I said, check that out first, you know. And was your cat?
 
 [02:46:13] Art Bell:  
-Okay, that was a message from your own operating system. Even I can tell you that. I think something messed up in your browser or something. And you use Microsoft, don't you? Yeah. The answer is yes. He does.
+Okay, that was a message from your own operating system. Even I can tell you that. I think something messed up in your browser or something, and-
 
-[02:46:25] Disorder:  
-Oh, Art, did you get that security report about your self-cleaning cat box. Yeah, don't get the automatic scoop litter boxes. He already has one.
+[02:46:21] Pete Shipley:  
+You use Microsoft, don't you?
+
+[02:46:22] Art Bell:  
+Yeah. The answer is yes. He does.
+
+[02:46:25] Garph:  
+Oh, Art, did you get that security report about your self-cleaning cat box?
+
+[02:46:32] Art Bell:  
+Um-
+
+[02:46:33] Disorder:  
+Yeah, don't get the automatic scoop litter boxes. They're dangerous to your cat's health.
+
+[02:46:35] Garph:  
+He already has one.
 
 [02:46:38] Art Bell:  
-I'll tell you what. Sure. Yeah. I've got a wild cat, and he wouldn't have anything to do with it. So.
+I'll tell you what-
+
+[02:46:39] Pete Shipley:  
+Seriously?
+
+[02:46:40] Disorder:  
+Yes.
+
+[02:46:40] Art Bell:  
+I've got a wild cat, and he wouldn't have anything to do with it. So.
 
 [02:46:44] Disorder:  
 The root cat got killed by the automatic litter box. It's a tragedy.
@@ -3503,7 +3611,19 @@ We're talking machine in half, and then my lemon spot can do sixteen. Huh? If yo
 If you cut your G3 in half, you have two plant holders.
 
 [03:22:01] Art Bell:  
-All right, God. All right, God. I'm going to be getting email for a hundred years. Hey, by the way, do any of you guys want to give out your email addresses? No. No. sure. Yeah. Really? Okay. We'll do that when we come back. Then we're headed toward the bottom of the hour. Hello. Well, you're being exposed to the real thing anyway. Good morning, everybody. We're talking to some hackers, specifically Disorder, Shipley and Garph. I'm Art Bell from the High Desert. This is Coast to Coast AM.
+All right, God. All right, God. I'm going to be getting email for a hundred years. Hey, by the way, do any of you guys want to give out your email addresses?
+
+[03:22:12] Garph:  
+No.
+
+[03:22:13] Art Bell:  
+No.
+
+[03:22:13] Disorder:  
+Sure.
+
+[03:22:15] Art Bell:  
+Yeah? Really? Okay. We'll do that when we come back then. We're headed toward the bottom of the hour. Hello. Well, you're being exposed to the real thing anyway. Good morning, everybody. We're talking to some hackers, specifically Disorder, Shipley and Garph. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [03:28:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
@@ -3518,10 +3638,10 @@ Yes, guys. Wake up.
 We're here.
 
 [03:32:59] Art Bell:  
-Okay, good. Yeah, we're back. As I said, with regard to email, I got a quick no, and then somebody else said, "Yeah, I'll give one out." So I'll
+Okay, good. Yeah, we're back. As I said, with regard to email, I got a quick no, and then somebody else said, "Yeah, I'll give one out." So-
 
 [03:33:08] Disorder:  
-Give mine: Jericho at Sekurity. That's with a K. S-E-K-U-R-I-T-Y dot org.
+Yeah. I'll give mine: Jericho at Sekurity. That's with a K. S-E-K-U-R-I-T-Y dot org.
 
 [03:33:15] Pete Shipley:  
 I'll give mine. Mine is Dover. D O V E R at D I S dot org.
@@ -4460,7 +4580,13 @@ Okay. And what did they say?
 They had me call a place up in Seattle that keeps track of, and I think you talked about it.
 
 [04:18:07] Art Bell:  
-You mean the Seattle UFO Reporting Center? Yes. Okay.
+You mean the Seattle UFO Reporting Center?
+
+[04:18:09] Caller 41:  
+Yes.
+
+[04:18:10] Art Bell:  
+Okay.
 
 [04:18:11] Caller 41:  
 And they're very careful not to put words into your mouth.

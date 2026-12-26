@@ -353,10 +353,22 @@ By investing fully $24 billion, we will be able to provide quality medical care 
 And this one says, "See the fake. Look it up."
 
 [00:29:46] Bill Clinton (recording):  
-See the fake. Look it up.
+See the fake. Look it up. See the fake. Look it up.
 
 [00:29:48] David John Oates:  
-You hear that one? Yes. Yeah. And once more. See the fake. Look it up. And essentially, what it means is, is what you're seeing is not what it really appears, and all one has to do is go and look at the bill or look at what's being passed, and it'll become fairly obvious that it is not all that it appears to be. And I mean, this is no surprise to people that our politicians are not presenting the story the way it really is.
+You hear that one?
+
+[00:29:50] Art Bell:  
+Yes.
+
+[00:29:50] David John Oates:  
+Yeah. And once more.
+
+[00:29:51] Bill Clinton (recording):  
+See the fake. Look it up.
+
+[00:29:53] David John Oates:  
+And essentially, what it means is, is what you're seeing is not what it really appears, and all one has to do is go and look at the bill or look at what's being passed, and it'll become fairly obvious that it is not all that it appears to be. And I mean, this is no surprise to people that our politicians are not presenting the story the way it really is.
 
 [00:30:16] Art Bell:  
 Do you think you might be able to find an asbestos house?
@@ -895,10 +907,16 @@ Yes, sir. Well, I'd say that more often than not, unfortunately, many people wil
 All right, somebody send me tapes. I want to reverse Doctor Young, and it says, "P.S. here, P.S. Art, this is from Rob in Phoenix." He said, "P.S. today on the Doctor Science Show, the face on Mars was revealed to be your face."
 
 [01:11:50] David John Oates:  
-Well, that explains it. Of course it does. Who else would it be but Art Bell? Yeah. Okay, and you know, I'd like to just quickly state I had the pleasure of speaking at the Art Bell Chat Club in Los Angeles the other Friday night.
+Well, that explains it. Of course it does. Who else would it be but Art Bell?
+
+[01:11:56] Art Bell:  
+Yeah.
+
+[01:11:57] David John Oates:  
+Okay, and you know, I'd like to just quickly state I had the pleasure of speaking at the Art Bell Chat Club in Los Angeles the other Friday night.
 
 [01:12:03] Art Bell:  
-Oh, so I heard. Yes, I really got some good facts on that.
+Oh, so I heard. Yes, I really got some good faxes on that.
 
 [01:12:07] David John Oates:  
 Oh, really? Yeah. Well, I thoroughly enjoyed myself. I had just a marvelous time, and I would like to thank all of those who went and those who put the event on, and it was just great. I thoroughly enjoyed myself.
@@ -1012,13 +1030,22 @@ Now this reversal was extremely interesting because it connects back to reversal
 Of course.
 
 [01:18:27] David John Oates:  
-Yeah, this reversal said, "See, it's your friends," and it's exactly the same, almost identical reversal I found on Victor's. They are our friends. Yeah, your friends.
+Yeah, this reversal said, "See, it's your friends," and it's exactly the same, almost identical reversal I found on Victor's. They are our friends.
+
+[01:18:38] Philip J. Corso (recording):  
+See, it's your friends.
 
 [01:18:39] Art Bell:  
-Yeah, your friends.
+Wow.
+
+[01:18:39] Philip J. Corso (recording):  
+See, it's your friends.
 
 [01:18:40] David John Oates:  
-Hear that one? Okay. Yeah, your friends.
+Hear that one okay?
+
+[01:18:41] Philip J. Corso (recording):  
+See, it's your friends.
 
 [01:18:42] Art Bell:  
 Oh, very, very okay. Yes.
@@ -2376,10 +2403,37 @@ And how long ago was it?
 And that was four months ago. Now.
 
 [02:44:14] Art Bell:  
-Four months ago. All right, lay it on us.
+Four months ago.
+
+[02:44:15] David John Oates:  
+Yeah.
+
+[02:44:15] Art Bell:  
+All right, lay it on us.
 
 [02:44:16] David John Oates:  
-I'm in the office, and my secretary suddenly rushes in. I know it is. Accepting the challenges, accepting what? Yes. What? The house is on fire. Okay. Gee, that brings a chill back down me. I will remember that to the day I die.
+I'm in the office, and my secretary suddenly rushes in.
+
+[02:44:19] David John Oates (recording):  
+I know it is. Accepting the challenges, accepting what?
+
+[02:44:24] Unknown Speaker 5 (recording):  
+David!
+
+[02:44:25] David John Oates (recording):  
+Yes?
+
+[02:44:25] Unknown Speaker 5 (recording):  
+The house is on fire!
+
+[02:44:26] David John Oates (recording):  
+What?
+
+[02:44:27] Unknown Speaker 5 (recording):  
+The house is on fire!
+
+[02:44:30] David John Oates:  
+Okay. Gee, that brings the chills back down me. I will remember that to the day I die.
 
 [02:44:35] Art Bell:  
 I'm sure.
@@ -2437,25 +2491,31 @@ At that point, though, I wouldn't put anybody on the program, so no problem.
 [02:47:51] David John Oates:  
 Okay, well we're doing fine on that. Oh, here's one on David Koresh. I'm just slushing down my screen, and this is during the siege with the FBI and the CIA outside, and he's actually giving I think he's actually giving a little sermon.
 
-[02:48:11] Unknown Speaker 5 (recording):  
+[02:48:11] David Koresh (recording):  
 I've heard a lot of statements the past couple of days from people that are versed in scripture and for people that are students of Bible, saying this, the saying that about the meanings of these seals. But remember, we already see that in heaven, Christ when he reveals the seal.
 
 [02:48:29] David John Oates:  
 Ah, we won't listen to the rest of that. But he says in reverse, though. We're sad. Look what's happened.
 
-[02:48:35] Unknown Speaker 5 (recording):  
+[02:48:35] David Koresh (recording):  
 We're sad. Look what's happened.
 
-[02:48:38] David John Oates:  
-That's good. We're sad. Look what's happened. Yeah, and there's one other. I'm not too sure what this one says. Let's find out.
+[02:48:38] Art Bell:  
+That's good.
 
-[02:48:44] Unknown Speaker 5 (recording):  
+[02:48:38] David Koresh (recording):  
+We're sad. Look what's happened.
+
+[02:48:40] David John Oates:  
+Yeah, and there's one other. I'm not too sure what this one says. Let's find out.
+
+[02:48:44] David Koresh (recording):  
 Well, he see the meaning with my blood, man.
 
 [02:48:46] David John Oates:  
 Oh yeah, we see the meaning with my blood.
 
-[02:48:51] Unknown Speaker 5 (recording):  
+[02:48:51] David Koresh (recording):  
 We see the meaning with my blood, man.
 
 [02:48:53] David John Oates:  
@@ -2465,15 +2525,18 @@ There you go.
 Okay, that seems to have something attached to the end of it that doesn't seem.
 
 [02:48:58] David John Oates:  
-You're quite right. I cut it off earlier. Okay, we see the meaning with my blood. The answers soon. That's the entire reversal. Oh.
+You're quite right. I cut it off earlier. Okay, we see the meaning with my blood. The answers soon. That's the entire reversal.
 
-[02:49:07] Unknown Speaker 5 (recording):  
+[02:49:06] Art Bell:  
+Oh.
+
+[02:49:07] David Koresh (recording):  
 We see the meaning with my blood. The answers soon.
 
-[02:49:10] David John Oates:  
+[02:49:10] Art Bell:  
 Ah yes.
 
-[02:49:11] Unknown Speaker 5 (recording):  
+[02:49:11] David Koresh (recording):  
 We see the meaning with my blood. The answers soon.
 
 [02:49:14] David John Oates:  

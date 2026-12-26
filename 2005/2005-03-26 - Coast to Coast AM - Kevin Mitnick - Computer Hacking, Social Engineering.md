@@ -386,10 +386,13 @@ Santa Monica. All right. Not everybody thinks you're celebrated. They used on ou
 I didn't write that copy.
 
 [00:47:09] Art Bell:  
-Oh, I know. I'm sure someone else did. Anyway, Roy from North Little Rock, Arkansas. he read that. He said, "Hey, Art, what gives this thief the right to be on your show? Hackers are the lowest form of criminal, along with capital offenders. If I had my way, he'd still be in prison doing hard labor, and he'd never get out." Okay, got the ultra conservative listener,
+Oh, I know. I'm sure someone else did. Anyway, Roy from North Little Rock, Arkansas. he read that. He said, "Hey, Art, what gives this thief the right to be on your show? Hackers are the lowest form of criminal, along with capital offenders. If I had my way, he'd still be in prison doing hard labor, and he'd never get out."
+
+[00:47:29] Kevin Mitnick:  
+Okay, got the ultra conservative listener, huh?
 
 [00:47:35] Art Bell:  
-Huh? Yes. Well, so celebrated. You, you, you would probably not have used that term. I mean, you don't get off an airplane with adoring crowds going, "Kevin, Kevin, Kevin," right?
+Yes. Well, so celebrated. You, you, you would probably not have used that term. I mean, you don't get off an airplane with adoring crowds going, "Kevin, Kevin, Kevin," right?
 
 [00:47:48] Kevin Mitnick:  
 No, but but I do. I do get recognized a lot, and it's by people that look to me in a favorable way. I was just in New York. I just actually flew in from New York yesterday, and I was actually walking in Manhattan and this guy walked by me. Goes, oh hey Mitnick, and I and like I took a double take. I go, huh? I go, and he goes, yeah, I know all about you. Blah blah blah blah blah. And it was like kind of strange, you know, being recognized right on the street, especially in Manhattan.
@@ -1415,10 +1418,34 @@ Not, huh?
 But there's, you know, I look towards the future. I'm not. I don't really try to stay into the past. And fortunately, I've been very successful at basically taking my background, my experience, and knowledge, and helping businesses, government agencies, and universities protect themselves against the threats out there. So, I believe I'm more. I'm extremely fortunate that I've been able to make lemonade out of lemons.
 
 [01:52:31] Art Bell:  
-But you wouldn't be here if you hadn't been there, right? Right. I mean, you really wouldn't. You wouldn't be here if you hadn't been there. That was the genesis that led now to your, I you know your infamy as a hacker is what caused people to employ you.
+But you wouldn't be here if you hadn't been there, right?
+
+[01:52:34] Kevin Mitnick:  
+Um-
+
+[01:52:35] Art Bell:  
+Right?
+
+[01:52:35] Kevin Mitnick:  
+Well-
+
+[01:52:35] Art Bell:  
+I mean, you really wouldn't. You wouldn't be here if you hadn't been there. That was the genesis that led now to your, I you know your infamy as a hacker is what caused people to employ you.
 
 [01:52:51] Kevin Mitnick:  
-Well, not not necessarily. But they know my name. But they basically employ me based on my skills, not on basically because I hacked into systems before and I didn't go out and you know go on a marketing campaign to market the information regarding my past transgressions. That was more of the government.
+Well, not not necessarily. But they know my name.
+
+[01:52:54] Art Bell:  
+Mm.
+
+[01:52:54] Kevin Mitnick:  
+But they basically employ me based on my skills, not on-
+
+[01:52:57] Art Bell:  
+Absolutely.
+
+[01:52:58] Kevin Mitnick:  
+Basically because I hacked into systems before and I didn't go out and you know go on a marketing campaign to market the information regarding my past transgressions. That was more of the government.
 
 [01:53:12] Art Bell:  
 You didn't need to.

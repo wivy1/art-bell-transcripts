@@ -844,7 +844,13 @@ When it occurred? Do you know, Joyce?
 No, I don't know the date. I got the call at the end of last week, and then he said it was possibly the week before. It had been, you know, four or five days, I think, before that. So definitely a Monday through a Friday, but I don't know which one.
 
 [00:51:56] Caller 4 (Ken):  
-Okay. Well, the reason I was asking was, you know, was this the first time the playground facility had been used that day? You know, do you see where I'm going with this? Yeah. Like, because they have, you know, the first they come in on a Monday, and the first time they go out there on a Monday, they get sick, or else they're already in school. It's the middle of the week, and they go out. They have their lunch break, having already been out there two or three times for PE. You know, and there would have been other indications of illnesses, like you know, out there during their PE exercises, there would be certain breaking out of illnesses, that type of thing. There would be indications in that direction. So it's kind of I'm kind of curious as to what happened, you know.
+Okay. Well, the reason I was asking was, you know, was this the first time the playground facility had been used that day? You know, do you see where I'm going with this?
+
+[00:52:06] Joyce Murphy:  
+Yeah, I don't know.
+
+[00:52:07] Caller 4 (Ken):  
+Like, because they have, you know, the first they come in on a Monday, and the first time they go out there on a Monday, they get sick, or else they're already in school. It's the middle of the week, and they go out. They have their lunch break, having already been out there two or three times for PE. You know, and there would have been other indications of illnesses, like you know, out there during their PE exercises, there would be certain breaking out of illnesses, that type of thing. There would be indications in that direction. So it's kind of I'm kind of curious as to what happened, you know.
 
 [00:52:41] Art Bell:  
 We all are, sir. I thank you for the call. One one thing that one thing I think we could follow up on. I'm not sure they would tell us, but if there was an actual mysterious compound found in their urine and blood, then obviously at some point I would think the CDC would absolutely be involved. And if not until they identified what this was, I would be very shocked. And if they're not involved, I guess I would want to ask why not. East of the Rockies, you're on the air with Joyce Murphy and Art Bell. Hello.

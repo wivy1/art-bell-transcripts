@@ -131,16 +131,28 @@ And 2000. I'll try to make this easy to understand.
 Okay.
 
 [00:20:58] Caller 1:  
-1896 is a fourth year, and a conventional leap year.
+1896 is a fourth year,
+
+[00:21:01] Art Bell:  
+Right.
+
+[00:21:02] Caller 1:  
+And a conventional leap year.
 
 [00:21:03] Art Bell:  
-Right,
+Right, like-
 
 [00:21:03] Caller 1:  
-It was a February 29th. It was
+It was a February 29th. Eighteen-
 
 [00:21:05] Art Bell:  
-Like 1996 was, right? Yes. Okay.
+Just like 1996 was, right?
+
+[00:21:07] Caller 1:  
+Yes.
+
+[00:21:07] Art Bell:  
+Okay.
 
 [00:21:08] Caller 1:  
 Okay. In 1900, there was no leap day because even though 1900 is a multiple of four, 1900 is a multiple of a hundred. So there are two exceptions. The first exception is every fourth year that's also a multiple of a hundred.
