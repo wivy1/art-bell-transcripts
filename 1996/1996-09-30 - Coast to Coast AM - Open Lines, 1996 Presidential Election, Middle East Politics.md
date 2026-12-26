@@ -382,10 +382,10 @@ Talk to you later.
 Thank you. That's New Orleans again. Wildcard line, you're on the air. Good morning.
 
 [00:37:53] Caller 7 (Beavis):  
-Yes, Art Bell. This is Beavis. Butthead has another question for you. Last time he had a question on spontaneous combustion. I don't
+Yes, Art Bell. This is Beavis. Butthead has another question for you. Last time he had a question on spontaneous combustion. I don't know if you remember-
 
 [00:38:01] Art Bell:  
-Know. You're Beavis, and he's Butthead.
+You're Beavis, and he's Butthead?
 
 [00:38:03] Caller 7 (Beavis):  
 Yeah, he doesn't know.
@@ -394,22 +394,22 @@ Yeah, he doesn't know.
 Where are you anyway?
 
 [00:38:05] Caller 7 (Beavis):  
-Oh, out in Citrus Heights. Anyway, why
+Oh, out in Citrus Heights. Anyway-
 
 [00:38:08] Art Bell:  
-Would you call yourself Beavis?
+Why would you call yourself Beavis?
 
 [00:38:10] Caller 7 (Beavis):  
-Yeah. Anyway, I
+Yeah. Anyway, I don't know.
 
 [00:38:11] Art Bell:  
-Don't know.
+Wh-
 
 [00:38:11] Caller 7 (Beavis):  
-It's just off the MTV thing. The point is, but I
+It's just off the MTV thing. The point is-
 
 [00:38:16] Art Bell:  
-Mean, why would anybody call themselves Beavis and be associated with somebody called Butthead?
+But I mean, why would anybody call themselves Beavis and be associated with somebody called Butthead?
 
 [00:38:20] Caller 7 (Beavis):  
 Anyway, Butthead's other question is about alternative fuel.
@@ -754,10 +754,10 @@ Yeah, we're close enough to it to still be considered it.
 I think you were eclipsed by somebody, and I can't remember who it is. Anyway, glad to hear from you in New Orleans again.
 
 [01:00:29] Caller 12 (Robert):  
-Well, I've been emailing the heck out of you. I was one of those people that were bothering you over
+Well, I've been emailing the heck out of you, and I was one of those people that were bothering you over here.
 
 [01:00:33] Art Bell:  
-Here. Oh man, I got thousands. I, I mean, they have. You have no idea how many listeners we have in New Orleans. I began to get an idea because when we went off there, when the station changed to music, I literally, I got between email and and faxes to me, to the network, to everybody concerned. We got thousands and thousands of calls.
+Oh man, I got thousands. I, I mean, they have. You have no idea how many listeners we have in New Orleans. I began to get an idea because when we went off there, when the station changed to music, I literally, I got between email and and faxes to me, to the network, to everybody concerned. We got thousands and thousands of calls.
 
 [01:00:53] Caller 12 (Robert):  
 Well, I can believe it because I remember going on the internet just on the local channel for New Orleans on AOL, and people were going ape.
@@ -940,16 +940,28 @@ Okay.
 Couple quick comments. I just had this feeling, kind of a weird feeling. You get over to the pyramid, they go and open the chamber, and you ever see the Raiders of the Lost Ark when they were looking for the Ark of the Covenant?
 
 [01:09:24] Art Bell:  
-Yes, I, I saw it in the big light go zooming into the sky, and people start. Yeah, I know. Would that be a trip if something like that happened? Well, see, I, I plan on standing back a little bit. I don't
+Yes, I, I saw it, and the big light goes zooming-
+
+[01:09:27] Caller 15:  
+Yeah.
+
+[01:09:27] Art Bell:  
+Into the sky, and people start- Yeah, I know.
+
+[01:09:30] Caller 15:  
+Boy, that'd be a trip if something like that happened.
+
+[01:09:32] Art Bell:  
+Well, see, I, I plan on standing back a little bit.
 
 [01:09:35] Caller 15:  
-Blame you. I didn't. I don't know if I even want to be there at the opening. Just that reason. As far as the night with Richard and.
+I don't blame you. I did- I don't know if I'd even want to be there at the opening, just that reason. As far as the other night with Richard and-
 
 [01:09:41] Art Bell:  
-Yeah, hell of a way to go out though.
+Be a hell of a way to go out though.
 
 [01:09:43] Caller 15:  
-Yeah, we did though. I think that Graham he made a comment to the effect that there was a lot of politics involved, and so it didn't.
+Yeah, wouldn't it though? I think that Graham he made a comment to the effect that there was a lot of politics involved, and so it didn't.
 
 [01:09:52] Art Bell:  
 There is.
@@ -985,10 +997,10 @@ Yeah, it's interesting. I'm still kind of just wondering about that one.
 Aren't we all?
 
 [01:11:08] Caller 15:  
-So many different conflicting opinions, but we
+So many different conflicting opinions, but we may never know.
 
 [01:11:13] Art Bell:  
-May never know. We may never know, or we may know, and if we do, we'll be able to specifically now check the information he gave us against what is, you know, found out.
+We may never know, or we may know, and if we do, we'll be able to specifically now check the information he gave us against what is, you know, found out.
 
 [01:11:23] Caller 15:  
 Right. ValuJet should name their company something more like Long Range of Low Fare Flight. Something.
@@ -1165,10 +1177,10 @@ So, what was what were they saying before that we were descended from Neandertha
 Well, that was the generally accepted explanation. Yes, that that the process of evolution had proceeded from Neanderthal man up to what we see today, about half Neanderthal.
 
 [01:22:30] Caller 19:  
-Okay, a couple of other things, really quick. Last night during your interview, you were doing with the
+Okay, a couple of other things, really quick. Last night during your interview, you were doing with-
 
 [01:22:39] Art Bell:  
-Group. Yes.
+The group. Yes.
 
 [01:22:41] Caller 19:  
 Yeah, yeah, with the group. Let's see, they had a special on Discovery Channel about life on Mars.
@@ -1759,16 +1771,16 @@ Hello, Art Bell. How are you?
 I'm okay, sir. Where are you?
 
 [01:59:49] Caller 27 (Mark):  
-I'm in El Paso. El
+I'm in El Paso.
 
 [01:59:51] Art Bell:  
-Paso, Texas. This is
+El Paso, Texas.
 
 [01:59:52] Caller 27 (Mark):  
-Mark
+This is Mark calling.
 
 [01:59:52] Art Bell:  
-Calling. Yes, sir.
+Yes, sir.
 
 [01:59:53] Caller 27 (Mark):  
 Well, I just had a quick thought for you on a name for ValuJet.
@@ -2223,16 +2235,22 @@ Okay, great. One other thing, Art. I have a friend over in Patriot Village, Virg
 Absolutely.
 
 [02:20:38] Caller 34 (Art):  
-What station would I recommend to her in that area? Let's
+What station would I recommend to her in that area?
 
 [02:20:41] Art Bell:  
-See. Hold on. How about WMZQ? W M Z W
+Let's see. Hold on. How about WMZQ? Thirteen-
 
 [02:20:46] Caller 34 (Art):  
-M Z Q Right,
+W M Z-
+
+[02:20:48] Art Bell:  
+Z Q.
+
+[02:20:49] Caller 34 (Art):  
+W M Z Q.
 
 [02:20:52] Art Bell:  
-Thirteen ninety on the dial in Washington D.C.
+Right, thirteen ninety on the dial in Washington D.C.
 
 [02:20:54] Caller 34 (Art):  
 Thirteen ninety one three nine zero.
@@ -2340,10 +2358,10 @@ Yeah.
 How are they collecting them?
 
 [02:23:11] Caller 35:  
-That's probably not an issue I should go into, but through advertising, basically. You
+That's probably not an issue I should go into, but through advertising, basically.
 
 [02:23:20] Art Bell:  
-Mean they just advertise? Bring in your gun. Bring us your gun.
+You mean they just advertise? Bring in your gun. Bring us your gun.
 
 [02:23:24] Caller 35:  
 Well, you must have heard of the Tasmania incident.
@@ -2964,10 +2982,10 @@ Well, I gave the source for the story, which is the Daily Telegraph and the Dail
 Okay, I missed that part of it. That's why I was hanging on Daily Telegraph
 
 [02:40:15] Art Bell:  
-And Daily Mail. Yes, 18 July. So you may be able to research it through the internet. I will
+And Daily Mail. Yes, 18 July. So you may be able to research it through the internet.
 
 [02:40:22] Caller 42:  
-Do.
+Okay, will do.
 
 [02:40:22] Art Bell:  
 Or who knows? But can you imagine the applications for this?
@@ -3159,13 +3177,19 @@ Yep, I don't even remember because I fell asleep.
 Oh.
 
 [02:45:17] Caller 44 (Joe):  
-And all of a sudden, I heard a roar, and I just thought of floating, and I lifted right up. I could hear your voice. I've
+And all of a sudden, I heard a roar, and I just thought of floating, and I lifted right up. I could hear your voice.
 
 [02:45:26] Art Bell:  
-Had a lot of people fall asleep while they're listening to the show, and I'm getting damn tired of it. I'm going to wake up out there.
+I've had a lot of people fall asleep while they're listening to this show, and I'm getting damn tired of it. I'm going to- Wake up out there!
 
 [02:45:32] Caller 44 (Joe):  
-But at that experience, I was floating around, and and I it's all thought responsive, and everything is connected. All that you're talking about about the Sphinx and about quantum physics, everything is just. Every our reality is based on our thoughts. Yes, sir. I know I sound pretty weird. I'm excited. I've been trying to get through to you for a while now.
+But at that experience, I was floating around, and and I it's all thought responsive, and everything is connected. All that you're talking about about the Sphinx and about quantum physics, everything is just. Every our reality is based on our thoughts.
+
+[02:45:49] Art Bell:  
+Yes, sir.
+
+[02:45:49] Caller 44 (Joe):  
+And I know I sound pretty weird. I'm excited. I've been trying to get through to you for a while now.
 
 [02:45:53] Art Bell:  
 Well, that's why we held open the area, the line for your area.

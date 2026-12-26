@@ -706,10 +706,10 @@ To do what
 By the head of the America's new secret police, the Bureau of Alcohol, Firearms, and Tobacco.
 
 [00:37:15] Art Bell:  
-Well, I would say this would be a pretty big target for ATF. A secret plot of ATF, huh? Yeah. East of the Rockies, you're on the air with Dr. Shargel. Hello. Oh
+Well, I would say this would be a pretty big target for ATF. A secret plot of ATF, huh? Yeah. East of the Rockies, you're on the air with Dr. Shargel. Hello.
 
 [00:37:26] Caller 8:  
-Hi.
+Oh, hi.
 
 [00:37:27] Art Bell:  
 Hi.

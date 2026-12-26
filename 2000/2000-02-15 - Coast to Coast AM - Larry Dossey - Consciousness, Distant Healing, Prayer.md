@@ -655,16 +655,19 @@ as it turns out, Art, he wasn't the only president who died on that particular d
 No, to those people, you have to come at them with the Duke type studies, and even then, I would imagine there's still some consternation and disbelief. And well, we've got to do a lot more testing. The sample's not big enough. I'm sure I could you know sound just like they do.
 
 [01:10:22] Larry Dossey:  
-Well, that's exactly right, and I think that you know this has been called the rubber ruler. You know, they have sort of selective criteria for judging the study. You know they'll let something under the wire a lot more easily if they love it, but the bar keeps getting raised higher and higher for if they don't like
+Well, that's exactly right, and I think that you know this has been called the rubber ruler. You know, they have sort of selective criteria for judging the study. You know they'll let something under the wire a lot more easily if they love it, but the bar keeps getting raised higher and higher for-
+
+[01:10:41] Art Bell:  
+If they don't like it.
 
 [01:10:42] Larry Dossey:  
-It. If they don't
+If they don't like it.
 
 [01:10:42] Art Bell:  
-Like it. Well, I, how where do you go from where you are now in the pursuit of this? Are there more tests, more Duke type studies ahead? What what's ahead?
+Well, I, how where do you go from where you are now in the pursuit of this? Are there more tests, more Duke type studies ahead? What what's ahead?
 
 [01:10:56] Larry Dossey:  
-Yeah, there really are some interesting studies going on right now, which I think will just put some more nails in the coffin of this idea that the brain just stays that the mind just stays home in the brain. We're adding more data points to this art, you know, gradually, and what we're doing is, I think, getting close to the day where it becomes so obvious that we've just got to reconceptualize consciousness that the paradigm will just flip, and then we'll look back on it and say something like, you know, well, what was the problem? That's where we are. We're doing more and more good studies. There's no turning back in this. I think there's already too much data. It's not going to go away. It's becoming more and more abundant, and it's a terribly exciting time because I think for the very first time in human history, we do have empirical evidence that consciousness extends beyond the brain and the body, and the implication being that it outlives the death of the body.
+Yeah, there really are some interesting studies going on right now, which I think will just put some more nails in the coffin of this idea that the brain just stays that the mind just stays home in the brain. We're adding more data points to this, Art, you know, gradually, and what we're doing is, I think, getting close to the day where it becomes so obvious that we've just got to reconceptualize consciousness that the paradigm will just flip, and then we'll look back on it and say something like, you know, well, what was the problem? That's where we are. We're doing more and more good studies. There's no turning back in this. I think there's already too much data. It's not going to go away. It's becoming more and more abundant, and it's a terribly exciting time because I think for the very first time in human history, we do have empirical evidence that consciousness extends beyond the brain and the body, and the implication being that it outlives the death of the body.
 
 [01:11:54] Art Bell:  
 How much evidence is there that it eclipses? And we were talking about time earlier that that it eclipses not just the physical manifestations we've talked about, but but time itself.
@@ -897,10 +900,19 @@ There have been published studies, several of them by now, that have been done b
 All right, east of the Rockies, you're on the air with Dr. Larry Dossey. Hi.
 
 [01:31:08] Caller 3:  
-Hello. Good evening, Art and Dr. Dossey. Hi. How are you doing this evening?
+Hello. Good evening, Art and Dr. Dossey.
+
+[01:31:10] Larry Dossey:  
+Hi.
+
+[01:31:11] Caller 3:  
+How are you doing this evening?
+
+[01:31:12] Larry Dossey:  
+Good.
 
 [01:31:12] Art Bell:  
-Good. Where are?
+Where are you?
 
 [01:31:12] Caller 3:  
 It's a pleasure to listen to you. It's a very stimulating conversation.
@@ -915,7 +927,7 @@ I'm in Roberts, Wisconsin, actually. All right. Very small town, less than thous
 Okay.
 
 [01:31:20] Caller 3:  
-I wish my call was a little more of a jovial manner, but it's not. About almost a year to the date before I was born in 1977. my four-year-old sister Tanya died of a brain tumor. And I guess how it relates is one of your past. You might help me with this. Sorry, one of your past guests, Lorraine, Doctor Lorraine
+I wish my call was a little more of a jovial manner, but it's not. About almost a year to the date before I was born in 1977. my four-year-old sister Tanya died of a brain tumor. And I guess how it relates is one of your past. You might help me with this, Art. One of your past guests, Lorraine, Doctor Lorraine
 
 [01:31:43] Art Bell:  
 Day,

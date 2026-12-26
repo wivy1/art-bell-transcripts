@@ -130,13 +130,25 @@ Magnetic repulsion of negative human energy that was planted really by an enemy.
 You're saying we are doing it?
 
 [00:24:41] Caller 1 (Brian):  
-Well, the snakes that live within us are doing it. you might say. Well, as Gordon Michael Scallion says, as we treat each other, I
+Well, the snakes that live within us are doing it, you might say.
+
+[00:24:46] Art Bell:  
+Mm. Well, I-
+
+[00:24:47] Caller 1 (Brian):  
+As Gordon Michael Scallion says, as we treat each other-
 
 [00:24:50] Art Bell:  
-Think we thank you.
+I think we- Thank you. I-
 
 [00:24:51] Caller 1 (Brian):  
-Each other, so the Earth treats us. Yes, so God judges us.
+As we treat each other, so the Earth treats us, and-
+
+[00:24:53] Art Bell:  
+Yes.
+
+[00:24:54] Caller 1 (Brian):  
+So God judges us.
 
 [00:24:55] Art Bell:  
 Yes, I don't. I don't rule that out. Thank you. The snakes within us. Arguably, there are more snakes within us now than there were, and I don't dismiss totally the concept that our behavior is affecting our environment. That's really a pretty good bet, isn't it? I don't know that I fully go for Earth is Mother. Earth is alive. Earth is an entity, and so forth and so on. But I think there is a force to nature that tends to be corrective, and if there is an irritant, something that is tossing things utterly out of balance, eventually nature concocts a way to return balance. Now it may be more cerebral than that; it may be more into the paranormal than that. But I don't go farther than that myself. I just think there is a natural balance to things, and when they get out of balance, eventually nature, in some manner, acts to correct that balance. I don't think that's an outrageous view at all. It doesn't quite embrace the "Mother Earth is alive" folks, but it does not rule out. A force of nature, and I believe that clearly exists. West of the Rockies, you're on the air. Hello.
@@ -612,8 +624,11 @@ Well, if they're an independent country, then it would not be treasonous for the
 [00:43:50] Caller 10:  
 No, not to be within it. But if they left that their country, then it would be.
 
-[00:43:54] Caller 10:  
-Huh. Or they should either.
+[00:43:54] Art Bell:  
+Mm-hmm.
+
+[00:43:55] Caller 10:  
+Or they should either-
 
 [00:43:57] Art Bell:  
 Well, I think that's a terrible idea.
@@ -622,19 +637,19 @@ Well, I think that's a terrible idea.
 Well,
 
 [00:44:00] Art Bell:  
-In other words, I
+In other words, I-
 
 [00:44:01] Caller 10:  
-Think they are treasons because I mean.
+Well, I think they are treasons because I mean-
 
 [00:44:02] Art Bell:  
 But look, we are. We are. That's what I spent a lot of time in the first hour talking about. We're Americans. This is America. We don't create little kingdoms and fiefdoms within America. We don't do that.
 
 [00:44:15] Caller 10:  
-But that's what they're doing, though. No,
+But that's what they're doing, though, you know?
 
 [00:44:16] Art Bell:  
-That's what they want to do,
+No, that's what they want to do.
 
 [00:44:18] Caller 10:  
 Right? But what?
@@ -825,11 +840,8 @@ Because they're all Americans.
 [00:50:22] Art Bell:  
 That's right.
 
-[00:50:24] Caller 12:  
-That's
-
 [00:50:25] Art Bell:  
-The idea.
+That's the idea.
 
 [00:50:26] Caller 12:  
 Yeah, that's why all these little supremacist groups are wrong.
@@ -1351,16 +1363,40 @@ Huh. It was right after marijuana had became illegal, and then all of a sudden, 
 Hemp for victory, huh?
 
 [01:13:56] Caller 20:  
-Yeah, for ropes and for a lot of products, you know, oils and sure. And probably would not have been able to win the Second World War without the plant. It was not too long after that that they figured out how to make it into fiber, which was as good as cotton. Well, I've said this a number of
+Yeah, for ropes and for a lot of-
 
-[01:14:16] Art Bell:  
-Times. The Wall Street Journal a couple of years ago ran an article saying that legalizing hemp in its various forms would add about $500 billion to the tax base in America-$500 billion per year.
+[01:13:58] Art Bell:  
+Right.
+
+[01:13:58] Caller 20:  
+Products, you know, oils and-
+
+[01:14:00] Art Bell:  
+Sure.
+
+[01:14:01] Caller 20:  
+And probably would not have been able to win the Second World War without the plant. It was not too long after that that they figured out how to make it into fiber, which was as good as cotton.
+
+[01:14:14] Art Bell:  
+Well, I've said this a number of times. The Wall Street Journal a couple of years ago ran an article saying that legalizing hemp in its various forms would add about $500 billion to the tax base in America-$500 billion per year.
 
 [01:14:34] Caller 20:  
-That's a lot of money. I think that we deserve that tax dollars, and I don't think that the police deserve to be able to take people's homes in lieu of it, and then no, our cities fighting.
+That's a lot of money. I think that we deserve that tax dollars, and I don't think that the police deserve to be able to take people's homes in lieu of it, and then-
+
+[01:14:48] Art Bell:  
+No, our-
+
+[01:14:48] Caller 20:  
+You have cities fighting-
 
 [01:14:49] Art Bell:  
-No, our look, sir. Look, look. There's no question about it. Our laws with regard to marijuana are disproportionate and harmful, even Because it is a lie, and when you lie to children once, then you're leading them down the path. In other words, they try marijuana; their brain doesn't fry. They live through the experience; it's fairly mild compared to what they thought it was. Then they think, "Well, oh, cool." Then, sure, let me try some of this coke.
+No, our-
+
+[01:14:49] Caller 20:  
+Cities and counties fighting-
+
+[01:14:50] Art Bell:  
+Look, sir. Look, look. There's no question about it. Our laws with regard to marijuana are disproportionate and harmful, even Because it is a lie, and when you lie to children once, then you're leading them down the path. In other words, they try marijuana; their brain doesn't fry. They live through the experience; it's fairly mild compared to what they thought it was. Then they think, "Well, oh, cool." Then, sure, let me try some of this coke.
 
 [01:15:20] Caller 20:  
 Yeah.
@@ -1974,16 +2010,10 @@ And she just started screaming at me like I was like some Satan child.
 Maybe you are.
 
 [01:49:21] Caller 29:  
-Huh? I hope not.
-
-[01:49:22] Art Bell:  
-It's
-
-[01:49:23] Caller 29:  
-A Catholic
+Huh? I hope not. It's a Catholic school.
 
 [01:49:23] Art Bell:  
-School. Oh, I see. Well, maybe her attitude, your teacher's attitude, is it a she?
+Oh, I see. Well, maybe her attitude, your teacher's attitude, is it a she?
 
 [01:49:29] Caller 29:  
 Yes.
@@ -2706,19 +2736,25 @@ He mentioned that there seems to be a series of things that are happening. Secre
 Let's keep it straight. He was a retired CIA director, Colby.
 
 [02:29:37] Caller 38:  
-Well, I'm sorry, but you
+Well, I'm sorry, but you know, at this time-
 
 [02:29:38] Art Bell:  
-Don't have to. That's right. And then, as you point out, the
+That's all right. And then, as you point out, the chief-
+
+[02:29:41] Caller 38:  
+And then-
+
+[02:29:42] Art Bell:  
+Yes.
 
 [02:29:42] Caller 38:  
-Navy general
+The Navy general-
 
 [02:29:43] Art Bell:  
-Killed
+Yes.
 
 [02:29:44] Caller 38:  
-Himself, and we're thinking about going into Liberia. Liberia, I'm sorry.
+Kills himself, and we're thinking about going into Liberia. Liberia, I'm sorry.
 
 [02:29:49] Art Bell:  
 We are in Liberia, sir.
@@ -2736,10 +2772,10 @@ East of the Rockies, you're on the air. Hello.
 Hello, Art. This Gary in St. Joseph, Missouri.
 
 [02:32:03] Art Bell:  
-Yes, sir. I
+Yes, sir.
 
 [02:32:04] Caller 39 (Gary):  
-Got a couple of things. First, is it did something happen, or is it just me with this new $100 bill? Came out in February.
+I got a couple of things. First, is it did something happen, or is it just me with this new $100 bill? Came out in February.
 
 [02:32:14] Art Bell:  
 Yes.
@@ -2751,19 +2787,19 @@ Our inflation, our recent inflation began then. The stock market shot up over fi
 Yes,
 
 [02:32:26] Caller 39 (Gary):  
-And I understand that the international dollar was out just before the the domestic dollar was
+And I understand that the international dollar was out just before the the domestic dollar was out.
 
 [02:32:32] Art Bell:  
-Out. That is what I'm hearing. Yes,
+That is what I'm hearing. Yes,
 
 [02:32:34] Caller 39 (Gary):  
 Well, that's proof to the proof that what people were saying before that they were going to use the international dollar to prop up, or use the national dollar to prop up the international dollar. I believe.
 
 [02:32:48] Art Bell:  
-Well, I think, sir, what's actually going to happen is that there is going to be a devaluation. There has to be a devaluation. The only way we're ever going to handle the debt, you know, and the interest on the debt, which will eventually take over every spare dollar we have, is clearly going to be a devaluation. That's where it's headed. It
+Well, I think, sir, what's actually going to happen is that there is going to be a devaluation. There has to be a devaluation. The only way we're ever going to handle the debt, you know, and the interest on the debt, which will eventually take over every spare dollar we have, is clearly going to be a devaluation. That's where it's headed.
 
 [02:33:13] Caller 39 (Gary):  
-Seems like inflation makes the makes it worse. But anyway, I wanted to get to the Freemen and the way people seem to want to go in with some kind of a dynamic entry. First of all, I consider these people inconsiderate of the others of the innocents who are in there.
+It seems like inflation makes the makes it worse. But anyway, I wanted to get to the Freemen and the way people seem to want to go in with some kind of a dynamic entry. First of all, I consider these people inconsiderate of the others of the innocents who are in there.
 
 [02:33:30] Art Bell:  
 I do too.

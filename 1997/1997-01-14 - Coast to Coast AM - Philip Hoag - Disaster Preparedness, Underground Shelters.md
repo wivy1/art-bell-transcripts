@@ -3462,16 +3462,16 @@ I hope you feel better, and I'll get off the air. Let a few more people get on b
 All right, thank you. East of the Rockies, you're on the air.
 
 [03:08:49] Caller 42:  
-Hi. Hi. If you read some of the well-documented books of say Felix Greene and Noam Chomsky, Chomsky, you learn some things such as Republican Senator Arthur Vandenberg advised Republican Harry Truman in the late '40s that he had to scare the hell out of the American people, as he put it, against the Soviet Union, to justify Truman's plans for a massive network of military bases and military interventions around the world. To justify this, he said he had to enlist the aid of the corporate media and scaring the hell out of the American people to shift the blame to the Soviet Union and the foreign threat. And I think that that's the really politically correct propaganda we've been subjected to. And I find it really, especially hypocritical and infuriating that some of these right wingers, like, I guess, Philip Hoag, try to disguise themselves as so-called for the people, a populist, swimming against the politically correct tide when they're doing just the opposite. They are actually surfing on, on parroting that ocean of politically correct, Cold War, anti-Soviet, foreign threat, scaremongering propaganda that the military-industrial complex interlocked.
+Hi. Hi. If you read some of the well-documented books of say Felix Greene and Noam Chomsky, Chomsky, you learn some things such as Republican Senator Arthur Vandenberg advised Republican Harry Truman in the late '40s that he had to scare the hell out of the American people, as he put it, against the Soviet Union, to justify Truman's plans for a massive network of military bases and military interventions around the world. To justify this, he said he had to enlist the aid of the corporate media and scaring the hell out of the American people to shift the blame to the Soviet Union and the foreign threat. And I think that that's the really politically correct propaganda we've been subjected to. And I find it really, especially hypocritical and infuriating that some of these right wingers, like, I guess, Philip Hoag, try to disguise themselves as so-called for the people, a populist, swimming against the politically correct tide when they're doing just the opposite. They are actually surfing on, on parroting that ocean of politically correct, Cold War, anti-Soviet, foreign threat, scaremongering propaganda that the military-industrial complex interlocked corporate media-
 
 [03:10:02] Art Bell:  
 In other words, you think the whole Cold War was a bunch of BS? Is what it boils down to, right?
 
 [03:10:07] Caller 42:  
-Well, I
+Well, and I think it's-
 
 [03:10:08] Art Bell:  
-Think you're wrong, sir.
+You're wrong, sir.
 
 [03:10:09] Caller 42:  
 Well, I think you know it's very easy.
@@ -3480,22 +3480,40 @@ Well, I think you know it's very easy.
 Sir, you're wrong.
 
 [03:10:11] Caller 42:  
-Very easy to parrot and
+Very easy to parrot and-
 
-[03:10:13] Art Bell:  
-Sir, sir, you, sir, sir.
+[03:10:12] Art Bell:  
+No, no, no, no. Sir, you're- Sir, you- Sir, sir.
 
 [03:10:15] Caller 42:  
-I'm not, you know,
+I'm right, you know-
 
 [03:10:16] Art Bell:  
-Sir, sir, sir. You're wrong.
+You're- Sir-
+
+[03:10:16] Caller 42:  
+Go ahead.
+
+[03:10:16] Art Bell:  
+Sir, sir. You're wrong.
 
 [03:10:18] Caller 42:  
-Well, the Cold War. It's very easy. No, I'm not wrong. To repeat these premises and quote from Red Dawn and all of these lurid movies.
+Well, I'm afraid you're wrong.
+
+[03:10:18] Art Bell:  
+The Cold War-
+
+[03:10:19] Caller 42:  
+It's very easy-
+
+[03:10:20] Art Bell:  
+No, I'm not wrong.
+
+[03:10:21] Caller 42:  
+To repeat these premises and quote from Red Dawn and all of these lurid movies.
 
 [03:10:25] Art Bell:  
-Forget Red Dawn, sir. Take a look at the. Are you familiar with the 18? Hello.
+Forget Red Dawn, sir. Take a look at the. Are you familiar with the SS-18? Hello.
 
 [03:10:33] Caller 42:  
 You know, I have.
