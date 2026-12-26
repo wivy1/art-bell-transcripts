@@ -2378,7 +2378,13 @@ Could that? You know, I was thinking because the sun has a lot of heating and co
 As good a guess as anybody else's.
 
 [01:33:38] Caller 34 (Gorgon):  
-It could be. Another one I want to talk about. You know your video online? Yes. Thing?
+It could be. Another one I want to talk about. You know your video online?
+
+[01:33:46] Art Bell:  
+Yes.
+
+[01:33:46] Caller 34 (Gorgon):  
+Thing?
 
 [01:33:46] Art Bell:  
 Yes.

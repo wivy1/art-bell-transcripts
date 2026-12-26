@@ -167,16 +167,70 @@ Oh no, quite easy.
 See, I live in a state where you can bet on stuff like that, Ed. I could make a lot of money.
 
 [00:16:22] Edward A. Dames:  
-I'm not a gambling man, and I don't really get a sense of satisfaction by winning money that way. I mean, oh, I do. I know. Oh, I do. I guess it is quite easy to do that. If the game has been resolved, then what one can do in terms of our technology, technical remote viewing, is the problem set ends up the remote viewer ends up sketching and describing many times the uniforms, the color of the uniforms of the winning team, or the symbols on the helmet. Yes, yes. Give me the colors. Or even in one case, I remember the Green Bay Packers. The the remote one of the remote viewers actually sketched the city of Green Bay, Wisconsin. Really? And so that's all. Those are ways in which the collective unconscious answers the problem, cause and effect. Again, it's got to be already resolved. That could be as close as.
+I'm not a gambling man, and I don't really get a sense of satisfaction by winning money that way. I mean, other people do, I know.
+
+[00:16:28] Art Bell:  
+Oh, I do. Oh, I do. I definitely do.
+
+[00:16:30] Edward A. Dames:  
+But it is quite easy to do that. If the game has been resolved, then what one can do in terms of our technology, technical remote viewing, is the problem set ends up the remote viewer ends up sketching and describing many times the uniforms, the color of the uniforms of the winning team,
+
+[00:16:54] Art Bell:  
+That's it. That's it.
+
+[00:16:54] Edward A. Dames:  
+Or the symbols on the helmet.
+
+[00:16:56] Art Bell:  
+Yes, yes. Give me the colors.
+
+[00:16:58] Edward A. Dames:  
+Or even in one case, I remember the Green Bay Packers. The the remote one of the remote viewers actually sketched the city of Green Bay, Wisconsin.
+
+[00:17:08] Art Bell:  
+Really?
+
+[00:17:09] Edward A. Dames:  
+And so that's- All those are ways in which the collective unconscious answers the problem, cause and effect. Again, it's got to be already resolved. That could be as close as-
 
 [00:17:21] Art Bell:  
-Okay, but here's where I want to stop you. This is interesting. It has to be in time, already resolved, doesn't it? In other words, in other words, what's going to happen?
+Yeah, but- Okay, here's where I want to stop you. This is interesting. It has to be in time, already resolved, doesn't it? In other words, in other words,
 
 [00:17:33] Edward A. Dames:  
-Well, time the way mind is outside of time. Think of mind just for working theory purposes as the fifth dimension, time as the fourth dimension. So mind is looking down at this big flat plane of events. So one can look ahead and see the outcome of an event that's occurring now. Events really have a you know beginning and an end. So the event sort of stretched out in time. So what we do as remote viewers is look ahead along this event line and describe the outcome that the tail end of the event line. And in the case of let's say the Super Bowl, this this will have to be one team, right? Right. It's not a quantum effect where it can be both. Right. It's a discrete outcome, binary decision. Right. So we're going. It's quite an easy problem once it's been resolved. If it has not yet been resolved from our perspective in linear time, then it's fuzzy.
+Yes.
+
+[00:17:33] Art Bell:  
+What's going to happen?
+
+[00:17:33] Edward A. Dames:  
+Well, time the way mind is outside of time. Think of mind just for working theory purposes as the fifth dimension, time as the fourth dimension. So mind is looking down at this big flat plane of events. So one can look ahead and see the outcome of an event that's occurring now. Events really have a you know beginning and an end. So the event sort of stretched out in time. So what we do as remote viewers is look ahead along this event line and describe the outcome that the tail end of the event line. And in the case of let's say the Super Bowl, this this will- has to be one team, right?
+
+[00:18:17] Art Bell:  
+Right.
+
+[00:18:17] Edward A. Dames:  
+It's not a quantum effect where it can be both.
+
+[00:18:19] Art Bell:  
+Right.
+
+[00:18:19] Edward A. Dames:  
+It's a discrete outcome, binary decision.
+
+[00:18:23] Art Bell:  
+Right.
+
+[00:18:23] Edward A. Dames:  
+So we're going to- It's quite an easy problem once it's been resolved. If it has not yet been resolved from our perspective in linear time, then it's fuzzy.
 
 [00:18:32] Art Bell:  
-Now there are a million variables. I mean, the wind could catch a ball. There could be a turnover. Some idiot could drop it like they always do. And oh yeah, a million things could happen.
+Now there are a million variables. I mean, the wind could catch a ball. There could be a turnover. Some idiot could drop it like they always do. And
+
+[00:18:40] Edward A. Dames:  
+Oh yes, there are-
+
+[00:18:41] Art Bell:  
+A million things could happen.
 
 [00:18:42] Edward A. Dames:  
 Correct, but unconscious. The power of the unconscious mind to sort through all that is far more powerful than any computer, or in terms of processing information, remote viewing is direct knowledge. So we turn our attention immediately, without any red tape, without any intervening analysis to the solution of the problem.
@@ -194,34 +248,79 @@ It the one is the Super Bowl. Oh
 Well, it'll be in January. I can't give you the exact date right now. I don't know. It's going to be in. Yeah, let's we'll take a look at that now.
 
 [00:19:43] Edward A. Dames:  
-Now there's something interesting though. However, about this process, if for instance any of the information about the winning team could be used to alter the outcome, then we run into the paradox problem. If that's the case, then the outcome of the game is not resolvable. Let me make it simpler. In other
+Now there's something interesting though. However, about this process, if for instance any of the information about the winning team could be used to alter the outcome, then we run into the paradox problem. If that's the case, then the outcome of the game is not resolvable. Let me make it simpler.
 
 [00:20:09] Art Bell:  
-Words, well, okay, let me simplify it. Suppose, for example, that the God forbid the quarterback of Jacksonville, which looks very likely, were to be injured between now and Super Bowl time, or even playoff time. That could certainly change the outcome. If somebody knew Jacksonville was going to win, and they intentionally sent some 350 pounder straight at the quarterback and did something awful to him, that could change the outcome,
+In other words- Well, okay, let me simplify it. Suppose, for example, that the God forbid the quarterback of Jacksonville, which looks very likely, were to be injured between now and Super Bowl time, or even playoff time. That could certainly change the outcome. If somebody knew Jacksonville was going to win, and they intentionally sent some 350 pounder straight at the quarterback and did something awful to him, that could change the outcome, right?
 
 [00:20:39] Edward A. Dames:  
-Right? That's right. But if that intent and if that action was also highly likely, then the remote viewer would not be able to determine the winner of the game. So that's where we run into the paradox problem. In a very simple explanation, if I wanted to remote view where you would eat dinner tonight. Let's say you were going to a restaurant or eating at home. I were to remote view where you would eat dinner the next dinner, the next night. Right. That would be a fairly easy thing to do in most cases. At least oh eight to ten hours before you did that, it would already be resolved. But if there were any intent, and unconscious knows this, by the way, the universal mind knows that the intent is real. If there were any intent for me to tell you that I know where you're going to eat and then allow you to change your mind, then I would not be able to remote view the outcome in the first place. That's the paradox.
+That's right. But if that intent and if that action was also highly likely, then the remote viewer would not be able to determine the winner of the game. So that's where we run into the paradox problem. In a very simple explanation, if I wanted to remote view where you would eat dinner tonight. Let's say you were going to a restaurant or eating at home. I were to remote view where you would eat dinner the next dinner, the next night.
+
+[00:21:09] Art Bell:  
+Right.
+
+[00:21:10] Edward A. Dames:  
+That would be a fairly easy thing to do in most cases. At least oh eight to ten hours before you did that, it would already be resolved. But if there were any intent, and unconscious knows this, by the way, the universal mind knows that the intent is real. If there were any intent for me to tell you that I know where you're going to eat and then allow you to change your mind, then I would not be able to remote view the outcome in the first place.
+
+[00:21:38] Art Bell:  
+Mm.
+
+[00:21:39] Edward A. Dames:  
+That's the paradox.
 
 [00:21:39] Art Bell:  
-All right, we're looking at January thirtieth of two thousand for Super Bowl, and it's going to be in Atlanta. In Atlanta, that's right. Okay, that's a done deal.
+All right, we're looking at January thirtieth of two thousand for Super Bowl, and it's going to be in Atlanta.
 
-[00:21:49] Art Bell:  
-All right.
+[00:21:46] Edward A. Dames:  
+In Atlanta.
 
-[00:21:54] Edward A. Dames:  
-We have had a lot of people make a lot of money in horse racing, especially some of our English students. They have really they they've taken these skills for their own purposes, and they've specialized in winning horse races.
+[00:21:47] Art Bell:  
+That's right.
+
+[00:21:47] Edward A. Dames:  
+Okay, that's a done deal.
+
+[00:21:52] Art Bell:  
+All right. We'll do this-
+
+[00:21:53] Edward A. Dames:  
+Actually, we have had a lot of people make a lot of money in horse racing, especially some of our English students. They
+
+[00:22:01] Art Bell:  
+Oh, I'm-
+
+[00:22:01] Edward A. Dames:  
+Have really they they've taken these skills for their own purposes, and they've specialized in winning horse races.
 
 [00:22:08] Art Bell:  
 Why not? Right. I mean, that's what everybody says about this kind of thing. If you really can, in effect, see a future event, then why not capitalize on it? As stock market, lotteries, I know numbers are hard. A sporting event outcomes. There is a million different ways that one could potentially profit.
 
 [00:22:30] Edward A. Dames:  
-That's correct. But what are you profiting at? I mean, what does it get? What does it get you? Does it make you money? Yeah, it's money. But that's all that it is. What is what are your goals in life? I think this. Well, that's after that. I think the people that do this long enough, they start to really question what the time life is a finite length of time, and one might start to wonder, gee, you know, am I happy? I
+That's correct. But what are you profiting at? I mean, what does it get? What does it get you? Does it make you-
+
+[00:22:35] Art Bell:  
+Gets you money.
+
+[00:22:36] Edward A. Dames:  
+Yeah, it's money. But that's all that it is. What is what are your goals in life? I think there's-
+
+[00:22:42] Art Bell:  
+Well, that's true, but-
+
+[00:22:42] Edward A. Dames:  
+I think there's people that do this long enough, they start to really question what the time life is a finite length of time, and one might start
+
+[00:22:51] Art Bell:  
+Now, that I-
+
+[00:22:52] Edward A. Dames:  
+To wonder, gee, you know, am I happy? Is money making me happy?
 
 [00:22:55] Art Bell:  
-Can see that. Yeah, I can see that. That if you're if you were actually able to look into the future in that way, you would begin to look at life itself in a very different sort of way. In
+I can see that. Yeah, I can see that. That if you're if you were actually able to look into the future in that way, you would begin to look at life itself in a very different sort of way.
 
 [00:23:03] Edward A. Dames:  
-A very different way. In a very different. This skill has changed my life very, very in a very profound way.
+In a very different way. In a very different. This skill has changed my life very, very in a very profound way.
 
 [00:23:11] Art Bell:  
 I'm still not sure that you have come back whole. the same Ed Dames from having remote viewed Satan.
@@ -443,10 +542,31 @@ And the rough time? Any rough timelines?
 This month.
 
 [00:42:33] Art Bell:  
-This month. Well, you really are onto these short-term things lately, aren't?
+This month.
+
+[00:42:35] Edward A. Dames:  
+Mm-hmm.
+
+[00:42:36] Art Bell:  
+Well, you really are onto these short-term things lately, aren't?
 
 [00:42:39] Edward A. Dames:  
-This one I stumbled across. There's not anything that I wanted to know about. There are a lot of other things. One of them, in particular, I will talk about tonight. It's a wonderful target. It's Cytec's new Millennium Project, the Grand Prize of remote viewing, if you will, and that's something that I turn my attention to. But this one, sometimes, when you're out there in the matrix on what we would call an open search, it's as if the collective unconscious is just trying to shove this in your face, saying you need to see this. Now, when we produce the information connected with that, now one has a responsibility. Do I or do I not tell anyone? Yeah. So that's you know I don't know what purpose is served by telling anyone, but I think in this case at least there obviously is a purpose served.
+This one I stumbled across. There's not anything that I wanted to know about. There are a lot of other things. One of them, in particular, I will talk about tonight. It's a wonderful target. It's PsiTech's new Millennium Project, the Grand Prize of remote viewing, if you will, and that's something that I turn my attention to. But this one, sometimes, when you're out there in the matrix on what we would call an open search,
+
+[00:43:04] Art Bell:  
+Yes.
+
+[00:43:05] Edward A. Dames:  
+It's as if the collective unconscious is just trying to shove this in your face, saying you need to see this. Now, when we produce the information connected with that, now one has a responsibility. Do I or do I not tell anyone?
+
+[00:43:23] Art Bell:  
+Yeah.
+
+[00:43:23] Edward A. Dames:  
+So that's you know I don't know what purpose is served by telling anyone, but I think in this case at least-
+
+[00:43:32] Art Bell:  
+Well, there obviously is a purpose served.
 
 [00:43:33] Edward A. Dames:  
 In this case, there is at least the chance that additional law enforcement will be in the area at the time it goes down. However, I do not think they can prevent it.
@@ -455,13 +575,25 @@ In this case, there is at least the chance that additional law enforcement will 
 What kind of you obviously you would go to I don't know the FBI or whoever. In this case, domestic terrorism. I would imagine the FBI. What kind of greeting do you expect from the authorities bearing this kind of information?
 
 [00:44:02] Edward A. Dames:  
-Well, don't forget my roots are you know I count I come from an intelligence background. So there were many cases that we had where we worked with the FBI, the Secret Service, Drug Enforcement agency. So they take you seriously. They know who I am, and they know who Cytech is. Especially CIA. CIA has asked for courtesy copies of our reports in the past, and so I've still got the connections that I need to get the information out there. And
+Well, don't forget my roots are you know I count I come from an intelligence background. So there were many cases that we had where we worked with the FBI, the Secret Service, Drug Enforcement agency.
+
+[00:44:16] Art Bell:  
+So they take you seriously.
+
+[00:44:17] Edward A. Dames:  
+They know who I am, and they know who PsiTech is. Especially CIA. CIA has asked for courtesy copies of our reports in the past, and so I've still got the connections that I need to get the information out there. And in this case, it's the responsible thing to put this out.
 
 [00:44:38] Art Bell:  
-In this case, it's the responsible thing to put this out. Well, America has been almost unreasonably lucky with regard to the amount of domestic terrorism from foreign sources that we have suffered. I mean, it's been incredible. The FBI and the CIA have caught almost all of them with rockets and destructive devices of all kinds. You know, they've stopped people on the highway and the rest of it, and one has to wonder if it's been more than just blind luck and good hard work.
+Well, America has been almost unreasonably lucky with regard to the amount of domestic terrorism from foreign sources that we have suffered. I mean, it's been incredible. The FBI and the CIA have caught almost all of them with rockets and destructive devices of all kinds. You know, they've stopped people on the highway and the rest of it, and one has to wonder if it's been more than just blind luck and good hard work.
 
 [00:45:09] Edward A. Dames:  
-Both, both, but that can't go on forever, of course, and it hasn't. Oklahoma City and and the world, the trade center. That's true. Cases in point.
+Both, both, but that can't go on forever, of course, and it hasn't. Oklahoma City and and the world, the trade center.
+
+[00:45:17] Art Bell:  
+That's true.
+
+[00:45:18] Edward A. Dames:  
+Cases in point.
 
 [00:45:20] Art Bell:  
 Absolutely true. All right, hold on, Ed. We're at the bottom of the hour. My guest is Major Ed Dames. PsiTech’s Ed Dames. I'm Art Bell, and this is Coast to Coast AM.
@@ -650,22 +782,52 @@ Enough said.
 All right. This then. Art. What about the people who could avoid being killed by knowing when and where to avoid the terrorist act predicted by Mr. Dames? seems irresponsible not to give out this information. Ron in Mountain View, California.
 
 [01:06:51] Edward A. Dames:  
-It's a tough call, Art. It's a tough call because I am not sure if I would be able to prevent any death, not even one, for instance, by giving away the attack site, the center of mass of the attack site. Right. So the best thing I can do is provide the authorities the information because if a terrorist wants to attack, they're going to do it. There's, I mean, there's only so much that one can do to try to surveil an area. And yeah, we're a free country. Number Number two is that technical remote viewing is still ahead of its time. It's catching up. It has a large following and and in science and technology in the medical arena where we've done some very impressive work. But it's still catching up. Law enforcement has not come around yet to using TRV. Although we've trained many police officers as individuals, it is not accepted except by small circles within, let's say, the FBI and certain drug enforcement agencies where they've really seen how valuable it is. It isn't a widespread acceptance yet. It will be maybe five years from now. So we're just not going to make a big impact. telling law enforcement that hey, you're going to expect an attack right here. The most that we can gain is the most that I hope to gain, and that's an increased surveillance because of our track record.
+It's a tough call, Art. It's a tough call because I am not sure if I would be able to prevent any death, not even one, for instance, by giving away the attack site, the center of mass of the attack site.
+
+[01:07:11] Art Bell:  
+Right.
+
+[01:07:11] Edward A. Dames:  
+So the best thing I can do is provide the authorities the information because if a terrorist wants to attack, they're going to do it. There's, I mean, there's only so much that one can do to try to surveil an area. And-
+
+[01:07:29] Art Bell:  
+Yeah, we're a free country, you know.
+
+[01:07:30] Edward A. Dames:  
+Number one. Number two is that technical remote viewing is still ahead of its time. It's catching up. It has a large following and and in science and technology in the medical arena where we've done some very impressive work. But it's still catching up. Law enforcement has not come around yet to using TRV. Although we've trained many police officers as individuals, it is not accepted except by small circles within, let's say, the FBI and certain drug enforcement agencies where they've really seen how valuable it is. It isn't a widespread acceptance yet. It will be maybe five years from now. So we're just not going to make a big impact. telling law enforcement that hey, you're going to expect an attack right here. The most that we can gain is the most that I hope to gain, and that's an increased surveillance because of our track record.
 
 [01:08:29] Art Bell:  
 All right, a big event. You've talked about a nuclear device being used by the North Koreans against the South. Wow.
 
 [01:08:36] Edward A. Dames:  
-Use of a nuclear weapon, yes. On this and globally, yes. In anger, will be by by the North
+The next use of a nuclear weapon
+
+[01:08:38] Art Bell:  
+Nuclear weapon, yes.
+
+[01:08:39] Edward A. Dames:  
+On this and globally
+
+[01:08:41] Art Bell:  
+Yes.
+
+[01:08:41] Edward A. Dames:  
+In anger, will be by by the North Koreans.
 
 [01:08:44] Art Bell:  
-Koreans. The North Koreans. Is there any update on what's going on with North Korea?
+The North Koreans. Is there any update on what's going on with North Korea?
 
 [01:08:49] Edward A. Dames:  
-No, not from PsiTech. Not from PsiTech. North Korea is lining up missiles. I mean, they're putting them on transporter erector launchers, and there's at least six out there right now. Six of them? Mm-hmm. With nuclear devices? No, no, no. So six of them,
+No, not from PsiTech. Not from PsiTech. North Korea is lining up missiles. I mean, they're putting them on transporter erector launchers, and there's at least six out there right now. So-
+
+[01:09:04] Art Bell:  
+Six of them?
+
+[01:09:06] Edward A. Dames:  
+Mm-hmm.
 
 [01:09:06] Art Bell:  
-With nuclear devices.
+With nuclear devices?
 
 [01:09:08] Edward A. Dames:  
 No, no, no.
@@ -677,22 +839,40 @@ Capable of carrying nuclear.
 That's correct.
 
 [01:09:12] Art Bell:  
-Russia is in turmoil right now. Ed, Boris Yeltsin again ill, and the Chechen thing flaring up once again. Anything on
+Russia is in turmoil right now. Ed, Boris Yeltsin again ill, and the Chechen thing flaring up once again. Anything on that?
 
 [01:09:27] Edward A. Dames:  
-That? No, and that's not something I want to look at, Art. I just don't want to do that anymore.
+No, and that's not something I want to look at, Art. I just don't want to do that anymore.
 
 [01:09:32] Art Bell:  
-Too much like the bad old
+Too much like the bad old days?
 
 [01:09:34] Edward A. Dames:  
-Days. Yeah, it's. I mean, this is a confluence of events. There's really no utility that's served by looking in terms of predictive intelligence. All eyes in the Department of Defense and the Joint Staff are looking at that right now, as well as North Korea. So there's really nothing that technical remote viewing could do in terms of helping that situation out. I'd rather look at some positive things. There's a lot of doom and gloom out there.
+Yeah, it's. I mean, this is a confluence of events. There's really no utility that's served by looking in terms of predictive intelligence. All eyes in the Department of Defense and the Joint Staff are looking at that right now, as well as North Korea. So there's really nothing that technical remote viewing could do in terms of helping that situation out. I'd rather look at some positive things. There's a lot of doom and gloom out there.
 
 [01:10:05] Art Bell:  
 I know,
 
 [01:10:06] Edward A. Dames:  
-And I think it's about time we turn our attention to some positive things. That's what that's what I want to do to start this new millennium off. And we have in-house a real showstopper coming up. Oh, it's the grand prize of remote viewing, and we're going to go for it. A big treasure hunt, very significant treasure hunt, is what what what? It's our new millennium project. Well, well, yes. It's a treasure hunt. We're in SciTech. We're going to put an X on a pinpoint location of one one of the big the grandest treasures in history.
+And I think it's about time we turn our attention to some positive things. That's what that's what I want to do to start this new millennium off. And we have in-house a real showstopper coming up.
+
+[01:10:20] Art Bell:  
+Oh?
+
+[01:10:21] Edward A. Dames:  
+It's the grand prize of remote viewing, and we're going to go for it. A big treasure hunt, very significant treasure hunt. And it is-
+
+[01:10:32] Art Bell:  
+What, what, what?
+
+[01:10:32] Edward A. Dames:  
+It's our new millennium project. Well, well, guess. It's a treasure hunt. We're-
+
+[01:10:39] Art Bell:  
+Yes?
+
+[01:10:39] Edward A. Dames:  
+In PsiTech. We're going to put an X on a pinpoint location of one one of the big the grandest treasures in history.
 
 [01:10:48] Art Bell:  
 Ah, and by that, I assume you don't mean a big chest filled with gold coins and trinkets.
@@ -1093,24 +1273,66 @@ It.
 I'm not sure that answered my question. If somebody wanted to inject into the collective unconscious concept that oh hell I don't know, the sun is going to explode and wipe out Earth or whatever some some major something like that. Would that
 
 [01:42:59] Edward A. Dames:  
-We can discriminate in technical remote viewing between an idea and a physic just in the idea itself, right? And the physicality of an event, okay? All right, we that's that's an easily distinguishable thing, especially to skilled viewers. For instance, the idea that let's say there's a movie out there about an explosion at a nuclear plant, right? And it's a popular movie, that happens to be the subject, the search subject of a professional remote viewer. They come up with an explosion at a nuclear plant. The professional remote viewer is going to know that the difference between the movie and the real event. So if there really is no explosion at a nuclear plant in the near future, and that's the subject of search, and the viewer comes up with the idea of this movie, they're going to know that hey, this is not real. It's what I'm looking for. Does not exist. It's just a movie.
+We can discriminate in technical remote viewing between an idea and a physic just in the idea itself.
+
+[01:43:07] Art Bell:  
+Right.
+
+[01:43:07] Edward A. Dames:  
+And the physicality of an event, okay?
+
+[01:43:13] Art Bell:  
+All right.
+
+[01:43:14] Edward A. Dames:  
+We that's that's an easily distinguishable thing, especially to skilled viewers. For instance, the idea that let's say there's a movie out there about an explosion at a nuclear plant.
+
+[01:43:28] Art Bell:  
+Right.
+
+[01:43:28] Edward A. Dames:  
+And it's a popular movie, that happens to be the subject, the search subject of a professional remote viewer. They come up with an explosion at a nuclear plant. The professional remote viewer is going to know that the difference between the movie and the real event. So if there really is no explosion at a nuclear plant in the near future, and that's the subject of search, and the viewer comes up with the idea of this movie, they're going to know that hey, this is not real. It's what I'm looking for. Does not exist. It's just a movie.
 
 [01:44:05] Art Bell:  
-It's just a movie. I remember a movie about a nuclear meltdown. It's been a too long time.
+It's just a movie. I remember a movie about a nuclear meltdown.
 
-Then there was Three Mile Island and Chernobyl. But the movie. Here comes the fax I want to read you, and I don't.
+Then there was Three Mile Island and Chernobyl. But the movie. Here comes the fax I want to read to you, and I don't-
 
 [01:44:30] Edward A. Dames:  
-I hold it, Art. I took a look at that down and dirty at that gyre object. Oh. It's a man-made object. It's a piece of molten metal like aluminum.
+Hold it, Art. I took a look at that down and dirty at that Guyra object.
+
+[01:44:35] Art Bell:  
+Oh!
+
+[01:44:35] Edward A. Dames:  
+It's a man-made object. It's a piece of molten metal like aluminum.
 
 [01:44:39] Art Bell:  
-Really? Yeah.
+Really?
 
-[01:44:42] Edward A. Dames:  
-So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters. Oh yes. Well, you know there are nuclear bunker busters. Did you know that? No. Think of a warhead that has to go down into the earth. You know there are command posts in certain parts of the world that are a mile deep. Sure. How do you get at them? Well, you build a warhead that can penetrate earth through a whole bunch of granite, thousands of feet of granite before it explodes. Now, where do you think we
+[01:44:39] Edward A. Dames:  
+Yeah. So it's not. It's not anything else. You know, the Australian Outback is an impact zone for a lot of tests. For instance, you're familiar with bunker busters.
+
+[01:44:52] Art Bell:  
+Oh yes.
+
+[01:44:53] Edward A. Dames:  
+Well, you know there are nuclear bunker busters. Did you know that?
+
+[01:44:58] Art Bell:  
+No.
+
+[01:44:59] Edward A. Dames:  
+Think of a warhead that has to go down into the earth. You know there are command posts in certain parts of the world that are a mile deep.
+
+[01:45:08] Art Bell:  
+Sure.
+
+[01:45:08] Edward A. Dames:  
+How do you get at them? Well, you build a warhead that can penetrate earth through a whole bunch of granite, thousands of feet of granite before it explodes. Now, where do you think we test those?
 
 [01:45:23] Art Bell:  
-Test those? Australia.
+Australia?
 
 [01:45:24] Edward A. Dames:  
 You got it.
@@ -1119,7 +1341,13 @@ You got it.
 I didn't know that.
 
 [01:45:26] Edward A. Dames:  
-Got that through no peewing. All right. The reason why was because it was a enigmatic seismic event there once, and seismologists from around the world could not figure out what kind of thing this was. That's what it was. It was the impact of one of these devices that was being tested.
+Mm-hmm. Got that through remote viewing.
+
+[01:45:29] Art Bell:  
+All right.
+
+[01:45:29] Edward A. Dames:  
+The reason why was because it was a enigmatic seismic event there once, and seismologists from around the world could not figure out what kind of thing this was. That's what it was. It was the impact of one of these devices that was being tested.
 
 [01:45:44] Art Bell:  
 God, we're idiots. All right, here’s the fax. “Hi, Art. Sorry for the interruption, but I'd like to have a response to this. A couple of years ago, after several days of brainstorming over some of the alleged Martian artifacts, I finally threw in the towel and went to bed, still obsessing. When that twilight state finally started to steal over me, I seemed to see a large, dark space. Comparatively speaking, it was to the space shuttle hangar as that edifice is to an outhouse. Hanging suspended under a truncated funnel-shaped roof is a huge black, a blue-black ball shape, not connected to anything that I can see. In the entrance to the chamber is a pedestal, triangular in shape, made of glass or some clear crystal, with a beveled face tilted at thirty odd degrees. This turned toward the entrance. There's much more, but due to time constraints, I declined to go any further. Could you ask Ed if he has seen anything like this?”

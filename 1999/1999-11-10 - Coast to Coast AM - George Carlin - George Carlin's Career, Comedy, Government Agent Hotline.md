@@ -898,19 +898,43 @@ Well, what's scarier about all that is? Wouldn't you think that before they clea
 Yeah, I would. I would think that.
 
 [01:14:44] Caller 8 (Larry):  
-That that bothers me. I think more than than the substance of what what.
+That that bothers me. I think more than than the substance of what he said.
 
 [01:14:48] Art Bell:  
-But see, I imagine a conversation that says, "Well, look, we can't say that, right? Right. We don't want to panic anybody, so we're going to make a general statement that the savings and the safety of the American people are assured."
+But see, I imagine a conversation that says, "Well, look, we can't say that, right?"
+
+[01:14:56] Caller 8 (Larry):  
+Right.
+
+[01:14:57] Art Bell:  
+"We don't want to panic anybody, so we're going to make a general statement that the savings and the safety of the American people are assured."
 
 [01:15:04] Caller 8 (Larry):  
-Well, your updated forecast tonight of what you think might happen is what I've been saying all along, and I think that that is what's going to happen. I think almost nothing at the stroke of midnight, except maybe a few pranksters here and there. But come Monday morning, come the mid-size or the smaller-size companies that says, "I had a heck with it. We'll take the ostrich approach or deal with it when it happens."
+Well, your updated forecast tonight of what you think might happen is what I've been saying all along, and I think that that is what's going to happen. I think almost nothing at the stroke of midnight, except maybe a few pranksters here and there. But come Monday morning, come the mid-size or the smaller-size companies that says,
+
+[01:15:20] Art Bell:  
+Yep.
+
+[01:15:21] Caller 8 (Larry):  
+"Ah, to heck with it. We'll take the ostrich approach or"
+
+[01:15:22] Art Bell:  
+That's right.
+
+[01:15:23] Caller 8 (Larry):  
+"deal with it when it happens."
 
 [01:15:23] Art Bell:  
 That's right. They're going to be dealing with it.
 
 [01:15:24] Caller 8 (Larry):  
-The minute that they do date computations, there will be a problem. I know. One little tip I found, and I don't have the dates right here, is this. Everyone says, well, you might be able to buy some time by backing things up to 19. I believe it was 72. And as you and I both know, that very few computers will go back that far. But there are closer dates. I believe, and I'm not sure this. I think it's 1996 or 1994 that you could use up until February 28th. That'll give you the same day of the week. February 29th is a no go. There's nothing in going back to 72 that has that same day of the week. But beginning but beginning on March the 1st, you can then again use another date that that's just a few years back. Now what that would do is buy you some time and give you the correct day of the week. It will not give you date computations between years.
+The minute that they do date computations, there will be a problem.
+
+[01:15:29] Art Bell:  
+I know.
+
+[01:15:29] Caller 8 (Larry):  
+One little tip I found, and I don't have the dates right here, is this. Everyone says, well, you might be able to buy some time by backing things up to 19. I believe it was 72. And as you and I both know, that very few computers will go back that far. But there are closer dates. I believe, and I'm not sure this. I think it's 1996 or 1994 that you could use up until February 28th. That'll give you the same day of the week. February 29th is a no go. There's nothing in going back to 72 that has that same day of the week. But beginning but beginning on March the 1st, you can then again use another date that that's just a few years back. Now what that would do is buy you some time and give you the correct day of the week. It will not give you date computations between years.
 
 [01:16:16] Art Bell:  
 Okay, that worries me, and the fact that power companies are waiting to see what is going to happen with regard to the embedded chip problem.
@@ -1765,7 +1789,31 @@ Well, okay, fine. Now that I agree to, I agree with. Let me let me point somethi
 All right.
 
 [02:11:13] George Carlin:  
-I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out? Yeah. And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure. I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto. Absolutely. And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology. And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
+I have often confronted. Well, originally I confronted it for myself, but I've been confronted with the idea of you know when does one sell out? When have you sold out?
+
+[02:11:27] Art Bell:  
+Yeah.
+
+[02:11:27] George Carlin:  
+And I have a problem with people who try to make that a black or white issue. To me, the idea of compromise or adjustment is on a scale. It's on a continuum. The most the purest person in the world would have to live in the woods and eat bark and make his own clothing to be truly pure.
+
+[02:11:49] Art Bell:  
+That's right.
+
+[02:11:49] George Carlin:  
+I mean, even Ted Kaczynski, who hated technology, used a typewriter to type his manifesto.
+
+[02:11:56] Art Bell:  
+Absolutely.
+
+[02:11:57] George Carlin:  
+And he rode buses, the interstate bus system, to go to a post office to mail the United States government to mail his bombs, which were also a form of crude technology.
+
+[02:12:07] Art Bell:  
+Mm.
+
+[02:12:08] George Carlin:  
+And certainly, no one would say, "Well, Ted's a sellout." So these things exist on a scale, a sliding scale, and each person must decide how much of an adjustment or compromise, if you will, they are going to make in order to do the thing that's important to them, in order to continue to be the person they want to be. And I have to sell tickets. I have to sell CDs. I have to be in the commercial world. I talked about my IRS problem. That's only because I earned big, so I'm not pure. I don't, you know, I don't say that that's my scene. My scene is that I try to keep as much of my values intact as I can and still exist in this world and not be some sort of a martyr when everyone else is running around taking care of their selves.
 
 [02:12:58] Art Bell:  
 Did you read? Did you ever read Kaczynski's manifesto?
@@ -1774,13 +1822,13 @@ Did you read? Did you ever read Kaczynski's manifesto?
 No, I I started to and
 
 [02:13:04] Art Bell:  
-He actually had a lot of good points. Well,
+He actually had a lot of good points.
 
 [02:13:05] George Carlin:  
-Of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this culture we've evolved and I think there's a place for people who decide to take lives in order to make a point. Well,
+Well, of course, you know, well, I happen to admire people like that. To tell you the truth, I know that the taking of human life to some people is not a good thing, but I don't think we've made human life very very valuable in this culture we've evolved and I think there's a place for people who decide to take lives in order to make a point.
 
 [02:13:30] Art Bell:  
-There's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, "I don't give a damn whether I live or die."
+Well, there's a lot of that going on. I there was a guy on TV and I can't remember the special I saw, but it was a you know one of these LA gang members, and he looked right into the screen, and he said, "I don't give a damn whether I live or die."
 
 [02:13:41] George Carlin:  
 Yeah.
@@ -1957,7 +2005,7 @@ Oh,
 I had a government agent line open earlier.
 
 [02:25:55] George Carlin:  
-Really? Yeah. You know, my biggest sadness is that I do go to sleep. Not my biggest sadness. Listen to this hyperbole, God, I gotta slap myself. One of my disappointments is that I don't get to hear you every night all the way through, and that I don't get to hear you every night. I do go to sleep a little bit early. Down here in Las Vegas, I do go to sleep late, but I'm usually writing at night and working on my computer.
+Really? Yeah. Art, you know, my biggest sadness is that I do go to sleep. Not my biggest sadness. Listen to this hyperbole, God, I gotta slap myself. One of my disappointments is that I don't get to hear you every night all the way through, and that I don't get to hear you every night. I do go to sleep a little bit early. Down here in Las Vegas, I do go to sleep late, but I'm usually writing at night and working on my computer.
 
 [02:26:20] Art Bell:  
 Okay, then listen to me. Tomorrow night,
@@ -1966,7 +2014,13 @@ Okay, then listen to me. Tomorrow night,
 I don't—
 
 [02:26:22] Art Bell:  
-Have you ever heard of Ed Dames? He's a remote viewer. You know, we spent 20 million dollars on a remote viewing program in the government. He was part of that.
+Have you ever heard of Ed Dames?
+
+[02:26:24] George Carlin:  
+You know-
+
+[02:26:25] Art Bell:  
+He's a remote viewer. But, you know, we spent 20 million dollars on a remote viewing program in the government. He was part of that.
 
 [02:26:31] George Carlin:  
 You've had him on before, haven't you?

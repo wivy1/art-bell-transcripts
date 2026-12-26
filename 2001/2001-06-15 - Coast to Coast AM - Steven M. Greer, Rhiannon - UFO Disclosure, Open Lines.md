@@ -176,22 +176,28 @@ Well, you have to understand, and I'm sure you do know this, Art, but for your l
 But isn't the clear implication of this that the president, even if he knows, actually doesn't have the power to do anything about it. If there can be a level of decision makers that say we're not going to tell the president because we don't think he'll keep the secret, that means there's a government behind the government.
 
 [00:28:45] Steven M. Greer:  
-Right, and you know, Bill Clinton leaned over and told Sarah McClendon, who hosted us at the National Press Club on May 9th. This is a story I haven't told, but I'm going to tell you now. She told me this. Bill Clinton leaned over to her and said, because she brought this issue up to Bill Clinton, says, "Why don't you do something about what Dr. Greer and this group is trying to do?" And he'd been over and he said, "Sarah, there's a secret government within the government, and I don't control it." Now, the point here, however, is that you have precisely the power in your life that you manifest. Listen to what I'm saying. You do each of you, everyone listening. And I think the president of the United States has a huge amount of power. And if he wanted to do it, he could make things happen to get this out there. Now, would it take courage? Yes. Would it take a certain amount of fearlessness? Yes. But it's doable. And what we're saying is that making that happen is really now in the hands of the people, because the people are going to have to get behind this and push and put pressure and put heat on this issue for it to happen. Because in Washington, the way Washington works, they don't deal with anything they don't have to deal with. And unless the public, we the people, make it quite clear that this isn't going to go away, we're going to keep bringing it up. The twenty men that were there and women on May 9th are only one fifth of the ones we've already gotten testimony from, and I've got three hundred more. So we're going to keep this pressure up, but we need the public to help. But if they do, then the politicians are going to say, "Hey, look, this is going on. There's enough pressure out there that we can justify stepping out on it because the people are giving us protection. The people are demanding this." Well, and I've had so many people in Congress tell me that
+Right, and you know, Bill Clinton leaned over and told Sarah McClendon, who hosted us at the National Press Club on May 9th. This is a story I haven't told, but I'm going to tell you now. She told me this. Bill Clinton leaned over to her and said, because she brought this issue up to Bill Clinton, says, "Why don't you do something about what Dr. Greer and this group is trying to do?" And he'd been over and he said, "Sarah, there's a secret government within the government, and I don't control it." Now, the point here, however, is that you have precisely the power in your life that you manifest. Listen to what I'm saying. You do each of you, everyone listening. And I think the president of the United States has a huge amount of power. And if he wanted to do it, he could make things happen to get this out there. Now, would it take courage? Yes. Would it take a certain amount of fearlessness? Yes. But it's doable. And what we're saying is that making that happen is really now in the hands of the people, because the people are going to have to get behind this and push and put pressure and put heat on this issue for it to happen. Because in Washington, the way Washington works, they don't deal with anything they don't have to deal with. And unless the public, we the people, make it quite clear that this isn't going to go away, we're going to keep bringing it up. The twenty men that were there and women on May 9th are only one fifth of the ones we've already gotten testimony from, and I've got three hundred more. So we're going to keep this pressure up, but we need the public to help. But if they do, then the politicians are going to say, "Hey, look, this is going on. There's enough pressure out there that we can justify stepping out on it because the people are giving us protection. The people are demanding this."
+
+[00:30:32] Art Bell:  
+Well, it's prob-
+
+[00:30:33] Steven M. Greer:  
+And I've had so many people in Congress tell me that
 
 [00:30:35] Art Bell:  
 It's probably dangerous for you, and it's probably a little dangerous for me, and for anybody else involved in this.
 
 [00:30:40] Steven M. Greer:  
-Well, I think it's dangerous to drive on the freeways of
+Well, I think it's dangerous to drive on the freeways of L.A.
 
 [00:30:43] Art Bell:  
-L.A.
+That's right.
 
 [00:30:44] Steven M. Greer:  
-And so, all
+And so-
 
 [00:30:45] Art Bell:  
-Listen, I've got a hard question for you, but I think it's worth asking because I think the answer will probably help a lot of people trying to think what to do right now. James in Lancaster, Pennsylvania, asks or says, actually, doesn't this man, meaning you, understand that oaths mean something to some men?
+All right, listen, I've got a hard question for you, but I think it's worth asking because I think the answer will probably help a lot of people trying to think what to do right now. James in Lancaster, Pennsylvania, asks or says, actually, doesn't this man, meaning you, understand that oaths mean something to some men?
 
 [00:31:05] Steven M. Greer:  
 Absolutely, and they do if they are legitimate. And most of the all these people, if you look at the testimony of these people who've come forward, in many of them they say they know that God wants this truth out. One man who was with the NRO, the National Reconnaissance Office, said that in his testimony. Other men have said that they know they realize late in their careers, that there was an illegitimate power keeping this secret, and so those oaths are illegitimate. Now, are there valid oaths and national security obligations? Absolutely, but on this issue, are we going to let people commit planeticide-the killing of an entire planet, the ruining of our biosphere-an energy crisis with rolling blackouts in California, unnecessarily? Hell no. I mean, I think it's time for-and I think most of these military men and women have said enough is enough. It's time for one chapter in human history to close. Let's open another one, and they are totally legitimate in doing that. They are not violating any legitimate oath. There are legitimate ones.
@@ -1091,13 +1097,31 @@ If the threat is of that magnitude, then what are we going to do? Take the secre
 That's a good point. That's a good point. But I just I get the feeling that I watch. I love to watch shows like on the Learning Channel and stuff, and watch all of this stuff about our advanced technology, this stealth fighter, and so on. And one of the things that always comes up is that there's some government official sitting there, and he says, "You know, we're always about 50 years of anything ahead of anything you can imagine."
 
 [01:49:38] Art Bell:  
-Absolutely. Thank you very much. And so, the stealth technology is now old stuff, right?
+Abs-
+
+[01:49:39] Caller 8:  
+Technology-wise.
+
+[01:49:39] Art Bell:  
+Thank you very much. And so, the stealth technology is now old stuff.
 
 [01:49:44] Caller 8:  
-And so, I don't think it's ever possible for us to imagine that if we have extraterrestrial technology, that it will ever be obsolete. And so, therefore, it seems possible to me that it should never be disclosed, just as a matter of course of national security. I mean, obviously, some of the applications that are their peaceable applications, I'm all for you know allowing everybody to have access to.
+Right. And so, I don't think it's ever possible for us to imagine that if we have extraterrestrial technology, that it will ever be obsolete. And so, therefore, it seems possible to me that it should never be disclosed, just as a matter of course of national security. I mean, obviously, some of the applications that are their peaceable applications, I'm all for you know allowing everybody to have access to.
 
 [01:50:10] Art Bell:  
-Well, again, we can national security ourselves to death, and if our ecology is really as fragile as it would seem right now with the changes we're going through, and now is not the time, then when is? Right. Appreciate your call, sir. Thank you. Thank you. Wildcard line, you're on the air. Hi.
+Well, again, we can national security ourselves to death, and if our ecology is really as fragile as it would seem right now with the changes we're going through, and now is not the time, then when is?
+
+[01:50:25] Caller 8:  
+Right.
+
+[01:50:26] Art Bell:  
+Appreciate your call, sir.
+
+[01:50:26] Caller 8:  
+Thank you.
+
+[01:50:27] Art Bell:  
+Thank you. Wildcard line, you're on the air. Hi.
 
 [01:50:29] Caller 9 (Joy):  
 Hi. How are you this evening?

@@ -619,19 +619,55 @@ Listening to KEX, I guess in Portland.
 Portland, yes.
 
 [00:35:32] Caller 8 (Jack):  
-Yeah, you know, Art. I oh, by the way, the grow lamps on the moon's great. But anyway, yeah, you know, I looked at this starting right here at home.
+Yeah, you know, Art. I oh, by the way, the grow lamps on the moon's great. But anyway, yeah, you know, I looked at this starting right here at home, okay?
 
 [00:35:42] Art Bell:  
-Okay. You looked at what?
+You looked at what? You looked-
 
 [00:35:43] Caller 8 (Jack):  
-You looked considering the end of the world. Oh. How would it end? Okay. Yes. So I live in a county that has about 25,000 people. And I've been here 12 years, and in that length of time, I either knew casually or fairly well, five suicides, and one of them was a murder suicide. I've known kidnappings and murders. They have a they run a roster in the local paper here. And this is 25,000 people. Our neighbors can't get along with each other, right? And I'm looking at this, and I'm saying, gee, if this is the way it is with the with an area that's supposed to be, you know, relatively friendly, I says, how would it be a worldwide or how about nationwide? And then I was listening. I think it was probably your show.
+Considering the end of the world.
+
+[00:35:45] Art Bell:  
+Oh.
+
+[00:35:46] Caller 8 (Jack):  
+How would it end? Okay.
+
+[00:35:47] Art Bell:  
+Yes.
+
+[00:35:47] Caller 8 (Jack):  
+So I live in a county that has about 25,000 people.
+
+[00:35:51] Art Bell:  
+Mm-hmm.
+
+[00:35:52] Caller 8 (Jack):  
+And I've been here 12 years, and in that length of time, I either knew casually or fairly well, five suicides, and one of them was a murder suicide. I've known kidnappings and murders. They have a they run a roster in the local paper here.
+
+[00:36:11] Art Bell:  
+Mm-hmm.
+
+[00:36:11] Caller 8 (Jack):  
+And this is 25,000 people. Our neighbors can't get along with each other, right?
+
+[00:36:17] Art Bell:  
+No.
+
+[00:36:17] Caller 8 (Jack):  
+And I'm looking at this, and I'm saying, gee, if this is the way it is with the with an area that's supposed to be, you know, relatively friendly, I says, how would it be a worldwide or how about nationwide? And then I was listening. I think it was probably your show.
 
 [00:36:32] Art Bell:  
 Well, what are you referring to? If aliens should land, you mean?
 
 [00:36:35] Caller 8 (Jack):  
-No, no, no, no. What I'm referring to is mankind can't get along with mankind. Right. Can't get along with your neighbors.
+No, no, no, no. What I'm referring to is mankind can't get along with mankind.
+
+[00:36:39] Art Bell:  
+Right.
+
+[00:36:40] Caller 8 (Jack):  
+Can't get along with your neighbors.
 
 [00:36:41] Art Bell:  
 Right.
@@ -1555,22 +1591,40 @@ That's not.
 No.
 
 [01:22:58] Caller 22:  
-What about
+What about-
 
 [01:22:59] Art Bell:  
-No missiles that can go from China to the U.S. in seven seconds? Seven seconds? No. There is not. No.
+There are no missiles that can go from China to the U.S. in seven seconds. No.
+
+[01:23:04] Caller 22:  
+Seven seconds?
+
+[01:23:04] Art Bell:  
+No.
+
+[01:23:05] Caller 22:  
+There is not?
+
+[01:23:06] Art Bell:  
+No.
 
 [01:23:06] Caller 22:  
 And what about aliens? How do you think? How do you feel about aliens?
 
 [01:23:08] Art Bell:  
-25, 26 minutes.
+25, 26 minutes. Yeah.
 
 [01:23:11] Caller 22:  
-Yeah. In aliens, do you think they exist?
+In aliens, do you think they exist?
 
 [01:23:14] Art Bell:  
-Do I think aliens exist? More than probably, yes.
+Do I think aliens exist?
+
+[01:23:16] Caller 22:  
+Mm-hmm.
+
+[01:23:16] Art Bell:  
+More than probably, yes.
 
 [01:23:18] Caller 22:  
 Why is that?
@@ -1879,13 +1933,25 @@ The universe expanding. What would happen is: imagine yourself standing outside,
 Oh, you mean colliding galaxies? Oh, that would be very bad.
 
 [01:40:06] Caller 27 (Miller):  
-And all of a sudden, you're just standing outside. Yes. This galaxy just swallows Earth and all the planets in this galaxy, and you're on your way into the black hole.
+And all of a sudden, you're just standing outside.
+
+[01:40:08] Art Bell:  
+Yes.
+
+[01:40:08] Caller 27 (Miller):  
+This galaxy just swallows Earth and all the planets in this galaxy, and you're on your way into the black hole.
 
 [01:40:16] Art Bell:  
-Yeah. I or how about Earth drives itself into a black hole? Yeah. I mean, or a black hole gets us. Then I mean that's it. Then all life would end.
+Yeah. I or how about Earth drives itself into a black hole?
+
+[01:40:22] Caller 27 (Miller):  
+Yeah.
+
+[01:40:22] Art Bell:  
+I mean, or a black hole gets us. Then I mean that's it. Then all life would end in such-
 
 [01:40:28] Caller 27 (Miller):  
-And that would be the end of the world.
+That would be the end of the world. That's for sure.
 
 [01:40:31] Art Bell:  
 In such an instant that it would just it'd be like that. I mean, it would be over for everybody and everything all at once. A black hole would devour all.
@@ -2275,19 +2341,37 @@ I want to talk about the porno industry that is responsible for the atrocities i
 What?
 
 [01:54:11] Caller 31 (J.C. Webster III):  
-The reason they're responsible, they are the ones who need to be held responsible, not our brave men and women and our glorious administration. It is the pornography industry that has filled their minds with debauchery and perversion that brought them. And it's another reason why we shouldn't have women in combat because they go completely mad. And those porno pictures that we saw coming out of Iraq. Not that those people didn't deserve it. What? They were influenced. They were polluted by the porno industry. It is their fault. We want to hang a hook on it, someone. It is the porno industry.
+The reason they're responsible, they are the ones who need to be held responsible, not our brave men and women and our glorious administration. It is the pornography industry that has filled their minds with debauchery and perversion that brought them. And it's another reason why we shouldn't have women in combat because they go
+
+[01:54:26] Art Bell:  
+What?
+
+[01:54:26] Caller 31 (J.C. Webster III):  
+Completely mad. And those porno pictures that we saw coming out of Iraq. Not that those people didn't deserve it.
+
+[01:54:34] Art Bell:  
+What?
+
+[01:54:34] Caller 31 (J.C. Webster III):  
+They were influenced. They were polluted by the porno industry. It is their fault. We want to hang a hook on it, someone. It is the porno industry.
 
 [01:54:42] Art Bell:  
 Somebody ought to hang you on a hook. You know what? Where do you come up with a connection between the porno industry and the war in Iraq?
 
 [01:54:49] Caller 31 (J.C. Webster III):  
-Well, did you take a look at those pictures? Yeah. They looked pretty pornographic to me.
+Well, did you take a look at those pictures?
+
+[01:54:52] Art Bell:  
+Yeah.
+
+[01:54:52] Caller 31 (J.C. Webster III):  
+They looked pretty pornographic to me.
 
 [01:54:55] Art Bell:  
-Well, they-
+Well, they looked-
 
 [01:54:56] Caller 31 (J.C. Webster III):  
-Look. I'm talking. I'm talking about the so-called abuses at the prison.
+I'm talking. I'm talking about the so-called abuses at the prison.
 
 [01:55:01] Art Bell:  
 But the pornographic.
@@ -2299,10 +2383,22 @@ They looked more like a porno party to me, like a frat party.
 Well.
 
 [01:55:07] Caller 31 (J.C. Webster III):  
-And it's because the minds of our soldiers, our brave men and women, have been polluted by the Hollywood filth, the sewer that is Hollywood, which is pouring its pornography out into the culture with Marilyn Manson and all the other porno pornographers that are out there. That's the majority of my time is spent is fighting pornography.
+And it's because the minds of our soldiers, our brave men and women, have been polluted by the-
+
+[01:55:11] Art Bell:  
+Porn-
+
+[01:55:11] Caller 31 (J.C. Webster III):  
+By the Hollywood filth, the sewer that is Hollywood, which is pouring its pornography out into the culture with Marilyn Manson and all the other porno pornographers that are out there. That's the majority of my time is spent is fighting pornography.
 
 [01:55:27] Art Bell:  
-You know, as hyped up as you get about stuff, I'm frankly surprised you're still alive. I wondered what happened to you. Now I kept hearing from Edna really vicious emails. I might add again, but I mean here you are-
+You know, as hyped up as you get about stuff, I'm frankly surprised you're still alive. I wondered what happened to you. Now I kept hearing from Edna
+
+[01:55:36] Caller 31 (J.C. Webster III):  
+Yeah.
+
+[01:55:36] Art Bell:  
+Really vicious emails. I might add again, but I mean here you are-
 
 [01:55:41] Caller 31 (J.C. Webster III):  
 Because your listeners have sent nothing but pornography to her email address.

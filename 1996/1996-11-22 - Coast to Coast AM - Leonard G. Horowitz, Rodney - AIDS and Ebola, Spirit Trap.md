@@ -2104,19 +2104,22 @@ Right. The housing is the housing for each one. There's six of them in the room.
 Mm-hmm.
 
 [02:14:30] Rodney:  
-Okay.
+And-
 
 [02:14:31] Caller 11 (Tony):  
-Does the ghost have an electrical field of any kind that's detected, or you're not into that yet? Or
+Okay. Does the ghost have an electrical field of any kind that's detected, or you're not into that yet?
 
-[02:14:36] Rodney:  
-Magnetics,
+[02:14:36] Art Bell:  
+Or magnetics.
 
-[02:14:37] Art Bell:  
-Magnetics
+[02:14:37] Rodney:  
+No-
 
-[02:14:38] Caller 11 (Tony):  
-Also.
+[02:14:38] Art Bell:  
+Magnetics also.
+
+[02:14:38] Rodney:  
+Magnetics.
 
 [02:14:39] Art Bell:  
 Yeah,
@@ -2427,19 +2430,25 @@ Hello.
 Hello.
 
 [02:25:23] Caller 15:  
-Oh, is this the Art Bell
+Oh, is this the Art Bell Show?
 
 [02:25:24] Art Bell:  
-Show? Yes, it is.
+Yes, it is.
 
 [02:25:25] Caller 15:  
 Oh, I, I, oh my God!
 
 [02:25:26] Art Bell:  
-You've got a very bad phone line.
+You've got a very bad phone line, sir.
 
 [02:25:27] Caller 15:  
-Yeah, I do. I really do. Does that make anything better? No. Okay. Can you hear me very well at all?
+Yeah, I do. I really do. Does that make anything better?
+
+[02:25:32] Art Bell:  
+No.
+
+[02:25:33] Caller 15:  
+Okay. Can you hear me very well at all?
 
 [02:25:35] Art Bell:  
 Well, I can hear you. Go ahead and ask your question.

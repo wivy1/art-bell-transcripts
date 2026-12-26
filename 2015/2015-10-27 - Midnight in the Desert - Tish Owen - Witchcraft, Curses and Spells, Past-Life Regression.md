@@ -828,7 +828,13 @@ There are so many different directions that that comes from, but basically, the 
 Now you're scaring me. I'm going to have to go. I'm going to have to go to the Greenleaf place and see if there's a relationship. I hope not.
 
 [00:48:43] Tish Owen:  
-And yes, you should. And members of the family suffered, and there was you know banging and clanging, and people got thrown against walls, and things went flying. And but there was also a girl, a young girl, and so it could have been poltergeist activity because that happens with teenage girls primarily. But and there's you know, oh, Andrew Jackson stayed there, and he said he would never stay there again. That's not true. There's no record of Andrew ever having been in that part of the country when that particular statement was made. So, but again, just like with the devil and many other things, the more energy put into a thing, I believe, again, I think, the more real it becomes. Is it funky? Does it feel weird? Yes. Is there something out there? Very probably, because there's been so much negative energy put into this idea of the Bell Witch. But I will tell you this, and I have people that are willing to swear of it. The guys came in to film for this A&E show. Lovely people. We had about 20 people that were, you know, sound and lights and hair and the whole nine yards. And when they left after we kind of, you know, sat back and recovered of the six-hour shooting that we did, we had weird stuff happen in the shop.
+And yes, you should. And members of the family suffered, and there was you know banging and clanging, and people got thrown against walls, and things went flying. And but there was also a girl, a young girl, and so it could have been poltergeist activity because that happens with teenage girls primarily. But and there's you know, oh, Andrew Jackson stayed there, and he said he would never stay there again. That's not true. There's no record of Andrew ever having been in that part of the country when that particular statement was made. So, but again, just like with the devil and many other things, the more energy put into a thing, I believe, again, I think, the more real it becomes. Is it funky? Does it feel weird?
+
+[00:49:33] Art Bell:  
+Mm.
+
+[00:49:34] Tish Owen:  
+Yes. Is there something out there? Very probably, because there's been so much negative energy put into this idea of the Bell Witch. But I will tell you this, and I have people that are willing to swear of it. The guys came in to film for this A&E show. Lovely people. We had about 20 people that were, you know, sound and lights and hair and the whole nine yards. And when they left after we kind of, you know, sat back and recovered of the six-hour shooting that we did, we had weird stuff happen in the shop.
 
 [00:50:09] Art Bell:  
 Oh.
@@ -1493,10 +1499,22 @@ I think that there are. I will quite frankly tell you that the number of people 
 Right,
 
 [01:28:38] Tish Owen:  
-And so we were there one day, and a bunch of little old ladies. And when I tell you little old ladies, I mean sixties and seventies little old ladies. And they were little African American ladies, and they came in and they wanted some of this and they wanted some of that and they wanted some. You know, we're going to put pepper in his shoes and we're going to do this, all these different things that they needed that for spell work and candles and some oils. And can you make me an oil to you know to make this guy go away or to make my daughter's boyfriend leave or whatever? Right. So you know, we spent about an hour making stuff and doing stuff, and so they left and I stepped outside and I was sitting on the front porch, indulging in a bad habit. And so, this girl's about sixteen, seventeen. She came out. She said, "Can I ask you a question?" I said, "Sure." And she says, "All those ladies that just came in and bought stuff-they're not pagan, are they?" I said, "No, sweetheart. They're Baptist." And she said, "I don't understand." And I said, "In the South, there's a lot of people who really see no difference in the world or no difficulty in doing a spell on Saturday night and going and singing in a choir on Sunday."
+And so we were there one day, and a bunch of little old ladies. And when I tell you little old ladies, I mean sixties and seventies little old ladies. And they were little African American ladies, and they came in and they wanted some of this and they wanted some of that and they wanted some. You know, we're going to put pepper in his shoes and we're going to do this, all these different things that they needed that for spell work and candles and some oils. And can you make me an oil to you know to make this guy go away or to make my daughter's boyfriend leave or whatever?
+
+[01:29:11] Art Bell:  
+Right.
+
+[01:29:11] Tish Owen:  
+So you know, we spent about an hour making stuff and doing stuff, and so they left and I stepped outside and I was sitting on the front porch, indulging in a bad habit. And so, this girl's about sixteen, seventeen. She came out. She said, "Can I ask you a question?" I said, "Sure." And she says, "All those ladies that just came in and bought stuff-they're not pagan, are they?" I said, "No, sweetheart. They're Baptist." And she said, "I don't understand." And I said, "In the South, there's a lot of people who really see no difference in the world or no difficulty in doing a spell on Saturday night and going and singing in a choir on Sunday."
 
 [01:29:49] Art Bell:  
-Well, they're Baptist. It's all the same thing. They're Baptists who want action.
+Well, they're Baptists.
+
+[01:29:50] Tish Owen:  
+It's all the same thing.
+
+[01:29:51] Art Bell:  
+They're Baptists who want action.
 
 [01:29:52] Tish Owen:  
 That's right, and they want it right now, and they haven't got time to wait. So you know, yes. So do other people who are not pagans do spells. Yeah, they absolutely do.
@@ -2595,13 +2613,25 @@ How do you know if you are have witch blood in you?
 Mixed blood? Did you say mixed blood?
 
 [02:18:47] Tish Owen:  
-No, she said witch blood.
+Witch- No, she said witch blood.
 
 [02:18:48] Art Bell:  
-Witch blood? Witch blood? Okay. Yeah,
+Witch blood? Witch blood?
+
+[02:18:49] Caller 16:  
+Right.
+
+[02:18:49] Art Bell:  
+Okay.
 
 [02:18:50] Tish Owen:  
-I don't know that you have witch blood in you. I think that that's a choice, like every you know other things. If you were going to be a Presbyterian or not, and so is there a tendency? Do you have family? Do you have hereditary? You hear people talk about being a hereditary witch. Okay. Pardon. So I don't know that there's such. I don't know that there's such of a thing as having witch blood in you.
+Yeah, I don't know that you have witch blood in you. I think that that's a choice, like every you know other things. If you were going to be a Presbyterian or not, and so is there a tendency? Do you have family? Do you have hereditary? You hear people talk about being a hereditary witch. Okay. Pardon. So I don't know that there's such. I don't know that there's such of a thing as
+
+[02:19:17] Art Bell:  
+Thing?
+
+[02:19:19] Tish Owen:  
+Having witch blood in you.
 
 [02:19:20] Art Bell:  
 One thing you don't want is witch blood on your hands.
@@ -2625,7 +2655,13 @@ That's quite all right.
 Okay. Supposedly, if I turn up my microphone, you can't hear me. But apparently, that doesn't work.
 
 [02:19:44] Art Bell:  
-Well, there is a mute function on Skype. Oh, Skype's wonderful. It makes it. That's what makes you sound like you're right here, caller. Anything else?
+Well, there is a mute function on Skype.
+
+[02:19:48] Tish Owen:  
+Oh!
+
+[02:19:48] Art Bell:  
+Skype's wonderful. It makes it. That's what makes you sound like you're right here, caller. Anything else?
 
 [02:19:55] Caller 16:  
 Well, I come from a family that can see things, touch things, basically like psychic ability.
