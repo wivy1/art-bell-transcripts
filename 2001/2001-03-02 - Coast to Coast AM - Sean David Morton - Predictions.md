@@ -905,7 +905,7 @@ In the movie Hannibal, yeah, it's a great book.
 Yes, oh yeah.
 
 [01:27:37] Sean David Morton:  
-So these Hannibal jokes, but never mind. In the movie Hannibal, there's a device that they actually use in Europe that is a. That's a. It's a. How can I describe it? It's a. It's a. It's a hand cart, and the hand cart has a series of rolling wheels on it that then lock up, for them to take you know heavy things, refrigerators, you know statues, works of art upstairs.
+So these Hannibal jokes, but never mind. In the movie Hannibal, there's a device that they actually use in Europe that is a. That's a. It's a. How can I describe it? It's a- it's a- it's a hand cart, and the hand cart has a series of rolling wheels on it that then lock up, for them to take you know heavy things, refrigerators, you know statues, works of art upstairs.
 
 [01:28:00] Art Bell:  
 Yeah.

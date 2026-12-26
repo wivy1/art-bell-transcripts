@@ -856,7 +856,7 @@ And well, you know, it's well, thank you. But anyway, in these bodies, we got en
 Do you believe that the soul is a prized possession, fought over by whatever rules the good and evil side? Is that a yes or?
 
 [01:01:07] Gregory Little:  
-I think well, it's a. It's a. I'm not sure what you're visualizing. They're like demons and little beings and so on.
+I think well, it's a- it's a- I'm not sure what you're visualizing. They're like demons and little beings and so on.
 
 [01:01:14] Art Bell:  
 Yeah, that's right, demons.

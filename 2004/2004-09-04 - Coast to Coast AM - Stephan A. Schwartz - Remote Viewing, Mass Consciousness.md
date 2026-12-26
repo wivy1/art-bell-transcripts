@@ -1547,7 +1547,7 @@ And came up with what?
 And came up with sufficient information that you could as I was told by one of the officers, you could have driven to the place, and I'll send this to you. I had it all notarized, put in a bank vault.
 
 [01:43:37] Art Bell:  
-Okay, see, that's a-that's a precise example, I mean, an exact example of why they would be using it. They don't have. Look, our CIA ain't that moral. They ain't that.
+Okay, see, that's a precise example, I mean, an exact example of why they would be using it. They don't have. Look, our CIA ain't that moral. They ain't that.
 
 [01:43:49] Stephan A. Schwartz:  
 Well, it has nothing to do with morality, sir. It's not about morality. It's about your worldview, the idea that people ought not to be able to do this.

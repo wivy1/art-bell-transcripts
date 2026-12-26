@@ -308,7 +308,7 @@ No, no. I have spoke to a coworker, and he said I wouldn't go around telling peo
 This was what-a daytime or a swing shift worker?
 
 [00:31:49] Caller 1:  
-Yeah, he's the-he's the guy I come in and replace at night. Because I told him I've been hearing freaky stuff, and he said, "Well, the building's old. You know, we're downtown Indianapolis. You're bound to hear something."
+Yeah, he's the guy I come in and replace at night. Because I told him I've been hearing freaky stuff, and he said, "Well, the building's old. You know, we're downtown Indianapolis. You're bound to hear something."
 
 [00:32:00] Art Bell:  
 Yeah. What did you tell him about pushing?

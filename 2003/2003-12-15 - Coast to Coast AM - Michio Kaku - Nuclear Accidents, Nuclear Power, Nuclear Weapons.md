@@ -821,7 +821,7 @@ Man, I guess.
 Yeah, they thought they were pushing the envelope, and they were-they were the cowboys that were going to tame the atom.
 
 [01:12:11] Art Bell:  
-Well, yeah, but if you-if you can't contain this thing in the lab, how can you build something commercially based on what?
+Well, yeah, but if you can't contain this thing in the lab, how can you build something commercially based on what?
 
 [01:12:19] Michio Kaku:  
 Well, you can't, but they did.

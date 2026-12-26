@@ -1051,7 +1051,7 @@ Yeah.
 That might be good. That might not go well in an apartment.
 
 [00:38:41] Michael Marcum:  
-Yeah, plus the power that's going-that's going to my apartment-it's only 10,000 watts. So if I draw more than that, I'll overload the transformer and blow it.
+Yeah, plus the power that's going to my apartment-it's only 10,000 watts. So if I draw more than that, I'll overload the transformer and blow it.
 
 [00:38:49] Art Bell:  
 Just a theoretical question for you. Let's say that you produced a time machine, Michael, and you actually managed to go either forward or reverse in time. What would you use it for?

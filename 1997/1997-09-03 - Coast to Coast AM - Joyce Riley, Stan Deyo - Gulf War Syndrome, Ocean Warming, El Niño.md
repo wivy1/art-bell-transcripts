@@ -1259,7 +1259,7 @@ Yes.
 I was wanting to know if the big one they so call would that mess up the New Madrid Fault? I mean, would that in any way?
 
 [02:12:35] Art Bell:  
-I don't know. It's a. It's a. It actually it's a kind of an interesting question, Stan. Is there a sympathetic reaction if the big one should occur in California, as he suggested, would or could there be a sympathetic reaction on other major fault lines elsewhere?
+I don't know. It's a- it's a- it actually it's a kind of an interesting question, Stan. Is there a sympathetic reaction if the big one should occur in California, as he suggested, would or could there be a sympathetic reaction on other major fault lines elsewhere?
 
 [02:12:52] Stan Deyo:  
 I most certainly would think so. I would be more prone to say that the reaction would be around the Ring of Fire, which is directly connected by a you know fault line around the Pacific. Just looking at the seismic hazard map here of the United States, I don't see a major connection between any of those fault lines in California over to the New Madrid. However, there, if you look at the map, you'll see a little bit of there's a very weak seismic potential acceleration coming from Arizona, northern Arizona, and a tiny little band across the top of Texas, across Oklahoma, and over into the New Madrid area. But I would say I would be I would thinking more that like Japan or the Aleutians or even over in New Guinea, five or six days after the big one would be affected rather than just the New Madrid. However, something that big could fool us all. It could shake it, and if the New Madrid was ready to go, it might just be the trigger that does it. So I think it rather quickly if it
