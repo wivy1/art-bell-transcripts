@@ -35,10 +35,10 @@ Well, the hole has always been there. We've been out there for a couple of years
 Wow!
 
 [00:03:10] Mel Waters:  
-And then and
+And then-
 
 [00:03:11] Art Bell:  
-So there's been a thing of throwing stuff down this hole for a long time.
+And so there's been a thing of throwing stuff down this hole for a long, long time.
 
 [00:03:14] Mel Waters:  
 Oh yeah, it's been going on, you know, for as long as the hole has been there, I assume.
@@ -101,13 +101,13 @@ And so that's at the bottom of it at first.
 So in other words, it would go down kind of like a plumb bob.
 
 [00:04:48] Mel Waters:  
-Exactly. Exactly. In fact, I have it rigged across the center of it there, and it goes, you know, goes straight down from the center there. And occasionally, I try to move the line there, but when you're moving that much line, you really can't do a whole lot with it. But it seems to, you know, there seems to be, it's not resting against anything at this point here, and it continues to go down freely. And so when I was out there earlier, I let out a little bit more line.
+Exactly. Exactly. In fact, I have it rigged across the center of it there, and it goes, you know, goes straight down from the center there. And occasionally, I try to move the line there, but when you're moving that much line, you really can't do a whole lot with it. But it seems to, you know, there seems to be, it's not resting against anything at this point here, and it continues to go down freely. And so when I was out there earlier, I let out a little bit more line. And-
 
 [00:05:13] Art Bell:  
-And so you actually went out there tonight after I read this?
+So you actually went out there tonight after I read this?
 
 [00:05:16] Mel Waters:  
-Exactly.
+Yeah, exactly.
 
 [00:05:18] Art Bell:  
 Oh man.
@@ -122,10 +122,10 @@ Have you ever heard anything coming from any sounds or anything?
 Well, you know, I mean, the normal thing to do is kind of like yell into it there, you know, to see an echo, and I've never heard an echo come out of that thing.
 
 [00:05:39] Art Bell:  
-No echo at all.
+No echo.
 
-[00:05:41] Mel Waters:  
-You know, that's one of the first things I noticed about it. As usual, I brought the dogs with me. They wouldn't go anywhere near the damn thing, and I went back to the Suburban and hung out over there. So it was kind of I can't, I you know, if I try to bring them there on a leash, they'll just dig their feet in. They do not want to go anywhere near the hole, and so that's-I don't know.
+[00:05:40] Mel Waters:  
+At all. You know, that's one of the first things I noticed about it. As usual, I brought the dogs with me. They wouldn't go anywhere near the damn thing, and I went back to the Suburban and hung out over there. So it was kind of I can't, I you know, if I try to bring them there on a leash, they'll just dig their feet in. They do not want to go anywhere near the hole, and so that's-I don't know.
 
 [00:06:08] Art Bell:  
 Well, you've got miles and miles of.
@@ -176,7 +176,7 @@ Yeah.
 And then eventually the lifesavers would melt, and the shark the bait would fall to the bottom. You know, you couldn't cast a big old mackerel out there that far. So
 
 [00:08:11] Art Bell:  
-Amazing. So, what do you got any guesses?
+Amazing. So, what do you- you got any guesses?
 
 [00:08:16] Mel Waters:  
 I don't. I have no idea. I thought it could have been I could have been a mine shaft, but the thing about it is the surface part of it's been very well cared for. I mean, someone built a very lovely wall around it. And
@@ -245,13 +245,13 @@ Yeah, I, this could be an apocryphal story, but one guy claims that he threw his
 Oh, really?
 
 [00:10:58] Mel Waters:  
-And he swear. Well, the story is the guy that did it swears the dog actually came back to him, and he was
+And he swear. Well, the story is the guy that did it swears the dog actually came back to him, and he was a hunter.
 
 [00:11:07] Art Bell:  
-Really.
+Really?
 
 [00:11:08] Mel Waters:  
-He was a hunt. The story is that he was a hunter, and he was out there hunting, and he saw the same dog. He had the same collar. He had the same little, what is that little metal thing on his collar there? And he said it was the same dog. And he says he knew he threw a dog into the hole. But that's not you know that's not my dog. That's not my.
+He was a hunt- The story is that he was a hunter, and he was out there hunting, and he saw the same dog. He had the same collar. He had the same little, what is that little metal thing on his collar there? And he said it was the same dog. And he says he knew he threw a dog into the hole. But that's not you know that's not my dog. That's not my.
 
 [00:11:28] Art Bell:  
 It's not your story, but it's a story of a resurrected dog.
@@ -347,19 +347,25 @@ You know, I thought maybe this would be like Guinness World Book of Records type
 Well, now here's a couple things to think about. I've heard as you go down into the earth, Mel, that it gets hotter.
 
 [00:15:00] Mel Waters:  
-Ooh,
+Ooh.
 
 [00:15:00] Art Bell:  
-Right. So you would think that your fishing line with a weight on it, at some point, would melt or, you know, something. But there's still weight on it, huh?
+Right?
+
+[00:15:02] Mel Waters:  
+Yes.
+
+[00:15:02] Art Bell:  
+So you would think that your fishing line with a weight on it, at some point, would melt or, you know, something. But there's still weight on it, huh?
 
 [00:15:11] Mel Waters:  
 Yeah, yeah, yeah.
 
 [00:15:12] Art Bell:  
-It's the line
+That's amazing.
 
 [00:15:13] Mel Waters:  
-Is not moving freely. I mean, you know, it still falls under its own weight.
+The line is not moving freely. I mean, you know, it still falls under its own weight.
 
 [00:15:19] Art Bell:  
 Oh, that's amazing. Let's let some of the audience ask you questions.
@@ -515,7 +521,10 @@ That's right.
 I would be willing to do that.
 
 [00:18:12] Art Bell:  
-See, there you go, sir. A volunteer. We've got a volunteer.
+See, there you go, sir. A volunteer.
+
+[00:18:15] Mel Waters:  
+We've got a volunteer.
 
 [00:18:16] Caller 4:  
 I mean, obviously, under certain conditions.
@@ -580,8 +589,8 @@ Well, that's true.
 [00:19:32] Mel Waters:  
 Well, my everyone's dogs are scared of the hole.
 
-[00:19:35] Art Bell:  
-Yeah,
+[00:19:35] Caller 4:  
+Yeah.
 
 [00:19:36] Mel Waters:  
 It's not just my dogs.
@@ -598,11 +607,14 @@ Except,
 [00:19:46] Mel Waters:  
 Except to the well.
 
-[00:19:48] Art Bell:  
+[00:19:48] Caller 4:  
 Uh-huh.
 
+[00:19:49] Art Bell:  
+Now you call it-
+
 [00:19:49] Caller 4:  
-Now you call it. Is this possibly at a grid point on the planet?
+Is this possibly at a grid point on the planet?
 
 [00:19:54] Mel Waters:  
 I wouldn't know about grid points other than I know they exist.
@@ -623,7 +635,13 @@ Well, would radar go down a hole?
 Absolutely.
 
 [00:21:12] Art Bell:  
-Without hitting the sides, you don't need a fancy radar to do it. You mean like a? What? What about sonar? No, I guess.
+Without hitting the sides?
+
+[00:21:13] Caller 5:  
+You don't need a fancy radar to do it.
+
+[00:21:16] Art Bell:  
+You mean like a? What? What about sonar? No, I guess.
 
 [00:21:19] Caller 5:  
 No sonar, you couldn't use because you don't have anything for the medium to go through, like underwater for sonar.
@@ -647,22 +665,58 @@ But wouldn't radar return a hit from the sides of the hole and bounce around dow
 No, no, no. Curly directional radar. What? What? You what? Do you use when you're driving down the highway?
 
 [00:21:43] Art Bell:  
-Well, you use radar, exactly that's out in the open. That's not in. In I don't know enough about radar to know if that would work, but it's a good idea. I've used it for years, but all right, way to try it. All right, that's. I want. How about a cop's radar?
+Well, you use radar, but that's-
 
-[00:21:58] Mel Waters:  
+[00:21:45] Caller 5:  
+Exactly.
+
+[00:21:46] Art Bell:  
+That's out in the open. That's not in. In I don't know enough about radar to know if that would work, but it's a good idea.
+
+[00:21:52] Caller 5:  
+Well, I've used it for years, but-
+
+[00:21:53] Art Bell:  
+All right.
+
+[00:21:54] Caller 5:  
+Way to try it.
+
+[00:21:54] Art Bell:  
+All right, that's. I want. How about a cop's radar?
+
+[00:21:58] Caller 5:  
 I'm not sure if they'll return an echo off of that. Possible.
 
 [00:22:02] Art Bell:  
-All right, all right.
+All right, all right. Well-
 
 [00:22:03] Mel Waters:  
-Well, it would tell you how fast the hole was going, wouldn't it?
+It would tell you how fast the hole was going, wouldn't it?
 
 [00:22:08] Art Bell:  
 Yeah, tell you how fast. Cute, Mel. Wildcard line, you're on the air with Mel. Hello.
 
 [00:22:12] Caller 6 (Barry):  
-This is pretty. This is pretty funny. Good evening, Mel. Hi. My name is Barry. I'm just hop, skipping, and jumping away from you down here in Yakima. All right. All right. I'm awful surprised I haven't heard of this before now.
+This is pretty. This is pretty funny. Good evening, Mel.
+
+[00:22:18] Mel Waters:  
+Hi.
+
+[00:22:19] Caller 6 (Barry):  
+My name is Barry. I'm just hop, skipping, and jumping away from you down here in Yakima.
+
+[00:22:23] Art Bell:  
+Oh!
+
+[00:22:23] Mel Waters:  
+All right.
+
+[00:22:24] Art Bell:  
+All right.
+
+[00:22:24] Caller 6 (Barry):  
+And I'm awful surprised I haven't heard of this before now.
 
 [00:22:28] Art Bell:  
 Well, now Mel hasn't made this public, as far as I know. Have you, Mel?
@@ -670,14 +724,17 @@ Well, now Mel hasn't made this public, as far as I know. Have you, Mel?
 [00:22:31] Mel Waters:  
 No, it's just on my land.
 
-[00:22:32] Art Bell:  
-I see. So no others know about it.
+[00:22:32] Caller 6 (Barry):  
+I see.
 
-[00:22:34] Mel Waters:  
-Well, I mean,
+[00:22:33] Art Bell:  
+So until-
+
+[00:22:33] Mel Waters:  
+My neighbors know about it.
 
 [00:22:35] Art Bell:  
-Wait, wait. This is the first public announcement of the hole.
+What I mean- Wait, wait. This is the first public announcement of the hole?
 
 [00:22:39] Mel Waters:  
 As far as I know, there's no newspaper accounts of it. You know, not in the Daily Record or in the Herald.
@@ -686,7 +743,13 @@ As far as I know, there's no newspaper accounts of it. You know, not in the Dail
 Well, there will be now. There will be now.
 
 [00:22:47] Caller 6 (Barry):  
-Well, as usual, you've heard it here first, folks, on Art Bell. Before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
+Well, as usual, you've heard it here first, folks, on Art Bell.
+
+[00:22:51] Art Bell:  
+That's right. That's right.
+
+[00:22:53] Caller 6 (Barry):  
+Before I get serious, I just wanted to kind of lighten things up here and ask if you'd consider making a contract with the refuse collection department from Yakima County. You could probably make a killing on that.
 
 [00:23:05] Mel Waters:  
 You know, I read an article in the paper how they wanted to close down our local dump out here, and I almost seriously suggested.
@@ -698,10 +761,25 @@ Listen, there's another. Here's another possibility for you. Do you know that I 
 So I could like rent this thing out.
 
 [00:23:36] Art Bell:  
-You're damn right. And move away as quick as possible.
+You're damn right.
+
+[00:23:37] Caller 6 (Barry):  
+Mm-hmm.
+
+[00:23:38] Mel Waters:  
+And move away as quick as possible.
+
+[00:23:39] Art Bell:  
+They'd bring- Well-
 
 [00:23:39] Caller 6 (Barry):  
-Anyways, I wanted to mention here. We've got many many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say for instance that Guinness was a you know came out and was going to you know they're pretty thorough with their investigation before they're going to they'll print you yeah it's true anyways you know maybe the way to go is to have someone lower in a sensors package you know which something that measures for noxious gases temperature and I'm sure they could focus a radar you know probably pencil thin you know and just hook it up to a endless supply of a cable and lower it down yeah be awful interesting
+Anyways, I wanted to mention here. We've got many many mediums of technology, and the gentleman who suggested radar, I think, was onto something. You know, say for instance that Guinness was a you know came out and was going to you know they're pretty thorough with their investigation before they're going to they'll print you.
+
+[00:24:08] Art Bell:  
+Yeah, that's true.
+
+[00:24:08] Caller 6 (Barry):  
+But anyways, you know maybe the way to go is to have someone lower in a sensors package you know which something that measures for noxious gases temperature and I'm sure they could focus a radar you know probably pencil thin you know and just hook it up to a endless supply of a cable and lower it down yeah be awful interesting
 
 [00:24:38] Art Bell:  
 Look I'd be interested even if we don't get hold of the guy from Austin to lower a camera and a light down.
@@ -770,7 +848,13 @@ They'll come and get you for that. I mean, TV tubes.
 Well, it is mine.
 
 [00:26:43] Art Bell:  
-It's your own property, I know, but these days, Mel, doesn't make any difference. I mean, tomorrow morning you're liable to wake up and there'll be tanks and butris butris gally over there.
+It's your own property, I know,
+
+[00:26:45] Mel Waters:  
+Yes.
+
+[00:26:45] Art Bell:  
+But these days, Mel, doesn't make any difference. I mean, tomorrow morning you're liable to wake up and there'll be tanks and Boutros Boutros-Ghali over there.
 
 [00:26:53] Mel Waters:  
 Yeah, that's true.
@@ -836,10 +920,19 @@ Yeah, the first series of letting down line. Oh, I got about 4,500 feet down the
 Yeah, just trying to find out where the bottom is.
 
 [00:28:15] Mel Waters:  
-Yeah, that's my that was my main question. It's like, how deep is this thing? Where does it go? You know, well, it goes into the earth. But you know, how far does it go before it'll stop?
+Yeah, that's my that was my main question. It's like, how deep is this thing? Where does it go? You know, well, it goes into the earth. But you know, how far does it go before it'll stop? You know.
 
-[00:28:24] Art Bell:  
-You know. All right. Thank you, ma'am. I think that a light and a video camera. I mean, Mel, you could have a special as you got down past what? What did they say was the deepest hole? 1,600. But eighteen hundred feet. As you got down past 1,600 feet, you'd have a network special on your hands, Mel.
+[00:28:25] Caller 7:  
+Thanks.
+
+[00:28:26] Art Bell:  
+All right. Thank you, ma'am. I think that a light and a video camera. I mean, Mel, you could have a special as you got down past what? What did they say was the deepest hole? 1,600 feet?
+
+[00:28:42] Mel Waters:  
+1,600 feet.
+
+[00:28:43] Art Bell:  
+As you got down past 1,600 feet, you'd have a network special on your hands, Mel.
 
 [00:28:47] Mel Waters:  
 That would be good. I'm thinking about putting up a web page on it there if I get one of those.
@@ -857,19 +950,37 @@ Only if we were all lucky. West of the Rockies, you're on the air with Mel. Hell
 Yeah, this is Terry from Bremerton.
 
 [00:29:03] Art Bell:  
-Hello, Terry. Oh, you up in Washington again?
+Hello, Terry. Oh, you up in Washington again? Yeah.
 
 [00:29:05] Caller 8 (Terry):  
-Yeah. Right. Well, I was wondering about how much does 15 miles of fishing line weigh?
+You're right. Well, I was wondering about how much does 15 miles of fishing line weigh?
 
 [00:29:14] Mel Waters:  
 I have no idea. I'm just letting that sucker go down. I have not.
 
 [00:29:18] Caller 8 (Terry):  
-What if you've already hit the bottom and you got a pound of fishing line on it? That's right, letting it down.
+What if you've already hit the bottom and you got a pound of fishing line on it?
+
+[00:29:24] Mel Waters:  
+That's right.
+
+[00:29:24] Caller 8 (Terry):  
+You're just letting it down.
 
 [00:29:25] Mel Waters:  
-Yeah, I should hit the bottom. I should weigh one of those spools because I'm getting them in 5,000-yard spools. Yeah, and so I should weigh a spool and sort of deduct the cost of the spool itself and see what that would add up to in terms of how much that weighs.
+Yeah, I should-
+
+[00:29:26] Caller 8 (Terry):  
+You've already hit the bottom.
+
+[00:29:27] Mel Waters:  
+I should weigh one of those spools because I'm getting them in 5,000-yard spools.
+
+[00:29:34] Caller 8 (Terry):  
+Yeah.
+
+[00:29:34] Mel Waters:  
+And so I should weigh a spool and sort of deduct the cost of the spool itself and see what that would add up to in terms of how much that weighs.
 
 [00:29:45] Art Bell:  
 So in other words, it could be it could have hit bottom some time ago and simply the pure weight of the line, right?
@@ -950,22 +1061,28 @@ Hi, where are you?
 I'm Bellingham, Washington.
 
 [00:31:41] Art Bell:  
-Yes. Oh, Washington again. Yes. Yes.
+Yes. Oh, Washington again. Yeah.
+
+[00:31:42] Caller 9:  
+Yes.
+
+[00:31:43] Art Bell:  
+Yes.
 
 [00:31:43] Caller 9:  
 I was wondering what was the Mel said that he had a triangular one pound weight on the end of the line.
 
 [00:31:52] Art Bell:  
-You're right. Yeah,
+You're right.
 
 [00:31:54] Caller 9:  
-I was wondering what elements were was that weight or is that weight composed?
+Yeah, I was wondering what elements were was that weight or is that weight composed?
 
 [00:31:59] Mel Waters:  
 It's a standard lead fishing weight.
 
-[00:32:04] Caller 9:  
-You know, you were talking earlier. Art was talking earlier about the heat when you get deep into.
+[00:32:02] Caller 9:  
+Mm-hmm. You know, you were talking earlier. Art was talking earlier about the heat when you get deep into.
 
 [00:32:12] Art Bell:  
 Well, I was speculating. You know, I saw the movie with Pat Boone about the Journey to the Center of the Earth. It's supposed to get hot when you go down, right?
@@ -989,10 +1106,16 @@ Well, no, no, and you know what I'm trying to do is you know kind of entice them
 Well, Mel, would you be willing to talk to like newspaper people or a television people? They're crazy. They'd send someone down there.
 
 [00:33:11] Mel Waters:  
-Well, I know I'm talking to a lot of people on the phone right now and on the radio, but I'm not sure. I'd want to have a TV crew and a you know. So
+Well, I know I'm talking to a lot of people on the phone right now and on the radio,
+
+[00:33:21] Art Bell:  
+Yeah.
+
+[00:33:21] Mel Waters:  
+But I am not sure if I'd want to have a TV crew and a you know.
 
 [00:33:27] Art Bell:  
-You're not sure you want that kind of publicity?
+So you're not sure you want that kind of publicity?
 
 [00:33:29] Mel Waters:  
 No, you know, I mean, you know, I'd be happy to. You know, like I say, you know, I could put together a website on it and you know keep people you know informed about what's going on because you know I'm sort of making this my
@@ -1034,7 +1157,7 @@ Well, I've switched it because I've Mel.
 Oh well. Anyway, as far as the hole goes, isn't it possible there could be like an aquifer or something, and the their water or something?
 
 [00:34:44] Art Bell:  
-Well, Mel has not found any water at all. He lowered lifesavers in, and the lifesavers came back, and that was how far, Mel?
+Well, Mel has not found any water. Any water at all. He lowered lifesavers in, and the lifesavers came back, and that was how far, Mel?
 
 [00:34:53] Mel Waters:  
 4,500 feet.
@@ -1046,10 +1169,22 @@ Well, Mel has not found any water at all. He lowered lifesavers in, and the life
 Oh yeah, they were absolutely dry. They weren't dissolved. They were just perfect.
 
 [00:35:04] Art Bell:  
-That's pretty definitive. First time caller line. You're on the air with Mel.
+That's pretty definitive. First time caller line. You're on the air with Mel. Hi.
 
-[00:35:07] Caller 11 (Conrad):  
-Hi. Mel. Hi. Hi. This is Conrad in Grass Valley, and I've got some thoughts about this whole well problem. Sure. First of all, if he's putting line down the well,
+[00:35:09] Caller 11 (Conrad):  
+Mel?
+
+[00:35:10] Mel Waters:  
+Hi.
+
+[00:35:10] Caller 11 (Conrad):  
+Hi. This is Conrad in Grass Valley, and I've got some thoughts about this whole well problem.
+
+[00:35:16] Mel Waters:  
+Sure.
+
+[00:35:17] Caller 11 (Conrad):  
+First of all, if he's putting line down the well, let's say-
 
 [00:35:20] Art Bell:  
 Wait a minute, sir. We've got to stop this because people are going to call it a well. There has never been, there's never been any water found in this hole.
@@ -1073,7 +1208,13 @@ Then the amount of weight down the hole increases. All right. Now, if he knows t
 That's a good point.
 
 [00:36:05] Caller 11 (Conrad):  
-The 1-pound weight on the end is insignificant. And he wouldn't even. It could be hung up on something and or laying on the bottom or something, and he would never know it.
+The 1-pound weight on the end is insignificant.
+
+[00:36:10] Mel Waters:  
+Hmm.
+
+[00:36:11] Caller 11 (Conrad):  
+And he wouldn't even. It could be hung up on something and or laying on the bottom or something, and he would never know it.
 
 [00:36:18] Art Bell:  
 Yeah, but he put lifesavers down 4,500 feet, so even if what you're saying is true, this is still by a long shot the deepest hole ever. Ever.
