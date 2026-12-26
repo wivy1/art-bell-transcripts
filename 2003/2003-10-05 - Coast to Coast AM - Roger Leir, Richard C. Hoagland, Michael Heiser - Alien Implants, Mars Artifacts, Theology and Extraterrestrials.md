@@ -1534,8 +1534,17 @@ Hi. And let us now add to the mix, Mike Heiser. Mike, are you there?
 [01:29:16] Michael Heiser:  
 I'm here. Hello, Art. Hi, Richard.
 
+[01:29:18] Richard C. Hoagland:  
+Hi, Mike.
+
 [01:29:19] Art Bell:  
-Hi, Mike. Oh, good. All right, Mike, you're going to have to be very careful to kind of breathe away from the phone, otherwise it kind of comes through like, hook it up, like a. So anyway, here we gather to sort of give people, I guess, a little bit of a preview of God, Man, and ET. Is that fair?
+Oh, good. All right, Mike, you're going to have to be very careful to kind of breathe away from the phone, otherwise it kind of comes through like-
+
+[01:29:28] Michael Heiser:  
+Hook it up.
+
+[01:29:29] Art Bell:  
+Like a- so anyway, here we gather to sort of give people, I guess, a little bit of a preview of God, Man, and ET. Is that fair?
 
 [01:29:39] Michael Heiser:  
 I would say that's fair.
@@ -1616,13 +1625,52 @@ Yeah, go ahead, Richard. Your time.
 If you claim that we're doing the most scientific stuff in this area, the central thing we have been looking at for 20 years on Mars is an effigy, a statue, a memorial, an icon, which is human or humanoid in a place where it has no business being. This is why the mainstream crowd, from planetologists to beyond biologists, basically have given a short shrift because, by everything that they think they know about independent evolution of life, finding a human face on another planet, even the one next door, is impossible. Period.
 
 [01:36:44] Art Bell:  
-Mike, this is real trouble for you. Which means, I mean, in having these things separated,
+Mike, this is real trouble for you.
+
+[01:36:46] Richard C. Hoagland:  
+Which means-
+
+[01:36:46] Art Bell:  
+I mean,
+
+[01:36:47] Michael Heiser:  
+Well, I don't think so.
+
+[01:36:47] Richard C. Hoagland:  
+Which means-
+
+[01:36:48] Art Bell:  
+In having these things separated,
+
+[01:36:48] Michael Heiser:  
+I don't think so at all.
+
+[01:36:49] Art Bell:  
+Yes, it is too.
 
 [01:36:49] Richard C. Hoagland:  
-Yes, it is too. It is. Which means, if you can, if you extend the logic, if it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet, here
+Guys!
+
+[01:36:50] Art Bell:  
+It is.
+
+[01:36:51] Richard C. Hoagland:  
+Which means, if you can, if you extend the logic, if it isn't independent, if the face on Mars is not the Martians,
+
+[01:36:58] Michael Heiser:  
+Mm-hmm.
+
+[01:36:59] Richard C. Hoagland:  
+If it really refers to the human species
+
+[01:37:02] Art Bell:  
+Yeah.
+
+[01:37:02] Richard C. Hoagland:  
+On this planet,
 
 [01:37:03] Art Bell:  
-It comes.
+Here it comes.
 
 [01:37:03] Richard C. Hoagland:  
 It says, big letters, Hollywood sign size, intervention by someone, some alien presence, and that's the third rail of the theological debate.
@@ -1658,19 +1706,31 @@ Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologi
 Right. It would. It would be. That's accurately stated. It would be the theological no-no. But what I'm saying is there's a logical disconnect there.
 
 [01:38:25] Art Bell:  
-Well, disconnect.
+Well, disconnect it for us.
 
 [01:38:26] Michael Heiser:  
-Let me let me just give you the disconnect. Yep. We resemble apes. Does that mean they created us or we created them?
+Well, here's- let me just give you the disconnect.
+
+[01:38:28] Art Bell:  
+Yep.
+
+[01:38:29] Michael Heiser:  
+We resemble apes. Does that mean they created us or we created them?
 
 [01:38:32] Richard C. Hoagland:  
 No, we're related. We're part of the same family. We're genetically related.
 
-[01:38:36] Michael Heiser:  
-See, that's a whole different question.
+[01:38:35] Michael Heiser:  
+Right, but see, that's a whole different question.
 
 [01:38:37] Richard C. Hoagland:  
-No, it isn't. Ah, we evolved from, or they evolved from, that kind of relatedness.
+No, it isn't.
+
+[01:38:38] Michael Heiser:  
+Yeah, it is.
+
+[01:38:38] Richard C. Hoagland:  
+Aha! We evolved from, or they evolved from, that kind of relatedness.
 
 [01:38:43] Art Bell:  
 I thought we evolved from.
@@ -1750,11 +1810,11 @@ But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go 
 [01:42:12] Richard C. Hoagland:  
 In the King James Version.
 
-[01:42:13] Richard C. Hoagland:  
-You better believe it. So
+[01:42:13] Art Bell:  
+You better believe it. So-
 
 [01:42:14] Michael Heiser:  
-That's part of the problem.
+Well, that's part of the problem.
 
 [01:42:15] Richard C. Hoagland:  
 So we're talking about a political reality as opposed to a an academic or scholarly reality.
@@ -1772,7 +1832,7 @@ One of my most interesting and surprising results, data folks, real data, is whe
 Yeah.
 
 [01:42:54] Richard C. Hoagland:  
-The other thing that happened is that I got called before you and I hitched up art. I got called by Christian radio networks, including one very bright guy out there in Southern California. And what astonished me, I had been on Good Morning America. I've been on what's the one on ABC? Not South. Good Morning America. I've been on with Charlie. I've been on.
+The other thing that happened is that I got called before you and I hitched up, Art. I got called by Christian radio networks, including one very bright guy out there in Southern California. And what astonished me, I had been on Good Morning America. I've been on what's the one on ABC? Not South. Good Morning America. I've been on with Charlie. I've been on.
 
 [01:43:19] Art Bell:  
 Yes,
@@ -2018,10 +2078,10 @@ See, to me, this is the fun and important part of this. We're all basically spea
 But you know, Richard, see this this person is right. Why CBN receptive to Richard? Because they put a human face on God and Satan. Why not Mars too? So from their perspective, they allow you to fit in only as far as they want you to fit in, Richard. If it's a human face, it's because they're human centric, and humans are the only thing. And if it's on Mars, it's because God put the human face there as a dedication to the work He did here on Earth.
 
 [01:58:45] Richard C. Hoagland:  
-And how is
+And how is-
 
-[01:58:46] Richard C. Hoagland:  
-Which is the only work He did?
+[01:58:46] Art Bell:  
+Which is the only work He did!
 
 [01:58:48] Richard C. Hoagland:  
 And how is this any different than the Saganites, those people who think we're unique, or the nearest ETs are light years away and can never come here because they don't know how to build spaceships,
@@ -2478,11 +2538,20 @@ I was going to say, Richard, we should bring in Dave Flynn's work here.
 [02:27:54] Richard C. Hoagland:  
 Well, do we want to really give it away?
 
+[02:27:56] Michael Heiser:  
+No, but-
+
 [02:27:56] Richard C. Hoagland:  
-No, because that's really cool.
+Because he's got some really cool-
 
 [02:27:57] Art Bell:  
-Oh yeah, we do want to give it away. Let me let me what is it? What is it?
+Oh yeah, we do want to give it away.
+
+[02:27:58] Michael Heiser:  
+Let me, let me say this.
+
+[02:27:59] Art Bell:  
+What is it? What is it?
 
 [02:28:00] Michael Heiser:  
 Well, what Dave…
@@ -2500,7 +2569,7 @@ What what Dave is doing is exploring you know Mars Cydonia connections in old wo
 Yes.
 
 [02:28:17] Michael Heiser:  
-He would say that what Richard just said about the fall of Mars, so on and so forth, that that that ancient mythology and megalithic structures on Earth actually reflect a belief that happened.
+He would say that what Richard just said about the fall of Mars, so on and so forth, that that that ancient mythology and megalithic structures on Earth actually reflect a belief that that happened.
 
 [02:28:32] Art Bell:  
 Really,

@@ -1093,7 +1093,13 @@ Well, no. Now, wait, come on now! Don't just fluff over this. People don't issue
 Well, they were. They were trying to say that yes, there was an order. That order, if you get into the situation of the emergency war powers act, I don't know if you're familiar with.
 
 [01:28:53] Art Bell (recording):  
-No, don't hit me with emergency war powers. Tell me.
+No, don't hit me with emergency war powers.
+
+[01:28:55] Caller 10 (recording):  
+Yeah.
+
+[01:28:55] Art Bell (recording):  
+Tell me.
 
 [01:28:56] Caller 10 (recording):  
 Well, it all ties into that.
@@ -1144,36 +1150,52 @@ Well, I don't know. You know, I guess I don't know what you're asking for. I'm t
 Well, I'm really sorry, but you're going to have to do better. Now, there is a specific. Let me lay it out slowly and easily so you can understand it. There has to be a specific reason for any court order that would limit your travel. In other words, you would have had to have been convicted of something.
 
 [01:31:16] Caller 10 (recording):  
-I was not convicted of any.
+I was not convicted of anything.
 
 [01:31:18] Art Bell (recording):  
 You were not convicted of anything.
 
 [01:31:19] Caller 10 (recording):  
-No. What what was what did what did happen? Was it stemmed from an issue of a no driver's license?
+No. What was- what did happen
+
+[01:31:24] Art Bell (recording):  
+Yeah.
+
+[01:31:24] Caller 10 (recording):  
+Was it stemmed from an issue of a no driver's license.
 
 [01:31:29] Art Bell (recording):  
-Huh. So you had no driver's license?
+Aha! So you had no driver's license?
 
 [01:31:33] Caller 10 (recording):  
 Well, I did. Yes, I did have. I mean, not at the time. I've been fighting this thing for a year. Finally, I decided. All right, I have. There are literally hundreds of different Supreme Court cases and other cases that says that we have the right to travel without a license.
 
 [01:31:56] Art Bell (recording):  
-Oh, now wait a minute! Now wait a minute! A right to travel. See, now you can walk anywhere you want. If nobody's restricting, nobody's restricting your right to walk anywhere you want. But if you want to drive, it's true. The state says, and my state says, and every state says, you must have a driver's license. So you were then taking the position that you don't need a driver's license is that correct?
+Oh, now wait a minute! Now wait a minute! A right to travel. See, now you can walk anywhere you want.
+
+[01:32:02] Caller 10 (recording):  
+If we can drive-
+
+[01:32:02] Art Bell (recording):  
+Nobody's restricting, nobody's restricting your right to walk anywhere you want. But if you want to drive, it's true. The state says, and my state says, and every state says, you must have a driver's license. So you were then taking the position that you don't need a driver's license is that correct?
 
 [01:32:19] Caller 10 (recording):  
 Well, that was that is correct. I have, like I just said, there are literally hundreds of different law cases going back to, well, I guess since we had automobiles and before that that we could travel, we could use the with the right of ways for our travel without license.
 
 [01:32:45] Art Bell (recording):  
-Do you?
+Do you-
 
 [01:32:47] Caller 10 (recording):  
-No.
+What they have done-
 
 [01:32:48] Art Bell (recording):  
-Okay, sir.
+No, okay, sir, I have one quick question for you. Do you-
 
-One quick question for you. Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
+[01:32:50] Caller 10 (recording):  
+Sure.
+
+[01:32:50] Art Bell (recording):  
+Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
 
 [01:32:55] Caller 10 (recording):  
 Well, Article One, Section Nine says there will be no direct tax.
@@ -1260,13 +1282,13 @@ Oh yeah,
 You have. Which one have you seen that you regard as freer than ours?
 
 [01:36:34] Caller 10 (recording):  
-Well, you know, you hear that kind of argument all the time. Well,
+Well, you know, you hear that kind of argument all the time.
 
 [01:36:38] Art Bell (recording):  
-No, don't answer the question.
+Well, no, answer the question.
 
 [01:36:39] Caller 10 (recording):  
-Well,
+Well, I'm-
 
 [01:36:39] Art Bell (recording):  
 I mean, it's a good question, sir.
@@ -1281,34 +1303,58 @@ It's a relative term. There's no such thing as total absolute freedom. There are
 Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there,
 
 [01:37:02] Art Bell (recording):  
-And
+Yeah.
 
 [01:37:03] Caller 10 (recording):  
-And he considered. I mean, you know, they're free.
+And he considered. I mean, you know, they're
+
+[01:37:05] Art Bell (recording):  
+Oh my God.
+
+[01:37:06] Caller 10 (recording):  
+Free.
 
 [01:37:06] Art Bell (recording):  
 No, they're not.
 
 [01:37:08] Caller 10 (recording):  
-They're free to go where they want to, to do what they want to do.
+They're free
+
+[01:37:09] Art Bell (recording):  
+Well!
+
+[01:37:09] Caller 10 (recording):  
+To go where they want to,
+
+[01:37:10] Art Bell (recording):  
+Oh, f-
+
+[01:37:11] Caller 10 (recording):  
+To do what they want to do.
 
 [01:37:11] Art Bell (recording):  
-No, they're not. They cannot own property. They cannot.
+God's sake. No, they're not.
 
-[01:37:16] Caller 10 (recording):  
-Oh,
+[01:37:13] Caller 10 (recording):  
+They cannot own property. They cannot.
 
 [01:37:16] Art Bell (recording):  
-Jeez.
+Oh, jeez.
 
 [01:37:17] Caller 10 (recording):  
 You know.
 
 [01:37:18] Art Bell (recording):  
-You know. You better take. All right, listen. I want to thank. I can't take any more time. Now,
+You know. You better take. All right, listen. I want to thank-
+
+[01:37:20] Caller 10 (recording):  
+Well-
+
+[01:37:21] Art Bell (recording):  
+I can't take any more time.
 
 [01:37:22] Caller 10 (recording):  
-Wait a minute. I have something that's very important that I'd like to get out to the public.
+Now wait just a minute. I have something that's very important that I'd like to get out to the public.
 
 [01:37:26] Art Bell (recording):  
 All right, get it out.
@@ -1335,10 +1381,19 @@ I'm aware of that. Yes.
 Okay. They, I guess, writing bogus checks or whatever. That's the charge.
 
 [01:38:05] Art Bell (recording):  
-I see. Well, indeed, you can be booked on such a charge. I mean, that's
+I see. Well, indeed, you can be booked
+
+[01:38:08] Caller 10 (recording):  
+But-
+
+[01:38:09] Art Bell (recording):  
+On such a charge. I mean, that's-
 
 [01:38:10] Caller 10 (recording):  
-Well. That you can be booked if you allow yourself, but you don't have to be that. Another thing you got to volunteer for.
+Well, that- you can be booked if you allow yourself, but you don't have to be. That is your constitutional right.
+
+[01:38:16] Art Bell (recording):  
+Yeah. Another thing you got to volunteer for.
 
 [01:38:18] Art Bell (recording):  
 All right, thank you very much for the call. What a bunch of tripe!

@@ -553,10 +553,10 @@ Believe me, he'll fit. He'll be your guy.
 Well, you have to realize we have we actually have quite a mix here. It's kind of an interesting setup. You know, this all started actually by this was initiated by a listener of yours.
 
 [01:21:51] Art Bell (recording):  
-Oh, yeah,
+Oh.
 
-[01:21:53] Michael Heiser (recording):  
-Yeah, 2 years ago actually, someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you almost two years ago now, and she told me that when I heard that show, I said if I'm ever the head of this organization that I'm in now, I'm going to invite you know Mike Heiser to campus, and lo and behold, she became head of something called the Parkside Adult Student Alliance, and six or seven months ago, she sent me an email and invited me, and I thought that was great, you know, I accepted, but in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner, the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of that. I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if we could get Richard Hoagland here and a few other people?" And here's the issue, you know, the whole thing about intersecting a religion with these questions, and she just went for it immediately.
+[01:21:52] Michael Heiser (recording):  
+Yeah, yeah, 2 years ago actually, someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you almost two years ago now, and she told me that when I heard that show, I said if I'm ever the head of this organization that I'm in now, I'm going to invite you know Mike Heiser to campus, and lo and behold, she became head of something called the Parkside Adult Student Alliance, and six or seven months ago, she sent me an email and invited me, and I thought that was great, you know, I accepted, but in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner, the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of that. I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if we could get Richard Hoagland here and a few other people?" And here's the issue, you know, the whole thing about intersecting a religion with these questions, and she just went for it immediately.
 
 [01:23:17] Art Bell (recording):  
 Well, she's a very smart lady, Mike. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know, perhaps, perhaps so, and done in a clandestine way. Now, why, and why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to be have to be answered and resolved. But look, Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell. In other words, do you think extraterrestrial presence is a reality?
@@ -625,13 +625,40 @@ Which means,
 I mean,
 
 [01:28:22] Michael Heiser (recording):  
-I don't think so.
+Well, I don't think so.
+
+[01:28:22] Richard C. Hoagland (recording):  
+Which means-
 
 [01:28:23] Art Bell (recording):  
-In having these things separated, yes, it is too. It is.
+In having these things separated,
+
+[01:28:23] Michael Heiser (recording):  
+I don't think so at all.
+
+[01:28:24] Art Bell (recording):  
+Yes, it is too.
+
+[01:28:25] Richard C. Hoagland (recording):  
+Guys!
+
+[01:28:25] Art Bell (recording):  
+It is.
 
 [01:28:26] Richard C. Hoagland (recording):  
-Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians, if it really refers to the human species on this planet,
+Which means, if you can, if you extend the logic, If it isn't independent, if the face on Mars is not the Martians,
+
+[01:28:34] Michael Heiser (recording):  
+Mm-hmm.
+
+[01:28:35] Richard C. Hoagland (recording):  
+If it really refers to the human species
+
+[01:28:37] Art Bell (recording):  
+Yeah.
+
+[01:28:38] Richard C. Hoagland (recording):  
+On this planet,
 
 [01:28:39] Art Bell (recording):  
 Here it comes.
@@ -664,10 +691,10 @@ Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologi
 Right. It would. It would be that's accurately stated. It would be the theological no-no. But what I'm saying is there's a logical disconnect there.
 
 [01:30:01] Art Bell (recording):  
-Well, disconnect.
+Well, disconnect it for us.
 
 [01:30:03] Michael Heiser (recording):  
-Let me just give you the disconnect.
+Well, here's- let me just give you the disconnect.
 
 [01:30:05] Art Bell (recording):  
 Yep.
@@ -678,20 +705,41 @@ We resemble apes. Does that mean they created us or we created them?
 [01:30:09] Richard C. Hoagland (recording):  
 No, we're related. We're part of the same family. We're genetically related.
 
-[01:30:13] Michael Heiser (recording):  
-But see, that's a whole different question.
+[01:30:12] Michael Heiser (recording):  
+Right, but see, that's a whole different question.
 
 [01:30:14] Richard C. Hoagland (recording):  
-No, it isn't. Yeah, yeah. We evolved from, or they evolved from, that kind of relatedness.
+No, it isn't.
+
+[01:30:15] Michael Heiser (recording):  
+Yeah, it is.
+
+[01:30:15] Richard C. Hoagland (recording):  
+Aha! We evolved from, or they evolved from, that kind of relatedness.
 
 [01:30:20] Art Bell (recording):  
 I thought we evolved from.
 
 [01:30:22] Richard C. Hoagland (recording):  
-Well, but I'm saying if you didn't know, if you didn't have a genetic all of these, if we're
+Well, but I'm saying if you didn't know, if you didn't have a genetic-
 
-[01:30:25] Michael Heiser (recording):  
-If we're all related. Mm-hmm. And again, I don't see a theological problem with that either. If we're all related,
+[01:30:24] Michael Heiser (recording):  
+All of these, if we're all related.
+
+[01:30:27] Richard C. Hoagland (recording):  
+Mm-hmm.
+
+[01:30:28] Michael Heiser (recording):  
+And again, I don't see a theological problem with that either.
+
+[01:30:28] Richard C. Hoagland (recording):  
+Well, primates on Earth-
+
+[01:30:31] Michael Heiser (recording):  
+If we're all related,
+
+[01:30:31] Richard C. Hoagland (recording):  
+Primates on Earth are related-
 
 [01:30:32] Art Bell (recording):  
 Hold on now, hold on, you guys, one at a time.
@@ -748,10 +796,10 @@ But Mike, Mike, Mike, Mike, Mike, Mike. I understand technically how you can go 
 In the King James version.
 
 [01:33:52] Art Bell (recording):  
-You better believe it.
+You better believe it. So-
 
 [01:33:54] Michael Heiser (recording):  
-So that's part of the problem.
+Well, that's part of the problem.
 
 [01:33:54] Richard C. Hoagland (recording):  
 So we're talking about a political reality as opposed to a an academic or scholarly reality.
@@ -762,7 +810,7 @@ Yes, yes, and
 [01:34:02] Richard C. Hoagland (recording):  
 Who is the guy here on the panel who has done more politics on this than anybody else over the last 20 years? One of my most interesting and surprising results, data folks, real data, is when I was asked to do a piece on CBN, Christian Broadcasting Network, for Pat Robertson. This was back. Oh, I'm trying to remember. It was right after Monuments was published, which means it would have been in the summer fall of '87, spring of '88, somewhere around there.
 
-[01:34:33] Michael Heiser (recording):  
+[01:34:33] Art Bell (recording):  
 Yeah.
 
 [01:34:34] Richard C. Hoagland (recording):  
@@ -1210,7 +1258,19 @@ Well, he's looking at the terrorist spin doctoring of a tiny, tiny percentage of
 Well, again,
 
 [01:59:17] Richard C. Hoagland (recording):  
-That would be like taking out a tiny percentage of fundamentalist Christians and making them the problem.
+That would be like taking out a tiny
+
+[01:59:19] Art Bell (recording):  
+Oh, okay.
+
+[01:59:19] Richard C. Hoagland (recording):  
+Percentage of fundamentalist Christians and making
+
+[01:59:21] Art Bell (recording):  
+Right.
+
+[01:59:21] Richard C. Hoagland (recording):  
+Them the problem.
 
 [01:59:22] Art Bell (recording):  
 Right. Well, you're saying you keep saying of every religion that the only problems are going to be a tiny, tiny percentage. But gosh darn it, you guys! I'm telling you right now, this tiny percentage. First of all, I'm not so sure it's so tiny, and secondly, they're definitely not quiet. They are the most aggressive, verbose, active people that you're ever going to want to meet your whole life, and you can't trivial, you can't marginalize these people. I'm telling you right now,
@@ -1228,10 +1288,16 @@ Well, I'm quite confident in that. I mean, that is the environment I initially, 
 Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, "Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well."
 
 [02:02:49] Michael Heiser (recording):  
-Well, the first question a thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh, well, there's a visual similarity. Oh, well, there's this. Oh, well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So long as there's a genetic, if there's a genetic similarity, that doesn't mean that that one species created another.
+Well, the first question a thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh, well, there's a visual similarity. Oh, well, there's this. Oh, well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So what
+
+[02:03:10] Richard C. Hoagland (recording):  
+Let me read you-
+
+[02:03:11] Michael Heiser (recording):  
+If there's a genetic similarity, that doesn't mean that that one species created another.
 
 [02:03:17] Richard C. Hoagland (recording):  
-Let me.
+Let me read-
 
 [02:03:17] Michael Heiser (recording):  
 There is a significant disconnect here, but I again I have to agree with you, Art, that people aren't gonna. I understand what you're saying. That a lot of people aren't going to even ask the question: Is there a disconnect? They're going to just react.
@@ -1342,22 +1408,40 @@ In the flaw of the human condition, there is the awful, awful conundrum that men
 We should bring in Dave Flynn's work here.
 
 [02:09:55] Richard C. Hoagland (recording):  
-Well, do we want to really give it away? Because that's a really cool thing.
+Well, do we want to really give it away?
+
+[02:09:57] Michael Heiser (recording):  
+No, but-
+
+[02:09:57] Richard C. Hoagland (recording):  
+Because he's got some really cool-
 
 [02:09:58] Art Bell (recording):  
-Oh yeah, we do want to give it away. Let me. What is it? What is it?
+Oh yeah, we do want to give it away.
+
+[02:09:59] Michael Heiser (recording):  
+Let me, let me say this.
+
+[02:10:00] Art Bell (recording):  
+What is it? What is it?
 
 [02:10:01] Michael Heiser (recording):  
-Well, what is desperate?
+Well, what Dave-
 
-[02:10:03] Richard C. Hoagland (recording):  
-Go ahead.
+[02:10:02] Richard C. Hoagland (recording):  
+Art is desperate. Go ahead.
 
 [02:10:03] Art Bell (recording):  
 No, we want to give anything away on the show. So,
 
 [02:10:07] Michael Heiser (recording):  
-What Dave is doing is exploring you know Mars Cydonia connections in old world mythology, and I'll just leave it at this. Yes, he would say that what Richard just said about the fall of Mars, so on and so forth, that ancient mythology and megalithic structures on Earth actually reflect a belief that that happened.
+What Dave is doing is exploring you know Mars Cydonia connections in old world mythology, and I'll just leave it at this.
+
+[02:10:19] Art Bell (recording):  
+Yes.
+
+[02:10:20] Michael Heiser (recording):  
+He would say that what Richard just said about the fall of Mars, so on and so forth, that ancient mythology and megalithic structures on Earth actually reflect a belief that that happened.
 
 [02:10:34] Art Bell (recording):  
 Really,

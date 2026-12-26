@@ -158,7 +158,13 @@ Well, they were trying to say that yes, there was an order. That order, if you g
 No, don't hit me with emergency war powers.
 
 [00:25:51] Caller 1:  
-Yeah, tell me. Well, it all ties into that.
+Yeah.
+
+[00:25:51] Art Bell:  
+Tell me.
+
+[00:25:52] Caller 1:  
+Well, it all ties into that.
 
 [00:25:53] Art Bell:  
 Well, all right, fine, but let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
@@ -176,10 +182,10 @@ Yes, well they do.
 No, they don't. Now, now come on, you're not leveling with me. Why was there an order restricting you to remain within the county? There had to be a reason for that.
 
 [00:26:40] Caller 1:  
-Well, probably because they didn't want me talking to the Freemen.
+Well, probably because they didn't want me talking to the Freemen. Okay.
 
 [00:26:45] Art Bell:  
-Okay. No, that's not legal either.
+No, that's not legal either.
 
 [00:26:46] Caller 1:  
 Well, I know it's not legal, but we have a saying up here.
@@ -212,13 +218,13 @@ I was not convicted of anything.
 You were not convicted of anything?
 
 [00:28:15] Caller 1:  
-No. What was what did happen?
+No. What was- what did happen
 
 [00:28:19] Art Bell:  
 Yeah.
 
 [00:28:19] Caller 1:  
-Was it stemmed from an issue of a no driver's license?
+Was it stemmed from an issue of a no driver's license.
 
 [00:28:25] Art Bell:  
 Aha! So you had no driver's license?
@@ -230,16 +236,31 @@ Well, I did. Yes, I did have. I mean, not at the time. I've been fighting this t
 Oh, now wait a minute. Now wait a minute. A right to travel. See, now you can walk anywhere you want.
 
 [00:28:57] Caller 1:  
-If
+If we can drive-
 
 [00:28:57] Art Bell:  
 Nobody's restricting, nobody's restricting your right to walk anywhere you want. But if you want to drive, it's true. The state says, and my state says, and every state says, you must have a driver's license. So you were then taking the position that you don't need a driver's license. Is that correct?
 
 [00:29:14] Caller 1:  
-Well, that was that is correct. I have, like I just said, there are literally hundreds of different law cases going back to, well, I guess since we had automobiles and before that, that we could travel, we could use the with the right of ways for our travel without license. Do you? No. Okay, sir.
+Well, that was that is correct. I have, like I just said, there are literally hundreds of different law cases going back to, well, I guess since we had automobiles and before that, that we could travel, we could use the with the right of ways for our travel without license.
+
+[00:29:42] Art Bell:  
+Do you-
+
+[00:29:42] Caller 1:  
+What they have done-
+
+[00:29:43] Art Bell:  
+No, okay, sir.
 
 [00:29:44] Art Bell:  
-One quick question for you. Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
+I have one quick question for you. Do you-
+
+[00:29:45] Caller 1:  
+Sure.
+
+[00:29:46] Art Bell:  
+Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
 
 [00:29:51] Caller 1:  
 Well, Article 1, Section 9 says there will be no direct tax.
@@ -329,7 +350,13 @@ You have. Which one have you seen that you regard as freer than ours?
 Well, you know, you hear that kind of argument all the time.
 
 [00:33:31] Art Bell:  
-Well, no, no, answer the question. Well, I'm. I mean, it's a good question, sir.
+Well, no, no, answer the question.
+
+[00:33:33] Caller 1:  
+Well, I'm-
+
+[00:33:34] Art Bell:  
+I mean, it's a good question, sir.
 
 [00:33:36] Caller 1:  
 Yes, it is, and I'm going to try to explain that.
@@ -338,19 +365,61 @@ Yes, it is, and I'm going to try to explain that.
 It's a relative term. There's no such thing as total, absolute freedom. There are rules and regulations wherever you go and whatever you do. So my question is, which government have you seen that would be freer?
 
 [00:33:50] Caller 1:  
-Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there, and he considered. I mean, you know, they're free. No, they're not. They're free to go where they want to, to do what they want to do.
+Well, I guess I could say this. I haven't been to China, but I just had a good friend who returned from there,
+
+[00:33:58] Art Bell:  
+Yeah.
+
+[00:33:58] Caller 1:  
+And he considered. I mean, you know, they're
+
+[00:34:00] Art Bell:  
+Oh my God.
+
+[00:34:01] Caller 1:  
+Free.
+
+[00:34:02] Art Bell:  
+No, they're not.
+
+[00:34:03] Caller 1:  
+They're free
+
+[00:34:03] Art Bell:  
+Well!
+
+[00:34:04] Caller 1:  
+To go where they want to,
+
+[00:34:05] Art Bell:  
+Oh, f-
+
+[00:34:05] Caller 1:  
+To do what they want to do.
 
 [00:34:06] Art Bell:  
-No, they're not.
+God's sake. No, they're not.
 
 [00:34:07] Caller 1:  
 They cannot own property. They cannot.
 
 [00:34:12] Art Bell:  
-Oh, jeez. You know. You know. You better take. All right, listen. I want to thank. I can't take any more time.
+Oh, jeez.
+
+[00:34:12] Caller 1:  
+You know.
+
+[00:34:13] Art Bell:  
+You know. You better take. All right, listen. I want to thank-
+
+[00:34:15] Caller 1:  
+Well-
+
+[00:34:16] Art Bell:  
+I can't take any more time.
 
 [00:34:16] Caller 1:  
-Now wait a minute. I have something that's very important that I'd like to get out to the public.
+Now wait just a minute. I have something that's very important that I'd like to get out to the public.
 
 [00:34:20] Art Bell:  
 All right, get it out.
@@ -377,13 +446,19 @@ I'm aware of that. Yes.
 Okay. They, I guess, writing bogus checks or whatever. That's the charge.
 
 [00:34:59] Art Bell:  
-I see. Well, indeed, you can be booked on such a charge. I mean, that's. Well,
+I see. Well, indeed, you can be booked
+
+[00:35:03] Caller 1:  
+But-
+
+[00:35:04] Art Bell:  
+On such a charge. I mean, that's-
 
 [00:35:06] Caller 1:  
-That you can be booked if you allow yourself, but you don't have to be
+Well, that- you can be booked if you allow yourself, but you don't have to be. That is your constitutional right.
 
 [00:35:10] Art Bell:  
-That. Another thing you got to volunteer for. All right, thank you very much for the call. What a bunch of tripe!
+Yeah. Another thing you got to volunteer for. All right, thank you very much for the call. What a bunch of tripe!
 
 So there is, I think, a fair and good example, and I'm glad we got it right here at the beginning of the program of exactly what we're dealing with, with the mentality we're dealing with. You've got to volunteer to be booked. And which country is it that you see as freer than the U.S.? China. China. Of all the countries that he might have tried to pick as an example of something that's freer than the United States, China. You are out of your free man mind, sir. I've been to communist China. I know what China is, and there really is no other China, much as Taiwan would like to think otherwise. Having just talked to Bob, there's Hong Kong that's going back, and believe me, I've been to China, and if that's just absolutely beyond the pale, you don't have freedom of movement in China, you don't have freedom of political expression in China. They never heard of anything called the First Amendment in China. If they want to come search your house, brother, they don't need pieces of paper or court orders. They just come and do it. This man is mixed up, really mixed up. Don't try to feed me that one. China is about as free as my cat Comet right now, locked in the bathroom.
 

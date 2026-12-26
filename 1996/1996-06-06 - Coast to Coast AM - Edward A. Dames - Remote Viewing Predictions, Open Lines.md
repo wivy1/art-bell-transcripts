@@ -473,13 +473,25 @@ We began to download data indicating that human babies would be dying soon. Many
 I've seen stories about disappearing frogs.
 
 [00:42:39] Edward A. Dames (recording):  
-Yeah, what's happening? Our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to be is allegorically like the planet is administering its own antibiotics to take off or to take out something that is ailing its surface.
+Yeah.
+
+[00:42:40] Art Bell (recording):  
+That's right.
+
+[00:42:40] Edward A. Dames (recording):  
+See, what's happening, our work indicates again, not finished studies, but our own study indicates that short wave ultraviolet is killing frogs' eggs. Eggs are laid in shallow parts of the water, and they're the ionizing radiation from the UVB, the short ultraviolet rays, are killing first mutating and now killing the eggs. So that is one aspect that we're looking at. So we have dying human babies. Essentially, what it appears to be is allegorically like the planet is administering its own antibiotics to take off or to take out something that is ailing its surface.
 
 [00:43:27] Art Bell (recording):  
 Us.
 
 [00:43:28] Edward A. Dames (recording):  
-Yeah, and Ultraviolet's a good way of accelerating that, so you'll see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who will use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer. But this bovine AIDS will become a toxicological insult. That's the terminology in toxicology human babies whose immune systems are nascent, and they will die in relatively large numbers. So, not something to look forward to. But sometimes, you know, the facts or that kind of a warning will serve to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes.
+Yeah, and Ultraviolet's a good way of accelerating that, so you'll see a lot of mutations, of course, in bacteria and viruses, particularly bacteria. That's the information that we have. Again, our report won't be finished for another year, but I thought I would tip you off, particularly about the problem with babies. It appears that there is a bovine AIDS that is developing. This will jump ship, and it's transmitted by dairymen who will use the same needle to inject hormones in their dairy cows. Of course, they'll deny this until they can't any longer. But this bovine AIDS will become a toxicological insult. That's the terminology in toxicology to human babies whose immune systems are nascent, and they will die in relatively large numbers.
+
+[00:44:23] Art Bell (recording):  
+God.
+
+[00:44:24] Edward A. Dames (recording):  
+So, not something to look forward to. But sometimes, you know, the facts or that kind of a warning will serve to get a lot of mothers on putting their babies on mother's milk, human mother's milk, and perhaps milk substitutes.
 
 [00:44:43] Art Bell (recording):  
 Ooh!
