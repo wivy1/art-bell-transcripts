@@ -2125,13 +2125,13 @@ All right, go.
 Okay, the civilization of my own time will end here, nineteen hundred and ninety-nine, and a fiery comet will cross our path. Like a cradle, the mountains will then rock, and great volcanoes, and the earthquake shock will leave desolation in their track. Fertile fields and cities of great renown, the same as Lisbon, will be gulled down. Where streams of lava will cross the plain, none will live to to tell the tale of the dis to tell the dismal tale, and tidal waves will run mountains high, and towns and great cities will destroy.
 
 [02:26:03] Art Bell:  
-All right. Well, I appreciate that. I only wish Alan Hale could have been here for that, and so we could have received his comments on that. I'm sure he would have had comments on that. Detail of the comet. All right. Here's another HARP report. Good morning. Where are you, please?
+All right. Well, I appreciate that. I only wish Alan Hale could have been here for that, and so we could have received his comments on that. I'm sure he would have had comments on that. Detail of the comet. All right. Here's another HAARP report. Good morning. Where are you, please?
 
 [02:26:18] Caller 13:  
-Carson, California. Art.
+Carson, California, Art.
 
 [02:26:19] Art Bell:  
-And you heard? You heard HARP, I take.
+And you heard it? You heard HAARP, I take it?
 
 [02:26:21] Caller 13:  
 Yes, I heard it. I tried. Was trying both frequencies. And I'd like to ask you a question. On the 3.4 frequency, before the Morse code came on, I thought I heard something that sounded like a fax machine or a really weird synthesizer tone. Did you hear that on that frequency?
@@ -3006,19 +3006,43 @@ Sam. All right.
 Uh huh. I just called to say that Hale-Bopp is up there. It's quite beautiful.
 
 [02:52:24] Art Bell:  
-You can see it now.
+You can see it now?
 
 [02:52:25] Caller 25 (Sam):  
-Oh no, not right now. But about four thirty in the morning, I'm in west, and I also called to ask you what is HARP. HARP. I've been listening. I just got on your show.
+Oh no, not right now. But about 4:30 in the morning.
+
+[02:52:29] Art Bell:  
+Yep.
+
+[02:52:29] Caller 25 (Sam):  
+I'm in the West, and I also called to ask you what is HAARP?
+
+[02:52:36] Art Bell:  
+HAARP.
+
+[02:52:36] Caller 25 (Sam):  
+I haven't been listening. I just got on your show, you know.
 
 [02:52:39] Art Bell:  
-HARP is a project in Alaska.
+HAARP is a project in Alaska.
 
 [02:52:41] Caller 25 (Sam):  
 Mm-hmm.
 
 [02:52:42] Art Bell:  
-Ah, to actually heat the ionosphere, our ionospheric layer, and actually burn a hole in it. There are a lot of people who don't much like the idea and worry about the implications of HARP. We've done programs on it before, and I'll do yet another. Mm-hmm. so there are a lot of people worry about it. Other people say, "No, it's no big deal." Uh-huh. we have.
+Ah, to actually heat the ionosphere, our ionospheric layer, and actually burn a hole in it. There are a lot of people who don't much like the idea and worry about the implications of HAARP. We've done programs on it before, and I'll do yet another.
+
+[02:53:01] Caller 25 (Sam):  
+Mm-hmm.
+
+[02:53:02] Art Bell:  
+So there are a lot of people worry about it. Other people say, "No, it's no big deal."
+
+[02:53:06] Caller 25 (Sam):  
+Uh-huh.
+
+[02:53:07] Art Bell:  
+We have -
 
 [02:53:07] Caller 25 (Sam):  
 It is a big deal.
