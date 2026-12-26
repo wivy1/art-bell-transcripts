@@ -14,16 +14,28 @@ Hi, George. How you doing?
 Good.
 
 [00:00:30] Caller 1:  
-Good. Good. I'll tell you what's on my mind. I've been listening to your show and Art Bell's show for quite a while, and I don't know. I, you know, I never, we never get to see anything that's any real evidence of any of this stuff. And as much as I want to believe-
+Good. Good. I'll tell you what's on my mind. I've been listening to your show and Art Bell's show for quite a while
+
+[00:00:36] George Noory:  
+Okay.
+
+[00:00:36] Caller 1:  
+and I don't know. I, you know, I never, we never get to see anything that's any real evidence of any of this stuff. And as much as I want to believe-
 
 [00:00:45] George Noory:  
 Well, what stuff though? What stuff?
 
 [00:00:47] Caller 1:  
-Well, you know, of aliens, or we never get to see stuff on, or any real evidence of any kind of angels, or any kind of ghosts, or you know, miracle healings, or anything like that. We never. I mean, it seems like good shtick, but it just doesn't ever seem that there's anything we can grab onto. I remember listening to a show about three or four years ago when they announced that somebody from the State Department was going to announce in mid-November of let's say '98 or '99 that the government acknowledged the fact that UFOs really do exist, and you know, and that never happened. I mean, don't we have any tangible evidence of any of this stuff?
+Well, you know, of aliens, or we never get to see stuff on, or any real evidence of any kind of angels, or any kind of ghosts, or you know, miracle healings, or anything like that. We never. I mean, it seems like good shtick, but it just doesn't ever seem that there's anything we can grab onto. I remember listening to Art's show about three or four years ago when they announced that somebody from the State Department was going to announce in mid-November of let's say '98 or '99 that the government acknowledges the fact that UFOs really do exist, and you know, and that never happened. I mean, don't we have any tangible evidence of any of this stuff?
 
 [00:01:32] George Noory:  
-Well, let me say this, and let me get your reaction to some of this. First of all, some of the things that you hear, not only on Coast to Coast, but from your friends and from people, it's got to be based on faith. For example, okay, you know, I don't want to get religious on for a moment here at all. But if you go to church and some of the things that your minister or your priest tells you, you've got to believe under faith. If you read the Bible, you got to read that and say, I either believe this or I don't, one way or another. Now, a lot of this is the same with the paranormal, and under the paranormal, I'll put everything for a moment: astral projection, shadow people, near death experiences, you name it. I'll put it in that category. And yes, you are right. There are a lot of times that we don't have hard, concrete evidence. But you got to look at the people who are reporting this. Are they kooks? Are they wackos? Are they just trying to get a story out? Some of them probably are, absolutely. But you've also got some real people out there who have really gone through some experiences that they just can't explain.
+Well, let me say this, and let me get your reaction to some of this. First of all, some of the things that you hear, not only on Coast to Coast, but from your friends and from people, it's got to be based on faith. For example, okay, you know, I don't want to get religious on for a moment here at all. But if you go to church and some of the things that your minister or your priest tells you
+
+[00:01:54] Caller 1:  
+Mm-hmm.
+
+[00:01:54] George Noory:  
+you've got to believe under faith. If you read the Bible, you got to read that and say, I either believe this or I don't, one way or another. Now, a lot of this is the same with the paranormal, and under the paranormal, I'll put everything for a moment: astral projection, shadow people, near death experiences, you name it. I'll put it in that category. And yes, you are right. There are a lot of times that we don't have hard, concrete evidence. But you got to look at the people who are reporting this. Are they kooks? Are they wackos? Are they just trying to get a story out? Some of them probably are, absolutely. But you've also got some real people out there who have really gone through some experiences that they just can't explain.
 
 Now, in the UFO arena, there is some evidence. You may not accept it. I may not accept it. But there are some people out there that say this is weird stuff. Crop formations, for example. I don't know how long it takes for individuals to get out there in a crop field and make all those things, but that to me is pretty darn bizarre. So under all this, even though you don't have the evidence given to you on a platter, you got to admit with me, because I look at this with a skeptical eye too, that some of this you got to believe on faith.
 
@@ -38,7 +50,7 @@ Well, I'll tell you something. I'm concerned about that. And what I mean by that
 Okay.
 
 [00:06:23] Caller 1:  
-It caused an incident too. But I was destined to do this. I told my priest and as well as the pastor of a Pentecostal church that I was attending that you know everybody keeps talking about faith, but you know in your heart of hearts if you have no more faith and you know and you're you know you just can't believe anymore. In addition to this, George, you know, the Muslims had enough faith to slam jets in the skyscrapers. The Buddhists have enough faith to, you know, light incense at the bottom of a rock and, you know, a rock called Buddha. The Hindus have faith. Faith can, you know, just doesn't. Faith doesn't mean truth. Where is the reality? Where is the truth in any of this? And you know, it's got to go on. It's got to go more than just faith. I mean, after if you pray 3,000, 5,000, 10,000 times, and you do biblical things, you never get any result or resolve from it. Are you supposed to fool yourself and lie to yourself? You-
+It caused an incident too. But I was destined to do this. I told my priest and as well as the pastor of a Pentecostal church that I was attending that, you know, see, everybody keeps talking about faith, but, you know, in your heart of hearts, if you have no more faith and, you know, and you're, you know, you just can't believe anymore. In addition to this, George, you know, the Muslims had enough faith to slam jets in the skyscrapers. The Buddhists have enough faith to, you know, light incense at the bottom of a rock and, you know, a rock called Buddha. The Hindus have faith. Faith can, you know, just doesn't. Faith doesn't mean truth. Where is the reality? Where is the truth in any of this? And you know, it's got to go on. It's got to go more than just faith. I mean, after if you pray 3,000, 5,000, 10,000 times, and you do biblical things, you never get any result or resolve from it. Are you supposed to fool yourself and lie to yourself? You-
 
 [00:07:22] George Noory:  
 Yeah, but let me ask you this: Do you believe in miracles at all?
@@ -77,7 +89,13 @@ Mm-hmm.
 And there was something that was. She wanted to leave, but there was these people holding her down. And there was, and you know, it's like I knew these people, but I didn't know. You know what I mean in the dream. Anyway, I finally grabbed her, and I start to fly.
 
 [00:08:54] George Noory:  
-In your dream. In your dream, you're saying you're flying in your dream.
+In your dream.
+
+[00:08:57] Caller 2:  
+Huh?
+
+[00:08:57] George Noory:  
+In your dream, you're saying you're flying in your dream.
 
 [00:08:59] Caller 2:  
 Yeah.
@@ -92,7 +110,13 @@ So I grabbed her. In other words, it was like a, you know, I could fly. Grabbed 
 Well, what makes you think you had an out-of-body experience?
 
 [00:09:31] Caller 2:  
-Well, let me tell you the rest of the story. This is what got me. When I woke up, of course, I was in a bad mood, or like always when I have dreams like this. And about six hours later, my mother called me from Portugal. Let me know my grandmother had died.
+Well, let me tell you the rest of the story. This is what got me. When I woke up, of course, I was in a bad mood, or like always when I have dreams like this. And about six hours later, my mother called me from Portugal.
+
+[00:09:45] George Noory:  
+Mm-hmm.
+
+[00:09:46] Caller 2:  
+Let me know my grandmother had died.
 
 [00:09:49] George Noory:  
 Sorry to hear that.
@@ -101,4 +125,4 @@ Sorry to hear that.
 Well, it happened. Anyway, that was the dream that I had. That I thought that probably had something to do with it by taking her.
 
 [00:09:59] George Noory:  
-Wow. Well, I'll tell you what you had. What you had was a precognitive dream. You probably didn't have an out-of-body experience. What you had is you had an ability in your dream state to tap into something, and you saw that. And when your mother told you about your grandmother, you really experienced that. That's what you had. Tune up those powers. You'll be amazed at some of the things you can do. Be back with more in just a moment. I'm George Noory in for Art Bell, and this is Coast to Coast AM.
+Wow. Well, I'll tell you what you had. What you had was a precognitive dream. You probably didn't have an out-of-body experience. What you had is you had an ability in your dream state to tap into something, and you saw that. And when your mother told you about your grandmother, you really experienced that. That's what you had. Tune up those powers. You'll be amazed at some of the things you can do. We'll be back with more in just a moment. I'm George Noory in for Art Bell, and this is Coast to Coast AM.
