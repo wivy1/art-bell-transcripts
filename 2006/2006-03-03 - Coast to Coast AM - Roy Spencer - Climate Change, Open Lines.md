@@ -1531,7 +1531,7 @@ And if you're any part of an intelligent human being, you would know that the un
 I do know.
 
 [01:56:08] Caller 13:  
-And you know, if there's one planet in the universe with life on it, which is Earth, there's got to be at least a hundred other planets out there in the universe with other life on it.
+And you know, if there's one planet in the universe with life on it, which is Earth, there's got to be at least 100 other planets out there in the universe with other life on it.
 
 [01:56:18] Art Bell:  
 No argument from me.

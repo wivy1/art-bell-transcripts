@@ -527,7 +527,7 @@ Yes.
 Doctor, has there ever been anything discovered at Giza that does not fit with the four or five thousand years of Egypt history, as you and your colleagues know it? In other words, anything that would prove or show that anything there is older than four or five thousand years?
 
 [00:47:50] Zahi Hawass:  
-You know, art really until this moment. For the last 10 years, since I came from University of Pennsylvania in 1987, excavating everywhere, and I'm starting again my excavation in February first. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
+You know, art really until this moment. For the last 10 years, since I came from University of Pennsylvania in 1987, excavating everywhere, and I'm starting again my excavation in February 1st. I did not find until this moment no one single piece of evidence to prove the existence of any pre civilization than what we know until this moment of the day.
 
 [00:48:27] Art Bell:  
 And what at this moment?

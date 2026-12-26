@@ -1077,7 +1077,7 @@ I had a little theory which I, I never put in the official report.
 Oh.
 
 [01:04:06] Nick Pope:  
-But my theory was that I don't know what you call it in the states, but first of April we call April Fool's Day.
+But my theory was that I don't know what you call it in the states, but 1st of April we call April Fool's Day.
 
 [01:04:15] Art Bell:  
 Yeah.

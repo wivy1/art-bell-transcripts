@@ -1462,7 +1462,7 @@ And we use those lasers to excite the reagent to create the amount of energy to 
 And so, and and then all of this is-you actually have an antenna. You load this into some sort of radiator, some sort of antenna.
 
 [01:13:39] David Anderson:  
-Yeah, actually, the antenna, the tent itself, we have sixteen elements around the generator that that that help create the rotational field in a way that'll contain. I'll just say contain the energy better as we open up the field.
+Yeah, actually, the antenna, the tent itself, we have 16 elements around the generator that that that help create the rotational field in a way that'll contain. I'll just say contain the energy better as we open up the field.
 
 [01:13:57] Art Bell:  
 What have you actually created? I understand you're using the rotating magnetics, you're using the lasers, and then you have created something, and you can back off the energy levels, and the creation continues. What did you just create, Doctor?

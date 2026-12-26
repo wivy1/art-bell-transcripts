@@ -1501,7 +1501,7 @@ Yes, it is. Turn your radio off.
 Okay, I got my radio down. Say, I was wondering. You kept mentioning something about June 5th.
 
 [02:05:29] Art Bell:  
-Yes, June fifth.
+Yes, June 5th.
 
 [02:05:31] Caller 28:  
 Yeah. What's supposed to happen that day?

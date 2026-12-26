@@ -1529,7 +1529,7 @@ Okay.
 So if we're dealing with a message model, the model is saying that something about time and about the calendar is critically important if Hale-Bopp was a carrier of this kind of information.
 
 [01:58:35] Art Bell:  
-So April Fool's Day or April first is an important day numerically.
+So April Fool's Day or April 1st is an important day numerically.
 
 [01:58:40] Richard C. Hoagland:  
 Critically, yes, because what it says is it's later than you think. We think this is 1997, right?

@@ -1747,7 +1747,7 @@ Now, you do yourself a favor and you go look at that photograph.
 I will. I will.
 
 [01:51:33] Art Bell:  
-On page number two of the ghost photos. All right?
+On page number 2 of the ghost photos. All right?
 
 [01:51:35] Caller 24 (Marie):  
 Alrighty.

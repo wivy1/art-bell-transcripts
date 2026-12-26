@@ -1754,7 +1754,7 @@ It was Larry.
 Okay, Larry. Welcome. Do you have a good story?
 
 [03:22:34] Caller 21 (Larry):  
-Yeah. It's regarding my father. He passed away about ten years, 1988. Of course, it was the first of January. After we buried the day we buried him, the sun was out, but it was still kind of cold. And he always loved, you know, snow. No matter what kind of day, time, or night, he always went to the window and watched the snowfall.
+Yeah. It's regarding my father. He passed away about ten years, 1988. Of course, it was the 1st of January. After we buried the day we buried him, the sun was out, but it was still kind of cold. And he always loved, you know, snow. No matter what kind of day, time, or night, he always went to the window and watched the snowfall.
 
 [03:23:00] Art Bell:  
 Right.

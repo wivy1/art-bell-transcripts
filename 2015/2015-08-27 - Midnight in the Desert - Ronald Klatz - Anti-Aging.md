@@ -1452,7 +1452,7 @@ Well, you know, there are some people who have smoked a long time and lived to a
 True.
 
 [01:35:38] Ronald Klatz:  
-I guess it depends on what you smoke. You know, if you're, you know, there is some argument that natural tobacco is not as bad for you as industrialized tobacco. If you look at natural tobacco, it's pretty clean stuff. If you look at the stuff that they sell you in a cigarette, there can be as much as a thousand different chemicals, including some radioactive ones added to the cigarettes.
+I guess it depends on what you smoke. You know, if you're, you know, there is some argument that natural tobacco is not as bad for you as industrialized tobacco. If you look at natural tobacco, it's pretty clean stuff. If you look at the stuff that they sell you in a cigarette, there can be as much as 1,000 different chemicals, including some radioactive ones added to the cigarettes.
 
 [01:36:02] Art Bell:  
 Wow, you're not a smoker, are you?

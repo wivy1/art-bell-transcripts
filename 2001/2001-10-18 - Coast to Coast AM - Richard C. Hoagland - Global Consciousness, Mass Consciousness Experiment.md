@@ -1518,7 +1518,7 @@ Well, well, the thing I think is most intriguing is that he's quitting on Novemb
 Huh.
 
 [02:30:05] Richard C. Hoagland:  
-Which, if you read our piece on the web that has the Princeton data and a lot of other stuff, you'll see that we're looking at something pretty bizarre that might or might not happen on the seventeenth of November.
+Which, if you read our piece on the web that has the Princeton data and a lot of other stuff, you'll see that we're looking at something pretty bizarre that might or might not happen on the 17th of November.
 
 [02:30:17] Art Bell:  
 He knows what other people who know the secret may know.

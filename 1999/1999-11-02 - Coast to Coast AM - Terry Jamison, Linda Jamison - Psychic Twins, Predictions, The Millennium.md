@@ -2894,7 +2894,7 @@ This is Paul from Wisconsin.
 Paul from Wisconsin.
 
 [02:32:38] Caller 37 (Paul):  
-Yes. I unfortunately do not have internet, and I was wondering if you could tell me what supposedly is going to happen on November seventh, to the best of your knowledge.
+Yes. I unfortunately do not have internet, and I was wondering if you could tell me what supposedly is going to happen on November 7th, to the best of your knowledge.
 
 [02:32:52] Art Bell:  
 All I can tell you is that there is a big rumor that something is going to fall from the sky. Three somethings actually, will fall from the sky on November 7th. But as far as I know, it is only that, a rumor.

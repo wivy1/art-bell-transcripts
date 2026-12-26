@@ -1099,7 +1099,7 @@ Well, it's the whole global changing weather climate patterns, which you've obvi
 Yes.
 
 [01:00:18] Richard C. Hoagland:  
-And some night we'll do a show on the physics and how that you know impacts on that. But I want to go back to these images because if people scan down on your site, they will see some even more astonishing things if you just go to the bottom of page one of these photos. We've kind of put them up in a line.
+And some night we'll do a show on the physics and how that you know impacts on that. But I want to go back to these images because if people scan down on your site, they will see some even more astonishing things if you just go to the bottom of page 1 of these photos. We've kind of put them up in a line.
 
 [01:00:38] Art Bell:  
 Yes.

@@ -2593,7 +2593,7 @@ Yeah.
 Well, actually, wait. The way I think it would happen, it'd be just like another person. I can do what I might shake his hand or do or shake my other self's hand and do whatever, but wouldn't do anything. But if I like died in part of that time and just basically skip over that time, the time that I died, I wouldn't know it.
 
 [01:35:06] Caller 15 (Rick):  
-Okay, I was just curious about that. And also on the UFOs, when they're talking about the UFOs on the like the forty-eight magnets, you were talking about.
+Okay, I was just curious about that. And also on the UFOs, when they're talking about the UFOs on the like the 48 magnets, you were talking about.
 
 [01:35:13] Mike Marcum:  
 Yeah.

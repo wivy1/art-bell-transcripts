@@ -373,7 +373,7 @@ June 17th.
 June 17th would be a wonderful day. All right, my friend.
 
 [00:53:25] Edward A. Dames:  
-We'll shoot for June seventeenth for our gold delivery.
+We'll shoot for June 17th for our gold delivery.
 
 [00:53:29] Art Bell:  
 Ah, yeah.
@@ -1932,7 +1932,7 @@ Okay.
 Continue. I'm sorry. Enter.
 
 [02:44:35] Caller 21 (Sulaiman):  
-I do have a title as world event psychic, and the reason why I'm calling you is that I had access to your tapes a couple of years ago. I applied it to my psychic abilities, and it enhanced those to the point that when Jessica Lunsford's case was initiated there in Florida, in the Citrus County, Florida, when she was kidnapped on February the 23rd, I'm the one that called on March the fifth in a conference call with someone who witnessed a call to Tara Smith, and I'm the one that gave the sheriff department the information where she was located, right across the street from where she was abducted. The man that did it and that she was buried, and WFLA was going to do a story on me. And the sheriff department told me that my information was inconsequential. Yet everything that they are now saying about the case, where she was buried, the man, and everything else, I gave them that particular information.
+I do have a title as world event psychic, and the reason why I'm calling you is that I had access to your tapes a couple of years ago. I applied it to my psychic abilities, and it enhanced those to the point that when Jessica Lunsford's case was initiated there in Florida, in the Citrus County, Florida, when she was kidnapped on February the 23rd, I'm the one that called on March the 5th in a conference call with someone who witnessed a call to Tara Smith, and I'm the one that gave the sheriff department the information where she was located, right across the street from where she was abducted. The man that did it and that she was buried, and WFLA was going to do a story on me. And the sheriff department told me that my information was inconsequential. Yet everything that they are now saying about the case, where she was buried, the man, and everything else, I gave them that particular information.
 
 [02:45:29] Edward A. Dames:  
 I actually remember that, and I know that that's the case. I've often said, especially in my classroom, my online classroom, you get somebody like yourself who's a natural psychic, naturally gifted. I can turn them into an all-star rather than just a professional if they toe the line.

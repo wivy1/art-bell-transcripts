@@ -1454,7 +1454,7 @@ Yeah. And let me answer your question about what's going on in the East Coast, b
 Yes.
 
 [02:09:59] Sean David Morton:  
-All right, we talked about the mathematics, where I said, look, this is just the solar cycles and just doing the math. There were two specific spikes that affected the Nasdaq specifically in the latter part of May, and then the Dow Jones in the entire country in those two specific dates. And I'll give you the window of the dates. The window being May 15th through approximately the first of June, with the spike date as being May 25th, and then I would say the 15th of well, let me say the 10th of August through approximately the first of September, with the spike day.
+All right, we talked about the mathematics, where I said, look, this is just the solar cycles and just doing the math. There were two specific spikes that affected the Nasdaq specifically in the latter part of May, and then the Dow Jones in the entire country in those two specific dates. And I'll give you the window of the dates. The window being May 15th through approximately the 1st of June, with the spike date as being May 25th, and then I would say the 15th of well, let me say the 10th of August through approximately the 1st of September, with the spike day.
 
 [02:10:31] Art Bell:  
 Yeah, I know, I got all that. But I mean, August 18th. Now, these two massive thing that's going to occur in May.

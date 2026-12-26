@@ -223,7 +223,7 @@ No reply, huh?
 No reply.
 
 [00:28:50] Linda Moulton Howe:  
-What provoked you to decide that you would go to the trouble of putting those photos on a website after you took those photos on March seventeenth?
+What provoked you to decide that you would go to the trouble of putting those photos on a website after you took those photos on March 17th?
 
 [00:29:00] Charles Warren:  
 Well, as Art was talking earlier about the caller from New Hampshire, I was the same. I was a skeptic. I did not believe there was anything unusual about the contrail story until March 17th. After I received my photos back in the mail, I decided I would put up a small one-page website and see if I could get some response and some answers to some questions I had. And the one-page personal home page is now up to 175 pages, and I receive dozens upon dozens of reports and photographs every day.

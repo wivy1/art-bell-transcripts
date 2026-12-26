@@ -3936,7 +3936,7 @@ Okay. Well, this is what she was telling us about, and not to let her down becau
 I don't understand. Not to let her down, or the one on the nineteenth would fail?
 
 [02:42:57] Caller 51 (Greta):  
-Yes, that's what you said. Not to let her down. To come and march on August fourteenth, and to show up and not to let her down.
+Yes, that's what you said. Not to let her down. To come and march on August 14th, and to show up and not to let her down.
 
 [02:43:07] Art Bell:  
 Is that supposed to be a peaceful march?

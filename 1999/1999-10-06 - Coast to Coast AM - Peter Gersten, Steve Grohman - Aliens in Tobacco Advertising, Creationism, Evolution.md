@@ -323,7 +323,7 @@ As a matter of fact, that was a what we thought was a major event.
 Yes.
 
 [00:30:26] Peter Gersten:  
-Whenever I'm on, you have an unbelievable program, but you always have an unbelievable program. You're not boring, that's for sure, Arthur. Well, but I was even interviewed in Arizona by Channel 3 TV. They were supposed to feature a segment on the lawsuit either that night or the night of September second, and they were interviewed me for 2 hours. And an hour before the program, I got a call from the reporter saying they killed it.
+Whenever I'm on, you have an unbelievable program, but you always have an unbelievable program. You're not boring, that's for sure, Arthur. Well, but I was even interviewed in Arizona by Channel 3 TV. They were supposed to feature a segment on the lawsuit either that night or the night of September 2nd, and they were interviewed me for 2 hours. And an hour before the program, I got a call from the reporter saying they killed it.
 
 [00:30:54] Art Bell:  
 Ah, who killed it?

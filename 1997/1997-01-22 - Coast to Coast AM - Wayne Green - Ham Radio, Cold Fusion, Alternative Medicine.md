@@ -81,7 +81,7 @@ No, it was turned off totally.
 Hiatus.
 
 [00:07:17] Wayne Green:  
-I was on on December seventh, 160 meters. As a matter of fact, that's where I heard that Pearl Harbor had been bombed, and it wasn't long before ARRL was on the air telling everybody to get off that the bands were closed.
+I was on on December 7th, 160 meters. As a matter of fact, that's where I heard that Pearl Harbor had been bombed, and it wasn't long before ARRL was on the air telling everybody to get off that the bands were closed.
 
 [00:07:35] Art Bell:  
 Exactly.
@@ -2639,7 +2639,7 @@ Yes, sir.
 Yeah, I had a quick thing about colloidal minerals, Wayne. I've seen so much controversy over where the best source of these things is.
 
 [02:33:38] Wayne Green:  
-I haven't found it yet either. I'm suspicious of some of them because they don't take out the toxic minerals, and I know you need to have about ninety minerals, and I don't know a good source yet.
+I haven't found it yet either. I'm suspicious of some of them because they don't take out the toxic minerals, and I know you need to have about 90 minerals, and I don't know a good source yet.
 
 [02:33:57] Caller 17:  
 A dark colloidal rock. They claim to be ground up ancient vegetation.

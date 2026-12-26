@@ -90,7 +90,7 @@ Ah, because it was in the same general vicinity.
 But an aftershock?
 
 [00:12:25] Jim Berkland:  
-Well, not that strong. This late, it was clearly another main shock, and I right from the beginning. You know, I don't know what's going into them. They're so gun shy now about any anyone considering they might be predicting a quake. So they're so everything's an aftershock because already something inevitable. We didn't have anything to do with it when we had the Bolinas quake here, five point oh back on the seventeenth of August.
+Well, not that strong. This late, it was clearly another main shock, and I right from the beginning. You know, I don't know what's going into them. They're so gun shy now about any anyone considering they might be predicting a quake. So they're so everything's an aftershock because already something inevitable. We didn't have anything to do with it when we had the Bolinas quake here, five point oh back on the 17th of August.
 
 [00:12:51] Art Bell:  
 Right.
@@ -351,7 +351,7 @@ Twenty third to the thirtieth.
 Yeah.
 
 [00:27:17] Art Bell:  
-But you think December twenty second.
+But you think December 22nd.
 
 [00:27:20] Jim Berkland:  
 Oh, excuse me, 22nd to the 29th. That’s, that’s the real thing.
@@ -1893,7 +1893,7 @@ Hi. Good. Thanks for taking my call.
 You bet.
 
 [02:36:26] Caller 6 (Andy):  
-Oh, Laurie, I was looking at Art's ghost page, page two, where he's got his, where the listeners send in their enhanced images, image number nine, where the listener drew like a red circle and says, "What is this?"
+Oh, Laurie, I was looking at Art's ghost page, page 2, where he's got his, where the listeners send in their enhanced images, image number nine, where the listener drew like a red circle and says, "What is this?"
 
 [02:36:40] Art Bell:  
 I don't think that she's had an opportunity to see it, so but go ahead.

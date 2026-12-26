@@ -796,7 +796,7 @@ You've got to remember something. At that point in time, we were making our livi
 Really?
 
 [01:07:17] Bugs:  
-I mean, there was one night, my biggest night ever. We killed three bobcats, seven coyotes, and eighteen coons, and we had $2,400 the next day.
+I mean, there was one night, my biggest night ever. We killed three bobcats, seven coyotes, and 18 coons, and we had $2,400 the next day.
 
 [01:07:32] Art Bell:  
 I've got you. So again, I'm not judging you here. I somebody else would like to know. They've got a five year old listening, and they want to know really what this these creatures look like. Now you said not exactly human, not exactly total animal, like something in between. Is there any way you can describe the facial features of these creatures? It should be imprinted on your memory.

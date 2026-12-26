@@ -1638,7 +1638,7 @@ Yeah, let me go to Sydney, Australia. Do we have two minutes?
 Sure.
 
 [02:41:31] Peter Davenport:  
-Let me share with our audience tonight the first really serious, really intriguing report that we got in the year 2001. It comes from about 50 miles north of Sydney, Australia. A physicist down there saw a satellite stop and rendezvous with another one. Let me just go to it. Here we are. This is Brisbane on the second of January, year 2001. Here we are.
+Let me share with our audience tonight the first really serious, really intriguing report that we got in the year 2001. It comes from about 50 miles north of Sydney, Australia. A physicist down there saw a satellite stop and rendezvous with another one. Let me just go to it. Here we are. This is Brisbane on the 2nd of January, year 2001. Here we are.
 
 [02:41:55] Unknown Speaker 2 (recording):  
 January the second at about 21:20. Perfectly clear conditions, full night sky. This is about 50 miles north of Sydney. Well, now I'm quite familiar with sky watching and so on, and I saw what I first thought was a simply a satellite. You know, you often see satellites moving overhead, or perhaps a space station.
@@ -1863,7 +1863,7 @@ That's right. And the old saw about why don't they land in the White House lawn?
 They'd probably find little saucer imprints on all the furniture in the White House. Anyway, I don't want to get into that. What's so? You've got another clip for us, no doubt.
 
 [03:04:33] Peter Davenport:  
-Oh, we have all sorts of things. Another recent case. This is from the great state of New Hampshire. I say great because I used to live there. It's a wonderful place. On the first of February, just five days ago, a gentleman was driving home from work in New Hampshire to his home in Massachusetts. Driving down Route 93, he looked up. He saw five tiny little objects maneuvering in the sky, disappearing behind clouds, coming back. Let me just go to the audio clip. About a minute's description of what he saw on the first of February four days ago. Here we are.
+Oh, we have all sorts of things. Another recent case. This is from the great state of New Hampshire. I say great because I used to live there. It's a wonderful place. On the 1st of February, just five days ago, a gentleman was driving home from work in New Hampshire to his home in Massachusetts. Driving down Route 93, he looked up. He saw five tiny little objects maneuvering in the sky, disappearing behind clouds, coming back. Let me just go to the audio clip. About a minute's description of what he saw on the 1st of February four days ago. Here we are.
 
 [03:05:08] Art Bell:  
 Okay.

@@ -2057,7 +2057,7 @@ I've heard, read something this morning about the solar flares causing it. There
 I know.
 
 [02:08:22] Katia Romanoff:  
-February seventeenth.
+February 17th.
 
 [02:08:23] Art Bell:  
 I know.

@@ -3893,13 +3893,13 @@ Yes, sir.
 Hello. Hi. I'm kind of like a, you know, a newbie or a wannabe hacker, and I just kind of wondered, like, if you guys could recommend any other path, you know, besides, you know, besides getting subscriptions to 2600 and Blacklisted.
 
 [03:45:28] Pete Shipley:  
-Okay, I've got a book you want to buy and read. This is my. I have nothing to do with this book. This is not anything that makes you make you money. Buy TCP/IP Illustrated Volumes One, Two, and Three. Read them back to back. Okay. How do you spell that? You will be walk. You'll walk on water.
+Okay, I've got a book you want to buy and read. This is my. I have nothing to do with this book. This is not anything that makes you make you money. Buy TCP/IP Illustrated Volumes 1, 2, and 3. Read them back to back. Okay. How do you spell that? You will be walk. You'll walk on water.
 
 [03:45:44] Caller 30 (Andrew):  
 How do you spell that?
 
 [03:45:45] Pete Shipley:  
-Okay, T. Okay, it's TCP slash IP. Illustrated, and they have volumes one, two, and three. Read this.
+Okay, T. Okay, it's TCP slash IP. Illustrated, and they have volumes 1, 2, and 3. Read this.
 
 [03:45:57] Caller 30 (Andrew):  
 Okay, and it's put out by what publisher?
@@ -3908,7 +3908,7 @@ Okay, and it's put out by what publisher?
 Trust me, you'll find it. Okay, we don't have the airtime.
 
 [03:46:02] Art Bell:  
-TCP/IP Illustrated volumes one, two, and three.
+TCP/IP Illustrated volumes 1, 2, and 3.
 
 [03:46:05] Pete Shipley:  
 This tells you the nuts and bolts and torques each bolt on the internet engine. You will understand how the internet works inside and out to the point where you won't even think about the internet anymore. That's for starters.

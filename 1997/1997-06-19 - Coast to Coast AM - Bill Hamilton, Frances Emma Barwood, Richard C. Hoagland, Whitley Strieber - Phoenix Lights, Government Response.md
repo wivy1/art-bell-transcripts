@@ -1259,7 +1259,7 @@ In our latest news and items area, we have a couple items at the top. One is lis
 Is that the Associated Press version? Do you know the one that says editorial cartoonist unapologetic amid storm over bombing image?
 
 [02:20:38] Keith Rowland:  
-No, this is a new article by an Arizona Republic reporter. It's also dated June the twentieth, so that makes it today. And believe it or not, they have a post your opinion of Benson's cartoon link.
+No, this is a new article by an Arizona Republic reporter. It's also dated June the 20th, so that makes it today. And believe it or not, they have a post your opinion of Benson's cartoon link.
 
 [02:20:54] Art Bell:  
 No kidding.

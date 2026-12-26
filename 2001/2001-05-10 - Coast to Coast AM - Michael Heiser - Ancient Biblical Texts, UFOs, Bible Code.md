@@ -152,7 +152,7 @@ Yes, yes, it is a monster. Anyways, I think that you're a really great alternate
 Not at the moment.
 
 [00:33:08] Caller 2 (Lynn):  
-Well, they have a picture here on page sixty-seven of Africa's Mauritanian Basin, which I never heard of before, and I want to let you go. If you know anything about it, I'd be really interested in knowing.
+Well, they have a picture here on page 67 of Africa's Mauritanian Basin, which I never heard of before, and I want to let you go. If you know anything about it, I'd be really interested in knowing.
 
 [00:33:19] Art Bell:  
 Well, what's the thrust of the article?

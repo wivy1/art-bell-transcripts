@@ -232,7 +232,7 @@ That's the end of March.
 Yes, actually, it's April Fool's Day.
 
 [00:18:01] Art Bell:  
-The first of April. Ha ha ha. So let me get this again. Japan.
+The 1st of April. Ha ha ha. So let me get this again. Japan.
 
 [00:18:06] Lia Marie Danks:  
 Yeah.
@@ -799,7 +799,7 @@ Huh.
 And I've already been notified it will cease working January 1, 2000.
 
 [00:51:03] Lia Marie Danks:  
-I have a friend who's a trucker, and his whole truck is more electronics than my office. And I don't know how he'd get information, you know, if the GPS goes down. But August thirty first is the date to look for on that one.
+I have a friend who's a trucker, and his whole truck is more electronics than my office. And I don't know how he'd get information, you know, if the GPS goes down. But August 31st is the date to look for on that one.
 
 [00:51:17] Art Bell:  
 And here's another one. I got a fax the other day from a trucker who said that he and his truck sat for hours and hours and hours at a pickup point, and they could see what they were supposed to pick up. It was sitting right there, piles and piles and piles of stuff that were supposed to be loaded on their semis. And he said the computers were down, and until the computer said the food was there, it didn't exist, and they couldn't touch it.

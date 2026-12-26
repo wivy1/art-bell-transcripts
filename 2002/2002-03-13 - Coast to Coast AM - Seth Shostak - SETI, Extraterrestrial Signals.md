@@ -1056,7 +1056,7 @@ That's right. We do. We know that there are other worlds. It's just not, you kno
 Yeah, yeah.
 
 [01:35:45] Seth Shostak:  
-You know, it's more or less a dime a dozen. So that's good news. But we don't know how many of them are the kind of planets that life might gain a foothold on, and we don't even know whether just because you have a lot of planets with, say, liquid water and maybe a little bit of atmosphere, whether life will gain a foothold because we don't know how life got started on Earth yet. But it would, you know, it doesn't take too much imagination to figure that if you have a thousand planets kind of like Earth, that you know some fair number of them will cook up life.
+You know, it's more or less a dime a dozen. So that's good news. But we don't know how many of them are the kind of planets that life might gain a foothold on, and we don't even know whether just because you have a lot of planets with, say, liquid water and maybe a little bit of atmosphere, whether life will gain a foothold because we don't know how life got started on Earth yet. But it would, you know, it doesn't take too much imagination to figure that if you have 1,000 planets kind of like Earth, that you know some fair number of them will cook up life.
 
 [01:36:13] Art Bell:  
 Right.

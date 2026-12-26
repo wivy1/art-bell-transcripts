@@ -36,7 +36,7 @@ Okay. Well, if people have not heard of him before, he's probably the most well-
 Yeah, I would say Edgar Cayce is probably the most well-known.
 
 [00:15:32] Caller 1 (David):  
-Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he does. It's March 18th, and my little brother, who's the closest to me, he's from the same mom and dad, but he also has the day that Edward Cayce died, January third, is my little brother's birthday, and I was talking to him.
+Okay. Yeah. Okay. Well, I found out recently that I have the same birthday as he does. It's March 18th, and my little brother, who's the closest to me, he's from the same mom and dad, but he also has the day that Edward Cayce died, January 3rd, is my little brother's birthday, and I was talking to him.
 
 [00:15:54] Art Bell:  
 And that mean. And what does all that mean?

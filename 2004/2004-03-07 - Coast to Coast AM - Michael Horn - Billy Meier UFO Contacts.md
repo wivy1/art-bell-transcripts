@@ -1996,7 +1996,7 @@ Hello, Mr. Horn.
 Yes, ma'am.
 
 [02:40:08] Caller 8:  
-I'd like to ask you a question about the code, but before I do that, can I ask you about in the volume one of the contact from the Pleiades? All the pictures. There's something written here. A single second in the timeless amounts to many million years in normal space, and it's signed by Ptaah, a Pleiadian cosmonaut.
+I'd like to ask you a question about the code, but before I do that, can I ask you about in the volume 1 of the contact from the Pleiades? All the pictures. There's something written here. A single second in the timeless amounts to many million years in normal space, and it's signed by Ptaah, a Pleiadian cosmonaut.
 
 [02:40:34] Michael Horn:  
 Right.

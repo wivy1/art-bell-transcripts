@@ -224,19 +224,19 @@ Yes, huge, gigantic. Yep, the lender of the world.
 Right.
 
 [00:23:34] Gary North:  
-When the Japanese housewife figures this out, which I think will happen, probably begin to figure it out next April, because they're on a fiscal year on April first, which rolls into 2000. And when the Japanese housewives begin to understand that the Americans have sold them computers that do not work, I think the run will begin in Japan. The same day, by the way, Canada rolls over into 2000, and New York State rolls over.
+When the Japanese housewife figures this out, which I think will happen, probably begin to figure it out next April, because they're on a fiscal year on April 1st, which rolls into 2000. And when the Japanese housewives begin to understand that the Americans have sold them computers that do not work, I think the run will begin in Japan. The same day, by the way, Canada rolls over into 2000, and New York State rolls over.
 
 [00:24:02] Art Bell:  
-This is July first, now?
+This is July 1st, now?
 
 [00:24:04] Gary North:  
-No, no, it's early. This is kind of this is April Fool's Day. That will be on April 1st of '99. Now, forty four other states roll over in this country on July first.
+No, no, it's early. This is kind of this is April Fool's Day. That will be on April 1st of '99. Now, forty four other states roll over in this country on July 1st.
 
 [00:24:16] Art Bell:  
-Now you're being heard right now all over Canada, coast to coast in Canada, is probably most of the Canadians up or listening. You're saying that their nightmare begins April first.
+Now you're being heard right now all over Canada, coast to coast in Canada, is probably most of the Canadians up or listening. You're saying that their nightmare begins April 1st.
 
 [00:24:27] Gary North:  
-That will be the first big trigger. Japan first, because of course they're on the other side of the date line, and then Canada technically the next day, but both April first. That will be the first large scale test of the system, because all of those systems will record then if their mainframes that they've rolled into fiscal 1900, and that's your problem.
+That will be the first big trigger. Japan first, because of course they're on the other side of the date line, and then Canada technically the next day, but both April 1st. That will be the first large scale test of the system, because all of those systems will record then if their mainframes that they've rolled into fiscal 1900, and that's your problem.
 
 [00:24:50] Art Bell:  
 Okay, then on April 1st of '99, you say it'll be sort of like a first lightning strike. What do you expect to occur on that day?
@@ -1037,7 +1037,7 @@ Hi, this is Scott from Arizona.
 Hello, Scott.
 
 [01:32:21] Caller 4 (Scott):  
-I'd be happy to know my computer. It's January first, year 2000. It's about 1:14. It seems to be running okay. That answers your question about checking your computer. My major question was everything's relating down to is they're not upgrading their systems because of money? Correct.
+I'd be happy to know my computer. It's January 1st, year 2000. It's about 1:14. It seems to be running okay. That answers your question about checking your computer. My major question was everything's relating down to is they're not upgrading their systems because of money? Correct.
 
 [01:32:39] Gary North:  
 That's one reason.

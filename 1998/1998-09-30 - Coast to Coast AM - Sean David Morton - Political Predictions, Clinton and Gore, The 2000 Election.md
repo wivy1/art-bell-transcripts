@@ -2150,7 +2150,7 @@ And my question for Sean is, he briefly touched upon the earth changes thing tha
 The hurricane that goes like counterclockwise that goes up to Mexico.
 
 [04:18:09] Caller 11 (Betty):  
-Yeah, I'm concerned primarily because I have a cruise planned on November the first for leaving from Houston, going to Colombia, Costa Rica, Guatemala, Mexico, San you know, into San Diego, returning in San Diego on the 17th.
+Yeah, I'm concerned primarily because I have a cruise planned on November the 1st for leaving from Houston, going to Colombia, Costa Rica, Guatemala, Mexico, San you know, into San Diego, returning in San Diego on the 17th.
 
 [04:18:26] Sean David Morton:  
 Well, it's a as I said, it's a very, very active season right now. It's just a as I'd stated before on the show that the hurricane season was going to be much later than usual in September. That it was going to be a record that you were going to see more force three to force five hurricanes than you've ever seen in that particular area. As far as when that it's later in the season, it's like December, I think, but it's that weird counterclockwise one. There's something that

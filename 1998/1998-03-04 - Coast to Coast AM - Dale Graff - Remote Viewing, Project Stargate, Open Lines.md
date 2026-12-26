@@ -1760,7 +1760,7 @@ I'm in West Virginia.
 West Virginia. All right. Welcome to the program.
 
 [02:29:42] Caller 10:  
-I wanted to ask Mister Graff some questions. I wanted to know if he had ever run across knowledge of an ASA Army Security Agency program that was similar to his. It was called War Mage, and was back in the late ' 60s, like '67, '68 on. That used so-called volunteer GIs and enhanced their natural psychic abilities. The use of psychotropic drugs and hypnosis. And as my understanding, this place that was run out of a place called. Vint Hill Farm in Virginia. Now, Vint Hill Farm is an ASA base that's operated by the Signal Corps. You ever heard of like
+I wanted to ask Mister Graff some questions. I wanted to know if he had ever run across knowledge of an ASA Army Security Agency program that was similar to his. It was called War Mage, and was back in the late '60s, like '67, '68 on. That used so-called volunteer GIs and enhanced their natural psychic abilities. The use of psychotropic drugs and hypnosis. And as my understanding, this place that was run out of a place called. Vint Hill Farm in Virginia. Now, Vint Hill Farm is an ASA base that's operated by the Signal Corps. You ever heard of like
 
 [02:30:31] Art Bell:  
 What was the what was sir what was the name of the operation again?
@@ -1799,7 +1799,7 @@ No.
 No? I mean you would say, "Oh yeah, I knew about that." Violating some sort of security oath. You see what I'm driving at? In other words-
 
 [02:31:19] Dale Graff:  
-No, I think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the ' 60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would that would have to require such high level scrutiny that there would be no way to keep that at a super secret level.
+No, I think at this stage in my career, I would not. Furthermore, I'm knowing what's happened since the '60s, when the DOD went into the human use review panel and all that activities involving drugs or hypnosis. I can guarantee you are on the out. That would that would have to require such high level scrutiny that there would be no way to keep that at a super secret level.
 
 [02:31:41] Art Bell:  
 Well, as you well know, though, the U.S. military, the CIA, has admitted to using psychotropic drugs.
@@ -1988,7 +1988,7 @@ The fundamental approach was approved, you know, from the research side.
 Here is a very interesting article from the Electronic Telegraph that was just sent to me. It's entitled " Remote Views: CIA Signed Up Psychics as Spooks." When faced with accounts of fortune telling, spoon bending, most scientists dismiss them as conjuring tricks or deception. But every so often, science is confronted with an inexplicable phenomenon that seems to withstand scientific scrutiny. The so-called remote viewing of places by psychics is exactly such a phenomenon, and it gains extra legitimacy by having been the subject of a CIA-backed research program since the early 70s. Now, after years of secrecy, the scientists involved in the experiments have given details of the project and its findings, and they make astonishing reading. The origins of the project are suitably bizarre. In 1972, Doctor, here we go. Hal Puthoff. I A physicist at the Stanford Research Institute was contacted by a New York artist named Ingo Swann, who claimed to be able to demonstrate psychokinesis—the ability to actually affect objects by mind power. Dr. Puthoff decided to put Swann's claim to the test, inviting him to SRI. Dale. Yes. What happened?
 
 [02:42:35] Dale Graff:  
-Okay, at that time frame, that was in the early ' 70s, and I think it followed an earlier series of experiments involving Uri Geller. I believe he was the first experimental subject worked on at the Stanford Research Institute. Then there was a proposal written by Harold Puthoff. It got floated around the community. Ingo Swann saw that and contacted him, like you said, and there was an experiment done with a very sensitive superconducting magnetic detector.
+Okay, at that time frame, that was in the early '70s, and I think it followed an earlier series of experiments involving Uri Geller. I believe he was the first experimental subject worked on at the Stanford Research Institute. Then there was a proposal written by Harold Puthoff. It got floated around the community. Ingo Swann saw that and contacted him, like you said, and there was an experiment done with a very sensitive superconducting magnetic detector.
 
 [02:43:06] Art Bell:  
 Oh.

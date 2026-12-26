@@ -2248,7 +2248,7 @@ Exactly. Yeah. So that number for the God, Man, and ET video-actually, it's seve
 All right, Richard, you mentioned Buddhists.
 
 [02:12:32] Richard C. Hoagland:  
-I have got Brookings. I went to my vast library and found my Brookings document. I am sitting here, open to page two twenty-five.
+I have got Brookings. I went to my vast library and found my Brookings document. I am sitting here, open to page 225.
 
 [02:12:41] Richard C. Hoagland:  
 Huh. This is a fascinating paragraph, Art.

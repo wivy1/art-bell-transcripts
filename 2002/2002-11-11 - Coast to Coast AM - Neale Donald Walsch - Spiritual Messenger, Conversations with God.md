@@ -1175,7 +1175,7 @@ Hi there.
 [03:09:51] Caller 9:  
 I'm so excited, Neale, that you have chosen to come on the air and share this with us. I understand too that you are no different than George or myself, and you have shared this story and enlightened a lot of people to just listen to those subtle messages that most people don't even pay attention to. I have two questions, and after the second question, I'll hang up and I'll listen to your response here. I love your books.
 
-I've read one. I went to three. I actually read one twice, and then I went to three and I devoured it. And now I'm back at two reading it. But I can say that three is my most favorite, especially the part about the psychic stuff. I'm about page one twenty. Did you keep your yellow manuscript that you wrote on originally?
+I've read one. I went to three. I actually read one twice, and then I went to three and I devoured it. And now I'm back at two reading it. But I can say that three is my most favorite, especially the part about the psychic stuff. I'm about page 120. Did you keep your yellow manuscript that you wrote on originally?
 
 [03:10:37] Neale Donald Walsch:  
 Yes, they're in a safe.

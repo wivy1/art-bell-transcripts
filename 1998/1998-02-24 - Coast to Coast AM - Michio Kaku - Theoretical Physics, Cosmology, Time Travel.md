@@ -20,7 +20,7 @@ Well, that's the standard Big Bang theory. However, I think Mr. Preston probably
 Okay, I don't understand what dark matter is.
 
 [00:08:51] Michio Kaku:  
-Well, you see, we once thought that the hundred chemical elements that you learn in high school chemistry, you know, hydrogen, helium, lithium. It all sounded so neat and tidy that the whole universe consists of a hundred elements, going up to uranium, for example. However, when we look in the skies, we see galaxies spinning around, and in fact, they spin too fast. They spin so fast, even our own Milky Way galaxy spins so fast that they should come ripping apart. They should be unstable, according to Newton's laws of motion.
+Well, you see, we once thought that the hundred chemical elements that you learn in high school chemistry, you know, hydrogen, helium, lithium. It all sounded so neat and tidy that the whole universe consists of 100 elements, going up to uranium, for example. However, when we look in the skies, we see galaxies spinning around, and in fact, they spin too fast. They spin so fast, even our own Milky Way galaxy spins so fast that they should come ripping apart. They should be unstable, according to Newton's laws of motion.
 
 [00:09:24] Art Bell:  
 All right, and the theory is that this dark matter holds them together.

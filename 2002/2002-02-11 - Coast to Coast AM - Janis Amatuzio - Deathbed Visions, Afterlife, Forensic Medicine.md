@@ -304,7 +304,7 @@ It is December 1996. December. Volume two, number 12.
 Volume two, number 12.
 
 [00:34:24] Caller 5 (Leonard):  
-It's on page five.
+It's on page 5.
 
 [00:34:26] Art Bell:  
 All right.

@@ -1300,7 +1300,7 @@ I thought of her, and I didn't want to raise dust unless I had really something 
 Hear you. Anything else, Peter?
 
 [01:31:53] Peter Davenport:  
-Oh, there's all sorts of stuff going on, you know. Roger Leir and I were on the second of March talking about our sighting in Laughlin, Nevada, on the 27th of September. That Saturday night at the end of the UFO Congress. Apparently, you've gotten some information about that. But just yesterday, we received a report from a gentleman who saw apparently those same objects, those same five objects in the night sky?
+Oh, there's all sorts of stuff going on, you know. Roger Leir and I were on the 2nd of March talking about our sighting in Laughlin, Nevada, on the 27th of September. That Saturday night at the end of the UFO Congress. Apparently, you've gotten some information about that. But just yesterday, we received a report from a gentleman who saw apparently those same objects, those same five objects in the night sky?
 
 [01:32:20] Art Bell:  
 Many, many people saw those objects. Peter.

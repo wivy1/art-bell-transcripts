@@ -1147,7 +1147,7 @@ Yeah. Well, also with the Carlyle Trust, with the Rockefeller Trust in Chicago, 
 Well, we don't want him to die naturally.
 
 [01:23:46] Sean David Morton:  
-Well, he's going to die a violent, rather public death. But it's going to have to do with, like I said, if we don't get him by the eighth of February, the next time that he's going to be on the moon, he's vulnerable. And I think what you're going to see is that he's going to move down from the northeast area where he's at, which is specifically the Kyrgyzstan, I think is how it's pronounced. Directly down into the Gilgit area in North Pakistan, and if we don't get him by the 8th of February, between the 19th and February 8th, then the next major possibility will he'll be vulnerable and also be very public. Will be April, May. Will be right about the first part of May.
+Well, he's going to die a violent, rather public death. But it's going to have to do with, like I said, if we don't get him by the 8th of February, the next time that he's going to be on the moon, he's vulnerable. And I think what you're going to see is that he's going to move down from the northeast area where he's at, which is specifically the Kyrgyzstan, I think is how it's pronounced. Directly down into the Gilgit area in North Pakistan, and if we don't get him by the 8th of February, between the 19th and February 8th, then the next major possibility will he'll be vulnerable and also be very public. Will be April, May. Will be right about the first part of May.
 
 [01:24:25] Art Bell:  
 All right. So one big question in American minds is: would be before we get him or after we get him? What do we have to look forward to here?

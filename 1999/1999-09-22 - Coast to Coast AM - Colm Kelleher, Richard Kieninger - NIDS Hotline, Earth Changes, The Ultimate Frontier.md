@@ -1601,13 +1601,13 @@ I have a book in front of me. I’ve had this for about 20 years now. It’s cal
 Right.
 
 [02:25:46] Caller 8 (Bob):  
-And he goes extensively into these two planetary alignments: one in 82, and one in on the fifth of May.
+And he goes extensively into these two planetary alignments: one in 82, and one in on the 5th of May.
 
 [02:25:54] Art Bell:  
 Actually, wasn't the one in 82 bigger than the one on May 5th of 2000?
 
 [02:26:00] Caller 8 (Bob):  
-No. No, the one on May fifth is bigger.
+No. No, the one on May 5th is bigger.
 
 [02:26:02] Art Bell:  
 It's bigger, huh?
@@ -1616,7 +1616,7 @@ It's bigger, huh?
 In 82, nothing happened.
 
 [02:26:06] Art Bell:  
-What? And frankly, scientists are saying on May fifth, nothing is going to happen.
+What? And frankly, scientists are saying on May 5th, nothing is going to happen.
 
 [02:26:11] Caller 8 (Bob):  
 Well, you know, they just recently started to. Like I said, I've been reading this book for 20 years, looking at these diagrams, and they just recently discovered that they can determine if there's a planet going around a star by the way the star wobbles.

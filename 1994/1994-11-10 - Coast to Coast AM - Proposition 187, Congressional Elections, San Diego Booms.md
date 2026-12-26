@@ -1317,7 +1317,7 @@ Well, you wanted to know what the lame duck came from.
 Yeah, where does it come from?
 
 [01:23:59] Caller 22 (Scott):  
-In 1933, they passed the 20th Amendment, and it was called the lame-duck amendment. And what it did was get rid of, or made it so that the president was no longer in office after the twentieth of January.
+In 1933, they passed the 20th Amendment, and it was called the lame-duck amendment. And what it did was get rid of, or made it so that the president was no longer in office after the 20th of January.
 
 [01:24:18] Art Bell:  
 Oh, I see. But what I mean is, where where does the expression actually derive from? Why lame duck?

@@ -1412,7 +1412,7 @@ Right.
 Right.
 
 [02:42:14] Sean David Morton:  
-7579\. That's 310-217-7579. You can call the hotline for information. Specifically, the Delphi Associates newsletter. It comes out once a month. It's $50 for a one-year, twelve-issue subscription. We also have back issues of the newsletter. We have booklets of twelve a piece, volumes one, two, and three. Those were all $20. And we've also got a videotape as well, which is called the Ultimate UFO Video, which has the best of UFO footage from all across the planet, along with quite a few television shows that I produced, like Declassified for the Sci-Fi Channel. It's two solid hours of just kick butt video. All right, it's great stuff.
+7579\. That's 310-217-7579. You can call the hotline for information. Specifically, the Delphi Associates newsletter. It comes out once a month. It's $50 for a one-year, twelve-issue subscription. We also have back issues of the newsletter. We have booklets of twelve a piece, volumes 1, 2, and 3. Those were all $20. And we've also got a videotape as well, which is called the Ultimate UFO Video, which has the best of UFO footage from all across the planet, along with quite a few television shows that I produced, like Declassified for the Sci-Fi Channel. It's two solid hours of just kick butt video. All right, it's great stuff.
 
 [02:42:58] Art Bell:  
 All right.

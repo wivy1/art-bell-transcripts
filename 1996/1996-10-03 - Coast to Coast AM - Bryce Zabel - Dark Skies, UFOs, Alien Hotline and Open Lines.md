@@ -2729,7 +2729,7 @@ I had something I wanted to run by you quick from Stan Deyo's book, Cosmic Consp
 Yes.
 
 [02:32:09] Caller 30 (Tim):  
-The revised edition, page two o seven, updates on Roswell. Mr. Deyo is speaking with a gentleman whose father had removed part of a hull of a crashed craft, and it says here in the book the metal of the craft had been comprised of several thin layers of different metals, which had been pressed together rather than being welded or alloyed.
+The revised edition, page 207, updates on Roswell. Mr. Deyo is speaking with a gentleman whose father had removed part of a hull of a crashed craft, and it says here in the book the metal of the craft had been comprised of several thin layers of different metals, which had been pressed together rather than being welded or alloyed.
 
 [02:32:38] Art Bell:  
 Interesting.

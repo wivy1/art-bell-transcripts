@@ -590,7 +590,7 @@ That's right.
 How do people find out about that?
 
 [01:00:06] Elizabeth Clare Prophet:  
-Well, our seminar is April twelfth, Saturday, and April thirteenth, Sunday, from one to six p.m. on both days, at the Wyndham Emerald Plaza Hotel in the Crystal Ballrooms one and two. That address is four hundred West Broadway downtown, on West Broadway and Columbia Street in San Diego.
+Well, our seminar is April 12th, Saturday, and April 13th, Sunday, from one to six p.m. on both days, at the Wyndham Emerald Plaza Hotel in the Crystal Ballrooms one and two. That address is four hundred West Broadway downtown, on West Broadway and Columbia Street in San Diego.
 
 [01:00:25] Art Bell:  
 Why have you decided to go back on the circuit? To go back on the air? You've written a book suddenly.

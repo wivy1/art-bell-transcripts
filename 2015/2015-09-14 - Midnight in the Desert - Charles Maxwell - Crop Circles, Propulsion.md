@@ -263,7 +263,7 @@ Oh, really?
 Because I do know that they found a lot more of the complex, but I've got to be honest, I haven't looked at it in depth.
 
 [00:35:05] Art Bell:  
-Okay, well, they found roughly a hundred stones beneath the ground, Charles, that are arranged in something of a semicircle. in front of Stonehenge, and it's quite remarkable. I mean, it's so much bigger than what we see above ground, and maybe all of that winds into all of this somehow.
+Okay, well, they found roughly 100 stones beneath the ground, Charles, that are arranged in something of a semicircle. in front of Stonehenge, and it's quite remarkable. I mean, it's so much bigger than what we see above ground, and maybe all of that winds into all of this somehow.
 
 [00:35:31] Charles Maxwell:  
 Yeah, I think it's very interesting. I didn't know that. I can tell you, for instance, that Avebury Stone Circle actually has an avenue or two of again standing stones, and that it almost describes a womb if you see it from the air. So that's interesting. But what it seems like what was happening here is, if you look at Levengood's work on the blown nodes, just to go back there for a sec, he did a lot of experiments and he noticed that the next year, in real circles, the crops that grew there were stronger and had a greater yield of protein and were just overall healthier by about twenty to thirty percent from the controls. So again, the question is why? What's going on here? And it seems like microwave radiation, by the way, kills plants, but plasma energy seems to have the opposite effect. If we have you know negatively charged ions in the atmosphere, it seems to really help the what Levengood called embryogenesis, the actual the germination of the seeds, the very like mystical kind of you know this the process of life itself seemed to be boosted by these plasma fields, so we then get to this idea that the ancients were aware of these magnetic anomalies. They built their temples over them. They went there to worship, but also to take. They would take their seeds. You see, ah, place them there overnight. They become electrically charged, and they'd get the same effect. So what Burke said is, look, this is a fertility science that we've forgotten. That's being described pretty accurately here, and these crop circles are actually drawing our attention back to these sites where we find these magnetic anomalies, and this is the case not just in England, but I found this was the case also at Serpent Mound in Ohio, where we had a crop circle come down in two thousand and six, and so you find this not just in Wales, but elsewhere as well.
@@ -389,7 +389,7 @@ Yes, sir. So we were. So the way the way it worked.
 I'm sorry. How many again, please?
 
 [00:46:27] Charles Maxwell:  
-There were about. This is a long time ago. We were talking a few years. There were, I believe, there were twelve large magnets, neodymium magnets. They're incredibly strong. By the way, that's the same kind of magnets used in your MRIs.
+There were about. This is a long time ago. We were talking a few years. There were, I believe, there were 12 large magnets, neodymium magnets. They're incredibly strong. By the way, that's the same kind of magnets used in your MRIs.
 
 [00:46:43] Art Bell:  
 Okay.

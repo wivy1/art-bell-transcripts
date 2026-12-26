@@ -263,13 +263,13 @@ I mean when I sit inside a sweat lodge and we talk to grandfather and we ask him
 A sweat lodge is?
 
 [00:34:24] Robert Ghost Wolf:  
-A sweat lodge is a purification lodge. One goes there to be renewed. One goes there be renewed both physically, mentally, and spiritually. It can last a long time. The last one I did lasted eight and a half hours. I think we did close to sixty-four stones inside the lodge.
+A sweat lodge is a purification lodge. One goes there to be renewed. One goes there be renewed both physically, mentally, and spiritually. It can last a long time. The last one I did lasted eight and a half hours. I think we did close to 64 stones inside the lodge.
 
 [00:34:43] Art Bell:  
 What does that mean, stones?
 
 [00:34:45] Robert Ghost Wolf:  
-You take lava rocks and you put them in the pit inside the Inipi. It's called the Inipi Lodge, and we put them in. We used sixty-four stones, and I think we came out like almost seven and a half hours, eight hours later. And it gets hot, and what it does is it pushes you out of your body, it pushes you into your spiritual body, and the construction of the sweat lodge is interesting for those students of sacred geometry because basically it's the same thing as the King's Chamber in the pyramid.
+You take lava rocks and you put them in the pit inside the Inipi. It's called the Inipi Lodge, and we put them in. We used 64 stones, and I think we came out like almost seven and a half hours, eight hours later. And it gets hot, and what it does is it pushes you out of your body, it pushes you into your spiritual body, and the construction of the sweat lodge is interesting for those students of sacred geometry because basically it's the same thing as the King's Chamber in the pyramid.
 
 [00:35:14] Art Bell:  
 Wow!

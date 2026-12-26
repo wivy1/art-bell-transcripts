@@ -739,7 +739,7 @@ Right.
 But if the moon is is two weeks later at apogee, the far point, rather than the near point perigee, then you will not get a total solar eclipse. You'll get an annular eclipse with a just like a ring of fire all around this hole, like a donut, and because the moon is too far away to cover up the sun at that time, and it's not nearly as spectacular as the lunar eclipse, the solar full eclipses. I went to Peru to see the solar eclipse in Peru in 1994 on November 7th, I get 11th, was November 7th, and when the guide, the Peruvian guide, brought us to the Sacred Valley of the Incas, she said, "I am so glad you were able to see our eclipse. We in Peru have a tradition: we watch the eclipse and then we wait for the earthquake." And she caught me by surprise. I said, "Would you repeat that again to my video camera, please?"
 
 [00:46:50] Art Bell:  
-All right, look, let's get back to it because they want to hear it. So you've given us a window now through the sixth of July, a particularly dangerous time, and you predict to occur within this time the following:
+All right, look, let's get back to it because they want to hear it. So you've given us a window now through the 6th of July, a particularly dangerous time, and you predict to occur within this time the following:
 
 [00:47:04] Jim Berkland:  
 A three and a half to six magnitude earthquake, and people, you don't necessarily focus on the six; you can focus at the lesser. Within 70 miles, 1 degree of San Jose; within 140 miles of Los Angeles; within 70 miles of Seattle; and somewhere around the Pacific Ring of Fire, expect a major quake, a seven or better.

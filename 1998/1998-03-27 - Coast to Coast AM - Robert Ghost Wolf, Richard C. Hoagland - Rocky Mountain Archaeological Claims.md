@@ -346,7 +346,7 @@ Okay, we have these posted up at `www.wolflodge.org`. That's `www.wolflodge.org`
 Right. Or you may go to my site. And now we must consider the fact that the bulk of the people out there do not have computers. The bulk of the people don't have computers, so it is time to tell them, describe for them, those who are able to see the photographs, and most particularly those who are not able to see them right now. What you found?
 
 [00:44:09] Robert Ghost Wolf:  
-Okay. What I found, I talk about in my books, Last Cry and Winds of Change. Last Cry is basically Volume One, and Winds of Change is Volume Two. And I speak about ancient sites and ancient cities being discovered. There are eight such locations like this that I know of.
+Okay. What I found, I talk about in my books, Last Cry and Winds of Change. Last Cry is basically Volume 1, and Winds of Change is Volume 2. And I speak about ancient sites and ancient cities being discovered. There are eight such locations like this that I know of.
 
 [00:44:35] Art Bell:  
 There are?
@@ -433,7 +433,7 @@ Yeah. Well, it's Winds of Change.
 Winds of Change.
 
 [00:50:47] Robert Ghost Wolf:  
-Winds of Change, and which is Volume Two, because there was too much to put in the book. Last Cry, Last Cry is Volume One. Winds of Change is Volume Two, and that is now available. They're now available at that at those numbers. At those numbers, they can also get them in bookstores. If those numbers get crowded, all right. But essentially, they'd have to get both volumes to get the full story. Okay. So what happens is I'm in the middle of the Rocky Mountains and I'm walking into the site. And as you walk in, there are several sculptures or formations. We can leave that up to mind, your own discernment. The nature of the stones here and the rock formations is very rapidly decomposing granite, most likely due to some of the pollution in the air. It's amazing how much pollution floats into the mountains and gets hung up, from the cities that are even hundreds of miles away, and I suppose it's like what I've seen in Egypt and the decomposition of the Sphinx and the other pyramids there-they're just crumbling. So when you're crawling on these rocks, it's kind of difficult because even your fingers-if you put your fingers on them-you go to grab and you're literally pulling off a handful of stone, powdered stone.
+Winds of Change, and which is Volume 2, because there was too much to put in the book. Last Cry, Last Cry is Volume 1. Winds of Change is Volume 2, and that is now available. They're now available at that at those numbers. At those numbers, they can also get them in bookstores. If those numbers get crowded, all right. But essentially, they'd have to get both volumes to get the full story. Okay. So what happens is I'm in the middle of the Rocky Mountains and I'm walking into the site. And as you walk in, there are several sculptures or formations. We can leave that up to mind, your own discernment. The nature of the stones here and the rock formations is very rapidly decomposing granite, most likely due to some of the pollution in the air. It's amazing how much pollution floats into the mountains and gets hung up, from the cities that are even hundreds of miles away, and I suppose it's like what I've seen in Egypt and the decomposition of the Sphinx and the other pyramids there-they're just crumbling. So when you're crawling on these rocks, it's kind of difficult because even your fingers-if you put your fingers on them-you go to grab and you're literally pulling off a handful of stone, powdered stone.
 
 [00:52:08] Art Bell:  
 And you think that is due to pollution?
@@ -637,7 +637,7 @@ Oh, you know, if you look at the photographs, and I think I better make a statem
 Look, most people. Let's roll through it. Yeah, let's do that. Most people, first of all, if you can get to a computer, you can see the photographs. They're free up on my website, on the Wolf Lodge website. They're free. You can go to a library and see them that way, or, if you wish, if you buy... What is it they are required to buy? Is it the new manuscript, Last Cry,
 
 [01:15:53] Robert Ghost Wolf:  
-Which is volume one, and Winds of Change, and then we will include the tape and the photographs with them, the copies of the photographs. If they want to, they can actually purchase photographs if they're not happy with the copies. But we, I just can't give free photographs. I know I've got like 1,000 calls coming in on the line.
+Which is volume 1, and Winds of Change, and then we will include the tape and the photographs with them, the copies of the photographs. If they want to, they can actually purchase photographs if they're not happy with the copies. But we, I just can't give free photographs. I know I've got like 1,000 calls coming in on the line.
 
 [01:16:13] Art Bell:  
 I know it. Listen, let me tell you, Robert. One time, I made the somebody called up and said, "Hey, Art, would you send me a photograph of yourself?" And I was very innocent at that point. I said, "Oh yeah, sure. Send me a self-addressed stamped envelope, and I'll send you a photograph." Well, I was looking at envelopes months later. I sent out.
@@ -1216,7 +1216,7 @@ So I said, well, go ahead. Here it is. You know.
 All right. So otherwise, if they buy the Winds of Change, if they buy your earlier manuscript,
 
 [02:05:42] Robert Ghost Wolf:  
-Last Cry, Last Cry, or Volume One, Winds of Change is two. If they get Volume One, Volume Two, if they purchase these at this time and from this show, in other words, I'm going to do this from now until say Tuesday. Yep. If they can verify that they heard it on the show, you know, just say we heard it on our and if they get the books, then we will give them the tape that explains the story of where we're going and why this is all coming about. Plus, we'll do copies of the photographs. If they want actual photographs, those can be purchased as well. But they have to be purchased to at least cover the cost.
+Last Cry, Last Cry, or Volume 1, Winds of Change is 2. If they get Volume 1, Volume 2, if they purchase these at this time and from this show, in other words, I'm going to do this from now until say Tuesday. Yep. If they can verify that they heard it on the show, you know, just say we heard it on our and if they get the books, then we will give them the tape that explains the story of where we're going and why this is all coming about. Plus, we'll do copies of the photographs. If they want actual photographs, those can be purchased as well. But they have to be purchased to at least cover the cost.
 
 [02:06:19] Art Bell:  
 They couldn't possibly of course not
@@ -2104,7 +2104,7 @@ No, these thunders are going to be messages given by angels. I that's how I inte
 I see. All right. Well, I would not. All right. I appreciate. I'd look at the seven seals. There's a big parallel if you look at the seven seals and the seven thunders, but that's another program. And Robert, we're just about flat out of time here. Listen, please give out your information one more time. You've been kind enough to put the photographs for free on my website, on your website. Those who don't have computers and can't get to a library, if they want the photographs, you will sell them copies for what it costs you to make them.
 
 [03:07:54] Robert Ghost Wolf:  
-We'll sell copies for what it costs to produce them, and if they buy the books, at they can call 800-905-8367, or they can call 509-465-1606. When they buy the books, copies from now until Tuesday. After Tuesday, I'm cutting that off, but from now until Tuesday, if they buy the books, and you have to understand that Last Cry is Volume One, and Winds of Change is Volume Two,
+We'll sell copies for what it costs to produce them, and if they buy the books, at they can call 800-905-8367, or they can call 509-465-1606. When they buy the books, copies from now until Tuesday. After Tuesday, I'm cutting that off, but from now until Tuesday, if they buy the books, and you have to understand that Last Cry is Volume 1, and Winds of Change is Volume 2,
 
 [03:08:23] Art Bell:  
 Right?

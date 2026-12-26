@@ -37,7 +37,7 @@ Well, the birds do have difficulty feeding. I think many of them are alive only 
 How many birds in 1999, extending or including the chickadees and extending out to these other birds, would you say have been involved so far?
 
 [00:09:36] Colleen Handel (recording):  
-Well, the ones that have been reported to me, let's see, as of before last weekend, I had 45 black-capped and one downy woodpecker, and since this weekend I haven't even been able to call every one back. I've been inundated with phone messages and email messages in response to the article in the Daily News, and I estimate I've received an additional 30 reports, maybe more, of black-capped chickadees, mostly from this winter. We're getting up to about a hundred birds right now
+Well, the ones that have been reported to me, let's see, as of before last weekend, I had 45 black-capped and one downy woodpecker, and since this weekend I haven't even been able to call every one back. I've been inundated with phone messages and email messages in response to the article in the Daily News, and I estimate I've received an additional 30 reports, maybe more, of black-capped chickadees, mostly from this winter. We're getting up to about 100 birds right now
 
 [00:10:26] Linda Moulton Howe (recording):  
 In terms of count, right? And that to me is an alarmingly high number. It's you know what one would consider an epidemiological cluster of concern for sure. Now, how widespread is this in February of 1999, geographically, is it beyond Anchorage anywhere?

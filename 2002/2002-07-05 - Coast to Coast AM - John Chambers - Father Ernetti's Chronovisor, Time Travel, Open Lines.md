@@ -531,7 +531,7 @@ At any rate, I'm calling about the camera of past events, as was written in the 
 Yes.
 
 [01:04:11] Caller 2:  
-And it was well written by Baird Spalding, and it's a five-volume book. And this, in volume five, which was published in 1955, they talk about Baird Spalding and Steinmetz and Edison working together on a camera of past events.
+And it was well written by Baird Spalding, and it's a five-volume book. And this, in volume 5, which was published in 1955, they talk about Baird Spalding and Steinmetz and Edison working together on a camera of past events.
 
 [01:04:40] Art Bell:  
 Really? Mm-hmm. Sounds like the Chronovisor, doesn't it?

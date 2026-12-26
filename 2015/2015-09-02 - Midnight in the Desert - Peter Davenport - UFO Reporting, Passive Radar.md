@@ -410,7 +410,7 @@ Exactly, and I have my read of the events. Is the reason Luke Air Force Base scr
 What about freedom of information requests regarding this event and the response to it, Peter?
 
 [00:58:06] Peter Davenport:  
-Well, I think Leslie Kean has been the leader in that. At least she is the one, almost an act of heroism. She did some excellent investigation, but she is the one who, in the spring of 2007, got former Governor Fife Symington to admit that he had seen some of those objects over Phoenix the night of the event, and he had voluntarily elected not to talk about it for a decade. Now, that fact, I don't know. My suspicion is he, Governor Symington, was prevailed upon that night not to say anything about that event, and indeed that's what he did. It was he who had one of his staff members march out. This was Friday the twentieth of June.
+Well, I think Leslie Kean has been the leader in that. At least she is the one, almost an act of heroism. She did some excellent investigation, but she is the one who, in the spring of 2007, got former Governor Fife Symington to admit that he had seen some of those objects over Phoenix the night of the event, and he had voluntarily elected not to talk about it for a decade. Now, that fact, I don't know. My suspicion is he, Governor Symington, was prevailed upon that night not to say anything about that event, and indeed that's what he did. It was he who had one of his staff members march out. This was Friday the 20th of June.
 
 [00:59:01] Art Bell:  
 Right.

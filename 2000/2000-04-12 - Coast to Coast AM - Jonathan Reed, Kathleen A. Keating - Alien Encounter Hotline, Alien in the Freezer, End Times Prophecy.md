@@ -590,7 +590,7 @@ And the snow was coming down really hard, and I said, "Oh my God, the door is sh
 Really?
 
 [00:30:26] Caller 3:  
-Yeah. So then just at that time we're outside of the truck, and Yukon, our dog, was inside the truck still, and these twelve spaceships came just came out of nowhere. They just like dropped out the sky, and they were everywhere around us. And this is true. My husband says me and my husband, the same type, said, "Let's get the hell out of here." I mean, we were so scared.
+Yeah. So then just at that time we're outside of the truck, and Yukon, our dog, was inside the truck still, and these 12 spaceships came just came out of nowhere. They just like dropped out the sky, and they were everywhere around us. And this is true. My husband says me and my husband, the same type, said, "Let's get the hell out of here." I mean, we were so scared.
 
 [00:30:49] Art Bell:  
 Finally, the right decision.

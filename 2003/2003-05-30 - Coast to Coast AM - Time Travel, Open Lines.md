@@ -861,7 +861,7 @@ Well, I'm a ham, an electrical engineer, and I've been designing broadcast trans
 I'm well aware of it. Yes.
 
 [01:00:04] Caller 9 (Dave):  
-Well, look on page thirty six, then.
+Well, look on page 36, then.
 
 [01:00:06] Art Bell:  
 I didn't say it was sitting right here. I said I'm well aware of the publication. Yeah, sure.

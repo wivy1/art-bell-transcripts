@@ -41,7 +41,7 @@ And so he began then to pin down even the direction. The first time I ever heard
 Yes.
 
 [00:06:22] Jim Berkland:  
-Well, he just now warns us that the signals that preceded that and Northridge and Landers and the Kobe quakes were exceeded by what he just observed on the twenty sixth of January.
+Well, he just now warns us that the signals that preceded that and Northridge and Landers and the Kobe quakes were exceeded by what he just observed on the 26th of January.
 
 [00:06:40] Art Bell:  
 Oh my God!

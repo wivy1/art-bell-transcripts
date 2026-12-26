@@ -1305,7 +1305,7 @@ Yeah, I mean it's just unbelievable. I mean it is talk about an against all odds
 Oh, but how would we know that it was the real McCoy?
 
 [01:39:15] William Henry:  
-Well, that's something that each of us are going to have to decide. If we look at the Book of Revelation, it's divided into 22 chapters, and that that series of twenty-two's appears in numerous times. I'm going to digress just for a moment. I'll get right back to it. The twenty-two appears. There's twenty-two human chromosomes. There's 22 letters in the Hebrew alphabet. 22 cards, major cards in the tarot deck, which means wheel.
+Well, that's something that each of us are going to have to decide. If we look at the Book of Revelation, it's divided into 22 chapters, and that that series of twenty-two's appears in numerous times. I'm going to digress just for a moment. I'll get right back to it. The twenty-two appears. There's 22 human chromosomes. There's 22 letters in the Hebrew alphabet. 22 cards, major cards in the tarot deck, which means wheel.
 
 [01:39:40] Art Bell:  
 Right.

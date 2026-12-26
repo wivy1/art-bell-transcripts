@@ -617,7 +617,7 @@ I'm afraid so.
 These warnings now, the U.S. government, as you know, is saying that this week is going to be a dangerous week. That they expect that something may well occur. That Bin Laden and group may do something. That the order may have gone out. Who knows what they know really? They don't tell us. From your point of view, what can you tell us? What do you know? What do you think?
 
 [00:42:21] Kathleen Keating:  
-Well, what is interesting, Art, is that my government sources and the visionaries are converging again, and that's a serious point because they did that on September seventh when I got information that we were going to be attacked. I've known for some time. You know, when we talked about it, I think it was on your show back in March that I mentioned that America was possibly going to be attacked. It bothered me because the information was hanging out there on both sides, and to watch it come together was very frightening. And I'm sure it was for everybody when they woke up on September 11th and saw that. And I think right now, from what the visionaries are saying and what the government sources are saying, we could see something as soon as tomorrow, the 31st. You're looking at the occultic number situation with 10312001 adds up to seven. You've got also Halloween, which isn't good. And
+Well, what is interesting, Art, is that my government sources and the visionaries are converging again, and that's a serious point because they did that on September 7th when I got information that we were going to be attacked. I've known for some time. You know, when we talked about it, I think it was on your show back in March that I mentioned that America was possibly going to be attacked. It bothered me because the information was hanging out there on both sides, and to watch it come together was very frightening. And I'm sure it was for everybody when they woke up on September 11th and saw that. And I think right now, from what the visionaries are saying and what the government sources are saying, we could see something as soon as tomorrow, the 31st. You're looking at the occultic number situation with 10312001 adds up to seven. You've got also Halloween, which isn't good. And
 
 [00:43:18] Art Bell:  
 But let's go back before we proceed. Yeah. It's you're claiming now that you ran the Bible code on the Taliban September 7th and knew then that four days later we were going to be attacked.
@@ -635,7 +635,7 @@ We have it recorded on the website. The dates are all up on the website as to wh
 And when was that put on the website?
 
 [00:43:48] Kathleen Keating:  
-We put it on the website September seventh.
+We put it on the website September 7th.
 
 [00:43:50] Art Bell:  
 Okay.

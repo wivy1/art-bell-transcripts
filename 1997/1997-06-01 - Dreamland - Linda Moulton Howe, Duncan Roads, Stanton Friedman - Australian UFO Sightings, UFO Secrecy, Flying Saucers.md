@@ -899,7 +899,7 @@ A lot of people saw it.
 You bet.
 
 [01:57:16] Stanton Friedman:  
-So yeah, there was nothing between basically July ninth. The big story came out July eighth. It was in evening papers from Chicago West. The cover up story came out the next morning, and until I got involved 31 years later, just by being in the right place at a television station, being referred to Major Marcel by somebody who'd known him, ham radio operators. If it hadn't been for that, there wouldn't be any big celebration next month, and we wouldn't be talking about this at all.
+So yeah, there was nothing between basically July 9th. The big story came out July 8th. It was in evening papers from Chicago West. The cover up story came out the next morning, and until I got involved 31 years later, just by being in the right place at a television station, being referred to Major Marcel by somebody who'd known him, ham radio operators. If it hadn't been for that, there wouldn't be any big celebration next month, and we wouldn't be talking about this at all.
 
 [01:57:50] Art Bell:  
 Here, here. All right, east of the Rockies, you're on the air with Stanton Friedman. Where are you calling from, please?

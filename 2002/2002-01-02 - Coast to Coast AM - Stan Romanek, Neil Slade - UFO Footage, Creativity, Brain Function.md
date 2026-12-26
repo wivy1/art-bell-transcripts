@@ -1874,7 +1874,7 @@ Yeah.
 And I immediately pulled over.
 
 [02:08:19] Art Bell:  
-It's on the second page, actually. You go all the way to the bottom, and then page two or whatever.
+It's on the second page, actually. You go all the way to the bottom, and then page 2 or whatever.
 
 [02:08:23] Neil Slade:  
 Yes.

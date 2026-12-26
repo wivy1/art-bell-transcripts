@@ -20,7 +20,7 @@ Hi, Art. Great to be back with you. I certainly didn't think I'd be back on this
 I just want just a few minutes, Sean, because I wanted to ask you about the prediction you had made. And he had he didn't have it quite right. What was the precise prediction?
 
 [00:34:43] Sean David Morton:  
-I'll make the exact quote, and I'll actually- I'll read it verbatim out of the February 21st, 2001, issue 68 of the Delphi Associates newsletter, where I said, and I we talked about this on the second of March on your show too, that as I write today, which was actually February 19th of 2001, the Nasdaq was at 2,346, and the Dow Jones Industrial Average was at 10,715, and I said, listen closely, the Nasdaq will continue a downward trend in the next six weeks through late March to early April, and the bottom of this projected wave will be around April 5th through the 17th. So we're off it by less than two days.
+I'll make the exact quote, and I'll actually- I'll read it verbatim out of the February 21st, 2001, issue 68 of the Delphi Associates newsletter, where I said, and I we talked about this on the 2nd of March on your show too, that as I write today, which was actually February 19th of 2001, the Nasdaq was at 2,346, and the Dow Jones Industrial Average was at 10,715, and I said, listen closely, the Nasdaq will continue a downward trend in the next six weeks through late March to early April, and the bottom of this projected wave will be around April 5th through the 17th. So we're off it by less than two days.
 
 [00:35:25] Art Bell:  
 Right.

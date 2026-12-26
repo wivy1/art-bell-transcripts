@@ -92,7 +92,7 @@ Exactly, and with all the data that we have presented over the years, we're goin
 All right, we are launching again to Mars. What are we launching?
 
 [00:08:14] Richard C. Hoagland:  
-We are launching on the actually at twelve of nine, which is just afternoon, on November the sixth, one day after the election, a an unmanned spacecraft called Mars Global Surveyor, which is kind of like a half make up for the missing Mars Observer. This is a two spacecraft launch. This first one is going to carry about half of the instruments Mars Observer was going to put into orbit two years ago around Mars, and didn't because it disappeared a couple of days before it was supposed to get there.
+We are launching on the actually at twelve of nine, which is just afternoon, on November the 6th, one day after the election, a an unmanned spacecraft called Mars Global Surveyor, which is kind of like a half make up for the missing Mars Observer. This is a two spacecraft launch. This first one is going to carry about half of the instruments Mars Observer was going to put into orbit two years ago around Mars, and didn't because it disappeared a couple of days before it was supposed to get there.
 
 [00:08:46] Art Bell:  
 Right.
@@ -749,7 +749,7 @@ Brevard.
 All right.
 
 [00:52:38] Richard C. Hoagland:  
-On November third.
+On November 3rd.
 
 [00:52:40] Art Bell:  
 Okay. Good.

@@ -1125,7 +1125,7 @@ Those contacts have resulted in Billy getting once again a number of prophecies.
 [01:44:32] Sean David Morton:  
 And so he has a group in Hinterschmidrüti of about ninety people or so. He's written another book, which is in well Guido wrote a book called Und sie fliegen doch, which means and yet they fly.
 
-And he's working on another book called I think the Book of OM. And he's just he's leading a very quiet life and you know living with a group of people who are around him and doing his writing, and he just came out with volume three of Message from the Pleiades, which Wendell Stevens has published about 5,000 copies of.
+And he's working on another book called I think the Book of OM. And he's just he's leading a very quiet life and you know living with a group of people who are around him and doing his writing, and he just came out with volume 3 of Message from the Pleiades, which Wendell Stevens has published about 5,000 copies of.
 
 [01:45:07] Caller 4 (Fritz):  
 Well, thanks so much for the information. I'm sure the UFO community someday will have to give him the respect. I mean, they really dumped on him for the last 20 years, but his day will come.

@@ -593,7 +593,7 @@ Yes, so it was considered successful in terms of the hardware and the hardware g
 Mm-hmm.
 
 [00:41:33] Al Bielek:  
-That's what is this all about? He says, Well, this command came from further up the line. I says, Where did it come from? He says, From the CNO himself, Chief Naval Operations, Admiral King. He says, Well, what's he getting involved in this war? He's not supposed to be concerned specifically about engineering tests. And well, we had no answer at that time as to why they chose, why he was given the orders for a drop dead date of the twelfth of August.
+That's what is this all about? He says, Well, this command came from further up the line. I says, Where did it come from? He says, From the CNO himself, Chief Naval Operations, Admiral King. He says, Well, what's he getting involved in this war? He's not supposed to be concerned specifically about engineering tests. And well, we had no answer at that time as to why they chose, why he was given the orders for a drop dead date of the 12th of August.
 
 [00:42:01] Art Bell:  
 All right. Well, we're gonna take age to find the answer to that one. All right. Well, but we've got it. Right. We're going to drop dead right now for about 10 minutes. So relax, get a cup of coffee because when we come back, we're going to talk about what the world knows as the Philadelphia Experiment, the test conducted 12 August 1943. I'm Art Bell. My guest is Al Bielek, a survivor of the Philadelphia Experiment. Believe me, you don't want to go away.
@@ -1982,7 +1982,7 @@ That includes about a five-second or so stop over that facility, and it apparent
 All right. Why don't you give us whatever audio you might have on this?
 
 [02:11:40] Peter Davenport:  
-Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a 60-second cut of what this lad had to report. He and his mother saw. Here we go. All right. Did you see on the twenty-second of April, Peter?
+Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a 60-second cut of what this lad had to report. He and his mother saw. Here we go. All right. Did you see on the 22nd of April, Peter?
 
 [02:12:14] Unknown Speaker 1 (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. That was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three seconds when it started to grow a tail, and it was still stable when it grew the tail, and roughly twenty then it shot down across the sky at about a 45 degree angle and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.
@@ -2309,7 +2309,7 @@ One more cut I'd like to play if we could.
 Fire away.
 
 [02:33:37] Peter Davenport:  
-This is a particularly interesting one. This comes from Easter Sunday. That makes it, I guess, the twelfth of April, if I'm not mistaken. A gentleman in Whiteville, North Carolina, was outside framing a house. He's a carpenter, and he put his tape measure up against a wall, and his eye was captured by something moving in the sky. And I'm just going to let him describe in his own words what he saw. This is a daytime sighting, and then after that, I'll describe the tape that is on its way to us that places a disc in proximity to the Blue Angels last July, June 8, 1997, on the outskirts of Philadelphia.
+This is a particularly interesting one. This comes from Easter Sunday. That makes it, I guess, the 12th of April, if I'm not mistaken. A gentleman in Whiteville, North Carolina, was outside framing a house. He's a carpenter, and he put his tape measure up against a wall, and his eye was captured by something moving in the sky. And I'm just going to let him describe in his own words what he saw. This is a daytime sighting, and then after that, I'll describe the tape that is on its way to us that places a disc in proximity to the Blue Angels last July, June 8, 1997, on the outskirts of Philadelphia.
 
 [02:34:26] Art Bell:  
 All right, correct.

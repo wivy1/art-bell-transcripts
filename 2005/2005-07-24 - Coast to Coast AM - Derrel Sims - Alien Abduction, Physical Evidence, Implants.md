@@ -926,7 +926,7 @@ They grilled us very, very well, and we were funded for a study to find out what
 Yes.
 
 [01:06:27] Derrel Sims:  
-That's just one of many cases. But the findings were rather remarkable, from my point of view, simply because they turned out to be meteoric in origin, and lamellar needle like projections simply do not exist inside people with eleven different elements wrapped around them, and
+That's just one of many cases. But the findings were rather remarkable, from my point of view, simply because they turned out to be meteoric in origin, and lamellar needle like projections simply do not exist inside people with 11 different elements wrapped around them, and
 
 [01:06:47] Art Bell:  
 Yeah, hold on. Now, when you say meteoric in origin, that means that they found exactly what that doesn't belong on Earth?
@@ -950,7 +950,7 @@ Very correct.
 So your scientists then concluded that whatever this was, whatever the hell it was, it didn't come from here.
 
 [01:07:48] Derrel Sims:  
-Well, they were also stunned by the fact that it had eleven different elements surrounding it that shouldn't be there.
+Well, they were also stunned by the fact that it had 11 different elements surrounding it that shouldn't be there.
 
 [01:07:52] Art Bell:  
 Right.

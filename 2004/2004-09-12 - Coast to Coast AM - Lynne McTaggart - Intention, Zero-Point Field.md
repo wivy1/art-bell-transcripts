@@ -1294,7 +1294,7 @@ Okay. Here's a question I've got for you, and that is this: Is there ever a such
 A psychic infection. Expand on what you mean.
 
 [02:20:04] Caller 16:  
-Okay. Back in 1999, I was working a motel desk in Phoenix, and there were four gentlemen that had walked in and checked in for the night. Three of them I didn't interact with, but just one. And I remember these guys just because they were a little bit, a little bit quirky. Well, I would see these guys again approximately two years later in the newspaper on September nineteenth. And between that time, I used to keep seeing two things. One was.
+Okay. Back in 1999, I was working a motel desk in Phoenix, and there were four gentlemen that had walked in and checked in for the night. Three of them I didn't interact with, but just one. And I remember these guys just because they were a little bit, a little bit quirky. Well, I would see these guys again approximately two years later in the newspaper on September 19th. And between that time, I used to keep seeing two things. One was.
 
 [02:20:48] Art Bell:  
 All right, we don't have much time here. So again, psychic infection. What do you mean?

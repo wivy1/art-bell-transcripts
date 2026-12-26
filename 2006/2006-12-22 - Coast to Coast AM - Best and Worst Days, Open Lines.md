@@ -93,7 +93,7 @@ Yeah, 29, 30, something like that.
 That would have been the bottom. They say everybody needs to hit bottom, or in your case, I guess cardboard. Yeah.
 
 [00:24:49] Caller 2 (Tommy):  
-Yeah, and the best day was on October the fourteenth when my first child was born, a son. I hope our kids get to play together. You know, incredible synchronicity with my father was born on Friday the thirteenth in November, and my partner she went into labor on Friday the thirteenth, and the Detroit Tigers. My father was a Detroit Tigers diehard fan, and when they made it to the playoffs, he had a heart attack and died from being so jubilant, and here they went again this year.
+Yeah, and the best day was on October the 14th when my first child was born, a son. I hope our kids get to play together. You know, incredible synchronicity with my father was born on Friday the thirteenth in November, and my partner she went into labor on Friday the thirteenth, and the Detroit Tigers. My father was a Detroit Tigers diehard fan, and when they made it to the playoffs, he had a heart attack and died from being so jubilant, and here they went again this year.
 
 [00:25:34] Art Bell:  
 I guess there are worse ways to go, right?

@@ -1244,7 +1244,7 @@ Okay, I heard that beep, so I know I'm on. It's Kathy from Woodbridge, New Jerse
 Hi, Kathy.
 
 [02:14:05] Caller 9 (Kathy):  
-All right. There was a great meteor shower in early December, right on to the 19th, and I saw it. And I never in my life saw anything like that. I'm 43, and I must have saw something like close to sixty meteors in less than two hours.
+All right. There was a great meteor shower in early December, right on to the 19th, and I saw it. And I never in my life saw anything like that. I'm 43, and I must have saw something like close to 60 meteors in less than two hours.
 
 [02:14:20] Art Bell:  
 Wow!

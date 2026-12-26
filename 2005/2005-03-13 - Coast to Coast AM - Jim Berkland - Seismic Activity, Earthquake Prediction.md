@@ -949,7 +949,7 @@ And all kinds of animals heading up the hill. Also, before quakes, there are oft
 Yes.
 
 [01:09:14] Jim Berkland:  
-And I just uncovered that one I'd forgotten all about. Back in late January, 1971 was the worst marine mammal stranding in the history of Southern California, with more than 200 dolphins stranded up on San Clemente Island. Less than about two weeks before the February ninth quake at San Fernando,
+And I just uncovered that one I'd forgotten all about. Back in late January, 1971 was the worst marine mammal stranding in the history of Southern California, with more than 200 dolphins stranded up on San Clemente Island. Less than about two weeks before the February 9th quake at San Fernando,
 
 [01:09:35] Art Bell:  
 Isn't that something?
@@ -1063,7 +1063,7 @@ Yeah, it's pretty hard. You have to learn from history. You know, I tell people,
 By summertime,
 
 [01:17:33] Jim Berkland:  
-June, July, and August are extremely high tide periods, and they're called Perigean spring tides. Now, in July 21st, there's a very close approach of the moon on the same day, only eight hours away from the full moon, and it's also the time of oh, as well just past the time of the equinox. So it's you know we're that's one of the three months that I would say is most likely for having a six plus in Southern California. Now, last year I was sort of neutral on Vladimir Keilis-Borok, the Russian seismologist who was calling for a 6.4 quake down there by September fifth.
+June, July, and August are extremely high tide periods, and they're called Perigean spring tides. Now, in July 21st, there's a very close approach of the moon on the same day, only eight hours away from the full moon, and it's also the time of oh, as well just past the time of the equinox. So it's you know we're that's one of the three months that I would say is most likely for having a six plus in Southern California. Now, last year I was sort of neutral on Vladimir Keilis-Borok, the Russian seismologist who was calling for a 6.4 quake down there by September 5th.
 
 [01:18:25] Art Bell:  
 Yes.
@@ -1513,13 +1513,13 @@ Good morning.
 Yes, sir.
 
 [01:56:00] Caller 13:  
-Yes, I was wondering if Mr. Berkland is aware of the alignment of the planets that is supposed to happen on 5/5 this year on May the fifth.
+Yes, I was wondering if Mr. Berkland is aware of the alignment of the planets that is supposed to happen on 5/5 this year on May the 5th.
 
 [01:56:11] Art Bell:  
 All right.
 
 [01:56:12] Caller 13:  
-I read a book by that title of May you know 5/5/2005, probably seven eight years ago, and it was predicting because of the gravitational fields and the way that they affect the Earth that there could be a massive events happening on May the fifth.
+I read a book by that title of May you know 5/5/2005, probably seven eight years ago, and it was predicting because of the gravitational fields and the way that they affect the Earth that there could be a massive events happening on May the 5th.
 
 [01:56:28] Art Bell:  
 All right, well, let's look into that. Sure, people have been talking about that forever, and some people would say the other planets have so little gravitational effect that line up any way they want. It doesn't compare much to, for example, the effect of the moon. What do you say, Jim?

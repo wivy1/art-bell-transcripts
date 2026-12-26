@@ -1130,13 +1130,13 @@ Absolutely. As a matter of fact, I think the count right now is at about 59. The
 That's a big difference.
 
 [01:12:02] Warren Faidley:  
-Even more amazing is the fact that as of the thirteenth of April, we have this is the longest period we have gone in U.S. history without a tornado fatality.
+Even more amazing is the fact that as of the 13th of April, we have this is the longest period we have gone in U.S. history without a tornado fatality.
 
 [01:12:15] Art Bell:  
 Oh, that's right. That's what I heard. That's what was on CNN. Oh, that's amazing.
 
 [01:12:20] Warren Faidley:  
-Yeah, 1961 was the last time, and that went right up to April twelfth. So we've set a new record.
+Yeah, 1961 was the last time, and that went right up to April 12th. So we've set a new record.
 
 [01:12:28] Art Bell:  
 Now in your profession, do you have any guesses about you know weather everywhere seems to be undergoing a really drastic change? People have noted, for example, this year that there doesn't seem to be a springtime. People have gone from winter straight into summer, and they're missing the seasonal change. It's getting radical.

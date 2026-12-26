@@ -107,7 +107,7 @@ A number, in itself, kind of intriguing. So I made the projection that if this w
 Right.
 
 [00:10:47] Richard C. Hoagland:  
-So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the first of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
+So-called Doppler shift. Well, that's how we left our audience on Friday night. On Sunday, on the 1st of November, there is posted on the web from a Japanese amateur astronomer a very high precision radio spectrum analysis of the same signal. And guess what? In two days, it has fallen by about one and a half megahertz, which translates to a rough curve that will bring it to zero the first week at Earth in December.
 
 [00:11:17] Art Bell:  
 You know-

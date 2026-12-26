@@ -1499,7 +1499,7 @@ Definitely.
 And in that in during the time that hurricane was stopping, you saw the same kind of anomalies that we see here.
 
 [01:46:09] Scott Stevens:  
-Oh yeah. Oh yeah. Well, as the hurricane came ashore, but you think you're looking at an incredibly potent storm with the center. It's like being on a merry-go-round, and there's just these this unusual geometry, these squares, and I think I've got that picture of Ivan as it comes ashore. When we go to the, I'm going to look here real quick to see if it's there. Yes, we go to the bottom of this satellite page that we're on, and there's a link to page two of the visible satellite imagery.
+Oh yeah. Oh yeah. Well, as the hurricane came ashore, but you think you're looking at an incredibly potent storm with the center. It's like being on a merry-go-round, and there's just these this unusual geometry, these squares, and I think I've got that picture of Ivan as it comes ashore. When we go to the, I'm going to look here real quick to see if it's there. Yes, we go to the bottom of this satellite page that we're on, and there's a link to page 2 of the visible satellite imagery.
 
 [01:46:41] Art Bell:  
 More satellite imagery, it says.

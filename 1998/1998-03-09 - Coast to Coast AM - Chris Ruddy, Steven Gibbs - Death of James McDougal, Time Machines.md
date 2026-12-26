@@ -1382,7 +1382,7 @@ And the top of this volcano just plain came off, and that volcano erupted. And t
 And what was that?
 
 [01:27:28] Augie Nost:  
-That was in 1999, the seventh of July.
+That was in 1999, the 7th of July.
 
 [01:27:32] Art Bell:  
 July 7, 1999. Do you know where you were?

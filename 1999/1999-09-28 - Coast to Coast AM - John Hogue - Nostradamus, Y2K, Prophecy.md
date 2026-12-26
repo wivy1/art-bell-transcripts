@@ -2296,7 +2296,7 @@ And it's like I keep seeing these things coming, and I kind of hold my breath wh
 Yes,
 
 [03:22:57] John Hogue:  
-And we were thinking the war was going to happen, and there was a very important Nostradamus prophecy about how decisions would be made on that day, the exact day, twenty-third of February, I believe, according to the astrological prophecy, that would kind of dictate a war prepared in 1999, and that war is still raging. The news has kind of lost interest in it. There's almost daily things going on over the skies of Iraq, and the war has been on since the end of last year.
+And we were thinking the war was going to happen, and there was a very important Nostradamus prophecy about how decisions would be made on that day, the exact day, 23rd of February, I believe, according to the astrological prophecy, that would kind of dictate a war prepared in 1999, and that war is still raging. The news has kind of lost interest in it. There's almost daily things going on over the skies of Iraq, and the war has been on since the end of last year.
 
 [03:23:27] Art Bell:  
 It's a continuing, festering kind of thing.

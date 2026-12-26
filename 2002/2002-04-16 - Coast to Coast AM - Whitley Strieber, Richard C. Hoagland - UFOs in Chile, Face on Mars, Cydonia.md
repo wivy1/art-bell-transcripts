@@ -1340,7 +1340,7 @@ Then the thirteenth image. Remember, there are numerology guys over there. The t
 Of course, number thirteen. Yes,
 
 [01:38:43] Richard C. Hoagland:  
-Released on April twelfth was the Cydonia region, which they had promised us, but it's not the picture that we really want, Art, and I will say that's a little later. I will tell you probably in the next hour what one we're really waiting for, and we think now that we might actually get, but let me go back to the other thing that happened on Friday, the 12th, as this image was being released.
+Released on April 12th was the Cydonia region, which they had promised us, but it's not the picture that we really want, Art, and I will say that's a little later. I will tell you probably in the next hour what one we're really waiting for, and we think now that we might actually get, but let me go back to the other thing that happened on Friday, the 12th, as this image was being released.
 
 [01:39:06] Art Bell:  
 Sure.

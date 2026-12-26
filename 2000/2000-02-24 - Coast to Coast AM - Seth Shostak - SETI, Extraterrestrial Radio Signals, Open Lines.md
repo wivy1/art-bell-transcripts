@@ -137,7 +137,7 @@ Okay.
 Right,
 
 [00:21:03] Caller 1:  
-It was a February twenty ninth. It was
+It was a February 29th. It was
 
 [00:21:05] Art Bell:  
 Like 1996 was, right? Yes. Okay.
@@ -209,7 +209,7 @@ I'm glad you understand.
 It's very weird. The next question is, since this snuck up on everybody, again I ask, what do you suspect will occur?
 
 [00:22:39] Caller 1:  
-I suspect what occurred on January first will occur on February twenty ninth.
+I suspect what occurred on January 1st will occur on February 29th.
 
 [00:22:44] Art Bell:  
 Not much anything.

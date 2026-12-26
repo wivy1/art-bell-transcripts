@@ -434,7 +434,7 @@ Well, that's what originally Richard thought. That Malin reluctantly posted thes
 Yeah,
 
 [00:26:29] Richard C. Hoagland:  
-Except what he says on page two is thus: on the basis of the request made in the March 16th letter, addressed to Mr. Goldin by Peter Gersten, the following items have been met or exceeded as follows: one, all images of the Cydonia area have been released on the internet via `www.msss.com`, that's Malin's website, and other public NASA sites via JPL. Two, stereoscopic, full resolution, 1.5 meter per pixel MOC images were acquired at optimized illumination conditions of the Cydonia features and have been released via the internet.
+Except what he says on page 2 is thus: on the basis of the request made in the March 16th letter, addressed to Mr. Goldin by Peter Gersten, the following items have been met or exceeded as follows: one, all images of the Cydonia area have been released on the internet via `www.msss.com`, that's Malin's website, and other public NASA sites via JPL. Two, stereoscopic, full resolution, 1.5 meter per pixel MOC images were acquired at optimized illumination conditions of the Cydonia features and have been released via the internet.
 
 [00:27:09] Art Bell:  
 My God, with that kind of resolution, we could probably pick out cavities in the teeth.
@@ -1708,7 +1708,7 @@ Was he really?
 There are a number of other coincidences that I won't get into because I know you don't have the time. But this is goes along. This is very common. The number thirteen and the number twenty-eight are all involved in this kind of thing.
 
 [02:25:00] Art Bell:  
-I appreciate that. Thank you. Wow. September seventeenth was that Dan Brinkley's. The one commonality that that I already mentioned was everybody who has any kind of NDE seems to come out of it with some sort of power, mental power that they did not have prior to it. That's the one thing I heard that I found common. First time caller line, you're on the air. Hello. Going once. Going twice. Go on. Wild card line, you're on the air. Hi.
+I appreciate that. Thank you. Wow. September 17th was that Dan Brinkley's. The one commonality that that I already mentioned was everybody who has any kind of NDE seems to come out of it with some sort of power, mental power that they did not have prior to it. That's the one thing I heard that I found common. First time caller line, you're on the air. Hello. Going once. Going twice. Go on. Wild card line, you're on the air. Hi.
 
 [02:25:33] Caller 3:  
 Yeah, hello. I'd like to comment on the last interview by Patch Adams. He seemed like it seemed like he was a little bit and almost sounded like he was depressed and tired and he was just so anti-psychiatry. It was just incredible.

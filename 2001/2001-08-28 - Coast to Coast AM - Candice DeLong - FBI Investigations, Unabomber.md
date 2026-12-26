@@ -1067,7 +1067,7 @@ Well, I've been undercover a few times in my life. The longest amount of time I 
 Yeah, I wanted to ask you about the Unabomber case. He was one strange cat. How long were you on that case?
 
 [00:59:50] Candice DeLong:  
-From start to finish, I was on it from probably September of '95 until he was apprehended April 3rd, 1996. But I was up in Montana six weeks. February twenty-third, I went up with my partner and another agent from San Francisco, who actually was from Montana, and we did a lot of advance work. We were still building probable cause for the search warrant.
+From start to finish, I was on it from probably September of '95 until he was apprehended April 3rd, 1996. But I was up in Montana six weeks. February 23rd, I went up with my partner and another agent from San Francisco, who actually was from Montana, and we did a lot of advance work. We were still building probable cause for the search warrant.
 
 [01:00:13] Art Bell:  
 Now up in Montana and Idaho, and in that area, they don't throw up welcome banners for the FBI a lot, do they?

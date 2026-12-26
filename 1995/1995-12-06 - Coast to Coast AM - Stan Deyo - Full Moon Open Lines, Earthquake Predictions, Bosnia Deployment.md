@@ -1495,7 +1495,7 @@ Yes, ma'am.
 Today is Pearl Harbor Day, isn't it?
 
 [01:51:01] Art Bell:  
-Well, December seventh is today. December seventh,
+Well, December 7th is today. December 7th,
 
 [01:51:03] Caller 26:  
 Right? 1941.
@@ -1516,7 +1516,7 @@ Oh, tomorrow's Pearl Harbor Day.
 Yes.
 
 [01:51:11] Caller 26:  
-The seventh. Okay. Now, what I was going to say was that when that happened, December the 7th, 1941, the war really started in Europe in 1939. I think it was September first officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the 1st, 1939, that England and France declared war on Germany. Now, in 1940, the Germans invaded Denmark.
+The seventh. Okay. Now, what I was going to say was that when that happened, December the 7th, 1941, the war really started in Europe in 1939. I think it was September 1st officially, when Germany invaded Poland, and of course Germany had Czechoslovakia ready. Yes. But that was the day, September the 1st, 1939, that England and France declared war on Germany. Now, in 1940, the Germans invaded Denmark.
 
 [01:51:40] Art Bell:  
 Try and give me a sense of why we're reviewing all this history.

@@ -2282,7 +2282,7 @@ Incidentally, can I interrupt?
 Of course.
 
 [01:57:36] James Cox:  
-I forgot that there's on my website there's a section. I must be getting groggy, called items for sale. If you go to the third page, if you can scroll down to page three. Of course, I have a printed copy I'm working from.
+I forgot that there's on my website there's a section. I must be getting groggy, called items for sale. If you go to the third page, if you can scroll down to page 3. Of course, I have a printed copy I'm working from.
 
 [01:57:51] Art Bell:  
 What kind of items for sale do you have?
@@ -2300,7 +2300,7 @@ Videos, video. I've had these three conferences are all videotaped. They're 8 ho
 Okay.
 
 [01:58:04] James Cox:  
-And for $100, you can get the complete set of videos for the conference. That's eight hours of material. And so just click on items for sale on page three.
+And for $100, you can get the complete set of videos for the conference. That's eight hours of material. And so just click on items for sale on page 3.
 
 [01:58:16] Art Bell:  
 Oh, you should have told me about that.

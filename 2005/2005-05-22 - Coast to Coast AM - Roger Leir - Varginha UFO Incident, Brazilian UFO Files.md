@@ -826,7 +826,7 @@ Right.
 Okay.
 
 [01:07:41] Roger Leir:  
-And what they did was they eventually brought in a crane because this thing was too heavy to lift up on the back of one of their trucks. So once the large piece was removed, it was reported that they spread out about hand in hand and made their way across the field with metal detectors and garbage bags and picked everything up, threw all the bags in the back of these trucks and they went on their happy, merrily little way. Now it just so happens that this, as I said, was the night of February the nineteenth. On February the 20th, at- Now I have to say that one of the things I tried to do in the book was to eliminate the rumors from what was fact, as obtained by the Brazilian researchers and directly from the witnesses.
+And what they did was they eventually brought in a crane because this thing was too heavy to lift up on the back of one of their trucks. So once the large piece was removed, it was reported that they spread out about hand in hand and made their way across the field with metal detectors and garbage bags and picked everything up, threw all the bags in the back of these trucks and they went on their happy, merrily little way. Now it just so happens that this, as I said, was the night of February the 19th. On February the 20th, at- Now I have to say that one of the things I tried to do in the book was to eliminate the rumors from what was fact, as obtained by the Brazilian researchers and directly from the witnesses.
 
 [01:08:39] Art Bell:  
 Okay.

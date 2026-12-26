@@ -2888,7 +2888,7 @@ Ghost. How far back is it?
 It's on page I think two.
 
 [02:50:20] Art Bell:  
-Page two.
+Page 2.
 
 [02:50:21] Caller 11:  
 Or it could be five. I don't know. I went through all of them.
@@ -2954,13 +2954,13 @@ And I don't know.
 And when you enlarge it, when you see the small picture, and when you enlarge it, it's just.
 
 [02:51:21] Art Bell:  
-Oh my God! You're right. Yeah. I'm on. All right. It is page five. Good God! There's a hand coming out of this television.
+Oh my God! You're right. Yeah. I'm on. All right. It is page 5. Good God! There's a hand coming out of this television.
 
 [02:51:29] Caller 11:  
 And it's so odd. I mean, with the color of the hand and the you know, I thought, oh, it's got to be a double exposure.
 
 [02:51:36] Art Bell:  
-I've never seen this photograph. That is. Oh my God! Oh my God! It's on page five in the gallery, and there's this hand coming out of a TV. I- yeah, yeah, yeah. No wonder. All right. Listen. We'll take this up during Ghost to Ghost. All right.
+I've never seen this photograph. That is. Oh my God! Oh my God! It's on page 5 in the gallery, and there's this hand coming out of a TV. I- yeah, yeah, yeah. No wonder. All right. Listen. We'll take this up during Ghost to Ghost. All right.
 
 [02:51:53] Caller 11:  
 All right. Well, thank you so much.

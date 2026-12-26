@@ -539,7 +539,7 @@ I mean we can use his name. His name is Charles Mallett.
 That's right.
 
 [00:36:51] Richard C. Hoagland:  
-He's the one who's done the stunning ground level shots we have on the web, yes, particularly on you know page two and page three and page four.
+He's the one who's done the stunning ground level shots we have on the web, yes, particularly on you know page 2 and page 3 and page 4.
 
 [00:36:59] Art Bell:  
 Yeah, if you want to look through these folks on my website, which I'm sure you do now, `artbell.com`. Tonight's guest, and then just below Richard's name, you'll see the links, and you can see all these photographs of this crop circle near the big telescope and the face and all the rest of it. It's mind-blowing stuff.

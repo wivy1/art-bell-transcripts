@@ -350,7 +350,7 @@ Yeah.
 And that one, basically, some of the old codes go clear back to a long time ago, and the old end of line is September 9, 1999. Could come sooner.
 
 [00:28:29] Art Bell:  
-Well, I just read a story that suggested only 8% of what's going to happen will actually happen January first. The other 92% will be spread over this coming year and 2000.
+Well, I just read a story that suggested only 8% of what's going to happen will actually happen January 1st. The other 92% will be spread over this coming year and 2000.
 
 [00:28:43] Caller 6:  
 Yeah, I thought this was quite interesting too. You know, it's another twist. I thought you'd like to know about it.
@@ -1359,10 +1359,10 @@ And your large, ungainly rock is obviously doing some sort of a new dance that I
 Okay. Ah.
 
 [01:46:37] Robert Ghost Wolf:  
-It's on page four.
+It's on page 4.
 
 [01:46:38] Art Bell:  
-All right, getting to page four is going to be tough stuff because a lot of people are going up there right now.
+All right, getting to page 4 is going to be tough stuff because a lot of people are going up there right now.
 
 [01:46:43] Robert Ghost Wolf:  
 And just below that, we have another enhancement of it, which clearly shows this is something not from this world.
@@ -1389,7 +1389,7 @@ And just below that, we have another enhancement, which shows that this is obvio
 All right, Keith, if you could retrieve the animated GIF for us, and also you said the following image.
 
 [01:47:46] Robert Ghost Wolf:  
-Just below that. Just below that on the same page, which is page four, and what he has is another enhancement of it, a larger enhancement, where we try to correct the pixelization.
+Just below that. Just below that on the same page, which is page 4, and what he has is another enhancement of it, a larger enhancement, where we try to correct the pixelization.
 
 [01:47:57] Art Bell:  
 Okay, and so what you're saying is, whatever this is, it's
@@ -1461,7 +1461,7 @@ It reverts it back to a black and white image.
 Right.
 
 [01:55:05] Robert Ghost Wolf:  
-Now, if you have those there, that's I can tell you what page I'm on because I don't know how Keith labeled where you are, but it's on page six. If that means anything to you, or Keith can get that. These are what blew me when I looked at this. These black and white desaturated enhancements. They are obviously something structured. They look more like the SOHO satellite itself than this is not a rock. This is definitely not a rock. Now, have there been any responses from NASA? Every time the information starts to come out, and we come out with more pictures, and we present more information.
+Now, if you have those there, that's I can tell you what page I'm on because I don't know how Keith labeled where you are, but it's on page 6. If that means anything to you, or Keith can get that. These are what blew me when I looked at this. These black and white desaturated enhancements. They are obviously something structured. They look more like the SOHO satellite itself than this is not a rock. This is definitely not a rock. Now, have there been any responses from NASA? Every time the information starts to come out, and we come out with more pictures, and we present more information.
 
 [01:55:53] Art Bell:  
 I mean, that is an obvious question. You would go ask.

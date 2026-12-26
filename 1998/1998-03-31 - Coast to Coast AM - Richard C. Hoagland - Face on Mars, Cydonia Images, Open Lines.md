@@ -887,10 +887,10 @@ Yeah, I remember that. You called me. This was another off air conversation one 
 Yep. Well, it all stopped on July 20th, 1993. What happened July 20th, 1993, Art?
 
 [01:39:20] Art Bell:  
-I should be able to remember July twentieth. It's always July twentieth.
+I should be able to remember July 20th. It's always July twentieth.
 
 [01:39:25] Richard C. Hoagland:  
-It's always July twentieth. Very good. Vince Foster was killed.
+It's always July 20th. Very good. Vince Foster was killed.
 
 [01:39:27] Art Bell:  
 Oh, that's right.

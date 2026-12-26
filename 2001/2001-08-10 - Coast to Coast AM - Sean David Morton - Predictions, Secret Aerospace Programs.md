@@ -371,7 +371,7 @@ This gigantic solar flare,
 Mega flare,
 
 [01:13:11] Sean David Morton:  
-Mega flare just misses the planet. All the markets plunge on April third. The Nasdaq goes down to 1,634. I mean, heading straight down. Everybody thought it was go right in the toilet. When we spoke on the third of April, I said, well, I believe it's going to go back up. I've seen it going underneath 1,700, but right now I think it's going to go back up to my eighty-nine point. And two days later, literally on April 5th, I think it was Tuesday. Was April 3rd? Let me see. Yeah, Tuesday was April 3rd, and on April 5th, which was that Thursday, the Nasdaq recovered and actually hit my mark within less than three points.
+Mega flare just misses the planet. All the markets plunge on April 3rd. The Nasdaq goes down to 1,634. I mean, heading straight down. Everybody thought it was go right in the toilet. When we spoke on the 3rd of April, I said, well, I believe it's going to go back up. I've seen it going underneath 1,700, but right now I think it's going to go back up to my eighty-nine point. And two days later, literally on April 5th, I think it was Tuesday. Was April 3rd? Let me see. Yeah, Tuesday was April 3rd, and on April 5th, which was that Thursday, the Nasdaq recovered and actually hit my mark within less than three points.
 
 [01:13:49] Art Bell:  
 Right.

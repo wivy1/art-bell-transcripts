@@ -202,7 +202,7 @@ No, but you know I appreciate where you guys come from. I wanted to ask real qui
 It was actually something somebody sent in that we modified a little bit, and I kind of it was that somebody sent in some email that had some something like that. We changed it a little bit, and boom, there you are.
 
 [00:34:17] Caller 4 (Jeff):  
-Well, it really works. I called to let you know that you were on NPR, National Public Radio, on the sixth of March.
+Well, it really works. I called to let you know that you were on NPR, National Public Radio, on the 6th of March.
 
 [00:34:23] Art Bell:  
 Wow! Wow! Wow! How?

@@ -23,7 +23,7 @@ Well, right now, what's happening over in England and over here is rather amazin
 Contact denied. Lay it out.
 
 [00:02:58] Marshall Masters:  
-Okay. Starts off on the third of July. I published an article on extraterrestrials at odds with crop circle messages. I was talking about the Crabwood 2002 formation.
+Okay. Starts off on the 3rd of July. I published an article on extraterrestrials at odds with crop circle messages. I was talking about the Crabwood 2002 formation.
 
 [00:03:10] Art Bell:  
 Are they at odds with formations? What do you mean?

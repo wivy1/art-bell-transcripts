@@ -1627,7 +1627,7 @@ I do, Professor Gott. This is a very, very, very intelligent audience that you'r
 Are you saying into the past? You cut out there.
 
 [02:02:05] Caller 10 (Tom):  
-Sure. All right. I did say into the past, September sixteenth. Yes or no? Okay. All further discussion has to emanate from that.
+Sure. All right. I did say into the past, September 16th. Yes or no? Okay. All further discussion has to emanate from that.
 
 [02:02:12] Art Bell:  
 All right.

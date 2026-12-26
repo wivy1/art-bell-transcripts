@@ -168,7 +168,7 @@ And before you do, George, I just want to make clear to our Dreamland listeners,
 And it's also important now to note that the cameraman himself is placing the location of the crash retrieval that he was involved in filming parts and the autopsies near Socorro and not the Brazel Ranch in near Roswell, which raises the possibility that we're dealing with two different crashes or more and different bodies. And George, I'd like you to address that confusion as well.
 
 [00:20:36] George Wingfield:  
-Well, this is very confusing. But the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the third, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
+Well, this is very confusing. But the crash the cameraman refers to occurred on June the 1st, 1947, and we believe that whatever crash the Brazel Ranch crashed a bit later than that, possibly mid June, possibly even July the 3rd, which has come to be about the July the second or third, the established date in the literature. But these could have been two entirely separate incidents. That I simply don't know.
 
 [00:21:00] Art Bell:  
 All right, I have one more question. Then we've got to get out of here. It is the following: You have seen the film. The American public has not yet seen the film when it is broadcast in America. And Linda, maybe you'll be qualified to speak on this, or both of you. How is it going to, in your opinion, affect the American public?

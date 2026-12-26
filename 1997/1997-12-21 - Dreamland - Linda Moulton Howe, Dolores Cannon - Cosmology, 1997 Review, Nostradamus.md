@@ -635,7 +635,7 @@ Okay. One thing I think is interesting is this information came through in the l
 Oh yes.
 
 [00:55:11] Dolores Cannon:  
-But every time the books have gone into reprint, I've added updates in there saying this happened on thus and such a date, and it's now in its fourth printing. And so much occurred in the last year alone, I could no longer insert these into the books. I had to add a 50-page addendum to the back of volume One, and a lot of that was the prophecies that he had told us about the new types of computers. He told us that they were the next computers were going to be operated by voice, which they have done. They're working on that, and they said the next ones after that would be operated by thought, which they are working on. And then after that, there would be what he called the organic computers, and they are doing that now with the DNA computers.
+But every time the books have gone into reprint, I've added updates in there saying this happened on thus and such a date, and it's now in its fourth printing. And so much occurred in the last year alone, I could no longer insert these into the books. I had to add a 50-page addendum to the back of volume 1, and a lot of that was the prophecies that he had told us about the new types of computers. He told us that they were the next computers were going to be operated by voice, which they have done. They're working on that, and they said the next ones after that would be operated by thought, which they are working on. And then after that, there would be what he called the organic computers, and they are doing that now with the DNA computers.
 
 [00:55:56] Art Bell:  
 Yes, they are.
@@ -1079,7 +1079,7 @@ Nostradamus. We have a drawing because one of the people I worked with was a psy
 That I would like to see.
 
 [01:25:11] Dolores Cannon:  
-That's in Volume Three.
+That's in Volume 3.
 
 [01:25:12] Art Bell:  
 All right. Now let me stop you and make you talk a little bit about your books. There are three volumes.
@@ -1142,10 +1142,10 @@ I take it that in these books, that's 1-800-230-0312.
 But I prefer you use the first one because we're going to stay up most of the night.
 
 [01:26:54] Art Bell:  
-You sure are. It's the nine three five. Yes, if one wishes to know the specifics of what is ahead, and/or see the photograph, or so many other things, and these are big books. I've got only volume three here, and it is let me see about 321 pages.
+You sure are. It's the nine three five. Yes, if one wishes to know the specifics of what is ahead, and/or see the photograph, or so many other things, and these are big books. I've got only volume 3 here, and it is let me see about 321 pages.
 
 [01:27:14] Dolores Cannon:  
-So they're close to between 300 and 400 pages. I will tell you in volume two, I have maps about the shift of the world, what continents will be left. We have gone into every possibility and probability you can imagine.
+So they're close to between 300 and 400 pages. I will tell you in volume 2, I have maps about the shift of the world, what continents will be left. We have gone into every possibility and probability you can imagine.
 
 [01:27:29] Art Bell:  
 All right, then the main number, folks. If you want to get your hands now, it's going to be hard to get through. So keep trying is the operative word here. 1-800-935-0045, and they've got a chance of actually speaking with you. I take it.
@@ -1514,7 +1514,7 @@ I'll tell you what. There isn't much time, Art said, but take a look at the bigg
 That's what Nostradamus. No, Nostradamus is definitely referring to the French in that quatrain, and it has to do with the missile that will be fired at the United States, and the French will help to stop it or help once it has been fired. That's what it comes with a 45 degree angle in that quatrain. But as I said before, they have. He said there were many different other definitions. It doesn't just mean one. He was giving me the one I should know, but there were other definitions possible in all of the quatrains.
 
 [01:48:39] Art Bell:  
-Dolores, we are out of time. It has been a distinct pleasure. Dolores has a trilogy on the subject we've been discussing tonight entitled Conversations with Nostradamus, three books, volume one through three, and you can get them by calling 1-800-935-0045 or 1-800-230-0312. Dolores, I'm sorry the clock says we've got to go. It has been a great pleasure.
+Dolores, we are out of time. It has been a distinct pleasure. Dolores has a trilogy on the subject we've been discussing tonight entitled Conversations with Nostradamus, three books, volume 1 through 3, and you can get them by calling 1-800-935-0045 or 1-800-230-0312. Dolores, I'm sorry the clock says we've got to go. It has been a great pleasure.
 
 [01:49:10] Dolores Cannon:  
 It really went fast.

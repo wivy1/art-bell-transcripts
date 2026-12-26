@@ -2588,7 +2588,7 @@ All right. All right. Listen, we've got to leave you.
 Okay.
 
 [02:29:14] Art Bell:  
-I very much appreciate your call. Thank you. And very quickly, refresh your computer and go to picture number 24. Yeah, 24 is- it shows shadow people milling around. It shows three of them. The person says, "In my bedroom, and they always look down, not at me." This is still on page two. All you've got to do is refresh, I think.
+I very much appreciate your call. Thank you. And very quickly, refresh your computer and go to picture number 24. Yeah, 24 is- it shows shadow people milling around. It shows three of them. The person says, "In my bedroom, and they always look down, not at me." This is still on page 2. All you've got to do is refresh, I think.
 
 [02:29:47] Thunder Strikes:  
 Ooh. Notice the similarity in picture number three, Art.

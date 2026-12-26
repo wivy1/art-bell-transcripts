@@ -887,7 +887,7 @@ Which is 509-465-1606. That's 509-465-1606.
 All right, wonderful. And the title of the two books,
 
 [02:25:03] Robert Ghost Wolf:  
-Last Cry and Winds of Change, which is like volume two of the Last Cry. And in the book there's over 400 prophecies.
+Last Cry and Winds of Change, which is like volume 2 of the Last Cry. And in the book there's over 400 prophecies.
 
 [02:25:14] Art Bell:  
 Four hundred. Okay, let's go to the phone and give some listeners an opportunity to ask questions. On the first-time caller line, you're on the air with Robert Ghost Wolf.

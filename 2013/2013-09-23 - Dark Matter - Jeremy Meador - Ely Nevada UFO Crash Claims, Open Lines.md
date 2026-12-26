@@ -254,7 +254,7 @@ And so that we're hold on, so that we're clear. What is the exact date again of 
 July 7th, 1952, which is five years to the date after Roswell.
 
 [00:36:27] Art Bell:  
-Yeah, isn't that interesting? Same day of the year, huh? July seventh.
+Yeah, isn't that interesting? Same day of the year, huh? July 7th.
 
 [00:36:32] Jeremy Meador:  
 Oh yeah, five years later.

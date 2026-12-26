@@ -803,7 +803,7 @@ Yeah.
 All right. Another.
 
 [01:07:47] Patrick Burns:  
-All right. This one, this one's fresh off the old BlackBerry. This was recorded on the first of August, this year, on my tour, and we've got something calling me out by name. Give me a listen here.
+All right. This one, this one's fresh off the old BlackBerry. This was recorded on the 1st of August, this year, on my tour, and we've got something calling me out by name. Give me a listen here.
 
 [01:08:05] Patrick Burns (recording):  
 The 1st of August, 2015, Calhoun Square, overlooking 432 Abercorn.

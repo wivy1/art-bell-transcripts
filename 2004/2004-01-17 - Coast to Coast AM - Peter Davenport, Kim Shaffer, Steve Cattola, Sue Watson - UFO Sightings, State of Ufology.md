@@ -1963,7 +1963,7 @@ The breath of God is soul. Number one.
 Okay.
 
 [02:45:11] Caller 9 (Danielle, Lady of Knik):  
-Number two. As for Mars, I think where the Hebrews talk about, like the angels left their dwelling place, and Mars represents the planet of war. Maybe. What I want to ask you is this: I've noticed like, on the anniversary of Waco this year, on April the 19th. Okay, it starts February the 28th. It goes to April the 19th, and we have had like on the seventh anniversary, they had that earthquake in Seattle. Starbucks went in, and this April the nineteenth is going to be the tenth anniversary. In '97, we had Hale-Bopp. Hale-Bopp's a messenger, of precursor of coming events, and from '97 to three years, we had 2001, right? We had the World Trade Towers, and then now we've gone to where we're going into this anniversary.
+Number two. As for Mars, I think where the Hebrews talk about, like the angels left their dwelling place, and Mars represents the planet of war. Maybe. What I want to ask you is this: I've noticed like, on the anniversary of Waco this year, on April the 19th. Okay, it starts February the 28th. It goes to April the 19th, and we have had like on the seventh anniversary, they had that earthquake in Seattle. Starbucks went in, and this April the 19th is going to be the tenth anniversary. In '97, we had Hale-Bopp. Hale-Bopp's a messenger, of precursor of coming events, and from '97 to three years, we had 2001, right? We had the World Trade Towers, and then now we've gone to where we're going into this anniversary.
 
 [02:46:10] Art Bell:  
 Okay, not a lot of time, so your overall.

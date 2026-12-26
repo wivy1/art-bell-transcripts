@@ -2439,7 +2439,7 @@ Yeah, I was in coma for 33 days.
 Wow!
 
 [03:42:48] Caller 26 (Jeff):  
-And I guess on my way through the window of the car, I ripped my stomach open, and I have this big old scar about a foot and a half long on my belly. And anyway, so they thought I had pneumonia because it was like the sixth of December, so they give me a tracheotomy. That's why my voice sounds so deranged. And anyway, they took me back to the hospital there in Vernal, Utah. They patched me up and then flew me to Salt Lake City, Utah, on my flight. And there I was in the hospital bed, and all of a sudden on January 9th of '81, I started to regain my consciousness, and it was like I was had three people in the room, myself and two other people.
+And I guess on my way through the window of the car, I ripped my stomach open, and I have this big old scar about a foot and a half long on my belly. And anyway, so they thought I had pneumonia because it was like the 6th of December, so they give me a tracheotomy. That's why my voice sounds so deranged. And anyway, they took me back to the hospital there in Vernal, Utah. They patched me up and then flew me to Salt Lake City, Utah, on my flight. And there I was in the hospital bed, and all of a sudden on January 9th of '81, I started to regain my consciousness, and it was like I was had three people in the room, myself and two other people.
 
 [03:43:39] Art Bell:  
 Right.

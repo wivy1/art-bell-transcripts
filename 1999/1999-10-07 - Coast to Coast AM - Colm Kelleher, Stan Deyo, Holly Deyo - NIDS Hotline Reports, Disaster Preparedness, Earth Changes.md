@@ -56,7 +56,7 @@ We would. We have the material science labs and we have contracts made with thos
 Well, what was of great interest that came in?
 
 [00:06:10] Colm Kelleher:  
-Well, we've had a number of cases that have happened, as I said, right through the United States. But a couple, one in particular, was of interest that happened in Oklahoma on the September the seventeenth. I can just run through it really quickly because it does have a an interesting parallel with one of our cases that happened on the ranch that we work at.
+Well, we've had a number of cases that have happened, as I said, right through the United States. But a couple, one in particular, was of interest that happened in Oklahoma on the September the 17th. I can just run through it really quickly because it does have a an interesting parallel with one of our cases that happened on the ranch that we work at.
 
 [00:06:37] Art Bell:  
 The ranch, all right.

@@ -1000,7 +1000,7 @@ And certainly, and you certainly are a blessing to us community of insomniacs ou
 All right, that really is a very good question. We'll have to leave it there. I'm sorry. We are. You're right. We're short on time. June 21st, Chief. Why then?
 
 [01:38:56] Arvol Looking Horse:  
-That's when a lot of the elders, when I took tobacco to not only me, but when we took the tobacco to the elders of many nations, they said that June twenty-first is a day. That's when this energy shift. When that's when they feel the most. That feel very good on that day.
+That's when a lot of the elders, when I took tobacco to not only me, but when we took the tobacco to the elders of many nations, they said that June 21st is a day. That's when this energy shift. When that's when they feel the most. That feel very good on that day.
 
 [01:39:19] Art Bell:  
 So, in other words, it would be easiest for many people together to have an effect on that day.
@@ -1402,7 +1402,7 @@ What does it say?
 June 21st, 1999. Fathers and men generally are exhausted, having expended all they are able for the women in their lives. A pause in material prosperity. Riches are exhausted, with some concerns over inheritances, as prominent men have passed on as a result of their strenuous efforts last week. Many women are newly pregnant. War efforts collapse. So
 
 [02:07:33] Art Bell:  
-That's the. Of course, it's summer solstice. You know, June twenty-first.
+That's the. Of course, it's summer solstice. You know, June 21st.
 
 [02:07:37] Caller 15:  
 It might be an interesting time for a peace prayer.
@@ -1462,7 +1462,7 @@ I see back peyote.
 Right, and it refers to line thirty-two of thirty-two, which in English refers to the grapes of wrath, which refers to the bitter herb, and the bitter herb was hidden and would be coming out at this time as the punishment and the blessing, and it's referred to in line thirty-two twenty-six and thirty-two thirty-two.
 
 [02:10:01] Art Bell:  
-All right, I appreciate the information, sir. Thank you. June twenty-first. Now we've got another day to worry about, huh? Think about, be concerned about. It's going to be a very interesting year. 1999 is really going to be an interesting year. It has begun on kind of a terribly sad note for me. Just hours ago, one of my best friends passed away, completely unexpectedly. Just like that. All in all, in some ways, not a bad way to go. And it's the ones of course that are left here that do all the grieving. And I assume that one way or the other, he's beyond the grieving. He's either someplace or no place. I hope someplace. First time caller line, you're on the air. Hello.
+All right, I appreciate the information, sir. Thank you. June 21st. Now we've got another day to worry about, huh? Think about, be concerned about. It's going to be a very interesting year. 1999 is really going to be an interesting year. It has begun on kind of a terribly sad note for me. Just hours ago, one of my best friends passed away, completely unexpectedly. Just like that. All in all, in some ways, not a bad way to go. And it's the ones of course that are left here that do all the grieving. And I assume that one way or the other, he's beyond the grieving. He's either someplace or no place. I hope someplace. First time caller line, you're on the air. Hello.
 
 [02:11:03] Caller 17 (Billy):  
 Hi, Art. This is Billy from Mobile, Alabama.

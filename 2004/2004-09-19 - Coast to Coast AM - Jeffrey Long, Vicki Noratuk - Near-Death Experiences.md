@@ -1820,7 +1820,7 @@ It's been a while back, but I still go up to the site and read everything that's
 Well, what happened to you again, please?
 
 [02:15:09] Caller 13 (Diane):  
-On April the fourth, Good Friday of 1958, while carrying my fourth child, my fourth son, and I was fully full gestation, full term. I thought my water broke and I hemorrhaged.
+On April the 4th, Good Friday of 1958, while carrying my fourth child, my fourth son, and I was fully full gestation, full term. I thought my water broke and I hemorrhaged.
 
 [02:15:25] Art Bell:  
 Yes.

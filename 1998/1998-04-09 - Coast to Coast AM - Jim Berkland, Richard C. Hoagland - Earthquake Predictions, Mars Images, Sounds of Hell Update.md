@@ -1349,7 +1349,7 @@ Good morning. I'm glad I got through to you, Art. I called you on Wednesday, Dec
 Yes.
 
 [01:36:11] Caller 3 (Mark):  
-The last two things, and I'm not saying this as an absolute prediction, as part of it, but I'm starting to get some vague feelings about Portland, Oregon, and particularly this Sunday, April twelfth. I don't know if your guest has any feelings about that city or that day in particular.
+The last two things, and I'm not saying this as an absolute prediction, as part of it, but I'm starting to get some vague feelings about Portland, Oregon, and particularly this Sunday, April 12th. I don't know if your guest has any feelings about that city or that day in particular.
 
 [01:36:30] Art Bell:  
 Well, I can tell you this: we're coming up on a full. I believe the full moon is going to be Saturday.

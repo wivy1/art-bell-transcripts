@@ -269,7 +269,7 @@ Well, again, the movie Stargate was based on the work of physicists. It's based 
 Yes.
 
 [00:38:33] Michio Kaku:  
-Einstein was actually wrong on that point. We've seen twelve black holes now in outer space. The Hubble Space Telescope, the Large Array Telescope, has photographed twelve of them in space now.
+Einstein was actually wrong on that point. We've seen 12 black holes now in outer space. The Hubble Space Telescope, the Large Array Telescope, has photographed twelve of them in space now.
 
 [00:38:42] Art Bell:  
 Have they positively identified them as black holes?
@@ -545,7 +545,7 @@ Well, apparently, what they found was a vein of exotic matter or negative matter
 Two weeks.
 
 [01:06:31] Michio Kaku:  
-Yeah, September fifteenth is the pub date for my book, Visions: How Science Will Revolutionize the 21st Century. I talk about science of the 22nd century and 23rd century also, when we will become a Type One civilization. Okay, and a Type One civilization will have energies, you know, maybe a million times more than what we have on Earth, and they will be able to dream. You know, within about 200 years, we'll be able to dream about this kind of technology. We may not have it, but within about 200 years, when we approach Type One status on the Earth now, not far out of space, but on the Earth, as we approach Type One status, we'll be able to change our own DNA. We'll be able to, you know, create cyborg-type life forms and merge with computers if we feel like, and we'll be able to harness energy on the scale of opening up perhaps holes in space. Okay, but not in the 21st century. We're still primitive, too primitive. We're Type Zero at the present time.
+Yeah, September 15th is the pub date for my book, Visions: How Science Will Revolutionize the 21st Century. I talk about science of the 22nd century and 23rd century also, when we will become a Type One civilization. Okay, and a Type One civilization will have energies, you know, maybe a million times more than what we have on Earth, and they will be able to dream. You know, within about 200 years, we'll be able to dream about this kind of technology. We may not have it, but within about 200 years, when we approach Type One status on the Earth now, not far out of space, but on the Earth, as we approach Type One status, we'll be able to change our own DNA. We'll be able to, you know, create cyborg-type life forms and merge with computers if we feel like, and we'll be able to harness energy on the scale of opening up perhaps holes in space. Okay, but not in the 21st century. We're still primitive, too primitive. We're Type Zero at the present time.
 
 [01:07:26] Art Bell:  
 Yes, but I'm still remembering the odds against becoming a Type One. Now, as you look around the planet right now, with a lot of things that are going on that are rather strange: depletion of ozone, the beginning of changes in genetic structure of simple-celled organisms in the Antarctic, possible global warming, big argument, right? And weather changes and all the rest of it. How are we doing at the present moment in our movement toward one day becoming a Type One?

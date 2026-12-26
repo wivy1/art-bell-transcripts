@@ -97,7 +97,7 @@ Lake Nyos, 1982. Yeah, very-
 Right. Well, that methane apparently was on the floor of the lake, or somehow stored and then released all at once. Right.
 
 [00:25:12] Peter Ward:  
-Yep, it's just a great big burp, and that burp was both methane and carbon dioxide, and it killed 2,000 people and eight thousand cows. And they were much more worried about the cows initially because that's the whole economy. But what in one night, and it's just a silent, awful killer. But Ryskin talks about this. This guy from Northwestern University had it been pure methane, and his thought is, if the Black Sea burps out its methane content, prevailing winds blow it up over China, a lightning strike hits, and it takes China off the map because you've burned it completely out of existence.
+Yep, it's just a great big burp, and that burp was both methane and carbon dioxide, and it killed 2,000 people and 8,000 cows. And they were much more worried about the cows initially because that's the whole economy. But what in one night, and it's just a silent, awful killer. But Ryskin talks about this. This guy from Northwestern University had it been pure methane, and his thought is, if the Black Sea burps out its methane content, prevailing winds blow it up over China, a lightning strike hits, and it takes China off the map because you've burned it completely out of existence.
 
 [00:25:55] Art Bell:  
 Wow. Okay, I know scientists are down in the Gulf now, doing all trying to do all kinds of measurements, trying to figure out where the oil is, what sort of effect the dispersants are having, and all the rest of it, and they're having a hell of a hard time doing it. So, I guess you can't tell me the current state of the Gulf. We really don't know, do we?

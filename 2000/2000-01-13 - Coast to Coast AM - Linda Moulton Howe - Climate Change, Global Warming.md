@@ -1041,7 +1041,7 @@ And we have not really had a winter this year at all. Tonight is the first night
 I know.
 
 [01:51:40] Linda Moulton Howe:  
-In the first of January.
+In the 1st of January.
 
 [01:51:41] Art Bell:  
 I know. I know, and it's already what is today, and it's finally getting cold. It's the 14th of January.

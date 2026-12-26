@@ -2834,7 +2834,7 @@ May 7th.
 Ooh, important distinction. May 7th on the
 
 [03:46:30] Peter von Puttkamer:  
-May seventh at nine o'clock on the Learning Channel on TLC. Okay, and also on June 25th. That's actually episode two. June 25th at ten o'clock. You know, check your local listings. The first episode covers Jersey Devil, UK Phantom, Big Cats, and Chupacabra, and then episode two is Cadborosaurus Yowie and this Tasmanian Tiger.
+May 7th at nine o'clock on the Learning Channel on TLC. Okay, and also on June 25th. That's actually episode two. June 25th at ten o'clock. You know, check your local listings. The first episode covers Jersey Devil, UK Phantom, Big Cats, and Chupacabra, and then episode two is Cadborosaurus Yowie and this Tasmanian Tiger.
 
 [03:46:56] Art Bell:  
 In other words, we've kind of gone through both episodes tonight. But if you want to see the visuals and the interviews, it's all going to be on the Learning Channel. How did you hook up? I'm curious with the Learning Channel versus oh, I don't know, a million other shows.

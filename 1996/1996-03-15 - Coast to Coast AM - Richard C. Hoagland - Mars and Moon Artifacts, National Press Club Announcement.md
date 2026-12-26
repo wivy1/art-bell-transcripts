@@ -627,7 +627,7 @@ Releases. There are three of them that we've released on three successive days.
 Releases, excuse me, the-
 
 [00:53:03] Art Bell:  
-The New York Times article of Thursday, December fifteenth, is it 1960? Mankind warned to prepare for discovery of life in space that civilization would collapse.
+The New York Times article of Thursday, December 15th, is it 1960? Mankind warned to prepare for discovery of life in space that civilization would collapse.
 
 [00:53:16] Richard C. Hoagland:  
 If we found it.

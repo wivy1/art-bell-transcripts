@@ -326,7 +326,7 @@ Let me play what this thing looked like to the witness in Spokane as she was sta
 Calling from Spokane, Washington, about five minutes ago at about 8:25 p.m. Pacific time, I was standing out on the deck of my apartment, enjoying the nice clear night sky, looking at all the stars. Something out of the corner of my eye caught my attention. I was looking south from where I was at. Object. What I thought at first was a shooting star. It was not a shooting star. It got bigger. It got brighter. It came to a complete stop and then went straight back up the opposite direction that it came from, and then it was gone in a blink. It must have total sighting must have been about between five and ten seconds altogether.
 
 [00:36:22] Peter Davenport:  
-So the object came to a complete stop, and then it went straight up in the nighttime sky. You may recall this is similar to what we heard from Utah on the first of September. People reporting things doing U turns, splitting in twos, threes, and fours, and going shooting off in various different directions.
+So the object came to a complete stop, and then it went straight up in the nighttime sky. You may recall this is similar to what we heard from Utah on the 1st of September. People reporting things doing U turns, splitting in twos, threes, and fours, and going shooting off in various different directions.
 
 [00:36:40] Art Bell:  
 Oh, yes.

@@ -60,7 +60,7 @@ Nothing has actually changed. It's just that it's here. I mean, the as a predict
 Like some giant wall you could not see past nor understand.
 
 [00:12:54] Edward A. Dames:  
-It was like the great darkness, or something that really put the kibosh on cultural evolution on Earth. And over the years, we checked and double checked and triple checked and found out that it was our own sun that does something, and that something is that it begins to produce some very catastrophic solar flares. Terms of catastrophes, you might remember on your January first show that I predicted that there would be yet another earthquake in Indonesia.
+It was like the great darkness, or something that really put the kibosh on cultural evolution on Earth. And over the years, we checked and double checked and triple checked and found out that it was our own sun that does something, and that something is that it begins to produce some very catastrophic solar flares. Terms of catastrophes, you might remember on your January 1st show that I predicted that there would be yet another earthquake in Indonesia.
 
 [00:13:21] Art Bell:  
 You did.

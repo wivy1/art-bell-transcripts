@@ -737,7 +737,7 @@ But we don't have some of the insects and birds procreating those appearing for 
 Well, it might. It might work if a day in the life of God was right, you know.
 
 [01:08:18] Carl Edward Baugh:  
-However, those plants require biorhythms that are. Those plants have biorhythms that are affected by planetary schedule, by the constellary schedules. So the entire system was an intact system originally, and now microbiologists are really blazing a new horizonary research project. They have found that the living systems at the molecular level had to be totally intact to function at all. There is no scenario, and that's admitted in the technical literature, whereby they can even imagine the development of living systems to produce a living cell. Aren't in one living cell, you have over sixty thousand proteins of a hundred different configurations, each literally assigned a task. And if you have a small percentage of those malfunctioning, the cell aborts. The chance, the mathematical scientific chance, that that living cell could have evolved, and that those systems.
+However, those plants require biorhythms that are. Those plants have biorhythms that are affected by planetary schedule, by the constellary schedules. So the entire system was an intact system originally, and now microbiologists are really blazing a new horizonary research project. They have found that the living systems at the molecular level had to be totally intact to function at all. There is no scenario, and that's admitted in the technical literature, whereby they can even imagine the development of living systems to produce a living cell. Aren't in one living cell, you have over 60,000 proteins of a hundred different configurations, each literally assigned a task. And if you have a small percentage of those malfunctioning, the cell aborts. The chance, the mathematical scientific chance, that that living cell could have evolved, and that those systems.
 
 [01:09:32] Art Bell:  
 So, but natural selection, Doctor, the weak ones, the bad ones, didn't continue, and evolution, the theory of yes, met you on the show, theory of ensured that the right ones eventually survived. I mean that that's the theory.
@@ -1859,7 +1859,7 @@ Talking this out, I have two things, and then one thing about the art. First, ho
 Ah, that's a good straightforward question.
 
 [02:43:49] Carl Edward Baugh:  
-I have discovered and directed the excavation of eleven dinosaurs at one site, one at another.
+I have discovered and directed the excavation of 11 dinosaurs at one site, one at another.
 
 [02:43:56] Art Bell:  
 Right.

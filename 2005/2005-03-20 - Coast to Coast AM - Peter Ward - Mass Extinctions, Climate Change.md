@@ -2006,13 +2006,13 @@ Hi.
 Hi. This is Erica from Colorado, and I was wondering. I heard a long time ago that on May 5th, the year 2005, all the poles on all the planets in our solar system are going to be aligned, and I was wondering if I'm not sure if he's the right person to ask, but I was wondering if he's ever heard anything like that?
 
 [02:17:15] Art Bell:  
-Oh, he's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the fifth of May? In what year, dear? This
+Oh, he's absolutely the right person to ask. Yes, oh yes, Peter. It's true. What the 5th of May? In what year, dear? This
 
 [02:17:25] Caller 12 (Erica):  
 This year.
 
 [02:17:25] Art Bell:  
-This year. That's right, fifth of May. Boy, it's going to be soon too. All the planets are going to align. And what do you? What is your expectation, Peter, of what will happen at that moment?
+This year. That's right, 5th of May. Boy, it's going to be soon too. All the planets are going to align. And what do you? What is your expectation, Peter, of what will happen at that moment?
 
 [02:17:37] Peter Ward:  
 My expectation is nothing will happen.

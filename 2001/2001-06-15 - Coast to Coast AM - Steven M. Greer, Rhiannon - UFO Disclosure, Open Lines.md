@@ -14,7 +14,7 @@ Thank you. Glad to be here.
 Everybody, I guess, wants to know, gosh, what happened? What was it like? What was the atmosphere like? How was the press? Everything.
 
 [00:04:05] Steven M. Greer:  
-Well, it was actually very excellent. I mean, most of the coverage was extremely positive and objective. There were some ridiculing pieces, as you could expect, but most of it was very strong. For example, the Washington Times had a half page article in the next day's paper in the front section on page three in the news section. And when members of our team were up on Capitol Hill that day, members of the Senate and House immediately would see the name tag Disclosure Project, and senators and members of Congress would come up and say, "Oh, we heard about that," and would immediately start talking to us. "Oh, yes, it's very interesting. It totally penetrated Washington. In fact, I was on the Ollie North show and the Laura Ingraham show, which are both conservative Republican talk shows in D.C. and they both introduced me by saying, 'My God, the whole city is talking about this.' So it definitely put it on the radar screen. And what we are trying to do now is to mobilize you, the people and the listeners of your show, to actually get involved because the momentum is there now to I think really force some important changes.
+Well, it was actually very excellent. I mean, most of the coverage was extremely positive and objective. There were some ridiculing pieces, as you could expect, but most of it was very strong. For example, the Washington Times had a half page article in the next day's paper in the front section on page 3 in the news section. And when members of our team were up on Capitol Hill that day, members of the Senate and House immediately would see the name tag Disclosure Project, and senators and members of Congress would come up and say, "Oh, we heard about that," and would immediately start talking to us. "Oh, yes, it's very interesting. It totally penetrated Washington. In fact, I was on the Ollie North show and the Laura Ingraham show, which are both conservative Republican talk shows in D.C. and they both introduced me by saying, 'My God, the whole city is talking about this.' So it definitely put it on the radar screen. And what we are trying to do now is to mobilize you, the people and the listeners of your show, to actually get involved because the momentum is there now to I think really force some important changes.
 
 [00:05:13] Art Bell:  
 All right. So the reaction to it, other than the usual few chuckles, was very sincere and good and big.
@@ -578,7 +578,7 @@ Start a new world?
 Can you imagine any reason so profound that a representative of the government could come to you and give it to you, and it would be so profound that it would turn you around?
 
 [01:19:25] Steven M. Greer:  
-No, absolutely not. In fact, that's been. Believe me, that's happened in the last 10 years, Art. I mean, in fact, I have people surfacing. Since May ninth, it's been a feeding frenzy of all kinds of covert contact, surfacing, trying to do just that.
+No, absolutely not. In fact, that's been. Believe me, that's happened in the last 10 years, Art. I mean, in fact, I have people surfacing. Since May 9th, it's been a feeding frenzy of all kinds of covert contact, surfacing, trying to do just that.
 
 [01:19:39] Art Bell:  
 Really, really?

@@ -137,7 +137,7 @@ Yeah, well, I think what happened is Hoagland's got an original footage that inc
 Oh, you don't have it.
 
 [00:11:49] Caller 3 (John):  
-And well, I don't have all of the footage. No, I got the STS eighty on December first at five minutes to twelve Pacific about 25 after 12, which had been December 2nd, right? Pacific Standard Time. Oh, okay. What I sent Bill on the clip was a control track. It had the low image night camera.
+And well, I don't have all of the footage. No, I got the STS eighty on December 1st at five minutes to twelve Pacific about 25 after 12, which had been December 2nd, right? Pacific Standard Time. Oh, okay. What I sent Bill on the clip was a control track. It had the low image night camera.
 
 [00:12:13] Art Bell:  
 Yes.
