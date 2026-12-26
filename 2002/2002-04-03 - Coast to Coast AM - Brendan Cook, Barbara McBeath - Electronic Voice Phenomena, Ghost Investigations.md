@@ -1730,7 +1730,10 @@ So we might imagine here we've got a couple of ghosties, we'll call them, who ar
 Yes.
 
 [02:16:36] Art Bell:  
-Listen. All right. So that's. Well.
+Listen.
+
+[02:16:53] Art Bell:  
+All right, so that's- Well.
 
 [02:16:57] Barbara McBeath:  
 This place is really.

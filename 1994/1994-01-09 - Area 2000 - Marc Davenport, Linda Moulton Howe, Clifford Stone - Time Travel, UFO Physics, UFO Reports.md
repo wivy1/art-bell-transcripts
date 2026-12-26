@@ -532,7 +532,7 @@ All right. You mentioned the fact there was research in this area going on. Do y
 Well, the scientists believe that.
 
 [00:50:16] Marc Davenport:  
-Out. He says that if you could appear from a time machine, devices that enable conscious beings to travel in time by the force of metaphysical principles, if parallel worlds exist, and then he says, assuming that the general theory of relativity is correct, then time machines and parallel universes must exist. And he goes on to talk more about this. Now,
+Out. He says that if you could appear from a time machine, devices that enable conscious beings to travel in time backward or forward, must be constructible if parallel worlds exist, and then he says, assuming that the general theory of relativity is correct, then time machines and parallel universes must exist. And he goes on to talk more about this. Now,
 
 [00:50:41] Art Bell:  
 Boy, I'd sure love to know the how far it's been developed and what's been done.

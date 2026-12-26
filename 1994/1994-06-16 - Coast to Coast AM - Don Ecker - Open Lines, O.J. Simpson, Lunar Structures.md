@@ -658,7 +658,25 @@ To everybody. There are going to be 100 people that are going to get it, and I k
 Right. And if I recall, he was saying that you were going to possibly get it this week. And to be honest with you, I don't think I've been able to concentrate on anything but this.
 
 [00:49:58] Art Bell:  
-I do understand.
+I do understand. I'll tell you what. You might want to know, I am going to be off. I'm going to take a day off tonight, and we are going to repeat the Richard Hoagland program.
+
+[00:50:09] Caller 10:  
+Fantastic.
+
+[00:50:11] Art Bell:  
+So that'll be on the air tonight.
+
+[00:50:13] Caller 10:  
+Oh, that will be on tonight?
+
+[00:50:14] Art Bell:  
+Yes, sir.
+
+[00:50:15] Caller 10:  
+Oh, okay, tonight. Great.
+
+[00:50:16] Art Bell:  
+Yes.
 
 [00:50:17] Caller 10:  
 All right. Well, by any chance, would you mention it on the air when you do receive that video?
