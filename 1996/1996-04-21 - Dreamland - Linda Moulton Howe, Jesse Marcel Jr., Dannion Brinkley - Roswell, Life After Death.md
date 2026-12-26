@@ -627,7 +627,7 @@ Oh, it's on top of us.
 Yeah.
 
 [01:05:33] Dannion Brinkley:  
-If we don't grab a hold to our economy, well, we're laughing. The the year 2002. What what does the year 2002 mean? In balancing the budget, at based at the growth rate of our deficit, without taking into consideration for of inflation,
+If we don't grab a hold to our economy, well, we're laughing. The year 2002. What does the year 2002 mean? In balancing the budget, at based at the growth rate of our deficit, without taking into consideration for of inflation,
 
 [01:05:50] Art Bell:  
 I know.

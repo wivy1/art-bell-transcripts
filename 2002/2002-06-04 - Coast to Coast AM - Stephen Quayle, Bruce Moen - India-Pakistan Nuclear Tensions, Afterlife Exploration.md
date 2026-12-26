@@ -707,16 +707,40 @@ Suppose I were to tell you, I think that I believe you, that this can be done, b
 Yes, and if those were your feelings, I certainly wouldn't push the issue, because it may be that see our thoughts are things within these non-physical realities like our afterlife, and someone who holds beliefs that there are demons out there waiting for me may encounter them, and that can cause some serious difficulty, even if they're only imagined demons, and so I certainly wouldn't push it.
 
 [01:02:14] Art Bell:  
-Ah, Nevertheless, you have done these explorations. I might not, but you have, and so you would have presumably some answers for us. For example, not everybody gets stuck. One would imagine the majority of the people don't get stuck. You know, I agree. You go good. Okay, so so you might know from your work where a person goes when they die if they don't get stuck. Where do they go? I mean, is there is there heaven, as you know, as we understand it, and hell as we understand it from the preachers, you know the fiery pit of sewage or whatever it is. Is there a place like that?
+Ah, Nevertheless, you have done these explorations. I might not, but you have, and so you would have presumably some answers for us. For example, not everybody gets stuck. One would imagine the majority of the people don't get stuck. You know,
+
+[01:02:38] Bruce Moen:  
+I would agree.
+
+[01:02:38] Art Bell:  
+You- Oh, good. Okay, so you might know from your work where a person goes when they die if they don't get stuck. Where do they go? I mean, is there heaven, as, you know, as we understand it, and hell as we understand it from the preachers, you know, the
+
+[01:03:02] Bruce Moen:  
+Yeah.
+
+[01:03:02] Art Bell:  
+fiery pit of sewage or whatever it is? Is there a place like that?
 
 [01:03:09] Bruce Moen:  
-Well, I would say that I've explored a number of heavens and a number of hells. I guess first, let me say, yeah, I completely agree. Are not everyone gets stuck, and I certainly don't want to have listeners think that, that—but I'm saying they do. And I think in the normal natural process of dying, if things are allowed to go as they should, right, a person doesn't get stuck.
+Well, I would say that I've explored a number of heavens and a number of hells. I guess first, let me say, yeah, I completely agree, Art. Not everyone gets stuck, and I certainly don't want to have listeners think that I'm saying they do. And I think in the normal natural process of dying, if things are allowed to go as they should,
+
+[01:03:33] Art Bell:  
+Right.
+
+[01:03:33] Bruce Moen:  
+a person doesn't get stuck.
 
 [01:03:35] Art Bell:  
-I know. Right, I understand that. So my question is, where do they go?
+I know. Oh, right, I understand that. So my question is, what- where do they go?
 
 [01:03:40] Bruce Moen:  
-I would classify three specific areas in our afterlife. All right, that people go.
+I would classify three specific areas in our afterlife
+
+[01:03:45] Art Bell:  
+All right.
+
+[01:03:45] Bruce Moen:  
+that people go.
 
 [01:03:46] Art Bell:  
 Yes,
