@@ -1578,7 +1578,7 @@ Then it'll be a moot point.
 Yeah, all the stuff. By the way, under that scenario, humans and biology and dogs and cats and pussy cats and begonias would all be dead, but all our industry, our infrastructure, our technology would not be. It would quietly degrade like those films, you know, Earth Without People, over decades and millennia.
 
 [01:45:38] Art Bell:  
-Right
+Right.
 
 [01:45:39] Richard C. Hoagland:  
 Now, suppose an alien civilization comes and finds this little blue planet. They land. They don't know, obviously, the names of any of the places they're going to land, but they land on, let's say, Las Vegas. Just pick Las Vegas, all right?

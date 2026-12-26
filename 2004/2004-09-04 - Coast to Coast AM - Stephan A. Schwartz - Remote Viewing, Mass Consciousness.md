@@ -1802,7 +1802,7 @@ It's well. That's interesting because that was sort of the contention in Global 
 Yeah, I mean the business of when the world ocean the conveyor that moves the energy around the temperature around
 
 [02:00:53] Art Bell:  
-Yes
+Yes.
 
 [02:00:53] Stephan A. Schwartz:  
 This, it's the whole world ocean you think of it as one ocean. This, the breakdown of this pump is going to produce tremendous changes all over. Europe is going to be radically different, and this weather thing is very serious and it's why hundreds of Nobel laureates and leading scientists in who have studied this. I mean, the people who have taken the time to master the subject to the degree that we have mastery of it all have a point of view. The only people that don't are a few guys who get most of their funding out of the energy industry. And that's even the Bush administration has reversed itself.

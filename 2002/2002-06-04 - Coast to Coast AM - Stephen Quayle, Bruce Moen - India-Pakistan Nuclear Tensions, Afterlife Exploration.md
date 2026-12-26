@@ -1904,7 +1904,7 @@ Okay.
 And that email address is B as in Bruce, A as in M Moen, M O E N, so B A Moen
 
 [02:24:03] Art Bell:  
-Right
+Right.
 
 [02:24:03] Bruce Moen:  
 At the word afterlife.

@@ -1396,7 +1396,7 @@ A really good question, actually. What do we know about their forms of communica
 Well, both the things he mentioned, I'm familiar with. There's a man named Scott Nelson, who is a linguist by trade. He teaches five languages at a small college in Missouri. Among them, ancient Persian. He was a crypto linguist in the Navy, where he was given special software that he used to listen to recordings of people speaking in you know any and any language. And his job was to analyze those recordings of those conversations and try and figure out if there was any code in there, any secret messages being
 
 [01:48:47] Art Bell:  
-Sure
+Sure.
 
 [01:48:47] Michael Rugg:  
 Trying to be put across. So what we have here is a linguist with a very deep set of skills, deeper than the average linguist. And he heard some of the Sierra Sounds, the what they call the samurai sounds, where the Sasquatch is talking, and it sounds like John Belushi playing the samurai guy.

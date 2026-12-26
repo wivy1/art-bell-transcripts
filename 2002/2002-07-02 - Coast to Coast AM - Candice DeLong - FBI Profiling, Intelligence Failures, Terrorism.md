@@ -1358,7 +1358,7 @@ I love it. I love it. I was telling a friend the other day, if I'd known the las
 Larry in Winston-Salem, North Carolina, I get these computer messages. Brings an interesting point, maybe meaningless, maybe not. 9/11 occurred. Then a plan to take out 11 airliners. You mentioned it yourself, and a lot of people wonder if there is any significance to the number 11. I mean, I know it seems crazy to look at some of these things, but people look at a lot of these things, and they think, and frankly, maybe they're not wrong because in Muslim world there's a lot of significance to certain dates, just as there is here. Certain dates are very
 
 [02:16:18] Candice DeLong:  
-Yes
+Yes.
 
 [02:16:18] Art Bell:  
 Right,

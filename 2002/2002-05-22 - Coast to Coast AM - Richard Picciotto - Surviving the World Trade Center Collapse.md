@@ -1736,7 +1736,7 @@ They obviously would
 Because it's you know it's for their own safety. It's for their own.
 
 [02:20:55] Art Bell:  
-I know
+I know.
 
 [02:20:56] Richard Picciotto:  
 Protection. I mean, you know, you don't have to get on. You know, if you don't want to be searched, don't get on a plane.

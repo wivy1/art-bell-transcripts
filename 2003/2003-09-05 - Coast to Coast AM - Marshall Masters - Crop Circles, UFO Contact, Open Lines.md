@@ -2232,7 +2232,7 @@ Right. But the Toltecs say that you basically have to cross that to get into oth
 A day without sunshine, sir, is
 
 [02:16:24] Caller 25 (Mike):  
-Yeah
+Yeah.
 
 [02:16:24] Art Bell:  
 Like night.

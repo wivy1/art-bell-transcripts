@@ -679,7 +679,7 @@ Frequent?
 It's real obvious. It's obvious now.
 
 [00:49:45] Art Bell:  
-I see
+I see.
 
 [00:49:46] Caller 12:  
 When I see somebody, and there is different.

@@ -393,7 +393,7 @@ And then the other part of it is that when you look at weather systems and you d
 Well, you're not the first person to suggest that there is not enough energy. Richard C. Hoagland, that I've interviewed many, many, many times-I'm sure you know him-
 
 [00:48:57] James McCanney:  
-Sure
+Sure.
 
 [00:48:57] Art Bell:  
 Has postulated that if you look at about 19.5 degrees, any planet there's a very active area at about 19.5 degrees, and there's not enough energy on those planets to account for that. And I'm not sure that it mixes in with what you're saying, but you're not the first person to say there is simply not enough energy measurable to account for what we see happening.
@@ -1582,7 +1582,7 @@ All right, but what is what is but what is the assumption that that oil got depo
 No, the hydrocarbons form just like the water forms in a comet tail from hydrogen and oxygen that's freely floating in the
 
 [02:23:03] Art Bell:  
-Yes
+Yes.
 
 [02:23:03] James McCanney:  
 Solar environment in the solar system,

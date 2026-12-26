@@ -101,7 +101,7 @@ But
 I don't think that's the case. I think the numbers are smaller. I think the numbers might indeed be quite small, and the reason is that there is a there's a kind of a quality to some of these cases that has a there's a similarity to them, and they don't like you don't have 500 people reporting abduction experiences in the United States all at once.
 
 [00:10:13] Art Bell:  
-Right
+Right.
 
 [00:10:14] Whitley Strieber:  
 Now, the way the thing is set up, now people knowing about my website, the Coast website, the National UFO Reporting Center, there are so many ways to report these things, and folks aren't embarrassed about it anymore. They'll report it if it happens to. It's not happening, but when it does happen, it has a kind of a uniformly ominous tone to it. Like the things in British Columbia, they have the same character as some older UFO cases and some cases where people have happened upon cattle mutilations in progress and seen these alien eyes glowing. And I shudder to think I once saw such a thing in the woods near my house. Only at the time I didn't. I was scared, but too curious to really consider it dangerous.

@@ -914,7 +914,7 @@ Well, I know, but then there's Adam and Eve, and I mean it sort of describes how
 I yes, yes. I feel they do now. You know, you get into the literal descriptions about how Eve was created from Adam's rib and
 
 [01:31:46] Art Bell:  
-Right
+Right.
 
 [01:31:46] T. Lee Baumann:  
 And that type of thing. So I haven't filled in all of those spaces yet.

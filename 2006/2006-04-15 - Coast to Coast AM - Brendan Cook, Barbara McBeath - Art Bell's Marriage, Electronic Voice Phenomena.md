@@ -1339,7 +1339,7 @@ Or your suggestion to me work? Yeah, yeah, I kind of singsongy, and yes, very fa
 That's correct. Yes, I've definitely noticed that since. Be well as we're setting this up. I mean, I do monitor what's going on. I have headphones on. I can
 
 [01:19:43] Art Bell:  
-Right
+Right.
 
 [01:19:43] Brendan Cook:  
 Listen to what's around.

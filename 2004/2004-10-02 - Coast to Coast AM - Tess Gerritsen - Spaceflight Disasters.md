@@ -1305,7 +1305,7 @@ That's right.
 Yeah, and you know, life prolongation. You had this. I noticed your advertisement for growth hormone. That certainly does have an effect on
 
 [01:40:56] Art Bell:  
-Yes
+Yes.
 
 [01:40:56] Tess Gerritsen:  
 Muscle mass in older people. And but it does seem that their biologically cells do run out after a while.

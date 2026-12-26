@@ -1343,7 +1343,7 @@ Oh, I do get that, but really, a lot of this stuff...
 At conferences, I don't have the problem because people that go to a UFO conference are generally geared up to hear
 
 [01:50:09] Art Bell:  
-Yes
+Yes.
 
 [01:50:09] R. Scott Lemriel:  
 And to listen anyway.

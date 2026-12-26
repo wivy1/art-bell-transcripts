@@ -1916,7 +1916,7 @@ Yes.
 So for one, they could see that we're not, you know, we're destroying our planet. We're not a very evolved species technologically yet. We do a lot of beautiful things down here. I mean, just imagine. I was talking to Aykroyd about this in the interview I was just doing with him for evidence too about the music. I mean, if they tuned into, and by the way, I love the music you play. Those little clips of music they come on between the breaks, just in that half in, half out, you know, half a sleep state. I just, it's just dreamland for me. It just puts me in the most incredible state of mind. I-
 
 [01:59:36] Art Bell:  
-Yes
+Yes.
 
 [01:59:37] David B. Sereda:  
 Love the music, and I think well they would listen to our music. I mean, they might be very curious about us. I don't necessarily think they're malevolent. I mean, they haven't actually confronted us yet, but it does seem like things are coming to a head here.

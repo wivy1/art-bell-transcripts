@@ -1016,7 +1016,7 @@ Well, it's your opinion. Should there be disclosure?
 It's my opinion.
 
 [00:57:52] Caller 11 (Jack):  
-I know
+I know.
 
 [00:57:54] Art Bell:  
 That there should be disclosure. Is that what you're saying?

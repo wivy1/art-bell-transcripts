@@ -695,7 +695,7 @@ You're saying that these tubes could potentially repair a broken spine.
 They could be part of that. Now, of course, there's the delicate issue there of the circuitry, making sure
 
 [01:39:10] Art Bell:  
-Yes
+Yes.
 
 [01:39:10] Bart Kosko:  
 The left foot connects to the right foot and or the right knee and so forth. That's possible if you can work that out. The trouble now, any of these kind of devices, is first off the body is pretty tough on inserted devices, and there's just so many nerve fibers that you'd have to connect. But assuming you can do that and sort that out, and again, that's a technology question we're going to hit. That in theory you could build a bridge with nanotubes or you know their successors. But there's a recent report on creating hydrophobic tubes. If you coat the tips of a bunch of tubes with Teflon or something like it, you get a self-cleaning surface. Put water on other things, and it repels it. All sorts of things here are that are being explored. But it's interesting that by changing the thickness of a tube and some very simple parameters, you can turn the tube into a metal or a non-metal and grow it accordingly. So, as you can imagine, the patent race, the technology race is a gold rush.
@@ -1178,7 +1178,7 @@ Yes, well, might it not get to the point though where technologically, a person'
 It could, but I doubt that. First off, I was talking the civil case. We're just talking.
 
 [02:25:37] Art Bell:  
-I understand
+I understand.
 
 [02:25:39] Bart Kosko:  
 The case of criminal is much more difficult because you have the higher standard of proof beyond reasonable doubt. But I don't think we'll ever allow that, Art. I think even attempts to bring in things like lie detectors, which are mixed reliability, have not been very successful. There's some probative evidence there, but the courts tend to keep it out. But we're not just going to feed the facts into the computer and have it spit out an answer. And partly because the law is so fuzzy in itself, and every case is unique, the facts never quite exactly fit the law, and the judge tries to interpret the law and several abstract principles. That is a place I think, at least, will be the last resort for human judgment. But we will be very loath to give that part up.

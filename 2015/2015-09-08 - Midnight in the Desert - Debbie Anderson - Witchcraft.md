@@ -416,7 +416,7 @@ Okay, so you'd be using a gun or a knife, poison maybe
 To bring harm to
 
 [00:31:20] Art Bell:  
-Yeah
+Yeah.
 
 [00:31:21] Caller 1 (Sharon):  
 Someone attacking me.

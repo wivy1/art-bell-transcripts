@@ -392,7 +392,7 @@ Yes.
 And I set it by Fox News, and the O'Reilly report was on, and he's got a little section on his thing where he takes like you know wacko stories, crazy stories, and he
 
 [00:37:20] Art Bell:  
-Yes
+Yes.
 
 [00:37:20] Caller 5 (Richard):  
 He says he said by the way he says as to those lights in the sky, he said supposedly they saw lights over Chicago and he said, "I don't think any flying saucers could land there because they have trouble landing planes there." And he said, "Also, there are lights over Chicago, over Colorado and Nevada, which the news said today. All these lights are a Russian spaceship that broke up, and no debris hit the ground except for a single chunk in Nevada."

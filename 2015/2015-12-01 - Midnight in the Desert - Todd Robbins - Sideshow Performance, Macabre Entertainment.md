@@ -995,7 +995,7 @@ Oh, that's for sure. That's what we do here. So, why do you like the dark and th
 Well, because it's you know, I- you were talking about this earlier. It's things when things become homogenized; it just loses such character. And where the character comes from is really the darkness, the strange, the unusual things that happen. And this is, I think, is defining. As a matter of fact, one of the things I'm working on right now is another series, which is going to be sort of a travelogue of me going around and telling the stories about locales all across the country. That these are the stories that the chamber of commerce don't want told about the history of places, but they're the ones that really define the terrible things that have happened there. And again, the fact that we've overcome these and survived says a lot about the human nature. And we become, you know, it's the whole thing about that: which doesn't kill you makes you stronger. We learn from these, we grow from these. It's not our successes, it's not our triumphs, it's the tragedies. It is the disasters. These are the things that are fascinating, and people are. You know, you see it every time you drive down the a highway, and there's a long line of people because there's an accident, and people just want to take a look.
 
 [01:28:58] Art Bell:  
-I know
+I know.
 
 [01:28:59] Todd Robbins:  
 They want to see it.

@@ -1739,7 +1739,7 @@ Very strange, bizarre alien being that shoves in. People would perceive that as 
 Oh, look in real life. Forget the other side. This side, you see an alien, and it's probably going to be so different that you're going to perceive it if it's
 
 [02:19:28] Laura Lee Mistycah:  
-Exactly
+Exactly.
 
 [02:19:29] Art Bell:  
 You know as a demon anyway, if it's in your world to do that, if you're a very religious person, you're going to look at it that way.

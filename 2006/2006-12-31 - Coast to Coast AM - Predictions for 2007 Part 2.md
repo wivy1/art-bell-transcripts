@@ -1212,7 +1212,7 @@ That's very interesting, and
 Mountains someplace with mountains that could like hide them easily and be
 
 [01:28:41] Art Bell:  
-Yeah
+Yeah.
 
 [01:28:41] Caller 30 (John):  
 Off the radar screen.
@@ -2257,7 +2257,7 @@ Do you believe Do you believe global warming is real, or do you think it's just 
 Well, after what was it, thirty eight thousand football fields that chunk of or that ice shelf that broke off of Baffin Island, or
 
 [02:28:48] Art Bell:  
-Right
+Right.
 
 [02:28:49] Caller 54 (Curtis):  
 Baffin Island, I have to say I believe it when you start hearing stuff like that.

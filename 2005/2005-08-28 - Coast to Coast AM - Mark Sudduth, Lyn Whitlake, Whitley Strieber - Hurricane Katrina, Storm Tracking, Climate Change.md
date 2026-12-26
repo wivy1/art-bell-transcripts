@@ -2708,7 +2708,7 @@ Well, not making the decision for mandatory fast enough. She was criticizing, ye
 I know, and that may very well be, but at the same time, we've been through these storms. I've lived here for 40 years in Pensacola, and we've been through these storms over and over and over. And they say they're going to hit, they don't. And you pack, and it's gotten where every seems like every two months we spend $150 to $200 preparing for storms, and then they don't come. And it's almost you're not disappointed, but it's almost like we did it again. But
 
 [03:29:12] Art Bell:  
-I know
+I know.
 
 [03:29:13] Caller 25:  
 Since Ivan, this city has been out of gas. I mean, we have our gas lines for two or three days have been. I mean, you'd have to wait for gas. It took us losing our part of our city, and still we're still recovering. It took us to open our eyes to say, "Okay, we don't need somebody to tell us get out." This is 175 mile an hour winds. No one should have to tell us to prepare.

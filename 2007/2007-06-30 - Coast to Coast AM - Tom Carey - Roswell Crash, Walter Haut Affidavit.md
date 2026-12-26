@@ -1058,7 +1058,7 @@ There's about 10% left, and maybe half of those are infirm to the point that we 
 I wonder if something with the power This affidavit has power. There's no question about it, and I
 
 [01:50:18] Tom Carey:  
-Absolutely
+Absolutely.
 
 [01:50:19] Art Bell:  
 I wouldn't close out the possibility that at some level somebody is considering whether it's time to come clean.

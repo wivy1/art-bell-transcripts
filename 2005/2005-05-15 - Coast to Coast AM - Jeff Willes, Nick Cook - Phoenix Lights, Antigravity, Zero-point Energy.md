@@ -1498,7 +1498,7 @@ It is and Nick Cook. Good morning, everybody. Final segment coming up, so if you
 Well, teleportation did hit the news recently. Actually, a friend of mine, a guy I know quite well, called Dr. Eric Davis, wrote a teleportation study for the U.S. Air Force and published this towards the end of last year, and it caused a great deal of furor in the business. I mean, for a start, people were wondering why the Air Force might be funding research into the teleportation arena. You know, connotations of Star Trek and the beam me up and down, Scotty,
 
 [02:36:23] Art Bell:  
-Of course
+Of course.
 
 [02:36:24] Nick Cook:  
 Device. But Eric is a very serious and credentialed scientist, and actually, as I understand it, his paper went more into the kind of it was more like a kind of remote viewing aspect of teleportation. In other words, it was kind of talking about bilocality, how you can be in one place physically, but you can psychically, I suppose, for want of a better term, view your surroundings in a remote location. So it was that aspect, really, of teleportation that Eric was addressing. But the fact that the Air Force is, you know, funding this stuff to the tune of I don't know, a hundred, two hundred thousand dollars, maybe, shows that people out there. It's what I'm saying, really, all along, is that people are looking in the government and in the military for unconventional solutions to today's rather unconventional threats and problems. So they're looking to gain those kinds of edges from wherever they can in the science community, and if there's a breakthrough to be had, then these guys want to go out and get it.

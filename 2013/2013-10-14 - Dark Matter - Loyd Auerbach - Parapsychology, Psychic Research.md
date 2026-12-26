@@ -1453,7 +1453,7 @@ Yeah, I didn't hear anything. I just, you know, I'm sure people thought I was ju
 That's okay, Loyd. I've had conversations too, and, you know I'm a great skeptic, but I guess not that much of a skeptic because I've had those conversations. I usually try to do it alone in the car or wherever, but I've had them and I feel they're useful and I feel
 
 [02:12:17] Loyd Auerbach:  
-Yeah
+Yeah.
 
 [02:12:17] Art Bell:  
 They're heard.

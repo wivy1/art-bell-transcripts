@@ -845,7 +845,7 @@ You can take stem cells from fat, which is adult stem cells. You can take stem c
 Okay, are I'm sorry, doctor. Are adult stem cells
 
 [00:52:33] Ronald Klatz:  
-Yes
+Yes.
 
 [00:52:33] Art Bell:  
 As effective as fetal stem cells?
@@ -1013,7 +1013,7 @@ Have you actually seen that?
 I have not. I'm just mentioning this out of the blue because you know it's late at night and
 
 [01:03:48] Art Bell:  
-Okay
+Okay.
 
 [01:03:48] Ronald Klatz:  
 Seem like a fun thing to say.
@@ -1677,7 +1677,7 @@ Go BellGab.
 I have a very specific question. I heard him talking about athletes and how they stay younger longer.
 
 [01:45:13] Art Bell:  
-Right
+Right.
 
 [01:45:14] Caller 5 (James):  
 Now, I've experienced something that's totally different. It's working with the military. I've I joined when I was seventeen in the Army, and then the Marine Corps at twenty, and had several combat tours. Plus, I'm a contractor now, and I noticed with myself, I may be gray, but I still can hump with the young hump, meaning go up mountains in Afghanistan.
@@ -1896,7 +1896,7 @@ Yeah, okay.
 But anyway, it's much less toxic than what's in a cigarette. And it turns out that you know, quite to my surprise, that the studies are showing that vaping has a very good effect at helping people quit. Because the apparently the reason why people smoke is not so much the nicotine, but they have this psychological
 
 [01:56:54] Art Bell:  
-Oh yes
+Oh yes.
 
 [01:56:54] Ronald Klatz:  
 Desire to play with the cigarette and watch the smoke.

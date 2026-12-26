@@ -1922,7 +1922,7 @@ That's up now. I have the official one from the THEMIS website that I downloaded
 When this whole thing came down when we finally realized after the show I did with George that we were going to pressure them to release an IR image of Cydonia, finally.
 
 [01:18:44] Art Bell:  
-Right
+Right.
 
 [01:18:45] Richard C. Hoagland:  
 Dr. Saunders, who was the official project scientist, admitted in an email spread around the world on the internet that the image was going to be released within a few days. This was on a Sunday.

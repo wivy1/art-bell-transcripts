@@ -1709,7 +1709,7 @@ Right.
 You know, Dean Radin's work up at `boundaryinstitute.org`
 
 [01:46:33] Art Bell:  
-Yes
+Yes.
 
 [01:46:33] George Ure:  
 Was really one of the markers that I found very interesting, and if you haven't read his paper on time reversed human perception, it's really a classic because what he demonstrates.

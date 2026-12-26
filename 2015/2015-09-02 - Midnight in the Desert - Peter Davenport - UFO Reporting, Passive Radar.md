@@ -644,7 +644,7 @@ Okay.
 Like three, maybe four. But the size of it, the mass of it, was so great that it was
 
 [01:17:41] Peter Davenport (recording):  
-Yeah
+Yeah.
 
 [01:17:41] Unknown Speaker 3 (recording):  
 You know, it was- it was blinding. It was- I thought for sure that it was a nuclear bomb explosion.

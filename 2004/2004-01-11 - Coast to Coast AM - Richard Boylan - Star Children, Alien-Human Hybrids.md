@@ -1583,7 +1583,7 @@ Yes, sir. You're scaring me. I'm in Vancouver, Washington. Yeah. Doctor, I'm cur
 Well, the star kids are here already. I mean, they're born to a perfectly normal-looking mom and dad, and they look passably human too. Sometimes they have slightly larger heads, and they have some of these ESP abilities, and a few other characteristics like lower body temperature. And they put out those orange sodium vapor street lights when they go down the street. Sometimes their field interferes with that light bulbs field, but they pass for you know just to eyeball them, they pass for normal in the classroom and on the street. Where the kids get to know that they're different is their extreme intelligence, their disinterest in the kind of stuff some kids are into, you know, fights and
 
 [02:34:09] Art Bell:  
-Yes
+Yes.
 
 [02:34:10] Richard Boylan:  
 Competitiveness their social concern for the environment. They're social. They're globally aware. They care very much what's happening halfway around the world, whereas the average kid's worried about what he's going to get his new video game. They're thinking big. They're thinking more like adults than kids. They just are in a different frame than the average kid, and the average kid picks up on it and says they're weird, they're odd, you know. They find it more the star kids find it more difficult to fit in and look conventional. Some of them have told me they work very hard at trying to play cool and play like the average human, so that people won't know they're different. But deep down inside, they know they just are put together different and think and feel differently.

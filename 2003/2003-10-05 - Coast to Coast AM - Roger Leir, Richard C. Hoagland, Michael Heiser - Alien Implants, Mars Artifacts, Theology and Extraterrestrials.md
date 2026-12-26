@@ -1454,7 +1454,7 @@ We would have evidence of aliens. Well, I don't know, Richard. Is answer that qu
 Super secret,
 
 [01:21:50] Art Bell:  
-Sure
+Sure.
 
 [01:21:51] Richard C. Hoagland:  
 Program.

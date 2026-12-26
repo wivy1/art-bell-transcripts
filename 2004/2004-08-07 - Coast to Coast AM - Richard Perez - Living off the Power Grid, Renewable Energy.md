@@ -1131,7 +1131,7 @@ Seven to ten times longer.
 Yeah, and these things are not expensive anymore. When they first came out, they were you know
 
 [01:14:36] Art Bell:  
-Right
+Right.
 
 [01:14:36] Richard Perez:  
 Eight, twelve, fifteen dollars pop. Now $8 or $8 to $10 will buy you a five pack at your local discount store.

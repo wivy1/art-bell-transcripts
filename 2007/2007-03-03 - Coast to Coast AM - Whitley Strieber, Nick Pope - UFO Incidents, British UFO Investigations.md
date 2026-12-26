@@ -104,7 +104,7 @@ They were dismissed because they, for two reasons. Well, it's fairly complicated
 Yeah. Okay. Well, there's okay. A culture of denial. We've always had that. But beyond that, we're talking about qualified mechanics, aircrew, that kind of
 
 [00:10:48] Whitley Strieber:  
-Absolutely
+Absolutely.
 
 [00:10:49] Art Bell:  
 Person who saw a metallic craft or what they described as a metallic craft prior to it shooting up and leaving a hole in the sky or the clouds. Now,
