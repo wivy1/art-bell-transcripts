@@ -1472,16 +1472,34 @@ It is Art?
 Yes. A little harried, but Art. Turn off the radio.
 
 [02:49:01] Caller 6:  
-Please turn off the radio. Yeah,
+He said, "Turn off the radio."
 
 [02:49:03] Art Bell:  
-Come on, turn it off. You know who did that? No. Ken Sander. Really?
+Yeah, come on, turn it off.
+
+[02:49:04] Caller 6:  
+You know who did that?
+
+[02:49:05] Art Bell:  
+Yeah.
+
+[02:49:05] Caller 6:  
+Ken Sander.
+
+[02:49:07] Art Bell:  
+Really?
 
 [02:49:07] Caller 6:  
 Yeah. Do you know him?
 
 [02:49:09] Art Bell:  
-Bad Ken Sander. Bad, bad, bad. Anyway, listen, we don't have a lot of time. So what's on your mind?
+Bad Ken Sander. Bad, bad, bad.
+
+[02:49:11] Caller 6:  
+Bad Ken Sander.
+
+[02:49:15] Art Bell:  
+Anyway, listen, we don't have a lot of time. So what's on your mind?
 
 [02:49:18] Caller 6:  
 He keeps yelling it. Okay. Well, Ken wanted me to ask you if you know him.
@@ -1733,16 +1751,34 @@ And the question would be, why would you make up four hundred years? And they ac
 Oh, I know the answer to that. And they've got to cover up what happened during that 400 years.
 
 [03:07:51] Richard C. Hoagland:  
-Well, among other things, but also to cover up the fact that the calendar was off by something like four hundred years. Now, how can a calendar be off? If the if timekeeping is arbitrary, it there's no way it could be off. In other words, at some point you start the clock and you just keep rolling, right? Right. Well, but suppose there is a bigger clock. Suppose there is an absolute clock. Suppose there's a fundamental clock like the like the atomic clock at Boulder, to use an analogy.
+Well, among other things, but also to cover up the fact that the calendar was off by something like four hundred years. Now, how can a calendar be off? If the if timekeeping is arbitrary, it there's no way it could be off. In other words, at some point you start the clock and you just keep rolling, right?
+
+[03:08:09] Art Bell:  
+Right.
+
+[03:08:09] Richard C. Hoagland:  
+Well, but suppose there is a bigger clock. Suppose there is an absolute clock. Suppose there's a fundamental clock like the like the atomic clock at Boulder, to use an analogy.
 
 [03:08:20] Art Bell:  
-The new one, the new
+The new one. They've got-
 
 [03:08:21] Richard C. Hoagland:  
-One, and that you have a watch, and you discover somewhere, some week, some day, that your watch is off. Let's say by four hours compared to the absolute clock, and you you reset your watch to be synchronized. Right. But then you have to make up a story for what happened in those four
+New one, and that you have a watch, and you discover somewhere, some week, some day, that your watch is off. Let's say by four hours compared to the absolute clock, and you you reset your watch
+
+[03:08:35] Art Bell:  
+Yeah.
+
+[03:08:35] Richard C. Hoagland:  
+To be synchronized.
+
+[03:08:36] Art Bell:  
+Right.
+
+[03:08:37] Richard C. Hoagland:  
+But then you have to make up a story for what happened in those four hours.
 
 [03:08:40] Art Bell:  
-Hours. I see.
+I see.
 
 [03:08:42] Richard C. Hoagland:  
 Well, that's what the Russians think has gone on, and what's interesting is the weekend of the same conclusion from a totally different route. Last year, we were quietly looking at this in terms of our good old you know computer program Redshift, and we discovered that the clock, the absolute clock, had to do with the positioning of the star Sirius, critical in the Egyptian mythology, on the meridian at Eze at midnight as the century changed.
@@ -3282,13 +3318,25 @@ All right. Great. This is Chris from Orlando, Florida. WDBO five eighty.
 Hi, Chris.
 
 [04:16:05] Caller 26 (Chris):  
-Hi. How are you? Okay. Let's see. My prediction is that Ramona will have a spiritual experience this year that will be life changing. In my opinion. That's what I think. And I love your show. And here's a Y2K update from Central Florida. All right. Our crossing arms for the trains here in DeBary.
+Hi. How are you? Okay. Let's see. My prediction is that Ramona will have a spiritual experience this year that will be life changing. In my opinion. That's what I think. And I love your show. And here's a Y2K update from Central Florida.
+
+[04:16:22] Art Bell:  
+All right.
+
+[04:16:22] Caller 26 (Chris):  
+Our crossing arms for the trains here in DeBary.
 
 [04:16:26] Art Bell:  
 Yes.
 
 [04:16:27] Caller 26 (Chris):  
-We're just bouncing up and down last night and this afternoon, and where are you sitting? No, just the lights were going and the arms were going up and down, and kind of bouncing. So,
+We're just bouncing up and down last night and this afternoon, and we-
+
+[04:16:31] Art Bell:  
+You're kidding.
+
+[04:16:32] Caller 26 (Chris):  
+No, uh-uh. Just the lights were going and the arms were going up and down, and kind of bouncing. So,
 
 [04:16:39] Art Bell:  
 Well, how do you get across that?
@@ -3297,19 +3345,19 @@ Well, how do you get across that?
 Well, I kind of drove around. I drove through.
 
 [04:16:44] Art Bell:  
-You're sort of waiting for the
+You're sort of waiting for the right timing,
 
 [04:16:45] Caller 26 (Chris):  
-Red
+Well, I looked.
 
 [04:16:46] Art Bell:  
-Turning, and you dash across.
+And you dash across?
 
 [04:16:47] Caller 26 (Chris):  
-Yeah, I inched off and I looked both ways. It looks safe,
+Yeah, I inched off and I looked both ways. It looks safe, so-
 
 [04:16:50] Art Bell:  
-Though. But it's probably not Y2K related.
+But it's probably not Y2K related.
 
 [04:16:53] Caller 26 (Chris):  
 You know, I've watched CNN since 5:00 a.m. this morning, so I sound a little tired. It's because I've been up all day. But everything, every glitch that's gone wrong, they said, and it's not Y2K compliant.
@@ -3462,10 +3510,22 @@ Oh, Anchorage, huh? Yep. How cold is it up there?
 Oh, probably about ten below.
 
 [04:21:13] Art Bell:  
-Ten below. Yep. I guess it must be a lot colder in Fairbanks because I'm hearing they had to cancel the fireworks.
+Ten below.
+
+[04:21:15] Caller 28:  
+Yep.
+
+[04:21:16] Art Bell:  
+I guess it must be a lot colder in Fairbanks because I'm hearing they had to cancel the fireworks.
 
 [04:21:23] Caller 28:  
-Oh. Oh, really? Yeah. I heard it is colder. I don't know about the fireworks, though.
+Oh. Oh, really?
+
+[04:21:23] Art Bell:  
+Yeah.
+
+[04:21:23] Caller 28:  
+I heard it is colder. I don't know about the fireworks, though.
 
 [04:21:27] Art Bell:  
 Yeah. What can I do for you, sir?

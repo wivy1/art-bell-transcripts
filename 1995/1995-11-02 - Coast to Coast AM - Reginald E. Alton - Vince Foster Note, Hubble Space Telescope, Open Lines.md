@@ -505,21 +505,43 @@ So you know, I mean, take some swimming lessons. What can I say?
 And also, I've been wondering about these Steves. What's the deal with these guys? I haven't been listening to you recently.
 
 [00:48:18] Art Bell:  
-Steves, Steves are a secret society, and well, here's the way it began. One night we were discussing a very serious topic, and that is that having lost the Soviet Union as an enemy, we are turning inward on ourselves, throwing babies into ponds, whatever the latest story is, that kind of thing, right? Mm-hmm. So we need something. We need a focus of hate, and so one night a guy named Gene, listening to KABC in Los Angeles, sent me a fax and said, "Look, we do need somebody to hate. I suggest my neighbor Steve. Steve is a worthless slob of a human being. Steve is not worthy of even the term human. He's that bad, so he should be hated." And then people started calling in and saying it's true of all Steves. Steves generally should be hated, and I thought why not? Steves probably are a bunch of no goods. So we've got a hate Steve movement going, and Steves probably have a plot to try and take over the world, and so we need to fight them, on, you know, just about every place we turn. Every time we get an opportunity, Steves need to be fought,
+Steves, Steves are a secret society, and well, here's the way it began. One night we were discussing a very serious topic, and that is that having lost the Soviet Union as an enemy, we are turning inward on ourselves, throwing babies into ponds, whatever the latest story is, that kind of thing, right?
+
+[00:48:43] Caller 6:  
+Mm-hmm.
+
+[00:48:44] Art Bell:  
+So we need something. We need a focus of hate, and so one night a guy named Gene, listening to KABC in Los Angeles, sent me a fax and said, "Look, we do need somebody to hate. I suggest my neighbor Steve. Steve is a worthless slob of a human being. Steve is not worthy of even the term human. He's that bad, so he should be hated." And then people started calling in and saying it's true of all Steves. Steves generally should be hated, and I thought why not? Steves probably are a bunch of no goods. So we've got a hate Steve movement going, and Steves probably have a plot to try and take over the world, and so we need to fight them, on, you know, just about every place we turn. Every time we get an opportunity, Steves
+
+[00:49:39] Caller 6:  
+Uh-huh.
+
+[00:49:39] Art Bell:  
+Need to be fought,
 
 [00:49:40] Caller 6:  
-Eliminated.
+Okay.
 
-[00:49:43] Art Bell:  
-Well, that might be a little strong. Debilitated. So I don't know. We hate Steves. That's all.
+[00:49:41] Art Bell:  
+Eliminated. Well, that might be a little strong. Debilitated. So I don't know. We hate Steves. That's all.
 
 [00:49:50] Caller 6:  
 Okay.
 
 [00:49:51] Art Bell:  
-Okay. All right.
+Okay.
 
-Remember. Okay. Thanks. Right. Hate Steves. And if we get a good focus of hate going here, we'll move to Bobs. If Steves are insufficient, then, then it's going to be Bobs. Wildcard line, you're on the air. Hello.
+[00:49:51] Caller 6:  
+All right.
+
+[00:49:52] Art Bell:  
+Remember.
+
+[00:49:52] Caller 6:  
+Thanks. Okay, thanks, Art.
+
+[00:49:53] Art Bell:  
+Right. Hate Steves. And if we get a good focus of hate going here, we'll move to Bobs. If Steves are insufficient, then, then it's going to be Bobs. Wildcard line, you're on the air. Hello.
 
 [00:50:09] Caller 7 (Jerry):  
 Oh hi.
@@ -1290,7 +1312,13 @@ Where, where are you, pray tell, in England?
 I'm sitting in the middle of Oxford.
 
 [01:27:47] Art Bell:  
-Oxford at the moment, eh? Okay. Yes. I take it you examined carefully, and I don't know a lot about handwriting analysis, so I'm going to ask you to just give me a little basic education by asking you the following question: Is it a... how exact a science is it?
+Oxford at the moment, eh? Okay.
+
+[01:27:49] Reginald E. Alton:  
+Yes.
+
+[01:27:50] Art Bell:  
+I take it you examined carefully, and I don't know a lot about handwriting analysis, so I'm going to ask you to just give me a little basic education by asking you the following question: Is it a... how exact a science is it?
 
 [01:28:14] Reginald E. Alton:  
 One does a great deal of measuring. First, secondly, it's an exact enough science not to want to do it from photocopies. In this case, the forgery seemed to me to be so clearly a forgery that it was possible to pronounce it so, even from photocopies of this curious document and from photocopies of authentic documents written by poor Mr. Foster.
@@ -2100,10 +2128,10 @@ Yes, sir.
 Yeah, I agree with you that we've got a problem. If they don't pick up on that story, we've, you know, we're lost, right?
 
 [02:23:31] Art Bell:  
-Well, what kind of America are we? Right. And
+Well, what kind of America are we? I mean,
 
 [02:23:34] Caller 24:  
-I want. Ask you a question. I can't. Maybe you can help me figure this out. What else could it be besides a murder, because why would you forge a suicide note if it was a suicide? Why would you have to forge? I can't think of what else besides a murder would cause someone to forge a suicide note.
+Right. And I want to ask you a question. I can't. Maybe you can help me figure this out. What else could it be besides a murder, because why would you forge a suicide note if it was a suicide? Why would you have to forge? I can't think of what else besides a murder would cause someone to forge a suicide note.
 
 [02:23:57] Art Bell:  
 It's of course speculation, but it's reasonable speculation. I mean,
@@ -2722,7 +2750,19 @@ And one other thing, I'm a... well, I'm still in the reserves, but you know that
 Well, there's Charlie, and then there's Doc Democrat, and then there's a bunch of others.
 
 [02:57:12] Caller 29 (Terry):  
-It's the Charles guy. Yeah. The other evening, right before the radio went on a blink again, when you were talking to somebody that's having that dispute or whatever conversation, I'm inclined to go along with what he said and what you said as well. That if, if asked, would he go to Bob? Yeah. Well, he, he answered the question right there. He sure did. He said no, and that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
+It's the Charles guy.
+
+[02:57:14] Art Bell:  
+Yeah.
+
+[02:57:15] Caller 29 (Terry):  
+The other evening, right before the radio went on a blink again, when you were talking to somebody that's having that dispute or whatever conversation, I'm inclined to go along with what he said and what you said as well. That if, if asked, would he go to Bosnia? Well, he, he answered the question right there.
+
+[02:57:33] Art Bell:  
+He sure did.
+
+[02:57:34] Caller 29 (Terry):  
+He said no, and that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
 
 [02:57:47] Art Bell:  
 Appreciate your, your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25,000 Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.

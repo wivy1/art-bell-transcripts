@@ -309,11 +309,8 @@ Well,
 [00:29:23] Caller 5:  
 Especially what can be done with it. The question is, is not whether or not you know.
 
-[00:29:26] Unknown Speaker 1:  
-I
-
 [00:29:27] Art Bell:  
-Was thinking the following: if they can determine, for example, a predisposition to aggressive tendencies and violence, out here in the civilian world, that would be considered a negative. But in the military, why you might find people with a predisposition to being violent would be promoted faster than others.
+I was thinking the following: if they can determine, for example, a predisposition to aggressive tendencies and violence, out here in the civilian world, that would be considered a negative. But in the military, why you might find people with a predisposition to being violent would be promoted faster than others.
 
 [00:29:52] Caller 5:  
 Yeah. Hey, I had another question about something.
@@ -1041,10 +1038,10 @@ Well, they were hunting for money.
 Oh.
 
 [01:10:16] Art Bell:  
-They were actually out killing for money. If you listen, did did you listen to it? I
+They were actually out killing for money. If you listen, did did you listen to it?
 
 [01:10:21] Caller 13 (Ron):  
-Was getting bits and pieces of it.
+I was getting bits and pieces of it.
 
 [01:10:23] Art Bell:  
 Okay.
@@ -1651,19 +1648,31 @@ He's not bragging to us, Art. No. It's not like he's saying I did a great thing.
 I know. I know.
 
 [01:41:57] Caller 25:  
-And the other thing is, well, two other quick things about it is that on bullet sizes, this guy says he hasn't owned a gun now for since he did the shooting, almost 25 years, and these know-it-alls who say, " Oh, he's off by five grains," well, but that's in what the quadratic equation is. They probably got exposed to that back in high school. Do they remember it? Haven't seen it for 25 years. I
+And the other thing is, well, two other quick things about it is that on bullet sizes, this guy says he hasn't owned a gun now for since he did the shooting, almost 25 years, and these know-it-alls who say, "Oh, he's off by five grains," well,
+
+[01:42:13] Art Bell:  
+Yeah.
+
+[01:42:13] Caller 25:  
+Let's ask them what the quadratic equation is. They probably got exposed to that back in high school. Do they remember it? Haven't seen it for 25 years.
 
 [01:42:19] Art Bell:  
-know.
+I know.
 
 [01:42:20] Caller 25:  
 You know, so that's not fair. And then finally, the thing on the identification-if we find some bones,
 
 [01:42:25] Art Bell:  
-they pull some DNA out.
+Mm-hmm.
+
+[01:42:26] Caller 25:  
+They pull some DNA out.
+
+[01:42:27] Art Bell:  
+Yep.
 
 [01:42:28] Caller 25:  
-Yep. You were right about that. You know, the chimp DNA and human DNA only differs by about 0.1%.
+You were right about that. You know, the chimp DNA and human DNA only differs by about 0.1%.
 
 [01:42:33] Art Bell:  
 That's right.
@@ -2486,16 +2495,16 @@ Yeah,
 I guess like you said on the fax, why would anyone be using a 300 Weatherby to begin with when when you're hunting furs? I've done some of that quite a bit, and you got a gun like that, and you lose a lot of accuracy. The recoil on a 300 Weatherby is extremely violent.
 
 [02:25:34] Art Bell:  
-Well, they had a lighter caliber gun as well, didn't
+Well, they had a lighter caliber gun as well, didn't they?
 
 [02:25:38] Caller 38 (Mark):  
-They? Yeah, they did have a 243, and that's very much believable.
+Yeah, they did have a 243, and that's very much believable.
 
 [02:25:41] Art Bell:  
-So so maybe you know if there was three of them, maybe they had different weapons for different possible applications. I don't know. I'm not a hunter, so I
+So so maybe you know if there was three of them, maybe they had different weapons for different possible applications. I don't know. I'm not a hunter, so I don't know.
 
 [02:25:49] Caller 38 (Mark):  
-Don't. Yeah, well, and and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
+Yeah, well, and and that that may very well be. I don't really know why they'd have a 300 with him, but in any event, and also like that policeman was saying, the bullet weights. I did a little looking while I was listening to that, and it it didn't. It just sounded bogus, and I tell you, I couldn't find anything anything as big as what they were saying for either caliber.
 
 [02:26:09] Art Bell:  
 Well, he could have more easily, in the thread of his story, just told us the caliber he was using without telling us that he had loaded them to a certain to this degree. In other words, he didn't have to add that to the story. He could have left it at we use the following following calibers, right?
@@ -2528,15 +2537,15 @@ Well, one more thing. I've got a newscast coming up. Do you want to hold?
 Yeah, if you'd let me.
 
 [02:26:49] Art Bell:  
-I'll let
+I'll let you. Sure.
 
 [02:26:50] Caller 38 (Mark):  
-You.
+All right, thanks, Art.
 
 [02:26:50] Art Bell:  
-All right, stay right where you are.
+Stay right where you are.
 
-[02:27:14] Unknown Speaker 2:  
+[02:27:14] Unknown Speaker 1:  
 What's going on?
 
 [02:28:17] Art Bell:  

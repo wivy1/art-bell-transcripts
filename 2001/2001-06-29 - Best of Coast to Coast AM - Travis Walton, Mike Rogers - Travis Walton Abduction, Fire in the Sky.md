@@ -487,13 +487,19 @@ Yeah, I just knew that we needed to look for him before the authorities were not
 Yeah.
 
 [00:29:21] Mike Rogers:  
-And and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was he was the guy in the movie that was even though they changed his name, he was depicted as the choir boy, the steadfast. The
+And and that was my feeling. So this was a discussion on the way back into town, and so by the time we got there, it was Ken Peterson that called, and the reason he called was because he was very firm. He was he was the guy in the movie that was even though they changed his name, he was depicted as the choir boy, the steadfast.
 
 [00:29:41] Art Bell:  
-Churchgoing fellow. The
+The churchgoing fellow.
 
 [00:29:42] Mike Rogers:  
-Churchgoing choirboy, right? Yeah. Never told a lie in his life, and that's a very accurate description of Ken Peterson. And he was very adamant about reporting this to the authorities. He wouldn't take any other thing for a way of doing it. I mean, he was firm on that entirely, and so he's the one that called, and he and he called. He didn't know who the authorities were, but the call that he made there in Heber connected him with the Chuck Ellison, who was a local deputy there, Navajo County deputy.
+The churchgoing choirboy, right?
+
+[00:29:43] Art Bell:  
+Yeah.
+
+[00:29:44] Mike Rogers:  
+Never told a lie in his life, and that's a very accurate description of Ken Peterson. And he was very adamant about reporting this to the authorities. He wouldn't take any other thing for a way of doing it. I mean, he was firm on that entirely, and so he's the one that called, and he and he called. He didn't know who the authorities were, but the call that he made there in Heber connected him with the Chuck Ellison, who was a local deputy there, Navajo County deputy.
 
 [00:30:13] Art Bell:  
 Right,
