@@ -47,19 +47,31 @@ Gone.
 It was too late to call the press room at NASA headquarters to find out from the horse's mouth, so I called some friends. In fact, one of the friends I called, you know, and I can't use his name on the air, but he's a good friend of your program, and you've actually had him on as a guest.
 
 [00:07:40] Art Bell:  
-And
+Mm-hmm.
 
 [00:07:40] Richard C. Hoagland:  
-He went through the university system, got hold of some people close to Dr. Boynton, who was the principal investigator on the gamma ray spectrometer which detected the water, who was going to do the press conference today. And these folks confirmed, like like seven eight o'clock last night, my time, that yes, the whole thing had been canceled by NASA. And this is as silly as Rumsfeld saying, "Don't pay attention to my trip." NASA claimed that they did this because all the leaks in the previous two days had made a press conference unnecessary. All the information was
+And he went through the university system, got hold of some people close to Dr. Boynton, who was the principal investigator-
+
+[00:07:50] Art Bell:  
+Right.
+
+[00:07:51] Richard C. Hoagland:  
+On the gamma ray spectrometer which detected the water, who was going to do the press conference today.
+
+[00:07:57] Art Bell:  
+Mm-hmm.
+
+[00:07:57] Richard C. Hoagland:  
+And these folks confirmed, like- like seven, eight o'clock last night, my time, that yes, the whole thing had been canceled by NASA. And this is as silly as Rumsfeld saying, "Don't pay attention to my trip." NASA claimed that they did this because all the leaks in the previous two days had made a press conference unnecessary. All the information was out.
 
 [00:08:22] Art Bell:  
 What? What? What? What?
 
 [00:08:23] Richard C. Hoagland:  
-That was their their explanation. That because of all the leaks, the BBC
+That was their- their explanation. That because of all the leaks, the BBC, Space dot com-
 
 [00:08:28] Art Bell:  
-Space dot com. So in other words, the bottom line is we don't get get an opportunity to get any quote whatsoever from NASA on the significance, the meaning, all the deeper things of this incredible discovery. They're just not going to comment.
+So- so in other words, the bottom line is we don't get- get an opportunity to get any quote whatsoever from NASA on the significance, the meaning, all the deeper things of this incredible discovery. They're just not going to comment?
 
 [00:08:42] Richard C. Hoagland:  
 Precisely.
@@ -86,7 +98,19 @@ Well, let me tell you what happened two weeks ago. When you were ill two weeks a
 Yes.
 
 [00:09:35] Richard C. Hoagland:  
-And we basically discussed an upcoming Odyssey briefing by the new mission manager, Dr. Roger Gibbs at JPL and Pasadena City College. And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted using you know coast to coast. A lot of enterprise folks showed up both nights, including people like Paul Davids and folks from RKO Studios, and you know folks from our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
+And we basically discussed an upcoming Odyssey briefing by the new mission manager, Dr. Roger Gibbs at JPL and Pasadena City College.
+
+[00:09:45] Art Bell:  
+Mm-hmm.
+
+[00:09:45] Richard C. Hoagland:  
+And I had put on the web a kind of a list of what people should do when they went to the briefing to ask questions. We gave them ten or twelve sample questions, and we basically promoted, using, you know, Coast to Coast. A lot of Enterprise folks showed up both nights, including people like Paul Davids-
+
+[00:10:02] Art Bell:  
+Hm.
+
+[00:10:02] Richard C. Hoagland:  
+And folks from RKO Studios, and you know folks from our conference, some wonderful folks, and they asked some brilliant questions, which all got videotaped. Gibbs stammered and stuttered and drank a lot of water and sweated and really looked like he was the most uncomfortable man in the world because we came on this show. And
 
 [00:10:22] Art Bell:  
 Do you think
@@ -98,10 +122,10 @@ This is your democratic
 Right? Do you think that NASA then was responding to this fear of a repeat performance with national press, with without answers to give or what?
 
 [00:10:35] Richard C. Hoagland:  
-Well,
+Well-
 
 [00:10:36] Art Bell:  
-I mean,
+I mean-
 
 [00:10:37] Richard C. Hoagland:  
 No other simple explanation.
@@ -187,31 +211,37 @@ Well, so.
 Well, and that and there were some people who broke the embargo, like David Whitehouse, who was the science guy, Dr. David Whitehouse, at the BBC out of London, and the London Times put on its front page in its Sunday edition.
 
 [00:15:30] Art Bell:  
-Yeah, that was a story I was reading. That
+Yeah, that was a story I was reading the other night.
 
 [00:15:31] Richard C. Hoagland:  
-All of this was going down, and that NASA was considering a manned mission in the next 20 years. NASA claims that it was so freaked out and so disturbed by this lack of integrity on the part of these journalists who didn't agree to the embargo or abide by the embargo, that they pull the plug on the press conference. Now, look, this is silly. You've got the biggest story
+That all of this was going down, and that-
+
+[00:15:33] Art Bell:  
+Yeah.
+
+[00:15:33] Richard C. Hoagland:  
+NASA was considering a manned mission in the next 20 years. NASA claims that it was so freaked out and so disturbed by this lack of integrity on the part of these journalists who didn't agree to the embargo or abide by the embargo, that they pull the plug on the press conference. Now, look, this is silly. You've got the biggest story-
 
 [00:15:53] Art Bell:  
-Since
+Yeah.
 
 [00:15:53] Richard C. Hoagland:  
-The rock.
+Since the rock.
 
 [00:15:54] Art Bell:  
 Yeah.
 
 [00:15:55] Richard C. Hoagland:  
-You put the data out there, and expect reporters in a highly competitive environment.
+You put the data out there and expect reporters in a highly competitive environment-
 
 [00:16:01] Art Bell:  
-This really is
+Now, this really is-
 
 [00:16:02] Richard C. Hoagland:  
-On it.
+Sit on it?
 
 [00:16:02] Art Bell:  
-Yeah.
+Yeah. This is-
 
 [00:16:03] Richard C. Hoagland:  
 But if you did that as a cute excuse to not have to face the press to get the story out, but not have to face any questioning because it's not time for the questions yet, everybody.
@@ -858,16 +888,40 @@ Well, actually, the question is not so much the nature of the bombs; it's where 
 Yeah, they're talking about them pretty much being ground ground bursts.
 
 [00:47:04] Harvey Wasserman:  
-Yeah, well, you know, once they hit the ground, forget it, because then you have incalculable amounts of radiation lifted up into the atmosphere, particulate matter, you know, dirt turned to radioactive particles that will be ingested everywhere forever. I mean, you know, it's just a devil's.
+Yeah, well, you know, once they hit the ground, forget it, because then you have incalculable amounts of radiation lifted up into the atmosphere, particulate matter, you know, dirt turned to radioactive particles-
+
+[00:47:16] Art Bell:  
+Right.
+
+[00:47:16] Harvey Wasserman:  
+That will be ingested everywhere forever. I mean, you know, it's just a devil's.
 
 [00:47:22] Art Bell:  
-Is there any way? Is there any way you can tell us what that might mean for Americans if, if an all-out war, you know, if they threw everything they have essentially at each other, if it got that bad, and a nuclear war, I guess, gets bad like that. What really would it mean? Would it mean people here would get sick? Would it mean cancers would go up? Would it mean that some people might die? What? What
+Is there any way? Is there any way you can tell us what that might mean for Americans if, if an all-out war, you know, if they threw everything they have essentially at each other, if it got that bad, and a nuclear war, I guess, gets bad like that. What really would it mean? Would it mean people here would get sick? Would it mean cancers would go up? Would it mean that some people might die? What- what do you-
 
 [00:47:46] Harvey Wasserman:  
-Do you? All of the above. All of the above. I mean, if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material that becomes particulate emissions. The entire planet will be not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals, are still going to be much more, much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide. I hate to be such a doomsayer, Art, but
+All- all of the above. All of the above. I mean, if these bombs hit the ground and dirt and other and structure are turned into vaporized radioactive material-
+
+[00:47:59] Art Bell:  
+Mm-hmm.
+
+[00:47:59] Harvey Wasserman:  
+That becomes particulate emissions, the entire planet will be- not necessarily carpeted, but there will be a tremendous amount of radiation that we will ingest, and cancer rates will go up. Infant death rates will be the first thing you'll see. You'll see a very- an immediate jump in mortality among newborns. You'll see smaller birth weights. You'll see premature births, spontaneous abortions, which are not generally recorded, but nonetheless will occur. Mutations, stillbirths-I mean, all the bad stuff that we saw after Hiroshima and Nagasaki will be worldwide. You got to remember the bombs that destroyed Hiroshima and Nagasaki are tiny. Even the bombs that India and Pakistan would have, which we would consider primitive compared to the U.S. and USSR arsenals-
+
+[00:48:50] Art Bell:  
+Mm-hmm.
+
+[00:48:50] Harvey Wasserman:  
+Are still going to be much more- much larger than the ones that destroyed Hiroshima and Nagasaki. Those were 22 kilotons and less. That's you know that's a thimble compared to what is readily available to even countries like India and Pakistan now. And if those bombs hit the ground, you know, dirty bomb, clean bomb doesn't matter. Those particles will go everywhere. They will come here, and people will suffer. That's why Chernobyl was so devastating because it was it vaporized so much hard material into particulate emissions that went all over the planet. I mean, there are those who believe that there were substantial casualties in the United States from Chernobyl. Now it's a matter of debate, but there will not be a matter of debate if India and Pakistan have nuclear weapons that touch the ground and that stuff goes into the jet stream. I mean, forget it; it will go everywhere. There's nowhere to hide.
+
+[00:49:39] Art Bell:  
+Mm-hmm.
+
+[00:49:40] Harvey Wasserman:  
+I hate to be such a doomsayer, Art, but-
 
 [00:49:41] Art Bell:  
-And how about the immediate areas, the areas of warfare? For how long would I mean the millions we know we've got the death count here if it happens millions and millions and millions? But but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
+And how about the- how about the immediate areas, the areas of warfare? For how long would- I mean, the millions, we know we've got the death count here if it happens, millions and millions and millions. But- but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
 
 [00:50:07] Harvey Wasserman:  
 Well, yeah,
@@ -1395,28 +1449,28 @@ Wild man, now.
 And I'm telling you on this subject, he's a wild man.
 
 [01:26:40] Harvey Wasserman:  
-Yes,
+Yes, he is.
 
 [01:26:40] Art Bell:  
-Absolutely a wild man. And
+Absolutely a wild man. And-
 
 [01:26:42] Harvey Wasserman:  
-So is your Republican governor and your
+So is your Republican governor and your Republican senator.
 
 [01:26:44] Art Bell:  
-Republican senator. That's correct. However, we are just Nevada, as we all know, and we don't have a lot of votes. We don't have a lot of political clout because we are few by comparison, and You know, Senator Reid was making the point that actually he's not as concerned about the storage of it as he is the transportation of it. And I think you know he's trying to make a pretty good point that everybody in America should be concerned about this because the transportation of this is incredibly dangerous. Actually, compared to the storage, do you agree with that?
+That's correct. However, we are just Nevada, as we all know, and we don't have a lot of votes. We don't have a lot of political clout because we are few by comparison. And, you know, Senator Reid was making the point that actually he's not as concerned about the storage of it as he is the transportation of it. And I think you know he's trying to make a pretty good point that everybody in America should be concerned about this because the transportation of this is incredibly dangerous, actually, compared to the storage. Do you agree with that?
 
 [01:27:22] Harvey Wasserman:  
-Absolutely. Well, what you're doing is you're taking 70,000 tons of the most radioactive stuff, the deadliest substances known to humankind ever. I mean, you could take one of those just one of those fuel rods and stick it in a room, and everybody in the room be dead in five minutes. This stuff is incredibly real
+Absolutely. Well, what you're doing is you're taking 70,000 tons of the most radioactive stuff, the deadliest substances known to humankind ever. I mean, you could take one of those- just one of those fuel rods and stick it in a room, and everybody in the room be dead in five minutes. This stuff is incredibly real
 
 [01:27:41] Art Bell:  
 Poisonous. Okay,
 
 [01:27:41] Harvey Wasserman:  
-But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for
+But how can you how can you put it on trucks and trains and send it thousands and thousands of shipments from all over the United States, passing by 30 million American homes within one mile on the freeways and the railways, and not expect these things to be sitting ducks for terrorists?
 
 [01:27:59] Art Bell:  
-Terrorists? Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
+Well, I tell you, Harvey, they ran a bunch of commercials here in Nevada, and in these commercials, I don't know who ran them, probably the Energy Department or somebody in the administration, I'm sure, but they would show us these canisters being blown up and you know kicked and run over and dumped out of the back of trucks and you know all these different things and assuring us Nevadans that why don't worry these containers are absolutely trouble proof.
 
 [01:28:30] Harvey Wasserman:  
 Yeah right. Well, we've already had. First of all, there was a spill already in Ontario a few months ago. There have been plenty of that. There was one in Springfield, Mass. You know, you got thousands of shipments. Sooner or later, something's going to go wrong.
@@ -1479,28 +1533,22 @@ No, I didn't see it.
 You never saw that?
 
 [01:30:46] Harvey Wasserman:  
-But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you deal deal with the stuff on site. You don't start shipping it all over the place. And by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but well,
+But you're going to get a lot of that in the next few years, and some maybe one of them will work. But the point is, you don't. You know, if it works, then you deal deal with the stuff on site. You don't start shipping it all over the place. And by the way, Nevada may be small, but you got those casinos out there, and you got a ton of money. And I wish these casino owners would get off their duffs and start fighting this nuclear stuff. I know there's some of them are doing it, but-
 
 [01:31:11] Art Bell:  
-We used to have a lot of mafia here. They could have taken care of it, but yeah,
+Well, we used to have a lot of mafia here. They could have taken care of it. But I- you know-
 
 [01:31:14] Harvey Wasserman:  
-Well, one way or the other, one
+Yeah, right. Well, one way or the other.
 
 [01:31:16] Art Bell:  
-Way
-
-[01:31:16] Harvey Wasserman:  
-Or the other, that's right.
-
-[01:31:18] Art Bell:  
-But they made
+One way or the other. That's right. But- but I-
 
 [01:31:19] Harvey Wasserman:  
-The industry an offer it couldn't
+They could have made the industry an offer it couldn't refuse, I think.
 
 [01:31:20] Art Bell:  
-Refuse. I don't know about today, though.
+Yeah. I don't know about today, though.
 
 [01:31:22] Harvey Wasserman:  
 Yeah, but the reality is that this stuff has got to stay where it is. Art, you can't move it. You got to stop creating it. And as you know, and we've talked it previously, wind power is now cheaper. If there was some economic reason to continue operating these plants, that might be one thing. But there is not. There, there is no place in the country except for the three we mentioned: Chicago, South Carolina, and Vermont. And Vermont, by the way, really wants to shut their nuclear plant. And you know, they're dependent on one because it's a small state. But that plant's going to be shut. And we have plenty of cushion in the grid. These wind power plants, which are getting so big and so efficient and so cheap, can be built very rapidly. The amount of wind, the amount of nuclear power, for example, that's used in Chicago could be very easily supplanted by wind power in a year, because you know you've got the Saudi Arabia of wind between the Mississippi and the Rockies. You've got Minnesota building huge numbers of windmills. You know what? Actually, the biggest state in the country is for wind power now, by far. It's Texas. Texas, Texas is huge on wind power because it's huge as a state and there's unlimited wind. If you look at Iowa, the Dakotas, Minnesota, you could build within a within a year, literally within a year, enough wind power capacity to shut the nuclear plants around.
@@ -1938,25 +1986,31 @@ It's the same thing like when the Cassini satellite went up and Greenpeace was c
 Well, first of all, that wasn't the claim.
 
 [02:04:11] Caller 1 (Brian):  
-To the analogy of you know if you have 100 people take one aspirin nothing happens but if you if you get give one person a hundred aspirins you know then then something's going to happen to him well then those two equivalent cesars are the same
+This goes back to the old- it goes back to the analogy of, you know, if you have 100 people take one aspirin, nothing happens. But if you- you know, if you get- give one person a hundred aspirins, you know, then- then something's going to happen to him. Well, then those two equivalencies are the same.
 
 [02:04:27] Harvey Wasserman:  
-Well but the bottom line is there's never been shown to be a safe dose of radiation and
+Well, but the bottom line is there's never been shown to be a safe dose of radiation, and-
 
 [02:04:32] Caller 1 (Brian):  
-We don't we
+That's-
 
 [02:04:32] Harvey Wasserman:  
-Don't we don't want to add to it you
+We don't- and we don't- we don't want to add to it. You cannot quantify a safe dose of radiation.
 
 [02:04:34] Caller 1 (Brian):  
-Cannot quantify a safe dose of radiation there's not a safe dose of radiation that is not true you're wrong there is plenty of evidence to show that
+Sir, that is not true. The fact that there's not a safe dose of radiation, that is not true.
+
+[02:04:39] Harvey Wasserman:  
+You're wrong.
+
+[02:04:39] Caller 1 (Brian):  
+There is plenty of evidence to show that.
 
 [02:04:42] Harvey Wasserman:  
-No I'm sorry the encyclopedia Britannica written by Charles E Morgan the founder of the health physics profession has put forward that there is no dose of radiation that can proven to be safe for any and all human beings and the reason for this by the way is the unborn. There is no dose of radiation that cannot help but affect an embryo in the uterus, and you'll never find. That's why pregnant women cannot be X-rayed even once. And and so certainly no, the whole planet will not die as a result of a nuclear exchange between India and Pakistan. But on the other hand, the radiation will go everywhere, and some of it will affect some of the people all the way from Chicago and Texas to New York and California. Yes, but I mean, what you're
+No, I'm sorry. The Encyclopedia Britannica, and Karl- written by Karl Z. Morgan, the founder of the health physics profession, has put forward that there is no dose of radiation that can proven to be safe for any and all human beings. And the reason for this, by the way, is the unborn. There is no dose of radiation that cannot help but affect an embryo in the uterus, and you'll never find- that's why pregnant women cannot be X-rayed even once. And- and so certainly no, the whole planet will not die as a result of a nuclear exchange between India and Pakistan. But on the other hand, the radiation will go everywhere, and some of it will affect some of the people all the way from Chicago and Texas to New York and California. And- and that's just the way it is.
 
 [02:05:26] Caller 1 (Brian):  
-Saying, what you're saying is that if if one particulate, you know, if one nucleus, strontium ninety shows up in Chicago, you are claiming that that's going to lead to someone's death.
+Yes, but I mean, what you're saying, what you're saying is that if- if one particulate, you know, if one nucleus of strontium ninety shows up in Chicago, you are claiming that that's going to lead to someone's death.
 
 [02:05:34] Harvey Wasserman:  
 Well, it's not going to be one. It's going to be more than one, and there will be enough to go into people's lives. But how much? We saw that with Chernobyl. Do you mean you totally
@@ -2217,16 +2271,22 @@ General Eisenhower and the World War II Joint Chief of Staff Chairman all said n
 I'm sure there was some of that.
 
 [02:14:17] Caller 2:  
-And and so what I'm getting at is that when you were talking about the overflight of the Indian Point reactors, a minute away from the trade towers, as barbaric as the 2,800 people that were killed by this gang of terrorists, they in a way seem to have a greater moral compunction in bypassing this apocalyptic Indian Point reactors than some within our media and the top levels of our government, who call for I think an even more sociopathic, indiscriminate nuclear attack against nuclear and non-nuclear countries, even under the conditions quote if there's any surprising military developments unquote. So with these loudly declared what I consider nuclear terrorist threats by the Bush administration against specific countries, I think we've got to look at the moral authority of this government and lecturing and talking to other people. And in effect, we're perpetrating and proposing and have perpetrated thousands of trade tower bombings, two of them every month against Iraq. 6,000 children die by starvation and preventable disease as a result of the sanctions. The millions in Vietnam, you consider you know
+And- and so what I'm getting at is that when you were talking about the overflight of the Indian Point reactors, a minute away from the trade towers, as barbaric as the 2,800 people that were killed by this gang of terrorists, they in a way seem to have a greater moral compunction in bypassing this apocalyptic Indian Point reactors than some within our media and the top levels of our government, who call for, I think, an even more sociopathic, indiscriminate nuclear attack against nuclear and non-nuclear countries, even under the conditions, quote, "If there's any surprising military developments," unquote. So with these loudly declared what I consider nuclear terrorist threats by the Bush administration against specific countries, I think we've got to look at the moral authority of this government and lecturing and talking to other people. And in effect, we're perpetrating and proposing and have perpetrated thousands of trade tower bombings, two of them every month against Iraq. 6,000 children die by starvation and preventable disease as a result of the sanctions. The millions in Vietnam, you consider, you know, all of these-
 
 [02:15:30] Art Bell:  
-All these. But sir, Iraq is presently building as fast as they are able biological and nuclear weapons to be used against us, and that that's fact. Harvey, how do you deal with that? How do you deal with a country that is building weapons of mass destruction, which are to be used on us, and that is what they're doing?
+But- but, sir, Iraq is presently building, as fast as they are able, biological and nuclear weapons to be used against us, and that- that's fact. Harvey, how do you deal with that? How do you deal with a country that is building weapons of mass destruction, which are to be used on us, and that is what they're doing?
 
 [02:15:53] Harvey Wasserman:  
 It's a really devastating question, and you know, we at the top of the hour, I talked about talking about taking measures, and it's very, very difficult, and you know, nuclear and chemical and biological warfare on a whole other level, and there has to be an international authority that can bring these people to justice, and you know one one thing that really bothers me: what the Bush administration has done is
 
 [02:16:18] Art Bell:  
-We're the international authority. Even if the UN gets involved, who does the heavy lifting? It's the U.S.
+We're the international authority. Even if the UN gets involved, who does the-
+
+[02:16:21] Harvey Wasserman:  
+Well, but-
+
+[02:16:21] Art Bell:  
+Heavy lifting? It's the U.S.
 
 [02:16:23] Harvey Wasserman:  
 Well, but the U.S. has turned its back on the World Court, and I think that's a terrible decision because there has to be a higher authority to try these people. I'm very much in favor of these war crimes tribunals against Milosevic and other people who are involved.
@@ -2370,25 +2430,31 @@ From Northern Cal. Yeah. What's the deal with using neutron bombs? I heard that 
 You know, I don't really know. I there's all this rumor. Well, there was a time I think when Carter was in that they were going to have these neutron bombs that were going to they were going to explode and they were not going to destroy buildings, but the neutrons would kill all the people.
 
 [02:27:46] Art Bell:  
-That's
+That's right.
 
 [02:27:47] Harvey Wasserman:  
-Right. But they would not have the radioactive fallout cloud,
+But they would not have the radioactive fallout cloud.
 
 [02:27:49] Art Bell:  
-Leaving the oil wells in place. All
+Leaving the oil wells in place.
 
 [02:27:51] Harvey Wasserman:  
-Right, neutralized, but neutronized, but nonetheless, I don't know what happened to all that, and I don't think that the people that were concerned about now are going to worry about the niceties of using neutron bombs. You know, and you know what I'm concerned about is question
+All right. Neutralized, but- neutronized, but nonetheless, I don't know what happened to all that. And I don't think that the people that we're concerned about now are going to worry about the niceties of using neutron bombs. You know, and, you know, what I'm concerned about is-
 
 [02:28:09] Art Bell:  
-About
+No question about it.
 
 [02:28:10] Harvey Wasserman:  
-It. Right, what I'm concerned about, and I'm still far less concerned. Well, when it came Pakistan, are concerned. I'm worried about nuclear weapons, but with terrorists, I'm far less concerned with nuclear weapons than I am with them attacking our nuclear power. Okay,
+Right. What I'm concerned about, I- and I'm still far less concerned- well, when India and Pakistan are concerned, I'm worried about nuclear weapons. But with terrorists, I'm far less concerned with nuclear weapons than I am with them attacking our nuclear power-
 
 [02:28:21] Art Bell:  
-But the answer is you don't know about the neutron bomb. Right. Whether they went ahead and built them and have them stored somewhere, or said, oh, this is going to make it too possible to have war. We're not going to make these.
+Okay, but the answer is you don't know about the neutron bomb.
+
+[02:28:25] Harvey Wasserman:  
+Right.
+
+[02:28:25] Art Bell:  
+Whether they went ahead and built them and have them stored somewhere, or said, "Oh, this is going to make it too possible to have war. We're not going to make these."
 
 [02:28:33] Harvey Wasserman:  
 Right, and that's what worries me about tactical nuclear weapons, because somehow they're falling under the radar screen and have become acceptable, and it's just not right.

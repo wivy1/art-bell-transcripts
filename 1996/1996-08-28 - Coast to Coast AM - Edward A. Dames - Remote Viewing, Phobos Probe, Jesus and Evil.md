@@ -278,34 +278,40 @@ All right, we're going to get the phone shortly. But when we talked earlier on t
 Okay, I'll comment on the rest of that, Art. There are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's a no win proposition for us for a couple of reasons. One is just it is unwinnable for reasons that we believe to be true, and two, it's suicidal.
 
 [00:27:21] Art Bell:  
-In other words,
+In other words-
 
 [00:27:22] Edward A. Dames:  
-We know where the key Latin American drug transshipment centers are. We know how they're guarded. We know their operations security. We're aware of all that, but
+We know where the key Latin American drug transshipment centers are. We know how they're guarded. We know their operations security. We're aware of all that, but-
 
 [00:27:33] Art Bell:  
-They'll come get you.
+They'll come- they'll come get you.
 
 [00:27:35] Edward A. Dames:  
-Well, we would be we would pose pretty much of a preeminent threat to their operations, and I don't think
+Well, we would be- we would pose pretty much of a preeminent threat to their operations, and I don't think-
 
 [00:27:45] Art Bell:  
-They kill
+They kill people.
 
 [00:27:45] Edward A. Dames:  
-Our longevity. Would yeah, right?
+Our longevity would- yeah, right.
 
 [00:27:47] Art Bell:  
-They kill people. Simple as that. They they they pay money and they have you
+They kill people. Simple as that. They pay money and they have you killed.
 
 [00:27:52] Edward A. Dames:  
-Killed. Now we we could always there would always be technical remote viewers inside PSI TECH, both in Europe and in America, that could determine how I or or one of my other employees was snuffed. But I prefer to stick with the other projects and let the Drug Enforcement Agency handle the cartel.
+Now, we could always- there would always be technical remote viewers in PSI TECH, both in Europe and in America, that could determine how I or or one of my other employees was snuffed. But I prefer to stick with the- with the other projects and let the Drug Enforcement Agency handle the cartel.
 
 [00:28:14] Art Bell:  
-I fully understand. I fully understand. How busy are you, folks? Now
+I fully understand. I fully understand. How busy are you folks now?
 
 [00:28:19] Edward A. Dames:  
-We're constantly busy. We're particularly busy after having done these Art Bell shows. We've got received thousands of emails, particularly requests for training, and we only have 20 training slots. We only offer 20 training slots to the public per year. Boy, that's not many. No, it's not. But it takes a lot of time and a lot of devotion to instill these skills into other individuals. It can't be done overnight. And
+We're constantly busy. We're particularly busy after having- after having done these Art Bell shows. We've got- received thousands of emails, particularly requests for training, and we only have 20 training slots. We only offer 20 training slots to the public per year. Many of these-
+
+[00:28:40] Art Bell:  
+Boy, that's not many.
+
+[00:28:41] Edward A. Dames:  
+No, it's not. But it takes a lot of time and a lot of devotion to install these skills into other individuals. It can't be done overnight. And-
 
 [00:28:52] Art Bell:  
 All right, well, I bet here are some typical questions. Somebody faxed me, and I'll bet this is what a lot of people are asking you. For example, how are applicants screened? What criterion is there for acceptance?
@@ -1607,16 +1613,28 @@ Hi. Hello. Hi, Art. I love your show.
 Thank you. Where are you?
 
 [02:13:03] Caller 17:  
-I'm in Woodland Hills. All right. Question is, I was wondering if the major had done anything about research on the pyramids, specifically what, if anything, is in them that no one is telling us, or that they might know, and what also might be underneath the Sphinx that I've heard
+I'm in Woodland Hills.
+
+[02:13:04] Art Bell:  
+All right.
+
+[02:13:05] Caller 17:  
+Question is, I was wondering if the major had done anything in- about research on the pyramids, specifically what, if anything, is in them that no one is telling us, or that they might know, and what also might be underneath the Sphinx that I've heard about?
 
 [02:13:20] Art Bell:  
-About. Wonderful question. Graham Hancock and others, many others, have talked about that. They think there is a wealth of knowledge, a virtual library, containing the knowledge of a previous civilization in a chamber below the Sphinx.
+Wonderful question. Graham Hancock and others, many others, have talked about that. They think there is a wealth of knowledge, a virtual library, possibly containing the knowledge of a previous civilization in a chamber below the Sphinx.
 
 [02:13:38] Edward A. Dames:  
-The company has not looked at the any interiors of the pyramids, except perhaps for one on Mars that I told you they were working on. It happens to be very similar to symmetries and geometries here on Earth of pyramids of Giza. The Sphinx is another question. It's a very interesting target. In fact, it's interesting enough that if we get any more requests to do it, we'll probably put it up. We'll probably do it as an on-demand PSI TECH on-demand project. If you look at the website again, you'll see there are requests to do certain things, and there does appear to be that certain evidence that suggests that we have that there is a hidden chamber underneath the left foot of the Sphinx, and that now what it holds I do not know in terms of knowledge base, but nevertheless has not been discovered. And so
+The company has not looked at the- any interiors of the pyramids, except perhaps for one on Mars that I told you that we're working on. It happens to be very similar to symmetries and geometries here on Earth of pyramids of Giza. The Sphinx is another question. It's a very interesting target. In fact, it's interesting enough that if we get any more requests to do it, we'll probably put it up. We'll probably do it as an on-demand PSI TECH on-demand project. If you look at the website again, you'll see that there-
+
+[02:14:12] Art Bell:  
+Really?
+
+[02:14:13] Edward A. Dames:  
+Are requests to do certain things. And there does appear to be that certain evidence that suggests that we have- that there's some- there is a hidden chamber underneath the left foot of the Sphinx, and that- now, what it holds I do not know in terms of knowledge base, but nevertheless has not been discovered. And-
 
 [02:14:34] Art Bell:  
-You're getting close to going after that.
+So you're getting close to going after that one.
 
 [02:14:35] Edward A. Dames:  
 We it's attractive enough where it whets one's appetite as a remote viewer, and it'd be worthy of being turned into a project.

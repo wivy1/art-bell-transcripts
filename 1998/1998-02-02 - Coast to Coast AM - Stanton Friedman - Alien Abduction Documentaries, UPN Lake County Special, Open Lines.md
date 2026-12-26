@@ -827,22 +827,28 @@ What have they been saying?
 Well, how could you? How could you? And then others were saying, "Well, you we've known your work for a long time, and if I listened very carefully, I could tell that you weren't really talking about the video, although they linked it beautifully."
 
 [01:02:12] Art Bell:  
-I could too. I could tell your comments were abduction comments, and not specific to what was on the screen.
+I could too. I could tell your comments were general abduction-
+
+[01:02:17] Stanton Friedman:  
+Yeah.
+
+[01:02:17] Art Bell:  
+Comments, and not specific to what was on the screen.
 
 [01:02:18] Stanton Friedman:  
-Yeah, that's what they were saying, and you know I understand that half the people who voted, although I don't know how legitimate the voting is, I understand you could push the yes button over and over again to say it was real. That half thought it was real, and you know if you weren't watching carefully and didn't really catch the credits, and some people told me that their stations had a split screen at the end with the news, advertising. You know, tune in two minutes for the news, and
+Yeah, that's what they were saying. And, you know, I understand that half the people who voted, although I don't know how legitimate the voting is, I understand you could push the yes button over and over again to say it was real, that half thought it was real. And, you know, if you weren't watching carefully and didn't really catch the credits- and some people told me that their stations had a split screen at the end with the news advertising, you know, "Tune in two minutes for the news."
 
 [01:02:48] Art Bell:  
-The credits were small anyway.
+And the credits were small anyway.
 
 [01:02:50] Stanton Friedman:  
-Yeah, yeah, and went by rapidly, and so I could see where you didn't see that, and okay, it wasn't an educational show, especially except I thought for the comments made by Yvonne and myself and frankly one of the things I liked about the show people said I hurt the UFO community well certainly Dr Michael Shermer the skeptic on the show didn't come off very well at all his comments seemed to be not appropriate of anything it didn't appear that he knew anything about the subject which is standard par for the course for debunkers you know one of the rules is don't bother me with the facts my mind's made up
+Yeah, yeah, and went by rapidly. And so I could see where you didn't see that. And okay, it wasn't an educational show especially, except, I thought, for the comments made by Yvonne and myself. And frankly, one of the things I liked about the show- people said I hurt the UFO community. Well, certainly Dr. Michael Shermer, the skeptic on the show, didn't come off very well at all. His comments seemed to be not appropriate of anything. It didn't appear that he knew anything about the subject, which is standard par for the course for debunkers. You know, one of the rules is, "Don't bother me with the facts. My mind's made up."
 
 [01:03:33] Art Bell:  
 Sure. Phil Klass.
 
 [01:03:34] Stanton Friedman:  
-Yeah and so you know I think it helped us on that score and my interesting comment I guess to me was that nobody, not one person who was protesting, complained about what I said or how I said it.
+Yeah, and so, you know, I think it helped us on that score. And my interesting comment, I guess, to me was that nobody, not one person who was protesting, complained about what I said or how I said it.
 
 [01:03:51] Art Bell:  
 No, and they wouldn't. Oh, they wouldn't. What you said was just fine, and on any other show, it would have fit right in and would have sounded absolutely proper. But you know, with fuse boxes exploding,
@@ -1955,19 +1961,43 @@ Tiki from Huntington Beach.
 Yes, sir. Off with your radio, please.
 
 [02:58:44] Caller 25 (Tiki):  
-Yeah. All right, I got. Yeah, I've just been a fan of following Stan's work for years, and I was wondering, was there any research done before he was on that show the other night?
+Yeah. All right, I got. Yeah, I've just been a fan of following Stan's work for years.
 
-[02:58:57] Stanton Friedman:  
-You mean that? Well, you know, Dick guy representing doing something for Dick Clark Productions. They're going to do a show on abductions. I had no reason to suspect that it would be any different, particularly from other shows that I've done. You get called, you go in they do an interview and who knows what they're going to do with it and you go away right certainly I didn't expect it to be cut and pasted the way that one was
+[02:58:50] Stanton Friedman:  
+Good.
+
+[02:58:50] Caller 25 (Tiki):  
+And I was wondering, was there any research done before he was on that show the other night?
+
+[02:58:57] Art Bell:  
+You mean that he-
+
+[02:58:59] Stanton Friedman:  
+Well, you know, Dick- guy representing- doing something for Dick Clark Productions. They're going to do a show on abductions.
+
+[02:59:07] Caller 25 (Tiki):  
+Mm-hmm.
+
+[02:59:07] Stanton Friedman:  
+I had no reason to suspect that it would be any different, particularly from other shows that I've done. You get called, you go in, they do an interview, and who knows what they're going to do with it? And you go away.
+
+[02:59:19] Caller 25 (Tiki):  
+Right.
+
+[02:59:19] Stanton Friedman:  
+Certainly I didn't expect it to be cut and pasted the way that one was.
 
 [02:59:25] Caller 25 (Tiki):  
 Well the promos the week before I told my wife that when I had seen you on the promos I figured it was going to be a stand up you know show because I didn't know they were going to use that but I think the second art thought as well he jumped right forward saying that right I think that's the whole purpose for tonight
 
 [02:59:44] Art Bell:  
-What I said was yes it is what I said was that it was obvious that Stan's comments were not directly relevant to what we were seeing so he had to have made them in the blind and they had to have been patched in right
+What I said was- yes, it is. What I said was that it was obvious that Stan's comments were not directly relevant to what we were seeing, so he had to have made them in the blind and they had to have been patched in.
+
+[02:59:55] Caller 25 (Tiki):  
+Right.
 
 [02:59:55] Stanton Friedman:  
-Yeah that's what they did and you know my mistake I guess Although, as I say, if somebody else had been on, would it have been any better? You know,
+Yeah, that's what they did. And, you know, my mistake, I guess. Although, as I say, if somebody else had been on, would it have been any better? You know,
 
 [03:00:05] Caller 25 (Tiki):  
 I think all so easily lost. I mean, it takes a long time for you to get all the degrees and to put in all those years of good work, and then something like this happens. And as that last, a caller earlier said that someone tunes in and then they see this for the first time,
@@ -2039,13 +2069,25 @@ All right, back now to Stanton Friedman. Stretch run, Stan. Listen,
 Yeah, because I gotta go in less than half an hour.
 
 [03:10:09] Art Bell:  
-Okay, Phil Klass and yourself have been going at it now for years, and there's been money, there's been money attached to these things for a long time now. How are you doing?
+Okay, Phil Klass and yourself have been going at it now for years, and there's been money, there's been money attached to these-
+
+[03:10:16] Stanton Friedman:  
+Yeah.
+
+[03:10:16] Art Bell:  
+Things for a long time now. How are you doing?
 
 [03:10:19] Stanton Friedman:  
-Well, the two money things were one what I just talked about that he challenged me on the type of library they had two hundred fifty thousand pages of National He had nine typical of the intellectual bankruptcy of the pseudo science of anti ufology. Now, many years ago, I took him up. He made what sounded like a reasonable offer. You put up $100 a year, and he'll guarantee you for 10 years $10,000 if the president says flying saucers are real. Well, there were other kickers, and I made him modify them. And much to his surprise, I took him up on the Lou Gordon television show out of Detroit way back when, and I paid my hundred bucks each year. It was worth it. The look on his face when I pulled the money out of my pocket. Those are the only two real financial things he's made. Other crazy offers, and usually he has so many kickers nobody would take him up but he got careless on the typeface one but he paid off now the interesting thing is he sent copies of his challenge all over the place but apparently told very few people about paying me off not surprising I guess I have the a copy of his check in my 108-page final report on Operation Majestic as well he got very mad at that but I said hey you send it to me I copied it I cashed it tough luck buddy you know there it is and he stopped complaining we've done about eight hours of television I don't know how many hours of radio
+Well, the two money things were, one, what I just talked about, that he challenged me on the type- library, they had two hundred fifty thousand pages of National Security Council material. He had nine- typical of the intellectual bankruptcy of the pseudoscience of anti-ufology. Now, many years ago, I took him up. He made what sounded like a reasonable offer. You put up $100 a year, and he'll guarantee you for 10 years $10,000 if the president says flying saucers are real. Well, there were other kickers, and I made him modify them. And much to his surprise, I took him up on, gee, Lou Gordon television show out of Detroit way back when, and I paid my hundred bucks each year. It was worth it. The look on his face when I pulled the money out of my pocket. Those are the only two real financial things. He's made other crazy offers, and usually he has so many kickers nobody would take him up. But he got careless on the typeface one. But he paid off. Now, the interesting thing is he sent copies of his challenge all over the place, but apparently told very few people about paying me off. Not surprising, I guess.
+
+[03:11:34] Art Bell:  
+I guess.
+
+[03:11:35] Stanton Friedman:  
+I have the- a copy of his check in my 108-page final report on Operation Majestic Twelve. He got very mad at that, but I said, "Hey, you send it to me. I copied it. I cashed it. Tough luck, buddy. You know, there it is." And he stopped complaining. We've done about eight hours of television. I don't know how many hours of radio.
 
 [03:11:59] Art Bell:  
-Lots and lots
+Lots and lots.
 
 [03:12:00] Stanton Friedman:  
 And it's one of those frustrating experiences. I consider Phil one of the top propagandists of the second half of the century because not only was he successful in keeping the press away from the subject, after all, he works for Aviation Week, and you know if there was anything going on, they would know about it. It's kind of the attitude, but through his work with CSICOP, the self anointed Committee for the Scientific Investigation of Claims of the Paranormal, he kept a lot of scientists away. Carl Sagan didn't do any research on UFOs; he depended on Phil. So his impact has been much greater than he's given credit for. I may not approve, but I have to admit that he's had a powerful impact. All right, good writer.
