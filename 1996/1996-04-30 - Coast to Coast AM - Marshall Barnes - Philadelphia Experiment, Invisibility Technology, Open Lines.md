@@ -5,7 +5,7 @@
 **Topics:** Philadelphia Experiment, Invisibility Technology, Open Lines
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I'd like to bid you all good morning, good evening, wherever you are across this great land, from the Tahitian and Hawaiian Islands in the West, all the way across this great land east to the Caribbean and the U.S. Virgin Islands, south into South America, north into Santa Country, and worldwide on the internet. This is Coast to Coast AM. Hello, everybody. It's going to be a very interesting program this morning. First, though, I would like to welcome back KARN, KARN in Little Rock, Arkansas, nine twenty on the dial, five thousand watts, and they just blaze about Little Rock. Good morning, everybody. Good to be with you.
+From the High Desert and the Great American Southwest. I'd like to bid you all good morning, good evening, wherever you are across this great land, from the Tahitian and Hawaiian Islands in the West, all the way across this great land east to the Caribbean and the U.S. Virgin Islands, south into South America, north into Santa Country, and worldwide on the internet. This is Coast to Coast AM. Hello, everybody. It's going to be a very interesting program this morning. First, though, I would like to welcome back KARN, KARN in Little Rock, Arkansas, nine twenty on the dial, 5,000 watts, and they just blaze about Little Rock. Good morning, everybody. Good to be with you.
 
 We're going to take a very different direction this morning, or maybe not so different for this program. I got a news advisory about midday today. It came rolling in on the fax machine, and as you know, we have investigated the Philadelphia Experiment by interviewing Al Bielek, Preston Nichols, and others.
 

@@ -283,7 +283,7 @@ Is this obviously it must be a very difficult to get to area because otherwise w
 It's in an out of the way place. It is an out of the way place. And some of the problems that I ran into when I was there was strictly the weather because it was still snowing, and I was trying to transverse through 16 inches of snow through the Rockies. And every day we had to climb up with my party of people, which included some representatives from the Blackfoot Nation up in Canada that came down to see these things because they had stories about them. There was supposed to be a Lakota elder that was supposed to come, but he wound up getting ill and didn't join us. But every day we had to climb up, basically 2,200 feet to the top of the site, which will be indicated when we get into the pictures. But we were at about 14,000 feet.
 
 [00:38:09] Art Bell:  
-Fourteen thousand feet. Wow. Well, then it's no wonder that nobody has seen this, at least in the outside world, until now.
+14,000 feet. Wow. Well, then it's no wonder that nobody has seen this, at least in the outside world, until now.
 
 [00:38:20] Robert Ghost Wolf:  
 There's a lot of things, if I can put it that way, that are right around the corner in the mountains, but you don't go there because there's not a road that goes there, or it's just too hard to transverse, or they have signs that say "Do not trespass." This is public park, but you can't come here. Or you can go into the canyons in Sedona and see things that people don't even know are there, and you can get lost in the labyrinth of canyons.

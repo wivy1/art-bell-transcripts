@@ -827,7 +827,7 @@ Especially at night.
 Yes, and it's just amazing that I'm actually picking up a KFRE.
 
 [00:38:08] Art Bell:  
-No, it's not. That's fifty thousand watts north of you. You want to talk amazing? Try WOAI in San Antonio. Try KSTP in Minneapolis-St. Paul. Try some of those. You'll hear them with a good antenna.
+No, it's not. That's 50,000 watts north of you. You want to talk amazing? Try WOAI in San Antonio. Try KSTP in Minneapolis-St. Paul. Try some of those. You'll hear them with a good antenna.
 
 [00:38:25] Caller 5 (Hurricane Frank):  
 Yeah, but even with a good Walkman, I have a little Sony Walkman that has AM stereo capability. So I have Amax, and I don't know if that has anything to do as far as pulling in, but on the AM stereo mode. But gee, it's amazing. I could pull you every all the way up in Oregon. I could pull you on a station. What is it? KEX, KEX,
@@ -851,7 +851,7 @@ I know, but try going inside a metal concrete building in San Diego, and you're 
 No, you got a point there. There has to be some kind of improvement there, but there's some.
 
 [00:39:54] Art Bell:  
-So no, it's a trade off. Look, AM is wonderful. I love it. There's nothing like a fifty thousand watt clear just screaming out across the country, and beyond. But then there's also a place for FM. They're both fun.
+So no, it's a trade off. Look, AM is wonderful. I love it. There's nothing like a 50,000 watt clear just screaming out across the country, and beyond. But then there's also a place for FM. They're both fun.
 
 [00:40:05] Caller 5 (Hurricane Frank):  
 Yeah, and one other thing, I just want to say. I remember listening to you when I used to live up in Sacramento. Talk 650 KSTE. There was a morning disc jockey show. I mean, talk show that you were on.
@@ -923,7 +923,7 @@ Yeah,
 [00:44:58] Art Bell:  
 and there is still a place. Let me explain to the audience, sir. Thank you for that. Let me explain to the audience a little bit. The original reason that there were very high power AM stations in America, and I suppose throughout the rest of the world, it is no different. Probably even more of a reason to still have them. The original reason was that there were a lot of areas in America that were unserved by any local radio station, and so the only hope anybody had of hearing radio was once the sun went down and the ionosphere changed properties. They would be able to pick up stations at a great distance, and that is still true today.
 
-There are many areas, particularly out here in the West, where you could drive hundreds of miles, and if there were not very powerful stations, you would hear nothing. So there is still a need for these large, fifty thousand watt virtual clear channel stations. That even that concept is slowly kind of disappearing, but I hope it doesn't, because unless America is concreted from one end to the other, possible someday, not in my lifetime, and there are local radio stations everywhere, then we still need the big uns. And I would be very sad indeed to see them disappear. West of the Rockies, you're on the air.
+There are many areas, particularly out here in the West, where you could drive hundreds of miles, and if there were not very powerful stations, you would hear nothing. So there is still a need for these large, 50,000 watt virtual clear channel stations. That even that concept is slowly kind of disappearing, but I hope it doesn't, because unless America is concreted from one end to the other, possible someday, not in my lifetime, and there are local radio stations everywhere, then we still need the big uns. And I would be very sad indeed to see them disappear. West of the Rockies, you're on the air.
 
 [00:46:31] Caller 7 (Sluggo):  
 Hello, Art. This is Sluggo from Richmond, California.
@@ -1047,7 +1047,7 @@ Oklahoma City, of course, 1520.
 But then all of a sudden, later years, it sort of faded out. I don't know if they decreased their.
 
 [00:49:37] Art Bell:  
-Well, I can still get KOMA here just fine. As a matter of fact, KOMA has heard out into the Hawaiian Islands where it used to be. Now, what's happening is I just gave a little dissertation there on fifty thousand watt clears. There are not exactly clears anymore. There are one A's which are pretty well protected, and there are let's see, are there actually any clears left? There really aren't, that I know of. But that's how it was done. I mean, there was virtually nobody else on the frequency, and so through the years they've licensed local things, and it messes things up. All right,
+Well, I can still get KOMA here just fine. As a matter of fact, KOMA has heard out into the Hawaiian Islands where it used to be. Now, what's happening is I just gave a little dissertation there on 50,000 watt clears. There are not exactly clears anymore. There are one A's which are pretty well protected, and there are let's see, are there actually any clears left? There really aren't, that I know of. But that's how it was done. I mean, there was virtually nobody else on the frequency, and so through the years they've licensed local things, and it messes things up. All right,
 
 [00:50:15] Caller 8 (Ed):  
 Just wanted to congratulate you. I'm a sort of a new time listener.
