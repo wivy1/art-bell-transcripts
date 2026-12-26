@@ -1558,7 +1558,7 @@ I'm not talking about one of them blue things that sit on your yard and zap bugs
 Oh, you're not.
 
 [01:57:24] Rodney:  
-No, and a lot of people aren't familiar with them. What it is is it's a little device you use in your home. You plug it in, and it gets rid of pests such as insects and rodents, small mice, and things like that by a like an ultrasonic high frequency sound wave.
+No, and a lot of people aren't familiar with them. What it is is it's a little device you use in your home. You plug it in, and it gets rid of pests such as insects and rodents, small mice, and things like that by a like an ultrasonic high-frequency sound wave.
 
 [01:57:39] Art Bell:  
 Oh, oh! All right, I was featuring in my mind, and I couldn't figure it out how a bug zapper would keep anything. Right, I

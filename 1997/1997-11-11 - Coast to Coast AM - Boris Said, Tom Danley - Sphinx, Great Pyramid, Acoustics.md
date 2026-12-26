@@ -95,7 +95,7 @@ Yeah. The size of the samples that we were dealing with at Intersonics, they wer
 So in other words, it's got to be roughly resonant with the object's size.
 
 [00:09:45] Tom Danley:  
-There is a range. It's not a hard and fast limit, but the largest thing that you can levitate is about a quarter of a wavelength across, and the smallest thing that you can levitate would be maybe a tenth of a wavelength across. So within that range, you can levitate objects. So a low frequency sound would allow you to levitate a very large, you know, object.
+There is a range. It's not a hard and fast limit, but the largest thing that you can levitate is about a quarter of a wavelength across, and the smallest thing that you can levitate would be maybe a tenth of a wavelength across. So within that range, you can levitate objects. So a low-frequency sound would allow you to levitate a very large, you know, object.
 
 [00:10:15] Art Bell:  
 All right. The reason for the connection to the research between sonic levitation and the pyramids, from a layman's point of view here, has got to be that somebody, probably Boris and others, have speculated that the way the pyramids were built was with possibly some sort of sound or acoustic levitation. In other words, how the heck did they get those great big rocks up there? But your experiments, Tom, don't really demonstrate that there would be any way to convert that, do they, to something that would lift a rock that weighs how much, Boris?

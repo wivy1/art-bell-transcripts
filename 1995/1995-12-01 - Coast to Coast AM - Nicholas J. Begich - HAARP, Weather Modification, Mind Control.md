@@ -188,7 +188,7 @@ Oh boy! So in other words, if we were in a battle, take take situation for examp
 Right.
 
 [00:27:12] Art Bell:  
-They might be able to actually focus low frequency energy down on a battlefield full of hundreds of thousands of the enemy, and create mental confusion, perhaps mood swings, as you pointed out. In other words, completely mentally demoralize the enemy.
+They might be able to actually focus low-frequency energy down on a battlefield full of hundreds of thousands of the enemy, and create mental confusion, perhaps mood swings, as you pointed out. In other words, completely mentally demoralize the enemy.
 
 [00:27:33] Nicholas J. Begich:  
 And doesn't that sound like what happened there? I mean, the speculation that we've heard, and it is speculation, that in fact they were testing these kinds of weapon systems in the Gulf War. And there's, in all likelihood, when you think back on the you know on the footage that was coming out of there, and I mean they didn't shoot back much. I mean we had situations there where people basically were confused and over large areas.
@@ -684,7 +684,7 @@ I don't know.
 And I think the magnification is the issue, but again, going back to what we said earlier, you have to think of living systems starting as energy, and that energy create you know has an effect. You have atoms, then you have molecules, and what what human beings are and what everything is is the outward we our form is the outward expression of our internal arrangement of atoms, which are absolutely impacted by every kind of electromagnetic energy form.
 
 [01:30:12] Art Bell:  
-And I want to say this again for those who don't think that they would be developing this as a weapons system, you all are out of your minds because HAARP potentially is a project that could focus an energy beam of low frequency radiation, bounced off the ionosphere, and directed, for example, to a battlefield where it could completely disorient the enemy. At least that's the idea. And so, if you could do that, it would be worth a hell of a lot of black budget money to go after.
+And I want to say this again for those who don't think that they would be developing this as a weapons system, you all are out of your minds because HAARP potentially is a project that could focus an energy beam of low-frequency radiation, bounced off the ionosphere, and directed, for example, to a battlefield where it could completely disorient the enemy. At least that's the idea. And so, if you could do that, it would be worth a hell of a lot of black budget money to go after.
 
 [01:30:45] Nicholas J. Begich:  
 And let me tell you something. The where we show that particular application is in a document by Maxwell Air Force Base, and it's called "Low Intensity Conflict and Modern Technology." It was written in June of 1986 and can be obtained through interlibrary loan through most public libraries. But guess who wrote the- guess who wrote the foreword to that?

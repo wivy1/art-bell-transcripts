@@ -1575,7 +1575,7 @@ They was reporting something about the Roswell fiftieth anniversary.
 Yes.
 
 [02:05:23] Caller 15:  
-The government claims what crashed in Roswell was a top secret balloon.
+The government claims what crashed in Roswell was a top-secret balloon.
 
 [02:05:31] Art Bell:  
 Yeah, a balloon train they call it. Yeah.

@@ -322,7 +322,7 @@ Well, I know only you know what I've been told by Rocket Pictures and what I've 
 Okay, René, why does this gentleman? Why why do you think he felt compelled to not come forward with his, you know, just come on camera and say, okay, here I am, Harry so and so?
 
 [00:23:32] René Barnett:  
-Well, Area 51, as we know, is a top secret installation, and he knocked the video out of Area 51, and therefore apparently he's broken the law.
+Well, Area 51, as we know, is a top-secret installation, and he knocked the video out of Area 51, and therefore apparently he's broken the law.
 
 [00:23:44] Art Bell:  
 Here, here.

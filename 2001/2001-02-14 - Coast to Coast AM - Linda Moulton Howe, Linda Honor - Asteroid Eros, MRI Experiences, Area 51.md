@@ -3257,7 +3257,7 @@ Yeah, but it's those people with the dark glasses and all that work for the CIA.
 So they're just — they may not exactly be demonized. They may be just like evil humans.
 
 [04:20:26] Caller 23:  
-If you've ever heard of the New World Order, it's a special top secret order that —
+If you've ever heard of the New World Order, it's a special top-secret order that —
 
 [04:20:33] Art Bell:  
 That what?
@@ -3311,7 +3311,7 @@ Well it's —
 And if that's not enough —
 
 [04:21:16] Caller 23:  
-Yeah, I've witnessed this stuff. I mean I'm surprised I'm alive. I believe in guardian angels but I know that they do — I've seen a top secret weapon that they have. I've seen a Huey helicopter appear out of the sky.
+Yeah, I've witnessed this stuff. I mean I'm surprised I'm alive. I believe in guardian angels but I know that they do — I've seen a top-secret weapon that they have. I've seen a Huey helicopter appear out of the sky.
 
 [04:21:32] Art Bell:  
 They're not really top secret.

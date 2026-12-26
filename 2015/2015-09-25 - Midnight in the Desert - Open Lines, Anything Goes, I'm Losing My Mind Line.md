@@ -1560,7 +1560,7 @@ Yes, I'm. I am mad as hell. And the thing is, you can't do anything because what
 I don't know, but I do. I
 
 [01:22:37] Caller 18 (Richard):  
-The law. Absolutely, everything's against the law. I mean, it's like I mean, I feel like an old timer because I remember when you could smoke on a cross country flight. You know, I tell my daughter, I'm like, I remember when you could light a cigarette on an airplane. No, I don't smoke.
+The law. Absolutely, everything's against the law. I mean, it's like I mean, I feel like an old timer because I remember when you could smoke on a cross-country flight. You know, I tell my daughter, I'm like, I remember when you could light a cigarette on an airplane. No, I don't smoke.
 
 [01:22:54] Art Bell:  
 Try it now.

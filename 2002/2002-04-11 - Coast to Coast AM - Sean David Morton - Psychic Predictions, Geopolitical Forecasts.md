@@ -1538,7 +1538,7 @@ Holy cow! I hope you have him back to talk about the. They didn't really talk ab
 Right.
 
 [02:18:03] Sean David Morton:  
-And seismologists couldn't even get in there for two weeks because the Marine Corps was conducting some sort of top secret test in the in that area when they had the big quake. That part of my predictions of the Northridge quake here in Los Angeles, the reason I was able to pinpoint the date and the size of the quake and the location was that my intuitive information was giving me that the quake would somehow be artificially induced, and I just looked for three extra low frequency wave antennas, which happened to be located at Moffett Field, Beatty, Nevada, which is actually right near you.
+And seismologists couldn't even get in there for two weeks because the Marine Corps was conducting some sort of top-secret test in the in that area when they had the big quake. That part of my predictions of the Northridge quake here in Los Angeles, the reason I was able to pinpoint the date and the size of the quake and the location was that my intuitive information was giving me that the quake would somehow be artificially induced, and I just looked for three extra low frequency wave antennas, which happened to be located at Moffett Field, Beatty, Nevada, which is actually right near you.
 
 [02:18:38] Art Bell:  
 Oh yes.

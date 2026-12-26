@@ -746,7 +746,7 @@ Yeah.
 But there's been so much. So, hyperdimensional resonator. What's that?
 
 [01:43:17] Caller 1:  
-It was some kind of invention that he had that had some kind of bar magnet and a set of controllers and I think it had to do with some high frequency stuff to make you either out of body or if it was on a correct ley line, go back in time.
+It was some kind of invention that he had that had some kind of bar magnet and a set of controllers and I think it had to do with some high-frequency stuff to make you either out of body or if it was on a correct ley line, go back in time.
 
 [01:43:41] Art Bell:  
 All right. Well, that's getting pretty far out there. I'm sorry, I don't remember it well enough to describe it to the professor. There have been a lot of people, professor, that have come up with various sort of time travel schemes or claimed time travel. You're aware of that, right?

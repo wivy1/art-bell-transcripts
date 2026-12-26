@@ -301,7 +301,7 @@ It was a matter of perhaps a week.
 A week? Oh my God.
 
 [00:28:23] Joseph McMoneagle:  
-Yeah. In one case, he was - this particular individual was driving through an area at a specific time. And in another case, he was standing in a top secret facility that builds atomic weapons. Another case, he was standing next to a linear accelerator that was in operation.
+Yeah. In one case, he was - this particular individual was driving through an area at a specific time. And in another case, he was standing in a top-secret facility that builds atomic weapons. Another case, he was standing next to a linear accelerator that was in operation.
 
 [00:28:42] Art Bell:  
 Holy smokes!

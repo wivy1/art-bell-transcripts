@@ -767,7 +767,7 @@ The concept is molecular disassembly. Just as we talk about DNA-type machines as
 Turn it into gray goo.
 
 [01:52:48] Douglas Mulhall:  
-Well, actually, you can turn it into resources, not just gray goo. You can convert one type of molecule into another. And the example that I give in the book, that as far as I know, this has not been considered by any of the experts who have talked about how we should deal with near Earth objects, is if we can develop molecular assembly and disassembly, We have in our hands the possibility, and this was clearly demonstrated when the NEAR satellite landed on Eros last year.
+Well, actually, you can turn it into resources, not just gray goo. You can convert one type of molecule into another. And the example that I give in the book, that as far as I know, this has not been considered by any of the experts who have talked about how we should deal with near-Earth objects, is if we can develop molecular assembly and disassembly, We have in our hands the possibility, and this was clearly demonstrated when the NEAR satellite landed on Eros last year.
 
 [01:53:23] Art Bell:  
 Yes.

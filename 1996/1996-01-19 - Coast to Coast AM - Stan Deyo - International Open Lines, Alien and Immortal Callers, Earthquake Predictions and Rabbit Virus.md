@@ -1079,7 +1079,7 @@ Well, pretty much nothing.
 Pretty much nothing.
 
 [01:17:32] Caller 9:  
-There's lots of cross country skiing here.
+There's lots of cross-country skiing here.
 
 [01:17:35] Art Bell:  
 Yeah, I'll bet there is. I'll bet there is. Piles of snow. And yeah, I'm sure. How long are you going to be there?

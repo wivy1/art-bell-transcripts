@@ -476,7 +476,7 @@ And I take your point about the North Pole sea patrol because, with the current 
 Well, the real enemy may not be man at all. The real enemy may be the changes that are about to occur, and whether we're fast enough to adapt to them and somehow come out on top of it. I don't know.
 
 [00:38:30] Stan Deyo:  
-I know. I know. I tend to think that certainly a great deal of it will be, you know, the events in geophysics and astrophysics. I still, you know, think that we have to look out for near Earth asteroids and comets. If the sun, for instance, flares at the right time, it can change orbits of a number of things if they're close to the sun at that time, and we'll have to recalibrate to, you know, recalculate their orbits. And by the time we do, we've taken enough readings, it may be well on the way to hitting us.
+I know. I know. I tend to think that certainly a great deal of it will be, you know, the events in geophysics and astrophysics. I still, you know, think that we have to look out for near-Earth asteroids and comets. If the sun, for instance, flares at the right time, it can change orbits of a number of things if they're close to the sun at that time, and we'll have to recalibrate to, you know, recalculate their orbits. And by the time we do, we've taken enough readings, it may be well on the way to hitting us.
 
 [00:38:58] Art Bell:  
 There was another recent very near hit, near miss for the Earth, and again, they didn't know about it until after it had passed.
@@ -1700,13 +1700,13 @@ Yeah, I have two quick questions about gravity wave theory.
 All right.
 
 [02:42:08] Caller 6:  
-And I was wondering if you think that resonant bars or that lasers were a better technique to find gravity waves. And the second one is, I don't know if they've detected any gravity waves yet. But I was wondering about the implications of using gravity waves to detect near Earth objects and earthquakes and such.
+And I was wondering if you think that resonant bars or that lasers were a better technique to find gravity waves. And the second one is, I don't know if they've detected any gravity waves yet. But I was wondering about the implications of using gravity waves to detect near-Earth objects and earthquakes and such.
 
 [02:42:31] Paul J. Steinhardt:  
 Okay. So there are a number of different ways of trying to detect gravity waves, and so far, none has succeeded. We haven't yet detected directly any gravity wave. That is to say, we haven't seen a wave pass us and actually wiggle our instrument in such a way as to cause a detection. We see. I should point out, we do see indirect evidence of gravitational waves. There were important measurements made several years ago by one of my colleagues here at Princeton, Joseph Taylor and Professor Hulse, in which they looked at rotating binary neutron stars and discovered that they were spiraling in at a rate which was consistent with what you'd guess if you thought they were radiating gravitational waves according to Einstein's theory. So that is a beautiful test of the existence of gravitational waves, but you're not seeing the waves directly. So the next big goal in physics, in this area, in gravity physics, is to detect the gravity waves directly. And as you pointed out, one way is to look at the way when a gravity wave moves by, it might wiggle a bar, cause it to stretch in one direction and squeeze in the other. And that technology is less developed at present than the technology of the lasers that you mentioned, which is the way we're going after it at the moment. There are now two huge laboratories, one in Hanford, Washington, and one in Baton Rouge, which are using laser interferometers to each look individually for a squeezing of space in one direction and a stretching in another as a gravitational wave goes by. And if it hits both detectors at the same time, once you see a simultaneous signal, that's the technology which at the moment is the most advanced. And what we're talking about in the next decade, perhaps or a decade and a half, is putting such a detector up in space. That might be even more sensitive yet. And the kind of phenomena this would look for at first would be local phenomena, like the collision of neutron stars or maybe the collision of two black holes. But eventually, when they become sensitive enough, they may also be able to detect the kind of primordial gravitational waves that would have been produced in the universe if the standard model is correct and our model, our cyclic model, is wrong.
 
 [02:44:56] Caller 6:  
-What about near Earth objects? Detecting those passing our planet could a gravity wave detector possibly detect those?
+What about near-Earth objects? Detecting those passing our planet could a gravity wave detector possibly detect those?
 
 [02:45:04] Paul J. Steinhardt:  
 Are you thinking of stars or

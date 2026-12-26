@@ -395,7 +395,7 @@ Well, yes and no. We can measure the way the environment, like a highly high amp
 Yes.
 
 [00:49:29] Barry E. Taff:  
-So basically, we can bury our heads in the sand and go. I don't want to know. Don't bother me. It's too complicated. Or we can take the next step and figure out if it isn't anything we do know. Then what can we develop technology to measure what's going on? Well, we can only measure what we know. Every instrument I've got: low frequency spectrum analyzers and air ion counters, and you know geomagnetometer, all these different things, thermal imaging stuff, and they can only. They're designed to measure what we know. You can't develop a machine to measure what we don't know because we don't know what it is.
+So basically, we can bury our heads in the sand and go. I don't want to know. Don't bother me. It's too complicated. Or we can take the next step and figure out if it isn't anything we do know. Then what can we develop technology to measure what's going on? Well, we can only measure what we know. Every instrument I've got: low-frequency spectrum analyzers and air ion counters, and you know geomagnetometer, all these different things, thermal imaging stuff, and they can only. They're designed to measure what we know. You can't develop a machine to measure what we don't know because we don't know what it is.
 
 [00:50:03] Art Bell:  
 A good point.

@@ -1658,7 +1658,7 @@ It's like the sun, or it's like a light bulb.
 Okay.
 
 [02:45:02] Courtney Brown:  
-A normal planet or asteroid or a comet simply reflects sunlight, but this object that we're looking at is a light emitting source, meaning it is giving its own light.
+A normal planet or asteroid or a comet simply reflects sunlight, but this object that we're looking at is a light-emitting source, meaning it is giving its own light.
 
 [02:45:13] Art Bell:  
 All right. All right.

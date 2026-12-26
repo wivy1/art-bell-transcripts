@@ -483,7 +483,7 @@ Yeah, Bill, Austin, Texas, KLBJ AM Radio.
 Yes, yes, sir.
 
 [01:00:01] Caller 10 (Bill):  
-Hey, you might tell our friends in Canada that if they try plugging their ears, they'll be able to get out of bed. There's some sort of a 16 decibel low frequency wave that's probably hitting them. If you remember HAARP.
+Hey, you might tell our friends in Canada that if they try plugging their ears, they'll be able to get out of bed. There's some sort of a 16 decibel low-frequency wave that's probably hitting them. If you remember HAARP.
 
 [01:00:15] Art Bell:  
 Why do you think it's hitting them now?

@@ -143,7 +143,7 @@ You listen to the president, huh?
 Well, yeah,
 
 [00:30:50] Art Bell:  
-Yeah. He's absolutely right about that. Of course, if you're on a no fly list, then hell no, you shouldn't be able to buy a gun.
+Yeah. He's absolutely right about that. Of course, if you're on a no-fly list, then hell no, you shouldn't be able to buy a gun.
 
 [00:30:58] John Liebert:  
 Well, I was talking with some friends today earlier when we just heard about this thing starting up in San Bernardino, and we got to talking about guns, and you know, you go to some of the political meetings here in this town, which I'm sure you've attended.
@@ -737,10 +737,10 @@ No, you're the president. Okay, and we have a no-fly zone because you decreed it
 Well, if there are American lives at danger, all right. If there's a real situation where American lives are danger, you react one way. But if you take a look at the missile Cuban crisis, our planes. Our planes took damage. Our planes took bullets from the Cubans, but the pilots were ordered to not get shot. And by being ordered not to get shot, in essence, they didn't report being shot. Then they prevented a huge crisis in Cuba back in the '60s.
 
 [01:10:05] Art Bell:  
-All right, and so then how would you move that thinking into a situation, Mr. President, where your no fly zone has just been violated? Russia's flying jets like crazy, like they are right now. So what do we do?
+All right, and so then how would you move that thinking into a situation, Mr. President, where your no-fly zone has just been violated? Russia's flying jets like crazy, like they are right now. So what do we do?
 
 [01:10:19] Caller 8 (Dutch):  
-Right. So if American interests and lives aren't at danger, and you break the no fly zone, then you don't react militarily. Something happens behind doors. A conversation. You pick up the phone.
+Right. So if American interests and lives aren't at danger, and you break the no-fly zone, then you don't react militarily. Something happens behind doors. A conversation. You pick up the phone.
 
 [01:10:29] Art Bell:  
 Well, that's something Okay, So, in other words, you're saying if they fly, then you ignore it.

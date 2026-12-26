@@ -332,7 +332,7 @@ Absolutely. In fact, the Schumann's resonance, which is what you've talked about
 Yes, sir.
 
 [00:46:10] Nicholas J. Begich:  
-In fact, right in the middle of our website, it's in our trademark, 7.83 hertz. And what you see in that is that also is the brain frequency of human beings in the alpha state, and in a very good that particular frequency is extremely good for accelerated learning, and you know what we know about HAARP as it relates to extremely low frequencies (ELFs) is that what they do in this situation is they pulse the high frequency energy from the transmitter into the ionosphere.
+In fact, right in the middle of our website, it's in our trademark, 7.83 hertz. And what you see in that is that also is the brain frequency of human beings in the alpha state, and in a very good that particular frequency is extremely good for accelerated learning, and you know what we know about HAARP as it relates to extremely low frequencies (ELFs) is that what they do in this situation is they pulse the high-frequency energy from the transmitter into the ionosphere.
 
 [00:46:44] Art Bell:  
 Mm-hmm.

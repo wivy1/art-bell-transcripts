@@ -3119,7 +3119,7 @@ No, I understand. Certainly, that's your intent, but you've got to face up to th
 Right.
 
 [02:10:08] Art Bell:  
-So you might not be coming back, Dallas. It might be a one way trip.
+So you might not be coming back, Dallas. It might be a one-way trip.
 
 [02:10:14] Dallas Thompson:  
 And I'm taking that in consideration, and I'm thinking about it. Yeah, I am. And this conversation brings more to light, and I get more insight of people that are you know aware, and they give me their input. I just want to bring awareness because I see I actually saw the hole. That's what this whole thing is about.

@@ -412,7 +412,7 @@ Yes.
 And you begin in Vancouver, Canada, you go all the way through Seattle and you move down to Portland and then through Eugene. These triangular objects follow that main highway all the way down to L.A. and you know south of L.A. they go down to San Diego. It there is an unmistakable association with number one the high the interstate highways and number two the main population centers. So we're looking at objects that are adhering to main population. I mean, most of the population travels on the interstate highways, as opposed to the smaller highways. So, we are revising our hypothesis.
 
 [01:00:08] Art Bell:  
-Okay, that's very interesting. Is there any reason that any motivation that you can even dream about that would cause the military to want to have their top secret aircraft seen by a lot of people?
+Okay, that's very interesting. Is there any reason that any motivation that you can even dream about that would cause the military to want to have their top-secret aircraft seen by a lot of people?
 
 [01:00:25] Colm Kelleher:  
 It is completely inconsistent with what happened with the B-2 bomber when it was still not talked about and unacknowledged. Same thing with the F-117, the F-117 fighter bomber. None of these craft were flown down highways. Now, I again these are these objects are not flying across the highways. They're actually flying down the highways.

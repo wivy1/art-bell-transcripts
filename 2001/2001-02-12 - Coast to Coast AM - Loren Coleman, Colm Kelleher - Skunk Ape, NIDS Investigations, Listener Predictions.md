@@ -668,7 +668,7 @@ Yeah, it would show up with symptoms, but it's early days. We really need to get
 But I mean, you were talking about other kinds of radiation, but microwave would roughly, I think, have those effects.
 
 [01:23:08] Colm Kelleher:  
-Yeah, microwave is definitely high up there. If we eliminate ultraviolet and we eliminate the ionizing radiation, we definitely need to look at radio waves and microwaves, and you know, you could even put out the hypothesis that if by any chance this was a military, some sort of a military object, that electronic countermeasures put out fairly substantial blasts of radio waves, you know, high frequency radio waves, which border on the microwave region. If you wanted to look at it from that point of view,
+Yeah, microwave is definitely high up there. If we eliminate ultraviolet and we eliminate the ionizing radiation, we definitely need to look at radio waves and microwaves, and you know, you could even put out the hypothesis that if by any chance this was a military, some sort of a military object, that electronic countermeasures put out fairly substantial blasts of radio waves, you know, high-frequency radio waves, which border on the microwave region. If you wanted to look at it from that point of view,
 
 [01:23:47] Art Bell:  
 And where was this again? The second incident. This was in
@@ -1214,7 +1214,7 @@ Yeah, and one of the main views of Bigelow Aerospace is to look at the commercia
 Bob is also interested though in getting a launch vehicle that would allow citizens to actually go to space.
 
 [02:45:24] Colm Kelleher:  
-That's right, and the platforms for commercial exploitation would be phase one, and then phase two, with exactly what you've just said is the cruisers that would go from the near Earth orbit to the moon and back on a five-day trip. Because you know one of the things that Robert Bigelow has been floating, you know, as a think piece for the future, you know, for 2001 is the to examine the possibility that one of the reasons for extremely high performance of UFOs is that the UFOs themselves are manufactured at zero g. In other words, we as a race on planet Earth are now reaching the ability to manufacture off world. You know, there's a lot of data or some data at least to suggest that at least some of the properties of items that are manufactured in zero g are very different from those manufactured terrestrially.
+That's right, and the platforms for commercial exploitation would be phase one, and then phase two, with exactly what you've just said is the cruisers that would go from the near-Earth orbit to the moon and back on a five-day trip. Because you know one of the things that Robert Bigelow has been floating, you know, as a think piece for the future, you know, for 2001 is the to examine the possibility that one of the reasons for extremely high performance of UFOs is that the UFOs themselves are manufactured at zero g. In other words, we as a race on planet Earth are now reaching the ability to manufacture off world. You know, there's a lot of data or some data at least to suggest that at least some of the properties of items that are manufactured in zero g are very different from those manufactured terrestrially.
 
 [02:46:33] Art Bell:  
 Maybe you can pass on something to Bob for me.

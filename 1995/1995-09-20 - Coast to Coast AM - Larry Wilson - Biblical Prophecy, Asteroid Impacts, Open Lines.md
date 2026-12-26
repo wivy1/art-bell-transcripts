@@ -308,7 +308,7 @@ Yes.
 That is near.
 
 [00:28:38] Larry Wilson:  
-It was. It was. It gives new meaning to near Earth objects.
+It was. It was. It gives new meaning to near-Earth objects.
 
 [00:28:43] Art Bell:  
 How big was it?

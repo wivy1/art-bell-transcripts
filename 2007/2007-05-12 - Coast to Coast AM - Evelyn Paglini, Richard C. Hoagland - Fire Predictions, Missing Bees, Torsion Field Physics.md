@@ -1791,7 +1791,7 @@ And where do the Mormons get most of their rituals from? The Masons. I'll just l
 All right, Joe in Merced, California. You're on with Richard.
 
 [02:32:21] Caller 18 (Joe):  
-Good morning, Art. I'm a first time listener, and good morning, Richard.
+Good morning, Art. I'm a first-time listener, and good morning, Richard.
 
 [02:32:26] Richard C. Hoagland:  
 Morning.

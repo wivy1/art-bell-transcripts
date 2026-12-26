@@ -566,7 +566,7 @@ There was an engineer hired 50 years ago by the RCA Communications Corporation. 
 Of course, the dog and the horn.
 
 [00:26:36] Richard C. Hoagland:  
-Yep. And basically, he was hired to allow them, RCA, to successfully transmit low frequency radio waves called shortwave radio, paradoxically.
+Yep. And basically, he was hired to allow them, RCA, to successfully transmit low-frequency radio waves called shortwave radio, paradoxically.
 
 [00:26:47] Art Bell:  
 Right.

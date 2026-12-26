@@ -1243,7 +1243,7 @@ That's where I wanted to go with this.
 There's research for 100 years about electromagnetic fields and pulsing fields, turning cells on and off their DNA synthesis, RNA protein synthesis, their differentiation, their cell divisions, their behaviors, neural growth, on and on and on again. A lot of these references are all on my website. And why is it relevant? Is because all these are published in mainstream scientific journals about energy fields influencing the fate of cells.
 
 [02:40:57] Art Bell:  
-All right, doctor. Then what about the effect of brutish electromagnetic fields? You know, broadcasting, cellular towers, high frequency radio, that sort of thing. What about brutish fields like that? How do they affect us?
+All right, doctor. Then what about the effect of brutish electromagnetic fields? You know, broadcasting, cellular towers, high-frequency radio, that sort of thing. What about brutish fields like that? How do they affect us?
 
 [02:41:14] Bruce Lipton:  
 Well, they found this is that people are affected by fields based on the amount of stress they're experiencing in their life. Meaning that as you get more stressed, your own protective field starts to weaken, and outside influences are greater. So that two people can be in the same field, one of them being affected by the field, and the other one completely, you know, unaffected, blocked by it. And it is the same thing as walking across coals. It's exactly the same thing. The hot coals, and that is, if you keep your belief strong, you surround yourself with this field that will prevent the heat from burning you. But if you start walking across, and then you know, a moment, question that belief. The moment you question it, the field's gone.

@@ -1675,7 +1675,7 @@ D layer, and that's been forecasted as far as 100 years into the future. Just ho
 Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls 50 years in the future. We don't know what the price structure of that will be in 50 years. We don't. We couldn't begin to know that.
 
 [02:19:28] Caller 11:  
-Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of a top secret project called the Halo Project or Halo Project, in which satellite beams can be trained and concentrated in order to manipulate temperatures, melt ice.
+Yeah. Well, the other thing I wanted to ask you, Jim, is have you ever heard of a top-secret project called the Halo Project or Halo Project, in which satellite beams can be trained and concentrated in order to manipulate temperatures, melt ice.
 
 [02:19:45] Art Bell:  
 Actually, it goes even further than that. Let's use that as a launching point for climate control. There are certain military, I think it's the Army or the Air Force. One of them has claimed they will own the weather by the year twenty five twenty five or whatever. And so, do you suppose that there are experiments going on with trying to affect climate change using science?

@@ -597,7 +597,7 @@ Well, I've covered similar big stories. That's, I guess, my only answer is I wro
 Yeah, that's injecting people with things that made them very ill, indeed.
 
 [01:15:46] William Thomas:  
-We have top secret experimentation. We have HAARP in Alaska, as you well know.
+We have top-secret experimentation. We have HAARP in Alaska, as you well know.
 
 [01:15:51] Art Bell:  
 Oh,

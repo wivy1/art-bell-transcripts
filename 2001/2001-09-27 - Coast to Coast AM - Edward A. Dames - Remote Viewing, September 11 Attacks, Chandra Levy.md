@@ -764,7 +764,7 @@ It was passed to two other sources, also. Yes, I have a good deal of idea how it
 Oh.
 
 [00:53:40] Edward A. Dames:  
-So these are people that were familiar with the program. It was a top secret program, existed under various names at the Defense Intelligence Agency. I was the operations and training officer for the unit, so I'm well known in those in the black intelligence world, and so it was passed directly to these people. It's easier to serve our country in this regard, outside of the defense complex, than it is on the inside for reasons that we can go into later.
+So these are people that were familiar with the program. It was a top-secret program, existed under various names at the Defense Intelligence Agency. I was the operations and training officer for the unit, so I'm well known in those in the black intelligence world, and so it was passed directly to these people. It's easier to serve our country in this regard, outside of the defense complex, than it is on the inside for reasons that we can go into later.
 
 [00:54:07] Art Bell:  
 I have asked you many, many times, as I have other remote viewers, whether you think remote viewing is still officially going on, and the answer is always nah. The program ended. Everything we know says the program ended. Well, if they are accepting information from you now, then, then, then I fail to understand why they would not have an official, very black program ongoing.

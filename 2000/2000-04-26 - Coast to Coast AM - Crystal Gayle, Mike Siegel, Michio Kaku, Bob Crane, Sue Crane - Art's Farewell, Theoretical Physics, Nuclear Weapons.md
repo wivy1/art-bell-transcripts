@@ -1211,7 +1211,7 @@ That was the original thinking, right? That when remember the internet was origi
 Wow.
 
 [02:09:05] Michio Kaku:  
-So you know it was very depressing when I was first on the internet years and years ago, realizing that this was the doomsday telephone system. I was used to rebuild chemical factories and rebuild hospitals after World War II. It was the doomsday device. And then the Cold War ended, and all of a sudden the Pentagon and the National Science Foundation decided to simply let it loose. And that's why we have the internet. Is because the Soviet Union broke up. If the Soviet Union had not broken up, it would still be the top secret device for scientists to communicate with each other.
+So you know it was very depressing when I was first on the internet years and years ago, realizing that this was the doomsday telephone system. I was used to rebuild chemical factories and rebuild hospitals after World War II. It was the doomsday device. And then the Cold War ended, and all of a sudden the Pentagon and the National Science Foundation decided to simply let it loose. And that's why we have the internet. Is because the Soviet Union broke up. If the Soviet Union had not broken up, it would still be the top-secret device for scientists to communicate with each other.
 
 [02:09:45] Art Bell:  
 So, from the seeds of doomsday comes possibly the salvation of humanity.
@@ -1954,7 +1954,7 @@ I think we should wait. Wait for the price of space travel to come down. In my b
 Okay, so we've got good spacecraft, but what about the wasting away of humans who spend a lot of time in space?
 
 [03:11:19] Michio Kaku:  
-Yeah, that's going to be a big problem. And the fuel is only enough for a one way trip. And that's why some people have said that they should, you know, go to Mars and create rocket fuel on the way back. That would give them an incentive to set up a factory on Mars.
+Yeah, that's going to be a big problem. And the fuel is only enough for a one-way trip. And that's why some people have said that they should, you know, go to Mars and create rocket fuel on the way back. That would give them an incentive to set up a factory on Mars.
 
 [03:11:34] Art Bell:  
 A lot of fuel.
@@ -1962,7 +1962,7 @@ A lot of fuel.
 [03:11:35] Michio Kaku:  
 Yeah.
 
-There's no fuel to come back. It's only a one way trip. I think there are too many bugs. And all we have to do is wait a few more decades until the technology of reusable launch vehicles kicks in, before we have more dependable rockets that don't blow up on the launch pad. You know, 1% of our booster rockets blow up on launch.
+There's no fuel to come back. It's only a one-way trip. I think there are too many bugs. And all we have to do is wait a few more decades until the technology of reusable launch vehicles kicks in, before we have more dependable rockets that don't blow up on the launch pad. You know, 1% of our booster rockets blow up on launch.
 
 [03:11:53] Art Bell:  
 That's true.

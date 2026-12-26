@@ -379,7 +379,7 @@ I mean Earth killers.
 Yeah, Earth killers.
 
 [00:43:06] Caller 7 (Lloyd):  
-I mean the big ones, but not necessarily the biggest ones. Not necessarily the giant, you know, golden baby that's out there to take out the whole civilization. But the ones that are going to take out tens of thousands or hundreds of thousands. That's the according to most of the space agencies. That's the most underwatched and underutilized segment of near Earth objects, right? And what we've come up with is, with all of these new robotic scopes that have come out, working on ways to build a software package that's going to catch all these telescopes.
+I mean the big ones, but not necessarily the biggest ones. Not necessarily the giant, you know, golden baby that's out there to take out the whole civilization. But the ones that are going to take out tens of thousands or hundreds of thousands. That's the according to most of the space agencies. That's the most underwatched and underutilized segment of near-Earth objects, right? And what we've come up with is, with all of these new robotic scopes that have come out, working on ways to build a software package that's going to catch all these telescopes.
 
 [00:43:46] Art Bell:  
 Okay. The only apparent problem, though, is you know we had an astronomer on the other night. What he did say is that the one that's coming at directly at Earth, the one that's going to hit, is probably the one we are least likely to see.

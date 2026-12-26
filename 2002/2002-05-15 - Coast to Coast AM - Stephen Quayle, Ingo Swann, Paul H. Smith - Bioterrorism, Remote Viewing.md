@@ -1487,7 +1487,7 @@ Yeah, sure. You know, you're the one who's going to be the big new speaker down 
 So I'm trying to rise to the challenge.
 
 [02:46:28] Art Bell:  
-You know, it should be one hell of a conference, and I hope everybody joins in. Again, I'll give you the toll free number. It's going to be in Austin, Texas. So if you can make it to Austin, Texas, June 14th through the 16th, call 1-866-374-4782. It's toll free. One more time, 866-374-4782. I don't know how to thank again the two of you for being here tonight.
+You know, it should be one hell of a conference, and I hope everybody joins in. Again, I'll give you the toll-free number. It's going to be in Austin, Texas. So if you can make it to Austin, Texas, June 14th through the 16th, call 1-866-374-4782. It's toll free. One more time, 866-374-4782. I don't know how to thank again the two of you for being here tonight.
 
 [02:46:59] Ingo Swann:  
 It's a great pleasure to talk to you. I can assure you of that.

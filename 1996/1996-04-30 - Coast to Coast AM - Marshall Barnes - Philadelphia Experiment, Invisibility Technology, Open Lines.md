@@ -100,7 +100,7 @@ I'll leave open just for just because I'm curious. I'll leave open time travel. 
 What about Tesla? Was he involved?
 
 [00:09:45] Marshall Barnes:  
-Tesla could have been involved. It's circumstantial evidence on that because of two things. One, Tesla would have been really good to have figured out how to maximize the ability to generate all the power needed to do it, because he was a big electricity man. And second of all, there was a top secret. There were top secret plans that were taken from his safe when he died by the FBI.
+Tesla could have been involved. It's circumstantial evidence on that because of two things. One, Tesla would have been really good to have figured out how to maximize the ability to generate all the power needed to do it, because he was a big electricity man. And second of all, there was a top secret. There were top-secret plans that were taken from his safe when he died by the FBI.
 
 [00:10:12] Art Bell:  
 That's true.
@@ -328,7 +328,7 @@ Well, okay, here, just to give you some insight on that. Basically, what we have
 Rainbow. Again.
 
 [00:30:27] Marshall Barnes:  
-Exactly. In other words, and see, in the William Moore book, they already had a top secret code name index where Rainbow was listed, and it was the index was from dated around 1941. So you're talking about the CIA going back and reusing a name that had already been used for another top secret project, and oddly enough, this includes you know another radar kind of thing.
+Exactly. In other words, and see, in the William Moore book, they already had a top secret code name index where Rainbow was listed, and it was the index was from dated around 1941. So you're talking about the CIA going back and reusing a name that had already been used for another top-secret project, and oddly enough, this includes you know another radar kind of thing.
 
 [00:30:51] Art Bell:  
 Well, again, Marshall, if anybody doubts the military's interest in cloaking, what do you think the F-117 is all about?
@@ -358,7 +358,7 @@ And so, but this thing that I saw was kind of glowing, and then it would like ju
 Mm-hmm.
 
 [00:32:56] Marshall Barnes:  
-And of course Wright-Patterson Air Force Base is you know famous you know for you know, having various kinds of top secret technology and alien bodies and all kinds of stuff like that.
+And of course Wright-Patterson Air Force Base is you know famous you know for you know, having various kinds of top-secret technology and alien bodies and all kinds of stuff like that.
 
 [00:33:06] Art Bell:  
 Sure. Sure.

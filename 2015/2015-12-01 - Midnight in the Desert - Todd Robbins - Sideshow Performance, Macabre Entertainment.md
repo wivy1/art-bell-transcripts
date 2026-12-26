@@ -1731,7 +1731,7 @@ Yeah,
 He could do that, and I said, you know, this may not be the right career for me, and he said he could do it with 440 as well, and that's just creepy.
 
 [02:12:23] Todd Robbins:  
-Yeah, you know, I've known a couple of electricians, old older guys, and there is an old act in the sideshow called the electric girl act, and you sit someone in a chair and you shoot, use a high frequency generator.
+Yeah, you know, I've known a couple of electricians, old older guys, and there is an old act in the sideshow called the electric girl act, and you sit someone in a chair and you shoot, use a high-frequency generator.
 
 [02:12:36] Art Bell:  
 Yeah.

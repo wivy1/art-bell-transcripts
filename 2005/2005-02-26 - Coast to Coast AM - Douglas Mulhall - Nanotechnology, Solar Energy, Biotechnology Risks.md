@@ -106,7 +106,7 @@ Warp Speed A Plus: Newtonian Relativistic Mechanics. The book predicts a calcula
 The speed of light would double. That's interesting. That's one I've never heard before. The difference in the atomic clocks, and as a matter of fact, if they if you were to take what's called an atomic clock, actually it just gets a signal, you know, from the Boulder people, or perhaps Hawaii. At any rate. It is very accurate, minus the speed of light that it takes for the signal to get to you. There would be that much lag. But if they're flown in opposite directions, there actually would be a detectable difference. It's really quite fascinating. West of the Rockies, you're on the air. Hello.
 
 [00:18:19] Caller 3:  
-Art. I thought the police officers' testimony and the Air Force personnel's testimonies in the first hour was quite compelling. If you were a first time viewer of the UFO phenomenon,
+Art. I thought the police officers' testimony and the Air Force personnel's testimonies in the first hour was quite compelling. If you were a first-time viewer of the UFO phenomenon,
 
 [00:18:29] Art Bell:  
 You betcha. I did too, sir. And look, again, they only had two hours. They couldn't come at this, you know, kind of from the already educated, knowledgeable ufologist point of view, or it would have been way out there.

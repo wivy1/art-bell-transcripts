@@ -1575,7 +1575,7 @@ He was terminated.
 He was terminated. I went and talked to head of security and asked, "What's going on?" And he says, "Nothing. Go back to work." No. I don't know if they attempted to plug the leak. It was never talked about, and I've learned in this business. Derrel can probably confirm this. If you don't think you might not like the answer, don't ask the question.
 
 [01:26:33] Derrel Sims:  
-I can tell you that for a tremendous certainty. When I was in the Central Intelligence Agency, I made the mistake of revealing some things about our security problems on a top secret installation.
+I can tell you that for a tremendous certainty. When I was in the Central Intelligence Agency, I made the mistake of revealing some things about our security problems on a top-secret installation.
 
 [01:26:47] Art Bell:  
 Yes,

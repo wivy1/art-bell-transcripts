@@ -1087,7 +1087,7 @@ It is. It is very horrible to see. But wouldn't it be more horrible to deny the 
 I know.
 
 [01:49:45] Ed Dames:  
-I understand. I would. I certainly would as a man of science. Had I not been ensconced in a top secret unit that did this kind of thing and perfected it into a technology, but there are many others who are listening and wondering, and when their relatives and their sons and daughters and parents start to learn remote viewing, and they all come up with the same information, you've got to sit back and begin to wonder and begin to think about insurance, insurance policy in the form of food, because if everybody is correct, now it's not just Psi Tech speaking. Now it's a lot of people who are saying the same thing.
+I understand. I would. I certainly would as a man of science. Had I not been ensconced in a top-secret unit that did this kind of thing and perfected it into a technology, but there are many others who are listening and wondering, and when their relatives and their sons and daughters and parents start to learn remote viewing, and they all come up with the same information, you've got to sit back and begin to wonder and begin to think about insurance, insurance policy in the form of food, because if everybody is correct, now it's not just Psi Tech speaking. Now it's a lot of people who are saying the same thing.
 
 [01:50:23] Art Bell:  
 I remember you're telling me that you're going to leave.

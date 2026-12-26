@@ -167,7 +167,7 @@ And then you it climbed up through the clouds and it lit up the clouds and lit u
 The ones I would like to have attended would have been the Saturns. Oh, there must have been nothing in the entire world, in all the world's experience, you know, that could compare to that.
 
 [00:37:56] Richard C. Hoagland:  
-It was incomparable. The low frequency sound, the infrasound, the sound you don't hear but you feel.
+It was incomparable. The low-frequency sound, the infrasound, the sound you don't hear but you feel.
 
 [00:38:05] Art Bell:  
 What was, Richard- What was the thrust developed by the Saturn V?
@@ -203,7 +203,7 @@ They just made it, and then on subsequent launches, they did a lot of brought en
 Yeah.
 
 [00:38:56] Richard C. Hoagland:  
-From this low frequency sound, you could feel it in your chest. You didn't hear it; you felt it.
+From this low-frequency sound, you could feel it in your chest. You didn't hear it; you felt it.
 
 [00:39:02] Art Bell:  
 Boy, those were the days.

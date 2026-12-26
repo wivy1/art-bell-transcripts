@@ -1507,7 +1507,7 @@ Well, I- when I worked at UCLA, there was- we were doing a lot of work with para
 So you think that what is picked up by Kirlian photography is what?
 
 [02:09:20] Barry Taff:  
-It's well, it's basically high voltage, high frequency electrical energy that travels over the skin through the skin effect, and it goes to ground, which is where the film is. And what modulates the image is moisture or the lack of it. And anything that alters the physiology, emotion, whatever, will alter that image. There's no mystery about it. There was some great work conducted through the funding of DARPA at- friends of mine did back in the- in Boston.
+It's well, it's basically high voltage, high-frequency electrical energy that travels over the skin through the skin effect, and it goes to ground, which is where the film is. And what modulates the image is moisture or the lack of it. And anything that alters the physiology, emotion, whatever, will alter that image. There's no mystery about it. There was some great work conducted through the funding of DARPA at- friends of mine did back in the- in Boston.
 
 [02:09:48] Art Bell:  
 Doesn't have diagnostic potential?

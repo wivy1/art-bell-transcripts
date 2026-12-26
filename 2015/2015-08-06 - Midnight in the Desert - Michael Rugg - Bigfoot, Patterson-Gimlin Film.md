@@ -1042,7 +1042,7 @@ Well, the smell. What I would say is this: a Sasquatch, normal circumstances, al
 All right,
 
 [01:29:56] Michael Rugg:  
-I think that they also indulge in a little infrasound. They hit you with a low frequency sound that causes a wave of fear to go over your body.
+I think that they also indulge in a little infrasound. They hit you with a low-frequency sound that causes a wave of fear to go over your body.
 
 [01:30:05] Art Bell:  
 I'm not sure they'd need that for that to pass over my body. All right, off we go to Skype and Will, somebody named Will. Hello.

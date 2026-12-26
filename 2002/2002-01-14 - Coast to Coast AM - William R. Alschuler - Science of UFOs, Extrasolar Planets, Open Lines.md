@@ -1031,7 +1031,7 @@ I kind of wish we had been, but I don't think so. I think that until we get a so
 An astronomer would be not at all very likely to necessarily see a UFO, would they? In other words, they're not really looking at things traversing close in.
 
 [01:05:54] William R. Alschuler:  
-They may not be looking with their instrumentation, most of them, but there's a crew of people who are looking at near Earth phenomena for purely astronomical or geophysical reasons? Who would?
+They may not be looking with their instrumentation, most of them, but there's a crew of people who are looking at near-Earth phenomena for purely astronomical or geophysical reasons? Who would?
 
 [01:06:04] Art Bell:  
 Okay, so for example, if a spaceship or the some something the size of a spaceship, I don't know what that would be, bigger say than the space station or as big as the space station, just as a reference...

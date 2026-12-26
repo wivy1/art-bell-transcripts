@@ -170,7 +170,7 @@ Well, are you familiar with the book called The Cosmic Conspiracy by Stan Deyo?
 Oh, Stan is a very good friend.
 
 [00:21:13] Kent Hovind:  
-Okay, my understanding of that, and it's been quite a while since I read it, but my understanding was that basically there are two kinds of UFOs: there are top secret government craft, and there are satanically owned and operated.
+Okay, my understanding of that, and it's been quite a while since I read it, but my understanding was that basically there are two kinds of UFOs: there are top-secret government craft, and there are satanically owned and operated.
 
 [00:21:29] Art Bell:  
 Satanically, in other words, there are no UFOs from elsewhere. They are either from our government or some government on Earth, or they are satanic.

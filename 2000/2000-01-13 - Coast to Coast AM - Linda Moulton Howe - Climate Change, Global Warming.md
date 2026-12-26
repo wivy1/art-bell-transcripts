@@ -1392,7 +1392,7 @@ It's good to have you back. This is Chris in Eugene. Listening to you on 1120 KP
 Yes, sir.
 
 [02:09:46] Caller 12 (Chris):  
-Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four wheel drive vehicles all around, and the weather is kind of weird. And I live between two rivers, the Willamette and the McKenzie.
+Hey, I just want to let you know. I kind of moved out here to the West Coast to experiment and with riding my bicycle and not riding, you know, not driving my car and stuff because I'm environmentally conscious. Yes, and it's interesting because everybody's driving these four-wheel-drive vehicles all around, and the weather is kind of weird. And I live between two rivers, the Willamette and the McKenzie.
 
 [02:10:14] Art Bell:  
 Right.
@@ -1569,7 +1569,7 @@ AccuWeather, IonWeather has been making our weather with chemicals. It's been mo
 Why would the Italian real estate developers pick up Nazi technology to change the weather?
 
 [02:16:18] Caller 15:  
-Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they want certain area to build in, and now this is all over the United States. This is not just one place. They use single engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
+Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they want certain area to build in, and now this is all over the United States. This is not just one place. They use single-engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
 
 [02:16:50] Art Bell:  
 So

@@ -1535,7 +1535,7 @@ Oh, indeed, love your show. John, You'll be delighted to know this in a certain 
 Yep, Chicksands where the DIA was located at.
 
 [02:14:08] Caller 10:  
-That is correct, and I worked for- and Art, This base where I was stationed was a top secret facility, and this is what I wanted to say to John: is that everything you are saying makes 100% sense because I was working that evening, midnight shift. I was off for Christmas. Three years I spent to TDY in England. I did not have to work Christmas. I remember this very clearly. That evening we had incredible activity, amazing activity.
+That is correct, and I worked for- and Art, This base where I was stationed was a top-secret facility, and this is what I wanted to say to John: is that everything you are saying makes 100% sense because I was working that evening, midnight shift. I was off for Christmas. Three years I spent to TDY in England. I did not have to work Christmas. I remember this very clearly. That evening we had incredible activity, amazing activity.
 
 [02:14:44] Art Bell:  
 Really?

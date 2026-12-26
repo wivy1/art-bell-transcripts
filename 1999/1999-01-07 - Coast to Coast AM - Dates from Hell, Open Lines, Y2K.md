@@ -3814,7 +3814,7 @@ Wonderful dinner, wonderful music, and at that point, I was still driving my Geo
 Oh yes.
 
 [02:49:32] Caller 40 (Mike):  
-So the symphony has just let out. So traffic on this one way street is just terrible. And so I get out, you know, pop the hood, and then I think, well, you know, I'm going to try to flag someone down to give me a jump.
+So the symphony has just let out. So traffic on this one-way street is just terrible. And so I get out, you know, pop the hood, and then I think, well, you know, I'm going to try to flag someone down to give me a jump.
 
 [02:49:49] Art Bell:  
 Of course.

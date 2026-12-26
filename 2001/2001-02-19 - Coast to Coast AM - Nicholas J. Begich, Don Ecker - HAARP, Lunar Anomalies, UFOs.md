@@ -1256,7 +1256,7 @@ Yeah, I have no disagreement with that. That's true. But then you come across so
 Well, maybe Bob can answer some of the questions, the harder ones we've been pondering. Bob, why do you think we haven't been back to the moon in 30 years?
 
 [02:06:54] Caller 1 (Bob):  
-Well, you know, I think that there's a lot of people who think that we've wasted our money and that politically it's not the expedient thing to do, so that the politicians don't move forward. I mean, in other words, why is it that we don't fund looking for near Earth objects that could destroy the Earth?
+Well, you know, I think that there's a lot of people who think that we've wasted our money and that politically it's not the expedient thing to do, so that the politicians don't move forward. I mean, in other words, why is it that we don't fund looking for near-Earth objects that could destroy the Earth?
 
 [02:07:10] Art Bell:  
 Oh, the last- that's another good question. All right, what? Why would the Department of Defense send a satellite to the moon after we had been there and declared it uninteresting? If that's why we haven't been back for 30 years,

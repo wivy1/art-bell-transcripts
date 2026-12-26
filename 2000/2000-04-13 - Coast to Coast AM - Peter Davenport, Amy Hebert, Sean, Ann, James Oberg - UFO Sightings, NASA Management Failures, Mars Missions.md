@@ -1793,7 +1793,7 @@ Hello, Art. Hi. It's good to get a chance to talk to you again. This is Marcel c
 Yes, sir.
 
 [02:36:42] Caller 5 (Marcel):  
-And I have a question for James, and then I'd like to say one thing real quick to you, Arthur. My question is for James. During the past 22 years working for NASA in for NASA Mission Control, have you ever been escorted by any of your superiors to witness, possibly under oath of secrecy, any top secret aircraft projects involving triangular-shaped UFO military craft?
+And I have a question for James, and then I'd like to say one thing real quick to you, Arthur. My question is for James. During the past 22 years working for NASA in for NASA Mission Control, have you ever been escorted by any of your superiors to witness, possibly under oath of secrecy, any top-secret aircraft projects involving triangular-shaped UFO military craft?
 
 [02:37:04] James Oberg:  
 There's plenty of stuff out there, plenty of reports. I was working, by the way, not directly. I was working as a contractor.

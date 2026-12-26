@@ -1934,7 +1934,7 @@ It's tricky in reverse. I must admit that, but it will not confirm their lie. It
 All right, this is for my technical audience, David. I don't understand it myself, but it's somebody who made something out of one of the reversals that the both of us did not understand. Dear Art, the use of uranium as a shield with possible combinations of solutions of uranyl oxalate have been used not only as shielding from radioactivity, but also to measure the number of photons present in a beam of light. This would indeed include lasers and measurement of energy output and spectrum. Thought you might want to consult with Richard on this.
 
 [02:26:58] David John Oates:  
-Right, I kind of figured the word I was hearing was not uranium. I didn't think it was. I thought it was a combination of two or three different alloys, a top secret alloy, I would imagine.
+Right, I kind of figured the word I was hearing was not uranium. I didn't think it was. I thought it was a combination of two or three different alloys, a top-secret alloy, I would imagine.
 
 [02:27:11] Art Bell:  
 All right, another typical fax, and then back to Victor. Wow, the NASA guys' reversals are quite amazing. I have to believe that David is treading in pretty dangerous waters, though.

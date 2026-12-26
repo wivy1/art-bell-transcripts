@@ -2036,10 +2036,10 @@ Hi, this is John calling from New York, Long Island, New York.
 Hey, John, how you doing?
 
 [03:23:24] Caller 20 (John):  
-How you doing, sir? I'm actually a first time listener.
+How you doing, sir? I'm actually a first-time listener.
 
 [03:23:30] Art Bell:  
-Okay, that's okay because I'm almost like a first time host. Not quite.
+Okay, that's okay because I'm almost like a first-time host. Not quite.
 
 [03:23:32] Caller 20 (John):  
 Now your reputation precedes you. You're well known. A little bit. I did have a question for the professor earlier because both the gentleman was speaking about the lull in solar activity.

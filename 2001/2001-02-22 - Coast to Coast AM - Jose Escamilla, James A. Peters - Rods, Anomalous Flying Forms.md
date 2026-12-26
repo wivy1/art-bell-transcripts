@@ -2186,7 +2186,7 @@ And so to a rod, this would be a contemporary, almost moving that fast.
 And I think that rods, if they've shown us anything as far as sounds and things like that, they seem to be attracted to low frequencies, maybe even frequencies that we can't hear in the normal human range.
 
 [02:19:27] Art Bell:  
-You mean like the low frequency rumble of a tornado or a-
+You mean like the low-frequency rumble of a tornado or a-
 
 [02:19:30] James A. Peters:  
 Thumping sound. Think about the thumping, chopping sound of a helicopter rotor.
@@ -2195,7 +2195,7 @@ Thumping sound. Think about the thumping, chopping sound of a helicopter rotor.
 That's true. That's true. Yes.
 
 [02:19:36] James A. Peters:  
-Tank firing, very you know, very low frequency, traveling long distance because the in all the rod shots where they're approaching the tank, they seem to be coming from far away, coming specifically to the tank. So you got a very long, strong, low frequency impulse that's going out. We've got an eyewitness account of somebody who's was throwing a boomerang, and he's talking about he's got a one of those four bladed boomerangs.
+Tank firing, very you know, very low frequency, traveling long distance because the in all the rod shots where they're approaching the tank, they seem to be coming from far away, coming specifically to the tank. So you got a very long, strong, low-frequency impulse that's going out. We've got an eyewitness account of somebody who's was throwing a boomerang, and he's talking about he's got a one of those four bladed boomerangs.
 
 [02:19:58] Art Bell:  
 Here we go again.
@@ -2498,7 +2498,7 @@ That would be big enough budget. I'd give it a shot, though.
 So that'd be like slamming a rod.
 
 [02:37:39] James A. Peters:  
-But I'm just showing you. Just let people know. I mean, we've really looked at it. Right now, the best things that we can look at are similar methods they use for trapping insects. There are various shapes and forms. You can put them on top of moving vehicles, which eliminates that from the cave. If we're going to do that there, that would be like a rod-like devices. Using different kinds of attractants, maybe you could put a low frequency device on the other end of a net of some kind.
+But I'm just showing you. Just let people know. I mean, we've really looked at it. Right now, the best things that we can look at are similar methods they use for trapping insects. There are various shapes and forms. You can put them on top of moving vehicles, which eliminates that from the cave. If we're going to do that there, that would be like a rod-like devices. Using different kinds of attractants, maybe you could put a low-frequency device on the other end of a net of some kind.
 
 [02:38:06] Art Bell:  
 But all of this takes it takes money.
@@ -3650,7 +3650,7 @@ Right, truck driver. A collector of rods.
 Oh, it. Well, the beginning of the show, I was just, I was in complete disbelief. I was like, ah, pa, you know. And I've gotten here to Kansas City, and they're having extremely thick fog, and I'm parked at a warehouse directly across from their municipal downtown airport. And in the runway lights, I'd never really bothered looking up before. I mean, foggy night, and whenever a plane will take off, I'm seeing these zips, as you call them. They're refract. It's like a refraction of light, but they're following the airplanes.
 
 [03:23:21] James A. Peters:  
-And what do engines put off? A lot of low frequency vibration.
+And what do engines put off? A lot of low-frequency vibration.
 
 [03:23:25] Caller 18 (Mike):  
 You bet. I mean, it's just absolutely amazing.

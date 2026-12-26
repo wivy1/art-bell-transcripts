@@ -153,7 +153,7 @@ That is correct. An alternating field, or even a pulsed field over the course th
 Absolutely.
 
 [00:20:40] Al Bielek:  
-Now that was only part of the problem. The other aspect is that high frequency electric fields, that is RF fields, will also affect the body and the brain if it's at the right frequencies. The Japanese did a lot of work on this during World War II.
+Now that was only part of the problem. The other aspect is that high-frequency electric fields, that is RF fields, will also affect the body and the brain if it's at the right frequencies. The Japanese did a lot of work on this during World War II.
 
 [00:20:55] Art Bell:  
 Oh no, absolutely. In fact, at high enough frequencies, you literally cook as you would in a microwave oven.

@@ -1093,7 +1093,7 @@ Yes, I am.
 Redacted. Anything to ask this fellow the other side of the world?
 
 [01:10:54] Heather Wade:  
-I'm very curious about whatever top secret mission that he's on right now. But it sounds like if he revealed those details, it might get him into trouble. So I'll leave it alone. But it is good to hear from you.
+I'm very curious about whatever top-secret mission that he's on right now. But it sounds like if he revealed those details, it might get him into trouble. So I'll leave it alone. But it is good to hear from you.
 
 [01:11:07] Caller 9 (Netscape):  
 Thank you, thank you. I'm really, like I said before, I'm really happy that you know you decided to accept my call. I've been trying to call for like 20 minutes now, but you know it's I'm really jazzed to be talking to you right now.
@@ -2065,7 +2065,7 @@ Really?
 Oh, you didn't know that?
 
 [02:12:29] Heather Wade:  
-No, no, I'm completing top secret missions all the time, and I don't have as much time to listen to the news as I'm used to. He's ahead of the pack now.
+No, no, I'm completing top-secret missions all the time, and I don't have as much time to listen to the news as I'm used to. He's ahead of the pack now.
 
 [02:12:37] Art Bell:  
 Actually, ahead of Bush.

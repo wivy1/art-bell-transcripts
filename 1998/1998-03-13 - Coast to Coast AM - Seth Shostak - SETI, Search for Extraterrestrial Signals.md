@@ -83,7 +83,7 @@ Well, it is. I mean, there's sort of a an expanding ball of information about us
 That we've been broadcasting.
 
 [00:10:01] Seth Shostak:  
-That we've been broadcasting with really powerful high frequency transmitters. I mean, there has been radio for 100 years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than 50 light years away, of course they won't know we're here.
+That we've been broadcasting with really powerful high-frequency transmitters. I mean, there has been radio for 100 years, but sure. So it's the last 50 years, and you know that's something to think about for people who think that the aliens might be trying to get in touch because that means they'd have to be pretty nearby to have any real reason to get in touch. Because if they're more than 50 light years away, of course they won't know we're here.
 
 [00:10:23] Art Bell:  
 Actually, let's assume they're fifty light years out. That means at 50 light years, the first signals from Earth are just arriving. If I've got this correct,
@@ -566,7 +566,7 @@ That's true. That's true. But
 So how do you deal with that? Do you identify the fact that it is a satellite, even if it's unknown and unreported? You say there is a satellite and try to establish the interference for it.
 
 [00:39:24] Seth Shostak:  
-Yeah, pretty much. In fact, you know, we pick up the signal and it turns out it's a satellite. We just add it to the database of known interference. But of course, we don't you know we don't know what it's taking pictures of. We don't see the pictures or anything like that. All we do is signal. So you know, all cats in the dark are gray, I guess, and it's just another cat. We add it to the list. You know, it may be a top secret satellite. It may just be a weather satellite. It may be a commercial telecommunications satellite.
+Yeah, pretty much. In fact, you know, we pick up the signal and it turns out it's a satellite. We just add it to the database of known interference. But of course, we don't you know we don't know what it's taking pictures of. We don't see the pictures or anything like that. All we do is signal. So you know, all cats in the dark are gray, I guess, and it's just another cat. We add it to the list. You know, it may be a top-secret satellite. It may just be a weather satellite. It may be a commercial telecommunications satellite.
 
 [00:39:53] Art Bell:  
 So actually, in a way, a lot of the information that you have compiled would be of interest to other nations.

@@ -1711,7 +1711,7 @@ I think I might take the Fifth Amendment on that. I grew up in Oklahoma, and the
 On sex or steak?
 
 [01:44:16] Bruce Friedrich:  
-Well, on both, actually. I think the state food in Oklahoma is the chicken-fried steak, and I ate an awful lot of those as I was growing up. And you know, back to the physiological. By the way, I also ran cross country and played football in high school, and I found that my cross country time I'm kind of a bulky guy, so my cross country time's never been that good. But in the course of about two months, when I went completely vegetarian, my cross country time dropped from usually an average of about 45 minutes to an average of about 40 minutes.
+Well, on both, actually. I think the state food in Oklahoma is the chicken-fried steak, and I ate an awful lot of those as I was growing up. And you know, back to the physiological. By the way, I also ran cross country and played football in high school, and I found that my cross country time I'm kind of a bulky guy, so my cross country time's never been that good. But in the course of about two months, when I went completely vegetarian, my cross-country time dropped from usually an average of about 45 minutes to an average of about 40 minutes.
 
 [01:44:44] Art Bell:  
 Oh, un momento, you said. You mean to say you're not a complete vegetarian?

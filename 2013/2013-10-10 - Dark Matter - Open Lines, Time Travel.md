@@ -2386,7 +2386,7 @@ How are you?
 I'm surviving.
 
 [02:49:46] Caller 50 (Kristen):  
-I'm glad to hear it. My name is Kristen, and I'm calling from. I don't even know. My husband and I are on a cross country trip, and we're due north of Elko right now, going cross country.
+I'm glad to hear it. My name is Kristen, and I'm calling from. I don't even know. My husband and I are on a cross-country trip, and we're due north of Elko right now, going cross country.
 
 [02:49:58] Art Bell:  
 All right, watch your speed.

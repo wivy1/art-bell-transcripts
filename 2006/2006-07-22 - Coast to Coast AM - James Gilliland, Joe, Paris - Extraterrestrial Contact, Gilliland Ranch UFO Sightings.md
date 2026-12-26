@@ -1045,7 +1045,7 @@ Actually, I haven't. I just heard about it myself, and I was looking into it. An
 Was that prior to my announcement tonight? You had heard about it?
 
 [02:09:10] James Gilliland:  
-Yes, yes, I've already heard about it. And what's interesting is Seth Shostak seems to follow me around wherever I speak. And I was on ABC here locally. And funny thing about it, he turned around and was on the show right after me, and saying that you know there are no UFOs, and you know our spy satellites would know if there was UFOs, and you know, and he said that we have total surveillance of everything, and you know, I'm trying to understand how come he has access to all these top secret spy satellites 24 seven, you know, if he is a public agency?
+Yes, yes, I've already heard about it. And what's interesting is Seth Shostak seems to follow me around wherever I speak. And I was on ABC here locally. And funny thing about it, he turned around and was on the show right after me, and saying that you know there are no UFOs, and you know our spy satellites would know if there was UFOs, and you know, and he said that we have total surveillance of everything, and you know, I'm trying to understand how come he has access to all these top-secret spy satellites 24 seven, you know, if he is a public agency?
 
 [02:09:45] Art Bell:  
 Yeah, I hear you. Well, of course, you've got to look at it from SETI's point of view. SETI is spending a great deal of money, utilizing radio telescopes and now, I guess, laser light as well, to try and establish contact. And their budget is derived from that effort. So if they're already here, well, you follow me. International line, you're on the air with James Gilliland. Hello.

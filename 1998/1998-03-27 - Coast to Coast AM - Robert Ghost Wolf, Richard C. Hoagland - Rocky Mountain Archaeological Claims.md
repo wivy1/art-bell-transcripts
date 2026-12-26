@@ -937,7 +937,7 @@ Feet, and there was a lot of snow. It snowed the day after I took this picture.
 Every day they made about 2,000 feet.
 
 [01:39:33] Robert Ghost Wolf:  
-The backside of it, the north side, because it is on the north side of the hill. The backside of it, you couldn't. I mean, it was basically coming down was like cross country skiing, right? You sort of made it on your rump down most of the hill, and going up again, the quality of the rocks is very sheer. These cliffs are very sheer, and the rubble makes it rather precarious to get footholds.
+The backside of it, the north side, because it is on the north side of the hill. The backside of it, you couldn't. I mean, it was basically coming down was like cross-country skiing, right? You sort of made it on your rump down most of the hill, and going up again, the quality of the rocks is very sheer. These cliffs are very sheer, and the rubble makes it rather precarious to get footholds.
 
 [01:39:58] Richard C. Hoagland:  
 I would think. No, this looks on the order of a couple of hundred thousand years old.

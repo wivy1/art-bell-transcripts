@@ -2668,13 +2668,13 @@ My name is Tom.
 Yes, Tom.
 
 [02:44:24] Caller 12 (Tom):  
-And I have two experiences having been involved with NASA. I worked at Bell Labs from 1963 to about 1965 for a division associated with NASA called Bellcomm, and we did the early tracking analysis. And one of the points I would like to make is that, as I remember back in 1963 and so on, in near Earth there are eight Earth stations that track a satellite when you have a near Earth orbit. And it was implied a little bit earlier that perhaps instead of going to the moon, they simply
+And I have two experiences having been involved with NASA. I worked at Bell Labs from 1963 to about 1965 for a division associated with NASA called Bellcomm, and we did the early tracking analysis. And one of the points I would like to make is that, as I remember back in 1963 and so on, in near Earth there are eight Earth stations that track a satellite when you have a near-Earth orbit. And it was implied a little bit earlier that perhaps instead of going to the moon, they simply
 
 [02:45:01] Art Bell:  
 Went around.
 
 [02:45:02] Caller 12 (Tom):  
-Went around right in near Earth orbit.
+Went around right in near-Earth orbit.
 
 [02:45:04] Art Bell:  
 Yep.

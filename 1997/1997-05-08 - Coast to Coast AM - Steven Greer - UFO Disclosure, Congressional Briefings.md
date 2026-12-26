@@ -152,7 +152,7 @@ Yes, I've met with them privately as well as in this group where we had. I think
 All right, let's ask you what you believe is true. Do you believe that those congressmen and women or whoever, do you believe that they know about these things or not?
 
 [00:25:10] Steven Greer:  
-Well, yes and no. There most do not. I think a few do. For example, I know of two members of Congress who were present at the North facility at Edwards when a alien reproduction vehicle which we had designed humans had designed based on extraterrestrial technologies, and was being test flown during a top secret air show back in November of 1988.
+Well, yes and no. There most do not. I think a few do. For example, I know of two members of Congress who were present at the North facility at Edwards when a alien reproduction vehicle which we had designed humans had designed based on extraterrestrial technologies, and was being test flown during a top-secret air show back in November of 1988.
 
 [00:25:37] Art Bell:  
 Wow!

@@ -161,7 +161,7 @@ Well, well, yes. I mean,
 That's so sad. That's another subject. But
 
 [00:31:19] Seth Shostak:  
-That is it. And besides, Kepler isn't even close. It's not in a near Earth orbit where you could get to it easily.
+That is it. And besides, Kepler isn't even close. It's not in a near-Earth orbit where you could get to it easily.
 
 [00:31:25] Art Bell:  
 Well, what did Kepler cost?

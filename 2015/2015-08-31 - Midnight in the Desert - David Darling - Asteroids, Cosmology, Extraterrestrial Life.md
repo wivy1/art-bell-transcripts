@@ -265,10 +265,10 @@ No, no, no, no. Wait a minute. Mars is a little more like the Earth than the Moo
 Yes, it is a little more like the Earth, but its soil is toxic. It has no breathable atmosphere. The gravity pull is a third that of Earth. So long-term habitation on Mars is very, very problematic. Just getting people out there in orbit and bringing them back again is a huge technical challenge. Actually landing them on the surface and creating an environment where they can live for months or years on end. A huge, huge challenge, a massive challenge. You know these ideas of sending out parties of people, in some cases, largely unqualified people signing up for trips to Mars is ridiculous. They wouldn't last five minutes on the surface.
 
 [00:42:57] Art Bell:  
-And yet they're doing it. They're asking for volunteers, people who will, you know, agree to a one way only trip. And I think that part of it is certainly going to be true. It's going to be a one way deal.
+And yet they're doing it. They're asking for volunteers, people who will, you know, agree to a one way only trip. And I think that part of it is certainly going to be true. It's going to be a one-way deal.
 
 [00:43:09] David Darling:  
-It's going to be a very short one way deal as well. It's not like they're going to live there for a few years. I don't think they would last more than a few weeks on Mars. They have no idea what a difficult situation that is, and it's underplayed to a large. I really I understand the excitement of going to a new world and you know pioneering, it's in our blood, you know, as humans to do that. But I don't think people realize the difficulty of going to somewhere that's tens of millions of miles away and having to survive on your own. There's no backup plan if things go wrong. You're stuck there on your own.
+It's going to be a very short one-way deal as well. It's not like they're going to live there for a few years. I don't think they would last more than a few weeks on Mars. They have no idea what a difficult situation that is, and it's underplayed to a large. I really I understand the excitement of going to a new world and you know pioneering, it's in our blood, you know, as humans to do that. But I don't think people realize the difficulty of going to somewhere that's tens of millions of miles away and having to survive on your own. There's no backup plan if things go wrong. You're stuck there on your own.
 
 [00:43:48] Art Bell:  
 Not getting, like, getting dumped in Montana.

@@ -493,7 +493,7 @@ Well, I think there could be in the long run. I mean, what we're talking about h
 I agree. Oh.
 
 [00:57:23] Rupert Sheldrake:  
-Secondly, it's not something you can explain in terms of the regular senses because this works even through plate glass windows, one way mirrors,
+Secondly, it's not something you can explain in terms of the regular senses because this works even through plate glass windows, one-way mirrors,
 
 [00:57:31] Rupert Sheldrake:  
 where you can rule out all the normal sensory clues.

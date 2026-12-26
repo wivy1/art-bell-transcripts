@@ -1878,7 +1878,7 @@ Yes, the majority. But I think that a lot of what's happening right now, from al
 Yeah,
 
 [04:38:15] Robert Ghost Wolf:  
-But we have to get the word out as we see it. I know that when I listen to your show, and I listen to all these you know incredible people that call up and talk. It's such an incredible thing to have the playback from people instead of just a one way show where the information is going out and you're not getting any feedback. But I think that people have the ability to discern what is really happening, and they have the opportunity to hear the unbiased information before it comes to them colored.
+But we have to get the word out as we see it. I know that when I listen to your show, and I listen to all these you know incredible people that call up and talk. It's such an incredible thing to have the playback from people instead of just a one-way show where the information is going out and you're not getting any feedback. But I think that people have the ability to discern what is really happening, and they have the opportunity to hear the unbiased information before it comes to them colored.
 
 [04:38:43] Art Bell:  
 Right.

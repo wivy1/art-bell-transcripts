@@ -1017,7 +1017,7 @@ Well, I couldn't speculate that far, but resonating in some way with something t
 Was that kind of thing also found in Taos? The no, because I wasn't aware of physiological reactions in Taos.
 
 [01:40:12] Art Bell:  
-No, no, no. Although that kind of deep low frequency rumble is an irritant to human beings.
+No, no, no. Although that kind of deep low-frequency rumble is an irritant to human beings.
 
 [01:40:19] Colm Kelleher:  
 Yeah, of course.

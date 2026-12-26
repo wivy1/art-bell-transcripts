@@ -2009,7 +2009,7 @@ Well, I don't know that we're going to be doing it with manned exploration in th
 All right, Doctor. This leads me to a fairly sensitive question for you. I remember we spoke earlier briefly about the use of microwave from space. How do you feel about exploitation of space for military purposes?
 
 [02:25:57] Edgar Mitchell:  
-Well, I think there's nothing wrong with surveillance in near Earth orbit. We still have crazies around the world that we need to keep tabs on. What I object to enormously is active weaponry in space, particularly the sort of exotic weaponry that was anticipated by the Star Wars or SDI scenarios, space is far too sensitive environmentally. You get floating objects floating around junk in space, and it's not going anywhere except to clutter up space forever. And we can't afford that. The first Star Wars scenario is the last one because it's too environmentally sensitive.
+Well, I think there's nothing wrong with surveillance in near-Earth orbit. We still have crazies around the world that we need to keep tabs on. What I object to enormously is active weaponry in space, particularly the sort of exotic weaponry that was anticipated by the Star Wars or SDI scenarios, space is far too sensitive environmentally. You get floating objects floating around junk in space, and it's not going anywhere except to clutter up space forever. And we can't afford that. The first Star Wars scenario is the last one because it's too environmentally sensitive.
 
 [02:26:40] Art Bell:  
 Now I understand that there are treaties that say this should not happen. That's

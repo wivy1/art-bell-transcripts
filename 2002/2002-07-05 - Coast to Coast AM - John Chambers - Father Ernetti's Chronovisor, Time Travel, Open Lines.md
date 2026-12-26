@@ -1714,7 +1714,7 @@ So you could miss your destination in time by days, weeks, or even years.
 Yes. So what you're asking about is that most of these people have gone through have never come back. Number two.
 
 [02:02:00] Art Bell:  
-Well, the ones I've that I've experienced that I've been talking to about time travel have not come back, and you're telling me that's a truth of time travel. You know that to be a truth that you don't that it's a one way trip.
+Well, the ones I've that I've experienced that I've been talking to about time travel have not come back, and you're telling me that's a truth of time travel. You know that to be a truth that you don't that it's a one-way trip.
 
 [02:02:12] Caller 15 (Robert):  
 It depends what kind of machine you're using. Some are one way, others you can get back. But you make the mistake of assuming that once you are there, it's going to be so easy. You're going back in time, different languages, different clothing, different customs. There are universal laws about interference in these things that cannot be broken.

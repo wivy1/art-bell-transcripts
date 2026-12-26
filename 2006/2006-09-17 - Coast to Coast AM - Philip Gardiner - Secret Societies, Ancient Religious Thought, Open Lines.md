@@ -202,7 +202,7 @@ Okay, I'm wondering if you have heard of Microlaunchers. I had an email sent to 
 Microlaunchers. Run over that one more time.
 
 [00:33:58] Caller 5 (Charles Pooley):  
-Sure. With today's technology, it is now possible to develop and launch one pound or less spacecraft by the hundreds to near Earth objects and so on.
+Sure. With today's technology, it is now possible to develop and launch one pound or less spacecraft by the hundreds to near-Earth objects and so on.
 
 [00:34:10] Art Bell:  
 Okay. Using what method? There was we had a guest from NASA yesterday who said that you could use the program. Are you talking? Are you talking about the laser system?
@@ -220,7 +220,7 @@ Using today's technology, it is possible to develop a. Well, the rocket system w
 Okay.
 
 [00:34:35] Caller 5 (Charles Pooley):  
-And using diode lasers and other components now readily available, you can keep track of the spacecraft and do things like take pictures of near Earth asteroids, and then later, with more sophisticated development, provide it with enough propulsion to match velocity with some of these and even touch them. Let's see, just on the thirteenth of this month, one passed the Earth at a relative velocity of only 0.58 kilometers a second. That is about three times the speed of sound, if there was sound out there. And that's very, very easy to reach. The amount of propulsion required is barely that beyond escape.
+And using diode lasers and other components now readily available, you can keep track of the spacecraft and do things like take pictures of near-Earth asteroids, and then later, with more sophisticated development, provide it with enough propulsion to match velocity with some of these and even touch them. Let's see, just on the thirteenth of this month, one passed the Earth at a relative velocity of only 0.58 kilometers a second. That is about three times the speed of sound, if there was sound out there. And that's very, very easy to reach. The amount of propulsion required is barely that beyond escape.
 
 [00:35:14] Art Bell:  
 It does seem to me, and I'm sure it seems to you as well, that you know that there are all of these ideas and all of these things that we could be trying and doing and developing. But according to yesterday's guest, NASA really isn't doing that. They've got one direction only, and they're following that. And I'm not really comfortable with that, and I guess you're not either, huh?

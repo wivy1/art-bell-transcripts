@@ -1086,7 +1086,7 @@ Roswell.
 Yes.
 
 [01:34:55] Guillermo Gonzalez:  
-Yeah. I mean, but I was convinced for a time, but then I you know I started reading on it and I learned about Project Mogul, the government project to this balloon project to do various top secret experiments, and they did lose a balloon in that area.
+Yeah. I mean, but I was convinced for a time, but then I you know I started reading on it and I learned about Project Mogul, the government project to this balloon project to do various top-secret experiments, and they did lose a balloon in that area.
 
 [01:35:12] Art Bell:  
 Yes.

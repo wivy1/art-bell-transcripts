@@ -2333,7 +2333,7 @@ My name is Bakker, B-A-K-K-E-R, and I'm calling from Toronto, Canada.
 Okay.
 
 [02:20:26] Caller 50 (Bakker):  
-And my prediction for 2010 is that in the wake of the recent terror attacks, it will force the government to tip its hand and reveal what has up until now been a top secret form of transportation. I'm not sure if it'll be teleportation or just a smaller form of really fast transportation that will basically eliminate the need for commercial airline passengers.
+And my prediction for 2010 is that in the wake of the recent terror attacks, it will force the government to tip its hand and reveal what has up until now been a top-secret form of transportation. I'm not sure if it'll be teleportation or just a smaller form of really fast transportation that will basically eliminate the need for commercial airline passengers.
 
 [02:20:47] Art Bell:  
 Wow, that would be so cool.

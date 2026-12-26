@@ -1595,7 +1595,7 @@ Sure. Of course, we have a link, and so there would be an email address there.
 Yes, absolutely.
 
 [02:28:32] Art Bell:  
-Or again, the toll free number is that for that's mainly for ordering, isn't it?
+Or again, the toll-free number is that for that's mainly for ordering, isn't it?
 
 [02:28:37] Nicholas J. Begich:  
 Right, that's for books and in general, contact messages can be left at another number. I can give you that as well.

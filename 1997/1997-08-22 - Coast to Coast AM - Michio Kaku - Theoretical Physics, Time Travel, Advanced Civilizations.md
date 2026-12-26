@@ -1140,7 +1140,7 @@ Okay. Now this is where there's some debate among physicists. It used to be thou
 I'm going to ask you to stay good and close to your phone.
 
 [02:10:53] Michio Kaku:  
-Yeah. And when we when they did this, they found that you could get traversable wormholes that, as you go back and forth, they have no event horizon, which was quite astonishing. That dispelled the old idea that black holes are one way streets. You can go to Alpha Centauri, but you'd never be able to come back. If these traversable wormholes hold up, then yeah, two-way travel is possible.
+Yeah. And when we when they did this, they found that you could get traversable wormholes that, as you go back and forth, they have no event horizon, which was quite astonishing. That dispelled the old idea that black holes are one-way streets. You can go to Alpha Centauri, but you'd never be able to come back. If these traversable wormholes hold up, then yeah, two-way travel is possible.
 
 [02:11:17] Art Bell:  
 There have been many things ascribed to the paranormal that were kind of like that, seeming holes that opened up, places from which creatures that we can't identify may have come, ships in the Bermuda Triangle that have entered areas that seem to defy explanation with spinning compasses and strange fogs and otherworldly surroundings, and then suddenly, bush your back. Could these be evidence of those?

@@ -2999,7 +2999,7 @@ And the time passes quickly.
 Yes, it does.
 
 [02:30:28] Art Bell:  
-Uh huh. I hear you. When I've done a lot of cross country driving and talk radio has kept me company, so I know.
+Uh huh. I hear you. When I've done a lot of cross-country driving and talk radio has kept me company, so I know.
 
 [02:30:35] Caller 25:  
 Yeah.

@@ -781,7 +781,7 @@ Well, for people who are not electronic like you are, I'm being, you know, tryin
 Yes, thank you. I appreciate that.
 
 [00:57:37] Richard C. Hoagland:  
-So his model, which he developed many, many months ago when he started hearing these strange low frequency signals, are very powerful. Changing slowly in frequency. They're not constant; they're changing. He developed a model with a couple other guys. I forget who their names are, but the model was that what he was picking up was really signals from something in deep space, meaning a few million miles out from the Earth, and the change of frequency was somehow related to the distance of the object from the Earth.
+So his model, which he developed many, many months ago when he started hearing these strange low-frequency signals, are very powerful. Changing slowly in frequency. They're not constant; they're changing. He developed a model with a couple other guys. I forget who their names are, but the model was that what he was picking up was really signals from something in deep space, meaning a few million miles out from the Earth, and the change of frequency was somehow related to the distance of the object from the Earth.
 
 [00:58:08] Art Bell:  
 Right.

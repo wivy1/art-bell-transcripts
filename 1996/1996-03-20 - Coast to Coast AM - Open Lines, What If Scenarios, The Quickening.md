@@ -984,7 +984,7 @@ Yes, Art.
 Yes, sir.
 
 [01:37:02] Caller 15:  
-Yes, first time listener, Valdez, Alaska.
+Yes, first-time listener, Valdez, Alaska.
 
 [01:37:04] Art Bell:  
 Welcome to the program.
@@ -3049,7 +3049,7 @@ Well, somebody has just sent me another fax from San Jose. Call calling says my 
 Well, he's a scientific ding dong. That's about as good as my Select-A-Tenna idea.
 
 [03:01:39] Art Bell:  
-Actually, thank you, dear. Your idea is intriguing. I believe it is known that there are some very low frequency human brain waves. Are there not? Or conversely, that human brains are affected by low frequency radiation. Hence, the worry about HAARP. So, if you built a Select-A-Tenna that resonated, it'd be a big one. Probably give you a big head. But it's not as an outrageous an idea as you might imagine. I imagine Leonard's up there in North Dakota winding more a wire around a Select-A-Tenna right now. West of the Rockies, you're on the air. Hi,
+Actually, thank you, dear. Your idea is intriguing. I believe it is known that there are some very low frequency human brain waves. Are there not? Or conversely, that human brains are affected by low-frequency radiation. Hence, the worry about HAARP. So, if you built a Select-A-Tenna that resonated, it'd be a big one. Probably give you a big head. But it's not as an outrageous an idea as you might imagine. I imagine Leonard's up there in North Dakota winding more a wire around a Select-A-Tenna right now. West of the Rockies, you're on the air. Hi,
 
 [03:02:32] Caller 43 (Carl):  
 Agent Ninety Nine. You've got it. Hey, this is Carl in Nisoma.

@@ -953,13 +953,13 @@ I was actually doing it from my house at the time, but I was jumping on somebody
 Wait! Wait! Wait! Wait! wait, wait, wait, wait, wait, wait! Jump in on somebody's line now. Tell me something, and everybody else too, at the same time, Captain. There have been many times-not many, but enough-when I've made a call, and instead of reaching the party I was trying to call, I get dumped into the middle of somebody's conversation. And occasionally, I'll yell, "Hey!" and they'll go, "Hey! Who the hell are you?" And there'll be a two-way. A lot of times, I'll go, "Hey!" and there'll be no answer. Nobody. But and yet their conversation just goes on. How does that happen?
 
 [00:53:04] John Draper:  
-That happens because sometimes the switching equipment screws up and switches on an incorrect trunk. And if it switches on an incorrect trunk, Sometimes it switches just a one way trunk. Sometimes it switches a two way trunk.
+That happens because sometimes the switching equipment screws up and switches on an incorrect trunk. And if it switches on an incorrect trunk, Sometimes it switches just a one-way trunk. Sometimes it switches a two way trunk.
 
 [00:53:19] Art Bell:  
 I see.
 
 [00:53:20] John Draper:  
-And so what you probably got was a one way trunk where you could hear them, but they couldn't hear you.
+And so what you probably got was a one-way trunk where you could hear them, but they couldn't hear you.
 
 [00:53:26] Art Bell:  
 Exactly right. And so you had the ability somehow to...

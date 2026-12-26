@@ -1558,7 +1558,7 @@ Right?
 So that's really negligible. So there's not going to be any radiation issues with this at all.
 
 [01:57:21] Ray Alden:  
-There is going to be IR issues. Yeah, you're going to have IR issues if you have all a whole bunch of emitters on it. I mean, if you're using photodiodes, I'm sorry, light emitting diodes, and using say even OLEDs or organic light emitting diodes, they're going to heat up. They're not going to heat up like a light bulb. Okay, a light bulb is very inefficient; like 90% of the energy is going into heat in the infrared spectrum. Only 10% is going into visible.
+There is going to be IR issues. Yeah, you're going to have IR issues if you have all a whole bunch of emitters on it. I mean, if you're using photodiodes, I'm sorry, light-emitting diodes, and using say even OLEDs or organic light-emitting diodes, they're going to heat up. They're not going to heat up like a light bulb. Okay, a light bulb is very inefficient; like 90% of the energy is going into heat in the infrared spectrum. Only 10% is going into visible.
 
 [01:57:49] Art Bell:  
 But to a sensor, there would certainly be heat.

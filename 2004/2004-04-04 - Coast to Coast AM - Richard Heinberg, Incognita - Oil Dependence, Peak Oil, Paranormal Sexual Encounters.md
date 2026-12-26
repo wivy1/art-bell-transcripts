@@ -392,7 +392,7 @@ But the big thing I wanted to call you about it's you know, I got to admit when 
 And how do we create such a gigantic field?
 
 [00:38:38] Caller 6 (Patrick):  
-Well, and this goes back to listening to your show. Part of it has to do with a lot of this long wave technology and high frequency technologies, the HAARP stuff, things that Tesla were working on. You had some fellows on the show. I think it was George had on the show, and they were talking about some kind of coil. They were talking from what they were describing about was like a field upon a field within itself.
+Well, and this goes back to listening to your show. Part of it has to do with a lot of this long wave technology and high-frequency technologies, the HAARP stuff, things that Tesla were working on. You had some fellows on the show. I think it was George had on the show, and they were talking about some kind of coil. They were talking from what they were describing about was like a field upon a field within itself.
 
 [00:39:03] Art Bell:  
 Probably a Tesla coil.

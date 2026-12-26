@@ -614,7 +614,7 @@ Hello?
 Okay.
 
 [00:35:14] Caller 8:  
-All right. Actually, we're just first time listeners.
+All right. Actually, we're just first-time listeners.
 
 [00:35:19] Art Bell:  
 Really?

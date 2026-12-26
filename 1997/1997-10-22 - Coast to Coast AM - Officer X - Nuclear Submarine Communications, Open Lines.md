@@ -78,7 +78,7 @@ Effectively, ELF operates at any depth and was a considerable improvement in you
 Well, the alternative method, or the method used prior to that, I could imagine shortwave. I could imagine satellites, but in both of those cases, I would also imagine you would have to get something to the surface to receive it.
 
 [00:11:34] Officer X:  
-Correct. Actually, the primary method, Art, of communicating with submarines is via low frequency radio waves, which are anywhere from say 15 kilohertz to 30 kilohertz, and well below the AM broadcast band.
+Correct. Actually, the primary method, Art, of communicating with submarines is via low-frequency radio waves, which are anywhere from say 15 kilohertz to 30 kilohertz, and well below the AM broadcast band.
 
 [00:11:49] Art Bell:  
 No kidding.

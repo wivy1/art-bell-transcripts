@@ -1592,7 +1592,7 @@ All right. What about the transmissions made by the middle part of our country? 
 Yeah, I forget what that's called. I know what you're talking about.
 
 [01:13:57] Art Bell:  
-I was just wondering if you think that kind of level of low frequency transmission could affect biological entities that are close to the source.
+I was just wondering if you think that kind of level of low-frequency transmission could affect biological entities that are close to the source.
 
 [01:14:06] Preston Nichols:  
 That appears to be mostly sinusoidal, teletype type modulation.

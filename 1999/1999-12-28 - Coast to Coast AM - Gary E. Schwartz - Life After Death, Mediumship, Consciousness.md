@@ -575,7 +575,7 @@ Well, in our earliest research, what we tried to do was to see whether or not a 
 Ah. Huh.
 
 [01:10:00] Gary E. Schwartz:  
-And we recorded actually high frequency sound above the audible, what the ear can hear.
+And we recorded actually high-frequency sound above the audible, what the ear can hear.
 
 [01:10:08] Art Bell:  
 Yes.

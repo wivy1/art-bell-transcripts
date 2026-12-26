@@ -1739,7 +1739,7 @@ Not right here. I'm I've got publishers coming at me, and I'm trying to sort thr
 I understand.
 
 [02:24:58] David Adair:  
-Which I guess is kind of a usual cause for a first time writer. It surprised me.
+Which I guess is kind of a usual cause for a first-time writer. It surprised me.
 
 [02:25:03] Art Bell:  
 Well, it doesn't surprise me. Not based on what you've said and based on what you've done. Caller, you're back on the air again with David Adair. Thank you for waiting.
@@ -2237,7 +2237,7 @@ Right. It looked like a soccer ball.
 Yeah.
 
 [02:56:53] David Adair:  
-Okay. And you had at one time, if you had a soccer ball in 1945, it would have locked you up forever because there would have been a top secret device. Just that pattern. Remember all the wires going into that thing?
+Okay. And you had at one time, if you had a soccer ball in 1945, it would have locked you up forever because there would have been a top-secret device. Just that pattern. Remember all the wires going into that thing?
 
 [02:57:06] Caller 10 (Sean):  
 Mm-hmm.

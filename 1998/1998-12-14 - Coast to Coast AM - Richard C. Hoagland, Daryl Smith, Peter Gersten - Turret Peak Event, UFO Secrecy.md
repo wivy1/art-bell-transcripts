@@ -330,7 +330,7 @@ And but the main difference that kind of caught our attention was at first we th
 Gotcha.
 
 [00:22:25] Daryl Smith:  
-And now the other thing that was also very odd to us was the fact in that same scenario of someone being in a car next to you, there's one unmistakable thing, one thing that you would never mistake in that sound, and that's the fact that you can hear it and you can feel it. The difference here is we could hear it, but we didn't feel it, and that kind of caught our attention because that didn't make any sense. The concept of hearing low frequency sounds that low or that kind of like what appeared to be very deep, and not actually feeling that to some degree.
+And now the other thing that was also very odd to us was the fact in that same scenario of someone being in a car next to you, there's one unmistakable thing, one thing that you would never mistake in that sound, and that's the fact that you can hear it and you can feel it. The difference here is we could hear it, but we didn't feel it, and that kind of caught our attention because that didn't make any sense. The concept of hearing low-frequency sounds that low or that kind of like what appeared to be very deep, and not actually feeling that to some degree.
 
 [00:23:00] Art Bell:  
 No, I hear you. I was in Africa and I had elephants, wild ones, coming toward me, and you could feel, you could hear thump thump thump, but believe me, the ground beneath you was going thump thump thump.
