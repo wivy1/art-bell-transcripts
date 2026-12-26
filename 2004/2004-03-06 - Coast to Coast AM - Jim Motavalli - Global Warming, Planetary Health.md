@@ -1669,7 +1669,7 @@ Something about amateur radio, isn't it true that that the ten meters relies on 
 Ionosphere,
 
 [02:18:48] Caller 11:  
-D layer, and that's been forecasted as far as a hundred years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
+D layer, and that's been forecasted as far as 100 years into the future. Just how you know your reliability of the you know ten-meter band. You know, there's a book you can buy a hundred years into the future, and so it on that anyway. That that that's just one thing.
 
 [02:19:11] Jim Motavalli:  
 Well, let me just give you another example. I saw a book recently that predicted the price structure for Barbie dolls fifty years in the future. We don't know what the price structure of that will be in 50 years. We don't. We couldn't begin to know that.
@@ -2000,7 +2000,7 @@ It is.
 And the public it just hears snapshots of this, is confused. A few synopses will show the height of the ocean if all the ice in the world disappears, and then again, how much the oceans will go down if we have ice sheets miles deep. If just some short statements would keep people from arguing tomorrow in their confusion.
 
 [02:43:32] Jim Motavalli:  
-Well, let me just say that the sea level has risen about six inches over the last hundred years, but we're looking at it rising two feet over the next hundred years. That's the kind of rapid effect we're talking about.
+Well, let me just say that the sea level has risen about six inches over the last 100 years, but we're looking at it rising two feet over the next 100 years. That's the kind of rapid effect we're talking about.
 
 [02:43:45] Art Bell:  
 Can they? Is it possible to project with the melting in the next X number of years where sea levels actually will be, and what that will, in real-world terms, mean for the New Orleans of the world?

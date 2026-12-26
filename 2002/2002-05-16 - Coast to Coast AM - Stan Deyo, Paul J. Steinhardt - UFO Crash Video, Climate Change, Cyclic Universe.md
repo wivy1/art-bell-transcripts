@@ -890,7 +890,7 @@ And that would last a minimum of hundreds of billions of years, perhaps trillion
 And you're suggesting it has only now just begun, or we have just documented it.
 
 [01:13:31] Paul J. Steinhardt:  
-It has only just begun. In other words, when the universe was forming its stars and galaxies, we know that during that period the universe had to have its expansion rate had to be slowing down during that period. Otherwise, it would be stretching so fast you couldn't have formed stars and galaxies. So after the stars and galaxies have formed, then only we let's say even only recently on a cosmic timescale has this period of accelerated expansion begun, and it will pick up speed over the coming billions of years. So every 15 billion years or so now the universe is going to double in linear size, or its volume is going to increase by a factor. Is it going to be stretched by a factor of eight? And if you repeat that 15 billion years, 15 billion years again and again, increasing by eight each time, then after a trillion years already, the universe will seem essentially empty. This will not stretch apart us. This will not stretch apart our galaxy. But all the distant galaxies will begin to disappear from our field of view.
+It has only just begun. In other words, when the universe was forming its stars and galaxies, we know that during that period the universe had to have its expansion rate had to be slowing down during that period. Otherwise, it would be stretching so fast you couldn't have formed stars and galaxies. So after the stars and galaxies have formed, then only we let's say even only recently on a cosmic timescale has this period of accelerated expansion begun, and it will pick up speed over the coming billions of years. So every 15 billion years or so now the universe is going to double in linear size, or its volume is going to increase by a factor. Is it going to be stretched by a factor of eight? And if you repeat that 15 billion years, 15 billion years again and again, increasing by eight each time, then after 1 trillion years already, the universe will seem essentially empty. This will not stretch apart us. This will not stretch apart our galaxy. But all the distant galaxies will begin to disappear from our field of view.
 
 [01:14:43] Art Bell:  
 So the stars away from us, the stars in the night sky, will go away.
@@ -902,7 +902,7 @@ Well, our stars in the night sky are mostly in our own galaxy, so they will not 
 Okay, but-
 
 [01:14:59] Paul J. Steinhardt:  
-The but distant galaxies, all the most of the nebulae that are really the distant galaxies, they will recede from our field of view to a point where after trillions of years, they will be beyond where we can see. So in a sense, we'll return to a picture that one had a hundred years ago of the universe being an island universe, a single clump of stars separated by empty space from the rest of the universe.
+The but distant galaxies, all the most of the nebulae that are really the distant galaxies, they will recede from our field of view to a point where after trillions of years, they will be beyond where we can see. So in a sense, we'll return to a picture that one had 100 years ago of the universe being an island universe, a single clump of stars separated by empty space from the rest of the universe.
 
 [01:15:24] Art Bell:  
 Then, so we'd see this event coming, and again, at its moment of climax, how would it be a very fast event, or would it be over hundreds of years? The actual major event itself.

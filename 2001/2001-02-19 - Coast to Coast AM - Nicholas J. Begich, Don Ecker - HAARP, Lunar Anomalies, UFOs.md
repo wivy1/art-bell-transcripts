@@ -1898,7 +1898,7 @@ The rumors that are going back now to the very early 1970s, and I'm certainly no
 And the astronauts, to be honest, have had a terrible time of it: broken marriages, alcohol, alcoholism, all kinds of really serious problems. That now, why would this have happened? Well, it's a good question because to qualify to be an astronaut in the first place, you have to be a very well-balanced, tested, psychologically screened person. All
 
 [02:52:59] Don Ecker:  
-and don't forget a majority, a lot of those early astronauts were test pilots. The bottom line, Art, is that almost all of them-not all of them, but almost all of them-were military officers on detached status to NASA, and they all had to sign an agreement. And had they have talked about something they weren't supposed to talk about, they could have been fined, jailed for up to ten years, and they would have lost all pay and benefits.
+and don't forget a majority, a lot of those early astronauts were test pilots. The bottom line, Art, is that almost all of them-not all of them, but almost all of them-were military officers on detached status to NASA, and they all had to sign an agreement. And had they have talked about something they weren't supposed to talk about, they could have been fined, jailed for up to 10 years, and they would have lost all pay and benefits.
 
 [02:53:25] Art Bell:  
 And a lot of them have said things that are obviously intended to be read, you know, as though you were reading between the lines.

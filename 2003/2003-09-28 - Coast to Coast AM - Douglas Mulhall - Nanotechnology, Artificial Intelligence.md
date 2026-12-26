@@ -578,7 +578,7 @@ I would put in the word yet.
 Yet.
 
 [00:57:43] Douglas Mulhall:  
-I would say when people have tried to predict technologies in the past, and I'll just give an example that I give in the book *Our Molecular Future*, sometimes they can be very right, and sometimes they can just be off by a generation. For example, a hundred years ago, if you went to a guy on a farm somewhere in Tennessee and told him that his grandchildren would be working in skyscrapers and flying around the world and landing on the moon,
+I would say when people have tried to predict technologies in the past, and I'll just give an example that I give in the book *Our Molecular Future*, sometimes they can be very right, and sometimes they can just be off by a generation. For example, 100 years ago, if you went to a guy on a farm somewhere in Tennessee and told him that his grandchildren would be working in skyscrapers and flying around the world and landing on the moon,
 
 [00:58:15] Art Bell:  
 Yes,

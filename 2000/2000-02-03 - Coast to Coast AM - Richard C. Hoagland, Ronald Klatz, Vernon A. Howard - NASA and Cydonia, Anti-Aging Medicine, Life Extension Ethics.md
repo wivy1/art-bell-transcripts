@@ -1016,7 +1016,7 @@ Well, I have a hard time arguing that point with you, Art. Okay, let me just mak
 Sure.
 
 [01:29:39] Ronald Klatz:  
-And so the last ten years of your life or fifteen years of your life are not the golden age. They're really the geriatric age, where you're taking about nine different prescription medications each year to take care of your arthritis and your degenerative diseases of aging.
+And so the last 10 years of your life or 15 years of your life are not the golden age. They're really the geriatric age, where you're taking about nine different prescription medications each year to take care of your arthritis and your degenerative diseases of aging.
 
 And we, as a nation, under that scenario will become a nation of nursing homes by the year 2025 because the baby boomers are retiring in mass come the year 2011, and by the year 2025 there'll be two 65-year-olds for every young teenager in America, and and forget about America being a superpower because we'll be a geriatric power. We have two choices: we either change aging as we know it, and we have the technology to do it. It's called anti-aging medicine, or we embrace geriatric medicine and we start building nursing homes at a prodigious rate, like the Manhattan Project, because God only knows that we're going to need them.
 
@@ -1537,7 +1537,7 @@ Well, Art, the fact of the matter is, is that most of the drugs that anti-aging 
 setback.
 
 [02:07:15] Ronald Klatz:  
-Yes. So we stick with things that are relatively well researched and or not relatively, but very well researched. Most of the drugs and the therapies that we use are not you know like compound X that was invented in somebody's basement you know three weeks ago. Almost everything that we use has been has a long clinical history in humans and has been on the marketplace for other purposes for at least ten years, in many cases thirty years. So these therapies are inherently conservative and very safe.
+Yes. So we stick with things that are relatively well researched and or not relatively, but very well researched. Most of the drugs and the therapies that we use are not you know like compound X that was invented in somebody's basement you know three weeks ago. Almost everything that we use has been has a long clinical history in humans and has been on the marketplace for other purposes for at least 10 years, in many cases 30 years. So these therapies are inherently conservative and very safe.
 
 [02:07:51] Art Bell:  
 You know, we almost touched on it, but it's worth a question. That is, the current state of the art. In other words, if I've got all the money that I'm willing to spend, and I would need, what could I do now? What What can a human being do now in terms of either reversing, slowing their aging process? What can be done right now?

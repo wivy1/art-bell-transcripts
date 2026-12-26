@@ -260,7 +260,7 @@ Well, there's more.
 Oh no!
 
 [00:25:27] Phil Cousineau:  
-In 1860, so again, nearly a hundred years later, off the coast of Britain, another ship sank with 25 passengers on board. Only one survivor, a man named Hugh Williams.
+In 1860, so again, nearly 100 years later, off the coast of Britain, another ship sank with 25 passengers on board. Only one survivor, a man named Hugh Williams.
 
 [00:25:38] Art Bell:  
 No.

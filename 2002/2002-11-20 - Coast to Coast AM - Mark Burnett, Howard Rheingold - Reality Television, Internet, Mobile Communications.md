@@ -1125,7 +1125,7 @@ You know, here's the irony: is that even if you had a perfect surveillance socie
 Now, what, for example, would you imagine things had been would have been like if let's say Richard Nixon had had at his disposal the kind of system that's being lashed together right now?
 
 [01:44:15] Howard Rheingold:  
-Well, see, that's the problem. Is once you lash one of these systems together, it's in place. We don't know whether we're going to trust the government five years from now, ten years from now, or twenty years from now.
+Well, see, that's the problem. Is once you lash one of these systems together, it's in place. We don't know whether we're going to trust the government five years from now, 10 years from now, or 20 years from now.
 
 [01:44:29] Art Bell:  
 Right.
@@ -1422,7 +1422,7 @@ Yeah. You know, an interesting thing about the fact that what we're carrying are
 Yes,
 
 [02:09:48] Howard Rheingold:  
-All over the world. Ten years from now, we know two things: we know that the 15-year-olds are going to be 25. They're going to be citizens. They're going to be consumers. They're going to be entering the workforce. They're going to be voters, and those devices that they carry are going to be thousands of times more powerful. Now, a lot has been written about the baby boom generation and about how that solidarity worldwide of that age cohort was really shaped by the fact that baby boomers grew up with the medium of television, and that television medium gave them a shared sense, a shared zeitgeist that gave them a connection with each other. But the television medium is really a broadcast medium in which the viewer doesn't really have any control over it, over what is broadcast to them.
+All over the world. 10 years from now, we know two things: we know that the 15-year-olds are going to be 25. They're going to be citizens. They're going to be consumers. They're going to be entering the workforce. They're going to be voters, and those devices that they carry are going to be thousands of times more powerful. Now, a lot has been written about the baby boom generation and about how that solidarity worldwide of that age cohort was really shaped by the fact that baby boomers grew up with the medium of television, and that television medium gave them a shared sense, a shared zeitgeist that gave them a connection with each other. But the television medium is really a broadcast medium in which the viewer doesn't really have any control over it, over what is broadcast to them.
 
 [02:10:37] Art Bell:  
 All right, speaking of control, I got to take a break here, Howard. All right?

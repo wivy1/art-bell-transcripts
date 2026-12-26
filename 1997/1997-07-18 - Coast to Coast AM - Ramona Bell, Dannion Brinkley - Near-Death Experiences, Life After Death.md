@@ -1898,7 +1898,7 @@ With most of the House gone for the weekend, the fallout from Thursday's surpris
 Former tobacco industry leaders who blew the whistle on the industry are questioning the proposed settlement between Big Tobacco and the states. The employees who helped reveal industry secrets say the $368 billion deal isn't tough enough. USA Radio News.
 
 [03:57:55] Jennifer Kinsey:  
-Prosecutors in California have filed child abuse charges against the mother of a 13-year-old girl who died from heart failure. Authorities say the six hundred and eighty pound teenager was living in filth before she passed away. Police say the mother did nothing to curb her daughter's weight, but a neighbor of the family says the girl's mother did try to help her exercise.
+Prosecutors in California have filed child abuse charges against the mother of a 13-year-old girl who died from heart failure. Authorities say the 680 pound teenager was living in filth before she passed away. Police say the mother did nothing to curb her daughter's weight, but a neighbor of the family says the girl's mother did try to help her exercise.
 
 [03:58:15] Neighbor of the family:  
 My mom used to take her to the pool, like help her exercise or whatever. You know, afterwards she just stopped doing it.

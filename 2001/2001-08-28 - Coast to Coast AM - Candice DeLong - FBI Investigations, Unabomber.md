@@ -2435,7 +2435,7 @@ You know, this was all over the news. There was no hiding this from kids.
 And you couldn't make that case.
 
 [02:23:38] Candice DeLong:  
-We made, we identified, apprehended, and convicted the extortionist. And for very compelling reasons, which you're going to have to read my book to find out. We definitely were can absolutely convince that man was also responsible for the Tylenol murders, and not just because we had a hunch. Very compelling reasons, which I list in the book, and at his sentencing hearing for the extortion, the United States Attorney for the Northern District of Chicago, testified, explained to the jury and the judge why we also believed he was responsible for the seven Tylenol murders, and he did take a very hit. But you know, all we could get him on was the extortion, and he was sentenced to twenty years, which was the maximum. He got out in seventeen, and he was paroled.
+We made, we identified, apprehended, and convicted the extortionist. And for very compelling reasons, which you're going to have to read my book to find out. We definitely were can absolutely convince that man was also responsible for the Tylenol murders, and not just because we had a hunch. Very compelling reasons, which I list in the book, and at his sentencing hearing for the extortion, the United States Attorney for the Northern District of Chicago, testified, explained to the jury and the judge why we also believed he was responsible for the seven Tylenol murders, and he did take a very hit. But you know, all we could get him on was the extortion, and he was sentenced to 20 years, which was the maximum. He got out in seventeen, and he was paroled.
 
 [02:24:27] Art Bell:  
 Wow.
@@ -2567,7 +2567,7 @@ Well, without question, there's a percentage of Americans that don't believe a s
 So that incident, no matter which side of the aisle you're on, your side or that man's side, it changed something in America, didn't it?
 
 [02:36:04] Candice DeLong:  
-I think it did, and I think it certainly changed the way certain people look at the FBI. But what I also believe is that you know, in my, you know, thirty plus years as an adult, 10 years in mental health, and twenty years with the federal government in a law enforcement agency, you know, there are certain people who hold attitudes that the facts don't matter, you know, and there are certainly people in law enforcement who the facts don't matter, and you're never going to have a meeting of the minds. You're never going to have a meeting of the minds.
+I think it did, and I think it certainly changed the way certain people look at the FBI. But what I also believe is that you know, in my, you know, thirty plus years as an adult, 10 years in mental health, and 20 years with the federal government in a law enforcement agency, you know, there are certain people who hold attitudes that the facts don't matter, you know, and there are certainly people in law enforcement who the facts don't matter, and you're never going to have a meeting of the minds. You're never going to have a meeting of the minds.
 
 [02:36:40] Art Bell:  
 Okay, let's keep going. West of the Rockies, you're on the air with Candice DeLong. Hello. Hello there. No, first time caller line. You're on the air. Hello. Okay, turn your radio off, please. Okay. Okay, you're on the air, sir.
@@ -2852,7 +2852,7 @@ Yes, and something like over 50% of the prisoners brought into Cook County Jail 
 No change in our drug laws at all. Tougher if anything.
 
 [02:46:48] Candice DeLong:  
-Well, I don't know about that. You know, I, you know, I have a problem sending a ghetto mom who's trying to feed two kids to prison for ten years because she was running drugs so she could buy groceries for her kids. We need to do something with her, but we definitely need to get her. We need to get her bosses in jail. Very tough to do. I do. I'll tell you straight up, I don't have an answer to the drug problem, but I do not want to see drugs legalized in this country. I do. I think it's a huge mistake.
+Well, I don't know about that. You know, I, you know, I have a problem sending a ghetto mom who's trying to feed two kids to prison for 10 years because she was running drugs so she could buy groceries for her kids. We need to do something with her, but we definitely need to get her. We need to get her bosses in jail. Very tough to do. I do. I'll tell you straight up, I don't have an answer to the drug problem, but I do not want to see drugs legalized in this country. I do. I think it's a huge mistake.
 
 [02:47:19] Art Bell:  
 If it were up to you, would you mobilize the military domestically to attack the problem harder?

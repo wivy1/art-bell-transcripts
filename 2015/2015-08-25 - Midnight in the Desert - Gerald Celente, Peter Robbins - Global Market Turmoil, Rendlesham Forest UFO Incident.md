@@ -380,7 +380,7 @@ Exactly, and into Europe. Now, put this. Just think of this number. They say tha
 Okay.
 
 [00:38:20] Gerald Celente:  
-So from 100,000 years to 1900, it took all of that time to put 1.6 billion people on the planet. Then a hundred years later, we have what 7.2 billion.
+So from 100,000 years to 1900, it took all of that time to put 1.6 billion people on the planet. Then 100 years later, we have what 7.2 billion.
 
 [00:38:37] Art Bell:  
 We do.

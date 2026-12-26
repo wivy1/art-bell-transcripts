@@ -828,7 +828,7 @@ I can understand that.
 It bothers me because there's nothing I can do. There's nothing. There's nothing I can do to stop it. I don't know what to do about it.
 
 [01:13:36] Art Bell:  
-And it seems like without a warning. Once they start down this road of being interested in children, there are many mental health professionals that say there is no way to stop them. They will continue to do it again and again and again and again. And if you keep them in jail for ten years and let them out, or twenty years and let them out, they will do it again.
+And it seems like without a warning. Once they start down this road of being interested in children, there are many mental health professionals that say there is no way to stop them. They will continue to do it again and again and again and again. And if you keep them in jail for 10 years and let them out, or 20 years and let them out, they will do it again.
 
 [01:13:58] Evelyn Paglini:  
 Yes, they will.

@@ -457,7 +457,7 @@ At the time of the birth of Jesus, Palestine had already been in civil war for 3
 Sure. All right. Let's talk a little bit about politics then and politics now. Yes, we argue about different things, and yes, it's different in discernible, definable ways. But really, it's not that much different now than it was then, is it?
 
 [00:51:02] Glenn Kimball:  
-Actually, not. As a matter of fact, the Roman Empire felt much the same about itself as we feel in the United States today. The hundred years surrounding the birth of Jesus was the most free economy in the history of the world that the world had ever known. You could literally walk a paved road from Egypt all the way to France, a paved road now, with one single passport, and that had never existed in the history of the world up until that time. And so, the real-
+Actually, not. As a matter of fact, the Roman Empire felt much the same about itself as we feel in the United States today. The 100 years surrounding the birth of Jesus was the most free economy in the history of the world that the world had ever known. You could literally walk a paved road from Egypt all the way to France, a paved road now, with one single passport, and that had never existed in the history of the world up until that time. And so, the real-
 
 [00:51:30] Art Bell:  
 What an interesting parallel. In other words, we are now in our modern way just about where they were then.

@@ -408,7 +408,7 @@ It's totally throughout the culture. So we started asking ourselves. We come at 
 What kind of window, as a matter of interest?
 
 [00:51:15] Peter Ward:  
-Well, again, we're geologists, and we think in millions of years, but we think that a billion years is a very long time for a planet to be able to have liquid water on its surface.
+Well, again, we're geologists, and we think in millions of years, but we think that 1 billion years is a very long time for a planet to be able to have liquid water on its surface.
 
 [00:51:24] Peter Ward:  
 We know our planet's already 4.6 billion years in age.
@@ -609,7 +609,7 @@ And that is the disaster because it is food that drives the world around.
 Yes,
 
 [01:07:47] Peter Ward:  
-And when we lose predictability of agriculture, we are back to ten thousand years ago.
+And when we lose predictability of agriculture, we are back to 10,000 years ago.
 
 [01:07:56] Art Bell:  
 All right. Having said that, imagine this ten-year flip, and so what do you see happening in the United States? Let us begin here at home.
@@ -819,7 +819,7 @@ My point is, and this is a point that a lot of probably my colleagues would disa
 That it's moot.
 
 [01:23:13] Peter Ward:  
-That I think it's moot. I think we should put it off for a century or two. It's not that the aliens are going to go away, and if we get through this, fine. I mean, say a hundred years from now or fifty years from now, let's start doing the search again. But at the moment, my sense is I'd rather save endangered species and worry about climate and try to keep our house in order.
+That I think it's moot. I think we should put it off for a century or two. It's not that the aliens are going to go away, and if we get through this, fine. I mean, say 100 years from now or 50 years from now, let's start doing the search again. But at the moment, my sense is I'd rather save endangered species and worry about climate and try to keep our house in order.
 
 [01:23:32] Art Bell:  
 In other words, you think it's so pressing that we should live to search another day?

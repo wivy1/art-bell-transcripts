@@ -409,7 +409,7 @@ I went to Grumman who built the LEM, and every bit of what every how what though
 Why
 
 [00:46:16] James Collier:  
-Not? They could not because it was 250. Now let me explain what Richard said. He said, and it's what the New York Times said that they landed on the edge of night, and that it really was only nice, balmy, 80 degrees, like in Miami Beach. Well, first of all, even on the equator here on Earth, as soon as the sun cracks the corner, that temperature soars to over a hundred and twenty degrees. So I don't buy that whatsoever. And secondly, I have NASA video showing them there in high noon with no shadow, and it was 250 degrees. And any film they had, any video, anything with emulsion would have melted.
+Not? They could not because it was 250. Now let me explain what Richard said. He said, and it's what the New York Times said that they landed on the edge of night, and that it really was only nice, balmy, 80 degrees, like in Miami Beach. Well, first of all, even on the equator here on Earth, as soon as the sun cracks the corner, that temperature soars to over 120 degrees. So I don't buy that whatsoever. And secondly, I have NASA video showing them there in high noon with no shadow, and it was 250 degrees. And any film they had, any video, anything with emulsion would have melted.
 
 [00:47:00] Art Bell:  
 Richard,
@@ -430,7 +430,7 @@ Let me ask you a question.
 Well, let me finish my point.
 
 [00:50:01] Art Bell:  
-All right, but let's try and keep it brief if we can, and go back and forth here. Two hundred and fifty degrees.
+All right, but let's try and keep it brief if we can, and go back and forth here. 250 degrees.
 
 [00:50:06] Richard C. Hoagland:  
 The point is that photographing a nuclear weapon produces very high temperatures in the camera and on the film. Charlie was able to develop the film that could literally photograph a nuclear weapon. Part of the job description that NASA gave him was: "Look, give us a film that we can use on the moon, regardless of the time of day or night or whatever." And they were much more concerned with the light characteristics, the ability to record light, and the latitude, meaning the ability to record very bright objects and very dim objects on the same frame in the same exposure. They were not concerned with temperature because temperature was a non problem in terms of film technology even in 1965. All right, now

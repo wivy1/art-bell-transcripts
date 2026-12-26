@@ -874,7 +874,7 @@ And we have all this information and data coming in from every quarter.
 Yes.
 
 [01:09:37] Peter Novak:  
-And you know this is not the way it was a hundred years ago, two hundred years ago, a thousand years ago. And nowadays, things are very different. Nowadays we hear all these different kinds of stories about near death experiences and about past life regression, about this belief from this culture and that belief from that culture, and they all seem to be very different. And because of this, people are having a hard time saying, "Well, you know, why should I believe in anything?" They all seem to be telling me something different. Why should I believe in anything?
+And you know this is not the way it was 100 years ago, 200 years ago, 1,000 years ago. And nowadays, things are very different. Nowadays we hear all these different kinds of stories about near death experiences and about past life regression, about this belief from this culture and that belief from that culture, and they all seem to be very different. And because of this, people are having a hard time saying, "Well, you know, why should I believe in anything?" They all seem to be telling me something different. Why should I believe in anything?
 
 [01:10:07] Art Bell:  
 They're different, Peter, but they're also similar. And again, I go back to my good friend Matthew Alper, who talks about this God part of the brain. And he said, "Look, you know, even if you go to these desert, some island, with jungle island in the South Pacific, where you know modern man has never gone before, when you get there, you're going to find some natives who believe in something, they worship the sun, or the moon, or they make sacrifices, or you know, they believe in something."

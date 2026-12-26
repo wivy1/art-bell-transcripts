@@ -1453,7 +1453,7 @@ All the professionals.
 Uh-huh.
 
 [01:54:41] Edward A. Dames:  
-There's a lot of, you know, that I created a gym, Chris. I created a circus of remote viewers. And ten years ago, when I took this, when I started teaching, some of my students, after a week of training, set up their own institutes. I've got others who have just been trained at intermediate skills, looking for missing persons, and that requires advanced skills, and they've never been trained to the advanced level, so they don't have the analytical capability to do that.
+There's a lot of, you know, that I created a gym, Chris. I created a circus of remote viewers. And 10 years ago, when I took this, when I started teaching, some of my students, after a week of training, set up their own institutes. I've got others who have just been trained at intermediate skills, looking for missing persons, and that requires advanced skills, and they've never been trained to the advanced level, so they don't have the analytical capability to do that.
 
 [01:55:08] Art Bell:  
 And do you understand that there are, and one source of the reason that a lot of people get angry at you, perhaps not on the air, but you know, I get angry little blasts and emails about you, and I think one of the reasons is because there are a lot of people who are fearful. They have fear of knowing the future, particularly if it's not one that seems particularly rosy, and when they hear about it, their reaction is converted immediately into anger. When they hear these things.

@@ -3088,7 +3088,7 @@ Well, you take your antenna, you receive that one to one hundred cycles in a tra
 Yes.
 
 [03:16:46] Caller 44:  
-And you invert that one hundred and eighty degrees, send that back out over the air, back up to them. And when it's one hundred and eighty degrees out of phase, it ought to cancel out the one coming down.
+And you invert that 180 degrees, send that back out over the air, back up to them. And when it's 180 degrees out of phase, it ought to cancel out the one coming down.
 
 [03:16:59] Art Bell:  
 Well, the problem with that, of course, is that you don't have the facilities to transmit it with the same intensity and beam width that they do. I'm not sure exactly what you mean by a 180-degree inversion. A frequency is a frequency, but even if you could achieve that, the retransmission of it at the levels they're achieving would not be possible without a similar antenna array. Wildcard line, you're on the air.

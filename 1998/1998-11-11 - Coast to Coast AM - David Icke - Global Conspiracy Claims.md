@@ -1596,7 +1596,7 @@ That's for me, on the evidence that I put in some considerable detail in this ne
 David, was this a physical science or a mental science?
 
 [02:32:07] David Icke:  
-I think it was absolutely both. You know, some of the information that's now coming to light in shows like yours and others, where we're seeing the true nature of what is possible beyond what we call science, which is actually not science at all. Most of it, it's not about open-minded research. It's about defending a belief system and a dogma. And this stuff that's now emerging actually is re-emerging into the public domain at this tremendous time of transformation that's happening now and is going to advance very much across the millennium and into the first ten years or so of the next century.
+I think it was absolutely both. You know, some of the information that's now coming to light in shows like yours and others, where we're seeing the true nature of what is possible beyond what we call science, which is actually not science at all. Most of it, it's not about open-minded research. It's about defending a belief system and a dogma. And this stuff that's now emerging actually is re-emerging into the public domain at this tremendous time of transformation that's happening now and is going to advance very much across the millennium and into the first 10 years or so of the next century.
 
 [02:32:46] Art Bell:  
 Are you aware of an organization called CSICOP?

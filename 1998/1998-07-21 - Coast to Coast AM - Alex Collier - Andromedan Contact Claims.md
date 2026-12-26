@@ -517,7 +517,7 @@ I believe some of them called on their cell phones. Yeah, to tell them there was
 Exactly.
 
 [00:34:13] Caller 8 (John):  
-I was on a cruise at one time about ten years ago.
+I was on a cruise at one time about 10 years ago.
 
 [00:34:16] Art Bell:  
 There is nothing more terrifying than fire at sea. I've been on a lot of cruises, and I can tell you, out in the middle of the ocean.
@@ -1903,7 +1903,7 @@ Yeah, I know. Do you feel that it was random that you were selected, just random
 No, sir. According to them, when they were here, they had a small colony here 62,000 years ago. Apparently, that's how my soul got here. In other words, my soul lineage, my part of my reincarnational past, has to do with them.
 
 [02:32:12] Caller 10:  
-So if they were here 62,000 years ago, or 52,000 years ago, or two million years ago, then the evolution of man is has been manipulated through all these years.
+So if they were here 62,000 years ago, or 52,000 years ago, or 2 million years ago, then the evolution of man is has been manipulated through all these years.
 
 [02:32:26] Alex Collier:  
 Not all the years, no sir.

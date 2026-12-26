@@ -1576,7 +1576,7 @@ Yeah.
 Yeah. So that you know, it might not be readily accepted, but it still is a whale of a concept.
 
 [01:45:12] David Darling:  
-And it's a perfectly reasonable one. You know, each step of it is okay. It's perfectly scientific, if you like. It makes sense. You know, so you know maybe that's what we'll do eventually when we get to be very advanced a million years hence. We might be seeding, you know, DNA around the galaxy. Either that, or maybe it instructs us how to breathe and enjoy large amounts of carbon dioxide and carbon monoxide and all sorts of chemical mixes and.
+And it's a perfectly reasonable one. You know, each step of it is okay. It's perfectly scientific, if you like. It makes sense. You know, so you know maybe that's what we'll do eventually when we get to be very advanced 1 million years hence. We might be seeding, you know, DNA around the galaxy. Either that, or maybe it instructs us how to breathe and enjoy large amounts of carbon dioxide and carbon monoxide and all sorts of chemical mixes and.
 
 [01:45:40] David Darling:  
 Right. Right. So you don't have to get rid of the pollution. You just get used to it.

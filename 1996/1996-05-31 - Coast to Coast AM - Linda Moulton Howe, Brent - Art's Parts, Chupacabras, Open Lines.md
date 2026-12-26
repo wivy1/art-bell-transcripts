@@ -1126,7 +1126,7 @@ The we were talking about the density of this of these aluminum artifacts, and t
 But during that, you also came up with a 1.86 for something, and I'm not sure what it was. That I know you had the 1.6, but you
 
 [01:46:30] Linda Moulton Howe:  
-I'll go back over the part which is that each of those little squares weighed one hundred and sixty milligrams.
+I'll go back over the part which is that each of those little squares weighed 160 milligrams.
 
 [01:46:40] Caller 11 (Bob):  
 I mean, the reason I asked that is is because one eighty six is like one eighty six thousand miles per second, like the speed of light, the speed of sound, and it's like pi. But there

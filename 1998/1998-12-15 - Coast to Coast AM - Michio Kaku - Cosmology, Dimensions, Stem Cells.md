@@ -1433,7 +1433,7 @@ It's a little bit bigger than the moon. Its gravity is not really enough to have
 Was this due to an eventuated change or a cataclysmic event?
 
 [01:56:36] Michio Kaku:  
-It probably took place over a billion years. The atmosphere slowly drifted into space, and water, as you know, will boil as the pressure drops. When I was a kid, we used to have Christmas ornaments with a bubble boiling water on the Christmas tree.
+It probably took place over 1 billion years. The atmosphere slowly drifted into space, and water, as you know, will boil as the pressure drops. When I was a kid, we used to have Christmas ornaments with a bubble boiling water on the Christmas tree.
 
 [01:56:53] Art Bell:  
 I remember those.

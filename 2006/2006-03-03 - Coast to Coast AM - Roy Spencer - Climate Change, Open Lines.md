@@ -101,7 +101,7 @@ So what? How much is it going to warm in the future? What are we going to be usi
 I'm afraid I'm with you. I've been to China and took the tour into Shenzhen and then on up into Canton, and this was years ago, Doctor, and it scared the hell out of me. I passed 40 miles of factories on both sides of the road. I mean, it was unbelievable, and that was years ago. So,
 
 [00:11:29] Roy Spencer:  
-Yeah, well, they're going through their industrial revolution that you know we went through a hundred years ago.
+Yeah, well, they're going through their industrial revolution that you know we went through 100 years ago.
 
 [00:11:34] Art Bell:  
 That's right.

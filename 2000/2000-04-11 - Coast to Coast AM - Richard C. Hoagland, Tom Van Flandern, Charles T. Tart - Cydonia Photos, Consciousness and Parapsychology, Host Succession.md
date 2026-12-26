@@ -1568,7 +1568,7 @@ And so I can't talk about most of it because I had to sign too many pieces of pa
 Really?
 
 [02:25:06] Charles T. Tart:  
-Get my clearance that kept ending up with $10,000 fine and ten years in jail. Except for the cheap ones, which were only $5,000 fines and five years in jail.
+Get my clearance that kept ending up with $10,000 fine and 10 years in jail. Except for the cheap ones, which were only $5,000 fines and five years in jail.
 
 [02:25:14] Art Bell:  
 Oh.

@@ -2095,7 +2095,7 @@ Okay. Well, you're on a cell phone, so you'll let's see how you do.
 Okay, Dr. Hank. Yep. I submit to you that isotope, radioactive isotope dating, is the same, no matter whether it's carbon or potassium or whatever. And the same assumptions and the same logic that they use for carbon dating is the same assumptions and logic that they use for potassium. And all it is with potassium is a more accurate way of misdating. That's what I submit.
 
 [02:13:29] Hank Wesselman:  
-We've got much deeper range of time. See, the half-life of potassium-argon goes back to about a billion and a half years ago, whereas the half life of carbon-14 is only good for about fifty thousand years.
+We've got much deeper range of time. See, the half-life of potassium-argon goes back to about a billion and a half years ago, whereas the half life of carbon-14 is only good for about 50,000 years.
 
 [02:13:42] Caller 9:  
 But doctor, they're uncovering rocks right now known when they were created down in the land down under, down in New Guinea, Mount St. Helens, where they are already misdating them by millions of years. They've shown carbon, and all I'm saying is that potassium dating is just another package, and it's just you're trying to stay ahead, one step ahead of scientists who come out and show this to be inaccurate.

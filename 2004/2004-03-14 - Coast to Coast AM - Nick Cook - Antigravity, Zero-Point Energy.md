@@ -643,7 +643,7 @@ Well, it's an evolving story, of course. I mean, I got into it when I was resear
 I missed a little. I'm sorry, the phone did something. We missed a second. Start it. Start again.
 
 [00:54:23] Nick Cook:  
-Well, I came at the whole zero-point energy story from a rather tangential direction. I was actually investigating anti-gravity as a possibility, and ten years ago, I had absolutely no idea whether anti-gravity was possible or not. But I kind of felt and had been given some tips that it may be a story worth looking into. Of course, it was a very, for a magazine like Jane's, it was a very esoteric subject material. Indeed. So I was. This is kind of something that I was looking into on my own beat.
+Well, I came at the whole zero-point energy story from a rather tangential direction. I was actually investigating anti-gravity as a possibility, and 10 years ago, I had absolutely no idea whether anti-gravity was possible or not. But I kind of felt and had been given some tips that it may be a story worth looking into. Of course, it was a very, for a magazine like Jane's, it was a very esoteric subject material. Indeed. So I was. This is kind of something that I was looking into on my own beat.
 
 [00:54:57] Art Bell:  
 Well, maybe I ought to stop you long enough to say what did you discover, please, about anti-gravity, and then we'll go on to zero-point. What is the anti? Is anti? Is there really anti-gravity per se? And if there is, please describe it.

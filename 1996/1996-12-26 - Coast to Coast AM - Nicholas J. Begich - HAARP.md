@@ -80,7 +80,7 @@ Yes, over a very broad area. This actually was raised in discussion on national 
 What, what? Let's get a sense of the power levels that HAARP will eventually attain. This is going to get this project is going to get bigger and bigger and bigger and more powerful, right?
 
 [00:12:14] Nicholas J. Begich:  
-Yes, and this is a very important aspect because the effective radiated power of this system at its first phase, which is currently what's funded, is up to one billion watts of effective radiated power. That's a huge amount of energy. It really is.
+Yes, and this is a very important aspect because the effective radiated power of this system at its first phase, which is currently what's funded, is up to 1 billion watts of effective radiated power. That's a huge amount of energy. It really is.
 
 [00:12:30] Nicholas J. Begich:  
 And the eventual power levels that they would like to go, according to a technical document that we uncovered in our research, is up to 100 billion watts,

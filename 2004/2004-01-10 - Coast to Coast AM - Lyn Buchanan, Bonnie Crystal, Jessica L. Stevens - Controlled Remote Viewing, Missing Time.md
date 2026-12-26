@@ -482,7 +482,7 @@ Yeah, what happened to Mojave? But I was going over, taking a friend home, going
 Oh well, yes, that a lot of people have the memory that Nelson Mandela.
 
 [00:32:10] Caller 6 (Karen):  
-Well, that I don't remember, but during that time period in the '70s, when I graduated from high school, we had a teacher that I swear up and down had died, and I went to her funeral. Oh. Ten years later, we had a class reunion, and I was discussing this with one of the students. I said, "Well, we're really going to miss her," and next thing I knew, she walked in.
+Well, that I don't remember, but during that time period in the '70s, when I graduated from high school, we had a teacher that I swear up and down had died, and I went to her funeral. Oh. 10 years later, we had a class reunion, and I was discussing this with one of the students. I said, "Well, we're really going to miss her," and next thing I knew, she walked in.
 
 [00:32:33] Art Bell:  
 That's got to be a little unsettling.

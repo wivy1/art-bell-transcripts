@@ -899,7 +899,7 @@ Yeah, yeah.
 I mean, I'm accepting so far. I understand that it would be not acceptable for human life, but what if the argument is that life is eternally adaptable, and that there might be life on a planet that would be disagreeably rotating, and some life form could evolve in a complex way, even under such conditions. Who knows what it would look like, but it would be complex.
 
 [01:07:17] Seth Shostak:  
-Well, I happen to agree with that. Actually, there are two points here. The first point, of course, to finish their argument is is to note that the moon is probably the result of a big accident that that happened here on Earth, you know, on the order of four billion years ago, and I doubt that many of the listeners remember this.
+Well, I happen to agree with that. Actually, there are two points here. The first point, of course, to finish their argument is is to note that the moon is probably the result of a big accident that that happened here on Earth, you know, on the order of 4 billion years ago, and I doubt that many of the listeners remember this.
 
 [01:07:34] Art Bell:  
 But

@@ -1576,7 +1576,7 @@ Yes, four main predictions, specific ones for time, place, and magnitude. That w
 Quite a record, yeah.
 
 [01:47:56] Jim Berkland:  
-Uh huh. So then, other seismically active areas in the world should also look to their own local effects. The tides only really tell you when; they give you an idea as to when, but they don't really tell you where or how big. And so you look at your springs or your. If you have hot springs, they may change their temperature often over a period of months prior to quake. The volume of water will decrease and the temperature will decrease, and then suddenly the quake will hit, and you'll find the temperature is ten or twenty degrees warmer, and maybe full of H two S gas, or maybe releasing a lot of radon gas that could have been detected days in advance of the earthquake.
+Uh huh. So then, other seismically active areas in the world should also look to their own local effects. The tides only really tell you when; they give you an idea as to when, but they don't really tell you where or how big. And so you look at your springs or your. If you have hot springs, they may change their temperature often over a period of months prior to quake. The volume of water will decrease and the temperature will decrease, and then suddenly the quake will hit, and you'll find the temperature is 10 or 20 degrees warmer, and maybe full of H two S gas, or maybe releasing a lot of radon gas that could have been detected days in advance of the earthquake.
 
 [01:48:33] Art Bell:  
 All right.

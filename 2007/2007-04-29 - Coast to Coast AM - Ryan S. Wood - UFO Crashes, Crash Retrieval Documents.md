@@ -1286,7 +1286,7 @@ You know, carbon is one. There's a science fiction story about these pyramids ma
 Yes.
 
 [02:30:04] Caller 14 (Jim):  
-You know, and you would expect that if silicon was a form of life, it would move extremely slowly. You know, like one inch every hundred years or something like that.
+You know, and you would expect that if silicon was a form of life, it would move extremely slowly. You know, like one inch every 100 years or something like that.
 
 [02:30:12] Art Bell:  
 So you're thinking you might have actually observed a form of life.

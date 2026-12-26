@@ -1019,7 +1019,7 @@ Oh my gosh. And while we're here, we'll come back to this. But while we're here,
 I've had many reincarnations in this life.
 
 [01:06:07] Art Bell:  
-Yes, very good. From Hindu to medical school to thirty years in surgery as a as doing really rough surgery, thoracic and cardiovascular, rough stuff, and then into the priesthood. That just seems so non sequitur. I don't know. It's how did this happen to you?
+Yes, very good. From Hindu to medical school to 30 years in surgery as a as doing really rough surgery, thoracic and cardiovascular, rough stuff, and then into the priesthood. That just seems so non sequitur. I don't know. It's how did this happen to you?
 
 [01:06:29] Rama P. Coomaraswamy:  
 Well, I don't know if I can answer that. Things just happened.

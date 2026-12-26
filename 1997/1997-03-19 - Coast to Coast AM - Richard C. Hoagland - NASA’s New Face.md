@@ -845,7 +845,7 @@ Richard. Let me tell you.
 I have got to go out into the country. I have to make an expedition to see this thing.
 
 [01:11:22] Art Bell:  
-Richard, after the program is over, every morning now I go out, and there it is-thirty or forty degrees in the sky, blazing. I would say, in my estimation, Richard, as bright as Jupiter, or just as close to that as you can imagine.
+Richard, after the program is over, every morning now I go out, and there it is-30 or 40 degrees in the sky, blazing. I would say, in my estimation, Richard, as bright as Jupiter, or just as close to that as you can imagine.
 
 [01:11:38] Richard C. Hoagland:  
 With a tail, what, 20 degrees long?

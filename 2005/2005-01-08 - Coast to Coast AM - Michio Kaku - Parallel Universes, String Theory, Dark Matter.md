@@ -945,7 +945,7 @@ You know, we're Type Zero. A Type Three civilization would stare at us for a lit
 Why? Why would you? It sounds like you imagine that a Type Three is benign, peaceful, past all of the political, religious hangups that the world has right now. Why do you make that assumption?
 
 [01:25:46] Michio Kaku:  
-Well, because we evolved on a very savage Earth. Resources were scarce, food was scarce, shelter was scarce, mates were scarce, and the way we got access to shelter and food and mates was by force. We have a very - you know - it was only a short while ago, a few million years - that we were really savages in the forest. And a Type Three civilization would have had perhaps a million years of evolution away from their savage past.
+Well, because we evolved on a very savage Earth. Resources were scarce, food was scarce, shelter was scarce, mates were scarce, and the way we got access to shelter and food and mates was by force. We have a very - you know - it was only a short while ago, a few million years - that we were really savages in the forest. And a Type Three civilization would have had perhaps 1 million years of evolution away from their savage past.
 
 [01:26:14] Art Bell:  
 Or that much savagery, and you know they're the winners. I don't know.
@@ -1080,7 +1080,7 @@ So a Type One civilization would have the energy, would have the know-how, the s
 Before you start out on a Type Two, how much distance in time, Professor, would there be, say, between a Type One that we're fairly close to, and a Type Two?
 
 [01:35:38] Michio Kaku:  
-Between Type One and Type Two is about 5,000 years, and you can calculate that number by looking at the rate at which the gross domestic product of nations increases. Energy consumption is very closely tied to gross domestic product, which grows at about 2% a year. And at a rate of 2% a year, we will hit Type One in about 100 years. We'll hit Type Two in roughly 5,000 years, and we'll hit Type Three, which is galactic, at about 100,000 years to maybe a million years, depending upon whether we can perfect warp drive. So this is the progression of civilizations, and you know, like I said, we're about 100 years away from Type One, and every headline I see in the newspaper leads me to believe that we're seeing the birth pangs of Type One, the formation of the European Union is a Type One, beginning of a Type One economy, and they formed to oppose NAFTA, which is us.
+Between Type One and Type Two is about 5,000 years, and you can calculate that number by looking at the rate at which the gross domestic product of nations increases. Energy consumption is very closely tied to gross domestic product, which grows at about 2% a year. And at a rate of 2% a year, we will hit Type One in about 100 years. We'll hit Type Two in roughly 5,000 years, and we'll hit Type Three, which is galactic, at about 100,000 years to maybe 1 million years, depending upon whether we can perfect warp drive. So this is the progression of civilizations, and you know, like I said, we're about 100 years away from Type One, and every headline I see in the newspaper leads me to believe that we're seeing the birth pangs of Type One, the formation of the European Union is a Type One, beginning of a Type One economy, and they formed to oppose NAFTA, which is us.
 
 [01:36:36] Art Bell:  
 Right.

@@ -2765,7 +2765,7 @@ Okay. So that's our end stop. That's our that's when Mars went to hell. You know
 Wow,
 
 [02:06:02] Richard C. Hoagland:  
-Half a billion years. Now, why is that number important? Because that's the same number as it took for the Earth to create all the advanced life we enjoy on Earth tonight. We had something called the Cambrian explosion of biological diversity. 540 million years ago, scientists, paleontologists, biologists, evolutionary guys, all say that's when we went from little bacteria that cover the Earth to suddenly a huge explosion of evolution, where all the advanced families, all the advanced forms we find now, big jump, so-called body plans of big guys, suddenly appear. And the Swedes think that it may have happened in as little as five million years, and it set the blueprint for everything that's happened in the last 540 million years.
+Half a billion years. Now, why is that number important? Because that's the same number as it took for the Earth to create all the advanced life we enjoy on Earth tonight. We had something called the Cambrian explosion of biological diversity. 540 million years ago, scientists, paleontologists, biologists, evolutionary guys, all say that's when we went from little bacteria that cover the Earth to suddenly a huge explosion of evolution, where all the advanced families, all the advanced forms we find now, big jump, so-called body plans of big guys, suddenly appear. And the Swedes think that it may have happened in as little as 5 million years, and it set the blueprint for everything that's happened in the last 540 million years.
 
 [02:06:47] Art Bell:  
 It has always been a mystery. Yeah.

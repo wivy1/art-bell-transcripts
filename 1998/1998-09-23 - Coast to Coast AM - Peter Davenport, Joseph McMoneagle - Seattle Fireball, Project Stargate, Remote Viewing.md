@@ -757,7 +757,7 @@ Well, it's a little difficult to do without the manuscript in front of me, but y
 The things being seen all over the country tonight.
 
 [01:10:36] Joseph McMoneagle:  
-Yes, I'm almost convinced that within our lifetime we're going to see a major eruption occur somewhere on the North American continent. And I'm sort of torn between two locations: one being the Mount Shasta area, and the other being Mexico City. And one of my predictions is that if it does occur in the Mexico City area, it will be you know quite devastating because of the intensity of the population in that area. I suspect that the one that you and I will see will probably be in the Mount Shasta area, and that sometime within the next hundred years, the one in Mexico City will occur.
+Yes, I'm almost convinced that within our lifetime we're going to see a major eruption occur somewhere on the North American continent. And I'm sort of torn between two locations: one being the Mount Shasta area, and the other being Mexico City. And one of my predictions is that if it does occur in the Mexico City area, it will be you know quite devastating because of the intensity of the population in that area. I suspect that the one that you and I will see will probably be in the Mount Shasta area, and that sometime within the next 100 years, the one in Mexico City will occur.
 
 [01:11:24] Art Bell:  
 Boy.

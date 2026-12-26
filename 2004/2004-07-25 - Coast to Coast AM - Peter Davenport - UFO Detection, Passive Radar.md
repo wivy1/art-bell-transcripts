@@ -950,7 +950,7 @@ And they are not. I would like to emphasize because these people are professors 
 Probably.
 
 [01:56:23] Peter Davenport:  
-He's a regular listener to Coast. This gentleman who had called from the East Coast said that he was calling because the field that I was proposing, namely passive radar, had been an interest of his, a professional interest on behalf of this intelligence organization. For I gather something on the order of thirty years, and he seemed very interested in what I was proposing. Very interesting guy. Very pleasant to talk with. Very sharp. I presume that he is a Ph.D. level researcher for one of our intelligence organizations.
+He's a regular listener to Coast. This gentleman who had called from the East Coast said that he was calling because the field that I was proposing, namely passive radar, had been an interest of his, a professional interest on behalf of this intelligence organization. For I gather something on the order of 30 years, and he seemed very interested in what I was proposing. Very interesting guy. Very pleasant to talk with. Very sharp. I presume that he is a Ph.D. level researcher for one of our intelligence organizations.
 
 [01:57:01] Art Bell:  
 Do you think he was probing, trying to find out how far down this trail you had come, or sort of just trying to tell you you're on an interesting road, or you know the purpose of the call?

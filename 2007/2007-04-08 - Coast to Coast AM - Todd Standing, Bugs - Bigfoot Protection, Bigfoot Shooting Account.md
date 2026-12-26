@@ -346,7 +346,7 @@ Okay, let me spell it. F is in Frank. E M T O S E C O N D.
 Femtosecond. Femtosecond. No, it's new. What does it mean?
 
 [00:28:48] Caller 6:  
-Yeah. Okay. Well, I found it in something, and then went to the good old Wikipedia, and it is okay. A femtosecond, in other words, a femtosecond is to a second what a second is to a hundred million years.
+Yeah. Okay. Well, I found it in something, and then went to the good old Wikipedia, and it is okay. A femtosecond, in other words, a femtosecond is to a second what a second is to 100 million years.
 
 [00:29:04] Art Bell:  
 Wow.

@@ -1800,7 +1800,7 @@ But no connection to 2012. All right, caller.
 Another question about our moon. I'm not familiar with the exact writings, but it's said that Plato once wrote of a time before the moon. Is it possible, some crazy, some crazy way, that the moon is actually like the original Death Star? I've heard the moon landings were fake. That the moon was hollow, and a you know, some radio waves are bounced off of it. In your opinion, sir, do you see any connection with the moon as a base for graves, whatever?
 
 [02:37:38] Edward A. Dames:  
-There's a lot of things on the moon, on the surface of the moon. And over the last seven years or so, on this show, I've broached some of those things. In fact, there have there has been activity by at least sentient machines on the moon for very very very long periods of time. In fact, things that were there upwards of a million years ago and left have left their trash behind. I'm not talking about the U.S. space program either. I'm saying that there have been things on the moon for a long long time.
+There's a lot of things on the moon, on the surface of the moon. And over the last seven years or so, on this show, I've broached some of those things. In fact, there have there has been activity by at least sentient machines on the moon for very very very long periods of time. In fact, things that were there upwards of 1 million years ago and left have left their trash behind. I'm not talking about the U.S. space program either. I'm saying that there have been things on the moon for a long long time.
 
 [02:38:16] Art Bell:  
 If that's true, are we? Is our government very much aware of it? NASA aware of it? Has all this information been held from us, Ed?

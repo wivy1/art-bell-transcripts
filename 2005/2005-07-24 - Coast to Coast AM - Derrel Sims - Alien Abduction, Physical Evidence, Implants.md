@@ -266,7 +266,7 @@ From what I've heard, he sounds like he is still like just finishing his pre-fle
 Yeah.
 
 [00:32:06] Caller 3:  
-And he has now imprinted on you. He will last up to twenty years. The best way to feed them is just with baby food like lamb or beef Gerber baby food.
+And he has now imprinted on you. He will last up to 20 years. The best way to feed them is just with baby food like lamb or beef Gerber baby food.
 
 [00:32:17] Art Bell:  
 Baby food.

@@ -1397,7 +1397,7 @@ So the homeowner doesn't want to buy it. The homeowner wants to go to the local 
 There you go. Well, I sure appreciate my copy. My God, what a book! This 20 years, huh?
 
 [01:58:02] Donald Wulfinghoff:  
-Twenty years. Yeah, I started it and made the decision to do it in 1980, and it was finally published in the year 2000.
+20 years. Yeah, I started it and made the decision to do it in 1980, and it was finally published in the year 2000.
 
 [01:58:12] Art Bell:  
 And it's used on every continent in the world.

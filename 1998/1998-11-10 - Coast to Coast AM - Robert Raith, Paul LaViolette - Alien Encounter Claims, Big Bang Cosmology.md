@@ -672,7 +672,7 @@ Yeah, right. As you look further out, right.
 And the lookback time is now thought to be somewhere between 13 and 15 billion years, or something like that.
 
 [01:01:53] Paul LaViolette:  
-Right. And one of the difficulties now that's come up with Hubble telescope, they find galaxies that are so far away that they would have to have been at that time, let's see, about 500,000 years old, compared to the time of the Big Bang. And there's just not enough time for the stars to form. In fact, some of these galaxies have what looks like - what is it? - globular clusters, which should be something like 13 to 15 billion years old, and yet they're maybe a billion years from the time of the Big Bang. So you have these major inconsistencies of the theory.
+Right. And one of the difficulties now that's come up with Hubble telescope, they find galaxies that are so far away that they would have to have been at that time, let's see, about 500,000 years old, compared to the time of the Big Bang. And there's just not enough time for the stars to form. In fact, some of these galaxies have what looks like - what is it? - globular clusters, which should be something like 13 to 15 billion years old, and yet they're maybe 1 billion years from the time of the Big Bang. So you have these major inconsistencies of the theory.
 
 [01:02:40] Art Bell:  
 What do you favor instead of the Big Bang? Do you favor a steady-state kind of theory? In other words, it's all here; it's always been here, or the process of creation is ongoing, or -
@@ -1152,7 +1152,7 @@ Tall tales because we haven't had the context in which to put that. But as soon 
 Fair enough. If it were to hit,
 
 [02:08:59] Paul LaViolette:  
-It would push cosmic dust into the solar system from outside. Right now, we're within the edge of a supernova remnant called the North Polar Spur, and this is not something that's typical for us. It's something that's been happening for the last three million years or so. That we've been through this region that's very dusty, and because of that, the whole phenomenon is made much worse. Whereas the cosmic rays themselves might raise genetic mutation rate, maybe double it or triple it if it hit. Of course, the gamma ray flash would do a lot higher mutation rate, but the cosmic rays themselves aren't that strong to, for example, influence climate. However, the dust that they would end up bringing in would be, and that would do all sorts of things that would
+It would push cosmic dust into the solar system from outside. Right now, we're within the edge of a supernova remnant called the North Polar Spur, and this is not something that's typical for us. It's something that's been happening for the last 3 million years or so. That we've been through this region that's very dusty, and because of that, the whole phenomenon is made much worse. Whereas the cosmic rays themselves might raise genetic mutation rate, maybe double it or triple it if it hit. Of course, the gamma ray flash would do a lot higher mutation rate, but the cosmic rays themselves aren't that strong to, for example, influence climate. However, the dust that they would end up bringing in would be, and that would do all sorts of things that would
 
 [02:09:56] Art Bell:  
 Change our climate.

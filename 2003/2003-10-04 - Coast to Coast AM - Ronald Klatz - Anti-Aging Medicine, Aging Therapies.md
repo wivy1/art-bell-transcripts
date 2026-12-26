@@ -722,7 +722,7 @@ Yes quite a bit and there are a lot of people in Hollywood using human growth ho
 Let me tell you So then there is some truth to all this. Sort of.
 
 [01:15:46] Ronald Klatz:  
-Well, there's a whole lot of truth to all this. Anti-aging is a really valid, hardcore medical science. The American Academy of Anti-Aging Medicine has been around for 10 years now, and in ten years, we've grown from a society of twelve physicians in 1993 when we incorporated to twelve thousand five hundred doctors now in 70 countries around the world.
+Well, there's a whole lot of truth to all this. Anti-aging is a really valid, hardcore medical science. The American Academy of Anti-Aging Medicine has been around for 10 years now, and in 10 years, we've grown from a society of twelve physicians in 1993 when we incorporated to twelve thousand five hundred doctors now in 70 countries around the world.
 
 [01:16:06] Art Bell:  
 Wow, that's a lot.

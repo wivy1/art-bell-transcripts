@@ -1192,7 +1192,7 @@ I just am telling you what I remember.
 I understand. There is a very famous myth or reality, depending on what side of the controversy you believe. That young lady was calling from New Mexico. There was allegedly the crash of some kind of alien craft in 1947 near Roswell, New Mexico. Do you know anything about that?
 
 [01:00:30] Single Seven:  
-Well, that was more than a hundred years ago. Like I said, I remember something about some of the first contacts in this time frame being in a desert area, and that's about all. I don't remember any town names or area names.
+Well, that was more than 100 years ago. Like I said, I remember something about some of the first contacts in this time frame being in a desert area, and that's about all. I don't remember any town names or area names.
 
 [01:00:47] Art Bell:  
 No. Well, there's an awful lot of people listening to this who are going to take you quite seriously, and they're going to want to know what we can do or what we should be doing, how we can help.

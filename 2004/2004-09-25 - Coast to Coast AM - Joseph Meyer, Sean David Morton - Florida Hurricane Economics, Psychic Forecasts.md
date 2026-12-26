@@ -1611,7 +1611,7 @@ Biggest miss. I think the biggest. I think it's let's well let's talk about the 
 Right?
 
 [02:19:57] Sean David Morton:  
-Which hasn't happened. I think that you know over the course of ten years, I've got about a 90% hit rate on the markets, and you know last year, as far as predicting specifically what the market would do, I you know was not exemplary. I you know I was just flat out wrong a couple of times. My I think my greatest strength has been though is that every stock, specific stock that I've recommended to people, you know, we talked about, you know, XM Radio, and I predicted that you would get very seriously involved in it, and you know, the stock would skyrocket. I've talked about Palatin Pharmaceuticals as being as doing very very well, and people have made a great deal of money off that. I've talked about Pixar, about Apple.
+Which hasn't happened. I think that you know over the course of 10 years, I've got about a 90% hit rate on the markets, and you know last year, as far as predicting specifically what the market would do, I you know was not exemplary. I you know I was just flat out wrong a couple of times. My I think my greatest strength has been though is that every stock, specific stock that I've recommended to people, you know, we talked about, you know, XM Radio, and I predicted that you would get very seriously involved in it, and you know, the stock would skyrocket. I've talked about Palatin Pharmaceuticals as being as doing very very well, and people have made a great deal of money off that. I've talked about Pixar, about Apple.
 
 [02:20:37] Art Bell:  
 You're like a politician. See, you've turned the question around. Your greatest successes. I wanted. I want. Remember now. I wanted your greatest failures.

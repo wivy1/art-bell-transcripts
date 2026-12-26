@@ -213,7 +213,7 @@ And I happened to be just those nails just happened to be over nails that held t
 Yeah, lightning seeks ground,
 
 [00:25:53] Dannion Brinkley:  
-And it grounded itself, and it welded the shoes. So I would have exploded. It was somewhere around one hundred and eighty thousand volts.
+And it grounded itself, and it welded the shoes. So I would have exploded. It was somewhere around 180,000 volts.
 
 [00:25:59] Art Bell:  
 Wow.

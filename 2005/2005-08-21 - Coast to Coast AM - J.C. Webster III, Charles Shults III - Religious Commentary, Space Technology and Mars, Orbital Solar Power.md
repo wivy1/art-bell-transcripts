@@ -2282,7 +2282,7 @@ That's true, but I think what is most important is what it implies. You see, if 
 Precipitation?
 
 [01:36:57] Charles Shults III:  
-Oh, yes, and it may be spray from a geyser, and it may be actual a fog of water droplets. The rovers leave tracks, and we're told that the erosion on Mars is very slow. I think it was Dr. Steven Squyres, the principal investigator for the MER project, who said, "We found some craters four to six inches in diameter, and they could be up to a hundred million years old." Well, these little potholes are on the sides of sand dunes, and when you consider there are dust storms and sandstorms and dust devils, it doesn't seem even possibly or remotely possible that a pothole 4 inches across could last a hundred million years, but now we know that it's impossible. When the rover Opportunity was stuck in that dune for a while, it left its tracks behind it, and then they backed out over the tracks later.
+Oh, yes, and it may be spray from a geyser, and it may be actual a fog of water droplets. The rovers leave tracks, and we're told that the erosion on Mars is very slow. I think it was Dr. Steven Squyres, the principal investigator for the MER project, who said, "We found some craters four to six inches in diameter, and they could be up to a hundred million years old." Well, these little potholes are on the sides of sand dunes, and when you consider there are dust storms and sandstorms and dust devils, it doesn't seem even possibly or remotely possible that a pothole 4 inches across could last 100 million years, but now we know that it's impossible. When the rover Opportunity was stuck in that dune for a while, it left its tracks behind it, and then they backed out over the tracks later.
 
 [01:37:42] Art Bell:  
 Right.

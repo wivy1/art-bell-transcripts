@@ -566,7 +566,7 @@ Turns out a few years later, no, we're completely wrong about all that.
 That's right.
 
 [01:04:06] Dennis McKenna:  
-Right. You think they? You think that they would get it, and that this would be a cause for humility and a cause for you know keeping our minds open. This is the thing. Just keep your mind open. You can accept what's known, but you have to remember it may all be turned over next week. You know, or overturned. This is the way. This is the way discovery works. Ideally, you know, I mean, our picture of cosmology, due to you know relativity and quantum mechanics, is quite a bit different than somebody a thousand years ago, or even 200 years ago.
+Right. You think they? You think that they would get it, and that this would be a cause for humility and a cause for you know keeping our minds open. This is the thing. Just keep your mind open. You can accept what's known, but you have to remember it may all be turned over next week. You know, or overturned. This is the way. This is the way discovery works. Ideally, you know, I mean, our picture of cosmology, due to you know relativity and quantum mechanics, is quite a bit different than somebody 1,000 years ago, or even 200 years ago.
 
 [01:04:46] Art Bell:  
 Quite a bit different.

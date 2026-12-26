@@ -2154,7 +2154,7 @@ Why?
 Yes.
 
 [02:44:26] Charles Seife:  
-I'm not sure that intelligent life is a necessary product of evolution. If you think about it, it took 4 billion years for the Earth to a very fertile ground for life to produce intelligent life, life that is able to communicate and travel out in space. We only have about a billion years of life left on Earth, so that it took us 80% of lifetime of Earth to produce intelligent life.
+I'm not sure that intelligent life is a necessary product of evolution. If you think about it, it took 4 billion years for the Earth to a very fertile ground for life to produce intelligent life, life that is able to communicate and travel out in space. We only have about 1 billion years of life left on Earth, so that it took us 80% of lifetime of Earth to produce intelligent life.
 
 [02:44:57] Art Bell:  
 Mm-hmm.

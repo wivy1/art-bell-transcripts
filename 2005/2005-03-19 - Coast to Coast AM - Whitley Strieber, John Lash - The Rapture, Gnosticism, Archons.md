@@ -275,7 +275,7 @@ If I heard that in a church, I'd probably faint.
 I'm lying for Christ. Ah well. Okay, so but you know the fact that I'm getting a lot of this sort of thing in response to what we're discussing tonight, which really we do consider extremism. Obviously, there are quite a number of people who don't consider it extremist, Whitley, and the question is how big their number are and whether they really will go and try to enhance the speed of the process for God.
 
 [00:28:20] Whitley Strieber:  
-Well, well, it's working very well right now. The United States. I'll give you an example. The EPA has done, has probably has done less fining of companies doing polluting just in the in 2004 than it did in the previous 15 years, and fifteen years ago the economy was a lot smaller than it is now.
+Well, well, it's working very well right now. The United States. I'll give you an example. The EPA has done, has probably has done less fining of companies doing polluting just in the in 2004 than it did in the previous 15 years, and 15 years ago the economy was a lot smaller than it is now.
 
 [00:28:46] Art Bell:  
 So you're suggesting this comes from the very top?

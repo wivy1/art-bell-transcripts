@@ -1657,7 +1657,7 @@ Drove me out of the motel, and we all exchanged. You know, wow, that was quite a
 But this particular prediction, Jim, what, how did they make that?
 
 [02:05:21] Jim Berkland:  
-Well, they knew that in 1966 it had happened, in 1934 it had happened, in 1922 it had happened, 1901, all the way back to 1857. So about every twenty-two years, they were getting a five and a half to six and a half magnitude quake there.
+Well, they knew that in 1966 it had happened, in 1934 it had happened, in 1922 it had happened, 1901, all the way back to 1857. So about every 22 years, they were getting a five and a half to six and a half magnitude quake there.
 
 [02:05:34] Art Bell:  
 So this was historical information?

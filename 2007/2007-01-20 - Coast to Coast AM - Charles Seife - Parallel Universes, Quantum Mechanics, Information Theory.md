@@ -801,7 +801,7 @@ Yeah.
 How much time do we have before the effects of that make it unlivable for us?
 
 [02:03:08] Charles Seife:  
-No one really knows that Earth becomes unlivable in about a billion years. The sun gets hotter and hotter, the oceans boil off, and then it becomes unlivable. Assuming we could, as humans, get very advanced and can move elsewhere, the universe at stars begin to burn out. I mean, they're already burning out a bit, but there's new generations of stars that are born. In terms of computing, one of the things about information is you can actually consider the universe as a information processor. And in terms of information processing, the universe is about half done.
+No one really knows that Earth becomes unlivable in about 1 billion years. The sun gets hotter and hotter, the oceans boil off, and then it becomes unlivable. Assuming we could, as humans, get very advanced and can move elsewhere, the universe at stars begin to burn out. I mean, they're already burning out a bit, but there's new generations of stars that are born. In terms of computing, one of the things about information is you can actually consider the universe as a information processor. And in terms of information processing, the universe is about half done.
 
 [02:03:47] Art Bell:  
 About half done.

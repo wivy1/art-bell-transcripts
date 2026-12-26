@@ -31,7 +31,7 @@ Yes.
 Okay. For the uninitiated, what is HAARP?
 
 [00:15:26] Nicholas J. Begich:  
-Okay, HAARP is an acronym for High Frequency Active Auroral Research Project, which is a jointly managed project between the Air Force and Navy. That's being sort of front-ended a little bit by the Geophysical Institute, University of Alaska Fairbanks, and it's designed. It's a system of really it's a proof of concept or a prototypical weapons system that's being operated here in Alaska. It's in its first phase of operation. It's at its first power level, which has an effective radiated power of up to one billion watts, one gigawatt. That's what it's designed to handle. They've been running it at about a third of its potential, and they're getting ready to initiate some additional tests here in March.
+Okay, HAARP is an acronym for High Frequency Active Auroral Research Project, which is a jointly managed project between the Air Force and Navy. That's being sort of front-ended a little bit by the Geophysical Institute, University of Alaska Fairbanks, and it's designed. It's a system of really it's a proof of concept or a prototypical weapons system that's being operated here in Alaska. It's in its first phase of operation. It's at its first power level, which has an effective radiated power of up to 1 billion watts, one gigawatt. That's what it's designed to handle. They've been running it at about a third of its potential, and they're getting ready to initiate some additional tests here in March.
 
 [00:16:16] Art Bell:  
 Doctor, how long has it been running at a third?

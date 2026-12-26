@@ -646,7 +646,7 @@ And it's very clear that we need people to try this, and I'm hoping in the next 
 This would be Tesla technology that would produce this kind of voltage.
 
 [00:47:18] Linda Moulton Howe (recording):  
-Yeah, getting up to a million volts.
+Yeah, getting up to 1 million volts.
 
 [00:47:20] Art Bell (recording):  
 Right.

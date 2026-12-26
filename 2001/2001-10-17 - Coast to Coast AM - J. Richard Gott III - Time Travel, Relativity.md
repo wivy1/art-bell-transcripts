@@ -665,7 +665,7 @@ Yes. I mean, one way you might accelerate your rocket to high speed is several p
 It would be a constantly increasing acceleration, right?
 
 [00:46:46] J. Richard Gott III:  
-Well, you could have a one g acceleration, just like we experience on the Earth. So, if you did that and had that gentle acceleration, which you could obviously stand, then the trip to a thousand years to the future would take you about 24 years on your in your spaceship.
+Well, you could have a one g acceleration, just like we experience on the Earth. So, if you did that and had that gentle acceleration, which you could obviously stand, then the trip to 1,000 years to the future would take you about 24 years on your in your spaceship.
 
 [00:47:06] Art Bell:  
 You're kidding. For how long? Just for fun, how long would you have to accelerate at one g to achieve 99% of the speed of light. Say,

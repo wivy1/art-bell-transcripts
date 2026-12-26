@@ -758,7 +758,7 @@ For the Earth, it's 23.5 degrees. For Mars, it's 25 degrees. For Jupiter, it's a
 Absolutely.
 
 [01:15:07] Richard C. Hoagland:  
-Planets' obliquities change over time. In mainstream models, this is probably due to gravitational and tidal effects between planets, even over millions of miles. This is a small point of contention, but let's assume that's true. What it means is that you can construct models in the computer, which will predict, you know, from here forward or from here back, you know, a million years ago, 5 million years ago, 20 million years ago, what the tilt of the planet would be, and the effect of that on the total solar insolation of the planet, how much energy is absorbed and reflected, and what it would do to the planetary climate.
+Planets' obliquities change over time. In mainstream models, this is probably due to gravitational and tidal effects between planets, even over millions of miles. This is a small point of contention, but let's assume that's true. What it means is that you can construct models in the computer, which will predict, you know, from here forward or from here back, you know, 1 million years ago, 5 million years ago, 20 million years ago, what the tilt of the planet would be, and the effect of that on the total solar insolation of the planet, how much energy is absorbed and reflected, and what it would do to the planetary climate.
 
 [01:15:48] Art Bell:  
 All right, Richard, hold tight for a second. David,

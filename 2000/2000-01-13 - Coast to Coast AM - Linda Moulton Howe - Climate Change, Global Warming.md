@@ -676,7 +676,7 @@ But tricky to do without causing even greater problems.
 Could be, but of course, if we have good models and can predict what's going to happen, then you know we decide what to do on the basis of those predictions.
 
 [01:22:46] Linda Moulton Howe (recording):  
-And at that at that highest level of almost 6 degrees Fahrenheit in a hundred years, which is six times what had happened in just this previous century, would the storms though scale up as well?
+And at that at that highest level of almost 6 degrees Fahrenheit in 100 years, which is six times what had happened in just this previous century, would the storms though scale up as well?
 
 [01:23:00] Tom Wigley (recording):  
 No, they wouldn't. To just give you one concrete example, hurricanes, according to some model predictions, would become more intense. In other words, the winds associated with hurricanes would be stronger, but they wouldn't be five times stronger. They might only be, you know, 5% stronger.

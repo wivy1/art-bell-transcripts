@@ -209,7 +209,7 @@ It deploys out of the 65-foot-long payload bay a Tinkertoy tower that rises up 1
 How strong was it, actually?
 
 [00:13:59] Richard C. Hoagland:  
-It could withstand a force of about three hundred and fifty pounds.
+It could withstand a force of about 350 pounds.
 
 [00:14:04] Art Bell:  
 Okay.

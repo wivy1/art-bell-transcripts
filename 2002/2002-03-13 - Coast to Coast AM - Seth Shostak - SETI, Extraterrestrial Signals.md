@@ -951,7 +951,7 @@ And you know what that march of technology is going to be? There's something in 
 And so it seems to.
 
 [01:24:45] Seth Shostak:  
-It does. You keep throwing out those computers every every couple of years. You got to throw out your computer and buy a new one because the technology has marched on. Well, that technology affects what we're doing, and on the basis of this march of technology, you can kind of estimate how many stars you're going to be able to look at, say, ten years from now or twenty years from now. And it's not going to be another 600 stars. It's going to be 600,000 stars.
+It does. You keep throwing out those computers every every couple of years. You got to throw out your computer and buy a new one because the technology has marched on. Well, that technology affects what we're doing, and on the basis of this march of technology, you can kind of estimate how many stars you're going to be able to look at, say, 10 years from now or 20 years from now. And it's not going to be another 600 stars. It's going to be 600,000 stars.
 
 [01:25:08] Art Bell:  
 Wow.

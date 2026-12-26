@@ -360,7 +360,7 @@ Well, yeah, I've talked to a lot of cops, and what cops will tell you privately 
 Right.
 
 [00:35:58] Billy Rogers:  
-Right. So they have very little discretion on the street, and what's real interesting when you look at the national numbers, in 1990 only about 300,000 people were arrested for marijuana possession. Ten years later, it goes up to 750,000. Well, marijuana use didn't increase. What happened was, law enforcement officers have been given much less discretion through the years in terms of who they can arrest and who they can't. I mean, back in the '70s and '80s, I mean, you know, law enforcement officers generally have a pretty good idea of who the good guys are, who the bad guys are.
+Right. So they have very little discretion on the street, and what's real interesting when you look at the national numbers, in 1990 only about 300,000 people were arrested for marijuana possession. 10 years later, it goes up to 750,000. Well, marijuana use didn't increase. What happened was, law enforcement officers have been given much less discretion through the years in terms of who they can arrest and who they can't. I mean, back in the '70s and '80s, I mean, you know, law enforcement officers generally have a pretty good idea of who the good guys are, who the bad guys are.
 
 [00:36:30] Art Bell:  
 Sure.
