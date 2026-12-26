@@ -3624,7 +3624,7 @@ And it seems that he had an investigator and he's going to reveal this on his ta
 No. Really?
 
 [02:53:14] Caller 39 (Dan):  
-Huh.
+Uh-huh.
 
 [02:53:14] Art Bell:  
 Where is the illegitimate son?
@@ -3632,7 +3632,7 @@ Where is the illegitimate son?
 [02:53:17] Caller 39 (Dan):  
 In Arkansas.
 
-[02:53:17] Unknown Speaker 1:  
+[02:53:17] Art Bell:  
 Arkansas.
 
 [02:53:18] Caller 39 (Dan):  
@@ -4101,11 +4101,8 @@ Yeah.
 [03:15:48] Art Bell:  
 Imagine-
 
-[03:15:48] Unknown Speaker 2:  
-It's-
-
-[03:15:49] Caller 47 (Tad):  
-It's- it's incredible. And like the other caller mentioned, you know, the Goldman that was killed was a very fit individual, and, you know, I keep reading that he put up a fierce fight. And I can't imagine too many people, you know, that probably could have killed him other than someone really big and strong like O.J. I mean, because, you know, it was hand to hand. It wasn't like a gun.
+[03:15:48] Caller 47 (Tad):  
+It's- it's in- it's incredible. And like the other caller mentioned, you know, the Goldman that was killed was a very fit individual, and, you know, I keep reading that he put up a fierce fight. And I can't imagine too many people, you know, that probably could have killed him other than someone really big and strong like O.J. I mean, because, you know, it was hand to hand. It wasn't like a gun.
 
 [03:16:16] Art Bell:  
 Yeah. Well, I, you know, we've still got to reserve judgment, innocent until proven guilty. But, boy, I'll tell you, it's piling. It's piling up.

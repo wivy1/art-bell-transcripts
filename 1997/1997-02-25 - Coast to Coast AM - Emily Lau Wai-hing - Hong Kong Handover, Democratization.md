@@ -341,7 +341,7 @@ You're absolutely right.
 Well, the American people then should watch very closely what happens in Hong Kong in the coming months. All right, Emily, we are going to open the phone lines and let you talk to the American people in the next hour if you can stay. All right? All right. Good. Emily Lau is my guest, a member of the Hong Kong Legislative Council. If it can happen there, it can happen here.
 
 [00:43:40] Unknown Speaker 1:  
-Worldwide humiliation.
+For worldwide humiliation.
 
 [00:44:28] Art Bell:  
 You may never have been there, but Hong Kong is one of the most beautiful places in the entire world. It's free, it's fun, it's rich, it's capitalist, and it's about to change. My guest is Emily Lau. She's in Hong Kong. As a matter of fact, she is a member of the Hong Kong Legislative Council. She is a spokesperson for a pro-democracy group there called The Frontier. She's probably going to be in trouble when the takeover occurs in July, we'll hope not, but she probably is going to be. The Chinese people, so far, according to Emily, don't seem to be exactly rallying behind the cause. They're scared, or they're lazy, or we're not sure what the situation is. They're probably unsure of what's going to occur. If you have any questions for Emily Lau, now would be a good time. We're going to devote this hour, as much as possible, to your questions. Emily Lau, a member of the Hong Kong Legislative Council, back in a moment.

@@ -3143,7 +3143,7 @@ That businesses should be encouraged. They should have the spirit, and they shou
 Don't do it. You know, Doc. You know what that is? That's the thousand points of light.
 
 [03:15:06] Caller 39 (Doctor Democrat):  
-Exactly.
+Exactly. I mean-
 
 [03:15:07] Art Bell:  
 Yes, that's George Bush's thousand points of light.
@@ -3184,7 +3184,7 @@ So you're saying they'll burn our cities down?
 Republicans are trying to divide us.
 
 [03:15:50] Art Bell:  
-Uh-huh. All right, Doc. Thanks. Yeah, little burner. Thousand points of affirmative action light. Yes, siree, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
+Uh-huh. All right, Doc. Thanks. Yeah, they'll burn our- thousand points of affirmative action light. Yes, siree, sir. If that's what he was calling for, then that's utterly legitimate, and I have no problem with it at all. But see, I was listening to him, and he seemed to be saying to me that he wanted to change affirmative action, not eliminate it, but change it. Now, if it's utterly voluntary, if the whole thing is voluntary, then we're talking about a thousand points of affirmative action light, and I have no problem with that at all, none whatsoever.
 
 But that that just isn't what I heard our president say, and it seems to me that if you retain affirmative action, then you're saying there must be, because of the definition of it, there's got to be some sort of preference given, some sort of a quota fulfilled. It inevitably inexorably leads to that. It must lead to that. So how do you have both? How do you have both? No, I'm sorry, Doc. I just didn't hear it as a thousand points of light speech. I heard it as we shouldn't end it yet. I'm pretty sure that's what he said, Doc. Actually,
 

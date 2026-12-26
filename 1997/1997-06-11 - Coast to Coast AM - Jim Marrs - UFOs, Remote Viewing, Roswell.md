@@ -2417,7 +2417,7 @@ Emily Lau.
 [03:22:12] Caller 21 (Juanita):  
 Yes, and I agree with you. I feel very sorry for them in Hong Kong. I lived under the communists for two years in Shanghai.
 
-[03:22:20] Unknown Speaker 1:  
+[03:22:20] Art Bell:  
 Mm-hmm.
 
 [03:22:21] Caller 21 (Juanita):  
@@ -2628,16 +2628,13 @@ That's right.
 But I would appreciate if you were to keep us abreast of this. And do you have any idea what day of the week Doctor Franks will be on? I'm very much interested in hearing about him.
 
 [03:31:18] Art Bell:  
-Well, not yet. I just know that we're close to locking him in as a guest. And the moment I know what day of the week, I promise you, I'll start promoting.
-
-[03:31:30] Unknown Speaker 2:  
-Yeah,
+Well, not yet. I just know that we're close to locking him in as a guest. And the moment I know what day of the week, I promise you, I'll start promoing.
 
 [03:31:30] Caller 24 (Jeff):  
-I appreciate it. My work schedule is all messed up the way it is now. But as for that individual who decided to call all of human life an infestation,
+Yeah, I appreciate it. My work schedule is all messed up the way it is now. But as for that individual who decided to call all of human life an infestation,
 
 [03:31:40] Art Bell:  
-Yeah,
+Yeah. Oh, yeah.
 
 [03:31:41] Caller 24 (Jeff):  
 I think that that's a little bit strong language. If someone said there's too many Africans in Africa and too many Asians in Asia, you'd call that racist. He makes a slam against the human race, and I think he ought to be ashamed of himself.

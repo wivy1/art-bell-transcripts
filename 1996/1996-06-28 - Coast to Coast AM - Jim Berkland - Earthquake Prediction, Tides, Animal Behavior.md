@@ -3161,22 +3161,37 @@ Wow.
 Where are, where are you?
 
 [03:09:01] Caller 22 (Melissa):  
-This is Melissa
+This is Melissa. Houston.
 
 [03:09:02] Art Bell:  
-Houston. Houston.
+Houston. Hi, Melissa.
 
 [03:09:04] Caller 22 (Melissa):  
-Hi, Melissa. Another fascinating, a very interesting guest, Art. Thank you. As always, I wanted to ask both of you if you are aware that beginning this month, the entire West Coast from Mexico to Seattle will be having a multi-jurisdictional task force exercise. Exercise 140, I think they call it.
+Another fascinating, a very interesting guest, Art.
 
-[03:09:26] Unknown Speaker 15:  
+[03:09:07] Art Bell:  
+Thank you.
+
+[03:09:07] Caller 22 (Melissa):  
+As always, I wanted to ask both of you if you are aware that beginning this month, the entire West Coast from Mexico to Seattle will be having a multi-jurisdictional task force exercise. Exercise 140, I think they call it.
+
+[03:09:26] Art Bell:  
+Mm-hmm.
+
+[03:09:26] Jim Berkland:  
 Really?
 
 [03:09:27] Caller 22 (Melissa):  
-Yes, and it's involving, I guess, huge foreign troops that have been flying in all week into Miramar Naval Air Station and Brown Field. I don't know much about these, you know, military exercises. I think, Art, you mentioned you were in the military at one time. I
+Yes, and it's involving, I guess, huge foreign troops that have been flying in all week into Miramar Naval Air Station-
+
+[03:09:34] Jim Berkland:  
+Huh.
+
+[03:09:34] Caller 22 (Melissa):  
+And Brown Field. I don't know much about these, you know, military exercises. I think, Art, you mentioned you were in the military at one time, but-
 
 [03:09:43] Art Bell:  
-Was in the Air Force, yes.
+I was in the Air Force, yes.
 
 [03:09:44] Caller 22 (Melissa):  
 Oh, Air Force, yes.
@@ -3319,7 +3334,7 @@ Yes.
 [03:15:02] Caller 23 (Smokin’ Joe):  
 And they have a Fortean Times. I really love that website. It's my favorite.
 
-[03:15:07] Unknown Speaker 16:  
+[03:15:07] Jim Berkland:  
 Huh.
 
 [03:15:10] Caller 23 (Smokin’ Joe):  
@@ -3426,11 +3441,11 @@ Well, keep them small.
 [03:18:56] Art Bell:  
 This program, the one we're doing right now, is going to repeat Sunday night, Monday morning.
 
-[03:19:03] Unknown Speaker 17:  
+[03:19:03] Jim Berkland:  
 Oh.
 
 [03:19:04] Art Bell:  
-Oh, and then by then we're going to be we're going to have what a full moon.
+Oh, and then by then we're going to be- we're going to have, what, a full moon?
 
 [03:19:07] Jim Berkland:  
 Yeah, the full moon is on the thirtieth, and it'll be the highest tides on the first.

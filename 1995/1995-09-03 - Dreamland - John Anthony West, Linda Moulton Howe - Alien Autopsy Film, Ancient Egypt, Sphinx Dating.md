@@ -320,7 +320,7 @@ You know, I don't know. It depends. You see, a lot of people say this because yo
 How does this stuff work?
 
 [00:38:41] John Anthony West:  
-And it was on the leading edge of technology for that particular period of time. As a language, I mean, if you know the things the way I do, you know. I mean, it's not as though it's there in public view. For example, you can shut down the pyramid, which in fact has been done periods of time over the last few years, for months at a time, not let anybody in, and do all kinds of stuff in secret, and God knows what they'd ever find because that they could conceal. The thing's not so easy. I mean, if they've got a team out there and they're going to drill holes, they're in public view of the whole wide world, including all of my pals, the camel drivers and the guards and people around. And you know, it's not a big deal to drill a hole and stick a fiber optic camera in there. No, but then to think that if they were doing anything secretly, there's a good chance that that maybe we find out. Otherwise, yeah, otherwise they might well not tell anybody.
+And it was on the leading edge of technology for that particular period of time. As a language, I mean, if you know the things the way I do, you know. I mean, it's not as though it's there in public view. For example, you can shut down the pyramid, which in fact has been done periods of time over the last few years, for months at a time, not let anybody in, and do all kinds of stuff in secret, and God knows what they'd ever find because that they could conceal. The Sphinx, not so easy. I mean, if they've got a team out there and they're going to drill holes, they're in public view of the whole wide world, including all of my pals, the camel drivers and the guards and people around. And you know, it's not a big deal to drill a hole and stick a fiber optic camera in there. No, but then to think that if they were doing anything secretly, there's a good chance that that maybe we find out. Otherwise, yeah, otherwise they might well not tell anybody.
 
 [00:39:37] Art Bell:  
 Sure. Well, I mean, if it was information that was basically telling us we're going down the same end road that others have gone down previously, very quickly headed that way, there would be a very strong, strong force which would not want to change direction radically, but continue down the same profitable road we're on right now for those who are making the great profit. Hold on one moment, John, and I'll be back with you in just one moment. This is Dreamland.
@@ -798,14 +798,23 @@ Mm-hmm.
 [01:21:39] Caller 6 (Mark):  
 I can call in a couple nights and give you a recording.
 
-[01:21:42] Art Bell:  
+[01:21:42] John Anthony West:  
 Yes.
 
 [01:21:44] Caller 6 (Mark):  
-And maybe take it further, but that is the word from one person that's working on the Hubble.
+And maybe take it further, but that-
+
+[01:21:46] John Anthony West:  
+Uh-huh.
+
+[01:21:46] Caller 6 (Mark):  
+That is the word from one person that's working on the Hubble.
 
 [01:21:49] Art Bell:  
-All right. Yes.
+All right.
+
+[01:21:49] John Anthony West:  
+Yes.
 
 [01:21:49] Caller 6 (Mark):  
 And they say this thing is 3,000 miles across, or something. Now, it seems like something you know, like Halley's Comet, that comes through every, I don't know how often. Wouldn't something this big have come through before?

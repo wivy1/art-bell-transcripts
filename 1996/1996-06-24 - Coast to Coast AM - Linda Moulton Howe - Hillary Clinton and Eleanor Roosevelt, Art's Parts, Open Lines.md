@@ -2751,10 +2751,10 @@ Anyways,
 Wrong garage.
 
 [02:17:25] Caller 50:  
-Probably. Anyways, I'd like to say that marijuana it is addictive, because I used to be addicted to it psychologically.
+Probably. Anyways, I'd like to say that marijuana, it is addictable, because I used to be addicted to it psychologically.
 
-[02:17:34] Unknown Speaker 9:  
-Huh.
+[02:17:34] Art Bell:  
+Uh-huh.
 
 [02:17:34] Caller 50:  
 It used to be where you'd smoke so much pot that pretty much everything else in your everyday life was boring. Nothing else was fun but smoking pot.
@@ -2871,13 +2871,10 @@ Okay.
 Is that it?
 
 [02:20:13] Caller 51:  
-That's it.
-
-[02:20:14] Unknown Speaker 10:  
-And
+That's it. Thanks a lot.
 
 [02:20:14] Art Bell:  
-What Stop, stop smoking that stuff, sir. Wildcard line, you're on the air.
+Okay. Stop, stop smoking that stuff, sir. Wildcard line, you're on the air.
 
 [02:20:19] Caller 52 (Jim):  
 Hi,
@@ -3487,13 +3484,10 @@ Yes, I'm Eddie from Roswell, New Mexico.
 Hello, Eddie.
 
 [02:40:33] Caller 62 (Eddie):  
-Hi. I just wanted to say thank you for all the informative stuff that I get to listen to. Get a little nervous there, but I just wanted to mention that and hope everything gets to be okay. With the more information you turn out to give to us,
-
-[02:40:55] Unknown Speaker 11:  
-So
+Hi. I just wanted to say thank you for all the informative stuff that I get to listen to. Get a little nervous there, but I just wanted to mention that and hope everything gets to be okay with the more information you turn out to give to us. So, thank you from-
 
 [02:40:55] Art Bell:  
-Well as we get it, Eddie, we'll pass it on to you. Be sure of that. Wildcard line, you're on the air.
+Well, as we- as we get it, Eddie, we'll pass it on to you. Be sure of that. Wildcard line, you're on the air.
 
 [02:41:00] Caller 63:  
 Hello, Art.

@@ -2405,7 +2405,7 @@ Yeah. Yes, and I got a question for you because if you think about the diversity
 Yes.
 
 [03:21:02] Caller 18:  
-The fact is that. know most most life on Earth is not human-looking? Is that correct?
+The fact is that, you know, most- most life on Earth is not human-looking. Is that correct?
 
 [03:21:11] Art Bell:  
 Well, you're referring to the entire animal or mammal kingdom, or what?

@@ -523,6 +523,9 @@ Yeah.
 [00:30:28] Michael Marcum:  
 And well, this other friend, basically a relative of a friend of mine, basically I had him over. I can't remember what the heck he was there for, but anyhow, long story short, he finds that BB gun and decides to shoot birds with it.
 
+[00:30:43] Art Bell:  
+Uh-huh.
+
 [00:30:43] Michael Marcum:  
 Thing is, though, when he was doing that, he wasn't thinking of what was behind the birds, and he ended up shooting a couple holes across and neighbor's sliding glass door across the street.
 
