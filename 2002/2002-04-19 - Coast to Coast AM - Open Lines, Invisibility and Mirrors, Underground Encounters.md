@@ -1060,7 +1060,7 @@ Yeah, well, it would be a dozer.
 Yeah, so
 
 [01:16:05] Art Bell:  
-No question. I appreciate the call, sir. Thank you. Very interesting. But but again, think about it. How would modern society react to a biblical or biblically prophesized event literally coming true? Huh? A giant hole beginning to spew locusts all over the world, which then were got big and attacked people. There'd be there'd be a human locust war. The United Nations would convene. We would talk about the use of nuclear weapons and all sorts of things. That would be the modern response. You know, back in old biblical times, there'd be no defense, right? People just locusts would carry them away. Today, we've got nukes. East of the Rockies, you're on the air. Hello.
+No question. I appreciate the call, sir. Thank you. Very interesting. But again, think about it. How would modern society react to a biblical or biblically prophesized event literally coming true? Huh? A giant hole beginning to spew locusts all over the world, which then were got big and attacked people. There'd be there'd be a human locust war. The United Nations would convene. We would talk about the use of nuclear weapons and all sorts of things. That would be the modern response. You know, back in old biblical times, there'd be no defense, right? People just locusts would carry them away. Today, we've got nukes. East of the Rockies, you're on the air. Hello.
 
 [01:16:53] Caller 11 (Tom):  
 Hi, Art.
@@ -3207,7 +3207,7 @@ Right. It was a little bit actually a little bit longer. Longer than the aircraf
 Colonel, Colonel, a straight out question is: Do you believe that you recovered an alien craft?
 
 [03:18:46] Caller 31 (Mark):  
-I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But but technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
+I've never, you know, I've had conversation with the individual, my friend, that actually was there. We're still in contact quite often. I can't definitively say that it was. I can only say that it was a an object that didn't belong there, and certainly would not have belonged there 30 or 40 years prior to when we were on site. And no visible means of you know, if you anticipate it was an aircraft and I saw a cockpit, I would say it was definitely somebody's here that was in development. But technology would not allow you to fly such a craft 30 or 40 years ago without some type of visual.
 
 [03:19:30] Art Bell:  
 You ever, and I don't suppose you did, get feedback on any of the missions like that one?

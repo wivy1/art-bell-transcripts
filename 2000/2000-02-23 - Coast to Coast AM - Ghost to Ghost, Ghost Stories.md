@@ -1581,7 +1581,7 @@ Yeah, yeah, yeah.
 After that, never again.
 
 [01:29:15] Art Bell:  
-Take care. You see now, how do you account for that? I mean, certainly, you could make the case that two people holding on to something, moving it about the board to various letters, would spell out something that would come from the subconscious of those doing the the movement. But not in another language, and not can you read me in Portuguese of all things? Ouija boards. East of the Rockies, you're on the air. Good morning.
+Take care. You see now, how do you account for that? I mean, certainly, you could make the case that two people holding on to something, moving it about the board to various letters, would spell out something that would come from the subconscious of those doing the movement. But not in another language, and not can you read me in Portuguese of all things? Ouija boards. East of the Rockies, you're on the air. Good morning.
 
 [01:29:55] Caller 13:  
 Art, I have a story for you. Of Watch what you ask for.

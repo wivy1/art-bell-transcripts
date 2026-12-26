@@ -1446,7 +1446,7 @@ Well.
 What you know, who you know. But
 
 [02:55:17] Sean David Morton:  
-It is. It's all you know. The Hollywood's all about relationships and perceptions. And so here it's going to be all about you know this new paradigm that's coming into view is going to be about literally very much the the U.S. going back to almost like a tribal system where it's a you know large groups of people then are interacting very much like the American Indians did.
+It is. It's all you know. The Hollywood's all about relationships and perceptions. And so here it's going to be all about you know this new paradigm that's coming into view is going to be about literally very much the U.S. going back to almost like a tribal system where it's a you know large groups of people then are interacting very much like the American Indians did.
 
 [02:55:35] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton.

@@ -338,7 +338,7 @@ Well, now that is true. You know, you do have a point there, although, well, it 
 And yes, you think, and then devised some of what they did based on the observed technology.
 
 [00:40:12] Caller 7 (Louis):  
-Well, to them it looked real, so that must have been to them how things were going to be. But then also too, you could maybe even surmise that when those movies come out, and Nostradamus says in the year 2000-something that you know the world's going to end. Well, that movie came out then, and maybe perhaps it does end, even though maybe not like in the movies, but, but in another way.
+Well, to them it looked real, so that must have been to them how things were going to be. But then also too, you could maybe even surmise that when those movies come out, and Nostradamus says in the year 2000-something that you know the world's going to end. Well, that movie came out then, and maybe perhaps it does end, even though maybe not like in the movies, but in another way.
 
 [00:40:43] Art Bell:  
 Well, here's something to think about. All of our television programs at the speed of light are zooming into space. At some point, some alien civilization out there is going to begin receiving American television. Milton Berle is going to be on their screens. Oh yeah, I Love Lucy is going to be scorching across their little alien screens, and you just got to wonder. White screen. Yeah, there you go. And as time goes on, and they observe our society through the eyes only of television, what do you suppose they would conclude about us?

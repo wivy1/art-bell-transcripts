@@ -1201,7 +1201,7 @@ And I, like you, believe there's something happening. There is. world probably n
 That'd be nice.
 
 [02:00:06] Caller 15 (Dave):  
-What would you think? And this is a what if: if there was a a new substance developed that cured all the major diseases out there in conditions, what do you think that would do for the world?
+What would you think? And this is a what if: if there was a new substance developed that cured all the major diseases out there in conditions, what do you think that would do for the world?
 
 [02:00:21] Art Bell:  
 Alleviate a lot of human suffering.

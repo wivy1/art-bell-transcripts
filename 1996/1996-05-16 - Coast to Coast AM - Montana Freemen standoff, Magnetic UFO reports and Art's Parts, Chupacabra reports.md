@@ -283,7 +283,7 @@ It's a wonderful idea. I'm not sure that there is anything specific about the sa
 Well, okay. Now I've got another thing here too. Has anybody at all been able to get saliva samples from a sucked goat for testing for DNA testing that you know of?
 
 [00:32:25] Art Bell:  
-Not, not that I know of. But, but you would think that too would be possible,
+Not, not that I know of. But you would think that too would be possible,
 
 [00:32:31] Caller 6:  
 Right?

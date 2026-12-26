@@ -1170,7 +1170,7 @@ Are all of a sudden experiencing a slowing. Something that the scientists cannot
 Okay. That's very interesting because inertia can't explain that. Friction cannot explain that.
 
 [01:42:30] Art Bell:  
-They talk about dark matter. That might something like that might explain it. Who knows? But but they are slowing.
+They talk about dark matter. That might something like that might explain it. Who knows? But they are slowing.
 
 [01:42:37] Carl Edward Baugh:  
 Dark matter is still speculation. It's needed if we're going to explain the universe in evolutionary terms, but no one has ever found the dark matter, so that probably doesn't explain it

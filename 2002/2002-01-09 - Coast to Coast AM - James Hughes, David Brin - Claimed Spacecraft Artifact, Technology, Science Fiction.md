@@ -83,7 +83,7 @@ Well, presumably they have no dumping laws in. Why in outer space, you know? Yea
 But when is the UFO going to follow any sort of anything about dumping? I mean, they they obviously you said they came right over a junkyard. By the way, what was your friend doing in a junkyard? You don't often.
 
 [00:09:29] James Hughes:  
-Well, he had an intense curiosity about everything, and he would ride his cycle in the the different places
+Well, he had an intense curiosity about everything, and he would ride his cycle in the different places
 
 [00:09:37] Art Bell:  
 And including junk. In other words, just sort of.
@@ -1294,7 +1294,7 @@ Oh, oh, it's worthy to argue the point.
 No, no, no, no. Forget arguing. Although it's fun, I was thinking, isn't it worthy to pursue the knowledge of when it actually does begin?
 
 [01:14:22] David Brin:  
-But, but we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are created by fertilization inside a human woman self abort. I mean, you know, if if if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
+But we honestly don't know. There is a huge ambiguity during gestation, during the development of the fetus. For instance, two thirds of embryos that are created by fertilization inside a human woman self abort. I mean, you know, if if if this was such a terrible thing, why would that be allowed to happen? It's because there's an editing process that goes on during the first three months. In any event, there's a choice that the mother makes. Well, this one's this one's not working out. I don't want this.
 
 [01:14:57] Art Bell:  
 Kind of a quality, natural quality control process.

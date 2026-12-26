@@ -398,7 +398,7 @@ I just think this guy's doing an honorable thing by defending this man. He has a
 He does. It's true. Yes,
 
 [00:27:16] Caller 4:  
-Absolutely. And it's a shame that these people in Oklahoma had to be killed. But but no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
+Absolutely. And it's a shame that these people in Oklahoma had to be killed. But no matter how many people that he killed in Oklahoma, it's nothing worse than what the government did to those people in Waco.
 
 [00:27:30] Art Bell:  
 I keep hearing that again and again, as though one justifies the other. It doesn't justify it. Why do we still have to live in this? Then why do you say it? Either one of you.

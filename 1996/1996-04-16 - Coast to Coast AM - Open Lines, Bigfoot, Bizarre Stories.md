@@ -2214,7 +2214,7 @@ Right.
 And it was the whole thing was hairy. Now, and not dressed. I mean, that is not, to a hunter, a human.
 
 [02:03:30] Caller 33 (Ron):  
-No, that's I agree. But but at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
+No, that's I agree. But at that point, see, I mean, I'm just talking about things going really fast when this happens here. You put this, you see this thing crouch, and obviously you see when you're doing that. Usually the eyes give away the animal first thing. That's what's going to reflect. Okay, they see that they put the light on it, they bring the rifles right up to scope, and probably at that very instant the animal stands up in the scope so they can see it see through the scope, and that's when he said that he had no doubt of what it was.
 
 [02:04:02] Art Bell:  
 Tell me something.

@@ -38,7 +38,7 @@ Well, first I just want to, Art, get in one thing, and hope we can get to it at 
 Oh, we, we absolutely will.
 
 [00:04:21] Steven Schiff:  
-But but starting at the beginning, as you asked, I must say I've never asked for an investigation of the Roswell incident in those terms. What I asked for was what government records might still exist about the Roswell incident, so that I can make those public, which I've now done.
+But starting at the beginning, as you asked, I must say I've never asked for an investigation of the Roswell incident in those terms. What I asked for was what government records might still exist about the Roswell incident, so that I can make those public, which I've now done.
 
 [00:04:41] Art Bell:  
 Why? Why did - why were you curious? Was it a constituent?
@@ -300,7 +300,7 @@ That's right.
 [00:22:24] Steven Schiff:  
 In a nutshell, the story said that I concluded that the crashed vehicle was this new Air Force explanation of a detection device for Soviet nuclear testing. Absolutely not true. What I did say was I never believed the original weather balloon story, which does not convert into accepting the new story at face value. That was the creation of the author.
 
-And further, just the the subheadlines reads in the Albuquerque Journal: ‘The GAO report backs the balloon story.’ Now that's a subjective interpretation, but it's not mine. I think the GAO was careful not to back any, um-
+And further, just the subheadlines reads in the Albuquerque Journal: ‘The GAO report backs the balloon story.’ Now that's a subjective interpretation, but it's not mine. I think the GAO was careful not to back any, um-
 
 [00:23:05] Art Bell:  
 Well, I-

@@ -2289,7 +2289,7 @@ Well. Do you honestly consider that to be an abnormal reaction on her part?
 No, that's what the problem is. It's not abnormal. It's part of human nature to seek revenge. It's part. Actually, it has something to do with a part of our brain called the R X, the part that the center of aggression. But certainly, if wrong, if it's wrong to torture someone, certainly it would be wrong to torture someone in any light, wouldn't it?
 
 [01:43:08] Art Bell:  
-Yes, I think so, Charlie. I actually agree with that. But, but on the other hand, I, I understand. What about that part of the brain that deals with justice? Huh?
+Yes, I think so, Charlie. I actually agree with that. But on the other hand, I, I understand. What about that part of the brain that deals with justice? Huh?
 
 [01:43:19] Caller 26 (Charlie Liberal):  
 Yeah, but see, that's where we confuse things. Justice and revenge are two separate things. And you want to know something? The strange thing is that you'll see people who get horrible things done to them. You know, their family, somebody kills their family, or rapes their kid, or something like that. And they actually get so engulfed in it that they become victims in a way themselves. I'm certainly not saying that you shouldn't feel hatred for someone who does something horrible to you, but I think it can reach such a point that, that you become a victim. That it's almost like it becomes a poison. Once, once it becomes a poison, it doesn't. It not only attacks the person that you're going after, but all it starts eating at you too. And I think that's what the problem is with a lot of people. And certainly, if it can happen to an individual, it can happen to a society. And I think that's what we need to try to avoid.

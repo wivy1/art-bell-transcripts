@@ -739,7 +739,7 @@ Oh, much too late.
 Or to come out with another cover story, and their cover stories have so far not gotten them very far. Nobody's believed them anyway.
 
 [00:40:10] Art Bell:  
-Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the, the one they stuck to for all those years. And here recently, they came out and said, "Wrong, it wasn't a weather balloon. We lied. We admit it. It was a weather balloon. It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
+Well, to me, it's a little like the Fuhrman tapes. They first said it's a saucer, Major Jesse Marcel. Then, what, twenty minutes, forty minutes later, they said, "Oh no, it's a weather balloon." And that story was the one they stuck to for all those years. And here recently, they came out and said, "Wrong, it wasn't a weather balloon. We lied. We admit it. It was a weather balloon. It was a, a special balloon train or something to detect Russian nuclear testing or whatever. Sort of a it wasn't a balloon. It was a different kind of balloon story."
 
 [00:40:41] Bob Shell:  
 And as of last week, they were thinking about releasing a new story, claiming it was a crashed B-26 carrying an A-bomb.

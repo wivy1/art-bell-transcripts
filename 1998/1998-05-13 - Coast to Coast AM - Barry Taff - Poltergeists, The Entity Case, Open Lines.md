@@ -2336,7 +2336,7 @@ Thanks, bye.
 We will be right back.
 
 [03:17:37] Art Bell:  
-Morning, everybody. Somebody just sent me this. It's a big black blob in the middle of a a fax page, and it says, "Art, California weather at a glance." The question is, what in the hell is going on, and is whatever it is here to stay? And boy, do I agree with that, Dusty. Thank you. I agree. What is going on, and is it here to stay? Is it simply the dying remnant of El Nino, as a number of meteorologists are suggesting, or is it something that is settled in and simply something that will continue to change? I'm not so sure they know. Are you? East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Hello.
+Morning, everybody. Somebody just sent me this. It's a big black blob in the middle of a fax page, and it says, "Art, California weather at a glance." The question is, what in the hell is going on, and is whatever it is here to stay? And boy, do I agree with that, Dusty. Thank you. I agree. What is going on, and is it here to stay? Is it simply the dying remnant of El Nino, as a number of meteorologists are suggesting, or is it something that is settled in and simply something that will continue to change? I'm not so sure they know. Are you? East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. West of the Rockies, you're on the air. Hello.
 
 [03:18:38] Caller 26 (Pete):  
 Art Bell.

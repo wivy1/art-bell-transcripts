@@ -3095,7 +3095,7 @@ I must tell you, the reaction to the program last night was really, really inten
 No, no, I respect it.
 
 [03:27:28] Art Bell:  
-But there were a lot of people who loved him as you did. But but on the other side, there really were a lot of people who said that they thought he was a cynical, down, angry—you know they made a lot of a lot lot of words like that that were used, and others that I won't repeat here. And then others sort of saw through that.
+But there were a lot of people who loved him as you did. But on the other side, there really were a lot of people who said that they thought he was a cynical, down, angry—you know they made a lot of a lot lot of words like that that were used, and others that I won't repeat here. And then others sort of saw through that.
 
 [03:27:57] Caller 25 (Christopher):  
 And man's tired.

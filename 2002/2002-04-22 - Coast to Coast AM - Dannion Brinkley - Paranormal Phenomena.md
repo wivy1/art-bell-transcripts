@@ -1020,7 +1020,7 @@ Okay. Well, it's just
 Like that.
 
 [01:13:27] Art Bell:  
-But but still, there was a presence there that had some kind of physical form.
+But still, there was a presence there that had some kind of physical form.
 
 [01:13:33] Dannion Brinkley:  
 Yeah, the it was it molded itself. It looked like a hologram made of color. It looked like a body, a body of a being.

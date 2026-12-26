@@ -3451,7 +3451,7 @@ Know why you want us to buy that that water filter system.
 Well i i i don't want to I don't want to demean Portland's water supply in any way.
 
 [02:41:36] Caller 41 (Kendra):  
-Oh no, not at all. But but you know we know that there's something in that filter that makes everybody you know stay with Art Bell and buy everything.
+Oh no, not at all. But you know we know that there's something in that filter that makes everybody you know stay with Art Bell and buy everything.
 
 [02:41:46] Art Bell:  
 You know, I wasn't going to say that part. All right, look, I've got to go.

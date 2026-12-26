@@ -1760,7 +1760,7 @@ Good question, Ed.
 Yes, because we're not telling the terrorists; we're telling somebody else, telling you. And and if that still deals with the paradox, we think, but we're not sure. The paradox, the way it came up, was if a remote viewer, remote view where Art was going to eat dinner, assuming that he was going to another dinner, that he would be alive. Those those kind of pre some preconceived notions. Would we be? Could we tell Art what our what the data was? Well, it turns out that if you have any intention whatsoever as a viewer to leak that information to the subject, then you can't remote view where they're going to eat dinner. It's tautological.
 
 [01:58:46] Art Bell:  
-But but couldn't paradoxes then conceivably be used as preventative measures after the fact?
+But couldn't paradoxes then conceivably be used as preventative measures after the fact?
 
 [01:58:55] Edward A. Dames:  
 We were talking about pure intelligence collection about knowing something and then stopping it.

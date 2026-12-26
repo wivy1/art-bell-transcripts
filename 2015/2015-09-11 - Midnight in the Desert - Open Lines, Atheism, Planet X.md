@@ -1209,7 +1209,7 @@ And there you go.
 But you don't have a manhole cover up that high, do you?
 
 [00:55:07] Caller 14 (Disconnected Seventy Six):  
-No, I don't. But but I have a garbage chute. I guess that would probably be just to save a second. And you know, it occurs to me that I think that there could be a lot more of these sightings if people would just look up.
+No, I don't. But I have a garbage chute. I guess that would probably be just to save a second. And you know, it occurs to me that I think that there could be a lot more of these sightings if people would just look up.
 
 [00:55:26] Art Bell:  
 It's true. I've said that for years and years that if people would go outside and actually look up. I mean, you miss so much by not looking up. So occasionally, at least, folks look up at the stars. Spend a moment looking at stuff. You'll see a lot.
@@ -2875,7 +2875,7 @@ I see. You're saying that you think dinosaurs never existed, and that these thin
 No, it could very well be true that something like dinosaurs once existed, but you know, all the crazy concoctions they come up with, you know, I'm not exactly the first one to step in line in the I believe everything they're saying line. You know what I mean?
 
 [02:14:29] Art Bell:  
-Huh. But but the big bunch of bones that would be a Tyrannosaurus rex, for example, they're frequently put on display. You just don't believe that. You think it's concocted?
+Huh. But the big bunch of bones that would be a Tyrannosaurus rex, for example, they're frequently put on display. You just don't believe that. You think it's concocted?
 
 [02:14:42] Caller 32:  
 Well, we know actually. If you look back at the records of archaeologists and paleontologists, that many of the dinosaur species that are still popularly portrayed in you know like the Jurassic Park movies, they actually never existed. They were just concocted.

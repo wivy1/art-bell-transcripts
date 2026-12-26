@@ -514,7 +514,7 @@ I agree.
 Ridiculous.
 
 [00:45:44] Kevin Randle:  
-I agree. That's a ridiculous statement. But, but that was his premise, and my response was that there are diseases that are very species-specific, and the fact that we didn't contract some alien bug does not prove that it did or did not happen. All it means is that it did not happen.
+I agree. That's a ridiculous statement. But that was his premise, and my response was that there are diseases that are very species-specific, and the fact that we didn't contract some alien bug does not prove that it did or did not happen. All it means is that it did not happen.
 
 We have no evidence that any of the diseases that are affecting human- the human race today are a result of something that happened at Roswell 47 years ago.
 
@@ -924,7 +924,7 @@ That's right. Kevin, I wanted to ask you, do you have any idea where the remains
 [01:06:55] Kevin Randle:  
 The best information we have is part of the debris went to the Los Alamos National Laboratory. The craft itself and the majority of the debris and the bodies eventually made it to Wright-Patterson Air Force Base, Wright Field at the time. One of the bodies supposedly went to Lowry Army Airfield in 1947 because that's where the Army had its mortuary service.
 
-The information we have now is the craft, the bodies are located in a special facility in the middle of Nevada, which is not part of the Groom Lake, Dreamland, Area 51 complex, but, but that information about it being in Nevada is pretty speculative.
+The information we have now is the craft, the bodies are located in a special facility in the middle of Nevada, which is not part of the Groom Lake, Dreamland, Area 51 complex, but that information about it being in Nevada is pretty speculative.
 
 We can trace the stuff in '47 to the bases in Ohio, and we've got evidence it was there for a period after that, and then, then we have other things that tell us where it may have gone or where it may be still. But of course, you don't dispose of unique samples, so they're somewhere.
 

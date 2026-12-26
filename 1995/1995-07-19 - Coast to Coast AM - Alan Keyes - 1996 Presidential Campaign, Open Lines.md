@@ -2883,7 +2883,7 @@ Well, you know why? Because I don't want to get that started. Oh, I. I'll run on
 That's great.
 
 [03:05:44] Art Bell:  
-Just thank you. That's just I'm writing a book. I'm writing a book. They chased after me to write a book. So yeah, I'm doing it. And that's just one I thought of, The Art of Talk. But I don't know if it sufficiently says what it is. But but I thought it fairly good, The Art of Talk. But see, I don't really want to get this started. That's why I'm not mentioning it. So try not to call me on the air with suggested titles for a book. Send it to me in the mail or fax it to me. Otherwise, we're going to get caught in that quagmire, and I'm never going to be able to get it stopped.
+Just thank you. That's just I'm writing a book. I'm writing a book. They chased after me to write a book. So yeah, I'm doing it. And that's just one I thought of, The Art of Talk. But I don't know if it sufficiently says what it is. But I thought it fairly good, The Art of Talk. But see, I don't really want to get this started. That's why I'm not mentioning it. So try not to call me on the air with suggested titles for a book. Send it to me in the mail or fax it to me. Otherwise, we're going to get caught in that quagmire, and I'm never going to be able to get it stopped.
 
 Hello, Art. Loved the debate tonight. I will say this: Charlie made a very strong case for retaining the 15th Amendment, but I don't recall anybody trying to repeal that. If one were to apply the 15th Amendment in this argument, one would see that affirmative action is by application of quotas and preferential treatments unconstitutional. But then, that's never bothered liberals before. That's from Kevin down in Phoenix.
 

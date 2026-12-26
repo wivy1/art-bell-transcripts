@@ -1311,7 +1311,7 @@ If you're perceiving a future life, then what you're focusing in on is really th
 Right. Right.
 
 [01:53:34] Bruce Goldberg:  
-But but basically, the techniques that you learned there can be applied also if you want to specify to the current life by using- I don't know if you got one of the age progression tapes or the future life progression tapes.
+But basically, the techniques that you learned there can be applied also if you want to specify to the current life by using- I don't know if you got one of the age progression tapes or the future life progression tapes.
 
 [01:53:45] Caller 13 (Joyce):  
 No, I just attended that one seminar.

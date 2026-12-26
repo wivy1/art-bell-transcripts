@@ -2451,7 +2451,7 @@ Have you heard the theory that at least one explanation for those photographs th
 Vaguely, which does what?
 
 [02:17:55] Caller 33:  
-Okay, there's there. I have a short article. I'll fax it to you. But but this guy goes through point by point and explains how this syndrome can cause the exact genetic effects on a human that are depicted in those photographs.
+Okay, there's there. I have a short article. I'll fax it to you. But this guy goes through point by point and explains how this syndrome can cause the exact genetic effects on a human that are depicted in those photographs.
 
 [02:18:13] Art Bell:  
 Oh, you mean six digits, for example, on

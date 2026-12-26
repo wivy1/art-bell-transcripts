@@ -1769,7 +1769,7 @@ He talks.
 He's very good at it.
 
 [02:31:06] Art Bell:  
-Well, he is good at it, sir. I have no idea whether he is as you are a a Leo. I don't even know what he is. First-time caller line, you're on the air.
+Well, he is good at it, sir. I have no idea whether he is as you are a Leo. I don't even know what he is. First-time caller line, you're on the air.
 
 [02:31:19] Caller 21:  
 Hey, it's me, Art.

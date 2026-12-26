@@ -83,7 +83,7 @@ You had to watch very carefully at the end where they ran the credits, because t
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:56] Art Bell:  
-Once again, here I am. CNN reporting that indeed they have detected chemical traces indicating there was an explosive device aboard TWA flight eight hundred. Later reports are saying no, it's not true. Now I expect mystery and a lack of understanding about what has occurred on the part of the terrorists, but you think that you think that the media and our own government could get it together when it comes to something as serious as this. Either it was or it was not. I have a feeling it was. Aren't you overlook the best reason for terrorism? Terrorism to create terror. Whenever a terrorist groups a group claims responsibility for an act, 99% of all the people in the country breathe a big sigh of relief once they realize they don't fit the description of the target victims. But but now with the seemingly senseless bombing of this TWA flight, who can say they feel excluded as they board their next plane, just as in a biological epidemic, we are all now at risk. We are all potential victims. Terrorism, in its purest form. And while I had not considered that, this person is correct. Aren't they? It would be terrorism in its purest form. No real reason, no real motive. None stated. Everybody at risk. Interesting. West of the Rockies, you're on the air. Hi.
+Once again, here I am. CNN reporting that indeed they have detected chemical traces indicating there was an explosive device aboard TWA flight eight hundred. Later reports are saying no, it's not true. Now I expect mystery and a lack of understanding about what has occurred on the part of the terrorists, but you think that you think that the media and our own government could get it together when it comes to something as serious as this. Either it was or it was not. I have a feeling it was. Aren't you overlook the best reason for terrorism? Terrorism to create terror. Whenever a terrorist groups a group claims responsibility for an act, 99% of all the people in the country breathe a big sigh of relief once they realize they don't fit the description of the target victims. But now with the seemingly senseless bombing of this TWA flight, who can say they feel excluded as they board their next plane, just as in a biological epidemic, we are all now at risk. We are all potential victims. Terrorism, in its purest form. And while I had not considered that, this person is correct. Aren't they? It would be terrorism in its purest form. No real reason, no real motive. None stated. Everybody at risk. Interesting. West of the Rockies, you're on the air. Hi.
 
 [00:21:41] Caller 2 (Jim):  
 Good evening.
@@ -2339,7 +2339,7 @@ Yes.
 I want to know: Is it like auto reverse or something so that I can record a whole show without having to get up and change the tape?
 
 [02:00:27] Art Bell:  
-Answer is no. But, but if you go out and get a, you know, you can get more than 90, like 100 to 120, 140.
+Answer is no. But if you go out and get a, you know, you can get more than 90, like 100 to 120, 140.
 
 [02:00:37] Caller 31 (John):  
 Yeah. Now that would be four hours on one side, wouldn't it?

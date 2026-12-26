@@ -162,7 +162,7 @@ Clinton is simply continuing it. But Clinton is a radical socialist, and everyon
 Most recently with the crime bill, which I want to talk to you about.
 
 [00:20:20] Don McAlvany:  
-Sure, let's talk about that too. But but you know Bill Clinton is like you could throw Bill Clinton off the Empire State Building and he would land lightly on his feet like a cat. The guy is like he has not nine lives but 9,000 lives and he just keeps on coming back.
+Sure, let's talk about that too. But you know Bill Clinton is like you could throw Bill Clinton off the Empire State Building and he would land lightly on his feet like a cat. The guy is like he has not nine lives but 9,000 lives and he just keeps on coming back.
 
 [00:20:34] Art Bell:  
 Or if he broke a bone, he'd be in a cast and out of it healed miraculously the next day.
@@ -826,7 +826,7 @@ Now that that was the last question on this long questionnaire, which basically 
 That's exactly what I've heard. Yes.
 
 [01:37:41] Don McAlvany:  
-Yeah, but, but on the other hand, Navy SEALs all over the country. Larry Pratt, head of Gun Owners of America, has talked with a number of Navy SEALs, not all together in different different situations, especially in SEAL Team Six, who have talked about being asked the same question.
+Yeah, but on the other hand, Navy SEALs all over the country. Larry Pratt, head of Gun Owners of America, has talked with a number of Navy SEALs, not all together in different different situations, especially in SEAL Team Six, who have talked about being asked the same question.
 
 So I think we know that the between the National Guard and various areas of the U.S. military, they are preparing preparing to use them in the coming gun confiscation. Obviously, 2,500 ATF agents and even 10,000 FBI agents can't confiscate 200 million firearms from 75 million Americans. So the military, whether it's U.S., UN, National Guard, or some combination of all the above, has to be used. So that communiqué you just got, whether we can confirm it, whether you or you'll know, you'll know in a few weeks if it's true. All right, they're working on that all over the country. All right,
 

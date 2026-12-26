@@ -2134,7 +2134,7 @@ Yeah, or the fast busy. Either one. Sometimes it's one or the other.
 Telling you, we're onto something here. I think we're onto something because I've been around a while now. I'm, you know, 53 years old. And in early in all the earlier years of my life, I never experienced this ever, except maybe as I said on Christmas Day. What has changed?
 
 [01:37:10] Caller 24 (Nick):  
-I don't think it's just the breakup of the phone company, sir. I think it's a little more than that, but that's just an opinion. I don't want to sound like Richard Hoagland right now, although my middle initial is the same as his. But, but I do think it's something. I don't think they're able to carry the loads that they're having. Apparently, they're not.
+I don't think it's just the breakup of the phone company, sir. I think it's a little more than that, but that's just an opinion. I don't want to sound like Richard Hoagland right now, although my middle initial is the same as his. But I do think it's something. I don't think they're able to carry the loads that they're having. Apparently, they're not.
 
 [01:37:33] Art Bell:  
 Yeah, but why have the loads changed? Hey, I've got one idea. I know what it might be.

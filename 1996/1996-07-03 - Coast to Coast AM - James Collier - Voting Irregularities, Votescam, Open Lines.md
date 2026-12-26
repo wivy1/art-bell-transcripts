@@ -503,7 +503,7 @@ Right, and then they put these things in metal boxes, the thousand cards, and th
 Right
 
 [00:33:13] James Collier:  
-Now, when they get there, you see on the video the woman, the guy says, "My seal is broken," and because the video is on them, they didn't put a new one on. And you see a guy taking a a Burger King bag. He under he walks in with it. We didn't know what it was, and he puts it down. And then later, a whole handful, like twenty, thirty seals, appear on the table. And and so we asked the lady in the video. We said, "Well, if if the seal's broken,
+Now, when they get there, you see on the video the woman, the guy says, "My seal is broken," and because the video is on them, they didn't put a new one on. And you see a guy taking a Burger King bag. He under he walks in with it. We didn't know what it was, and he puts it down. And then later, a whole handful, like twenty, thirty seals, appear on the table. And and so we asked the lady in the video. We said, "Well, if if the seal's broken,
 
 [00:33:47] Art Bell:  
 Yes,
@@ -3228,7 +3228,7 @@ Well, you know, if you get you know if you're over in Germany, ask around about 
 I'll also ask about Hansel and Gretel.
 
 [02:37:35] Caller 32:  
-Yeah, plus I've read it in German and everything, and it's a very old story. But but it's just the same way that the Northwest Indians warned their children about: don't go out into the woods because Dzunukwa is going to get you and she's going to eat you. And the only way you can trick her is because she has poor eyesight.
+Yeah, plus I've read it in German and everything, and it's a very old story. But it's just the same way that the Northwest Indians warned their children about: don't go out into the woods because Dzunukwa is going to get you and she's going to eat you. And the only way you can trick her is because she has poor eyesight.
 
 [02:37:57] Art Bell:  
 Oh, all right. Well, listen, I've got to run on that note, but I appreciate the warning.

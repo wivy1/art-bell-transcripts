@@ -1476,7 +1476,7 @@ Yeah, they wouldn't let them play it. So
 Think of all the hate there is in Red China. Take a look around.
 
 [01:35:41] Art Bell:  
-I know, I know that. You know when that was out, and I was working at the time for a a Japanese company on the island of Okinawa, and AFRTS couldn't play that, so we played the hell out of it. We used to play it all the time just to stick it to them.
+I know, I know that. You know when that was out, and I was working at the time for a Japanese company on the island of Okinawa, and AFRTS couldn't play that, so we played the hell out of it. We used to play it all the time just to stick it to them.
 
 [01:35:55] Caller 18:  
 Have you played it on Coast?

@@ -2060,7 +2060,7 @@ I've called you a number of times. I got-I got-I was laughing so hard when I was
 Well, the only reason I told that story is because how could somebody get it that wrong?
 
 [02:07:58] Caller 34 (Doug):  
-Oh, but I heard it before when it was on the air. I've been listening. I'm celebrating a a promotion and one year of listening to you because I started a year ago working at night and that's when I first heard you.
+Oh, but I heard it before when it was on the air. I've been listening. I'm celebrating a promotion and one year of listening to you because I started a year ago working at night and that's when I first heard you.
 
 [02:08:11] Art Bell:  
 But I mean, this lady wrote me a letter and called me a monster, a horrible horrible monster for putting peanut butter and jelly on a cat and throwing it up in the air.

@@ -3268,7 +3268,7 @@ And I do have one discrepancy with it. I mean, I kind of believe in believing be
 Well, would you have believed more or less if you had seen the yeti suddenly appear?
 
 [02:56:59] Caller 46 (Jim):  
-Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But but as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their trail had came like within one foot of where the yeti was. How'd
+Well, It depends. Like for me, from just being a viewer on TV, you know, I just kind of, you know, at first you just kind of laugh at it, you know, thinking maybe it's a little bit of a hoax. But I guess maybe in their shoes, if I was just out there in the woods and something, if I seen something like that, you know, I'd probably believe it. But as far as on TV, and like I said, I saw no tracks. I just saw where that yeti was just sitting in that one spot. But there was no tracks where he went up or down the trail, and their trail had came like within one foot of where the yeti was. How'd
 
 [02:57:40] Art Bell:  
 You like to hear that out in the woods?

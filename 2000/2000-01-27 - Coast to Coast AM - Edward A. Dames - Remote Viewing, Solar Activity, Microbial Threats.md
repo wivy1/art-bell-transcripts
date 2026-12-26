@@ -687,7 +687,7 @@ Right?
 Something driving from behind the scenes, and that is why I focused on Satan. And in part it was to kind of pick up the ball that Father Malachi Martin was dropping because he was dying, and so I looked at Satan. Satan was very arrogant, very beautiful angel, as reported in the scriptures, and the arrogance really was because Satan felt that there was no God, that it was that it was that he could be a God.
 
 [00:52:41] Art Bell:  
-But but if what the Bible said though is is accurate, Satan above all should know there's a God because God tossed him out.
+But if what the Bible said though is is accurate, Satan above all should know there's a God because God tossed him out.
 
 [00:52:47] Edward A. Dames:  
 No, that was after Satan made a decision. Actually, Lucifer made a decision because Satan was Lucifer's lieutenant. Lucifer made a decision to become a God because Lucifer did not believe that there was one; that it was a myth.

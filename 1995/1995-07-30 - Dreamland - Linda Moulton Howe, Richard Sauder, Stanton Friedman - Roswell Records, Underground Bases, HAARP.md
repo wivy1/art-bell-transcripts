@@ -741,7 +741,7 @@ And begin just going down like Pat Boone toward the center of wherever you were 
 Right.
 
 [01:13:09] Art Bell:  
-How far could you probably go? I mean, how deep do volcanoes go when they- when they're inactive? What possibilities are there for descent? They had this little robot they tried to descend into one recently, and it tripped and fell, couldn't get up. They had to rescue it. But- but it's a good line of discussion. What about volcanoes?
+How far could you probably go? I mean, how deep do volcanoes go when they- when they're inactive? What possibilities are there for descent? They had this little robot they tried to descend into one recently, and it tripped and fell, couldn't get up. They had to rescue it. But it's a good line of discussion. What about volcanoes?
 
 [01:13:29] Richard Sauder:  
 You know, you're asking the wrong man. As I said, I don't, I don't really have any substantial expertise in the earth sciences, and I don't have a formal academic background, so I'm afraid I'll have to pass on that one.
@@ -1224,7 +1224,7 @@ Wow, what story!
 There's a gentleman named William Corliss who's written a book, a series of books about anomalies of all kinds.
 
 [01:57:15] Art Bell:  
-But, but the size of a magnetic anomaly to pull a car backwards up a hill is almost unimaginable. It would have to be strong and very localized.
+But the size of a magnetic anomaly to pull a car backwards up a hill is almost unimaginable. It would have to be strong and very localized.
 
 [01:57:22] Richard Sauder:  
 Yeah, evidently they're around the planet here and there. There are nodal points or junctions, if you will, of conjunctions of energies, of forces that produce some unusual effects. And I don't have a good explanation for them, but I have read similar accounts. I have read references to this place in Florida before. We live on an unusual planet, and everything you taught in freshman chemistry 101, 102 does not necessarily rigorously hold in every case at every time. The universe is a strange place.

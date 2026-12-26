@@ -2637,7 +2637,7 @@ Yes.
 Oh, it frightened me to death at first.
 
 [02:38:11] Art Bell:  
-But but you don't regard that as a demonic encounter?
+But you don't regard that as a demonic encounter?
 
 [02:38:14] Caller 9 (Julia):  
 Well, no. It frightened me because it was unusual, and I think we question anything that is unusual.

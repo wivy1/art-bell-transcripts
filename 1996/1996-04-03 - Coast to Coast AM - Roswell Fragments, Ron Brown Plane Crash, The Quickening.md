@@ -1673,7 +1673,7 @@ And I wasn't aware that there were going to be more than one of them. At any rat
 I, I might be, though. I mean, I you know who knows? Any of us might be, and would we even know it?
 
 [02:07:10] Caller 21 (Joe):  
-Well, according to what I understand about the Antichrist, he's not going to be a really nice guy, but he's supposed to be pretty tricky too. So I don't know, maybe maybe one of us is. But but if we were, I think who whichever one of us was it would know. The other thing I wanted to say to you is that
+Well, according to what I understand about the Antichrist, he's not going to be a really nice guy, but he's supposed to be pretty tricky too. So I don't know, maybe maybe one of us is. But if we were, I think who whichever one of us was it would know. The other thing I wanted to say to you is that
 
 [02:07:31] Art Bell:  
 Maybe so, but we wouldn't say it.

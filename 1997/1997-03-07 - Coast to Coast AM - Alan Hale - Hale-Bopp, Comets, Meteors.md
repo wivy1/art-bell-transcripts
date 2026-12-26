@@ -2122,7 +2122,7 @@ And are you familiar with it?
 I've heard of it.
 
 [02:24:38] Caller 11:  
-I haven't. I don't know specifically about it. It's basically a a long drawn out poem. It's more more like Nostradamus's quatrains more than anything, but it really kind of struck me because it hit on things like Vietnam, not specific, saying anything specifically, but it hit on things like Vietnam and Korea and World World War II. Even you can even pick out the OJ trial in it, but yeah, at the very end of it, this was the this was kind of the scary thing that kind of fits in with the tone of the evening. All right, may I read from it real real briefly here? It's just the last eight lines basically.
+I haven't. I don't know specifically about it. It's basically a long drawn out poem. It's more more like Nostradamus's quatrains more than anything, but it really kind of struck me because it hit on things like Vietnam, not specific, saying anything specifically, but it hit on things like Vietnam and Korea and World World War II. Even you can even pick out the OJ trial in it, but yeah, at the very end of it, this was the this was kind of the scary thing that kind of fits in with the tone of the evening. All right, may I read from it real real briefly here? It's just the last eight lines basically.
 
 [02:25:22] Art Bell:  
 All right, go.

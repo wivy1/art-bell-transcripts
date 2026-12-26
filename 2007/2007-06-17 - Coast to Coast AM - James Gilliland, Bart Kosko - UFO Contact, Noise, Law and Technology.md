@@ -437,7 +437,7 @@ Kill it off, it really comes down to signal plus noise minus noise. And if your 
 God, I don't. I hope we don't have to get to that.
 
 [00:48:52] Bart Kosko:  
-I hope so as well. But but for the kinds of sounds you would hear while driving to cancel the hum in your car, or a variety of other things, I think it's worth getting. And contrariwise, I would recommend against a headset used to amplify sound. The evidence just continues to mount that that's very dangerous. It produces hearing loss, and you don't realize that until it's too late.
+I hope so as well. But for the kinds of sounds you would hear while driving to cancel the hum in your car, or a variety of other things, I think it's worth getting. And contrariwise, I would recommend against a headset used to amplify sound. The evidence just continues to mount that that's very dangerous. It produces hearing loss, and you don't realize that until it's too late.
 
 [00:49:17] Art Bell:  
 Yeah, I'm sure I've got some hearing loss. I've been wearing headphones, Bart, all my adult life in radio, of course. So

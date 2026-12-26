@@ -544,7 +544,7 @@ And not only that, see, not only that, in the early days, Art, when people, when
 All right, with such a good track record, Dannion, the obvious question to ask is about the as yet unfulfilled prophecies. In other words, what's yet to come?
 
 [00:57:06] Dannion Brinkley:  
-We live to two thousand in the event I saw from I went to the year 2004. But remember what it's predicated on: art that between the year 2004 and 2014, and somewhere between 2011 and 2012, the the nature of how we exist and expect experience ourselves as physical beings will become highly spiritually evolved. There is almost like you know they say the dawn of their Aquarian age, the end of the Mayan calendar, the Hopi's.
+We live to two thousand in the event I saw from I went to the year 2004. But remember what it's predicated on: art that between the year 2004 and 2014, and somewhere between 2011 and 2012, the nature of how we exist and expect experience ourselves as physical beings will become highly spiritually evolved. There is almost like you know they say the dawn of their Aquarian age, the end of the Mayan calendar, the Hopi's.
 
 [00:57:37] Art Bell:  
 Yes. Okay,

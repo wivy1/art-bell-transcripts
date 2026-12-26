@@ -674,7 +674,7 @@ All right. Well, in the interest of stopping this, the reason I asked is because
 I seriously doubt it.
 
 [01:16:17] Paul H. Smith:  
-Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
+Actually, there was a science. This is Paul again. A science fiction novel written by Andre Norton. Oh, probably 30 years ago, maybe called *Star Gate*, that had to do with a device that you could walk through and put you on another planet. That's right. And I suspect they may have got the name from that.
 
 [01:16:33] Art Bell:  
 That's what I thought. All right.

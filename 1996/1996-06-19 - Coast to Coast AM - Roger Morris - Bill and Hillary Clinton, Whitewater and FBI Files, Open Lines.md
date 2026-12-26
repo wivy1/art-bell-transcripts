@@ -171,7 +171,7 @@ That's accurate, and that observer was a psychotherapist that I consulted in loo
 All right. So then he's able to do that in a practiced way as an adult, and has done so on a fairly regular basis to the American people, and yet he leads. He continues to lead down a bit, albeit in the polls, but continues to lead Bob Dole, and you think that will go basically unchanged through the election?
 
 [00:33:51] Roger Morris:  
-Well, I think it's going to be a very close election, much closer than it is now in the polls, and I think closer than anyone is predicting. But, but my guess would be that that Bill Clinton will survive, will win in effect by default. I don't think there's any great fondness or enthusiasm out there for Bob Dole for this Republican candidate. Bill Clinton, I think, has capacity here for rallying just that minimum support. He is seen as the lesser of evils. He was seen often as the lesser of evils in Arkansas, and that may be enough for his final victory.
+Well, I think it's going to be a very close election, much closer than it is now in the polls, and I think closer than anyone is predicting. But my guess would be that that Bill Clinton will survive, will win in effect by default. I don't think there's any great fondness or enthusiasm out there for Bob Dole for this Republican candidate. Bill Clinton, I think, has capacity here for rallying just that minimum support. He is seen as the lesser of evils. He was seen often as the lesser of evils in Arkansas, and that may be enough for his final victory.
 
 [00:34:28] Art Bell:  
 It's very interesting. Were or are perhaps a liberal. Are you not?

@@ -1856,7 +1856,7 @@ I'm not sure that response is that of a free thinker. I'm sorry, Emanuel. Well, 
 Yes.
 
 [02:09:07] Art Bell:  
-But, but I don't regard that as necessarily free thinking. It's, I think that what you call free thinking, is conservative thinking, really.
+But I don't regard that as necessarily free thinking. It's, I think that what you call free thinking, is conservative thinking, really.
 
 [02:09:19] Emmanuel McLittle:  
 Yeah.

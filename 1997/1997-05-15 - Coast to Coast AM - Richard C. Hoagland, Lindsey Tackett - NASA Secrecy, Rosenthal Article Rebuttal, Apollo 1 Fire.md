@@ -507,7 +507,7 @@ Right. At the Washington bureau, it
 Is. Yeah, it would. It would be the Washington bureau
 
 [00:57:16] Lindsey Tackett:  
-Of AP. Okay, sorry. But I called that, and and the science writer for the AP at the Washington bureau. I had his number from the AP here in Cleveland, Ohio, and I didn't expect to get anywhere. I mean, I just expected to talk with him, and then he'd brush me off because who am I? I'm Lindsey Tackett, 20 years old. Who am I? But but lo and behold, he sang like a canary. I mean, he just.
+Of AP. Okay, sorry. But I called that, and and the science writer for the AP at the Washington bureau. I had his number from the AP here in Cleveland, Ohio, and I didn't expect to get anywhere. I mean, I just expected to talk with him, and then he'd brush me off because who am I? I'm Lindsey Tackett, 20 years old. Who am I? But lo and behold, he sang like a canary. I mean, he just.
 
 [00:57:40] Art Bell:  
 So you got Mr. Rosenthal on the phone.

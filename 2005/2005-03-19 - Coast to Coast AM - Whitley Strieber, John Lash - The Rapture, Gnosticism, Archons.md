@@ -1606,7 +1606,7 @@ That will work in some cases,
 Huh, for modern people. Why does that work for modern people? Very simply, because if the individual who's being accosted by the archon alien has invested their sense of personal power in their belief about Jesus, then that will work as a tool to repel the archons. It's not that the repelling power comes from an entity called Jesus; it comes from the belief of the person who holds Jesus as a spiritual figure. So it's a matter of basic psychology how that works, but aliens but gnostics did not advise that. Gnostics advise that when two things that when we are confronted by these alien type beings who attempt to abduct us or in any way to take control of us, we should affirm our connection with the earth, with this goddess of the earth Sophia, and they also advise that it's very good to have some knowledge of Kundalini, because Kundalini, which I think many of the listeners will be familiar with, is a force that exists in the human body that acts as an immune system against alien intrusion.
 
 [02:25:28] Art Bell:  
-But, but anything that you believe in strongly enough as a great power, will work.
+But anything that you believe in strongly enough as a great power, will work.
 
 [02:25:40] John Lash:  
 Probably it will, simply because that's the way that we're constructed, isn't it? We're beings who are driven by our beliefs and guided by our beliefs.

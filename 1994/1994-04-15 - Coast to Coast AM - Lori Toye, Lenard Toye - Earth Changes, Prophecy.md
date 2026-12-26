@@ -2182,7 +2182,7 @@ Well, it's my experience that these types of experiences do in fact happen. They
 And so anything that Lori would present to me, I really wouldn't discount at all.
 
 [02:09:02] Art Bell:  
-But but so then you accepted it when she came to you with selling the house that sort of thing.
+But so then you accepted it when she came to you with selling the house that sort of thing.
 
 [02:09:08] Lenard Toye:  
 Yes, when Lori also said, let's go from from the the what we lived in Washington State in a little town called Asotin, and in five days we were on our way to New Mexico.

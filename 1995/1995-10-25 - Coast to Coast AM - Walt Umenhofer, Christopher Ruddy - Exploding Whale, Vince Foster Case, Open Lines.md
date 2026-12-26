@@ -1504,7 +1504,7 @@ Well, I mean, I mean, I know you guys.
 Now look, Charlie. Damn it, Charlie! Stop for a minute. Just play and play like you're an intellectual for a second, and talk to me about ignoring for political purposes, which you are obviously prepared to do. The report of a group of international forensic experts in handwriting who declare this note a forgery. Are you telling me, Charlie? No. Let me tell you something, buddy. Are you saying this should not be followed up on? I'm telling.
 
 [01:59:13] Caller 15 (Charlie Liberal):  
-I'm telling, I'm telling you. You guys can follow up on it as much as you want, if that makes you happy. But, but you can find experts, as many experts as you want. Since I can find, I can go out right right now. If I had enough money on me, I could go out right now and find 20 experts that say these guys are out of their mind. This is definitely his handwriting. Obviously, you weren't listening to the O.J. trial.
+I'm telling, I'm telling you. You guys can follow up on it as much as you want, if that makes you happy. But you can find experts, as many experts as you want. Since I can find, I can go out right right now. If I had enough money on me, I could go out right now and find 20 experts that say these guys are out of their mind. This is definitely his handwriting. Obviously, you weren't listening to the O.J. trial.
 
 [01:59:37] Art Bell:  
 Don't forget the O.J. trial.

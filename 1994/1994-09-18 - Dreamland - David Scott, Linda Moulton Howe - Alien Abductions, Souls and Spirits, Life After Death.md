@@ -1834,7 +1834,7 @@ Andy. Wichita, yes, sir.
 I just want to give you- I'm a born-again Christian, so I get a little perspective. The one thing I wanted, I just want to make a couple quick points. One, Hebrews 9:27 says it says that it's committed to men once to die, then to judgment. So you can only accept Christ here on this earth, and after you die, your fate is determined. And once you die, the Bible says that either your spirit goes into eternal Hades, or eternal waiting place for the final judgment, or it goes to be with the Lord in heaven.
 
 [02:06:07] Art Bell:  
-But, but as far as you're concerned, no negotiating in the spirit world, huh?
+But as far as you're concerned, no negotiating in the spirit world, huh?
 
 [02:06:12] Caller 25:  
 No, because Hebrews 9:27 says once the die, then the judgment.

@@ -2369,7 +2369,7 @@ Really?
 And I had no problems whatsoever.
 
 [02:55:47] Art Bell:  
-But but when I say a lot of applications, I wasn't asking you so much about hardware as software.
+But when I say a lot of applications, I wasn't asking you so much about hardware as software.
 
 [02:55:52] Caller 39:  
 I haven't really tried most of my older applications, but I think they're going to be okay. I had one problem. It didn't like my Logitech mouse driver.

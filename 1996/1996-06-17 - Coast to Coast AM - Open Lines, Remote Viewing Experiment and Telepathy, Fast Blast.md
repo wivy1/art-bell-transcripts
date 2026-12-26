@@ -2856,7 +2856,7 @@ Oh, I'm looking forward to that.
 Have you heard about it?
 
 [02:09:09] Art Bell:  
-No, I haven't. But but why do they say that will occur?
+No, I haven't. But why do they say that will occur?
 
 [02:09:13] Caller 42 (Terry):  
 Well, it would take about a minute to read the article. I could read it. No, no,

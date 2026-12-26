@@ -914,7 +914,7 @@ This alone
 It has to be visible light.
 
 [01:00:29] Art Bell:  
-Richard, this alone should cause them to want to go back and take many, many more photographs, not just pass it over and keep mapping Mars. But, but I mean, what do they say about this at NASA?
+Richard, this alone should cause them to want to go back and take many, many more photographs, not just pass it over and keep mapping Mars. But I mean, what do they say about this at NASA?
 
 [01:00:39] Richard C. Hoagland:  
 They don't say a word.

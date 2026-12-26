@@ -494,7 +494,7 @@ Well, I I think Dave, I think that's such so much the subject of both your books
 Hey, look back, back during the days when we were getting the little warm and fuzzy ET, Dave Dave was the only guy stepping forward, saying, "Hey, one moment, please." But perhaps so. But these may not be friends of ours, and everybody ought to just sort of slow up here a little bit. And I found that pretty brave at the time.
 
 [00:58:44] David Jacobs:  
-Well, or foolhardy, one of the two. But but the fact is that I wish I could get evidence of touchy feely benevolent beings. That that would make my life a lot easier. I'll tell you that, and I could sleep a lot easier at night too. But in fact, I just don't get that, and and I and and and I never have to tell you the truth. Not not in the way that that other people do anyway, and and so I my evidence has been very, very strictly controlled. That is to say, I'm extremely careful in how I gather my evidence, and I'm very careful in my questioning, and I'm very conservative, and I don't accept at face value what people say automatically, whether it's good, bad, or indifferent. And I'm always waiting for verification from others. And I've been managed to get some controls together, so that when people do tell me what's going on with them, I can have a certain amount of assurance that that that they're they're that they're on the right track, and that there's a certain amount of believability in them. Now, having said that, the question is, you know, what's the deal with hybrids? Well, you know, Budd, I remember, Budd. If I may, if I may talk about you in the third person, even though you're right there, you called me up in 1984, I think it was, or maybe it was 85, and you told me you had this most amazing case, most amazing case that you'd ever heard. How they, this woman was abducted, and they showed her a bizarre looking baby, and the baby sort of looked half human and half alien, and they wanted her to feed the baby, put the baby up to her breast, and I remember thinking I have never heard anything so off the wall and so bizarre in my life, and to even mention the word baby in the context of UFOs and abductions just didn't make any sense whatsoever, and I think that was sort of the beginning, the early parts of your discovery of the of this reproductive aspect of the abduction phenomenon.
+Well, or foolhardy, one of the two. But the fact is that I wish I could get evidence of touchy feely benevolent beings. That that would make my life a lot easier. I'll tell you that, and I could sleep a lot easier at night too. But in fact, I just don't get that, and and I and and and I never have to tell you the truth. Not not in the way that that other people do anyway, and and so I my evidence has been very, very strictly controlled. That is to say, I'm extremely careful in how I gather my evidence, and I'm very careful in my questioning, and I'm very conservative, and I don't accept at face value what people say automatically, whether it's good, bad, or indifferent. And I'm always waiting for verification from others. And I've been managed to get some controls together, so that when people do tell me what's going on with them, I can have a certain amount of assurance that that that they're they're that they're on the right track, and that there's a certain amount of believability in them. Now, having said that, the question is, you know, what's the deal with hybrids? Well, you know, Budd, I remember, Budd. If I may, if I may talk about you in the third person, even though you're right there, you called me up in 1984, I think it was, or maybe it was 85, and you told me you had this most amazing case, most amazing case that you'd ever heard. How they, this woman was abducted, and they showed her a bizarre looking baby, and the baby sort of looked half human and half alien, and they wanted her to feed the baby, put the baby up to her breast, and I remember thinking I have never heard anything so off the wall and so bizarre in my life, and to even mention the word baby in the context of UFOs and abductions just didn't make any sense whatsoever, and I think that was sort of the beginning, the early parts of your discovery of the of this reproductive aspect of the abduction phenomenon.
 
 [01:00:59] Art Bell:  
 Maybe maybe it would be worthwhile asking Budd to re-relate that story.
@@ -770,7 +770,7 @@ Right. Actually, the way that you what you do to get yourself abducted is you ha
 So in other words, it's all in the family.
 
 [01:28:15] David Jacobs:  
-It's all in the family, right? It's intergenerational, and that's the one thing that all all abductees have in common. But but let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published *Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
+It's all in the family, right? It's intergenerational, and that's the one thing that all all abductees have in common. But let me just make a little minor adjustment to what you just said, Art. My first book actually was called The UFO Controversy in America, and then years later in 1992, I published *Secret Life*, which was about abductions. And I think it was on your show about for that originally. And then
 
 [01:28:39] Art Bell:  
 That may well be.
@@ -1033,7 +1033,7 @@ Right? But but I don't think that that's the case. I think that only a small per
 Huh.
 
 [01:51:32] David Jacobs:  
-But but certainly within that ballpark. I don't think it hits double digits yet.
+But certainly within that ballpark. I don't think it hits double digits yet.
 
 [01:51:36] Art Bell:  
 All right. Before we leave entirely the sexual aspect of this, if this phenomena cuts across every class,
@@ -1237,7 +1237,7 @@ Right. It's like well, I don't know if it's occupation quite yet. I mean, they'r
 Not not not now.
 
 [02:11:35] David Jacobs:  
-Not yet. Not yet. That's right. But you know, I don't really know how this thing's going to be played out, and maybe it won't be like that, and maybe it'll maybe it will be quite good, and all that. But but it does make me very, very uneasy, and I am filled with anxiety over it, and I never used to be. I used to I used to think this was the most wonderful thing that had ever happened. I used to I used to just be thrilled at the idea of dealing with UFOs, and you know I wrote my doctoral dissertation on the subject when when I was in graduate school.
+Not yet. Not yet. That's right. But you know, I don't really know how this thing's going to be played out, and maybe it won't be like that, and maybe it'll maybe it will be quite good, and all that. But it does make me very, very uneasy, and I am filled with anxiety over it, and I never used to be. I used to I used to think this was the most wonderful thing that had ever happened. I used to I used to just be thrilled at the idea of dealing with UFOs, and you know I wrote my doctoral dissertation on the subject when when I was in graduate school.
 
 [02:12:09] Art Bell:  
 Oh yeah, how did that go over?
@@ -1831,7 +1831,7 @@ And so you've just got to keep the faith. Is what you've got to do through all o
 One of the ways I keep the faith, Art, is is I listen to you, and I am so glad you're back on.
 
 [02:47:53] Art Bell:  
-Well, thank you. But but that really boils down to it for you, right? You keep the faith. You believe this is part of a greater plan, and if it's going on, then it's going on because it's a God is letting it go on, and it's all part of some greater plan, right?
+Well, thank you. But that really boils down to it for you, right? You keep the faith. You believe this is part of a greater plan, and if it's going on, then it's going on because it's a God is letting it go on, and it's all part of some greater plan, right?
 
 [02:48:10] Caller 2 (Mary):  
 Yes, and for any abductees or having memories come up, I would like to say that you can go to a website for more information, and that's `unknowncountry.com`.

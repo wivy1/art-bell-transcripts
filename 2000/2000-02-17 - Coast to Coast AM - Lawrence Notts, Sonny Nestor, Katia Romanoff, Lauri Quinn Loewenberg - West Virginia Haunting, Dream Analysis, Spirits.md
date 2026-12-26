@@ -680,7 +680,7 @@ Then the air just died in there. I had the ceiling fan on, and I looked at the d
 So in other words, this dog was obviously barking because that's what dogs do when they open their mouth, but there was no sound coming out.
 
 [00:35:19] Lawrence Notts:  
-Right, you couldn't hear no sound, and that really creeped me up. I grabbed my spotlight and kept it going. Arms got tired, and I kept switching arms till I finally left. But but before it left, the dog, I coax the dog backed up towards me, towards my head, and I finally coaxed him into going after it and threw him over that way and told him to get it. And that thing grabbed the dog and threw it down the hallway.
+Right, you couldn't hear no sound, and that really creeped me up. I grabbed my spotlight and kept it going. Arms got tired, and I kept switching arms till I finally left. But before it left, the dog, I coax the dog backed up towards me, towards my head, and I finally coaxed him into going after it and threw him over that way and told him to get it. And that thing grabbed the dog and threw it down the hallway.
 
 [00:35:47] Art Bell:  
 Threw the dog down the hallway.

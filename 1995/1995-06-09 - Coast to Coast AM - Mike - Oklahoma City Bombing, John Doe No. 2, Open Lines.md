@@ -1628,7 +1628,7 @@ I'm gonna. This is more ground that we've covered earlier, but your possible vis
 It is my dog at the window. My goodness. Okay,
 
 [01:58:47] Art Bell:  
-Okay, that's good. Glad to hear it. But, but in fact, if there are deep international connections to this story, in the early stages of your investigation, Mike, there certainly would have been great personal danger for the two of you, and I'm sure that occurred to you.
+Okay, that's good. Glad to hear it. But in fact, if there are deep international connections to this story, in the early stages of your investigation, Mike, there certainly would have been great personal danger for the two of you, and I'm sure that occurred to you.
 
 [01:59:07] Mike:  
 Oh, it, it has, and we discuss it. We feel that since you know it's come out on TV, if there turns out to be, we- I think we've helped our, you know, helped make it more broad and more aware, and I think we've helped our chances on safety by coming out. To be completely honest with you, personally.
@@ -1759,7 +1759,7 @@ We can tell you with the new eyewitness that came forward in fear and was scared
 Audience needs to know this is a new witness they're hearing about right now, one who was damn near hit by this brown pickup truck, and she saw the driver, and she has now ID'd that driver, identified that driver to Mike and to KFOR, as the suspect that all these other witnesses have confirmed is the suspect. Correct, Mike?
 
 [02:05:29] Mike:  
-Correct. And she came forward after the Wednesday- the initial airing on- where KFOR decided go ahead and put the, the pictures up, but mosaic the face out. She recognized him by hair and said that looks like the hair.
+Correct. And she came forward after the Wednesday- the initial airing on- where KFOR decided go ahead and put the pictures up, but mosaic the face out. She recognized him by hair and said that looks like the hair.
 
 And before we ever did the lineup, Jayna did an in-depth, probably hour-and-a-half interview with the woman where she described this guy to detail this as well before ever seeing the pictures. And then when the pictures came out, she picked out six out of probably 40, I think 45 to 50 photos, six of which were our number two lookalike. The others were which of different American, Middle Eastern looking men, you know, various men, and she picked the six of this guy out. One of which the strongest resemblance you might recall- are the most strongest, the most current composite drawing was that left-side profile.
 
@@ -2772,7 +2772,7 @@ Put in a nutshell, yeah. Put in a nutshell, you are supporting isolationism.
 [03:01:55] Caller 33 (Mike):  
 Well, okay. For purposes of this discussion right now, I'm going to say yes, I am. Okay. Well, I think it's fair. I'd like to modify that sometime, but we probably don't have the time.
 
-But, but I agree with the basic principle that if you've got a one-factory town and you move that factory into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
+But I agree with the basic principle that if you've got a one-factory town and you move that factory into Indonesia, you're going to have social problems in that town in no time, and that's the point Buchanan makes.
 
 [03:02:18] Art Bell:  
 All right, you, now, as president, all right? For a second-

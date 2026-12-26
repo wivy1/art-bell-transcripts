@@ -307,7 +307,7 @@ Well, first of all, I'm not sure that quitting after this period of time pulls t
 Yeah, I can relate.
 
 [00:37:48] Art Bell:  
-But but it's on and off. It's a struggle, I'll tell you.
+But it's on and off. It's a struggle, I'll tell you.
 
 [00:37:53] Caller 4 (Rick):  
 I was curious to see what what brand name you did smoke, or can you announce that over the air?

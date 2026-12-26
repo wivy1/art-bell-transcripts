@@ -298,7 +298,7 @@ That's right.
 [00:24:58] Kevin Randle:  
 Or are they telling us what they actually observed, and how can we corroborate this? And what, what it turns out is, we kept a lot of the information to ourselves before the publication of the book for that very reason.
 
-One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But, but he led us down a number of roads that we had not gone before.
+One of the first-hand witnesses we identified was Steve MacKenzie in the book, because he asked us not to use his real name because he valued his privacy. But he led us down a number of roads that we had not gone before.
 
 The, the crash site being- the impact site being much closer to Roswell, not the debris field found by Mac Brazel, but the impact site. The shape of the craft, not being a classic flying saucer with a dome on it, but something more heel-shaped. The number of bodies, what they looked like. He told us all this stuff, and it varied from the conventional wisdom. And we thought, well, this is wonderful. This is what we want. But, but is this guy feeding us a line?
 
@@ -1124,7 +1124,7 @@ Oh.
 [01:22:45] Kevin Randle:  
 And these were launched in June. Some of them were launched in June and July of 1947. And the emerging theory by some is that what was found at- by Brazel was nothing more extraordinary than this Project Mogul balloon.
 
-But what they've really done is reinvent the balloon explanation. They have ignored a large body of testimony to get to that point. Accepted some testimony from three specific witnesses: Bessie Brazel Schreiber, the Jason Kellahin, and a fellow identified only as Reluctant, but, but without good evidence to support it.
+But what they've really done is reinvent the balloon explanation. They have ignored a large body of testimony to get to that point. Accepted some testimony from three specific witnesses: Bessie Brazel Schreiber, the Jason Kellahin, and a fellow identified only as Reluctant, but without good evidence to support it.
 
 But more importantly, the documentation available shows that they believe it was balloon launch number nine, but they cannot prove there was any balloon launch number nine. And there's some documentation that came out of Project Sign in the Cambridge Research Station, run by the Air Materiel Command, dated April of 1949, that also fails to mention any balloon launch number nine. So we've built a foundation for this, this Project Mogul balloon on, on the will- will-o’-the-wisp, if you will. There's just- there's no solid evidence that there was a balloon launch number nine that would account for the Brazel Ranch. Yet there are people who accept balloon launch number nine as the explanation for at least the debris field that was found by Roswell, found out by Brazel.
 
@@ -1204,7 +1204,7 @@ Yes, and the other thing is to get, get the information. They say now you have t
 Sure.
 
 [01:30:01] Kevin Randle:  
-And we've requested specific things. For example, the Jay West told us about a map that was at Holloman Air Force Base that supposedly showed two sites on it: the, the debris field and the impact site. And of course, we put a file request in at Holloman to, to get a hold of that map, and they came back and said, "We can't find any file." And if you, if you perceive this answer as being non-responsive, then you can appeal it to the Air Force. They'll look at it. If they find the same way, then you're forced into court and it costs you money.
+And we've requested specific things. For example, the Jay West told us about a map that was at Holloman Air Force Base that supposedly showed two sites on it: the debris field and the impact site. And of course, we put a file request in at Holloman to, to get a hold of that map, and they came back and said, "We can't find any file." And if you, if you perceive this answer as being non-responsive, then you can appeal it to the Air Force. They'll look at it. If they find the same way, then you're forced into court and it costs you money.
 
 [01:30:32] Art Bell:  
 All right, on the toll-free line, you're on the air with Kevin Randle. Hello.
@@ -1316,7 +1316,7 @@ Of course.
 You know, this makes no sense to me at all. It's like the lady that scalded herself on the coffee in McDonald's got $2 million. For God's sake, lady, it's hot coffee. You should have known that.
 
 [01:36:55] Kevin Randle:  
-But but that that sort of thing happens, so that inhibits what we can do. But the property owner has been very cooperative with us as long as we don't interfere with the operations of the ranch, and we've been very careful to do that, to not to do that, not to interfere, and we've been very careful to leave nothing behind us when we leave, so we're not leaving garbage and trash around.
+But that that sort of thing happens, so that inhibits what we can do. But the property owner has been very cooperative with us as long as we don't interfere with the operations of the ranch, and we've been very careful to do that, to not to do that, not to interfere, and we've been very careful to leave nothing behind us when we leave, so we're not leaving garbage and trash around.
 
 [01:37:15] Art Bell:  
 Sure. All right. On the wild card line, you're on the air with Kevin Randle. Good evening.

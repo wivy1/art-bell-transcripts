@@ -513,7 +513,7 @@ All right. Where are you going to be, and what is it all about?
 [00:52:52] Michael Lindemann:  
 Okay. I'm going to be - first of all, I'll be going to the MUFON - International MUFON conference, July 8, 9, and 10. For those people down in the Texas area, they may want to go to the - that'll be at the Hyatt Regency in Austin, Texas, July 8, 9, and 10. I'll be speaking down there, and then I'll be speaking in Albuquerque, New Mexico, on the evening of Thursday, July 14, and I'll be speaking in Scottsdale, Arizona, right outside of Phoenix, on Saturday, July 16.
 
-In both Albuquerque and Scottsdale, I'll be delivering a lecture with lots and lots of slides and illustrations called "Coming of Age in the Cosmic Neighborhood." And the, the catchy little punchline to that is, "We are not alone. We are finding out, and that changes everything."
+In both Albuquerque and Scottsdale, I'll be delivering a lecture with lots and lots of slides and illustrations called "Coming of Age in the Cosmic Neighborhood." And the catchy little punchline to that is, "We are not alone. We are finding out, and that changes everything."
 
 So I'm trying to take a relatively upbeat attitude toward this. We're facing a huge mystery. We're definitely facing a political dilemma, to say the least. I think there are people inside the government who have taken this as one of the most serious challenges to the social order that they have ever had to deal with. It is very much on a par with serious warfare, but that does not mean we are necessarily facing hostility.
 

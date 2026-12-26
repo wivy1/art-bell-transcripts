@@ -284,7 +284,7 @@ I mean, again, you know, not that we're slighting anybody. Neither you nor I wou
 I know.
 
 [00:29:03] Brad Steiger:  
-But but they're sharing this because it's part of what we do, you know, to put this information together and get it out there. And like you say, fascinating. Some see a simian type face, sometimes. Some see a reptilian face, sometimes.
+But they're sharing this because it's part of what we do, you know, to put this information together and get it out there. And like you say, fascinating. Some see a simian type face, sometimes. Some see a reptilian face, sometimes.
 
 [00:29:19] Art Bell:  
 That's right.
@@ -1453,7 +1453,7 @@ Yeah. Yes. And it is distinctly different because if one of the ladies in her st
 Absolutely.
 
 [01:38:40] Brad Steiger:  
-But but that is a strange phenomena that that really can't be replicated in the laboratory that I know of. That scientists have been studying seriously, or at least recently, they used to scoff at it, but now it's happened enough. It's come into airplanes. It does seem to be able to go through windows.
+But that is a strange phenomena that that really can't be replicated in the laboratory that I know of. That scientists have been studying seriously, or at least recently, they used to scoff at it, but now it's happened enough. It's come into airplanes. It does seem to be able to go through windows.
 
 [01:38:57] Art Bell:  
 Oh, here's one for you, Brad. There is a scientist I heard Whitley interviewing the scientist on Dreamland, and he has now proven that what are called plasma balls, which exist in the atmosphere, inexplicably are able to maintain or even increase their strength in the atmosphere. Now, whatever would create something like this, in the normal law of physics stuff, you would explain. You would imagine would diminish with time, but they have actually proven in the lab that these plasma balls, whatever they are, are able to either maintain their size or increase in size, and there's nothing to explain that.

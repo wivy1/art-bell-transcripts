@@ -1512,7 +1512,7 @@ Oh, I follow you now. Is that an acceptable?
 It's certainly plausible what he is saying. Again, it sounds like we may be agreeing in the essence and only maybe disagreeing in the details. And so, I'm pleased that he doesn't see difficulty with what we have done.
 
 [02:07:25] Art Bell:  
-But but there's there's a lot of importance in details. I mean, we may gloss over them to find areas of agreement, but I'm sitting here feeling the details. Well, I agree. I mean,
+But there's there's a lot of importance in details. I mean, we may gloss over them to find areas of agreement, but I'm sitting here feeling the details. Well, I agree. I mean,
 
 [02:07:37] Robert Morning Sky:  
 The difference is that I do not believe that he died on the cross. I believe that he survived it, and this gentleman is saying that he was resurrected and came back in full physical life. And so, perhaps, but actually non-trivial details.

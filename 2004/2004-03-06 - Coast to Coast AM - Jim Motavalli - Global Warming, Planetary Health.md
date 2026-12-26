@@ -1925,7 +1925,7 @@ They would be aware to notice
 Because they see that.
 
 [02:40:08] Art Bell:  
-But but otherwise, it's not being reported. In fact, a whole lot of this information, with the exception of some recent stories that you and I have been talking about tonight, it's not related. It's not considered newsworthy or something.
+But otherwise, it's not being reported. In fact, a whole lot of this information, with the exception of some recent stories that you and I have been talking about tonight, it's not related. It's not considered newsworthy or something.
 
 [02:40:22] Jim Motavalli:  
 Well, it's often reported just sort of as scattered little news items. And for instance, it was recently reported that the Great Barrier Reef, one of our great natural treasures off Australia, could be dead, and as a result of coral bleaching in the next 10 or 20 years. That is just reported in isolation. It's a little news item. It fills the bottom of the page. But these are all part of the same pattern. The kind of things we reported on in the book.

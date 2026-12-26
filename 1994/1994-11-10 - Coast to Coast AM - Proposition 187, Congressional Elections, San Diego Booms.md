@@ -585,7 +585,7 @@ Well, that's the one I've been bitching about now for weeks.
 But the plan, and I'm pretty sure I'm right on this. The plan would be that a multinational company with a few million dollars - fifteen or twenty million - could bribe any number of public officials, one or two in each head of the country, and vote against us to further deplete our patent protection and our resources. And that could be done very easily.
 
 [00:52:11] Art Bell:  
-Well, of course, I guess you could argue that the United States, along with the other industrialized nations, being the richest, would have much more bribery money. We could bribe people better. But but you know, the whole idea-I understand exactly what you're saying, and I do object basically to the tenet that any third world nation would be given the same vote that we have in matters of economic world trade, that's asinine.
+Well, of course, I guess you could argue that the United States, along with the other industrialized nations, being the richest, would have much more bribery money. We could bribe people better. But you know, the whole idea-I understand exactly what you're saying, and I do object basically to the tenet that any third world nation would be given the same vote that we have in matters of economic world trade, that's asinine.
 
 [00:52:36] Caller 9:  
 And the important thing is the loss of the patent protection would be drastically reduced.

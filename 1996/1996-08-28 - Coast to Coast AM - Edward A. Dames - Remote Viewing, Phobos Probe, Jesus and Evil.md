@@ -1763,7 +1763,7 @@ I'm calling from Columbia, Missouri.
 All right. Go ahead. Hello. Yes, go ahead, dear. You're on the. Oh,
 
 [02:22:05] Caller 20:  
-Thank you. I'm. This is this is really unusual. I had just gotten information last week from the library about Major Ed Dames, and I'm in the process of writing him a a letter. But I won't go into the contents of the letter. What my question is, this that I graduated from the Silva Mind Control Course in 1974, and much of what he's talking about sounds like it's similar, but I was disappointed in Silva because there seemed to be something missing, and it was sort of vague and maybe hit and miss. How similar is what you're doing, or how similar is the Silva technique to what you're doing?
+Thank you. I'm. This is this is really unusual. I had just gotten information last week from the library about Major Ed Dames, and I'm in the process of writing him a letter. But I won't go into the contents of the letter. What my question is, this that I graduated from the Silva Mind Control Course in 1974, and much of what he's talking about sounds like it's similar, but I was disappointed in Silva because there seemed to be something missing, and it was sort of vague and maybe hit and miss. How similar is what you're doing, or how similar is the Silva technique to what you're doing?
 
 [02:22:47] Art Bell:  
 No, I'm going to just guess that the major will say that that mind course might be a good gateway to what he does. Major,

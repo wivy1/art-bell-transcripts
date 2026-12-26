@@ -2157,7 +2157,7 @@ That's really a kind of a misnomer. You might conclude they did not believe the 
 Right.
 
 [01:55:53] Art Bell:  
-But but really, this was a document type trial more than it was a David Hale versus President Clinton trial.
+But really, this was a document type trial more than it was a David Hale versus President Clinton trial.
 
 [01:56:00] Caller 35 (Chuck):  
 That's exactly right, and you are correct with it. You know, Ken Starr hasn't done the job that I would like to see him do, but I would think he's going to be a bird dog in the first lady.

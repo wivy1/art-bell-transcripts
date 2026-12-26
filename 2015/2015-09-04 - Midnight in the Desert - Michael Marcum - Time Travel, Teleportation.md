@@ -422,7 +422,7 @@ Yeah, which they didn't pop you for, right?
 Believe it or not, that is not exactly what caught the. Basically, I mean, they knew something. What the heck's going on with the power grid? That's what the local utility supervisor was going, wondering what the heck was happening. So.
 
 [00:26:27] Art Bell:  
-Yeah. But but you didn't do jail time for that.
+Yeah. But you didn't do jail time for that.
 
 [00:26:31] Michael Marcum:  
 No. Okay. Well, it was. Yeah. I mean, it was for the theft. It wasn't because I was basically making the power grid go nuts.

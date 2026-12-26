@@ -306,7 +306,7 @@ The thing that hit Travis, whatever it was, was so powerful that it blew him bac
 Wow. And Travis, is that where your immediate memory ends? In other words, were you out cold?
 
 [00:12:36] Travis Walton:  
-Yeah, I just kind of felt a numbing sort of a shock, but, but it was just- I was out instantly.
+Yeah, I just kind of felt a numbing sort of a shock, but it was just- I was out instantly.
 
 [00:12:43] Art Bell:  
 Out instantly. All right, then at this point we shift back to you, Mike. There he is, laying on the ground. Looks like he's been blown up by something, and that's when the panic hit the fan, I guess, with you guys. At least that's what- the way they showed it in the movie, and I can imagine that's the way it was. What did you guys think?

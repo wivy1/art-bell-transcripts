@@ -1009,7 +1009,7 @@ And when I heard, like,
 Are you for sure on this Kilkenny Drive?
 
 [00:49:27] Caller 12 (Darren):  
-I don't live there, no. But but the point is, when I used to run a bulletin board and that, and you get all kinds of names and people's names, and they put their addresses in, and I, I knew that Kill Kenny, I found out that Kilkenny was a real street, and so I thought to myself, I wondered, how did they get that name? Did somebody kill Kenny?
+I don't live there, no. But the point is, when I used to run a bulletin board and that, and you get all kinds of names and people's names, and they put their addresses in, and I, I knew that Kill Kenny, I found out that Kilkenny was a real street, and so I thought to myself, I wondered, how did they get that name? Did somebody kill Kenny?
 
 [00:49:48] Art Bell:  
 Did you, do you get South Park up there?

@@ -653,7 +653,7 @@ No, and I'm the kind of person that I want to know the truth. I don't care what 
 
 And right now, I believe that the alien beings are real, and they are interacting with us. But I, you know, have to remain open to the possibility that 20 years down the road, we may know so much more about medicine that that this is a chemical imbalance, and our thoughts are creating the scars. I mean, I don't know. I don't know, but I have to remain open, at least partially open, to that because for me not to, for me to just close my mind off to any other explanation, and not to listen to anything else or anyone else's opinion would be just like the what Stan Friedman likes to term the noisy negativists. You know, they've already made up their mind. Don't show me the data. That's right. So I, you know, it would it wouldn't be fair for me to say anything else. I mean, to believe anything else.
 
-But but right now, where I am now in my life and what I know and what I've learned from my experiences, I believe that they're real physical experiences.
+But right now, where I am now in my life and what I know and what I've learned from my experiences, I believe that they're real physical experiences.
 
 [01:01:09] Art Bell:  
 How is your husband handling all of this?

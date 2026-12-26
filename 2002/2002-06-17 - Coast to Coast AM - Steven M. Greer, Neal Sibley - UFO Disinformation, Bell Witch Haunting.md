@@ -292,7 +292,7 @@ Interesting. That's why. That's why I have cats.
 But it wasn't a good sign.
 
 [00:50:20] Art Bell:  
-Yeah, not a good sign at all. So, but, but still, not anything that would have drawn Andrew Jackson to come and visit to try and see
+Yeah, not a good sign at all. So, but still, not anything that would have drawn Andrew Jackson to come and visit to try and see
 
 [00:50:27] Neal Sibley:  
 That. Yeah. Now, what happened then was, at about the same time, the children began to see strange animals that they could not identify. And then sometime afterwards, they began to hear scratching sounds on the windows and the door and knocking sounds.

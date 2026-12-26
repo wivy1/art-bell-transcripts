@@ -1183,7 +1183,7 @@ And somehow, when Ed is here, this one always seems right on the money, if you k
 Good morning, Mr. Dames. I have a couple of questions for you. Sure. First of all, I was wondering, are you familiar with Duncan Cameron of the Montauk Experience? Experiment?
 
 [02:03:10] Edward A. Dames:  
-I'm familiar with rumors and and conspiracies surrounding the the word Montauk and the base.
+I'm familiar with rumors and and conspiracies surrounding the word Montauk and the base.
 
 [02:03:23] Caller 1:  
 Huh. Okay. Well, supposedly, I've been to a couple of his seminars, and he claims to be one of the remote viewers that was used out there. He states that the space-time continuum disruption that occurred in 43 and 83 at the Montauk Experiment is what allowed a gateway for ETs to be able to come to Earth.

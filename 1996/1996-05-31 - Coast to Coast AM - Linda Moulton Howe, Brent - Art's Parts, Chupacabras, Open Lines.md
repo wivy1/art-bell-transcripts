@@ -1734,7 +1734,7 @@ Yes, and even Bo Gritz thinks that there's at least four people there whom he ca
 As a matter of fact, the Reuters report suggests that that Actually, there are some people charged, wanted on warrants of threatening to kill a federal judge and financial fraud-very serious charges.
 
 [02:33:53] Caller 24:  
-Yes, that's correct. And my, from my point of view, no, I am not looking at it from the standpoint of. I would consider myself maybe a semi-patriot, but, but I'm very leery of what they have to say. But the real point that I want to make is that, Bo Gritz has said that he is personally willing, to lead a completely unarmed, and non-violent arrest effort, where he would just simply go in there with a group of people, completely unarmed and just go right up to their door and just pick them up and arrest them in that manner.
+Yes, that's correct. And my, from my point of view, no, I am not looking at it from the standpoint of. I would consider myself maybe a semi-patriot, but I'm very leery of what they have to say. But the real point that I want to make is that, Bo Gritz has said that he is personally willing, to lead a completely unarmed, and non-violent arrest effort, where he would just simply go in there with a group of people, completely unarmed and just go right up to their door and just pick them up and arrest them in that manner.
 
 [02:34:39] Art Bell:  
 Well, I think they've clearly indicated that they're not going to tolerate being arrested in that manner.

@@ -1111,7 +1111,7 @@ Like a Stepford wife.
 Yes. So I need to preface it before I say this. Please, this is to be used to heighten a relationship, to bring it to the next level of intensity.
 
 [01:29:21] Art Bell:  
-But but written between the lines, there has to be the fact that you could use it that other way, eh?
+But written between the lines, there has to be the fact that you could use it that other way, eh?
 
 [01:29:27] Evelyn Paglini:  
 That's correct, and I'm glad you brought that up because now you understand the difference between black and white magic.

@@ -1273,7 +1273,7 @@ Hi, Art. I wanted to ask you a question. We've heard, I believe it was Reagan wh
 No.
 
 [01:16:24] Art Bell:  
-The answer is clearly no. But but you know what? I am afraid that no matter which man becomes president, it's not like it's a big mystery, actually. But no matter which one would become president, in four more years, asking that same question would yield the same answer.
+The answer is clearly no. But you know what? I am afraid that no matter which man becomes president, it's not like it's a big mystery, actually. But no matter which one would become president, in four more years, asking that same question would yield the same answer.
 
 [01:16:40] Caller 20 (Jerry):  
 Yeah.

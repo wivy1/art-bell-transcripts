@@ -211,7 +211,7 @@ Yes.
 And all I can say was, I'm. First of all, I'm really nervous. But I was, I was, I grew up in El Salvador, and a lot of the presidents Before, before all the bad stuff happened there, we're talking about government taking care of you, you know. And the weird thing about it is, is that somebody said that in the Republican convention, They Mentioned the line, and I think it's the truth that a government that can that can give you everything cannot, I mean, has the power to take everything from you.
 
 [00:30:32] Art Bell:  
-Of course, of course does actually before government can give you anything, if you think it over, it must first take it away, sir. Thank you very much for the call. The government does not have any income except that which we give it. So when the government talks about giving something to us, it must first take it away. I mean, think about it. The government has no money of its own; it can't give us squat. But but it can take away and then redistribute. That's about the only thing government can actually do when you think it over. Wildcard line, you're on the air. Hello.
+Of course, of course does actually before government can give you anything, if you think it over, it must first take it away, sir. Thank you very much for the call. The government does not have any income except that which we give it. So when the government talks about giving something to us, it must first take it away. I mean, think about it. The government has no money of its own; it can't give us squat. But it can take away and then redistribute. That's about the only thing government can actually do when you think it over. Wildcard line, you're on the air. Hello.
 
 [00:31:14] Caller 6:  
 Yes, Clinton, and what we can expect in the coming century.
@@ -2604,7 +2604,7 @@ I did?
 You really did. And I-
 
 [02:41:24] Art Bell:  
-Oh yes. I well, no. I know what I said. I remember what I said. You're talking about the the sort of lack of any genetic memory about what drugs do, sure.
+Oh yes. I well, no. I know what I said. I remember what I said. You're talking about the sort of lack of any genetic memory about what drugs do, sure.
 
 [02:41:34] Caller 49:  
 Exactly. And you play a little song before some of the breaks by T. Rex, that Bang a Gong.

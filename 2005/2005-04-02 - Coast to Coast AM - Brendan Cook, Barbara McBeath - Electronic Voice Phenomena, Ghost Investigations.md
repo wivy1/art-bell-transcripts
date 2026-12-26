@@ -934,7 +934,7 @@ Well, that's true, unless you could go back and get the opinion of somebody who 
 Yes.
 
 [01:19:50] Art Bell:  
-Very, very true. But, but definitely, the personality aspect of it is still there, and that's of great interest to me. I hope that's true. I hope whether we remain on, is there any way that you can know how many remain on Earth in the kind of state where you can pick them up like this, and how many percentage wise go on and are never heard from again? There's probably no way for you to know that, huh?
+Very, very true. But definitely, the personality aspect of it is still there, and that's of great interest to me. I hope that's true. I hope whether we remain on, is there any way that you can know how many remain on Earth in the kind of state where you can pick them up like this, and how many percentage wise go on and are never heard from again? There's probably no way for you to know that, huh?
 
 [01:20:14] Barbara McBeath:  
 I mean, it would be a complete guess. You know, we-I mean-we don't know. We don't have definite answers on these on this thing.
@@ -1636,7 +1636,7 @@ All right, fine, fine. Now this kind of thing is obviously disturbing, but remem
 Okay, I'm going to see how much time is on the laptop.
 
 [02:07:00] Art Bell:  
-That's got to worry you. When you listen, even though you're hearing this later, not right on the. I mean, if I heard that right on the spot, I might really want to make tracks. But, but of course, you don't. You don't. Reminding everybody, folks, they have hours of tape or recordings to go through, and so they don't hear these until they get home. Right?
+That's got to worry you. When you listen, even though you're hearing this later, not right on the. I mean, if I heard that right on the spot, I might really want to make tracks. But of course, you don't. You don't. Reminding everybody, folks, they have hours of tape or recordings to go through, and so they don't hear these until they get home. Right?
 
 [02:07:29] Barbara McBeath:  
 That's correct.

@@ -631,7 +631,7 @@ I wonder what he told von Neumann.
 I don't know if he told anything because at times they were having difficulty speaking to each other because von Neumann was a PhD in physics, and here the director of the project didn't have degree one to his name. Tesla was a degreeless man. He had an honorary PhD, but he did not have an actual.
 
 [00:41:02] Art Bell:  
-Right. Right. But but I wonder if he took von Neumann aside and gave him some private warning, and he's
+Right. Right. But I wonder if he took von Neumann aside and gave him some private warning, and he's
 
 [00:41:09] Al Bielek:  
 That could be. I'm not privy to that.

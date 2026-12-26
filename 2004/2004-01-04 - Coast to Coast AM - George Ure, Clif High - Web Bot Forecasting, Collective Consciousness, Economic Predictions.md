@@ -2150,7 +2150,7 @@ The interesting distinction art is how our technology works versus some of the t
 Fascinating. You can't smoke in McCarran, save these stupid little rooms where you all choke to death. But aside from that, no, I understand. They do seem to be operating, you know, with that kind of level of data based on their actions. I mean, that's pretty loose, I admit. But after all, we're stopping airliners. We don't know why. We don't know what they're doing.
 
 [02:22:12] George Ure:  
-But but it could be something that that was picked up by Carnivore or any of the other email surveillance kinds of things.
+But it could be something that that was picked up by Carnivore or any of the other email surveillance kinds of things.
 
 [02:22:19] Art Bell:  
 Yeah, could have been.
@@ -2420,7 +2420,7 @@ Probably,
 Yeah,
 
 [02:42:34] George Ure:  
-Yeah. But but we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
+Yeah. But we would want to do it. I mean, if we were going to do it with a private investment group, it would be you know kind of like 25% of the profit, normal hedge fund terms. But that's not our concern. Our concern is kind of bigger than that because when you read the outlets, we got issues like terrorism and how far does a dollar fall.
 
 [02:42:53] Art Bell:  
 No, I'm with you all the way. Look, we're out of program. You two been absolutely fascinating.

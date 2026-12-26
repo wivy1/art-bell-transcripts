@@ -113,7 +113,7 @@ Now, I guess there are aspects of what you do that also could be, if applied, ca
 I believe so, Art. To me, spiritual spiritual warrior is someone who sees honesty and fights to bring honesty to the forefront, to bring justice to the forefront. Okay. I have tried as best as possible to integrate that fight in my religion, my crafting, and in my legal practice.
 
 [00:12:50] Art Bell:  
-All right, but now I'm going to ask you a what if question. Sure. And here it is: if you decided that you had a a dire enemy, somebody was coming after you, somebody who wanted to do you harm, somebody who wanted to, in some way, injure you, and you wanted to use your craft to either protect yourself against that or to strike at them first, could you do that?
+All right, but now I'm going to ask you a what if question. Sure. And here it is: if you decided that you had a dire enemy, somebody was coming after you, somebody who wanted to do you harm, somebody who wanted to, in some way, injure you, and you wanted to use your craft to either protect yourself against that or to strike at them first, could you do that?
 
 [00:13:23] Debbie Anderson:  
 I would put up spells, protection spells. I wouldn't strike out at someone. I think I'm a strong enough witch to be able to protect myself without doing harm to someone else.

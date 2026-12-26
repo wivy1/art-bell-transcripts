@@ -1078,7 +1078,7 @@ Yes, a missile defense can't protect against everything. It can't make a baloney
 Right, I agree.
 
 [02:27:45] Harry Browne:  
-But but you do need other things, of course. You you do need to try to stop that. But this is the, this is really no different from law enforcement in any any situation. It doesn't matter whether a terrorist has come in on a plane and landed at Kennedy and walked into New York City, or somebody has come in from New Jersey who's a mobster and walked into New York City. The situation is exactly the same. And I don't see where federal law enforcement agencies are any more efficient than local law enforcement are. But we do have a problem when we create federal law enforcement agencies, and that we wind up with less accountability, and it leads to things like Waco and Ruby Ridge.
+But you do need other things, of course. You you do need to try to stop that. But this is the, this is really no different from law enforcement in any any situation. It doesn't matter whether a terrorist has come in on a plane and landed at Kennedy and walked into New York City, or somebody has come in from New Jersey who's a mobster and walked into New York City. The situation is exactly the same. And I don't see where federal law enforcement agencies are any more efficient than local law enforcement are. But we do have a problem when we create federal law enforcement agencies, and that we wind up with less accountability, and it leads to things like Waco and Ruby Ridge.
 
 [02:28:23] Art Bell:  
 And your contention internationally is that because we have our fingers in so many pots, people are beginning to bang us over the head with them.
@@ -1240,7 +1240,7 @@ That's true. That we make a terrible mistake in asking the federal government to
 Well, I guess I'd disagree on your position on that, but I guess the point I was trying to make is if the federal government goes back to its constitutional positions that the founding fathers intended, the states would have the sovereignty to do what they thought was right in their own states.
 
 [02:45:06] Harry Browne:  
-Agreed. That's absolutely right. The federal government has no authority to be involved in law enforcement or crime control in any way whatsoever. There are only three federal crimes in the Constitution: piracy, treason, and counterfeiting. And aside from treason, piracy and counterfeiting are mostly the province of the federal government these days and politicians. They're the only ones engaging in those acts, pretty much. All right. But but one other point there with regard to the state sovereignty. I'm sorry, it must be getting late at night. It just flew out of my mind. So go ahead, Art.
+Agreed. That's absolutely right. The federal government has no authority to be involved in law enforcement or crime control in any way whatsoever. There are only three federal crimes in the Constitution: piracy, treason, and counterfeiting. And aside from treason, piracy and counterfeiting are mostly the province of the federal government these days and politicians. They're the only ones engaging in those acts, pretty much. All right. But one other point there with regard to the state sovereignty. I'm sorry, it must be getting late at night. It just flew out of my mind. So go ahead, Art.
 
 [02:45:42] Art Bell:  
 All right, let's just let's just move on. You're simply saying that states could do what you would not urge them to do, but you would allow them to do. That's it's as simple as that. I would keep

@@ -1511,7 +1511,7 @@ But experiments bear it out, and quantum theory gives the mathematics that expla
 How?
 
 [01:59:18] Brian Greene:  
-Well, again, I can give you an explanation that would be completely mathematical. I don't think that would be enlightening. But, but the summarization in terms of what quantum theory says is that distant objects can be entangled through what's known as the wave functions of each of the particles overlapping in a manner that allows them to, in a very precise sense, know about each other even though they're not next to each other.
+Well, again, I can give you an explanation that would be completely mathematical. I don't think that would be enlightening. But the summarization in terms of what quantum theory says is that distant objects can be entangled through what's known as the wave functions of each of the particles overlapping in a manner that allows them to, in a very precise sense, know about each other even though they're not next to each other.
 
 [01:59:48] Art Bell:  
 Yes, but that implies communication or direction.

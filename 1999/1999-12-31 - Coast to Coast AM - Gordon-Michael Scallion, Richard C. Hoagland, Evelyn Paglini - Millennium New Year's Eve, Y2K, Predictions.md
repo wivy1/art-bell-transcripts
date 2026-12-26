@@ -428,7 +428,7 @@ It was like you know seeing this interconnectedness that that's possible shows u
 Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon, are obvious obvious to almost everybody. The Arctic has lost 40% of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
 
 [01:02:57] Gordon-Michael Scallion:  
-It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and so you know the Red Cross is one of those organizations that I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
+It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and so you know the Red Cross is one of those organizations that I support wholeheartedly. In fact, the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
 
 [01:03:34] Art Bell:  
 They've had a lot of work lately.
@@ -1734,7 +1734,7 @@ Well, unless I position the radio just right, stand on one foot and kind of poin
 All right, listen, Richard. Wonderful having you here. The new millennium is about to crash upon your head. There. Would you like to make a prediction for the year 2000? A prediction? Yeah, sure.
 
 [03:06:37] Richard C. Hoagland:  
-Well, given the fact that we can now substantiate that this year is not arbitrary. In other words, everyone thinks, and you know, getting into calendar stuff tonight was much too complicated. But but go to the web and take a look at that tetrahedral ball in Times Square.
+Well, given the fact that we can now substantiate that this year is not arbitrary. In other words, everyone thinks, and you know, getting into calendar stuff tonight was much too complicated. But go to the web and take a look at that tetrahedral ball in Times Square.
 
 [03:06:52] Art Bell:  
 Right.
@@ -6266,7 +6266,7 @@ Well, I know if it was me, I'd say I have a soul. Keep your hands off my liver.
 True, true.
 
 [06:03:12] Art Bell:  
-But but I do agree with you that we are that close, and we probably will clone a human for better or for worse. We're going to clone a human. Oh, I hope so. I hope so. All right, sir. All right. Thank you. You and take care. Wildcard line, you're on the air. Hello. Hi. Hi. Turn your radio off. Very important.
+But I do agree with you that we are that close, and we probably will clone a human for better or for worse. We're going to clone a human. Oh, I hope so. I hope so. All right, sir. All right. Thank you. You and take care. Wildcard line, you're on the air. Hello. Hi. Hi. Turn your radio off. Very important.
 
 [06:03:38] Caller 52 (Dave):  
 This is Dave from Kingdom of Nye.

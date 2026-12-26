@@ -1066,7 +1066,7 @@ But yet, ghosts, spirits, and the afterlife - the way I see it - should be and w
 Maybe they'll change the name from Nightline to Night Spirit. I don't know. He does really make a good point. I consider this to be a very, very serious topic, and I take it seriously. And as Fritz points out, the rest of the nation focuses in on you know Halloween one time a year, perhaps, and then there are holiday setting for them.
 
 [01:18:38] Art Bell:  
-Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But, but the mask and the candy business and all the rest of it, instead of this aspect.
+Yeah, and not really so much on the aspect that we cover the real aspect of entities or ghosts or whatever they are, but sort of the dress up and go get candy aspect, or the let's go look at the fireworks. Well, that'd be Fourth of July, but getting my holidays mixed up here. But the mask and the candy business and all the rest of it, instead of this aspect.
 
 [01:19:05] Dave Oester:  
 Well, you know there is a different aspect of it over in the Orient. You know where they honor their ancestors. Yes. And there are many of the Eastern folks over there, Asians that you know believe their ancestors are there with them.

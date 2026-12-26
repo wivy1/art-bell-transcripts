@@ -1369,7 +1369,7 @@ Listen to you on WLS.
 Of course.
 
 [02:20:08] Caller 4:  
-And I thought of a good theme song with the Atlantis thing in mind, and that was by Donovan. It was called "Way Down Below the Ocean," and this was subtitled "Atlantis." And many, many years ago, when I was in Germany, and I had a a group of young people in the chapel, and that was one of their favorite songs to sing. So maybe your people could find that and play that on the air. It'd be a good thing to play when you're talking about Atlantis.
+And I thought of a good theme song with the Atlantis thing in mind, and that was by Donovan. It was called "Way Down Below the Ocean," and this was subtitled "Atlantis." And many, many years ago, when I was in Germany, and I had a group of young people in the chapel, and that was one of their favorite songs to sing. So maybe your people could find that and play that on the air. It'd be a good thing to play when you're talking about Atlantis.
 
 [02:20:35] Art Bell:  
 Well, I suppose anything water-oriented would be all right. But can you imagine if they actually discover Atlantis? It's going to turn the world on its ear. It'll be the biggest story in centuries.

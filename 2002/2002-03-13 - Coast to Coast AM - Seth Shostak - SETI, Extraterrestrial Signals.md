@@ -270,7 +270,7 @@ Yeah. So why did I bring it up? I bring it up because I'm very, very interested 
 Yeah, well, yeah, and especially if astronomers think it's there. And even if it's half right, some of the stuff we're hearing about the effects of it. Yeah, I think the most foolish thing to do is completely rule it out. And I know there are a lot of people out there who, you know, have got a whole lot of knowledge about it. You know, you think you're getting any of those people on your show?
 
 [00:34:07] Art Bell:  
-I'm doing the best I can. Thank you very much. I had Mark Hazlewood on, of course, and that's sort of more the myth side of it. But but he had some hard science, and and then again I rest my laurels on this `abcnews.com` story in which exactly what is described by Sitchin and others is said to be out there now. I don't know who else we can have on and how we can go further into this. That's pretty hard science article. Where we go, you know, who I would reach out to and grab as a guest to tell me more about this. I don't know. If you know, you tell me. West of the Rockies, you're on the air. Hello.
+I'm doing the best I can. Thank you very much. I had Mark Hazlewood on, of course, and that's sort of more the myth side of it. But he had some hard science, and and then again I rest my laurels on this `abcnews.com` story in which exactly what is described by Sitchin and others is said to be out there now. I don't know who else we can have on and how we can go further into this. That's pretty hard science article. Where we go, you know, who I would reach out to and grab as a guest to tell me more about this. I don't know. If you know, you tell me. West of the Rockies, you're on the air. Hello.
 
 [00:34:54] Caller 4 (Dan):  
 Hi, Art.
@@ -486,7 +486,7 @@ That's right.
 And then it ended up that there were four planes, and they were, and they talked about a fifth plane.
 
 [00:41:38] Art Bell:  
-Well, yeah, the news, you know, when it breaks, they always get it wrong, and so that that's not a surprise. But but you know, again, this is very, it seems very conspiratorial, you know. But but where are the photographs? And now, I know they released something of something blurring and going into Pentagon, but really, find some ground photographs for me with pieces of an airplane.
+Well, yeah, the news, you know, when it breaks, they always get it wrong, and so that that's not a surprise. But but you know, again, this is very, it seems very conspiratorial, you know. But where are the photographs? And now, I know they released something of something blurring and going into Pentagon, but really, find some ground photographs for me with pieces of an airplane.
 
 [00:42:05] Caller 8 (Steve):  
 Well, here's what I keep coming back to. People talk about that these planes had to have help in order to topple those towers.
@@ -1524,7 +1524,7 @@ So they might talk.
 Of course they'd have to talk about it.
 
 [02:03:36] Art Bell:  
-But but I mean, how do we know that there's not a prior existing sort of agreement that it would go many, many stages before it would get to the public, and one of those stages would certainly be to the government or governments involved?
+But I mean, how do we know that there's not a prior existing sort of agreement that it would go many, many stages before it would get to the public, and one of those stages would certainly be to the government or governments involved?
 
 [02:03:52] Seth Shostak:  
 Yeah, well, I, you know, I just don't see that happening simply because nobody's ever said anything to anybody doing this. Hey, you know, at some point you just kind of shut up.

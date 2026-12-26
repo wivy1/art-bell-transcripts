@@ -1598,7 +1598,7 @@ Yes.
 Protesting. So.
 
 [01:39:17] Art Bell:  
-Yes. All right. Thank you. Well, some, I suppose, but, but a victimless crime, I would not call it. An inanimate object, technically it is, but it does represent something. And trust me, when I say that most Americans would not tolerate having the flag burned. I mean, personally, wouldn't tolerate it. Wild Card line, you're on the air. Hello. Hello.
+Yes. All right. Thank you. Well, some, I suppose, but a victimless crime, I would not call it. An inanimate object, technically it is, but it does represent something. And trust me, when I say that most Americans would not tolerate having the flag burned. I mean, personally, wouldn't tolerate it. Wild Card line, you're on the air. Hello. Hello.
 
 [01:41:14] Caller 19:  
 Yes. Hi. Is this Art Bell show?

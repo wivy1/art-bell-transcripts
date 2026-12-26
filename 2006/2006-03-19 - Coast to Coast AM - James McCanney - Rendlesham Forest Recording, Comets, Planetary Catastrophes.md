@@ -1503,7 +1503,7 @@ Yes.
 There was probably a chasm underground that, when that rumbling was going on, the breaks and the fissures were occurring, and water probably from a freshwater underground reservoir dumped down into the chasm, and that's what took the top of Mount St. Helens off. And you saw it took the top third of that mountain off in a matter of seconds and blew it 60 miles in the sky. The same thing with Krakatoa.
 
 [01:45:37] Art Bell:  
-But but the thing about Yellowstone is you've got written down here that it would be the perhaps biggest volcanic eruption the Earth has seen in 50 million years. Now that 50 million years that seems like a really big explosion.
+But the thing about Yellowstone is you've got written down here that it would be the perhaps biggest volcanic eruption the Earth has seen in 50 million years. Now that 50 million years that seems like a really big explosion.
 
 [01:45:50] James McCanney:  
 That yeah that is a big explosion. So around the surrounding states, the answer to your question is it would it would cover it would blow material into that 50 state or that probably 10 state region completely surrounding the Yellowstone Caldera.

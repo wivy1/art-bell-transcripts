@@ -336,7 +336,7 @@ Yes.
 [00:30:41] John Zajac:  
 It is also, though, something that I've been talking about since this comet going into Jupiter has been recognized in all the science journals, which is about a year and a half ago. It's kind of amazing that it didn't reach the public till now, as many of us have been giving lectures on it before this.
 
-But, but what is exciting and interesting to me is how real this is.
+But what is exciting and interesting to me is how real this is.
 
 In the beginning of your program, it was mentioned that the probability of any individual on Earth being killed by some catastrophic event or by even some natural causes, such as snake bite and bear, bear attack, earthquake. I think she mentioned earthquake, but certainly hurricane and lightning and so forth was equal to a trip on an airplane. It actually turns out that although air travel is the safest means of travel, it is more likely that anyone will be killed by an impact of a foreign visitor from deep space, namely an asteroid or a comet, than it, than they will be by flying because most people, the average person, takes more than one trip in his lifetime. That is very, very significant.
 

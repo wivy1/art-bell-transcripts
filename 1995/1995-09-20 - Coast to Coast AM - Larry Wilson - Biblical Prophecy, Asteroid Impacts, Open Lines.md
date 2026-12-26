@@ -2170,7 +2170,7 @@ Imagine this, sir. Imagine this, that there really is no God, and that we are ju
 If there is no God, then the Christians of the world are the most pitiful for putting a faith in nothing. But the way my philosophy is is if religion helps you live a better, productive life, then then you know what the heck.
 
 [03:00:53] Art Bell:  
-I well, I absolutely agree with that, and I didn't mean it to sound like I believe there is no God because I actually do believe there is. Sometimes it's harder to believe than other times. When you are a student of the news, and of social occurrences, on some days it really is a lot more difficult to believe than other days. But imagine the horrible future for our children, and their children, if this a social deterioration simply continues without end. Well, I suppose there is an end, a horrid end of some sort, propagated by man himself, if something doesn't change. But but imagine if the process would simply continue to quicken. Imagine that.
+I well, I absolutely agree with that, and I didn't mean it to sound like I believe there is no God because I actually do believe there is. Sometimes it's harder to believe than other times. When you are a student of the news, and of social occurrences, on some days it really is a lot more difficult to believe than other days. But imagine the horrible future for our children, and their children, if this a social deterioration simply continues without end. Well, I suppose there is an end, a horrid end of some sort, propagated by man himself, if something doesn't change. But imagine if the process would simply continue to quicken. Imagine that.
 
 [03:01:52] Art Bell:  
 East of the Rockies, you're on the air. Hi.

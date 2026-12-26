@@ -2867,7 +2867,7 @@ All right.
 Good deal.
 
 [02:56:08] Art Bell:  
-All right, thanks. Well, I again, I say, as far as I know, they have not yet begun that project. It's been halted, and so I have great doubts that that's what they're hearing. But, but time will tell.
+All right, thanks. Well, I again, I say, as far as I know, they have not yet begun that project. It's been halted, and so I have great doubts that that's what they're hearing. But time will tell.
 
 On the toll-free line, you're on the air with John Lear. Good morning.
 

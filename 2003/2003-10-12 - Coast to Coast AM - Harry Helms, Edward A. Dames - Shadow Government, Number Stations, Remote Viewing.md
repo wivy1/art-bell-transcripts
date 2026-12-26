@@ -41,7 +41,7 @@ All right. So this plan is in place, and in your opinion, it's what? It's anti-A
 Yes, they should, but it should be done in accordance with established constitutional law and procedures.
 
 [00:09:26] Art Bell:  
-But but if we had a nuclear attack, Harry, isn't the Constitution temporarily out the window?
+But if we had a nuclear attack, Harry, isn't the Constitution temporarily out the window?
 
 [00:09:32] Harry Helms:  
 The plans that could be made to accommodate it could be made in accordance with the Constitution, and the problem is that some of these powers could be activated for some very dubious national emergency. For example, you might remember President Nixon imposed wage and price controls in the '70s and declared a national emergency. The problem is that it is the president who decides what is and what is not a national emergency. So the president could, by signing the appropriate executive order, in effect rule like a czar for, say, a period of up to six months before Congress could overrule him.

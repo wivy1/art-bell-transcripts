@@ -209,7 +209,7 @@ Can how can how can you compete
 With political parties that damn near do that? I mean, George Bush had an interior decorator for his campaign office in Austin, an interior decorator.
 
 [00:27:25] Caller 3 (Towasi):  
-That's pretty sick. But but here's my encouragement. My encouragement is that one of the candidates.
+That's pretty sick. But here's my encouragement. My encouragement is that one of the candidates.
 
 [00:27:31] Art Bell:  
 Yeah.

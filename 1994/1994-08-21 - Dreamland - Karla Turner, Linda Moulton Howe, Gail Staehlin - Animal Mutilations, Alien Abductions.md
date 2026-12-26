@@ -840,7 +840,7 @@ Right.
 It's very, it's very unsettling, disturbing thought, though, for an awful lot of people.
 
 [01:03:00] Karla Turner:  
-I, it is. It's for me too. But, but when you start looking at the straight data, the real reports, not being censored, not being doctored in any way, you have to consider how do we account for all of this stuff? And we see over and over that they take from us, that they manipulate our understanding and screen our understanding of what they're doing with us. And they're doing a great deal of physical work with us, which seems to be also transgenerational. We've seen that as an ongoing genetic sort of program, perhaps.
+I, it is. It's for me too. But when you start looking at the straight data, the real reports, not being censored, not being doctored in any way, you have to consider how do we account for all of this stuff? And we see over and over that they take from us, that they manipulate our understanding and screen our understanding of what they're doing with us. And they're doing a great deal of physical work with us, which seems to be also transgenerational. We've seen that as an ongoing genetic sort of program, perhaps.
 
 And if we were waking up to the fact of our being used, our being a resource, certainly they would not want us to be overly attached to our physical existence if they're using it.
 

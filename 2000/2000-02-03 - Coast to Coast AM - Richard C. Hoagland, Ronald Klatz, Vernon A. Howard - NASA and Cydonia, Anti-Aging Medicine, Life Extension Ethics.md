@@ -235,7 +235,7 @@ Those of you with a sense of justice, and those of you that have a computer, wil
 Just in case you may have missed it, this opened the show last night, and I want to get it out on again tonight. Judge gives UFO group its day in court. In a stunning and surprising defeat for the government and its proponents of secrecy, a U.S. district court judge in Phoenix, Arizona, rebuked a Department of Defense attempt to deny a group of UFO activists the opportunity to argue its case in court. In the federal lawsuit, Citizens Against UFO Secrecy, CAUS, Peter Gersten, v. the Department of Defense, Judge Stephen McNamee, ignoring the government's plea to dismiss the case outright, Set February 7th at 10 a.m. That's coming Monday for arguments on the adequacy of the government's search for information about an unusual aerial object through CAUS, which had brought the lawsuit under the Freedom of Information Act in 1999. Submitted numerous affidavits from witnesses, one of them being mine and my wife's, who had observed the aerial object, the triangle. The Department of Defense continues to maintain that it could find no information confirming the existence of this object. The aerial object seen at tree top level by many of the eyewitnesses is a triangularly shaped and virtually soundless, the hearing is open to the public. There you go, Richard.
 
 [00:23:25] Richard C. Hoagland:  
-You know, I think this is another part of the the year that we're in, which is quote disclosure on someone's terms. I mean, there were 10,000 people that saw this thing.
+You know, I think this is another part of the year that we're in, which is quote disclosure on someone's terms. I mean, there were 10,000 people that saw this thing.
 
 [00:23:34] Art Bell:  
 Yeah,

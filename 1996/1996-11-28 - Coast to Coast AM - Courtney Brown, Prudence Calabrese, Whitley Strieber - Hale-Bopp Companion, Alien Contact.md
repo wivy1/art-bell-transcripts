@@ -580,7 +580,7 @@ Now all that I know is that it had some type of complicated pattern to it, and t
 [01:00:07] Prudence Calabrese:  
 Sure.
 
-But but this pattern apparently is very complex, and so it seems to rule out some type of natural natural means. And they're working on decoding it. They don't know what it means.
+But this pattern apparently is very complex, and so it seems to rule out some type of natural natural means. And they're working on decoding it. They don't know what it means.
 
 [01:00:20] Art Bell:  
 That was my next question.
@@ -1605,7 +1605,7 @@ Well, benign or not, it's here, and we're not doing anything about that. I mean,
 To be honest, not all of your encounters were positive.
 
 [02:18:36] Whitley Strieber:  
-No, I've written about plenty of negative encounters, and I think that I think one thing about my experiences is real clear. My encounters are a mixed bag. It's not all positive. It's not all negative either. But but I think therefore that that like the whole point of the secret school is that we go back to the innocence of childhood, but we take the wisdom of adulthood. Approach this with open-minded caution, not running pell mell toward it or running like the Dickens away from it, but just open-minded caution and hope for the best. Because there's one thing it's very clear. We're here. We're not going anywhere. We can't. It can't. They have all of the maneuverability and we have none. So what we can do is to try to present ourselves as reasonable, intelligent creatures who deserve a hearing and deserve a place in the universe.
+No, I've written about plenty of negative encounters, and I think that I think one thing about my experiences is real clear. My encounters are a mixed bag. It's not all positive. It's not all negative either. But I think therefore that that like the whole point of the secret school is that we go back to the innocence of childhood, but we take the wisdom of adulthood. Approach this with open-minded caution, not running pell mell toward it or running like the Dickens away from it, but just open-minded caution and hope for the best. Because there's one thing it's very clear. We're here. We're not going anywhere. We can't. It can't. They have all of the maneuverability and we have none. So what we can do is to try to present ourselves as reasonable, intelligent creatures who deserve a hearing and deserve a place in the universe.
 
 [02:19:42] Art Bell:  
 All right. Well, that's speaking to the great masses out there. What do you think our government's position? And we have the most powerful government on the face of the earth with the most powerful weapons. What do you think our government's reaction to this is, or will be?

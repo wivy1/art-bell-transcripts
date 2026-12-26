@@ -979,7 +979,7 @@ Right.
 And I just wondered, the fellow who wrote that was pretty much ahead of his time. You know, like pick your baby from a long test tube and that.
 
 [01:36:39] Art Bell:  
-Oh, yeah. Well, the the song, if you listen to the words, is still very contemporary.
+Oh, yeah. Well, the song, if you listen to the words, is still very contemporary.
 
 [01:36:43] Caller 13 (Nancy):  
 Well, that's why I was wondering how this man came up with all of this to write that song. Maybe you know he had a little bit of insight that some of the rest of us didn't.

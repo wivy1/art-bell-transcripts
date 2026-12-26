@@ -540,7 +540,7 @@ I accept it. But much of what we do is not future related or predictive. We of c
 Of course.
 
 [00:46:53] Edward A. Dames:  
-But but much of what we do in our work is not future related. It's current time, and it's this is an information collection skill, very highly accurate.
+But much of what we do in our work is not future related. It's current time, and it's this is an information collection skill, very highly accurate.
 
 [00:47:04] Art Bell:  
 Well, this is where you went down a little bit different path than some of the other remote viewers, and that's why to me you are so interesting because you're not afraid to look down line. They were consumed with the everyday work of, you know, looking at what's happening today or where somebody or something is today. Somewhere along line, you decided to start looking into the future, which is one of the things remote viewing can do, and that makes you a really interesting cat.
@@ -954,7 +954,7 @@ That's correct. That's what we're saying. That is what that gravity, this passin
 Now I know timelines are the most difficult thing for remote viewers to nail down, but in this case, timeline would be really important. Do you have any help there?
 
 [01:17:23] Edward A. Dames:  
-The way we did it this time was not to. Timeline is difficult. Mind is outside of time. If you think of time as the fourth dimension, mind looks down on this. So, and it is very difficult in our work to get dates. But, but what what was happening over the last six or seven years is when we looked at the at a person's life. A lot of times in my class, when I teach this in the vocational and professional course, we'll take the student and we'll project forward. We'll project their life forward on a trajectory that is the most fulfilling for that particular student in a number of different ways. Some some are loosely defined, but about six years ago, everybody's trajectory, everyone, started to be the same, and that was be underground, not permanently, but be underground. No one, it wasn't. No longer did we have a student who was looking at a better place to live. A mate.
+The way we did it this time was not to. Timeline is difficult. Mind is outside of time. If you think of time as the fourth dimension, mind looks down on this. So, and it is very difficult in our work to get dates. But what what was happening over the last six or seven years is when we looked at the at a person's life. A lot of times in my class, when I teach this in the vocational and professional course, we'll take the student and we'll project forward. We'll project their life forward on a trajectory that is the most fulfilling for that particular student in a number of different ways. Some some are loosely defined, but about six years ago, everybody's trajectory, everyone, started to be the same, and that was be underground, not permanently, but be underground. No one, it wasn't. No longer did we have a student who was looking at a better place to live. A mate.
 
 [01:18:25] Art Bell:  
 So you're saying that everybody's trajectory began looking at the same thing, which was being underground,

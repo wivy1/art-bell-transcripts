@@ -924,7 +924,7 @@ Can you discuss HAARP?
 Well, we're talking about HAARP, but not to get into that specifically. I'd rather reserve that for just HAARP.
 
 [01:13:27] Art Bell:  
-Well, well, okay, but, but briefly, we have quite a bit of information about Project HAARP, Mr. McGinnis, and we've been sort of following it. We received information that it is a kind of a two-part project. Part one would attempt to affect the ionosphere by discharging large, large amounts of RF energy into the ionosphere, and part two was an attempt to map the inside of the Earth. Now, is that your understanding?
+Well, well, okay, but briefly, we have quite a bit of information about Project HAARP, Mr. McGinnis, and we've been sort of following it. We received information that it is a kind of a two-part project. Part one would attempt to affect the ionosphere by discharging large, large amounts of RF energy into the ionosphere, and part two was an attempt to map the inside of the Earth. Now, is that your understanding?
 
 [01:14:00] J.W. McGinnis:  
 Well, that's only part of it. Some of it was in controlling the communication ability, and then filtering out just exactly who we want to give communication access to.

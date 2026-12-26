@@ -1780,7 +1780,7 @@ Sure.
 I don't know if the doctor is aware that the vast bio warfare arsenal that the Soviet Union has had in the past is still in Russia, and these are viruses that have been combined together, where there is no cure for them. If you if we they are ever used on the United States, we are in deep deep trouble because there is no cure, and they keep modifying themselves. So I want people to keep in mind that Russia has never disposed of their biological arsenal.
 
 [02:29:57] Art Bell:  
-But but of course, there's one aspect here: if there's no cure, truly no cure, then you'd have to think many times before you release something that would be suicidal.
+But of course, there's one aspect here: if there's no cure, truly no cure, then you'd have to think many times before you release something that would be suicidal.
 
 [02:30:08] Caller 2:  
 That's so true. Very true.
