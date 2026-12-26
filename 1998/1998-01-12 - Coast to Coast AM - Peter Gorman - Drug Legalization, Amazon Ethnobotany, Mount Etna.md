@@ -41,16 +41,28 @@ No, but I did. You know, I was recently talking to somebody. I was downstairs at
 So whether you agree or disagree on those issues, without those issues, or if they if those issues were successfully non-negotiable in any way at all, we wouldn't be free.
 
 [00:09:10] Peter Gorman:  
-Well, I mean, if you think back 30 years, I think you can you really see that we've made gigantic strides. Were we ultimately 100% successful? That's debatable. And in fact, I think in most cases, no, we're still. It takes a long time to implement social change. But I think that we're strides made. Is there an awareness towards you know these subjects? Absolutely. And I think a lot of that grows out of the counterculture. And I think that the base of the counterculture was probably I mean the one thread that holds it all together might have been the use of cannabis.
+Well, I mean, if you think back 30 years, I think you can you really see that we've made gigantic strides. Were we ultimately 100% successful? That's debatable. And in fact, I think in most cases, no, we're still. It takes a long time to implement social change. But I think that- were strides made? Is there an awareness towards you know these subjects? Absolutely. And I think a lot of that grows out of the counterculture. And I think that the base of the counterculture was probably I mean the one thread that holds it all together might have been the use of cannabis.
 
 [00:09:48] Art Bell:  
-All right. Well. All right. Let me stop you and ask you about cannabis. It's a great subject. Arizona, California passed some pretty liberal laws here recently. Whether or not they're going to actually come to fruition, I guess we're going to have to wait for the courts to decide. But there's a drug war, Peter. Are we winning it?
+All right. Well-
+
+[00:09:49] Peter Gorman:  
+And I think-
+
+[00:09:50] Art Bell:  
+All right. Let me stop you and ask you about cannabis. It's a great subject. Arizona, California passed some pretty liberal laws here recently. Whether or not they're going to actually come to fruition, I guess we're going to have to wait for the courts to decide. But there's a drug war, Peter. Are we winning it?
 
 [00:10:12] Peter Gorman:  
-Well, who's we? What side are you on? Well, are we more liberal? No, for me.
+Well, who's we? What side are you on?
+
+[00:10:19] Art Bell:  
+Well-
+
+[00:10:19] Peter Gorman:  
+Are, are, are we more liberal? No, for me-
 
 [00:10:22] Art Bell:  
-No, I mean, look, I'm except that generically, we, as in the people represented, supposed to be represented by the American government. The American government has a drug war going on. So, kind of a collective. We is the government winning or losing the drug war?
+No, I mean, look, I'm except that generically, we, as in the people represented, supposed to be represented by the American government. The American government has a drug war going on. So, kind of a collective we. Is the government winning or losing the drug war?
 
 [00:10:41] Peter Gorman:  
 The government is losing the drug war, unless you're a conspiracy buff. In which case, it's going along just fine.
@@ -314,16 +326,52 @@ All right, but I've heard even arch-conservatives, and I don't have to name them
 Well, okay. Let's. I think there might be two things involved here. One, can we look at the medicalization of substances with a high potential for abuse? Medicalization, as in what Switzerland does, which is that you register as someone who uses heroin and go to a pharmacy to get your heroin.
 
 [00:37:16] Art Bell:  
-Okay, I've got a hole in that one. I've thought of that one too. I'd had that presented to me. Problem. You work for High Times. As a matter of fact, you're editor in chief of High Times. Yeah. So no problem for you, but for the average executive, say in New York City, where you are, who might get hooked on heroin, to go down and register as a heroin user is not going to be an option because it's going to get out. Somehow, you and I both know it's going to get out. So instead of taking that chance, he's going to turn to the black market.
+Okay, I've got a hole in that one. I've thought of that one too. I'd had that presented to me. Problem. You work for High Times. As a matter of fact, you're editor in chief of High Times.
+
+[00:37:28] Peter Gorman:  
+Yeah.
+
+[00:37:28] Art Bell:  
+So no problem for you, but for the average executive, say in New York City, where you are, who might get hooked on heroin, to go down and register as a heroin user is not going to be an option because it's going to get out. Somehow, you and I both know it's going to get out. So instead of taking that chance, he's going to turn to the black market.
 
 [00:37:54] Peter Gorman:  
 Do you think that fellow, at the moment, do you think anyone in America would need to spend more than an hour or two? I'll admit a couple of hours, but more than an hour or two, acquiring any drug they felt like.
 
 [00:38:11] Art Bell:  
-Oh, I absolutely agree. You know,
+Oh, I, I absolutely agree. You know, I, I know it's true.
 
 [00:38:13] Peter Gorman:  
-I know it's all within two hours, say of someone who, for instance, maybe I've got sisters and they don't even know what a drug looks like. You know what I mean? Sure. So they, there, it's not two hours for them because they wouldn't even know what the heck to do. But for somebody who has some experience, if it's within a couple of hours, then we've got to say, excuse me, thirty years, the largest criminal justice system ever created on the planet, and these drugs are cheaper and more readily available now than they were 30 years ago. What we're doing doesn't work, at all. Anything has to be at least an attempt at an improvement. If it were medicalization, what if you know? 25 years ago, heroin was as high as $700 for a gram of something fairly pure. 20 years ago, in fact, probably 22 years ago, the last time I ever took a snort of cocaine, and I did, you know, indulge myself to the point where I had a little problem, or you know, which cost me a wife and money and everything I had. Yeah. But 20 years ago, my last snort, it was still 130, 140 dollars a gram. Do you know what that costs now, 30 years later?
+If, if they are all within two hours, say-
+
+[00:38:17] Art Bell:  
+Yeah.
+
+[00:38:17] Peter Gorman:  
+Of someone who, for instance, maybe I've got sisters and they don't even know what a drug looks like. You know what I mean?
+
+[00:38:23] Art Bell:  
+Sure.
+
+[00:38:24] Peter Gorman:  
+So they, there, it's not two hours for them because they wouldn't even know what the heck to do. But for somebody who has some experience, if it's within a couple of hours, then we've got to say, excuse me, thirty years, the largest criminal justice system ever created on the planet, and these drugs are cheaper and more readily available now than they were 30 years ago. What we're doing doesn't work, at all. Anything has to be-
+
+[00:38:57] Art Bell:  
+Better. Better.
+
+[00:38:57] Peter Gorman:  
+At least an attempt at an improvement. If it were medicalization, what if you know? 25 years ago, heroin was as high as $700 for a gram of something fairly pure.
+
+[00:39:13] Art Bell:  
+Hmm.
+
+[00:39:14] Peter Gorman:  
+20 years ago, in fact, probably 22 years ago, the last time I ever took a snort of cocaine, and I did, you know, indulge myself to the point where I had a little problem, or you know, which cost me a wife and money and everything I had.
+
+[00:39:30] Art Bell:  
+Yeah.
+
+[00:39:31] Peter Gorman:  
+But 20 years ago, my last snort, it was still 130, 140 dollars a gram. Do you know what that costs now, 30 years later?
 
 [00:39:38] Art Bell:  
 No, I really don't.
@@ -1736,7 +1784,13 @@ All right, Art. The hostage situation in Japan is now resolved. A 41-year-old in
 Good morning.
 
 [02:36:40] Art Bell:  
-Good morning to you. Where? Yes, it is. Where are you?
+Good morning to you. Where are-
+
+[02:36:41] Caller 24:  
+Is this Art?
+
+[02:36:41] Art Bell:  
+Yes, it is. Where are you?
 
 [02:36:43] Caller 24:  
 KCMO listener from the Flatlands,
@@ -1745,16 +1799,28 @@ KCMO listener from the Flatlands,
 Kansas City. Yes, sir.
 
 [02:36:47] Caller 24:  
-Yes, you know, with your book, The Quickening, and it's quite an interesting book. I might add, all these folks like all Victor, folks like that. Why don't they go ahead and start spilling their beans now? You don't want to be all the information that they've.
+Yes, you know, with your book, The Quickening-
+
+[02:36:50] Art Bell:  
+Yep.
+
+[02:36:50] Caller 24:  
+And it's quite an interesting book, I might add. All these folks like, oh, Victor, folks like that. Why don't they go ahead and start spilling their beans now? You know what I mean? All the information that they've-
 
 [02:37:07] Art Bell:  
 Well, in Victor's case, he did. I mean, he got the footage out, and he spilled it.
 
 [02:37:12] Caller 24:  
-There's more people than Victor.
+Well, there's, there's more people than Victor.
 
 [02:37:14] Art Bell:  
-Yeah, it's true. Well, look, I imagine others are going to come forward.
+Yeah.
+
+[02:37:15] Caller 24:  
+Yeah.
+
+[02:37:15] Art Bell:  
+It's true. Well, look, I imagine others are going to come forward.
 
 [02:37:19] Caller 24:  
 Well, I wish they really would. You know, I think it's about time. I'm not trying to say, you know, just because it's the year of the tiger.

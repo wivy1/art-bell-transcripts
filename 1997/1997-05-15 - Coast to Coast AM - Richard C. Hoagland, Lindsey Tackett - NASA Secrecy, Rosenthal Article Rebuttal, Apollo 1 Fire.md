@@ -555,28 +555,31 @@ That you. That's right. He asked. His exact words were, I wanted, I wanted the a
 His language translating to the most irate.
 
 [00:59:38] Lindsey Tackett:  
-Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those were his exact words. And I mean, as as the 30 minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't want it in that way but but he those were his in essence what he was saying he wanted
+Right. And and then I said you got you mean to tell me that you got twenty four but you only printed six or have a mini? And he said, well maybe it was about twenty. And those were his exact words. And I mean, as as the 30 minutes or so progressed, the things that he was saying were just absolutely incredible. What? Well, I'll give you an example. As as the minutes progress, I started to ask him about well why didn't you want to why did why did you want to put such a slant on it why didn't you want to have more of a less of a derogatory slant and why didn't you want to have more of one favorable to Richard's position and he said it's not it's because the people don't want to hear that stuff they want to hear the screaming wackos and all that stuff he didn't word it in that way, but he- those were his, in essence, what he was saying. He wanted-
 
 [01:00:27] Richard C. Hoagland:  
-Well what were his precise words if you can remember
+Well, what were his precise words, if you can remember?
 
 [01:00:33] Lindsey Tackett:  
-Because it's all bunk and it doesn't really matter something like that from the get go he he he he he was calling Richard a charlatan and then he called Doctor Edgar Mitchell nutcase.
+"Because it's all bunk and it doesn't really matter," something like that. From the get-go he was calling Richard a charlatan. And then he- and then he called Doctor Edgar Mitchell a nutcase.
 
-[01:00:46] Richard C. Hoagland:  
-Did
+[01:00:46] Art Bell:  
+Did he?
 
 [01:00:46] Lindsey Tackett:  
-He? Yes, he did. And then, and how
+Yes, he did. And then, and-
 
 [01:00:48] Richard C. Hoagland:  
-Did Mitchell's name enter the conversation? Really?
+Now, how did Mitchell's name enter the conversation?
+
+[01:00:50] Art Bell:  
+Really?
 
 [01:00:51] Lindsey Tackett:  
-Well, now as time was progressing, I was starting to ask him about other things to try to get his opinion whether or not he was a clean cut journalist or whether he let his own opinions inocede and and contaminate or well in certain sense contaminate his story. And the fact of the matter is, it was getting to the point where I was almost I was literally about to cry and become sick. Here is a major journalist who was saying things like calling like dismissing Richard C. Hoagland totally out of his mind. And one of his exact words when I asked him about the two NASA people and and there is so much to cover, but I'm trying to say as much as possible. Sorry,
+Well, now as time was progressing, I was starting to ask him about other things to try to get his opinion whether or not he was a clean cut journalist or whether he let his own opinions inocede and and contaminate or well in certain sense contaminate his story. And the fact of the matter is, it was getting to the point where I was almost I was literally about to cry and become sick. Here is a major journalist who was saying things like calling like dismissing Richard C. Hoagland totally out of his mind. And one of his exact words when I asked him about the two NASA people and and there is so much to cover, but I'm trying to say as much as possible.
 
 [01:01:32] Art Bell:  
-Take your time.
+It's all right. Take your time.
 
 [01:01:33] Lindsey Tackett:  
 I'm sorry, Art, but his exact words were with regard to the two NASA people debating Richard and Dr. Van Flandern. Why should they? There's no reason to debate because there's nothing to it. Now, can you believe that?
@@ -1049,10 +1052,16 @@ Well, wait a minute. What are they covering up?
 Well,
 
 [01:45:23] Richard C. Hoagland:  
-Because everything else came out. The project manager, Stormy-I forget his-Harrison Storms, who was the head of the Apollo project for Rockwell, was fired. He was canned for the decision to go with a pure oxygen cabin environment for the Apollo spacecraft. When in fact, Rockwell had never wanted a pure gas oxygen. They had voted. They had proposed a design. We're building a spacecraft with a two-gas system, nitrogen and oxygen, because there's much less danger of fire if you have a diluent like nitrogen. Okay,
+Because everything else came out. The project manager, Stormy-I forget his-Harrison Storms, who was the head of the Apollo project for Rockwell, was fired. He was canned for the decision to go with a pure oxygen cabin environment for the Apollo spacecraft. When in fact, Rockwell had never wanted a pure gas oxygen. They had voted. They had proposed a design. We're building a spacecraft with a two-gas system, nitrogen and oxygen, because there's much less danger of fire if you have a diluent like nitrogen.
 
 [01:46:00] Art Bell:  
-I'm comfortable with all of that, but that that implies a technical screw up.
+Okay, I'm comfortable with all of that,
+
+[01:46:02] Richard C. Hoagland:  
+All right.
+
+[01:46:02] Art Bell:  
+But that, that implies a technical screw-up at worst.
 
 [01:46:05] Richard C. Hoagland:  
 The point is that the report of the Borman committee and the NASA investigation and the Senate investigation and the House investigation literally named names as to individuals and institutions that were at at blame. At blame? Yeah, I blame.
@@ -1061,7 +1070,19 @@ The point is that the report of the Borman committee and the NASA investigation 
 All right, that's her. I blame. But look, murder murder is a strong word, Richard.
 
 [01:46:27] Richard C. Hoagland:  
-Let me finish, please. There was a whole series of design flaws, management decisions, errors of judgment-a whole list of people were at fault. Okay, with the deaths of these men, they were not blameless.
+Let me finish, please. There was a whole series of design flaws, management decisions, errors of judgment-
+
+[01:46:35] Art Bell:  
+Okay.
+
+[01:46:35] Richard C. Hoagland:  
+A whole list of people were at fault
+
+[01:46:37] Art Bell:  
+Okay.
+
+[01:46:37] Richard C. Hoagland:  
+With the deaths of these men. They were not blameless.
 
 [01:46:39] Art Bell:  
 All right.
@@ -1244,10 +1265,46 @@ But you would then have to know that he would kick the instrument at the right t
 Well, she definitely said cover up. There's no question about that. In this story, she said NASA's investigation of the Apollo 1 fire was quote a cover up from the beginning unquote. And I don't I don't know what that means. I don't know if it means what you're talking about, but cover up is cover up, and this comes from the widow of somebody who spent thirty years, thirty years as as the U.S. astronaut Hall of Fame governing board were in it.
 
 [01:57:09] Richard C. Hoagland:  
-Now let me raise another specter here. Yeah, it makes absolutely no sense to an outside observer, which is what you and I are, that there would even be a debate as to whether Roger Chaffee deserves to be in the astronaut Hall of Fame. I agree. I mean, does that make any sense to you? No, no, no. So anal retentive and bureaucratic.
+Now let me raise another specter here.
+
+[01:57:11] Art Bell:  
+Yeah.
+
+[01:57:12] Richard C. Hoagland:  
+It makes absolutely no sense to an outside observer, which is what you and I are, that there would even be a debate as to whether Roger Chaffee deserves to be in the astronaut Hall of Fame.
+
+[01:57:27] Art Bell:  
+I agree.
+
+[01:57:28] Richard C. Hoagland:  
+I mean, does that make any sense to you?
+
+[01:57:30] Art Bell:  
+No.
+
+[01:57:30] Richard C. Hoagland:  
+Someone to be
+
+[01:57:31] Art Bell:  
+No.
+
+[01:57:31] Richard C. Hoagland:  
+So anal
+
+[01:57:32] Art Bell:  
+No.
+
+[01:57:32] Richard C. Hoagland:  
+Retentive and bureaucratic.
 
 [01:57:33] Art Bell:  
-No, it doesn't. Just simply because he did not fly. What kind of asinine logic is that?
+No, it doesn't. Just simply because he did not fly.
+
+[01:57:36] Richard C. Hoagland:  
+Yeah.
+
+[01:57:36] Art Bell:  
+What kind of asinine logic is that?
 
 [01:57:38] Richard C. Hoagland:  
 Now, however, if we're dealing with ritual magic, if we're dealing with warped and sick individuals who have a hidden agenda so deeply buried that there is an in crowd and an out crowd, and those who are chosen and those who are not, and those who are in and those who deserved to die, and they are part of that group that is now running the politics around who gets to be nominated and in the hall. In other words, this this has such profound implications for Betty to resign and then say to reporters, "This is the last straw. Thirty years of frustration." She indicts the people involved in that Hall of Fame as being part of the cover up. And I'm just saying.
@@ -1256,13 +1313,19 @@ Now, however, if we're dealing with ritual magic, if we're dealing with warped a
 Well, I'm not sure what else she could be referring to? We already cover in the first part of this story the fact that Chaffee, ridiculous as it may sound, is not being inducted because he never flew. That does not appear to be what she refers to. Certainly, when she talks about the whole thing being a cover-up from the beginning.
 
 [01:58:48] Richard C. Hoagland:  
-See, the astronaut hall on there is is a is a brand new institution. It was formed in a kind of a private liaison with NASA, and I'm trying to remember. I think it was '88 or '89. It's a relatively new institution. It certainly doesn't go back 30 years, so it is not part of her indictment. She's talking about something much deeper and bigger and much more significant, which gets to the heart what has our space program really been looking at? Yeah, you're
+See, the astronaut hall on there is is a is a brand new institution. It was formed in a kind of a private liaison with NASA, and I'm trying to remember. I think it was '88 or '89. It's a relatively new institution. It certainly doesn't go back 30 years, so it is not part of her indictment. She's talking about something much deeper and bigger and much more significant, which gets to the heart of what has our space program really been looking at?
 
 [01:59:17] Art Bell:  
-Right. She simply is expressing 30 years of frustration. That's correct over the launch pad fire.
+Yeah, you're right. She simply is expressing 30 years of frustration. That's correct over the launch pad fire.
 
 [01:59:24] Richard C. Hoagland:  
-And this, she said, was the last straw. Last straw. Yeah. Last straw because there's much more beneath the surface that she wasn't able to tell. Or are we getting a portion of what she told the reporter and his or her opinion as to its importance filter through the story, and we don't really know what she said?
+And this, she said, was the last straw.
+
+[01:59:26] Art Bell:  
+Last straw, yeah.
+
+[01:59:27] Richard C. Hoagland:  
+Last straw because there's much more beneath the surface that she wasn't able to tell. Or are we getting a portion of what she told the reporter and his or her opinion as to its importance filter through the story, and we don't really know what she said?
 
 [01:59:44] Art Bell:  
 Well, I don't know. I think we need to talk to Betty Grissom, and I hope she responds to my invitation to speak to us. She may not. I hate these statements of sort of you know a cover up from the beginning. Well, that doesn't certainly doesn't can't refer doesn't can't refer to Roger Chaffee. It's got to refer to something else, and I hope, I pray, it's nothing as horrible as what you talked about here.
@@ -1352,7 +1415,13 @@ What is there left to cover up?
 Well, extraordinary claims, extraordinary evidence.
 
 [02:05:41] Richard C. Hoagland:  
-But no, no, no. It's factual. What is there left to cover up? If you have, if you exhaustively had an investigation, if you indicted everybody, the one thing that was never figured out in the official reports was the cause. Now the cause is very important in every accident. What the Transportation Safety Board is trying to find with Flight 800 is the cause, right? Sure. What we try to find in any event, any catastrophe, is the cause. The fact is, the cause remained a mystery, and to this day, NASA's official report says cause unknown.
+But no, no, no. It's factual. What is there left to cover up? If you have, if you exhaustively had an investigation, if you indicted everybody, the one thing that was never figured out in the official reports was the cause. Now the cause is very important in every accident. What the Transportation Safety Board is trying to find with Flight 800 is the cause, right?
+
+[02:06:05] Art Bell:  
+Sure.
+
+[02:06:06] Richard C. Hoagland:  
+What we try to find in any event, any catastrophe, is the cause. The fact is, the cause remained a mystery, and to this day, NASA's official report says cause unknown.
 
 [02:06:18] Caller 5:  
 Well, I'd like to give another little brief brief look into this. When this happened on that Saturday morning, he had talked to his father and said he was sure that this is what it was. That he thought there was some chemical in there that, with this 100% oxygen, he was going to make sure that set up. So he went in there to put in some of the strapping and whatever it was into this other capsule on a sat on that Saturday morning. And when Dennis got the call in the afternoon that his son had burned had had had died in that capsule. Dennis went down there, and this was another odd thing. When Dennis went down there, they would not let Denny in, his father, into NASA. They met at the gate. His son's body was put in. Whether I don't remember body bag or what. All right,
@@ -1777,10 +1846,46 @@ Well, there's been an awful lot of time that's gone.
 No, there hasn't.
 
 [02:33:46] Art Bell:  
-Well, a few months. A few months. If Pierre had the goods, they should have been all over the mainstream press.
+Well, a few months. A few months. If Pierre had the goods, they should have been all over the mainstream press. Pierre-
 
 [02:33:53] Richard C. Hoagland:  
-As a matter of fact, yesterday he and the journalist who wrote this book that that was on Tom Snyder the other night, whose name escapes me, Sanders is it, James Sanders? They held a news conference yesterday. And Fox, early in the morning, claimed they were going to carry it live. They then came on and announced that they'd made a mistake. They were not going to carry it live. In fact, nobody carried it live. They carried Tiger Woods. All right. At the same time that Salinger and Sanders are laying out what they claim is evidence for another heinous crime. Tiger Woods is holding a conversation with some sports journalists in somewhere in South Louisiana, I guess. CNN chose to cover, among others, that press conference and not the Salinger and Sanders press conference. Now, will it stop there? No, because the wheels are slowly turning. My point is simply this: when you're presented with a set of conclusions these days, given now the exquisite forensics and CAT scan on the Rosenthal affair, be skeptical. Don't buy the story as it's given to you.
+As a matter of fact, yesterday he and the journalist who wrote this book that that was on Tom Snyder the other night,
+
+[02:34:02] Art Bell:  
+Mm-hmm.
+
+[02:34:03] Richard C. Hoagland:  
+Whose name escapes me.
+
+[02:34:04] Art Bell:  
+Mm-hmm.
+
+[02:34:04] Richard C. Hoagland:  
+Sanders, is it? James Sanders? They held a news conference yesterday.
+
+[02:34:09] Art Bell:  
+Mm-hmm.
+
+[02:34:09] Richard C. Hoagland:  
+And Fox, early in the morning, claimed they were going to carry it live. They then came on and announced that they'd made a mistake. They were not going to carry it live.
+
+[02:34:20] Art Bell:  
+Hmm.
+
+[02:34:21] Richard C. Hoagland:  
+In fact, nobody carried it live. They carried Tiger Woods. All right. At the same time that Salinger and Sanders are laying out what they claim is evidence for another heinous crime. Tiger Woods is holding a conversation with some sports journalists in somewhere in South Louisiana, I guess. CNN chose to cover, among others, that press conference
+
+[02:34:44] Art Bell:  
+Mm.
+
+[02:34:44] Richard C. Hoagland:  
+And not the Salinger and Sanders press conference.
+
+[02:34:48] Art Bell:  
+Mm-hmm.
+
+[02:34:49] Richard C. Hoagland:  
+Now, will it stop there? No, because the wheels are slowly turning. My point is simply this: when you're presented with a set of conclusions these days, given now the exquisite forensics and CAT scan on the Rosenthal affair, be skeptical. Don't buy the story as it's given to you.
 
 [02:35:13] Art Bell:  
 You know, I'll give you one that I'm wondering about, Richard, the assassination of Martin Luther King. There's this big deal running on CNN about how they're firing the gun and checking the ballistics.

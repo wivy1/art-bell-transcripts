@@ -1591,25 +1591,37 @@ Did not tell you live for today. What is it about this song I love so much? It's
 It's all about letting go. And living every day as if it was your last. Now listen to this. I love the piano. And they're laying it down. I mean, listen, come on now. This guy's getting down. Don't you like piano? I do. Anyway, back to the lines west of the Rockies. You're on the air. Good morning.
 
 [02:23:23] Caller 4:  
-Well, hello, Art. Hi. What a show this week!
+Well, hello, Art.
+
+[02:23:25] Art Bell:  
+Hi.
+
+[02:23:25] Caller 4:  
+What a show this week!
 
 [02:23:27] Art Bell:  
-Yeah, I know. Seems
+Yeah, I know.
 
 [02:23:27] Caller 4:  
-Like it's been one continuous spectacular show.
+Seems like it's been one continuous spectacular show.
 
 [02:23:30] Art Bell:  
 The week that was.
 
 [02:23:31] Caller 4:  
-Oh, geez. One of the things I want to ask is somebody commented about this earlier this week, or maybe it was last week. You know, we get a lot of this kind of thing that we had tonight. Yeah. A lot of science and all, and you've had some tough moments. You know, the world's having some tough moments. Can we look forward to maybe something like the guy said around the Fourth of July? What's good about America? You know, like somebody I don't who.
+Oh, geez. One of the things I want to ask is somebody commented about this earlier this week, or maybe it was last week. You know, we get a lot of this kind of thing that we had tonight.
+
+[02:23:43] Art Bell:  
+Yeah.
+
+[02:23:43] Caller 4:  
+A lot of science, you know, and you've had some tough moments. You know, the world's having some tough moments. Can we look forward to maybe something like the guy said around the Fourth of July? What's good about America? You know, like somebody I don't who.
 
 [02:23:57] Art Bell:  
 There's a gazillion things good about America, sir.
 
 [02:24:00] Caller 4:  
-Yeah, well, well, it's a man, by the way.
+Yeah, well, well, it's a ma'am, by the way.
 
 [02:24:03] Art Bell:  
 I'm sorry.

@@ -362,13 +362,31 @@ They're already doing it, Mike.
 Well, that's good because if you can't get to the pilots, then the pilots have control of the plane.
 
 [00:34:13] Art Bell:  
-That's true, but there's always the possibility, one way or the other, that they get in, and if they do, better that our guys would have a gun than the back.
+That's true, but there's always the possibility, one way or the other, that they get in, and if they do, better, better that our guys would have a gun than, than the bad guys.
 
 [00:34:23] Caller 8 (Iron Mike):  
 Well, they should have a gun if they're enclosed in a bulkhead wall.
 
 [00:34:30] Art Bell:  
-You mean in the cockpit, right? Yeah, right, the cockpit. Yes, Mike, that's it. Yes, we've got that, Mike. Thank you. There is no question about it. They are doing that as we speak. As an additional safety measure, the pilots would like to be armed, and as a last ditch measure, I'm in favor of it. Never bring a box cutter to a gunfight. Wildcard line, you're on the air. Hello.
+You mean in-
+
+[00:34:30] Caller 8 (Iron Mike):  
+Separate from everybody else. See what I'm saying?
+
+[00:34:31] Art Bell:  
+You mean in the cock- you mean in the cockpit, right, Mike?
+
+[00:34:33] Caller 8 (Iron Mike):  
+Yeah, right. In the cockpit.
+
+[00:34:34] Art Bell:  
+Yeah, Mike, that's it, that-
+
+[00:34:34] Caller 8 (Iron Mike):  
+The cockpit should be separate from the airplane itself.
+
+[00:34:36] Art Bell:  
+Yes, we've got, we've got that, Mike. Thank you. There is no question about it. They are doing that as we speak. As an additional safety measure, the pilots would like to be armed, and as a last ditch measure, I'm in favor of it. Never bring a box cutter to a gunfight. Wildcard line, you're on the air. Hello.
 
 [00:34:55] Caller 9 (Dave):  
 Good morning, Skipper.

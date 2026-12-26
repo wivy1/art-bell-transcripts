@@ -2427,7 +2427,13 @@ Good morning.
 This is Don in near Nashville, Tennessee. And Mrs. Bell, a question I have for you: since you served in the military, the Marine Corps, I believe, what what thoughts have you had over the past year with all of the problems the army has been having concerning female recruits? And I know you served in the military in a much different time, but did you, from your personal experience, ever notice any degree of that same type of problem when you were in the service?
 
 [01:46:53] Art Bell:  
-You mean like sexual harassment? Yeah, right. Yeah, all right. It's a good question, really. I suppose you were back. You're in the Marine Corps. You were one of the first women Marines, right?
+You mean like sexual harassment, that kind of thing?
+
+[01:46:54] Caller 37 (Don):  
+Yes, right.
+
+[01:46:55] Art Bell:  
+Yeah, all right. It's a good question, really, I suppose. You were back- you're in the Marine Corps. You were one of the first women Marines, right?
 
 [01:47:00] Jane Bell:  
 Right.
@@ -2685,10 +2691,10 @@ I think the people at NBC probably planned.
 Well, I guess for the NBC, Mary's workers have been saying this for years.
 
 [01:57:18] Art Bell:  
-I understand. Well, I can barely hear you. I appreciate your call. It is true. Asteroid's orbit around sun cuts close to Earth's path, according to JPL. This is JPL, and it is possible. I think this thing is about two or three football fields in size. Pretty big rock, and should it hit, it would destroy an area the size of L.A. Now I'm not saying it's going to hit L.A. I'm just saying that is what they're saying, that it would certainly destroy an area about the size of L.A. So I'm not surprised. Nothing surprises me. Asteroid? Sure. Why not? West of the Rockies, you're on the air.
+I understand. Well, I can barely hear you. I appreciate your call. It is true. Asteroid's orbit around sun cuts close to Earth's path, according to JPL. This is JPL, and it is possible. I think this thing is about two or three football fields in size. Pretty big rock, and should it hit, it would destroy an area the size of L.A. Now I'm not saying it's going to hit L.A. I'm just saying that is what they're saying, that it would certainly destroy an area about the size of L.A. So I'm not surprised. Nothing surprises me. Asteroid? Sure. Why not? West of the Rockies, you're on the air. Hi.
 
 [01:58:01] Caller 42 (JP):  
-Hi. Hi, Art. This is JP from Sonoma County.
+Hi, Art. This is JP from Sonoma County.
 
 [01:58:05] Art Bell:  
 Hi.
@@ -4362,10 +4368,10 @@ Well, I mean, let's face facts here. It could be some sort of time travel, somet
 Well, maybe so. I don't know. Anyway, have a good morning.
 
 [02:55:22] Art Bell:  
-Right, thank you. I mean, who knows what it is? But it's the kind of thing that you know I will look into. Could it be? Yeah, it could be. I mean, I had earlier information in the evening from somebody, and then I had a follow-up call here about an hour ago from somebody in Wilmington. And I guess the story is making the rounds in Wilmington. I'll confirm something's going on. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. First-time caller line, you're on the air.
+Right, thank you. I mean, who knows what it is? But it's the kind of thing that you know I will look into. Could it be? Yeah, it could be. I mean, I had earlier information in the evening from somebody, and then I had a follow-up call here about an hour ago from somebody in Wilmington. And I guess the story is making the rounds in Wilmington. I'll confirm something's going on. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. First-time caller line, you're on the air. Hi.
 
 [02:55:59] Caller 68 (Bill):  
-Hi. Hi, Art Bell.
+Hi, Art Bell.
 
 [02:56:01] Art Bell:  
 Yes, sir.

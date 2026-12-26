@@ -1304,7 +1304,7 @@ Well, that's the thing. I mean, people have had out-of-body experiences for real
 Boris, could it be true that what Cayce meant and what is true is what that lady said that those who would go down to that chamber and go through that tunnel, the ones who would make it would be the ones who had reached a larger understanding imparted within the pyramid within the king's chamber within perhaps even the sarcophagus?
 
 [02:23:48] Boris Said:  
-Very possible. Very why not? Of course, I would believe that. I mean, if anything that's complicated to do, you have to learn how to do. I mean, I used to drive a bobsled. I don't learn to do that in 20 minutes. You know, you have to build yourself up to a certain awareness of a certain series of tests and things that you have to be able to overcome that not everybody can do. I don't think there's a huge big sign that says "Enter here, welcome to Atlantis." I think it's complicated to find the answer to this.
+Very possible. Very po- why not? Of course. I would, I would, I would believe that. I mean, if anything that's complicated to do, you have to learn how to do. I mean, I used to drive a bobsled. I don't learn to do that in 20 minutes. You know, you have to build yourself up to a certain awareness of a certain series of tests and things that you have to be able to overcome that not everybody can do. I don't think there's a huge big sign that says "Enter here, welcome to Atlantis." I think it's complicated to find the answer to this.
 
 [02:24:19] Art Bell:  
 Well, I agree with that. Let's see if we can get one in quickly. West of the Rockies, you're on the air with Boris Said. Oh, wait a minute. Now I press the button. West of the Rockies, you're on the air with Boris Said. Hello.
@@ -1658,7 +1658,13 @@ And the cube?
 The cube, oh, it was nasty. It was pretty disgusting.
 
 [02:45:28] Art Bell:  
-All right, I have heard this. That was well described. Now I've heard this same story from many, many people about pyramids anywhere, which may, by the way, account for why we have found pyramids all over the world. Right. An orange is an organic thing. A human being is an organic thing, and it kind of makes you wonder. Do you think there is anything to this business about the power of the pyramidal shape?
+All right, I have heard this. That was well described. Now I've heard this same story from many, many people about pyramids anywhere, which may, by the way, account for why we have found pyramids all over the world.
+
+[02:45:44] Boris Said:  
+Right.
+
+[02:45:45] Art Bell:  
+Now, an orange is an organic thing. A human being is an organic thing, and it kind of makes you wonder. Do you think there is anything to this business about the power of the pyramidal shape?
 
 [02:46:05] Boris Said:  
 Do I? Yes.

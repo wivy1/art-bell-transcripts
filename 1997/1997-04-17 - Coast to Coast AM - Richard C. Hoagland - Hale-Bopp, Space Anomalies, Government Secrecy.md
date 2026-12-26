@@ -410,19 +410,43 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Good morning, everybody. My guest is Richard C. Hoagland, and we are at a critical moment. Which which he interjected just before the break. We'll get back to it in a moment. The Heaven Gate, Heaven's Gate suicides, not suicides. We'll be right back on that one. Believe me, commodities six nine. Tell them Art Bell told you to call. That's 1-800-406-0469. All right, right. Here we go. Back to Richard C. Hoagland in Manhattan. Richard, an immediate pickup from where we left off. You said that the Heaven's Gate suicides may not have been suicides. On on oh, we've lost Richard C. Hoagland. Now how did that happen? That was I was assured that was impossible. That we could lose Richard C. Hoagland, but we have done that. So I'm going to have to get back in touch with him. Oh my! So it goes. So I'm going to take another quick break of break on necessity. We'll call it here and get Richard back on the telephone again. So stay right where you are. Well, every time you say something a little sensitive, we get cut off. Hi, Richard. All right, now look. Right back to it. We have to go right back to it. You said the suicides may not have been suicide. What do you mean?
 
 [00:58:06] Richard C. Hoagland:  
-Well, I mean, let me start with the obvious. Has anybody asked the question? Normally, when you find 39 dead people, the first question that the police are supposed to ask is, did these people voluntarily walk off the plank, or did they have assistance? Of course. And if they did, you know, how deeply do you probe to find out if, in fact, they were murdered? So it would like suicide. Now the problem with the investigation, as I've been watching it from this coast, is that because these people were kooks, because they believed something that was so outrageous compared to the norms of San Diego or Rancho Santa Fe, sure. Because it was so out of bounds, immediately the normal procedure to be curious and skeptical and ask hard questions, be it detectives or whatever, seemed to go by the board. And we heard something from the coroner who seemed, frankly, more excited to be on television than he seemed to be interested in solving a problem. And nowhere did we hear one leading question about how we know for certain these people actually committed suicide, despite the blatant and repeated contradictions to what we thought we saw on television, and I could go through. I've just done the entire program going through the contradictions. That's what I do for a living these days: is look at contradiction between what we are told and what the facts really are.
+Well, I mean, let me start with the obvious. Has anybody asked the question? Normally, when you find 39 dead people, the first question that the police are supposed to ask is, did these people voluntarily walk off the plank,
+
+[00:58:20] Art Bell:  
+Right.
+
+[00:58:20] Richard C. Hoagland:  
+Or did they have assistance?
+
+[00:58:21] Art Bell:  
+Of course.
+
+[00:58:22] Richard C. Hoagland:  
+And if they did, you know, how deeply do you probe to find out if, in fact, they were murdered so it would look like suicide? Now the problem with the investigation, as I've been watching it from this coast, is that because these people were kooks, because they believed something that was so outrageous compared to the norms of San Diego or Rancho Santa Fe,
+
+[00:58:45] Art Bell:  
+Sure.
+
+[00:58:46] Richard C. Hoagland:  
+Because it was so out of bounds, immediately the normal procedure to be curious and skeptical and ask hard questions, be it detectives or whatever, seemed to go by the board. And we heard something from the coroner who seemed, frankly, more excited to be on television than he seemed to be interested in solving a problem. And nowhere did we hear one leading question about how we know for certain these people actually committed suicide, despite the blatant and repeated contradictions to what we thought we saw on television, and I could go through. I've just done the entire program going through the contradictions. That's what I do for a living these days: is look at contradiction between what we are told and what the facts really are.
 
 [00:59:37] Art Bell:  
 Well, touch on a few. In other words-
 
 [00:59:39] Richard C. Hoagland:  
-Well, I'm extremely disturbed that no one is asking any questions. For example, everyone had a bag packed, right? And if you looked at the literature on the website, if you delved into these people through Brad Steiger's book, for instance,
+Well, I'm extremely disturbed that no one is asking any questions. For example, everyone had a bag packed.
+
+[00:59:48] Art Bell:  
+Right.
+
+[00:59:49] Richard C. Hoagland:  
+And if you looked at the literature on the website, if you delved into these people through Brad Steiger's book, for instance,
 
 [00:59:58] Art Bell:  
 Right.
 
 [00:59:58] Richard C. Hoagland:  
-You ever read on the show?
+You have Brad on the show?
 
 [00:59:59] Art Bell:  
 I did.

@@ -1499,13 +1499,31 @@ It is true. I worry, though, Doctor. In the years when we were doing the things 
 I agree with you, Art. Yes, we'd need something to pull us together. We need the political will. We need the insight. I was hoping that getting the crew of Spaceship Earth to work more harmoniously together might be that goal. But if that doesn't happen to be the one that pulled us together, maybe something else will, like going to Mars.
 
 [01:55:52] Art Bell:  
-Well, without it, we seem to sort of slowly twist and move in different meaningless directions. Totally agree with you. And that really frightens me because for a lot of people, the only goal they've got in life is getting to Friday. You know, getting to Saturday.
+Well, without it, we seem to sort of slowly twist and move in different meaningless directions.
+
+[01:56:01] Edgar Mitchell:  
+Totally agree with you.
+
+[01:56:03] Art Bell:  
+And that, that really frightens me because for a lot of people, the only goal they've got in life is getting to Friday. You know-
+
+[01:56:10] Edgar Mitchell:  
+Yeah.
+
+[01:56:10] Art Bell:  
+Getting to Saturday.
 
 [01:56:11] Edgar Mitchell:  
 Well, that's what real leadership is all about, and we don't see real leadership on that on the global scale at the moment. That's why many of us, after going into space, said if we could get our political leadership, our leadership in general, just to see Earth from space, we might have a whole different civilization here.
 
 [01:56:31] Art Bell:  
-Doctor, I look at the present coming back to our country political race, and I have never been more discouraged and disconnected than I am watching this present political race. It's pretty sad, isn't it? Yes, sir. Yes, sir. It is. Oh, very quickly, east of the Rockies, you're on the air with Doctor Edgar Mitchell. Hello.
+Doctor, I look at the present coming back to our country political race, and I have never been more discouraged and disconnected than I am watching this present political race.
+
+[01:56:43] Edgar Mitchell:  
+It's just pretty sad, isn't it?
+
+[01:56:45] Art Bell:  
+Yes, sir. Yes, sir, it is. Oh, very quickly, east of the Rockies, you're on the air with Doctor Edgar Mitchell. Hello.
 
 [01:56:52] Caller 9 (Steve):  
 Hi, this is Steve from South Dakota.
@@ -1514,7 +1532,13 @@ Hi, this is Steve from South Dakota.
 Hi, Steve.
 
 [01:56:54] Caller 9 (Steve):  
-It's a great pleasure to talk to you, Doctor Mitchell. Thank you. I was wondering if you could relate personally some of your observations and your feelings on you know landing. I understand that your landing radar went out on you momentarily.
+It's a great pleasure to talk to you, Doctor Mitchell.
+
+[01:56:56] Edgar Mitchell:  
+Thank you.
+
+[01:56:57] Caller 9 (Steve):  
+I was wondering if you could relate personally some of your observations and your feelings on you know landing. I understand that your landing radar went out on you momentarily.
 
 [01:57:10] Edgar Mitchell:  
 We had to recycle it to bring it back. Yes.
@@ -1763,7 +1787,7 @@ Zero. When we were talking earlier, about all matter having little energy fluctu
 The big question, of course, is: Do you embrace the concept of the Big Bang?
 
 [02:13:11] Edgar Mitchell:  
-Yes, it seems to be the best explanation for what we experience at the moment-something like it. Now, are all of the eyes dotted and T's crossed as to exactly what happened in the first few picoseconds? No, but as far as
+Yes, it seems to be the best explanation for what we experience at the moment-something like it. Now, are all of the I's dotted and T's crossed as to exactly what happened in the first few picoseconds? No, but as far as
 
 [02:13:29] Art Bell:  
 Well, I was going to actually ask what happened about a second before the Big Bang. What was there?

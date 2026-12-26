@@ -1986,7 +1986,25 @@ Something going up toward there. Yeah, that's right.
 But eyewitnesses are generally unreliable because they go back to what they know. And during the Gulf War, they saw Patriot missiles shooting down Scud missiles. If you turn on CNN for half a minute, you saw it three thousand times. But how many people have seen a daytime meteor? Nobody. You know, I've seen one myself.
 
 [02:12:15] Art Bell:  
-Well, how do you? Yeah, but okay, wait a minute, hold it. Okay. How do you dismiss up to 200 people, or even if you want to dismiss one hundred ninety-eight of them? There were two military pilots who should know what they were looking at? Who were on a commercial airliner, who saw and without equivocation said it was a missile. How do you dismiss them?
+Well, how do you-
+
+[02:12:16] Caller 41 (Lauren):  
+And-
+
+[02:12:16] Art Bell:  
+Yeah, but okay, wait a minute, hold it.
+
+[02:12:17] Caller 41 (Lauren):  
+Oh, okay.
+
+[02:12:18] Art Bell:  
+How do you dismiss up to 200 people? Or even if you want to dismiss one hundred ninety-eight of them, there were two military pilots who should know what they were looking at, who were on a commercial airliner,
+
+[02:12:31] Caller 41 (Lauren):  
+There were-
+
+[02:12:32] Art Bell:  
+Who, who saw and without equivocation said it was a missile. How do you dismiss them?
 
 [02:12:42] Caller 41 (Lauren):  
 Well, I'm not sure, but there was one Coast Guard pilot that said he saw a shooting star.
@@ -2721,13 +2739,19 @@ Well, there's millions and millions of marijuana poster people, I suppose. You k
 But even even saying all that, which does sound very reasonable, the government does have some proper role in seeing to the safety and welfare of those that it governs. I mean, that is one appropriate role for the government, as in what, for example, the FDA does, or as in limiting a very very dangerous drugs and crack cocaine, heroin, PCP, LSD, you name it. I understand with those class of drugs why the government has a proprietary interest in limiting access to all of that.
 
 [02:49:03] Caller 50:  
-I do too, and it does get complicated when you start discussing the ramifications of making any particular drug legal. But I think that a person with a well developed sense of responsibility, you know, that comes from probably comes from a two parent home, although maybe not, you know, but comes from just
+I do too, and it does get complicated when you start discussing the ramifications of making any particular drug legal. But I think that a person with a well developed sense of responsibility, you know, that comes from probably comes from a two parent home, although maybe not, you know, but comes from just-
 
 [02:49:21] Art Bell:  
-Where are we going to? Yeah, but where are we going to get all these people you're talking about?
+Where are we going to- yeah, but where are we going to get all these people you're talking about?
 
 [02:49:25] Caller 50:  
-Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually. You know, I suppose that's the thing that separates us from our ancestors, even a couple of hundred years ago. You know, I mean, the sword pretty much ruled the planet.
+Well, that's part of the I suppose the evolution of man. God help us if we're able to evolve spiritually, you know.
+
+[02:49:32] Art Bell:  
+Oh, well.
+
+[02:49:32] Caller 50:  
+I suppose that's the thing that separates us from, from our ancestors, even a couple of hundred years ago. You know, I mean, the sword pretty much ruled the planet.
 
 [02:49:38] Art Bell:  
 I know, but the trend- Listen, I've got a lead line, but the trend is going the wrong way. I don't think we're getting more and more individually responsible people who do everything in moderation. In fact, the argument goes the other way that we're getting more people, arguably, who are irresponsible, who are out for whatever they can get. View things as deteriorating and think they're going to grab their big piece of the pie right now and get piece of the pie before everything goes to hell in a handbasket. Sort of a "I'm going to get mine, hell with you" kind of attitude. We're getting more of those people, arguably, not less. Our consciousnesses collectively are not being raised, but are lowering. Wild card line, you're on the air.

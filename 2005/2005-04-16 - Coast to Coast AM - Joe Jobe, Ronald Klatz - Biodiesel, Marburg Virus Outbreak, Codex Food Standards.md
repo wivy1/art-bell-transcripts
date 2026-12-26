@@ -1897,13 +1897,19 @@ He did ask. So let me answer it this way. I can only hope and pray that those me
 First-time caller line, you're on the air with Dr. Ronald Klatz. Good morning.
 
 [02:38:59] Caller 4:  
-Yes, I want to ask what kind of psychological profile is done on some of these biologists to make sure when they go in and do research that they're not harboring either some jihadist type feelings or racial type hatred.
+Yes, I want to ask what kind of psychological profile is done on some of these biologists to make sure when they go in and do research that they're not harboring either some jihadist type feelings or racial type hatred when they go in and-
 
 [02:39:19] Art Bell:  
-My God, is that a good question? Yeah, I got it. I've got it, sir. Thank you. It's a superb question. When we send up space astronauts, astronauts into space rather, we give them a battery of psychological tests to determine they're not going to likely will not go berserk once they get up on the International Space Station or whatever. So people working with these little horrors that we've been talking about, Doctor Klatz, are they required to pass any sort of psychological certification?
+My God, is that a good question!
+
+[02:39:20] Caller 4:  
+Do-
+
+[02:39:21] Art Bell:  
+Yeah, I got it. I've got it, sir. Thank you. It's a superb question. When we send up space astronauts, astronauts into space rather, we give them a battery of psychological tests to determine they're not going to likely will not go berserk once they get up on the International Space Station or whatever. So people working with these little horrors that we've been talking about, Doctor Klatz, are they required to pass any sort of psychological certification?
 
 [02:39:51] Ronald Klatz:  
-That's an interesting question.
+Mm-hmm. That's an interesting question.
 
 [02:39:53] Art Bell:  
 Oh, it sure is.

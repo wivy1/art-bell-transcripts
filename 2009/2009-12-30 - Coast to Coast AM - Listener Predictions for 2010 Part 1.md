@@ -1492,19 +1492,25 @@ Boy. That would surprise a lot of people.
 I've been noticing a lot of earthquakes in that area on my seismo watch on the computer, and I just have a feeling that it's a waking up.
 
 [01:42:48] Art Bell:  
-Boy, that would be something. All right, prediction number 31: volcano in the Mojave Desert would surprise an awful lot of people. But you never know. I've got to say, and I will say again, we're getting a lot of very, very interesting predictions for the year 2010. Really, is kind of unusual this year. A little bit different than it's been. So you guys are being good. Wildcard line, you're on the air.
+Boy, that would be something. All right, prediction number 31: volcano in the Mojave Desert would surprise an awful lot of people. But you never know. I've got to say, and I will say again, we're getting a lot of very, very interesting predictions for the year 2010. Really, is kind of unusual this year. A little bit different than it's been. So you guys are being good. Wildcard line, you're on the air. Hello?
 
 [01:43:12] Caller 33 (Leonard Osborne):  
-Hello. Hi.
+Hi.
 
 [01:43:14] Art Bell:  
 Hi. Extinguish your radio. Give us your first name and tell us where you're calling from.
 
 [01:43:21] Caller 33 (Leonard Osborne):  
-My name is Leonard Osborne, or my name is Leonard.
+My name is Leonard Osborne-
+
+[01:43:24] Art Bell:  
+No, no, no, no-
+
+[01:43:24] Caller 33 (Leonard Osborne):  
+Or my name is Leonard.
 
 [01:43:26] Art Bell:  
-Leonard.
+Leonard?
 
 [01:43:26] Caller 33 (Leonard Osborne):  
 Yes.
@@ -1519,10 +1525,10 @@ I am in Eugene, Oregon.
 Okey-dokey. And you have a prediction, no doubt, for the coming year?
 
 [01:43:38] Caller 33 (Leonard Osborne):  
-A prediction? Yeah, I hope so. I don't. Yeah. I don't.
+A prediction? Yeah, I, I, I hope so. I don't. Yeah.
 
 [01:43:45] Art Bell:  
-You?
+I don't, yeah?
 
 [01:43:46] Caller 33 (Leonard Osborne):  
 No, I don't. I thought this was the wild card line.
@@ -1531,7 +1537,19 @@ No, I don't. I thought this was the wild card line.
 It is, yes.
 
 [01:43:51] Caller 33 (Leonard Osborne):  
-Yeah. So I was under the assumption, not assumption, but I was under the information that this, the impression that this was just a wild card line I could call in. I really just have a question. You sound like Art Bell.
+Yeah. So I was under the assumption, not assumption, but I was under-
+
+[01:43:56] Art Bell:  
+The impression.
+
+[01:43:56] Caller 33 (Leonard Osborne):  
+The information that this- the impression that this was just a wild card line I could call in. I really just have a question.
+
+[01:44:03] Art Bell:  
+Oh.
+
+[01:44:03] Caller 33 (Leonard Osborne):  
+You sound like Art Bell.
 
 [01:44:05] Art Bell:  
 Oh well, really?

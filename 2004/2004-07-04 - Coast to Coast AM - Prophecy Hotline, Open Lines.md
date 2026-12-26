@@ -625,10 +625,10 @@ Okay, all right.
 Right along with the song, I mean, just talk about blowing you right away, you know.
 
 [00:53:46] Art Bell:  
-Well, you think this stuff is accidental? This bumper music,
+Well, you think this stuff is accidental? This bumper music? No.
 
 [00:53:50] Caller 10:  
-No. No, what? No, I mean, not now. I mean, normally I'm pretty skeptical, but after what happened to me, you know, I felt kind of funny calling in, and then all of a sudden the music was playing, and it just There it was.
+No, what- no, I mean, not now. I mean, normally I'm pretty skeptical, but after what happened to me, you know, I felt kind of funny calling in, and then all of a sudden the music was playing, and it just There it was.
 
 [00:54:00] Art Bell:  
 Okay. Well, anyway, when the seventh horse that you picked, rock and roll, you had this vision of what?
@@ -1495,10 +1495,16 @@ There's eleven minutes left in the eleventh hour of the sixth day of the Lord. S
 Okay. So I'm sorry, but your short-term prediction is what?
 
 [01:38:04] Caller 20:  
-Well, in the end, the 2005 is the beginning of the end, and it's going to be marked by, I believe, a terrorist attack in the United States, which is going to postpone the election and
+Well, in the end, the 2005 is the beginning of the end, and it's going to be marked by, I believe, a terrorist attack in the United States, which is going to postpone the election and martial law.
 
 [01:38:20] Art Bell:  
-Okay, there's something I can sink my teeth in. Martial law, right? Yes, I heard. Okay, all right, I've got it. So, so we've got martial law and a postponed election. Now, that's something we can sink our teeth into here. Okay. See, I'm trying to get all of these written down, keep a very close record of them because these are near term events that these people are talking about, and it. I have a feeling that one of these biggies is going to come true. I don't know why. I just have a feeling. I mean, obviously, some are just going to not happen, or even most are going to not happen. But one of these, you watch, you watch. West of the Rockies, you're on the air. Hello.
+Okay, there's something I can sink my teeth- and martial law, right?
+
+[01:38:23] Caller 20:  
+Mm-hmm.
+
+[01:38:24] Art Bell:  
+Yes, I heard. Okay, all right, I've got it. So, so we've got martial law and a postponed election. Now, that's something we can sink our teeth into here. Okay. See, I'm trying to get all of these written down, keep a very close record of them because these are near term events that these people are talking about, and it. I have a feeling that one of these biggies is going to come true. I don't know why. I just have a feeling. I mean, obviously, some are just going to not happen, or even most are going to not happen. But one of these, you watch, you watch. West of the Rockies, you're on the air. Hello.
 
 [01:39:11] Caller 21 (William):  
 Hello.

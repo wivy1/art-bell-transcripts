@@ -1818,19 +1818,25 @@ I see.
 So, but so well, keep up the good work out there. Oh yeah, hey, get somebody on there that can give me some specifications for making a 150 mile per hour carburetor.
 
 [01:39:18] Art Bell:  
-150 mile per gallon
+150 mile per gallon carburet-
 
 [01:39:20] Caller 26 (War Dancer 492):  
-Carburet. Correct, you got me
+Right, you're correct. You got me there.
 
 [01:39:22] Art Bell:  
-There. those guys have been frozen cryogenically, and they're being kept at a special site at an oil company.
+Those guys have been frozen cryogenically, and they're being kept at a special site at an oil company.
 
 [01:39:29] Caller 26 (War Dancer 492):  
-Are you sure it's not Area 51? Yeah, the quickening. Have you ever watched Highlander the series?
+Are you sure it's not Area 51? Hey, the quickening? Have you, you ever watched Highlander the series?
 
 [01:39:36] Art Bell:  
-You know I really have not. I'm of course aware of it.
+You know I really have not.
+
+[01:39:38] Caller 26 (War Dancer 492):  
+That's a pretty good show.
+
+[01:39:39] Art Bell:  
+I'm of course aware of it.
 
 [01:39:40] Caller 26 (War Dancer 492):  
 Oh, okay. So they have a quickening in there. Plus they said quickening also on interviews vampire.

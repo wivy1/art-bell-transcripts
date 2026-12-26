@@ -397,7 +397,25 @@ Well then, if you wouldn't impose it for the murder of 5,000 people, what would 
 I tell you, the people that killed the 5,000 people are dead, Art.
 
 [00:29:54] Art Bell:  
-Says who? Oh well, you mean the guys? Oh, those the guys? Yeah, but they were directed. So in any court in the land, sir, those who ordered the hit are as responsible as those who pull the trigger. You see, and those guys ain't caught yet, sir.
+Says who? Oh well, you mean-
+
+[00:29:56] Caller 6:  
+They died in the plane crash.
+
+[00:29:56] Art Bell:  
+You mean the guys? Oh, those, the guys. Yeah, but they, they were directed. So-
+
+[00:30:00] Caller 6:  
+They were direc- they were directed-
+
+[00:30:01] Art Bell:  
+So, so in any court in the land, sir, those who ordered the hit are as responsible as those who pull the trigger.
+
+[00:30:10] Caller 6:  
+Well, Art, any court-
+
+[00:30:11] Art Bell:  
+You see, and those, and those guys ain't caught yet, sir.
 
 [00:30:14] Caller 6:  
 Any court in the land, you have to prove that somebody did something. And I'm not saying Bin Laden didn't do it, and I'm not saying Bin Laden's a nice guy. When I when all I'm trying to say is that this entire country is willing to nuke, as the earlier caller said.
@@ -535,7 +553,13 @@ Really?
 Yes.
 
 [00:35:25] Art Bell:  
-You still got your radio? Okay, go ahead. No, you've got your dog on too. All right, so you've got an out of the box idea for us, or what?
+You still got your radio on.
+
+[00:35:28] Caller 9 (Tom):  
+Okay, go ahead.
+
+[00:35:29] Art Bell:  
+No, you've got your dog on too. All right, so you've got an out of the box idea for us, or what?
 
 [00:35:35] Caller 9 (Tom):  
 Well, it's it may be out of the box. I think one of the things we need to start doing is civil more civil defense. You know, within our own country, the presence of military.
@@ -3043,10 +3067,34 @@ Okay.
 My idea is this: I think Doctor Bloom, your guest the other night, had it right. The Enquirer is brilliant because we have an educated public who buys it and believes most of the stuff in it, which is mostly unbelievable. Drop flyers by the millions in different phases. The first one being that Osama bin Laden is secretly a Christian and is having is in touch with Christian leaders, and it starts to work in people's minds.
 
 [02:27:55] Art Bell:  
-The Enquirer, though, would know how to do that the right way. Now, now, now, this is really good because, for one thing, the Enquirer, along with others, was a target, right? Yes, I mean they have reason for vengeance, and so the Enquirer could write this one up like nobody's business. Oh, absolutely! They could have these people believing it up and down.
+Now, the Enquirer, though, would know how to do that the right way. Now-
+
+[02:27:59] Caller 44:  
+Yes.
+
+[02:27:59] Art Bell:  
+Now, now, this is really good because, for one thing, the Enquirer, along with others, was a target, right?
+
+[02:28:06] Caller 44:  
+Yes.
+
+[02:28:07] Art Bell:  
+I mean they have reason for vengeance, and so the Enquirer could write this one up like nobody's business. I mean-
+
+[02:28:13] Caller 44:  
+Oh, absolutely!
+
+[02:28:13] Art Bell:  
+They could have these people believing it up and down.
 
 [02:28:16] Caller 44:  
-Well, yes, sir. And also, the second phase would be to put pictures-anything could be done-pictures of a llama, Osama bin Laden made up like a woman with the wigs, with surrounded by attractive men, and that because homosexuality there is punishable by death.
+Well-
+
+[02:28:16] Art Bell:  
+Yes, sir.
+
+[02:28:17] Caller 44:  
+And also, the second phase would be to put pictures-anything could be done-pictures of a llama, Osama bin Laden made up like a woman with the wigs, with surrounded by attractive men, and that because homosexuality there is punishable by death.
 
 [02:28:36] Art Bell:  
 I'm sure it is.

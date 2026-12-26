@@ -491,7 +491,13 @@ In co-masonry, in masonry for men and women, as well as the more traditional mal
 How is your witchcraft greeted by the Freemasons?
 
 [00:34:39] Debbie Anderson:  
-We don't discuss it a lot. We don't discuss religion at all much. There is...
+We don't discuss it a lot.
+
+[00:34:41] Art Bell:  
+I see.
+
+[00:34:41] Debbie Anderson:  
+We don't discuss religion at all much. There is...
 
 [00:34:45] Art Bell:  
 Broom closet?
@@ -845,7 +851,13 @@ Theoretically, yes. Would I do it? No.
 Why?
 
 [00:59:51] Debbie Anderson:  
-I because forcing someone to love you is baneful magic, and I don't practice baneful magic. What I would give that person are the tools to attract love into their lives.
+I- because forcing someone
+
+[00:59:56] Art Bell:  
+To love you.
+
+[00:59:56] Debbie Anderson:  
+To love you is baneful magic, and I don't practice baneful magic. What I would give that person are the tools to attract love into their lives.
 
 [01:00:07] Art Bell:  
 Well, in every movie I've seen on the subject, it always works, and then it overworks. In other words, the person finally gets tired of the constant attention, their love to death, and they finally have to go back and ask for the spell to be recalled.
@@ -1366,7 +1378,13 @@ On the phone, you're on the air. Hello.
 Yeah, I was just curious if she had ever dealt with a demonic any possession in her travels.
 
 [01:30:44] Art Bell:  
-Well, you know what? she said. I hate to answer for her, but she doesn't believe in the devil. So I kind of doubt that she would have. I mean, there there would be bad things, I suppose, that you would have to deal with. But she actually doesn't believe in the devil, so I doubt she had to deal with demonic presence.
+Well, you know what? She said- I hate to answer for her, but she doesn't believe in the devil.
+
+[01:30:51] Caller 8:  
+Yeah.
+
+[01:30:51] Art Bell:  
+So I kind of doubt that she would have. I mean, there there would be bad things, I suppose, that you would have to deal with. But she actually doesn't believe in the devil, so I doubt she had to deal with demonic presence.
 
 [01:31:07] Caller 8:  
 Okay.
@@ -1378,7 +1396,7 @@ Or if she did, she'd be reforming her opinions, right?
 Yeah, I hear you. Have you?
 
 [01:31:14] Art Bell:  
-Me, no. I've I've had a few women that I were I was very suspicious about in my life.
+Me? No. I've had a few women that I were- I was very suspicious about in my life.
 
 [01:31:21] Caller 8:  
 Amen, brother.
@@ -2113,7 +2131,7 @@ And wouldn't you kill to defend your child?
 Of course.
 
 [02:05:47] Debbie Anderson:  
-Or your another loved one? Of course, we all would.
+Or your- another loved one? Of course, we all would.
 
 [02:05:49] Art Bell:  
 Yeah.

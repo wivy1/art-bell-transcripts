@@ -802,10 +802,16 @@ So it's very difficult to say what the heck is going on there. I'm not very good
 Cause damage. You're not kidding.
 
 [01:28:09] Fred Alan Wolf:  
-It's not that people are mean or evil or cruel. It's just that we're basically not very bright, and you know that's just the way it is. I mean, you know what really bugs me is so many people think you know like they have this X file. I'm gonna tell you the government is the secret group of powerful, rich, fat, smoking, intelligent people. Well, take out the word intelligent, and maybe you've got it right. But the rest of it is just total nonsense. I mean, most. Have you ever worked for the government? I have, and most people in the government aren't necessarily the brightest people in the world. I mean, if they don't take government jobs, if they do, I'm not trying to put them down, but I'm saying that you know, people that that are bright usually don't work for the government. I mean, there are some very bright people working for the government. Don't get me wrong. I'm probably going to get my foot in my mouth by saying this, and there's certain and there's some very good people that work for the government. That's not the point. The point is that that a lot of people aren't because the government jobs tend to be you know cushy or people get guarantees for life and.
+It's not that people are mean or evil or cruel. It's just that we're basically not very bright, and you know that's just the way it is. I mean, you know what really bugs me is so many people think you know like they have this X file. I'm gonna tell you the government is the secret group of powerful, rich, fat, smoking, intelligent people. Well, take out the word intelligent, and maybe you've got it right.
+
+[01:28:36] Art Bell:  
+Huh!
+
+[01:28:36] Fred Alan Wolf:  
+But the rest of it is just total nonsense. I mean, most- have you ever worked for the government? I have, and most people in the government aren't necessarily the brightest people in the world. I mean, if they don't take government jobs, if they do, I'm not trying to put them down, but I'm saying that you know, people that that are bright usually don't work for the government. I mean, there are some very bright people working for the government. Don't get me wrong. I'm probably going to get my foot in my mouth by saying this, and there's certain and there's some very good people that work for the government. That's not the point. The point is that that a lot of people aren't because the government jobs tend to be you know cushy or people get guarantees for life and-
 
 [01:29:11] Art Bell:  
-No, I was in the Air Force. I never saw so much waste in my whole life.
+No, I was in- I was in the Air Force. I never saw so much waste in my whole life.
 
 [01:29:15] Fred Alan Wolf:  
 You know what I'm talking about. You know what I'm talking about. It's that kind of mentality. You get lazy. You get mentally lazy. And also people that teach at certain kind of schools where they get tenure, they get mentally lazy and they become, you know, they just aren't effective as teachers anymore.

@@ -1037,10 +1037,16 @@ Yes, but if the end result of the use of some of these is to put one in the psyc
 Well, you're under the assumption that this civilization is going to continue in its present form, and that and in any way that legality is really the key issue here. I mean, what is happening is happening, and whether you know the kind of government establishment of a certain country wants to do something or not, it can't prevent what is you know meant to happen, and in some sense already has happened.
 
 [01:45:19] Art Bell:  
-Do you have any? Yeah, okay, but there's got to be that wake up point, right? Well, with events have got to get so dramatic, right?
+Do you have any- yeah, okay, but there's got to be that wake up point, right?
+
+[01:45:24] Daniel Pinchbeck:  
+Well, you know, one-
+
+[01:45:24] Art Bell:  
+With events. Events have got to get so dramatic.
 
 [01:45:27] Daniel Pinchbeck:  
-Right. I mean, one thing that it's this is complicated, and it's something I'm trying to really explore in the new book, which is that we're having what we're experiencing is a kind of phase shift of consciousness, and the consciousness we're in right now, which is this kind of mental rational consciousness, is obsessed with masses and statistics and abstract quantities. So you know we're always concerned about mass, this and cataclysms and so on. The consciousness structure that we're moving into is kind of the opposite. It's much more about kind of subtle distinctions, qualities, attunements, synchronicities, and deeper levels of being. So you know, I certainly hope that there will be a mass awakening, and I certainly work for that. You know, whenever I speak or whatever I write, but you know, it may happen in a different way. You know, it may not be like the '60s, where suddenly, you know, 50 million kids turn on to a whole new culture. It may be something that happens in a different way.
+Right. Right. I mean, one thing that it's this is complicated, and it's something I'm trying to really explore in the new book, which is that we're having what we're experiencing is a kind of phase shift of consciousness, and the consciousness we're in right now, which is this kind of mental rational consciousness, is obsessed with masses and statistics and abstract quantities. So you know we're always concerned about mass, this and cataclysms and so on. The consciousness structure that we're moving into is kind of the opposite. It's much more about kind of subtle distinctions, qualities, attunements, synchronicities, and deeper levels of being. So you know, I certainly hope that there will be a mass awakening, and I certainly work for that. You know, whenever I speak or whatever I write, but you know, it may happen in a different way. You know, it may not be like the '60s, where suddenly, you know, 50 million kids turn on to a whole new culture. It may be something that happens in a different way.
 
 [01:46:34] Art Bell:  
 So, an event outside that arena altogether.
@@ -1223,13 +1229,37 @@ Well, you said you were kind of I don't know. You just you didn't really like th
 I understood that my friend who was there described doing these ceremonies as kind of like a spiritual washing machine or something. That it becomes this way to clear out your psyche of negative stuff and garbage. You're sort of your you know your energy is focused upwards, and you know when kind of negative thoughts come up, disturbing thoughts. You kind of just learn to like let them go, and stay in what they call the current. You know, so it's almost like psychic yoga or something. It's a kind of mental training, or it's like a kind of vipassana meditation training, where you're learning how to, you know, using the technology of these sentences and these ceremonies to retrain your mind in a more positive way.
 
 [02:02:45] Art Bell:  
-You said DMT is likely to scare the hell out of you first time, or second time. Is it the kind of thing where 90% of the people? See, here I am with my numbers again. We'll try DMT once and say, Wow, that was scary. I didn't like that, and never touch it again.
+You said DMT is likely to scare the hell out of you first time-
+
+[02:02:49] Daniel Pinchbeck:  
+Mm-hmm.
+
+[02:02:49] Art Bell:  
+Or second time. Is it the kind of thing where 90% of the people- see, here I am with my numbers again-
+
+[02:02:56] Daniel Pinchbeck:  
+Mm-hmm.
+
+[02:02:56] Art Bell:  
+Will try DMT once and say, "Wow, that was scary. I didn't like that," and never touch it again?
 
 [02:03:02] Daniel Pinchbeck:  
 Yeah, I would think so.
 
 [02:03:03] Art Bell:  
-Really? Oh, really? Yeah, I don't. So how are there a few brave individuals who will venture forth from that frightening experience to go on to more?
+Really? Oh, really?
+
+[02:03:07] Daniel Pinchbeck:  
+Yeah, I don't-
+
+[02:03:07] Art Bell:  
+So how-
+
+[02:03:08] Daniel Pinchbeck:  
+I mean, there's like-
+
+[02:03:08] Art Bell:  
+How are there a few brave individuals who will venture forth from that frightening experience to go on to more?
 
 [02:03:17] Daniel Pinchbeck:  
 Well, yeah, there are definitely some people who find it to be very conducive or their favorite, you know, experience. However, I mean, I you know, I just stick to my guns that well. I think it's an amazing experience and right for some people.
@@ -1238,10 +1268,16 @@ Well, yeah, there are definitely some people who find it to be very conducive or
 Did it scare the hell out of you first time?
 
 [02:03:35] Daniel Pinchbeck:  
-Yeah, it did.
+Yeah.
 
 [02:03:36] Art Bell:  
-All right, and what kind of mental adjustment did you make to go for number two?
+It did. All right.
+
+[02:03:36] Daniel Pinchbeck:  
+Definitely.
+
+[02:03:37] Art Bell:  
+And, and, and what kind of mental adjustment did you make to go for number two?
 
 [02:03:44] Daniel Pinchbeck:  
 Well, I just had to go back and you know see what was going on again.

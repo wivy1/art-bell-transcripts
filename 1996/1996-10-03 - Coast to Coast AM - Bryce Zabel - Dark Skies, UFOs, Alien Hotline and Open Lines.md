@@ -245,10 +245,10 @@ Should they have said that?
 Well, you know, look, I can't do a five-year series about and make it dramatically viable for everyone at networks and studios and so forth, and make it just the truth. And besides which, what is the truth? I mean, I think you do an entire show every night trying to figure out what exactly the truth is.
 
 [00:25:52] Art Bell:  
-That's that is so yes.
+That's- that is so, yes.
 
 [00:25:53] Bryce Zabel:  
-So my feeling here's you know I think it's a good good time to stop down and explain what it is that we feel those of us who are working as the creative team on the show as a promotional venue saying that here's the here comes the truth is a pretty smart idea to get people to the party, and I don't control the NBC publicity machine as you can well imagine. Here's what my position has always been: we're doing an entertainment show. We're trying to entertain people, and the topic is unidentified flying objects. It's an alien interaction with humanity. Now, do I believe that there is some truth buried in that? Absolutely, I do. I do. I believe that Roswell was some kind of event that has yet to be explained officially. Absolutely, I do.
+So my feeling- here's- you know, I think it's a good, good time to stop down and explain what it is that we feel, those of us who are working as the creative team on the show. As a promotional venue, saying that here's the- "Here comes the truth" is a pretty smart idea to get people to the party, and I don't control the NBC publicity machine as you can well imagine. Here's what my position has always been: we're doing an entertainment show. We're trying to entertain people, and the topic is unidentified flying objects. It's an alien interaction with humanity. Now, do I believe that there is some truth buried in that? Absolutely, I do. I do. I believe that Roswell was some kind of event that has yet to be explained officially. Absolutely, I do.
 
 [00:26:41] Art Bell:  
 You bet.
@@ -287,13 +287,22 @@ Well, I'm going to tell you what to hope for. I too am not a big baseball fan, t
 Oh, I'd love to tell you about all kinds of things that are coming. I, a long time ago, had this conversation with Brent when we were talking about, you know, if we in success would would our timeline end up posted on the internet, and and would we have to be very careful about, you know, whether our scripts would be posted and things like that. And we decided there were only two tactics you could take. You could either try to keep a lid on something which maybe you could never keep a lid on, or you could be a little more open about it and let the people who don't want to know some of the things that are coming tune out. So we've taken the attitude that unlike some shows and movies that number their scripts and try to keep them from getting out because I guess they're paranoid. We have enough paranoia in our show that we don't need to have it in our lives as well. All right, so I'll be happy to talk about anything that's coming up.
 
 [00:28:48] Art Bell:  
-All right, we did get a fax from the guy who sent this. Said it was a joke. Ha ha ha, not funny. So not funny.
+All right, we did get a fax from the guy who sent this. Said it was a joke. Ha ha ha, not funny. So-
+
+[00:28:54] Bryce Zabel:  
+Not funny.
 
 [00:28:55] Art Bell:  
-Yeah, no, that's right. Not in the middle of all this, but indeed. But you know
+Yeah, no, that's right. Not in the middle of all this, but indeed.
 
 [00:28:58] Bryce Zabel:  
-What he's done though is he's actually provided a real world lesson in just what we're up against here that I'm sure you face every day of your life, which is how do you separate the wheat from the chaff here? That's right. How do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
+But you know what he's done though is he's actually provided a real world lesson in just what we're up against here that I'm sure you face every day of your life, which is how do you separate the wheat from the chaff here?
+
+[00:29:10] Art Bell:  
+That's right.
+
+[00:29:10] Bryce Zabel:  
+How do you- how do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
 
 [00:29:33] Art Bell:  
 Well, as you know better than anybody, we live in a digital world, and photographs, even video, can be tampered with just exquisitely.

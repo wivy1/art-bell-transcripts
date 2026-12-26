@@ -206,16 +206,16 @@ CFUN? Yes, sir.
 I was actually calling you for three reasons.
 
 [00:30:38] Art Bell:  
-Three.
+Three?
 
 [00:30:39] Caller 4 (Dee):  
-Three.
+Three, yeah.
 
 [00:30:40] Art Bell:  
-Yeah.
+All right.
 
 [00:30:41] Caller 4 (Dee):  
-All right. I'll tell you. Be interested in the political cartoon that was in The Province yesterday.
+I'll tell you. Be interested in the political cartoon that was in The Province yesterday.
 
 [00:30:46] Art Bell:  
 What pray tell was it?
@@ -638,7 +638,7 @@ Now, you do have a. You don't sell anything. You say you don't sell anything, ri
 I don't sell anything. I'm sort of deeply involved in religious work. You know, I'm getting to the age where, as you get older, you start to think of what can I give back.
 
 [00:53:28] Art Bell:  
-Yeah.
+Yeah. Yep.
 
 [00:53:29] Joseph DeLouise:  
 You know, I gained all this publicity. Where is it really going to lead? Can I make more predictions? Of course. Do I want to? No, I really don't want to.
@@ -659,7 +659,7 @@ What am I going to do with people calling me up?
 Well, I don't know. What have you done with them?
 
 [00:54:05] Joseph DeLouise:  
-Oh, what I do now is give them financial advice. But I give it-I give the financial advice because I'm an investment advisor, and I'm registered. But I don't like to handle people's money, so I just give them what I feel and tell them to call me back in six months and see what's happening to their stock. And usually they'll call me back, and sometimes it goes up, and they forget to get rid of it, and then it goes back down. What's going to happen? Of course, I keep getting feelings, you know, because the market's always going up and down. Soon as it goes down, it goes back up because there's a lot of money on the sideline right now, so I can predict that the market is going to keep going up, even though it'll take some deep dips.
+Oh, what I do now is give them financial advice. But I give it-I give the financial advice because I'm an investment advisor, and I'm registered. But I don't like to handle people's money, so I just give them what I feel and tell them to call me back in six months and see what's happening to their stock. And usually they'll call me back, and sometimes it goes up, and they forget to get rid of it, and then it goes back down. What's going to happen? Of course, I keep getting feelings, you know, because the market's always going up and down. Soon as it goes up- down, it goes back up because there's a lot of money on the sideline right now. So I can, I can predict that the market is going to keep going up, even though it'll take some deep dips.
 
 [00:54:54] Art Bell:  
 You mean, are you predicting for what period of time? For '99, this year?
@@ -1711,7 +1711,7 @@ They ought to be talking about what they can do for you, not what they've got. A
 So you think a lot of poverty, even homelessness,
 
 [01:56:12] Joseph DeLouise:  
-Right? Absolutely,
+Right, absolutely.
 
 [01:56:14] Art Bell:  
 Is all their own doing?
@@ -1867,7 +1867,7 @@ Go back. I did a television show, and I got up there, and I gave six numbers. I 
 Wow!
 
 [02:01:02] Joseph DeLouise:  
-I started to get phone calls from the people at the station. Joseph, your lottery numbers came in, but we didn't play it. Did you play it? Of course, I didn't play it. I didn't even know what the hell they were talking about. But I went back to the tapes because I had a videotape. Played the tapes. Called up the lottery, the company that deals the lottery numbers. They flashed me the numbers, and here they were, all six numbers.
+I started to get phone calls from the people at the station. "Joseph, your lottery numbers came in, but we didn't play it. Did you play it?" Of course, I didn't play it. I didn't even know what the hell they were talking about. But I went back to the tapes because I had a videotape. Played the tapes. Called up the lottery, the company that deals the lottery numbers. They flashed me the lotto- the numbers, and here they were, all six numbers.
 
 [02:01:29] Art Bell:  
 Wow. Do you consider having this gift a blessing or a curse or both?

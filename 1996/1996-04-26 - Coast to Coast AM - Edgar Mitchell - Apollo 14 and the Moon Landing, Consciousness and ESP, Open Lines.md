@@ -2409,22 +2409,16 @@ All right, dear Art, please ask Dr. Mitchell about crop circles. What's his opin
 Well, they are odd, and I'm not enough of an expert on those. Nor have I studied them personally to be able to offer anything that's very valid. excuse me, and certain of them certainly have already been described or admittedly created by hoaxes. That doesn't mean they all have, and I guess I have to remain open-minded on it and say I don't know the answer. Let's get some more data here.
 
 [03:14:00] Art Bell:  
-All right, east of the Rockies, you're on the air with Doctor Edgar Mitchell. Where are you, please? Yes,
+All right, east of the Rockies, you're on the air with Doctor Edgar Mitchell. Where are you, please?
 
 [03:14:06] Caller 31:  
-Hello, Northern Florida, college student there.
+Yes, hello, Northern Florida, college student there.
 
 [03:14:10] Art Bell:  
 Yes, sir.
 
 [03:14:11] Caller 31:  
-Got a late, late of ours there.
-
-[03:14:13] Art Bell:  
-Indeed, glad the affiliates hanging on there.
-
-[03:14:17] Caller 31:  
-Bless them, Doctor Mitchell. You in the course of the interview there, well. the zero point. Well, Mr. Hoagland referred to it as the hyperdimensional physics, etc. Is that I have well, knowing a member of the space program for many years now, not going into great detail, is that the spiritual. To be quite honest here, if you gentlemen would like to expound, especially yourself, Dr. Mitchell, Mr. Bell, you're quite up there as well. Is that what I have been somewhat educated to? Is the spiritual, the truly the spiritual endeavor, is something that we are truly expounding upon here, and the scientific is truly just a just a well a tad of a notch below that in a way, so to speak.
+Got a late, late of ours there. Indeed, glad the affiliate's hanging on there. Bless them. Doctor Mitchell, you in the course of the interview there, well. the zero point. Well, Mr. Hoagland referred to it as the hyperdimensional physics, etc. Is that I have well, knowing a member of the space program for many years now, not going into great detail, is that the spiritual. To be quite honest here, if you gentlemen would like to expound, especially yourself, Dr. Mitchell, Mr. Bell, you're quite up there as well. Is that what I have been somewhat educated to? Is the spiritual, the truly the spiritual endeavor, is something that we are truly expounding upon here, and the scientific is truly just a just a well a tad of a notch below that in a way, so to speak.
 
 [03:15:23] Art Bell:  
 I'm not sure that I fully understand the nature of that question. I think he's saying, do you hold the spiritual above the scientific in terms of eventual answers?

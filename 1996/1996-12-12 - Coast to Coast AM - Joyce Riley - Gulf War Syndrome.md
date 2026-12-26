@@ -575,14 +575,14 @@ What I'm afraid is that a lot of them are going to just die quietly.
 [01:15:05] Joyce Riley:  
 Yes.
 
-[01:15:06] Caller 3:  
+[01:15:06] Joyce Riley:  
 Yes.
 
 [01:15:06] Art Bell:  
 West of the Rockies, you're on the air with Joyce Riley. Hello.
 
 [01:15:09] Caller 3:  
-Hello. I was a staff adjutant that worked with under Seventh Corps over in the Gulf. I worked right under the S2, and I was privy to certain information. I just like to tell Joyce that she's on the right track. Exactly. There wasn't a worry over there at the time that that the Rockies could possibly use bacteriological agents. That's just one minor factor. I don't know if you're familiar with depleted uranium.
+Hello. I was a staff adjutant that worked with under Seventh Corps over in the Gulf. I worked right under the S2, and I was privy to certain information. I just like to tell Joyce that she's on the right track. Exactly. There wasn't a worry over there at the time that, that the Iraqis could possibly use bacteriological agents. That's just one minor factor. I don't know if you're familiar with depleted uranium.
 
 [01:15:57] Joyce Riley:  
 Yes, I am.
@@ -591,10 +591,28 @@ Yes, I am.
 In its natural state, sitting in the back of an M1 tank, it's not too toxic.
 
 [01:16:13] Art Bell:  
-It's when it's fired. Yeah, it's when the munitions are fired.
+It's when it's fired.
+
+[01:16:13] Caller 3:  
+It's still toxic, but not too toxic.
+
+[01:16:14] Art Bell:  
+Yeah, it's, it's when the munitions are fired.
 
 [01:16:17] Caller 3:  
-Exactly. Exactly. The isotope uranium 128, when it impacts against composite armor, it creates a dust. pretty pretty lethal to the enemy tank if it doesn't brew up. But on the battlefield itself, it it's sort of an underlying. It we were worried more about that than than any NBC problem.
+Exactly.
+
+[01:16:17] Art Bell:  
+Uh-huh.
+
+[01:16:18] Caller 3:  
+Exactly. The isotope uranium 128, when it impacts against composite armor, it creates a dust.
+
+[01:16:37] Art Bell:  
+Mm-hmm.
+
+[01:16:38] Caller 3:  
+Pretty pretty lethal to the enemy tank if it doesn't brew up. But on the battlefield itself, it it's sort of an underlying. It we were worried more about that than than any NBC problem.
 
 [01:17:00] Art Bell:  
 All right, Joyce, the man has a point. I've heard a great deal about the depleted uranium problem. Now he brought up the fact that when it hits a tank, it creates a dust. I'm sure it does. But when it's fired, it creates a dust as well. What do you know about that?
@@ -603,13 +621,10 @@ All right, Joyce, the man has a point. I've heard a great deal about the deplete
 I am not an expert on depleted uranium. I do want to say though that the government does recognize this as having been a problem. And anyone who wants to get a GAO report, there's a report that's declassified, Operation Desert Storm. The Army was not adequately prepared to deal with depleted uranium contamination. And that GAO report is 93-90. And I would encourage people to get that. That's a whole different area. Yes, do I believe it's a problem? Absolutely. But I just am not dealing with that mainly because I'm more concerned about the contagious disease right now that's being brought home.
 
 [01:17:50] Art Bell:  
-All right. Well, that makes sense. First-time caller line. You're on the air with Joyce Riley.
+All right. Well, that makes sense. First-time caller line. You're on the air with Joyce Riley. Hi.
 
 [01:17:54] Caller 4:  
-Hi.
-
-[01:17:55] Joyce Riley:  
-Hi. Hi.
+Hi. Boy.
 
 [01:17:56] Art Bell:  
 Would you talk into your phone, good and loud?
@@ -624,7 +639,25 @@ You're welcome.
 I'm a family member. My ex was in the Gulf, but you said two things tonight that that because I've been diagnosed with fibromyalgia, and I went and I kept thinking, where do I get this? What is this? How how is this related?
 
 [01:18:21] Joyce Riley:  
-Well, fibromyalgia is a co-factor or is a similar disease to the Gulf War illness. It's very, very similar. In fact, the spouses are now being diagnosed with fibromyalgia, as are the Gulf War veterans. Fibromyalgia is really a compilation of symptoms. It's a very painful muscle disease. What I would say to you at this point is probably they have tried to put you on Prozac or Advan. Is that correct? Yes, yes. Now this is what the U.S. government has been doing with the troops also is placing them on psychotropic drugs. It's got to stop. These are not mental illness. No, this pain, this pain is, this pain is not my head. No, it's not. It's very real. Oh, it's the fibromyalgia is a Gulf War related illness. Is all I can really go into at this point. There's some information available on it, and I can provide it to you if you'll write to me. But you deserve treatment. You don't deserve being told that you're a head case. It's very real. It's very painful, and it gets worse too if it's not treated.
+Well, fibromyalgia is a co-factor or is a similar disease to the Gulf War illness. It's very, very similar. In fact, the spouses are now being diagnosed with fibromyalgia, as are the Gulf War veterans. Fibromyalgia is really a compilation of symptoms. It's a very painful muscle disease. What I would say to you at this point is probably they have tried to put you on Prozac or Ativan. Is that correct?
+
+[01:18:45] Caller 4:  
+Yes.
+
+[01:18:46] Joyce Riley:  
+Yes. Now this is what the U.S. government has been doing with the troops also is placing them on psychotropic drugs. It's got to stop. These are not mental illnesses.
+
+[01:18:55] Caller 4:  
+No, this pain, this pain is, this pain is not in my head.
+
+[01:18:58] Joyce Riley:  
+No, it's not. It's very real.
+
+[01:19:00] Caller 4:  
+Oh, it's-
+
+[01:19:00] Joyce Riley:  
+The fibromyalgia is a Gulf War related illness. Is all I can really go into at this point. There's some information available on it, and I can provide it to you if you'll write to me. But you deserve treatment. You don't deserve being told that you're a head case. It's very real. It's very painful, and it gets worse too if it's not treated.
 
 [01:19:18] Caller 4:  
 Yeah, it's it gets to debilitating.
@@ -633,10 +666,16 @@ Yeah, it's it gets to debilitating.
 Absolutely,
 
 [01:19:22] Caller 4:  
-And I just thought, my God, you know, I'm out in the community, I wasn't there, and like you said, the this stuff is so on the increase. I mean, I can tell you, I mean, how many people I have met that say that have this, and I'm going, where did this come from? All this right now.
+And I just thought, my God, you know, I'm out in the community, I wasn't there, and like you said, the this stuff is so on the increase. I mean, I can tell you, I mean, how many people I have met that say that have this, and I'm going, where did this come from all of a sudden?
 
 [01:19:36] Joyce Riley:  
-This has-is this something that was always there that didn't have a name, or is this something new and now has a name? But where did it come from? That's what they're telling you. It was something that didn't have a name, but it's always been with us. No, I'm sorry. It came over in some scud missiles, and it has affected our troops, be it from the immunizations, which we really haven't talked about, or whatever. But we now have it, and it is contagious, and people are getting this disease. Entire families are now getting it, and my heart goes out to you. And please write to me, and I'll send you the information.
+That's right.
+
+[01:19:37] Caller 4:  
+Now, now this has- is this something that was always there that didn't have a name, or is this something new and now has a name? But where did it come from?
+
+[01:19:44] Joyce Riley:  
+That's what they're telling you. It was something that didn't have a name, but it's always been with us. No, I'm sorry. It came over in some scud missiles, and it has affected our troops, be it from the immunizations, which we really haven't talked about, or whatever. But we now have it, and it is contagious, and people are getting this disease. Entire families are now getting it, and my heart goes out to you. And please write to me, and I'll send you the information.
 
 [01:20:04] Art Bell:  
 All right, Joyce. How does somebody like that lady? I mean, it's bad enough for the Gulf War vets who are fighting the fight and not getting treated, but my gosh, the family members-they're another notch removed. How do they get treatment?
@@ -2318,7 +2357,13 @@ Joyce Riley called it treason.
 Right.
 
 [03:12:44] Art Bell:  
-That's a crime. Right. When you have a crime, you really want to look for motivation.
+That's a crime.
+
+[03:12:45] Caller 41 (Vicki):  
+Right.
+
+[03:12:45] Art Bell:  
+When you have a crime, you really want to look for motivation.
 
 [03:12:49] Caller 41 (Vicki):  
 Right? Okay, who was the head man at the Pentagon at the time of the Gulf War? The head soldier, the head general.
@@ -2342,13 +2387,13 @@ Colin Powell.
 He was in the theater.
 
 [03:13:04] Art Bell:  
-Yeah, okay, Colin Powell,
+Yeah, okay, Colin Powell.
 
 [03:13:05] Caller 41 (Vicki):  
-right?
+It was Colin Powell, right?
 
 [03:13:05] Art Bell:  
-Colin Powell, all right.
+Colin Powell, all right. Yes.
 
 [03:13:06] Caller 41 (Vicki):  
 Okay, he's a black, black-haired man, and he's also a very probable future leader of this country.
