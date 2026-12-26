@@ -2062,7 +2062,7 @@ And he called this UFO the Wheel, which was actually something about the size of
 Your bulletin board will it accept new users?
 
 [02:44:38] Dr. Rod Lewis:  
-Yes, it will. The only thing, if you just leave a message to me that you heard me on Art Bell, we'll get you set up. We won't have to go through all those validation procedure. Just leave a message, and I'll upgrade your access, and you can log on and—
+Yes, it will. The only thing, if you just leave a message to me that you heard me on Art Bell, we'll get you set up. We won't have to go through all those validation procedure. Just leave a message, and I'll upgrade your access, and you can log on and-
 
 [02:44:54] Art Bell:  
 Okay, so the main voice number, Doctor, is area code 713-558-1630.
@@ -2632,7 +2632,7 @@ Yes, I was listening. I was real impressed with your guest last hour, and I thou
 Yes, it did.
 
 [03:06:49] Caller 28:  
-It was very interesting. I noticed that you talked about people and children, you know, giving up on trying and stuff like that. Well, there's little, there's little foot trails or you know, foot trails to get through. They work through it, I think, you know, and but you know, distraction that I find with my pessimism enriches my optimism for the factory. And, uh—
+It was very interesting. I noticed that you talked about people and children, you know, giving up on trying and stuff like that. Well, there's little, there's little foot trails or you know, foot trails to get through. They work through it, I think, you know, and but you know, distraction that I find with my pessimism enriches my optimism for the factory. And, uh-
 
 [03:07:18] Art Bell:  
 Well, I guess...

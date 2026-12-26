@@ -2305,7 +2305,7 @@ Yeah, there you are.
 A couple of other things. The there is a small establishment here. It's a military establishment of some sort called Camp Bullis.
 
 [02:16:33] Art Bell:  
-I'll tell you what. Uh—
+I'll tell you what. Uh-
 
 [02:16:34] Caller 37 (Carolyn):  
 Yeah.

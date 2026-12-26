@@ -2852,7 +2852,7 @@ Well, it's one of them on the web. I looked at the photos you had from Hoagland.
 It won the actual best web page of the day award yesterday. You know.
 
 [02:59:21] Caller 27:  
-Oh, did it? Well, when I looked at it—
+Oh, did it? Well, when I looked at it-
 
 [02:59:22] Art Bell:  
 Sure did.
@@ -3158,10 +3158,10 @@ Who's wait a minute now? We've got guys here issuing warrants and rewards for pu
 Well, where I'm coming from is is that I see this as as a couple of the other callers have noted that I see this as a trend towards frustration in our government. I mean you know our politicians represent about a personality type that represents maybe 10% of our population.
 
 [03:16:41] Art Bell:  
-What exactly—
+What exactly-
 
 [03:16:41] Caller 32:  
-The voting public—
+The voting public-
 
 [03:16:42] Art Bell:  
 What exactly, what exactly is it that's frustrating you? Let's be specific.

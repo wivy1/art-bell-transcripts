@@ -548,7 +548,7 @@ Well, let me tell you something. I think there is a Charlie Conservative. His na
 Do you consider yourself the anti-Rush?
 
 [00:59:03] Caller 8 (Charlie Liberal):  
-I think so. I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a—he's on the left, but Bill Clinton understands what—
+I think so. I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a—he's on the left, but Bill Clinton understands what-
 
 [00:59:29] Art Bell:  
 Gee, Charlie, I thought you were going to say political power only grows from the barrel of a gun.

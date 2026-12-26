@@ -2275,7 +2275,7 @@ I'm just talking about what I'm talking about with you, if that's okay.
 I yeah, but I am not. I am not all the people in this country, or for that matter, the world. I'm only me.
 
 [02:31:17] Caller 27:  
-And they can do that today. You know that. Does that make them a god, or is that going to change your religion? All they are doing is—
+And they can do that today. You know that. Does that make them a god, or is that going to change your religion? All they are doing is-
 
 [02:31:24] Art Bell:  
 I already answered that. I already answered that. I already answered that, and the answer is no.
@@ -2326,10 +2326,10 @@ You're out to lunch.
 Who wasn't a Christian among the founders of this nation?
 
 [02:32:33] Art Bell:  
-This is a predominantly Christian na—
+This is a predominantly Christian na-
 
 [02:32:34] Caller 27:  
-Who was—
+Who was-
 
 [02:32:35] Art Bell:  
 This is a predominantly Christian nation. The reason I'm able to be on the air is because of our Constitution, because of freedom of speech. That's why I'm on the air.

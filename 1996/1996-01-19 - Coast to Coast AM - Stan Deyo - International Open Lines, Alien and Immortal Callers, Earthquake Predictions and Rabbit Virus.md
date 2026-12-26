@@ -1616,7 +1616,7 @@ Terrific museums. Perhaps the best museum in all of the world outside Egypt. On 
 Well, that'd be something to see.
 
 [01:45:25] Paul Niskanen:  
-That'll be a terrific trip. But again, the area around Warnemünde is beautiful too, so that's, that's a good—
+That'll be a terrific trip. But again, the area around Warnemünde is beautiful too, so that's, that's a good-
 
 [01:45:33] Art Bell:  
 Well, I have a friend, a very good friend, Michael Home from Cusco, who I want to meet and have lunch or dinner with in Berlin. So I'll be doing that one. Anyway, so there we are in Germany.
@@ -1919,7 +1919,7 @@ The Ark.
 Oh, I heard something about that the other day. They claim they found it. I don't know whether it's true or not.
 
 [02:00:01] Art Bell:  
-That's right. They've—
+That's right. They've-
 
 [02:00:02] Caller 14 (Leonard):  
 I've been having a lot of fun tonight comparing the differences between you and me.

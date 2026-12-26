@@ -2082,7 +2082,7 @@ Yeah,
 you know.
 
 [02:22:55] Art Bell:  
-Well, they're all doing a lot of crying. I mean, is it just bitching and moaning? Is there actually going to be something they're going to try to do? Certainly every—
+Well, they're all doing a lot of crying. I mean, is it just bitching and moaning? Is there actually going to be something they're going to try to do? Certainly every-
 
 [02:23:02] Caller 29 (Val):  
 Well, they're gonna try, but I, you know, we've talked about this before. There, nobody's going to do a whole lot that's real controversial before November. And if we get, as you and I have spoken of before as well, a lot of Republicans, then they're not going to be able to ramrod that stuff through. At least, not maybe as fast. It's going to happen eventually. But you know, maybe we can slow it down for a while at least. I don't know, but I hope you and I are right about the elections.

@@ -980,13 +980,13 @@ Yeah, I listen to the type of metals that you had from that that particular spac
 It brought that to mind for many people, and I talked with Linda Moulton Howe yesterday, and she has a couple of scientists that have done some of the work that you will see on the web page. Are you able to get to the web page?
 
 [01:49:11] Caller 17:  
-Oh God, I wish I could. I have to go down to the library here. I'm not one of your more affluent people in society, so I've, I've, your basic caveman—
+Oh God, I wish I could. I have to go down to the library here. I'm not one of your more affluent people in society, so I've, I've, your basic caveman-
 
 [01:49:21] Art Bell:  
 Well, listen, compu—oh, well, listen, uh, thank you for the call. Computers are coming way down, way down in cost, and I think you'll find, if you look around, even if you're not buying something new, that you can get a computer at an extremely, a reasonable rate these days. Even if you've got to buy a secondhand one, it'll work fine. And the latest stats show that one third of all U.S. homes now have computers. Can you imagine that? A third of all U.S. homes now have computers. That is remarkable. So once again, if you want to see a full scientific preliminary report, electron scanning photographs of the material, the spectrography charts, the scientific explanation for what was examined, how it was done, how the science was done, it's all up there on my web page now. The very, very interesting material is the bismuth magnesium layered materials that some scientists are now speculating could indeed have been actual energy gathering devices on the skin of a spacecraft, and the physicist that I just had on agreed that indeed that is in the realm. Very, very, very interesting. And by the way, though we are still checking, nobody that we have been able to find manufactures or has manufactured the a particular combination of bismuth magnesium that is claimed to be the skin of this spacecraft. Anyway, you go up to the web page, take a look, decide for yourself. East of the Rockies, you're on the air. Hi.
 
 [01:51:20] Caller 18:  
-Hi, Art. First-time caller, but too cheap for the—
+Hi, Art. First-time caller, but too cheap for the-
 
 [01:51:25] Art Bell:  
 Where are you?

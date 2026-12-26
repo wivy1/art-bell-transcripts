@@ -1331,7 +1331,7 @@ There is one new star. The only mention I've heard of it so far has been on the 
 All right. Well, John,
 
 [01:58:51] John Ronner:  
-You're talking about like a—you're not talking about a nova. You're not talking about a nova where a sun goes—
+You're talking about like a—you're not talking about a nova. You're not talking about a nova where a sun goes-
 
 [01:58:55] Art Bell:  
 John, John, John, John. We're out of time.

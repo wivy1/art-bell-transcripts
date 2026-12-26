@@ -661,7 +661,7 @@ When is that phone line open, please, Mr. Templar?
 That will be open after right after the show, whenever we. I'm assuming after 6 o'clock.
 
 [00:36:08] Art Bell:  
-I mean, is it normally open 24 hours, or—
+I mean, is it normally open 24 hours, or-
 
 [00:36:10] James S. Templar:  
 Yes, there's a tape on there, in the normal times generally any time after the best bet. Well, we'll call you back if you leave a message.

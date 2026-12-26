@@ -124,7 +124,7 @@ Did they seem to be in an offensive or defensive position in or around this blue
 The helicopters were like escorts on both sides of it. The helicopters were definitely escorting. That's- well, they were- well, put this way. They were parallel course, parallel speed.
 
 [00:11:38] Linda Moulton Howe:  
-Which raises an even more interesting question, Art. If that object may have been something maybe off planet, why were helicopters escorting it? And if it wasn't off planet, was that an example that we already are in our own atmosphere working with camouflaged technologies that may or may not have to do with deflecting photons or holography? All issues that have come up through the abduction literature that we—
+Which raises an even more interesting question, Art. If that object may have been something maybe off planet, why were helicopters escorting it? And if it wasn't off planet, was that an example that we already are in our own atmosphere working with camouflaged technologies that may or may not have to do with deflecting photons or holography? All issues that have come up through the abduction literature that we-
 
 [00:12:07] Art Bell:  
 Well, I'll tell you, Linda, what an absolutely fascinating report. Now, the way I understood it was a large section of dark blue moving against a blue sky.
@@ -1319,7 +1319,7 @@ Lord Merit. I think it's Meritrea. I might be pronouncing it incorrectly.
 I was thinking of the Buddhist Bodhisattva Maitreya, who's supposed to have his second coming, and there's some connections there, perhaps that get back to India. Jesus in India.
 
 [01:34:31] Caller 12:  
-Are you familiar with L. Ron Hubbard and the Dianetic theory that—
+Are you familiar with L. Ron Hubbard and the Dianetic theory that-
 
 [01:34:34] James W. Deardorff:  
 I've looked into it a little bit. I do think he had a few little things that he was correct on. Reincarnation being one of them, but I wouldn't go along with much of the rest.

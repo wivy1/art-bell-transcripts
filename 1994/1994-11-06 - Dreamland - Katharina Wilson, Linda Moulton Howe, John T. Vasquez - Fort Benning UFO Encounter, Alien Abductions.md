@@ -1653,7 +1653,7 @@ I am told that most often. I- after I present lectures and things, and I get a l
 No, it isn't interesting.
 
 [02:02:12] Katharina Wilson:  
-Surprised me, but—
+Surprised me, but-
 
 [02:02:13] Art Bell:  
 No, I think it's a very interesting and different sort of perspective to hear you.

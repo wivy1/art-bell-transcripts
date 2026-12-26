@@ -4063,7 +4063,7 @@ A swarm of birds down their chimney.
 Yeah, supposed to be some kind of bird that was a rare one. I mean, endangered. Whole bunch of them.
 
 [03:00:04] Art Bell:  
-You know, now that you—
+You know, now that you-
 
 [03:00:05] Caller 36 (Cliff):  
 Over a thousand of them.

@@ -1686,7 +1686,7 @@ Well, I'm not. I'm not either. But I mean, I am convinced as a regular Joe that 
 L.A. County Hospital.
 
 [03:19:04] Caller 20:  
-Okay, well, you said—
+Okay, well, you said-
 
 [03:19:05] Art Bell:  
 That’s what I said.
@@ -1704,7 +1704,7 @@ I it's hard for me to believe that, but I think you know I could be wrong, you k
 You are wrong.
 
 [03:19:17] Caller 20:  
-Well, if, if, if that is true—
+Well, if, if, if that is true-
 
 [03:19:17] Art Bell:  
 Check into it.

@@ -2011,7 +2011,7 @@ Yeah.
 Well, okay. Listen, I do appreciate your call. We'll submit it to the audience. Black lines. It took two washings to come on. We'll see what they say.
 
 [02:21:39] Caller 33:  
-By the way, that guy that had the problems with his car—
+By the way, that guy that had the problems with his car-
 
 [02:21:42] Art Bell:  
 Cling cling cling.

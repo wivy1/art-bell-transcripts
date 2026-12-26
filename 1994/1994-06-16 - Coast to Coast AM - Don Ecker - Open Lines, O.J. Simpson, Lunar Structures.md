@@ -1843,7 +1843,7 @@ Right out of her home again.
 Thank you for the call. We'll stay on top of that one.
 
 [01:34:00] Caller 21 (Mark):  
-It'll be on national. I think it's they've got somebody from ABC coming in. It’s gonna get—
+It'll be on national. I think it's they've got somebody from ABC coming in. It’s gonna get-
 
 [01:34:05] Art Bell:  
 I’m sure they will. I’m sure they will.
@@ -1957,7 +1957,7 @@ Well, President Clinton will have to finalize it.
 Let's just let's give it to him right now. I mean, why wait?
 
 [01:41:58] Caller 23 (Doctor Democrat):  
-Well, because President Clinton will have to finalize it, and we might be able to give him a co-award, award—
+Well, because President Clinton will have to finalize it, and we might be able to give him a co-award, award-
 
 [01:42:02] Art Bell:  
 I s—I say let's come up with this slogan: "Peace in our time deserves a price a prize in our time." How about that?

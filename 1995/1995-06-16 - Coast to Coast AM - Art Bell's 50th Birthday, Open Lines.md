@@ -272,7 +272,7 @@ All right, I'll tell you. I just learned the speed dial. That's how I got a hold
 Right?
 
 [00:32:13] Caller 4 (Mike):  
-Ah, I—
+Ah, I-
 
 [00:32:14] Art Bell:  
 They're waiting to see if I actually will make it to 50, and if I do, they'll put me on the air.

@@ -2579,7 +2579,7 @@ We cannot be the policeman for the entire world. If they cannot fight their own 
 No, you're not.
 
 [01:58:53] Caller 25 (Rittmeister Gerhard):  
-No, Steve Forbes is going to have to get much more substantive, like Pat Buchanan is doing. Steve Forbes is going to have to get a little bit more—
+No, Steve Forbes is going to have to get much more substantive, like Pat Buchanan is doing. Steve Forbes is going to have to get a little bit more-
 
 [01:59:00] Art Bell:  
 No, when, when, when you say, when you say that Pat Buchanan has a lot of substance, what you really mean is you agree with him.

@@ -93,7 +93,7 @@ Well, you got to look back at Bush. Bush was not very good on domestic things, b
 Well, okay. So then, in the case of Warren Christopher, he's not excellent at foreign state kind of things, but he likes to travel.
 
 [00:25:21] Caller 1:  
-There you go. Well, hey, we're paying for it. Why not? All right, as far as the—the FBI taking into the Internet, I've got a friend of mine—
+There you go. Well, hey, we're paying for it. Why not? All right, as far as the—the FBI taking into the Internet, I've got a friend of mine-
 
 [00:25:29] Art Bell:  
 No, no, no, no.
@@ -1986,10 +1986,10 @@ Yes, sir.
 I was just curious if you could give me some insight on some literature that's out there that I could possibly read for, I guess for getting into the radio business. I'm working at like a small town radio station right now, but
 
 [01:48:39] Art Bell:  
-What is it, what is it—
+What is it, what is it-
 
 [01:48:39] Caller 23:  
-I'd like to broaden my—
+I'd like to broaden my-
 
 [01:48:41] Art Bell:  
 All right. What is it you want to do?

@@ -2347,7 +2347,7 @@ No.
 Well, that's what I'm saying. Outside of that, it's a good show.
 
 [02:31:02] Art Bell:  
-Uh, outside of that. You know, well, what—what you—
+Uh, outside of that. You know, well, what—what you-
 
 [02:31:03] Caller 35:  
 I just—I hope you'd let the—you know.
@@ -2428,10 +2428,10 @@ Yeah. Well, anyway, hopefully they'll see the light and get connected with the s
 Thank you, sir.
 
 [02:34:40] Caller 36 (Russell):  
-All right, … uh—
+All right, … uh-
 
 [02:34:40] Art Bell:  
-Take—
+Take-
 
 [02:34:41] Caller 36 (Russell):  
 Thanks, Art.

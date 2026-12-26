@@ -947,7 +947,7 @@ Top of the morning. Good to be here. We've got Andrew Gause. He says he's not an
 Absolutely correct. The problem is that the spreads on the lower grade coins are not as great as the spreads on the rarer coins.
 
 [01:01:52] Art Bell:  
-What do you mean by—
+What do you mean by-
 
 [01:01:54] Andrew Gause:  
 There, I said it.

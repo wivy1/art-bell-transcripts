@@ -289,7 +289,7 @@ Either that or Upland will be part of the new ocean floor.
 It could be, Art. I wrote a book called the Official Clinton Bashing Limerick Book, and I'd like to send you a copy.
 
 [00:34:48] Art Bell:  
-You know what? I think I've seen your book. Yeah, I may have. All right, my—
+You know what? I think I've seen your book. Yeah, I may have. All right, my-
 
 [00:34:54] Caller 6:  
 It has a caricature of Bill on the cover, dropping his pants to Paula Jones.
@@ -1874,7 +1874,7 @@ I've been sort of listening to you on the periphery. I think your show's going�
 Years and years.
 
 [02:01:53] Caller 26 (Sam):  
-And I think you're getting a little bit off the beaten path, Art, with some of these yo-yos you have on your show, but anyway, what I called about was—
+And I think you're getting a little bit off the beaten path, Art, with some of these yo-yos you have on your show, but anyway, what I called about was-
 
 [02:02:05] Art Bell:  
 Sam. Think of yourself as just one more yo, one more yo.
@@ -2329,7 +2329,7 @@ It's about the satellite. Loads of information. I've got to try to encourage you
 What would I discover?
 
 [02:17:51] Caller 31 (Jeff):  
-Well, you would discover that one of your callers earlier was pretty much on the mark about—
+Well, you would discover that one of your callers earlier was pretty much on the mark about-
 
 [02:17:58] Art Bell:  
 The little thing that scooted across the screen?

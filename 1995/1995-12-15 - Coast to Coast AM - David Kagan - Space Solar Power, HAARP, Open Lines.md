@@ -2213,7 +2213,7 @@ I want to tell you, I don't think you were saying about the liberals are going t
 I'm sorry.
 
 [02:40:24] Caller 16:  
-You said that the liberals are going to get in again. If people could get behind—
+You said that the liberals are going to get in again. If people could get behind-
 
 [02:40:28] Art Bell:  
 No. I said that President Clinton is going to get in again.
@@ -2297,7 +2297,7 @@ Well, wise guy down there at KABC in Los Angeles said that they had a big Christ
 Over your absence.
 
 [02:46:36] Art Bell:  
-Yeah, that's right. Because I—
+Yeah, that's right. Because I-
 
 [02:46:38] Caller 17:  
 Oh, well.
@@ -2991,7 +2991,7 @@ Yes.
 Well, today when you got your newspaper, where was the article in your paper when you read it?
 
 [03:13:05] Art Bell:  
-Well, it was near the front page. I am recalling, first couple pages, but—
+Well, it was near the front page. I am recalling, first couple pages, but-
 
 [03:13:09] Caller 24 (John):  
 Was it? Out here, the Daily Oklahoman. It that's probably the biggest circulation here. It was buried on the tenth page.

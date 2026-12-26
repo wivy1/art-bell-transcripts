@@ -64,7 +64,7 @@ I agree. I agree. And there were thousands of angry phone calls to C-SPAN. I kno
 Did anybody tape that?
 
 [00:07:17] Art Bell:  
-Did anybody tape what? The—
+Did anybody tape what? The-
 
 [00:07:18] Richard C. Hoagland:  
 I actually did not call, so I didn't hear. But I understand that when you call up, you got a one of these dial selector things. If you are, if you would like to know about the Hoagland press conference, press something or
@@ -1526,7 +1526,7 @@ Okay, I can understand that. But I've listened to him quite a bit on your show, 
 I know, I know.
 
 [02:17:31] Caller 9 (Rich):  
-Um, he—
+Um, he-
 
 [02:17:32] Art Bell:  
 I know, he, he has a way of—he has a way of—thank you—of talking as many teachers do, and they all feel they've got to lay a thousand miles of groundwork for what they're about to tell you. And I appreciate that. At times, it gets a little frustrating, and I understand what that man says. Sometimes, when I Richard listen to Richard, I say the same thing mentally: “Come on, Richard, let's go, get it on here.” But in toto, what he has to say is important, and he does carefully lay the groundwork for it, which prevents later questions and documents what he says. But I am in sympathy with what you say there. It's true about Richard, brilliant as he is at times. You sit there mentally saying, "Oh, come on, come on, we got to get to it here," and that may have contributed to not being able to get those final photographs out.

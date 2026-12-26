@@ -2732,7 +2732,7 @@ Well, freedom of religion, right to privacy. They didn't have any proof that the
 Yes, but they didn't have a look. There were law officers shot.
 
 [02:35:18] Caller 40 (Dee):  
-Yes, but we saw the early, the very first films, Art, and we—
+Yes, but we saw the early, the very first films, Art, and we-
 
 [02:35:22] Art Bell:  
 That will be forever, and ever, and ever controversial. Well,

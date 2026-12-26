@@ -1734,7 +1734,7 @@ Yes.
 We were listening to you.
 
 [02:15:52] Art Bell:  
-Well, I'm—
+Well, I'm-
 
 [02:15:53] Caller 20 (Alicia):  
 We had nothing else to do.
@@ -1818,7 +1818,7 @@ I didn't.
 I've not heard. I mean, seven seven hundred. Yeah, seven hundred is a pretty big number. We know they got in a lot of trouble over sacking the travel office people. So
 
 [02:17:44] Caller 21 (Lynn):  
-Yeah, but this sounds almost like the same kind of thing, and now they want to put those files in the hands of private citizens to be checked. So that was just something to get out there. Also, I don't have a computer myself, but I have gotten onto your web page. Uh, and—
+Yeah, but this sounds almost like the same kind of thing, and now they want to put those files in the hands of private citizens to be checked. So that was just something to get out there. Also, I don't have a computer myself, but I have gotten onto your web page. Uh, and-
 
 [02:18:01] Art Bell:  
 How do you, how—wait a minute. How do you do that without a computer?
@@ -2451,7 +2451,7 @@ And the problem is that we keep shifting the focus when the focus is at home, th
 There are.
 
 [02:47:42] Caller 28:  
-It doesn't mean that they're Democrat or Republican. It means that we—
+It doesn't mean that they're Democrat or Republican. It means that we-
 
 [02:47:45] Art Bell:  
 All right. Yeah, but Democrat or Republican—

@@ -2452,7 +2452,7 @@ Really?
 Yes.
 
 [02:20:03] Art Bell:  
-I thought these things were more or less done away with these mortal illnesses, by the process of—
+I thought these things were more or less done away with these mortal illnesses, by the process of-
 
 [02:20:10] Caller 30 (Job):  
 No, in fact, no. The body can die and does die, but it also regenerates.
@@ -2536,7 +2536,7 @@ sort of a slow but sure metamorphosis into something, or—
 Yeah.
 
 [02:21:47] Art Bell:  
-In, you mean into a different apparent human shape or an animal shape? Or—
+In, you mean into a different apparent human shape or an animal shape? Or-
 
 [02:21:52] Caller 30 (Job):  
 No, no, no, no, no, no, no. Just within the genes that I have, yeah.
@@ -2809,7 +2809,7 @@ You don't mind using that word.
 Well.
 
 [02:33:49] Art Bell:  
-In other words, you, you don't, you don't, you don't prefer to be—
+In other words, you, you don't, you don't, you don't prefer to be-
 
 [02:33:49] Caller 35:  
 It's, it's a word everybody understands.
@@ -2926,7 +2926,7 @@ Could be. Yeah.
 Any—anyway.
 
 [02:38:30] Caller 37:  
-It's not a bad point, but okay, the serious thing. I just so happened-I just happened to catch part of a talk show tonight. It's that television thing. They were having-they were showing footage from a wedding within the Ku Klux Klan. It was an actual wedding ceremony within a Klan group that was being done, and—
+It's not a bad point, but okay, the serious thing. I just so happened-I just happened to catch part of a talk show tonight. It's that television thing. They were having-they were showing footage from a wedding within the Ku Klux Klan. It was an actual wedding ceremony within a Klan group that was being done, and-
 
 [02:38:48] Art Bell:  
 Lovely. Lovely.

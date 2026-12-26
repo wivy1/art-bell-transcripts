@@ -1433,7 +1433,7 @@ Hi, Art.
 Hello.
 
 [02:26:44] Caller 15:  
-Had to follow up on something. I may be starting a nightmare here for you again, but the—
+Had to follow up on something. I may be starting a nightmare here for you again, but the-
 
 [02:26:51] Art Bell:  
 This, sir, is the home of nightmares.
@@ -1765,7 +1765,7 @@ That'd be the one.
 Oh, thank you.
 
 [02:48:31] Art Bell:  
-You're wel—
+You're wel-
 
 [02:48:31] Caller 20:  
 Uh, listen, uh, your man Browne has my vote.

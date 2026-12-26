@@ -26,7 +26,7 @@ What if a UFO spaceship came over your house? The aliens came out. They said the
 Well, what good would the knowledge or the exposure all this wonderful stuff do me if I was dead?
 
 [00:18:52] Caller 1:  
-Well, it was. I guess what I'm trying to say is—
+Well, it was. I guess what I'm trying to say is-
 
 [00:18:55] Art Bell:  
 I mean, isn't that a good question?
@@ -326,7 +326,7 @@ Granted, the ban already allowed for the life of the mother to be endangered. Th
 Yes. Oh, I'm familiar with how this all came down.
 
 [00:32:52] Caller 7:  
-Yes. Okay. And what really bothers me is that health is defined so broadly by the Supreme Court that it could even mean the mother's depression. Okay, that this perfectly healthy baby could still be killed in this manner. And my question is, if it's partially delivered to this point, why can't it just be given up for abortion? I mean, given up for—
+Yes. Okay. And what really bothers me is that health is defined so broadly by the Supreme Court that it could even mean the mother's depression. Okay, that this perfectly healthy baby could still be killed in this manner. And my question is, if it's partially delivered to this point, why can't it just be given up for abortion? I mean, given up for-
 
 [00:33:14] Art Bell:  
 You mean adoption?
