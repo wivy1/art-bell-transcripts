@@ -1101,7 +1101,7 @@ In the house, yeah, two figures.
 There were sheer curtains, and
 
 [01:09:19] Caller 8:  
-We had just left the house. Nobody could have gone in behind it. We were maybe twenty foot away.
+We had just left the house. Nobody could have gone in behind it. We were maybe 20 foot away.
 
 [01:09:25] Art Bell:  
 Well, my response would be that the seances brought something through.

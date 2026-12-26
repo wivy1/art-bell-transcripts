@@ -80,7 +80,7 @@ Telescopic, they are about three to four times better than any surface camera we
 All right, where are we? Where did we land?
 
 [00:06:53] Richard C. Hoagland:  
-We are roughly on the equator, in a hundred mile wide crater called Gusev.
+We are roughly on the equator, in a 100 mile wide crater called Gusev.
 
 [00:07:00] Art Bell:  
 Gusev.

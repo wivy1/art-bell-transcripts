@@ -1219,7 +1219,7 @@ You are.
 Great. I just wanted to comment. A few times in the past, few shows in the past, you had made mention of wondering if there was a real discovery of aliens. What that would do to people who are religious, or you know,
 
 [02:08:17] Art Bell:  
-A lot of bad. The answer is a lot of bad stuff. It would do a lot of bad stuff. I have had religious people that I've talked to. Just the discovery of aliens, as long as they're say fifteen light years out, they might handle that. But if you know, if the aliens came down, landed, and made no reference to God, nor even worship of anything, there would be serious, serious trouble.
+A lot of bad. The answer is a lot of bad stuff. It would do a lot of bad stuff. I have had religious people that I've talked to. Just the discovery of aliens, as long as they're say 15 light years out, they might handle that. But if you know, if the aliens came down, landed, and made no reference to God, nor even worship of anything, there would be serious, serious trouble.
 
 [02:08:42] Caller 13 (Gary):  
 And see, I don't understand that because you know when it comes to the Bible, you have to understand that you know it was written for us, and just because things exist outside of what's in the Bible doesn't mean that God doesn't exist or that it should rock your faith, you know, because-

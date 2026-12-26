@@ -1416,7 +1416,7 @@ I've studied the Bible and other religions, and so we have a lot in common. I al
 But you know, no, you're not. Go right ahead if you'd like.
 
 [01:45:19] Caller 16 (Martin):  
-Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about ten feet above my body, around the ceiling. That was my vantage point.
+Sure. I actually- it was about 15 years ago, and I won't get into details, but I actually- I was gone for several minutes. My wife called the ambulance. Neighbors came, and I was out of my body, looking down on them at the time, and watched my body turn ghost white, and them frantically trying to revive me, and the ambulance pulled up in the front. I could hear the ambulance drivers talking as they came up the steps, and I was up, hovering. I would say about 10 feet above my body, around the ceiling. That was my vantage point.
 
 To answer your question about why they didn't see the light that the doctor put up, the neon sign.
 

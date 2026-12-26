@@ -1947,7 +1947,7 @@ Yes.
 What's his opinion about northeastern Oregon near the Washington-Oregon border?
 
 [02:19:10] Dorian Weisel:  
-If you get volcanism, run for your life because what that area is is a floodplain of basalt. And if anyone's ever heard of a flood, a basalt flood, this is something that we know of happening in Iceland, where we'll have like a hundred mile long fissure that will just pump out massive amounts of magma, and we actually have one of those environments in the United States, which is Eastern or Washington. Actually, were you talking about Oregon?
+If you get volcanism, run for your life because what that area is is a floodplain of basalt. And if anyone's ever heard of a flood, a basalt flood, this is something that we know of happening in Iceland, where we'll have like a 100 mile long fissure that will just pump out massive amounts of magma, and we actually have one of those environments in the United States, which is Eastern or Washington. Actually, were you talking about Oregon?
 
 [02:19:40] Caller 18 (Bill):  
 Yes, Oregon, North Eastern Oregon.
@@ -2160,7 +2160,7 @@ Myself, no.
 No.
 
 [02:38:06] Dorian Weisel:  
-I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe ten miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
+I imagine that all sorts of people would consider all sorts of things. A lot of people take it personally, so they get themselves personally involved, but realistically, you know, this is probably one of the most monitored volcanoes in the world, and there are potential for very very very large changes. And a lot of the places on this volcano that those changes are expected to occur are have large amounts of community type developments, as well as we have a geothermal development that was put into right down the middle of our most active rift zone on the island. And the activity currently is maybe 10 miles away, but uprift. And the long term historic record says that the vents migrate over time downrift. And I mean, these people, the government still has allowed us to become dependent upon electricity that's generated from that environment.
 
 [02:39:04] Art Bell:  
 So, in other words, with regard then to virgins, you are in favor of retention of our national resources.

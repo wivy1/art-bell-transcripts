@@ -1663,7 +1663,7 @@ I can imagine it. Only imagine it.
 I mean, that's up to 7 feet. That's like covering people's windows and stuff.
 
 [01:43:57] Caller 16 (Tim):  
-Yes, I have old photos of our home where the driveway has like ten foot on each side.
+Yes, I have old photos of our home where the driveway has like 10 foot on each side.
 
 [01:44:06] Art Bell:  
 That's a really serious storm.

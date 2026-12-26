@@ -38,7 +38,7 @@ Absolutely everything. Yeah. That has to do with motion, from the very beginning
 Well, it is the source of all energy ultimately. When you think about it, I mean, everything, all energy is supported by the sun. And if it were not for the sun, other than some geologic energy that might be associated with the movement of planets and planetary bodies near each other, other than that, the sun is probably every aspect of our life, more than people understand.
 
 [00:22:33] Caller 1 (Matthew):  
-Exactly, and we're. I've seen these photos. There's a real famous photo that's that I've just witnessed, and it's a picture of the Earth from like four million miles out or something to that extent.
+Exactly, and we're. I've seen these photos. There's a real famous photo that's that I've just witnessed, and it's a picture of the Earth from like 4 million miles out or something to that extent.
 
 [00:22:47] Art Bell:  
 Yes. Yes.

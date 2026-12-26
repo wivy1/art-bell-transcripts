@@ -449,7 +449,7 @@ It was about third grade, and me and my friends, neighborhood people, were just 
 Ah.
 
 [00:24:44] Caller 5:  
-And like a UFO, like a circular thing with a whole bunch of lights on it, was like about not very far. Like you could like see it, probably looking up, probably about a hundred feet in the air.
+And like a UFO, like a circular thing with a whole bunch of lights on it, was like about not very far. Like you could like see it, probably looking up, probably about 100 feet in the air.
 
 [00:24:56] Art Bell:  
 How many total of you were waiting for the bus when you saw this?

@@ -1166,7 +1166,7 @@ Well, we're not set up to use volunteers yet. What we would like to do is get on
 Oh, so you're underway with this already?
 
 [02:22:13] Peter Davenport:  
-Underway in a sense. We have not built a system, but the building of a system hinges principally on the writing of the code, and then testing, run a beta test site, and get it up and running. The interesting thing about that is, and I discussed this at the very end of my presentation last Saturday in Denver, is that what I would like to see is a series of these stations, and given that a station can reach out to a range of perhaps a thousand miles, points out how large an area a single station can cover if it has three or four antennas pointed in opposite directions. It can cover a circular area 2,000 miles in diameter. Now, there's a lot of stuff in that airspace that would create, that would generate a great deal of information that would have to be handled by your computer.
+Underway in a sense. We have not built a system, but the building of a system hinges principally on the writing of the code, and then testing, run a beta test site, and get it up and running. The interesting thing about that is, and I discussed this at the very end of my presentation last Saturday in Denver, is that what I would like to see is a series of these stations, and given that a station can reach out to a range of perhaps 1,000 miles, points out how large an area a single station can cover if it has three or four antennas pointed in opposite directions. It can cover a circular area 2,000 miles in diameter. Now, there's a lot of stuff in that airspace that would create, that would generate a great deal of information that would have to be handled by your computer.
 
 [02:23:10] Art Bell:  
 That's right.

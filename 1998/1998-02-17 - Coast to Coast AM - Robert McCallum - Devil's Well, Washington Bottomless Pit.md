@@ -242,7 +242,7 @@ Well, I don't know. It's got water in it, so it could be a well.
 I suppose so. But the obvious conclusion that anybody would make is that the water would be coming from the water level in the lake adjacent to it, which obviously is not the case.
 
 [00:09:08] Robert McCallum:  
-Well, the water level on the hole is actually I would make a rough guess and say it's about a hundred feet higher in the hole than it is the lake.
+Well, the water level on the hole is actually I would make a rough guess and say it's about 100 feet higher in the hole than it is the lake.
 
 [00:09:17] Art Bell:  
 Good Lord.

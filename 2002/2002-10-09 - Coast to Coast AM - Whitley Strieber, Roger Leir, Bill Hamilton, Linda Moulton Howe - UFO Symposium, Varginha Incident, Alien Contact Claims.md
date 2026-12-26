@@ -749,7 +749,7 @@ That they find.
 You know, could that be weapons? If it's a weapons test, then somebody's screwing with us clearly. But it has to have been done from above, and the average person just couldn't be doing that from above, or even group, or even college, or you know, you try and imagine what could do this, and there's really there's nothing except our military maybe.
 
 [01:07:07] Roger Leir:  
-You can't find even using a military source. You can't find any logic in it. You know, why would they lay down a hundred meter configuration with such complexity?
+You can't find even using a military source. You can't find any logic in it. You know, why would they lay down a 100 meter configuration with such complexity?
 
 [01:07:18] Art Bell:  
 Why an obvious depiction of an alien creature? Why a message? You could imagine that to be yeses and noes, digital yeses and noes. You could imagine it to be music or a voice track. You could imagine it to be anybody. Have any luck deciphering this?

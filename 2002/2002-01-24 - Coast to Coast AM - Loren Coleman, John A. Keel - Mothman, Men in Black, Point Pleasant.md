@@ -560,7 +560,7 @@ Yeah. Well, it was an interesting story and it's in one of my books. Like right 
 Sure.
 
 [01:02:52] John A. Keel:  
-And I discovered that there were all sorts of things happening there. They were seeing UFOs. When I say UFOs, these were very, very bright lights, okay, and they were going up and down the river, and people, everybody was seeing them, and nobody knew what they were, and very often they would be very, very low in the sky. They'd be like a hundred feet above the water.
+And I discovered that there were all sorts of things happening there. They were seeing UFOs. When I say UFOs, these were very, very bright lights, okay, and they were going up and down the river, and people, everybody was seeing them, and nobody knew what they were, and very often they would be very, very low in the sky. They'd be like 100 feet above the water.
 
 [01:03:18] Art Bell:  
 And in size, how big?
@@ -1868,7 +1868,7 @@ Monroe, Wisconsin.
 Wisconsin. Okay.
 
 [02:30:39] Caller 5:  
-Yeah. Back in '64, '66, I figure I was about eight to ten years old, and we lived on a farm between Darlington and Shullsburg, Wisconsin, kind of a hilly farmland with small woods here and there. And my father and uncle shared a driveway. We had farms on separate sides of the valley, and I figure I was maybe a thousand yards from my uncle's hog house.
+Yeah. Back in '64, '66, I figure I was about eight to ten years old, and we lived on a farm between Darlington and Shullsburg, Wisconsin, kind of a hilly farmland with small woods here and there. And my father and uncle shared a driveway. We had farms on separate sides of the valley, and I figure I was maybe 1,000 yards from my uncle's hog house.
 
 [02:31:13] Art Bell:  
 Right.

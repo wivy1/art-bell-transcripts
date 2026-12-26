@@ -65,7 +65,7 @@ You bet. Yeah, Alpha Centauri is only about four and a half light years away. Su
 Well, if anybody's watching and it's Mister Ed that made it, maybe that's why there's been no contact.
 
 [00:08:41] Seth Shostak:  
-Well, that's a possibility. But you know, it would take a pretty big antenna to pick up the TV at the distances of the stars because it's as you say, it's not intended to be broadcast to the stars. So the energy is not very well directed. In fact, I worked out how big an antenna you'd need from say ten light years away to pick up I Love Lucy, and it you need to cover a couple of thousand acres of your farmland with rabbit ears in order to pick it up. So that would be a bit of an investment, but you could do it.
+Well, that's a possibility. But you know, it would take a pretty big antenna to pick up the TV at the distances of the stars because it's as you say, it's not intended to be broadcast to the stars. So the energy is not very well directed. In fact, I worked out how big an antenna you'd need from say 10 light years away to pick up I Love Lucy, and it you need to cover a couple of thousand acres of your farmland with rabbit ears in order to pick it up. So that would be a bit of an investment, but you could do it.
 
 [00:09:09] Art Bell:  
 Well, you remember the opening scene in Contact, so dramatic, so well done, as they pull away from Earth with the sounds going back in time and traveling. You did see Contact, didn't you?
@@ -407,7 +407,7 @@ Got you. That's remarkable. All right, now I'm going to try to keep it technical
 Yeah.
 
 [00:28:37] Art Bell:  
-This relates to what's called bandwidth. In other words, how narrow an area can you look at? How when you point at a star system, say fifty light years out, or Alpha Centauri, when you point at that, which is close, how much are you hearing? You're hearing Alpha Centauri, and how much more?
+This relates to what's called bandwidth. In other words, how narrow an area can you look at? How when you point at a star system, say 50 light years out, or Alpha Centauri, when you point at that, which is close, how much are you hearing? You're hearing Alpha Centauri, and how much more?
 
 [00:29:00] Seth Shostak:  
 Well, you can look at it this way. I mean, it depends on you know which of these antennas you're using, of course.
@@ -683,7 +683,7 @@ Right, and you know we did a simple test that we kind of talked about in the las
 How frequently does that occur?
 
 [00:49:52] Seth Shostak:  
-Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, fifty light years away or something. Right.
+Well, every couple of days, you get a source that you know passes a lot of the tests, and in fact, it kind of sets the threshold, the sensitivity for the experiment, because if it was too much more often than that, you'd probably go batty. So you know you kind of crank up the sensitivity till it beeps at you that often, but it happens every couple of days, and then what the telescope does is it moves off the source. In other words, you're pointing at some star system, right? Some nearby star, 50 light years away or something. Right.
 
 [00:50:21] Art Bell:  
 Right.
@@ -719,7 +719,7 @@ Okay, because you know that builds up sensitivity, but then you lose all the sho
 Right.
 
 [00:51:26] Seth Shostak:  
-So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which is, say, is a million miles away, has a 10-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
+So okay, but if you have this signal, it's passing all these tests. Everybody gets very excited for about 24 hours. Then it turns out it's this satellite, which is, say, is 1 million miles away, has a 10-watt transmitter on board, which is more than enough to get into our system, even though we weren't pointed anywhere near its direction.
 
 [00:51:42] Art Bell:  
 What were you reading? A data stream coming from it?

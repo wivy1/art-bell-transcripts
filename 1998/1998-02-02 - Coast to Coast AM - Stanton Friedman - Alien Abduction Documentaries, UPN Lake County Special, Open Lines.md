@@ -695,7 +695,7 @@ I'll tell you, it really has, and it's clobbering California right now.
 Oh, really? You getting rain? I suppose.
 
 [00:48:21] Art Bell:  
-Oh, we're getting it here actually. Yes, in the desert as well. In California, California is getting like thirty foot waves, and they're getting flooded. Heavy rain is forecast throughout the remainder of the week. Houses are beginning to slide down off hills. That kind of thing. Bad. Bad. Bad. Bad. Well, listen. Can't win. Would you give everybody a brief sketch of your background? Since I didn't happen get it from you this time, I know you're a nuclear physicist.
+Oh, we're getting it here actually. Yes, in the desert as well. In California, California is getting like 30 foot waves, and they're getting flooded. Heavy rain is forecast throughout the remainder of the week. Houses are beginning to slide down off hills. That kind of thing. Bad. Bad. Bad. Bad. Well, listen. Can't win. Would you give everybody a brief sketch of your background? Since I didn't happen get it from you this time, I know you're a nuclear physicist.
 
 [00:48:47] Stanton Friedman:  
 Okay, quick rundown: Bachelors and Masters in physics from the University of Chicago in the mid-'50s. Carl Sagan and I were classmates for 3 years. Then spent, I've had three careers really. I spent 14 years in industry, working on a wide variety of very advanced, classified, eventually canceled research and development programs. Things like nuclear airplanes, fusion and fusion rockets. Worked on a nuclear rocket, not too far from where you are, as a matter of fact. When I was with Westinghouse.

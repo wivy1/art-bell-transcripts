@@ -122,7 +122,7 @@ That I got to be watching this, and so the lights didn't move apart or change in
 Oh, that's very odd. Now, to you, does that mean that these lights were that close to you that they would not have seen it. Do you suppose, or what?
 
 [00:16:35] Caller 1 (Jeffrey):  
-That's a good hypothesis, as any. My guess is too. Thinking about it, that they were probably about the height of a very, very tall building, like a skyscraper, so maybe a thousand feet up or something.
+That's a good hypothesis, as any. My guess is too. Thinking about it, that they were probably about the height of a very, very tall building, like a skyscraper, so maybe 1,000 feet up or something.
 
 [00:16:48] Art Bell:  
 Uh huh. That's pretty close, all right.

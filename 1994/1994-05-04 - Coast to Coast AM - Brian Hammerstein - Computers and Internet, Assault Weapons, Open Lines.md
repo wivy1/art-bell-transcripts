@@ -2800,7 +2800,7 @@ Yeah, I just like to make a point, and that's that most of the senators that I'v
 What places are those?
 
 [02:24:48] Caller 36:  
-Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I think that for felony offenders, they should have a thousand mile radius law, where anybody convicted of a felony can't step foot within 1,000 miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
+Well, cities that are prone to violence, where protection, where you really wouldn't need something to protect your house and your property. And the other thing, I was, I'd like to, I'd like, is just a statement. I'd like to say that I think that for felony offenders, they should have a 1,000 mile radius law, where anybody convicted of a felony can't step foot within 1,000 miles of where he committed that felony. And if they did something like that, they would lessen the chance of a felony felonious person reoffending.
 
 [02:25:26] Art Bell:  
 Well, we could call it the scene of the crime provision.
@@ -2815,7 +2815,7 @@ Right,
 A short jail term would probably do it. They'd never do it again.
 
 [02:25:42] Art Bell:  
-Interesting. I've never heard that proposed before. All right. Thank you very much. No returning to the scene of the original crime. Presumption being you're going to commit another. Actually, that has some merit. I don't know about a thousand miles, but it may have some merit. People tend to repeat crimes in roughly the same places. We'll be back.
+Interesting. I've never heard that proposed before. All right. Thank you very much. No returning to the scene of the original crime. Presumption being you're going to commit another. Actually, that has some merit. I don't know about 1,000 miles, but it may have some merit. People tend to repeat crimes in roughly the same places. We'll be back.
 
 [02:26:27] Ross Mitchell (recording):  
 Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.

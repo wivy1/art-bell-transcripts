@@ -1111,7 +1111,7 @@ They fly. They flew in formation, three in a row, back and forth across the dese
 Yeah. Well, that's a very interesting story. We do get situations like that. Did the planes make a tremendous roaring noise?
 
 [01:30:00] Caller 7:  
-After they left, yeah, they didn't move around the base. They made no noise. But after they got like a hundred yards away, then there was a loud rumbling noise. Yeah. Well, I think the team made no noise, and it was only so far away. I probably could have ran to it.
+After they left, yeah, they didn't move around the base. They made no noise. But after they got like 100 yards away, then there was a loud rumbling noise. Yeah. Well, I think the team made no noise, and it was only so far away. I probably could have ran to it.
 
 [01:30:17] Budd Hopkins:  
 Huh.

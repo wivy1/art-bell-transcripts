@@ -1318,7 +1318,7 @@ Well, since we're talking about reincarnation, I have a question for Al about re
 Sure.
 
 [01:05:11] Art Bell:  
-Let me tell you a nasty little habit that I have that that I've wondered about. I am one of those people who, if anything is not symmetrical, I can't stand it. In other words, if I look over at one of my diplomas or one of my certificates or licenses or whatever, and you know, framed, and the frame is tilted just a little bit out of square, I will move mountains to correct that immediately. Or if I put up an antenna and one little element is out of alignment, it will bother me so much that I will climb a hundred foot tower to make it right. You know, risking my life. In other words, I just can't stand things being not symmetrical, and is this something that would follow a person from one life to the next?
+Let me tell you a nasty little habit that I have that that I've wondered about. I am one of those people who, if anything is not symmetrical, I can't stand it. In other words, if I look over at one of my diplomas or one of my certificates or licenses or whatever, and you know, framed, and the frame is tilted just a little bit out of square, I will move mountains to correct that immediately. Or if I put up an antenna and one little element is out of alignment, it will bother me so much that I will climb a 100 foot tower to make it right. You know, risking my life. In other words, I just can't stand things being not symmetrical, and is this something that would follow a person from one life to the next?
 
 [01:06:05] Albert Taylor:  
 I don't know. I was thinking while you were talking, Art. That reminds me of Jack Nicholson's character in As Good as It Gets. I was going to ask if you had like twenty locks on your doors, too.

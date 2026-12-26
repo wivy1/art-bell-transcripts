@@ -467,7 +467,7 @@ But with regard to the colonel's involvement,
 Well, he was in the White House in the '50s when we had lost some of them.
 
 [00:41:04] Philip J. Corso:  
-Also, our we had a hundred inch camera, which was highly classified at the time. From northeast part of Korea, it could photograph Vladivostok.
+Also, our we had a 100 inch camera, which was highly classified at the time. From northeast part of Korea, it could photograph Vladivostok.
 
 [00:41:17] Art Bell:  
 Really,
@@ -1815,7 +1815,7 @@ And the question becomes, why would we have been kept in the dark? See, I lived 
 Yes, sir.
 
 [02:09:59] Caller 2 (Jack):  
-A little town in West Texas, which is, I think, is a hundred miles from Roswell. And during that period of time when this took place, they there was a number of reports after the Roswell incident where people were finding these balloons, these weather balloons, in their fields.
+A little town in West Texas, which is, I think, is 100 miles from Roswell. And during that period of time when this took place, they there was a number of reports after the Roswell incident where people were finding these balloons, these weather balloons, in their fields.
 
 [02:10:21] Art Bell:  
 That's right.

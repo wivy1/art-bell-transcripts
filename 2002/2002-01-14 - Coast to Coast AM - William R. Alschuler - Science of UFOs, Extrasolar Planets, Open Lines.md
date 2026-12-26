@@ -1371,7 +1371,7 @@ Right.
 Just given the heat, the energy.
 
 [01:29:54] William R. Alschuler:  
-Right. And there seems now to be a population of microbes that live in the rocks in general, perhaps with more mass than all of the other living things on Earth, and you know there's a single-celled algae sort of thing, living in the forest up near the Canadian border. I think partly in Minnesota and partly in Canada. A single-cell thing which covers the ground in wetlands, which is something like a hundred miles in extent.
+Right. And there seems now to be a population of microbes that live in the rocks in general, perhaps with more mass than all of the other living things on Earth, and you know there's a single-celled algae sort of thing, living in the forest up near the Canadian border. I think partly in Minnesota and partly in Canada. A single-cell thing which covers the ground in wetlands, which is something like 100 miles in extent.
 
 [01:30:20] Art Bell:  
 There was just an interesting organism discovered off the coast of New Zealand. Very interesting organism, and I don't know that I still have the story here, but it turns out this organism eats all sea life. I mean, it eats everything. They showed a blob of it in this fellow's hand. It was like a blob, and it literally devours everything from the smallest to whatever it encounters. It just absorbs it.

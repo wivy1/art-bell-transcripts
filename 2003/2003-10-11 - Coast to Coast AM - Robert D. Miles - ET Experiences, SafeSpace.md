@@ -1014,7 +1014,7 @@ Yeah.
 Oh. And and how much of the craft did the three of you, as passengers, occupy? I'm trying to get a sense of the size.
 
 [01:15:44] Robert D. Miles:  
-Probably, I would think that the craft in actual size was maybe a hundred feet in diameter,
+Probably, I would think that the craft in actual size was maybe 100 feet in diameter,
 
 [01:15:51] Art Bell:  
 And so it could have probably held how many?

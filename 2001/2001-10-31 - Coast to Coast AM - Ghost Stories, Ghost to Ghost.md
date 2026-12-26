@@ -1477,7 +1477,7 @@ Right, it was on Route 66, across the street from the cemetery, across the highw
 Oh, I traveled that road many times.
 
 [01:09:00] Caller 14 (Lynette):  
-And it was a highway that went had an overpass, and lots of people were killed there. But we were. My father also owned a restaurant, just you know, maybe a hundred yards away from the service station.
+And it was a highway that went had an overpass, and lots of people were killed there. But we were. My father also owned a restaurant, just you know, maybe 100 yards away from the service station.
 
 [01:09:14] Art Bell:  
 Right.

@@ -92,7 +92,7 @@ That's the best way I could describe it.
 Okay, all right, good. All right, that gives me an idea. And it was just above power lines. You're sure about that reference?
 
 [00:09:07] Stan Romanek:  
-Absolutely, positively. It was probably about ten foot above the power lines.
+Absolutely, positively. It was probably about 10 foot above the power lines.
 
 [00:09:11] Art Bell:  
 All right. And so, how busy a street is this that you're on?

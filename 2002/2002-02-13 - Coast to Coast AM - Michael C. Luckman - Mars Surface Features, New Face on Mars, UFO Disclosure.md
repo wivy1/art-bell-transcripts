@@ -1563,7 +1563,7 @@ Which is how he had dismissed Cydonia here for years, that our criteria for you 
 All right,
 
 [01:50:15] Richard C. Hoagland:  
-And we have that in abundance at Cydonia. And when I looked at this site in Syrtis Major, what we didn't have was any geometry. Now there is, as Michael said, there's some other stuff not that far away that's kind of intriguing, but it isn't close enough to really be related. It's probably a hundred miles away or more. So I was very, very skeptical. God, I can't even believe I'm using that term in terms of this face until I heard that Michael was going to be on tonight. So I went through the long procedure, got to his website, pulled it up on the screen. Fortunately, before everybody else did, and I'm sitting here about 3 feet back and I'm listening to you guys talk. And I suddenly said, "Oh my God," because I saw a second face.
+And we have that in abundance at Cydonia. And when I looked at this site in Syrtis Major, what we didn't have was any geometry. Now there is, as Michael said, there's some other stuff not that far away that's kind of intriguing, but it isn't close enough to really be related. It's probably 100 miles away or more. So I was very, very skeptical. God, I can't even believe I'm using that term in terms of this face until I heard that Michael was going to be on tonight. So I went through the long procedure, got to his website, pulled it up on the screen. Fortunately, before everybody else did, and I'm sitting here about 3 feet back and I'm listening to you guys talk. And I suddenly said, "Oh my God," because I saw a second face.
 
 [01:51:04] Michael C. Luckman:  
 You didn't know that there was a second face up to this point.

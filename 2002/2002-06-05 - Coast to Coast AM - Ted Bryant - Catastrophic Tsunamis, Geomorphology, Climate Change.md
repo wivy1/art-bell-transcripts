@@ -379,10 +379,10 @@ Huh?
 It's I've traveled on lots of coastline, and this coastline it has a coastal plain that goes from a couple hundred meters to about five kilometers, and it has this escarpment behind it that's about 300 to 400 meters high. And when we're in drought and it's sunny and the ocean's blue and unpolluted, it is incredibly scenic.
 
 [00:43:56] Art Bell:  
-It sounds beautiful, but you know, then it's possible the last beautiful scene you would see would be a hundred foot wall of water coming right at you, and you'd go, "Oh man, that is beautiful." That would be your last set of words.
+It sounds beautiful, but you know, then it's possible the last beautiful scene you would see would be a 100 foot wall of water coming right at you, and you'd go, "Oh man, that is beautiful." That would be your last set of words.
 
 [00:44:07] Ted Bryant:  
-Well, it doesn't come in like a hundred foot wall of water. If you're talking about a tsunami, it's not like Deep Impact on the Carolina coast. Comes in often quite differently.
+Well, it doesn't come in like a 100 foot wall of water. If you're talking about a tsunami, it's not like Deep Impact on the Carolina coast. Comes in often quite differently.
 
 [00:44:18] Art Bell:  
 Well, I'm sure we'll get to all that. Anyway, where are you right now? What time is it roughly?
@@ -514,7 +514,7 @@ It killed. It killed 30,000 people. The beginning of the twentieth century, ther
 Ted, I'm curious what can stand up to a tsunami wave of that magnitude. Is there anything at all that can stand up, or is the ground swept clean virtually?
 
 [00:56:15] Ted Bryant:  
-Depends upon the wave height. If you get above a wave height of about 10 feet, then no structure will stand up. None. And the best example of that is a lighthouse in Alaska in 1946, and the lighthouse was about 10 feet above sea level, and it was a solid concrete structure. It looked like the walls were several feet thick, and this wave came out of the ocean and just wiped the whole thing, wiped it clean. So once you get above that, probably ten foot high wave, nothing can withstand it. It just gets swept clean.
+Depends upon the wave height. If you get above a wave height of about 10 feet, then no structure will stand up. None. And the best example of that is a lighthouse in Alaska in 1946, and the lighthouse was about 10 feet above sea level, and it was a solid concrete structure. It looked like the walls were several feet thick, and this wave came out of the ocean and just wiped the whole thing, wiped it clean. So once you get above that, probably 10 foot high wave, nothing can withstand it. It just gets swept clean.
 
 [00:56:55] Art Bell:  
 That's very interesting, because when we move to even larger magnitude of effect. I mean, you've got volcanoes, you've got earthquakes. Then you also, of course, have the possibility of a great big rock, probably mostly iron, slamming in from space, coming in through the atmosphere, not burning up enough, and hitting the ocean.

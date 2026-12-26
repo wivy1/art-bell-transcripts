@@ -44,7 +44,7 @@ They had just in fact the government had given them money to upgrade the transmi
 Right.
 
 [00:02:51] Seth Shostak:  
-They beefed that up. They put in aluminum panels. You can see them today, and they're very accurate. In fact, that whole dish, which is like a thousand feet across, is probably accurate to a few millimeters, so you're really not allowed to walk on it because you'll disturb that.
+They beefed that up. They put in aluminum panels. You can see them today, and they're very accurate. In fact, that whole dish, which is like 1,000 feet across, is probably accurate to a few millimeters, so you're really not allowed to walk on it because you'll disturb that.
 
 [00:03:04] Art Bell:  
 Now, one of these days, Seth, when you're at Arecibo as you frequently are, I really, really, really want to come down and see the dish in person.

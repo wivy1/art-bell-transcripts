@@ -590,7 +590,7 @@ Good heavens.
 This is the standard formula for that.
 
 [00:45:29] Art Bell:  
-So we would vaporize, but we would vaporize all the other planets in our system, and maybe on out to fifty light years. So indeed, there'd be no review board. There'd be no gee, sorry about that, or anything else. We'd simply be gone. Now, is it realistic? In other words, are there actually people doing work in this area?
+So we would vaporize, but we would vaporize all the other planets in our system, and maybe on out to 50 light years. So indeed, there'd be no review board. There'd be no gee, sorry about that, or anything else. We'd simply be gone. Now, is it realistic? In other words, are there actually people doing work in this area?
 
 [00:45:52] Paul W. Dixon:  
 Well, the main laboratory now in the world is Fermilab, which is in the suburbs of Chicago. This is the world's largest accelerator. It's now scheduled to increase its energies by tenfold, up to 20 trillion electron volts by 1999. You can easily find this site on the internet to look at Fermilab, and you might be able to sign up for a seminar. So my suggestion under these circumstances is that we need to examine this barrier, the potential barrier, between this de Sitter space and our continuum, before we have a transition to the de Sitter space.

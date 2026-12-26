@@ -1514,7 +1514,7 @@ Yes, and-
 And that person told me, and at first I thought it was a big story that the person was talking about, and that person said, "Hale-Bopp is big. It's huge. It's really huge," and there was a huge amount of activity at Goddard at the time. And what I thought the person was talking about was the news aspect of the comet. What the person was really stating was that physically, it was huge and they knew it.
 
 [01:09:08] Art Bell:  
-Well, I remember early reports that Hale-Bopp could be, I think, a thousand miles wide, and then it got whittled down to 100 miles wide, and then it got whittled down some more. I remember all that.
+Well, I remember early reports that Hale-Bopp could be, I think, 1,000 miles wide, and then it got whittled down to 100 miles wide, and then it got whittled down some more. I remember all that.
 
 [01:09:20] Whitley Strieber:  
 Twenty-five is where they stopped.

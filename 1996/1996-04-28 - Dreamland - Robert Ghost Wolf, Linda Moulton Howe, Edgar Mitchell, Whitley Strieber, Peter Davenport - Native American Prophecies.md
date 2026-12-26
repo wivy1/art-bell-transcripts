@@ -390,7 +390,7 @@ Yes, I've had that feeling too. Many predicted Earth changes coming. Do you know
 [00:43:46] Robert Ghost Wolf:  
 I've seen things that are coming. Yes, I think that you're going to have something major happen in the middle to the beginning of November, somewhere between Mexico and California. The thing that makes it hard to predict as to the precise longitude and latitude is these fissures are shifting as we're speaking.
 
-The the bellowing of heat. There's a volcano that's going off. I think about a hundred miles off the coast of Oregon that is out sulfur gas on the beaches of Oregon. That's so strong that people can't even stand on the beach. But we're not hearing that on the news. We probably hear it on your show.
+The the bellowing of heat. There's a volcano that's going off. I think about 100 miles off the coast of Oregon that is out sulfur gas on the beaches of Oregon. That's so strong that people can't even stand on the beach. But we're not hearing that on the news. We probably hear it on your show.
 
 [00:44:23] Art Bell:  
 You have, and we've made people aware of what's going on off the coast of Oregon, Coos Bay, actually. I think pretty much off Coos Bay.

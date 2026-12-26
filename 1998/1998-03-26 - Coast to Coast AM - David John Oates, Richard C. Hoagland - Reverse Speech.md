@@ -1720,7 +1720,7 @@ He is the designated fall guy. He is the bad guy. They can say he stole the pict
 Well, I must admit we've got to wrap this up, but I've got to admit the statement from NASA is a remarkable shock of a surprise that they are going to actively go after and think they can get. As you read to us, Richard, from this, they think they can get the face now. Suddenly, no problem. It's big. We'll get it. That's a shock.
 
 [01:49:25] Richard C. Hoagland:  
-Well, remember, there's a lot of other objects, and they have the strip capability of laying down a hundred mile strip of pictures, a mile wide.
+Well, remember, there's a lot of other objects, and they have the strip capability of laying down a 100 mile strip of pictures, a mile wide.
 
 [01:49:31] Art Bell:  
 I know, but when Malin was on, it was like one and fifty million shot or something, and now all of a sudden, no problem.

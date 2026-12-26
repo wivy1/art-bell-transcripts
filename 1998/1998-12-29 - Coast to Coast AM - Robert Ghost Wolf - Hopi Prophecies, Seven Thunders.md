@@ -820,7 +820,7 @@ This one may be true. I've got multiple reports now, so I will read it to you. I
 Hello.
 
 [01:11:19] Art Bell:  
-All right. Our sun. You have several photographs of our sun taken by SOHO, which is a satellite out in space. I believe about a million miles, which looks at the sun. We had lost SOHO for a while, and they somehow regained it.
+All right. Our sun. You have several photographs of our sun taken by SOHO, which is a satellite out in space. I believe about 1 million miles, which looks at the sun. We had lost SOHO for a while, and they somehow regained it.
 
 [01:11:39] Robert Ghost Wolf:  
 Well, we just lost it again.

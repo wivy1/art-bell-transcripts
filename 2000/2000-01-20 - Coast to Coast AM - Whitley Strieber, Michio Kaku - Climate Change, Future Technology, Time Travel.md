@@ -772,7 +772,7 @@ That's right.
 So the at least possibility would be that we have been or will be visited by one of these type two or type threes because that kind of transportation is available to them.
 
 [00:57:53] Michio Kaku:  
-Precisely, many scientists are skeptical of these visitations by aliens because distances are huge. You know, it takes four light years to go to the nearest star, and that's like what twenty four trillion miles. That's a long distance to hitchhike,
+Precisely, many scientists are skeptical of these visitations by aliens because distances are huge. You know, it takes four light years to go to the nearest star, and that's like what 24 trillion miles. That's a long distance to hitchhike,
 
 [00:58:08] Art Bell:  
 Right?

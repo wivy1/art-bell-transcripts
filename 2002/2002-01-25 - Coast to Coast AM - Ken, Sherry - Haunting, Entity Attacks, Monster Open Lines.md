@@ -1702,7 +1702,7 @@ Ah, you see, this comet was altered. The course was altered by the U.S. governme
 And those are what?
 
 [01:33:46] Caller 4 (Dan):  
-Planetary lightning bolts and a tremendous electrical storm. Don't you got a hundred foot tower?
+Planetary lightning bolts and a tremendous electrical storm. Don't you got a 100 foot tower?
 
 [01:33:55] Art Bell:  
 Yes, there I do. Yes. Ooh, ooh, smoking. I will say great, just great. Planetary lightning bolts.

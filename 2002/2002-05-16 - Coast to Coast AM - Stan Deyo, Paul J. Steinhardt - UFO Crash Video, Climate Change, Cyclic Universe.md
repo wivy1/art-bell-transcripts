@@ -497,7 +497,7 @@ Oh boy. So I'm with you. I'm all for pouring some more money into that science, 
 No. Duncan Steel, who is an Australian astronomer, has moved to Ireland to an observatory there, and he wrote the book. I think it was about killer asteroid or something like that, and he's really well known in the industry, and you know, kind of put his money where his mouth was in saying, "Look, we have to do something. We've got a real, clear and present danger to the planet's population if even one of these four or five thousand that we think are out there gets us. We have to start making plans now and putting money into you know deep space."
 
 [00:40:00] Art Bell:  
-Well, shouldn't they be putting a satellite out in space? You know, as we have the satellite to observe the sun, I think it's out about a million miles or something. If you were to put a satellite out in the right place, scanning the near sky for something coming straight at us, the satellite would see and we wouldn't. Wouldn't that be a good investment?
+Well, shouldn't they be putting a satellite out in space? You know, as we have the satellite to observe the sun, I think it's out about 1 million miles or something. If you were to put a satellite out in the right place, scanning the near sky for something coming straight at us, the satellite would see and we wouldn't. Wouldn't that be a good investment?
 
 [00:40:20] Stan Deyo:  
 It would be. You'd need to probably put it three months behind Earth's orbit and three months ahead, and maybe some sitting above us, above the ecliptic plane, and below it.

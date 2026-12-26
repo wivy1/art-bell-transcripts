@@ -923,7 +923,7 @@ Yeah, it has proper uses. Like for example, if the farmer wants to plant corn, a
 Well, there's no. You can't. Yeah, I know. I understand why a physical hedger uses the forward market, right? And that's why the futures market was first implemented as a risk management tool, especially for the physical owner or the long of of the product.
 
 [00:58:18] Art Bell:  
-All right, caller. My understanding of the runway aspect of the derivatives is kind of like a football game where you bet, for example, that Joe Montana, where he's still there, would throw a ninety-yard pass in the second half. You make that bet, and derivatives, when they're based on solid things, as Mr. Gause said, are one thing. But have would you agree that they've moved off into the almost gambling area?
+All right, caller. My understanding of the runway aspect of the derivatives is kind of like a football game where you bet, for example, that Joe Montana, where he's still there, would throw a 90-yard pass in the second half. You make that bet, and derivatives, when they're based on solid things, as Mr. Gause said, are one thing. But have would you agree that they've moved off into the almost gambling area?
 
 [00:58:52] Caller 5:  
 Well, the innovation of financial financial instruments instruments is not. I mean, you could make arguments that they've been created and especially in the last four or five years. So, so major investment banks can rack up huge huge brokerage credits and whatnot. But there is control mechanism. I would say not. I wouldn't be that cynical to say that the only reason they even developed these instruments was to rack up profits.

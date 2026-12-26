@@ -1925,7 +1925,7 @@ I see. All right, tell us about Tampa now. What happened in Tampa? You said the 
 [01:32:22] Pat Murphy:  
 He was broadcasting rock and roll.
 
-Rock and roll. He had a little rock and roll station. He had a hundred watts. You could hear him probably at the most fifteen miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those frequencies in the middle of two big giant stations and wasn't interfering with either one.
+Rock and roll. He had a little rock and roll station. He had a hundred watts. You could hear him probably at the most 15 miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those frequencies in the middle of two big giant stations and wasn't interfering with either one.
 
 [01:32:43] Art Bell:  
 All right, but let me take the broadcaster's side for a second. All right, there he is broadcasting rock and roll. Now 100 watts, properly at a decent altitude anyway, was going to cover Tampa very well.
@@ -2819,7 +2819,7 @@ The antenna would be much like you'd have on a scanner. It would screw into the 
 So it's not going to go much more than the radius of your house.
 
 [02:20:23] Pat Murphy:  
-That's right. It would be in your house, maybe within a hundred feet of the house.
+That's right. It would be in your house, maybe within 100 feet of the house.
 
 [02:20:28] Art Bell:  
 All right. Here's somebody who says all of this is ridiculous because we've got the internet, and anybody now can put on, in effect, their own radio station on the internet. How do you address that?

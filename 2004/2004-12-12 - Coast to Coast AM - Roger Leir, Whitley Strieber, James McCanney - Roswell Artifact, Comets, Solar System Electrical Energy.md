@@ -796,7 +796,7 @@ So maybe there's a really good reason for the American natives to have a great d
 Right, and the thing is, in modern astronomical history, we have not seen the really big comets. I'm talking about the ones that stretch from the end of the sky to the other end of the sky, and they're blazing in the daylight sky.
 
 [00:58:36] Art Bell:  
-And by the way, I just had the movie run, and I saw exactly what you were talking about. I saw the comets pass. I saw something as it passed, and I sure as hell saw the full coronal discharge. Yeah, this is a fairly accelerated view, folks, of what happened, and it's taken by again the satellite we've got out. I think it's about a million miles out, and its sole job is to watch Sol, the sun.
+And by the way, I just had the movie run, and I saw exactly what you were talking about. I saw the comets pass. I saw something as it passed, and I sure as hell saw the full coronal discharge. Yeah, this is a fairly accelerated view, folks, of what happened, and it's taken by again the satellite we've got out. I think it's about 1 million miles out, and its sole job is to watch Sol, the sun.
 
 [00:59:04] James McCanney:  
 Right,

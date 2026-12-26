@@ -1231,7 +1231,7 @@ A cat. And I do markets. I'm a vendor, and I make crafts and stuff, and I sell t
 Right.
 
 [01:33:44] Caller 23 (Lorraine):  
-And where I sell them, they have these awnings and these I-beams that go across from one side to the other side, and they're open awnings. And one morning I'm sitting there and I'm watching this cat on the roof, and it comes over, walking over the I-beam, and comes over towards me, and I watch it, and it turns around and starts walking back, and then turns crosswise on the I-beams and steps off, and this is like ten foot in the air.
+And where I sell them, they have these awnings and these I-beams that go across from one side to the other side, and they're open awnings. And one morning I'm sitting there and I'm watching this cat on the roof, and it comes over, walking over the I-beam, and comes over towards me, and I watch it, and it turns around and starts walking back, and then turns crosswise on the I-beams and steps off, and this is like 10 foot in the air.
 
 [01:34:21] Art Bell:  
 Yes.

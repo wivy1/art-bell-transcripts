@@ -1106,7 +1106,7 @@ Well, like I say, about seven o'clock in the morning, from what I can remember, 
 So you found yourself in a completely dark place.
 
 [01:22:08] Robert Cougar:  
-In a, kind of had. I called it an abyss because it seemed to be kind of like a pit that I was in, and I was standing on a cold metal bridge that was about 2 feet wide. When I looked in both directions, I could see as far as them extending out, maybe a hundred yards in either direction.
+In a, kind of had. I called it an abyss because it seemed to be kind of like a pit that I was in, and I was standing on a cold metal bridge that was about 2 feet wide. When I looked in both directions, I could see as far as them extending out, maybe 100 yards in either direction.
 
 [01:22:29] Art Bell:  
 So you could see something.

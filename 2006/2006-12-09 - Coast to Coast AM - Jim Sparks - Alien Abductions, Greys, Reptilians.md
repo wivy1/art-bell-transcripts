@@ -299,7 +299,7 @@ And I was floating, and I went up my street.
 Up your street.
 
 [00:35:40] Caller 5 (Charlie):  
-And I made a left turn. I was floating. I was about maybe two hundred feet off the ground.
+And I made a left turn. I was floating. I was about maybe 200 feet off the ground.
 
 [00:35:45] Art Bell:  
 Uh huh.
