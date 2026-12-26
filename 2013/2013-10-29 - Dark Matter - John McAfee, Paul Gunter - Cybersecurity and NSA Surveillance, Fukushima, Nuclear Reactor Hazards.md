@@ -632,7 +632,7 @@ Yes.
 These ones being radioactive, and also the explosion may very well have damaged some of the fuel, and also you know the array is could be askew.
 
 [01:22:22] Art Bell:  
-Is it true, Paul, that if one of these or many of these are exposed to the air, they could well catch fire, and worse. Is that correct?
+Is it true, Paul, that if one of these or many of these are exposed to the air, they could well catch fire, and worse? Is that correct?
 
 [01:22:33] Paul Gunter:  
 Yes.
@@ -1453,7 +1453,7 @@ Hey, good evening, guys. How you doing?
 Just fine.
 
 [03:12:22] Caller 15 (Matthew):  
-Ah, here's the question. We know that we can't dump stuff on Fukushima. We know we can't nuke it. You know, we're talking about a highly deadly game of pickup sticks here. Why couldn't we just build an airtight dome over the entire section there, the whole thing, and just seal it all off completely from anything.
+Ah, here's the question. We know that we can't dump stuff on Fukushima. We know we can't nuke it. You know, we're talking about a highly deadly game of pickup sticks here. Why couldn't we just build an airtight dome over the entire section there, the whole thing, and just seal it all off completely from anything?
 
 [03:12:47] Art Bell:  
 Okay, that's a reasonable question. Could we do that?

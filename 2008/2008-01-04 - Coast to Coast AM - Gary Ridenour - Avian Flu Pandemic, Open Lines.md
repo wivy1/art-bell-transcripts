@@ -995,7 +995,7 @@ So, in other words, it's spread by just the way it is: it's sneeze, a cough, wha
 Yeah, by sneezing and coughing, and because it's in the lungs, and people sneeze and out it goes. We're not sure whether it could be spread by stool or by urine, and as of yet, but definitely it's a respiratory virus. So, not inhaling the virus is the best plan.
 
 [01:26:08] Art Bell:  
-Why is this bird flu so likely to become airborne, which is, of course, so awful and accounted for the 1918 a pandemic, as opposed to through bodily fluids, for example.
+Why is this bird flu so likely to become airborne, which is, of course, so awful and accounted for the 1918 a pandemic, as opposed to through bodily fluids, for example?
 
 [01:26:22] Gary C. Ridenour:  
 Well, this virus, because it's got such a massive infection in the lungs, the human lungs. If you take them out and open them up and lay them out, they'll they will fill a tennis court, and so that's an awful lot of surface area. So that virus is in there, and when you start to cough, it's going to be coming out of those lungs. And it's a very very small virus, so it spreads well. People sneeze. Some people can get up to 150 200 mile an hour's on 200 mile an hour sneeze.

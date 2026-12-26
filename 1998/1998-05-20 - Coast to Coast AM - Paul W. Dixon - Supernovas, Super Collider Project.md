@@ -884,7 +884,7 @@ Well, while that's true, I think they now have a new dictator as opposed to elec
 Well, this again, we look at the actual halting of the development of the SSC, the Super Collider in Texas, and then the ability of the director, I believe, to keep Fermilab from its full energies for about 10 years. 1.8 trillion electron volts would have could have done two trillion, and so I think that there's very good evidence that the people in charge are responsive to public pressure.
 
 [01:29:53] Art Bell:  
-What is the ostensibly what is the scientific reason for going up in power the way they obviously intend to do. Why are they doing it?
+What is the ostensibly what is the scientific reason for going up in power the way they obviously intend to do? Why are they doing it?
 
 [01:30:02] Paul W. Dixon:  
 Well, you're again. We can think of this as a kind of race, actually, between the people at CERN, that's in Switzerland, and now the people in Fermilab, because the people who have the highest energies are able to discover the top quark or the bottom quark or whatever they're looking for. They're able then to get the Nobel Prize, if you will, for these fundamental discoveries.
@@ -968,7 +968,7 @@ Would this would create an instantaneous explosion and, in effect, an opening be
 That's correct.
 
 [01:37:15] Art Bell:  
-Would it? Do we know then what would happen? Not that for us it would matter, but I mean, would it close again immediately, just emitting this instantaneous energy, or is there some possibility it might even remain open.
+Would it? Do we know then what would happen? Not that for us it would matter, but I mean, would it close again immediately, just emitting this instantaneous energy, or is there some possibility it might even remain open?
 
 [01:37:31] Paul W. Dixon:  
 Well, this I've communicated then with Archibald Wheeler of Princeton University, and he has pointed out then that the white hole, in terms of this kind of language, the white hole then always goes towards crunch, which means it opens, and then after a period of time it then closes again. So that there's a kind of a control mechanism built into the space time, but it's a window then into these primordial energies, and it's not worth our while looking at it again. My unpublished works have indicated that the larger events that are monopolar. If you look out there at quasars and galaxies, which are exploding, they have monopolar-one single jet coming out-and the other objects are about five times smaller, and they're bipolar. So they have two jets coming out. So the monopolar ones are then the larger ones, and these, I say, then are the windows into the de Sitter space.
@@ -1304,7 +1304,7 @@ Yeah, hi, Art. Hello. I had a couple of questions. I wish I caught Professor Dix
 I think that's what he said. Yes.
 
 [02:10:21] Caller 15:  
-Well, the only problem with that is a 100-watt light bulb will burn 312 million times that energy in one second. So how could that possibly produce any kind of supernova.
+Well, the only problem with that is a 100-watt light bulb will burn 312 million times that energy in one second. So how could that possibly produce any kind of supernova?
 
 [02:10:30] Art Bell:  
 Okay, well, I'm not obviously the guy to answer that.

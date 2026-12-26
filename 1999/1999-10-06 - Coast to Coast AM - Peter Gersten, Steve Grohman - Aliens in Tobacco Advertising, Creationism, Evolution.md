@@ -866,7 +866,7 @@ Well, yes, according to you, that cave art could not be thirty.
 No, no, no, no, no, absolutely not. No, it's not that old. But I'm just saying, even the evolutionists, they'll talk about these things and they'll throw this stuff out at us, but we never really think it through, because even if that timing was correct, it's impossible for somebody 30,000 years ago to have known what they look like because they're not going to find the bones till 1841.
 
 [01:05:23] Art Bell:  
-Steve, when you go outside at night and you look at the stars and you realize, I don't know if you were, where is it you are now.
+Steve, when you go outside at night and you look at the stars and you realize, I don't know if you were, where is it you are now?
 
 [01:05:30] Steve Grohman:  
 Right now we are in Mount Carmel, Pennsylvania.
@@ -1817,7 +1817,7 @@ Was your previous guest Steve?
 Yes.
 
 [01:56:52] Caller 7:  
-Is he a prime example of what the governor from Minnesota had in mind.
+Is he a prime example of what the governor from Minnesota had in mind?
 
 [01:57:02] Art Bell:  
 I like the governor of Minnesota. I would like to interview the governor of Minnesota. As a matter of fact, I think Jesse Ventura is. I should have asked him about Jesse because I'm sure he's very unhappy with Jesse. But frankly, you know what?
@@ -3179,7 +3179,7 @@ Really?
 Yeah, and it kind of does a disservice to young men who are struggling with their identity. And it doesn't. It doesn't mean you want to have sex. It just means that you have big muscles or longer bones or hair on your face.
 
 [02:45:41] Art Bell:  
-But how do you know that doesn't contribute the male sex drive.
+But how do you know that doesn't contribute the male sex drive?
 
 [02:45:46] Caller 18 (Pamela):  
 Oh, I've been studying this for my 13 long years.

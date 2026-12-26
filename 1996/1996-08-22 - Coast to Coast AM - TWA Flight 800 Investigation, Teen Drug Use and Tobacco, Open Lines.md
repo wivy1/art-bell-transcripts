@@ -223,7 +223,7 @@ Right.
 It vectors in on that also, so it has a three-way capability. It goes in on radar, the IFF transponder, the hole an airplane makes in the sky, and also infrared radiation.
 
 [00:30:55] Art Bell:  
-All right. Well, you obviously know something about this. What is your thinking when you hear about tonight's report of the chemical traces, PETN, and you know that parts of the plane have now been sent, and this has never been done, as far as I know, to NASA.
+All right. Well, you obviously know something about this. What is your thinking when you hear about tonight's report of the chemical traces, PETN, and you know that parts of the plane have now been sent, and this has never been done, as far as I know, to NASA?
 
 [00:31:14] Caller 3 (Doug):  
 Yeah.

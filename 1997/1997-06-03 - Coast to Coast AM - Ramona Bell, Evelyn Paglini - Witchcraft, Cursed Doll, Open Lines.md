@@ -827,7 +827,7 @@ And no, I'm not. But anyway, we go to the front desk, and we said as we're check
 Now wait a minute. Why why would a devout Mormon say pissed off Hawaiian?
 
 [01:24:48] Caller 7 (Mike):  
-Why would a devout Mormon say pissed off Hawaiian.
+Why would a devout Mormon say pissed off Hawaiian?
 
 [01:24:52] Art Bell:  
 A devout Mormon would probably say very angry Hawaiian.
@@ -3089,7 +3089,7 @@ Oh, thank you very much. I appreciate that. So you're hearing us loud and clear.
 Absolutely, sounds great. It's a lot better than listening to the skip, like everybody's been saying.
 
 [02:52:18] Art Bell:  
-How do you feature that the people of Orlando will accept the weirdness that we do at night.
+How do you feature that the people of Orlando will accept the weirdness that we do at night?
 
 [02:52:24] Caller 28 (Tim):  
 Well, we accept Mickey Mouse pretty good. I guess we could take you for sure.
@@ -3296,7 +3296,7 @@ You are.
 Yes, I am.
 
 [02:57:37] Art Bell:  
-How does one get to be an authority in this area, by the way.
+How does one get to be an authority in this area, by the way?
 
 [02:57:39] Evelyn Paglini:  
 Well, it's heritage. I have been trained since I was four years old. But the person that you had on the gentleman that was talking about being in the gray area.

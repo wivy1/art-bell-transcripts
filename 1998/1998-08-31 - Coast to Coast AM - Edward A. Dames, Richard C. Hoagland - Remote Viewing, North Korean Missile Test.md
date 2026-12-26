@@ -461,7 +461,7 @@ So Robert Rubin was telling the truth, or if the president was here doing what I
 That's correct.
 
 [00:32:57] Art Bell:  
-What is going to change that is going to make our basic economy unsound.
+What is going to change that is going to make our basic economy unsound?
 
 [00:33:03] Ed Dames:  
 Well, because of the interconnectedness with all of these other markets, we are going to be floating alone. The inter, we are the last domino to fall. The U.S. economy, the Europeans will be, are the penultimate domino, the Western Europe. But these, all of these factors that you're seeing out there, the ecological and the geopolitical situations are going to cause this thing to break apart. We've overextended ourselves for so many years, and I'm preaching to the choir here now. Economists know this. Most Americans know this. Most Americans, like you and I, have lived on personal credit for most of the last decade. Well, many Americans.
@@ -2154,7 +2154,7 @@ Yeah, very, very good question.
 It is. I don't know, but I do know this, and that we can take some of the most controversial quatrains in Nostradamus's prophecies, or whatever they're called, the quatrains themselves, and we can eat. We can subject a quatrain, let's say quatrain 19 or 95. We can remote view it and place the details. In fact, Joni Dourif and I were going to write a book called Through His Eyes, where we would do just this: place the quatrains in contemporary vernacular, so that we could perceive what he was actually seeing and detailing at the time, using his own mind. Now, whether he was remote viewing the way we do it, or whether he was doing something else, truly prophetic, I don't know. But I do know we can do that the same way that we can subject the idea as a topic, the third secret of Fatima, to TRV, to technical remote viewing, and then break it out into its details.
 
 [02:13:56] Art Bell:  
-Okay. Well, he is, of course, extremely well recognized prophet, and Edgar Cayce would be another, the sleeping prophet he was called. Do you think it's possible that these men divined their prophecy from the same realm that remote viewers move in to see what they see. That's the best way I can think to put it.
+Okay. Well, he is, of course, extremely well recognized prophet, and Edgar Cayce would be another, the sleeping prophet he was called. Do you think it's possible that these men divined their prophecy from the same realm that remote viewers move in to see what they see? That's the best way I can think to put it.
 
 [02:14:29] Ed Dames:  
 My best guess is yes.

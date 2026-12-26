@@ -271,7 +271,7 @@ No, just give that to me.
 Okay. About five years ago, I sat out on the porch and I smoked a joint. And then I went upstairs and I sat in front of the mirror. And I sat there for about two minutes.
 
 [00:34:25] Art Bell:  
-Were you thinking that smoking the joint? In other words, were you actually doing some sort of experiment.
+Were you thinking that smoking the joint? In other words, were you actually doing some sort of experiment?
 
 [00:34:31] Caller 5 (Eric):  
 No,

@@ -68,7 +68,7 @@ Hey, Art. Good evening. How are you doing tonight?
 Quite well, sir.
 
 [00:14:45] Caller 3:  
-The question I have for you tonight is: Well, you know, wife and I really had a theory about the bees and the birds, and it's going to sound kind of ludicrous, but you know, I don't know if anyone's ever looked into the fact: Could they be transporting these to, say, Mars to try to colonize the population over there, or try to start, you know, some type of I don't know, oxygenation or something like that.
+The question I have for you tonight is: Well, you know, wife and I really had a theory about the bees and the birds, and it's going to sound kind of ludicrous, but you know, I don't know if anyone's ever looked into the fact: Could they be transporting these to, say, Mars to try to colonize the population over there, or try to start, you know, some type of I don't know, oxygenation or something like that?
 
 [00:15:08] Art Bell:  
 Wouldn't have been my first guess. Who would you think would be doing that?

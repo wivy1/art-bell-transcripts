@@ -543,7 +543,7 @@ Yes, I know.
 And I'm trying to find peaceful ways to. I think if we could redistribute more of what this country was intended to be, more what our Constitution guarantees that it should be, then we have a chance of holding the country together and going another 200 years into the future. If we cannot, then you know something like Los Angeles is going to happen again, or a Waco, or something like that is going to happen, and I'm not sure what direction the country will go after that.
 
 [00:52:17] Art Bell:  
-Yeah, I'm worried about exactly the same thing, Representative. What's the politics of what you've done? How have you managed to do it? Why hasn't there been more more more in the way of a federal attempt to influence this away and strangle it in its cradle. How have you done this?
+Yeah, I'm worried about exactly the same thing, Representative. What's the politics of what you've done? How have you managed to do it? Why hasn't there been more more more in the way of a federal attempt to influence this away and strangle it in its cradle? How have you done this?
 
 [00:52:37] Charles Duke:  
 Well, it. Needless to say, you know there is some benefit, I guess, into not making a big issue out of it until you have some support. But I have been sort of guiding the Colorado legislature ever since I joined it six years ago. I have been making speeches and presenting programs and comments in committee and doing everything I can to try to increase the awareness here in Colorado of the effect that these federal mandates have on our Colorado citizens.

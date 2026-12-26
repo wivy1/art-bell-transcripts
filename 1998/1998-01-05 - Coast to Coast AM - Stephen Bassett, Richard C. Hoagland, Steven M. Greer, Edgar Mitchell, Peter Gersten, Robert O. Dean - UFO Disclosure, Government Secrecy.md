@@ -538,7 +538,7 @@ Could I ask Dr. Mitchell a question, Art?
 Yes,
 
 [01:43:55] Stephen Bassett:  
-Dr. Mitchell, the space program, in some respects, is probably the highest achievement of the human mind in our history. What do you think would be the level of impact on the space program as a whole if full basic disclosure and acknowledgement, without necessarily all the bells and whistles, but just fundamental, basic disclosure and acknowledgement were to take place.
+Dr. Mitchell, the space program, in some respects, is probably the highest achievement of the human mind in our history. What do you think would be the level of impact on the space program as a whole if full basic disclosure and acknowledgement, without necessarily all the bells and whistles, but just fundamental, basic disclosure and acknowledgement were to take place?
 
 [01:44:18] Edgar Mitchell:  
 Well, I think we would start to move space exploration from gee-whiz sort of stuff to a serious effort. We are a part of the universe. We're starting to explore the universe. We are going to go there in due course. It's just a matter of time, and this would be a proper movement toward accepting generalized space exploration as just a part of the norm.

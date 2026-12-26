@@ -762,7 +762,7 @@ What did you actually do? What did you work on?
 I was started out as a technician, graduated up to an engineer. My responsibility was to modify the old SAGE radar transmitter. I was to follow that, set up the pulse modulation schemes, the synchrodyne modulation schemes, and set up the frequency hopping. I had to work on the coherent synthesized local oscillators that we used in the transmitter.
 
 [00:40:28] Art Bell:  
-What did they tell you you were working on.
+What did they tell you you were working on?
 
 [00:40:31] Preston Nichols:  
 They told me that we were working on equipment to interface human beings to technology, the mind of man to technology, which was very interesting to me.
@@ -1398,7 +1398,7 @@ Yeah, that was where I first started listening to political commentary on talk r
 Well, what's the question?
 
 [01:08:43] Art Bell:  
-Yeah, what is the question. How does this relate to my guest, sir?
+Yeah, what is the question? How does this relate to my guest, sir?
 
 [01:08:46] Caller 8:  
 Well, what I'm saying is, well, you're talking about mind control. As fantastic as it sounds, it's starting to make a little bit of sense to me. I don't know.

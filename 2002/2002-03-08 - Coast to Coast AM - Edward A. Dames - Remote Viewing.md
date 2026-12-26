@@ -1920,7 +1920,7 @@ All right. Here's
 Twenty twenty.
 
 [02:26:53] Art Bell:  
-Great. Okay. Well, then here's the reason I'm asking. The tooth from the core sample aside, which you have explained, there are, God, there are so many geologic findings, Ed, that would seem to suggest that man has been on Earth so much longer than everybody believes. That man has come and gone. Civilizations have come and gone. It would be then relatively easy, would it not, for a remote viewer to look back and either confirm or put to rest that whole argument.
+Great. Okay. Well, then here's the reason I'm asking. The tooth from the core sample aside, which you have explained, there are, God, there are so many geologic findings, Ed, that would seem to suggest that man has been on Earth so much longer than everybody believes. That man has come and gone. Civilizations have come and gone. It would be then relatively easy, would it not, for a remote viewer to look back and either confirm or put to rest that whole argument?
 
 [02:27:33] Edward A. Dames:  
 It is relatively easy for remote viewer to look back and to describe past civilizations. What is a better? We need to go beyond that. Obviously, if you're going to pursue that as as a course of action, and look for the remnants of the civilization. Because without the evidence, it's you know talk is cheap. You get you need ground truth. So one needs one needs to be able to do that too. I would love to do it. I think would be wonderful. There are many wonderful projects, but life is short. You know, death is awaiting me, and before I go, I want to find this Starman device, which is here on Earth somewhere.

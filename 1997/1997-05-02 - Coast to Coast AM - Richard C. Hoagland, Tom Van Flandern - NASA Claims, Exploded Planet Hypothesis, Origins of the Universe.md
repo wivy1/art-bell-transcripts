@@ -306,7 +306,7 @@ In other words, they just say it doesn't make the cut. And it doesn't
 Make the cut, so that means the basic doesn't cut anymore. And you get all this inertia buildup. The astronomers who propose an idea like Whipple, and I don't want to slight Whipple here. He's an excellent astronomer, and he is very open-minded. But many of his followers, and the dirty snowball proponents, attach his name to this, and they consider challenging his model as as almost a slight to the man himself, which isn't really reasonable. He's a great astronomer, and his legacy will be what it is, no matter what.
 
 [00:31:54] Art Bell:  
-All right, let's try and bring this home to the people a little bit, because a lot of people are going to sit out there and they say, who cares whether it's a solid snowball or a bunch of orbiting pieces? Why should we care? What is it or even in the larger picture, science at all? What what? Why should the American people care.
+All right, let's try and bring this home to the people a little bit, because a lot of people are going to sit out there and they say, who cares whether it's a solid snowball or a bunch of orbiting pieces? Why should we care? What is it or even in the larger picture, science at all? What what? Why should the American people care?
 
 [00:32:16] Tom Van Flandern:  
 Well, again, the origin of comets tells us something ultimately about our own origins. If if the origin of comet and that would be astronomically recent, not in historic times, but at 3 million years ago, that's quite recently in the history of the solar system, which is billions of years old. We need to know about the circumstances that led to this. It'll change our whole picture of the history of the solar system. And three million years is very close to the date of the origin of the hominid species here on Earth. We can touch on that later. The whole tie-in with Mars and Cydonia and so on, but there is a possibility that natural or an artificial process, the planet blowing up or the object blowing up 3 million years ago, it may have been not not just by chance, but causally connected somehow with the evolution of the hominid species here on Earth.
@@ -916,7 +916,7 @@ All right. Now they said
 And then beam this data back to Earth. This is the identical proposal that they have selected to do the same thing in terms of the moons of Mars.
 
 [01:22:25] Art Bell:  
-All right, Doctor Van Flandern, is there any way that goes to the moons of Mars to do what Richard just described is anywhere nearly as scientifically interesting or compelling as going to Europa and doing it.
+All right, Doctor Van Flandern, is there any way that goes to the moons of Mars to do what Richard just described is anywhere nearly as scientifically interesting or compelling as going to Europa and doing it?
 
 [01:22:41] Tom Van Flandern:  
 Well, in view of what we've learned recently, of course the situation has changed drastically. But I think that if when during the time period when these proposals were being reviewed, that was before the finding that Europa looks as though it really does have an ocean there that could be life-bearing, and it's almost as if that was before its time, before the time was right, and proposing to do that and proposing to look for life, it looked looked kind of far fetched at that point until the the Voyager spacecraft, sorry, the Galileo spacecraft, changed the the whole the whole equation.

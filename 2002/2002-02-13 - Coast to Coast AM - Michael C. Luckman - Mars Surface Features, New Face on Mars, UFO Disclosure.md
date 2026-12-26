@@ -1377,7 +1377,7 @@ Launch areas.
 Yeah, and there've been cases. There have been other cases where there have been changes of instrumentation. So this you know follows that pattern.
 
 [01:36:35] Art Bell:  
-All right. Ah, do you really think that one way or the other, what happened there in New York, where you are, impacted ufology in any way, and the whole extraterrestrial issue in any way at all.
+All right. Ah, do you really think that one way or the other, what happened there in New York, where you are, impacted ufology in any way, and the whole extraterrestrial issue in any way at all?
 
 [01:36:52] Michael C. Luckman:  
 Yeah, well, sure. I mean, it impacted. Let's face it; impacted everything, and to such an extraordinary degree. However, I do feel that, given the unique circumstances that we're living under now, the tremendous instability in the world, that this is a prime and the ongoing wars. This is a prime time when UFOs, if ever, are going to make a showing. It's around this period, generally speaking, because as you know, they've been seen during the Vietnam War and during World War II, the famous Foo Fighters, etc.

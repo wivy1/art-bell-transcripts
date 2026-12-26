@@ -659,7 +659,7 @@ Do you think that if one of those airplanes had indeed been targeted on Indian P
 Ah, that's a sixty four thousand dollar question. If you take a look at the original design specifications for design basis accident at a nuclear power plant, they said that only a small seven o seven jet plane it would have to withstand an attack from a seven o seven without jet fuel, okay, and this of course was back in the '70s when these estimates were done. Now nobody flies seven hundred and seven s, and everybody knows that they're fully laden with fuel, especially on takeoff, and that's an enormous amount of fuselage and engine parts and metal, with a tremendous amount of fuel plowing into a building. And I really doubt that the Indian Point nuclear power plant containment would have handled anything close to a seven forty seven, let's say jumbo jet, fully laden. It would have breached the containment, and would have caused an evacuation of the plant. Well,
 
 [01:06:40] Art Bell:  
-Okay, then why, professor, do you think they did not do it.
+Okay, then why, professor, do you think they did not do it?
 
 [01:06:45] Michio Kaku:  
 If you listen to the videotape very carefully, okay, they simply say they scouted out targets in the northeast. They seriously considered looking at quote nuclear installations, according to one translation that I've seen. They didn't say Indian Point specifically, but you know, two plus two is four. Indian Point is the only large nuclear installation in this area, and they don't say in the tape why they went for World Trade Center. I suspect that it was an easier target. Indian Point is a very small reactor from you know from 5 miles up, while the World Trade Center is visible from 5 miles up, and so I think probably logistically it was easier for these pilots to zero in on the World Trade Center rather than Indian Point.
@@ -917,7 +917,7 @@ You remember the beginning of contact when the signal got weaker and weaker and 
 Okay,
 
 [01:37:07] Art Bell:  
-I guess that's what I'm asking in a way. In other words, once out of the atmosphere, would the signal go on indefinitely without becoming weaker, or would there be forces that would slowly make it weaker and harder and harder to detect until finally, however many light years out, it would be essentially gone.
+I guess that's what I'm asking in a way. In other words, once out of the atmosphere, would the signal go on indefinitely without becoming weaker, or would there be forces that would slowly make it weaker and harder and harder to detect until finally, however many light years out, it would be essentially gone?
 
 [01:37:31] Michio Kaku:  
 Well, there's no friction in outer space. There's gas in outer space to absorb electromagnetic radiation, but the radiation would damp roughly as the inverse square law, similar to a light bulb. If you go away from the light bulb, the energy from the light bulb drops as the inverse square. Right. So if you double your distance, the amount of light hitting you went down by a factor of four. Okay. So it does damp. However, these radio telescopes are extremely sensitive. In principle, you could pick up an emission from a transistor radio, you know, billions of miles from the Earth. That's how sensitive these things are. And we're going to have 350 of them. That's an enormous amount of firepower. And we're not going to have to share the time with pure scientists. This is a dedicated system of 350 radio telescopes, exclusively for the search for extraterrestrial intelligence.

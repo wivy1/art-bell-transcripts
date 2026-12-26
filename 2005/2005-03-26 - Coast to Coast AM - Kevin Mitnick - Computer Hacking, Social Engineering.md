@@ -1601,7 +1601,7 @@ How does the zone thing? And the Zone
 Alarm.
 
 [01:59:57] Art Bell:  
-How does it know that you're not sitting there typing that the packets going out are bad guy packets. How does it know?
+How does it know that you're not sitting there typing that the packets going out are bad guy packets? How does it know?
 
 [02:00:02] Kevin Mitnick:  
 Well, basically, it it you authorize applications or programs, you give it permission to connect to the internet to use the internet. So basically, let's say you've installed a new mail program, you know, like you know, different mail package other than Outlook.
@@ -2540,7 +2540,7 @@ Got it.
 And that's a way to do. It's a little. There's some more detail to this, but that's a way to intercept information that is occurring over a supposedly encrypted channel.
 
 [02:45:33] Art Bell:  
-Okay. Again, so that people aren't unnecessarily frightened, is it generally true that if you take precautions, just general precautions, making sure you're on a secured server when you're ordering something, as long as you go that far, you're basically as safe doing this on your home home computer as you are taking a card to a store somewhere and having them swipe it to buy something.
+Okay. Again, so that people aren't unnecessarily frightened, is it generally true that if you take precautions, just general precautions, making sure you're on a secured server when you're ordering something, as long as you go that far, you're basically as safe doing this on your home home computer as you are taking a card to a store somewhere and having them swipe it to buy something?
 
 [02:45:58] Kevin Mitnick:  
 Yeah, I think it's the same. You know, it's there's there's different risks for those transactions, but I think about it equals out. I mean, I look at I always look at at the end of the day, am I going to have to pay money in either transaction? And at the end of the day, the answer is no, because the bank takes the risk of any type of fraud, not you.

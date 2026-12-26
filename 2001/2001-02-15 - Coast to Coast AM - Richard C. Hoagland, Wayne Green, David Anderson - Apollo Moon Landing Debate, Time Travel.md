@@ -614,7 +614,7 @@ So in other words, Wayne thinks we haven't gone back because we never went in th
 Well, look at what happened on both sides of the Iron Curtain in the wake of the Apollo missions, the FBI, and this I have absolute sworn testimony from engineers that were part of the vast 400,000 infrastructure that built the Apollo program. The FBI went around to all the subcontractors and anybody who had a key piece of the Saturn V, they took the blueprints and destroyed them, so we could never build another vehicle to go to the moon. The Russians went even further; they literally took sledgehammers and acetylene torches to their boosters and their lunar vehicles, and there's only bits and pieces of scrap metal left from the Soviet lunar program.
 
 [00:29:05] Art Bell:  
-Okay, okay, but Richard, why would the godless Soviets care one whit whether there were things on the moon that would destroy our paradigms and religious beliefs.
+Okay, okay, but Richard, why would the godless Soviets care one whit whether there were things on the moon that would destroy our paradigms and religious beliefs?
 
 [00:29:17] Richard C. Hoagland:  
 Well, because it's more than religion. It's economics. It's control issues. It's power. It's we were at the height of the Cold War. You know, I'm sure someday we will get declassified documents. We've actually had more from the KGB than we've had from our guys, indicating that there was a tremendous fear of what was found, and we basically came home in shock.
@@ -1235,7 +1235,7 @@ How low, relatively, can you begin to see? Because after all, even though a plan
 Yes.
 
 [01:16:25] Art Bell:  
-How do you then distill this to achieve it at a lower energy level because a planet's got a lot of energy after all.
+How do you then distill this to achieve it at a lower energy level because a planet's got a lot of energy after all?
 
 [01:16:33] David Anderson:  
 Well, I'd like to go back and first comment on your question from Dr. Kaku, and I have a lot of respect for Dr. Kaku. His work is phenomenal. His view he presented is a very common view today, that time travel to actually control or alter time rates would take a massive amount of energy.
@@ -1567,7 +1567,7 @@ So.
 All right. So a couple of questions, right?
 
 [01:43:32] Richard C. Hoagland:  
-Yeah, Doctor Anderson, I heard you about a year ago when you were on Art's show the first time, and I tracked down your website through Keith's links, and I couldn't really find any specific information. In tonight's interview, you're providing a lot more details. But the thing that I want to know is, have you ever heard of the work of a Doctor Bruce DePalma, brother of the famous director Brian De Palma, a physicist, who about 20 years ago was duplicating, or actually you were duplicating what he did, replicating very similar phenomenon with purely mechanical rotating systems.
+Yeah, Doctor Anderson, I heard you about a year ago when you were on Art's show the first time, and I tracked down your website through Keith's links, and I couldn't really find any specific information. In tonight's interview, you're providing a lot more details. But the thing that I want to know is, have you ever heard of the work of a Doctor Bruce DePalma, brother of the famous director Brian De Palma, a physicist, who about 20 years ago was duplicating, or actually you were duplicating what he did, replicating very similar phenomenon with purely mechanical rotating systems?
 
 [01:44:14] Art Bell:  
 What did what exactly did he do, Richard? What was involved?
@@ -2125,7 +2125,7 @@ David. David. In South Dakota.
 Okay.
 
 [02:16:48] Caller 3 (David):  
-I was wondering, within the parameters of the device, where you're finding trouble on the low end of digression. Have y'all tried any pulse alternative to try to stabilize? And I'm wondering if within the usage of the device, at some point in the future, would it be, I mean maybe this is theoretical, I don't know, but would it be any type of a device being able to put it one location and one or the other to use in the transportation.
+I was wondering, within the parameters of the device, where you're finding trouble on the low end of digression. Have y'all tried any pulse alternative to try to stabilize? And I'm wondering if within the usage of the device, at some point in the future, would it be, I mean maybe this is theoretical, I don't know, but would it be any type of a device being able to put it one location and one or the other to use in the transportation?
 
 [02:17:18] Art Bell:  
 Okay, well let's that's enough. Let's hold it right there. A pulse to stabilize. Does that make any sense?
@@ -2134,7 +2134,7 @@ Okay, well let's that's enough. Let's hold it right there. A pulse to stabilize.
 Yeah, actually we do that today. When I talk about modulating the field with our laser array, we do have a pulse configuration employed today. All right, we're still experiencing many problems with stability when we retard or slow down the time rate.
 
 [02:17:38] Art Bell:  
-All right, what about transportation from one physical location to another, not just through time but through space, obviously as well.
+All right, what about transportation from one physical location to another, not just through time but through space, obviously as well?
 
 [02:17:47] David Anderson:  
 Well, what's interesting is, and people are surprised by this comment. The approach of our technology today, as we understand it, does not allow that. And many people that puts a contradiction in their mind, but

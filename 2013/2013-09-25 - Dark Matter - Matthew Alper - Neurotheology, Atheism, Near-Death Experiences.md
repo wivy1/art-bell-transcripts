@@ -1459,7 +1459,7 @@ And all brought into one island.
 The natives too?
 
 [02:19:25] Matthew Alper:  
-No, but how much influence do the natives have on present day politics in America.
+No, but how much influence do the natives have on present day politics in America?
 
 [02:19:32] Caller 2:  
 Well, you're not talking politics though. You were talking about genetics and religiosity. I'm saying I've got some Native in me. Like, it's that's not Quaker blood that makes me religious. Like-

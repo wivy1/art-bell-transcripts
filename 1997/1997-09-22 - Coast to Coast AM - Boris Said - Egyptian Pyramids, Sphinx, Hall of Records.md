@@ -2597,7 +2597,7 @@ Yeah, actually, Glenwood Springs down here a lot.
 All right.
 
 [03:07:43] Caller 24:  
-I shuffle back and forth. Hey, first I want to ask you both, how would you like to have every question you can possibly think of answered about the Great Pyramid, and I mean, when it was built, how it was built, why it was built.
+I shuffle back and forth. Hey, first I want to ask you both, how would you like to have every question you can possibly think of answered about the Great Pyramid, and I mean, when it was built, how it was built, why it was built?
 
 [03:07:58] Art Bell:  
 I would like that.

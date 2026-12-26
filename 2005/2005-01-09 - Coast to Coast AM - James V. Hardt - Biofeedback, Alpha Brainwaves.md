@@ -1481,7 +1481,7 @@ I hope you stopped him.
 I said, "You know, Henry, I don’t think our insurance will cover this. Please wait till you get home."
 
 [01:16:57] Art Bell:  
-Uh-huh. Well, holy mackerel! I guess that's all I can say. And now you're also claiming, are you not, that people have certain experiences sometimes, as in seeing entities, what they might regard as angels, or these kinds of experiences.
+Uh-huh. Well, holy mackerel! I guess that's all I can say. And now you're also claiming, are you not, that people have certain experiences sometimes, as in seeing entities, what they might regard as angels, or these kinds of experiences?
 
 [01:17:18] James V. Hardt:  
 There's a brainwave pattern for perceiving what we would generically call astral plane beings. Most people would describe them as angels, and I can give you one interesting example because there's a complex pattern that relates to this. One time we had a San Francisco 49er in training, and he was -

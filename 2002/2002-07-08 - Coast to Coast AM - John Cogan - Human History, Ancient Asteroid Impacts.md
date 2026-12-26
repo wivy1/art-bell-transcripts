@@ -1696,7 +1696,7 @@ I'm on KIDO 630 AM in Boise, Idaho.
 Boise, of course.
 
 [02:19:52] Caller 13:  
-Just got a couple of questions. I when you were talking about the area surrounding the crater being riddled with cracks, John, I get this picture. And this may be way off, but I get a picture of like if you were to throw a rock into a windshield of a car, it doesn't actually go through. It makes you know basically a crater and cracks branch out from that. But what would happen if once you've you know damaged that surface, you know such as the crust of the Earth. If another asteroid were to impact the Earth, what would be the possibility of it breaking all the way through, and because of the weakened state due to cracks from previous impacts, the Earth just kind of blowing apart.
+Just got a couple of questions. I when you were talking about the area surrounding the crater being riddled with cracks, John, I get this picture. And this may be way off, but I get a picture of like if you were to throw a rock into a windshield of a car, it doesn't actually go through. It makes you know basically a crater and cracks branch out from that. But what would happen if once you've you know damaged that surface, you know such as the crust of the Earth. If another asteroid were to impact the Earth, what would be the possibility of it breaking all the way through, and because of the weakened state due to cracks from previous impacts, the Earth just kind of blowing apart?
 
 [02:20:34] John Cogan:  
 Well, that's very true, and actually, the general opinion is that the fracture lines that you see all through the ocean floor there were created by plate tectonics and the stretching of the Earth's crust. And it's really, quite frankly, they're really not well understood at all. But they're there, and they're the weak part of the crust. They're like scars, you might say.
@@ -1897,7 +1897,7 @@ Yes, I am.
 Okay. A comet, as a rule, is a lighter type of thing. Halley's comet and so on. Sometimes they call it frozen ice and things like that. It's a different animal than an asteroid, which is a solid rock, and even rock's kind of a wrong word. Sometimes that's a nickel iron object. In fact, they're fabulously valuable. If one could just grab one, you'd have metal that would be just worth millions of dollars. Some of them, and so they are a little different in their nature: frozen ice versus a nickel iron core. But they're just objects that sail around, and I don't know how one gets made versus another one.
 
 [02:38:53] Art Bell:  
-Well, what would be the difference in a six mile a wide hunk of nickel or iron and a six mile wide comet ice.
+Well, what would be the difference in a six mile a wide hunk of nickel or iron and a six mile wide comet ice?
 
 [02:39:04] John Cogan:  
 I you know I just suppose it's a matter of mass and density and probably the comet would not do as much harm when it smacked the Earth. But that's all I can say. Art.

@@ -465,7 +465,7 @@ That's right.
 And so, but generally speaking, when we fear things, and our stress usually results in destructive processes. The encounters with angels relieve fear and results in constructive processes.
 
 [00:36:49] Art Bell:  
-But why would it not be reasonable to assume that it is a protective mechanism of the mind, which is not at that moment looking for negative, but any way in the world out.
+But why would it not be reasonable to assume that it is a protective mechanism of the mind, which is not at that moment looking for negative, but any way in the world out?
 
 [00:36:59] Caller 5:  
 The mind, physiologically, would have to assume that there is no way out, and so once it makes that assumption, it must enter into another dimension of reality.

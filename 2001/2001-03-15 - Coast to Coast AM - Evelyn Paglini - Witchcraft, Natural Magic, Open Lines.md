@@ -1589,7 +1589,7 @@ Really?
 Yeah. Yeah. There is a dedication out there where people are realizing that they have gained knowledge and power, and now what they want to do is they want to help their fellow man. In other words, they want to level the playing field. So they will take the time, and it is years of knowledge and dedication to acquire what we call a mastership.
 
 [01:52:58] Art Bell:  
-What is the difference in power between a single person operating as you might yourself in a circumstance and a coven.
+What is the difference in power between a single person operating as you might yourself in a circumstance and a coven?
 
 [01:53:08] Evelyn Paglini:  
 Well, again, it is the force of numbers. In other words, you can collectively, as you did with your audience, train that person and persons to direct their energy at a specific objective, and you're going to have a lot more power and manifestation quicker because you have collectively the people to do it.

@@ -1289,7 +1289,7 @@ Wow!
 And it does that in like a tenth of a second. And it's got 121 of those babies inside.
 
 [02:21:02] Art Bell:  
-Mark, don't you worry that describing in detail the way you are a lot of these things is going to cause somebody to come knocking on your door.
+Mark, don't you worry that describing in detail the way you are a lot of these things is going to cause somebody to come knocking on your door?
 
 [02:21:11] Mark McCandlish:  
 Well, you know the problem is that you know I think the first time I talked about this kind of stuff with you was in 1994.

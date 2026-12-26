@@ -131,7 +131,7 @@ Well, unless they've got help.
 Exactly. It's always a possibility. I mean, it does happen in nature. This is a fact.
 
 [00:14:53] Art Bell:  
-Okay. Well, what can you tell me about what happened in Puerto Rico. It's all been very sketchy. A gal who's on my Dreamland show, Linda Howell, has gone to Puerto Rico and looked for this creature. Now, I don't think I would do that. I don't want to hunt up this creature and hope it doesn't hunt me up. But what has it done in Puerto Rico? What is documented?
+Okay. Well, what can you tell me about what happened in Puerto Rico? It's all been very sketchy. A gal who's on my Dreamland show, Linda Howell, has gone to Puerto Rico and looked for this creature. Now, I don't think I would do that. I don't want to hunt up this creature and hope it doesn't hunt me up. But what has it done in Puerto Rico? What is documented?
 
 [00:15:12] Hector Armstrong:  
 Well, basically, there have been documented cases of basically animals being found drained of their blood in Puerto Rico. Probably thousands of animals over the past year.

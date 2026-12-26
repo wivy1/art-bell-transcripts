@@ -695,7 +695,7 @@ All right, Kal. If you really feel that way, Kal, about our government, in a let
 Yes, and the UFO field does have con artists in it.
 
 [01:04:36] Art Bell:  
-Well, and why would you include Emma Barwood, for example, who did nothing more than simply request that the government act as you just suggested it should.
+Well, and why would you include Emma Barwood, for example, who did nothing more than simply request that the government act as you just suggested it should?
 
 [01:04:49] Kal Korff:  
 In what sense, Art?

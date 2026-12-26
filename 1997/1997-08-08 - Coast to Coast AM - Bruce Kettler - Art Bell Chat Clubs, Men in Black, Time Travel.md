@@ -183,7 +183,7 @@ Why, Vince, do we get such a charge out of somebody else's misery? I mean, I adm
 Good question.
 
 [00:22:14] Art Bell:  
-My wife, for example, she'll be, you know, get, she'll get up and she'll walk through the house and she will slam her toe into something, and I will fall on the floor just about laughing, while she is absolutely rolling around in agony. What is it about us that makes us enjoy other people's pain.
+My wife, for example, she'll be, you know, get, she'll get up and she'll walk through the house and she will slam her toe into something, and I will fall on the floor just about laughing, while she is absolutely rolling around in agony. What is it about us that makes us enjoy other people's pain?
 
 [00:22:35] Caller 2 (Vince):  
 I don't know, but that little segment probably should be replayed for your audience because that was quite bizarre. But I have to ask you about Richard Hoagland, his appearance on the show about the Twin Peaks on Mars.
@@ -3995,7 +3995,7 @@ There's no way you can prove that you have free will.
 Well, I can prove that if I go back in time, I can manipulate other people's free will.
 
 [03:08:20] Art Bell:  
-You're on the you are on the air with me right now. How do you know that was not absolutely destined. How do you know you of free will made the choice to call me?
+You're on the you are on the air with me right now. How do you know that was not absolutely destined? How do you know you of free will made the choice to call me?
 
 [03:08:30] Caller 32 (Bill):  
 How do I know that?

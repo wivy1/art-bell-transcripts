@@ -47,7 +47,7 @@ Okay. What rank were you, lieutenant?
 I was lieutenant 1967. I was when I resigned. I was a captain.
 
 [00:02:09] Art Bell:  
-All right. What years were you stationed at Malmstrom.
+All right. What years were you stationed at Malmstrom?
 
 [00:02:16] Robert Salas:  
 I was there from about August of 1966 until June of 1969.

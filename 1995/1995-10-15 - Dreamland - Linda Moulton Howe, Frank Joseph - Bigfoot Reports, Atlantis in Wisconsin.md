@@ -796,7 +796,7 @@ Right.
 So it makes a great deal of sense. And of course, archaeologists, you know, they're not willing to rewrite their textbooks.
 
 [01:18:37] Caller 6:  
-And I wonder, is there any connection with you know the Bermuda Triangle and the supposedly some people say there's some sort of an energy source that it is true.
+And I wonder, is there any connection with you know the Bermuda Triangle and the supposedly some people say there's some sort of an energy source that it is true?
 
 [01:18:51] Art Bell:  
 All right, thank you, ma'am. A very good question. Actually, considering the area and the Bermuda Triangle and all the weird things that have occurred, could there be a connection?

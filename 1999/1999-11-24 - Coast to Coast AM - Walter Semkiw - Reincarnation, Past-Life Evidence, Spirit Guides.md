@@ -713,7 +713,7 @@ Kind of like a compulsion.
 Yeah, kind of like that. I mean, it was just a strong intuition that I should do it.
 
 [00:58:26] Art Bell:  
-How many details other than the name did you have about your supposed earlier life.
+How many details other than the name did you have about your supposed earlier life?
 
 [00:58:32] Walter Semkiw:  
 That's pretty much it. Just name and area where I was supposed to live.

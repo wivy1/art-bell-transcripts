@@ -419,7 +419,7 @@ Good evening, Art. This is Tony in Las Vegas, listening to you on KXNT. Hi Sheil
 Hi.
 
 [00:35:35] Caller 1 (Tony):  
-I got a sordid question for you here. With all these self-acclaimed psychics out in the field, and I'm not talking about the ones that work for top-secret black projects. Why do you think it is they never make waves discussing the inner workings of, say, super technology or the engines that propel extraterrestrial-driven crafts, or their biological or otherwise makeup of their bodies in detail, and then publicize it.
+I got a sordid question for you here. With all these self-acclaimed psychics out in the field, and I'm not talking about the ones that work for top-secret black projects. Why do you think it is they never make waves discussing the inner workings of, say, super technology or the engines that propel extraterrestrial-driven crafts, or their biological or otherwise makeup of their bodies in detail, and then publicize it?
 
 [00:36:04] Lynn Schroeder:  
 Well, I think yeah. Some of the people that worked for the remote viewing have been trying to apparently. Besides them, I don't know. I know there's some channelers that certainly bring through information, but you know who's to say? They're we are familiar with one of the famous psychics in Japan who supposedly brings through information about propulsion devices. What these people are like, it's just there's no way to have a touchstone for it. I think that was why we were so interested in the scientific work in Russia because at least you could know what's established and what might be possible, and you could weed out maybe the better psychics from the other psychics.

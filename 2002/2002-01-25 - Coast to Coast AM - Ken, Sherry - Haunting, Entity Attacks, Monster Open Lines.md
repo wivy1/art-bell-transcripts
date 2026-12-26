@@ -1765,7 +1765,7 @@ You were all sharing a mind.
 Yeah, that's
 
 [01:36:40] Art Bell:  
-Along with the Anunnaki in the ship hovering over you. And where were you when this occurred, please.
+Along with the Anunnaki in the ship hovering over you. And where were you when this occurred, please?
 
 [01:36:45] Caller 5 (Jason):  
 Canyon Lake. It's 50 miles east of Phoenix,

@@ -368,7 +368,7 @@ Well, I appreciate that.
 Yes, I've made it a point in my life to try and listen to the news so that that way I know what's going on, so things don't come and stab you in the back. You know, it's like, oh, where did that come from?
 
 [00:38:56] Art Bell:  
-How worried are you right now about the general state of things, the climate, the bees, all the rest of it. How worried are you?
+How worried are you right now about the general state of things, the climate, the bees, all the rest of it? How worried are you?
 
 [00:39:04] Caller 9:  
 I'm worried to the extent that I'm interested in finding out answers. But I believe that no matter what happens, we as humans will get through it. It doesn't matter if it's aliens, if it's you know global warming, and the we're gonna the temperature of the earth is going to go up higher. Humans will adapt.
@@ -605,7 +605,7 @@ Well, better the TALON than somebody's leg or worse.
 Yeah, that's true. And you know, they're talking. You know, they envision a lot of time. You know, this is not my area. All my research is in smart houses that take care of elderly occupants. So, you know, this is way out of my league. But they do envision sort of this future where you know you have a gun. That's it's a robot gun, right? You're carrying it. It's got a. It's got a face recognizer. It's got all that stuff. What it's really looking for, though, is not faces. It's really looking for other guns. And so when you pull the trigger, it's kind of like that movie Shane. You know, it just it shoots the gun out of the hand, like, and that's it. And I mean, that's kind of a that's a compelling scenario to imagine. Probably it's way too optimistic to ever happen.
 
 [01:07:07] Art Bell:  
-But you know, are you actually afraid that one day in our future, and I don't know how far it is, maybe not as far as I might imagine, robots will rise up and make some sort of decision to kill those that made them.
+But you know, are you actually afraid that one day in our future, and I don't know how far it is, maybe not as far as I might imagine, robots will rise up and make some sort of decision to kill those that made them?
 
 [01:07:25] Daniel H. Wilson:  
 You know, no.

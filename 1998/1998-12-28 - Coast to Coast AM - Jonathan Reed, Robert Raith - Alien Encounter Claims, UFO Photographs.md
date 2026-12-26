@@ -3112,7 +3112,7 @@ Yes. Good evening. This is Frank calling from New York City.
 Hi, Frank.
 
 [02:19:19] Caller 30 (Frank):  
-Hi. My question is, I want to know, do you know what the, do you have any idea possibly what the government or whoever these people are that retrieved who took the being from your premises, what they may be doing or storing.
+Hi. My question is, I want to know, do you know what the, do you have any idea possibly what the government or whoever these people are that retrieved who took the being from your premises, what they may be doing or storing?
 
 [02:19:33] Jonathan Reed:  
 Well, first of all, I don't know that in fact they did take him. I know that when I returned to my house, that the freezer and Freddy were gone. Now I can't prove that they did it. I never saw them carry the freezer, you know, to their van. But all I know is what I saw when I drove by and what I saw when I went back. Do I know what they're doing with him? I don't know that they still have him, but I also don't know that they don't. But I do know that there is a lot of material out in this world that people don't want you to know about, and that pretty soon a lot of it's going to be coming out.

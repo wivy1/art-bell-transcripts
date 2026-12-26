@@ -1049,7 +1049,7 @@ Art, it's really a great show tonight, and continuously, a very informative show
 Thank you.
 
 [02:40:02] Caller 4 (Chris):  
-And a big fan of Dean ever since reading his first, my first Dean Koontz book back when I was a small child. Dean, going back to your comment earlier about the fork and the napkin, have you ever heard, or maybe Art, have you ever heard of a person going, you know, falling into one of those slips and then coming back out and being able to recall the information that they've seen or anything like that, kind of a time travel kind of situation.
+And a big fan of Dean ever since reading his first, my first Dean Koontz book back when I was a small child. Dean, going back to your comment earlier about the fork and the napkin, have you ever heard, or maybe Art, have you ever heard of a person going, you know, falling into one of those slips and then coming back out and being able to recall the information that they've seen or anything like that, kind of a time travel kind of situation?
 
 [02:40:30] Art Bell:  
 Dean.

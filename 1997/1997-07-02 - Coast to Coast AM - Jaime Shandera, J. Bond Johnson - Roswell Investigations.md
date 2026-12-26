@@ -116,7 +116,7 @@ And that was as a response to the GAO investigation.
 Right.
 
 [00:19:40] Art Bell:  
-Why do you think the Air Force felt compelled at this time, and a lot of people ask this question after the 1994 report to come back again, and attempt to explain away, right on the anniversary of Roswell, once again the same thing, only with a little added bonus of dummies, which by the way were full human size. They actually showed photographs of them with some test pilots and so forth. Why did they feel the need to come back now and try and explain the whole thing away again?
+Why do you think the Air Force felt compelled at this time, and a lot of people ask this question after the 1994 report to come back again, and attempt to explain away, right on the anniversary of Roswell, once again the same thing, only with a little added bonus of dummies, which by the way were full human size? They actually showed photographs of them with some test pilots and so forth. Why did they feel the need to come back now and try and explain the whole thing away again?
 
 [00:20:13] Jaime Shandera:  
 Well, that's a very good question. It's one that nobody can answer on the street. It seems very clear, as I've stated earlier, somebody's pulling strings and they wanted to fan the flames. There's nothing, absolutely nothing in this that press conference that could have quelled or satisfied anybody who had an interest in this subject.

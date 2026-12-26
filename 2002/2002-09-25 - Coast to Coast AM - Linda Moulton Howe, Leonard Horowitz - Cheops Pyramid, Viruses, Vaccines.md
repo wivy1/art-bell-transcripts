@@ -383,7 +383,7 @@ All right. Well, of the various methods that are perhaps available to reduce pop
 I mean, quite honestly, frankly, I don't buy that. Although that's what they say.
 
 [00:51:43] Art Bell:  
-Well, do you believe that the world's population, at some point, is going to have to be controlled. I mean, you know what the projections are, right?
+Well, do you believe that the world's population, at some point, is going to have to be controlled? I mean, you know what the projections are, right?
 
 [00:51:51] Leonard Horowitz:  
 I'm not going to argue that.

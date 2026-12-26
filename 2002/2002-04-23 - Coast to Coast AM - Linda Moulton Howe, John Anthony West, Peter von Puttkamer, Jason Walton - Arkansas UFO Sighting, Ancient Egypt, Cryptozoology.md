@@ -500,7 +500,7 @@ Now, now this means the we're talking about the age of things like the Sphinx, r
 That's right, yes, of course.
 
 [00:36:45] Linda Moulton Howe:  
-And just for a moment, John, could you please explain the story about the two British geologists who have recently and independently followed your footsteps over there, studied the Sphinx, and they are concluding that there's water weathering as well.
+And just for a moment, John, could you please explain the story about the two British geologists who have recently and independently followed your footsteps over there, studied the Sphinx, and they are concluding that there's water weathering as well?
 
 [00:37:03] John Anthony West:  
 Yeah, absolutely. You see, the academics have all along said, "Oh well, Robert Schoch is the only one who believes this." Well, now there are two English geologists, David Coxill and Colin Reader, who, independent of each other and of ourselves, I don't know these people, went over there to look at just this question, the water weathering, and they back it without any reservation whatsoever that there's only one thing that can be responsible for this dramatic weathering on the Sphinx, and that's rain, lots and lots of rain, pouring down over the Sphinx and then spilling over the enclosure wall and creating that huge weathering that we see.
@@ -1218,7 +1218,7 @@ And what did he say?
 Well, he's I mean he's one of the only government officials down there who's actually come forward, and he's basically just trying to make his area safe for his people. And there were I mean the head of his security team there. He's talked to a lot of people. He's been out on, you know, he's packing a rifle out there when he goes out there, and he's convinced that you know there's something real out there. But they, I mean, they were tying goats to trees, and they had this cage, and they were serious about trying to actually capture this. But you know, they didn't get it.
 
 [01:47:35] Art Bell:  
-What do you think would happen, Peter, if one of these things were caught? What do you think would happen? I mean, right now you can go to a circus or a sideshow, and you can see things for you know a buck and a quarter or whatever it is that just seem impossible. Would the world believe what it saw, or you know, would somehow all of it just get masked over, and it would be some sort of aberration, or you know, the people who would have to examine something like this wouldn't want to see something that wouldn't fit their little tight little paradigms.
+What do you think would happen, Peter, if one of these things were caught? What do you think would happen? I mean, right now you can go to a circus or a sideshow, and you can see things for you know a buck and a quarter or whatever it is that just seem impossible. Would the world believe what it saw, or you know, would somehow all of it just get masked over, and it would be some sort of aberration, or you know, the people who would have to examine something like this wouldn't want to see something that wouldn't fit their little tight little paradigms?
 
 [01:48:14] Peter von Puttkamer:  
 Well, I think you're right. I think nowadays more than ever, unfortunately, the world it's gotten much tougher for monster hunters to prove the existence of things because with the digital photography and Photoshop and all those sorts of things,
@@ -2383,7 +2383,7 @@ I'm in Denver.
 Denver, okay.
 
 [03:19:20] Caller 15:  
-My question for Peter is this: Have you ever run across a claim of someone who has had an encounter with Bigfoot of hearing it speak or speaking to it, or having any type of conversation, or it was just sightings.
+My question for Peter is this: Have you ever run across a claim of someone who has had an encounter with Bigfoot of hearing it speak or speaking to it, or having any type of conversation, or it was just sightings?
 
 [03:19:38] Peter von Puttkamer:  
 No, I've had. Well, of course, you probably had this fellow Jack Lapseritis on your show. Have you ever had him on your show?

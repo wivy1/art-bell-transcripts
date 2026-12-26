@@ -482,7 +482,7 @@ Okay. The first. I'm sorry. The second part of the question: Would it use a plan
 They're referring to a remote viewer named Ed Dames, who believes a plant pathogen will be emitted by a cylindrical object which has detached from Hale-Bopp. So that's where that came from.
 
 [01:23:44] Robert Morning Sky:  
-Right. I've got to say that in that regard, in some of the claims that I have heard about the comet, I find nothing in the prophecy to support it. I see nothing either in the astronomy magazines, any of the data that's coming in from the contacts we have, you know, with astronomers or with Hubble, I don't find anything to support that. However, the prophecy does not rule that out. My understanding of the plant pathogen scenario, the let me allow me to use the word crop dusting effect, does not permit you to isolate those who have the good heart, those that you don't want to exterminate. There's no way to protect them in that scenario. So I don't see that happening. I don't see that as part of prophecy. That that one's just a little too far out for me. All right. Now, in regards to the first part, can I be very specific.
+Right. I've got to say that in that regard, in some of the claims that I have heard about the comet, I find nothing in the prophecy to support it. I see nothing either in the astronomy magazines, any of the data that's coming in from the contacts we have, you know, with astronomers or with Hubble, I don't find anything to support that. However, the prophecy does not rule that out. My understanding of the plant pathogen scenario, the let me allow me to use the word crop dusting effect, does not permit you to isolate those who have the good heart, those that you don't want to exterminate. There's no way to protect them in that scenario. So I don't see that happening. I don't see that as part of prophecy. That that one's just a little too far out for me. All right. Now, in regards to the first part, can I be very specific?
 
 [01:24:45] Unknown Speaker 1:  
 Yeah,
@@ -1238,7 +1238,7 @@ The white buffalo. Yes.
 Yeah. Are you aware of that story?
 
 [02:21:22] Art Bell:  
-Ah, yes. We've been discussing that all evening. You must have missed it. There have been two white buffalo. One that was white and then turned brown and died, and the other born then in 1995, May of that year, I believe. Is that right, Mister Robert? Yes, sir. And so everything in, why does everything seem to occur in pairs in pairs in Native American prophecy.
+Ah, yes. We've been discussing that all evening. You must have missed it. There have been two white buffalo. One that was white and then turned brown and died, and the other born then in 1995, May of that year, I believe. Is that right, Mister Robert? Yes, sir. And so everything in, why does everything seem to occur in pairs in pairs in Native American prophecy?
 
 [02:21:48] Robert Morning Sky:  
 Well, actually, it seems to have appeared in other cultures and other eras. I know that this may be disturbing, but there was, for example, in ancient Christian times, there was a cult, a group that believed that Jesus was in fact twins. There seems, as a matter of fact, to be some documentation to support that premise. So, even in biblical times, even in ancient Samaria and Babylonia, there seem to be pairs that appear that open the prophetic events, whatever they are. So, though it's probably a stronger tradition in Native America because we have not been totally absorbed yet by the culture around us. Other societies did have essentially the same concept that twins opened up the beginning of significant events.
@@ -1726,7 +1726,7 @@ It's a good idea.
 Yeah. My second question was how would I go about getting your show by satellite?
 
 [02:48:42] Art Bell:  
-Ah, do you have a C-band satellite.
+Ah, do you have a C-band satellite?
 
 [02:48:46] Caller 23:  
 No.

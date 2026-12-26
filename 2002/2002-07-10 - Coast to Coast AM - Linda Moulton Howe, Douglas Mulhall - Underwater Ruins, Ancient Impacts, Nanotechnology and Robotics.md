@@ -710,7 +710,7 @@ Oh, on the floor, the gray goo begins.
 Right.
 
 [01:44:54] Art Bell:  
-Theoretically, what would be the progressive speed of the gray goo as it progressed.
+Theoretically, what would be the progressive speed of the gray goo as it progressed?
 
 [01:45:03] Douglas Mulhall:  
 Theoretically, it could be logarithmic, and you some people have argued that you could consume the world within a matter of weeks. However,
@@ -800,7 +800,7 @@ Is the work of Brad Edwards. Carbon nanotube. Used to work as a scientist for Lo
 Now, so that's option A. Is you can then you can bring thousands of tons of materials up from the equator into geosynchronous orbit and shoot them out into space, so that they can be our eyes to search in ways that we couldn't even conceive now because of the cost of launching so many vehicles out into the distant solar system, where we have trouble launching one or two a year.
 
 [01:56:08] Art Bell:  
-Ah, but again, Douglas, isn't it possible that our evolutionary leaps have been produced by these every now and then big rocks that slam into Earth.
+Ah, but again, Douglas, isn't it possible that our evolutionary leaps have been produced by these every now and then big rocks that slam into Earth?
 
 [01:56:18] Douglas Mulhall:  
 Absolutely correct. That's absolutely correct, and not only that, but that actually brings up the next issue, and that is, you know, for many years the environmental sciences have always described Earth as a closed ecosystem. That is, it's closed off and it's separate from space.

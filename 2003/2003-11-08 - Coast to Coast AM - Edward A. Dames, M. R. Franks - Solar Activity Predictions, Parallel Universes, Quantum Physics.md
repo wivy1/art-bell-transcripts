@@ -1310,7 +1310,7 @@ Oh yes, I talked with them at great length.
 And what did you?
 
 [01:56:56] Art Bell:  
-And yes, and what did you find when you went and had these conversations. What did you discover?
+And yes, and what did you find when you went and had these conversations? What did you discover?
 
 [01:57:03] M. R. Franks:  
 I discovered a firm belief in the ability of the human mind to act on matter, and that's all I can say about that.
@@ -1595,7 +1595,7 @@ Hello, Professor Franks. Can you hear me?
 Yes, I can.
 
 [02:18:54] Caller 2:  
-Yes, sir. You know, it's really an astir revelation there with the parallel existences. They all seem to be leading tangibly to some greater good, as organized in like the finality of the kingdom of heaven, or what some Christians will look forward to in the rapture and such. It's all building towards an end. It seems, and as each stage of the process goes, each soul has an ultimate redeemable reality that they consciously follow. My reality might see the sorrow and the passing of other people, but in their reality, they don't see that sorrow and passing in themselves. They might, conversely, see the sorrow and passing in me, but in the end, we reach that you know wonderful promise that God had brought people back together as a family. Now, with this order of events and that crystal path or that ultimate path that leads all back into the fold, so to speak, couldn't we have con for conversely forces deploying itself against the intent of God that are actually trying to reduce the souls back to a certain level where they become non-existent.
+Yes, sir. You know, it's really an astir revelation there with the parallel existences. They all seem to be leading tangibly to some greater good, as organized in like the finality of the kingdom of heaven, or what some Christians will look forward to in the rapture and such. It's all building towards an end. It seems, and as each stage of the process goes, each soul has an ultimate redeemable reality that they consciously follow. My reality might see the sorrow and the passing of other people, but in their reality, they don't see that sorrow and passing in themselves. They might, conversely, see the sorrow and passing in me, but in the end, we reach that you know wonderful promise that God had brought people back together as a family. Now, with this order of events and that crystal path or that ultimate path that leads all back into the fold, so to speak, couldn't we have con for conversely forces deploying itself against the intent of God that are actually trying to reduce the souls back to a certain level where they become non-existent?
 
 [02:20:20] Art Bell:  
 Caller, you're asking if the devil is real, right?

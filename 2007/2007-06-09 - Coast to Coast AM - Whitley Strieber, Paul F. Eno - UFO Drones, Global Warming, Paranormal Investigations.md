@@ -671,7 +671,7 @@ Neutral.
 It was. It was. I've seen. I've seen. I think there are a number of species of these things, and I've seen them neutral. I've seen them very hostile, and I've seen them almost not friendly, but but not. We'll say non-hostile. They seem to be. They seem to have a culture. They seem to have at times clear leaders. I've seen them hunting in packs, as in the Bridgeport case. I wouldn't have called it that then, but I certainly would now. So we're dealing with another form of life here that that is a threat to us, if only to the peace and serenity of our families, perhaps even to our governments.
 
 [01:17:07] Art Bell:  
-Can you describe to whatever physical vision you had of these things when they were sort of halfway there. What were you seeing?
+Can you describe to whatever physical vision you had of these things when they were sort of halfway there? What were you seeing?
 
 [01:17:19] Paul F. Eno:  
 Well, in the Bridgeport case and in a number of cases since then, I've seen them in different ways. I'm primarily a feeler of these things. In other words, I'm very good at telling where they are and this sort of just by feeling the electrical energies and this sort of thing.

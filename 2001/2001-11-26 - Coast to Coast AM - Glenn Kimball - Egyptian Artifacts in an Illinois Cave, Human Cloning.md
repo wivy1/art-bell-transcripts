@@ -522,7 +522,7 @@ That little. It's very interesting to hear the folks talk about whether the they
 You know, if they don't have souls, that would be of great comfort to the Christian community in a way. If they are created and they're atypical, they're not really human as we understand humans. Perhaps they have no conscience. Perhaps you know something really different about human clones. Then the Christians would have something to say. Aha! They are soulless, and that that would bolster their faith in one way or another. If they need it, it would certainly bolster their faith, wouldn't it?
 
 [00:40:20] Caller 8:  
-Right, Art. Do you think being feeling human beings with compassion and understanding, wouldn't we tend to become attached to these clones. I mean, how would we separate the difference between?
+Right, Art. Do you think being feeling human beings with compassion and understanding, wouldn't we tend to become attached to these clones? I mean, how would we separate the difference between?
 
 [00:40:36] Art Bell:  
 You mean like I am attached to my cats?

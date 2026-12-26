@@ -2805,7 +2805,7 @@ Calling from San Luis Obispo, California.
 All right, go ahead.
 
 [03:10:20] Caller 27:  
-Much earlier in the broadcast, Mr. Bielek commented on the psychotronics, and I was wondering if he could expand upon that a little bit. Basically, what is it, and what it entails, and what sort of things do this is science of psychotronics study.
+Much earlier in the broadcast, Mr. Bielek commented on the psychotronics, and I was wondering if he could expand upon that a little bit. Basically, what is it, and what it entails, and what sort of things do this is science of psychotronics study?
 
 [03:10:36] Art Bell:  
 All right, thank you. Psychotronics, what's it all about?

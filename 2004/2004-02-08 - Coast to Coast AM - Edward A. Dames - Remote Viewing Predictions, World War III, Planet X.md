@@ -2024,7 +2024,7 @@ Neither can anybody else, Ed. The two almost intractable mysteries really are cr
 I am going to go to my grave not understanding animal mutilations. I've pulled my hair out for 20 years on that one. I don't care how skilled I am or a team is on remote.
 
 [02:25:27] Art Bell:  
-Well, now why do you think a problem like that, a mystery of that magnitude, would be so intractable from a remote viewing point of view. What is it you're running up against? Some brick wall?
+Well, now why do you think a problem like that, a mystery of that magnitude, would be so intractable from a remote viewing point of view? What is it you're running up against? Some brick wall?
 
 [02:25:37] Edward A. Dames:  
 No, I just don't understand. I don't have the hardware, and even as a group, we don't have the hardware. You know, the whole is greater than the sum of its parts to comprehend what's going on there.

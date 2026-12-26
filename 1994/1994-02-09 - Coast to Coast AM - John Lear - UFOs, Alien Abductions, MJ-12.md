@@ -1351,7 +1351,7 @@ If this kind of information disturbs you, and it does many, reach over and turn 
 [01:40:35] Caller 16 (Bob):  
 People, not phony-baloney type people. And of course, I lost touch with them then.
 
-But I wonder if he's familiar. John, are you familiar with Gurdjieff's book All and Everything, where he talks about Karnak, Gurdjieff Karnak.
+But I wonder if he's familiar. John, are you familiar with Gurdjieff's book All and Everything, where he talks about Karnak, Gurdjieff Karnak?
 
 [01:40:53] John Lear:  
 I'm not catching the last name. What...
@@ -1529,7 +1529,7 @@ You're not having some of that famous New Mexico Taos hum right now, are you?
 No, I do hear strange noises once in a while, and they sound like a diesel truck in the distance or machinery clanging around. But some of it, I think, I'm hearing construction going on on the base.
 
 [01:47:58] John Lear:  
-Now, was your sightings within the Manzano Weapon Storage Area, Coyote Canyon.
+Now, was your sightings within the Manzano Weapon Storage Area, Coyote Canyon?
 
 [01:48:03] Caller 21:  
 Well, I was driving. I was on the highway driving home, and this was a large orange glowing sphere that went over my car, and it was heading due south into that area.

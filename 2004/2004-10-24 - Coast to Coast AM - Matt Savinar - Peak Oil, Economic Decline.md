@@ -1193,7 +1193,7 @@ So an awful lot of international everything, wars, diplomacy, all of it is going
 No, because we've got you know we've got a total of about 40 years in the ground at current levels of demand. All right. I project for demand increases is 25, and again, that's not really an accurate picture because the issue is not when we run out. The issue is when production begins to decline, and it could begin declining, you know, any month now.
 
 [01:35:22] Art Bell:  
-All right, you hear it echoed at the pumps and in the places where we buy gasoline. People curse the greedy oil companies, you know, and that's fine. But what about their greed? Wouldn't the very greed of the oil companies, once they see the handwriting on the wall, and it ought to be all over the wall by now, dictate to them that to stay making a profit, they're going to have to do something.
+All right, you hear it echoed at the pumps and in the places where we buy gasoline. People curse the greedy oil companies, you know, and that's fine. But what about their greed? Wouldn't the very greed of the oil companies, once they see the handwriting on the wall, and it ought to be all over the wall by now, dictate to them that to stay making a profit, they're going to have to do something?
 
 [01:35:49] Matt Savinar:  
 Right, that's why they've been downsizing and merging and cutting exploration staff like there's no tomorrow for the past five or six years.

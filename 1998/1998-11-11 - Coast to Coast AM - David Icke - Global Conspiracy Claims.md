@@ -737,7 +737,7 @@ All right, here we are, Doctor, you have had a period of time with the obelisk. 
 Well, I'm trying to regain some type of composure, trying to make some sense out of this, trying to think what have I done? What will happen to me because I've killed something?
 
 [01:02:34] Whitley Strieber:  
-Doctor, could you go back to the moment when you realized it wasn't a child and tell us what went through your mind at that moment.
+Doctor, could you go back to the moment when you realized it wasn't a child and tell us what went through your mind at that moment?
 
 [01:02:53] Jonathan Reed:  
 Fear! I realized that this wasn't what I thought I was looking at.
@@ -1280,7 +1280,7 @@ Or hit on the head, right!
 But it was alive and that is about the time when other things started happening. Which eventually, I lost control of, of the body."
 
 [01:46:28] Art Bell:  
-Okay, how did the body come up missing, when did you suddenly realize it was missing, what circumstances can you tell us about.
+Okay, how did the body come up missing, when did you suddenly realize it was missing, what circumstances can you tell us about?
 
 [01:46:47] Jonathan Reed:  
 Well, during the time when all this was going on, there was a lot happening. We were trying to make some logistics to move different pieces of evidence to secure them in different areas because I was under the assumption that somebody had been through the house and, at that point, we didn't trust anything. So, I divided the evidence into different groups and placed them in, what I felt was secure places.

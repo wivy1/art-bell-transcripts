@@ -736,7 +736,7 @@ Well, why do they have more of a right, using threat of violence, to be listened
 But they didn't at first.
 
 [01:01:58] Art Bell:  
-No, I'm just asking that as a general question. Why should they have more of a right once an arrest warrant is issued to have a forum than you would or I would under the law.
+No, I'm just asking that as a general question. Why should they have more of a right once an arrest warrant is issued to have a forum than you would or I would under the law?
 
 [01:02:10] Caller 13:  
 Under whose law? Under
@@ -1392,7 +1392,7 @@ If it was going to be in English or in the original writings of the Bible when i
 I don't know.
 
 [01:39:12] Caller 23 (Russ):  
-A good thought. I was wondering with the standoff that's going on, why isn't there a way that they could get someone up higher up, like someone they could trust, or maybe someone to interview them, like Bob Walters or something like that, to open it up even more to let people understand their point of view a lot clearer than trusting the government.
+A good thought. I was wondering with the standoff that's going on, why isn't there a way that they could get someone up higher up, like someone they could trust, or maybe someone to interview them, like Bob Walters or something like that, to open it up even more to let people understand their point of view a lot clearer than trusting the government?
 
 [01:39:35] Art Bell:  
 Oh right, right now the Federal Bureau of Investigation is not allowing such things. Senator Duke from Colorado is presently doing what Beau Greites tried to do, and acting as a middle person, and that's the last I've heard. So I don't think that any of the networks could get in there. Now I'm not convinced they're able to get out either. I think their phone communications have been cut and limited to communication with the FBI. I'm not certain about that, but I'm pretty sure.

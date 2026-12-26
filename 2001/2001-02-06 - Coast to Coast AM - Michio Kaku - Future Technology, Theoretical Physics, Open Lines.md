@@ -149,7 +149,7 @@ How are you doing?
 I'm all right.
 
 [00:25:25] Caller 2:  
-I just wanted to ask you: Do you have anybody coming up anytime soon talking about the, yeah, the new stuff that they're, well, it's not new, but the stuff like the Holy Blood, Holy Grail guys, like Michael Baigent.
+I just wanted to ask you: Do you have anybody coming up anytime soon talking about the, yeah, the new stuff that they're, well, it's not new, but the stuff like the Holy Blood, Holy Grail guys, like Michael Baigent?
 
 [00:25:41] Art Bell:  
 Michael Baigent. Well, I'll look into it if that's something that interests you.

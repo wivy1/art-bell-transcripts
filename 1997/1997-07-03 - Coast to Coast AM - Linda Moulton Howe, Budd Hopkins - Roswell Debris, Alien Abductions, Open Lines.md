@@ -2104,7 +2104,7 @@ And that was back in the latter part of '95. I've never heard another word about
 It. Just let me run right out and get some goat's milk. Yum.
 
 [02:48:37] Caller 25 (Robert):  
-I just wonder, with all of these animal mutilations, all this secrecy, is it possible that these companies are actually, quietly, without the red tape, running checks through the blood of various animals in different parts of the world for reasons such as this.
+I just wonder, with all of these animal mutilations, all this secrecy, is it possible that these companies are actually, quietly, without the red tape, running checks through the blood of various animals in different parts of the world for reasons such as this?
 
 [02:48:55] Art Bell:  
 Anything is possible. Yeah.

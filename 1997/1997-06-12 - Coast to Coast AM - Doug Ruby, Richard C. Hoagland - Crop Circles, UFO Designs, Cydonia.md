@@ -1416,7 +1416,7 @@ Right.
 But in any case, do you see a possibility of a very high level hoax in some of this?
 
 [02:36:44] Art Bell:  
-All right. Well, in fact, as a matter of fact, let's convert that first to the simpler form of the question. There was Doug and Dave, and so I would ask you, Doug, how do we know that we're not involved here either in a low level, as in Doug and Dave, or high level, as in military hoaxes.
+All right. Well, in fact, as a matter of fact, let's convert that first to the simpler form of the question. There was Doug and Dave, and so I would ask you, Doug, how do we know that we're not involved here either in a low level, as in Doug and Dave, or high level, as in military hoaxes?
 
 [02:37:09] Doug Ruby:  
 I think the proof is right there in front of your face. Remember something: every TV documentary done in this country has alluded to it's all hoaxers. Any information that's coming out of England or around the world about crop circles is given no attention or is not put on in the mainstream of media in this country at all. There is very little information about this going on at this time or in the previous years. So what I'm saying to you is, if you want to look at the government or what you're looking at here as a scenario, I don't believe it's just the opposite. They don't want us to become attracted to these formations again, they do not want this information out. And another viewpoint of that is, these formations are so intricate, the information being conveyed. For instance, Dr. Gerald Hawkins deciphered a number of the early on simpler formations and arrived at a number of musical notes from this.

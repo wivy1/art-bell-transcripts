@@ -696,7 +696,7 @@ Well, I came across an unusual straw poll on the presidential president the cand
 Yes. huh.
 
 [01:16:37] Caller 11:  
-In my journal of April of '95, would you like to hear what 32 people had to say on a local call-in show that morning.
+In my journal of April of '95, would you like to hear what 32 people had to say on a local call-in show that morning?
 
 [01:16:47] Art Bell:  
 Well, I don't want to know what each and every one of the thirty-two said, but give me an idea.
@@ -894,7 +894,7 @@ What kind of society would you create?
 Oh boy, I definitely a free society. I think U.S. is the best nation on earth because they give us the options to succeed in anything we want to succeed in, and but.
 
 [01:30:56] Art Bell:  
-So then, how are you going to better that.
+So then, how are you going to better that?
 
 [01:31:00] Caller 13:  
 Well, a lot less government.

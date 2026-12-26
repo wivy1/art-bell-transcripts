@@ -524,7 +524,7 @@ All right.
 See the gray projects are wrapped around the black projects. Anybody who works on a gray project has to work on a black project as well. It's interchangeable. You cannot work on a gray project without also working on a co-located black project, which is completely separate from the gray project. They have, for all intents and purposes, they have nothing to do with one another.
 
 [00:45:33] Art Bell:  
-Why? In other words, why? I guess I'm asking, must both aspects be present? Why couldn't they compartmentalize you into this project.
+Why? In other words, why? I guess I'm asking, must both aspects be present? Why couldn't they compartmentalize you into this project?
 
 [00:45:45] Dan Sherman:  
 Well, it's a paperwork thing, or it's a organizational thing. Yeah, to you and me outside on the outside world, you know, we can't see any reason why they would do that. But in order to justify the budgets and to hide all the facility and everything from the inner workings of the government, they have to hide it behind a black project because a black project they can say they can brief a certain amount of people on it. You know, the Armed Services Committee, you know, the Armed Services Congressional committees, you know, and the intelligence committees and things like that. They can brief people on the black project there and not have to brief them on the gray project.

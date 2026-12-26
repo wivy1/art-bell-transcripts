@@ -884,7 +884,7 @@ And what is it that you believe these things are? I mean, we all know there are 
 No, they're not.
 
 [00:45:40] Art Bell:  
-Or are they actual messengers of Lucifer or servants of Lucifer or evil. What kind? What are? What are they?
+Or are they actual messengers of Lucifer or servants of Lucifer or evil? What kind? What are? What are they?
 
 [00:45:50] Kathleen Keating:  
 Well, they're not good angels, and I would have to say that they're either bad angels or bad entities that work for the bad angels, the archangels. Whatever they are, they're scary.

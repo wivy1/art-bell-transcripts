@@ -2027,7 +2027,7 @@ Right. Okay. Well, you know, for instance, if I was to stir up a well, let's say
 Not sure I grasped.
 
 [02:51:09] Caller 16:  
-You know, if you are predicting something of a large capacity, possibly because it is such a big event and you're predicting it, can the body, in effect, what you're saying, overcome this by way of a defense mechanism built into the brain to predict the future.
+You know, if you are predicting something of a large capacity, possibly because it is such a big event and you're predicting it, can the body, in effect, what you're saying, overcome this by way of a defense mechanism built into the brain to predict the future?
 
 [02:51:30] John E. Haaland:  
 I'm not sure. If I follow you exactly, I think you know. If you look at every human being and every living thing is seeking its best to survive and get some kind of payoff for itself. And when they're in synergy, things go better. When you're in conflict, things go worse. And you're doing it all by yourself may not be adequate without others joining you.
@@ -2066,7 +2066,7 @@ And he was talking about the Hopi prophecies and indeed the ghost dance and all 
 Yes.
 
 [02:53:06] Caller 17 (Craig):  
-And I've studied the Bible extensively, but I'm not part of any religious institution because I think they miss the point. Because from what I read and from what I understand, and beginning to understand about some things is very related to what Robert Ghost Wolf was saying. And what you were asking was, are we causing this quickening? And my question is, can we be causing it on a subconscious level instead of a conscious through a remote viewing kind of thing.
+And I've studied the Bible extensively, but I'm not part of any religious institution because I think they miss the point. Because from what I read and from what I understand, and beginning to understand about some things is very related to what Robert Ghost Wolf was saying. And what you were asking was, are we causing this quickening? And my question is, can we be causing it on a subconscious level instead of a conscious through a remote viewing kind of thing?
 
 [02:53:45] Art Bell:  
 Okay. That's a perfectly valid question. In other words, this effect, doctor. Could it be consistently and massively, even collectively and massively, done subconsciously?
@@ -2369,7 +2369,7 @@ Yes.
 And at the same time, you know, I had done it within about three tries, and apparently this was fairly good for someone who had never done this before. And at the time, I was cleaning my body out a lot more than what I had been doing this year, and I had seen a lot more visions last year than what has been going on this year. But the visions that I saw maybe a year and a half ago, prior to that, to my practices that I had been doing, are actually coming in effect now in '97.
 
 [03:10:26] Art Bell:  
-Doctor, that brings up a very interesting question. Are you able to discern a measurable difference between somebody trying to affect a random number generator like the program we've got up on these two websites now, sober versus somebody impaired in some manner with, for example, alcohol or some sort of narcotic of some sort or another. Are you able to discern a difference? And an even more adventurous some question might be: Are you able to discern an increase in ability with psychedelics?
+Doctor, that brings up a very interesting question. Are you able to discern a measurable difference between somebody trying to affect a random number generator like the program we've got up on these two websites now, sober versus somebody impaired in some manner with, for example, alcohol or some sort of narcotic of some sort or another? Are you able to discern a difference? And an even more adventurous some question might be: Are you able to discern an increase in ability with psychedelics?
 
 [03:11:08] John E. Haaland:  
 Those we have not done any experiments like that with any drugs or chemicals. What's interesting that some of the people have called in since I was last on your show that used the product found attention deficit kids really really respond to it. And we do have one test out with a psychiatrist, and deep sorrow will not affect it, but anger and outward-directed emotion will. So, if you are having a, if you're dealing with, my guess would be if I'm dealing with a any kind of drug that's causing you to really want to express emotionally very strongly, it would affect it. And if it was one more like the type of like an LSD or something that makes you turn inward, I think it would have no effect at all.

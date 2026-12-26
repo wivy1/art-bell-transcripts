@@ -2328,7 +2328,7 @@ Yeah, right. That's what I was thinking. And the primary reason I called may not
 There are no cuckoo ideas.
 
 [02:25:25] Caller 21:  
-Yeah. Okay. What about the idea that the bird flu is a way to thin out the population for the known coming disaster, so that the people who are going to go into the bunkers will have less trouble getting in there.
+Yeah. Okay. What about the idea that the bird flu is a way to thin out the population for the known coming disaster, so that the people who are going to go into the bunkers will have less trouble getting in there?
 
 [02:25:44] Art Bell:  
 Ah, all right. Well, we'll have to hold it there. And so, what about that?

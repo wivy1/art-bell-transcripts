@@ -1241,7 +1241,7 @@ I just wanted to make a little comment and a bit of a more lighthearted question
 Very quickly,
 
 [02:25:48] Caller 10:  
-Very informative. By the way, thank you. Yeah, I just wanted to say, with I assume that all of these generals and such, and all of these government aides that are all in charge of this nuclear football and all this nuclear ordinance, I would assume generally that they're part of the old guard from the fifty, sixty, seventies, and so I wanted to ask: with spending over $1 trillion to redo the nuclear arsenal, is this one of the biggest retirement sort of pension scandals we've ever seen since the F twenty two scandal with Lockheed Martin, professor.
+Very informative. By the way, thank you. Yeah, I just wanted to say, with I assume that all of these generals and such, and all of these government aides that are all in charge of this nuclear football and all this nuclear ordinance, I would assume generally that they're part of the old guard from the fifty, sixty, seventies, and so I wanted to ask: with spending over $1 trillion to redo the nuclear arsenal, is this one of the biggest retirement sort of pension scandals we've ever seen since the F twenty two scandal with Lockheed Martin, professor?
 
 [02:26:27] Steven Starr:  
 Well, I think that's an interesting way to look at it, you know. But the point is that it's a you know Eisenhower warned about the military industrial complex back in the 1950s. He

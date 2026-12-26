@@ -320,7 +320,7 @@ How does Grandfather feel about the accuracy of the word that has been handed do
 He says that from the time when Yukioma was the chief, and from there he had learned that you know he had been carrying this message, but mainly the message had been carried forth by word of mouth. The accuracy had to deal with how well each individual that was given the opportunity to maintain the exactness of the prophecies. They were all given this prophecies, so they all had to meet at least you know once or twice a year or something like that in the kivas where they would actually sit down and go back through that. And one person would, you know, talk about the prophecies, and if he ever so much as, you know, added something to it or left something out, then the rest of the group would know that part of the prophecies is missing. So they would tell him that you didn't say this one here, or you added this to it. So that's how this was kept alive through word of mouth, and that everyone had to remember just what that prophecies were about.
 
 [00:27:29] Art Bell:  
-Is Grandfather, or are you and others now having many dreams indicating that indeed these are the end times beginning to unfold.
+Is Grandfather, or are you and others now having many dreams indicating that indeed these are the end times beginning to unfold?
 
 [00:27:43] Grandfather 2:  
 Yes, he has dreamed about these things, and that's how a lot of them are coming about, and they are true.
@@ -713,7 +713,7 @@ All right. We will be-
 What he said mentioned also that which I forgot to mention was the altars and the shrines of the different societies will be eliminated and all those will be you know have to be put away because they will no longer have power and authority over anything so these will be eliminated.
 
 [01:51:21] Art Bell:  
-Will there be a single power, a single authority, a single law, or will everybody simply understand inside themselves that we are now one. Will there be? There are many who talk in our world about a single world government, a single world ruler. Is that what Grandfather is speaking of?
+Will there be a single power, a single authority, a single law, or will everybody simply understand inside themselves that we are now one? Will there be? There are many who talk in our world about a single world government, a single world ruler. Is that what Grandfather is speaking of?
 
 [01:51:46] Grandfather 2:  
 Yes, but not in the fashion that we understand it now. What they're talking about the new world order, but it's, see that's more or less in a dictatorial form. But this is, you know, done in a way that, you know, it's where freedom is is an essence.

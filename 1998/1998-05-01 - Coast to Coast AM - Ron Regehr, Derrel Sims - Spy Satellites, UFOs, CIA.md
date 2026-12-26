@@ -3216,7 +3216,7 @@ Right, right.
 Yep. All right. First-time caller line, you're on the air with Ronald Regehr, Derrel Sims, and Art Bell.
 
 [03:16:06] Caller 24:  
-Yes, hello, Art. Hi. Hi. I'd like to ask your guests tonight if our spy satellites are that sophisticated. Then why did it take them a couple months to find that downed aircraft a few months back, and if they have any comment on Steven Greer's comment last night about the secret government or MJ-12.
+Yes, hello, Art. Hi. Hi. I'd like to ask your guests tonight if our spy satellites are that sophisticated. Then why did it take them a couple months to find that downed aircraft a few months back, and if they have any comment on Steven Greer's comment last night about the secret government or MJ-12?
 
 [03:16:32] Art Bell:  
 All right, we'll try and cover all of that if we can. There was an A-10 aircraft that went down. If our spy satellites are so damn good, how come they didn't find it?

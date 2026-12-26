@@ -398,7 +398,7 @@ So, I'm not a Bible scholar by any means, Scott, but I do seem to recall that ma
 That's correct. They did.
 
 [00:42:36] Art Bell:  
-And I, so I'm sitting here wondering: Did the Seres, if they seeded us here, you know, create us in their own image to begin with.
+And I, so I'm sitting here wondering: Did the Seres, if they seeded us here, you know, create us in their own image to begin with?
 
 [00:42:47] R. Scott Lemriel:  
 Yes, they go back many billions of years. The Seres immortalized their physical bodies over 1 billion years ago. They are responsible. They're like the senior race behind the reptilians, the tall greys, the small greys, human beings, and every bipedal form that's spacefaring. And they were all benevolent at one time.

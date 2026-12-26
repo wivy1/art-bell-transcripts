@@ -1768,7 +1768,7 @@ Well, I seem it seems to me that they're spending it on some pretty stupid thing
 They are.
 
 [01:22:40] Caller 24 (Greg):  
-Like, is there any proof of the things that they're spending that money on.
+Like, is there any proof of the things that they're spending that money on?
 
 [01:22:44] Art Bell:  
 I mean, like, why do we need to know the average length of an airline stewardess's nose?

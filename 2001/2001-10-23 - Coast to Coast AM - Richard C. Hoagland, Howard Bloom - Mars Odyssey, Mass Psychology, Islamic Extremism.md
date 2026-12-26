@@ -683,7 +683,7 @@ And possibly great risk.
 And yes, possibly great risk. The Prometheus. Look at Prometheus.
 
 [00:57:09] Art Bell:  
-You are aware, are you not, Howard, of the experiments that we conducted several years ago, and then most recently conducted, and got a chart from Dean Radin, which actually came from the Princeton equipment of the results that just will knock your socks off the mass concentration effort.
+You are aware, are you not, Howard, of the experiments that we conducted several years ago, and then most recently conducted, and got a chart from Dean Radin, which actually came from the Princeton equipment of the results that just will knock your socks off the mass concentration effort?
 
 [00:57:27] Howard Bloom:  
 I've been watching the stuff, Art, and you know me. I'm a scientist, and as a scientist, I'm a skeptic. But what I've been doing is collecting things that would support you very strangely interesting. For example, you probably know about this. This is a study that was just released. Let me go up my computer notes so I can give you the exact information. This was a study that was released in the September issue of a major medical journal. It was a study performed by the head of the Columbia University College of Physicians and Surgeons. You can't get much higher than that. Okay. And it was a study in which 199 women in Seoul, Korea, were prayed for by people in the United States and Australia. The women had no idea of which of them were being prayed for and which were not being prayed for. These were women who were undergoing in vitro fertilization.

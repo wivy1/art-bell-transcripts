@@ -1127,7 +1127,7 @@ All right. Thank you. What happened to me was totally out of my control, and so 
 You went ballistic.
 
 [01:29:47] Art Bell:  
-Yeah, you went ballistic. Right. How do you begin to learn to control it, either in terms of bringing it on or what occurs once it has begun.
+Yeah, you went ballistic. Right. How do you begin to learn to control it, either in terms of bringing it on or what occurs once it has begun?
 
 [01:30:01] Albert Taylor:  
 Okay. The first thing I tell people, if you do have one, I say document everything you did that day, time you ate, the time you went to sleep, how you felt, everything, and then try to duplicate that, the best you can. That's why, that's how I stumbled upon the interrupted sleep technique. Is because I duplicated and oh my god, it was working. It worked like eight out of ten times. Now the only way to become proficient in it is like riding a bike. You got to get on the bike and pedal. The better and more you spend on the seat or flying or out of the seats, I should say, the more and more you do that, the better and better you get.

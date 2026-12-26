@@ -289,7 +289,7 @@ But was she actually calling for handing out birth control pills?
 No, you know, honestly, I find that hard to believe. She had, you know, she's focusing on nuclear proliferation, and she's back in the state. She's got an office and a new organization in Washington D.C. And both Kerry and Bush, as you know, recently said that's our biggest problem. I really doubt that she would have said something like that.
 
 [00:36:42] Art Bell:  
-How would you feel if the world were filled with nothing but your sisters, you know.
+How would you feel if the world were filled with nothing but your sisters, you know?
 
 [00:36:47] Caller 8:  
 Oh, I think that would be really sad.
@@ -1108,7 +1108,7 @@ This incident that you caused.
 I don't think I did.
 
 [01:37:27] Art Bell:  
-Did you cause it or did you simply observe the immediate future. Was it a precognitive thing, or don't you worry a little bit, Zeph, that you caused it?
+Did you cause it or did you simply observe the immediate future? Was it a precognitive thing, or don't you worry a little bit, Zeph, that you caused it?
 
 [01:37:39] Zeph Daniel:  
 Well, there's been a lot of things similar to that, and also positive things that I don't think I'm. I consciously sat there, like say, you know, like a witch might do, and like you know, take a voodoo or take a do a ritual to get something to happen. I didn't do that. It was like a. It was just this quick. I don't know, almost spiritual indignation. It was just this is going to happen, and it did.

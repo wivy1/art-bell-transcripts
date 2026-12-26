@@ -248,7 +248,7 @@ Okay. I okay. And if you're allowed, can you give your call sign or handle?
 Sure. My call sign is I handle that's CB. My call sign is W6OBB, Old Broken Bones.
 
 [00:32:09] Caller 1:  
-Okay. And one other thing, do you know what the best low-cost ham radio would be, and also your best ham radio, no matter what the cost is.
+Okay. And one other thing, do you know what the best low-cost ham radio would be, and also your best ham radio, no matter what the cost is?
 
 [00:32:20] Art Bell:  
 Well, that calls for product endorsement. The best way to get a good, inexpensive rig is to go to a ham swap meet, and there you will find all kinds of extremely reasonably priced used equipment. That's your best shot.
@@ -1436,7 +1436,7 @@ I actually have two quick questions. We don't mind.
 Not at all.
 
 [02:31:42] Caller 8:  
-My first is you spoke of legalization of marijuana, and the war on drugs. I wonder if the doctor, in your mind, do you differentiate between those natural drugs such as marijuana and peyote, and those which be considered synthesized like LSD, in terms of legalization or just simply level of deviance.
+My first is you spoke of legalization of marijuana, and the war on drugs. I wonder if the doctor, in your mind, do you differentiate between those natural drugs such as marijuana and peyote, and those which be considered synthesized like LSD, in terms of legalization or just simply level of deviance?
 
 [02:32:05] Dennis McKenna:  
 Level of deviance.

@@ -1052,7 +1052,7 @@ I agree again.
 And so the science, neither group wants those.
 
 [01:19:01] Art Bell:  
-But why is it not a reasonable explanation for two theories, and you'll just have to accept that from me, both of which are not entirely scientifically verifiable.
+But why is it not a reasonable explanation for two theories, and you'll just have to accept that from me, both of which are not entirely scientifically verifiable?
 
 [01:19:15] Kent Hovind:  
 Oh, neither creation nor evolution are scientifically verifiable.

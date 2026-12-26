@@ -921,7 +921,7 @@ Yes,
 And this is one of the major major major discoveries of the century. This skeleton is about a million and a half years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because it hasn't been published yet.
 
 [00:55:55] Art Bell:  
-Are we ever going- Yeah, I understand. I appreciate the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out. You know, will we ever prove it?
+Are we ever going- Yeah, I understand. I appreciate the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out? You know, will we ever prove it?
 
 [00:56:22] Hank Wesselman:  
 I think we will. I think we will, and I think this particular fossil creature, which is called Ardipithecus, it's not called Australopithecus. It's the ancestor of Australopithecus. This is Ardipithecus ramidus. This thing is pretty damn close to what we would think of as being the missing link.

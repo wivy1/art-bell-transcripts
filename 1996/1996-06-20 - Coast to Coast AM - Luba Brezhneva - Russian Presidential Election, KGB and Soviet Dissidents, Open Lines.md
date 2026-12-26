@@ -61,7 +61,7 @@ Yes.
 Like any human being, he has his own shortcomings. Of course, for he is a teen soldier. His education, for me, and his political activity has been at the level of the military barracks. He lacks the modesty of a Marshal Zhukov, for example. I knew Marshal Zhukov very well, but he is more honest, smart, and decent than the rest. And that's something in the situation that will come very soon. It's not if he's not killed or in some way brought under control, and if Yeltsin lets him replace the people surrounding the president, then we can hope that General Lebed will be able to solve the main problems that Russia has, not only Russia but the whole world. I mean the nuclear situation. You know that in the former Soviet Union there are more than six million warheads right now. And the second is the problem is the corruption and crime. We cannot also rule out the possibility of a conflict between two strong personalities like Lebed and Yeltsin, and it seems to me that General Lebed isn't capable of compromise. Is the portrait of General Lebed like I see? By the way, General Lebed is the first in the whole history of Russia, the first military person who participates in the race for power. That Russia never had any experience with the, you know, professional military president or with any military dictator. All right,
 
 [00:11:44] Art Bell:  
-Let's take the best case situation, Luba. If General Lebed is successful and Mr. Yeltsin allows him to purge some of the corrupt officials in the government, there now, is it likely he will be the next president.
+Let's take the best case situation, Luba. If General Lebed is successful and Mr. Yeltsin allows him to purge some of the corrupt officials in the government, there now, is it likely he will be the next president?
 
 [00:12:02] Luba Brezhneva:  
 If he if he will survive, he'll I don't know because he has. It seems to me that he can be killed, murdered, because the people that right now around Yeltsin, unfortunately, it's very corrupt people. They amazed with this idea of so called democracy. They most of them amassed huge, huge fortunes, and as long as I know, as far as along, no General Lebed had intention first of all to arrest some of them, probably to sue them, or at least to ask him to give back a half of their money, and I remember that he promised to legalize the other half of money, and it will be only one way to restore the economic system because Russia right now doesn't have any money at all.
@@ -782,7 +782,7 @@ Oh.
 Do they get out and go grocery shopping?
 
 [01:09:39] Art Bell:  
-Well, that's an. It is an interesting question. Are there now grocery stores, supermarkets. How do people do their shopping there now?
+Well, that's an. It is an interesting question. Are there now grocery stores, supermarkets? How do people do their shopping there now?
 
 [01:09:50] Luba Brezhneva:  
 Like in America.
@@ -865,7 +865,7 @@ Yes.
 And I was wondering if it has ever been the agenda of Luba's uncle to somehow get into the Middle East.
 
 [01:14:05] Art Bell:  
-It's a good question, Luba. Did your uncle ever express a desire to get his hands on the oil riches of the Middle East.
+It's a good question, Luba. Did your uncle ever express a desire to get his hands on the oil riches of the Middle East?
 
 [01:14:16] Luba Brezhneva:  
 Never, I never heard it. I know that my uncle, the generations from my uncle, have been through the terrible war, the World War Second. He had a very bad experience, and I know that he all his life he was against the war. And I never heard this. I don't know. I never heard that he wants to get. First of all, Russia is very rich. Russia has a lot of natural resources. We had a lot of gas and oil. We don't need any foreign gas and oil.

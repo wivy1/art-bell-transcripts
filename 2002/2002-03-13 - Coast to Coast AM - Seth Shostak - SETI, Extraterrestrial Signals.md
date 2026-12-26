@@ -1512,7 +1512,7 @@ So they might talk.
 Of course they'd have to talk about it.
 
 [02:03:36] Art Bell:  
-But but I mean, how do we know that there's not a prior existing sort of agreement that it would go many many stages before it would get to the public, and one of those stages would certainly be to the government or governments involved.
+But but I mean, how do we know that there's not a prior existing sort of agreement that it would go many many stages before it would get to the public, and one of those stages would certainly be to the government or governments involved?
 
 [02:03:52] Seth Shostak:  
 Yeah, well, I, you know, I just don't see that happening simply because nobody's ever said anything to anybody doing this. Hey, you know, at some point you just kind of shut up.

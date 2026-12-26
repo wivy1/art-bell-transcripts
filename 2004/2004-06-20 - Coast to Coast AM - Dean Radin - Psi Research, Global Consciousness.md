@@ -360,7 +360,7 @@ Yeah, you know, when you talk with Mr. Sereda last week, it always seems the que
 Yes.
 
 [00:29:47] Caller 3 (Blair):  
-Well, how about the notion that they represent multiple, sometimes conflicting, extraterrestrial, extra-dimensional, probable future selves entities, and that some form of what we might call, thank you, Star Trek Prime Directive is in operation that precludes this overt mass public contact until we're ready.
+Well, how about the notion that they represent multiple, sometimes conflicting, extraterrestrial, extra-dimensional, probable future selves entities, and that some form of what we might call, thank you, Star Trek Prime Directive is in operation that precludes this overt mass public contact until we're ready?
 
 [00:30:07] Art Bell:  
 Okay, well the whole concept of Prime Directive, even though used in Star Trek, and so it's easy therefore to laugh it off, is such a universal sort of truth when you think about it that even though they used it, that doesn't make it any less sort of a universal truth. I think there would be, don't you, a Prime Directive?
@@ -489,7 +489,7 @@ So where are they?
 They're in Libya, Syria, and the other countries, Lebanon, around there. That's where they're sitting. And anyway, I thought those were
 
 [00:35:47] Art Bell:  
-So. Well, if they actually had weapons of mass destruction, and they knew we were massing and preparing to attack, then why hide them? Why would you take your best weapon and hide them instead of using them.
+So. Well, if they actually had weapons of mass destruction, and they knew we were massing and preparing to attack, then why hide them? Why would you take your best weapon and hide them instead of using them?
 
 [00:36:01] Caller 5:  
 I don't know. This minister he had on his program night, and he was furious. He said, "You people have been lying." He said they had them the whole time.

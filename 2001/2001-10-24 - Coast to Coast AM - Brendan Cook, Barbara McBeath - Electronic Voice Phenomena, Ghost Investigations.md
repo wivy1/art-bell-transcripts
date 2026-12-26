@@ -482,7 +482,7 @@ Oh, that's great. She's left it then.
 Yes.
 
 [00:26:15] Caller 8 (Jerry):  
-It's been a while since I've seen her. And then, how about putting a picture of you and y'all in the newsletter for us, since we don't have a computer, some of us.
+It's been a while since I've seen her. And then, how about putting a picture of you and y'all in the newsletter for us, since we don't have a computer, some of us?
 
 [00:26:23] Art Bell:  
 We will do that.

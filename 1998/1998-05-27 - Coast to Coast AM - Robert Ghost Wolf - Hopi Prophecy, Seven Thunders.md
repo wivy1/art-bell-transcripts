@@ -2042,7 +2042,7 @@ Hey, listen, you guys, you get me thinking, you get me scared, you get me worrie
 It's the way it is for me too, sir.
 
 [02:50:24] Caller 13:  
-Yeah, I'd like to ask, Mr. Ghost Wolf, er, what does he see for our area, Caribbean, you know, Puerto Rico, Virgin Islands, things like that.
+Yeah, I'd like to ask, Mr. Ghost Wolf, er, what does he see for our area, Caribbean, you know, Puerto Rico, Virgin Islands, things like that?
 
 [02:50:34] Robert Ghost Wolf:  
 Well, a lot of the places there are probably going to turn out. You'll be on a mountaintop, literally. There's going to be, you know, there's always a lot of activity down there. There's always storms. There's always things going on. But I think, you know, I wouldn't get too close to the beach. But you're going to suffer a lot of wind storms down there, and the rains will become torrential down there. So you're going to have a lot of uprooting of trees and that kind of thing. But basically, a lot of those places are going to be fairly highly protected.

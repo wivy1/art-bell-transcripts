@@ -617,7 +617,7 @@ Ah, good morning, Art. This is John from Long Island, New York again.
 Hi, John.
 
 [00:59:53] Caller 3 (John):  
-I have a question for your guests. Where do these men in black come from.
+I have a question for your guests. Where do these men in black come from?
 
 [01:00:03] Art Bell:  
 Well, that's a good question, and I suppose if we had the answer, it would not be a mysterious casebook. We'd simply be telling you where they come from.

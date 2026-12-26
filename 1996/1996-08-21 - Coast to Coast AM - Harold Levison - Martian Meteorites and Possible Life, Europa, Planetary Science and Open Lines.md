@@ -182,7 +182,7 @@ Good. How long ago do you figure this little chunk of Mars was blown from Mars t
 It was on the order of millions of years ago. I think the number that was quoted was something around 13 million years ago, but only a couple of tens of thousands of years ago that it actually hit the Earth. It spent a long period of time floating between the planets.
 
 [00:17:05] Art Bell:  
-Mm-hmm. Ah. What does that? What then can we speculate with regard those millions of years ago to conditions on Mars versus what they are today.
+Mm-hmm. Ah. What does that? What then can we speculate with regard those millions of years ago to conditions on Mars versus what they are today?
 
 [00:17:19] Harold Levison:  
 Again, this is not my expertise, right?
@@ -1849,7 +1849,7 @@ Good morning. This is Carl from Carlin from Murfreesboro, Tennessee.
 Yes, sir.
 
 [02:29:56] Caller 13 (Carl):  
-My question is about the impact that happened on the Earth just not too long ago, in the Siberian forest in Russia. And what have we learned about it, and what it might have been.
+My question is about the impact that happened on the Earth just not too long ago, in the Siberian forest in Russia. And what have we learned about it, and what it might have been?
 
 [02:30:10] Harold Levison:  
 There was a there was just a meeting on that. I didn't go to it about a month ago. Actually, I think the current belief and scientific thinking on that is was it was a comet that hit the atmosphere, and it was so small enough comet that it couldn't penetrate the atmosphere. So as it was streaking through the Earth's atmosphere, it blew up, and so the actual explosion which occurred above the atmosphere was very violent, knocked down all those trees, but yet did not leave a crater.

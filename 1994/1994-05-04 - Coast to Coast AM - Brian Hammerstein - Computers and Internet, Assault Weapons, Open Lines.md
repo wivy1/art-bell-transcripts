@@ -1112,7 +1112,7 @@ Yeah, good morning, Art. It's Pagan Plinton up in KVI Country.
 Welcome to the program.
 
 [01:15:37] Caller 13 (Pagan Plinton):  
-Morning. If I shoot the breeze with you now, am I going to be eligible to try to inflict a little Ebola rhetoric on Charlie on this crime bill issue later.
+Morning. If I shoot the breeze with you now, am I going to be eligible to try to inflict a little Ebola rhetoric on Charlie on this crime bill issue later?
 
 [01:15:47] Art Bell:  
 No.
@@ -1157,7 +1157,7 @@ Oh, absolutely.
 The possibility that he'll get us in a serious war, I think it is going to happen.
 
 [01:18:36] Caller 13 (Pagan Plinton):  
-Yeah, you remember that article, that issue about that guy from out in Pennsylvania with the blood. You know, did you catch that that that came back from the coroner's report that those were just natural fumes of death.
+Yeah, you remember that article, that issue about that guy from out in Pennsylvania with the blood. You know, did you catch that that that came back from the coroner's report that those were just natural fumes of death?
 
 [01:18:50] Art Bell:  
 What the hell does that mean?

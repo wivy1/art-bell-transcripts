@@ -524,7 +524,7 @@ I got it. It went into the pipe and got covered with dirt and went down undergro
 That's why anybody with a metal detector would have detected a metal pipe.
 
 [00:41:10] Art Bell:  
-But why have you not gone to the Secret Service or to the FBI or somebody.
+But why have you not gone to the Secret Service or to the FBI or somebody?
 
 [00:41:15] Caller 8 (Scott):  
 I just spent about a week calling every news organization, CNN. I emailed you several times, but I'm sure your emails get lost.

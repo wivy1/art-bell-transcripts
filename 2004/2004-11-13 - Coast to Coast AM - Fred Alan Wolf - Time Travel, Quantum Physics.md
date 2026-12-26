@@ -406,7 +406,7 @@ Does it seem likely to you, Professor, that I mean, you did hear the story I rea
 Yes, yes, that is disturbing, of course.
 
 [00:49:17] Art Bell:  
-Does it seem very likely to you that a nuclear device may be loose and that well, that's the first question that one may be loose out of either the Soviets' control, or I don't know, Pakistan, or our control, or whoever in the world now possess North Korea, for example. I, you know, who knows where they all are? But do you think they're all accounted for?
+Does it seem very likely to you that a nuclear device may be loose and that well, that's the first question that one may be loose out of either the Soviets' control, or I don't know, Pakistan, or our control, or whoever in the world now possess North Korea, for example? I, you know, who knows where they all are? But do you think they're all accounted for?
 
 [00:49:42] Fred Alan Wolf:  
 Well, that's very hard to say, isn't it? We don't even know how many there are. So whether they're all accounted for or not, I'm not sure if anybody has as an actual count. But in terms of being able to explode one and get one working and do all of that, I think it would take a lot more scientific know-how than just exploding an ordinary weapons explosive type of bomb. It seems to me that the kind of things you need to do and that the kind of technology that you need implies a kind of very special effect. You can't just you have to make something happen very quickly in a very symmetrical way, and that's not always easy to do. So we can talk about you know anybody's can build one, but it's probably a lot more difficult than most people even would even dream of.

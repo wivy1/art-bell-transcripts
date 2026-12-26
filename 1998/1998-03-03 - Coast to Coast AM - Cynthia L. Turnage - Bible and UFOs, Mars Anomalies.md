@@ -2261,7 +2261,7 @@ Oh, hi. I'm calling from Rhode Island.
 Yes, sir.
 
 [01:54:52] Caller 21:  
-And actually, we the local station stops carrying you at as a five, so I don't know what you're talking about up to this point. But well, I had a comment and a question. Okay. Okay. I'll start with a question. A couple of weeks ago, you had a show which I didn't get. I was hoping you'd repeat it also sometime. But the gist of it was because I didn't get to hear the whole thing. But this it was a Christian man who I believe was a scientist and he thought that any UFO beings were devils and demons. Oh yes. And so, your guest now. How does this square with her.
+And actually, we the local station stops carrying you at as a five, so I don't know what you're talking about up to this point. But well, I had a comment and a question. Okay. Okay. I'll start with a question. A couple of weeks ago, you had a show which I didn't get. I was hoping you'd repeat it also sometime. But the gist of it was because I didn't get to hear the whole thing. But this it was a Christian man who I believe was a scientist and he thought that any UFO beings were devils and demons. Oh yes. And so, your guest now. How does this square with her?
 
 [01:55:30] Cynthia L. Turnage:  
 Well, I'll answer that.

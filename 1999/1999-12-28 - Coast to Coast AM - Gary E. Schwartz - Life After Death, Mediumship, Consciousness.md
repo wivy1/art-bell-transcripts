@@ -1298,7 +1298,7 @@ Tesla.
 Okay, and he, of course, was the person who developed AC current.
 
 [02:05:17] Art Bell:  
-Yes, but why would, just out of curiosity, why would luminaries like Maxwell and Tesla choose somebody with no scientific credentials to communicate through somebody who would have a difficult time understanding even the concepts they were trying to get across, as opposed to some modern day physicist, for example.
+Yes, but why would, just out of curiosity, why would luminaries like Maxwell and Tesla choose somebody with no scientific credentials to communicate through somebody who would have a difficult time understanding even the concepts they were trying to get across, as opposed to some modern day physicist, for example?
 
 [02:05:45] Gary E. Schwartz:  
 By the way, I love the I love your mind, and I love the questions that you ask. We, you and I tend to ask the identical questions because, of course, those questions bothered us too. And here's what came to us, which is also what she claims. As you know, most scientists, particularly physicists, but also psychologists, do you think that they would believe in the possibility that they were going to be receiving information from dead scientists?

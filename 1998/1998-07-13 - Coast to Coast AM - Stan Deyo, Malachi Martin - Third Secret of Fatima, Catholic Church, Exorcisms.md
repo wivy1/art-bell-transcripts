@@ -260,7 +260,7 @@ If it no longer has that value, then will the same restriction on its destructio
 Yes, it will. It will, and of course nobody can predict the future. Nobody can say what is going to happen in 2020, 2030, 2050, and 3000. We don't know even if we will attain that age for the church or for the human race. If we will go through most of the next millennium, we don't know. But we can safely say certain things that the diminishing return of the influence of anything like a Catholic community forebodes, or bodes simply bodes a terrible absence in social and political life.
 
 [00:37:22] Art Bell:  
-Are we to imagine that at some point homosexual priests? Are we to imagine the ending of the institution of marriage as we have known it. Are we to imagine a church that will accept any anybody's conception of God and religion and how it was and how it is?
+Are we to imagine that at some point homosexual priests? Are we to imagine the ending of the institution of marriage as we have known it? Are we to imagine a church that will accept any anybody's conception of God and religion and how it was and how it is?
 
 [00:37:47] Malachi Martin:  
 Art, we have it already. To a large extent, we have it already. In certain dioceses, for instance, in the United States, the diocese being the locality governed by a bishop, there are married priests living with their families.
@@ -903,7 +903,7 @@ Hi. Listen, first of all, I want to thank Father Malachi Martin for appearing an
 Thank God, Bill, for that, Bob. Yeah, really. Is the Creator?
 
 [01:46:39] Caller 3 (Bob):  
-Yeah, there are a lot of people I know that are out there that do appreciate you, even though there might be maybe a lot that don't. But I'm one of the ones that really do, and I've been I listening to the show has been great. Right. Anyway, what is your website first of all because I want maybe email you.
+Yeah, there are a lot of people I know that are out there that do appreciate you, even though there might be maybe a lot that don't. But I'm one of the ones that really do, and I've been I listening to the show has been great. Right. Anyway, what is your website first of all because I want maybe email you?
 
 [01:46:55] Art Bell:  
 All right, hold on a moment. Well, listen, caller. If you're used to going to my website, all you've got to do is go up to the guest area and click on Father Martin's name. You'll go right over there.
@@ -1128,7 +1128,7 @@ Well, that's not the Pope claimed. I think it was in 1962 where the Pope lifted 
 I have, Timothy, but that's very nice language. Right. When you get down to theological fact, in fact, though, the Patriarch of Moscow and the Patriarch of Constantinople are both heretics and schismatics, and unless they return union with Rome, they will not go to heaven.
 
 [01:58:33] Caller 5 (Timothy):  
-Well, how can we say that really about you know the patriarchs when actually you look at the history, or the patriarch of the West, the Pope who is in heresy.
+Well, how can we say that really about you know the patriarchs when actually you look at the history, or the patriarch of the West, the Pope who is in heresy?
 
 [01:58:45] Malachi Martin:  
 Well, no Pope was in heresy as Pope. If you give me his name, we'll discuss it. But no, no, there's no Pope who, as Pope, proclaimed heresy, and there are 244 of them, 64 of them.
@@ -1989,7 +1989,7 @@ And the last thing I wanted to ask you is there anything that we can do as indiv
 We can't avert it now. It is coming. When is something else, but it is coming for sure. We can mitigate it. We can mitigate it slightly, if you know what I mean. We can't avert it.
 
 [02:40:52] Caller 17 (Bonnie):  
-Is the only thing we can do is pray.
+Is the only thing we can do is pray?
 
 [02:40:55] Malachi Martin:  
 Pray, go to communion, say a rosary, cultivate the saints, stay in the state of grace, do good, visit sick, visit those in prison, do corporal works of mercy. In other words, Bonnie, we know what to do exactly if we want to do it.

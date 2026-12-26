@@ -1178,7 +1178,7 @@ He wasn't a very good poster child for the war on drugs. I mean, this guy did ab
 And a natural poet, which gave him a real beauty of expression to work with. That too. That too. They'd feel tongue-tied by comparison.
 
 [01:52:56] Art Bell:  
-So, then, what is one to say then about the big old war on drugs. I'd be interested. Since you wrote a book about marijuana, On Being Stoned, that's got to be about marijuana. You must have some comments on the war on drugs.
+So, then, what is one to say then about the big old war on drugs? I'd be interested. Since you wrote a book about marijuana, On Being Stoned, that's got to be about marijuana. You must have some comments on the war on drugs.
 
 [01:53:11] Charles T. Tart:  
 Oh yeah, I can make a few comments.

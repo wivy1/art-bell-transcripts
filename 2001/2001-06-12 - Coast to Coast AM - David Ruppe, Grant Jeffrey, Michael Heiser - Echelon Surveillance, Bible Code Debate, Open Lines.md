@@ -1466,7 +1466,7 @@ Gentlemen, I have a question, and that is as follows: You said that the Bible or
 None of them have my name on it, Artie.
 
 [02:49:38] Art Bell:  
-Indeed, but why? Why shouldn't we wonder about the original inspiration? Why? Why should we even have faith that it's other than something that's very, very old and has been passed down. How do we know it's inspired by anything?
+Indeed, but why? Why shouldn't we wonder about the original inspiration? Why? Why should we even have faith that it's other than something that's very, very old and has been passed down? How do we know it's inspired by anything?
 
 [02:49:52] Grant Jeffrey:  
 Well, there's a number of answers to that. One of the ones that I would give, and gave in my book, Signature of God, is that if God, as a supernatural being, was the inspire and ultimate author of the Bible, you would expect that it would bear His signatures. There would be something about it that couldn't have been produced by normal human beings, right? And what I argue in the book is that there are a number of things. For example, there are hundreds of detailed prophecies made in the Bible that have come true centuries after they were made with absolute precision.

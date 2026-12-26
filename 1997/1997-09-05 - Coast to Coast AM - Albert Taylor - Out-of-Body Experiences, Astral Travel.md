@@ -768,7 +768,7 @@ Were you rubbing the spoon?
 No, I put my thumb on the spoon and held it in one hand, and I placed two fingers on the bowl. And I, the thing that you do is you visualize energy coming down through the top of your head, yes, and you visualize that energy slowly moving down through your shoulder and down your arm through your elbow and your forearm and into the spoon itself.
 
 [01:26:15] Art Bell:  
-How do you know though that you're not psychologically suggesting to yourself so strongly that that spoon will bend that you are not putting the pressure necessary to bend the spoon.
+How do you know though that you're not psychologically suggesting to yourself so strongly that that spoon will bend that you are not putting the pressure necessary to bend the spoon?
 
 [01:26:27] Albert Taylor:  
 Great question. What I did after that is I tried to bend another spoon the same identical way that I bent this one, just by brute force.

@@ -716,7 +716,7 @@ Where is that different picture? I mean, as I pointed out, the cave people were 
 No, no, that's I. I really, I think the literature has undermined that for us, and it was a great revelation to me. But you know, really, this is the kind of standard stuff now in the textbooks. In other words, I'm just I'm not making it up to make a point.
 
 [01:20:38] Art Bell:  
-Well, how was the world? How was the world different than I was taught, and I still believe.
+Well, how was the world? How was the world different than I was taught, and I still believe?
 
 [01:20:44] John Zerzan:  
 Well, let's go down the line. First of all, there is no evidence of organized violence before civilization. Really, I'm not saying there was no interpersonal violence. There probably was some.

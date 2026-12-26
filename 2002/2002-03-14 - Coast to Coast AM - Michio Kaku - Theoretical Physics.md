@@ -935,7 +935,7 @@ Ah, that's incredible.
 And the person is, like I said, partially paralyzed, and yet the person is able to think, think and move the cursor on a screen, which means that eventually the person will be able to move his own wheelchair, perhaps even move arms and legs that are mechanical by thinking about it, even though certain parts of his central nervous system have been destroyed by a stroke in the brain. You see, so it is possible to a have neurons grow into a glass bead and connect to metal. Okay, b it is possible to learn like a baby, like a neural network, learn like a baby how to control that cursor on a screen, and then c you'd be able to control mechanical devices by thinking about it.
 
 [01:02:55] Art Bell:  
-But but then way down the line somewhere, is it not inevitable that man meets and merges with machine.
+But but then way down the line somewhere, is it not inevitable that man meets and merges with machine?
 
 [01:03:04] Michio Kaku:  
 Okay, this has been proposed for the far future. Now, now we're talking centuries in the future.

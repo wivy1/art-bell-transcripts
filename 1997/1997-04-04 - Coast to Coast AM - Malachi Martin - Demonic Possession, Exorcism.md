@@ -590,7 +590,7 @@ Yes.
 As such, but the idea was that well, he has become an instrument of real degradation for physical love and for the love of his parents and and the love of his brothers.
 
 [00:53:30] Art Bell:  
-Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the symptoms this man had between a true psychological difficulty and something that goes a step beyond that that required that you be called in.
+Father, how would a psychiatrist delineate between and I certainly understand what you're saying about what the symptoms this man had between a true psychological difficulty and something that goes a step beyond that that required that you be called in?
 
 [00:53:52] Malachi Martin:  
 Yes, and this is where the good psychiatrists, whether they're Christian or Jewish or believers or unbelievers, where they send patients to us. We get them every week. Letters from a psychiatrist in Illinois, in wherever, saying I have such and such a patient, and he or she wants to come and see you because. And then what they always find is this: that there is a normal pattern for various mental afflictions, mental mental troubles, that are listed in the diagnostic book published by the American Psychiatric Association.
@@ -1886,7 +1886,7 @@ Well, I'm having it just hearing that.
 No, don't, don't. It's consoling. In fact, these are good people who decided that, like Mary Magdalene, they had taken away the body of the Lord and they couldn't find it, and they wanted valid priests to say valid masses and administer valid sacraments, and they don't want some person organizing them with enneagrams or promoting remote viewing in their sermons or advocating completely pornographic sex ed for their children in the schools. Somebody said, "No, we won't do that. We'll have our own homeschooling. We'll have our own chapels."
 
 [02:42:40] Art Bell:  
-So, are we close to a day then when everything is upside down and inside out, including including the church. That's the quickening.
+So, are we close to a day then when everything is upside down and inside out, including including the church? That's the quickening.
 
 [02:42:49] Malachi Martin:  
 The church organization, yes. I always make that distinction out because there's this firm belief amongst Christians that the body of Christ, composed of those in His grace and the grace of Jesus, whether they're in heaven or in purgatory or on earth, but in a state of grace, that they form His church, as Saint Paul calls it, His bride, without spot or wrinkle. Then there is the organization, the visible organization, supposed to incarnate that. At the present moment, that organization is going down. To our regret, it's going down. There are lots of good people in it, but as an organization, it's going down. It's like a wood with a forest dying out, with fresh young saplings.

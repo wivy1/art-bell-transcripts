@@ -1640,7 +1640,7 @@ Okay, Major Dames, weren't there records crop circles in the late 1800s?
 Yes.
 
 [02:19:26] Caller 9 (Mike):  
-Well, then, how could that be an American military project.
+Well, then, how could that be an American military project?
 
 [02:19:31] Art Bell:  
 He didn't say it was.

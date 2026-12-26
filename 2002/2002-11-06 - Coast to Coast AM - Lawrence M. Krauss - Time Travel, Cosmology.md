@@ -1463,7 +1463,7 @@ Right.
 You wouldn't because you are exploiting at that scale phenomena that we can't experience at human scales.
 
 [02:21:37] Art Bell:  
-Indeed, so. But my question is, is that not perhaps the first step that will result one day, long from now, perhaps, though in teleportation for real.
+Indeed, so. But my question is, is that not perhaps the first step that will result one day, long from now, perhaps, though in teleportation for real?
 
 [02:21:50] Lawrence M. Krauss:  
 I would argue, no, no, and the reason is that quantum mechanics is the weirdest thing. It's weirder than anything we've talked about. It's so weird, even if we know how the mathematics of it, you can never truly understand it because it's just, particles behave so crazily on ultra small scales that everything you think is sensible goes out the window. For example, a baseball. I throw a baseball to you. If you're in the you know at the other end of a baseball field, well, of course it follows some trajectory from me to you, right? You've told us what the trajectory is.

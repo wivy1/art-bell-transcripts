@@ -3033,7 +3033,7 @@ This is Mike calling from TDY in Madison.
 Oh, Madison, Wisconsin. Yes, Mike.
 
 [02:12:48] Caller 24 (Mike):  
-And, well, one quick question and then a longer one. Does your Milwaukee station - is that going to carry you all the way to the end of the program because they chop you off for an hour here.
+And, well, one quick question and then a longer one. Does your Milwaukee station - is that going to carry you all the way to the end of the program because they chop you off for an hour here?
 
 [02:12:58] Art Bell:  
 Well, it's a matter of time zones, Mike. In other words, the program here on the Pacific Coast goes until 4:00 a.m. There it would be 6, and most radio stations begin their, you know, their morning shows, right? Wake-up shows around 5. Yeah. So that's what happens.

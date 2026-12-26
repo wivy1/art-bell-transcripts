@@ -2228,7 +2228,7 @@ Hi, Art. This is Dave in Pittsburgh.
 Hi, Dave.
 
 [02:01:03] Caller 14 (Dave):  
-James, there's a question I've always had that I've tried to answer in philosophical terms, and I was wondering what your insight was on this. In the realistic concepts of marriage, we're always told how the souls are bonded. What happens? What do you believe happens in the afterworld in the case of a divorce, where someone is in love with someone for whatever reason they get divorced, and he or she gets remarried to someone that they're in love with for, let's say, the rest of their lives.
+James, there's a question I've always had that I've tried to answer in philosophical terms, and I was wondering what your insight was on this. In the realistic concepts of marriage, we're always told how the souls are bonded. What happens? What do you believe happens in the afterworld in the case of a divorce, where someone is in love with someone for whatever reason they get divorced, and he or she gets remarried to someone that they're in love with for, let's say, the rest of their lives?
 
 [02:01:35] Art Bell:  
 Very good question.

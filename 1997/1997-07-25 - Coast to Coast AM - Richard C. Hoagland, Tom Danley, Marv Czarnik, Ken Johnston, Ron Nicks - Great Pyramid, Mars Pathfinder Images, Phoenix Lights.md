@@ -344,7 +344,7 @@ Yes.
 And we got confirmation from Larry's trip that a guard had seen certain people entering and putting equipment into that shaft in the Queen's chamber way down below in October. Then in November, first you know another member of the Schor Expedition, and now Tom report firsthand witness testimony that there is a tunneling project going on just a few days or maybe a week or two after that ceremonial entry on October 20th. Okay,
 
 [00:34:24] Art Bell:  
-This is very interesting. Now, again, I want to pose my question: What do either one or both of you think they are looking for.
+This is very interesting. Now, again, I want to pose my question: What do either one or both of you think they are looking for?
 
 [00:34:34] Tom Danley:  
 Boy, I, you know, I don't have a clue personally. But one of the things that really did impress me about the pyramid was that it was so large that you could have quite a few other unknown rooms in there without any trouble at all. That is a absolutely colossal structure, and the people that built it were clever enough to hide other things too if they had chosen to.

@@ -1268,7 +1268,7 @@ Yes.
 And part two would be, you know, if anybody's heard anything about that. And part two would be regarding remote viewing. Has anybody attempted or heard that anybody attempted? Since this remote viewing seems to be, there seems to be a lot of relevance to it. Remote viewing of Area 51 for civilian reconnaissance.
 
 [01:56:03] Art Bell:  
-All right. I prefer to deal with the first question, really. And in this way, Doctor, is it possible that what we call entities or spirits, in fact, may be people who are, in fact, having an out-of-body experience.
+All right. I prefer to deal with the first question, really. And in this way, Doctor, is it possible that what we call entities or spirits, in fact, may be people who are, in fact, having an out-of-body experience?
 
 [01:56:24] Barbie Taylor:  
 Well, that's interesting. I think that when they're in that dimension, they certainly are like what we would think of as an entity when you're, you know, when you're shifting into that astral level.

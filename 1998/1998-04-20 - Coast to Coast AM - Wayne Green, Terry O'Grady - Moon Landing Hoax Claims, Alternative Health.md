@@ -2102,7 +2102,7 @@ Oh yeah.
 Well, all right, all right.
 
 [01:46:18] Art Bell:  
-Well, I didn't say I agreed, Wayne. Then what did people see who stood down at Cape Canaveral then and watched the Saturn V's lift off. What did they see?
+Well, I didn't say I agreed, Wayne. Then what did people see who stood down at Cape Canaveral then and watched the Saturn V's lift off? What did they see?
 
 [01:46:34] Wayne Green:  
 They saw it going into low Earth orbit, and without the astronauts in it.

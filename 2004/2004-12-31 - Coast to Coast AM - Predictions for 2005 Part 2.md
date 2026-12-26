@@ -2954,7 +2954,7 @@ The Russians invade the U.S.?
 Yes, and the Chinese.
 
 [02:31:31] Art Bell:  
-Huh. How do you look at the whole fall of communism and the present state of Russia, with imperfect as it is, elections going on and people buying and selling things, and they're looking almost democratic over there, almost anyway.
+Huh. How do you look at the whole fall of communism and the present state of Russia, with imperfect as it is, elections going on and people buying and selling things, and they're looking almost democratic over there, almost anyway?
 
 [02:31:51] Caller 46 (Joe):  
 I look at it as smoke and mirrors. I don't believe. I fought against the communists, and I don't believe.

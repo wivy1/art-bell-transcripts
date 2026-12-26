@@ -1902,7 +1902,7 @@ Yeah, I got all that. But what is it? What is it?
 What?
 
 [01:38:55] Art Bell:  
-What does it do? Actually, how is it escaping the law of physics that say that the motion that started is going to no matter how many pushes or explosions there are, it's going to it's still going to slow down.
+What does it do? Actually, how is it escaping the law of physics that say that the motion that started is going to no matter how many pushes or explosions there are, it's going to it's still going to slow down?
 
 [01:39:10] Caller 33:  
 No, it's not going to slow down. You have a retard and advance on the drive line. You push the magnets together, probably eight or twelve. Probably the more you have, the faster and the more horsepower you can get out of it at a low RPM. You push these opposing magnets together. The centrifugal force of the larger one continues to propel the slower one around to push more explosions or electromagnetic repelling. And there you go.

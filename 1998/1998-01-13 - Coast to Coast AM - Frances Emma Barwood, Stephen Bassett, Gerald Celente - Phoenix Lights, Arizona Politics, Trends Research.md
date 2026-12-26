@@ -695,7 +695,7 @@ So why not a couple of earthquakes around nuclear plants? One of the stories tha
 It is, yes.
 
 [01:26:57] Gerald Celente:  
-And that story came over the wire. That never made the headline news, and what do they say? They say when it collapses, it's going to send out huge amounts of radioactive dust. This isn't dust. Dust is the stuff you know that's under the couch, you know, under the bed. This is poison. So let's take earthquakes, disasters like this. But the reality is, we have it. We're sitting on a nuclear time bomb. So I mean, we can we are faced with a lot of real dangers. And is that you know? Could the people that say that we're alarmists discount the realities of earthquakes be of nuclear power plants and facilities built on earthquake faults.
+And that story came over the wire. That never made the headline news, and what do they say? They say when it collapses, it's going to send out huge amounts of radioactive dust. This isn't dust. Dust is the stuff you know that's under the couch, you know, under the bed. This is poison. So let's take earthquakes, disasters like this. But the reality is, we have it. We're sitting on a nuclear time bomb. So I mean, we can we are faced with a lot of real dangers. And is that you know? Could the people that say that we're alarmists discount the realities of earthquakes be of nuclear power plants and facilities built on earthquake faults?
 
 [01:27:51] Art Bell:  
 Well, our scientists would say, with the double containment structures we have a great deal of protection. That there has never been in this country the kind of thing that occurred at Chernobyl. We had Three Mile Island, but that was very nothing like Chernobyl. And that our double containment will keep us safe. I take it you don't buy that?

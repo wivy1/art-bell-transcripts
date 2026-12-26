@@ -1505,7 +1505,7 @@ So for as long as we've been doing video and television, there have been rods?
 I've seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that other people...
 
 [01:38:07] Art Bell:  
-But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the '30s or the '40s and look at some motion pictures or whatever, and find rods. Then I'm trying to determine are they relatively new or have they always been here?
+But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the '30s or the '40s and look at some motion pictures or whatever, and find rods? Then I'm trying to determine are they relatively new or have they always been here?
 
 [01:38:22] Jose Escamilla:  
 No, they've been here. They've definitely been here. I haven't seen any footage from the '40s or '50s, you know, aside from Trevor James Constable's infrared photographs of rods, you know. But I've had other people that said, Hey, Jose, there's this movie with John Wayne where they open up the bomb thing that drops the bombs, and we see our rod fly right through before they drop the bombs, you know. And this was an old John Wayne movie, so I haven't seen the footage myself, but you know, I get reports, so you know, there's people out there.
@@ -3107,7 +3107,7 @@ Oh, more than 25 or 30 years. I've seen these, you know, like you were saying, y
 Wow.
 
 [02:59:07] Caller 12 (Tim):  
-And you know, one thing though that I would like to comment on that, as time goes on, you know, I've have observed all of the elements, and also I'd like to say that I'm an Urantia Book reader, and you know I believe that our dimensional state are collapsing, and the third, the fourth, and the seventh dimensions are kind of collapsing in on us, and because of that effect, you know I've often played with the idea that very possibly this Earth has been covered, the Earth that we know as land here in America has been covered with an ocean in ancient times. You know, could it be a dimensional shifting and through various kinds of vortex areas that these maybe not be real in our dimension, but it's the passing through the dimensional states, and they're actually fish swimming in the ocean.
+And you know, one thing though that I would like to comment on that, as time goes on, you know, I've have observed all of the elements, and also I'd like to say that I'm an Urantia Book reader, and you know I believe that our dimensional state are collapsing, and the third, the fourth, and the seventh dimensions are kind of collapsing in on us, and because of that effect, you know I've often played with the idea that very possibly this Earth has been covered, the Earth that we know as land here in America has been covered with an ocean in ancient times. You know, could it be a dimensional shifting and through various kinds of vortex areas that these maybe not be real in our dimension, but it's the passing through the dimensional states, and they're actually fish swimming in the ocean?
 
 [03:00:01] Art Bell:  
 Yep. Well, from the desert of the sea, I would have to say I agree with you.

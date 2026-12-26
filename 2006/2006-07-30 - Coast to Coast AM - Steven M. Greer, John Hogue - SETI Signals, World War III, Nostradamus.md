@@ -459,7 +459,7 @@ Well, Israel is not going to give up its atomic weapons. I think we both know th
 Yeah, and and they shouldn't in the situation that is existing now. But at the same time, the situations that is existing now and understandably created that arsenal, which could be triggered in what's called the Samson effect, where they would basically unload their nuclear weapons across the Middle East if they felt that they were going to go down. The Samson option is called, and in knowing the mythology of the Bible, Samson, when he was blind and and and made a slave, pushed the pillars of the Philistine palace and collapsed the entire palace on all of his enemies.
 
 [01:29:07] Art Bell:  
-Can you foresee a situation, John, where Israel would use a nuclear weapon if, for example, Jerusalem were hit hard. I just, you know, I'm very concerned about what's going on right now, and I just have this terrible feeling that Hezbollah probably has a way to hit Jerusalem. Now, would that be a potential trigger?
+Can you foresee a situation, John, where Israel would use a nuclear weapon if, for example, Jerusalem were hit hard? I just, you know, I'm very concerned about what's going on right now, and I just have this terrible feeling that Hezbollah probably has a way to hit Jerusalem. Now, would that be a potential trigger?
 
 [01:29:27] John Hogue:  
 They won't hit Jerusalem. In fact, Jerusalem's probably one of the safest cities to be in in this mess because all three groups claim Jerusalem as their city.

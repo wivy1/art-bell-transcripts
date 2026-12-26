@@ -89,7 +89,7 @@ That isn't me.
 That isn't me. So it's there's a real battle right now going with back and forth and back and forth trying to reach a balance between what's reasonable and what's unreasonable in this regard.
 
 [00:07:23] Art Bell:  
-Without telling you where I stand, Lauren, where do you stand on both downloading of music and motion pictures.
+Without telling you where I stand, Lauren, where do you stand on both downloading of music and motion pictures?
 
 [00:07:31] Lauren Weinstein:  
 Well, I think that clearly both of those industries have a real serious problem when it comes to piracy, and I am not in favor of piracy.

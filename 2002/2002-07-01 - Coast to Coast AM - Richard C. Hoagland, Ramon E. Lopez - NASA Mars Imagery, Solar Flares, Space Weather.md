@@ -659,7 +659,7 @@ Huh.
 And we know that in historical times there have been even larger flares. In 1859 there was a doozy of a flare. It's kind of hard to say exactly how big it was because we didn't have the kind of instruments we have now. But we do know that that was one of the hugest events in history because that produced a tremendous magnetic storm with aurora seen down in Havana, Cuba.
 
 [00:52:11] Art Bell:  
-Well, this is a very controversial thing, but airline passengers-that's one thing. They may have risk for one of those super flares, a very small risk. But what about pilots, co-pilots, and what about flight stewardesses and people who work on the airlines and spend all their time at altitude when they go through a solar maximum, and they're going from New York to Los Angeles and back a couple, few times every day, whatever. I would think that their exposure would be in a different category, wouldn't it?
+Well, this is a very controversial thing, but airline passengers-that's one thing. They may have risk for one of those super flares, a very small risk. But what about pilots, co-pilots, and what about flight stewardesses and people who work on the airlines and spend all their time at altitude when they go through a solar maximum, and they're going from New York to Los Angeles and back a couple, few times every day, whatever? I would think that their exposure would be in a different category, wouldn't it?
 
 [00:52:41] Ramon E. Lopez:  
 It is, and in fact, there is increasing attention given to this. The European Union has passed regulations, in fact, that limit the amount of exposure that pilots and flight attendants can have in a given year.

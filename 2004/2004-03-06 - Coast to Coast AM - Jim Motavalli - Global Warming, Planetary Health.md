@@ -2024,7 +2024,7 @@ Hello. This is Olin in Culver City, listening to KOGO San Diego.
 Yes, sir.
 
 [02:44:41] Caller 18 (Olin):  
-At the Yellowstone National Park, a large volcanic magma intrusion is raising the caldera floor. What do you think about drilling geothermal wells, pumping cooling water into the hot ground, and receiving hot steam to drive electric power turbines to produce hydrogen.
+At the Yellowstone National Park, a large volcanic magma intrusion is raising the caldera floor. What do you think about drilling geothermal wells, pumping cooling water into the hot ground, and receiving hot steam to drive electric power turbines to produce hydrogen?
 
 [02:45:04] Jim Motavalli:  
 You're talking about an intriguing technology that I have a lot of interest in. I mentioned much earlier in the show that I was in Switzerland visiting Swiss Re, but I also visited some Swiss scientists that were tying into geothermal energy there. And you wouldn't think of a cold country like Switzerland being able to tap into geothermal energy, but it's pretty much below all of us. We all know that the Earth has a molten core, and countries like Iceland, for instance, get majority of their heating from geothermal. And I think this is one of the energy sources of the future. As to generating hydrogen from it, I'd like to know more about that. I have not seen that proposed, but it's definitely a potential technology.

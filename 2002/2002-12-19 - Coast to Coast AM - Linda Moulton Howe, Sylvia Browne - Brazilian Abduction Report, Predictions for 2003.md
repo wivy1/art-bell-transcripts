@@ -833,7 +833,7 @@ And what you say. I mean, you don't stand in line to get on an airplane and joke
 No, no, no, no, no. And I do believe that thoughts are things. And I, you know, and you, and we've all seen this happen. You don't have to be psychic. You start always being negative, always expecting the worst, and guess what happens? You bring it to you. Thoughts are things.
 
 [01:14:55] Art Bell:  
-Well, then, how sure are you that that all of what's happening right now, or what you see in the next, say, fifty out fifty to a hundred years, is not being delivered to our doorstep by our own minds.
+Well, then, how sure are you that that all of what's happening right now, or what you see in the next, say, fifty out fifty to a hundred years, is not being delivered to our doorstep by our own minds?
 
 [01:15:12] Sylvia Browne:  
 Oh, I think everything in this reality is by our own minds. See, I've always said this: this is the world of the unreality. You know, I think Plato said it better than anyone. We're nothing more than the shadows on the wall of the cave. But we can also distort the shadows. We are what we think. People used to say, "Tell me what you eat, and I'll tell you what you are." I always say, "Tell me what you think, and I'll tell you what you are."

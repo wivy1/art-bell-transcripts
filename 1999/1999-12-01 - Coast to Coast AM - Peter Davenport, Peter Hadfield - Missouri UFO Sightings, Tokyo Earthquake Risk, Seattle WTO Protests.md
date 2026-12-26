@@ -326,7 +326,7 @@ And the lights, even at that close, was it must have been a very dark night.
 Yeah, it was dark here.
 
 [00:31:22] Art Bell:  
-David, just a question, if I may. If you had had a rock in your hand, was this object close enough to you such that if you'd thrown that rock, you could have hit it.
+David, just a question, if I may. If you had had a rock in your hand, was this object close enough to you such that if you'd thrown that rock, you could have hit it?
 
 [00:31:31] David Palmer:  
 No, I really don't know because the trees are off to us a little bit. And when I first seen it, I'm just guessing. I was stuck after I seen it, after it got close enough, I could actually see the lights. I was stuck. I mean, I was, I could not move. And I was out in the middle of the yard, and they were closer to the house. And I don't know. I honestly don't know. I was literally stuck.

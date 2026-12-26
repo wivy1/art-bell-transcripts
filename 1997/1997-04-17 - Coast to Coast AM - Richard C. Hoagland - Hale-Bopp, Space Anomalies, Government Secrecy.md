@@ -506,7 +506,7 @@ I don't care. The truth is stronger than.
 I do understand. I understand what you're saying. So go right ahead.
 
 [01:05:32] Richard C. Hoagland:  
-All their bags were packed. Okay. They were getting ready for a journey. Why do you pack your bag if you're going to be leaving your vehicle? Why would you possibly need anything of this earthly plane if you were going to a better place with a technology which certainly could do a lot more than you know current 20th century terrestrial technology can do, up to and including clothing.
+All their bags were packed. Okay. They were getting ready for a journey. Why do you pack your bag if you're going to be leaving your vehicle? Why would you possibly need anything of this earthly plane if you were going to a better place with a technology which certainly could do a lot more than you know current 20th century terrestrial technology can do, up to and including clothing?
 
 [01:05:56] Art Bell:  
 Well, that is a reasonable question. However, when normal people die and they're buried, they're generally put in their finest suits and all the rest of it. Sometimes buried with the materialistic articles that they, for some reason or another, want to be buried with. So there could be that.

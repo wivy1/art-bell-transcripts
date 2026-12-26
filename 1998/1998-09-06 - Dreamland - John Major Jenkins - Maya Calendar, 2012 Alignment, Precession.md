@@ -422,7 +422,7 @@ This is Laura in Deltona, Florida.
 Hi, Laura.
 
 [00:50:26] Caller 1 (Laura):  
-Hi. Yeah, I was just hearing you talking about it. In Revelation in the Bible, it talks about a new earth and new heaven, and also there's prophecies about the 2,000 years after creation, with Jesus and so on. Every 2,000 years, we're coming up to it again. And just your comment: Is there any prophecies in the Mayans that indicated that there would be a major turnover at our point two thousand years ago and now.
+Hi. Yeah, I was just hearing you talking about it. In Revelation in the Bible, it talks about a new earth and new heaven, and also there's prophecies about the 2,000 years after creation, with Jesus and so on. Every 2,000 years, we're coming up to it again. And just your comment: Is there any prophecies in the Mayans that indicated that there would be a major turnover at our point two thousand years ago and now?
 
 [00:51:04] Art Bell:  
 Yeah. In other words, I as I listen to you, John, one moment it sounds like you're talking about a spiritual awakening change, and then on the other, you're not ruling out a physical, a complete physical change. In other words, life ending and then again beginning.

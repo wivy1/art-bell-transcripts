@@ -1212,7 +1212,7 @@ It is, yes.
 It depicts the return of the Christ or Messiah to the top of the pyramid, the capstone on the pyramid. That device was probably recovered in America.
 
 [01:32:33] Art Bell:  
-By the way, are you aware that in Egypt, coming up on 2000, as 2000 comes upon us, they are going to replace the gold capstone on the Great Pyramid. Did you know that?
+By the way, are you aware that in Egypt, coming up on 2000, as 2000 comes upon us, they are going to replace the gold capstone on the Great Pyramid? Did you know that?
 
 [01:32:49] William Henry:  
 I did know that, and I'm not quite sure what to make of it. I'm not sure what purpose that's going to serve because

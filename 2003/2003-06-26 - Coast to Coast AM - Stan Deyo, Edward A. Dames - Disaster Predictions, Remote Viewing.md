@@ -895,7 +895,7 @@ But along with these practical skills comes the ability to let the mind adventur
 Absolutely. Brave new world.
 
 [01:30:40] Art Bell:  
-Brave new world. And so, is it always good to know the future, Ed. Do you think? I mean, you must have wondered about this a lot. I mean, are there some things better, just not known?
+Brave new world. And so, is it always good to know the future, Ed? Do you think? I mean, you must have wondered about this a lot. I mean, are there some things better, just not known?
 
 [01:30:55] Edward A. Dames:  
 I think so, and you do. We do. I agree with you. And I think your act your question is actually a statement. And I agree with you. And yes, this is a Pandora's box. But what would a world without secrets be like? I anything's better than what we have now.
@@ -1648,7 +1648,7 @@ Huh? Well, then we better get ready for some really big show in the skies, becau
 All right, I agree. I agree. Get ready. Get ready.
 
 [02:23:09] Art Bell:  
-What do you have any idea of how it might manifest itself when it really lets go with the next spectacular, or you know, four or five times from now when it really lets go.
+What do you have any idea of how it might manifest itself when it really lets go with the next spectacular, or you know, four or five times from now when it really lets go?
 
 [02:23:24] Edward A. Dames:  
 Well, because it's a real phenomenon, we can actually remote view it. We can look at the next sequences of events.

@@ -1061,7 +1061,7 @@ Great need. All right, so either slaves, food, or sex slaves.
 Yes. But like I say, there were great needs, far greater needs than our so-called gods here, who were very good.
 
 [01:15:06] Art Bell:  
-Now you claim, don't you, that our military, understands the nature, at least some of the nature, of these lower worlds and of the lizards.
+Now you claim, don't you, that our military, understands the nature, at least some of the nature, of these lower worlds and of the lizards?
 
 [01:15:18] Red Elk:  
 Sir, our military, some units of it, work side by side with these people, not only below, but here, up here, not just two, three miles or a quarter mile.

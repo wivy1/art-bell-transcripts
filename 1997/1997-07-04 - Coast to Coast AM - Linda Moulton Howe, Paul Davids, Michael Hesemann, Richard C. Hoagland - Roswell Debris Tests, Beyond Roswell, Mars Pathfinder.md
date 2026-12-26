@@ -416,7 +416,7 @@ Well, I also saw a very nice cartoon in which it showed two aliens in a saucer. 
 I love it. I love it. I mean, everybody makes jokes about it all over the world. So, I mean, the U.S. Air Force definitely did a very great contribution to comedy, and I congratulate them for it.
 
 [00:55:16] Art Bell:  
-I see. All right. So, you think that 95% chance it is authentic? My next question is: Do you think the cameraman, so important, is going to finally decide to come forward and tell his story.
+I see. All right. So, you think that 95% chance it is authentic? My next question is: Do you think the cameraman, so important, is going to finally decide to come forward and tell his story?
 
 [00:55:34] Michael Hesemann:  
 You know the nice Chinese proverb, and it says it is difficult to prophesy, especially the future. And I can't tell you, I just don't know. I know the situation in which he is living. He is living in a neighborhood of retired military people like him. And you know, besides of his pension, besides of whatever legal follow up, because at least you know he got a large amount of money and didn't pay the tax for it. And the real reason why he is not going public is that he didn't want his neighbors to think that he did something illegal, something wrong. He doesn't want to be isolated in the neighborhood and the community where he's living and where his friends are and everything. And this is the main reason.
@@ -1445,7 +1445,7 @@ Right? And well, with so much disinformation, it's hard to trust any image, real
 Well, it's to me, it's scary how easy it would be to create the illusion that what we're seeing is from Mars.
 
 [02:22:54] Caller 1 (Jim):  
-I think your idea is plausible and possible. And what I'm hoping will happen tonight, Mr. Hoagland, what I'm hoping previous satellites, or however you call them, that were sent to Mars, is it possible that the last one, which apparently disappeared, is it possible that that whole disappearance was engineered, and it is in fact on Mars today.
+I think your idea is plausible and possible. And what I'm hoping will happen tonight, Mr. Hoagland, what I'm hoping previous satellites, or however you call them, that were sent to Mars, is it possible that the last one, which apparently disappeared, is it possible that that whole disappearance was engineered, and it is in fact on Mars today?
 
 [02:23:18] Richard C. Hoagland:  
 No, it was not designed to be a lander. It was an orbiter. But you raise a really profound point, which is this: the Mars Observer orbiting spacecraft was designed to get us one-meter color pictures of selected portions of the Mars surface.

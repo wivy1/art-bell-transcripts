@@ -86,7 +86,7 @@ Well, describe as best you can what occurred.
 Well, we had stayed one night in Atlixco, and we were going into an area where we could be closer to the volcano and really watch what was going on. A little place called Campo Marconi. We'd been there many times before. We'd had several sightings there, so we thought this is great. The only thing was, was the volcano, which had been steaming in the morning, erupted, and it sent ash and all this debris and everything else all over. We were camped seven miles from the base of it as it was going off, and all night long we had hot ash falling in our faces. So it was a phenomenal experience. It's something that most people say were crazy, but
 
 [00:08:43] Art Bell:  
-What is that like? I mean, you said hot ash falling in your face. What is it? Wouldn't the my well, that's me. I would run. I would say. I mean, at that point, how could you know you were not in the middle of a major Eruption, something that that might have killed you.
+What is that like? I mean, you said hot ash falling in your face. What is it? Wouldn't the my well, that's me. I would run. I would say. I mean, at that point, how could you know you were not in the middle of a major Eruption, something that that might have killed you?
 
 [00:09:02] Brit Elders:  
 You know, sometimes you just know something within.

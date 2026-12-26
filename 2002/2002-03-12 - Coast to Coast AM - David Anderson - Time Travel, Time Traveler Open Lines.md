@@ -1822,7 +1822,7 @@ All right. Again, your first experiment involved clocks, and that was very drama
 The third, we've been working with different strains of bacteria, trying to. We've demonstrated on a living plant organism that our field, other than the 90% kill rate, can actually accelerate a living a process in a living plant organism. Now we're moving on into a single single-celled organisms and different types of bacteria, we have not made a very controversial point. Without surrounding us, we have not made, nor do we intend very soon to make a step to vertebrate animal testing, which is is a is a big move. That's something that's not on the horizon probably for at least a year or two.
 
 [01:42:19] Art Bell:  
-You know that's really interesting. Most there's a great deal. It's very controversial of of animal experimentation that goes on. Why are you hesitant yet to give it a try? I mean, after all, just an animal. I'm taking a position I don't believe, and I'm just throwing it at you. Why is it not irresistible for you.
+You know that's really interesting. Most there's a great deal. It's very controversial of of animal experimentation that goes on. Why are you hesitant yet to give it a try? I mean, after all, just an animal. I'm taking a position I don't believe, and I'm just throwing it at you. Why is it not irresistible for you?
 
 [01:42:46] David Anderson:  
 Well, it is. What's interesting? It is very, very tempting to us. First off, we know that we can produce performance, repeatable performance and results inside our field. We know we can do that, but we don't understand all the reasons why. Like I said, sometimes we don't understand why it requires less power than we expected to. We also have that the risk to living organisms. We would like to understand more about why the field does what it does. Why does it? When we slow down the time rate, why does the field collapse and and kill these living living these plant seedlings? You know, why does the reason why they the reason why the plant seedlings are damaged is is because the field the boundary of the field actually collapses. So the core of the field becomes much smaller, and any plant seedling outside of that smaller core gets cooked, or or is damaged, whichever way you want to look at it.
@@ -2281,7 +2281,7 @@ Okay, well that's enough. Let's hold it right there. A pulse to stabilize. Does 
 Yeah, actually, actually we do that today. When I talk about modulating the field with our with with our laser array, we do have a pulse configuration employed today. All right, we're still experiencing many problems with stability when we retard or slow down the time rate.
 
 [02:11:11] Art Bell:  
-All right, what about transportation from one physical location to another, not just through time, but through space, obviously as well.
+All right, what about transportation from one physical location to another, not just through time, but through space, obviously as well?
 
 [02:11:19] David Anderson:  
 Well, what's interesting is, and people are surprised by this comment. The approach of our technology today, as we understand it, does not allow that. And many people that puts a contradiction in their mind. But but

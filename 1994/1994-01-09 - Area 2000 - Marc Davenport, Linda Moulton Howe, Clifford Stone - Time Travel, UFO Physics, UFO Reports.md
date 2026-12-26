@@ -42,7 +42,7 @@ So what you're saying, it could be satellites from, let's say, the Soviet Union 
 And the objects of unknown origin I find most fascinating, because if they were of Soviet origin, the Soviets would have been just as capable as we are to determine the point of impact that their space debris would have impacted with the Earth. If we recovered that space, those objects belonging to the Soviet Union, and didn't return them, I'm sure that the Soviet Union would have filed an official protest through the United Nations, because we are a party to various U.N. resolutions and U.N. agreements on the return of space debris if it survives the entry into the atmosphere.
 
 [00:07:55] Linda Moulton Howe (recording):  
-During your military duty, did you ever know for a fact or see documentation of an unknown object that fell under Project Moon Dust and Project Moon Blue Fly that actually was, from your point of view, from somewhere else outside this planet.
+During your military duty, did you ever know for a fact or see documentation of an unknown object that fell under Project Moon Dust and Project Moon Blue Fly that actually was, from your point of view, from somewhere else outside this planet?
 
 [00:08:18] Clifford Stone (recording):  
 Oh, I'm pretty sure we had several situations where that happened. I even have documentation on cases that go back into the '60s, but to this day, the military, the intelligence community, will not talk about. We have a case in Pittsburgh. I was at Laughlin Air Force Base when they brought that in. I didn't get to see the object. It was covered with canvas.

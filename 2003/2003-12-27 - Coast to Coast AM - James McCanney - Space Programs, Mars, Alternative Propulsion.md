@@ -746,7 +746,7 @@ It's a crashingly good point.
 I mean, these are all just logical conclusions.
 
 [00:59:03] Art Bell:  
-Do you? Do by the way, we spent some time on this last night. Do you have any thoughts on the probably now beginning to exceed two thirds, considering the fate of the vehicle, probably going past two thirds of the missions failing, some in very suspicious ways. What are your thoughts?
+Do you? Do by the way, we spent some time on this last night. Do you have any thoughts on the probably now beginning to exceed two thirds, considering the fate of the vehicle, probably going past two thirds of the missions failing, some in very suspicious ways? What are your thoughts?
 
 [00:59:23] James McCanney:  
 Oh, there's no question in my mind, and there never has been a question that that there is sabotage going on in outer space.
@@ -902,7 +902,7 @@ Well, we know that's darn well true. The Vatican does have that library. Father 
 Well, exactly, and that's one thing I believe I've done is finally discovered not only the basic principles of those scientific principles, but I've also discovered the source of energy, for example, for Tesla's tower, and it turns out to be the electric field of the sun, which is produced when the sun puts out an excess current of positive charge. There are electrons and protons and other ions in the solar wind, but it turns out there's an excess, a little bit more positive charge than negative charge, and when this blows out into the far distant regions of the solar system, it creates a large capacitor. And eventually, some of that current returns to the sun because you can't keep building up this charge forever. And that current comes back at least one place where we pass through in the month of August in the solar system.
 
 [01:16:07] Art Bell:  
-Well, this I buy into. There is clearly a source of energy as relates the Earth. There's no question about it. There is. There are differentials that apparently can be tapped. Now, why do you think nobody has gone to work like crazy on developing this technology. Why not?
+Well, this I buy into. There is clearly a source of energy as relates the Earth. There's no question about it. There is. There are differentials that apparently can be tapped. Now, why do you think nobody has gone to work like crazy on developing this technology? Why not?
 
 [01:16:35] James McCanney:  
 Well, we are strapped to an oil-based economy, and the people in charge of that. I mean, we have an oil president, and all of the industries and businesses that are built up around the world are based on this oil technology. If we start handing out energy for free, obviously there's going to be some economic impact here.
@@ -1160,7 +1160,7 @@ Right.
 And the atmospheric scientists who I follow all the time are struggling with trying to understand what they call the current balance in the atmosphere.
 
 [01:32:52] Art Bell:  
-Right, but I guess what I'm asking is these hurricanes are in some way important to the function of everything that's going on to our environment now. If we begin to tap power from the ionosphere, is it not possible there would be fewer or even no hurricanes suddenly, and that that certainly might have a profound effect on things.
+Right, but I guess what I'm asking is these hurricanes are in some way important to the function of everything that's going on to our environment now. If we begin to tap power from the ionosphere, is it not possible there would be fewer or even no hurricanes suddenly, and that that certainly might have a profound effect on things?
 
 [01:33:15] James McCanney:  
 Well, let's take an example of a hurricane, like say Floyd, big one.
@@ -1952,7 +1952,7 @@ This is very interesting. Is there enough here, do you think, Professor, to make
 I think it warrants looking into and asking the questions. Yeah. Yes, I do. But I don't have an answer for you.
 
 [02:29:57] Art Bell:  
-Yes. Do you understand how difficult it is for people like myself. And I watched our moon landings. I watched our first step on the moon live, and I never doubted for one second. Professor, do you understand how difficult it is for somebody like me to even begin to consider the idea that we never went, that it was all a ruse done in Hollywood or whatever?
+Yes. Do you understand how difficult it is for people like myself? And I watched our moon landings. I watched our first step on the moon live, and I never doubted for one second. Professor, do you understand how difficult it is for somebody like me to even begin to consider the idea that we never went, that it was all a ruse done in Hollywood or whatever?
 
 [02:30:25] James McCanney:  
 Well, I'm in the same boat as you. I watched all of that and bought it hook, line, and sinker all at the same time. It was much later that I started coming to these other conclusions.

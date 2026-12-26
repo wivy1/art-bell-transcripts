@@ -2113,7 +2113,7 @@ Well, look. If you get together with somebody like yourself and you go out into 
 Well, that's right. But it never really happened to any of us while we were out there. Certainly not as a group.
 
 [02:41:04] Art Bell:  
-How would you have explained to the family of the person that you had taken out of there, out there, if they were suddenly taken away? I mean, what would you have said to the family and the sheriff.
+How would you have explained to the family of the person that you had taken out of there, out there, if they were suddenly taken away? I mean, what would you have said to the family and the sheriff?
 
 [02:41:15] Ellen Crystall:  
 But the ships always bring people back, or almost always. Let's put it that way. Everybody knew what we were doing. I think most people understood the risks. And at one point, I did try and tell people, look, there's always a chance we can get abducted. If my more than being abducted, my worst fear, and it still is, is running after these things and have something happen to the craft where it actually crashes, because you know the military is going to be there in 10 minutes.

@@ -1010,7 +1010,7 @@ Well, now that is very interesting because I interviewed a very well-respected p
 Yes, and it works out very well. And you don't nest you don't have to have the equipment at your destination. Now, when I left in 2072, there's equipment set up at these vortices in Sedona and other places around the world. Now, when I go through that and come to this time, I just pop out in the middle of the desert. In the case of Sedona,
 
 [01:05:53] Art Bell:  
-I've always wondered about that. How are you able to be sure that you don't pop here inside a mountain or a building or concrete, or something awful like that.
+I've always wondered about that. How are you able to be sure that you don't pop here inside a mountain or a building or concrete, or something awful like that?
 
 [01:06:02] Caller 2:  
 Well, because we can go back to maps of the 20th century, and actually even earlier than that, we've got them archived on computer disks, and we know exactly where we can and cannot pop out.
@@ -3884,7 +3884,7 @@ You know what? You know what?
 Well, there's more.
 
 [02:56:47] Art Bell:  
-Well, let me suggest something to you. Let me hold on. Slow down. Did you know that our Defense Department requested permission to zap a satellite in orbit with a laser. Did you know that?
+Well, let me suggest something to you. Let me hold on. Slow down. Did you know that our Defense Department requested permission to zap a satellite in orbit with a laser? Did you know that?
 
 [02:57:03] Caller 34 (Bill):  
 Yes, I do.

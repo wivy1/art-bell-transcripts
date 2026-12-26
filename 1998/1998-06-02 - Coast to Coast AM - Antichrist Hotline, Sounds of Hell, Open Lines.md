@@ -2809,7 +2809,7 @@ All the Jews, you mean?
 I think it's more like the ones that actually go out and, you know, talk about it and do stuff to make.
 
 [02:11:16] Art Bell:  
-What's the difference between talking about it and thinking about it.
+What's the difference between talking about it and thinking about it?
 
 [02:11:19] Caller 35:  
 Well, because then that affects people around them.
@@ -3907,7 +3907,7 @@ And where is it? Where is it that he wants the internet? He wants it in every cl
 Well, I'm just saying. I feel like if it's all true, which you know, I pray, hope, and pray because I'm a religious Christian, you know, and I believe in Jesus Christ. And
 
 [02:37:14] Art Bell:  
-Well, then, what do you think about the fact that all night long I open, I open an antichrist line, I get nothing but zillions of antichrist.
+Well, then, what do you think about the fact that all night long I open, I open an antichrist line, I get nothing but zillions of antichrist?
 
 [02:37:20] Caller 41:  
 They're all. They've all been. It's all been corrupted. Even the kids going around. It's. It's the people that have come into power have corrupted it and put in this evil seed in even these kids now, and that's just only going to increase, in my opinion. But I feel that that's who it is, and in my heart of hearts, I really feel that. And I, he's so quiet; he doesn't do anything because he's waiting.

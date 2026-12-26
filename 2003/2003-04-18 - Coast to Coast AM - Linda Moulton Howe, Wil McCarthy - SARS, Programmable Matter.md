@@ -69,7 +69,7 @@ Have we found it naturally in animals?
 Not yet. They're looking. This is what they are.
 
 [00:28:26] Art Bell:  
-Well, shouldn't we? But if that's true, Linda, shouldn't we have a million monkeys that we could find with this before the humans got it.
+Well, shouldn't we? But if that's true, Linda, shouldn't we have a million monkeys that we could find with this before the humans got it?
 
 [00:28:32] Linda Moulton Howe:  
 See, it may-we don't know what animal this stewed itself up in, and this is why they've got WHO and other investigators right now in Guangdong Province. They really would like to see if they can find the animal that has this virus in its blood.
@@ -897,7 +897,7 @@ That's right.
 And we do this in an effort to make ourselves more comfortable, to make ourselves more powerful, so that our environment doesn't overwhelm us.
 
 [01:35:42] Art Bell:  
-And entertain ourselves. You said it yourself. TV. A lot of people spend four or five hours every single day plastered in front of the one-eyed monster, escaping otherwise reality. So how big a step for them is it from that, or from going to a movie or other escapisms, into something as tangible as you're talking about, which is a whole, in essence, artificial, comfortable, really cool world.
+And entertain ourselves. You said it yourself. TV. A lot of people spend four or five hours every single day plastered in front of the one-eyed monster, escaping otherwise reality. So how big a step for them is it from that, or from going to a movie or other escapisms, into something as tangible as you're talking about, which is a whole, in essence, artificial, comfortable, really cool world?
 
 [01:36:09] Wil McCarthy:  
 Well, I do want to shy away from the word artificial because it is real.

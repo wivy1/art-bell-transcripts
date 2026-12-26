@@ -972,7 +972,7 @@ Did you run the tape?
 You ran the tape, and Stacy's reaction and the lack of explanation.
 
 [01:14:38] Art Bell:  
-How many times do you send somebody out to one of these very odd stories, and then there's obviously something to it, as there apparently was in this case. And how does that affect your correspondents?
+How many times do you send somebody out to one of these very odd stories, and then there's obviously something to it, as there apparently was in this case? And how does that affect your correspondents?
 
 [01:14:53] Jim Forbes:  
 Scott Lasky, another one of our correspondents, he and I were speaking hours ago about just that, he had just come back from Mexico, as a matter of fact, and was doing a story on two teenagers who have the syndrome that essentially, in a nutshell, produces one to look like a werewolf to develop the hair.

@@ -645,7 +645,7 @@ I'll stay on the frequency. Over.
 Okay.
 
 [00:38:02] Art Bell (recording):  
-So he just wanted everybody notified that he's an unauthorized balloon launch, right? And let him know I'm okay. And how long from that point until he drifted over this other fellow sitting in his lawn chair who looked up and saw Larry drifting along.
+So he just wanted everybody notified that he's an unauthorized balloon launch, right? And let him know I'm okay. And how long from that point until he drifted over this other fellow sitting in his lawn chair who looked up and saw Larry drifting along?
 
 [00:38:16] Mark Barry (recording):  
 Oh, I think it went on for another hour or more, even. I don't know the exact time, but you know what amazes me is is his calmness in the whole thing. Here, his ground crew is freaking out; nothing is going right, and he's just enjoying the view.
@@ -1328,7 +1328,7 @@ Right.
 That's the number one question, and much to my absolute amazement, because I was an agnostic when I came into this work, much to my amazement, they can do it and they can do it in spades, and I'll give you lots of examples and stories of data that just are breathtaking with the kinds of findings that they do.
 
 [01:20:11] Art Bell:  
-Now, what was it like running these controlled experiments and having it dawn on you that this was real.
+Now, what was it like running these controlled experiments and having it dawn on you that this was real?
 
 [01:20:20] Gary E. Schwartz:  
 Oh boy, it was amazing because, first of all, in this kind of work, you have to be prepared for surprises.

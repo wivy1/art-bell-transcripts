@@ -1337,7 +1337,7 @@ Yeah.
 In other words, when, for example, when the air falls from a thunderstorm and hits the ground, it moves out laterally in one direction. With a tornado, you have circulation, so the damage would be in a different type of pattern. And weather researchers or the people that go out and do damage surveys will look for this. They'll go and look at the weather data and see which way the wind was blowing and see if the damage relates to that. Of course, today there was no question; it was straight line winds.
 
 [01:06:22] Art Bell:  
-All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm.
+All right. Here in the desert, we have these things called dust devils, and they always they look for all the world like miniature tornadoes. Now, what is the difference in the physics, if there is a difference, between a dust devil and a tornado that's formed as a result of a or you know comes from is mothered from a thunderstorm?
 
 [01:06:46] Warren Faidley:  
 Well, they're both rotating columns of air. They're both a type of vortices. The difference is a tornado is associated with a thunderstorm,

@@ -1133,7 +1133,7 @@ Okay. Badlands.
 Just a studier of a lot of these secret societies because living in New Mexico, you get a lot of the government rule and stories being passed around by people who are involved in government. As far as the Masons are concerned, there are societies that are above them that have been holding onto the secrets of supposedly mankind and the things that have been happening to us for the last six to eight thousand years. But the highest.
 
 [01:08:10] Art Bell:  
-Do you believe that? I mean, in your studies, do you believe there are organizations that literally know the secret of the origins of mankind.
+Do you believe that? I mean, in your studies, do you believe there are organizations that literally know the secret of the origins of mankind?
 
 [01:08:18] Caller 8:  
 Not only are they the secret of the origins, but where they are leading us now. I mean, it goes that far. The Brotherhood of the Snake or the Brotherhood of the Dragon.
@@ -2690,7 +2690,7 @@ You were a member.
 I was a member of the Solar Temple, but thank God I wasn't there at that time. I was living in San Jose, California, and sort of got involved with the Solar Temple. Flew to Canada, about an hour out of Montreal. Actually picked up at the airport by some people, and taken to an incredible house outside of Montreal, and spent 10 days with them with Luc Jouret, which was.
 
 [02:02:23] Art Bell:  
-May I back you up just a little bit. What compelled you to become interested in and approach the Solar Temple?
+May I back you up just a little bit? What compelled you to become interested in and approach the Solar Temple?
 
 [02:02:29] Caller 21:  
 I was invited to attend a presentation about the Templars at actually a Unity Church in San Jose, and you know they were they said they were a an organization, you know if you go all the way back to medieval times we know who the Templars were, but they're saying that the Templars there've been resurgences of Templar activity over the centuries, and that this Templar organization was an organization that would be helping people on Earth to kind of transform their lives, getting ready for the new millennium. In other words, doing good work, you know, good work for people and helping people kind of change their lives and do good things. Yeah, it was very kind of an interesting 10 days.

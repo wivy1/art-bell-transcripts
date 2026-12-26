@@ -1514,7 +1514,7 @@ How did you do with that?
 Well, that's not easy. I mean, it can put you through moods. Yeah. I, you know, the good parts, that's great. You get a big kick out of doing that. The bad parts, it's tough. It's tough. And sometimes, you know, it's a masochistic thing. I think writing in general is masochistic. I think that anybody wants to go live that kind of life is should you know you should let them go because don't try talking to him because it's a ridiculous thing. You're alone. Life is going by outside your window while you're sitting there writing these books, and these books seldom get read. I mean, you know, you're dealing in television, you're dealing with 20 million people in the audience. You're dealing in books. You're dealing with 30,000 books. It's like it's almost ridiculous after two years. And sometimes you don't even get them published. But the point is that you're reliving, you're creating a life that's not yours, and you're living it vicariously through your book, and that's kind of odd.
 
 [01:33:32] Art Bell:  
-Now, again, do you think that if that which you will not talk about tonight had truth in it that writing a book and getting it published would put you in a safer place once it got published, once it was out there, once it was public, once it was all laid out, sort of that it would be safer for you.
+Now, again, do you think that if that which you will not talk about tonight had truth in it that writing a book and getting it published would put you in a safer place once it got published, once it was out there, once it was public, once it was all laid out, sort of that it would be safer for you?
 
 [01:34:03] Chuck Barris:  
 If no, I never even considered that.

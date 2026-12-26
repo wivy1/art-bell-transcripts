@@ -3454,7 +3454,7 @@ Hello. Your prediction, should you make it, will be number forty-six.
 Let's see here. I've been giving this a lot of thought, and I still think that if George Bush's numbers go down to a certain point, that they're going to magically find where those weapons of mass destruction went to from Iraq. I think they're over there, and I think they're across the border in Syria. And reason being is he had an awful long time to get rid of that stuff before George moved in on him.
 
 [02:46:56] Art Bell:  
-Well, it's true. Well, suppose we got really good, hard, clear intelligence that there were masses of weapons of mass destruction that, in fact, had gone to Syria and are in Syria now. What do you think the president of the United States would order, with regard to action on that level. Suppose we actually got Saddam and twisted his thumb to the left enough, so he told us they were in Syria. What would we, as a nation, then do? Would we attack Syria? Would we demand they be turned over, or else what?
+Well, it's true. Well, suppose we got really good, hard, clear intelligence that there were masses of weapons of mass destruction that, in fact, had gone to Syria and are in Syria now. What do you think the president of the United States would order, with regard to action on that level? Suppose we actually got Saddam and twisted his thumb to the left enough, so he told us they were in Syria. What would we, as a nation, then do? Would we attack Syria? Would we demand they be turned over, or else what?
 
 [02:47:35] Caller 47:  
 Well, I think we'd have to. I think we'd have to go and dig them up and prove to the world that they're there.

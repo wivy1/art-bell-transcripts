@@ -3317,7 +3317,7 @@ Living on the other side. Okay.
 Absolutely.
 
 [02:50:07] Caller 8 (recording):  
-Another thing, did you happen to have any feelings of that things that you had left things undone here in this life on the other side.
+Another thing, did you happen to have any feelings of that things that you had left things undone here in this life on the other side?
 
 [02:50:17] Pamela Reynolds (recording):  
 Yes, I did.

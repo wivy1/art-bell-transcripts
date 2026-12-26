@@ -790,7 +790,7 @@ This is Mark in Little Rock. How are you doing?
 Okay, Mark.
 
 [01:35:47] Caller 13 (Mark):  
-I was listening to your show the past couple hours, and I wanted to talk about Bill Clinton. What is it? What will it take for him to vindicate himself of all these allegations and everything, everything that's going on around him right now.
+I was listening to your show the past couple hours, and I wanted to talk about Bill Clinton. What is it? What will it take for him to vindicate himself of all these allegations and everything, everything that's going on around him right now?
 
 [01:36:04] Art Bell:  
 Since you're in, I don't know, I don't have that answer. But you're in Little Rock, and I assume he's got a lot of support in Little Rock.
@@ -1540,7 +1540,7 @@ Violet skies.
 Violet skies.
 
 [01:56:30] Caller 24 (Bonnie):  
-Yes, there was a planet somewhere, and it had violet skies. How would it affect, the photosynthesis of the of the, things.
+Yes, there was a planet somewhere, and it had violet skies. How would it affect, the photosynthesis of the of the, things?
 
 [01:56:40] Art Bell:  
 Well, it would depend on the makeup of the nature of the violet, light. I would presume there would be a very great effect indeed.

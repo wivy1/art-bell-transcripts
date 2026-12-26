@@ -1205,7 +1205,7 @@ Exactly.
 Yeah, I think that would bring about something, and it's certainly a very exciting way to go ahead. Yeah.
 
 [01:22:27] Art Bell:  
-Now, how likely is it that as time passes, all this array of connections that you liken to a like a hairbrush, a teeny weeny little hairbrush, will begin connecting to nerves. In other words, will begin forming connections that at the moment of the operation were not fully complete and sort of grow into it as it were. Is that likely?
+Now, how likely is it that as time passes, all this array of connections that you liken to a like a hairbrush, a teeny weeny little hairbrush, will begin connecting to nerves? In other words, will begin forming connections that at the moment of the operation were not fully complete and sort of grow into it as it were. Is that likely?
 
 [01:22:54] Kevin Warwick:  
 I think it is. Philip Kennedy's work at Emory. He had been working really with single electrodes with stroke victims, and there the results after a while implied very heavily that that was going on. I tend to feel that probably what happens is if your body, particularly your brain, feels it is gaining something from this piece of technology, then it tends to go for it, and it may well grow together very much. If conversely it feels it's doing something negative, then it probably tries to reject it. So we're particularly excited about looking at giving me extra sensory input, which is one of the things we want to do: ultrasonic senses, which humans don't have. And then I think we may well see that the nerves start to link up more strongly with the technology, really become one with it.
@@ -1265,7 +1265,7 @@ At the moment, yes.
 At the moment, yeah. When I am connected, yeah, it's a different matter. It's linking myself up to the computer. If the computer is linked to the internet and the web, then it is opening things up in that route. I think if the previous caller referring to the possibility of governments and so on being very intrusive and maybe implanting people against their will and having them connected up all the time, that is a different matter. And that for sure, I think the caller there saying it's an invasion on privacy. I would agree completely. There are all sorts of ethical questions and issues.
 
 [01:33:04] Art Bell:  
-Yes. Well, then, how do you begin drawing the lines as the technology marches forward, thanks to people like yourself, and you get to the point where you have to draw those lines. How do you draw them?
+Yes. Well, then, how do you begin drawing the lines as the technology marches forward, thanks to people like yourself, and you get to the point where you have to draw those lines? How do you draw them?
 
 [01:33:15] Kevin Warwick:  
 Well, well, it's a difficult line to draw. It's only society, maybe, and society is different in different countries. Even what I was describing, an extrasensory input, an ultrasonic input, for me, it's something extra. Humans don't have that. It's sort of upgrading humans, and you might think, "Oh, that's negative. We shouldn't be doing that." But on the other hand, for somebody who's blind, then it could be good, not to repair their blindness, but to give them a different sense to allow to help them to move around, so you say. Well, should somebody be able to have this because they're blind, and somebody else not because they're not blind? It's a very, very difficult line to draw. And as with genetics and cloning, there are enormous issues, positives and negatives at the same time.

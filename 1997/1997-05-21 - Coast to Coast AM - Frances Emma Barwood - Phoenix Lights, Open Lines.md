@@ -3097,7 +3097,7 @@ Right. Huh. So now, see, that amazes me because if as many people supposedly has
 Mm-hmm. Oh yeah, it's been on.
 
 [03:09:15] Caller 30 (Morris):  
-Why is this so much of a supposed denial, we'll say.
+Why is this so much of a supposed denial, we'll say?
 
 [03:09:20] Art Bell:  
 I'm not sure it's exactly a denial because they can't deny what's captured on film. What they're saying is, the city is saying we don't have the facilities to investigate that. We don't investigate that kind of thing. We can't do it. They're saying the air force ought to do it. The air force is saying we don't investigate that kind of thing. And I'm sitting here thinking, well, if the city fathers of a city that size don't care that something that big is hovering over them, that nobody knows what it is, then what good are they? And if the air force, who is supposed to be protecting our skies and our national security, isn't concerned about something that big hovering over major U.S. cities airspace, then what? Then what good are they?

@@ -167,7 +167,7 @@ Well, good morning. Our guest is David John Oates, and what you have ahead? Oh, 
 Yes, yes, I am, sir.
 
 [00:22:50] Art Bell:  
-Okay, good. David, let's see. What would you think is proper to begin with, in terms of trying to give people sort of a beginning idea, those who have not heard it, what reverse speech is.
+Okay, good. David, let's see. What would you think is proper to begin with, in terms of trying to give people sort of a beginning idea, those who have not heard it, what reverse speech is?
 
 [00:23:05] David John Oates:  
 Okay. Well, you know, I did have the fire tape queued up, but let's go before that. This is a classic example of what reverse speech is. This is a segment taken 10 years ago, when I first began my work, and I'm saying forwards, I've been suddenly thrust into this role where people come to me and say, "David, I want to know what's going inside my head." Here we go. Been suddenly thrust into this role where I have people coming to me and saying, "David, I want to know what's going on inside my head," and I think, "Funny, hell, you asking me? All I do is play tapes backwards." Right, and I'm not the giver. And where I say forwards, all I do is play tapes backwards. I mean, you play that section backwards and in reverse. I'm saying, "Look at that, all I am inside." There's a little bit of give between the "look at that" and the "all I am inside." So here we go. Look at that, think you can hear that fairly clearly.
@@ -449,7 +449,7 @@ Extremely clear reversal.
 Yes, yes, it is. And as I say, once every 10 seconds of speech, I keep on saying that over and over again. But it's just the reality of the situation, and I personally believe that once this technology is accepted, it will cause monumental shockwaves throughout society because it means that the human mind is no longer private, and all the secrets that we have been trying to find for decades, certainly ever since the tape recorder has been invented, is now available for anyone to come and hear.
 
 [00:51:41] Art Bell:  
-Well, David, are you surprised that they tried to burn you out.
+Well, David, are you surprised that they tried to burn you out?
 
 [00:51:45] David John Oates:  
 I'm not anymore. No, I really wasn't. Well, I was surprised at the time. Yeah, I mean, I came to America very naive. I must admit, I kind of figured everyone will be thrilled to bits about this. And but I've begun to see that the that people have a strong, invested interest on keeping their secrets hidden. And any technology that reveals that is has got to be extremely threatening to the power structures. That I can't see how our society can survive unless we come to a state of truth and honesty and candority. But you know, maybe that's just my naivety.

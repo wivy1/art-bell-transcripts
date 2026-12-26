@@ -395,7 +395,7 @@ And what was the book supposed to be about?
 What the contemporary revelatory experience: how they or whomever, how a higher intelligence is trying to convey certain messages to us. I say it's been one of my best-selling books. It's the book that wherever I go, even today, it came out in seventy-two or three. People still come up and say it changed their life. It gave them comfort. It gave them inspiration.
 
 [00:41:53] Art Bell:  
-Well, give me some of it. I mean, what exactly? What are the motivations for not appearing, you know, in the famous White House lawn on the famous White House South Lawn or whatever, but conveying the information rather in the manner in which it is apparently conveyed, you know. So what? Why?
+Well, give me some of it. I mean, what exactly? What are the motivations for not appearing, you know, in the famous White House lawn on the famous White House South Lawn or whatever, but conveying the information rather in the manner in which it is apparently conveyed, you know? So what? Why?
 
 [00:42:15] Brad Steiger:  
 Well, okay, this has a snapper ending to it.

@@ -574,7 +574,7 @@ They don't know what to expect.
 They don't know what to, and that is that's the perfect frame of mind to have the experience. And I just challenge all skeptics out there to take a look for yourself. You know, Copernicus, you know, many years ago, made astronomical observations that put the sun at the center of our solar system. His contemporaries were so sure he was wrong that they even refused to take a look for themselves. He said, "Come, you know, take a look through my telescope and see for yourself." They were so convinced that wasn't possible that they even refused to look. I make the same challenge to all skeptics. You know, this is not about you know beliefs. It's about an experience that virtually everyone can have now. Have the experience and then decide.
 
 [01:11:57] George Noory:  
-Is there a physical part of the brain that helps induce this. I mean, if you're looking at somebody's head from above, where might this area be?
+Is there a physical part of the brain that helps induce this? I mean, if you're looking at somebody's head from above, where might this area be?
 
 [01:12:06] Allan Botkin:  
 Well, that's not clear. I'm not sure about the IADC experience itself. Although we can now find that out, we do know with neuroimaging studies that EMDR, standard EMDR, we get some drastic changes in what part of the brains are lighting up. When a person accesses a traumatic memory before eye movement, generally the more primitive parts of the brain, the survival parts of the brain, the limbic system and the occipital lobes tend to fire, and that's more of the here and now kind of part of the brain. And after eye movement, when the person accesses the same memory, the frontal lobes light up, which means that here and now reliving component has is no longer there, and the memory is more in the abstract.
@@ -889,7 +889,7 @@ I well, yeah, I had been asleep, and it actually woke me up. This voice woke me 
 Mm-hmm. There's a phenomenon called hypnagogic hallucinations, which occur when people are either just waking up or just falling asleep, and what happens is a person is partially awake and partially dreaming at the same time. And when in this state, dreams literally come alive in one's bedroom, and these can be extremely frightening. And you know, I've worked with hundreds of patients who have had these kind of experiences. I believe they're very different from ADCs. I believe they're very different. And in fact, with hypnagogic hallucinations, they are in fact dreams which occur when a person is partially awake.
 
 [01:40:28] George Noory:  
-How many different things are out there, doctor, that can do little things like this.
+How many different things are out there, doctor, that can do little things like this?
 
 [01:40:33] Allan Botkin:  
 How many different

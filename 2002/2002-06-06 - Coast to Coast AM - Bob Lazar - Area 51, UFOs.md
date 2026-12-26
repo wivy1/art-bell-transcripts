@@ -776,7 +776,7 @@ I understand.
 Well, you know,
 
 [00:44:36] Art Bell:  
-I do know, and I hate them too, and I just I refuse almost all of them. Every now and then I'll do one. I don't know why, but I hate them, and I especially hate television. No, I agree. However, your story is really important. It's so important. They're now going to finally do a movie about it. How do you feel about them doing a movie about you.
+I do know, and I hate them too, and I just I refuse almost all of them. Every now and then I'll do one. I don't know why, but I hate them, and I especially hate television. No, I agree. However, your story is really important. It's so important. They're now going to finally do a movie about it. How do you feel about them doing a movie about you?
 
 [00:45:01] Bob Lazar:  
 Well, you know, this is the third try. Initially, Columbia Pictures wanted to do a movie some years back, and they hired a writer and spent somewhere around $400,000 to pay this guy to write the story.
@@ -1973,7 +1973,7 @@ Fascinating.
 Just in free flight, there'd be no sound at all.
 
 [01:45:28] Art Bell:  
-Now, do you know? You say there were three emitters on each craft. Do you know offhand how these emitters in flight were manipulated to, for example, leave the ground and then begin propulsion that would take you horizontal or vertical or wherever you wanted to go. Do you know how that energy was manipulated?
+Now, do you know? You say there were three emitters on each craft. Do you know offhand how these emitters in flight were manipulated to, for example, leave the ground and then begin propulsion that would take you horizontal or vertical or wherever you wanted to go? Do you know how that energy was manipulated?
 
 [01:45:51] Bob Lazar:  
 Yeah, the craft operate in two modes. It's Omicron and Delta. Omicron is using a single amplifier to move the craft, and Delta uses all three amplifiers. Whenever a craft is near another gravitational source, such as the planet Earth or whatever, it's only using one amplifier to lift itself off the ground. The amplifiers are these, you know, like I said, or I keep using the word amplifier. The emitters are these, up four foot long, two foot diameter pieces of pipe, essentially held by a two or two and a half foot, three inch diameter, flexible pipe, and these hang in the bottom of the craft. One of them points down, and it produces a gravitational wave that will lift the craft off the ground. The other two are swung almost horizontally. So in the bottom of the craft, they're really pointing out in front of it.
@@ -2453,7 +2453,7 @@ But what kind of felt like metal though?
 Yeah, it was metal. Has that you know cold feeling to it? The surface didn't feel exceptionally smooth. It was aluminum is the only thing that comes to mind. Just you know unfinished aluminum. But I doubt it was actually that.
 
 [02:17:08] Art Bell:  
-But do you think there was there any sense of weight? In other words, did you ever have an opportunity to see anybody attempting to lift or move any of these craft, getting an idea of the kind of weight they were trying to move.
+But do you think there was there any sense of weight? In other words, did you ever have an opportunity to see anybody attempting to lift or move any of these craft, getting an idea of the kind of weight they were trying to move?
 
 [02:17:22] Bob Lazar:  
 No, I didn't. The only thing-the only thing that caught my eye in relation to weight was above the craft in the hangar. There was one of those suspension cranes with a hook on it, and it was rated at 10 tons because they had that in big bold lettering on the side. So that makes me think: well, if they in fact use that to move the craft, it weighs less than 10 tons. That's about as far as I can go on that. But I've heard people make comments that you know actually they only weigh a few pounds, but I don't think that could possibly be true. Number one is, you know, at different times moving into the craft, you're sitting on the extreme edge of it, and it would certainly teeter. Plus the amount of equipment they had moved into the craft, lights and whatnot, for investigation of it, it makes me think it's something of some pretty sizable weight. It's not, you know, it's certainly not a flyweight piece of material.

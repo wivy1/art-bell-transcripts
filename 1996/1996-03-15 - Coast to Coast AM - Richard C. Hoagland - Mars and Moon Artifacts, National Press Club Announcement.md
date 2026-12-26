@@ -1083,7 +1083,7 @@ Keith, normally, as a matter of course, our webpage or my webpage takes on avera
 Yeah, lately because of the RealAudio and the video and software, it's been very popular, and we've been hitting about 50,000 hits a day, and we're getting about 12,000 to 15,000 different users per week that visit the site.
 
 [01:22:25] Art Bell:  
-So, right, what do you suppose is happening right now because people are saying the website is suddenly slowed to a crawl.
+So, right, what do you suppose is happening right now because people are saying the website is suddenly slowed to a crawl?
 
 [01:22:33] Keith Rowland:  
 Well, Art, this is what happens when you tell 20 million people to go to your website right away.

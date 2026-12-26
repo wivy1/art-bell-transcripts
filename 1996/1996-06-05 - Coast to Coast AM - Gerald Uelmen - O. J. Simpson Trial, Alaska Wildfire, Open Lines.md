@@ -2688,7 +2688,7 @@ Yeah.
 The answer is you already had the answer, sir. Nobody owns it.
 
 [02:59:26] Caller 42:  
-Okay, well then, why do you pay these companies these money to get access to it. Who do they give the money to?
+Okay, well then, why do you pay these companies these money to get access to it? Who do they give the money to?
 
 [02:59:35] Art Bell:  
 They keep the money. They provide access. They keep the money.

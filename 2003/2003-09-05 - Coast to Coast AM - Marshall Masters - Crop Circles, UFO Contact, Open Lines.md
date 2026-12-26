@@ -110,7 +110,7 @@ Of course, yeah.
 Well, that didn't happen, and from the August 10th on, the crop circle season in England came to screeching halt.
 
 [00:08:42] Art Bell:  
-That in itself is unprecedented, just to suddenly stop like that. Well, what do you imagine? Do you imagine crop circles have been prevented from being laid down? Do you think that that there has been some sort of contact between one of our governments and those laying down the crop circles. What are you imagining happened?
+That in itself is unprecedented, just to suddenly stop like that. Well, what do you imagine? Do you imagine crop circles have been prevented from being laid down? Do you think that that there has been some sort of contact between one of our governments and those laying down the crop circles? What are you imagining happened?
 
 [00:09:07] Marshall Masters:  
 Well, what I'm imagining happened was that there was a sequence building.
@@ -164,7 +164,7 @@ Where would this object have been? I mean, SOHO is one of our satellites. Where 
 This object would. It appears that it's we're in the vicinity of Venus. It's where this crop circle formation is generally predicting it's going to appear.
 
 [00:11:57] Art Bell:  
-All right, I'm going to just take a giant leap here. I mean, I'm trying to put all this together in my mind. Here come crop circles. Here come what appear to be messages, headers, the beginning of a message, the promise of some words, a comma. You're waiting for the next shoe to drop. It doesn't. It disappears. Various hints that would point toward what these messages were trying to say appear on satellites and then suddenly disappear. I mean, is this all headed down toward somebody else figured the message out and didn't want the last part of it to get here and so ensured that it didn't. Is that where we're going here?
+All right, I'm going to just take a giant leap here. I mean, I'm trying to put all this together in my mind. Here come crop circles. Here come what appear to be messages, headers, the beginning of a message, the promise of some words, a comma. You're waiting for the next shoe to drop. It doesn't. It disappears. Various hints that would point toward what these messages were trying to say appear on satellites and then suddenly disappear. I mean, is this all headed down toward somebody else figured the message out and didn't want the last part of it to get here and so ensured that it didn't? Is that where we're going here?
 
 [00:12:37] Marshall Masters:  
 Yes.

@@ -2808,7 +2808,7 @@ All right,
 And then we have Hubble and we have all the. I mean, this is a huge array of stuff. But this is what's really important. Why did why when they couldn't kill it financially? Don't you think it's cute that a couple days later they have a computer problem and it dies and disappears?
 
 [02:22:26] Art Bell:  
-Why would you think they would want to do that. In other words, they were leaving the moon. They were going on to investigate something that presumably doesn't have these structures on it. Why would they do it?
+Why would you think they would want to do that? In other words, they were leaving the moon. They were going on to investigate something that presumably doesn't have these structures on it. Why would they do it?
 
 [02:22:38] Richard C. Hoagland:  
 Maybe they weren't going to go to Geographos after all. Maybe they wanted to disappear from public and press view so they can go and look at something interesting.

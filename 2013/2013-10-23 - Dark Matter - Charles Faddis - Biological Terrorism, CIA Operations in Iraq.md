@@ -356,7 +356,7 @@ Well, in the case of a CIA operative, if he were to begin to turn, that would be
 You know, you're worried. Anytime you're worried about somebody who's been involved in that kind of stuff, you're not only worried about expertise, but you're worried about all the stuff that you carry around in your head, right? Because you carry around in your head the names of. We could talk all day about in generic terms about running assets, and nobody really cares because that that hasn't that business hasn't changed in a very long time. We start talking about identities of assets, or specific pieces of intelligence, or that kind of specificity. Then we're in a whole different
 
 [00:57:21] Art Bell:  
-Realm. When you leave the CIA, and you're going to embark on a new career, you're going to write books. Maybe you're going to go and talk shows like this, or CNN, or wherever you know end up. In other words, you're becoming media active. Does the CIA have a way of having a chat with you about where you can and where you cannot go.
+Realm. When you leave the CIA, and you're going to embark on a new career, you're going to write books. Maybe you're going to go and talk shows like this, or CNN, or wherever you know end up. In other words, you're becoming media active. Does the CIA have a way of having a chat with you about where you can and where you cannot go?
 
 [00:57:54] Charles Faddis:  
 What happens when if you're when you're working the way I was working, you're obviously undercover the entire time you're working because you know you don't run around overseas with a CIA badge.
@@ -818,7 +818,7 @@ Him. How about this? How about this? It seems to me, with what you've described 
 Well, you're. You know, there are certainly going to be some people that come out of the military that that have the characteristics of a case officer. But you're absolutely right. It's not sort of an automatic assumption that just because you were an infantry officer or a special forces guy that you can make it as a case officer. I mean, it's about the psychological characteristics. So, you know, I was in the army for a while. Had many classmates and many colleagues who had been in various military branches, but there are lots and lots of other people who are case officers who never had anything to do with the military. I mean, it tends to be a very eclectic group of individuals. You know, you got guys from all walks of life. I had a guy that actually that I relieved in one position. I came in; he was my predecessor. He his primary claim to fame before he joined the agency is that he had been effectively a backpacker and low level smuggler in South Asia for a number of years. Other guys that have been ski bums. You know, I mean, it kind of takes all kinds. It is a more than anything else. I mean, you got to be fit and you got to have certain skills, but more than anything else, it's a head game. So that comes down to the psychology of you know that you have to be able to deal with massive shades of gray, lots of ambiguity. You have to be able to change plans. You know, make a plan, scrap it on a you know in the middle of an operation, make up a new plan on the fly. Yeah, back to your point. Lots of guys that are in the military that are all great as long as they're in a structured environment and everything's black and white. You throw them into that world and they're lost. They have no clue what
 
 [02:20:51] Art Bell:  
-To do. Okay, I want to ask you about a different kind of spy, and those are the casually recruited ones. I have a very good friend, college professor, who lives in Bangkok, and he travels extensively in Southeast Asia. And there have been a couple of attempts to recruit him for specific jobs. For example, reporting back, and I'm not going to name the country, but the progress of certain airfields at certain locations that he was able to go to because he's a college professor. How frequently does the agency go to these kinds of people for relatively smaller jobs, but nevertheless information gathering.
+To do. Okay, I want to ask you about a different kind of spy, and those are the casually recruited ones. I have a very good friend, college professor, who lives in Bangkok, and he travels extensively in Southeast Asia. And there have been a couple of attempts to recruit him for specific jobs. For example, reporting back, and I'm not going to name the country, but the progress of certain airfields at certain locations that he was able to go to because he's a college professor. How frequently does the agency go to these kinds of people for relatively smaller jobs, but nevertheless information gathering?
 
 [02:21:51] Charles Faddis:  
 Well, you're going to go to whoever you need to go to get whatever the information is you're after, and if that and that may mean that you're going to go to the guy who's a colonel in the KGB who can smuggle, you know, thumb drives out to you with classified information, and in some cases it's much less sensitive than that. It's just hey, this American citizen or this third country citizen can travel legally to such and such a location and acquire
@@ -1073,7 +1073,7 @@ You know, not particularly real realistic. But hey, I'm the guy that said that h
 Okay, off to Michigan, I think. And Bill, hi Bill.
 
 [03:05:56] Caller 5 (Bill):  
-Oh, hi Art. Just a quick question: Have we actually found any deployable biological weapons with any of these terrorist groups.
+Oh, hi Art. Just a quick question: Have we actually found any deployable biological weapons with any of these terrorist groups?
 
 [03:06:08] Art Bell:  
 Good one.
@@ -1136,7 +1136,7 @@ Exactly why I think it'll go off on the docks. They won't take the chance of get
 All right, Texas and Will. Hi, hi, Will.
 
 [03:11:38] Caller 7 (Will):  
-Hi. Thanks for having me on the show. Quick question for you, Mr. Charles. As for a possible biological attack, two parts to this. Could you consider that as a precursor to a more conventional attack? And if so, or even if not so, does our military, particularly our Navy, do we have measures on board their ships in order to cover all the personnel, so that they could, you know, go through a biological attack without being completely decimated.
+Hi. Thanks for having me on the show. Quick question for you, Mr. Charles. As for a possible biological attack, two parts to this. Could you consider that as a precursor to a more conventional attack? And if so, or even if not so, does our military, particularly our Navy, do we have measures on board their ships in order to cover all the personnel, so that they could, you know, go through a biological attack without being completely decimated?
 
 [03:12:09] Art Bell:  
 Both good questions. A biological attack followed by some something more conventional.

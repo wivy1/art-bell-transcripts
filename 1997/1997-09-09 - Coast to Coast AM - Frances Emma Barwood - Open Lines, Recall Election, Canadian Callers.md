@@ -521,7 +521,7 @@ Now, what does that say about the mayor?
 Well, what's interesting is, you know, if you go back over this whole thing from the very beginning, including the zoning case, which is something that he worked on, I didn't, and then when we get to the most recent thing, which is the lights over Phoenix, and it was something that I asked about, and all he did was make fun of me and not want to answer any questions. It really makes you wonder, you know, where what his agenda was as far as running a candidate against me.
 
 [00:45:46] Art Bell:  
-Certainly does, doesn't it? So maybe in the next, will there be another council meeting between now and the next three months.
+Certainly does, doesn't it? So maybe in the next, will there be another council meeting between now and the next three months?
 
 [00:45:53] Frances Emma Barwood:  
 Well, oh yes. Maybe, as a matter of fact, tomorrow.

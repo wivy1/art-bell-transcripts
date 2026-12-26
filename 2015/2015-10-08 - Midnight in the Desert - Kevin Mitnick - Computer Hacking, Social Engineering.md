@@ -1445,7 +1445,7 @@ Right.
 When you do that with an iPhone or an iPad, every time you're doing that function, like it wants your location, it's going to ask for your permission every time.
 
 [01:40:47] Art Bell:  
-Now, Android is running some sort of anti Apple ads, showing that Apple Pay seems not to work. You know, the person is swiping around and they can't get it to work, whereas Android just pays it off, boom, like that. Are you a fan? Number one of these pay systems? Are they fairly secure? More secure than you know a credit card, for example. And number two, is it really true that Apple's Pay system is having a problem.
+Now, Android is running some sort of anti Apple ads, showing that Apple Pay seems not to work. You know, the person is swiping around and they can't get it to work, whereas Android just pays it off, boom, like that. Are you a fan? Number one of these pay systems? Are they fairly secure? More secure than you know a credit card, for example. And number two, is it really true that Apple's Pay system is having a problem?
 
 [01:41:17] Kevin Mitnick:  
 Well, I haven't actually used Apple Pay personally, but I read I read documents on it, and it seems reasonably secure. You know where the where they of how they you know have it have they use their like protocol, if you will.

@@ -86,7 +86,7 @@ A Tesla coil at a million volts. Yeah,
 Right, baby one.
 
 [00:05:07] Art Bell:  
-When did you begin to observe, as you experimented, anything anomalous that you just you know you didn't understand why.
+When did you begin to observe, as you experimented, anything anomalous that you just you know you didn't understand why?
 
 [00:05:17] John Hutchison:  
 I would think about 1979 was a time period when things started to happen.
@@ -936,7 +936,7 @@ That's a very good point. A very large electromagnetic field could wreak havoc w
 But they got the permission. We did our show and it aired on the national news there, and we got a great reception from it. Had all kinds of visitors coming in, and the same journalist actually appeared on. This is back in 1985. The same journalist appeared on a recent Fox television show, talking about those great old days.
 
 [00:49:20] Art Bell:  
-Well, let me ask you. This combination of technology that you used to produce this effect. What do you believe the Hutchison effect is, John. What do you what do you think you're doing?
+Well, let me ask you. This combination of technology that you used to produce this effect. What do you believe the Hutchison effect is, John? What do you what do you think you're doing?
 
 [00:49:32] John Hutchison:  
 What do I think I'm doing? I think I'm basically manipulating with great familiarity RF fields, Tesla fields, static, electrostatic fields, magnetic, focusing them in a geometric fashion, much like certain electronics. If you get VLF electronics, the physics of it is quite different than HF or to super-HF structures of these, let's say transceivers for a better analogy here. So I feel like what I'm doing, and there's been papers written on this by René-Louis Vallée of France and Andreas Zacharov. I think he's passed on on what could be happening? And it was accepted by the U.S. government in this document, which I still have, of course, to keep everything. There's some kind of an interdimensional effect happening that influences gravity and time. Now, this paper was given to the U.S. government guys in '83 and was accepted. And it shows that, of course, your Tesla coil or a static generator or an RF generation system can't cause these kind of effects, but in combination, somehow they cause some type of second type of distortion.

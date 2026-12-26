@@ -299,7 +299,7 @@ Alright, you heard the commercial I read a few minutes ago about tax audits?
 Yes.
 
 [01:33:56] Art Bell:  
-This is, maybe, a frivolous question but maybe it will get an interesting answer. Would it be possible for you to look into your own future and see whether or not you would get a tax audit, in effect, reading your own future. Would that be possible?
+This is, maybe, a frivolous question but maybe it will get an interesting answer. Would it be possible for you to look into your own future and see whether or not you would get a tax audit, in effect, reading your own future? Would that be possible?
 
 [01:34:27] Edward A. Dames:  
 I've never done anything like that. When we look at our own personal futures, or we teach or trainees to do that, what pops up and what we're looking for are significant events.
@@ -542,7 +542,7 @@ So, you would give the same advice to others?
 And I have. I have suggested that there are places in the world where you might want to look at to be close to or to be able to get to those places.
 
 [02:19:13] Art Bell:  
-Alright, have you done any remote viewing with respect to, everybody always asks, the safer areas. In other words, this killer blast from the Sun, or series of blasts, have you detected any areas that are better to be in than others?
+Alright, have you done any remote viewing with respect to, everybody always asks, the safer areas? In other words, this killer blast from the Sun, or series of blasts, have you detected any areas that are better to be in than others?
 
 [02:19:39] Edward A. Dames:  
 Yes. Very deep canyons in glaciated areas. For instance, Alaska, Canada, the Canadian Rockies and in the Continental United States to the West of Mammoth National Park, in there, the lake regions. They are very fresh water. Copious amounts of water, now, clean water, and a lot if the glaciers melt and they will melt. Water is going to be important. Also, deep narrow canyons that would protect you from radiation or a cave or any other natural formations, deep formations, mines, man-made mines as long as there is water nearby. I will be going to a lava tube.
@@ -1022,7 +1022,7 @@ Good morning, Art. I'm in Kennewick, Washington. I'm a nuclear operator out in t
 Don't know. The first one we're not sure of. The second one, we know it's lethal and not only dose rates do we not know, but we don't know if we're dealing with protons or x-rays or simply heat. In other words, if we're not being hit by ionizing radiation directly, are the effects, the catastrophic effects, only at high altitudes and therefore we just realize the heat on the surface. Those are the kinds of things we have not worked out. All we know is that for, in many places, and for many people, it will be deadly unless one takes preparation. Preparation being, get out of the heat and/or the ionizing radiation by being low and make sure there is plenty of fresh water around.
 
 [03:40:30] Caller 5:  
-I understand that. One of the reasons that I asked the question as far as dose rate, the obvious reason, is for shielding. You talked about going down into a lava tube. I consider that basalt, is that what it is. Is your lava tube a basalt formation.
+I understand that. One of the reasons that I asked the question as far as dose rate, the obvious reason, is for shielding. You talked about going down into a lava tube. I consider that basalt, is that what it is. Is your lava tube a basalt formation?
 
 [03:41:00] Edward A. Dames:  
 No. Let's see, pumice is.

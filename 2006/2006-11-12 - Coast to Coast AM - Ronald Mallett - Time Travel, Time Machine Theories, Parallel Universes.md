@@ -984,7 +984,7 @@ You got it.
 All right, back to the lines we go. Tony on the wild card line in Cleveland, Ohio. You're on the air with Professor Mallett.
 
 [02:22:20] Caller 13 (Tony):  
-Hey, Professor Mallett. I'm gonna make this quick. Actually, I was just wondering with your theory of traveling to alternate universes in time. How would you deal with the fact that when you get there, that there's two of you, and you know you couldn't use your social security number, you wouldn't have an ID, wouldn't be able to get a job. You know, how would you deal with that? I mean, because there can't be two duplicate social security numbers and everything. You know what I'm saying?
+Hey, Professor Mallett. I'm gonna make this quick. Actually, I was just wondering with your theory of traveling to alternate universes in time. How would you deal with the fact that when you get there, that there's two of you, and you know you couldn't use your social security number, you wouldn't have an ID, wouldn't be able to get a job? You know, how would you deal with that? I mean, because there can't be two duplicate social security numbers and everything. You know what I'm saying?
 
 [02:22:50] Art Bell:  
 A practical and interesting question, actually.

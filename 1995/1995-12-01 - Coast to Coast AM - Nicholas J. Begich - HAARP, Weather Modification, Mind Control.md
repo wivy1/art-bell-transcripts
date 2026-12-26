@@ -1296,7 +1296,7 @@ And that they do exist. That they're closing down some of the military bases did
 Right.
 
 [02:24:52] Caller 16:  
-But if this is capable of creating a complete disorientation among its number one, could it possibly be used to disorient a certain amount of the population here in America, so that a certain echelon or special people are allowed to escape to the tunnels if there is a I mean global catastrophe.
+But if this is capable of creating a complete disorientation among its number one, could it possibly be used to disorient a certain amount of the population here in America, so that a certain echelon or special people are allowed to escape to the tunnels if there is a I mean global catastrophe?
 
 [02:25:12] Art Bell:  
 All right. Very quickly, Doctor, because we're about out of time.

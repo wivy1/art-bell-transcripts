@@ -1114,7 +1114,7 @@ Please, I ask that you do talk to me. That's why we're all here.
 Why won't you leave? Why won't you leave?
 
 [01:27:31] Art Bell:  
-Yeah. Would you agree with that? Then again, I'm not, you know, present when you all go through the process of picking these. But what percentage of EVPs do you get that when you listen to them, obviously whoever it is is not happy.
+Yeah. Would you agree with that? Then again, I'm not, you know, present when you all go through the process of picking these. But what percentage of EVPs do you get that when you listen to them, obviously whoever it is is not happy?
 
 [01:27:52] Barbara McBeath:  
 I'd say probably a good majority of them.

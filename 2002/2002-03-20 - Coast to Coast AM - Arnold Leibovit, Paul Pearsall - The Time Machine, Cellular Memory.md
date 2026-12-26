@@ -647,7 +647,7 @@ Really,
 And I and I wrote these down because I said I got to share these first with you guys because these stories come constantly, even when you apply our good scientific standard to dismiss these and be skeptical. But I hope tonight, as your listeners tune into this topic, they will realize that skepticism is everything,
 
 [00:51:23] Art Bell:  
-Doctor. How many surgeons who do transplant work do you think would laugh and walk away at the concept versus those who would, because of their own experience, let's put it that way, not not laugh and not walk away.
+Doctor. How many surgeons who do transplant work do you think would laugh and walk away at the concept versus those who would, because of their own experience, let's put it that way, not not laugh and not walk away?
 
 [00:51:40] Paul Pearsall:  
 That's the interesting thing, Art. When I published the book called "The Heart's Code" with the first data, and then two or three journal articles after that, I thought, "Boy, am I going to catch flack?" Do you know the only group from whom I have not caught flack has been the heart transplant surgeons.

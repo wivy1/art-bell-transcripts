@@ -1624,7 +1624,7 @@ Corona.
 Yes, corona.
 
 [02:19:27] Caller 18:  
-Oh, I thought they meant like a cloud of some kind, but I was just thinking, well, if it is something like that, could it be that somebody in a different dimension has like phased themselves out of their dimension and they come into this one.
+Oh, I thought they meant like a cloud of some kind, but I was just thinking, well, if it is something like that, could it be that somebody in a different dimension has like phased themselves out of their dimension and they come into this one?
 
 [02:19:48] Art Bell:  
 Could be. I don't know.

@@ -513,7 +513,7 @@ Well,
 Especially when they find out on June 5th and then they wait until June 21st to tell me.
 
 [00:56:53] Art Bell:  
-Are there any legal? Okay, so there's that one legal timeline. When did you first learn that the money actually was in your account.
+Are there any legal? Okay, so there's that one legal timeline. When did you first learn that the money actually was in your account?
 
 [00:57:04] Patrick Combs:  
 The three days after I deposited it.

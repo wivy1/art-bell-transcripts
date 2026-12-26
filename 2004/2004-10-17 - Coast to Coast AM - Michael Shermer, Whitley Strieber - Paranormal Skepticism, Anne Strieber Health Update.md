@@ -1034,7 +1034,7 @@ I think. I think it did.
 I think there's something to that, although I don't think there's a god gene or a god module specifically. I think it has to do with a larger suite of behavioral, psychological things that are going on. For example, the whole idea of using God as an explanation for things-that's one aspect. But most people don't go to church in order to have some explanation for the origins of the universe. And that if you can only teach about the Big Bang, then people wouldn't believe in God anymore, or something like that.
 
 [01:17:02] Art Bell:  
-Why do you think it is that even if you go to the deepest jungles of South America, where you know the tribe, you find the tribe that has never encountered the rest of modern humanity at all, and they indeed worship something or another, inevitably, always.
+Why do you think it is that even if you go to the deepest jungles of South America, where you know the tribe, you find the tribe that has never encountered the rest of modern humanity at all, and they indeed worship something or another, inevitably, always?
 
 [01:17:17] Michael Shermer:  
 Yeah, but that something or another is so radically different than the God we worship.

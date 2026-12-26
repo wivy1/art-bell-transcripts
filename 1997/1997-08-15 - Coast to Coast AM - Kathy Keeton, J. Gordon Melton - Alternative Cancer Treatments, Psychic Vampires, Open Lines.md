@@ -3652,7 +3652,7 @@ You did?
 Yes. And I got away with it.
 
 [02:47:06] Art Bell:  
-How many vampires do you think he had dispatched before you met him.
+How many vampires do you think he had dispatched before you met him?
 
 [02:47:10] Caller 31:  
 Maybe I was the first one he tried.

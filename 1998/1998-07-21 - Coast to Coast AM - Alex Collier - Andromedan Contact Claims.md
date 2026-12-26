@@ -2371,7 +2371,7 @@ You're talking about the flyover coming sometime this year.
 That's what I was told.
 
 [02:56:10] Caller 17 (Ben):  
-Okay. What about the Andromedans or anyone else coming down to meet us. When is that going to take place?
+Okay. What about the Andromedans or anyone else coming down to meet us? When is that going to take place?
 
 [02:56:21] Alex Collier:  
 I don't know, sir. I don't know.

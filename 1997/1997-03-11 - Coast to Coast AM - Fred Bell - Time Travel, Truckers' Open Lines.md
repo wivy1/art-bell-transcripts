@@ -2902,7 +2902,7 @@ That's very interesting. Way down there, huh?
 Yeah, I'm calling on a cell phone in my rig right now.
 
 [02:31:26] Art Bell:  
-I can tell. Well, what what is your attitude about these so-called trucker networks.
+I can tell. Well, what what is your attitude about these so-called trucker networks?
 
 [02:31:32] Caller 26:  
 Well, I'll tell you what. I'm listening to you on AM 570. I don't listen to trucker networks. I don't like country. I'm a rock and roller.

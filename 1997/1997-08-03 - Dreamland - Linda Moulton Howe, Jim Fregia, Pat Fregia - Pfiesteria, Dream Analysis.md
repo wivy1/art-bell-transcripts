@@ -776,7 +776,7 @@ Wonderful show. I'm really we're loving you here in Charlotte.
 Thank you.
 
 [01:41:04] Caller 2:  
-My question is with regards to dreams: Is there any way that you can set up yourself to dream about a specific issue in your life or a specific person in your life, or a specific person who may be out of your life, in order to reconcile yourself with a situation or whatever.
+My question is with regards to dreams: Is there any way that you can set up yourself to dream about a specific issue in your life or a specific person in your life, or a specific person who may be out of your life, in order to reconcile yourself with a situation or whatever?
 
 [01:41:24] Jim Fregia:  
 That is an excellent question. What you do is you simply go to bed and just before you go to sleep, you start telling yourself, "This is what I want to dream about. I want to dream about this particular issue. I want to dream about this particular person," and don't give yourself any answers. Just ask the question and tell your unconscious mind that this is what you would like to dream about, and you go over this about three times.

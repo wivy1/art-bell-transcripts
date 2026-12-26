@@ -1388,7 +1388,7 @@ Only one we got. We still transmit in AM, FM, VHF, UHF. But the day is clearly c
 Yeah, I don't think that's probably the most viable way to do it. The all these listening stations-it's one way. I mean, there's electromagnetic noise out there, certainly. Whether it's powerful enough to get to us in the form that listening arrays are tuned to-I don't know. It's one way, but I think we're going to really come in contact with each other. I think just like the evidence, sketchy that it is about alien contact right now, I don't think can be dismissed, and that's a part of this preparation for acknowledging we're just a small part of a larger universe.
 
 [01:49:20] Art Bell:  
-Well, I guess what I'm asking is, do you think it more likely eventual contact will occur as a result of some mechanical reception of a signal, or more likely through a realization and development of the kind of a paradigm that you've been talking about.
+Well, I guess what I'm asking is, do you think it more likely eventual contact will occur as a result of some mechanical reception of a signal, or more likely through a realization and development of the kind of a paradigm that you've been talking about?
 
 [01:49:35] Edgar Mitchell:  
 Oh, I think the latter. This whole notion of interconnectedness, we're just in non-locality. We really don't know what all that means yet. We say it glibly, but it's very difficult to get our mind around the idea that something is here and everywhere simultaneously, like a wave that extends clear across the Pacific Ocean or a large portion. Is kind of a simple example of something that's here but everywhere. But that's a way to look at it. It's very difficult for us to

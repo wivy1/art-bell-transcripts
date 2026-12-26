@@ -434,7 +434,7 @@ Well, all right. So here you guys were all having this great meeting, and I pres
 Yeah.
 
 [00:36:34] Art Bell:  
-So there you are. Now, when did you begin to think that the phone company would be unhappy about this and would begin to try and monitor you, if not catch your butt.
+So there you are. Now, when did you begin to think that the phone company would be unhappy about this and would begin to try and monitor you, if not catch your butt?
 
 [00:36:47] John Draper:  
 Oh, I was fully aware of that, and I was very careful not to make any free phone calls from home. But that didn't preclude me from using a blue box and experimenting around with the O codes. I felt that if I were to dial into the internal network and not actually make free calls, actually just study and learn how the system went. With with there there's this thing with intent here. My intention was not to defraud the phone company.
@@ -4717,7 +4717,7 @@ Hi. This is Bill, and I'm calling from area code six hundred two. I love doing t
 No, that's one we covered. Oh, Captain. Captain says they are useless.
 
 [02:55:25] Caller 35 (Bill):  
-Oh, okay, good. And also, is there any way you can tell if your line is either being bugged or tape recorded without technology.
+Oh, okay, good. And also, is there any way you can tell if your line is either being bugged or tape recorded without technology?
 
 [02:55:35] John Draper:  
 Yeah,

@@ -104,7 +104,7 @@ Yeah, I got a favor to ask.
 A favor.
 
 [00:28:24] Caller 2:  
-Yeah, at the top of the hour, would you ask your guest about the speed of the Earth's core, you know.
+Yeah, at the top of the hour, would you ask your guest about the speed of the Earth's core, you know?
 
 [00:28:32] Art Bell:  
 Well, I don't. You know what? I don't think they actually know the speed of the Earth's core. But I will ask.

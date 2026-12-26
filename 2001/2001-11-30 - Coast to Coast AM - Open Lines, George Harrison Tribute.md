@@ -1411,7 +1411,7 @@ But if this were true of all clones, what would you think?
 There was something wrong with the cloning process. Whether that would indicate that you know didn't have a soul or not, but I was afraid. Even if they did show emotion, there'd be people that would say this person doesn't have a soul. Therefore, is not you know, it's not human. Doesn't have a soul.
 
 [01:30:12] Art Bell:  
-Or how would you feel if they created a clone and then genetically modified it so that it was so far advanced that, frankly, to it you would look like an ant, and it would have no more regard for you than you might have for an ant you would step on the sidewalk.
+Or how would you feel if they created a clone and then genetically modified it so that it was so far advanced that, frankly, to it you would look like an ant, and it would have no more regard for you than you might have for an ant you would step on the sidewalk?
 
 [01:30:32] Caller 21 (Sarah Jane):  
 I'd probably run. But these are or some. The point I was making. I don't think we're ready as a society.
@@ -1762,7 +1762,7 @@ The Guf.
 Yes, they call.
 
 [01:51:39] Caller 25 (Bridget):  
-And I wonder. I wonder. I'd like to ask you: Is it possible to imagine souls waiting for clones to become, so that they can have the experience.
+And I wonder. I wonder. I'd like to ask you: Is it possible to imagine souls waiting for clones to become, so that they can have the experience?
 
 [01:51:48] Art Bell:  
 Sure, I can. I can imagine souls swimming around and wherever they swim around, like a bunch of guppies just waiting for

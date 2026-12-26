@@ -2172,7 +2172,7 @@ All right.
 Heard something on shortwave today coming out of Canada concerning Flight 800 that I guess was in the London Times or London London Sun, whichever paper that they have, but they seem to think that there's I guess a story going around in local Canada news about a Stinger missile that was smuggled in through Canada that might have been used, and they were trying to connect it with Islam or you know that kind of faction.
 
 [02:23:32] Art Bell:  
-Well, it's one theory. I don't know. What do you think of my theory? I mean, they're coming up dry pretty much, except for trace PETN, which would be used in explosive. Otherwise, they're coming up dry. And why wouldn't it be possible to put a small detonation type device only into a fuel tank.
+Well, it's one theory. I don't know. What do you think of my theory? I mean, they're coming up dry pretty much, except for trace PETN, which would be used in explosive. Otherwise, they're coming up dry. And why wouldn't it be possible to put a small detonation type device only into a fuel tank?
 
 [02:23:54] Caller 44 (David):  
 I think that's a real good theory. The only thing I would say about it would be the same thing that you said. What about the two military guys that should know? You know what a missile looks like rising to the plane.

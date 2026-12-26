@@ -1754,7 +1754,7 @@ Good answer. Do you suspect there are many things down there that would surprise
 Well, I suspect there are many things we don't know. I'm not so sure they would be surprising.
 
 [01:54:38] Art Bell:  
-Let me put it differently. Then again, do you think that if there was information out there that as the millennia have passed, Father, that would point away from a Catholic belief, or would be evidence that would point away from a Catholic belief, that the Church would obtain it and sequester it and not make it public.
+Let me put it differently. Then again, do you think that if there was information out there that as the millennia have passed, Father, that would point away from a Catholic belief, or would be evidence that would point away from a Catholic belief, that the Church would obtain it and sequester it and not make it public?
 
 [01:55:00] Rama P. Coomaraswamy:  
 Well, I think the Church will sometimes sequester things and not make it public, simply because it's concerned about souls, it's concerned about privacy. For instance, if one does an exorcism, one cannot reveal that one has done it. One cannot reveal the person. You may talk about the details,

@@ -2109,7 +2109,7 @@ And then also, there was something. You know, I was sort of half listening to th
 Which they did.
 
 [02:06:33] Caller 8 (Ann):  
-Huh. Okay, and then I'm wondering: is there any connection, or is it just parallel activity of disease substances that would come back not only from the Japanese thing, but that might have been analyzed and somehow replicated.
+Huh. Okay, and then I'm wondering: is there any connection, or is it just parallel activity of disease substances that would come back not only from the Japanese thing, but that might have been analyzed and somehow replicated?
 
 [02:06:50] Art Bell:  
 All right, let's hold it there. That's I've got the very heart of the question. She is concerned about the Japanese bringing back a sample, and there probably is some risk involved in that. Ed,

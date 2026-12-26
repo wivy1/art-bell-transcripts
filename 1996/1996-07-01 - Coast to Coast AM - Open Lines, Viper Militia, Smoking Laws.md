@@ -1429,7 +1429,7 @@ I don't think much much collectively, but I think individually, if we each act r
 Yeah, the little red light in the cockpit's been on for a while.
 
 [01:44:53] Art Bell:  
-Yeah, there you are. That's exactly right. Yeah. Well, anyway, how far away from where the big bust took took took place.
+Yeah, there you are. That's exactly right. Yeah. Well, anyway, how far away from where the big bust took took took place?
 
 [01:45:01] Caller 22 (Dave):  
 Well, I'm all the way on the other side of town, sir.

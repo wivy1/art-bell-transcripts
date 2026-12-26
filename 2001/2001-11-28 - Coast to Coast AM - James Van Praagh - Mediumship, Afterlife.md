@@ -758,7 +758,7 @@ Well, you know, James, there's a lot of people that say this is baloney. You can
 Oh sure, I think that in every single field you have people who do not have integrity and are not real, if you will, genuine. But I think that's a blanket statement, and I think people really need to explore those who do do this and realize that number one, energy cannot die. You cannot kill energy. Energy is transferred, and you know, I mean, that's really. I find people who say that, as well as people who say, "Oh, you're evil. You're of the devil," really just ignorant that they really don't have the knowledge or they haven't had the experience of reading in a session.
 
 [00:42:53] Art Bell:  
-What about those who claim it is written so in the Bible that you know when you're dead, you really are dead, and until the appointed time comes, you're not going to be talking to anybody or rising or whatever.
+What about those who claim it is written so in the Bible that you know when you're dead, you really are dead, and until the appointed time comes, you're not going to be talking to anybody or rising or whatever?
 
 [00:43:04] James Van Praagh:  
 You know, I think the Bible is a wonderful, wonderful book of some tools of truth in its simplest form. But I think unfortunately the Bible has been written by man and it's man's interpretation of God.

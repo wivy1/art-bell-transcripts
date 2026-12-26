@@ -1603,7 +1603,7 @@ Hi, Art. This is Ann. Me? I'm calling from Port Orchard, Washington.
 Okay, Ann.
 
 [01:14:08] Caller 24 (Ann):  
-Ann, could you please, please have on your show as a guest one of the military men that was from Gulf Breeze.
+Ann, could you please, please have on your show as a guest one of the military men that was from Gulf Breeze?
 
 [01:14:16] Art Bell:  
 I have.
@@ -2328,7 +2328,7 @@ You'll send an affiliate list.
 Yeah, and also the gentleman that called about the club in San Antonio, I can give out the San Antonio club number.
 
 [01:35:55] Art Bell:  
-Do you know, Tim, that most networks shows do not disclose their affiliate lists. Did you know that?
+Do you know, Tim, that most networks shows do not disclose their affiliate lists? Did you know that?
 
 [01:36:02] Tim Cannon:  
 No, I didn't.

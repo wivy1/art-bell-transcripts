@@ -666,7 +666,7 @@ So you're headed for an island somewhere.
 That's a good guess.
 
 [01:20:47] Art Bell:  
-God, this is horrible news, and it it is a how how many team how many people have with you come to these conclusions? How big is the team.
+God, this is horrible news, and it it is a how how many team how many people have with you come to these conclusions? How big is the team?
 
 [01:21:00] Edward A. Dames:  
 Ah, it's thirty now.

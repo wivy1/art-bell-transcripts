@@ -1725,7 +1725,7 @@ Yeah.
 Yeah.
 
 [02:15:46] Caller 9:  
-What I'd like to know is, can the remote viewing advance my understanding of some very technical physical processes? And if this is possible, what are your suggestions in reining in what Ed Dames refers to as that analytical overlay, that AOL shutting off the thinking.
+What I'd like to know is, can the remote viewing advance my understanding of some very technical physical processes? And if this is possible, what are your suggestions in reining in what Ed Dames refers to as that analytical overlay, that AOL shutting off the thinking?
 
 [02:16:07] Art Bell:  
 You're breaking up. Shutting off the thinking.

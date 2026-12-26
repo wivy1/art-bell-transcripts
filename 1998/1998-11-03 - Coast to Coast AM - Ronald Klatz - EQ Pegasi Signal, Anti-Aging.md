@@ -556,7 +556,7 @@ Well, I'm going to go on from that.
 Okay.
 
 [00:43:52] Ronald Klatz:  
-Okay. Now, now, I wondered, and I've been wondering for years, why was this? Why was the NIA not being straight with the American public, and why are they still not being straight with the American public, even though they spent something of approaching $25 million to do an eight-center, multi-center study on the beneficial or non-beneficial effects of growth hormone that were supposed to be released in 1997.
+Okay. Now, now, I wondered, and I've been wondering for years, why was this? Why was the NIA not being straight with the American public, and why are they still not being straight with the American public, even though they spent something of approaching $25 million to do an eight-center, multi-center study on the beneficial or non-beneficial effects of growth hormone that were supposed to be released in 1997?
 
 [00:44:18] Art Bell:  
 I could give you a two-word answer. It might be wrong. Social Security.

@@ -1254,7 +1254,7 @@ But Jamie McIntyre for CNN was right there live, stating there was no significan
 Right, there wasn't, which is what you would expect when a plane is very thin aluminum, and the thing was going extremely quickly, and it's hitting reinforced concrete. The energy involved is enormous.
 
 [02:29:57] Caller 7:  
-What about the lamp standards given the altitude of the structure, The first floor being the major impact site. The lampstand is on the highway, not more than say 40 yards from the building. How do you get a plane to do a left turn, nose in, into a building?
+What about the lamp standards given the altitude of the structure, The first floor being the major impact site? The lampstand is on the highway, not more than say 40 yards from the building. How do you get a plane to do a left turn, nose in, into a building?
 
 [02:30:12] Ben Chertoff:  
 I you know to be perfectly honest, we didn't deal with the lampstands. It's something that we might look at.

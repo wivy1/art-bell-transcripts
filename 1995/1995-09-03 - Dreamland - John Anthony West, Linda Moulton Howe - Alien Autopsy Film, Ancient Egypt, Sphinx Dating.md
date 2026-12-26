@@ -423,7 +423,7 @@ Okay. How do you view Richard's work? in so many ways, particularly with the Cyd
 Well, there's been a ton of work done on Richard's work. My feeling is that obviously, I think Richard would be the first one to say so. The final proof of the pudding is going to be another Mars shot that actually with better photographs that says yes or no. Until that happens, the evidence is now, and there have been a lot of very highly qualified people who've been working on this. The evidence is good enough. So as far as I'm concerned, the burden of disproof is upon the opponent.
 
 [00:53:07] Art Bell:  
-With that kind of strong statement in mind, don't you find it a little curious that NASA continually resists a closer examination of Cydonia, even if there is another Mars shot, as you put it.
+With that kind of strong statement in mind, don't you find it a little curious that NASA continually resists a closer examination of Cydonia, even if there is another Mars shot, as you put it?
 
 [00:53:20] John Anthony West:  
 No, I don't find that the least bit surprising. I'd be surprised if we're the opposite. In other words, the establishment is always and invariably. I mean, the history of everything is an establishment that doesn't want to change its mind for a variety of very interesting and deplorable psychological reasons. So the fact that it gets out there at all is sort of amazing.

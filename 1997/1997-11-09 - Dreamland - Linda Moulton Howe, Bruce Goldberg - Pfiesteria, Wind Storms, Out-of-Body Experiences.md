@@ -869,7 +869,7 @@ Okay, I'm John from Utica. I enjoy the show, Art. I'm a first-time caller, and i
 Sure, John.
 
 [01:42:42] Caller 2 (John):  
-Doc, can you elaborate more on how fasting may initiate an altered state, because I believe I may have had one when I went on a five-day fast.
+Doc, can you elaborate more on how fasting may initiate an altered state, because I believe I may have had one when I went on a five-day fast?
 
 [01:42:53] Bruce Goldberg:  
 Okay, very good. I want you to comment on your subjective experiences. But when you fast, what you're doing is you're eliminating all the usual problems. The reason why meat is a no-no is because meat takes like three weeks to digest.

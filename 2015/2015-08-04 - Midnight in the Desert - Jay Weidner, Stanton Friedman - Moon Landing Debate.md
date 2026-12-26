@@ -1092,7 +1092,7 @@ I'm impressed with the Apollo, with the Saturn V. It's a big old monster.
 Yes, it sure is.
 
 [01:56:18] Jay Weidner:  
-Do you know that they actually got rid of all the blueprints to the Saturn V, and they none exist at all to this day. You know that?
+Do you know that they actually got rid of all the blueprints to the Saturn V, and they none exist at all to this day? You know that?
 
 [01:56:26] Art Bell:  
 No, I didn't.

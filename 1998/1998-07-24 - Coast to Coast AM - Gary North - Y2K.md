@@ -242,7 +242,7 @@ Yes, we are.
 That's where we all ought to be. But we can't all be there, and the prisoners aren't there. People are in denial, because they look at their existing situation and they say, it cannot change. And I want to be real blunt about it. People who were Jews did the same thing in the 30's in Germany. They said, we can deal with this guy. Senior family members, Warburg family members said we can deal with him. Well no, you couldn't deal with him. And Armenians believed in 1915 that they could deal with the Turks, but they couldn't. You get to the point where you have to say, I've got to go by whatever evidence is in front of me. I've got to listen to whatever evidence I can get. And that's what I have been trying to do with my site, at least is to put up some evidence. Now you can't change everybody's mind. But the facts will change them. When systems begin to break down next year, it will change them. The trouble is, as I say, then the busy signals begin, that's the problem.
 
 [03:43:26] Caller 8:  
-What about this food company. Do they still have the food?
+What about this food company? Do they still have the food?
 
 [03:43:35] Gary North:  
 You can still get it, yes. And remember, you've still got.
@@ -254,7 +254,7 @@ I can tell you. I know something about this. These food companies that sell 6 mo
 Many of them are. You can still find some. But remember, look, you go into a local farm co-op or a local buyers' co-op, they are all over the country. If you want basic grains, you can still get them. You can't get all the fancy stuff. You can't get it nitrogen packed and so forth, but you can get basic grains and basic foods. I think people ought to do that. Then you can put in the order to one of the companies, and if you get it, great. But the point is, don't become completely dependent on somebody else's time schedule.
 
 [03:45:31] Caller 9:  
-Two questions real quick. Has Gary heard about the Unix systems that has a year bug for the year 2038.
+Two questions real quick. Has Gary heard about the Unix systems that has a year bug for the year 2038?
 
 [03:45:46] Gary North:  
 Yes, that's fairly well known. If we can get to 2038. I won't make it to 2038. I'm not going to worry about that one. I'm worried about the 17 month one.

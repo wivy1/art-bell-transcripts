@@ -1262,7 +1262,7 @@ Cleve Backster is really the father of this research into the fact that plants r
 Thank you.
 
 [01:29:28] Art Bell:  
-Before we leave the whole lie detector area, if we even do, we've met people on the show. You know, people have made claims about things they've seen, and you know, stuff like that. And for example, some of them have failed, or their first lie detector test has been declared to be inconclusive. So, if generally our reactions are, I don't know. I guess I'm asking: Can we sit in a place all hooked up and manufacture a series of reactions in our head that, although not showing physically, have the needles jumping all over the place to the point where you know a readable reaction is not possible.
+Before we leave the whole lie detector area, if we even do, we've met people on the show. You know, people have made claims about things they've seen, and you know, stuff like that. And for example, some of them have failed, or their first lie detector test has been declared to be inconclusive. So, if generally our reactions are, I don't know. I guess I'm asking: Can we sit in a place all hooked up and manufacture a series of reactions in our head that, although not showing physically, have the needles jumping all over the place to the point where you know a readable reaction is not possible?
 
 [01:30:11] Cleve Backster:  
 Well, I'll tell you, people have tried the biofeedback, and that doesn't work very well because there's a time delay before they can actually create any changes in the rate of the heart or you know blood pressure.

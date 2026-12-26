@@ -776,7 +776,7 @@ Well, as from what I understand, you might call it a dual sun slingshot orbit. I
 Yeah.
 
 [00:47:52] Art Bell:  
-When do you think it will be at a distance that the average astronomer simply totally cannot ignore.
+When do you think it will be at a distance that the average astronomer simply totally cannot ignore?
 
 [00:48:01] Mark Hazlewood:  
 Well, that would probably be the summertime, but there is a sieve of leaks now coming out from observatories. In fact, there is a picture of it on the internet at this point.

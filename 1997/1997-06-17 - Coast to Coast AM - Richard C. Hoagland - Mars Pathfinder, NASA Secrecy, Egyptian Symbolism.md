@@ -794,7 +794,7 @@ Well, if this prediction that I'm going to lay out tonight comes to pass, an awf
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [01:03:30] Art Bell:  
-Even before we tell the story, Richard, let me ask you this: the fact that we're about to make it public, this prediction, ah, will the fact of making it public possibly change what you are predicting will occur.
+Even before we tell the story, Richard, let me ask you this: the fact that we're about to make it public, this prediction, ah, will the fact of making it public possibly change what you are predicting will occur?
 
 [01:03:45] Richard C. Hoagland:  
 That's an excellent question, and something we've given a lot of thought to. And under normal circumstances, I would say it might. If we were dealing with something at the trivial level of national security, or you know, the cloak and dagger games between East and West, and all that.
@@ -1691,7 +1691,7 @@ What they expected from the mission.
 Yes.
 
 [02:15:19] Richard C. Hoagland:  
-And she said, "We'll be thankful just to get it down there." Now, when you're spending $150 million on a mission, and you basically only care that it gets anywhere on Mars, that is, to me, an open, you know, invitation to go someplace really interesting. Number two, are you aware that Caltech and NASA and JPL have quietly signed a licensing agreement with Mattel.
+And she said, "We'll be thankful just to get it down there." Now, when you're spending $150 million on a mission, and you basically only care that it gets anywhere on Mars, that is, to me, an open, you know, invitation to go someplace really interesting. Number two, are you aware that Caltech and NASA and JPL have quietly signed a licensing agreement with Mattel?
 
 [02:15:46] Art Bell:  
 No,

@@ -74,7 +74,7 @@ How would you describe it as as just sort of well? We've heard many things: beam
 Well, you know, as I remember, there was about three types of this debris. There was a lot of metal foil, sort of like aluminum foil that you would see in the kitchen today. It was kind of dull, not really very reflective. It was very light, and there are some black plastic and that debris. I thought was something like bakelite, and then there were the eye beams or the beams, as I recall, that had this writing or the symbols written across the inner surface of it. And that was the most intriguing part of this whole thing. These were very small beams, maybe a quarter of inch in diameter or least cross-sectional area. And when we held up the light, there was a some purple type writing or symbols on the inside surface. And I guess the longest beam that I could see was about twelve to eighteen inches long.
 
 [00:06:37] Art Bell:  
-On the ends, could you tell whether they had been broken off, burned off? Was the debris Obviously, fire damage or crash damaged.
+On the ends, could you tell whether they had been broken off, burned off? Was the debris Obviously, fire damage or crash damaged?
 
 [00:06:47] Jesse Marcel Jr.:  
 You know, I really don't recall whether the ends were cleanly cut or whether they were fractured. You know, it's just didn't make an impression on me. The biggest impression was the writing on it.
@@ -230,7 +230,7 @@ Okay. Well, you know, I think about a year ago. It was a year ago. The Air Force
 Well, you know, balloon is a balloon is a balloon. You know, there's not that much difference between what the Mogul device would have been, or what the weather balloon would have been, or you know, whatever they want to say about it. There will be no confusion there.
 
 [00:13:21] Art Bell:  
-Okay. In the years that passed until your father died, did you have conversations with him about this.
+Okay. In the years that passed until your father died, did you have conversations with him about this?
 
 [00:13:31] Jesse Marcel Jr.:  
 We had often known talks about this. I knew that he'd gone to Roswell a few times to be interviewed, and people begrudgingly he didn't really seek any attention to this thing. But people came to him, and I remember one of the last times I talked to him on the telephone about this. That he'd just come back from Roswell and was out at the crash site, or supposedly out at the crash site. And I asked him, well, jokingly, was there any of that debris out there? And he said, oh no, no, they vacuumed all that up. So obviously there was no scrap of it left.
@@ -3309,7 +3309,7 @@ Ah, was that a slam?
 Ah, possibly. Possibly. Yeah.
 
 [02:47:46] Caller 33 (Tim):  
-You're evil. You're terrible. Ah, quick question. Ah, if a major event was to occur, ah, of you know, very newsworthy proportions, would you rather it be shortly before you went on the air, when you were on the air, or after you've gotten off the air and had most of the day to listen to it and form opinions about the event, okay.
+You're evil. You're terrible. Ah, quick question. Ah, if a major event was to occur, ah, of you know, very newsworthy proportions, would you rather it be shortly before you went on the air, when you were on the air, or after you've gotten off the air and had most of the day to listen to it and form opinions about the event, okay?
 
 [02:48:10] Art Bell:  
 The answer, the answer is, it depends on the event.

@@ -35,7 +35,7 @@ Well, I wonder how much of what he originally conceived, Doctor, really is the m
 Right, it's much different now, and I would definitely agree with that. And you know, and he's been out of the project now, you know, a number of years, enough years so that his original agreements with ARCO, which had 15-year secrecy provisions, are now expired. And that's where you get a lot more interesting conversation.
 
 [00:08:04] Art Bell:  
-What percentage of what he tells us do you think? Maybe that's the wrong way to ask it. How much do you think there would be that Doctor Eastlund knows that he couldn't, could not open his mouth about.
+What percentage of what he tells us do you think? Maybe that's the wrong way to ask it. How much do you think there would be that Doctor Eastlund knows that he couldn't, could not open his mouth about?
 
 [00:08:17] Nicholas J. Begich:  
 Oh well, I'm sure there's there are some areas that he can't get into. I mean, certainly, and he's done work, you know, going back to the Atomic Energy Commission in the '50s. So there's lots of projects that he can't talk about, and you know, and that's you know just part of it. But there's, you know, there's a change that says, you know, in my view, you know, and I've gotten to know Dr. Riesel over the last you know decade, you know, fairly well, and you know he's gone through some, you know, changes in terms of how he views his science, and quite frankly, at this stage in his life, you know, including the weather modification issues, he knows that if these issues are going to be pursued in a safe and responsible way, if pursued at all, it can't be done in the darkness of military planners. It has to be done in a much more open.

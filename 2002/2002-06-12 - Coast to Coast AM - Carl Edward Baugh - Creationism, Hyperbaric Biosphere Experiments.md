@@ -836,7 +836,7 @@ Really?
 Now that's never been done before without genetic manipulation.
 
 [01:15:24] Art Bell:  
-Do you believe, Dr. Baugh, that were you to simulate these conditions for a human being, it would be, of course, a very long-term experiment that you could never do ethically. But I mean, if you could do it, is it your belief that you would end up with humans second generation that would extend life period in a well, by half or even by double or whatever.
+Do you believe, Dr. Baugh, that were you to simulate these conditions for a human being, it would be, of course, a very long-term experiment that you could never do ethically. But I mean, if you could do it, is it your belief that you would end up with humans second generation that would extend life period in a well, by half or even by double or whatever?
 
 [01:15:47] Carl Edward Baugh:  
 Well, yes. Take the number given to these fruit flies, and that's the equivalent. Even with their damaged DNA, and correspondingly our damaged DNA,

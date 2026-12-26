@@ -508,7 +508,7 @@ I was wondering the craft that you're working on.
 Yep.
 
 [01:00:35] Caller 1 (Joe):  
-Do they? How do gravity A and gravity B waves correspond with the electromagnetic propulsion that you're talking about.
+Do they? How do gravity A and gravity B waves correspond with the electromagnetic propulsion that you're talking about?
 
 [01:00:48] Stan Deyo:  
 Are you speaking in terms of what Bob Lazar presented? Are you?

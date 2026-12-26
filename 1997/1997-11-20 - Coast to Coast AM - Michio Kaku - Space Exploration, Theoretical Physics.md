@@ -1532,7 +1532,7 @@ West Haven, Connecticut.
 Okay.
 
 [02:51:47] Caller 6:  
-May I present a very simple and possible, one possible definition of negentropy, with which to explain the superiority of a one-world government, sir. First, I'd like to point out that the only thing that we're certain of is that the speed of light is three hundred thousand, three hundred million meters per Earth ship second. Yes. Say three hundred thousand, three hundred million meters per second is not specific enough.
+May I present a very simple and possible, one possible definition of negentropy, with which to explain the superiority of a one-world government, sir? First, I'd like to point out that the only thing that we're certain of is that the speed of light is three hundred thousand, three hundred million meters per Earth ship second. Yes. Say three hundred thousand, three hundred million meters per second is not specific enough.
 
 [02:52:28] Michio Kaku:  
 Go on.

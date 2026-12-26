@@ -362,7 +362,7 @@ I wonder why that is.
 But generally speaking, we're anabolic. We're making more of ourselves until about age 25, and then from 25 onward, it's a downward slope, and we're losing more cells. We're catabolic after the age of 25, so everything starts to head in the wrong direction. Our metabolism heads in the wrong direction. We start losing things like our hair, our vision, our nerve conduction velocity-the speed at which we're able to process information and memorize things. Our strength heads south. Our bone mass heads south. Our cardiac function, etc., etc., etc. And this degenerative process of metabolism is what we in anti-aging medicine really call aging, and we don't like it. That's why we are interested in anti-aging. You see, we want to slow down that process. We want to straighten out that slope so it goes straight across, rather than heading downward. And in some instances, you know, we're able actually to reverse some of the degenerative metabolic processes of aging that lead to degenerative diseases and ultimately to death. You see, the important lesson that everyone really needs to know is that aging is a 100% fatal disease. You see, no one's ever beat it. Even Methuselah only made it to 969 years.
 
 [00:49:21] Art Bell:  
-Incidentally, do you have any position on the Bible's references to the 900 plus years that humans achieved on a regular basis, way back when.
+Incidentally, do you have any position on the Bible's references to the 900 plus years that humans achieved on a regular basis, way back when?
 
 [00:49:31] Ronald Klatz:  
 Well, that was prior to the flood. the The patriarchs were living into their seven hundreds, eight hundreds, pretty routinely.

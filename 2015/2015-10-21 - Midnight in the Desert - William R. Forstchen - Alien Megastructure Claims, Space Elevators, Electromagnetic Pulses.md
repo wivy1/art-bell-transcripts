@@ -275,7 +275,7 @@ Oh,
 Okay. Buckminster Fuller, because it looks very similar to Buckminster Fuller's geodesic domes, And we're talking about at the molecular level. When we master stitching those together and being able to turn them out as a wire thread or as a flat film, like old 35 millimeter film, you have the construction material of the future.
 
 [00:40:50] Art Bell:  
-Okay. If you can help me out understanding how big this so-called pillar to the sky would have to be to transport whatever it is we plan to transport up to geosync orbit in a way that well, let's even back up from that. Right now, what does it cost to launch a pound of something or another into geosync.
+Okay. If you can help me out understanding how big this so-called pillar to the sky would have to be to transport whatever it is we plan to transport up to geosync orbit in a way that well, let's even back up from that. Right now, what does it cost to launch a pound of something or another into geosync?
 
 [00:41:15] William R. Forstchen:  
 You and I have synchronicity here because that was going to be my answer. Currently, to low Earth orbit, no matter how efficient we get with rocket technology, your price is still going to run a thousand to three thousand dollars per pound.

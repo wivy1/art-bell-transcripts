@@ -1262,7 +1262,7 @@ But why? Why is it not possible, James? That-
 You're confused,
 
 [01:55:05] Art Bell:  
-James? Why is it not possible that with the tremendous, excessive energy they had on that tether, that that at least one possibility is that is some of it could have been what's called zero point energy.
+James? Why is it not possible that with the tremendous, excessive energy they had on that tether, that that at least one possibility is that is some of it could have been what's called zero point energy?
 
 [01:55:18] James Oberg:  
 Well, sure, some of it could be steam energy, and some of it could be windmill energy, and some of it could be gerbil energy. It's always possible. There's no need for it, David. You say when they got the satellite back, they found the stuff had been reset in the satellite's computer.
@@ -1951,7 +1951,7 @@ But my point is that if you're actively debunking everything, and you do seem to
 Well, depends how hard it hits.
 
 [02:38:55] David B. Sereda:  
-Okay, James Oberg, what do you think of the astronauts who have come forward and have made statements about saying you know not very clearly, but about things that they think they've seen out there.
+Okay, James Oberg, what do you think of the astronauts who have come forward and have made statements about saying you know not very clearly, but about things that they think they've seen out there?
 
 [02:39:08] James Oberg:  
 Well, for example.

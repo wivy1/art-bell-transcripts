@@ -913,7 +913,7 @@ So they have a volatile memory then.
 That's right. And at the end of the day, you simply download the golem's memory. Well, you've been in two places, or three, or four.
 
 [00:47:56] Art Bell:  
-Does the resulting short-term memory have self-awareness.
+Does the resulting short-term memory have self-awareness?
 
 [00:48:06] David Brin:  
 Oh yes, in fact, as a matter of fact, in the novel, I take the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.

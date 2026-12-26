@@ -1261,7 +1261,7 @@ So then, by extension, does that mean we need a new religion?
 Well, what is happening is yes, new religious movements are coming up. New ideas are happening. It's all around us. And of course, the established religions, as they did 20 centuries ago, as they did in Hinduism when Buddha came on the scene, and so forth, are threatened.
 
 [02:05:09] Art Bell:  
-What do you imagine a new religion that might have success in bringing social behavior back into line again might be.
+What do you imagine a new religion that might have success in bringing social behavior back into line again might be?
 
 [02:05:19] John Hogue:  
 Well, as I understand it will be a religion that brings responsibility for your divine nature back to yourself, and doesn't blame it or put it on anybody else's shoulders. And it will be a more scientifically based religion because the Aquarian Age in predictive astrology is an age of science. It's not an age of faith. In the last 20 centuries we evolved through the age of faith, where you believe and trust without knowing. The Aquarian Age, a lot of the prophecies show that a century from now, many of the religions we have today won't, even if they have the same names, will not be recognizable.

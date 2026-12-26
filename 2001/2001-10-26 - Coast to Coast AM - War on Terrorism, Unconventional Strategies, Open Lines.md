@@ -2029,7 +2029,7 @@ Okay. Well, we I think most of us have. They've got to get pretty close to the l
 The explosives, yes, but you could also do it to have them hunt out specific people, and for that you'd need all you'd need is like you know get an article of their clothing or something.
 
 [01:42:47] Art Bell:  
-But what about the theory that if we can get close enough to get an article of their clothing, we can snuff them.
+But what about the theory that if we can get close enough to get an article of their clothing, we can snuff them?
 
 [01:42:53] Caller 29 (Mark):  
 That's true. Okay. Also, I had a question for you really quick, if you don't mind.

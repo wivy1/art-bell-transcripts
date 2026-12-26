@@ -143,7 +143,7 @@ Yes, sir. Yes, sir. I agree with you again. All right. So now let me take you do
 Oh, absolutely.
 
 [00:07:03] Art Bell:  
-Yes. Okay. Well, then you realize fully, don't you, that these frequencies that we operate on are a matter of treaty with other nations.
+Yes. Okay. Well, then you realize fully, don't you, that these frequencies that we operate on are a matter of treaty with other nations?
 
 [00:07:15] Wayne Green:  
 Yes, I've represented this at the ITU.
@@ -1882,7 +1882,7 @@ Hi Wayne. This is Elizabeth in Vancouver, Washington. You were talking about tra
 Well, of course that is also. Yes, we're working with that with regard to the, I guess you'd call it zero, zero-point energy. There's a lot of controversy about that, and we just don't know whether ether is full of energy or not.
 
 [01:48:07] Caller 16 (Elizabeth):  
-Well, I'm really interested in that right now myself, and I'm working with someone on that. But one last point on what went wrong with America: Are you aware that the American Association of Pediatric Physicians published an article on the fact that breastfeeding creates rich dense dendrites at the you know in the cerebrum, and bottle feeding on cow's milk leaves very few twigs on our neural branches.
+Well, I'm really interested in that right now myself, and I'm working with someone on that. But one last point on what went wrong with America: Are you aware that the American Association of Pediatric Physicians published an article on the fact that breastfeeding creates rich dense dendrites at the you know in the cerebrum, and bottle feeding on cow's milk leaves very few twigs on our neural branches?
 
 [01:48:31] Wayne Green:  
 Oh yes, there's been as a matter of fact, I think there's an article in Newsweek this week about that. So yes, there's a good deal said about that. There's a wonderful book out that I recommended on how to teach your child in the womb about food, and you can teach it up to 100 words that it can recognize even before it's born. So there's some marvelous books that I'm recommending.

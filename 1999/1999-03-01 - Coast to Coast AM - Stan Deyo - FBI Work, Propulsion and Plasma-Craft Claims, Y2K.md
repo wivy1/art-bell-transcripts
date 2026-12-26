@@ -873,7 +873,7 @@ Not at all.
 Stan?
 
 [01:45:01] Stan Deyo:  
-Well, do you remember Art back in the and ma'am back in the old early '60s where they had reports of UFOs flying over populated areas, and occasionally they would be webbing fall down to the ground. Do you remember those reports?
+Well, do you remember Art back in the and ma'am back in the old early '60s where they had reports of UFOs flying over populated areas, and occasionally they would be webbing fall down to the ground? Do you remember those reports?
 
 [01:45:15] Art Bell:  
 I took many of them. Yes, I know.

@@ -924,7 +924,7 @@ That's right. We need three feet of kryptonite. We can stop them. No problem.
 That's it. But the truth of the matter is, Art, based on everything we know, is that this is a normal human ability. I suspect, actually, all living beings have this connection with the sort of cosmic internet. And we, what we're really doing with remote viewing is is surfacing into conscious awareness a signal of information, an information channel, if you will, which you, and I, and every other living being on the planet is processing all the time. But it occurs at a below conscious level, so we're not aware of it. And what you do with remote viewing is just bring it up to the surface.
 
 [01:37:33] Art Bell:  
-What does the fact that we can remote view in time say about the nature of time.
+What does the fact that we can remote view in time say about the nature of time?
 
 [01:37:41] Stephan A. Schwartz:  
 Well, that's a really hard question.

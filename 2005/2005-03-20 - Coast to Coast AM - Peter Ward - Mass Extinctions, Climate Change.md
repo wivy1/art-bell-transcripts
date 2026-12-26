@@ -1436,7 +1436,7 @@ Including the Iraq War.
 Well, including Iraq War, including how we deal with the Israeli Palestinian conflict, including how we deal with Tehran, including how we deal with Saudi Arabia. Our entire viewpoint is sort of immersed in the fact that that is the world's center of oil.
 
 [01:43:27] Art Bell:  
-All right, if we agree that oil is shaping our foreign policy, which is not then necessarily always the most, would it be the right word, ethical course to take. I mean, it probably makes us bend and do things we wouldn't otherwise do if it's that scale and that big. Then why aren't we doing these things, cutting back, using, you know, automobiles that get twice or three times the gas mileage, all the things that you say we could be doing. Why do you think we're not? You think why?
+All right, if we agree that oil is shaping our foreign policy, which is not then necessarily always the most, would it be the right word, ethical course to take. I mean, it probably makes us bend and do things we wouldn't otherwise do if it's that scale and that big. Then why aren't we doing these things, cutting back, using, you know, automobiles that get twice or three times the gas mileage, all the things that you say we could be doing? Why do you think we're not? You think why?
 
 [01:44:02] Peter Ward:  
 There's somewhere on the line some bottom line company is making a profit for us not to do that. All that foreign oil is going through companies which make a whole lot of money selling foreign oil, selling giant SUVs makes General Motors and a lot of other companies a hell of a lot of money. Shareholders demand that the stock market keep going up a few percent every year. We all say, "Well, that's how we're going to make our money in the stock market." How do you think that happens? It's called profits. So that's you know I'm sounding like an old communist here, and I'm way out of my field, but it sure makes common sense to me that were there an economic motive, it would change quickly.
@@ -2324,7 +2324,7 @@ It's a very very good question. What about methane as a power source itself, Pet
 Yeah, it's a great point. I think it just shows the ingenuity that we in this country can do, and so many of the problems that we face actually can be tackled on a local basis, and that's a great solution. I know of other people that are trying to do similar sorts of things to use this energy. There's actually so much great energy tied up in the garbage dumps of America, as well as recyclable minerals and metals. I mean, think of all the computers. Every two years, your computer is no longer usable; it's gone obsolete. They all end up in a landfill somewhere, and now a lot of people are trying to recycle some of that stuff. So, it's a great comment.
 
 [02:40:26] Art Bell:  
-What about the stores of methane, though, that we were talking about earlier, the threatening stores of methane. Is there any extraction process?
+What about the stores of methane, though, that we were talking about earlier, the threatening stores of methane? Is there any extraction process?
 
 [02:40:36] Peter Ward:  
 Well, people are now worried. No, there isn't.

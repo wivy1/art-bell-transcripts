@@ -2162,7 +2162,7 @@ Okay, children.
 Three.
 
 [02:41:08] Art Bell:  
-Three. All right, three children and a wife. How many hours every day do you spend talking about politics with your three children and wife.
+Three. All right, three children and a wife. How many hours every day do you spend talking about politics with your three children and wife?
 
 [02:41:17] Caller 19 (Roger):  
 None. None hours. No.

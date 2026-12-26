@@ -2120,7 +2120,7 @@ New Agey stuff, huh?
 Yeah, that's the way it originally sounded, but then when I woke up, then I heard him talking about that and supporting that. So it's funny because I was going to talk to you in the future yet regarding this situation. I can't really do it with those around here because they're going to think I'm, you know, blaspheming the scriptures or something. Could I make excuse me? I get tongue-tied here. Could I make a quick rundown as to what I believe the scriptures have to say, really quick?
 
 [03:10:07] Art Bell:  
-Well, let me ask you a question first. First, and if it's not accurate, then I will let you proceed. Okay. Do you believe basically the scriptures, when read in their totality, would suggest that indeed there are things that we do not understand, UFOs, apparitions, ghosts, that sort of thing, and that they deceiving things that come not from God, but from the enemy of God to deceive us. Is that what you believe?
+Well, let me ask you a question first. First, and if it's not accurate, then I will let you proceed. Okay. Do you believe basically the scriptures, when read in their totality, would suggest that indeed there are things that we do not understand, UFOs, apparitions, ghosts, that sort of thing, and that they deceiving things that come not from God, but from the enemy of God to deceive us? Is that what you believe?
 
 [03:10:43] Caller 17:  
 I believe that in certain situations, yes, and I believe that some of these extraterrestrials, whatever, that are actually legit, but that they're actually Satan's people.

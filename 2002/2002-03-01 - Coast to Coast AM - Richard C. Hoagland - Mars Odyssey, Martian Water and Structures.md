@@ -1157,7 +1157,7 @@ Why should we go to Mars, Richard? I mean, I this is all very interesting, reall
 Well, I mean, our take on it is a little different than the NASA folks you would talk to, because our take is that the human race is not going to figure out who it is until it goes to Mars and finds out why that face is lying there at Cydonia. That the human race somehow had a genesis connected with Mars, with an exquisite civilization.
 
 [01:34:25] Art Bell:  
-Well, the face aside for a moment, Richard, is there likely to be anything on Mars below the surface that might be found that would indicate, or even on the surface for that matter, that would indicate that there was life on Mars previously, a large life, perhaps even intelligent life.
+Well, the face aside for a moment, Richard, is there likely to be anything on Mars below the surface that might be found that would indicate, or even on the surface for that matter, that would indicate that there was life on Mars previously, a large life, perhaps even intelligent life?
 
 [01:34:45] Richard C. Hoagland:  
 Well, if you read the tidal paper, you'll see that the tidal model says that Mars, as it orbited this bigger planet, basically experienced a temperate environment similar to the Earth's for about as long as the Earth's. Remember, life on Earth made its huge explosion into complex forms, leading to us, about half a billion years ago.

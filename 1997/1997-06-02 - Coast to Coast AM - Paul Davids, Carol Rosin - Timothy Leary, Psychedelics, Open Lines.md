@@ -106,7 +106,7 @@ Okay, and let me rephrase that. What I meant was that the jury found him guilty 
 That is not the way the law reads, though it doesn't say beyond all doubt. It says beyond reasonable doubt.
 
 [00:27:35] Caller 2 (Stu):  
-But how are you going to feel if someday down the way we find out that Timothy McVeigh actually is not the not guilty of this.
+But how are you going to feel if someday down the way we find out that Timothy McVeigh actually is not the not guilty of this?
 
 [00:27:45] Art Bell:  
 I would feel terrible. Terrible
@@ -223,7 +223,7 @@ Uh huh.
 And because they, because when they
 
 [00:31:35] Art Bell:  
-And what, sir, was the evidence indicating they had not done that crime, whatever it was.
+And what, sir, was the evidence indicating they had not done that crime, whatever it was?
 
 [00:31:40] Caller 4:  
 Well, it was they were executed because they were anarchists. Was the only reason that they were executed. They never.
@@ -731,7 +731,7 @@ Clearly, yes.
 Oh, yes. It's a very complicated thing, and so the simplest thing to do is to say the man died of natural causes.
 
 [01:16:22] Art Bell:  
-Uh huh. And let me ask you theoretically: Would it be true, Paul, that an assisted suicide, or that is a planned moment of death, versus the final natural breath, would provide the opportunity to have a more realistic chance of being prepared to freeze a part if you are going to do that, mind you.
+Uh huh. And let me ask you theoretically: Would it be true, Paul, that an assisted suicide, or that is a planned moment of death, versus the final natural breath, would provide the opportunity to have a more realistic chance of being prepared to freeze a part if you are going to do that, mind you?
 
 [01:16:52] Paul Davids:  
 Yes, yes, that's true. Because the brain needs to be frozen quickly. There's procedures that need to be followed. You need to get the water out of the cells as much as possible because the water freezing, becoming ice crystals, those crystals are like little knives that can pierce the cell walls.

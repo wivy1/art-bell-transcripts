@@ -676,7 +676,7 @@ One has. Wait a minute, Guy. How are they different? In other words, the guy who
 Yes.
 
 [00:57:29] Art Bell:  
-All right. Nationally, if somebody attacks you, fires a missile at you, or does something, and you go back and you attack them, and you defeat them. Now, how are the two, though dissimilar, not analogous.
+All right. Nationally, if somebody attacks you, fires a missile at you, or does something, and you go back and you attack them, and you defeat them. Now, how are the two, though dissimilar, not analogous?
 
 [00:57:47] Guy Finley:  
 All right. One, the first state that you're talking about, where the man comes in and does that, you are struggling to reestablish your sense of self, of having self worth, of being who you think you are in your mind, and I'm saying that as long as we live from that kind of mind, that kind of nature, Art, that can be turned over by someone's act, by someone's unkind or ridiculous comment, then that person or that event is going to be determining my sense of self and the actions that that self takes.

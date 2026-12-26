@@ -2132,7 +2132,7 @@ So you're just going to have to tell me about it. These are skulls.
 They're amazing. They're actually skulls from tribes within the Hollow Earth.
 
 [01:36:41] Art Bell:  
-How do you know that that's where they're from as opposed to just I don't know, ancient above Earth skulls.
+How do you know that that's where they're from as opposed to just I don't know, ancient above Earth skulls?
 
 [01:36:47] Dallas Thompson:  
 Okay, because if they roamed on the upper Earth, then they would be seen and not hidden, and so they wouldn't be they would be common, not uncommon. They've managed to-

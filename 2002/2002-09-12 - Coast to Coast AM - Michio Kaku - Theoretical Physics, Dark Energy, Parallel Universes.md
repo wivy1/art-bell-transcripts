@@ -92,7 +92,7 @@ Also in addition, do you remember the story about Nikola Tesla when he died? Var
 It was the government, sir, and they confiscated everything he wrote.
 
 [00:28:14] Caller 2 (Stan):  
-Right. And how do we know that that technology? And as I understand it, that Tesla was years ahead of anybody else. That just from the stuff that we were was made public. How do we know that some of this stuff hasn't been used as a oh military weapon to maybe possibly be a factor in these times we live in.
+Right. And how do we know that that technology? And as I understand it, that Tesla was years ahead of anybody else. That just from the stuff that we were was made public. How do we know that some of this stuff hasn't been used as a oh military weapon to maybe possibly be a factor in these times we live in?
 
 [00:28:37] Art Bell:  
 Answer is, sir, we don't know, and the odds are that they are doing it. So your suggestion is one worth considering. I'm looking at many things as possible. That a wire in the atmosphere above ground on an earth that is turning, that there would be a geomagnetic effect that would create. You remember the experiments on the shuttle with the tether. That it's some sort of product of rotation and the earth's magnetic field. That's one possibility. Another, of course, is that there is, in fact, something being absorbed by the antenna that's being thrown at it. I'm willing to certainly. That's pretty good suggestion, sir. So I'll put that in the pot of things that it might be. West of the Rockies, you're on the air. Hello.
@@ -929,7 +929,7 @@ No, no, no. Picking up stuff from the air. Yeah.
 60-cycle AC.
 
 [01:29:51] Art Bell:  
-Yeah. I, it's a well. Okay, then we'll leave that as a puzzle. It's just that you mentioned Tesla. You mentioned zero point, and I. Then of course, there is a difference in potential, isn't there, between ground, Earth, and the upper atmosphere.
+Yeah. I, it's a well. Okay, then we'll leave that as a puzzle. It's just that you mentioned Tesla. You mentioned zero point, and I. Then of course, there is a difference in potential, isn't there, between ground, Earth, and the upper atmosphere?
 
 [01:30:08] Michio Kaku:  
 Right, and you see that in thunderstorms, huge gradients because of static buildup.

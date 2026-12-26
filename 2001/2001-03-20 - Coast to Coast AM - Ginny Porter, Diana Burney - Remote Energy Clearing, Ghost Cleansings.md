@@ -1973,7 +1973,7 @@ All right, then here's an opening for me to ask you this: Can you? This is reall
 In what way?
 
 [01:59:08] Art Bell:  
-Can you affect their actions? In other words, could you cause somebody to begin to think something was a good idea, for example.
+Can you affect their actions? In other words, could you cause somebody to begin to think something was a good idea, for example?
 
 [01:59:17] Diana Burney:  
 No, no, because everybody has free will. We can't influence anybody's thinking.

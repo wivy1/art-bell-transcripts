@@ -362,7 +362,7 @@ If indeed, and I would presume that there would be immediate consideration of fu
 Oh yeah, yeah. I think that would follow very quickly. So, so I'm hoping that's what will happen. That would be wonderful. We need to get to Mars. The sooner, the better.
 
 [00:37:41] Art Bell:  
-A bit of just absolutely wild speculation. Assuming that it comes up not natural, would you be inclined to think that this was some extraterrestrial type of race that had put that there, or would you be inclined to think that perhaps there had been a prior civilization on Earth, technologically competent, were beginning to date objects that go way back past where they ought to be, and there might we might have been around before.
+A bit of just absolutely wild speculation. Assuming that it comes up not natural, would you be inclined to think that this was some extraterrestrial type of race that had put that there, or would you be inclined to think that perhaps there had been a prior civilization on Earth, technologically competent, were beginning to date objects that go way back past where they ought to be, and there might we might have been around before?
 
 [00:38:13] Stanley V. McDaniel:  
 I have a standard answer to that, Art. My standard answer is is that we can't know anything about those options until we get up there and we're standing on the thing and looking at it with archaeologists. But I will say this: Vincent DiPietro and John Brandenburg have proposed what they call the Cydonia hypothesis. Oh, and Greg Molenaar also was in on that, and they argue that this was the result of an indigenous civilization that built these monuments in the manner that the Egyptians might have.

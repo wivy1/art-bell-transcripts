@@ -389,7 +389,7 @@ I feel something can very definitely happen with Iran between now and the end of
 Boy, all right, we'll put that one down. Carlos in Carson, California.
 
 [00:30:36] Caller 5 (Carlos):  
-Yes. Good evening, Doctor. A couple of questions. The drought here in California. Do you see any connection with weather manipulation causing the drought here, making us vulnerable to the California fires. My second question: Is there a link between this fires and the global warming laws that Congress has been working on for some time, and perhaps being caused deliberately to pave the way for those global warming laws?
+Yes. Good evening, Doctor. A couple of questions. The drought here in California. Do you see any connection with weather manipulation causing the drought here, making us vulnerable to the California fires? My second question: Is there a link between this fires and the global warming laws that Congress has been working on for some time, and perhaps being caused deliberately to pave the way for those global warming laws?
 
 [00:31:02] Art Bell:  
 Okay.
@@ -956,7 +956,7 @@ So,
 I would have started talking to this woman had I heard it.
 
 [01:04:56] Art Bell:  
-Yeah, that was so clear. All right, on to the mausoleum. Now, how much value is there going to mausoleums, graveyards, areas where obviously bodies are buried, and one might expect, you know, versus I don't know somebody's house or whatever.
+Yeah, that was so clear. All right, on to the mausoleum. Now, how much value is there going to mausoleums, graveyards, areas where obviously bodies are buried, and one might expect, you know, versus I don't know somebody's house or whatever?
 
 [01:05:17] Brendan Cook:  
 You know, it's hard to say. I mean, for I kind of think that you know maybe spirits tend to stay around their body for some time after they passed on. I would hate to think that's the case, but it almost seems that's what's going on. So,

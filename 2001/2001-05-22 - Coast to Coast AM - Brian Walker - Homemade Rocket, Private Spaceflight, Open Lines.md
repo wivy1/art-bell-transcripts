@@ -1076,7 +1076,7 @@ Oh, but Brian, I know it's just not the same. While you'll have a wonderful reco
 Oh, I'll have the wind. The windows are there, but there again, remember, I'm going to be glued to my seat at six g's. I'm not going to be able to sit up and look around.
 
 [01:21:28] Art Bell:  
-Well, but what about that moment when you're as high as you're going to go.
+Well, but what about that moment when you're as high as you're going to go?
 
 [01:21:32] Brian Walker:  
 That's when I'll be able to look out the little windows.
@@ -3209,7 +3209,7 @@ It's BMW, and so BMW, and they're you know their whole thing about driven to exc
 There you are. So we might do that, caller.
 
 [03:06:59] Caller 17:  
-Oh, that sounds great. One thing I was concerned about, your safety. I was thinking something: if you black out, do you have an altimeter that will automatically do the things that you're supposed to do because if you black out, you're in a lot of trouble.
+Oh, that sounds great. One thing I was concerned about, your safety. I was thinking something: if you black out, do you have an altimeter that will automatically do the things that you're supposed to do because if you black out, you're in a lot of trouble?
 
 [03:07:08] Brian Walker:  
 Yes, everything that the things that I have to do are things actually that are automatic. The only thing I have to do is immediately abort if I decide based on every what I'm feeling or what the ground crew is telling me. Other than that, the separation of the fin sections and all these other things occur automatically, and that's the nice thing about the simplicity with everything here. They're very simple things to happen.

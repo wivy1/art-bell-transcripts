@@ -137,7 +137,7 @@ So you also think then that it's tantamount to an attack?
 Yes, and the point that your other guest was Nita mentioned about being weak, it is very important that we do become strong so that we can ward off these paranormal spirits, if you may.
 
 [00:26:03] Art Bell:  
-Okay, all right. You know, I'm willing to accept that it certainly could be that it could be an attack. What about the large percentage of them, and almost half, I would say, even in you know responses to me, where they said it was okay.
+Okay, all right. You know, I'm willing to accept that it certainly could be that it could be an attack. What about the large percentage of them, and almost half, I would say, even in you know responses to me, where they said it was okay?
 
 [00:26:19] Caller 1:  
 Yes, well, the there was genuine attraction. The scripture points to the fact that they liked the women. So, you know, these were good guys at one time, and until they were given the boot, where did they? You know, when they followed the bad leadership, you know, but they were good guys for a long time.

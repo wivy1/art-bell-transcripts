@@ -644,7 +644,7 @@ Yeah.
 That's why you would say it's a non-local effect.
 
 [01:05:49] Art Bell:  
-What have you? How much have you proven to yourself? In other words, how much hard science on this have you done to know that this healing works? How many times have you documented with, I don't know, medical records or you know, good hard science.
+What have you? How much have you proven to yourself? In other words, how much hard science on this have you done to know that this healing works? How many times have you documented with, I don't know, medical records or you know, good hard science?
 
 [01:06:05] Russell Targ:  
 I'm of course not a healer, but

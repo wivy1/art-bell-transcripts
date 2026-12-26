@@ -682,7 +682,7 @@ Yes. Good evening, Art. Good evening, Mister Knapp.
 Good evening.
 
 [01:09:30] Caller 4:  
-I am very reluctant to undergo hypnosis, but I have an occurrence which has terminated recurring dreams, and I would willingly undergo it to see what is- if my interpretation was right, was there ever- time will not permit my relating the entire thing. Was there ever a colony here on Earth in the accounts that you have listened to upon occasion, which was abandoned and there are descendants on the Earth here and now of that original colony from aliens, extraterrestrials, and that they are now returning and warning certain people of a coming catastrophe. Have you heard that at any time?
+I am very reluctant to undergo hypnosis, but I have an occurrence which has terminated recurring dreams, and I would willingly undergo it to see what is- if my interpretation was right, was there ever- time will not permit my relating the entire thing. Was there ever a colony here on Earth in the accounts that you have listened to upon occasion, which was abandoned and there are descendants on the Earth here and now of that original colony from aliens, extraterrestrials, and that they are now returning and warning certain people of a coming catastrophe? Have you heard that at any time?
 
 [01:10:13] George Knapp:  
 I've heard it again and again and again.

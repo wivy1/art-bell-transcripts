@@ -1527,7 +1527,7 @@ Well, I think the people in Omaha are nice, but it just it has to do with someth
 Caller, what's your problem with Omaha? Well,
 
 [03:00:41] Caller 10 (Magic Christian):  
-What about all those prophecies in my King James Bible that say that His is going to rule and reign for 1,000 years from Jerusalem.
+What about all those prophecies in my King James Bible that say that His is going to rule and reign for 1,000 years from Jerusalem?
 
 [03:00:48] Sean David Morton:  
 Well, what if I told you that the United States is the new Jerusalem? And what if I also told you that Omaha was the center of a of four or five states that are actually called New Jerusalem?

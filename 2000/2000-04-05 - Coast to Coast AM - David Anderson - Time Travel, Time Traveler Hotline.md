@@ -1340,7 +1340,7 @@ Let me rip you back to the reality or the myth of the Philadelphia Experiment. D
 Oh wow, that's such a hard question because there's so much information on the subject out there. It's hard to know what was real, what wasn't, and unfortunately, I wasn't there, Art.
 
 [01:13:59] Art Bell:  
-I wish I could. My area. Hey, who knows? But I'm saying, based on what you know now about what you have done, if they had been doing what was described at that time, is it possible they would have done great biologic injury to, you know, the volunteers.
+I wish I could. My area. Hey, who knows? But I'm saying, based on what you know now about what you have done, if they had been doing what was described at that time, is it possible they would have done great biologic injury to, you know, the volunteers?
 
 [01:14:16] David Anderson:  
 I think again, the technology that we're using is is drastically different. But I think the answer to that is yes. I think you're pretty familiar with the dangers of electromagnetic radiation. Was this due to a rip or tear in time, or was it due to the radiation effect, or a little of both? A little of both.

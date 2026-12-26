@@ -1704,7 +1704,7 @@ Would some be able to go underground in vast shelters that might exist?
 That's what the few pockets of humanity would have to do in case of a major exchange. They would have to go underground. They would have to keep warm. They would have to build machines that could survive underground so that the radiation above ground would gradually decay with time. But you know, food stocks would run out very quickly, and so humanity would revert to a very low level of barbarism.
 
 [02:50:52] Art Bell:  
-In such a condition, how long would after a full exchange? How long would humans have to remain below ground before they could come to the surface again.
+In such a condition, how long would after a full exchange? How long would humans have to remain below ground before they could come to the surface again?
 
 [02:51:03] Michio Kaku:  
 Well, most of the radiation would damp out in a few weeks, most of it. However, the residual will be there for thousands of years, irradiating people, raising the mutation rate. Monsters would be formed. You know, humans that look like humans would be treasured because of the fact that there are so many humans that don't look like humans because of the low level of background radiation that's everywhere. And in the human fetus is quite sensitive to the radiation as we know it, and so there would be very high mutation rate that takes place.

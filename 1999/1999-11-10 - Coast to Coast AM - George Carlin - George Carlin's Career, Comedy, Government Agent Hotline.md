@@ -790,7 +790,7 @@ Especially certain agencies that are trying to be run like private industries, a
 Yeah. Well.
 
 [01:09:30] Caller 7:  
-What kind of conspiracy could they possibly have to where your nine one one information wouldn't come up on the screen.
+What kind of conspiracy could they possibly have to where your nine one one information wouldn't come up on the screen?
 
 [01:09:36] Art Bell:  
 I don't think it's a conspiracy. I think there would simply be a glitch.

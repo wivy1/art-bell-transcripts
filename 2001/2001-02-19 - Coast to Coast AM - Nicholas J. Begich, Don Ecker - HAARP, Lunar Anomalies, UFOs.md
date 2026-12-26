@@ -2175,7 +2175,7 @@ Yes. Were you surprised as I was? I mean, NASA was a very close consultant on th
 I know.
 
 [03:13:55] Art Bell:  
-I know. Didn't it surprise you that not only was the face the main feature of the story about Mars itself, but it was the face with relation to aliens? I mean, I just, I almost, I try to picture the NASA consultant finally figuring out what this was all about. How could NASA possibly have agreed to consult on a film that not only would be about the face, but about aliens.
+I know. Didn't it surprise you that not only was the face the main feature of the story about Mars itself, but it was the face with relation to aliens? I mean, I just, I almost, I try to picture the NASA consultant finally figuring out what this was all about. How could NASA possibly have agreed to consult on a film that not only would be about the face, but about aliens?
 
 [03:14:25] Don Ecker:  
 Well, the only thing that blew me away. That makes sense, Art, is that they now. I don't know this one way or the other, but they must have gotten a huge consulting fee. You know, I wanted to point out that over the last 10 years,

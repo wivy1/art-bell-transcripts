@@ -45,7 +45,7 @@ So nobody knows who destroyed the records or what.
 That's right.
 
 [00:06:51] Linda Moulton Howe (recording):  
-No record of it whatsoever. That to me is one of the bigger questions of where did the - we'll call it the inner sanctum, the secret government. Where did it begin to form, and how did it assume this kind of authority even that far back, to the point of destroying records, just almost at its own command without any record whatsoever.
+No record of it whatsoever. That to me is one of the bigger questions of where did the - we'll call it the inner sanctum, the secret government. Where did it begin to form, and how did it assume this kind of authority even that far back, to the point of destroying records, just almost at its own command without any record whatsoever?
 
 [00:07:21] Stanton Friedman (recording):  
 Well, remember that we're dealing with immediate post-Manhattan Project times. The government had already long since established, especially in New Mexico, procedures for dealing with highly classified matters, and that, you know, we're lucky that there's even reference to records of some sort on the Manhattan Project. Dr. Vannevar Bush, also involved in Majestic Twelve and other bazillion other things, noted in his oral history that that project, which in today's dollars would have cost about $20 billion, that during the life of that project there were weekly meetings between or of him, General Leslie Groves, Dr. Conant, and Secretary of War Stimson. There were no secretary, no agenda, no minutes. There weren't any records, and they ran that huge project that way. So, right, meaning
@@ -420,7 +420,7 @@ All right. Well, you wouldn't, it seems to me, intentionally try and screw up th
 One wouldn't- one wouldn't think that. But I don't know what we're dealing with.
 
 [00:52:37] Art Bell:  
-But what about the possibility that they recognize they that there is something wrong with the weather, as you suggested there was with this magnetic portion of the atmosphere.
+But what about the possibility that they recognize they that there is something wrong with the weather, as you suggested there was with this magnetic portion of the atmosphere?
 
 [00:52:50] Richard Sauder:  
 Yeah.

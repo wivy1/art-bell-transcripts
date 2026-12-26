@@ -113,7 +113,7 @@ Yes.
 They were promised all kinds of things. They've gotten nothing, and you know there's nothing to give. I mean, we're last year we had a surplus of over $4 trillion. Where now we now have a deficit of zero zip nothing. Where is the money going to come from? Nevada is going to get nothing for this, and that's why we shouldn't get nuclear waste.
 
 [00:16:21] Art Bell:  
-So you don't even entertain that discussion. If all finally became lost, would you at that point work for Nevada to receive something for what it has to, what is going to be put through.
+So you don't even entertain that discussion. If all finally became lost, would you at that point work for Nevada to receive something for what it has to, what is going to be put through?
 
 [00:16:33] Harry Reid:  
 I'm a realist, and my realism tells me there is nothing there. What there's nothing to give us. Why in the world would who would give it to us? I mean, the president already has told us how he feels about Nevada. He's got problems with education and all kinds of things. He's not going to give any money for Nevada. We get, I mean, it just is a question without an answer that makes any sense. The answer is

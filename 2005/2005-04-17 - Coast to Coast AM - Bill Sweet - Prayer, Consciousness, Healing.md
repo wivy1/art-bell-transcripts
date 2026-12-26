@@ -1748,7 +1748,7 @@ Hello.
 Hi.
 
 [02:42:35] Caller 16:  
-Hi. I have a question and a quick comment, if I could, please. Sure. Quickly, could those groups that were praying against the Klingbeils, have actually caused them to kill themselves.
+Hi. I have a question and a quick comment, if I could, please. Sure. Quickly, could those groups that were praying against the Klingbeils, have actually caused them to kill themselves?
 
 [02:42:48] Art Bell:  
 Good question.

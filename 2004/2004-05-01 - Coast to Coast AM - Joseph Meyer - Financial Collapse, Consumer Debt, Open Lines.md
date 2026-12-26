@@ -293,7 +293,7 @@ Yeah.
 I'm just trying to introduce enough doubt that maybe they won't.
 
 [00:32:54] Art Bell:  
-Well, how would you feel though, if they came up with a genetic fix for mortality, and that you could take a shot, you know, just go down and little pin prick in your arm, and something genetically changes in you, and you stop growing older. Would you go for that?
+Well, how would you feel though, if they came up with a genetic fix for mortality, and that you could take a shot, you know, just go down and little pin prick in your arm, and something genetically changes in you, and you stop growing older? Would you go for that?
 
 [00:33:12] Caller 4 (Tom):  
 I don't know. I think I'd have to think about that because if you didn't modify our mindset, living forever would be really terrible. You know, because if I know, I'm getting older, but I start looking at the kids and some of the stuff they're into, and like your computers and stuff, and I just don't want to get into that stuff.

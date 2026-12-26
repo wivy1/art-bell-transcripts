@@ -160,7 +160,7 @@ Good morning, everybody. Back to it. Back to John Lear. John, once again, I beli
 Well, maybe we ought to send somebody to fix it, like maybe God.
 
 [00:21:52] Art Bell:  
-Yeah, he'd be about the only one, wouldn't he? I wonder, in the end, John, do you think the Earth will just sort of will go out in a blaze of glory in some big astronomical event, or you will be hit by something, or the people that you know about will have something to do with us, or we'll just go plodding onward.
+Yeah, he'd be about the only one, wouldn't he? I wonder, in the end, John, do you think the Earth will just sort of will go out in a blaze of glory in some big astronomical event, or you will be hit by something, or the people that you know about will have something to do with us, or we'll just go plodding onward?
 
 [00:22:17] John Lear:  
 I don't know. All I know is I'm going to have the greenest lawn.
@@ -2092,7 +2092,7 @@ Mental telepathy. Any basis for scientific belief in mental telepathy, or the po
 Ah, I imagine it's possible, but that's about all that I'm going to say about that.
 
 [03:01:49] Art Bell:  
-Well, okay, but you're a physicist, and if mental telepathy were possible, what would be the form of energy that it might utilize, or could even possibly utilize.
+Well, okay, but you're a physicist, and if mental telepathy were possible, what would be the form of energy that it might utilize, or could even possibly utilize?
 
 [03:02:00] Bob Lazar:  
 I don't know. That's why I, you know, really didn't comment much further on it. There really

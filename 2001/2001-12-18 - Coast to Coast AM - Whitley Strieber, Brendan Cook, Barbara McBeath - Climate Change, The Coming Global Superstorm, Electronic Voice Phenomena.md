@@ -1896,7 +1896,7 @@ Whatever it is, it's not good. Oh, not good at all. Yeah, that's a moan, all rig
 I just think it sounds like a stereotype of what people would imagine a ghost to sound like, you know, an old haunted home.
 
 [02:17:38] Art Bell:  
-But has it ever occurred to you that that old stereotype that most myths are, you know, they have some vestige of truth in them, and most stereotypes have some vestige of reason for being that stereotype. In other words, that did occur to you?
+But has it ever occurred to you that that old stereotype that most myths are, you know, they have some vestige of truth in them, and most stereotypes have some vestige of reason for being that stereotype? In other words, that did occur to you?
 
 [02:17:57] Barbara McBeath:  
 Yes.

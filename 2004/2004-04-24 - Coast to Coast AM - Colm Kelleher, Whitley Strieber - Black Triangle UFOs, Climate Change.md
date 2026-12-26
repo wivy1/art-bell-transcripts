@@ -424,7 +424,7 @@ Gotcha.
 So, in other words, they're it's almost like they're following the highways. And Interstate 5 is not the only example that we have. If you look at the map in Colorado, you've got I-25 that runs north-south through the entire state, starting off at Cheyenne in Wyoming, going all the way through Fort Collins, all the way down through Denver, down to Pueblo. You've got them dotted along that same highway.
 
 [01:01:24] Art Bell:  
-How many reports do you have that caused you to realize that that's where, you know, the majority of the sightings were occurring along interstates. Do you have a large proportion? I mean, when did it jolt you?
+How many reports do you have that caused you to realize that that's where, you know, the majority of the sightings were occurring along interstates? Do you have a large proportion? I mean, when did it jolt you?
 
 [01:01:38] Colm Kelleher:  
 Well, it jolted us when we added the newest data to our to the map, and then we flipped it from the air force bases because what we were doing was plotting the air force bases on the map of the United States and plotting the locations of the black triangle sightings, and up to about 200, 250, there seemed to be a correlation. However, with the newest groupings, and I should mention also we've asked Larry Hatch, who was probably one of the biggest private UFO databases in the world for his dataset, and also we've asked MUFON for their dataset, and we've also plotted them on the same kinds of maps. So we have three separate databases, and they are looking very, very similar.
@@ -1303,7 +1303,7 @@ Hello.
 Hi.
 
 [02:41:09] Caller 8:  
-Colm, are you familiar yet with the case in Montana a little over a year ago, the Taliaferro case, the Red Angus cow head that you worked on for a number of months.
+Colm, are you familiar yet with the case in Montana a little over a year ago, the Taliaferro case, the Red Angus cow head that you worked on for a number of months?
 
 [02:41:19] Colm Kelleher:  
 Yes.

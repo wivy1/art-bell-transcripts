@@ -203,7 +203,7 @@ Are they looking at that, Candice?
 Well, I'm not. I'm not privy to the investigation. But based on what I just
 
 [00:15:40] Art Bell:  
-Could they not be looking at it? In other words, is there any way you can imagine they wouldn't look at what you just talked about.
+Could they not be looking at it? In other words, is there any way you can imagine they wouldn't look at what you just talked about?
 
 [00:15:46] Candice DeLong:  
 No, I can't because based on one of the things about profiling, one of the things that it's useful for is developing leads. If we've got this behavior, then we can deduct from this behavior that we might have this kind of person motivated by this kind of need or whatever. Then what can we say about that? Well, he might be former military. He might be former police. He might be a reject. He might be a wannabe. Let's look at everybody that's applied to state, local, and federal police. Let's look at everybody that's in state, local, and federal police applied to SWAT and didn't make things like that.

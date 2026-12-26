@@ -583,7 +583,7 @@ Great.
 It was pretty incredible. It would be about 30 seconds, probably on TV. Anyway, the really important thing here is that it is going to be a two-hour big network ABC primetime documentary on UFOs, and the big question on everybody's mind, Timothy, even my mind. You never know what television is going to do. It's being billed. You heard the ad for it run a minute ago. It's being billed as a serious investigative piece on ufology. Any idea? Do you know how it's going to come out? How they're going to treat it? Do you have any sense?
 
 [00:49:08] Timothy Good:  
-I know nothing other than their press release, Art, I'm afraid. But who knows? If you recall, way back in the late 1980s, do you remember UFO Cover Up Live, which was, I think, a two-hour production airing in Moscow and Washington simultaneously, and there was quite a bit of material forthcoming from some retired military guys, if you recall.
+I know nothing other than their press release, Art, I'm afraid. But who knows? If you recall, way back in the late 1980s, do you remember UFO Cover Up Live, which was, I think, a two-hour production airing in Moscow and Washington simultaneously, and there was quite a bit of material forthcoming from some retired military guys, if you recall?
 
 [00:49:34] Art Bell:  
 Yes.

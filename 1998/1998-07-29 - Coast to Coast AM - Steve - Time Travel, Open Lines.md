@@ -1199,7 +1199,7 @@ Holy mackerel.
 A little complicated. A little complicated.
 
 [01:30:43] Art Bell:  
-What about our space program, Steve.
+What about our space program, Steve?
 
 [01:30:45] Caller 11 (Steve):  
 Oh, are you in for a huge surprise?

@@ -1067,7 +1067,7 @@ Hi. I wanted to ask a couple questions. One was when you were talking about the 
 Yes, that appears to be true.
 
 [02:15:38] Caller 2:  
-And yes, this is kind of an empirical thing in the 20th century that he realized. And the other thing I wanted to ask you was, like, do you know if, or do you have any opinion about Whether the people who actually wrote the Bible had did this deliberately and encoded that message into the Bible, or it was something like a David John Oates reverse speech.
+And yes, this is kind of an empirical thing in the 20th century that he realized. And the other thing I wanted to ask you was, like, do you know if, or do you have any opinion about Whether the people who actually wrote the Bible had did this deliberately and encoded that message into the Bible, or it was something like a David John Oates reverse speech?
 
 [02:16:19] Art Bell:  
 All right, all right, all right. That's very good. I think we get it. In other words, was this an intentional encoding, or I don't know whether you know about Mr. Oates who does reverse speech, and it seems to be reverse speech is fascinating. You just play something backwards, and every few seconds there will appear this congruent sentence that appears to come from the unconscious, which either is always congruent with what's being said forward, but either reveals it to be a lie or the truth. So, did the people who write the Bible know what they were doing, or is this coding something that was probably not a conscious thing at the writing?

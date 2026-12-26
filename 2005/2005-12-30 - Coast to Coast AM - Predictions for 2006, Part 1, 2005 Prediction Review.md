@@ -1423,7 +1423,7 @@ Well, do you think the Canadians are going to do something really horrendous, li
 No, it's going to be something subtle. It's going to be nanotechnology in the food. That's going to it's going to be subtle to where not even very many people are going to notice it. But it's going to kind of be the demise of the United States.
 
 [01:09:40] Art Bell:  
-Why would the Canadians do this to us, our friends and neighbors.
+Why would the Canadians do this to us, our friends and neighbors?
 
 [01:09:46] Caller 27 (Brian):  
 Well, it's in their best interest, you know. To they've we've always been the superpower in the Western Hemisphere, and so you know, there it would be in their best interest to try to you know do what's good for them to be the their turn to be the superpower.

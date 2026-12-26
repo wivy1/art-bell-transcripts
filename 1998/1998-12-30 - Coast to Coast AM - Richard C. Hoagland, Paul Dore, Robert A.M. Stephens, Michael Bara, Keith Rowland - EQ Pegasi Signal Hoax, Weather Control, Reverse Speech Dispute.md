@@ -1088,7 +1088,7 @@ Based on the signal,
 Paul. Please
 
 [00:47:48] Paul Dore:  
-How do you calculate based on the signal.
+How do you calculate based on the signal?
 
 [00:47:49] Richard C. Hoagland:  
 I put these two pieces of separate data together: a possible signal Dopplering down, blue shifted, as Art archly said a moment ago, going to go, and an inside source claiming a possible landing, and that's how we arrived at the date.
@@ -1900,7 +1900,7 @@ Welcome to the program.
 Thank you very much.
 
 [01:29:08] Art Bell:  
-Would you please, at the onset, give us sort of a brief bio of yourself. You're a NASA contractor. How long have you been doing that? What do you do?
+Would you please, at the onset, give us sort of a brief bio of yourself? You're a NASA contractor. How long have you been doing that? What do you do?
 
 [01:29:19] Robert A.M. Stephens:  
 Yeah, I started in 1980, and not only in documentation, then also with the NASA fine art program. And most of what I do is a lot of CAD drawings on modifications on the orbiter, the parts that go onto the shuttle in flight and in static. And then we do a lot of work. These, you know, you submit work for NASA, and then they spread it out. They seed it out to the vendors for modification or failure or things that they want to implement into the STS program. And then we also on the other side, I've done the painting and documentation when I applied through the Smithsonian NASA art program.
@@ -2442,7 +2442,7 @@ They don't.
 No,
 
 [01:51:13] Richard C. Hoagland:  
-How do you get your money. When you work for NASA, who pays you?
+How do you get your money? When you work for NASA, who pays you?
 
 [01:51:17] Robert A.M. Stephens:  
 The various vendors that I do work for.

@@ -433,7 +433,7 @@ As in slammed there?
 As in, yeah, well, you- yeah, slammed. Yeah, they were rock tight and we couldn't move them, and so we needed a storm wave, but yet if we had storm waves up there, they would have rounded the boulders, and then we started looking at where the boulders came from and realized they'd fallen off a cliff, and it was quite a sheltered location, and so we just couldn't put it down to ordinary processes that we saw along the coast, and I thought ah just a small tsunami about a meter and high meter in height, and about one of them, just one would do. And as soon as we then realized that the coastline, an Australian coastline, nothing really happens in the way of tsunami. As soon as we twigged that, maybe tsunami were important or could move things or do things. Then we visited some other sites, and tsunami was the easiest explanation for what we were seeing. And it was it just got bigger and bigger this tsunami event. And then we twigged that there was more than one, which was disturbing. And we went chasing dates and looking at more and more coastline. A good excuse to get out and look at coastline around Australia. And everywhere we went, we kept on seeing the evidence, and it just got bigger and bigger and bigger.
 
 [00:47:12] Art Bell:  
-Can I ask you a couple of questions about tsunamis that I have recent knowledge of because of stories that have run in the press. Could I ask you about those?
+Can I ask you a couple of questions about tsunamis that I have recent knowledge of because of stories that have run in the press? Could I ask you about those?
 
 [00:47:21] Ted Bryant:  
 Yeah, yeah. I guess we better set what we mean by all this stuff.

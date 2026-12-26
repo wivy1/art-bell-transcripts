@@ -1875,7 +1875,7 @@ I'm Chris from Mentor, Ohio.
 Okay, Chris.
 
 [02:23:09] Caller 18 (Chris):  
-Hey, I got a question for Gerald. What would the average American have to do to prepare himself for the future that the negative future that he sees for us.
+Hey, I got a question for Gerald. What would the average American have to do to prepare himself for the future that the negative future that he sees for us?
 
 [02:23:20] Art Bell:  
 That's a real good question.

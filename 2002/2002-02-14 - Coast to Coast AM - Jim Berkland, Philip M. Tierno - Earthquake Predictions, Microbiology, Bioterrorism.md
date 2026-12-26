@@ -385,7 +385,7 @@ Yes.
 If it were even a 7.5 on the Hayward Fault in the East Bay, it would. It might be worse because it's so close to all the buildings. You know, like what happened. The main fault went right through Kobe, and they hadn't even considered that part of Japan to be that earthquake-prone, and they got a major earthquake.
 
 [00:28:55] Art Bell:  
-Well, wouldn't something that size on the San Andreas have a good chance of setting the other one off, or the other way around.
+Well, wouldn't something that size on the San Andreas have a good chance of setting the other one off, or the other way around?
 
 [00:29:05] Jim Berkland:  
 Well, it didn't. There has been an effect of a lag time about two to five years, where it seems that it has ricocheted back and forth from one side of the bay to the other, but it doesn't cause large quakes at the same time. Following the World Series quake in 1989, about a week later there was something like a four magnitude on the Hayward Fault, and it did cause quite a bit of apprehension that it might have been another foreshock. But

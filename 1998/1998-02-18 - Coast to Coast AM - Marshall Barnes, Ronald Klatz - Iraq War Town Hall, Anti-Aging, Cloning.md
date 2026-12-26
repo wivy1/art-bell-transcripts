@@ -1292,7 +1292,7 @@ And then stopped on ethical grounds?
 Well, no, no, they stopped because there were some technical difficulties in continuing the birth. But they've gotten it to the point where the embryos do take, and where they do start to grow and they do thrive, and then there were some technical difficulties. They weren't able to take it beyond 15 weeks. But that's this is all new stuff, and we're only this is only we've just begun to open Pandora's box. So we need to look at this technology and decide is this a road that we want to walk through.
 
 [02:04:19] Art Bell:  
-In order to clone me, you need a sample of my DNA. What does that mean? Does that mean you can scrape under my fingernails, take a hank of hair off my head, little scoop mark in my leg. What do you need?
+In order to clone me, you need a sample of my DNA. What does that mean? Does that mean you can scrape under my fingernails, take a hank of hair off my head, little scoop mark in my leg? What do you need?
 
 [02:04:33] Ronald Klatz:  
 Well, in Dolly, what they took was they took a cell from a mammary gland.

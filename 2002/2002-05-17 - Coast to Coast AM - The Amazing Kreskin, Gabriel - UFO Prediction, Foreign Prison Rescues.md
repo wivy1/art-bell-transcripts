@@ -251,7 +251,7 @@ Oh, I think to a degree, yes, it will. I think well, not the entire world, but p
 I don't suppose you can tell me whether this is going to happen when I'm on the air, can it?
 
 [00:26:06] The Amazing Kreskin:  
-No, no, you know, I believe if I'm correct in May or June, can I be given some credit.
+No, no, you know, I believe if I'm correct in May or June, can I be given some credit?
 
 [00:26:16] Art Bell:  
 Oh, if you're correct on this, you're going to get credit beyond all reason. I mean, it's just your credibility will go through.

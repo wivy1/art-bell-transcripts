@@ -646,7 +646,7 @@ Well that's interesting. I give you credit for that because you could have come 
 Yeah, it's just a miss. Very cool. But we're not going to miss on the killer, and I'm promising you that right now. You know, that's a promise. We're not going to miss on the killer. I'm going to Washington D.C. personally. I'm flying out on Tuesday to make sure that we don't miss it. We know the killer works in a restaurant in either Georgetown or D.C. All that we have to do right now is identify the particular restaurant that he works, and actually it's kind of a bar or a lounge. It's not a restaurant, and we it's just a matter of a few more days before we nail the restaurant, and then it's a matter of sitting down with the DC police and saying that's that's the person right over there. That's why I'm going to DC to pull a recon to match up our sketches of the restaurant with the candidates that we've already identified. Okay,
 
 [00:49:56] Art Bell:  
-I don't know who I don't know who you go to in DC, Ed, but I I there must be somebody pretty high up in intelligence or police or whatever. And and how do they take you when you you know if you march off to Washington DC and you deliver remote viewed evidence to the police.
+I don't know who I don't know who you go to in DC, Ed, but I I there must be somebody pretty high up in intelligence or police or whatever. And and how do they take you when you you know if you march off to Washington DC and you deliver remote viewed evidence to the police?
 
 [00:50:16] Edward A. Dames:  
 The next week, and then it's more it's a more difficult problem. But here's the thing, Art. If if we're if our description, our description, our remote viewer's description of the killer, and we have a top gun team on this, if that matches one of the people that Chief Ramsey and his crew interviewed, then we're cooking. And you know, it's time for some unconventional things anyway. On whether it's terrorism or murder, we know we can do this. And yes, I do have contacts in D.C. That is my old stomping ground. We face in Oregon. We were we're looking for. there's three children, Ashley Pond and Miranda Gaddis disappeared close to each other in time early earlier this year in Oregon City. There we we have fingered what we believe to be who we believe to be the murderer, and I cannot talk about that on the air.
@@ -676,7 +676,7 @@ Why is it so much harder?
 Because most of the time we're dealing with a body that is in a homogeneous terrain. Killers usually put the bodies somewhere in water, swamp, desert, somewhere where there are very that there it's off the beaten path, far from the matting crowd, and there are very few terrain features that allow us to get a grasp on where we are. Now, when if we were in the bounty hunting business, and let's say we go to America's Most Wanted and we take a photo of a criminal, that's a cakewalk. That is a cakewalk because it takes us just a little while to pinpoint the general location of someone, and then we can send a team on the ground, armed or not. And we have that we have a bounty hunting team that we can work with. Send them to the on the ground, and they can go to the place. Let's say, for instance, in the Chandra Levy case, we were looking for a criminal who has a face is on a wanted poster? We send the team to a restaurant. It's a simple matter of walking in and and and holding the wanted poster up to see if anybody in that place looks like that. In the case of John Delevy's murderer, we're going to have to sketch the face and make sure we've got the right restaurant. And then we don't have 100 proof. We've got to get the police next to us and point out who we're saying is the killer and hope that they have interviewed this person before or something like that.
 
 [00:54:30] Art Bell:  
-If we assume that Chandra Levy's body was and has always been exactly where they found it, there in the park, how would you get a miss that would show the Potomac and a bridge and water, as opposed to greenery and solid earth and park.
+If we assume that Chandra Levy's body was and has always been exactly where they found it, there in the park, how would you get a miss that would show the Potomac and a bridge and water, as opposed to greenery and solid earth and park?
 
 [00:54:54] Edward A. Dames:  
 I think my guess, Art, is that the killer. We were working pretty fast. We were working really fast, and I was throwing a lot at my team too fast. I take I'm going to have to take the hit on this. It's not my team members. It's a bad call, analytical call in my case. However, I have to say we did get the Potomac River, which leads me to suspect that this guy, has this person is a man, a young man, did put somebody else in the river, and the collective unconscious may have latched on for some reason. I see. For some reason, this is speculation on my part.
@@ -721,7 +721,7 @@ Sure.
 Let's call it hypothetical.
 
 [01:01:24] Edward A. Dames:  
-All right. All right. Do you think that America would allow a nuclear slugfest between those two countries. All right, do you believe that we would allow that?
+All right. All right. Do you think that America would allow a nuclear slugfest between those two countries? All right, do you believe that we would allow that?
 
 [01:01:35] Art Bell:  
 Well, you know, I don't think I certainly don't think we want it. However, you would have to be the one to tell me how we would stop it.
@@ -1507,7 +1507,7 @@ It's not the only one they're finding Under the ocean.
 And that civilization is not ninety eight million years old. That it's probably closer to five thousand years old. We know that as remote viewers because associated with it are the Nazca lines. The civilization that that that built that city was associated in many ways with the Nazca lines in Peru.
 
 [01:52:10] Art Bell:  
-You also are suggesting, aren't you, that after this catastrophic event, when the dust settles, there will be others here on Earth to help us rebuild.
+You also are suggesting, aren't you, that after this catastrophic event, when the dust settles, there will be others here on Earth to help us rebuild?
 
 [01:52:28] Edward A. Dames:  
 Yes.
@@ -1795,7 +1795,7 @@ Yeah,
 He is. Yeah, but I'm just not that familiar with dreams.
 
 [02:08:15] Art Bell:  
-Well, is the I guess what I'm asking is, if there's a collective consciousness and unconsciousness, I suppose, isn't it possible that that it is, it's reaching many human beings at some level, perhaps in their dreams.
+Well, is the I guess what I'm asking is, if there's a collective consciousness and unconsciousness, I suppose, isn't it possible that that it is, it's reaching many human beings at some level, perhaps in their dreams?
 
 [02:08:34] Edward A. Dames:  
 Oh, absolutely. The problem is that when it gets trashed, it's like a snowball. The seed, the original seed, that the collective unconscious in connection with one's personal mind, personal unconscious, like a snowball that starts at the top of a hill. That that original seed is correct. The unconscious will get the right information through into your brain and find a match somewhere in your memory. But by the time you wake up, it gets trashed with all the stuff you have to process in the junk of the day and that kind of stuff. Yes, and so you don't have the right answer by the time you wake up. Sometimes you do within the first 30 seconds, but it gets it doesn't go in the long term memory.

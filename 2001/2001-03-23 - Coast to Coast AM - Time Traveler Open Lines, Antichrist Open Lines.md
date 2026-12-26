@@ -97,7 +97,7 @@ Is this the kind of thing where there are guys with yellow shirts on that say "e
 No, this is going to be more of a spiritual awakening of a different type of a 666.
 
 [00:27:37] Art Bell:  
-Yeah, of a different type. Yeah, but you being the Antichrist, how could you allow a competitive event of this kind to occur.
+Yeah, of a different type. Yeah, but you being the Antichrist, how could you allow a competitive event of this kind to occur?
 
 [00:27:45] Caller 1 (Frank):  
 Well, you have to sacrifice somebody with an equation that is powerful enough to stop time.
@@ -3373,7 +3373,7 @@ No way! Was that? Oh, that is Bill Bradley. You're so right. I said Bush. I'm so
 Yes.
 
 [02:32:14] Art Bell:  
-Absolutely, Bill Bradley. Yes, yes, but nevertheless, you will vouch for me, will you not, that that is an unretouched photo.
+Absolutely, Bill Bradley. Yes, yes, but nevertheless, you will vouch for me, will you not, that that is an unretouched photo?
 
 [02:32:21] Caller 25:  
 Oh yes, that's beautiful.

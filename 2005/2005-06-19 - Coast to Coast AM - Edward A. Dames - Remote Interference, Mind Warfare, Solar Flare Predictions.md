@@ -1750,7 +1750,7 @@ You really are absolutely right. And what you're saying is going to happen then 
 Correct. Correct.
 
 [01:48:57] Art Bell:  
-What should people do if your predictions begin to come true, and we start getting hit with a series of life-threatening flares, which I don't consider to be impossible, at all. By the way, what would you say to people? How would you counsel people? What do they do, Ed, to be safe?
+What should people do if your predictions begin to come true, and we start getting hit with a series of life-threatening flares, which I don't consider to be impossible, at all? By the way, what would you say to people? How would you counsel people? What do they do, Ed, to be safe?
 
 [01:49:21] Edward A. Dames:  
 It's a hard call because you're talking about the entire Earth like a rotisserie being heated up.

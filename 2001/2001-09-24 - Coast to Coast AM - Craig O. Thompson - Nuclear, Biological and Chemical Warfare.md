@@ -794,7 +794,7 @@ No, no, I don't want this to be a how-to. No, exactly. I want this to be a what 
 The point is, are they know how to use these items to manufacture them in let's say even a home,
 
 [01:10:12] Art Bell:  
-Even a home? I know that you don't have a crystal ball. Certainly, there are many people saying that if we respond, which we will do shortly, one way or the other, there will be an attack after our response. Do you imagine there might be one even before that. In other words, are we just counting the hours to when there could be another one?
+Even a home? I know that you don't have a crystal ball. Certainly, there are many people saying that if we respond, which we will do shortly, one way or the other, there will be an attack after our response. Do you imagine there might be one even before that? In other words, are we just counting the hours to when there could be another one?
 
 [01:10:34] Craig O. Thompson:  
 Well, if I had that kind of crystal ball, we would have probably avoided what we had on September 11th. There is absolutely no way for us, other than the use through the use of absolutely good intelligence. In other words, espionage, which we have not been doing very well over the last 10 years or so, at the expense of good get down in the trenches, get your fingernails dirty espionage. We've been really spending all of our money on high tech stuff in the sky and on the ground, which is useful at times, but certainly I think we grew a little too much in love with that stuff after the Gulf War.
@@ -1655,7 +1655,7 @@ Yeah.
 Go ahead.
 
 [02:39:28] Caller 24:  
-Okay. Well, first off, for your guest, it's the one for you, or I'll do yours first. In general, you know, stock supplies, you know, just food, medicines, water filters. In general, how often do you think we should rotate or what will be best for what situation, or in general.
+Okay. Well, first off, for your guest, it's the one for you, or I'll do yours first. In general, you know, stock supplies, you know, just food, medicines, water filters. In general, how often do you think we should rotate or what will be best for what situation, or in general?
 
 [02:39:48] Art Bell:  
 All right. Well, we covered that earlier, but let's go ahead and answer it again.

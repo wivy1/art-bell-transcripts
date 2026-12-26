@@ -1096,7 +1096,7 @@ Well, yeah, but sir, this thing is 1,500 light years away. We've got to be out i
 Well, that's the trick because the atmosphere will vary the intensity. You really need an outer space telescope. Maybe they can designate some Hubble Space Telescope time. It's got photometers on board that are pretty accurate. And while it's still got any life left in it, we should probably be trying to do that.
 
 [01:08:10] Art Bell:  
-What do you think? What do you think about a civilization that could do what they're suggesting this one has done all that way away. Should we ever be in contact with them or not?
+What do you think? What do you think about a civilization that could do what they're suggesting this one has done all that way away? Should we ever be in contact with them or not?
 
 [01:08:23] Caller 17 (Plasmon Polariton):  
 I think we would want to observe very carefully what was going on as you said, 1,500 years ago. There may be some remote viewers who could come in and take a closer look, and not have to be limited by the speed of light.

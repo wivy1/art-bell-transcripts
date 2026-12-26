@@ -1471,7 +1471,7 @@ Yeah,
 I would say that you know the point of some of these papers that was written is that in other words we should take that question seriously when we get to an energy in our particle accelerators that it begins to exceed the energy that we've already seen in the cosmic ray particles then we would be in unknown territory and then we couldn't be sure that we might not be causing a catastrophic decay of the vacuum state which could destroy the Earth
 
 [01:49:17] Art Bell:  
-Yes, and why is it not reasonable to assume that if that does at some point become possible many many many many many civilizations push the button, and that's why they're not here anymore.
+Yes, and why is it not reasonable to assume that if that does at some point become possible many many many many many civilizations push the button, and that's why they're not here anymore?
 
 [01:49:33] J. Richard Gott III:  
 Well, that's a I think that's a very interesting point. And let me discuss that on two different levels. If they'd done this catastrophic thing of making a bubble of low density vacuum that expanded, this would just keep on expanding.

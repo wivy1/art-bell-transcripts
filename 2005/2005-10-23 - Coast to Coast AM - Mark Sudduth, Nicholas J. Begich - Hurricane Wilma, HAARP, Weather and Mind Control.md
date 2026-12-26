@@ -1521,7 +1521,7 @@ Yeah, I would agree. And you do. Rosalie Bertell reported on a Canadian system o
 All right, caller. So the answer to the question is yes. There could be associated systems, and that maybe that was one of them. You never know.
 
 [02:40:41] Caller 7 (Steve):  
-Right. What about the launching of they're blowing holes in the atmosphere to launch magnetically induced catapult spaceships through the ionosphere so that their fuel can be used to go onto Mars.
+Right. What about the launching of they're blowing holes in the atmosphere to launch magnetically induced catapult spaceships through the ionosphere so that their fuel can be used to go onto Mars?
 
 [02:40:59] Art Bell:  
 All right. Well, I don't know about that.

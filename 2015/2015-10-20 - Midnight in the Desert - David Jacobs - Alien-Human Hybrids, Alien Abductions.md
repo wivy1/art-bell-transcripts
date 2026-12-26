@@ -748,7 +748,7 @@ I had a question about. Well, there's some researchers like John Keel and Jacque
 Right.
 
 [01:36:20] Caller 2 (Lucy):  
-And their research has kind of led them to think that it's been around all throughout history, but it appears in different guises, and it's deceptive and reflective, and so it changes to reflect back the material to support the beliefs of investigators. And so my question for the doctor is: Have you ever entertained the idea that maybe you're being used as a kind of tool by the phenomenon to push the extraterrestrial hybrid idea.
+And their research has kind of led them to think that it's been around all throughout history, but it appears in different guises, and it's deceptive and reflective, and so it changes to reflect back the material to support the beliefs of investigators. And so my question for the doctor is: Have you ever entertained the idea that maybe you're being used as a kind of tool by the phenomenon to push the extraterrestrial hybrid idea?
 
 [01:36:57] Art Bell:  
 Good question, actually.

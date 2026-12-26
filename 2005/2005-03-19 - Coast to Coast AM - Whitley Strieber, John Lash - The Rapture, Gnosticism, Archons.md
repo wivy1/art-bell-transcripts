@@ -1822,7 +1822,7 @@ I think that's what he's been saying.
 That's exactly what I've been saying. And if you read certain passages on in `metahistory.org`, where I make exact parallels, and I think those parallels will stand up to criticism between the birth of a star in the arms of the galactic disk, the formation of atomic matter, the formation of inorganic life forms previous to the formation of the Earth. It's a very very reasonable cosmology that the Gnostics presented to us, but it's a it it's a it's strange in many ways because we're not conditioned to think along those lines.
 
 [02:41:11] Art Bell:  
-Is there Gnostic talk of the creation of the instant of creation. Do they deal with that?
+Is there Gnostic talk of the creation of the instant of creation? Do they deal with that?
 
 [02:41:21] John Lash:  
 Yes, they do. But here I'm going to have to throw you a really strange one, because you see, creation. When we Westerners use the word creation, we tend to rely on a paradigm, which is something deeply buried in our minds. And you know what a paradigm is, Art. It's something that allows us to think in a certain way.

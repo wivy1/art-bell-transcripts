@@ -928,7 +928,7 @@ Water vapor.
 Yeah, you get the water back out the exhaust.
 
 [01:06:37] Art Bell:  
-What about horsepower? Americans love horsepower. They do. Now, how would the hydrogen fuel compare in horsepower in the exact same car, let's say, to gasoline.
+What about horsepower? Americans love horsepower. They do. Now, how would the hydrogen fuel compare in horsepower in the exact same car, let's say, to gasoline?
 
 [01:06:50] Harry Braun:  
 Well, in the work that BMW has done, and they are the leader in the world in this area, since they've been modifying cars to use hydrogen fuel now for 25 years.
@@ -1902,7 +1902,7 @@ Well, now you know it's you.
 Thanks. This is James from Phoenix, KFYI. Yes. I was wondering on the way to California, all them windmills are so pretty. Well, I got a couple ideas here. I was wondering why they don't have a solar flats and even maybe a solar water pipes on the south side of them. And we have this pool, and you don't use chlorine; it separates it from the salt. Yes. And you know, I heard you talking about salt water for fusion. And I bet if there's enough hydrogen, there'd be a lot of people interested in fusion, playing around with it. Maybe they can get that donut working. Oh, in Arizona, we use part of the year. Some it's a vegetation. Well, maybe we could use a hemp alcohol. You know, it's a natural or corn alcohol. We use that with our gas.
 
 [02:00:14] Art Bell:  
-Yes, we do. And but still, it's emissions that we're concerned about. One aspect of is emissions. How does what you're talking about compare to fuel produced from corn or from other sources? I guess you're maintaining, are you not, that it is the most universally available fuel that we could use forever, and that none of these other things compare to it or even get close.
+Yes, we do. And but still, it's emissions that we're concerned about. One aspect of is emissions. How does what you're talking about compare to fuel produced from corn or from other sources? I guess you're maintaining, are you not, that it is the most universally available fuel that we could use forever, and that none of these other things compare to it or even get close?
 
 [02:00:46] Harry Braun:  
 That's exactly right. You can actually make hydrogen from crops, of course, such as corn. But the net investment is higher. There's it's actually more energy efficient to just, for example, use a wind machine, do wind farming, to make your electricity, and then use that to split water than it is to actually grow crops and fertilize them and water them and get them to grow and harvest them. It's actually simpler just to electrolyze water.

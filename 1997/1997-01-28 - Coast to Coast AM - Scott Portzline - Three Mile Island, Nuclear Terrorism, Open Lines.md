@@ -638,7 +638,7 @@ In Maine?
 Yes. Absolutely. That evidence was ruled out of the court records because it couldn't be proven that that radiation came from Three Mile Island. But you don't just have a radiation alarm going off for no reason. Something must cause it, and that was the most plausible explanation. Yet nobody could prove it.
 
 [01:05:44] Art Bell:  
-With respect to the possibility of terrorism against one of our plants, what you're discussing is incredibly sensitive. How do you think a nuclear, a regulatory people who might be listening this morning are going to feel about what you're saying.
+With respect to the possibility of terrorism against one of our plants, what you're discussing is incredibly sensitive. How do you think a nuclear, a regulatory people who might be listening this morning are going to feel about what you're saying?
 
 [01:06:01] Scott Portzline:  
 Well, I've been advised by Carlisle Michelson. He's a systems analyst with the Tennessee Valley Authority. He's done studies at the Los Alamos Laboratory, Sandia National Laboratories, and the Reactor Safeguards Committee. And he has advised me not to make too much of a stink in the public because there's not much we can do about it. But that my concerns are legitimate. So there are people who have actually already advised me not to discuss this publicly.

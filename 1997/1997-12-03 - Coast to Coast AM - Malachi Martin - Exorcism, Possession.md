@@ -1912,7 +1912,7 @@ Praise God! If I only got through to your bell after trying for months.
 Yes, sir.
 
 [01:48:14] Caller 6 (Ken):  
-First of all, I'd like to confirm two things and then ask a question, Father Martin. A, yes. Once you've been demonized or bothered, getting rid of it is the greatest thing in the world. Yes, they do try to come back and bother you. I know. I had death delivered off of me. Second of all, I have a question for Father Martin about: Is it possible that a person could be born and have a curse put on them for the rest of their life, where like a cloud of doom is always over them.
+First of all, I'd like to confirm two things and then ask a question, Father Martin. A, yes. Once you've been demonized or bothered, getting rid of it is the greatest thing in the world. Yes, they do try to come back and bother you. I know. I had death delivered off of me. Second of all, I have a question for Father Martin about: Is it possible that a person could be born and have a curse put on them for the rest of their life, where like a cloud of doom is always over them?
 
 [01:48:50] Art Bell:  
 Interesting question.
@@ -2392,7 +2392,7 @@ Okay, you knew that he was an extremely religious person.
 Extremely.
 
 [02:08:07] Caller 11 (Tom):  
-How do you reconcile his writings about past lives and that sort of thing.
+How do you reconcile his writings about past lives and that sort of thing?
 
 [02:08:20] Malachi Martin:  
 Well, I'll tell you, Tom. There's no doubt about it. Two things are clear about Edgar Cayce. First of all, he had extraordinary middle plateau powers. That is, psychic gift, extraordinary, quite extraordinary. There's at least one doctor in New Jersey today that still uses his formula, his formulae, to raise afflictions and diseases. And he did this without any medical instruction. As such, extraordinary perceptions in that sense, an extraordinary perception. He just had it, and it came to him. It was a psychic gift. On the other hand, he did make egregious errors, intellectualizing his condition. He fell into various sort of illusions about God and about life and death and the hereafter. And that part, if you were wise, if you take my advice, you'd drop any teachings he has about that. But there's no doubt about it. I know a person, a lady, who a woman who whose sight was saved because she went to a doctor in New Jersey who used Cayce's formula.

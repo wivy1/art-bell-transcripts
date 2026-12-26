@@ -1472,7 +1472,7 @@ And I was wondering. Well, go ahead. Go ahead.
 No, go ahead.
 
 [03:21:26] Caller 17:  
-All right. Yeah, and the word ions. When you talked about that, the movement of these charged atoms and stuff were grouped. When people think of movement, they normally think of friction causing heat. Yet Art explained he felt cold. So how does this ion situation work with the ghostly manifestation, where it actually cools the air, or his feeling of it.
+All right. Yeah, and the word ions. When you talked about that, the movement of these charged atoms and stuff were grouped. When people think of movement, they normally think of friction causing heat. Yet Art explained he felt cold. So how does this ion situation work with the ghostly manifestation, where it actually cools the air, or his feeling of it?
 
 [03:21:49] Albert Taylor:  
 Well, it's not a physical cooling; meaning, the temperature doesn't drop. It's a sensation, kind of like when you put hot sauce in your mouth. The hot sauce is not hot, but you break out in a sweat anyway. It's a reaction to it. So it doesn't mean that yeah, there's a temperature difference. It means that that's how your body is trying to interpret this outside stimulus.

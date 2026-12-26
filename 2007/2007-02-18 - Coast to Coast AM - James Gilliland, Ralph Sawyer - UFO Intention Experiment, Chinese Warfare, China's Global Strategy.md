@@ -859,7 +859,7 @@ Yes, first of all, Mister Bell, I've been listening ever since my good friend Al
 Yes, sir.
 
 [01:50:30] Caller 14 (Christopher):  
-I have a couple questions for you. One, I heard a figure thrown out that 70 of China's gross national product is represented in Walmart. And the other question I had for you, and I'll listen on the air, is what can we do as Americans? I mean, besides not going to Walmart, which I don't do for that particular reason, what can we do as Americans to have any effect on all this.
+I have a couple questions for you. One, I heard a figure thrown out that 70 of China's gross national product is represented in Walmart. And the other question I had for you, and I'll listen on the air, is what can we do as Americans? I mean, besides not going to Walmart, which I don't do for that particular reason, what can we do as Americans to have any effect on all this?
 
 [01:51:01] Art Bell:  
 All right, people tend to boil it down to Walmart, and Walmart is a big buyer of Japanese goods. There's no question about it. How big? How much of it's Walmart?

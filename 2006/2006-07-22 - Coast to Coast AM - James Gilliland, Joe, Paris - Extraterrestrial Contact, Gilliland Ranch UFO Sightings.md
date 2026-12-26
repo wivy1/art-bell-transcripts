@@ -940,7 +940,7 @@ Well, that's because it goes to motive. Everybody wants to understand why they'r
 Two reasons: the genetics they're getting to up upbreed themselves because we have the genes of the gods, basically, but they're just inactive and they're not activated. We we can activate them through technology and spiritual practices, and that's what they're here for. And and you know, on the other line, they're actually helping us to activate you know other DNA lines and you know clean up our consciousness here and things of that level. So it's not just to take genetics; they're actually adding. There's higher benevolent groups that are actually upgrading humanity at the same time.
 
 [01:59:57] Art Bell:  
-Are you now making your living doing this, James. In other words, you hold conferences and you talk to people. Are you able to make a living doing this, or do you make your living otherwise?
+Are you now making your living doing this, James? In other words, you hold conferences and you talk to people. Are you able to make a living doing this, or do you make your living otherwise?
 
 [02:00:10] James Gilliland:  
 Basically, I live very simple, and so I really don't need that much to get by. And I make a living basically through the books. You know, I wrote the books quite a long time ago, and most of the things I've written about are actually unfolding right now, especially with the earth changes and things of that nature. But it's usually through counseling, and the books is where I, you know, keep the food on the table. And you know that the conference. This is really the first big conference I've pulled off out here. I had a smaller one, which was a Native American gathering where I had a lot of elders come out here and other speakers.
@@ -1239,7 +1239,7 @@ Well, hold on. Scenario number one is interesting enough. Let's stop there and a
 Well, we got to get number two in here because it's...
 
 [02:28:22] Art Bell:  
-All right. Well, hold on to number two. Okay. Okay. Nick, what about number one? There, are they working us against each other, nation against nation, and see who wins.
+All right. Well, hold on to number two. Okay. Okay. Nick, what about number one? There, are they working us against each other, nation against nation, and see who wins?
 
 [02:28:31] James Gilliland:  
 Well, basically, we've been working ourselves pretty well. I don't really think we need too much outer influence to do that. There, there are certain influences and different levels of influences going on, but as I said before, a lot of that is being taken care of right now by the higher forces, you might say, or the benevolent ones. And that has been going on in the past, and you know, hopefully, those type of energies, just due to the vibrational, you know, lifting, the awakening, healing of humanity, the Earth are not going to be allowed to function here much longer.

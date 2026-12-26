@@ -677,7 +677,7 @@ I'm fine because I'm fortunate. I have a wife that also works and makes a good l
 I'm the same way. I'm you know I'm in sort of an unusual situation because I work for UPS, but also my wife and I have a business and we can get our packages in. I mean, it is sort of really ironic, but you know we're depending on other carriers to bring our packages in.
 
 [00:53:47] Art Bell:  
-I hear you. All right. What about both of you might want to comment? You both got good situations. What about the guys who don't have wives that work? They were making good money. How many of them can afford to spend a month or two or three, out of work.
+I hear you. All right. What about both of you might want to comment? You both got good situations. What about the guys who don't have wives that work? They were making good money. How many of them can afford to spend a month or two or three, out of work?
 
 [00:54:02] Caller 3:  
 Probably not more than like probably two or three weeks, Art. Because what generally happens, what I experience is that when somebody starts a driving job and they've been doing it only about a year or so, is they get paid good money and they run out and they buy houses and cars and trucks and stuff.
@@ -1412,7 +1412,7 @@ Sure,
 Yeah, and it's tough.
 
 [01:36:42] Art Bell:  
-How long do you think the union can realistically hold out, David, without the membership beginning to splinter and fall apart, or without so much damage being done that nobody can recover.
+How long do you think the union can realistically hold out, David, without the membership beginning to splinter and fall apart, or without so much damage being done that nobody can recover?
 
 [01:36:54] David Bowden:  
 Well, I, you know, I wake up and say my prayers every day. It's I feel that on this issue, I feel the union has the moral high ground, and I feel that the country is behind us on this issue. The community in the national area is behind us. The whole labor movement in this country is behind us, and from what I hear from the labor secretary and just my own gut feeling, I feel President Clinton believes in this issue that part-time America just doesn't work, and we're not opposed to part-time.

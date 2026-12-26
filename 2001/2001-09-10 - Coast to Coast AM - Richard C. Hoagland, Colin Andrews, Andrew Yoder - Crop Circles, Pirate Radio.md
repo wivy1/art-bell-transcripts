@@ -1621,7 +1621,7 @@ As the holder of several Federal Communications Commission licenses myself, I wo
 You shook me all night and if you want to send any requests to WPOT, you can send your letters to WPOT in care of the Free Radio Campaign, in the U.S. of A., RD number 2, Box 542, Wescosville, Pennsylvania, 18106. Yeah. For you slow people out there, or anyone taking valiums, you just slow you down, baby. Hey man, this is against me, man. No can I tell you. WPOT. WPOT.
 
 [02:03:34] Art Bell:  
-Now, isn't something like that not only shaking their finger at the FCC, but at law enforcement as well.
+Now, isn't something like that not only shaking their finger at the FCC, but at law enforcement as well?
 
 [02:03:47] Andrew Yoder:  
 Yeah, I would guess, but there are plenty of people who wear the T-shirts or anything else that's drug-related.

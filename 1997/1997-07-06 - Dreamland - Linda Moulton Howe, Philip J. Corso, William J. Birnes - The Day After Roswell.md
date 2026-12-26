@@ -521,7 +521,7 @@ Oh my!
 And I put it aside, and I looked back and I looked back. Was I remiss? I had the organization, the money, the brilliant people to do it. And I didn't. I put it away because I really didn't understand it. To tell you the truth, I didn't understand anything that I did. In fact, many times I thought we weren't that brilliant.
 
 [01:20:11] Art Bell:  
-How did you even decide where to take any item that you might have.
+How did you even decide where to take any item that you might have?
 
 [01:20:16] Philip J. Corso:  
 Yes, what happened? General Trudeau made a point to contact most of the industries in the Fortune 500.
@@ -1040,7 +1040,7 @@ Yes,
 And we think nothing of it. Yes, some of these things are earth shaking. These were general through those words, so we had to learn to live with that type of a, of thinking, and it was the same as almost like thinking in combat. You had to live with it. I told people, I can tell you what it was like, but I can't tell you how it felt. You had to be there yourself.
 
 [02:20:15] Art Bell:  
-How much of the material, Colonel, that was in those file cabinets, was developed into products we use today, percentage-wise, versus how much we couldn't-it was in there that we simply couldn't do anything with.
+How much of the material, Colonel, that was in those file cabinets, was developed into products we use today, percentage-wise, versus how much we couldn't-it was in there that we simply couldn't do anything with?
 
 [02:20:29] Philip J. Corso:  
 Well, I say that we've developed maybe less than 5%. We develop some very important things now for the world.

@@ -818,7 +818,7 @@ What does that mean?
 Once those cells, once the stem cells begin to not only divide but to develop, they develop into certain other specialized cells, the cells that make up the brain, the cells that make up the eye, and when that happens, there's no going back.
 
 [00:57:33] Art Bell:  
-Well, is this material instructed to become these individual things, or within a human embryo stem cell stash, is there are there specialized stem cells that do become the brain, that then become the heart. How does it work?
+Well, is this material instructed to become these individual things, or within a human embryo stem cell stash, is there are there specialized stem cells that do become the brain, that then become the heart? How does it work?
 
 [00:57:49] Ronald Munson:  
 Well, there is some confusion here because there are the embryonic stem cells. It can become anything, any other cells, any other human cells at least. And then there are the so-called adult stem cells. Now, those are the cells that is that are stem cells that reached a certain point, and it's at that point that they are the cells they produce are, for example, red blood cells, or brain cells, or we think every organ has stem cells, adult stem cells that make up that organ, direct the synthesis of other cells that are, say, heart tissue.
@@ -992,7 +992,7 @@ Yes.
 Now the only way we can get those out is to destroy that embryo.
 
 [01:11:01] Art Bell:  
-Yes. All right. Well, my question then would be, ideally, if you were able to do it, how far would you let the embryo develop to get the to harvest the best stem cells.
+Yes. All right. Well, my question then would be, ideally, if you were able to do it, how far would you let the embryo develop to get the to harvest the best stem cells?
 
 [01:11:17] Ronald Munson:  
 They need to be only until the stage of about five hundred, about five days worth of development.

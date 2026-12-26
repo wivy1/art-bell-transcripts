@@ -101,7 +101,7 @@ Sure.
 The answer is that in general, in both circumstances, the patients are being undermedicated.
 
 [00:07:47] Art Bell:  
-This is being done, is it not, to a large degree because the DEA monitors what you doctors write.
+This is being done, is it not, to a large degree because the DEA monitors what you doctors write?
 
 [00:07:59] T. Stuart Meloy:  
 There certainly is a certain stigmatization of narcotics just in society as a whole. I'd have to say that in 11 years of practice, that I have not had the DEA question what I'm doing. On the other hand, you know, you went through my resume, and I, you know, if they look me up, then they say, well, he's got fairly extensive background in pain management. Sure, that's a little bit different from a family practitioner who, you know, may be called upon to treat a patient and maybe doing it appropriately, but because of the, again, we as a society attach that kind of therapy, they may run afoul of the law.
@@ -1100,7 +1100,7 @@ Can you imagine a world with no more secrets? Can you imagine something you can 
 Thank you.
 
 [01:29:07] Art Bell:  
-Just a second more on UFOs. You say they move in time, and I've heard you say that before, and it makes all the sense to me because they seem to appear and disappear, and that's what they would do if they were moving in time. But can you? First of all, I've always thought the governments out of their minds on UFOs were obviously being lied to. The very least UFOs are, no matter what they are, is a threat to national security. Obviously, a sensible position says most, or even a good percentage of them, are you know test aircraft sightings of planets when the you know all sorts of things that people see that they somehow attribute to something from somewhere else. But would you say conclusively that some of them are from either another time or another place? In other words, within them, do you sense entities that are not human.
+Just a second more on UFOs. You say they move in time, and I've heard you say that before, and it makes all the sense to me because they seem to appear and disappear, and that's what they would do if they were moving in time. But can you? First of all, I've always thought the governments out of their minds on UFOs were obviously being lied to. The very least UFOs are, no matter what they are, is a threat to national security. Obviously, a sensible position says most, or even a good percentage of them, are you know test aircraft sightings of planets when the you know all sorts of things that people see that they somehow attribute to something from somewhere else. But would you say conclusively that some of them are from either another time or another place? In other words, within them, do you sense entities that are not human?
 
 [01:30:03] Ed Dames:  
 In some cases, yes. In some cases, there are distinctly different humanoid-looking entities. But in most cases, in most of the sightings, UFOs in the last, I'd say, 15 years, at least in my experience, many many of those particular sightings were radar signature vehicles, what we call vehicle, for lack of better word, has been on and off the screen. There were human beings look very similar to you and I in those inside of those objects.
@@ -2588,7 +2588,7 @@ With Art, of course, and Art, welcome back.
 Thank you.
 
 [03:27:33] Caller 8 (Lori):  
-You make it an extraordinary story time in the evening, as we call it instead of daytime. My question for you, Ed, was, have you done any remote viewing? What do you think our theory is of the afterlife.
+You make it an extraordinary story time in the evening, as we call it instead of daytime. My question for you, Ed, was, have you done any remote viewing? What do you think our theory is of the afterlife?
 
 [03:27:49] Art Bell:  
 Well, we kind of did that one a little earlier.

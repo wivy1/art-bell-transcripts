@@ -1680,7 +1680,7 @@ Okay. How are you?
 Well, pretty well actually.
 
 [01:44:22] Caller 19 (Steve):  
-Okay. I was just wondering, are you kind of building up to something here, because you know your last few shows have really been interconnected.
+Okay. I was just wondering, are you kind of building up to something here, because you know your last few shows have really been interconnected?
 
 [01:44:33] Art Bell:  
 I know,

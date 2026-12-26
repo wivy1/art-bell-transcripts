@@ -3116,7 +3116,7 @@ I'd like to ask a question that you've asked Mr. Hoagland three or four times on
 All right.
 
 [03:10:22] Caller 13 (Jim):  
-And that is, can the structures on the dome be picked up from the Hubble telescope.
+And that is, can the structures on the dome be picked up from the Hubble telescope?
 
 [03:10:32] Richard C. Hoagland:  
 Well, no, it's not that I have an answer. What I've said is that when we asked NASA, when one of our members wrote a letter officially to the Space Telescope Institute and asked NASA if they would turn Hubble toward the Moon to look, they claimed in writing that the Moon was too bright for Hubble to look at, which is patently a lie.

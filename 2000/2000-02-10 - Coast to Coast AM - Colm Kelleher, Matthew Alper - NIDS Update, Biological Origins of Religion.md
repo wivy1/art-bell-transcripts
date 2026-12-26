@@ -1578,7 +1578,7 @@ Well, read
 It. There are so many. There are libraries full. Our entire science at this point to cloning to genetic therapy.
 
 [02:13:24] Art Bell:  
-Time, time, time, time. Okay. Caller, what is it in that book that would stupefy my guests.
+Time, time, time, time. Okay. Caller, what is it in that book that would stupefy my guests?
 
 [02:13:32] Caller 2:  
 Oh, I don't think he would change his mind.

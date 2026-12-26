@@ -604,7 +604,7 @@ Okay, well, what this expansion apparently means is that somewhere in the dark f
 Yeah, that's a really terrifying thought to me because I've always loved looking at the stars. And essentially, I believe that that's kind of what cosmologists are saying. I mean, you know, if the universe expansion is accelerating, then what's going to happen is things are going to just get farther and farther apart until to the point where the light from the stars will not be able to reach us. It will just have too far to travel, and we will be in darkness. And the universe will become a very cold, dark, lonely place. And I just
 
 [00:51:42] Art Bell:  
-What about our nearer neighbors, Mars, the other planets, our own sun.
+What about our nearer neighbors, Mars, the other planets, our own sun?
 
 [00:51:49] Jennifer Ouellette:  
 Uh huh. Well, chances are, by the time all that happens, the sun. I believe this is well, well after the lifetime of our sun. So actually, chances are we won't even survive. But when our sun dies, we die. In fact, even before our sun dies, it's going to it's basically going to like puff out and engulf us. So we'll probably die in a fiery death, you know, before we ever have a chance to you know be all alone in the cosmos.
@@ -1642,7 +1642,7 @@ Well, you know, we're working on it, and if we're not, somebody else is. That me
 Yeah, yeah, that scares me more than anything. Much more at this point than a nuclear bomb. Although nuclear bombs are terrifying in and of themselves.
 
 [02:06:37] Art Bell:  
-For example, is it not to be possible to genetically target a specific racial group, just as an example.
+For example, is it not to be possible to genetically target a specific racial group, just as an example?
 
 [02:06:49] Jennifer Ouellette:  
 Possibly not yet, but I would assume that with the advances going on in genomes, I mean, they're going to be able to target some amazing things. They should. They might be able to tailor make molecules or viruses or things to target something very particular. Whether that be race, we would need to get a much more precise mapping of the human genome, and a lot of things would need to happen. But there's an explosion going on in that area, so who knows?

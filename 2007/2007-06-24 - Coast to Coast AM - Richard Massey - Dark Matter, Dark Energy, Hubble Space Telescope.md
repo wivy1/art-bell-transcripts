@@ -1208,7 +1208,7 @@ See how it can help.
 Let's see what happens. Let's go to Phil in South Carolina. You're on with Professor Massey.
 
 [02:00:09] Caller 7 (Phil):  
-Hi, Professor Massey. It's my honor to talk with you. My question is really two parts. I'm fascinated with comets. Okay, ever since I saw Kohoutek and then Halley's. I'm 45 years old, and I guess when will be the next comet that we may see at least here on the East Coast with the naked eye, or perhaps with binoculars. And my second question has to deal with the first. What do you recommend as far as a type of instrument to for the novice just to see stars in a non-light polluted area, the heavens and stars, planets.
+Hi, Professor Massey. It's my honor to talk with you. My question is really two parts. I'm fascinated with comets. Okay, ever since I saw Kohoutek and then Halley's. I'm 45 years old, and I guess when will be the next comet that we may see at least here on the East Coast with the naked eye, or perhaps with binoculars. And my second question has to deal with the first. What do you recommend as far as a type of instrument to for the novice just to see stars in a non-light polluted area, the heavens and stars, planets?
 
 [02:00:49] Art Bell:  
 I mean, what's a good telescope?

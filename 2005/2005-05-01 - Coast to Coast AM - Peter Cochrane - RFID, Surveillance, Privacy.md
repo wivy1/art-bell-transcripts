@@ -1703,7 +1703,7 @@ All right, what a very, very, very, very good question, Peter. It's perhaps a mo
 It's already done in the UK, but the tags are external. They put the tags on the leg of the persistent offenders. It restricts their movement. They're effectively on the house arrest. They have to report to the police station every day, and there has been some success with that. Of course, the they're not internal tags yet. That would, I guess, be seen as a violation. But they are externally tagged. The really bad guys then cut the tags off and commit another crime, and then they get put away in jail. But it's already done over here.
 
 [02:52:25] Art Bell:  
-Do you envision a day, Peter, when the tags will not be external, not removable. They'll be internal?
+Do you envision a day, Peter, when the tags will not be external, not removable? They'll be internal?
 
 [02:52:32] Peter Cochrane:  
 Yep, I sure do. I think it's an inevitability for people like that, and it'll be on a basis of no choice for them. But for people like you and I, it will be by choice. So I think the honest citizens will have a choice of whether they want to do something or not. And I think the dishonest ones, that are gross offenders, will have no choice.

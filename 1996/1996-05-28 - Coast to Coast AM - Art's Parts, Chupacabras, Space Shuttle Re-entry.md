@@ -2565,7 +2565,7 @@ I thought I'll call and cheer you up.
 Okay, cheer me up.
 
 [02:16:21] Caller 41 (David):  
-Why not? This is a time for good men really to act to save the nation. Why don't you and Rush Limbaugh and Harry Browne run on one ticket for the presidency. What prevents you legally from doing that?
+Why not? This is a time for good men really to act to save the nation. Why don't you and Rush Limbaugh and Harry Browne run on one ticket for the presidency? What prevents you legally from doing that?
 
 [02:16:36] Art Bell:  
 Well, there is nothing that would prevent me legally from doing that. I'm not, though, a politician, so I don't want to run. I don't want to be in political office. How about that?

@@ -3008,7 +3008,7 @@ If the shadows would cross?
 Pardon me.
 
 [02:17:09] Caller 12:  
-How would you know if the shadows would cross, and what angle everything would be at, if we never were there, or we're just going off what you know, from here.
+How would you know if the shadows would cross, and what angle everything would be at, if we never were there, or we're just going off what you know, from here?
 
 [02:17:16] Wayne Green:  
 Yeah. Well, it's a simple matter of mathematics, and the sun shines straight, and you can measure the angle. It has nothing to do with where it is. Atmosphere doesn't change the angles that the sun shines.
@@ -4090,7 +4090,7 @@ Yes. Well, it'll be it'll be here. And what what is the name of that bill, pleas
 I'm sorry, I have no idea.
 
 [02:57:54] Caller 31 (Val):  
-Okay, number three. Talking about automatic cars with automatic transmissions. I was thinking about this the other day. Now I'm visually impaired. I'm totally blind, and therefore I cannot drive. Now, what happens is that when I'm in a car with somebody, what they do usually when they stop at a red light or at an intersection, what happens is that they, when the car comes to a complete stop, they put the car into neutral so that the motor will not pull when that will not lug. They do this manually. I was thinking, Art, that is, was there ever a car, or has there been anything made to the effect that there would be a sensing device on the brake, or as you as the car comes to a complete stop, the a sensing device could be put on where in which it would disengage the transmission into neutral, and then it will engage as soon as you take your foot off the brake.
+Okay, number three. Talking about automatic cars with automatic transmissions. I was thinking about this the other day. Now I'm visually impaired. I'm totally blind, and therefore I cannot drive. Now, what happens is that when I'm in a car with somebody, what they do usually when they stop at a red light or at an intersection, what happens is that they, when the car comes to a complete stop, they put the car into neutral so that the motor will not pull when that will not lug. They do this manually. I was thinking, Art, that is, was there ever a car, or has there been anything made to the effect that there would be a sensing device on the brake, or as you as the car comes to a complete stop, the a sensing device could be put on where in which it would disengage the transmission into neutral, and then it will engage as soon as you take your foot off the brake?
 
 [02:59:00] Art Bell:  
 All right. Well, I'm not an expert on cars, but as far as I know, that is roughly what automatic transmissions do. There's very, very little, and and of course that depends on your idle speed as well. I'm not an automotive expert, so we'll have to ask somebody else. We will be right back. This is CBC. Sing

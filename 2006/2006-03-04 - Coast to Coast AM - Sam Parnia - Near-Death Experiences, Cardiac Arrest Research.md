@@ -725,7 +725,7 @@ What a flat line! That means everything stops.
 That means exactly that the function of the brain has stopped at that time, which makes sense because there's no blood flowing to the brain, so of course we wouldn't expect the brain to be able to function, just as every other organ stops functioning as well at that time.
 
 [00:58:28] Art Bell:  
-Is it possible, doctor, that what we are calling a flat line is only up to the limit of what we can measure. In other words, I guess I'm asking: Could there be electrical impulses that the equipment we have is unable to measure, still going on?
+Is it possible, doctor, that what we are calling a flat line is only up to the limit of what we can measure? In other words, I guess I'm asking: Could there be electrical impulses that the equipment we have is unable to measure, still going on?
 
 [00:58:48] Sam Parnia:  
 It's certainly possible with obviously with every apparatus, with every device that we design, they have a certain limit of detection.

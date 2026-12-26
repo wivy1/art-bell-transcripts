@@ -610,7 +610,7 @@ Well, I couldn't agree more. You are not a social scientist, so I guess I won't 
 That's correct.
 
 [01:02:03] Art Bell:  
-We are bound, are we not, by our word to allow this man to make his own decision.
+We are bound, are we not, by our word to allow this man to make his own decision?
 
 [01:02:09] Prudence Calabrese:  
 That's correct.
@@ -865,7 +865,7 @@ And Chuck went back and re-imaged, and yes, sure enough, at that location he fou
 Right?
 
 [01:19:16] Art Bell:  
-This incredible object behind Hale-Bopp, is there any possibility that this astronomer, at this major university, has made a mistake and it is a star.
+This incredible object behind Hale-Bopp, is there any possibility that this astronomer, at this major university, has made a mistake and it is a star?
 
 [01:19:31] Prudence Calabrese:  
 It is just not possible. This object is is too large. If you look at the photographs, there are several large stars in the immediate vicinity.

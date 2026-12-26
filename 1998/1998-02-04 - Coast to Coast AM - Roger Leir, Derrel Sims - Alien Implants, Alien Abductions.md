@@ -380,7 +380,7 @@ No entry point,
 No portal of entry whatsoever. If it had been blown up and gone into his hand, there would have been heat, obviously, which would have caused obviously a reaction by the body in form of scar tissue and everything else.
 
 [00:32:10] Art Bell:  
-Doctor, how do you explain that? How could there be no point of entry for any of these objects, no matter how they were inserted.
+Doctor, how do you explain that? How could there be no point of entry for any of these objects, no matter how they were inserted?
 
 [00:32:18] Roger Leir:  
 Well, let's call it, for lack of a better term, a scientific curiosity. You know, but again, as I said, you know, I come from a scientific background, so it's a little bit difficult for me to ponder such things. But when you listen to the story, and I've read most of the books, and

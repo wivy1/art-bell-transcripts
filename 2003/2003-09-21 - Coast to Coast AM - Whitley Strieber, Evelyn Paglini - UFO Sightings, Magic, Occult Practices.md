@@ -1246,7 +1246,7 @@ Yeah.
 You can't say the devil made me do it.
 
 [01:37:13] Art Bell:  
-How was all of this knowledge? Even the specific knowledge about, for example, how to get somebody attracted to you. I mean, that's the information you gave us is awfully specific. How in the world? And maybe you can't answer this. Was this ever discovered and then passed on and taught through generations. How was this originally conceived?
+How was all of this knowledge? Even the specific knowledge about, for example, how to get somebody attracted to you. I mean, that's the information you gave us is awfully specific. How in the world? And maybe you can't answer this. Was this ever discovered and then passed on and taught through generations? How was this originally conceived?
 
 [01:37:38] Evelyn Paglini:  
 I think it was through trial and error.
@@ -1683,7 +1683,7 @@ Or as you might have them be. All right. Well, thank you so much for the call.
 Thank you.
 
 [01:59:49] Art Bell:  
-And take care. And Evelyn, why is it that so many practitioners-this may be an out-of-line question-totally, we're raised as Catholics.
+And take care. And Evelyn, why is it that so many practitioners-this may be an out-of-line question-totally, we're raised as Catholics?
 
 [02:00:01] Evelyn Paglini:  
 It depends on their background, but because just like any other culture, it can be absorbed by that which is in the power.

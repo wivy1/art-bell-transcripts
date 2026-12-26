@@ -806,7 +806,7 @@ I mean, you can't really call something that's 300 below zero, room temperature,
 We're going to hold it right there. We'll be right back.
 
 [01:49:21] Art Bell:  
-Before we go on, Richard, how does that work.
+Before we go on, Richard, how does that work?
 
 [01:49:25] Richard C. Hoagland:  
 I've got one.
@@ -1121,7 +1121,7 @@ I was wondering if he has any indication of what forces are underneath the disc,
 Let me read you from Dr. Podkletnov's original paper: "At certain speeds of rotation and at certain frequencies of the field in the rotating magnets, the weight of the sample stabilized and decreased by.3%. The readings in the stable regions were recorded several times with good reproducibility. The levitating superconducting disc was found to rise up to 7mm above the magnet when its rotation momentum increased. Test measurements without the superconducting shielding disc but with all operating solenoids connected to the power supply, had no direct effect on the weight of the sample. So the disc itself gets lighter boys and girls."
 
 [02:35:34] Art Bell:  
-What about that area directly below the operational area. Would there be an effect there?
+What about that area directly below the operational area? Would there be an effect there?
 
 [02:35:40] Richard C. Hoagland:  
 I would suspect there is because I don't think it is shielding, I think it is a complex geometry, almost like a toroidal field.
@@ -1298,7 +1298,7 @@ She has the sole copy.
 I have the. She has the edited, you know, in order, but I have all the pieces of the tape on various tapes.
 
 [02:48:12] Art Bell:  
-All right. What is your first and last name, please.
+All right. What is your first and last name, please?
 
 [02:48:16] Caller 10 (Travis Taylor):  
 My name is Travis Taylor

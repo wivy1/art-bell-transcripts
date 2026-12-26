@@ -1319,7 +1319,7 @@ Okay.
 Essentially, you know, there was some fiction written about it a number of years ago, but the fiction was much closer to the truth than many people thought, and that you can indeed read some neuroelectric activity, some of your thoughts, and it takes training in order to know how to do it. It's like learning how to relax and reach the alpha state. Well, you learn to think specific types of thoughts and create specific types of brainwaves, and they can actually use this to control any type of device you can imagine. Pilots, you know, can easily learn to fly jet fighters, and people can learn who are, let's say, quadriplegics can learn to operate household lighting or appliances or devices using this sort of technology. Direct neural interface.
 
 [01:28:15] Art Bell:  
-Well, that's a sort of positive look at things, and yes, I can see how that would come to pass. But again, with respect to a pilot, how close are we to a pilot, for example, being on the ground and being in total control of an aircraft with only thought.
+Well, that's a sort of positive look at things, and yes, I can see how that would come to pass. But again, with respect to a pilot, how close are we to a pilot, for example, being on the ground and being in total control of an aircraft with only thought?
 
 [01:28:38] Charles Shults III:  
 Well, understand that it is rather cumbersome at this time because, as you noted, it was rather crude. But the refinements are being made, and it's getting to the point where I would say, within a couple of years, we'll probably see a completely thought-controlled aircraft.
@@ -1850,7 +1850,7 @@ Hi. Good evening, Art. Boy, these shows, this one has got me on the edge of the 
 Me too.
 
 [02:01:23] Caller 4:  
-Good evening, Sir Charles. It's a pleasure to talk with you. I've called to ask a burning question that I've had for a long time, and that is, when will the time come when this kind of technology will be used in operating systems of computers, so we don't have to go crazy upgrading, and it can learn on its own.
+Good evening, Sir Charles. It's a pleasure to talk with you. I've called to ask a burning question that I've had for a long time, and that is, when will the time come when this kind of technology will be used in operating systems of computers, so we don't have to go crazy upgrading, and it can learn on its own?
 
 [02:01:49] Art Bell:  
 Yeah, that's a good question. All right.
@@ -1979,7 +1979,7 @@ All right, all right, you're very welcome.
 I do expect that pretty soon we're going to see some nano hardware in orbit, particularly in regard to the space elevator. But any of the materials that we make that require, you know, very clean, not undisturbed environments, could benefit greatly from being manufactured in space. I know a lot of people hear about protein crystals, right? And bone replacement ceramics that are fluffy like a loaf of bread-they're very low mass and they have low density. Those sorts of materials are going to be made in space very commonly in the very near future due to private industry advancing the way it is.
 
 [02:07:27] Art Bell:  
-Why is it so much easier in zero gravity.
+Why is it so much easier in zero gravity?
 
 [02:07:31] Charles Shults III:  
 Well, for one thing, on the ground, certain materials won't mix because they're heavier than other materials, and they'll separate out. For instance, lead and aluminum. It's difficult to make an alloy of lead and aluminum because the lead sinks to the bottom.

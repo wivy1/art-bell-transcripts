@@ -677,7 +677,7 @@ Got fired. Actually, got fired because of it from one airline.
 Yeah, that's right. That's what I heard.
 
 [00:48:01] Art Bell:  
-How do you now remember that special year with John, or maybe it was more than a year, but the time period of time you spent with John and you went through all of that. How do you now remember that? Do you remember it fondly? Do you remember it as something you wish you hadn't done, or what?
+How do you now remember that special year with John, or maybe it was more than a year, but the time period of time you spent with John and you went through all of that? How do you now remember that? Do you remember it fondly? Do you remember it as something you wish you hadn't done, or what?
 
 [00:48:18] Bob Lazar:  
 Oh no, those are fond memories. It was fun and exciting back then, you know, before all the problems started and all the hassles from the feds and whatnot. But yeah, back in the early days, before all this became popular, and Area 51 was on the tip of everybody's tongue. You know, we were sneaking around out there when there was minimal security and whatnot. And I had the test flight schedule at that time, so we knew exactly what was going to happen and what was going on. And

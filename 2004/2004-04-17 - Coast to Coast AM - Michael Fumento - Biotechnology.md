@@ -2039,7 +2039,7 @@ Okay, good. I don't know who he is. I thought maybe he was related to Jimmy. I t
 Anyway, the answer is no. A solid no, no.
 
 [02:41:36] Caller 12:  
-Okay, Michael, do you remember the day that Congress had to vote on the Patriot Act, and they had that anthrax scare in the building, in Washington, recently, in the last year.
+Okay, Michael, do you remember the day that Congress had to vote on the Patriot Act, and they had that anthrax scare in the building, in Washington, recently, in the last year?
 
 [02:41:48] Michael Fumento:  
 Yeah. Yes. Okay.

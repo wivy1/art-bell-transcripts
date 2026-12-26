@@ -83,7 +83,7 @@ Pronunciation in the Philippines there.
 Well, some, not all.
 
 [00:17:54] Caller 2:  
-Well, I just wanted to ask you a question, like basically, are you still going to be involved with the extraterrestrials and things that are going on with supernatural.
+Well, I just wanted to ask you a question, like basically, are you still going to be involved with the extraterrestrials and things that are going on with supernatural?
 
 [00:18:09] Art Bell:  
 In other words, am I going to continue doing the same kind of thing that I'm doing now?

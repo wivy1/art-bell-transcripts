@@ -2239,7 +2239,7 @@ Well, life frequently does that.
 I mean, I feel, I really do feel like one of the in the movie 2001, one of those simians touching the monolith.
 
 [02:24:31] Art Bell:  
-Ah, how sure are you that contact will be good? I mean, is there not the risk of a CE3, a real CE3 affair, being as negative as it might be positive. I mean, is there anything that makes you really certain you're going down a good path?
+Ah, how sure are you that contact will be good? I mean, is there not the risk of a CE3, a real CE3 affair, being as negative as it might be positive? I mean, is there anything that makes you really certain you're going down a good path?
 
 [02:24:57] Edward A. Dames:  
 No, just a gut feeling. I mean, it could be the devil, could be Satan's forces that were coming. Who knows? But it's just- it's a gut feeling. It's something that. I mean, we're all going to hell anyway. It appears. So what the heck? Six of one, half dozen of the other. No, I don't know. But we'll find out when we get there, won't we?

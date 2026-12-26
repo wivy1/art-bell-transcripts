@@ -1379,7 +1379,7 @@ Oh, I see. Yeah, I heard on scanner. I thought it was one of the flying saucers.
 Well, that's why she contacted them in case
 
 [01:07:38] Unknown Speaker 11 (recording):  
-Is the news media in on that.
+Is the news media in on that?
 
 [01:07:41] Unknown Speaker 6 (recording):  
 I beg your pardon?

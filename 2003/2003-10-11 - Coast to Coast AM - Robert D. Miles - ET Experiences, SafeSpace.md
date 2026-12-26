@@ -687,7 +687,7 @@ Now, the class zero to class three civilization thing, as you're well aware, is 
 Yeah, and and it's as you're absolutely right that there that he has talked about that in his book *Hyperspace*.
 
 [01:02:13] Art Bell:  
-So how did you come to the conclusion you were dealing with what he would call a class three civilization, which is a civilization that has learned to harness the power of the universe, the power of many multitudes of suns, more power than we can imagine. How did you know you were dealing with something on that level?
+So how did you come to the conclusion you were dealing with what he would call a class three civilization, which is a civilization that has learned to harness the power of the universe, the power of many multitudes of suns, more power than we can imagine? How did you know you were dealing with something on that level?
 
 [01:02:29] Robert D. Miles:  
 Well, at the time, I absolutely didn't. Since that time, you know, in an attempt to use logic and to figure out the experience, you know, I've read and researched and pursued, you know, every avenue that I could.

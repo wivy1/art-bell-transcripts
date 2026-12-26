@@ -1746,7 +1746,7 @@ All right, let's ask you this: Can you go now back to the company in question? A
 Oh, but there was. I did ask him that question. Art, at the end of our conversation, I said, "Are you aware of televised reports, of press reports, of gel washing ashore on your beach?" He lives in West Palm Beach. Yes, Cordani, and he said, for the record, for our listeners tonight, no, I am not aware of that.
 
 [02:45:37] Art Bell:  
-Uh huh. Interesting. What about their answer with respect to whether or not they accomplished their mission.
+Uh huh. Interesting. What about their answer with respect to whether or not they accomplished their mission?
 
 [02:45:48] William Thomas:  
 Yes, they accomplished their initial mission of knocking out thunderstorms, and he is convinced.

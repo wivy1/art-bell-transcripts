@@ -1204,7 +1204,7 @@ And this was recorded by GIS member Roger and what had happened is GIS member Je
 She ought to break it now. All right, let's see what we've got.
 
 [01:37:17] Art Bell:  
-Yeah, that's pretty clear. She ought to break it now. Is it your impression, the two of you, that it takes a great deal of effort or energy for whatever is on the other side, to make itself or to imprint upon the tape anything at all. Is it a great deal of energy and effort, or just something that maybe it's as hard for them to do on occasion as it is for you to hear it on occasion? I mean, what do you think?
+Yeah, that's pretty clear. She ought to break it now. Is it your impression, the two of you, that it takes a great deal of effort or energy for whatever is on the other side, to make itself or to imprint upon the tape anything at all? Is it a great deal of energy and effort, or just something that maybe it's as hard for them to do on occasion as it is for you to hear it on occasion? I mean, what do you think?
 
 [01:37:48] Brendan Cook:  
 Well, I believe that it is hard for them to do. Otherwise, we would be recording longer sentences and you know more direct information.

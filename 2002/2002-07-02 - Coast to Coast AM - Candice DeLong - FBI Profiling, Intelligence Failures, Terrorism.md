@@ -1445,7 +1445,7 @@ Yeah, I'm sure when we least expect it. Candice, everybody worries about the Fou
 If I was the leader of a terrorist group, that's exactly what I would do. I would not concern with the Fourth of July. When when and and you know it's interesting. You were talking earlier, Art, about these electronic overhears or intercepts has increased the last few days. As we looking back now, know that we saw the days before nine nine eleven. That might be a deliberate scheme on their part to make us think something's going to happen this Thursday.
 
 [02:21:15] Art Bell:  
-Well, that's what terrorism does, right? Yeah. Why do you think that, as of yet, the homicide bombers, which is I think a preferable way to refer to them, the homicide bombers have restricted what they've done mostly to Israel. Isn't it likely to arrive on our shore like any minute?
+Well, that's what terrorism does, right? Yeah. Why do you think that, as of yet, the homicide bombers, which is I think a preferable way to refer to them, the homicide bombers have restricted what they've done mostly to Israel? Isn't it likely to arrive on our shore like any minute?
 
 [02:21:36] Candice DeLong:  
 Art, I'm surprised it hasn't happened. After the war started, or before the war started, I really thought and I said it to many people, that we were going to start seeing car bombings and suicide or homicide bombings, as you call it, in the United States. I thought it was going to happen as soon as the war started, and I'm surprised that it hasn't.

@@ -1472,7 +1472,7 @@ That's another category of attribute. So that's real. Yes, it's real. Can it go 
 Yes, very definitely. Always, when you're going to be doing a ritual, you have to make sure that you want the person, because it can come to a point where you are attached to this person, you can't get rid of them.
 
 [01:32:41] Art Bell:  
-Yeah, we're getting serious for a second. If you cause through a spell to have somebody fall in love with you, are you not always going to be in doubt about the nature of the love that you are experiencing, that it is not real.
+Yeah, we're getting serious for a second. If you cause through a spell to have somebody fall in love with you, are you not always going to be in doubt about the nature of the love that you are experiencing, that it is not real?
 
 [01:33:02] Evelyn Paglini:  
 Absolutely, and I don't recommend ever doing a spell.

@@ -793,7 +793,7 @@ This is like going to war. It's very much like going to war.
 You know what? What most people don't realize is that there's a spiritual war on, and as Saint Paul says, it's a war with the spirits. It's a war the with the forces of evil, the invisible forces that want men's souls.
 
 [01:44:10] Art Bell:  
-Are there times, as a priest, where even the very best of men, doctors, sometimes fear war. Reasonably, does a priest sometimes fear entering this war when you know you are about to meet up once again with the worst?
+Are there times, as a priest, where even the very best of men, doctors, sometimes fear war? Reasonably, does a priest sometimes fear entering this war when you know you are about to meet up once again with the worst?
 
 [01:44:28] Malachi Martin:  
 Yes, there's always that fear. And a very old exorcist gave me advice years ago in Ireland. I mentioned this to him, and he said, "Okay, but listen, learn to measure your love of God by the amount of fear in your heart," which is a very profound statement.
@@ -1216,7 +1216,7 @@ So human love by itself is insufficient.
 It's insufficient. It can be ridiculed and mocked and imitated and reproduced falsely. When it is an echo of divine love, then it's divine.
 
 [02:19:19] Art Bell:  
-Speaking of false things, Doctor, is it possible or probable that a person taking drugs is is more susceptible to the possibility of possession.
+Speaking of false things, Doctor, is it possible or probable that a person taking drugs is is more susceptible to the possibility of possession?
 
 [02:19:31] Malachi Martin:  
 Yes, yes. In fact, there's a twist to that I'd like to give to it. You can, through exorcism, be rid of a drug habit, because many, in many cases, not all, I'm sure, but in many cases, the lapse into a drug habit, the adoption of a drug habit, is the result of satanic influence, demonic activity. What you can get rid of it.

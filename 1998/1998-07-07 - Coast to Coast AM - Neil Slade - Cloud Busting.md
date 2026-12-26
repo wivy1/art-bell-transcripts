@@ -506,7 +506,7 @@ Yeah, there's a lot of very interesting stuff going on with the Japanese and spa
 You know, it's interesting because they usually. Well, I wonder what their agenda is.
 
 [00:30:18] Art Bell:  
-Well, what could they learn about Mars that we don't know and haven't found out, or the Russians don't know or haven't found out, unless there's something that we found out haven't talked about.
+Well, what could they learn about Mars that we don't know and haven't found out, or the Russians don't know or haven't found out, unless there's something that we found out haven't talked about?
 
 [00:30:29] Caller 8 (Jim):  
 Yeah. Maybe they know some information that they're going to discover because they've got some inside lines.
@@ -1448,7 +1448,7 @@ What percentage can you affect? Have you found?
 I have. I haven't done it that much, but I feel that if you can increase 20%, you really you're doing very well.
 
 [01:35:56] Art Bell:  
-Wouldn't the same principle apply to somebody working a craps table, craps table.
+Wouldn't the same principle apply to somebody working a craps table, craps table?
 
 [01:36:02] Neil Slade:  
 Yeah, but see, no, no, no, no. Now here we're getting into a different kind of thing, okay? And we talked about this a little bit, but I think it's worth review. Your reptile brain is the part of your brain that computes me, me, me types of behaviors.

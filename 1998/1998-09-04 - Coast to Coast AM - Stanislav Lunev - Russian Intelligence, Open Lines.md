@@ -977,7 +977,7 @@ Really, really,
 Really, because it happened in 1992 when he was with his working visit to the United States, and by the way, I was only one correspondent in Washington D.C. Soviet and foreign correspondents, only one who had the chance to take interview from him after his conversations with then-time President Bush.
 
 [01:16:44] Art Bell:  
-Huh? And what was it about Boris Yeltsin when you met him and when you talk to him, that obviously left such a bad taste in your mouth.
+Huh? And what was it about Boris Yeltsin when you met him and when you talk to him, that obviously left such a bad taste in your mouth?
 
 [01:16:57] Stanislav Lunev:  
 It's very difficult for me to talk about him because I found him absolutely irresponsible person who actually thought about him himself and his big family members, not about country, not about people, and person who can sacrifice his direct responsibilities by his drinking or vodka. It's not good.

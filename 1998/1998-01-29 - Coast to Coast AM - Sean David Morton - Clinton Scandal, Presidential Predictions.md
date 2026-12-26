@@ -56,7 +56,7 @@ I'll never forget that.
 After that, right? Some of the interesting similarities are not only was it the not only was it about the same degree, but also the same degree that JFK also took the oath of office when he was inaugurated in 1961. In the history of the republic, there has never been ever a president that has taken the oath of office under a void of course moon and survived either physically or politically that term. Every single one, you can trace it back all the way to the beginning, from when it first happened, I think with Tyler back in the 1820s, there has never been a president under void of course Moon that has managed to survive his term of office. Now, here's the other strange thing as well is that under this particular degree of void of course Moon, you're looking at not only legal attacks against him, but a good possibility of terrorist attacks as well. Some sort of
 
 [00:09:31] Art Bell:  
-May I stop you for a second because I want to ask you again about void of course Moon. I would assume that doing anything under void of course Moon for anybody, not just the president, but anybody, would be a poor idea.
+May I stop you for a second because I want to ask you again about void of course Moon? I would assume that doing anything under void of course Moon for anybody, not just the president, but anybody, would be a poor idea.
 
 [00:09:45] Sean David Morton:  
 Yes.

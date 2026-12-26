@@ -296,7 +296,7 @@ Oh yes.
 If we are if we actively pursue it, and if we get it through hearings, and if we use the tools that the government has provided us and we created ourselves in the Constitution, then we are actively creating our own reality. We are making these things happen, and it's going to be a lot easier to deal with them.
 
 [00:34:17] Art Bell:  
-Okay, let's assume the president does not get convicted, and that he's back as president, and things calm down in oh, I don't know, say a month and a half or two months, and I'd be about that long. He will then be, of course, a lame duck, and he'll go to work on what he can do. Would that be the right moment for you? Would the president, as a lame duck, be easily influenced in this area.
+Okay, let's assume the president does not get convicted, and that he's back as president, and things calm down in oh, I don't know, say a month and a half or two months, and I'd be about that long. He will then be, of course, a lame duck, and he'll go to work on what he can do. Would that be the right moment for you? Would the president, as a lame duck, be easily influenced in this area?
 
 [00:34:47] Stephen Bassett:  
 Absolutely, we have a very. First of all, understand, we just we're having a president impeached. The last year has been some lost time, but it wasn't like we took a nap or went to Bimini. A president was impeached. It's a major event. It's only happened one time before, and the situation the president is going to be in when he survives, and I think he will. This process is going to be unique. We've got a man who has had, in many respects, a spectacular presidency.
@@ -1389,7 +1389,7 @@ And I believe that it you know started to attract some interest, and quite a few
 Oh yes, it did attract quite a bit of interest. Also, it did attract negative interest as well. But I mean, you know, you're going to get that kind of stuff with something that is quote controversial. But it did attract quite a few questioners.
 
 [02:46:19] Stephen Bassett:  
-But are you all getting the invitations from some of the other bodies that are in pertinent sciences that appropriately you should be getting. Are you all sort of being spurned?
+But are you all getting the invitations from some of the other bodies that are in pertinent sciences that appropriately you should be getting? Are you all sort of being spurned?
 
 [02:46:33] James Erjavec:  
 We're spurned. Don't mention this stuff. I mean, you know, AGU is is one thing to do some of this, but if you were to try to get things, I would imagine science, nature, yeah, we'd be spurned. We'd be spurned on that stuff.

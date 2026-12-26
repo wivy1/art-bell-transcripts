@@ -1420,7 +1420,7 @@ Yeah.
 I actually think this next one is about that way. It's a it's very strong, and in my mind, there's no question what it's saying.
 
 [01:22:24] Art Bell:  
-Okay, but we'll get to that in a second. Is there any question in your mind, about the power it takes to get these voices to be recorded. In other words, from the other side, are there some that obviously have more ability, more power, more of whatever it takes to get the voice through?
+Okay, but we'll get to that in a second. Is there any question in your mind, about the power it takes to get these voices to be recorded? In other words, from the other side, are there some that obviously have more ability, more power, more of whatever it takes to get the voice through?
 
 [01:22:48] Brendan Cook:  
 Oh, yeah, I definitely think so. I think that it takes quite a bit of power for them to even manifest, you know, the slightest voice. And if you listen to these, some of them almost sound like if you've ever heard somebody that's hearing impaired try to speak.

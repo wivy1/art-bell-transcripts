@@ -1073,7 +1073,7 @@ How do you account for that kind of difference, though, in the amount of iridium
 It apparently depends on how deep in the earth the lava came from, and so I would assume that the bigger the volcano, the deeper it comes from. Yeah. That is, it is still up in the air.
 
 [01:42:41] Art Bell:  
-Do you at all speculate on the cause of volcanic activity of suddenly becoming, in other words, of the planet suddenly getting a lot of volcanic activity. Why?
+Do you at all speculate on the cause of volcanic activity of suddenly becoming, in other words, of the planet suddenly getting a lot of volcanic activity? Why?
 
 [01:42:56] Robert Felix:  
 I think it has to do with the earthly process called precession of the equinoxes. And-

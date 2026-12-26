@@ -1787,7 +1787,7 @@ Compressed air.
 Yeah, about six, nine months ago. It was before you came back.
 
 [02:17:12] Art Bell:  
-Well, now, how do they compress the air. What method is used to compress the air?
+Well, now, how do they compress the air? What method is used to compress the air?
 
 [02:17:17] Caller 12:  
 Just like if you fill up a tire, just like a car tire. They have a unit that you can buy to have at home, which fills it up overnight. Or you can go to a station where for $2 they'll fill you up, and that air will get you 120 miles for $2. And they interviewed him on TV. And about three months after that, I saw a brief article in the Denver Rocky Mountain News about this guy. And I mean, he speaks English. He'd probably be a good interview. And they showed him riding around in the car. Right now, they're promoting it as a taxi or delivery van because of the limited mileage.

@@ -706,7 +706,7 @@ Well, let me tell you how serious it is in the U.S. Through our farm belt, there
 It's the grapes of wrath, Steinbeck's grapes of wrath again.
 
 [00:57:31] Art Bell:  
-Stan, I've got somebody here who desperately would like an address, a telephone number, and/or a postal address to get in touch with you, or an email address. What can you give People to get in touch with you.
+Stan, I've got somebody here who desperately would like an address, a telephone number, and/or a postal address to get in touch with you, or an email address. What can you give People to get in touch with you?
 
 [00:57:47] Stan Deyo:  
 Well, if they need a phone number, they can ring international six one nine two nine one eight one five four. If you have a fax, you can fax on international six one nine two nine one seven two five two. But you need to ring me on the other number first to tell me to get off the internet because that's my internet line as well. I put that's that's accomplishing something. My postal address is P O Box seven one Kalamunda. That's K A L A M for Mary U N for Nelly D A, Kalamunda, West Australia, Australia 6076. We only have four digits in our postcodes or zip codes 6076. The email is Stan Deyo without any blanks. S T A N D E Y O at sign i i n e t dot n e t dot n e dot a u. Sorry, i i n e t dot n e t dot a u, and that'll get to me here in Australia. If you get to me here that way, I'll show you. I'll give you the web page address later because it gets longer.

@@ -650,7 +650,7 @@ Well, it's another way of saying the same thing. Yes. Yes. There's probably goin
 That's it, and over the whole question of the Palestinian state because no question, Netanyahu doesn't want a Palestinian state, and I quite understand why he doesn't. But I also understand why the Palestinians want a state. There are more of them than there are Israelis, by the way.
 
 [01:00:19] Art Bell:  
-Does the Pope intend, in that visit, if it is going to occur around the millennium, to try to bring together the three religions.
+Does the Pope intend, in that visit, if it is going to occur around the millennium, to try to bring together the three religions?
 
 [01:00:29] Malachi Martin:  
 Art, his dream, and it's the only dream John Paul II has had. He never dreamt of controlling his bishops. He never dreamt of improving the condition of the religious orders. He never even dreamt of spreading Catholicism as a belief. His dream has always been to create a dynamic, at the centre of which would be Roman Catholicism. Grouped around them would be the other Christian religions or sects or churches, Greeks and Russians, and Western Protestantism. And grouped around them would be the Jewish people, and grouped around them would be the Muslims. His dream was to make out of that a dynamic the world would have to respect. It's his dream.

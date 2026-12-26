@@ -299,7 +299,7 @@ Oh my God!
 So I have also been told by Doctor Nicholson that an emissary from Iraq has stated that 500,000 Iraqi individuals, citizens, have already died of the Gulf War illness, and another million are sick. I have no personal way of documenting that, other than the reporter from the Beirut Times did tell me that she believes that that is appropriate. So we're talking about a problem not just in the United States; we are talking about a global problem.
 
 [00:34:44] Art Bell:  
-Apparently, all right. Let me stop you there, and now ask you this: because there are going to be a lot of people sitting out there saying, "Well, yeah, I'm really sorry about all the Gulf War vets, but you know, it doesn't affect me." That's not necessarily true, is it? In other words, whatever it is, is back here now in nearly every part of our geography because the Gulf War vets came home and went home to all parts of the U.S., Canada, Hawaii, Alaska, everywhere. Right? And so, what evidence is there that whatever the hell this is, it is now beginning to spread here.
+Apparently, all right. Let me stop you there, and now ask you this: because there are going to be a lot of people sitting out there saying, "Well, yeah, I'm really sorry about all the Gulf War vets, but you know, it doesn't affect me." That's not necessarily true, is it? In other words, whatever it is, is back here now in nearly every part of our geography because the Gulf War vets came home and went home to all parts of the U.S., Canada, Hawaii, Alaska, everywhere. Right? And so, what evidence is there that whatever the hell this is, it is now beginning to spread here?
 
 [00:35:20] Joyce Riley:  
 Well, first of all, of course, we have to look at a Senate document, one hundred three dash nine hundred, and I would encourage everyone to get these documents. I speak about one hundred three dash nine hundred is a report by Senator Regal, in which on February 9th of 1994, he went to the Senate and he stated the following, and this is very important. He stated, " Our troops are sick and dying." He didn't talk about joint pains and rash. He said, " Our troops are sick and dying." Biologicals and chemicals were used on our troops. They were sold by the United States, and he said, " This is a communicable illness. It is a communicable illness, and it is a public health hazard. Already, he stated, 75% of the troops have affected one other person in their family with this disease.
@@ -710,7 +710,7 @@ Airborne,
 Yes. So we do have a disease that is transmitted in a different fashion that we're accustomed to via the perspiration. And also, one other thing I would admit to you is that we are finding a large group of the vets of the animals of the Gulf War veterans that are now becoming ill. We believe it crosses a species barrier. I have had calls from veterinarians that have asked me, "Is it possible that these animals could have gotten the disease from the Gulf War veterans?" We believe now that it is. Dr. Nicholson himself became ill with the disease after his stepdaughter returned from Iraq, serving in the 101st Airborne.
 
 [01:13:27] Art Bell:  
-Are you, Joyce? How can you be sure that it's not a species jump going the other way.
+Are you, Joyce? How can you be sure that it's not a species jump going the other way?
 
 [01:13:35] Joyce Riley:  
 Well, it possibly could, except that we have the larger number of the Gulf War veterans that are ill first, and of course, then their animals becoming sick later. So the disease is predominantly appears first in the Gulf War veterans.
@@ -1022,7 +1022,7 @@ Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 Yes, hi Joe.
 
 [01:33:29] Caller 7 (Joe):  
-Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America. Could you please give us an update on that, Mr.
+Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America? Could you please give us an update on that, Mr.
 
 [01:33:51] Art Bell:  
 Do you know what he's talking about, Joyce?

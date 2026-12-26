@@ -1810,7 +1810,7 @@ Well, there is though. There's so much division, there's so much controversy, an
 It is troublesome to me too, and I find I oftentimes just withdraw from it because I am so busy that I do not have the time, and therefore don't have the desire to get involved in some kind of internecine battle in the ranks of ufology. I just all I do is provide a conduit for people who believe they may have seen an unusual event, possibly UFO related, to send that information to a facility where it will be preserved and where it will be made available anonymously in the public forum.
 
 [02:14:41] Art Bell:  
-In all these years, Peter, do we know anything more about the motivations of those who show themselves to us.
+In all these years, Peter, do we know anything more about the motivations of those who show themselves to us?
 
 [02:14:50] Peter Davenport:  
 I don't believe I do. Perhaps there are other UFO investigators out there who do, but I. It is more a mystery to me what is going on in ufology than it was 12 years ago when I took over the hotline. I have no idea what's going on.

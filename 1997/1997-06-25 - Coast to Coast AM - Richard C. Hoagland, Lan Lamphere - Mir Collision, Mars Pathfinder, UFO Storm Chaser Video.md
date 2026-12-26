@@ -338,7 +338,7 @@ That sounds interesting.
 Yeah, very well.
 
 [00:51:39] Art Bell:  
-All right. What were you doing when you caught this object on tape.
+All right. What were you doing when you caught this object on tape?
 
 [00:51:47] Lan Lamphere:  
 I was arguing with Tom Filiaogi, to be honest with you.

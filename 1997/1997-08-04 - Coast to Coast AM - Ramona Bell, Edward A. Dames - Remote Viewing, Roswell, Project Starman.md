@@ -1118,7 +1118,7 @@ Nevertheless, present there.
 That's correct. Human.
 
 [01:52:41] Art Bell:  
-When do you expect to complete construction of this facility.
+When do you expect to complete construction of this facility?
 
 [01:52:46] Ed Dames:  
 The end of next year, and it won't be in Beverly Hills.
@@ -1385,7 +1385,7 @@ And you can be in that site from Polynesia or Australia or anywhere else you wan
 That's correct, and we know that.
 
 [02:12:44] Art Bell:  
-When would you expect matters with respect to the ozone changes? That seems to be the main focus. When would you expect matters to begin to get seriously dicey.
+When would you expect matters with respect to the ozone changes? That seems to be the main focus. When would you expect matters to begin to get seriously dicey?
 
 [02:13:00] Ed Dames:  
 1999\.

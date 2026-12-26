@@ -1743,7 +1743,7 @@ Escape velocity.
 I don't think heaven, in the particular sense that the scripture puts it, actually exists. As a matter of fact, C.S. Lewis wrote a book in which he quoted the Russians saying that they've been into space and they haven't met God or seen heaven.
 
 [02:41:51] Art Bell:  
-Let's get right down to a hard question, Adair. Yeah. What about the human soul? Do you think there is something that we traditionally understand to be the human soul. I would rather imagine you don't think that, do you?
+Let's get right down to a hard question, Adair. Yeah. What about the human soul? Do you think there is something that we traditionally understand to be the human soul? I would rather imagine you don't think that, do you?
 
 [02:42:05] Adair Butchins:  
 Well, so far there's been no. Generally, biologists don't believe it. Richard Dawkins certainly doesn't believe there's a human soul. But on the other hand, we have the mystery of consciousness and identity.

@@ -137,7 +137,7 @@ Yeah, but according to you, they still don't have one.
 Yeah, they don't because of the interconnections problem. But then, how many people know that? Most people are looking for a piece of good news that they can grab onto in order to say, if this one item is compliant, then probably they're going to fix all the rest of it, and then they can forget about it. And that's what people want to do with this project: is forget about it. And of course, the difficulty is it's not just us; it's the whole world because the entire world has been computerized in the last 40 years.
 
 [00:16:20] Art Bell:  
-Can you update us on what you know about not just our compliance, but oh, the Japanese, the Germans, the other important industrialized nations, Great Britain, other countries, and then on down to third world countries. What sort of stage of compliance is it like worldwide now?
+Can you update us on what you know about not just our compliance, but oh, the Japanese, the Germans, the other important industrialized nations, Great Britain, other countries, and then on down to third world countries? What sort of stage of compliance is it like worldwide now?
 
 [00:16:40] Gary North:  
 Japan, if well, the Gartner organization has rated the various countries into about five categories. Japan is we're category one, so is Great Britain, so is Canada, top of the heap. At the bottom would be the third world countries in Africa that most of us can't remember the names,
@@ -1104,7 +1104,7 @@ Right.
 And if money fails, if the means of payment should fail, we go back to barter in a society that has been built up by abandoning barter and going to very sophisticated electronic payment systems, and that is our threat. That's the threat. And how you make your payments to buy the items that you've got to have because there isn't any inventory anymore is the heart of the problem.
 
 [01:51:23] Art Bell:  
-Well, while the third world nations or the third tier are the least prepared, isn't it true that if there is actually a collapse, they are the best prepared to weather it, and we are the least prepared to weather it in the sense that we are so dependent upon the very technology that could be going down the drain.
+Well, while the third world nations or the third tier are the least prepared, isn't it true that if there is actually a collapse, they are the best prepared to weather it, and we are the least prepared to weather it in the sense that we are so dependent upon the very technology that could be going down the drain?
 
 [01:51:44] Gary North:  
 I think that is the case. There are intermediate countries. The ones that you can say are the most threatened. The most threatened country is Japan. They import 100% of their oil. They import most of their food. They live on exports. Their banks are the biggest in the world. They're the least liquid in the world. They've been going through nine years almost now of recession. Japan is the most vulnerable country from the point of view of strictly economics. Now I think there are other countries militarily: Taiwan, South Korea, Israel. These countries have military problems that they've got to deal with. But if you're talking pure economics, Japan is going to be the big loser in this thing. So I would say, yeah, that probably is the right assessment. That the bigger they are, the harder they fall. The more heavily dependent they are on the division of labor, the more at risk they are.

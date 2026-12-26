@@ -368,7 +368,7 @@ Okay, Art. What it was, was last night you had an open question about scientific
 Beware of the military-industrial complex.
 
 [00:38:07] Caller 5:  
-Yeah. How much more of that could be pertaining to his perhaps meeting with aliens of some sort.
+Yeah. How much more of that could be pertaining to his perhaps meeting with aliens of some sort?
 
 [00:38:19] Art Bell:  
 Well, all right. I think that he meant it from a look. Don't let the folks who make the guns and the bullets and the missiles dictate policy, and so beware of them. And I think he meant it for just the way it sounds. I mean, if you, I suppose it's cynical of me to say that the people who make guns and bullets and bombs and missiles want there to be conflict, but on the other hand, their product isn't used until there is, right? You're on the air, Coast to Coast AM with Art Bell. Good morning.

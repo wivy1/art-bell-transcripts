@@ -2752,7 +2752,7 @@ Maverick of Ventura calling.
 Yes, sir.
 
 [02:40:27] Caller 36 (Maverick):  
-How is Jim Berkland's predictions holding up.
+How is Jim Berkland's predictions holding up?
 
 [02:40:31] Art Bell:  
 So far so good. I'm afraid to say it, or depending on how you look at it. Two quakes in the San Francisco area that match, one in Seattle that matches. L. A. Is hanging.

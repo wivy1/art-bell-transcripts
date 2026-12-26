@@ -1628,7 +1628,7 @@ We were at a ten two thousand years ago. We're now at one to one point five, and
 Hundred years. That's from the Geo Monitor organization out of Pacific Northwest is the one that's tracking that, right? Okay.
 
 [02:19:24] Caller 6:  
-As we get closer to the zero point, are you going to start seeing more problems with electronic devices, magnetic devices.
+As we get closer to the zero point, are you going to start seeing more problems with electronic devices, magnetic devices?
 
 [02:19:34] Gregg Braden:  
 I believe the answer is yes. I've actually been invited to do an interview with the FAA regarding the recent rash of airplane disasters, primarily in the military, and if they are related to this magnetic phenomenon or not. I believe that any electronics, as Earth goes through the magnetic hiccups, we're going to see our technology respond to those hiccups.
@@ -1826,7 +1826,7 @@ Have two questions. One concerns the plate tectonics. Being a geologist, he'll p
 Right.
 
 [02:32:49] Caller 10 (Haley):  
-If you use the right hand rule, it would say that we're generating a current that flows around the Earth. And as that current flows around the Earth, would it not generate our own magnetic field through the core of the Earth.
+If you use the right hand rule, it would say that we're generating a current that flows around the Earth. And as that current flows around the Earth, would it not generate our own magnetic field through the core of the Earth?
 
 [02:33:02] Art Bell:  
 Do you remember the tethered experiment they did that ended up disastrously burning out the whole thing? Remember that?

@@ -1987,7 +1987,7 @@ Well, you can certainly have high efficiency if you're talking about energy conv
 There you are. Wildcard line, you're on the air with Dr. Ralph Merkle. Hi.
 
 [02:14:57] Caller 12:  
-Yes. Hi, Art. Hi, Art. Welcome back. Hi, Dr. Merkle. Dr. Merkle, I have a question about cryogenics in relation to religion. Because I am a non-believer like yourself, I am an atheist. I'm very much fearful of non-existence, which I feel is logically, rationally, what death is-non-existence. And I would like to continue existing a hundred years or a thousand years from now, if possible. So, my question to you specifically is: Could you give me, the whole audience, the name, address, and phone number of Alcor in detail, so me, as an atheist, once I die-I'm 51 now, by the way-once I die years from now, I can continue existing.
+Yes. Hi, Art. Hi, Art. Welcome back. Hi, Dr. Merkle. Dr. Merkle, I have a question about cryogenics in relation to religion. Because I am a non-believer like yourself, I am an atheist. I'm very much fearful of non-existence, which I feel is logically, rationally, what death is-non-existence. And I would like to continue existing a hundred years or a thousand years from now, if possible. So, my question to you specifically is: Could you give me, the whole audience, the name, address, and phone number of Alcor in detail, so me, as an atheist, once I die-I'm 51 now, by the way-once I die years from now, I can continue existing?
 
 [02:15:30] Art Bell:  
 All right. Well, of course, that's available on the web. But if you have the information and want to give it, go ahead.
@@ -2242,7 +2242,7 @@ And I come from a family that is extremely. It runs in the family. Centenarians 
 Well, pretty clearly, we have treatments today. We have various pharmaceutical and pharmacological agents that can be used. They're not 100% effective. We're gaining better understanding every day with the sequencing of the human genome. We are now in a position to understand more of the neurotransmitters that are involved, and as that progresses, we will have an increasing ability to treat depression of all types. And as we have better tools, certainly it looks as though we'll be able to treat depression, probably with advances in existing technology. Certainly, if we add nanotechnology to the mix of medical capabilities, we should be able to cure an even wider range of mental diseases and mental conditions.
 
 [02:36:11] Art Bell:  
-Yes, indeed, the day would come, wouldn't it, when today's pharmacology approach would look like swatting a fly with a hammer.
+Yes, indeed, the day would come, wouldn't it, when today's pharmacology approach would look like swatting a fly with a hammer?
 
 [02:36:18] Ralph Merkle:  
 Pretty much. Basically, with nanotechnology, you should be able to deliver therapeutic doses of drugs to specific sites, not deliver them to sites that you don't want them delivered to, and do so with great precision. So you'll have much greater control over exactly where and how much of the drug you deliver.

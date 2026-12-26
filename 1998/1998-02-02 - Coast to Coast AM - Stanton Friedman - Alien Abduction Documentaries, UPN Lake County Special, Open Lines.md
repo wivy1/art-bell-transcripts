@@ -602,7 +602,7 @@ Protocol out of the way. Great show last night.
 Oh yes.
 
 [00:40:09] Caller 12 (John):  
-Incredible. And I have a question, or just a curiosity, with your insight. How do you think that these interplanetary alignments that are coming up on March 28th have any association with the more frequent activity that's being noted all over the planet in regard to the extraterrestrials and SETI's efforts. Do you have a feel on that?
+Incredible. And I have a question, or just a curiosity, with your insight. How do you think that these interplanetary alignments that are coming up on March 28th have any association with the more frequent activity that's being noted all over the planet in regard to the extraterrestrials and SETI's efforts? Do you have a feel on that?
 
 [00:40:38] Art Bell:  
 Huh. Not at all. I don't know why one would relate to the other necessarily.

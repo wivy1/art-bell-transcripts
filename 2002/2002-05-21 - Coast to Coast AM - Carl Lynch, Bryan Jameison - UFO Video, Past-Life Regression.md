@@ -713,7 +713,7 @@ So almost it's like coin toss, almost, huh?
 Well, there's a reason for it, and the one thing I've discovered is there are no accidents. There's a reason for everything, for every choice you make. And so if you're a female, there's a reason you incarnated to be a female at this time in human history. And the same thing goes for the race. The same thing goes for the nationality.
 
 [00:55:30] Art Bell:  
-I have just to get this out front. Absolutely no. Right word. I have no negative feelings about people in the homosexual community. They can they do what they do. I mean they are what they are. But if reincarnation is real, and at some point somebody was a female in their last life, isn't it almost inevitable that if they reincarnate, that a part of what comes along with that subconscious transference is sexuality, and isn't it possible that that may answer that we- that nobody understands why somebody has a homosexual preference versus heterosexual.
+I have just to get this out front. Absolutely no. Right word. I have no negative feelings about people in the homosexual community. They can they do what they do. I mean they are what they are. But if reincarnation is real, and at some point somebody was a female in their last life, isn't it almost inevitable that if they reincarnate, that a part of what comes along with that subconscious transference is sexuality, and isn't it possible that that may answer that we- that nobody understands why somebody has a homosexual preference versus heterosexual?
 
 [00:56:24] Bryan Jameison:  
 Well, there's a chapter in my book on that.
@@ -1277,7 +1277,7 @@ I've got you.
 So it's whatever you have earned the right to make.
 
 [01:25:26] Art Bell:  
-All right. What about a child born with a birth defect or mental retardation, you know, a child born with some horrible malady.
+All right. What about a child born with a birth defect or mental retardation, you know, a child born with some horrible malady?
 
 [01:25:37] Bryan Jameison:  
 Okay. Well, I mentioned a few examples of that in the book, but for instance, one guy came. He had a club foot.

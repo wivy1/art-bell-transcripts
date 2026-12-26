@@ -103,7 +103,7 @@ We did that conventionally, and then, as far as you know, there is no truth to t
 No, I've heard several rumors about various kinds of computer attacks that were supposed to be done. There was another one that their air defense missiles supposedly had a reverse switch in things they had bought from the French. But again, I've seen nothing hard that would substantiate that.
 
 [00:12:29] Art Bell:  
-All right, doctor. When you first began presenting the concept or the idea of non lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing.
+All right, doctor. When you first began presenting the concept or the idea of non lethal warfare, you're talking to the guys who have practiced nothing but lethal warfare, breaking things and killing people. How well did they accept Your your idea of disabling the enemy without without killing?
 
 [00:12:52] John B. Alexander:  
 Well, in reality, quite mixed, and I think the mixture tended to be based on level of responsibility. If I talked to guys whose responsibility was to take the next hill and get there with all of their troops alive,
@@ -1267,7 +1267,7 @@ Ah, yeah, I enjoy your show, there, Art. Very interesting. I tried to get throug
 Yes.
 
 [02:25:39] Caller 10 (Pete):  
-But I think I brokered a better source tonight. Ah, I used to work at a shipyard. And I worked on a naval barge called the Empress or Empress II. And the words that come out since then, it was a simulator, or actually a radiator. It radiated electromagnetic pulse. Now I've never seen the thing operated. The only feedback I've heard about is something about killing fish in the Gulf of Mexico one time. I don't know what was about that. What I would like to ask Dr. Alexander is: Does this electromagnetic pulse, as far as it harms electronics or polarizes the conductive materials in it, is vacuum tube or analog electronics more susceptible than digital CMOS TTL.
+But I think I brokered a better source tonight. Ah, I used to work at a shipyard. And I worked on a naval barge called the Empress or Empress II. And the words that come out since then, it was a simulator, or actually a radiator. It radiated electromagnetic pulse. Now I've never seen the thing operated. The only feedback I've heard about is something about killing fish in the Gulf of Mexico one time. I don't know what was about that. What I would like to ask Dr. Alexander is: Does this electromagnetic pulse, as far as it harms electronics or polarizes the conductive materials in it, is vacuum tube or analog electronics more susceptible than digital CMOS TTL?
 
 [02:26:33] Art Bell:  
 Oh, I can answer that. The answer is no.

@@ -2124,7 +2124,7 @@ No.
 Yes. Now I'm not saying you know if anybody goes up there, you're going to get showered with gifts. I mean, I I mean that's just a couple little trinkets I got, but I sit there weeks at a time or days at a time. I'm sorry.
 
 [02:11:57] Art Bell:  
-How many of the people that call on the phone think you're crazy, and it ought to be called crazy, Chad.
+How many of the people that call on the phone think you're crazy, and it ought to be called crazy, Chad?
 
 [02:12:05] Chad Martin:  
 Well, a lot of them, you know, I get a lot of calls from Florida, and they're just shocked that someone answers the phone, and they all say the same thing: "You're a nut." They love that word "nut" down there. You're a nut. You're a nut. And I can't believe people just. And I suppose the best believe you're standing in the desert. I suppose the best comeback

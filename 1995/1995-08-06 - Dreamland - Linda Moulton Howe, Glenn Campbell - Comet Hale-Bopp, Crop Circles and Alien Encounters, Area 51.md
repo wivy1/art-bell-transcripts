@@ -1306,7 +1306,7 @@ That I've also heard. All right, hold on for a second, Glenn. Fascinating area. 
 Campbell, hi. Hello there. No, I'm sorry, you're not. Hold on for just a second. Let me redo this. Now, west of the Rockies, you're on the air with Glenn Campbell.
 
 [01:30:13] Caller 10:  
-Yes, Glenn. Hi. You said any question? Are you married? No, I'm just kidding. I think you're par excellence because right off the top, you said your job was to gather information and disseminate it so that we could hold them accountable and responsible. My question is, yeah, do you have any knowledge of about 8 or 10 years ago on a local show they had a call from a fellow who had worked in the government and said they were doing some experimentations on crossbreeding of animals and humans.
+Yes, Glenn. Hi. You said any question? Are you married? No, I'm just kidding. I think you're par excellence because right off the top, you said your job was to gather information and disseminate it so that we could hold them accountable and responsible. My question is, yeah, do you have any knowledge of about 8 or 10 years ago on a local show they had a call from a fellow who had worked in the government and said they were doing some experimentations on crossbreeding of animals and humans?
 
 [01:30:50] Art Bell:  
 Ooh, that's a weird one.

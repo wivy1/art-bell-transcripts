@@ -98,7 +98,7 @@ How far inland would something like that go?
 It would go all the way to the Appalachians. The entire East Coast would be wiped out, and a good part of Europe. The thing goes both directions.
 
 [00:11:06] Linda Moulton Howe (recording):  
-Now, how many times in let's say the past 20 years have we seen asteroids in that mile to 10 mile diameter, in which we would have three or four year warning.
+Now, how many times in let's say the past 20 years have we seen asteroids in that mile to 10 mile diameter, in which we would have three or four year warning?
 
 [00:11:19] Edward Tagliaferri (recording):  
 We haven't, and that's the whole point. And the problem is the following: we know, on the basis of studies done on various sizes of what we have detected already, that there are probably 2,000 objects with diameters of half a mile or greater, and which have orbits around the sun, which cross the Earth's orbit. Now, we only know where about a hundred of them are, and that's the issue. If you don't know where they are, you can't predict when they're going to hit.

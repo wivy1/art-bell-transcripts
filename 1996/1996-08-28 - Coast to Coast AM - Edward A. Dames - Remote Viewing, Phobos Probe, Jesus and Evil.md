@@ -788,7 +788,7 @@ To the weather for a moment. The hurricanes right now are lined up like so many 
 Well, as I mentioned before, the first major earth changes are happening now, and that is weather. What will that result in in terms of ecological and economic damage, food supplies, mentioned before, there is just we're just not going to be able to grow food crops the way we've done before, and we're going to feel the effects of that post haste. The next thing that will follow on the heels of the weather changes and be concomitant with it will be these microbiological mutations, and we're going to be ravaged, particularly the lesser developed country, by pandemics, not viral but bacteriological in nature, bacteriological toxins. So, and we have other things to come.
 
 [01:12:37] Art Bell:  
-If you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme.
+If you were giving out advice to people, would you say store food, or is that just a useless short term thing to do in the larger scheme?
 
 [01:12:48] Edward A. Dames:  
 I think in the in the long term, storing food may not be the way to go. Although that certainly has survival value in terms of waiting out the storm until you can procure some more food, but rather finding ways to grow it oneself and in artificial conditions, privatized.
@@ -1007,7 +1007,7 @@ Yes.
 And and that area subsumed under that are studies on the soul. For our company, this is the most difficult, perplexing, complex area that we know of. It's our most difficult study, and as I've said before, the jury's out in house here at PSI TECH as to what we're dealing with-whether we have oversouls or fractal souls or whatever. We're convinced that that there is something that personality is, as of course many savants have said through the ages, personality persists after death. Whether or not what it is before death, we don't have a clear handle on.
 
 [01:28:19] Art Bell:  
-Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known.
+Major, are there some things that even with remote viewing capability, this may be an example of one of those things that simply will not be known?
 
 [01:28:31] Edward A. Dames:  
 I think that that there probably are. We've run into some some pretty difficult problems. Ideas of afterlife or prelife being one of them. It may not be that it's inscrutable. It may be that we just don't have the proper software, if you will, the proper paradigms in place to these things. May be beyond our ken presently, and they may not be that remote viewing can't discern them properly. We just may not have the ability to convert them into concepts that we presently are understand.

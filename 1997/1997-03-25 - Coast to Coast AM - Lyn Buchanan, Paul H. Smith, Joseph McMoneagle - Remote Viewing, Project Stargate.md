@@ -1981,7 +1981,7 @@ This is what Paul was saying earlier. One of the reactions we met with other uni
 All right, back to the many waiting phones. Wildcard line, you're on the air with Lyn Buchanan. Hi.
 
 [03:04:22] Caller 11 (Michael):  
-Howdy. I'm Michael in California. Just as a footnote, I recall the government doing considerable research on the use of mind-altering substances in the '50s, which they also abandoned at some point and now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others.
+Howdy. I'm Michael in California. Just as a footnote, I recall the government doing considerable research on the use of mind-altering substances in the '50s, which they also abandoned at some point and now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others?
 
 [03:04:57] Art Bell:  
 Well, all right. Let's let's narrow that down to the first part of your question. The Irish government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?

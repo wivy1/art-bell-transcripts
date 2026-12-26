@@ -1719,7 +1719,7 @@ Well, the Japanese have a little bit of a lead on us robotically, don't they?
 Well, they do, but you know we have that good old American ingenuity.
 
 [01:16:14] Art Bell:  
-Can we circle back to my question now? I want to know how a vehicle would take GPS information and whatever else might be available to it, and be good enough to stay on the road, avoiding hazards, operating safely in every way one can imagine. How is that technology integrated to keep a vehicle that close to the right place at the right time at the right speed blah and then all the rest of it.
+Can we circle back to my question now? I want to know how a vehicle would take GPS information and whatever else might be available to it, and be good enough to stay on the road, avoiding hazards, operating safely in every way one can imagine. How is that technology integrated to keep a vehicle that close to the right place at the right time at the right speed blah and then all the rest of it?
 
 [01:16:38] Ron Fink:  
 Well, it needs better sensors than just GPS. GPS is just literally not good enough for this kind of thing.
@@ -2346,7 +2346,7 @@ That nobody could win.
 That's right. See, DARPA is putting up $1 million for a challenge that they fully expect that maybe nobody will be able to complete.
 
 [01:44:56] Art Bell:  
-What kind of obstacles do you imagine, and then obviously try to plan for in your programming that might be so impossible.
+What kind of obstacles do you imagine, and then obviously try to plan for in your programming that might be so impossible?
 
 [01:45:05] Ron Fink:  
 Well, we know that DARPA is planning to make us go along railroad sidings and be able to navigate those ourselves. We know that they are going to put us through freeway underpasses. You know where, you know those little underpasses where the washes and the animals can cross the freeway and so forth.

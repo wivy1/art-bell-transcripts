@@ -1805,7 +1805,7 @@ It does require,
 And there's fluids and heat exchangers involved.
 
 [02:02:03] Art Bell:  
-How much current versus you know, like a 5-ton air conditioner that we need out here in the desert, four or five tons at least.
+How much current versus you know, like a 5-ton air conditioner that we need out here in the desert, four or five tons at least?
 
 [02:02:10] Richard Perez:  
 Approximately half.

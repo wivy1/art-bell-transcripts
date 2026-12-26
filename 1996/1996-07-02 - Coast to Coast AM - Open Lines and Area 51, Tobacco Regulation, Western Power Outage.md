@@ -859,7 +859,7 @@ That was everything else is being blamed at everything else. So we might as well
 Might as well.
 
 [01:10:25] Caller 16 (Joe):  
-And another thing: Would it be possible nominate George Bush at the convention in hardball terms, a wild card.
+And another thing: Would it be possible nominate George Bush at the convention in hardball terms, a wild card?
 
 [01:10:40] Art Bell:  
 No, I don't think so.
@@ -2696,7 +2696,7 @@ You hate to be in the theater. Well, we lost him. First time caller line, you're
 How do you know that I'm on the air?
 
 [02:31:26] Art Bell:  
-Well, I don't. How do you know that what we're living in life is reality and not and not a dream.
+Well, I don't. How do you know that what we're living in life is reality and not and not a dream?
 
 [02:31:32] Caller 51:  
 What is the air?

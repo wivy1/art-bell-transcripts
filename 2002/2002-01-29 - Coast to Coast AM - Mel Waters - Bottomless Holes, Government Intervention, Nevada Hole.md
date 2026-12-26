@@ -2354,7 +2354,7 @@ But it doesn't melt ice.
 It didn't melt the ice. I'm. It came up there. It was. We looked in the bucket. We had ice cubes in there.
 
 [01:51:15] Art Bell:  
-Did anything come back up with the ice cubes.
+Did anything come back up with the ice cubes?
 
 [01:51:18] Mel Waters:  
 We had ice cubes. I reach in the bucket of ice cube. I pick one up there.

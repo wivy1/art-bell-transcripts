@@ -1134,7 +1134,7 @@ Yes,
 Yes, then you would have a time paradox.
 
 [01:53:02] Art Bell:  
-Would you have really always answered by suggesting that you know we live in a bubble and essentially another bubble would be created if you killed your grandfather and there would be then two infinitely continuing timelines that would break off. Is that the only possible answer to that?
+Would you have really always answered by suggesting that you know we live in a bubble and essentially another bubble would be created if you killed your grandfather and there would be then two infinitely continuing timelines that would break off? Is that the only possible answer to that?
 
 [01:53:20] Michio Kaku:  
 Well, the simplest resolution to all these paradoxes is to have the timeline fork. The river of time would fork into two rivers, and two universes would open up, and there'd be no contradictions whatsoever. You could alter your past, but in some sense, it's somebody else's past. Somebody else who looks genetically the same as you. You've altered his past, but your own past is fixed. You cannot really change your own past. You have to disappear.
@@ -1176,7 +1176,7 @@ Is there any rule or law that would tell you when you took that one step, how ma
 Well, it would be a guess. However, in principle, if you knew the location of all the stars, if you knew the location of all the objects in the universe, you could just plug that into Einstein's equations, and then Einstein's equations would tell you when you at what point in the past or the future you wound up.
 
 [01:56:39] Art Bell:  
-Would this be a specific or controllable thing? In other words, would the amount of negative matter always reliably determine that you were going to go back to 1967, for example, every time you walked through, and only an adjustment of the amount of energy or the amount of negative matter would change that.
+Would this be a specific or controllable thing? In other words, would the amount of negative matter always reliably determine that you were going to go back to 1967, for example, every time you walked through, and only an adjustment of the amount of energy or the amount of negative matter would change that?
 
 [01:57:02] Michio Kaku:  
 Well, of course, it would take a supercomputer to do this calculation. But in principle, if you knew the location of the stars, the location of the distribution of negative matter, you could plug this into Einstein's equation, and it would predict where you are going to wind up when you go through the ring. Okay. Now, whether it's tunable or not, that's another question. Whether you can fine tune it so that you wind up on yesterday, exactly, you know, 24 hours previous to where you are.

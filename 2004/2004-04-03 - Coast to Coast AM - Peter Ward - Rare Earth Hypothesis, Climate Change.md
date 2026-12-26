@@ -1650,7 +1650,7 @@ Long-time listener, first-time caller. I can't believe I made it through.
 That's why we have this line.
 
 [02:34:25] Caller 13 (Mike):  
-Yeah. Yeah. Well, it's great. I've got a question for Peter, I believe, about DNA. Is DNA like the elemental chart, where it's pretty much a finite list of properties that, catalyzed correctly, will form different forms of life.
+Yeah. Yeah. Well, it's great. I've got a question for Peter, I believe, about DNA. Is DNA like the elemental chart, where it's pretty much a finite list of properties that, catalyzed correctly, will form different forms of life?
 
 [02:34:51] Peter Ward:  
 Well, you're right on one of the most interesting questions of all, and I'm surprised it hasn't come up in this debate. We'd like very much to know if DNA is one way to make life or the only way to make life. And you say, Pat, that's absurd. Surely, with all the chemical elements we have, you could have a whole variety of types of life. And yet, when you start looking at what life is and the definition that we use, it can reproduce, it can metabolize, and it can evolve. There's not a whole lot of ways that you can actually build it and have information and have proteins made or whatever structure you use. So some of the smartest people I know on the planet, and one of these is named Steve Benner down in Florida, is trying to figure out if not DNA, what. And he's really following up on your question: Is there another way to do it that is not DNA? And we don't know yet.
@@ -1755,7 +1755,7 @@ And one of the things that has troubled me for a long time with this, with the o
 Yes.
 
 [02:41:05] Caller 15 (Bob):  
-When even helium won't go to the altitude that the ozone layer is. And can somebody explain that one to me.
+When even helium won't go to the altitude that the ozone layer is. And can somebody explain that one to me?
 
 [02:41:15] Art Bell:  
 In other words, how it gets up there to do the damage?

@@ -2642,7 +2642,7 @@ Here we go again, and you did, huh?
 And I did it. I was supposed to do it for seven days. I was supposed to go to, and I will not. I was supposed to. I did it. I went to all of the openings in the house, all the doors, all the windows. I did rose oil. I did candles. I did at seven o'clock every evening. I was supposed to do a reading in the room that my great aunt slept in, and by myself.
 
 [02:21:34] Art Bell:  
-Well, you obviously know that all of this works. There's a large audience. They're obviously not calling in because all of you who know this works are calling in. But would you affirm that for the rest of the audience out there who thinks all this is hogwash, there's really something to it. It's real, isn't it?
+Well, you obviously know that all of this works. There's a large audience. They're obviously not calling in because all of you who know this works are calling in. But would you affirm that for the rest of the audience out there who thinks all this is hogwash, there's really something to it? It's real, isn't it?
 
 [02:21:50] Caller 27 (Val):  
 Well, all I know is that before that, I used to have like a heavy feeling when I went to the back of the house. It was really dark, and I used to go back there really quick and get out really quick. But I was just a normal kid. But after that,

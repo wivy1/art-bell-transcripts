@@ -704,7 +704,7 @@ I know.
 Not the greatest thing in the world.
 
 [01:42:35] Art Bell:  
-I know. All right. So anyway, again, this question: Have you talked to people who have had the implants and have they had anything to say about the way it is seemingly apparent, you know, apparently affecting their lives, or maybe it isn't at all.
+I know. All right. So anyway, again, this question: Have you talked to people who have had the implants and have they had anything to say about the way it is seemingly apparent, you know, apparently affecting their lives, or maybe it isn't at all?
 
 [01:42:54] Roger Leir:  
 Well, that's my point. It isn't.
@@ -1482,7 +1482,7 @@ I'll ask my question and then take my answer off the air.
 Okay, go ahead. Go ahead and pose the question.
 
 [03:16:35] Caller 12 (Jack):  
-Okay, is Doctor Leir aware that there's this large hexagonally shaped vortex at the north pole of Saturn, rotating at a period of 10 hours and 40-some minutes at supposedly the same period as some sort of radio emission from the planet.
+Okay, is Doctor Leir aware that there's this large hexagonally shaped vortex at the north pole of Saturn, rotating at a period of 10 hours and 40-some minutes at supposedly the same period as some sort of radio emission from the planet?
 
 [03:16:49] Art Bell:  
 Okay, we'll take that. Have you heard of that at all, Doctor?

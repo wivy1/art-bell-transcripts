@@ -998,7 +998,7 @@ Good Lord.
 It gets better.
 
 [01:17:15] Art Bell:  
-It does, huh? That's pretty good, all right. The documents. What do you imagine the documents to be that they found that laid all this out for them, that caused Kennedy to set that date and that time, that only that the landing only could have been done at that very moment, that in time.
+It does, huh? That's pretty good, all right. The documents. What do you imagine the documents to be that they found that laid all this out for them, that caused Kennedy to set that date and that time, that only that the landing only could have been done at that very moment, that in time?
 
 [01:17:44] Richard C. Hoagland:  
 Well, keep in mind that we have been looking at NASA data now: photographs, pictures, seismic evidence. The Lunar Science Conference is a vast compendium of orbiter, unmanned missions before Apollo, Apollo missions,

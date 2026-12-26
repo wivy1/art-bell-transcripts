@@ -827,7 +827,7 @@ Yeah, I agree. I really always have and do firmly believe there's some some real
 Granted, granted. Yeah, but but at least this breakthrough is a real start because it will put remote viewing on the map worldwide. And well, that's why I picked these really sexy big targets like the like you see the pictures on your web website of L'Oiseau blanc, which the white bird. Yes, which is our flagship project. Those kinds of things really serve will serve to put remote viewing on the map once and for all. It took a while, but like I say, we hung in there, we worked hard, and now we're gonna we're gonna reap the glory.
 
 [01:06:43] Art Bell:  
-Why do you think of all the remote viewers that came from the military program, you are virtually the only one who has chosen to look at the more dire aspects of what's ahead for mankind.
+Why do you think of all the remote viewers that came from the military program, you are virtually the only one who has chosen to look at the more dire aspects of what's ahead for mankind?
 
 [01:06:58] Edward A. Dames:  
 To save lives, hopefully to save lives, that's what it's all about. You know, hey guys, you know, there's something over the horizon you need to know about. If they would have known about that in Baton Rouge and and one before Katrina or or any number of instances, lives would have been saved. That that's that's why we do it.
@@ -1631,7 +1631,7 @@ Well, nine and a half years.
 Nine and a half years. First time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [01:52:55] Caller 15:  
-Good morning, gentlemen. Major, I wanted to ask you a question. You were talking about Osama bin Laden. Do you think that the military will use your intelligence or your remote viewing and be able to capture him? First and a second question: Would you be willing to conquer something like finding the Ark of the the Lost Ark of the Covenant.
+Good morning, gentlemen. Major, I wanted to ask you a question. You were talking about Osama bin Laden. Do you think that the military will use your intelligence or your remote viewing and be able to capture him? First and a second question: Would you be willing to conquer something like finding the Ark of the the Lost Ark of the Covenant?
 
 [01:53:19] Art Bell:  
 Okay.

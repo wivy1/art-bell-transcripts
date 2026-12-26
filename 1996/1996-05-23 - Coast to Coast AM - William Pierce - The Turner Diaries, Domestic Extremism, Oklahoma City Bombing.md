@@ -627,7 +627,7 @@ One example, sure, or or where one sat on the bus, or many other things.
 Right. We had a a the white society was clearly dominant in our society. Say prior to the Second World War, we had separate and unequal societies in this country, and I don't think that was a healthy situation either. We got ourselves into a pretty unfortunate mess in this country by starting off with a slave-based economy in the South back in colonial days. When that slavery came to an end during the Civil War, we dumped three million freed slaves into the general population and laid the basis for the problem that we have today. They saw in to this problem, thought they could head off a lot of unpleasant consequences by sending the slaves and their descendants back to Africa. And President Lincoln looked with favor on this program and was helping to formulate a plan for repatriation at the time he was assassinated.
 
 [01:06:29] Art Bell:  
-So then, that day, of course, is gone. We now have what we have. So, ideally, then, in this country, would you see it be separate but equal, with regard to rights, constitutional Bill of Rights, all the rest of it.
+So then, that day, of course, is gone. We now have what we have. So, ideally, then, in this country, would you see it be separate but equal, with regard to rights, constitutional Bill of Rights, all the rest of it?
 
 [01:06:47] William Pierce:  
 Well, I think we need to have separate societies again. I doubt that those societies will be equal. They will be different societies. They will have different types of people in them.

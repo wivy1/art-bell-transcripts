@@ -1317,7 +1317,7 @@ All right, one more and then back to the phones. A simple sentence. Somebody wri
 Yes. What kind of point you're trying to draw from that?
 
 [02:28:33] Art Bell:  
-Well, I guess since the Bible suggests that Armageddon will indeed occur in the Middle East, it is entirely possible, is it not, that anybody who would bring peace to the Middle East, improbable as that may seem at any given modern moment, that person would be viewed as the Antichrist.
+Well, I guess since the Bible suggests that Armageddon will indeed occur in the Middle East, it is entirely possible, is it not, that anybody who would bring peace to the Middle East, improbable as that may seem at any given modern moment, that person would be viewed as the Antichrist?
 
 [02:28:56] Hugh Ross:  
 Ah, yes, could be. It doesn't mean he necessarily is. I mean, a careful reading of the Bible on this point makes the statement: this will not happen until Israel disarms, and it will lead to all the Jews settling in the land of Israel.
@@ -1391,7 +1391,7 @@ Well, they don't deny it, but they think of it as different than Father, Son, an
 That's right. It's not the three persons, one essence that you see in Christianity.
 
 [02:32:52] Caller 9:  
-And one more question: Why do some fundamentalists think anyone that's non-Christian is, or not anyone, but a number of non-Christians are anti-Christian when they basically try to accept anybody that's good.
+And one more question: Why do some fundamentalists think anyone that's non-Christian is, or not anyone, but a number of non-Christians are anti-Christian when they basically try to accept anybody that's good?
 
 [02:33:18] Hugh Ross:  
 Well, I do see that going on, where certain groups of Christians look at all non-Christians as an enemy to be destroyed.

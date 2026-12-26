@@ -1869,7 +1869,7 @@ Well, that's true.
 So if it were going to happen, you know, I'm a scientist. Then I would look at okay, well, every every hundred time a negative thing happens, like with the shuttle, I can honestly tell you, if we keep using the shuttle, there is going to be another catastrophic explosion because of the law, the probability of a failure. Well, okay,
 
 [01:56:44] Art Bell:  
-Then why can't we also say that if Albert Taylor keeps leaving his body on a fairly regular basis, one of these days he's going to come back to it and try to get back in, and it's going to be all white and cold and dead.
+Then why can't we also say that if Albert Taylor keeps leaving his body on a fairly regular basis, one of these days he's going to come back to it and try to get back in, and it's going to be all white and cold and dead?
 
 [01:56:58] Albert Taylor:  
 And and you know we could say that, but then you got to think about this. There is so much historical data on people having experiences like this that it goes back eons. It's been hidden in areas like the occult for a long, long period of time. This is nothing new that I'm talking about.

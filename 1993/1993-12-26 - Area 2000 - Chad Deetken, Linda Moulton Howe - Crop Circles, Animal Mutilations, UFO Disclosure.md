@@ -252,7 +252,7 @@ All right, let's say it is that an alien intelligence is behind it. Chad, what h
 Well, there have been tantalizing meanings. We have seen it. Some astrological signs, such as the sign for Venus, Mars, Mercury, but not that often. We have seen tantalizing hints at ancient languages, such as ancient Hebrew, Egyptian hieroglyphics, et cetera, et cetera. But nothing that we can really put a finger on, or nothing that will spell out a message to us. It seems more like these are symbols.
 
 [00:41:52] Art Bell:  
-All right, let's try this avenue. How about anything repetitive? In other words, do you see any pattern frequently recurring.
+All right, let's try this avenue. How about anything repetitive? In other words, do you see any pattern frequently recurring?
 
 [00:42:02] Chad Deetken:  
 Not really, no. The only pattern that we've seen frequently recurring are simple circles, or circles with rings on them. Sometimes there's a vague resemblance from one year to the next of a few, but most of them are brand new, new designs, new patterns.
@@ -264,7 +264,7 @@ When you're looking for some sign of a message, and I realize that I may be look
 Yeah, yeah, that's pretty well without doubt. There is an intelligence involved, not just in the placing of the formations in wheat in the crop fields. We have only on one or two occasions got them to go across roads or anything of that nature. They're always placed quite nicely in fields, so they're well aimed.
 
 [00:43:15] Art Bell:  
-What about percentage of fakes? Now, obviously, you were unable to examine every one of them that occurred, or even perhaps most of them. But in those you did examine, did you ever find one that you declared a fake, or one that you thought perhaps a farmer did to attract attention or charge admission or whatever.
+What about percentage of fakes? Now, obviously, you were unable to examine every one of them that occurred, or even perhaps most of them. But in those you did examine, did you ever find one that you declared a fake, or one that you thought perhaps a farmer did to attract attention or charge admission or whatever?
 
 [00:43:36] Chad Deetken:  
 I haven't personally gone into one that I could absolutely declare a fake, Art. I have gone into quite a few where I can't say for sure whether they're fakes or not. I there's just not enough in the formation, there's not enough complexity for me to say absolutely that this is a genuine phenomenon or that or a circle or that this is a fake.
