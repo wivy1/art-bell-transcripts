@@ -92,7 +92,7 @@ Yes.
 And I've been to literally hundreds and hundreds and hundreds of these screenings, and given that it's the press, you'll hear those types of things. So yes, there was some of that going on. But and as I said, years of doing these things, I could count on one hand the amount of times that a director has pulled out of a film junket. I mean, you know, they've worked on these films for two, three, sometimes even four years if it's a major production, and rarely do they ever pull out. It's usually really extreme circumstances that they won't talk to the press.
 
 [00:06:55] Art Bell:  
-Yeah, I mean they've got tons of money at stake. One hundred and twenty million dollars at stake.
+Yeah, I mean they've got tons of money at stake. $120 million at stake.
 
 [00:07:00] David Giammarco:  
 Absolutely,

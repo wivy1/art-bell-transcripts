@@ -2934,7 +2934,7 @@ World Bank President James Wolfensohn wants the international community to act o
 This is the moment for the international community to respond. Money now is what's needed, not promises for the future.
 
 [02:58:38] Malcolm Brown:  
-Mr. Wolfensohn says that the interim administration in Afghanistan needs up to 200 million dollars to finance its budget. The bank is offering 100 million and wants others to meet the rest of the shortfall. Malcolm Brown, Washington.
+Mr. Wolfensohn says that the interim administration in Afghanistan needs up to $200 million to finance its budget. The bank is offering 100 million and wants others to meet the rest of the shortfall. Malcolm Brown, Washington.
 
 [02:58:54] Pete Combs:  
 And I'm Pete Combs with news on the USA.

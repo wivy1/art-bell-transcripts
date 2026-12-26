@@ -142,7 +142,7 @@ And this whole thing went all the way through it.
 And all right, well you have got to get me a copy.
 
 [00:14:59] Sean David Morton:  
-I'll send you a copy of it because we went through this whole thing to try to find it out. Finally, I found Dean Alioto who produced the film. I think for about ten thousand dollars as a USC student project. And Dean and I have actually become pretty good friends after this whole thing.
+I'll send you a copy of it because we went through this whole thing to try to find it out. Finally, I found Dean Alioto who produced the film. I think for about $10,000 as a USC student project. And Dean and I have actually become pretty good friends after this whole thing.
 
 [00:15:12] Sean David Morton:  
 But you'll see pieces of it on Encounters because we're going to do that and say, well, this is kind of a UFO alien hoax. And then we're going to do another piece, hopefully, that's going to be an actual alien hunt. Now, here's a woman we feel is actually abducted and has the marks and has probes in her head and the whole thing. And you know, we're sort of going to stake her out like a sacrificial lamb and put cameras all around her and see if we can actually get something actually happening.

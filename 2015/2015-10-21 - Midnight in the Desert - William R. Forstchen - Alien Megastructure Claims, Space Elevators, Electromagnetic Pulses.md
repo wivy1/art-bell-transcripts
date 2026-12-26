@@ -284,7 +284,7 @@ Okay. Buckminster Fuller, because it looks very similar to Buckminster Fuller's 
 Okay. If you can help me out understanding how big this so-called pillar to the sky would have to be to transport whatever it is we plan to transport up to geosync orbit in a way that well, let's even back up from that. Right now, what does it cost to launch a pound of something or another into geosync?
 
 [00:41:15] William R. Forstchen:  
-You and I have synchronicity here because that was going to be my answer. Currently, to low Earth orbit, no matter how efficient we get with rocket technology, your price is still going to run a thousand to three thousand dollars per pound.
+You and I have synchronicity here because that was going to be my answer. Currently, to low Earth orbit, no matter how efficient we get with rocket technology, your price is still going to run $1,000 to $3,000 per pound.
 
 [00:41:32] Art Bell:  
 Okay, that's low Earth orbit. What about geosync?

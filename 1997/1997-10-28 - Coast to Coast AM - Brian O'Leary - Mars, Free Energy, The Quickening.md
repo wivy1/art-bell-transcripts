@@ -257,10 +257,10 @@ As far as I know, the oil companies have not yet invested in free energy. Howeve
 In other words, it's a matter of money.
 
 [00:30:03] Brian O'Leary:  
-It's a matter of money. Yep, a hundred million dollars would do it.
+It's a matter of money. Yep, $100 million would do it.
 
 [00:30:07] Art Bell:  
-A hundred million dollars. You've got to wonder in the boardrooms of the oil companies, they've got to know there's a finite supply of oil.
+$100 million. You've got to wonder in the boardrooms of the oil companies, they've got to know there's a finite supply of oil.
 
 [00:30:17] Brian O'Leary:  
 Exactly, there's 40 years left, as you say, Art.

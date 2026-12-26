@@ -1698,13 +1698,13 @@ Oh yes.
 Oh really?
 
 [01:53:50] James McCanney:  
-Oh yeah. But it's `www.jmccanneyscience.com`. That's the website, and I always have a little special for the coast-to-coast audience for people who like to use mail order. And tonight the book we're talking about is Principia Meteorologia, the physics of sun-Earth weather, and that's kind of a long title, but it's written for the general public, so you understand how our solar system weather works and how it affects us on Earth. And that book typically retails for thirty-five dollars, but tonight for the audience that'd be twenty-five dollars, and that includes shipping and handling.
+Oh yeah. But it's `www.jmccanneyscience.com`. That's the website, and I always have a little special for the coast-to-coast audience for people who like to use mail order. And tonight the book we're talking about is Principia Meteorologia, the physics of sun-Earth weather, and that's kind of a long title, but it's written for the general public, so you understand how our solar system weather works and how it affects us on Earth. And that book typically retails for $35, but tonight for the audience that'd be $25, and that includes shipping and handling.
 
 [01:54:36] Art Bell:  
 Oh, you really love them,
 
 [01:54:37] James McCanney:  
-And so the address is J M C C, P.O. Box 58, Navar n a N-A-V-A-R-R-E, Minnesota, 55392. That's twenty five dollars to J.M.C.C. P.O. Box 58, Navarre, N-A-V-A-R-R-E, Minnesota, 55392, and just ask for the weather book, and we'll know what you're talking about there.
+And so the address is J M C C, P.O. Box 58, Navar n a N-A-V-A-R-R-E, Minnesota, 55392. That's $25 to J.M.C.C. P.O. Box 58, Navarre, N-A-V-A-R-R-E, Minnesota, 55392, and just ask for the weather book, and we'll know what you're talking about there.
 
 [01:55:04] Art Bell:  
 You ever sign them?

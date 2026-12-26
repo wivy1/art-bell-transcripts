@@ -211,7 +211,7 @@ In other words, to exhaust them before they reach the United States,
 Which is fine for us.
 
 [00:24:42] Whitley Strieber:  
-Well, it wasn't so fine in the Caribbean because some of these hurricanes dumped an awful lot of water on the islands, and the U.S. agreed to stop this. Although, given the situation that's going on right now, I wouldn't be a bit surprised if they hadn't been out there anyway in this past spate of storms, especially with Ivan. Not that it helped, but they may very well have been out there trying to do something during this period because of the urgent need to try to avoid. I mean, we're looking at plenty plus well over twenty billion dollars worth of damage from the storms that have hit this country.
+Well, it wasn't so fine in the Caribbean because some of these hurricanes dumped an awful lot of water on the islands, and the U.S. agreed to stop this. Although, given the situation that's going on right now, I wouldn't be a bit surprised if they hadn't been out there anyway in this past spate of storms, especially with Ivan. Not that it helped, but they may very well have been out there trying to do something during this period because of the urgent need to try to avoid. I mean, we're looking at plenty plus well over $20 billion worth of damage from the storms that have hit this country.
 
 [00:25:21] Art Bell:  
 No, I was going to say when it's in the billions, surely somebody's going to be sitting there thinking about well, can we do something about this and so there was that effort, and of course, the problem, Whitley, with a public effort to do something like this, is that no matter what, you're going to get blamed for somebody's bad luck.
@@ -504,7 +504,7 @@ A yes was good. A yes will do, and we will pursue the yes in a moment. After all
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:51] Art Bell:  
-It is. You know, I don't know about you, but if I was in government, very high placed position in government, vice president, president, in charge of something or another that related, watching these hurricanes storm ashore with twenty billion dollars in damage, I'd sure as hell turn to my top scientists, and I'd ask them if there's anything we could do about it. And then if I got a reasonable answer, I might proceed. How about you?
+It is. You know, I don't know about you, but if I was in government, very high placed position in government, vice president, president, in charge of something or another that related, watching these hurricanes storm ashore with $20 billion in damage, I'd sure as hell turn to my top scientists, and I'd ask them if there's anything we could do about it. And then if I got a reasonable answer, I might proceed. How about you?
 
 [01:07:28] Unknown Speaker 1:  
 Hey.

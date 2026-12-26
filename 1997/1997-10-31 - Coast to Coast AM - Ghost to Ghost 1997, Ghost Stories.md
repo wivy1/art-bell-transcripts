@@ -1807,7 +1807,7 @@ Thompson's investigation will continue up to the cutoff date, and he's reserved 
 The closeness of the vote indicated that this is not a clear-cut case. The evidence is certainly not overwhelming on either side, but I think there's plenty of evidence from studies of humans and studies on animals to warrant saccharin being called a carcinogen, a cancer-causing chemical.
 
 [02:59:38] Heather Fraley:  
-The subcommittee of the National Toxicology Program's Board of Scientific Counselors voted four to three to keep saccharin on the government's list. Under fire for opposing a global landmine ban, the U.S. has announced a plan to raise up to a billion dollars annually to clear landmines. This is Heather Fraley on the USA Radio Network.
+The subcommittee of the National Toxicology Program's Board of Scientific Counselors voted four to three to keep saccharin on the government's list. Under fire for opposing a global landmine ban, the U.S. has announced a plan to raise up to $1 billion annually to clear landmines. This is Heather Fraley on the USA Radio Network.
 
 [03:00:09] Ross Mitchell:  
 To Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.

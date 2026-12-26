@@ -986,7 +986,7 @@ No, actually not. Congress will be NASA will be paying them money periodically a
 I see.
 
 [01:11:39] Robert Zimmerman:  
-But this way, because it's competitive and they both want to get the full or long term contract, NASA is more likely to get a successful vehicle flown in '08 rather than something like the X-33, where NASA spent more than a billion dollars and giving it to Lockheed Martin.
+But this way, because it's competitive and they both want to get the full or long term contract, NASA is more likely to get a successful vehicle flown in '08 rather than something like the X-33, where NASA spent more than $1 billion and giving it to Lockheed Martin.
 
 [01:11:54] Art Bell:  
 Okay.

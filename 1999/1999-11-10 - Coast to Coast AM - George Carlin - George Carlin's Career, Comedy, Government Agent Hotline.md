@@ -2020,7 +2020,7 @@ Have you ever heard of Ed Dames?
 You know-
 
 [02:26:25] Art Bell:  
-He's a remote viewer. But, you know, we spent 20 million dollars on a remote viewing program in the government. He was part of that.
+He's a remote viewer. But, you know, we spent $20 million on a remote viewing program in the government. He was part of that.
 
 [02:26:31] George Carlin:  
 You've had him on before, haven't you?

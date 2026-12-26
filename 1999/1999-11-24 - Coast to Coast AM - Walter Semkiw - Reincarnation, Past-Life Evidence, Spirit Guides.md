@@ -559,7 +559,7 @@ Okay, but I'd like to help you, and maybe you could help me. Do you have a very 
 I don't know. I don't pay it. You know, I. It's like I'm going to be calling a guy next week in Japan, and I'm going to do a five-hour show with him in Japan, all the way from Japan. So. Because I'm. So I have. I don't have high phone bills. I have monstrous.
 
 [00:41:07] Caller 6 (Joe):  
-Well, I can get you a phone bill for forty-nine dollars a month if we can talk privately.
+Well, I can get you a phone bill for $49 a month if we can talk privately.
 
 [00:41:11] Art Bell:  
 Oh, that's a little hard to believe.
@@ -570,7 +570,7 @@ No,
 I'm not kidding you. I'll promise you. I'll pay part of your bill.
 
 [00:41:17] Art Bell:  
-Forty-nine dollars a month?
+$49 a month?
 
 [00:41:18] Caller 6 (Joe):  
 Yes, I'm on the service right now.

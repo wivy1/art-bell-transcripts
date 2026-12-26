@@ -298,7 +298,7 @@ That's right.
 Yes.
 
 [00:21:15] Art Bell:  
-That's all correct. How did you and why did you decide to try and sell this for nine million dollars?
+That's all correct. How did you and why did you decide to try and sell this for $9 million?
 
 [00:21:26] James Hughes:  
 Well, first of all, it's worth if it is if it represents the science of the future, then essentially its value is infinite.

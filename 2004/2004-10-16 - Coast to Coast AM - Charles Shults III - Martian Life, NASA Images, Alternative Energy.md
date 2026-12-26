@@ -847,7 +847,7 @@ Understand, though that antimatter isn't an energy source. It's more like a batt
 Okay.
 
 [01:37:25] Charles Shults III:  
-So if we, I'll give you an example. Present estimates say that to make one gram of antimatter in the form, let's say, of hydrogen, anti-hydrogen, would cost about a billion dollars.
+So if we, I'll give you an example. Present estimates say that to make one gram of antimatter in the form, let's say, of hydrogen, anti-hydrogen, would cost about $1 billion.
 
 [01:37:35] Art Bell:  
 A billion dollars.

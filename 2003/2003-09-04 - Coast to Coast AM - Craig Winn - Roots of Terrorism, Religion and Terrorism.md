@@ -78,7 +78,7 @@ Right, and Dr. Sky headed up on his website for five days prior to the blackout 
 Maybe we ought to talk to Doctor Sky. All right. Well, now, how do you tie this into Phoenix?
 
 [00:27:06] Caller 1 (Steve):  
-In Phoenix, we had a pipeline running from Tucson into Phoenix that provided 30% of our fuel, 100,000 barrels of fuel a day, are used in the Phoenix area. It only provided 30% of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in one hundred and eighty thousand barrels of fuel a day. But yet, the price of gas jumped to four dollars a gallon.
+In Phoenix, we had a pipeline running from Tucson into Phoenix that provided 30% of our fuel, 100,000 barrels of fuel a day, are used in the Phoenix area. It only provided 30% of that fuel. When the pipeline broke, they immediately got the truck lines moving and bringing in the fuel through alternate sources. And according to the local news reports, they were bringing in one hundred and eighty thousand barrels of fuel a day. But yet, the price of gas jumped to $4 a gallon.
 
 [00:27:36] Art Bell:  
 Oh, sure. Well, they raise it. You know, if the sun comes up at an odd angle, they raise the price on gasoline. So, I mean, but what does that have to do with the East Coast?
@@ -356,7 +356,7 @@ Good evening, boy. It's my pleasure to be with you. You're the king of late nigh
 It is an honor to be here, actually. Thank you. I'm probably going to twist all of your questions out of the proper order here. The first thing I'm really quite curious about is *Tea with Terrorists*. Why? Why would you? Why did you decide? Well, no. Even before I ask you that, let me go back. What the hell is a vapor billionaire? I mean, you were a billionaire for a little while.
 
 [00:48:28] Craig Winn:  
-I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised 300 million dollars for Value America, and by the time I had finished raising money, I owned about 45% of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
+I was indeed. Well, that's what my stock certificates said. Anyway, if you when you found a company, you own 100% of the shares, and you gradually give up a percentage as you raise money. I raised $300 million for Value America, and by the time I had finished raising money, I owned about 45% of the company, and when we went public, if you multiply my number of shares times the, I think it was seventy some odd dollars a share, I was worth well over a billion dollars.
 
 [00:48:57] Art Bell:  
 What does that feel like?
@@ -1178,7 +1178,7 @@ Not this one.
 Well, we did spend a lot of money for defense, but unfortunately,
 
 [01:54:39] Craig Winn:  
-The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending 400 billion dollars in Iraq. 400 billion dollars in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
+The reason why this one is not is that the nation now is is under the largest deficit spending in its entire history went from surpluses to huge deficits. We, while we can't ensure the power for 50 million Americans, we're spending $400 billion in Iraq. $400 billion in Iraq. That's a lot of infrastructure. I want to tell you that that's the size of the projected deficit. Spending money you don't have, or forcing the American taxpayers to spend money on a country that doesn't want us. I mean, they're marching in the streets at you know two and three and four hundred thousand at a time.
 
 [01:55:22] Art Bell:  
 No, I mean the point.

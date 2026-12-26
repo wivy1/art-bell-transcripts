@@ -641,7 +641,7 @@ The Palestinian Authority said it would contact Israeli business leaders, includ
 China is asking the U.S. to lift sanctions against it on the sales of nuclear equipment and high technology. The Beijing government claims it'll help reduce the U.S. trade deficit. No response yet from the White House, except to say they are considering the request. You're listening to USA Radio News. Kids in Texas schools aren't allowed to take pagers within the class. In fact, it is against state law in Corpus Christi school district. They have even imposed a fee on parents trying to get the pagers back-a $15 fee. Al Ortez heads up security for Corpus Christi schools.
 
 [01:58:13] Al Ortez:  
-In the past, we've normally just confiscated the pagers and returned them back if they had extenuating circumstances to the parent or to the paging company. But this year, we're looking to see about adding an administrative fee of fifteen dollars to cover the cost of handling these papers.
+In the past, we've normally just confiscated the pagers and returned them back if they had extenuating circumstances to the parent or to the paging company. But this year, we're looking to see about adding an administrative fee of $15 to cover the cost of handling these papers.
 
 [01:58:36] Russ Roth:  
 Space shuttle Discovery preparing for its return to planet Earth Monday morning, wrapping up an 11 day mission in space. The shuttle is due to arrive at NASA's Kennedy Space Center at 7:14 a.m. Eastern Time Monday morning. Russ Rossman on the USA Radio Network.

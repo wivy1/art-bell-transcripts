@@ -1036,7 +1036,7 @@ He has cystic fibrosis.
 Oh, I'm so sorry.
 
 [01:18:24] Caller 3:  
-And anyways, insurance company will only cover two hundred fifty thousand dollars of it, and it's going to cost like five hundred thousand. We're like, hell, bro, you care more about money than a human life. I mean, I could see if it was one transplant, yes, but there's three transplants. It should be three times as much money. Yeah. Anyways, so we're trying to raise money. Is would it be alright if I gave the website out of the air?
+And anyways, insurance company will only cover $250,000 of it, and it's going to cost like five hundred thousand. We're like, hell, bro, you care more about money than a human life. I mean, I could see if it was one transplant, yes, but there's three transplants. It should be three times as much money. Yeah. Anyways, so we're trying to raise money. Is would it be alright if I gave the website out of the air?
 
 [01:18:48] Art Bell:  
 No, I can't do that. What you can do, though, is email me the website, and I'll review it. And if everything is legit, I'll put it up.

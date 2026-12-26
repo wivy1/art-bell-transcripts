@@ -1162,7 +1162,7 @@ Please.
 Right.
 
 [01:42:58] Ronald Klatz:  
-We'll send them a package of information. It's worth about twenty five dollars if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
+We'll send them a package of information. It's worth about $25 if they were to buy the material individually and it includes our magazines, it includes newsletters from the academy. We have a yearbook of activities of the academy, lists doctors who are practicing this medicine, clinics that are providing this medicine, and even a physician's desk reference in this package. You know, which lists all the different drugs and the nutrients and the therapies that are available that have anti aging effects. Right now, I only have enough packages for the first probably thousand callers. Okay, five hundred to a thousand. I know there's at least five hundred. I think there may be enough for a thousand callers. So you should give that number a call.
 
 [01:43:46] Art Bell:  
 You said it's worth twenty-five. What are you charging?

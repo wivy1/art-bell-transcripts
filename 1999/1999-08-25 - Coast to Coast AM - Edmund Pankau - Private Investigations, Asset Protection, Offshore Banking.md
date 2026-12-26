@@ -796,7 +796,7 @@ Exactly.
 Well, how? First of all, there's I noticed in some of the materials that were sent to me about you since our last show, that you have been commenting on somebody who disappeared recently, but is not doing a real good job of it. What was that all about?
 
 [00:59:13] Edmund Pankau:  
-Well, over the past year, there's been a lot of articles published and a lot of stuff done about this guy Marty Frankel that stole somewhere between $350 million and possibly as much as a billion dollars by defrauding insurance companies.
+Well, over the past year, there's been a lot of articles published and a lot of stuff done about this guy Marty Frankel that stole somewhere between $350 million and possibly as much as $1 billion by defrauding insurance companies.
 
 [00:59:32] Art Bell:  
 That's a lot of money.

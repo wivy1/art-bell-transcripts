@@ -20,7 +20,7 @@ Yeah.
 And before we went on the air, she said, "Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine. Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When did it come to you?
 
 [00:01:57] Willie Nelson:  
-Honestly, when I first made a little money playing music, I felt like that I was successful. I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
+Honestly, when I first made a little money playing music, I felt like that I was successful. I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made $8 playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
 
 [00:02:25] Art Bell:  
 Ah, so, so in other words, whenever you were working, as far as you're concerned, you were a star.

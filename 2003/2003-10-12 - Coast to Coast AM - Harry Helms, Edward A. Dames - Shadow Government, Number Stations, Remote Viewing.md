@@ -568,13 +568,13 @@ I take the Fifth Amendment.
 Yeah. Okay. Okay. That's good. All right. So people can listen for this sort of thing. How much of a setup? You know, this a frequent question I get to listen to the kind of stuff that we've been talking about, whether it's the CIA or the Cubans or the weird signals that are broadcast. How much equipment does somebody have to have?
 
 [00:34:41] Harry Helms:  
-Actually, a very simple portable shortwave receiver of kind that's available for many outlets for maybe two hundred dollars or less will do fine.
+Actually, a very simple portable shortwave receiver of kind that's available for many outlets for maybe $200 or less will do fine.
 
 [00:34:50] Art Bell:  
 Really,
 
 [00:34:51] Harry Helms:  
-The advances in electronics today have meant that today for two hundred dollars you can get performance equivalent to something that would cost you several hundreds or even thousands of dollars a few years ago.
+The advances in electronics today have meant that today for $200 you can get performance equivalent to something that would cost you several hundreds or even thousands of dollars a few years ago.
 
 [00:35:02] Art Bell:  
 How much of an antenna attached to it to be effective?

@@ -1958,7 +1958,7 @@ Well, not from our Congress, anyway.
 You must admit, though, it would be a fundamentally different world we'd be living in, certainly.
 
 [02:03:20] Kent Hovind:  
-Well, I think it certainly would generate more security and safety in many ways. As far as you know, what's going to happen? You know, if you steal something, you're going to instead of you know everybody has to pay a hundred thousand dollars a year per person to keep these guys locked up. Well, he should have just paid back four times. Or if he had committed, say, certain crimes, should be executed. And I visit prisons frequently. We donate thousands of dollars worth of materials to prisons.
+Well, I think it certainly would generate more security and safety in many ways. As far as you know, what's going to happen? You know, if you steal something, you're going to instead of you know everybody has to pay $100,000 a year per person to keep these guys locked up. Well, he should have just paid back four times. Or if he had committed, say, certain crimes, should be executed. And I visit prisons frequently. We donate thousands of dollars worth of materials to prisons.
 
 [02:03:51] Art Bell:  
 Yeah.

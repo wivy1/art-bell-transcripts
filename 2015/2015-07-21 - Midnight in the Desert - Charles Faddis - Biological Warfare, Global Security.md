@@ -638,7 +638,7 @@ No, it's not a good deal. It's a terrible deal. It's a really terrible idea. You
 Right.
 
 [01:14:05] Charles Faddis:  
-All of this is a horr horrifying prospect. I mean, we're worried about ISIS. If we don't defeat ISIS and ISIS grows up, that's it'll look like Iran. That's what Iran is. Iran is a militant, radical Islamic, anti-American state, armed to the teeth. And now we're handing them 100 billion dollars, and going to let them restart their economy, and we're going to let them go forth and buy weapons from everybody on the planet. Terrible idea. That's one. Two is no, they have no intention whatsoever of abiding by this treaty, and there are loopholes in the treaty big enough to drive a nuclear missile through. So we're not winning on either count. Very bad plan.
+All of this is a horr horrifying prospect. I mean, we're worried about ISIS. If we don't defeat ISIS and ISIS grows up, that's it'll look like Iran. That's what Iran is. Iran is a militant, radical Islamic, anti-American state, armed to the teeth. And now we're handing them $100 billion, and going to let them restart their economy, and we're going to let them go forth and buy weapons from everybody on the planet. Terrible idea. That's one. Two is no, they have no intention whatsoever of abiding by this treaty, and there are loopholes in the treaty big enough to drive a nuclear missile through. So we're not winning on either count. Very bad plan.
 
 [01:14:51] Art Bell:  
 Was this deal cemented for political reasons?

@@ -1442,7 +1442,7 @@ Diego. San Diego, April 12 and and 13.
 Right.
 
 [01:57:12] Elizabeth Clare Prophet:  
-Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50 off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April 15th and Thursday the 17th in Los Angeles at UCLA, and that's seven dollars admission fee for the evening for students and professors and whoever else wants to come.
+Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50 off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April 15th and Thursday the 17th in Los Angeles at UCLA, and that's $7 admission fee for the evening for students and professors and whoever else wants to come.
 
 [01:57:58] Art Bell:  
 All right, and your book *Reincarnation: The Missing Link in Christianity* is available Barnes and Noble, just about every place across the country. Is that right? All right, it has been a pleasure having you on. I really want to thank you and let us do it again someday.

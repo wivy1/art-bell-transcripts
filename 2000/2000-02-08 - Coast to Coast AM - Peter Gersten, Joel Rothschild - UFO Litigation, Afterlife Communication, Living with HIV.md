@@ -2993,7 +2993,7 @@ Boy, talk about lucky.
 Oh come on, fess up. It was all-it was all just a big scam by the computer people and the people trying to sell food and survivalist stuff.
 
 [03:21:19] Art Bell:  
-Well, you know that's one point of view. Another is that worldwide there was 250 billion dollars spent on Y2K. Did you know that? That's that's with a B billion dollars. 250 billion.
+Well, you know that's one point of view. Another is that worldwide there was $250 billion spent on Y2K. Did you know that? That's that's with a B billion dollars. 250 billion.
 
 [03:21:32] Caller 29:  
 Billion.

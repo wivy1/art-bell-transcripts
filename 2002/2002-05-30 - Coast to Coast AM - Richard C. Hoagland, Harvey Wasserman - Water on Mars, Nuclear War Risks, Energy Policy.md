@@ -1806,7 +1806,7 @@ Sure, but but some of it. See, the good news is that the oil companies don't own
 It's going to come down to this, Harvey, the price of gasoline. Now, if you want change, it's only going to come with the price of gasoline. We're in this economy where everything is money, and if the price of gasoline gets to five dollars a gallon or so or better, then you'll see change. But prior to that, I don't think so. Do you realistically?
 
 [01:57:14] Harvey Wasserman:  
-Yeah, I do. Well, of course, you know, realistically, we are paying five dollars a gallon if you figure in the military budget and all the other stuff we really and the healthcare and all the other stuff. All right. Then
+Yeah, I do. Well, of course, you know, realistically, we are paying $5 a gallon if you figure in the military budget and all the other stuff we really and the healthcare and all the other stuff. All right. Then
 
 [01:57:23] Art Bell:  
 Whatever it is you presently presently think the price is, then double that, and then maybe we'll begin to roll.

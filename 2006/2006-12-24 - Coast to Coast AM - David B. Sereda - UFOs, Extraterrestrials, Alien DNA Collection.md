@@ -751,7 +751,7 @@ Well, you know, there's people out there who who don't believe that any of this 
 Yeah, I've got this feeling that when when people have on rubber boots that are up to their hips and the water has reached up to their knees and they're wading around, there'll still be people out there saying this is a bunch of meanwhile, you know.
 
 [01:43:05] David B. Sereda:  
-Well, because they don't want to face it. I mean, we had Proposition eighty seven in California, the most progressive state in you know sustainable technologies. It failed, and why? Because the oil companies spent a fortune one hundred fifty million dollars in commercials to fight it. And you know, if you gave me one hundred fifty million dollars to invest in helium three fusion, you know, breakthroughs in solar panels and these sort of things, I mean, we could progress so rapidly.
+Well, because they don't want to face it. I mean, we had Proposition eighty seven in California, the most progressive state in you know sustainable technologies. It failed, and why? Because the oil companies spent a fortune $150 million in commercials to fight it. And you know, if you gave me $150 million to invest in helium three fusion, you know, breakthroughs in solar panels and these sort of things, I mean, we could progress so rapidly.
 
 [01:43:32] Art Bell:  
 Okay, I've got a lot of people that want to talk to you.

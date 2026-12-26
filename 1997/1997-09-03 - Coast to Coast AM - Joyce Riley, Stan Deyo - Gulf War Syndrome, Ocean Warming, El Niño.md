@@ -725,7 +725,7 @@ That's right.
 For free, and then the public can also get the tape, and the cost is what?
 
 [01:17:26] Joyce Riley:  
-Twenty dollars plus shipping and handling.
+$20 plus shipping and handling.
 
 [01:17:27] Art Bell:  
 Twenty bucks.
