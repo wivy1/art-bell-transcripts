@@ -3227,10 +3227,16 @@ It is, absolutely is, and there are lots of stories I've heard that people would
 Yes.
 
 [02:30:29] Caller 22 (Dave):  
-And he talked about some of the things that he'd seen in emergency rooms with, you know, the way some children were coming and abused by their parents and yes, like that.
+And he talked about some of the things that he'd seen in emergency rooms with, you know, the way some children were coming in abused by their parents and
 
 [02:30:36] Art Bell:  
-Yes,
+Yes.
+
+[02:30:36] Caller 22 (Dave):  
+Like that.
+
+[02:30:37] Art Bell:  
+Yes.
 
 [02:30:38] Caller 22 (Dave):  
 There were so many things like that that were coming in that weren't reported to the police, that the hospitals weren't reporting to the police.

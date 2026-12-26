@@ -2413,13 +2413,25 @@ It would it would make it worse. But I just I want to say one of the things that
 Oh yes,
 
 [02:28:10] Caller 35 (Blaze):  
-Living up in Portland, are you know I'm a musician. I look like a rock musician. I'm always getting offered all kinds of stuff. It's a very liberal state, and I'm really sick of it. They have hemp festivals up here and everything.
+Living up in Portland, Art, you know, I'm a musician. I look like a rock musician. I'm always getting offered all kinds of stuff. It's a very liberal state, and I'm really sick of it.
+
+[02:28:23] Art Bell:  
+What-
+
+[02:28:23] Caller 35 (Blaze):  
+They have hemp festivals up here and everything.
 
 [02:28:25] Art Bell:  
-Hemp festivals,
+Hemp festivals?
 
 [02:28:26] Caller 35 (Blaze):  
-Yeah, and there's so much hypocrisy associated with the whole legalized marijuana movement-you wouldn't believe it. I just stay away from it completely. I've seen so many, especially guys, really feminized by smoking it physically. They get real-they get a lot of female characteristics, physical female characteristics. Breasts. Yeah, they get breasts, and their sex drive goes down the tubes. And you know, they get real giggly and kind of-and they also get real mean-spirited, real kind of bitchy. And I would just say to those guys, if they're still awake, you know, if the government wants to legalize it, they're going to do it whether you want to or not. And no movement of a bunch of guys, a little bunch of space cadets, is going to make a difference. If they want to, if they want to, you know, de what's the nice word if they if they want to disable you know the the youth of America
+Yeah, and there's so much hypocrisy associated with the whole legalized marijuana movement-you wouldn't believe it. I just stay away from it completely. I've seen so many, especially guys, really feminized by smoking it physically. They get real-they get a lot of female characteristics, physical female characteristics.
+
+[02:28:47] Art Bell:  
+Breasts.
+
+[02:28:48] Caller 35 (Blaze):  
+Yeah, they get breasts, and their sex drive goes down the tubes. And you know, they get real giggly and kind of-and they also get real mean-spirited, real kind of bitchy. And I would just say to those guys, if they're still awake, you know, if the government wants to legalize it, they're going to do it whether you want to or not. And no movement of a bunch of guys, a little bunch of space cadets, is going to make a difference. If they want to, if they want to, you know, de what's the nice word if they if they want to disable you know the the youth of America
 
 [02:29:22] Art Bell:  
 Yes.
@@ -2737,7 +2749,13 @@ Actually, yeah, I've been in radio and television all my life. I wouldn't mind d
 Would you do unscreened calls?
 
 [02:38:38] Caller 39 (Cameron):  
-Oh, definitely. I wouldn't have it any other way. To have that coo calling and tell me she's a pro psychic.
+Oh, definitely.
+
+[02:38:39] Art Bell:  
+You-
+
+[02:38:39] Caller 39 (Cameron):  
+I wouldn't have it any other way. To have that kook call in and tell me she's a pro psychic.
 
 [02:38:46] Art Bell:  
 Yeah, and then then I ask for a psychically sent message, and she speaks out loud.
@@ -2749,7 +2767,13 @@ Yeah,
 I thought that was blew my mind.
 
 [02:38:53] Caller 39 (Cameron):  
-I went to court the other day, and some guy tried that with interpretation. Judge asked him, "Could you be the interpreter?" And he says, "Sure." And he didn't speak a word of Spanish. She just kept sitting there, saying real carefully, "It's a bad ticket."
+I went to court the other day, and some guy tried that with interpretation. Judge asked him, "Could you be the interpreter?" And he says, "Sure." And he didn't speak a word of Spanish. She just kept sitting there, saying real carefully,
+
+[02:39:02] Art Bell:  
+Ha!
+
+[02:39:03] Caller 39 (Cameron):  
+"It's a bad ticket."
 
 [02:39:07] Art Bell:  
 All right, listen. I guess you're going to get the honors tonight. So, you know, this way from San Francisco, you know what they are.

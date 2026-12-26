@@ -2123,10 +2123,10 @@ Well, actually, the other way around-you can contact him. We're hearing a lot of
 The my general information for people, if they're Christian, there's one statement that they need to know if they're having abductions: it's 'Greater is He that is in you than is in the world', and for them they'll understand that.
 
 [02:53:43] Art Bell:  
-Yeah,
+Yeah, but, um-
 
 [02:53:43] Derrel Sims:  
-But for people who are not, they're going to have to find something that will benefit them or help them if they want these abductions to stop.
+For people who are not, they're going to have to find something that will benefit them or help them if they want these abductions to stop.
 
 [02:53:52] Art Bell:  
 But spiritual things don't leave implants in ears and hands and feet.

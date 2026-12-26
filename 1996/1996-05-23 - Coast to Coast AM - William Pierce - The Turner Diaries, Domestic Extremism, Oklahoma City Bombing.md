@@ -156,13 +156,13 @@ Well, depends upon defensible from whom. It's a nice location. It's beautiful an
 All right. I mentioned Louis Farrakhan. I've seen him in some good interviews, in which he has suggested that, in fact, in America, the blacks, the whites, should physically, actually, go their separate ways. In his case, he would like he has suggested, some strip of appropriate land to where America's blacks might go.
 
 [00:19:36] William Pierce:  
-Yes, you know, it's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with the Wallace.
+Yes, you know, it's a coincidence that you mention him because in prior to the the 60 Minutes interview, I asked a friend in New York to send me a video of any Wallace interview so that I could familiarize myself with his style. And my friend sent me a video of interview that Wallace had done a couple of months earlier with Louis Farrakhan. And so I viewed that interview the day before my own interview with Wallace.
 
 [00:20:09] Art Bell:  
 Yes,
 
 [00:20:09] William Pierce:  
-I thought Farrakhan did an admirable job of presenting himself in a that would strengthen his position with his people, I've always admired certain things about Farrakhan. I'm sure that we would disagree on many things too, but he is one of the black leaders that I have had the greatest respect for.
+I thought Farrakhan did an admirable job of presenting himself in a way that would strengthen his position with his people. I've always admired certain things about Farrakhan. I'm sure that we would disagree on many things too, but he is one of the black leaders that I have had the greatest respect for.
 
 [00:20:33] Art Bell:  
 Interesting, no doubt agreement with regard to the Jews.

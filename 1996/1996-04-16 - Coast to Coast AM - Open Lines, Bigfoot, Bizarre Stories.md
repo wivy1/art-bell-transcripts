@@ -2540,7 +2540,13 @@ Hey, I'll tell you, I had a couple problems with what Bugs was saying.
 Yes,
 
 [02:25:00] Caller 38 (Mark):  
-And just qualify myself. I've done hunting all throughout North America and in Southern Africa, and done quite a bit of competitive shooting along with that.
+And just to qualify myself, I've done hunting all throughout North America and in Southern Africa,
+
+[02:25:05] Art Bell:  
+Uh-huh.
+
+[02:25:06] Caller 38 (Mark):  
+And done quite a bit of competitive shooting along with that.
 
 [02:25:09] Art Bell:  
 Okay.

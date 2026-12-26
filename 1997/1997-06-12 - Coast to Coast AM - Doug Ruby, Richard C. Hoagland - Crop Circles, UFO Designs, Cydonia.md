@@ -819,13 +819,31 @@ So echoing what our friend tonight has been talking about many years ago, starti
 That's exactly what Doug said.
 
 [01:40:32] Richard C. Hoagland:  
-Yep, they started very very simple.
+Yep, they started
 
-[01:40:34] Art Bell:  
-Yeah,
+[01:40:33] Art Bell:  
+Simple circles.
 
 [01:40:34] Richard C. Hoagland:  
-But no one was walking them off, measuring them, using theodolites, using any surveyors' transits, anything. So getting real accurate numbers was very difficult. And finally, there was one. I think it was Cheesefoot Head, which was the one that we cracked the first one, and it appears in monuments. And that one turned out to have what I call tetrahedral numbers, meaning sacred geometry numbers. And because those numbers were the same as those we'd found out from measuring geometry up the ruins on Mars, to me there was, you know, that aha! And I said, okay, it's somebody trying to tell us the same stuff. But Doug has again have to take my hat off. Yeah, put the final piece. I did not leap to this incredible breakthrough, which is it had to be raised in 3D and rotated, and then the whole thing makes sense.
+Very, very, very simple.
+
+[01:40:34] Art Bell:  
+Yeah.
+
+[01:40:34] Richard C. Hoagland:  
+But no one was walking them off, measuring them, using theodolites, using any surveyors' transits, anything. So getting real accurate numbers was very difficult. And finally, there was one. I think it was Cheesefoot Head, which was the one that we cracked the first one, and it appears in monuments. And that one turned out to have what I call tetrahedral numbers, meaning sacred geometry numbers. And because those numbers were the same as those we'd found out from measuring geometry up the ruins on Mars, to me there was, you know, that aha! And I said, okay, it's somebody trying to tell us the same stuff. But-
+
+[01:41:16] Art Bell:  
+Doug has-
+
+[01:41:16] Richard C. Hoagland:  
+I again have to take my hat off.
+
+[01:41:18] Art Bell:  
+Yeah, Doug put the final piece.
+
+[01:41:19] Richard C. Hoagland:  
+I didn't leap. I did not leap to this incredible breakthrough, which is it had to be raised in 3D and rotated, and then the whole thing makes sense.
 
 [01:41:27] Art Bell:  
 God, it makes sense.
@@ -2217,16 +2235,34 @@ Excellent. I'm about 50 miles from that one.
 Oh, there you are.
 
 [03:12:19] Caller 21 (Adrian):  
-Is there a book about crop circles that gives the exact detailed directions to sites all around the world? Also.
+Is there a book about crop circles that gives the exact detailed directions to sites all around the world also?
 
 [03:12:27] Art Bell:  
-I would think right now in my mind. Of course, Linda Moulton Howe has done a number of works on crop circles, but program tonight was the first definitive explanation of what these are. Yes, I mean it was absolutely startling, startling,
+I would think right now in my mind. Of course, Linda Moulton Howe has done a number of works on crop circles, but
+
+[03:12:36] Caller 21 (Adrian):  
+Mm-hmm.
+
+[03:12:38] Art Bell:  
+The program tonight was the first definitive explanation of what these are.
+
+[03:12:47] Caller 21 (Adrian):  
+Yes.
+
+[03:12:48] Art Bell:  
+I mean it was absolutely startling, startling.
 
 [03:12:51] Caller 21 (Adrian):  
-earth-shaking vibrational information that we all need to hear.
+Earth-shaking vibrational information that
+
+[03:12:54] Art Bell:  
+Yeah.
+
+[03:12:54] Caller 21 (Adrian):  
+We all need to hear.
 
 [03:12:55] Art Bell:  
-Yep,
+Yep.
 
 [03:12:56] Caller 21 (Adrian):  
 And the sooner the better.

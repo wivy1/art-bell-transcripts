@@ -1499,10 +1499,16 @@ Well, it would cause some kind of a magnetic type situation to happen, and run a
 No, I think you need to refine your theory a little.
 
 [01:36:10] Caller 20:  
-Okay,
+Okay, well-
 
 [01:36:10] Art Bell:  
-I mean it's certainly an electromagnetic effect that may be taking place, but who knows what it's from or where it's from or how it's done? We don't know any of that.
+I mean it's certainly an electromagnetic effect that may be taking place, but
+
+[01:36:15] Caller 20:  
+Mm-hmm.
+
+[01:36:15] Art Bell:  
+Who knows what it's from or where it's from or how it's done? We don't know any of that.
 
 [01:36:20] Caller 20:  
 Okay, well, didn't somebody got the idea or something like that? And didn't somebody go ahead and do something like that and spun it, put some discs on top of each other and spun them, looks like a electrical motor or something like that.

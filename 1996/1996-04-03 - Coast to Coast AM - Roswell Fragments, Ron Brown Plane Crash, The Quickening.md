@@ -1401,13 +1401,13 @@ You can.
 Yes.
 
 [01:39:33] Art Bell:  
-Would you be willing? Do you have a videotape recorder?
+Would you be willing- do you have a videotape recorder?
 
 [01:39:37] Caller 19 (Scott):  
 Yes, they do.
 
 [01:39:37] Art Bell:  
-You do. A camera.
+You do. A camera?
 
 [01:39:39] Caller 19 (Scott):  
 Yes.
@@ -1416,7 +1416,7 @@ Yes.
 Would you be willing to make a videotape of this and send it to me?
 
 [01:39:45] Caller 19 (Scott):  
-Yeah,
+Uh, yes.
 
 [01:39:45] Art Bell:  
 And you don't have to show me the inner workings. Just show me this device hovering in air.

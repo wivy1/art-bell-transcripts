@@ -293,13 +293,25 @@ The changes I'm talking about, well, it's not really changes. Something that's h
 Well, I actually believe. I don't know whether it's going, whether that's going to occur. I have no way of knowing, but I think that it is. To bolster your argument, more likely than it was during the Cold War years, and most people would disagree with that because popular feeling says, Oh, it's all over. The Cold War is over. We have nothing to worry about. Ha ha ha!
 
 [00:37:32] Caller 5:  
-Sure,
+Sure, and with the apparent-
 
-[00:37:32] Art Bell:  
-And with the apparent hundred backpack nukes, they don't know where they are.
+[00:37:33] Art Bell:  
+Hundred backpack nukes, they don't know where they are?
 
 [00:37:36] Caller 5:  
-Oh yeah, that could trigger a war, and you know, if it hits off in the raw in the right place or wrong place, you should say I should say, that could trigger a war in no time. No doubt about that. Yep. No doubt, Art. Just batten down the hatches, huh?
+Oh yeah, that could trigger a war, and you know, if it hits off in the raw in the right place or wrong place, you should say I should say, that could trigger a war in no time.
+
+[00:37:46] Art Bell:  
+Yep.
+
+[00:37:46] Caller 5:  
+No doubt about that.
+
+[00:37:47] Art Bell:  
+Yep.
+
+[00:37:48] Caller 5:  
+No doubt, Art. Just batten down the hatches, huh?
 
 [00:37:51] Art Bell:  
 Well, that's what I'm doing mentally. I appreciate the call, thank you. And again, my book, The Quickening, plug plug plug, which is doing so very well. Boy, are we encouraged? I really am encouraged. It's gone far beyond the radio audience. Oh, by the way, I'm going to be doing a my one signing, my one book signing, October 25th down at Barnes and Noble in Encinitas. Is that right? I hope that's right. 1040 North El Camino Real in Encinitas, and it's going to be at 10 o'clock, beginning at 10 o'clock in the morning on October 25th. So if you have a calendar, mark it down. What I would do is urge you to try and arrive early. All right, coming up next hour, Major Ed Dames, and again he's going to visit topics like the Phoenix Lights, the Hale-Bopp, plant pathogen update, the next use of a nuke, and he said, "Art, it's going to get pretty brutal," so you had better, you had better, you had better get them to buckle in and give them a few warnings. All right, here's a good way to go out instead of Cusco. We'll do the following. This is my gal. And this one's for you, Dannion.

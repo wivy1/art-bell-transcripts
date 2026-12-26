@@ -524,22 +524,22 @@ All right, well, I think we've got the picture, Rodney. How do you answer that? 
 No, I think he's making a point. I think the perception for a lot of people down there as well. We've got this situation here, but you know it isn't as bad as some people are making it out to be, and yet it's worse than some others are making it out to be. And what I did in this book, that had not been done, was to go out and to comprehensively bring the information that was available, both from the scientific community and from the academic community, and then down to collecting stories from people, mainly in the Pamlico Sound and the rivers that feed that, to get from them. And I'm getting a much more complete picture.
 
 [00:49:54] Art Bell:  
-All right,
+All right, but I-
 
 [00:49:54] Rodney Barker:  
-But I also have. I also talk to the doctors in the area and doctors doing scientific studies, and all of that adds up to a much more informed and alarming picture.
+I also have- I also talk to the doctors in the area and doctors doing scientific studies, and all of that adds up to a much more informed and alarming picture.
 
 [00:50:03] Art Bell:  
-All right. You said there was a letter sent to Vice President Gore, yeah, by 110 doctors in North Carolina, which essentially said what?
+All right. You said there was a letter sent to Vice President Gore
+
+[00:50:08] Rodney Barker:  
+Yeah.
+
+[00:50:08] Art Bell:  
+By 110 doctors in North Carolina, which essentially said what?
 
 [00:50:14] Rodney Barker:  
-Well, I'm looking at
-
-[00:50:14] Art Bell:  
-It
-
-[00:50:14] Rodney Barker:  
-Right now.
+Well, I'm looking at it right now.
 
 [00:50:15] Art Bell:  
 Well, let's hear it.

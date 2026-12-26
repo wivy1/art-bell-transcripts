@@ -1358,16 +1358,16 @@ And so I think there's a tremendous economic relocation that is taking place, an
 By the way, is that number good 24 hours a day?
 
 [02:49:19] Don McAlvany:  
-It is. Well, not always, but tonight I have people on because I figured some people would be calling.
+It is. Well, not always, but tonight I have people on because I figured some people would be calling, so-
 
 [02:49:23] Art Bell:  
-Oh yeah,
+Oh yeah. Oh yeah.
 
 [02:49:23] Don McAlvany:  
-It'll be good until about six or seven o'clock tomorrow night.
+It'll be good until about six or seven o'clock tomorrow night, so-
 
 [02:49:26] Art Bell:  
-All right. Also, is it good from Canada? Because I've got somebody here saying they've been trying to call from Canada.
+All right. Also, is it good from Canada? Because I've got somebody here saying they've been trying to call from Canada, can't get through.
 
 [02:49:30] Don McAlvany:  
 They can try 970-259-4100. I'm sorry, they'll have to pay for that call. 970-259-4100 if you're calling from outside the United States.

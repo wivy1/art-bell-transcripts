@@ -170,7 +170,7 @@ And I sort of have my own suspicions that he's probably at these sites hiding so
 I think you're right.
 
 [00:16:12] Art Bell:  
-Yeah,
+Yeah. Now-
 
 [00:16:13] Joyce Riley:  
 I think we have set up a situation now which there's going to be no backing out of it because they're pushing too hard at it, and the UN Iraq ambassador Nizar Hamdoon has made it very clear that the United States keeps moving the goalpost and that we're making ourselves the target of the entire Arab world, and you know we have now set ourselves up as being the king of the hill, and the line leader. And if we do not, or if we keep pushing this issue, we are going to get ourselves into a confrontation. We're going to be sorry with. Now, is somebody going to utilize domestic terrorism in this country? I think it's pretty well obvious because the paramedics that are calling me from around the country that are being trained in this, the measures that are being put before special forces now, and what to do in case of a biological terrorist attack, I think is imminent. I don't know where it's going to come from, but I think I mentioned the last time I was on your show that the CNN anti-terrorism expert has written a book that tells exactly how it's going to take place, all of the scenarios about it, and he wrote this book in 1988. This has been long in coming. We've been knowing this was going to happen, because we've been providing these agents. But the sad part is we were providing them through corporations such as Sigma Aldrich Corporation of St. Louis up until 1993.

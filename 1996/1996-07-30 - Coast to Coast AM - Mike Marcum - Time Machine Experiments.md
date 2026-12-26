@@ -2400,8 +2400,8 @@ Yeah. Right. But seven circles of 24 magnets each, and they will be rotating. An
 [01:26:27] Mike Marcum:  
 Well, there's like a screen mesh.
 
-[01:26:32] Art Bell:  
-Screen mesh.
+[01:26:31] Art Bell:  
+A screen- screen mesh.
 
 [01:26:33] Mike Marcum:  
 Actually, I use that stuff. You know, it's like a and screen door.
@@ -2410,7 +2410,7 @@ Actually, I use that stuff. You know, it's like a and screen door.
 Yeah,
 
 [01:26:38] Mike Marcum:  
-It's fine because it's only three milliamps, so it won't melt down or nothing.
+It's that fine because it's only three milliamps, so it won't melt down or nothing.
 
 [01:26:42] Art Bell:  
 Three milliamps, but the voltage you are developing is 3 million volts, right? And you are doing this with transformers that you have now hand wound.

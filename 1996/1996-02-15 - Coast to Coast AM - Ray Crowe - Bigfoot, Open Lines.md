@@ -1771,47 +1771,53 @@ He's very good at it.
 [02:31:06] Art Bell:  
 Well, he is good at it, sir. I have no idea whether he is as you are a Leo. I don't even know what he is. First-time caller line, you're on the air.
 
-[02:31:19] Caller 21:  
+[02:31:19] Caller 21 (Victoria):  
 Hey, it's me, Art.
 
 [02:31:20] Art Bell:  
-Hello.
+Hello?
 
-[02:31:21] Caller 21:  
-From Los Angeles.
+[02:31:21] Caller 21 (Victoria):  
+I'm Victoria from Los Angeles.
 
 [02:31:22] Art Bell:  
-Yes,
+Yes.
 
-[02:31:23] Caller 21:  
+[02:31:23] Caller 21 (Victoria):  
 I'd love the more esoteric parts of your shows, and I like you, but I got to say, Pat Buchanan is not the Republican. He's a caveman. I'm a I was raised as a Republican. My mother was a state representative in Connecticut for 15 years, and Republicans back then and there were classy, well educated. They weren't uneducated.
 
 [02:31:47] Art Bell:  
 Pat is well educated.
 
-[02:31:49] Caller 21:  
+[02:31:49] Caller 21 (Victoria):  
 How well educated?
 
 [02:31:50] Art Bell:  
 I said Pat is well educated.
 
-[02:31:52] Caller 21:  
-Well, he seems to be well educated in the white male.
+[02:31:52] Caller 21 (Victoria):  
+Well, he seems to be well educated in the white male playground bully-
 
 [02:31:55] Art Bell:  
 Well, he's a he's a knuckle he's a knuckle dragger. I can see as far as you're concerned, but whatever else you say about Pat, and I'm not a full Pat Buchanan fan, except in certain ways, and that's why I'm disappointed this morning because whatever else he was or wasn't, he was always a man of stone hard conviction, and not not one to cut and run, given a little controversy, you know, he jumps right into the middle of that. And so I'm saddened by what's happened today.
 
-[02:32:24] Caller 21:  
-Okay, but his supporters always saying, oh, he's got the liberals on the run and they're afraid and all that. Well, I don't see what's so great about making everybody afraid of you. Personally, I think he's a he's a playground bully that I always hated when I was growing up. It was bloodying people's noses, you know.
+[02:32:24] Caller 21 (Victoria):  
+Okay, but his supporters always saying, oh, he's got the liberals on the run and they're afraid and all that.
+
+[02:32:30] Art Bell:  
+Yeah.
+
+[02:32:30] Caller 21 (Victoria):  
+Well, I don't see what's so great about making everybody afraid of you. Personally, I think he's a he's a playground bully that I always hated when I was growing up. It was bloodying people's noses, you know.
 
 [02:32:39] Art Bell:  
 Yeah.
 
-[02:32:39] Caller 21:  
-And I. Well,
+[02:32:39] Caller 21 (Victoria):  
+And I-
 
 [02:32:40] Art Bell:  
-I mean, there is that part of Pat. That's why they had him on crossfire. You know, you don't put a wimp on there, at least not on the right. I hope. And he wasn't that. But he said a lot of things that are going to come back to haunt him, and they are now.
+Well, I mean, there is that part of Pat. That's why they had him on crossfire. You know, you don't put a wimp on there, at least not on the right. I hope. And he wasn't that. But he said a lot of things that are going to come back to haunt him, and they are now.
 
 [02:34:18] Art Bell:  
 Good morning, everybody. I'm Art Bell. Somebody just sent me a fax and said, "Boy, with a friend like you, Pat Buchanan doesn't need enemies. Let's you and I get something straight, okay? I'm not on anybody's campaign staff. I don't pretend to be. I don't want to be. I'm not going to be. I do a talk show, and I try to remain as objective as I'm able. On any given night, on any given issue, I come in here without a driven agenda to do a talk show with you guys. If you want somebody who is on somebody's campaign staff, I think you'll not have a hard time finding them. If that's what you want to listen to, there's plenty of people out there who do that. That's not me, and nor do I intend to or let it will let it be ever. West of the Rockies, you're on the air. Good morning.

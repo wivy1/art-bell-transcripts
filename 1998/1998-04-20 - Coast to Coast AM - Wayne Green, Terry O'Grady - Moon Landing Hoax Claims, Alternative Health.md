@@ -305,13 +305,25 @@ And they dropped a steel ball on it, and it just barely made a dent. It doesn't 
 Well, yeah, but motion. I mean, if you when you walk, there's kinetic energy.
 
 [00:17:41] Wayne Green:  
-Yes,
+Yes, but when you walk-
 
 [00:17:41] Art Bell:  
-But when you walk, and so it would kick it up, and the moon has what about an eighth? Is it an eighth gravity or something like that? One-sixth. One-sixth gravity. So the dust would kick. Some of it would go up and come down very slowly.
+And there's motion, and so it would kick it up, and the moon has what about an eighth? Is it an eighth gravity or something like that?
+
+[00:17:47] Wayne Green:  
+One-sixth.
+
+[00:17:47] Art Bell:  
+One-sixth gravity. So the dust would kick. Some of it would go up and come down very slowly.
 
 [00:17:55] Wayne Green:  
-The dust should, according to the tests that have been done, be like hard packed dirt, and not kick up at all. Well, and a steel ball should just about bounce on it.
+The dust should, according to the tests that have been done, be like hard packed dirt, and not kick up at all.
+
+[00:18:06] Art Bell:  
+Well-
+
+[00:18:06] Wayne Green:  
+And a steel ball should just about bounce on it.
 
 [00:18:12] Art Bell:  
 Why is it? It's no more dense?

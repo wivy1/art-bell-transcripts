@@ -1890,22 +1890,34 @@ My network person, who is in Medford during the break, I talked to him, and he s
 And that that seems. Yeah, is that going? Is that nationwide? Excuse me, worldwide. In other words, are there enough signs worldwide to basically say this, or there is a commonality that there has been a shift? Is that a safe scientific assumption?
 
 [02:17:51] Dorian Weisel:  
-A safe scientific thing to say would be there's there's obviously an increase in the tectonic aspects of the and tectonics and and volcanism are one and the same, realistically.
+A safe scientific thing to say would be there's there's obviously an increase in the tectonic aspects of the Earth.
+
+[02:18:00] Art Bell:  
+All right.
+
+[02:18:00] Dorian Weisel:  
+And tectonics and and volcanism are one and the same, realistically.
 
 [02:18:08] Art Bell:  
-All right,
+All right, and-
 
 [02:18:08] Dorian Weisel:  
-And who follows who? The horse or the cart?
+It's like who follows who, the horse or the cart?
 
 [02:18:10] Art Bell:  
-And once again, for those who joined us late, you do work with USGS.
+And once again, for those who joined us late, you do work with USGS. Have worked with them.
 
 [02:18:16] Dorian Weisel:  
 I work as an associate.
 
 [02:18:18] Art Bell:  
-Right, and or no, the point I'm trying to get to here is that you originally listened to my program, heard GMS Gordon Michael Scallion, heard what he said, allowed no doubt these scientists to hear it. They said, "Ah, baloney." Went away, came back about a week later, and said, basically, I'll let you.
+Right.
+
+[02:18:18] Dorian Weisel:  
+I, I-
+
+[02:18:19] Art Bell:  
+And- or no, the point I'm trying to get to here is that you originally listened to my program, heard GMS Gordon Michael Scallion, heard what he said, allowed no doubt these scientists to hear it. They said, "Ah, baloney." Went away, came back about a week later, and said, basically, I'll let you.
 
 [02:18:40] Dorian Weisel:  
 Feasible?

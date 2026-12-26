@@ -872,10 +872,10 @@ Sure, John.
 Doc, can you elaborate more on how fasting may initiate an altered state, because I believe I may have had one when I went on a five-day fast?
 
 [01:42:53] Bruce Goldberg:  
-Okay, very good. I want you to comment on your subjective experiences. But when you fast, what you're doing is you're eliminating all the usual problems. The reason why meat is a no-no is because meat takes like three weeks to digest.
+Okay, very good. I want you to comment on your subjective experiences. But when you fast, what you're doing is you're eliminating all the usual problems. The reason why meat is a no-no is because meat takes like three weeks to digest, you see.
 
 [01:43:04] Caller 2 (John):  
-Right,
+Right.
 
 [01:43:04] Bruce Goldberg:  
 Causes too many problems with all the juices and the enzymes floating around. When you fast, what you're doing is you're using up now all the free sugar in the body goes fast. Then you start to metabolize the fat, and what you're doing now is cleansing the system. It's detoxifying the system.

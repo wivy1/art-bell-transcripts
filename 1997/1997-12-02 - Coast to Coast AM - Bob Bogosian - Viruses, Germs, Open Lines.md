@@ -420,19 +420,31 @@ Hello. Yes, this is GW in Illinois.
 GW, how are you doing?
 
 [00:31:13] Caller 7 (GW):  
-I was listening to some of Ed Dames' old stuff on the radio or on the internet the other day. Archives.
+I was listening to some of Ed Dames' old stuff on the radio or on the internet
 
-[00:31:20] Art Bell:  
-Yes,
+[00:31:18] Art Bell:  
+Yes.
+
+[00:31:18] Caller 7 (GW):  
+The other day.
+
+[00:31:19] Art Bell:  
+Archives.
 
 [00:31:20] Caller 7 (GW):  
-The archives. And he was predicting some time travel in 50 years.
+Uh, yes, the archives. And he was predicting some time travel in 50 years, and-
 
 [00:31:25] Art Bell:  
-And what he said was- Yeah, that's right. I believe he was one, wasn't he, who said that? I asked him where, if time travel is real, where are all the time travelers? And he said, "You will see them at the moment that time travel is invented."
+What he said was- Yeah, that's right. I believe he was one, wasn't he, who said that? I asked him where, if time travel is real, where are all the time travelers? And he said, "You will see them at the moment that time travel is invented."
 
 [00:31:39] Caller 7 (GW):  
-Yeah, he was talking about Art's Parts and them being from a time machine. That's right. Well, since his sort of his thing on I just gotta say he scared me the other day. But since his thing about the world coming to an end in '99.
+Yeah, he was talking about Art's Parts and them being from a time machine?
+
+[00:31:42] Art Bell:  
+That's right.
+
+[00:31:44] Caller 7 (GW):  
+Well, since his sort of his thing on I just gotta say he scared me the other day. But since his thing about the world coming to an end in '99.
 
 [00:32:00] Art Bell:  
 Yeah, he didn't quite say that.

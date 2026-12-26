@@ -416,7 +416,7 @@ And the water vapor, the molecules go in and out of liquid phase and into gas, g
 Right,
 
 [00:33:48] Edgar Mitchell:  
-And exactly the same sense. All matter gives off a little bit of quantized energy and reabsorbs it, and that's called the emission reabsorption phenomenon. It turns out when you examine that very, very closely, as the scientist I'm talking about have done, that it essentially forms a hologram of the object. In other words, we have holograms associated with us, and every portion of our body, from the viruses in our body up through the cells, the organs, the arms, the legs, the pieces, the body as a whole, and even within the larger environment, there are hologram within hologram within hologram. And we all know what holograms are. You could get a two one in every dime store, or a three-dimensional one is what the magician uses to cause a tiger to appear on the stage. And we have three-dimensional holograms associated with every part of ourselves, and has some very interesting characteristics. It is that it's non-local, which is responsible for many of these strange mental effects that we've been looking at for a century and not understood. And it is also carries the entire history of the organism, which explains why folks like Edgar Cayce, for example, can tune into someone and pick up their mental and physical history because it's all there in the hologram.
+In exactly the same sense, all matter gives off a little bit of quantized energy and reabsorbs it, and that's called the emission reabsorption phenomenon. It turns out when you examine that very, very closely, as the scientist I'm talking about have done, that it essentially forms a hologram of the object. In other words, we have holograms associated with us, and every portion of our body, from the viruses in our body up through the cells, the organs, the arms, the legs, the pieces, the body as a whole, and even within the larger environment, there are hologram within hologram within hologram. And we all know what holograms are. You could get a two one in every dime store, or a three-dimensional one is what the magician uses to cause a tiger to appear on the stage. And we have three-dimensional holograms associated with every part of ourselves, and has some very interesting characteristics. It is that it's non-local, which is responsible for many of these strange mental effects that we've been looking at for a century and not understood. And it is also carries the entire history of the organism, which explains why folks like Edgar Cayce, for example, can tune into someone and pick up their mental and physical history because it's all there in the hologram.
 
 [00:35:13] Art Bell:  
 This program I told you about a little while ago with the animals, it showed absolutely dogs, for example, that were able to identify cancerous skin cells. It showed then to lay it out scientifically, they put many, many test tubes in a line, many with normal cells and just a few with cancerous cells, and I'll be dogged, no pun intended, if that dog didn't go to each one of the cancerous cells and identify it or vials holding the cancerous cells.
@@ -2444,19 +2444,43 @@ And the fact that you know, in an age where many of us sit in front of our telev
 Well, that's the only reason I can sit here for five hours. I, you know, I thought a lot about this after the program yesterday morning, and there are so many people doing talk radio in America now that and it's very difficult, frankly, to tell the difference between a lot of the shows. They're all doing the same thing: five hours of Clinton bashing, five hours of Dole bashing, whatever it turns out to be, whichever side you're on, I couldn't handle it. You know, there's more to life.
 
 [02:58:36] Caller 23:  
-Much more, and tomorrow night show, Ed Dames, I cannot wait. And it's great how all of your guests, comp, you know, many of them compliment one another night after night.
+Much more, and tomorrow night show, Ed Dames, I cannot wait. And it's great how all of your guests, comp, you know, many of them compliment one another
+
+[02:58:47] Art Bell:  
+I know.
+
+[02:58:47] Caller 23:  
+Night after night.
 
 [02:58:48] Art Bell:  
-You want to hear something even wilder? What's that? He said another target that he's been pursuing with vigor lately has been the quickening. And he said it's absolutely real and closer than you can imagine. So we've got a lot to talk about tomorrow night.
+You want to hear something even wilder?
+
+[02:58:50] Caller 23:  
+What's that?
+
+[02:58:50] Art Bell:  
+He said another target that he's been pursuing with vigor lately has been the quickening. And he said it's absolutely real and closer than you can imagine. So we've got a lot to talk about tomorrow night.
 
 [02:59:06] Caller 23:  
 My ears will be open, and I hope many of the listeners will stay tuned.
 
 [02:59:11] Art Bell:  
-Thank you very much for the call. Thank you. Take care. First First-time caller line, you're on the air. Good morning. Excuse me. Excuse me.
+All right. Thank you very much for the call.
+
+[02:59:13] Caller 23:  
+Thank you.
+
+[02:59:13] Art Bell:  
+Take care. First-time caller line, you're on the air. Good morning.
+
+[02:59:18] Caller 24:  
+Excuse me?
+
+[02:59:19] Art Bell:  
+Excuse me!
 
 [02:59:20] Caller 24:  
-Oh, Art Bell.
+Oh, Art Bell!
 
 [02:59:21] Art Bell:  
 Oh yes.
