@@ -365,7 +365,7 @@ Yeah, the National UFO Reporting Center hotline is area code 206-722-3000 up to 
 What about you, Michael? Any number you want to give out?
 
 [00:35:27] Michael Curta:  
-Sure, our office number here in Colorado is 303-451-5992, and that's twenty four hours a day, and someone will answer your call, or you can leave a message like Peter's if no one's available.
+Sure, our office number here in Colorado is 303-451-5992, and that's 24 hours a day, and someone will answer your call, or you can leave a message like Peter's if no one's available.
 
 [00:35:43] Art Bell:  
 All right, gentlemen, thank you both. Feel free to interrupt if you have breaking news.

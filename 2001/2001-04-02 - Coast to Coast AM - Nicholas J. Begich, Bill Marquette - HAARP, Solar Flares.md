@@ -119,7 +119,7 @@ So that would be the biggest one in modern-
 I've ever seen in my career. In over 30 years.
 
 [00:09:03] Art Bell:  
-Dude, were they even accurately observing and recording? They weren't. They couldn't have been a hundred years ago.
+Dude, were they even accurately observing and recording? They weren't. They couldn't have been 100 years ago.
 
 [00:09:09] Bill Marquette:  
 No, this is- this would be the biggest since they've been recording flares in this manner.

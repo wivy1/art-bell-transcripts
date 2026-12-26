@@ -554,7 +554,7 @@ Okay.
 And if they'd like to write to us.
 
 [00:52:17] Art Bell:  
-Well, before we leave the phone number, when is that phone number good? Is it twenty-four hours a day?
+Well, before we leave the phone number, when is that phone number good? Is it 24 hours a day?
 
 [00:52:22] Lori Toye:  
 Yes, it is. And if the line is busy, be patient. I think that there's going to be a number of operators on this evening, so they will get through.

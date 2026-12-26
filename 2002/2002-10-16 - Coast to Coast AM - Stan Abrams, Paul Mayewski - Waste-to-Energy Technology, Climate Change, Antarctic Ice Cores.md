@@ -722,7 +722,7 @@ Well, this is exactly what our research is directed toward. We're trying to unde
 Right.
 
 [00:57:07] Paul Mayewski:  
-So studying the problem might have been a little bit easier. As of the last 100 years, we've had an increase in temperature. The big question, of course, is: is that due to human activities? How much of it's due to human activities? And we're trying to understand the natural cycles of climate and the extremes in climate under the natural system to see whether or not humans have, in fact, had an impact in the last hundred years.
+So studying the problem might have been a little bit easier. As of the last 100 years, we've had an increase in temperature. The big question, of course, is: is that due to human activities? How much of it's due to human activities? And we're trying to understand the natural cycles of climate and the extremes in climate under the natural system to see whether or not humans have, in fact, had an impact in the last 100 years.
 
 [00:57:33] Art Bell:  
 Have you made any determination yet? What do you think?
@@ -887,7 +887,7 @@ Other parts of the century, and along with that goes dramatic changes in precipi
 Well, yeah, I keep seeing these. I saw it all summer long. Records here, records there. High temperatures here, highest hottest summer. Blah blah blah. Hottest this, hottest that. Records falling all over the place. Gee whiz! You'd think that's the kind of thing you would see as you neared a threshold event, wouldn't you?
 
 [01:21:12] Paul Mayewski:  
-It's very likely. This period of intensified El Niños of the 1990s is certainly not something we've experienced in the last hundred years, or necessarily the last few hundred years.
+It's very likely. This period of intensified El Niños of the 1990s is certainly not something we've experienced in the last 100 years, or necessarily the last few hundred years.
 
 [01:21:27] Art Bell:  
 Really? Because you know people tend to say, well, you know, it's just the media. I mean, the media suddenly is swinging around, wielding words like El Niño, and it was always there. You know, big deal. Now we just talk more about it. But you're saying really that's not so. That El Niño is in fact more frequent, so it's not just the media wielding the word more frequently.

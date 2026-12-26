@@ -1146,7 +1146,7 @@ You know, it's hard. We don't have crystal balls in physics that allow us to pre
 Right.
 
 [01:39:41] Brian Greene:  
-But I don't consider it to be absurd to imagine that a thousand years from now we'll be able to manipulate time in ways that today we would consider, you know, part of science fiction.
+But I don't consider it to be absurd to imagine that 1,000 years from now we'll be able to manipulate time in ways that today we would consider, you know, part of science fiction.
 
 [01:39:52] Art Bell:  
 Well, people suggest then, no matter when it might be in the future, then of course today we can reasonably ask, well, then where are the time travelers, the manipulators? Where are they? Or -

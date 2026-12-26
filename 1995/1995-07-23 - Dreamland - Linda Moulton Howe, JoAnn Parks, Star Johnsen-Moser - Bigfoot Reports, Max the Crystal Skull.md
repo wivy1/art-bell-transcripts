@@ -1020,6 +1020,6 @@ It's been a pleasure.
 [01:03:06] Art Bell:  
 All right, good night. And you'll be hearing from people. Believe me, you're going to be hearing from people. All right.
 
-Again, the Roswell photographs are due to appear in our newsletter, and I'm not exactly sure when the deadline is. So I'm telling you, get in now, get the newsletter now. It's just $29.95 a year. Max, we will try to get a GIF picture whisked together of Max. He is very odd, and we'll get that on the bulletin board and maybe in the newsletter. If you'd like to order the newsletter, the magic number to call right now or twenty four hours a day. You've got to get it done. If it's busy, please keep trying. It's 1-800-917-4278 1-800-917-4278 or the bulletin board at area code 702-727-1709.
+Again, the Roswell photographs are due to appear in our newsletter, and I'm not exactly sure when the deadline is. So I'm telling you, get in now, get the newsletter now. It's just $29.95 a year. Max, we will try to get a GIF picture whisked together of Max. He is very odd, and we'll get that on the bulletin board and maybe in the newsletter. If you'd like to order the newsletter, the magic number to call right now or 24 hours a day. You've got to get it done. If it's busy, please keep trying. It's 1-800-917-4278 1-800-917-4278 or the bulletin board at area code 702-727-1709.
 
 Behalf of all at the network who make Dreamland possible, thank you. And from the high desert, night, all.

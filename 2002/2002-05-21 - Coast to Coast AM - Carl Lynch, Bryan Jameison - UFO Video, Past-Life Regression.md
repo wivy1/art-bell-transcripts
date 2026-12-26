@@ -662,7 +662,7 @@ Well, there are a lot of people that believe that. As a matter of fact, there ar
 Oh really?
 
 [00:52:53] Bryan Jameison:  
-Oh yeah. Oh yeah. There are several, and Manly Hall, who was quite an authority in reincarnation when he was alive, definitely discouraged past life regression. And the reason that he discouraged it was because he felt you should spend your time working on this lifetime, not dawdling over something that happened a thousand years ago.
+Oh yeah. Oh yeah. There are several, and Manly Hall, who was quite an authority in reincarnation when he was alive, definitely discouraged past life regression. And the reason that he discouraged it was because he felt you should spend your time working on this lifetime, not dawdling over something that happened 1,000 years ago.
 
 [00:53:11] Art Bell:  
 Well, he's got a good point. And so, what do you say to that?

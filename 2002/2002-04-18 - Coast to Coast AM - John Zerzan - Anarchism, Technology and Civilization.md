@@ -1649,7 +1649,7 @@ Well, that's what we're supposed to believe. That's how we're kept slaves. It's 
 You got to have us there to show each other. But show me when that wasn't human nature. When people didn't chew on a plant or do something to get a high.
 
 [02:47:10] John Zerzan:  
-I well, we don't know the whole picture, but you know, again, the first two million years, we didn't see evidence of that kind of thing because there was a certain harmony, there was a certain connection with each other in the natural world.
+I well, we don't know the whole picture, but you know, again, the first 2 million years, we didn't see evidence of that kind of thing because there was a certain harmony, there was a certain connection with each other in the natural world.
 
 [02:47:26] Art Bell:  
 Maybe it's because they were stoned. I mean, you don't really know, right?

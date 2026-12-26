@@ -2604,7 +2604,7 @@ This is Diane from KABC.
 Hi, Diane. How are you?
 
 [02:40:08] Caller 54 (Diane):  
-Okay. I just wanted to say that story is true about the little eighteen-month-old girl getting beaten by the 10-year-old.
+Okay. I just wanted to say that story is true about the little 18-month-old girl getting beaten by the 10-year-old.
 
 [02:40:14] Art Bell:  
 Oh no.

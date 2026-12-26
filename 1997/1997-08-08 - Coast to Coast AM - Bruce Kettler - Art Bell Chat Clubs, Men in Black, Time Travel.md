@@ -1008,7 +1008,7 @@ It's real doozy.
 All right.
 
 [00:56:22] Caller 5:  
-It starts, and I'll make a thirty-second intro of the explanation and get to the main part.
+It starts, and I'll make a 30-second intro of the explanation and get to the main part.
 
 [00:56:28] Art Bell:  
 All right. The second-level question.

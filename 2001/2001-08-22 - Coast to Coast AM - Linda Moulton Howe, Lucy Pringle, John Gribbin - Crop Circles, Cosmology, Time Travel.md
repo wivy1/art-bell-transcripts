@@ -489,7 +489,7 @@ That's well, yes, that's a good way of putting it. I mean, it's a lot of these t
 That's right,
 
 [01:09:12] John Gribbin:  
-And that was a parlor trick. He photographed a piece of tartan and demonstrated it in color at the Royal Society in London, and astonished everybody. And not much more than a hundred years later, the space probes that visited Saturn were sending back pictures, color pictures of Saturn, using exactly that parlor trick. So don't dismiss parlor tricks.
+And that was a parlor trick. He photographed a piece of tartan and demonstrated it in color at the Royal Society in London, and astonished everybody. And not much more than 100 years later, the space probes that visited Saturn were sending back pictures, color pictures of Saturn, using exactly that parlor trick. So don't dismiss parlor tricks.
 
 [01:09:31] Art Bell:  
 Well, certainly not. So, what about this? People say that if time travel is ever to be possible, and we all know how quickly technology is advancing, you know, the speed of processors doubling every 18 months, whatever it is, that if time travel is eventually going to be possible, it's easy to imagine it will be. Then, where, pray tell, are the time travelers?

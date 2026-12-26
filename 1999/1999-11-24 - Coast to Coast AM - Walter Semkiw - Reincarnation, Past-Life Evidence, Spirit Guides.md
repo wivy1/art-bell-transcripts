@@ -244,7 +244,7 @@ A thousand years ago.
 And is all that manifesting itself right now?
 
 [00:31:21] Caller 3:  
-Yeah, but every millennium. I mean, we didn't have CNN a thousand years ago.
+Yeah, but every millennium. I mean, we didn't have CNN 1,000 years ago.
 
 [00:31:23] Art Bell:  
 Listen. I've got a new book coming out.

@@ -309,7 +309,7 @@ Yes,
 Yes, and you go in the Koran, and the Koran talks about the land of Ad, A-D, and these were people who preceded all the great culture bearers of Arabia, and who in fact inherited a lot of their ideas and their civilization from the people of Ad, who had a great palace on an island which disappeared because its people had committed a great sin against Allah in a horrible flood. Like I mentioned earlier, you have this tradition amongst virtually every people on the face of the earth, and it seems to indicate, unless you're willing to totally dismiss this as some kind of impossible coincidence, that there was in fact a worldwide event. Which I think, to answer your question, yes, it impacted the morality, the moral systems of every religion on the face of the earth. I think so because there's always a moral question involved, isn't there? For example, Noah is singled out as the last of the generous men.
 
 [00:45:05] Art Bell:  
-Yeah, let me stop you right there with Noah because maybe you will have some comment on this. We're here at the bottom of the hour, but Frank, are you aware that there are there's satellite imagery now that has people up on the side of Mount Ararat digging archaeological digs, probably uncovering. I've heard odds a hundred thousand to one that it is anything but an artificial object. In other words, they think they may have found and are digging for Noah's Ark on the south side of Mount Ararat right now. And I'd like your comments on that when we come back. So hang in there, Frank. You're listening to Dreamland. For a copy of this program, the C. Crane Company. We catalog. It's about to end tomorrow morning, so if you have not yet made it through to get it and throw away, folks, it's one you keep all year. You've got to get through it at six three. One eight hundred five two two eight eight six. This Wednesday at midnight. That's it. They're changing the plate and going directly into the second printing. So, enough said, I guess. Except the number is 1-800-864-7991. 1-800-864-7991. Right now or twenty four hours a day until you can get through.
+Yeah, let me stop you right there with Noah because maybe you will have some comment on this. We're here at the bottom of the hour, but Frank, are you aware that there are there's satellite imagery now that has people up on the side of Mount Ararat digging archaeological digs, probably uncovering. I've heard odds a hundred thousand to one that it is anything but an artificial object. In other words, they think they may have found and are digging for Noah's Ark on the south side of Mount Ararat right now. And I'd like your comments on that when we come back. So hang in there, Frank. You're listening to Dreamland. For a copy of this program, the C. Crane Company. We catalog. It's about to end tomorrow morning, so if you have not yet made it through to get it and throw away, folks, it's one you keep all year. You've got to get through it at six three. One eight hundred five two two eight eight six. This Wednesday at midnight. That's it. They're changing the plate and going directly into the second printing. So, enough said, I guess. Except the number is 1-800-864-7991. 1-800-864-7991. Right now or 24 hours a day until you can get through.
 
 [00:46:24] Art Bell:  
 Now, we're about to open the lines here, and I'm going to let you ask Frank Joseph anything you want, and I've got a couple of questions of my own. We'll get those, and then the phone numbers to get in on the show because we're opening the lines now. First time callers, area code seven o two seven two seven one two two two. The wildcard lines, area code seven o two seven two seven one two nine five. Toll free, it's west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies. 1-800-825-5033.
@@ -646,7 +646,7 @@ And they can order those books in a special deal on this show only by calling 1-
 And when can they call? Can they call now?
 
 [01:09:04] Frank Joseph:  
-They can call any time. It's a toll free, twenty four hour number.
+They can call any time. It's a toll free, 24 hour number.
 
 [01:09:08] Art Bell:  
 1-800-777-3454. Is that right?
@@ -1012,7 +1012,7 @@ Thank you. Well, if anybody is interested in either Atlantis in Wisconsin or the
 That's an awfully good deal. Give the number one more time.
 
 [01:39:35] Frank Joseph:  
-Okay, the number is 1-800-777-3454, and it's twenty four hours a day.
+Okay, the number is 1-800-777-3454, and it's 24 hours a day.
 
 [01:39:42] Art Bell:  
 All right, East of the Rockies, you are on the air with Frank Joseph. Where are you, please?

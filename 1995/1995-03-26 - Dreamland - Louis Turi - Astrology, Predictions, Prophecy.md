@@ -1700,6 +1700,6 @@ Bye-bye.
 [01:28:51] Art Bell:  
 And good evening, and to all of you, good evening.
 
-If you would like a copy of this program, the one you just heard, with a great deal of information in it, you can get it by calling now or twenty-four hours a day, 1-800-917-4278. That line's open now. 1-800-917-4278.
+If you would like a copy of this program, the one you just heard, with a great deal of information in it, you can get it by calling now or 24 hours a day, 1-800-917-4278. That line's open now. 1-800-917-4278.
 
 On behalf of all those who bring you Dreamland, thank you. See you next week. Good night.

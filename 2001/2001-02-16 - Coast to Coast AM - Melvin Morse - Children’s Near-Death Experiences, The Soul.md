@@ -1436,7 +1436,7 @@ Oh you're saying maybe these ghosts are living in this airplane as kind of homes
 That's what I'm suggesting. Yes.
 
 [01:49:26] Melvin Morse:  
-Yeah, I don't know. I don't feel I'm on shaky ground here. Over a hundred years ago, the scientists at the time investigated ghost stories from the American Psychical Research Society and the British counterpart, and they actually concluded the same thing. Let me tell you a ghost story, then.
+Yeah, I don't know. I don't feel I'm on shaky ground here. Over 100 years ago, the scientists at the time investigated ghost stories from the American Psychical Research Society and the British counterpart, and they actually concluded the same thing. Let me tell you a ghost story, then.
 
 [01:49:45] Art Bell:  
 But they're like the people that give the Snuffed Candle Award.

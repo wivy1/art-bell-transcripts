@@ -1038,7 +1038,7 @@ No, certainly not. That would, you know, this is here is a possible future for t
 So we've. I was about to ask that. In other words, could we create a soup, and then can we actually get to life? And your answer is no, we can't get to life. Amino acids, but not life.
 
 [01:57:14] Sean Carroll:  
-At the current state of technology, that's exactly right. We can make amino acids, and we cannot make life. Now, the Earth, of course, had many billions of years to work on this before it happened, or at least a couple billion years. So maybe it's not surprising that over the course of a few weeks in a jar, we were not able to do it. But how often it happens, what the conditions are for it to happen, the different kinds of ways that it could happen, are things that we don't know any of that yet. I predict that a hundred years from now we will know it, but I'm not going to tell you what the answer is on because I don't know.
+At the current state of technology, that's exactly right. We can make amino acids, and we cannot make life. Now, the Earth, of course, had many billions of years to work on this before it happened, or at least a couple billion years. So maybe it's not surprising that over the course of a few weeks in a jar, we were not able to do it. But how often it happens, what the conditions are for it to happen, the different kinds of ways that it could happen, are things that we don't know any of that yet. I predict that 100 years from now we will know it, but I'm not going to tell you what the answer is on because I don't know.
 
 [01:57:49] Art Bell:  
 Yes. When we get amino acids, how far are we from life?
@@ -1158,7 +1158,7 @@ Well, that I think that's a very real fact. I mean, in general, in the history o
 No.
 
 [02:06:41] Sean Carroll:  
-And it's this tension, this push and pull. When we think about extraterrestrial civilizations, of course we want to find them because it's amazingly fascinating and endlessly intriguing. On the other hand, we don't want to be rubbed out, right? And something that is even a hundred years technologically ahead of us, much less a billion years, would be very hard for us to deal with.
+And it's this tension, this push and pull. When we think about extraterrestrial civilizations, of course we want to find them because it's amazingly fascinating and endlessly intriguing. On the other hand, we don't want to be rubbed out, right? And something that is even 100 years technologically ahead of us, much less a billion years, would be very hard for us to deal with.
 
 [02:07:08] Art Bell:  
 So for that very reason, Doctor, would you object to the idea of sending a very very strong signal toward an area of space that we considered suspiciously likely to have life?

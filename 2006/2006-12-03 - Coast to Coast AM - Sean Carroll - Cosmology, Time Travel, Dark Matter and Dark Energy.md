@@ -441,7 +441,7 @@ It would be a mess. However, you said, you know, could these things exist? And I
 Really,
 
 [00:58:13] Sean Carroll:  
-And that's not very likely. So these are not in my top ten list of things to worry about over the next hundred years.
+And that's not very likely. So these are not in my top ten list of things to worry about over the next 100 years.
 
 [00:58:22] Art Bell:  
 Huh. Okay. From time to time, we see these incredible. You know, I'm a sun watcher. I'm a ham radio operator. Have been all my life since I've been 13 years old, and so I watch the sun very carefully. And occasionally, we've been getting these incredible gamma bursts that just come from not our sun, but apparently seem to come from deep space. Now, I don't know what causes these giant gamma ray bursts, but they certainly affect radio transmission. And they are real. And where are they coming from? And is it possible that you could get a gamma ray burst that would be so strong, so big, that it would be damaging to life on Earth?

@@ -794,7 +794,7 @@ But it appears that there was also something substantial going on that could not
 Is there enough evidence, in your opinion, to suggest that the UFO phenomenon, as we understand it, has been going on nearly forever, as long as we've been recording events? Or
 
 [01:09:42] Don Berliner:  
-Well, I won't go that far. You go much more than a hundred years back, and it's really hard to tell because the reports are very vague. Hardly any specific bits of information. You obviously can't go back and re-interview the witnesses; they're all dead. Language has changed, but there were reports of very peculiar things in the sky 100, 150 years ago. Before that, it gets awfully murky, and it's intriguing. It makes good reading, but it has no particular scientific value.
+Well, I won't go that far. You go much more than 100 years back, and it's really hard to tell because the reports are very vague. Hardly any specific bits of information. You obviously can't go back and re-interview the witnesses; they're all dead. Language has changed, but there were reports of very peculiar things in the sky 100, 150 years ago. Before that, it gets awfully murky, and it's intriguing. It makes good reading, but it has no particular scientific value.
 
 But certainly, starting with the 1897 airship wave, which was from coast to coast, something was going on-something as yet unexplained-
 

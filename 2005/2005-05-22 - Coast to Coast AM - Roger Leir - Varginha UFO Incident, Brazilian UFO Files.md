@@ -1693,7 +1693,7 @@ And the other reason was something that was quite earth-shaking. He said that hu
 Some of us, perhaps more than others, but that may be largely true, I suppose.
 
 [02:25:01] Roger Leir:  
-Well, I think that has a lot of deep meaning. So he just takes us, you know, out the back door into a military vehicle, and he's taken to another hospital, and then within the twenty-four hour period, a small casket is seen being taken out of the back door of that hospital, and with him inside, as reported by personnel that were in the hospital.
+Well, I think that has a lot of deep meaning. So he just takes us, you know, out the back door into a military vehicle, and he's taken to another hospital, and then within the 24 hour period, a small casket is seen being taken out of the back door of that hospital, and with him inside, as reported by personnel that were in the hospital.
 
 [02:25:35] Art Bell:  
 And there's no possibility of getting information on what occurred in there?

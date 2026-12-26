@@ -428,7 +428,7 @@ Well, there will be a time when there actually will be no prime minister, but fo
 Now, how does that happen, though? I mean, Israel has a constitution and so forth. So, how does this come to pass?
 
 [00:39:15] Caller 6 (Daniel):  
-Right. What happens is the government of Israel, as we know it today, the state of Israel, which is ruled by let's call it a non religious government, which historically has never occurred in Israel throughout its long three thousand year history, will end.
+Right. What happens is the government of Israel, as we know it today, the state of Israel, which is ruled by let's call it a non religious government, which historically has never occurred in Israel throughout its long 3,000 year history, will end.
 
 [00:39:36] Art Bell:  
 Yeah, I've heard that already. I mean, I'm asking you the mechanism. How does it end? I mean, they just say we don't want any more government, and what?

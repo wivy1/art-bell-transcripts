@@ -2029,7 +2029,7 @@ Sure.
 [02:33:16] Art Bell:  
 All right. All right. Very good. Then, then hold on. I really shouldn't have gotten into that. Let me put you on hold, and we'll get back to you in a moment.
 
-Only time to tell you, if you want a copy of this program, and it's been going on now for 3 hours with Al Bielek, here's how to get it. Are you ready? Do you have a pencil? Because I want to get this number out because I'm going to be driven nuts if I don't. To order copies of this tape, 24 hours a day, you can call area code 503-664-7966. Let me repeat that, area code 503-664-7966. It's good twenty four hours a day, and we'll be back with Al Bielek and more of the Philadelphia Experiment in just a moment.
+Only time to tell you, if you want a copy of this program, and it's been going on now for 3 hours with Al Bielek, here's how to get it. Are you ready? Do you have a pencil? Because I want to get this number out because I'm going to be driven nuts if I don't. To order copies of this tape, 24 hours a day, you can call area code 503-664-7966. Let me repeat that, area code 503-664-7966. It's good 24 hours a day, and we'll be back with Al Bielek and more of the Philadelphia Experiment in just a moment.
 
 [02:34:41] Ross Mitchell (recording):  
 To talk with Art Bell, first-time callers dial 702-727-1222 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
@@ -2842,6 +2842,6 @@ Okay, and if I can talk with you off the air, I would like to.
 [03:12:29] Art Bell:  
 All right, I'm putting you on hold. Stand by. That's Al Bielek, and I want to give out the number where you can get a copy of this tape. It's, I guess, the last thing I can do this morning that should help you out because I know a lot of you did not hear all of it. The first two hours was a fascinating look into some of the technical details of how this was done.
 
-The number to get a tape of this program or any other program we do is area code 503-664-7966. That's a number you can actually call right now. They are there twenty four hours a day, and if it's busy, please just keep trying. A lot of people are inquiring about copies of the program. Again, area code 503-664-7966. 
+The number to get a tape of this program or any other program we do is area code 503-664-7966. That's a number you can actually call right now. They are there 24 hours a day, and if it's busy, please just keep trying. A lot of people are inquiring about copies of the program. Again, area code 503-664-7966. 
 
 For the rest of you, I'm sorry we're out of time. Thank you all. It's been wonderful. I'll be here Sunday, on Dreamland, and back Monday night, Tuesday morning with the syndicated program. Good night.

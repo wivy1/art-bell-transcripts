@@ -1038,7 +1038,7 @@ But Jim, with the installation of the one lie, you then literally had to sit dow
 Well, every time reincarnation occurred in the Gnostic documents and so on, yes, yes, very little of those Gnostic documents ever survived. Some of them were found later, you know, in Upper Egypt in 1940.
 
 [01:18:29] Art Bell:  
-All right, Professor, hold it right there, Professor Emeritus Jim Deardorff. His book, Celestial Teachings. Remember, you've got to get this newsletter ordered now. Get our newsletter ordered now. We're on deadline. The number is 1-800-917-4278. They're open twenty four hours a day, including right now. 1-800-917-4278. Dreamland, right back.
+All right, Professor, hold it right there, Professor Emeritus Jim Deardorff. His book, Celestial Teachings. Remember, you've got to get this newsletter ordered now. Get our newsletter ordered now. We're on deadline. The number is 1-800-917-4278. They're open 24 hours a day, including right now. 1-800-917-4278. Dreamland, right back.
 
 [01:19:36] Ross Mitchell (recording):  
 The Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.

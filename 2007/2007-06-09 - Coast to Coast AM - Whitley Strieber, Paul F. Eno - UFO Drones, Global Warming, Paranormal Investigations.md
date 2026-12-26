@@ -14,7 +14,7 @@ Well, Art, welcome Asia to the world. From me, she indeed looks incredibly.
 Thank you.
 
 [00:06:33] Whitley Strieber:  
-Amazingly alert for a child that age. You got. You are a very lucky man and a man of incredible courage. It just is wonderful. I mean, you know, we're five days apart in age, Art, and while I'm not exactly sporting a cane yet, I also don't have a ten-day-old baby. Wow, it's very impressive.
+Amazingly alert for a child that age. You got. You are a very lucky man and a man of incredible courage. It just is wonderful. I mean, you know, we're five days apart in age, Art, and while I'm not exactly sporting a cane yet, I also don't have a 10-day-old baby. Wow, it's very impressive.
 
 [00:06:57] Art Bell:  
 I'll tell you, it was courageous was staying in there during the C-section and watching it all. Now that took courage.

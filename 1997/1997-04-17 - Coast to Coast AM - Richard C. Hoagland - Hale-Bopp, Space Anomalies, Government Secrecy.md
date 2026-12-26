@@ -554,7 +554,7 @@ New Mexico. All right. Well, they suddenly moved to San Diego, to one of the wea
 Right. Right.
 
 [01:08:40] Richard C. Hoagland:  
-Right. Where their event, their passing, their whatever, would cause the greatest impact. I mean, if this group of people had done what everyone thinks they did in the middle of nowhere in New Mexico, it would have been a thirty-second read on you know on Dan Rather. Think so? There would never have been the kind of press. But the fact that it took place in a plush, posh suburb of San Diego.
+Right. Where their event, their passing, their whatever, would cause the greatest impact. I mean, if this group of people had done what everyone thinks they did in the middle of nowhere in New Mexico, it would have been a 30-second read on you know on Dan Rather. Think so? There would never have been the kind of press. But the fact that it took place in a plush, posh suburb of San Diego.
 
 [01:09:09] Art Bell:  
 Did you know, Richard, that in America, thirty thousand eight hundred people in the last year measured committed suicide?
@@ -566,7 +566,7 @@ Mm-hmm. That's what I'm saying.
 To have this in perspective, thirty thousand eight hundred committed suicide.
 
 [01:09:20] Richard C. Hoagland:  
-It would have been a thirty-second blip. The fact that it was done in the middle of one of the wealthiest communities, among neighbors who were shocked and horrified, and where those things are not supposed to happen.
+It would have been a 30-second blip. The fact that it was done in the middle of one of the wealthiest communities, among neighbors who were shocked and horrified, and where those things are not supposed to happen.
 
 [01:09:32] Art Bell:  
 Sure.

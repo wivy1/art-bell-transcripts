@@ -2539,7 +2539,7 @@ What is the current main mission, if you could state one, of Borderlands?
 Our mission is oh it's manyfold. We're trying to incorporate the idea that the qualitative sciences and the quantitative sciences can actually work together as you know checks on each other, so that you can so what the kind of science that we're prevent or that we're presenting is something that is you know is complementary to nature instead of against it. And I really think that's a big part of our goal.
 
 [03:11:59] Art Bell:  
-Well, I hope everybody will take the opportunity to fly to your website and take a look at what you're doing. You've been a great guest. It's been an extremely enjoyable evening, and two hours ago, free information. My goodness. The number is 1-888-825-2773. Is that a twenty-four-hour number, Michael, or just during the day, or when should people call it?
+Well, I hope everybody will take the opportunity to fly to your website and take a look at what you're doing. You've been a great guest. It's been an extremely enjoyable evening, and two hours ago, free information. My goodness. The number is 1-888-825-2773. Is that a 24-hour number, Michael, or just during the day, or when should people call it?
 
 [03:12:27] Michael Theroux:  
 Basically, our hours are nine to five, but there is an answering machine, so it's 24 hours.

@@ -626,7 +626,7 @@ Basically, this takes care of the idea of having to exceed the speed of light to
 Oh no, you're correct. I've had a number of theoretical physicists on the program that all said that we need exotic matter.
 
 [00:36:59] Bruce Goldberg:  
-We're not going to get it for a thousand years, but we do need it. They're working on it, by the way. I mentioned this last time, but it's worth repeating. University of Alabama at Huntsville, Dr. Li and Douglas Torr are working on a grant by the U.- Our tax dollars at work, trying to develop through a superconductor, if you will. They use a superconductor. They're trying to develop exotic matter, but it's still going to take 1,000 years. Exotic matter, by the way, to define it, so people don't know what that is. Exotic matter is not something you see on X-rated websites. Exotic matter has negative energy propagating forward in time, which is precisely the opposite of what ordinary antimatter is. You see?
+We're not going to get it for 1,000 years, but we do need it. They're working on it, by the way. I mentioned this last time, but it's worth repeating. University of Alabama at Huntsville, Dr. Li and Douglas Torr are working on a grant by the U.- Our tax dollars at work, trying to develop through a superconductor, if you will. They use a superconductor. They're trying to develop exotic matter, but it's still going to take 1,000 years. Exotic matter, by the way, to define it, so people don't know what that is. Exotic matter is not something you see on X-rated websites. Exotic matter has negative energy propagating forward in time, which is precisely the opposite of what ordinary antimatter is. You see?
 
 [00:37:36] Art Bell:  
 Yes.
@@ -638,7 +638,7 @@ Okay. So now the idea, by the way, this AWD, this Alcubierre warp drive, in addi
 Well, are you suggesting that such a machine, short of one that travels in space, could produce time travel?
 
 [00:38:09] Bruce Goldberg:  
-Now, without exotic matter, it won't. You got to have exotic matter. Bottom line to it. That's why we're not going to have that for about a thousand years. By the way, you could leave on a Monday morning using this technique, with assuming you had exotic matter. You can leave on a Monday morning, travel to a 1,000-light-year journey away, speed of light for 1,000 years, if you will. Return the following Monday to find everyone else, including yourself, has aged no more than one week. That's what Alcubierre's work. And by the way, they call this metric engineering is the actual field. It's been supported by such people as it was actually first advanced by the Russian Nobel laureate Andrei Sakharov.
+Now, without exotic matter, it won't. You got to have exotic matter. Bottom line to it. That's why we're not going to have that for about 1,000 years. By the way, you could leave on a Monday morning using this technique, with assuming you had exotic matter. You can leave on a Monday morning, travel to a 1,000-light-year journey away, speed of light for 1,000 years, if you will. Return the following Monday to find everyone else, including yourself, has aged no more than one week. That's what Alcubierre's work. And by the way, they call this metric engineering is the actual field. It's been supported by such people as it was actually first advanced by the Russian Nobel laureate Andrei Sakharov.
 
 [00:38:43] Art Bell:  
 Oh yes.

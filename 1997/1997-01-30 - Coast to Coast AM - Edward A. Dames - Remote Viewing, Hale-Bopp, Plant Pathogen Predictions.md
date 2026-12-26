@@ -1009,7 +1009,7 @@ I think the excitement, the absolute-it's such an incredible thing. About day th
 Far how far out were they thrown?
 
 [01:40:02] Ed Dames:  
-They were. They threw out the baby with the bathwater. It was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full blown problem. They if they were working a forty five minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
+They were. They threw out the baby with the bathwater. It was absolutely horrible. In the first five minutes of a forty a remote viewing session, a technical remote viewing session is about 45 minutes in duration for a full blown problem. They if they were working a 45 minute session, they lost the target within the first five minutes, and so that's 40 minutes of imagination.
 
 [01:40:29] Art Bell:  
 Don't you give really stern warnings about this, about adhering to the protocols? I mean, you do it on my program, so I can only imagine, in person with your students, it must be the holy grail.

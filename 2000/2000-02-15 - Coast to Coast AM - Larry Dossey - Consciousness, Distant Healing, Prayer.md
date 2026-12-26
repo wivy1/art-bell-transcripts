@@ -1389,7 +1389,7 @@ Oh, I trust me, I know.
 Sorry.
 
 [02:07:49] Art Bell:  
-See you later. I know. I never heard of a thirty-minute LSD trip. Have you? My memory is that they last oh a good long time-eight, ten, twelve, thirteen hours or more. Typical. I read that somewhere, of course. First time caller, line on the air. Hello.
+See you later. I know. I never heard of a 30-minute LSD trip. Have you? My memory is that they last oh a good long time-eight, ten, twelve, thirteen hours or more. Typical. I read that somewhere, of course. First time caller, line on the air. Hello.
 
 [02:08:16] Caller 12:  
 Hello, Art. How you doing tonight?

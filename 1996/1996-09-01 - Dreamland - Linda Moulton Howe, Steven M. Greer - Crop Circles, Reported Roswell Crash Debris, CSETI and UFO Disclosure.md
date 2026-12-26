@@ -389,7 +389,7 @@ It certainly is. I'm Art Bell, and my guest for CSETI is Dr. Steven M. Greer. Ba
 Well, we have a number of research papers on what our findings are, not only in terms of our assessment of the whole subject matter, but also some of the field encounters we've had in England, Belgium, Mexico, Latin America, around the world, where we have put teams out into the field and where we have had near landing and landing situations with these craft. And they're very interesting reports. We also have audio tape and videotape of a presentation that I have made that has quite a bit of footage. The interesting thing is that the videotape has about 12 minutes and about 20 different sightings on it. And then at the end of it, the videotape shows an extraordinary close encounter we had about two months ago in Colorado, where we had one of these crafts come at very low altitude, and we were able to videotape it for a couple of minutes as it signaled to us. So these are things that people can order. We also have a training kit so that if people who want to actually go out into the field and do training on the subject of trying to establish contact with these life forms, there's a very detailed training kit that we have. So these things people can order, and there's an 800 number. It's 800-716-6198. That's 800-716-6198.
 
 [01:03:09] Art Bell:  
-All right. Is that a twenty four hour number?
+All right. Is that a 24 hour number?
 
 [01:03:10] Steven M. Greer:  
 Yes.

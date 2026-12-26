@@ -1457,7 +1457,7 @@ Today, we take it all for granted. Now, here's what we say. Today, if I asked yo
 Oh boy!
 
 [01:59:07] Gary E. Schwartz:  
-If not, actually have, and this is predicted by the systemic memory hypothesis, actually have technology to visualize the dynamic energy and information of our loved ones right in front of us. Okay, and not only that. You ready for this? Ten to twenty years. No, all of this we will take for granted. That the distant, that here and there are just two sides of the same coin. That we're all going to take it for granted. And most people would say, I can't imagine that. And what I would say is, the people who can't imagine that are probably the same people who couldn't imagine airplanes a hundred years ago.
+If not, actually have, and this is predicted by the systemic memory hypothesis, actually have technology to visualize the dynamic energy and information of our loved ones right in front of us. Okay, and not only that. You ready for this? Ten to twenty years. No, all of this we will take for granted. That the distant, that here and there are just two sides of the same coin. That we're all going to take it for granted. And most people would say, I can't imagine that. And what I would say is, the people who can't imagine that are probably the same people who couldn't imagine airplanes 100 years ago.
 
 [01:59:40] Art Bell:  
 Yeah, probably Sprint will be offering the other side for 25 cents a minute. Big weekend plan, something I don't know.

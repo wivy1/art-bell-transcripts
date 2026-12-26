@@ -728,7 +728,7 @@ Well, yes, but if consciousness lasts forever, then this is just a blink in this
 That's something that we have absolutely no concept of right now.
 
 [00:59:25] Barbara McBeath:  
-I can't imagine a hundred years ago.
+I can't imagine 100 years ago.
 
 [00:59:28] Art Bell:  
 Yeah. Yeah, but I mean, any form of what we call consciousness-that's self-awareness.

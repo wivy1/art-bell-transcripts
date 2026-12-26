@@ -414,7 +414,7 @@ Before they had to fly back to New York and to photograph with this Fox crew wit
 Right?
 
 [00:43:57] Richard C. Hoagland:  
-Which is the god of Egypt, the big guy, the head of the pantheon, as it were. In this temple, what Deborah and her cohorts verified on absolute Fox video is that up in the ceiling on one of the crossbeams there is this six-foot panel of exquisitely carved technological stuff-helicopters and electrogravitic craft and hovercraft-and a whole bunch of things that, in no way, shape, or form, belong in ancient Egypt, circa three thousand years ago, which is the date of that temple, let alone earlier. And the profound mystery that I would like to set Zahi down and have confront, and I would love to have it recorded or on live television.
+Which is the god of Egypt, the big guy, the head of the pantheon, as it were. In this temple, what Deborah and her cohorts verified on absolute Fox video is that up in the ceiling on one of the crossbeams there is this six-foot panel of exquisitely carved technological stuff-helicopters and electrogravitic craft and hovercraft-and a whole bunch of things that, in no way, shape, or form, belong in ancient Egypt, circa 3,000 years ago, which is the date of that temple, let alone earlier. And the profound mystery that I would like to set Zahi down and have confront, and I would love to have it recorded or on live television.
 
 [00:44:47] Art Bell:  
 Oh, he's very-

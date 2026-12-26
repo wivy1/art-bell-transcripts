@@ -203,7 +203,7 @@ It wasn't quite kilowatts, maybe about half a kilowatt. And this is the machine 
 Well, when you brought people forward, Doctor, credible people, and did the disclosure, you did do that. Wall did not come crashing down, or at least it hasn't yet. Now, well, we never.
 
 [00:37:06] Steven M. Greer:  
-But see, that's a misinterpretation. So that was never the intention that it would all crash down at once. This is a process. You know, this thing has been building for not 50 or 60 years. Or it's been building. The secrecy has been building for nearly a hundred years.
+But see, that's a misinterpretation. So that was never the intention that it would all crash down at once. This is a process. You know, this thing has been building for not 50 or 60 years. Or it's been building. The secrecy has been building for nearly 100 years.
 
 [00:37:20] Art Bell:  
 Well, all right, this is a second wall we're talking about. If you were to do

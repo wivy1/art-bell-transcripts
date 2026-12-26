@@ -641,7 +641,7 @@ Right.
 Seven six two. Seven two. three, three.
 
 [01:02:16] Art Bell:  
-Is that a twenty-four hour number?
+Is that a 24 hour number?
 
 [01:02:17] Alexander Jason:  
 Yeah, that's eight hundred seven six two seven two three three. And these are used by police departments around the world.

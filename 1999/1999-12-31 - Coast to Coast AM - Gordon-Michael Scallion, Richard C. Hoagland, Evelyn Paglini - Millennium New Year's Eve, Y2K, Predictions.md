@@ -765,7 +765,7 @@ And then what I do is I make sure I spend my time trying to be centered and list
 Is your guidance about these events becoming more or less urgent than it was, say, a year or two years ago?
 
 [01:37:47] Gordon-Michael Scallion:  
-I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next twenty-four month window, is going to be very critical. I'm hopeful that we'll just pass through it, and and the flares will not be enough to trigger it, and and we'll just
+I would say that when I looked at it back two years ago, it was almost as if it was reading a story that somebody had written, you know, and you know I'm reading it and I'm saying, oh, well, that's kind of interesting, you know, a little scary but interesting, and now I look at it and I say, you know, I see I see the physical ramifications of what I said ten years ago or twenty years ago. I see the weather, the deviations of the magnetic field. You know, I see all these things occurring. So when they start happening like that, you know, the indications are that that this window, this next 24 month window, is going to be very critical. I'm hopeful that we'll just pass through it, and and the flares will not be enough to trigger it, and and we'll just
 
 [01:38:45] Art Bell:  
 Move on. Do you assign odds to something like this? In other words, it does look like there are a lot of negative signs with regard to the next 24 months. How negative? What chance of passing through it unscathed? Fifty fifty, you think or what?
@@ -999,7 +999,7 @@ Town if they need it. That's right, as is mine. A lot of hams are of course stan
 AM 840 KXNT
 
 [02:05:22] Art Bell:  
-I'll tell you what, there's a big party going on out there. You got to see New York and Washington, Atlanta. They're going absolutely bonkers with every reason to. It'll never happen to us again. Not the ones here now. We've just flipped the thousand-year mark on the East Coast. Congratulations to all of you who made it. Going to the phones with Gordon Michael Scallion next.
+I'll tell you what, there's a big party going on out there. You got to see New York and Washington, Atlanta. They're going absolutely bonkers with every reason to. It'll never happen to us again. Not the ones here now. We've just flipped the 1,000-year mark on the East Coast. Congratulations to all of you who made it. Going to the phones with Gordon Michael Scallion next.
 
 [02:06:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -2814,7 +2814,7 @@ Just good luck to us all.
 Okay, all right.
 
 [03:55:14] Art Bell:  
-See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year two thousand. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get to experience the thousand-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi.
+See you later. Good luck to us all. About nine and one half minutes. It's really racing toward me right now. Well, you know, I can say no matter whatever else happens, I made it to the year two thousand. I bet there's a lot of people out there saying that. You've got to think about it. You've got to sit back and relax a little bit and think about it. That there are not many human beings who get to experience the 1,000-year change. I mean, there just aren't. You are a very privileged group. We are all a very privileged group to greet the year 2000. To see it come and go, it's an eventful thing for humanity for all of us. West of the Rockies, you're on the air. Hi.
 
 [03:56:05] Caller 20:  
 Hi. Hello. Who am I calling?

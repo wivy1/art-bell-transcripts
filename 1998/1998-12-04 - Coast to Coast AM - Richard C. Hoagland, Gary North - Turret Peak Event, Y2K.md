@@ -1113,7 +1113,7 @@ Water was a big factor. We have drilled three wells on our property to last.
 Yeah,
 
 [01:07:13] Gary North:  
-Because I will not. I will not take the chance. You've got to have your water systems. Now there are other ways of doing. I'm not saying well is the only way to do it. You, the old cistern system can work, and it's not that expensive. You can put water collecting devices, storage tanks underground for not a whole lot of money, a couple of thousand bucks, and let it come off of the rainwater from your roof. But people don't do it. They did it a hundred years ago. It goes back to biblical times when you read about it.
+Because I will not. I will not take the chance. You've got to have your water systems. Now there are other ways of doing. I'm not saying well is the only way to do it. You, the old cistern system can work, and it's not that expensive. You can put water collecting devices, storage tanks underground for not a whole lot of money, a couple of thousand bucks, and let it come off of the rainwater from your roof. But people don't do it. They did it 100 years ago. It goes back to biblical times when you read about it.
 
 [01:07:42] Art Bell:  
 The reason is, Gary, because they, most people still don't believe what you're saying is going to happen.

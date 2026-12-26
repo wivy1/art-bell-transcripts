@@ -706,7 +706,7 @@ But fortunately, you know, the hurricanes five times as strong.
 Yeah.
 
 [01:23:33] Tom Wigley (recording):  
-To do any sort of scaling exercise, you'd have to look at weather now compared with the weather 100 years ago. So then you say, well, are the winds much stronger now compared with what they were 100 years ago? And the answer is not noticeably. You know, are hurricanes more intense now than they were a hundred years ago? And the answer is not noticeably.
+To do any sort of scaling exercise, you'd have to look at weather now compared with the weather 100 years ago. So then you say, well, are the winds much stronger now compared with what they were 100 years ago? And the answer is not noticeably. You know, are hurricanes more intense now than they were 100 years ago? And the answer is not noticeably.
 
 [01:23:58] Linda Moulton Howe:  
 And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: " Quote, Nicor buys insurance against warm weather." Nicor is a natural gas company headquartered in West Chicago. The story went on: " Quote, for the first time, Nicor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nicor when the weather is more than 6.5% warmer than normal.

@@ -1642,7 +1642,7 @@ Hello, this is Hubert from Reading, Pennsylvania.
 Yes, sir.
 
 [02:06:50] Caller 18 (Hubert):  
-First time caller, about twenty year listener. I had some suggestions for possible guests.
+First time caller, about 20 year listener. I had some suggestions for possible guests.
 
 [02:06:57] Art Bell:  
 Okay.

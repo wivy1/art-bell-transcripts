@@ -1224,7 +1224,7 @@ The idea of individual liberty.
 New. It's a new idea.
 
 [01:27:01] Richard C. Hoagland:  
-Brand new. It is a 200 year old, you know, almost born as a baby idea, in a six thousand year turbulent history of people killing each other and oppressing each other and torturing each other and holding each other in slavery and in bondage to a tiny oligarchical few. Right.
+Brand new. It is a 200 year old, you know, almost born as a baby idea, in a 6,000 year turbulent history of people killing each other and oppressing each other and torturing each other and holding each other in slavery and in bondage to a tiny oligarchical few. Right.
 
 [01:27:19] Art Bell:  
 Yes.

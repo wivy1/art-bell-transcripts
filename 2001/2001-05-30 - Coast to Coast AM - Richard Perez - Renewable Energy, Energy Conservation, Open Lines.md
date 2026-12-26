@@ -881,7 +881,7 @@ That's right, and you can have your solar winding up being used in your neighbor
 They don't like that.
 
 [00:57:22] Richard Perez:  
-No, the utilities have fought this. It's called net metering, and they fought it hammer and tong in 33 states of the nation, and we got the laws through anyway. But it's becoming pretty prevalent, and utilities don't like it at all. They've had a hundred-year monopoly. The scenario was they make it, we rent it, and this is an essential shift. All of a sudden, you can make it on your roof.
+No, the utilities have fought this. It's called net metering, and they fought it hammer and tong in 33 states of the nation, and we got the laws through anyway. But it's becoming pretty prevalent, and utilities don't like it at all. They've had a 100-year monopoly. The scenario was they make it, we rent it, and this is an essential shift. All of a sudden, you can make it on your roof.
 
 [00:57:51] Art Bell:  
 There have been advances in what we can do with the sun. I know photovoltaics has- it's made a couple of jumps recently. What's the current state of the art, as a matter of curiosity?

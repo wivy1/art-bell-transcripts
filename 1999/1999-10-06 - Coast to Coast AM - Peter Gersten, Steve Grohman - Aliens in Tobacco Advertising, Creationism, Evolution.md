@@ -983,7 +983,7 @@ Unless it happens somewhere else,
 Yeah, unless it happens somewhere else. But then, if we're constantly replaying, you know, the history that we have everywhere else, you know, I mean, well, we're just so off into the speculative realm of things here.
 
 [01:13:00] Art Bell:  
-Okay, that's fine. All right, here's back down to earth. There is good, solid scientific information. Says carbon dating, half life of 5,568 years is valid to about 60,000 years ago, far more than the 2,000 year guess says is its maximum. Also, now here's one you can argue with: argon-argon dating is mentioned, which has a half life of 1,250 million years and is in fact used to date rocks beyond the sixty thousand year restriction of the carbon dating used on organic material. What say you?
+Okay, that's fine. All right, here's back down to earth. There is good, solid scientific information. Says carbon dating, half life of 5,568 years is valid to about 60,000 years ago, far more than the 2,000 year guess says is its maximum. Also, now here's one you can argue with: argon-argon dating is mentioned, which has a half life of 1,250 million years and is in fact used to date rocks beyond the 60,000 year restriction of the carbon dating used on organic material. What say you?
 
 [01:13:38] Steve Grohman:  
 Well, once again, the assumptions are that it's a steady decay rate. See, that's where the biggest part of the meltdown will come from. The whole uniformitarianism idea says that the present's the key to the past, and what we observe today has always been steady. But that is a belief. That is an assumption.

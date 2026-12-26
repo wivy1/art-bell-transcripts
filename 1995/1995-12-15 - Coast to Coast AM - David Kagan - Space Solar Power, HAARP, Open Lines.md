@@ -74,7 +74,7 @@ Exactly. The reason, of course, as you well know, since you make use of communic
 We're making use of several right now. Several.
 
 [00:07:50] David Kagan:  
-Okay, you well understand, and for your listeners, I'll just elaborate a little bit more. Is that as you have mentioned over the air, the satellite in geosynchronous orbit will be exposed to basically perpetual sunlight on a twenty-four hour basis.
+Okay, you well understand, and for your listeners, I'll just elaborate a little bit more. Is that as you have mentioned over the air, the satellite in geosynchronous orbit will be exposed to basically perpetual sunlight on a 24 hour basis.
 
 [00:08:05] Art Bell:  
 And by the way, we ought to start by adding that another great science fiction writer, Arthur C. Clarke, prophesized the existence of what is now known as the Clarke Belt, which is a certain distance from Earth, and when you get out at a certain distance, the satellite with respect to Earth is traveling at exactly the same relative speed, so it stays over one spot on Earth.
@@ -248,7 +248,7 @@ Yes, and the way to get around that, according to their proposal, is a system of
 What?
 
 [00:18:04] David Kagan:  
-In that, that radius to broadcast. The rest of the time, which will be most of the twenty four hour period, no broadcast will be possible. Now this is pretty severe. Oh, they
+In that, that radius to broadcast. The rest of the time, which will be most of the 24 hour period, no broadcast will be possible. Now this is pretty severe. Oh, they
 
 [00:18:15] Art Bell:  
 Can't do that.
@@ -590,7 +590,7 @@ You would be hearing this strange clicking. It would increase in intensity to be
 What kind of timeline are we talking about here? I mean, how many minutes, hours? This
 
 [00:49:42] David Kagan:  
-Would occur within basically a thirty-second period.
+Would occur within basically a 30-second period.
 
 [00:49:47] Art Bell:  
 Oh,

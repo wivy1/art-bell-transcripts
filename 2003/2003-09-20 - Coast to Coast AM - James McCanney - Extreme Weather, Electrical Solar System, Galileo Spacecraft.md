@@ -503,7 +503,7 @@ I mean, this but this is some incredible allegation you're making. You're sugges
 [00:55:43] James McCanney:  
 Yes.
 
-And when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about a thousand megawatts of power came down, not through the lines, but around the lines, in about a ten-second period. In other words, enough power to power the entire Northeast grid system for a day.
+And when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about a thousand megawatts of power came down, not through the lines, but around the lines, in about a 10-second period. In other words, enough power to power the entire Northeast grid system for a day.
 
 [00:56:12] Art Bell:  
 Good. More. Hit it all at once, and of course, at that point, things begin to trip. Breakers go, plants would go down instantly. In other words, what happened?

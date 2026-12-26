@@ -854,7 +854,7 @@ Well, yes. Take the number given to these fruit flies, and that's the equivalent
 Right?
 
 [01:15:59] Carl Edward Baugh:  
-Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live two hundred years, but I'd like the potential to live a little longer and with better health than than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
+Even with their damaged DNA, their adult lifespan was tripled in the second generation. That's the equivalent of our living to be 200 years of age under these conditions, even with our damaged DNA. I'm not sure I want to live 200 years, but I'd like the potential to live a little longer and with better health than than some of us have experienced. So, in this large biosphere, we are not running experiments with human beings. We're not licensed to do so, even though we have a number of medical scholars.
 
 [01:16:33] Art Bell:  
 What it is, nevertheless, your belief that if you could, that would be the result,
@@ -1142,7 +1142,7 @@ Yeah. So there probably are at the outer edges of galactic areas of the universe
 Stretched,
 
 [01:35:26] Carl Edward Baugh:  
-Stretched, and time dilated. But all of that within a six thousand year framework.
+Stretched, and time dilated. But all of that within a 6,000 year framework.
 
 [01:35:32] Art Bell:  
 Wow.
@@ -1737,7 +1737,7 @@ That's right.
 Well, that is infinite velocity of light.
 
 [02:35:44] Art Bell:  
-Well, well, it could be creation, though. Well, this is where people like yourself and scientists might have a meeting. Not you particularly, because you're talking six thousand years, but people who believe that that that God, in fact, was the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
+Well, well, it could be creation, though. Well, this is where people like yourself and scientists might have a meeting. Not you particularly, because you're talking 6,000 years, but people who believe that that that God, in fact, was the creative force that there was nothing essentially. That that's consistent with theoretical physicists who say there was no time, there was no space, there was nothing, and then there was something. Now they don't try to. They don't even try to explain the instant prior to the Big Bang. And it seems to me that's where people like you and theoretical physicists might sit down and be able to have a decent conversation because why couldn't God have a hand in that instant?
 
 [02:36:37] Carl Edward Baugh:  
 Well, I have on staff a degreed physicist, Doctor Larry Mitcham, and I think we should actually address all primary issues so we're not pursuing he arguing any of them?

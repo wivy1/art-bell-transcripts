@@ -1194,7 +1194,7 @@ I don't believe that, and again, it goes back to my research and what I found is
 Okay.
 
 [01:38:00] Dianne Arcangel:  
-But what I realized is that going back into history and going through the other studies, most of the old studies said within a twenty-four hour period, afterlife encounters from that point on decreased, decreased until after the 1-year period, very few people had an encounter. That was not true in my study.
+But what I realized is that going back into history and going through the other studies, most of the old studies said within a 24 hour period, afterlife encounters from that point on decreased, decreased until after the 1-year period, very few people had an encounter. That was not true in my study.
 
 [01:38:22] Art Bell:  
 I'm very glad to hear that. And again, I'll tell you why. I've always been dead flat honest with my audience, so I'm going to be honest now. I have a very bad back, Dianne. I think most of my audience knows that a very bad back, and I have pain medicine for my back when I need it. And in the first days and week or two of Ramona's passing, the grief was so unrelenting and so heavy that I was worried for myself. So I, to some degree, self-medicated, and I did that, I think, three times total. When it was just so bad, Dianne, that I simply just took a little more of my back medicine, and it put a sort of a fog in my brain. And I tell you, Dianne, I needed that. I had to take a break from the grieving. I had to have some kind of break, or I would have broken. So, to some degree, I self-medicated, and I have a feeling that during that time, I made any contact much more difficult.

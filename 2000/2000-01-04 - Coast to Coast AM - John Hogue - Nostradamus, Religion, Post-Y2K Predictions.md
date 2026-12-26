@@ -802,7 +802,7 @@ Okay, that's a miracle. If that happened, you'd call it a miracle. But someday s
 Yes, but what I'm arguing here is on the side of those who would say of the Bible, in that day, those were absolutely miracles that could not be explained then and cannot be explained now.
 
 [01:17:55] John Hogue:  
-Well, the problem with that is that we don't because it's of that day. Because in those days people didn't record things. History is a concept that came almost a thousand years after the birth of Christ.
+Well, the problem with that is that we don't because it's of that day. Because in those days people didn't record things. History is a concept that came almost 1,000 years after the birth of Christ.
 
 [01:18:07] Art Bell:  
 You're saying it's all revisionist, which is a kinder way of saying it's all a bunch of bull. It's not true.

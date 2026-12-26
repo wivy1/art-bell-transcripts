@@ -1780,7 +1780,7 @@ Yeah.
 That's terrible.
 
 [01:40:42] Caller 29:  
-So you know, it's like I don't hardly ever get to do anything in the daytime. But you know, it's really good at the grocery store. If you go to a twenty four hour grocery store, you don't have any crowds.
+So you know, it's like I don't hardly ever get to do anything in the daytime. But you know, it's really good at the grocery store. If you go to a 24 hour grocery store, you don't have any crowds.
 
 [01:40:49] Art Bell:  
 That's right. No, that is an advantage. Yeah. Would you say on balance, though, there are more advantages or disadvantages to working the hours you work?

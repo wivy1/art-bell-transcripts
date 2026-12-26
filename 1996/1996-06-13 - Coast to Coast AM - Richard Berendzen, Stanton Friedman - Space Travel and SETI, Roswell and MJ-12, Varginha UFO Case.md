@@ -1333,7 +1333,7 @@ You know, sort of a strange way of putting things, but there has, in comparison 
 Right.
 
 [02:08:22] Stanton Friedman:  
-Eighth Air Force was part of the Strategic Air Command. A nice clear chain here. Du Bose was the chief of staff to General Roger Ramey, head of the Eighth Air Force, under which was the 509. Now Du Bose, not only a West Point grad, eighteen thousand hours as a pilot.
+Eighth Air Force was part of the Strategic Air Command. A nice clear chain here. Du Bose was the chief of staff to General Roger Ramey, head of the Eighth Air Force, under which was the 509. Now Du Bose, not only a West Point grad, 18,000 hours as a pilot.
 
 [02:08:40] Art Bell:  
 He

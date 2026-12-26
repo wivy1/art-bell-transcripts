@@ -1031,7 +1031,7 @@ Well, the first modern experiment was done almost exactly 40 years ago by Frank 
 Oh sure.
 
 [01:14:42] Seth Shostak:  
-You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used twenty four hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
+You put them all together and it wouldn't equal the power of what you got there now. Well, the same is true with SETI. The experiment we're running here is really you know it just blows away all the previous experiments put together. And five years from now, I'll be able to make the same statement that the experiment we're running there. Jen. Will will be better than all the previous ones. So, it keeps getting better in some sense. And within five, ten years, we hope to build a telescope that can be used 24 hours a day, seven days a week for this. That will look not at 1,000 nearby stars like we're trying to do now, but it'll look at 100,000 or maybe 1 million nearby stars.
 
 [01:15:20] Art Bell:  
 Wow.
@@ -1625,7 +1625,7 @@ And you know, get somewhere in a great hurry. Now the trouble is that the calcul
 And unattainable right now.
 
 [01:52:26] Seth Shostak:  
-And yes, yes. Now, you know, who's to say? I mean, arguments that say it's possible but we can't do it are usually the kind of arguments that don't hold up very well because you know, normally a hundred years later you can do it.
+And yes, yes. Now, you know, who's to say? I mean, arguments that say it's possible but we can't do it are usually the kind of arguments that don't hold up very well because you know, normally 100 years later you can do it.
 
 [01:52:40] Art Bell:  
 Exactly. And and so then, if we are to suppose there could be a civilization millions, if not billions, of years ahead of us, they would have solved that one a long time ago.

@@ -730,7 +730,7 @@ Well, you see, I wasn't trying to write a book, right? Even at that time, when i
 
 My only experience was that I was receiving this information, and I was having this conversation, ongoingly in my life, virtually every night for the first three and a half weeks, and then following that, about two or three times a week, I would be awakened again by the same process, almost as if someone was tugging at my nightshirt in the middle of the night, just like "wake up, wake up, it's time to get back." And so I would go back to the yellow legal pad, almost always between four fifteen and four thirty in the morning.
 
-By the way, the time was almost always in that fifteen minute period. Four thirty, or pretty darn close to it.
+By the way, the time was almost always in that 15 minute period. Four thirty, or pretty darn close to it.
 
 [01:35:11] George Noory:  
 When you went back to reread what you had written, you know, sometimes I've woken up in a dream state and I jot down an idea or something like that. I'll wake up in the morning and look at it and say, "What is that?" Because for me, it sometimes it's all mumbo jumbo. In your particular case, when you were able to reread the things that you had written the night before, the night before, did it make sense to you then?

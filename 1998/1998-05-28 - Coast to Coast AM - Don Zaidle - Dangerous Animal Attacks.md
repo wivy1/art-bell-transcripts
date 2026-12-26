@@ -912,7 +912,7 @@ You answer that?
 Well, somebody will answer it. I may answer it if somebody everybody else is busy. But I may answer it. Yes.
 
 [01:05:31] Art Bell:  
-Is that a twenty four hour number?
+Is that a 24 hour number?
 
 [01:05:32] Don Zaidle:  
 Well, it is tonight. Let's put it that way.

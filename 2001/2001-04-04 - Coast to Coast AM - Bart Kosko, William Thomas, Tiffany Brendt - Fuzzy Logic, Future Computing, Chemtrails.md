@@ -1634,7 +1634,7 @@ Which technology?
 Well, everything we've been discussing, from cloning to eventually down or uploading a human brain, and or those things that'll obviously be in between, many of which arguably will advance and help mankind in many ways. But I mean, as you look down the road in this technology, there are going to be some pretty big moral ethical questions.
 
 [01:35:38] Bart Kosko:  
-There will, and there'll be unforeseen dangers. I don't foresee any major ones at the time, but you never do in advance. But the answer is no. And I think again, a hundred years ago, when life expectancy, you and I, in almost all likelihood, would be dead by now, people would be scared. Are we fiddling with the natural way of things, living to age 70 and 80 on average?
+There will, and there'll be unforeseen dangers. I don't foresee any major ones at the time, but you never do in advance. But the answer is no. And I think again, 100 years ago, when life expectancy, you and I, in almost all likelihood, would be dead by now, people would be scared. Are we fiddling with the natural way of things, living to age 70 and 80 on average?
 
 [01:35:56] Art Bell:  
 Yes.
@@ -2159,7 +2159,7 @@ Well, I assume if you didn't do the operation right. But again, we are mechanica
 All right, wouldn't? Thank you, caller. Wouldn't a snapshot of our future, that future which you imagine, include traditional reproduction virtually disappearing?
 
 [02:14:49] Bart Kosko:  
-I don't know, Art. I think a lot of people would still want to continue to do it the old-fashioned way. I think there'll be a complication. I do think what will be different, though, is there'll be a lot of people walking around that don't look like people today. They will have so manipulated their genome that they may be merged. They may have multiple organs, sense organs, or others, and that's all within the realm of genomic possibility. Just as we understand the principles of genomes today, so it's not the crucial thing. Is this someone a hundred years ago looking ahead would have imagined very fast horse-drawn buggies on freeways? You know, it just didn't work out that way.
+I don't know, Art. I think a lot of people would still want to continue to do it the old-fashioned way. I think there'll be a complication. I do think what will be different, though, is there'll be a lot of people walking around that don't look like people today. They will have so manipulated their genome that they may be merged. They may have multiple organs, sense organs, or others, and that's all within the realm of genomic possibility. Just as we understand the principles of genomes today, so it's not the crucial thing. Is this someone 100 years ago looking ahead would have imagined very fast horse-drawn buggies on freeways? You know, it just didn't work out that way.
 
 [02:15:23] Art Bell:  
 But professor, maybe we can't draw the analogy because the times will be different. But not much has changed in mankind's reign so far, and we've had wars over differences far smaller than the ones you just described.
@@ -2414,7 +2414,7 @@ Yes, I do. Several points there. The crucial one is whether there's some genetic
 Dave asks, and maybe it's a good moment for it, "Why are 99% of scientists nihilists with no ethics nor morals?"
 
 [02:39:17] Bart Kosko:  
-Well, I don't know because that's not true. But what we do know is that a study taken about a hundred years ago found to the shock of polite Victorian society that only 40% of scientists profess belief in a god or afterlife. And then the same study taken about five years ago also shocked folks because it's the same number, still about only 40% of scientists believe that, and people thought it was much lower. So, but the majority, a good number of scientists maintain these beliefs, I'm not one of them, but there's a good number who do.
+Well, I don't know because that's not true. But what we do know is that a study taken about 100 years ago found to the shock of polite Victorian society that only 40% of scientists profess belief in a god or afterlife. And then the same study taken about five years ago also shocked folks because it's the same number, still about only 40% of scientists believe that, and people thought it was much lower. So, but the majority, a good number of scientists maintain these beliefs, I'm not one of them, but there's a good number who do.
 
 [02:39:49] Art Bell:  
 Well, one would imagine that Mr. Alper's scenario's good pretty much across the board, and that would include scientists as well. They all have families, they all have loved ones, they all have hopes for some sort of conscious continuation. And you think the best bet for that is in a chip?

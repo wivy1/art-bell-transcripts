@@ -410,7 +410,7 @@ So, you know, you talk about H. G. Wells. I'm glad you mentioned Wells himself b
 That's a good point.
 
 [00:33:30] Arnold Leibovit:  
-You know, and he's talking about time travel. It's like, please, it's so far. Even by today's standards, people can't accept it. Can you imagine what they were thinking a hundred years ago?
+You know, and he's talking about time travel. It's like, please, it's so far. Even by today's standards, people can't accept it. Can you imagine what they were thinking 100 years ago?
 
 [00:33:42] Art Bell:  
 No, it's incredible. I when they released that film originally, was it an immediate smash hit?

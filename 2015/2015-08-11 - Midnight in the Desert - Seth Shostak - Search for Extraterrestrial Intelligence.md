@@ -514,7 +514,7 @@ It was done with two carriers. It was done with two carriers, and you might be a
 Yes.
 
 [00:44:14] Seth Shostak:  
-You don't have to worry that that talk show host is going to jump into the car and start giving them a hard time just because they got tuned in. The talk show host doesn't know who's tuned in, right? So that would be the same with us. We pick up a signal. Of course, they don't know that. That I mean, the signal may even have taken a thousand years to get to us. The guys who sent it might be long gone.
+You don't have to worry that that talk show host is going to jump into the car and start giving them a hard time just because they got tuned in. The talk show host doesn't know who's tuned in, right? So that would be the same with us. We pick up a signal. Of course, they don't know that. That I mean, the signal may even have taken 1,000 years to get to us. The guys who sent it might be long gone.
 
 [00:44:32] Art Bell:  
 But I sometimes feel like strangling my callers occasionally.

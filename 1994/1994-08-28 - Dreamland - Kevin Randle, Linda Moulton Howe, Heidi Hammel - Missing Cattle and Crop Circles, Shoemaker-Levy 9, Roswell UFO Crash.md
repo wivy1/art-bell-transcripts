@@ -1780,6 +1780,6 @@ Thank you, I appreciate the time.
 [02:00:51] Art Bell:  
 Take care, Kevin Randle, author of The Truth About the UFO Crash at Roswell.
 
-That's going to do it. Remember, if you want a copy of this program or any other Dreamland program or the entire series, call area code 503-664-7966. Twenty four hours a day, 503-664-7966. Good night, everybody.
+That's going to do it. Remember, if you want a copy of this program or any other Dreamland program or the entire series, call area code 503-664-7966. 24 hours a day, 503-664-7966. Good night, everybody.
 
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe but don't see. Please join us again next week at this time for Dreamland.

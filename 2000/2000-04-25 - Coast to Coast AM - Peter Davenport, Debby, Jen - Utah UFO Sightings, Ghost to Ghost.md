@@ -122,7 +122,7 @@ Oh yes, and the moon had not come up yet.
 All right.
 
 [00:06:25] Jen:  
-There was about a fifteen-second interval as they went from oh, it was primarily south to north before the second group came.
+There was about a 15-second interval as they went from oh, it was primarily south to north before the second group came.
 
 [00:06:40] Art Bell:  
 A second group.

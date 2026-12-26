@@ -521,13 +521,13 @@ The number here in Seattle is area code 206-722-3000. And if anybody in near McM
 All right, that line is open right now. All right, fine. Peter, what's next?
 
 [00:35:02] Peter Davenport:  
-Let me play a short on the subject of telephone interference. Let me play a little ten-second excerpt from a call I took on the twenty-second of December. I was talking to a woman over in Hamilton, Montana, early that morning. She and 14 other people had a disc, an object hovering in the night or the early morning sky, and they had been talking about the radio interference they had coming over their lines whenever this object was near them.
+Let me play a short on the subject of telephone interference. Let me play a little 10-second excerpt from a call I took on the twenty-second of December. I was talking to a woman over in Hamilton, Montana, early that morning. She and 14 other people had a disc, an object hovering in the night or the early morning sky, and they had been talking about the radio interference they had coming over their lines whenever this object was near them.
 
 [00:35:34] Art Bell:  
 Okay.
 
 [00:35:35] Peter Davenport:  
-Let me play the ten-second excerpt of what we heard. Here it comes.
+Let me play the 10-second excerpt of what we heard. Here it comes.
 
 [00:35:41] Art Bell:  
 All right.

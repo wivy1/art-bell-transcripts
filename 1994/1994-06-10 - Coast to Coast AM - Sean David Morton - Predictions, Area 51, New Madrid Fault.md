@@ -1661,7 +1661,7 @@ Right. All right, we're going to have to pause here at the top of the hour for t
 You're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:09:00] Art Bell:  
-My guest is Sean Morton. I sense a lot of you will want copies of this program, and I would ask be gentle with our answering service, please. They get swamped. You can order a copy of this program by dialing area code 503-664-7966. Let me repeat that number. It's good twenty four hours a day. Area code 503-664-7966.
+My guest is Sean Morton. I sense a lot of you will want copies of this program, and I would ask be gentle with our answering service, please. They get swamped. You can order a copy of this program by dialing area code 503-664-7966. Let me repeat that number. It's good 24 hours a day. Area code 503-664-7966.
 
 And in view of where it is up in Oregon, I guess you would want to hurry and get your copy before that portion of Oregon sinks or whatever it is destined to do. Back now to Sean Morton and Sean. Once again, you're on the air. Hello, I thought you were on the air. Sean, are you there?
 
@@ -2100,7 +2100,7 @@ Yes.
 Anyway, I was curious with this thing about the church and everything. What if there is no millennium as as spoken of in the Bible, according to what Christian teaching says, what will be the first 500 years? Will the Lion truly lay down with the Lamb?
 
 [02:45:10] Sean David Morton:  
-No, I didn't say that. I said I said that the true millennium is not going to begin for another thousand years. That we that we're in a pre-millennial period right now, and that the true millennium where the foursquare city of Jerusalem actually physically lands happens. I mean, and if you look at the spacing in the Bible, doesn't happen for almost another 1,000 years. So there will be a millennial period. It just doesn't. It's just not going to happen right away.
+No, I didn't say that. I said I said that the true millennium is not going to begin for another 1,000 years. That we that we're in a pre-millennial period right now, and that the true millennium where the foursquare city of Jerusalem actually physically lands happens. I mean, and if you look at the spacing in the Bible, doesn't happen for almost another 1,000 years. So there will be a millennial period. It just doesn't. It's just not going to happen right away.
 
 [02:45:35] Art Bell:  
 All right.

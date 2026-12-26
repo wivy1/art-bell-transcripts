@@ -1976,7 +1976,7 @@ That includes about a five-second or so stop over that facility, and it apparent
 All right. Why don't you give us whatever audio you might have on this?
 
 [02:11:40] Peter Davenport:  
-Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a sixty-second cut of what this lad had to report. He and his mother saw. Here we go. All right. Did you see on the twenty-second of April, Peter?
+Yeah. The first cut I would like to play is one of the first reports we got on the evening of the 22nd of April, Wednesday. Comes from a young lad, age 16, goes to school up in Snohomish County, just about 20 miles north of Seattle. He and his mother were witness to something that they believe came down through the clouds. Here's about a 60-second cut of what this lad had to report. He and his mother saw. Here we go. All right. Did you see on the twenty-second of April, Peter?
 
 [02:12:14] Unknown Speaker 1 (recording):  
 Well, I saw a blue light that seemed to hover in the clouds. That was blue in the center, bright blue in the center, with a blue yoke almost around it. It hovered there for about thirty seconds, and or excuse me, about three seconds when it started to grow a tail, and it was still stable when it grew the tail, and roughly twenty then it shot down across the sky at about a 45 degree angle and that took for about five to six seconds for it to shoot down across the sky and disappear below the horizon.

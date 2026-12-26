@@ -356,7 +356,7 @@ Or denying. Look at you go to Africa, and he used he said also in there we're al
 That really is interesting. You're right.
 
 [00:32:43] Whitley Strieber:  
-Yeah, and you go back to Malachi Martin's statement, and you look at what we're doing in this world to each other, and from country to country, and not just right now, but I mean just the past hundred years, there has been a gigantic upsurge in evil by that definition,
+Yeah, and you go back to Malachi Martin's statement, and you look at what we're doing in this world to each other, and from country to country, and not just right now, but I mean just the past 100 years, there has been a gigantic upsurge in evil by that definition,
 
 [00:33:01] Art Bell:  
 There absolutely has.
@@ -902,7 +902,7 @@ And the reason I would say that is because when you read the treaty and I reread
 Have you lately seen maps of the world showing the ice shrinkage both at the North Pole and the South Pole?
 
 [01:36:14] Nick Begich:  
-Yes, I have. In fact, it's something that I followed for a number of years because, in my region of the world, of course, we see the effects of it much more rapidly. You know, when this idea of global warming is amplified at the poles, the fact of the matter is, in my lifetime, I can take you to glaciers that once I could see from roads that now are so far back in the mountains you can't see them. You can look at pictures of glacial glaciers a hundred years ago versus today and see huge, huge differences. In the area of Valdez, they're almost 800 feet thinner than they were at the turn of the century when the last gold rush was going.
+Yes, I have. In fact, it's something that I followed for a number of years because, in my region of the world, of course, we see the effects of it much more rapidly. You know, when this idea of global warming is amplified at the poles, the fact of the matter is, in my lifetime, I can take you to glaciers that once I could see from roads that now are so far back in the mountains you can't see them. You can look at pictures of glacial glaciers 100 years ago versus today and see huge, huge differences. In the area of Valdez, they're almost 800 feet thinner than they were at the turn of the century when the last gold rush was going.
 
 [01:36:50] Art Bell:  
 Well, you know there are people who argue, perhaps, with some merit, that these things are cyclic. Perhaps so, but when you look now at the North Pole, for example, and it looks like two thirds of what once was ice and solid snow and ice or whatever was up there is gone now. Two thirds of it are gone, and there will soon be a new ocean at the Arctic, one that we're now going to have to navigate for military purposes and learn to patrol and all the rest of it. I mean, things are changing so quickly from a weather point of view that one really might imagine they are. By gosh, they're trying something.

@@ -56,7 +56,7 @@ And I think I sent you a few emails back in the summer when you were mentioning 
 Yes.
 
 [00:15:41] Caller 1 (Art):  
-And naturally, like you mentioned, there's eleven year high and low cycle.
+And naturally, like you mentioned, there's 11 year high and low cycle.
 
 [00:15:46] Art Bell:  
 That's right.

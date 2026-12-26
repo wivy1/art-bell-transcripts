@@ -707,7 +707,7 @@ So in other words, with what you know right now, it would be in the same gray ba
 Yes.
 
 [01:41:04] Art Bell:  
-All right. We don't have enough time to take another call right now. We will after the break, and I promise everybody we'll go hard to the phones after this break. Truly an intriguing, very intriguing night, wouldn't you say? On my book, The Quickening, first edition, autographed copy, available for a little while longer because the second printing of this thing is selling out like crazy. The number is 1-800-864-7991. You can call that twenty four hours a day until you manage to get through. That's 1-800-864-7991. This is Dreamland.
+All right. We don't have enough time to take another call right now. We will after the break, and I promise everybody we'll go hard to the phones after this break. Truly an intriguing, very intriguing night, wouldn't you say? On my book, The Quickening, first edition, autographed copy, available for a little while longer because the second printing of this thing is selling out like crazy. The number is 1-800-864-7991. You can call that 24 hours a day until you manage to get through. That's 1-800-864-7991. This is Dreamland.
 
 [01:42:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.

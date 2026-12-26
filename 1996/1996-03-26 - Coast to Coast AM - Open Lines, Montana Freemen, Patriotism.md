@@ -1983,7 +1983,7 @@ Pardon?
 How many hundreds of years ago was that law?
 
 [02:13:18] Caller 25 (Jim):  
-Well, I don't know. Who knows? Why don't we go back? You know, ten thousand years to the cavemen.
+Well, I don't know. Who knows? Why don't we go back? You know, 10,000 years to the cavemen.
 
 [02:13:23] Caller 24 (Bob):  
 Wait a minute. You're making the case that there's several laws in the United States. There's a

@@ -775,7 +775,7 @@ My mixed feelings are not whether or not we should be able to keep the waste saf
 I'm sorry, I shouldn't laugh, but we can't make meaningful predictions into the next quarter.
 
 [01:17:32] Andrew Karam:  
-Yeah, well, with the geology, we can probably be fairly comfortable for the time span of maybe thousands to tens of thousands of years. I don't know that we can make a an accurate prediction about what's going to happen a million years from now.
+Yeah, well, with the geology, we can probably be fairly comfortable for the time span of maybe thousands to tens of thousands of years. I don't know that we can make a an accurate prediction about what's going to happen 1 million years from now.
 
 [01:17:50] Art Bell:  
 Ah, no, we certainly can't. That's a long time to. I mean, what sort of safety things could you put in place, assuming that I don't know in a million years we could all disappear due to some biological bug that gets us all and we could die and there could be another group of humans that would arise from the ashes of the biological devastation and they wouldn't know that it was there or would they? I mean, what could we leave a note?
@@ -870,7 +870,7 @@ Okay.
 [01:25:45] Art Bell:  
 You know, I've got a well. It's really wonderful water, actually. You wouldn't expect it under the desert. I'm told that we have here in Pahrump, Nevada, actually one of these I don't know second or third largest underground sources of water in the country. It's amazing. It is being taxed a little bit, but it's still amazing. Now I have these worries about I don't know in my mind. I'm thinking of all this stuff buried that's not going to be really safe.
 
-Hate to bandy that word around. Safe for a hundred thousand years. Somehow getting into the water table. Should I be concerned about that, or is it safe?
+Hate to bandy that word around. Safe for 100,000 years. Somehow getting into the water table. Should I be concerned about that, or is it safe?
 
 [01:26:32] Andrew Karam:  
 There's a couple things. First is finding a way to get the radionuclides into the water, and this is part of the waste site design and the canister design is trying to make that take as long as possible. So that's one of the reasons why these things are surrounded by steel and concrete, and one of the reasons that they chose a place that's under hundreds of feet of rock and still hundreds of feet above the water table is just to make it. In order for that waste to get into the water, you've got to have water percolate down into the chamber where the waste is being stored.
@@ -967,7 +967,7 @@ I don't know that I trust Congress to be good on oversight for the next three mo
 You're aware, aren't you, that their latest approval rating was like 5%? CNN actually uttered earlier that it might be higher than that of al-Qaeda.
 
 [01:35:43] Andrew Karam:  
-Yeah, and I guess I've got to say in that one, I'm one of the 95%. But part of the reason for coming up with the regulations that they're doing, or that they're trying to come up with, or the standards or whatever, is to now basically make it kind of Congress proof. If we've got a facility that we can walk away from and not do anything with for a hundred thousand years, then it would take Congress actually taking action to hurt it. And
+Yeah, and I guess I've got to say in that one, I'm one of the 95%. But part of the reason for coming up with the regulations that they're doing, or that they're trying to come up with, or the standards or whatever, is to now basically make it kind of Congress proof. If we've got a facility that we can walk away from and not do anything with for 100,000 years, then it would take Congress actually taking action to hurt it. And
 
 [01:36:10] Art Bell:  
 Congress proof? That's less likely than Yucca Mountain proof.
@@ -2149,7 +2149,7 @@ Oh no! When Chernobyl happened, I was at his house, and he got woke up by MPs an
 Well, a lot of people got up in the middle of the night for that one, I'm sure.
 
 [02:51:52] Andrew Karam:  
-And when Chernobyl went off, I was on my very first time at sea. It was for a ten week at sea period off the coast of the Soviet Union, and what we heard, we were near Vladivostok, and they just said, okay, anytime you guys come up to satellite, pull an air sample and see how much radioactivity is there because there were some problems with the Soviet reactor. So we detected fallout even in or near Vladivostok from the Chernobyl accident.
+And when Chernobyl went off, I was on my very first time at sea. It was for a 10 week at sea period off the coast of the Soviet Union, and what we heard, we were near Vladivostok, and they just said, okay, anytime you guys come up to satellite, pull an air sample and see how much radioactivity is there because there were some problems with the Soviet reactor. So we detected fallout even in or near Vladivostok from the Chernobyl accident.
 
 [02:52:17] Art Bell:  
 Wow, that's a long way away.

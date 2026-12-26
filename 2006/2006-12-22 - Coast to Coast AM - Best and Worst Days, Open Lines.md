@@ -402,7 +402,7 @@ Al.
 Okay, welcome.
 
 [00:54:08] Caller 9:  
-Thank you. All right. This is about my best and worst day, all within the same twenty-four hour period.
+Thank you. All right. This is about my best and worst day, all within the same 24 hour period.
 
 [00:54:17] Art Bell:  
 You too.

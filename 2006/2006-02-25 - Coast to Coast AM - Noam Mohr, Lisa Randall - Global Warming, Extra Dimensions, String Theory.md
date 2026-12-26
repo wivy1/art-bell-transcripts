@@ -992,7 +992,7 @@ So I think it's important that we really start paying attention to this issue.
 Have you spoken out on this at all publicly, other than here?
 
 [01:24:18] Lisa Randall:  
-I have mentioned it in an op-ed piece that I wrote. I just was at a conference where it was an issue that came up a lot, and so it's really on everyone's mind who was there. I believe, in part, because of Al Gore's very effective presentation there. But I think what we really have to think about now is what to do. What's the next step? I think at this point, everyone should be convinced. The scientific evidence is just there. There are dramatic phenomena going on that have not happened in at least a thousand years. And we really have—do we want to see this continue? We now see temperatures that are just levels that didn't exist.
+I have mentioned it in an op-ed piece that I wrote. I just was at a conference where it was an issue that came up a lot, and so it's really on everyone's mind who was there. I believe, in part, because of Al Gore's very effective presentation there. But I think what we really have to think about now is what to do. What's the next step? I think at this point, everyone should be convinced. The scientific evidence is just there. There are dramatic phenomena going on that have not happened in at least 1,000 years. And we really have—do we want to see this continue? We now see temperatures that are just levels that didn't exist.
 
 [01:24:53] Art Bell:  
 I know.

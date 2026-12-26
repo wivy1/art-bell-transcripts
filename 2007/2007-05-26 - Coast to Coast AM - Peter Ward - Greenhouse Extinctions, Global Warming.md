@@ -1805,4 +1805,4 @@ My friend, thank you for being here, and be cool.
 Thanks.
 
 [02:36:14] Art Bell:  
-Good night. All right, folks, that's it. We'll take about a twenty-four hour break and do this all over again. Have a good night.
+Good night. All right, folks, that's it. We'll take about a 24 hour break and do this all over again. Have a good night.

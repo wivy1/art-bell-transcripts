@@ -2365,7 +2365,7 @@ Well, I'm going down tomorrow to purchase a handgun.
 Well, then, so then your control is holding it steadily.
 
 [02:29:25] Caller 36:  
-Well, the deal is there's a ten day waiting period, and there is a background check, which is in the ten day period.
+Well, the deal is there's a 10 day waiting period, and there is a background check, which is in the 10 day period.
 
 [02:29:34] Art Bell:  
 Right.
@@ -2431,7 +2431,7 @@ Law abiding citizen, and I'm going to go down and get a gun.
 Well, well, you can as a law abiding citizen, you can go to a gun fair and get one too.
 
 [02:31:17] Caller 36:  
-I still have to do the ten day waiting deal, though, don't I?
+I still have to do the 10 day waiting deal, though, don't I?
 
 [02:31:21] Art Bell:  
 I don't know. I've heard that you don't.

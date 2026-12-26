@@ -2170,7 +2170,7 @@ I don't. I don't really think so because progeria is a genetic defect that's pre
 All right, then in fact, not a very likely scenario. Not a scenario. All right, west of the Rockies, you're on the air with Lloyd Pye. Hello,
 
 [02:49:27] Caller 4:  
-Hello there, Art. Hello, Lloyd. A couple things here About an hour ago, you asked the question that is art. You asked the question to either Lloyd or perhaps one of your callers. I'm not sure what the difference would be. Nine hundred years back, biologically,
+Hello there, Art. Hello, Lloyd. A couple things here About an hour ago, you asked the question that is art. You asked the question to either Lloyd or perhaps one of your callers. I'm not sure what the difference would be. 900 years back, biologically,
 
 [02:49:44] Art Bell:  
 That's right. That's right. Yes.

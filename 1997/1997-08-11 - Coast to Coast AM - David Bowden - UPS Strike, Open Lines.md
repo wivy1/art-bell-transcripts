@@ -1919,7 +1919,7 @@ You're getting $10.50 an hour when you're doing a $20 an hour job, and that's wh
 Wants to weaken the union.
 
 [02:16:49] Caller 20 (Sean):  
-They want to weaken the union, and that is union busting, and we cannot have that. Unions are so important to the country. What that unions brought about child labor laws. They brought about the forty hour work week, time and a half over forty hours.
+They want to weaken the union, and that is union busting, and we cannot have that. Unions are so important to the country. What that unions brought about child labor laws. They brought about the 40 hour work week, time and a half over forty hours.
 
 [02:17:05] Art Bell:  
 Are you comfortable that the Teamsters are handling your pension properly?

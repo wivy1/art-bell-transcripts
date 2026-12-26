@@ -1422,7 +1422,7 @@ So the simplest object in a science fiction story could be the hardest to produc
 So until we perhaps tap into this new energy and understand more about physics, no force field.
 
 [01:34:02] Michio Kaku:  
-That's right. At the present time, with our limited primitive knowledge of physics, we don't have a clue as to how to build a force field. This doesn't mean that in a hundred years we can't find new fantastic discoveries, but as of the year two thousand and two, we do not have enough information about the laws of physics to create a force field.
+That's right. At the present time, with our limited primitive knowledge of physics, we don't have a clue as to how to build a force field. This doesn't mean that in 100 years we can't find new fantastic discoveries, but as of the year two thousand and two, we do not have enough information about the laws of physics to create a force field.
 
 [01:34:19] Art Bell:  
 That was a very good question. All right, east of the Rockies, you're on the air with Dr. Kaku. Good morning.

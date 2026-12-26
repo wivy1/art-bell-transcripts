@@ -136,7 +136,7 @@ I don't know that it is possible to do that. The Thirteenth Amendment was passed
 Yes.
 
 [00:22:00] Michael Badnarik:  
-Respect each other. Clearly, history shows that that was not the case. You know, easily for another hundred years, there was racial tension, and still today, there are some evidence of that. And so, looking at our own history, it's clear that you're not going to be able to change public opinion overnight simply by passing a law. It's ridiculous for Americans to assume that we can just waltz into Iraq and write up some, you know, wonderful constitution, and that you know the Iraqi people are just going to adhere to all these rules. That all of their personal biases and you know emotions are just going to change just because the wonderful Americans are there. I don't think that's practical, and it's also not one of the powers that we have delegated to Congress.
+Respect each other. Clearly, history shows that that was not the case. You know, easily for another 100 years, there was racial tension, and still today, there are some evidence of that. And so, looking at our own history, it's clear that you're not going to be able to change public opinion overnight simply by passing a law. It's ridiculous for Americans to assume that we can just waltz into Iraq and write up some, you know, wonderful constitution, and that you know the Iraqi people are just going to adhere to all these rules. That all of their personal biases and you know emotions are just going to change just because the wonderful Americans are there. I don't think that's practical, and it's also not one of the powers that we have delegated to Congress.
 
 [00:22:57] Art Bell:  
 So you would then tell our generals to begin getting us out as safely as possible, but out.

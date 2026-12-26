@@ -1129,7 +1129,7 @@ Huh.
 Well, I can tell everybody it is certainly extremely well produced. The reviews of Mindazzle have been right through the roof, and and so people love it. They just absolutely love it. It's good to practice with. It's good for parties. It's good. It's just fun, and it will give you an idea of what sort of talents you have in this area, and you may surprise and shock yourself. So how how do people? How much is Mindazzle, and how do they get it?
 
 [01:34:58] Edward A. Dames:  
-It's $89.95, and they can order it on a toll free number in Canada and the United States. It's twenty four hour live operators, and the same number if you want information about the workshops that I teach personally with my colleague F. M. Bonsall,
+It's $89.95, and they can order it on a toll free number in Canada and the United States. It's 24 hour live operators, and the same number if you want information about the workshops that I teach personally with my colleague F. M. Bonsall,
 
 [01:35:16] Art Bell:  
 Yes,

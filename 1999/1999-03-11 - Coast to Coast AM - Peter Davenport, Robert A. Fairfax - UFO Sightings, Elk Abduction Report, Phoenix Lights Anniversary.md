@@ -1000,7 +1000,7 @@ So that girl tonight, Art, we're talking about an event less than two hours ago,
 Sheriff's Office
 
 [01:12:24] Peter Davenport:  
-Reporting a sighting down there. But before we go to that sighting in Ohio that occurred just a few minutes after the sighting up in Illinois, if you'd permit me, let me play about a seventy-second cut with regard to what this young woman's mother had to.
+Reporting a sighting down there. But before we go to that sighting in Ohio that occurred just a few minutes after the sighting up in Illinois, if you'd permit me, let me play about a 70-second cut with regard to what this young woman's mother had to.
 
 [01:12:41] Art Bell:  
 All right, Peter. Just before you do that, Lemont is approximately 40 miles southwest of Chicago.

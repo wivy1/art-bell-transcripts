@@ -376,7 +376,7 @@ Oh yeah,
 They've got a whole bunch of controllers, and they're watching for something coming that ought not be. That kind of room.
 
 [00:16:57] Robert O. Dean:  
-That's the kind of room, Art. We had one operating for twenty four hours a day, seven days a week, and we had a full time staff of over 25 people in there all the time.
+That's the kind of room, Art. We had one operating for 24 hours a day, seven days a week, and we had a full time staff of over 25 people in there all the time.
 
 [00:17:07] Art Bell:  
 What's it like?

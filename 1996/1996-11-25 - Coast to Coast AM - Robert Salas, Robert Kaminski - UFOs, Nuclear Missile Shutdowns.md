@@ -170,13 +170,13 @@ Well,
 All right. Very good. So, so there you are, day after day. How long were you stationed? So stationed that every day, and and for how many hours every day would you be down there?
 
 [00:07:55] Robert Salas:  
-We're down there for a twenty-four hour tour.
+We're down there for a 24 hour tour.
 
 [00:07:58] Art Bell:  
 24 hours.
 
 [00:07:59] Robert Salas:  
-Right. So we we take turns with rest, you know, sleeping. But we'd have to be awake. One of us would have to be awake for a twenty-four hour period.
+Right. So we we take turns with rest, you know, sleeping. But we'd have to be awake. One of us would have to be awake for a 24 hour period.
 
 [00:08:13] Art Bell:  
 But what the other could sleep, huh?

@@ -1770,7 +1770,7 @@ Well, it's just a matter of having access to certain material with some super he
 Coming in, I asked this of John earlier, and it's another one he couldn't quite answer, but came up with a good answer nevertheless. I heard an astrologer who said that the sun, over the last two months, Bob, has lost roughly one-tenth of 1% of its output. Now, while I guess the output of the sun, which is a nuclear dynamo, does vacillate a little bit, this seemed to that person somewhat worrisome. Any comments on that?
 
 [02:34:59] Bob Lazar:  
-I wouldn't be really concerned. I mean, the sun has a tremendous hydrogen supply, which is being fusion reactions being converted to helium, and you don't really have to be concerned about anything running out for probably about five billion years, and then at that point there'll be some pretty dramatic changes.
+I wouldn't be really concerned. I mean, the sun has a tremendous hydrogen supply, which is being fusion reactions being converted to helium, and you don't really have to be concerned about anything running out for probably about 5 billion years, and then at that point there'll be some pretty dramatic changes.
 
 [02:35:19] Art Bell:  
 There's no real problem that could develop in it causing enough of a drop to affect us ecologically.

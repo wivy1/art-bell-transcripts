@@ -745,7 +745,7 @@ Well, I was looking at the ice streams and at the dry valleys, the ice streams i
 So I hear.
 
 [00:53:20] Eugene Linden:  
-And it's extremely hard to decipher that signal because some of the effects that you're seeing today could have started 12,000 years ago. In other words, it's not responding to events in the last hundred years, but responding to events at the end of the last ice age. And yet, other things have a more recent signal.
+And it's extremely hard to decipher that signal because some of the effects that you're seeing today could have started 12,000 years ago. In other words, it's not responding to events in the last 100 years, but responding to events at the end of the last ice age. And yet, other things have a more recent signal.
 
 [00:53:39] Art Bell:  
 So is there any possibility at all? Scientists consider there to be any possibility that the ice sheet itself will slip off? That, that could happen? It could happen, but it would fracture and slip off.

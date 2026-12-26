@@ -422,7 +422,7 @@ Yes.
 Completed.
 
 [00:42:36] Sylvia Browne:  
-But you see, when that happens, if let's look at it this way, not hypothetically, but almost in reality, that this has always been a place in which fight, light fights dark. Wouldn't it make sense that towards the end of things, even if let's say there is a hundred years left, that the darkness would rise up high and be just as belligerent and just as vehemently opposed to light as the spiritual side would be just as vehemently? Like the Pope said, it's not that big a deal. So you have both factions saying the same thing, but it's like I'm going to get my last licks in. Maybe not for the Pope. I'm going to get my last hurrah in.
+But you see, when that happens, if let's look at it this way, not hypothetically, but almost in reality, that this has always been a place in which fight, light fights dark. Wouldn't it make sense that towards the end of things, even if let's say there is 100 years left, that the darkness would rise up high and be just as belligerent and just as vehemently opposed to light as the spiritual side would be just as vehemently? Like the Pope said, it's not that big a deal. So you have both factions saying the same thing, but it's like I'm going to get my last licks in. Maybe not for the Pope. I'm going to get my last hurrah in.
 
 [00:43:18] Art Bell:  
 Sylvia, I interviewed a truly great man who has now passed away, Father Malachi Martin.

@@ -1520,7 +1520,7 @@ Yeah.
 Need your fax number.
 
 [02:35:28] Art Bell:  
-Okay. Listen on the air. It's area code 702-727-8499, 702-727-8499. It's good twenty-four hours a day. Wildcard line, you're on the air. Good morning.
+Okay. Listen on the air. It's area code 702-727-8499, 702-727-8499. It's good 24 hours a day. Wildcard line, you're on the air. Good morning.
 
 [02:35:49] Caller 16 (Phil):  
 How doin', Art?

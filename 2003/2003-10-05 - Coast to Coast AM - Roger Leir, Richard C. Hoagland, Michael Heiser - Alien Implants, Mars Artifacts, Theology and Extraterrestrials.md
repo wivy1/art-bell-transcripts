@@ -1919,7 +1919,7 @@ It's real simple.
 Either man and the no,
 
 [01:54:35] Michael Heiser:  
-There's a prior creation in Genesis one one. I can justify that grammatically. After which there was a recreation in literal twenty four hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
+There's a prior creation in Genesis one one. I can justify that grammatically. After which there was a recreation in literal 24 hour days. I think I don't. I'm amazed that the people, especially grammarians, people who do Hebrew, just haven't seen.
 
 [01:54:50] Art Bell:  
 Boy, talk about having your cake and eating it too.

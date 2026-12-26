@@ -340,7 +340,7 @@ No, that's true. And these people from those days, some of them are still alive.
 Why would you imagine that those that we regard as aliens when we see them would be mixing it up with our dead? That's one I really think really hard about.
 
 [00:32:42] Whitley Strieber:  
-If the world of the spirit is real, and personally, I'd be very amazed if it wasn't. It is, therefore, part of the physical. I always say there is no supernatural. There's the physical world. Part of it we can see and understand. Other parts we can't. A hundred years ago, radio was part of the supernatural. It would have been thought of, or hundred and fifty years ago, would have been thought of as part of the supernatural. Somebody who could talk to somebody else across the thin air over miles would be a sorcerer, a magician.
+If the world of the spirit is real, and personally, I'd be very amazed if it wasn't. It is, therefore, part of the physical. I always say there is no supernatural. There's the physical world. Part of it we can see and understand. Other parts we can't. 100 years ago, radio was part of the supernatural. It would have been thought of, or hundred and fifty years ago, would have been thought of as part of the supernatural. Somebody who could talk to somebody else across the thin air over miles would be a sorcerer, a magician.
 
 Now it's just ordinary. You and I can do it. We're doing it now. But and it's the same with this technology. If the soul exists, can penetrate that level of reality, and maybe in their case that's happened. Maybe they've done that. Maybe they are the barrier between the worlds. The unknown country is no longer unknown to them.
 

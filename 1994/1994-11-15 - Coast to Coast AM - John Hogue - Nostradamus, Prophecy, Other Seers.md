@@ -129,7 +129,7 @@ All right, let me tell you, John. I've been doing this show now for about nine y
 [00:12:34] John Hogue:  
 I've been watching it build for about 10 years, and I've also tried to find correlations in prophetic traditions about it, and there are many, especially in the native peoples of the world. Many of the American Indian seers that I've studied and met tell me that the Earth's energy goes through a cycle of where it increases. In one case, one one man from the Yellowknife tribes of the northern Canada told me that he believed that a 35% increase in the energy of the world will begin in the '90s and peak in the year 2012.
 
-2012 is also the end of the Mayan calendar, the most accurate calendar of the ancients, a calendar that does not have a loss of a day or a leap day or something for three hundred twenty thousand years. It's so accurate.
+2012 is also the end of the Mayan calendar, the most accurate calendar of the ancients, a calendar that does not have a loss of a day or a leap day or something for 320,000 years. It's so accurate.
 
 The expanding on this theme, there are not only the Christian millennial timekeepers coming to an end of the thousand years that always comes in Christian thought, but most of the time cycles of the ancients are all coming to an end and resuming again around this time, and that only happens every 26,000 years. So this is very significant time. The millennial hysteria of the 990s was a very localized experience. The millennial hysteria that we're about to enter will, will I probably not be experienced again in known human history. It's quite significant crossroads at the end of time as we know it.
 

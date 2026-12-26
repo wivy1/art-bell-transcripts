@@ -953,7 +953,7 @@ I think it is. I mean, there are people who you know obviously don't support it,
 Yes, they are in many ways,
 
 [01:11:03] Seth Shostak:  
-But they're small minority. Put it that way, and so you know, the science is good. It's a long shot. Let's face it; it is a long shot. We might succeed tonight. We might succeed next week, and we might not succeed for five hundred years, but if you do succeed, the consequences of that are you know it's worth the bet.
+But they're small minority. Put it that way, and so you know, the science is good. It's a long shot. Let's face it; it is a long shot. We might succeed tonight. We might succeed next week, and we might not succeed for 500 years, but if you do succeed, the consequences of that are you know it's worth the bet.
 
 [01:11:21] Art Bell:  
 Are you familiar with the name Dr. Michio Kaku?

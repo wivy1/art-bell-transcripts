@@ -815,7 +815,7 @@ And secondly, when something like this does happen, this is really important to 
 Yes.
 
 [01:07:55] Gerald Celente:  
-Probably into a severe recession. We have to look at what 9/11 did to the economy and what it took to get the United States back on its feet. And that's low interest rates for you know how many years now? Forty-five year lows. They've been ratcheting them down continually.
+Probably into a severe recession. We have to look at what 9/11 did to the economy and what it took to get the United States back on its feet. And that's low interest rates for you know how many years now? 45 year lows. They've been ratcheting them down continually.
 
 [01:08:11] Art Bell:  
 And the economy is just beginning to respond.

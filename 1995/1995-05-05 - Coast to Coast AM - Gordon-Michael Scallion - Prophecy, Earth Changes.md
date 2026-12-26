@@ -1458,7 +1458,7 @@ And gave up. I heard that. Yes.
 They and they used everything, technology, the whole nine yards, and they could not do it.
 
 [02:17:05] Art Bell:  
-Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you would like to order a copy of this program, please be patient. The lines, of course, are jammed, but they are open twenty four hours a day, throughout the weekend and the week. The number is 1-800-917-4278. 1-800-917-4278. We'll be right back.
+Gordon, stand by. God, this is fascinating stuff. A lot of new stuff. If you would like to order a copy of this program, please be patient. The lines, of course, are jammed, but they are open 24 hours a day, throughout the weekend and the week. The number is 1-800-917-4278. 1-800-917-4278. We'll be right back.
 
 [02:17:45] Art Bell:  
 Question. Gordon. Please ask Gordon: After the geologic fall of the West Coast and then really the rest of the country, what will be the major military world power? Will there be one? And also, and this is very important. Contamination. We've got stockpiles of chemical, biological, and nuclear weapons. Other countries do as well. What will happen to all of this stuff?
@@ -1539,7 +1539,7 @@ The only questions will be is that it's been fabricated by government agencies. 
 Oh, to prove what you just said, the bombing in Oklahoma City. There's a group of people out there right now, Gordon, that is saying that government blew up its own building, its own people. They believe that.
 
 [02:25:33] Gordon-Michael Scallion:  
-I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the ten-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just don't do it.
+I did not specifically see the Oklahoma in a vision. We did, but it was interesting that several weeks before I did have a vision that Cynthia and I talked about, and I didn't understand it. But what it was is it was a large explosion, and then I saw a clock, and the clock ticked away, and when it got to the 10-second mark, there was a second explosion, and then immediately I saw this image play itself again. The first time, the first explosion, and then I saw it was an echo wave that came back down, and it made no sense, and so we didn't report it on our hotline because unless I have the specifics of it, I just don't do it.
 
 And then after Oklahoma, as soon as I heard about Oklahoma, immediately that vision snapped back, and I said, I think this is this is what may have occurred. This is what may be with the second, because there was there was there was two two seismic recordings that occurred spaced about, I think it was, 10 seconds apart, but it was due to a single explosion, and and and the visions that I have seen since then indicate to me that that it clearly was a terrorist act.
 

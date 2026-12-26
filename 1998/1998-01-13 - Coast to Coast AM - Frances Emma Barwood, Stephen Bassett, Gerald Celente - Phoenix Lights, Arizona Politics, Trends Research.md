@@ -473,7 +473,7 @@ Well, we believe that we're on the verge of a major breakthrough of free energy,
 Is it real?
 
 [01:01:23] Gerald Celente:  
-Well, scientists say it's not, and I remind you, Art, that just about a hundred years ago, as Marconi was transmitting with his wireless across the English Channel, the scientists of the day were calling him a fraud, and the Italian government wouldn't give him any money to back his invention. He had to go to England, as the Wright brothers were flying out of Kitty Hawk, Scientific American magazine was saying it was a hoax, and the zero point energy, of course, is that physicists acknowledge that there's electricity in the air.
+Well, scientists say it's not, and I remind you, Art, that just about 100 years ago, as Marconi was transmitting with his wireless across the English Channel, the scientists of the day were calling him a fraud, and the Italian government wouldn't give him any money to back his invention. He had to go to England, as the Wright brothers were flying out of Kitty Hawk, Scientific American magazine was saying it was a hoax, and the zero point energy, of course, is that physicists acknowledge that there's electricity in the air.
 
 [01:02:02] Art Bell:  
 All right. Well, what's going on in this country? I mean, Pons and Fleischmann also had to go to Great Britain. I believe that's where they went.

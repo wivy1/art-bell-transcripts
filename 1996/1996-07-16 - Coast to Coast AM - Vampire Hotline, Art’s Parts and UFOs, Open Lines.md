@@ -2260,7 +2260,7 @@ Well, maybe it might be a minor psychosis or something. I don't know, but it did
 Yes,
 
 [02:17:38] Caller 29 (Rex):  
-You know, it's just you don't get that sound that this person is savvy for being alive at least over a hundred years or something. You know what I mean? They're like stumbling with their words, like that last caller. He couldn't even pronounce Nasratu. You know, he said Nasdarafu.
+You know, it's just you don't get that sound that this person is savvy for being alive at least over 100 years or something. You know what I mean? They're like stumbling with their words, like that last caller. He couldn't even pronounce Nasratu. You know, he said Nasdarafu.
 
 [02:17:51] Art Bell:  
 Well, yes, I know, but what's to suggest that ignorance or even a lack of the ability to spell or read does not survive the ages? I'm sure that it does.

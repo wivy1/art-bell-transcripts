@@ -2521,7 +2521,7 @@ Right.
 That is a toss up. You can sort of read into that whatever you might want to. One example I heard given was where it talks about where Bean was shot. It says Bean bang bang with the vowel points. If you move them around correctly, you could say Rabino bang bang a hit man. He had two successful hits. Also, you're talking about what distinguishes the biblical literature from the letters you get: statistical probability or predictive prophecy. The birthplace of Christ, Tebe Bethlehem. It was Bethlehem of Judea, Bethlehem Ephratah. 500 years before.
 
 [04:34:20] Art Bell:  
-Yeah, but here's the only problem with that whole theory, and that is that the letters that I'm getting today could be prophetic, but we wouldn't know that for four or five hundred years or a thousand years. So who's to say they're not prophetic? Nobody until it happens. So what is written today, if a thousand years from now turns out to be prophetic, would be seen as divine, inspirational material, wouldn't it? I think. West of the Rockies, you're on the air. Turn your radio off, please.
+Yeah, but here's the only problem with that whole theory, and that is that the letters that I'm getting today could be prophetic, but we wouldn't know that for four or five hundred years or a thousand years. So who's to say they're not prophetic? Nobody until it happens. So what is written today, if 1,000 years from now turns out to be prophetic, would be seen as divine, inspirational material, wouldn't it? I think. West of the Rockies, you're on the air. Turn your radio off, please.
 
 [04:34:52] Caller 20:  
 Oh, okay. How you doing, Art?
@@ -2911,7 +2911,7 @@ Okay, a progression of events. Yeah. That's fair, I guess, but it still doesn't 
 It would seem to me that eventually we will be able to figure that out. However, I think it may take us a while.
 
 [04:48:47] Art Bell:  
-Well, but here's the hook. If we're eventually going to be able to figure it out, even if it's a thousand years in our future, then if the nature of time is is like that, that means there are already people traveling back in time.
+Well, but here's the hook. If we're eventually going to be able to figure it out, even if it's 1,000 years in our future, then if the nature of time is is like that, that means there are already people traveling back in time.
 
 [04:49:06] Caller 25:  
 Quite possibly, so.

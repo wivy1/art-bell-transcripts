@@ -725,7 +725,7 @@ Yeah.
 I wonder why, Professor. I mean, there are so many at the rate we're discovering extrasolar planets now. Obviously, you can start to do the numbers. There are going to be many, many, many, many of them. So, if that's true, why wouldn't you suppose that some of them would be, if not at our level of development, then either close or ahead of us, or a little bit behind us, or whatever, but out there?
 
 [01:13:48] Richard Massey:  
-Right. Well, it's the close thing that I object to mostly, and that's just from a time point of view. Just because the universe has been around 13 billion years so far, and we would think of somebody close to us as maybe within the last 1,000 years. Even if you met somebody from a thousand years ago, you could get along and eventually and then figure out what was going on. But if you meet somebody from 10,000 or 100,000 years ago, then you really, well, right. Then you have nothing in common,
+Right. Well, it's the close thing that I object to mostly, and that's just from a time point of view. Just because the universe has been around 13 billion years so far, and we would think of somebody close to us as maybe within the last 1,000 years. Even if you met somebody from 1,000 years ago, you could get along and eventually and then figure out what was going on. But if you meet somebody from 10,000 or 100,000 years ago, then you really, well, right. Then you have nothing in common,
 
 [01:14:22] Art Bell:  
 Right?

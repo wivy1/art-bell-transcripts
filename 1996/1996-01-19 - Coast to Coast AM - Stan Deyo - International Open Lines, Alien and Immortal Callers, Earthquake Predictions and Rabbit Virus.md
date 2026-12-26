@@ -2734,7 +2734,7 @@ You mean you're the real thing, and they're the fakes?
 Yeah.
 
 [02:30:08] Art Bell:  
-All right, John. Ah, you really ought to be on my immortal line, not on this line. But I'm intrigued. Well, two thousand years. In other words, you were born about the time of Christ, somewhere around there.
+All right, John. Ah, you really ought to be on my immortal line, not on this line. But I'm intrigued. Well, 2,000 years. In other words, you were born about the time of Christ, somewhere around there.
 
 [02:30:20] Caller 22 (John):  
 Well, knew him.

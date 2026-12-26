@@ -583,7 +583,7 @@ All right. I've got a possible proposition that might explain all of the strange
 A possible proposition. Well, let's see. Thirty years, a 400% increase for men and 300% for women. What's your thought?
 
 [01:07:16] Caller 12 (Nathan):  
-Well, our bodies are affected in ways that we don't even understand. Chinese medicine has, for hundreds and hundreds of years, known that different organs are more active or more delicate at certain points in the day, and it goes in a specific twenty-four hour cycle. Acupuncture and all that. Now you understand that we are electromagnetic. You know, we have electromagnetic energy, and thus we're magnetic bodies in a sense.
+Well, our bodies are affected in ways that we don't even understand. Chinese medicine has, for hundreds and hundreds of years, known that different organs are more active or more delicate at certain points in the day, and it goes in a specific 24 hour cycle. Acupuncture and all that. Now you understand that we are electromagnetic. You know, we have electromagnetic energy, and thus we're magnetic bodies in a sense.
 
 [01:07:42] Art Bell:  
 Yes.

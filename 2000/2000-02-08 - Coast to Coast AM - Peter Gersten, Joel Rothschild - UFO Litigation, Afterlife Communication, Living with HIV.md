@@ -1194,7 +1194,7 @@ Yeah, everything went my way, and had never been that way in life before.
 The same for me. I won a contest for about a thousand dollars, and I found a camera I hadn't had for years. It was amazing.
 
 [01:48:10] Joel Rothschild:  
-I mean, I had great luck that eighteen month period. Just the best. I could do no wrong.
+I mean, I had great luck that 18 month period. Just the best. I could do no wrong.
 
 [01:48:16] Caller 1 (William):  
 He was with you for a year and a half.

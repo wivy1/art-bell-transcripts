@@ -419,7 +419,7 @@ Well, that's the way I look at the - how could there be the evil on this earth w
 That's right. That's right. And I wonder if the evil side is going through some sort of stronger time or working on being victorious or something. I don't know.
 
 [00:39:20] Merle Haggard:  
-I hope that that some of the great parts in the Bible and Revelations are true. I hope we're about to enter that thousand year period they talk about where there's where there is no satanic interference and that period that I think the meek inherits the earth. I hope I'm one of the meek. I'm one of the meek. I'd like to steer for a thousand years
+I hope that that some of the great parts in the Bible and Revelations are true. I hope we're about to enter that 1,000 year period they talk about where there's where there is no satanic interference and that period that I think the meek inherits the earth. I hope I'm one of the meek. I'm one of the meek. I'd like to steer for a thousand years
 
 [00:39:51] Art Bell:  
 Without trouble. Be nice, wouldn't it? That'd be something. But I have this terrible feeling that before it gets better, yeah, it's going to probably get worse. All right, Merle, hang tight. We're at the top of the hour, and we'll be right back. My guest is Merle Haggard. He's in Nashville right now. And yes, we will get to telephones. But right now, we're just sort of chatting. The lightning strikes are all around. The hail is falling. The winds are blowing. I wonder if this is the beginning. Anyway, that's what's happening here. We'll be back. This is Coast to Coast.
