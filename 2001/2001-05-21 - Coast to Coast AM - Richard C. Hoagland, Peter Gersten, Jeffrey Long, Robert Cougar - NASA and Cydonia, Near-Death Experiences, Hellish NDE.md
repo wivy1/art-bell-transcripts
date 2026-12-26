@@ -590,7 +590,7 @@ That would be the first thing. The second thing is they ask us for other sites t
 Yes,
 
 [00:36:01] Richard C. Hoagland:  
-I mean, for one, I would like a real ultra close up of the glass tubes, the glass tunnels.
+I mean, for one, I would like a real ultra close-up of the glass tubes, the glass tunnels.
 
 [00:36:06] Art Bell:  
 Oh, so would I. Would you love to see those?

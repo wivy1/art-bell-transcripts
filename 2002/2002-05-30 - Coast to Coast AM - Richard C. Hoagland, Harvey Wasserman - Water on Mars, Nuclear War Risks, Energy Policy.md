@@ -290,7 +290,7 @@ Well, the mainstream press, some of whom we have been quietly polling to see wha
 Yes,
 
 [00:17:07] Richard C. Hoagland:  
-Have bought the NASA story that because of the leaks, they didn't have to put any more data out. End of discussion. I mean, we don't have people who think anymore. They really are not thinking. Can you imagine if Rumsfeld or someone on the 9/11 problem or the FBI story of yesterday were to pull the same stunt, the the how the press would be all over them and accusing them of cover up.
+Have bought the NASA story that because of the leaks, they didn't have to put any more data out. End of discussion. I mean, we don't have people who think anymore. They really are not thinking. Can you imagine if Rumsfeld or someone on the 9/11 problem or the FBI story of yesterday were to pull the same stunt, the the how the press would be all over them and accusing them of cover-up.
 
 [00:17:30] Art Bell:  
 Well, let's think. What's going on? There's this, you know, threatened threatened nuclear war,

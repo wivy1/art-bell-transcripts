@@ -385,7 +385,7 @@ That is correct.
 And when that happens, he gutted the drug enforcement program to keep them from coming into the country.
 
 [00:37:12] Art Bell:  
-Yeah, and I think this whole mega trip against tobacco right now is a big cover up.
+Yeah, and I think this whole mega trip against tobacco right now is a big cover-up.
 
 [00:37:19] Caller 5:  
 You betcha.

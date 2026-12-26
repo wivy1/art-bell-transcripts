@@ -1281,7 +1281,7 @@ What I say is I've read a number of books on this here, and they have managed to
 Yeah, you know it's so profound. If what you're saying is true, then everything we know to be whole, we thought to be true, the beliefs, the really solid, profound, deep beliefs about our country, they're all wrong. They're all wrong.
 
 [01:06:28] Wayne Green:  
-Well, why is it that the ET cover up hasn't struck you the same way?
+Well, why is it that the ET cover-up hasn't struck you the same way?
 
 [01:06:34] Art Bell:  
 The same way. Well, at times it does. At times it does. But again, I have no absolute proof. I really don't. I've seen something myself twice.

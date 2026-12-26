@@ -436,7 +436,7 @@ Well, Art. Frankly, I don't know the answer to that. And one of the ways that, r
 Thank you.
 
 [00:48:32] Budd Hopkins:  
-So it's very hard for me to deal with that subject. When it gets to government cover up and who's doing what, I have enough information, and some of it from case material that I've looked into, including one UFO crash, which is an extremely interesting case. It's not yet been made public, but I have enough information to have no doubt that the government, some branch thereof, has picked up the pieces, so to speak. Whether or not Jimmy Carter knows or Reagan knew and so on, I or Bill Clinton, I have no idea whether this is some sort of self-contained thing.
+So it's very hard for me to deal with that subject. When it gets to government cover-up and who's doing what, I have enough information, and some of it from case material that I've looked into, including one UFO crash, which is an extremely interesting case. It's not yet been made public, but I have enough information to have no doubt that the government, some branch thereof, has picked up the pieces, so to speak. Whether or not Jimmy Carter knows or Reagan knew and so on, I or Bill Clinton, I have no idea whether this is some sort of self-contained thing.
 
 [00:49:09] Art Bell:  
 Well, thank you for mentioning Bill Clinton. He, one of the first instructions, in fact, the first instruction he gave was to find out two things: who killed Kennedy, and whether there really is anything. What knowledge we have about UFOs? Apparently, he was satisfied on neither point.

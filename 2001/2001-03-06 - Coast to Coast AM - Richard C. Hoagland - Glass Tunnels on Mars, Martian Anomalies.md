@@ -1105,7 +1105,7 @@ And some night we'll do a show on the physics and how that you know impacts on t
 Yes.
 
 [01:00:39] Richard C. Hoagland:  
-The bottom two, the upper one of the bottom two is a wide angle, and you click on that, and you can go to a very high res image. The bottom one, which just sits there, is a close up, and you can see that it looks like geometry, overflown by all kinds of ropey things.
+The bottom two, the upper one of the bottom two is a wide angle, and you click on that, and you can go to a very high res image. The bottom one, which just sits there, is a close-up, and you can see that it looks like geometry, overflown by all kinds of ropey things.
 
 [01:00:56] Art Bell:  
 It does look like that, yes.

@@ -1163,7 +1163,7 @@ You sound a lot more sure these days to me of this sort of thing than you were w
 [01:32:25] Bruce Goldberg:  
 Well, I mean it's only been you know a couple of years, a year and a half or so. But I'm just starting to see as far as I mean I don't have any doubt. I've never doubted the extraterrestrial contact, if you will, because of my work going back over 20 years, and I have cases of extraterrestrial contact going back about 17 or 18 years ago.
 
-What I have been more more acquainted with some of my more recent patients have been simply the extent of the government cover up.
+What I have been more more acquainted with some of my more recent patients have been simply the extent of the government cover-up.
 
 [01:32:49] Art Bell:  
 All right, we got to hold it right there. Hold it right there. Doctor Bruce Goldberg is my guest. This is CBC.

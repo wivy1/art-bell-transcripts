@@ -1337,7 +1337,7 @@ Oh, it's amazing.
 And it's also absolutely true.
 
 [01:24:18] Neil Slade:  
-There is a guy named Jack Schwarz who I've seen on television, and he will take a large darning needle and shove it right through. He'll roll it around on the floor and get it really dirty first, and then he'll shove it through his biceps muscle. Then he'll pull it out, right? No pain, no bleeding, and then they'll do a close up on it, and the wound within five minutes is completely cleared up. And he does this with mind control. And they ask him, "Well, what do you think about when you're doing this?" He says, "Oh, fields and flowers." He clicks into positive frontal lobe imagery, and what this does is it turns off all the negative influences.
+There is a guy named Jack Schwarz who I've seen on television, and he will take a large darning needle and shove it right through. He'll roll it around on the floor and get it really dirty first, and then he'll shove it through his biceps muscle. Then he'll pull it out, right? No pain, no bleeding, and then they'll do a close-up on it, and the wound within five minutes is completely cleared up. And he does this with mind control. And they ask him, "Well, what do you think about when you're doing this?" He says, "Oh, fields and flowers." He clicks into positive frontal lobe imagery, and what this does is it turns off all the negative influences.
 
 [01:25:07] Art Bell:  
 Don't try this at home.

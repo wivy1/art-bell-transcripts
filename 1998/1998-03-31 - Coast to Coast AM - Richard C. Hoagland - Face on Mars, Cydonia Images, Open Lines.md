@@ -1400,7 +1400,7 @@ My other point.
 Yes.
 
 [02:27:31] Richard C. Hoagland:  
-We were talking before about reasons for cover up. The big reason, the covering up that we're part of a cyclic civilization of rise and fall, rise and fall, destruction and reassembly, destruction and Part of the fallout of the last 15 years of me doing this, of the team and the various colleagues that I brought into this, has been the rediscovery of this extraordinary physics through the geometry at Cydonia. Right. Hyperdimensional physics.
+We were talking before about reasons for cover-up. The big reason, the covering up that we're part of a cyclic civilization of rise and fall, rise and fall, destruction and reassembly, destruction and Part of the fallout of the last 15 years of me doing this, of the team and the various colleagues that I brought into this, has been the rediscovery of this extraordinary physics through the geometry at Cydonia. Right. Hyperdimensional physics.
 
 [02:27:59] Art Bell:  
 Yes, sir.

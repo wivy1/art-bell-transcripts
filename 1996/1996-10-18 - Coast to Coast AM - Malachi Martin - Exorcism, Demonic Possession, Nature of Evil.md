@@ -2002,7 +2002,7 @@ Oh my!
 And that's the money and the dimes and the nickels of the faithful.
 
 [03:20:08] Art Bell:  
-Is it, Doctor, because of the church's attitude about it? In other words, they feel that there's been a breach of faith, and they want to work on that breach of faith instead of letting it become a civil matter. Or is it just a plain old cover up?
+Is it, Doctor, because of the church's attitude about it? In other words, they feel that there's been a breach of faith, and they want to work on that breach of faith instead of letting it become a civil matter. Or is it just a plain old cover-up?
 
 [03:20:25] Malachi Martin:  
 No, Art. It's more. It's more complicated than that. There is a network of homosexual priests. We know that now. Unfortunately, there is a network, and they cover for each other. So that's a complicating factor. It's not a wide network, but it does exist. Number one. Number two, as you know, for any ecclesiastic in the Catholic Church, there are only two evils: bankruptcy or moral scandal.

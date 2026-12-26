@@ -773,7 +773,7 @@ Yeah. So, there's a good example of your basic governmentally connected men in b
 All right. Coming up after the commercial break. All right. Okay. Let me go and do that. I wanted to let him tell that story because he was on cellular from Alaska.
 
 [01:08:39] Jim Keith:  
-The story I wanted to tell is kind of tangential to the men in black, in that it has to do with government cover up, specifically at Dugway, and it also has to do with cattle mutilation.
+The story I wanted to tell is kind of tangential to the men in black, in that it has to do with government cover-up, specifically at Dugway, and it also has to do with cattle mutilation.
 
 [01:08:51] Art Bell:  
 Oh.
@@ -1103,7 +1103,7 @@ These guys are really charming. You have to admit, Art. But yeah, you know the d
 I would not like that. Why do you think, Jim, that a subject that you have written seriously about, and that I am now amazed with? You know, I said people who have actually seen a Man in Black call and were flooded with calls, serious calls, people who are not laughing, and they have produced a motion picture now that is a comedy called Men in Black. Why? Why do you think they would choose this time, that subject, to do a comedy?
 
 [01:30:51] Jim Keith:  
-You know, I don't really want to slip over into paranoia and say it's a big cover up. And so my tendency is to say that well, it was taken from a comic book. In fact, this Men in Black movie started out as a comic book, and I think they were just playing quite loose with the idea of Men in Black, and perhaps really didn't know anything about the Men in Black. Now, if they had made, let's say, a case for government mind control operations or a case for a government cover up, perhaps it would have been a little bit harder to obtain the financing. But as to whether there anything sinister shaped the film to begin with? Probably not. Okay.
+You know, I don't really want to slip over into paranoia and say it's a big cover up. And so my tendency is to say that well, it was taken from a comic book. In fact, this Men in Black movie started out as a comic book, and I think they were just playing quite loose with the idea of Men in Black, and perhaps really didn't know anything about the Men in Black. Now, if they had made, let's say, a case for government mind control operations or a case for a government cover-up, perhaps it would have been a little bit harder to obtain the financing. But as to whether there anything sinister shaped the film to begin with? Probably not. Okay.
 
 [01:31:38] Art Bell:  
 First-time caller line, you're on the air with Jim Keith. Good morning.
@@ -1163,7 +1163,7 @@ Okay. The man had a syringe and he held it to my sister's arm, and I. I was lite
 Right.
 
 [01:35:25] Caller 12 (Roxanne):  
-So I jumped up on that fence, and I'd never been able to get that high before. And then the men were gone. My sister was waking up, and I asked her, "Denise, what were they doing to you? Why? And who were they?" And I'm freaking out, and I'm, you know, just a six-year-old kid. And she said, "What are you talking about?" And she said, "What's the matter with you? You look scared to death. You're all white." And I said, and I told her what had happened to her, and she said, "Oh, brother." And she started climbing over the fence, and she started coming with me, and she was groggy, very tired, as if she'd just woken up, and then I went in the house. I didn't tell my mother because she would have been scared to death. But I did tell my father. My father believed me. My father always believes all of us. We're seven kids in my family. And I want to know something. You know, I know damn well this was not something I created in my head as a cover up for my seeing my sister molested. Because I know what molestation is.
+So I jumped up on that fence, and I'd never been able to get that high before. And then the men were gone. My sister was waking up, and I asked her, "Denise, what were they doing to you? Why? And who were they?" And I'm freaking out, and I'm, you know, just a six-year-old kid. And she said, "What are you talking about?" And she said, "What's the matter with you? You look scared to death. You're all white." And I said, and I told her what had happened to her, and she said, "Oh, brother." And she started climbing over the fence, and she started coming with me, and she was groggy, very tired, as if she'd just woken up, and then I went in the house. I didn't tell my mother because she would have been scared to death. But I did tell my father. My father believed me. My father always believes all of us. We're seven kids in my family. And I want to know something. You know, I know damn well this was not something I created in my head as a cover-up for my seeing my sister molested. Because I know what molestation is.
 
 [01:36:19] Art Bell:  
 Yes.

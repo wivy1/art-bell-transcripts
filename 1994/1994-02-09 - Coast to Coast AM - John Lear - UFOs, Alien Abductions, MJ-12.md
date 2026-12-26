@@ -2265,7 +2265,7 @@ Oh please.
 I didn't know that. But yeah, go ahead.
 
 [02:13:29] Caller 33 (Dana):  
-And just you know, he went into the whole cover up, but I mean, he detailed everything from you know different fighter pilots, their names, their vehicle identification number, everything. You know, just hundreds of documents on that.
+And just you know, he went into the whole cover-up, but I mean, he detailed everything from you know different fighter pilots, their names, their vehicle identification number, everything. You know, just hundreds of documents on that.
 
 [02:13:45] John Lear:  
 That would be great to get those documents, wouldn't it?

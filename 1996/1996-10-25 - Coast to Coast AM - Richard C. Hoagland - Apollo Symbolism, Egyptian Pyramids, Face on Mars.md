@@ -398,7 +398,7 @@ Yes, yes, we do.
 We do.
 
 [00:32:56] Richard C. Hoagland:  
-Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close up. But it is a reasonable presumption that if they had a heads up, it came from Mariner 9.
+Mariner 9 overflew everything and photographed all of Mars down to a resolution of you know several hundred meters, and when they lower the orbit, they actually got selected regions at higher resolution. And I don't remember enough of the mission without referring to the documents and the ephemerides and all that to know what areas they looked at in close-up. But it is a reasonable presumption that if they had a heads up, it came from Mariner 9.
 
 [00:33:22] Art Bell:  
 Okay.

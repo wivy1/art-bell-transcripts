@@ -1175,7 +1175,7 @@ Exactly. So if you go to, for instance, a Bible Belt town in the South, there mi
 No, that's a good point. On the wild card line, you're on the air with Budd Hopkins. Good evening.
 
 [01:24:16] Caller 10:  
-Yes. Good evening, Art. Fascinating show this evening because I'm curious. Going back to when you talked about a lot of this happens to children when they're younger, have you ever discovered that this was either a cover up for child abuse, or that child abusers have used this guise or for UFO abduction?
+Yes. Good evening, Art. Fascinating show this evening because I'm curious. Going back to when you talked about a lot of this happens to children when they're younger, have you ever discovered that this was either a cover-up for child abuse, or that child abusers have used this guise or for UFO abduction?
 
 [01:24:37] Art Bell:  
 All right, or or Budd, the other way around.

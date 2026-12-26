@@ -1820,7 +1820,7 @@ Going back to the original sin, I think it's entirely consistent. The cover up. 
 That's right.
 
 [01:51:12] Bryce Zabel:  
-Now you're facing a cold war that, if it gets hot, could lead to nuclear Armageddon. And in the middle of this little stew, a flying saucer crashes in the New Mexico desert, and you don't know how it got there, and you don't know what it's capable of, and you don't have a lot of answers. You're probably going to keep that to yourself. So I understand why they went down the road of cover up. Now, your question about if I was on Majestic Twelve now, would I tell Clinton? I guess the answer is I guess I'm not the kind of guy they'd put on Majestic Twelve. But
+Now you're facing a cold war that, if it gets hot, could lead to nuclear Armageddon. And in the middle of this little stew, a flying saucer crashes in the New Mexico desert, and you don't know how it got there, and you don't know what it's capable of, and you don't have a lot of answers. You're probably going to keep that to yourself. So I understand why they went down the road of cover-up. Now, your question about if I was on Majestic Twelve now, would I tell Clinton? I guess the answer is I guess I'm not the kind of guy they'd put on Majestic Twelve. But
 
 [01:51:44] Art Bell:  
 That's an evasion.
@@ -2402,7 +2402,7 @@ Did they ever find out what was causing it?
 No, they took her to a doctor or something, but they didn't know what it was.
 
 [02:18:01] Art Bell:  
-All right. Well, I appreciate the information. That's true. There was, I am told by several people, a similar case. Now, let me tell you something. When I got off the air yesterday morning, I went up to the `cnn.com` site, and they had photographs, which I'm sure glad I downloaded. And they had a handful of these crystals. They actually had a close up of a hand, and these crystals in a hand. And they also had a close up of the little girl's eye, and they showed one of the crystals actually coming out. And I downloaded both of those photographs, and they are remarkable. I saw no follow-up on the story today. None. East of the Rockies, you're on the air. Hello. Hello. Well, that's a cellular connection gone bad. I'm sorry to say. West of the Rockies, you're on the air.
+All right. Well, I appreciate the information. That's true. There was, I am told by several people, a similar case. Now, let me tell you something. When I got off the air yesterday morning, I went up to the `cnn.com` site, and they had photographs, which I'm sure glad I downloaded. And they had a handful of these crystals. They actually had a close-up of a hand, and these crystals in a hand. And they also had a close-up of the little girl's eye, and they showed one of the crystals actually coming out. And I downloaded both of those photographs, and they are remarkable. I saw no follow-up on the story today. None. East of the Rockies, you're on the air. Hello. Hello. Well, that's a cellular connection gone bad. I'm sorry to say. West of the Rockies, you're on the air.
 
 [02:19:00] Caller 25 (David):  
 Hi, Art. Yes. Hi, this is David. I'm in Riverside, California.

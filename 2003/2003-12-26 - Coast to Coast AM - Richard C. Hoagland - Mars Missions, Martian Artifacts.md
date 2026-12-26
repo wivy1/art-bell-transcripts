@@ -1370,7 +1370,7 @@ No, that is number six. No. Which was supposed to put it in the queue?
 No, no, Richard, it's number seven. DePalma's spinning ball experiment.
 
 [01:19:19] Richard C. Hoagland:  
-No, no, no, no. The image I'm talking about, which is the close up of the D&M,
+No, no, no, no. The image I'm talking about, which is the close-up of the D&M,
 
 [01:19:23] Art Bell:  
 Yes,
@@ -1430,7 +1430,7 @@ Because I sent him another one. That may be our problem. We need to refresh.
 Okay. Yes, you are correct. I needed to refresh. Let's see what number seven brings us now. Ah, yes. Ah, it's R11-02437 DNM top left.
 
 [01:20:17] Richard C. Hoagland:  
-That's the close up of the top of the D&M.
+That's the close-up of the top of the D&M.
 
 [01:20:19] Art Bell:  
 Okay, it's been corrected. Okay, go ahead.

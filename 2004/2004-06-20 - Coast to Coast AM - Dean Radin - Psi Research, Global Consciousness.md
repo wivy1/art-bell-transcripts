@@ -990,7 +990,7 @@ Just because oftentimes there's a distraction that goes on.
 Sure.
 
 [01:12:30] Dean Radin:  
-And it's changed. So we were able to tell both from the wide shot and the close up that what we were seeing was an illusion, and it was incredibly good. But we could see it when we went back frame by frame and see how the trick was done.
+And it's changed. So we were able to tell both from the wide shot and the close-up that what we were seeing was an illusion, and it was incredibly good. But we could see it when we went back frame by frame and see how the trick was done.
 
 [01:12:44] Art Bell:  
 But it was a trick.

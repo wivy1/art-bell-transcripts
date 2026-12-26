@@ -257,7 +257,7 @@ The only mundane explanation that one can invoke for this object is that a secre
 Okay.
 
 [00:29:19] Richard C. Hoagland:  
-That raises so many bizarre questions that it's almost as good a possibility as that the Martians left it. However, there is a way to tell, even by just a photograph. When you look close up, you told me last time I should have had a closer picture of it, so I put up the stereo close up.
+That raises so many bizarre questions that it's almost as good a possibility as that the Martians left it. However, there is a way to tell, even by just a photograph. When you look close up, you told me last time I should have had a closer picture of it, so I put up the stereo close-up.
 
 [00:29:39] Art Bell:  
 Right.
@@ -584,7 +584,7 @@ Number 10. Go to number 10.
 I'm there.
 
 [00:52:44] Richard C. Hoagland:  
-This is a color close up of Hartley by the EPOXI spacecraft leaked to me by sources inside NASA.
+This is a color close-up of Hartley by the EPOXI spacecraft leaked to me by sources inside NASA.
 
 [00:52:53] Art Bell:  
 Really.

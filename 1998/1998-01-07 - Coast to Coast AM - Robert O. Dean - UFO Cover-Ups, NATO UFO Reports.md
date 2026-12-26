@@ -514,7 +514,7 @@ Well, from the very beginning, I was a little bit skeptical. I've always been th
 Well, if it's true, we damn well ought to be worried about it.
 
 [00:23:01] Robert O. Dean:  
-Listen, Art, we're facing probably the greatest threat in our history at the moment from this UFO cover up and the lies and the deceit and deception that's been going on in Washington.
+Listen, Art, we're facing probably the greatest threat in our history at the moment from this UFO cover-up and the lies and the deceit and deception that's been going on in Washington.
 
 [00:23:13] Art Bell:  
 Well, one thing Greer said the other night was, "We have targeted, and we have shot at UFOs."

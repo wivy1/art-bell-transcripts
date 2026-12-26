@@ -1712,7 +1712,7 @@ I'm in Kansas City.
 Okay.
 
 [02:42:04] Caller 13:  
-I had a couple of things. Actually, the first thing had to do with the government cover up of information, which I know we all believe is going on. I know I do. I was just wondering if you thought there was anything that we could really do about it, the American public, as far as taking action against trying to find out this information.
+I had a couple of things. Actually, the first thing had to do with the government cover-up of information, which I know we all believe is going on. I know I do. I was just wondering if you thought there was anything that we could really do about it, the American public, as far as taking action against trying to find out this information.
 
 [02:42:22] Jim Marrs:  
 I don't think that as an individual you're going to be able to push the federal government around very much. But I'll tell you where I think you could make a big difference because, and it fits in line with what Art and I were just talking about the media. The media, for all its problems, still it likes to at least think of itself as being very responsive to the public. And if you would simply make a phone call, write a letter, send an email, send a fax, whatever, get your friends to do likewise, and simply hold the media's feet to the fire and make them do what they say they do, which is go out and cover the news of what's going on.

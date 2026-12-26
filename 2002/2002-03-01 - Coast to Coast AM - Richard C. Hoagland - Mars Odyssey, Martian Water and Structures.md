@@ -1697,7 +1697,7 @@ All right. Look at the red arrow again.
 Right.
 
 [01:49:48] Richard C. Hoagland:  
-The close up is the one on the upper left. That is that region.
+The close-up is the one on the upper left. That is that region.
 
 [01:49:53] Art Bell:  
 Looks like buildings and stuff, doesn't it?
@@ -2060,7 +2060,7 @@ And looking at that color image, to me, you know, it really reminds me of an aer
 It looks familiar.
 
 [02:15:42] Caller 4 (Ian):  
-Because maybe it does. It really does. And then that close up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
+Because maybe it does. It really does. And then that close-up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
 
 [02:15:56] Art Bell:  
 It sure does. All right, caller, thank you. We're trying to get a quick kind of survey here. First-time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.

@@ -1700,7 +1700,7 @@ That's what I'd put.
 Yeah,
 
 [01:48:20] Art Bell:  
-That's what I mean. Once you've seen a close up of a rod, that's a rod.
+That's what I mean. Once you've seen a close-up of a rod, that's a rod.
 
 [01:48:25] James A. Peters:  
 Yeah, and the other significance is it's not that the rods are there by themselves, but the other glyphs that are around them. This is the some of the other information we know about the site is that this area was where the shamans would go for visions.

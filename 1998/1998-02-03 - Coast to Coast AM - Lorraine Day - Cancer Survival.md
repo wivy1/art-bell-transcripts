@@ -86,7 +86,7 @@ Okay, I was an associate professor and vice chairman of the Department of Orthop
 Sure.
 
 [00:06:58] Lorraine Day:  
-Well, of course, I couldn't believe that. I was very high up in academic medicine, and I said, "Couldn't possibly be true." And yet, I knew that I had been astonished by the big cover up with AIDS, so I started investigating this possible cover up in cancer cures, and I spent time going around the country and out of the country to talk to people who I had heard had either gotten well by other methods and practitioners who had gotten these people out.
+Well, of course, I couldn't believe that. I was very high up in academic medicine, and I said, "Couldn't possibly be true." And yet, I knew that I had been astonished by the big cover up with AIDS, so I started investigating this possible cover-up in cancer cures, and I spent time going around the country and out of the country to talk to people who I had heard had either gotten well by other methods and practitioners who had gotten these people out.
 
 [00:07:31] Art Bell:  
 Uh huh. That makes sense. That's a proper way to investigate a cure. There's no question about it. Look at people who have spontaneously gone into remission for one reason or another.

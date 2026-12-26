@@ -2772,10 +2772,10 @@ Well, I'd call this
 Amount of erosion we're seeing.
 
 [02:18:23] Art Bell:  
-I'd call this a mega cover up, is what I'd call it.
+I'd call this a mega cover-up, is what I'd call it.
 
 [02:18:25] Richard C. Hoagland:  
-It is. It is nothing less than a mega cover up.
+It is. It is nothing less than a mega cover-up.
 
 [02:18:27] Art Bell:  
 Yeah.

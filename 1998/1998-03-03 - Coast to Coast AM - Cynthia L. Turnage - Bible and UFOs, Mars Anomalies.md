@@ -2252,7 +2252,7 @@ Yeah.
 But that it's something that we are not capable of doing, but that had been done by another kind of intelligence or extraterrestrial or some other source like that, and then put into place where it is right now. And I want to know where is all the commentary about this particular issue because it turns the whole thing just upside down so that we're you know we're looking at it standing on our heads.
 
 [01:52:35] Cynthia L. Turnage:  
-The whole point that I've been trying to make during this whole thing is that information has been withheld from the public from day one. I mean there is a government cover up about the existence of extraterrestrials and UFOs, and I know that just recently I think it was in Arizona or New Mexico there was this sighting of this large triangular craft that
+The whole point that I've been trying to make during this whole thing is that information has been withheld from the public from day one. I mean there is a government cover-up about the existence of extraterrestrials and UFOs, and I know that just recently I think it was in Arizona or New Mexico there was this sighting of this large triangular craft that
 
 [01:52:58] Art Bell:  
 Phoenix, Arizona.

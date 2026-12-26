@@ -1082,7 +1082,7 @@ And I actually saw seams when we were underneath it.
 Oh my God! Really?
 
 [01:06:54] Stacey Rhodes:  
-Yes, and I did have a 35-millimeter camera. I was attempting to take pictures, but the object was so huge that even one orb or one light completely filled my lens to where I couldn't even take a picture. Someone would have thought I took a close up of a light.
+Yes, and I did have a 35-millimeter camera. I was attempting to take pictures, but the object was so huge that even one orb or one light completely filled my lens to where I couldn't even take a picture. Someone would have thought I took a close-up of a light.
 
 [01:07:14] Art Bell:  
 Stacey, I hear you. How close would you say the craft was to you? How high in the sky?
@@ -1598,7 +1598,7 @@ We call it a fuster flight, which is better than
 A fuster. Yes. Well, yes. Anyway, so gentlemen, or gentlemen. Jim, if you had to give a capsule analysis of your findings, which by now you should be able to do, you would say what?
 
 [01:49:01] Jim Dilettoso:  
-I would say, logistically, I can't see how and why our government or military would organize and allow something like this to happen and come up with such a weak cover up later. That aside, there's some interesting other things.
+I would say, logistically, I can't see how and why our government or military would organize and allow something like this to happen and come up with such a weak cover-up later. That aside, there's some interesting other things.
 
 [01:49:17] Art Bell:  
 Now, wait a minute, weak cover up. Now, I gave you the opportunity, and you came up with misunderstanding, and now you're saying weak cover up.

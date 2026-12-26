@@ -509,7 +509,7 @@ I think you're right. I think you're probably right about that.
 The question would be what next? You know, if saucers started to appear overhead, that might change things dramatically.
 
 [00:43:28] Art Bell:  
-Yeah, that'd be a different story. So that tells us, perhaps, just this this little conversation, if it is an orchestrated thing, if there is a government cover up, and if at some point they decide to make it public, I think we just you and I just decided the way they would do it.
+Yeah, that'd be a different story. So that tells us, perhaps, just this this little conversation, if it is an orchestrated thing, if there is a government cover-up, and if at some point they decide to make it public, I think we just you and I just decided the way they would do it.
 
 [00:43:46] Michael Lindemann:  
 Well, possibly, it has occurred to me that they might actually do something like that to sort of break it to us gently, as it were.
