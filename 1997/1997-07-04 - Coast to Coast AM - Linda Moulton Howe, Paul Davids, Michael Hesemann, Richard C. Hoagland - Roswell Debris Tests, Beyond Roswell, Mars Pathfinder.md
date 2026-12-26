@@ -848,7 +848,7 @@ Right.
 It landed and came to rest on the bottom.
 
 [01:39:46] Art Bell:  
-Right
+Right.
 
 [01:39:47] Richard C. Hoagland:  
 On the base.

@@ -1109,7 +1109,7 @@ That's right.
 Over 60% by chance. That'll be and so that's where if you really look at it, you'll begin to see the impact. Now, a couple of things you'll learn right away is intention is a fickle thing. Intention can be
 
 [01:38:41] Art Bell:  
-That's true
+That's true.
 
 [01:38:41] John E. Haaland:  
 A powerful need or desire. And we've looked at different protocols for how you would look at this or visualize it, and visualizing is one of the protocols. You know, look, pick up the image, get it very firmly in your mind,

@@ -2153,7 +2153,7 @@ And they're pulsed, right?
 Yeah, they're pulsed, and again we're working against the three o'clock
 
 [03:38:51] Art Bell:  
-Yes
+Yes.
 
 [03:38:51] Bob Lazar:  
 IQ drop here, but I'm trying to remember. We even calculated the recycle time on them because we wanted to find out what the actual travel time would be, and adding. Oh God, I can't remember-it's microseconds or milliseconds. But you know what? What we'll do in the future is, should we ever get the guys to update our web pages, post some of this information, some more of the technical stuff.

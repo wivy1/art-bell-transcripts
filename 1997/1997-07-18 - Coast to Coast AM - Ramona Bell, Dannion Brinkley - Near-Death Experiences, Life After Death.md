@@ -1489,7 +1489,7 @@ But you can't know that that was the end place.
 Oh, I do know it was not the end place. I mean, I went through what I would consider, Art, about four distinct levels. And I've thought through it for years and years. And I've watched both experiences. The second experience I didn't go as deep as the first one, but I had a lot of things happen after the normal
 
 [03:16:05] Art Bell:  
-Right
+Right.
 
 [03:16:06] Dannion Brinkley:  
 Anomalies that happen to people. But I have no doubt that that wasn't the end. I was aware, you know, when you think about it, I was aware of four levels, and I was a I went through four, but I was aware that there were a couple of more. I've heard seven. I've heard ten. I've heard seventeen. I've heard forty-four.

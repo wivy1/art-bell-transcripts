@@ -125,7 +125,7 @@ Of course.
 People jumping up and down over something tiny and
 
 [00:10:18] Art Bell:  
-Yes
+Yes.
 
 [00:10:18] Richard C. Hoagland:  
 Invisible that had been dead 3.5 billion years.

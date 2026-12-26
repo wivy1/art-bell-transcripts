@@ -1775,7 +1775,7 @@ Yeah, I'm concerned about the storing of water. I always seem to contaminate the
 Yeah, I've got to agree with you, Ted. Water does not store well at anywhere near room temperature. It begins to
 
 [01:59:10] Ted Wright:  
-Right
+Right.
 
 [01:59:11] Art Bell:  
 Quickly deteriorate.

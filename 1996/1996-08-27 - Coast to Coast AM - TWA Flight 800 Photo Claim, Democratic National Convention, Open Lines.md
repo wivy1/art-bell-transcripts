@@ -2999,7 +2999,7 @@ Well that makes sense to me in more ways than one not just as a good a policy
 In a way of community policing
 
 [03:11:40] Art Bell:  
-Sure
+Sure.
 
 [03:11:41] Caller 48 (Sean):  
 You know we have individuals that call all the time and say hey we got this Minority, if you will, living in our neighborhood, doing what this gentleman does for a living, of collecting the narcotics, putting people away, but they're wanting us to be there all the time.

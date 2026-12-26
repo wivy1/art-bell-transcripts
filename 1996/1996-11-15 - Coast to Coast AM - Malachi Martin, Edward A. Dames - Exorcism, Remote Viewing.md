@@ -1822,7 +1822,7 @@ Yes, Mike. Suppose
 There were extraterrestrial visit to the Earth that was
 
 [02:18:08] Malachi Martin:  
-Yes
+Yes.
 
 [02:18:08] Caller 3 (Mike):  
 That was so dramatic that it couldn't be denied.

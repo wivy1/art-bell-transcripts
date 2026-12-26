@@ -3004,7 +3004,7 @@ Okay, sir. Thank you very much. A lot of people are concerned about your being a
 Well, the only thing I can say, and people tend to forget that in describing the story, which is in great detail, we've done again, it takes a long time to set the scene so people can understand what happened. But in truth, the whole event took place in 15 to 20 seconds.
 
 [02:15:46] Art Bell:  
-Right
+Right.
 
 [02:15:47] Jonathan Reed:  
 From seeing the being with my dog, destroying the dog, and lunging forward and striking it.
@@ -3220,13 +3220,13 @@ Right?
 And their phone number is 1-619
 
 [02:22:31] Art Bell:  
-Right
+Right.
 
 [02:22:31] Robert Raith:  
 299
 
 [02:22:32] Art Bell:  
-Right
+Right.
 
 [02:22:33] Robert Raith:  
 9157\.

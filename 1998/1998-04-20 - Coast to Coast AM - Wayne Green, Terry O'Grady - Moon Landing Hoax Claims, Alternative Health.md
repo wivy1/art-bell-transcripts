@@ -1452,7 +1452,7 @@ Well, I know. So what is we get a little ohayo gozaimasu from the plant or somet
 Well, it started out just making a regular sound, and then the woman kept repeating the word, and the plant adapted to repeating that word. You know, you interviewed the woman who had a transplant, and who
 
 [01:14:23] Art Bell:  
-Oh yes
+Oh yes.
 
 [01:14:24] Wayne Green:  
 Had the feelings of the fellow. Well, we have similar reports from people that have blood transfusions. Both the transfusee and the transfuser seem to be able to be in communication in some way. Well, getting back to sentience,

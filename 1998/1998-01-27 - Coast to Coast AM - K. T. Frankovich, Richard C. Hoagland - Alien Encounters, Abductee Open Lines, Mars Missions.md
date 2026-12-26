@@ -413,7 +413,7 @@ All right, I can picture that.
 Okay, it was pretty big, and it looked like a big domino, and we watched it, and we started getting scared. We didn't know what it was. As it started to hover over the treetops, we started to run, and from where we were to where the main road was. It was like a good mile and a half
 
 [00:16:22] Art Bell:  
-Yes
+Yes.
 
 [00:16:22] Caller 5 (Pete):  
 And we started running and the next thing I knew I was this. This was a Sunday. I was standing in my grandmother's kitchen. Okay. This is hard to.

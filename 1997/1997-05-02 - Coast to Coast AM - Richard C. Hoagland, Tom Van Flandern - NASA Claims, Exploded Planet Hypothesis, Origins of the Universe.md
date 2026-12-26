@@ -2013,7 +2013,7 @@ Right.
 Because as I said in our web discussion, the main thing that that Hubble could offer to this whole debate would be resolution, superb optical clarity.
 
 [02:36:06] Art Bell:  
-Right
+Right.
 
 [02:36:06] Richard C. Hoagland:  
 After the fix, it can see extraordinarily small objects at great distances.

@@ -368,7 +368,7 @@ Well, again, I go back to the hard evidence: hundreds, if not thousands, of anim
 Well, I'd just like to clarify that, perhaps, by saying you have any kind of state-sponsored veterinarian was, I guess hedging his bets by using the ape and dog explanation, but you had medical photographers from the College of Medicine in Puerto Rico coming out and saying this is impossible. Right, right. To not have a two-ton bull having all its blood, its liver, its heart extracted.
 
 [00:33:23] Art Bell:  
-Right
+Right.
 
 [00:33:24] Scott Corrales:  
 Through a single orifice.

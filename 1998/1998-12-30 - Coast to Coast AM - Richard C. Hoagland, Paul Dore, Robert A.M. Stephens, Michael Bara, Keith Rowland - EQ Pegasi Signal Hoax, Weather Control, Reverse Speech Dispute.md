@@ -2673,7 +2673,7 @@ Right.
 And also the issue with who was a Terry Rogers and only a few people at this point have his email address. He emails them, and what I suspect is actually happening there is that one of the people that Richard was corresponding with passed on or forwarded his
 
 [02:04:08] Art Bell:  
-Yeah
+Yeah.
 
 [02:04:09] Michael Bara:  
 His email, and that's what ended up on.

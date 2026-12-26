@@ -229,7 +229,7 @@ Well, some lawyers do, and these did, and I thought they were unethical. But whe
 I thought he was guilty. I still think that he is guilty. I've always thought so. However,
 
 [00:30:39] Vincent Bugliosi:  
-Right
+Right.
 
 [00:30:39] Art Bell:  
 At one time, at one point during the trial, when there was a motion to suppress because of the little tiny spot of blood found on the bronco initially, and then jumping the fence, I thought that that motion should have succeeded. Do you have any comment on that?

@@ -750,7 +750,7 @@ But he didn't do that, did he? He wrote a book which basically blew the cover on
 Now it basically, I'll tell you. First of all, I did probably the two longest, most comprehensive interviews with Colonel Corso.
 
 [01:30:04] Stephen Bassett:  
-Right
+Right.
 
 [01:30:04] Art Bell:  
 Now, his claims, of course, boil down to he had access to Roswell technology. His job was to take that technology and integrate it into American industry. And the claims are that fiber optics and we could go on and on and on. Modern chip technology, all the rest of it, came not from some hard research, but rather back engineering these items that Colonel Corso transferred to private industry. That is basically, in a nutshell, the Corso story. A sensation.

@@ -887,7 +887,7 @@ Now, how would these occur? I mean, would this creature come to you in your slee
 This is what is very hard to explain because I think I mentioned on the show long ago that I'm a skilled astral projector. I've been doing it for 14 years and I've been traveling out into those weird realms and had a lot of strange things happen. But I always knew that I was out of my body and that I could not be harmed physically.
 
 [01:14:31] Art Bell:  
-Right
+Right.
 
 [01:14:32] Pamela Stonebrooke:  
 Now, this time and I also am a lucid dreamer.

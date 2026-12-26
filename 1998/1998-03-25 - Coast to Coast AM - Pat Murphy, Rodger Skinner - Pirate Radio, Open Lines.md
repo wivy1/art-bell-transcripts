@@ -1303,7 +1303,7 @@ It's 100 milliwatts.
 I get a lot of those little catalogs out of the back of you know the Popular Communications and Popular Electronics magazines, you know, and you look at a lot of those little clandestine catalogs, and I get a bunch of them in the mail, and they were offering a 25 watt built ready to go
 
 [01:00:56] Art Bell:  
-Oh yeah
+Oh yeah.
 
 [01:00:57] Caller 11 (Super Dave):  
 tube station

@@ -3624,7 +3624,7 @@ He was in the middle of doing that.
 Oh my goodness! What a shame.
 
 [03:21:43] Art Bell:  
-I know
+I know.
 
 [03:21:43] Caller 38:  
 because just like he and you remember Bugs that called you about the Bigfoot that he shot.

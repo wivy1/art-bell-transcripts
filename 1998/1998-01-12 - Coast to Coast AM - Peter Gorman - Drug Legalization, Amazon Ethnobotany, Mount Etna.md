@@ -641,7 +641,7 @@ Oh, stand up. People have to grab paper and pencil and so forth. That number aga
 Okay, for Axiom 888
 
 [01:16:21] Art Bell:  
-Right
+Right.
 
 [01:16:22] Peter Gorman:  
 777-5981.

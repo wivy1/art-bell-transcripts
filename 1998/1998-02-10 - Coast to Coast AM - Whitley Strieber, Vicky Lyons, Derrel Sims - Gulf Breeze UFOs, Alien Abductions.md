@@ -2225,7 +2225,7 @@ Sure.
 The so-called 007 types and so on to do the various different things. And yes, I did meet some assassins while I was there. There, they actually did exist. Yeah. Of the Cold War has changed a lot of things during that time, and then a lot has changed since then. The thing that troubles me, and there again, you know, it'd be kind of stupid me to tell you I'm spying on you and then come out here and try it, especially when I'm out here talking that, because I'm a, I believe we need an intelligence community. I think that's a necessary thing. I think it's gotten so big, it's out so out of hand that it violates. It's violating every right that we have right now. This whole thing is so out of hand. We better stop it. And you worry about aliens. I'm more worried about that sort of thing. I mean, they own the internet. I guarantee they can. They say, well, do they tap my phones? They can listen to you without the phone being lifted.
 
 [03:03:39] Art Bell:  
-I know
+I know.
 
 [03:03:39] Derrel Sims:  
 They can do anything. They have technology that's your tax dollars pay for that black budget stuff. They have everything they need, and that's better not be the aliens. Better worry about people doing stuff like that to you, taking the very rights right out from under your own constitution.

@@ -299,7 +299,7 @@ Here again is Art. Now back to New York and Dr. Kaku. Doctor, so a black hole th
 That's right. The old theory that you see in textbooks written for children
 
 [00:41:27] Art Bell:  
-Yes
+Yes.
 
 [00:41:28] Michio Kaku:  
 That's all wrong. Most of these textbooks for kids are written by science hacks rather than physicists. And physicists know that these black holes rotate very rapidly. The Hubble Space Telescope has now clocked M87 rotating at 1 million miles per hour. That is the velocity of this rotation. In which case, the matter is not going to collapse to a point. It'll collapse to a ring, a very fast rotating ring of fire, actually made out of neutrons. And any object that falls through the ring may not fall out the other side. There is a theory that says that if you fall through this ring, it's going to fall through hyperspace, and it's going to fall perhaps to the other side of the universe, perhaps in another point in space and time. This is called a wormhole. Now, people have a hard time understanding wormholes, so let me give you a simple example. When you were in elementary school, your teacher told you that the shortest distance between two points is a straight line.

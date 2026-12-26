@@ -41,7 +41,7 @@ Yeah.
 We will see how it does when we try some reversals.
 
 [00:01:43] David John Oates:  
-Right
+Right.
 
 [00:01:44] Art Bell:  
 Now, David, as you might be able to discern by his accent, if you've never heard him, is Australian. David had many years ago a speech impediment problem, which you still can detect in his voice from time to time. Though when he gets rolling here, it kind of disappears. Hey, you know, David, a lot of people with speech problems, stuttering problems, when they sing, they never stutter. How come?

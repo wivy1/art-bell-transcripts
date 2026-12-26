@@ -638,7 +638,7 @@ Right.
 If you have had this sleep paralysis, you're very, very close to having an out-of-body experience.
 
 [01:10:41] Art Bell:  
-I know
+I know.
 
 [01:10:42] J. Timothy Green:  
 From the sleep state. Let me say something. The best way to understand this entire issue is to use the concept of ecstasy. Ecstasy is a word that comes from the Latin "extasis," which means to stand outside of oneself. So, understood correctly, ecstasy is the experience of finding your conscious awareness outside of your physical body. Now, this occurs when people are near death in a near-death experience. It occurs also during a lucid or conscious dream, and that is simply a dream in which you, at some point during the dream, become aware that you are dreaming. And many conscious or lucid dreams take on transcendental aspects that that are quite common and quite similar to near-death experiences, as they should, because they're both experiences of ecstasy. And the third experience of ecstasy is an out-of-body experience. And finally, the highest form of ecstasy is that which you find in shamanism, because the shaman is a person who has mastered the art of ecstasy, is able to do it at will and with purpose. So all four, and this is what I've really been trying to bring out in the things that I have written, is that these really are the same underlying phenomenological experience, but they happen at different times.
@@ -1799,7 +1799,7 @@ Dannion?
 No, this last caller. He said that before the tree hit her, she left her body.
 
 [02:44:47] J. Timothy Green:  
-Right
+Right.
 
 [02:44:47] Art Bell:  
 Now, have you? Is that common? People, for example, will have at least a couple of seconds of notice of impending absolute death, like a big Mack truck headed straight at you, or who knows what it might be-a tornado about to sweep you up, whatever. Is that a protective measure of our spiritual selves?

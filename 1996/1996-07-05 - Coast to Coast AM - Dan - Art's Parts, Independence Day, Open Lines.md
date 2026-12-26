@@ -2372,7 +2372,7 @@ Yes, sir.
 And as I understand, when oh. Oh, can't remember the names. Bill, Bill's dad, Mac Brazel. When he found
 
 [02:26:23] Art Bell:  
-Yes
+Yes.
 
 [02:26:24] Caller 30 (Dave):  
 The wreckage, he had a young fella riding with him. They were checking his fences and all that next morning. And so one of the first things he did was take the kid back home. And he took some parts of the wreckage with him. And the kid was my cousin, and the parents of the kid was my dad's older sister and her husband. And they were the among the first people to see it. And my dad later saw Mac Brazel in Roswell when he was under military escort. And my dad's younger brother.

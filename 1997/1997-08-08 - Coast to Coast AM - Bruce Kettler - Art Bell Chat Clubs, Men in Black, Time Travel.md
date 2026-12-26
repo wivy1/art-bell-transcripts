@@ -300,7 +300,7 @@ Right.
 And they are a biological combination, biological
 
 [00:27:04] Caller 3 (the auditor):  
-Exactly
+Exactly.
 
 [00:27:06] Art Bell:  
 Robot type things.
