@@ -1282,7 +1282,7 @@ So then, how do you reconcile the tapes?
 It's a crapshoot. We're going to have to. We're taking. We're taking chances, and I think that in the end, it's going to be predominantly positive.
 
 [02:10:44] Art Bell:  
-So there there is going to be some negative result to it, but on balance, it's better to let this out to the world than not.
+So there is going to be some negative result to it, but on balance, it's better to let this out to the world than not.
 
 [02:10:54] Edward A. Dames:  
 I think so. In fact, I think it would be less Than altruistic not to. I would have given anything to learn this at the time I learned it. I was lucky enough to learn it, and I don't think I would want to deny that this kind of technology should not lie in the hand of a government or a group or a corporation, and when you look at the cost of the tapes and what people are getting, the kind of skill that's not a lot of money.

@@ -638,7 +638,7 @@ Okay, so I've got a lot of experience, Debbie, with groups, right? Groups like c
 You would be absolutely right. That's why there-it's a very fluid nature of a coven. I know that Christian churches generally have a stable population. People come and go from covens, and there may be a core group that have learned to work together and work well, and can bring those energies up. And then there are people who come and go, and you know, are there for a couple of months or a couple of years, and decide it's not for them.
 
 [00:45:56] Art Bell:  
-But I mean, there there are jealousies. There's egos involved, like any group, right?
+But I mean, there are jealousies. There's egos involved, like any group, right?
 
 [00:46:01] Debbie Anderson:  
 Yes, absolutely. I faced those when I was first brought in by Fred. He and his former high priestess had divorced. We met, and I was brought in as high priestess over people who had been there longer than me, were higher degree than me. So, of course, there were resentments, and part of what I needed to do very early on was to reach out and to let people know that they, as individuals, were very important to me. That my status did not should not in any way lessen them, and that I to be a good high priestess, I really needed them.
@@ -1384,7 +1384,7 @@ Well, you know what? She said- I hate to answer for her, but she doesn't believe
 Yeah.
 
 [01:30:51] Art Bell:  
-So I kind of doubt that she would have. I mean, there there would be bad things, I suppose, that you would have to deal with. But she actually doesn't believe in the devil, so I doubt she had to deal with demonic presence.
+So I kind of doubt that she would have. I mean, there would be bad things, I suppose, that you would have to deal with. But she actually doesn't believe in the devil, so I doubt she had to deal with demonic presence.
 
 [01:31:07] Caller 8:  
 Okay.
@@ -2026,7 +2026,7 @@ Good. Is it Midnight Fans you're going on?
 Midnight Fans. It's I'm sorry, Art Bell Fans under cover of the night. It's Larkin Walkins Group. Okay. Love you, Larkin. Thank you again.
 
 [02:02:31] Art Bell:  
-All right. Well, there are a bunch of different groups out there, like there are different covens, and so I'm sure this is fine, but be careful. There, there is another one that I deal with quite frequently called BellGab. They too probably worship the devil or cats, and I'm not suggesting you worship the devil, but but maybe cats.
+All right. Well, there are a bunch of different groups out there, like there are different covens, and so I'm sure this is fine, but be careful. There is another one that I deal with quite frequently called BellGab. They too probably worship the devil or cats, and I'm not suggesting you worship the devil, but but maybe cats.
 
 [02:02:54] Art Bell:  
 Anyway, let's go to Torch. Torch Wood. Is that really your name?

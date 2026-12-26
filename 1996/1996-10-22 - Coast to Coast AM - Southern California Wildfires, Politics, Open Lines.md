@@ -2787,7 +2787,7 @@ Where you guys have the only smart way of doing things, you don't change times t
 Right. I think we're the only place in the country.
 
 [02:01:55] Art Bell:  
-Well, there there may be one other. I would very much like to join you. I am so sick of changing clocks, I could scream.
+Well, there may be one other. I would very much like to join you. I am so sick of changing clocks, I could scream.
 
 [02:02:02] Caller 41:  
 I was just talking to my wife earlier. I must be out of state. She's up in Idaho. And you know, it's kind of frustrating for her. She likes it down here as well, especially as cold as it is up there right now. But she's up there skiing, visiting her family and stuff. Huh. And I said, well, why don't why don't I drive up there and we drive down and let's let's go over to Pahrump, Nevada. Oh

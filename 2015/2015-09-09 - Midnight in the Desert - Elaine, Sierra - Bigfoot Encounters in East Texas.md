@@ -1928,7 +1928,7 @@ We were actually coming up. My husband was with me. We were coming up. We live a
 You know, I'm beginning to think that human or non-human, whatever these things are, they're like humans in that some of them are built differently. I mean, there's big, big, fat ones, and there's skinny ones, and there's all kinds apparently.
 
 [02:24:22] Caller 22:  
-I have to. I agree with you. I think that I think that I think there's so many different descriptions of them, but they still have a lot of similarities. Since that's happened, of course, I've done some research and stuff like that, and but there there is some similarities there. You know, she has similarities in what she's seen. I have similarities too, and but they're still the same type of animal. But we're built differently. If somebody saw me or somebody saw you, we would look differently.
+I have to. I agree with you. I think that I think that I think there's so many different descriptions of them, but they still have a lot of similarities. Since that's happened, of course, I've done some research and stuff like that, and but there is some similarities there. You know, she has similarities in what she's seen. I have similarities too, and but they're still the same type of animal. But we're built differently. If somebody saw me or somebody saw you, we would look differently.
 
 [02:24:45] Art Bell:  
 Sure. Well, you've heard her story. I take it you believe what she says.

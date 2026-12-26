@@ -128,7 +128,7 @@ No, God, not again.
 Oh, it is.
 
 [00:29:26] Art Bell:  
-Oh, not again. My apologies. You burden you burden me with this, sir. Look, fluoride, fluoride, if taken in gigantic doses, is poisonous. There, there is every bit of evidence that, given in the kinds of doses that they say will prevent tooth decay, is not poisonous.
+Oh, not again. My apologies. You burden you burden me with this, sir. Look, fluoride, fluoride, if taken in gigantic doses, is poisonous. There is every bit of evidence that, given in the kinds of doses that they say will prevent tooth decay, is not poisonous.
 
 [00:29:45] Caller 2:  
 Well, fluoride causes tooth decay, and it also causes tooth loss.

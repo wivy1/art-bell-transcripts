@@ -410,7 +410,7 @@ You know, published this in Science about two years ago, and quite startling to 
 All right. Well, then, why? In other words, is it science? Is it the fact that we have defeated some disease? We have mitigated some other disease. We have science and inoculations and modern medicine. And is that what's done it, or is there something else at work?
 
 [00:53:04] Ronald Klatz:  
-Well, there there are a lot of things at work. We have refrigeration, and because of that, we have plentiful food available. There's not this feast famine cycle.
+Well, there are a lot of things at work. We have refrigeration, and because of that, we have plentiful food available. There's not this feast famine cycle.
 
 [00:53:14] Art Bell:  
 Right.

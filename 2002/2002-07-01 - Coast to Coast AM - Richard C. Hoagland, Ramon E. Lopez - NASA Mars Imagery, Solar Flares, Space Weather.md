@@ -989,7 +989,7 @@ They weren't happening, and at that time, temperatures in the northern hemispher
 That's fair. I don't think you know. I just don't think those arguments matter much anymore. At least they shouldn't, because it's obvious we are going through, you know, a change. And from my point of view, we just need to adjust to that change with regard to where we grow certain crops and all the rest of it, and adjust the best we can because, as you pointed out, there's not a damn thing we can do about it. We're just going to have to sit here on Earth and put up with whatever happens. Basically, right?
 
 [01:18:54] Ramon E. Lopez:  
-There, there are changes going on that would be very hard for us to control. That's right. We should have more scientific study to see if there are things that we can do that can help make not make the problem worse, but at the same time, we have to recognize that the sun does vary in its output, not only of sunlight but of also magnetic fields and plasma and all the other stuff that the sun produces. And we're going to have to live with those variations.
+There are changes going on that would be very hard for us to control. That's right. We should have more scientific study to see if there are things that we can do that can help make not make the problem worse, but at the same time, we have to recognize that the sun does vary in its output, not only of sunlight but of also magnetic fields and plasma and all the other stuff that the sun produces. And we're going to have to live with those variations.
 
 [01:19:22] Art Bell:  
 Can I ask you a question? If you can't answer this, that's fine. But I'm going to ask it anyway. There are some people who believe that our government, other governments, are very well aware that there are changes underway right now, and that they are as a result of perhaps more sunlight reaching Earth. And there are concocted plans out there to modify essentially the amount of sun reaching Earth, and therefore modify our weather. That our government has and is considering, possibly even doing experiments in this area now. Have any comments on that?
@@ -1616,7 +1616,7 @@ There are other spacecraft that do that. We can measure pretty precisely what's 
 Doctor, there were also plans. The Russians had the plans, and I know we've thought of it too, of putting up gigantic mirrors, gigantic reflecting devices that could, from space, turn either specific areas or large areas of Earth from virtually from night into day. That it could be done.
 
 [02:14:47] Ramon E. Lopez:  
-In principle, you could reflect sunlight onto Earth, onto the night side, yeah, and light up areas. I don't know of any U.S. projects to do that. There, there was some research that was done in the late '70s and early '80s, of putting up big Manhattan-sized, you know, like like the island of Manhattan-sized satellites to collect up solar energy, convert it into electricity, and beam it by microwaves
+In principle, you could reflect sunlight onto Earth, onto the night side, yeah, and light up areas. I don't know of any U.S. projects to do that. There was some research that was done in the late '70s and early '80s, of putting up big Manhattan-sized, you know, like like the island of Manhattan-sized satellites to collect up solar energy, convert it into electricity, and beam it by microwaves
 
 [02:15:10] Art Bell:  
 Back to Earth. Yes,

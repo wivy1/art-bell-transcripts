@@ -976,7 +976,7 @@ Might be.
 Supposing that's us in the future. These aliens that we're talking about.
 
 [01:17:24] Art Bell:  
-There, there is some current scientific thinking that the DNA structure, ours, you know, the good old double helix,
+There is some current scientific thinking that the DNA structure, ours, you know, the good old double helix,
 
 [01:17:33] Caller 16 (Carolyn):  
 Right,
@@ -1619,7 +1619,7 @@ Without question, yeah, it was a major topic of discussion at my work today, and
 Yeah, I bet it was.
 
 [01:53:38] Caller 26 (Vince):  
-There, there was a lot of concern concerning this type of thing going on in our own backyard, as we stated earlier.
+There was a lot of concern concerning this type of thing going on in our own backyard, as we stated earlier.
 
 [01:53:46] Art Bell:  
 Well, I'm glad they got them.

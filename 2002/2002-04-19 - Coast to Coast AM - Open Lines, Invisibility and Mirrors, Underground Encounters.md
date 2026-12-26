@@ -3177,7 +3177,7 @@ Our whole our whole mission, the whole we did things, brought up aircraft that d
 When you got this vehicle up, was it obvious in any way? I mean, was it was it obvious that it was not of this earth, or at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
 
 [03:16:32] Caller 31 (Mark):  
-Right? There, there would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
+Right? There would be nothing cataloged as of ninety one. That I would say as of ninety one, and still as of two thousand and one. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
 
 [03:17:11] Art Bell:  
 Sure,

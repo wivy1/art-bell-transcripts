@@ -582,7 +582,7 @@ Oh God!
 It's pay for the trip. All right, let's dig in now. And if you would, a lot of the audience, believe it or not, will not have heard your thesis. They don't understand what you mean by the God part of the brain. So lay it out.
 
 [01:04:31] Matthew Alper:  
-Okay, just to give a basic overview, what I'm hypothesizing is that essentially that spirituality is a genetically inherited trait, that the human animal is wired to be spiritual, and that this represents the consequence of an evolutionary adaptation that emerged in our species as a coping mechanism that enabled us to survive our unique aware of our own deaths. So that basically, all religion is the consequence of an impulse that we're born with to make us believe in some kind of higher being, and through the existence of this higher being, of this spiritual realm, something that every culture from the beginning of our species has believed in, which again I'm suggesting is more than just a coincidence. That it has to do with you know our essential wiring, and again we're wired to believe in. Well, there there are three universal components to this inherent belief system. One is a belief in a higher force or power,
+Okay, just to give a basic overview, what I'm hypothesizing is that essentially that spirituality is a genetically inherited trait, that the human animal is wired to be spiritual, and that this represents the consequence of an evolutionary adaptation that emerged in our species as a coping mechanism that enabled us to survive our unique aware of our own deaths. So that basically, all religion is the consequence of an impulse that we're born with to make us believe in some kind of higher being, and through the existence of this higher being, of this spiritual realm, something that every culture from the beginning of our species has believed in, which again I'm suggesting is more than just a coincidence. That it has to do with you know our essential wiring, and again we're wired to believe in. Well, there are three universal components to this inherent belief system. One is a belief in a higher force or power,
 
 [01:05:37] Art Bell:  
 Yes,
@@ -687,7 +687,7 @@ And his name is Doctor Sadwin, and he was the chief of neuropsychiatry at Gradua
 Sure.
 
 [01:10:12] Matthew Alper:  
-And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there there are a number of cases of this. As a matter of fact, are
+And he wrote me. He sent me a whole package of pamphlets he had written on on brain on head trauma and brain trauma. That's his specialty. And he said that's amazing. My friend told me about you, and he gave me he got me a copy of your book. And all my life I've been doing these cases with head injuries, and I find that you know I've always been fascinated. Why do these people, after they get banged in the head, you know, become suddenly religious? And so there are a number of cases of this. As a matter of fact, are
 
 [01:10:44] Art Bell:  
 There are there any cases going the other way?
@@ -852,7 +852,7 @@ I've been dreaming all my life. I know what dreams are, even odd and bizarre dre
 Okay.
 
 [01:15:36] Art Bell:  
-So that means, to me, there there is something separate in us that that does eclipse the physical or is able
+So that means, to me, there is something separate in us that that does eclipse the physical or is able
 
 [01:15:45] Matthew Alper:  
 No, there actually is a part of us, okay, and this is new to you. There's a new chapter in my newest edition of the book, called "Near-Death Experiences."
@@ -1371,7 +1371,7 @@ Oh, really?
 Maybe even a little better. But you, why not conclude? Take your best shot. It's dirt to dirt. So what's the difference? A few years here and there. I'm going to live the high life. I'm going to hit a bank, take a lot of money, and go live the high life. And there will be no repercussion because I'm going to be dirt.
 
 [01:56:42] Matthew Alper:  
-Well, there there won't be eternal repercussion, no. And you know, again, it's part of the reason that this impulse was planted in us.
+Well, there won't be eternal repercussion, no. And you know, again, it's part of the reason that this impulse was planted in us.
 
 [01:56:50] Art Bell:  
 So have you ever thought about robbing a bank or doing something equally?

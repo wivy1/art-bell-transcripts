@@ -386,7 +386,7 @@ And that secrets then were imparted that the Masons or Masonry today retains?
 Yes, yes, and I think that that is quite true. And even the architecture today, which is used, architects will tell you that there is, you know, going back to the Middle Ages, there were the trades, the architectural trades, and they were called Masonic orders, and from that we get our modern-day unions and the idea of protecting the crafts. They call it craft masonry. We have something called statecraft.
 
 [00:39:39] Art Bell:  
-There, there is a new hotel in Las Vegas that is definitely a pyramid. I wonder if the Masons had anything to do with that.
+There is a new hotel in Las Vegas that is definitely a pyramid. I wonder if the Masons had anything to do with that.
 
 [00:39:46] Jordan Maxwell:  
 Well, I shouldn't be a bit surprised.
@@ -591,7 +591,7 @@ That's an interesting point. I had never really thought about that. Actually, I,
 
 We know that at that time the church, the Catholic Church, was the dominate, the dominating force, and that only the priests were allowed to be educated, and so out of that came what was called the dark, you know, the Dark Ages.
 
-And of course, with the Age of Enlightenment or the Renaissance, there there began a revolution or a rebellion against that kind of thing, and so it gave birth to a new age of enlightenment.
+And of course, with the Age of Enlightenment or the Renaissance, there began a revolution or a rebellion against that kind of thing, and so it gave birth to a new age of enlightenment.
 
 [00:53:20] Art Bell:  
 Jordan, these secrets that we talk about, that the society shares, or that the rich and powerful share, who knows? Are these documented? Are these secrets somewhere on some holy grail kept from our eyes? And if so, where do you think that somewhere is?

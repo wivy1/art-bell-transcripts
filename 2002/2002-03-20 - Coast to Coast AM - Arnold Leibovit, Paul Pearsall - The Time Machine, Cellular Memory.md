@@ -707,7 +707,7 @@ It's certainly. You already laid a number of facts, in fact, worrisome ones to m
 Well, you aren't kidding. Just think of it. You know, if the heart is capable of emitting 5,000 millivolts of electricity, the brain, 140 millivolts, and I think some people maybe a lot less than what I've been dealing with over here, but I can tell you this: the Voyager spacecraft circling around over there in Saturn sent back its energy with 10 millivolts. So if you think that that heart is not something special, we should be listening to the ancient Hawaiians, to the ancient Egyptians who used to mummify the heart and throw away the brain.
 
 [00:55:21] Art Bell:  
-Do you believe that there would be a proportionately less amount of cellular memory transference with other organs, a liver, lungs, would there be a varying amount? The way you describe the heart, very interesting. There, there might be more transference with the heart. Do you think or not?
+Do you believe that there would be a proportionately less amount of cellular memory transference with other organs, a liver, lungs, would there be a varying amount? The way you describe the heart, very interesting. There might be more transference with the heart. Do you think or not?
 
 [00:55:44] Paul Pearsall:  
 Yes, we think so, and that's an excellent research question.

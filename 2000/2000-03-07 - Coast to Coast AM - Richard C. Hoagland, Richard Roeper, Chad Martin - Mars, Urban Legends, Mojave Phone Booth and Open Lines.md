@@ -839,7 +839,7 @@ Down in Florida. Yep, who died, I think, as I recall, before all the trials were
 That's right.
 
 [00:51:10] Richard Roeper:  
-Because patients, yeah, and he, it appeared as if that had actually been the case. There was a case right here in Chicago of a man who you know had a hypodermic needle with his own AIDS-infected blood, and he was trying to inject people. So again, it's true that there there have existed these monsters who, unfortunately, were infected with the disease and then tried to exact the revenge on the world.
+Because patients, yeah, and he, it appeared as if that had actually been the case. There was a case right here in Chicago of a man who you know had a hypodermic needle with his own AIDS-infected blood, and he was trying to inject people. So again, it's true that there have existed these monsters who, unfortunately, were infected with the disease and then tried to exact the revenge on the world.
 
 [00:51:30] Art Bell:  
 But this particular story, welcome to the world of AIDS in lipstick on the mirror.

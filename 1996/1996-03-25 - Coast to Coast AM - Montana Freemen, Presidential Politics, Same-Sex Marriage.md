@@ -2342,7 +2342,7 @@ Yeah.
 Okay, it's possible because you have to remember Pascal's argument. You know, what's the danger? And if you believe in you're wrong, what do you know? You know, no big loss. But if you believe and you don't believe, and you know the Christians are right, you're out for eternity. Yep. So you might as well believe, you know, it's sort of like the cosmic insurance. And one thing about the quickening, have you ever noticed how, for some strange reason, we want to draw, like, oh, it's fate, all these, you know, random happenings, all mean something.
 
 [02:20:28] Art Bell:  
-Well, let's put it this way: there, there are a number of people I can think of whose premium for cosmic insurance ought to be much higher.
+Well, let's put it this way: there are a number of people I can think of whose premium for cosmic insurance ought to be much higher.
 
 [02:20:34] Caller 27 (Chuck):  
 Precisely. Oh, and by the way, your thumb. At first, I was thinking, "All right, shut up, quit whining." Couldn't be that bad. I take it all back.

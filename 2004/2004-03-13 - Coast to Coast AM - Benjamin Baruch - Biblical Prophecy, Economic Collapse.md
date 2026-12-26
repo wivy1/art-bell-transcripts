@@ -1577,7 +1577,7 @@ Well, that's what I've understood. I didn't check that.
 Yeah, that's going around on the internet. I haven't checked it either. But yeah, I know.
 
 [01:38:57] Benjamin Baruch:  
-You know, I'm not sure it's meaningful, but it wouldn't surprise me. At the same time, but in any event, when you look at the states that sponsor terrorism, you know, and let's be honest here and not pretend that, you know, the world is a friendly place. There there are nations that that are not pro-American, and some of them are major trading partners.
+You know, I'm not sure it's meaningful, but it wouldn't surprise me. At the same time, but in any event, when you look at the states that sponsor terrorism, you know, and let's be honest here and not pretend that, you know, the world is a friendly place. There are nations that that are not pro-American, and some of them are major trading partners.
 
 [01:39:21] Art Bell:  
 One of them is Saudi Arabia.

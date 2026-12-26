@@ -1325,7 +1325,7 @@ Hi, Art. It's Ron from Saskatoon.
 A Saskatoon, yes.
 
 [01:33:47] Caller 29 (Ron):  
-Saskatoon, yeah. Did you know there there was an accidental firing of a missile in Canada today?
+Saskatoon, yeah. Did you know there was an accidental firing of a missile in Canada today?
 
 [01:33:54] Art Bell:  
 No.

@@ -2954,7 +2954,7 @@ That's what you're talking about.
 But the same thing's happening with this guy. The House has no vote on this. This is already cut and dried. It's on a fast track. And
 
 [02:44:15] Art Bell:  
-Well, there there will be X number of hours of debate in the House. of debate in the House, hours of debate in the Senate, and that'll be it.
+Well, there will be X number of hours of debate in the House. of debate in the House, hours of debate in the Senate, and that'll be it.
 
 [02:44:21] Caller 48:  
 And they can't take this thing out with the Washington Post. They're giving them millions and all that. They don't want that in there, and they're going to try and stop it in the Senate. But what I wanted to tell your listeners is, if they think, well, if these guys, they can't take out anything about abortion. Don, that's all peanuts. These guys are worried about taxes, jobs, national defense, and cutting the budget. This other stuff is all sideshows. Now, when they go through this and they do it right, when they bring up this Contract for America, these certain things that they're bringing up, 75 to 85% of the people back all these things. And when they bring this out, and Gingrich will, and I don't think Dooley is very good. He placates this Clinton. I think this Phil Gramm would be a great man for president. The guy he speaks slow, and he brings out his point.

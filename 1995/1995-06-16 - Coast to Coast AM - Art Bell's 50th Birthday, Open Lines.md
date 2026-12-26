@@ -2022,7 +2022,7 @@ Oh no, I know there are.
 Oh, there are real life vampires.
 
 [02:02:35] Art Bell:  
-Oh yeah, after Anne Rice's last movie, was it Anne Rice? I think it is Vampire Lestat, right? There, there are all kinds of people out there-guys who actually went after the girlfriends and vampired them, and bit their necks and all that stuff. If that's a vampire.
+Oh yeah, after Anne Rice's last movie, was it Anne Rice? I think it is Vampire Lestat, right? There are all kinds of people out there-guys who actually went after the girlfriends and vampired them, and bit their necks and all that stuff. If that's a vampire.
 
 [02:02:52] Caller 26 (Robert):  
 Now I read the book Vampire Lestat.

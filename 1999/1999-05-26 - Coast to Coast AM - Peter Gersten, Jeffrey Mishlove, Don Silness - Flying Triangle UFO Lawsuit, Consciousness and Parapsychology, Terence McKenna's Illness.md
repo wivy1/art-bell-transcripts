@@ -2391,7 +2391,7 @@ I believe that.
 Mm-hmm. Seems very reasonable. Then there better be time travelers, or how much of a real future do we have? Either one of you?
 
 [03:10:33] Jeffrey Mishlove:  
-There, there are a number of paradoxes when it comes to time travel, and it sometimes has occurred to me that they're coming from the future because and they're coming to this point right now because we're at a very crucial juncture right now. We might care through carelessness or through lack of attention, lack of focus. We might destroy ourselves, and if we do that, then they won't even exist in the future.
+There are a number of paradoxes when it comes to time travel, and it sometimes has occurred to me that they're coming from the future because and they're coming to this point right now because we're at a very crucial juncture right now. We might care through carelessness or through lack of attention, lack of focus. We might destroy ourselves, and if we do that, then they won't even exist in the future.
 
 [03:11:00] Art Bell:  
 Maybe that's why we're not finding time travelers for proof positive. Isn't that a little worries?

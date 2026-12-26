@@ -86,7 +86,7 @@ I was thirty-three. Thirty-three. Thirty-three, and it it that was in 1954.
 And when did you first encounter, as a young priest? How did you encounter anybody who was possessed? I know you have done. How many exorcisms have you done?
 
 [00:14:56] Malachi Martin:  
-I've done thousands of minor exorcisms, And about a couple of hundred major ones. Major ones, in duration and in intensity, are difficult, very difficult, and there there are far fewer than the thousands of exorcisms you do every year. Exorcisms against various ailments, like for instance persecution, a complex where you're really being obsessed by a devil or a demon, or alcoholism, or or or or or it says the human ills. The list is enormous. Now I first of all came across it in Cairo. That was the first time that I assisted at an exorcism. Cairo,
+I've done thousands of minor exorcisms, And about a couple of hundred major ones. Major ones, in duration and in intensity, are difficult, very difficult, and there are far fewer than the thousands of exorcisms you do every year. Exorcisms against various ailments, like for instance persecution, a complex where you're really being obsessed by a devil or a demon, or alcoholism, or or or or or it says the human ills. The list is enormous. Now I first of all came across it in Cairo. That was the first time that I assisted at an exorcism. Cairo,
 
 [00:15:45] Art Bell:  
 Egypt.

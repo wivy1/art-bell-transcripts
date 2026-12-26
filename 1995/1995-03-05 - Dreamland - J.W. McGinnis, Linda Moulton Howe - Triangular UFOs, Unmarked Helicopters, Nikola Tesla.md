@@ -535,7 +535,7 @@ All right, I'll look forward to that, and I'll- I'll make-
 I'll give you those- I'll give you those frequencies because I guess you're right. People ought to know about them. But this is something that we have a number of satellites, for instance, that they're constantly bombarding everything beneath them with a radio signal, and some of it can be harmful and can be persuasive. It can change your behavioral pattern.
 
 [00:47:20] Art Bell:  
-All right, now there there is a great controversy, Mr. McGinnis, in America now about just the regular carriers of electricity, and people are suggesting that it may cause cancer.
+All right, now there is a great controversy, Mr. McGinnis, in America now about just the regular carriers of electricity, and people are suggesting that it may cause cancer.
 
 [00:47:34] J.W. McGinnis:  
 Well, absolutely, you're talking about electromagnetic fields.

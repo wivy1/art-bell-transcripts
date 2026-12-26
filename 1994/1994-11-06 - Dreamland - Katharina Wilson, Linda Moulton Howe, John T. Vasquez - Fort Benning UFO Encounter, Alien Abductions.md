@@ -1585,7 +1585,7 @@ Oh, I would say once a month, sometimes more. Maybe two or three months without 
 What have you tried to do to prevent it?
 
 [01:59:04] Katharina Wilson:  
-I have. I pray every day, which is not something I did prior to 1987. I believe in a God force, and when I feel low and I feel down, or I'm just tired of it, you know, I pray, and I focus on the creative force, and you know, although I want the truth, and I know that the truth might be painful, there there are times when I'm tired of the deception, and I know I have free will, and I don't give them permission.
+I have. I pray every day, which is not something I did prior to 1987. I believe in a God force, and when I feel low and I feel down, or I'm just tired of it, you know, I pray, and I focus on the creative force, and you know, although I want the truth, and I know that the truth might be painful, there are times when I'm tired of the deception, and I know I have free will, and I don't give them permission.
 
 You know, I don't lie in bed at night and say, "Okay, come get me. I'm in the mood." I don't do that. You know, that's not how it works. And I do want the truth, and you know, I don't know in the end what is really going to take place.
 

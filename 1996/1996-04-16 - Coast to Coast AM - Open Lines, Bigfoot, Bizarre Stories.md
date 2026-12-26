@@ -1558,7 +1558,7 @@ Right?
 And what has been strange? Some people have reported coming across footprints, oddly enough, with a three-toe signature instead of, you know, a normal five-toe, which has always been associated with Bigfoot. But like I say, there have been different stories floating around the swamp areas.
 
 [01:26:35] Art Bell:  
-Yeah, there there have been so many reports that I am fairly convinced there is something out there. This man's story that I heard a little while ago. What did you think of it, sir?
+Yeah, there have been so many reports that I am fairly convinced there is something out there. This man's story that I heard a little while ago. What did you think of it, sir?
 
 [01:26:43] Caller 21 (Sky):  
 Well, like I say, if I had to guess, I would say you know, 60%, you know, maybe a little better, more believable than not.

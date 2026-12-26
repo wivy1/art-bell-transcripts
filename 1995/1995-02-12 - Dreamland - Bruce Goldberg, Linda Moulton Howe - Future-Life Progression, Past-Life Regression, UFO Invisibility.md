@@ -792,9 +792,9 @@ Slumming? Did you say slumming?
 Yes.
 
 [01:07:37] Bruce Goldberg:  
-Well, yes. I mean, there there are times when, for example, I had a woman I just saw from Northern California who was actually being. She was influenced by the spirit of her late husband in a previous life, who was actually trying to dominate her and causing her all kinds of problems with her current husband, as well as drinking all kinds of other things. And all it was an attempt at a past life possession, which of course doesn't work very well. 
+Well, yes. I mean, there are times when, for example, I had a woman I just saw from Northern California who was actually being. She was influenced by the spirit of her late husband in a previous life, who was actually trying to dominate her and causing her all kinds of problems with her current husband, as well as drinking all kinds of other things. And all it was an attempt at a past life possession, which of course doesn't work very well. 
 
-But sure, there there are entities that float around. There are no real demons or evil spirits per se. What there are are poltergeists or ghosts or astral bodies, as we call them, that simply have not reincarnated and they simply hang around. Sometimes they annoy people. Sometimes they just simply are wandering and troubled spirits. 
+But sure, there are entities that float around. There are no real demons or evil spirits per se. What there are are poltergeists or ghosts or astral bodies, as we call them, that simply have not reincarnated and they simply hang around. Sometimes they annoy people. Sometimes they just simply are wandering and troubled spirits. 
 
 But you made a comment before which ties into this, which I want to reinforce again. This is a very serious one. When you said that, I don't know who it was, and I don't really want to know who it was. But that person who said that, when you see the white light, go to the darkness.
 
@@ -962,7 +962,7 @@ And that is apparently one of the theories that I put forth in Past Lives, Futur
 And this is an example of light people regressions occur in between 3 to 5% of the regressions. If anybody does this a lot, they're going to have these come up, and this is the one of the explanations as as the extraterrestrial origin of all of us. So technically, none of us are purebred. We're all extraterrestrial in our energy, in our origin.
 
 [01:20:26] Art Bell:  
-Oh, all right. When somebody is possessed, remember Linda Blair. Certainly, The Exorcist is a placebo. That's right. But there there are real possessions or what seem to be real possessions. Right. What's happening? What what is that?
+Oh, all right. When somebody is possessed, remember Linda Blair. Certainly, The Exorcist is a placebo. That's right. But there are real possessions or what seem to be real possessions. Right. What's happening? What what is that?
 
 [01:20:42] Bruce Goldberg:  
 Well, what that is again, as I mentioned before, it's what it is. Is a - let's assume that you are an entity. You you die. You clinically die, and instead of reincarnating, you're maybe you die traumatically, physical illness, or a car accident, or something like that. So what you're doing is now you're a troubled spirit. You don't want to enter into that white light because, like some people have said before, you know some people say, oh the white light is evil. That's dangerous. Satan's behind it. You know, it's almost like the Saturday Night Live Church Lady routine here. You know, well what happens here is that so people don't enter the white light. Now they hang around as a poltergeist or a troubled spirit, and then they say, you know I don't really want to be this way. Well there's a body over there. Maybe it's a loved one. Maybe it's someone they knew. Maybe just isn't. Maybe you just in the way, and they simply kind of attach themselves to you just like a parasite would be hooked up into your intestinal tract, and they stay with you until they're exorcised away.
@@ -1202,7 +1202,7 @@ More importantly, what's really important on my level here, I feel, is not just 
 In the field of psychotherapy, you know, I was at a psychology meeting, and one of my colleagues was very conventional, very, very conservative, and very anti what I do. He says, you know, he says I don't really like what you're doing. I don't believe it. And I said, well, you know, you’re entitled to your opinion, but you know, you must understand that out of all the 250 plus divisions of the American Psychological Association, the only division that's backed by a hard science is this field. Quantum physics, as hard as it is for people to understand, is a hard science, and that's what demonstrates the space-time continuum, the parallel universes, and all aspects of going back and forward in time.
 
 [01:37:17] Art Bell:  
-Yes, but doctor, there there was a day not very long ago when somebody like you would have been professionally burned at the stake.
+Yes, but doctor, there was a day not very long ago when somebody like you would have been professionally burned at the stake.
 
 [01:37:23] Bruce Goldberg:  
 Oh sure, sure. That would have been about 30 or 40 years ago.

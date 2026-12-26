@@ -1831,7 +1831,7 @@ But the other is adventure, and the third, I suppose, is doing something, you kn
 And you had fun doing it too, didn't you?
 
 [01:27:22] Art Bell:  
-Oh God, I had a blast. I really had a blast. Unfortunately, I can't talk about it all because there there are some really good stories. And unfortunately, I had to hang up my pirate hat. I've got too many FCC licenses, and I've got too much to lose now, career-wise. You know, being a syndicated talk show host and all that.
+Oh God, I had a blast. I really had a blast. Unfortunately, I can't talk about it all because there are some really good stories. And unfortunately, I had to hang up my pirate hat. I've got too many FCC licenses, and I've got too much to lose now, career-wise. You know, being a syndicated talk show host and all that.
 
 [01:27:42] Pat Murphy:  
 I think what the pirates have found the commercial broadcasters have lost is that they're having a lot of fun doing this, and I think it not only spreads over to the listeners. I enjoy listening to it.

@@ -469,7 +469,7 @@ Well, that's pretty fascinating. You know, the Meier photos are wonderful, but h
 That's right.
 
 [00:40:23] Randolph Winters:  
-And so for years we've always argued, you know, did he fake them? Does he know something the rest of us don't know? There, there hasn't been anybody else take those photos of those kinds of crafts to back up his claims?
+And so for years we've always argued, you know, did he fake them? Does he know something the rest of us don't know? There hasn't been anybody else take those photos of those kinds of crafts to back up his claims?
 
 And now here in Florida, just a few months ago, while I'm down there giving the talk, a man comes forward and tells me that he's been having contact with the Pleiadians for 29 years. That his contacts have gone on for a long period of time, all throughout the Meier contacts, he was aware of it, and he opens up his photo album and proceeds to start showing me some of his photos, some of which you've got there, and I'm again kind of blown away because here again we've got photos of the same craft, the Pleiadian ships, the round saucer type, the small telemeter craft, even their time travel craft with its unusual edges and so forth around it.
 

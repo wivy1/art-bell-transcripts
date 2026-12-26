@@ -386,7 +386,7 @@ Yes, one would hope that I would have, and you know, really, the magic about bio
 No catch. No catches, Joe. That you found really.
 
 [00:38:57] Joe Jobe:  
-You know there, there are strengths and weaknesses to everything, you know. Right? It comes down to economics. As it becomes more and more economical, and you know, customers have to use it. People have to use it. But you know, this isn't a this. People get excited about it when they first learn about it because they think this is so great. Why have I heard about it before?
+You know there are strengths and weaknesses to everything, you know. Right? It comes down to economics. As it becomes more and more economical, and you know, customers have to use it. People have to use it. But you know, this isn't a this. People get excited about it when they first learn about it because they think this is so great. Why have I heard about it before?
 
 [00:39:23] Joe Jobe:  
 The truth of the matter is that Rudolf Diesel, Doctor Christian Rudolf Carl Diesel, who invented the diesel engine, and he exhibited his first diesel engine in 1900 at the World's Fair in Paris. It was running on peanut oil.

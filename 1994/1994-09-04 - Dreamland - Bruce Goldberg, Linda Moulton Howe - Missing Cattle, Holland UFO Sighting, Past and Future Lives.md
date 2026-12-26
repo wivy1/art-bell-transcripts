@@ -1004,7 +1004,7 @@ Perfectly safe. And like I say, the out-of-body experience tape is a very compli
 And have you had some experiences that that that have you had out-of-body experiences that you can recall, Jennifer, that you're referring to?
 
 [01:36:02] Caller 6 (Jennifer):  
-No, no. Well, actually, there there was one experience, and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and saw everything in kind of a different way.
+No, no. Well, actually, there was one experience, and I don't know if you would call it an astral thing, but I did have one experience where I was doing some pretty heavy thinking about nature and the earth, and I felt, you know, I had my eyes closed, and I felt like I had just zoomed away from the earth and saw everything in kind of a different way.
 
 [01:36:27] Bruce Goldberg:  
 Well, that that's what you but that that's what you're describing. What you're describing isn't— that's one of the characteristics of a near-death experience. You may not have heard the earlier caller who was watching an eclipse on their rooftop.

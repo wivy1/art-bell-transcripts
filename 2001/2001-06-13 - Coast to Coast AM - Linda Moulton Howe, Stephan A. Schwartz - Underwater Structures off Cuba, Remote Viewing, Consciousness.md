@@ -1612,7 +1612,7 @@ I know.
 It's worthless. I don't. I think they ought to just throw them all in the lake somewhere.
 
 [02:27:31] Art Bell:  
-Hey, I'm with you. There there ought to be a bounty on the damn things.
+Hey, I'm with you. There ought to be a bounty on the damn things.
 
 [02:27:34] Caller 7 (Kevin):  
 No doubt about it.

@@ -914,7 +914,7 @@ Stuff comes out.
 Yes.
 
 [01:25:55] Moira Timms:  
-So apparently there there are internal dynamics with the rotation of the planet. So Etna is simply the point opposite the major subduction zone.
+So apparently there are internal dynamics with the rotation of the planet. So Etna is simply the point opposite the major subduction zone.
 
 [01:26:04] Art Bell:  
 No, no, no question about it. I no, my question went more to would you inquire of them why they would dispense this information to what end?

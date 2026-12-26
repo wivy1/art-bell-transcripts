@@ -674,7 +674,7 @@ Well, we do. Well, we know we have them.
 So the second group of terrorists had a had an entirely different agenda. Now this group of terrorists were all religious terrorists. They belong to Al Qaeda, which means the foundation, and the foundation is a religious foundation. Interesting enough, Al Qaeda was actually founded by a Palestinian, Palestinian academician. Hamas, Hezbollah, and Islamic Jihad, and there really isn't any difference between any of these groups. In fact, one of the great travesties that we have in reporting in America is that we want to identify Al Qaeda as our principal villain, and we then try to take organizations like this Indonesian organization, Islamia, and we want to say they are they are the Al Qaeda wing in Indonesia. That's nonsense.
 
 [01:12:50] Art Bell:  
-Well, there there must be some difference because for Al Qaeda, the United States was and is a target. For these other groups, frequently it's just the Israelis. So, Al Qaeda's branched out a bit.
+Well, there must be some difference because for Al Qaeda, the United States was and is a target. For these other groups, frequently it's just the Israelis. So, Al Qaeda's branched out a bit.
 
 [01:13:03] Craig Winn:  
 I, yes, clearly they they have different differing fields of interest, but they aren't... they are all singing from the same hymnal.
@@ -941,7 +941,7 @@ Okay, it could be called against other Islamics that have perhaps lost the path.
 Yes. Well, but what it has to be is it has to be in Allah's cause. Allah's cause is defined as two different things. One is subduing the disbelievers, the non-Muslims, and this is the really the most frightening part. If you are a what you may want to call a Christmas and Easter Muslim, if you will, if you're a Muslim that doesn't know your scriptures very well, or if you're a peace-loving person and happen to be a Muslim, is that Allah's greatest enemy, according to the Quran, is not us disbelieving infidels; it's peaceful Muslims. The Medina Surahs, the last revealed, the last twenty-four, are very explicit in describing the difference between a good Muslim and a bad Muslim from Allah's perspective, and he says that a bad Muslim is one who does not leave their home to fight jihad in His cause. He calls them a hypocrite, and he says they're the most vile of creatures, the worst of animals, and the hottest places in hell are reserved for the peaceful Muslims. Well, if you're a peaceful Muslim, your God doesn't like you very much.
 
 [01:36:19] Art Bell:  
-Well, then I don't mean to be flippant, but then there, there are plenty of those around. So why aren't they going after them, and why are they coming after us?
+Well, then I don't mean to be flippant, but then there are plenty of those around. So why aren't they going after them, and why are they coming after us?
 
 [01:36:27] Craig Winn:  
 They have been going after them. In fact, when they blew up the UN building in Iraq, that's what they were doing. When they went in and blew up the mosque in Iraq here a couple of days ago, that's what they were doing.

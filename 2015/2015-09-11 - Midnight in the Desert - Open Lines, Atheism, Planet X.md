@@ -2770,7 +2770,7 @@ Yeah.
 Yeah.
 
 [02:08:45] Caller 31 (Jarek):  
-So I guess there there must be a force which designs human being or life in general. I guess.
+So I guess there must be a force which designs human being or life in general. I guess.
 
 [02:08:54] Art Bell:  
 Well, you've got the best argument so far, frankly.

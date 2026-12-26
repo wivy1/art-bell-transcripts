@@ -2236,7 +2236,7 @@ Apparently very well stocked.
 Very well stocked.
 
 [02:15:36] Art Bell:  
-But there there is an end to it somewhere. Sure.
+But there is an end to it somewhere. Sure.
 
 [02:15:38] Caller 37 (Carolyn):  
 I sure hope so. And about that fellow that called from Seattle,

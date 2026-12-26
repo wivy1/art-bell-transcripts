@@ -772,7 +772,7 @@ Well, that could be. Yeah. As Art knows, I try to stay out of the religious aspe
 Well, I'm open-minded myself. I believe in Jesus Christ, but I still am open-minded to these UFOs and what have you. But I'll stand by here and listen a little bit more of this program, or watch it on television-is what I'm doing through the satellite. So I appreciate the call.
 
 [01:13:41] Art Bell:  
-All right, all right, sir. We appreciate your call. Thank you very much. It is inevitable that people want to mix the religious aspect into it somehow, and there there really is a mix. It's just that when we get down to talking about it, it really gets a lot of people angry, which is exactly why exactly why the government won't release all this information, isn't it?
+All right, all right, sir. We appreciate your call. Thank you very much. It is inevitable that people want to mix the religious aspect into it somehow, and there really is a mix. It's just that when we get down to talking about it, it really gets a lot of people angry, which is exactly why exactly why the government won't release all this information, isn't it?
 
 [01:14:06] John Lear:  
 Exactly, it's tough to talk about it. Irritates a lot of people. A lot of people have grown up with that belief, and they really believe it, and it just could cause a lot of problems. So I, you can see their point of view of not opening the door in the first place.

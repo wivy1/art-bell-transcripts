@@ -1617,7 +1617,7 @@ I can't answer that from definitive knowledge.
 I understand.
 
 [01:55:08] Edgar Mitchell:  
-But sooner sooner or later there's going to be. There may very well have been, but I don't know of any official experiment for that. There, there may be just an extension of what aviators always talked about: the mile high club. You're getting up there, hundred miles high.
+But sooner sooner or later there's going to be. There may very well have been, but I don't know of any official experiment for that. There may be just an extension of what aviators always talked about: the mile high club. You're getting up there, hundred miles high.
 
 [01:55:26] Art Bell:  
 I think it would be irresistible, wouldn't you?
@@ -1818,7 +1818,7 @@ Oh.
 One of the producers, he does a marvelous job. He also did the Indiana Jones series and Star Wars trilogy. He was involved with all of that, so he's a marvelous producer that helped to do some of our work. And we're trying to do some of this work around what's coming out of this new approach to science and to mystical approaches.
 
 [02:12:20] Art Bell:  
-Well, there there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May 7th, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
+Well, there is certainly a lot suddenly happening. Your statements, those that are going to be interestingly made May 7th, which is the date your book is coming out, I know by by Gordon Cooper, on Paranormal Borderline, apparently some incredible statements coming. I don't have a full text, but the people that do have told me they're amazing statements, and a lot of people would say the things you have said, that Gordon Cooper will say, and others, are all leading up to something. That it's a slow sort of preparation. That's the way people feel, and that motion pictures are adding to that. You know, Independence Day coming up, the big movie, the whole thing. That all of this is leading to a sort of crescendo of information when there'll be some big revelation. Do you think that may be?
 
 [02:13:08] Edgar Mitchell:  
 Well, we're in an evolutionary universe. This is a major point I make in the book. We're evolving. We're continuously changing. We're continuously innovating. And what I believe is happening is that on our Earth, evolution is coming under our conscious control. And as a result, it's a new order of things. It's a new paradigm for the way we operate. In other words, the future of Earth is in our hands.

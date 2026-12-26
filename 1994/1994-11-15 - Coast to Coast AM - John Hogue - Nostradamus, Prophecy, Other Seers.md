@@ -666,7 +666,7 @@ Well, I would say it was my first very strong, one of my first very strong taste
 So it was a raised consciousness.
 
 [01:08:54] John Hogue:  
-It was, yes, it was, it was an awakening, and it was a glimpse of what is possible. And in a way, since the experience, if it has made it much easier to deal with the trials and tribulations of life, because - but the effort is for me to remember that there, there was this. I only have a taste of it as a memory now in my conscious state.
+It was, yes, it was, it was an awakening, and it was a glimpse of what is possible. And in a way, since the experience, if it has made it much easier to deal with the trials and tribulations of life, because - but the effort is for me to remember that there was this. I only have a taste of it as a memory now in my conscious state.
 
 [01:09:18] Art Bell:  
 What a shame!

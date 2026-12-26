@@ -3036,7 +3036,7 @@ Right.
 So that is initially what happened here, and
 
 [03:13:23] Art Bell:  
-There is, Diane, a syndrome that occurs in a high-speed chase, particularly one as violent and dangerous as the one- this one, and that is that is like it's almost like shooting at a cop. I mean, they in effect were risking those lives, and there were there was a million terrible things that happened, and a million reasons for the cops to be highly ticked off at the driver and the other person in that vehicle. There there were lots of good reasons, but not in the end, I am good enough to justify a beating when you had submission otherwise.
+There is, Diane, a syndrome that occurs in a high-speed chase, particularly one as violent and dangerous as the one- this one, and that is that is like it's almost like shooting at a cop. I mean, they in effect were risking those lives, and there were there was a million terrible things that happened, and a million reasons for the cops to be highly ticked off at the driver and the other person in that vehicle. There were lots of good reasons, but not in the end, I am good enough to justify a beating when you had submission otherwise.
 
 [03:14:02] Caller 38 (Diane):  
 Another thing is the woman that was in the truck. They think now was involved with the smuggling.

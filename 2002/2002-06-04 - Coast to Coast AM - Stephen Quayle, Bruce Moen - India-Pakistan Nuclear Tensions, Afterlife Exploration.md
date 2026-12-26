@@ -1100,7 +1100,7 @@ Perhaps some night we'll do a whole show on your wildest dreams. It's a very int
 I would agree that that that specific incident you're talking about, I don't want those guys living in a place like that.
 
 [01:28:02] Art Bell:  
-That was just the worst, but I mean, there there might be somebody else who believes that if you kill somebody and cannibalize them and eat them, you take on the power of their soul, and so that is their belief system. Therefore, that's what they get.
+That was just the worst, but I mean, there might be somebody else who believes that if you kill somebody and cannibalize them and eat them, you take on the power of their soul, and so that is their belief system. Therefore, that's what they get.
 
 [01:28:20] Bruce Moen:  
 And, and in that specific case, what they may get is to, upon death, enter an area populated entirely by people who share that belief, who, who are running around killing and cannibalizing people. You may end up living in a, in a, in a- you might call a cannibal's hell, a place where-
@@ -1694,7 +1694,7 @@ Thank you, Art.
 Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce, I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
 
 [02:10:24] Bruce Moen:  
-Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she, you know, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is, which is very good. But there are more things to know. Things like our beliefs can, can affect how we perceive over there and what we perceive over there.
+Well, Art, there is quite a bit more to it. Certainly, as Jenny just described, she, you know, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is, which is very good. But there are more things to know. Things like our beliefs can, can affect how we perceive over there and what we perceive over there.
 
 [02:10:52] Art Bell:  
 Mm-hmm.

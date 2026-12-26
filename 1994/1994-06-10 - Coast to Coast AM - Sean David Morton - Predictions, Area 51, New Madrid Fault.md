@@ -2393,7 +2393,7 @@ I respect this guy tremendously, but you know, I have to say that you know I stu
 And now, the United States is yeah our country is being invaded by Eastern religions, and I'm afraid your friend there is influenced by Eastern religions because the Christian Bible doesn't talk about.
 
 [03:01:16] Art Bell:  
-Well, I think there is absolutely no question about the fact that there there is that influence. We've been listening to it all night.
+Well, I think there is absolutely no question about the fact that there is that influence. We've been listening to it all night.
 
 [03:01:21] Caller 23 (Bob):  
 Well, you know, when you play with the Ouija board, you're not gonna you're not gonna get the.

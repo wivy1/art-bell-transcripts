@@ -1273,7 +1273,7 @@ You know,
 Yeah, it's been a long time since a really serious mass protest in this country, actually.
 
 [02:20:41] Caller 6 (Bruce):  
-Yeah, well, you know, I mean, since Vietnam, I guess a lot of people might feel that there hasn't been much to protest against. But right, you know, I think that there there are a lot of things that people should be upset about, and I'm glad to see that you know that there are people that are willing to get out in the streets and say, "Hey, wait a minute."
+Yeah, well, you know, I mean, since Vietnam, I guess a lot of people might feel that there hasn't been much to protest against. But right, you know, I think that there are a lot of things that people should be upset about, and I'm glad to see that you know that there are people that are willing to get out in the streets and say, "Hey, wait a minute."
 
 [02:21:03] Art Bell:  
 Well, what's sad about this is that, again, just the violence is being covered for the most part in the media. All the news clips I see show people and violence and all the rest of it. When that was just a teeny weeny portion of what went on, the big issues are not being talked about. Well,

@@ -38,7 +38,7 @@ Yes, sir.
 Well, we're in Texas. All right, good. This is pretty frightening stuff. What is it that you think is going to happen, Larry? And when is it going to happen? And what will it do?
 
 [00:09:42] Larry Wilson:  
-Well, Art, in a nutshell, I've come to the conclusion that there there is an end to the world as we know it, and it's and the events that lead up to the end and the establishment of God's kingdom. There are a series or a sequence of events described in the Book of Revelation, as I have come to understand it. Let me go back a little ways and tell you that in 1988, I concluded that the Earth was going to be impacted by two, a binary pair asteroid impacts.
+Well, Art, in a nutshell, I've come to the conclusion that there is an end to the world as we know it, and it's and the events that lead up to the end and the establishment of God's kingdom. There are a series or a sequence of events described in the Book of Revelation, as I have come to understand it. Let me go back a little ways and tell you that in 1988, I concluded that the Earth was going to be impacted by two, a binary pair asteroid impacts.
 
 [00:10:35] Art Bell:  
 Larry, these are incredible statements, and I've been neglectful. I probably should have done it. I don't know that I've got a good strict bio on you. What is your background?

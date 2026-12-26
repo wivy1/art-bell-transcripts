@@ -270,7 +270,7 @@ Excuse me.
 How, in other words, I guess I'm asking. Others might say they went up there and saw something that was a UFO. You're saying you've classified them as military. How have you done that?
 
 [00:26:51] Glenn Campbell:  
-Well, the most common. There are several common UFOs, but what people interpret as UFOs. Now there there are certainly UFOs, things that I cannot explain. But the things that I can explain are magnesium flares. These are extremely bright orange balls that hang in the sky for 5 or 10 minutes at a time, and then then go out. And people report them as possibly jumping around in very small jumps. But in reality, these are connected with the bombing exercises and ground exercises on the Nellis Range.
+Well, the most common. There are several common UFOs, but what people interpret as UFOs. Now there are certainly UFOs, things that I cannot explain. But the things that I can explain are magnesium flares. These are extremely bright orange balls that hang in the sky for 5 or 10 minutes at a time, and then then go out. And people report them as possibly jumping around in very small jumps. But in reality, these are connected with the bombing exercises and ground exercises on the Nellis Range.
 
 [00:27:25] Art Bell:  
 All right, that makes sense.
@@ -924,7 +924,7 @@ Absolutely, this is no different than humans have been all through the generatio
 An article of faith, and that's just like a religion, and that's not far from a cult. Indeed. And there are some out there who say they are ufologists, who might almost be thought of as cult leaders.
 
 [01:14:06] Glenn Campbell:  
-That's right, but a cult leader can only can only work if there there are willing followers, and there certainly are plenty of willing followers. This is something that Area 51 has taught me, that there are people, there are certainly skeptics out there, people who will disbelieve no matter what. But there's also the true believers who will believe no matter what, and they will believe anything connected with UFOs.
+That's right, but a cult leader can only can only work if there are willing followers, and there certainly are plenty of willing followers. This is something that Area 51 has taught me, that there are people, there are certainly skeptics out there, people who will disbelieve no matter what. But there's also the true believers who will believe no matter what, and they will believe anything connected with UFOs.
 
 [01:14:30] Art Bell:  
 All right, Glenn, stay right there. We'll be right back to you. I have seen one. Of that, I know it. It gives me no sort of faith in anything, but I do know what I saw. We'll be back with more from the High Desert in a moment. This is CBC.
@@ -1505,7 +1505,7 @@ Okay. You're not going to like what I've got to tell you.
 Okay.
 
 [01:40:53] Caller 15 (the Professor):  
-And it's, it's not real good. There there are no aliens. Okay. And the closer I look into it, the more proof I have found.
+And it's, it's not real good. There are no aliens. Okay. And the closer I look into it, the more proof I have found.
 
 There is an intelligence that is working in a great number of directions. And I will be ridiculed and mocked and whatever. And I really don't care. But this intelligence is working in so many different avenues. And G. Gordon Liddy said it is not coming together at a central point. However, I happen to know it is.
 

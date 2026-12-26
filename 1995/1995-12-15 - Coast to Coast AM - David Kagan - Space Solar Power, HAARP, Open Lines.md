@@ -1844,7 +1844,7 @@ Well, in fact, birds use the cumulus clouds to determine where they're going to 
 Okay, so your point is.
 
 [02:21:53] Caller 10:  
-My point is, is this, is that when you have a system of that high power, there there is no way that you're not going to have radiational heating at the ground, within the atmosphere, within that cone of heating, where you're not going to have severe updrafting, and most likely you're going to generate thunderstorms.
+My point is, is this, is that when you have a system of that high power, there is no way that you're not going to have radiational heating at the ground, within the atmosphere, within that cone of heating, where you're not going to have severe updrafting, and most likely you're going to generate thunderstorms.
 
 [02:22:14] Art Bell:  
 I couldn't agree more.

@@ -302,7 +302,7 @@ Well, the local sports team was down in Dallas, and they were doing coverage of 
 Right?
 
 [00:31:14] Caller 3 (Joe):  
-And there there was this local sports girl, and I'm not going to say any names or anything.
+And there was this local sports girl, and I'm not going to say any names or anything.
 
 [00:31:21] Art Bell:  
 Thank you.

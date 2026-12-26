@@ -565,7 +565,7 @@ And anyway, when I to get around to the connection that we have between these be
 Well, if you believe in the regular creation theory, which we, or the evolutionary theory, which we came from a pond as fish and waddled up on the surface, and we evolved from there. That would make sense because it would if we would see the connections with ourselves and reptiles.
 
 [00:52:42] Art Bell:  
-All right. Well, thankfully, there there appears no further connection. For I feel no draw to go out by my porch light where there's lots of bugs, you know, and thrust my tongue out and grab a few of them.
+All right. Well, thankfully, there appears no further connection. For I feel no draw to go out by my porch light where there's lots of bugs, you know, and thrust my tongue out and grab a few of them.
 
 [00:52:53] John Rhodes:  
 A forked tongue, I'm sure.

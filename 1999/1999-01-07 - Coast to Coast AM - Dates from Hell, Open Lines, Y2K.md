@@ -2044,7 +2044,7 @@ Right, I understand.
 Anybody wants one.
 
 [01:33:15] Caller 23 (Wayne):  
-Exactly, exactly. But occasionally there there are people that have no idea that they have an eight hundred number availability to them. So I just give them the eight hundred number and let their friends call them for free.
+Exactly, exactly. But occasionally there are people that have no idea that they have an eight hundred number availability to them. So I just give them the eight hundred number and let their friends call them for free.
 
 [01:33:25] Art Bell:  
 Now that is a little odd. You mean they had no idea it was an eight hundred number?

@@ -2628,7 +2628,7 @@ Yes, he was the he's the Home Office pathologist that that works here in the UK.
 And while he did complain about some blurriness in the film at a couple points, he said the brain that was exposed looked to him, well his words. However, he says the appearances were not those of a human brain.
 
 [02:31:49] Ray Santilli:  
-That's right. So there there are many things about the creature that are strange. You know, it's not just the brain. You know, you have to remember that that Doctor Doctor Milroy is a professional and he's an academic. You know, you can't expect these people to go as far as saying you know this is an alien creature because you know their reputation is at stake. They go as far as they can. Report, although he doesn't say this creature is an ET or an alien, you know, he's gone as far as he professionally can.
+That's right. So there are many things about the creature that are strange. You know, it's not just the brain. You know, you have to remember that that Doctor Doctor Milroy is a professional and he's an academic. You know, you can't expect these people to go as far as saying you know this is an alien creature because you know their reputation is at stake. They go as far as they can. Report, although he doesn't say this creature is an ET or an alien, you know, he's gone as far as he professionally can.
 
 [02:32:14] Art Bell:  
 Yes,

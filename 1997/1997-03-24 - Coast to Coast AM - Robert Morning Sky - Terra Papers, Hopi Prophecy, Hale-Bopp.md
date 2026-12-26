@@ -620,7 +620,7 @@ If it occurred a year ago, then it was very likely the comet Hyakutake that she 
 Right.
 
 [01:34:33] Robert Morning Sky:  
-There, there are two parts to it. One is delicate. But first, I got to say, I was on the circuit for a full year. I did 48 appearances in 52 weeks.
+There are two parts to it. One is delicate. But first, I got to say, I was on the circuit for a full year. I did 48 appearances in 52 weeks.
 
 [01:34:45] Art Bell:  
 Right.

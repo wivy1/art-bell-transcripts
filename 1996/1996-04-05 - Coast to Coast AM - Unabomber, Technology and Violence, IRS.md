@@ -2439,7 +2439,7 @@ Well, we don't know yet. As you know, the piece, the crash piece, Huh, is being 
 Did you hear about? Someone told me about that they're going to release some statements more about it.
 
 [02:28:21] Art Bell:  
-Oh yes, there there indeed is going to be more about it. Have you seen a photograph of the piece yet?
+Oh yes, there indeed is going to be more about it. Have you seen a photograph of the piece yet?
 
 [02:28:27] Caller 42:  
 No, I. Well, the only thing I've seen was some special, and I bought a video called "Alien Autopsy" or something like that.

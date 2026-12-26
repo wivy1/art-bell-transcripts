@@ -2102,7 +2102,7 @@ Yeah, some folks from New Zealand was calling about a satellite that they was pa
 Sir, I'm not. I don't know what you're talking about.
 
 [02:26:24] Caller 32 (Jerry):  
-Well, there there was a satellite the United States launched, and the people in New Zealand were complaining and having riots, I guess, and protesting that they were paying like millions of dollars for this satellite. And what it was was an X-ray satellite. They didn't know what it was doing.
+Well, there was a satellite the United States launched, and the people in New Zealand were complaining and having riots, I guess, and protesting that they were paying like millions of dollars for this satellite. And what it was was an X-ray satellite. They didn't know what it was doing.
 
 [02:26:42] Art Bell:  
 I heard something about this.

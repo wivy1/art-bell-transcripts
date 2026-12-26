@@ -491,7 +491,7 @@ So that would mean there are giant triangles over, you know, and these triangles
 No, that might be a little bit of a reach.
 
 [01:12:31] David B. Sereda:  
-It's a little bit of a reach, but I think there there might be something there.
+It's a little bit of a reach, but I think there might be something there.
 
 [01:12:34] Art Bell:  
 Well,

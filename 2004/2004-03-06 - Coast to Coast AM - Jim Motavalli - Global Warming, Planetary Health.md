@@ -1370,7 +1370,7 @@ Well, we have lots of people with fat fingers, you know, for the dikes.
 That's right. Well, I think we're all going to be in that position.
 
 [01:55:13] Art Bell:  
-So, politics again for a minute. Drag you back there. What about the current presidential race? I mean, there there were a number of contenders for the Democrat ticket. Now it looks like it's just Kerry, and it's going to be Kerry. And is it going to be an issue? Is Kerry going to make it an issue? Are we going to hear a lot of climate talk and this sort of thing in the coming presidential election? Or,
+So, politics again for a minute. Drag you back there. What about the current presidential race? I mean, there were a number of contenders for the Democrat ticket. Now it looks like it's just Kerry, and it's going to be Kerry. And is it going to be an issue? Is Kerry going to make it an issue? Are we going to hear a lot of climate talk and this sort of thing in the coming presidential election? Or,
 
 [01:55:38] Jim Motavalli:  
 You know, it amazed me that it didn't become more of an issue in the 2000 race, because, as you may know, Al Gore wrote a book on climate change.

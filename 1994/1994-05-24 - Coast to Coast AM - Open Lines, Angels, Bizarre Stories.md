@@ -2392,7 +2392,7 @@ Yes, sir.
 Yeah. I wanted to comment on the Denny's thing. First of all, the discrimination. Yes. I think maybe Denny's maybe now will straighten up their act and treat people a little bit more equally. It doesn't matter what color you are. Everybody should be treated the same when you walk in.
 
 [02:18:07] Art Bell:  
-I think so. Yes. I mean, there there might be some conditions under which you would reach a judgment about somebody based on old raggedy clothes and the street look and all the rest of it. You might ask them to pay first, no matter what their color. But a policy that allows that is too easily twisted into one that discriminates.
+I think so. Yes. I mean, there might be some conditions under which you would reach a judgment about somebody based on old raggedy clothes and the street look and all the rest of it. You might ask them to pay first, no matter what their color. But a policy that allows that is too easily twisted into one that discriminates.
 
 [02:18:28] Caller 28:  
 That's very true. And if you have that problem, then maybe you should shut your doors and move your Denny's restaurant to another location.

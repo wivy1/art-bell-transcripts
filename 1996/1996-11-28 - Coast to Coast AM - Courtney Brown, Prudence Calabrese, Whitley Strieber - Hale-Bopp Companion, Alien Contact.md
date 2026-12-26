@@ -2244,7 +2244,7 @@ All right, Whitley. Over the next few days and weeks, week, let's make singular.
 Yes.
 
 [03:17:59] Art Bell:  
-And if there isn't at some point, we'll make our own decision down line. So there there is going to be more about this, and I hope when the time comes, you will come back and spend more time with us.
+And if there isn't at some point, we'll make our own decision down line. So there is going to be more about this, and I hope when the time comes, you will come back and spend more time with us.
 
 [03:18:09] Whitley Strieber:  
 I'm always available, Art. You know that.

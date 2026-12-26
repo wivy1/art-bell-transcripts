@@ -303,7 +303,7 @@ Well, that's true. And if they actually
 Broke a law, then they should be arrested.
 
 [00:33:00] Art Bell:  
-Okay, I there is that allegation or that charge actually, and there there is evidence that may have occurred.
+Okay, I there is that allegation or that charge actually, and there is evidence that may have occurred.
 
 [00:33:07] Caller 4 (Bill):  
 Right.

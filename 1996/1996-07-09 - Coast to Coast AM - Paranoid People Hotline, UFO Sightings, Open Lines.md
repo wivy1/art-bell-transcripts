@@ -3917,7 +3917,7 @@ Well, I mentioned Sam Nunn.
 Oh yeah.
 
 [02:47:18] Art Bell:  
-And there there are others on the left, reasonable, middle, planted people who actually have an ideology that seems to settle down in one place and not move around like our current presidents. Okay. So I'm just disillusion doesn't even do justice to the way I feel about what's going on right now.
+And there are others on the left, reasonable, middle, planted people who actually have an ideology that seems to settle down in one place and not move around like our current presidents. Okay. So I'm just disillusion doesn't even do justice to the way I feel about what's going on right now.
 
 [02:47:38] Caller 51 (Mike):  
 Well, I completely understand you. It's the first presidential election that I have just been disgusted with.

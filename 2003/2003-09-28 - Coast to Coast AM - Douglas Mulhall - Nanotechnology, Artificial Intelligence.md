@@ -1691,7 +1691,7 @@ I just wanted to know if the diamonds could be made into fibers and then used to
 Aha!
 
 [02:34:36] Douglas Mulhall:  
-Ah, very good question. Actually, diamondoid structures have also been hypothesized for the space elevator. So there has been a lot of thinking going into that. The the and the advantage of nanostructured diamondoid structures in theory is that they're a lot more flexible and a lot less brittle. So there there is a lot of investigation going into precisely what you're talking about. But I don't know that there are any practical applications because these fibers that you're talking about have still have yet to be developed.
+Ah, very good question. Actually, diamondoid structures have also been hypothesized for the space elevator. So there has been a lot of thinking going into that. The the and the advantage of nanostructured diamondoid structures in theory is that they're a lot more flexible and a lot less brittle. So there is a lot of investigation going into precisely what you're talking about. But I don't know that there are any practical applications because these fibers that you're talking about have still have yet to be developed.
 
 [02:35:08] Art Bell:  
 Count the implications of what you've said tonight. I mean, you might as well have come on and said, "Well, I really do know how to turn lead into gold." You might as well have said that. It's pretty close.
