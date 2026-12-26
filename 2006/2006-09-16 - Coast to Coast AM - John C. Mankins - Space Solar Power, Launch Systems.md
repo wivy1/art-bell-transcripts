@@ -281,7 +281,7 @@ I must confess I was listening in on - during the first hour and I found that ob
 Well, a little bit, but perhaps not this much.
 
 [00:47:43] John C. Mankins:  
-Not 50 cents in 10 days.
+Not 50¢ in 10 days.
 
 [00:47:45] Art Bell:  
 No.
@@ -356,7 +356,7 @@ Right.
 And I think it could be in that range in terms of the power delivered.
 
 [00:54:25] Art Bell:  
-So we're still a decade or two away from anything being, or even getting close to being practical. Because I understand wind power now is around 3 cents per kilowatt-hour, something like that.
+So we're still a decade or two away from anything being, or even getting close to being practical. Because I understand wind power now is around 3¢ per kilowatt-hour, something like that.
 
 [00:54:35] John C. Mankins:  
 Yeah, it's a little higher. It's wind's a little higher, but again, that's wind for when the wind is blowing.

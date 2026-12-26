@@ -639,7 +639,7 @@ Well, Art, let me give you a quick analogy. The progress in medicine and biology
 Right.
 
 [00:48:54] Harry Braun:  
-But if you exponentially increase a penny every day, which means on day one it's one cent, on day two it's two cents, day three it's four cents, and then it's eight cents. At the end of 31 days, you don't have thirty-one cents. You have over $10,700,000.
+But if you exponentially increase a penny every day, which means on day one it's 1¢, on day two it's 2¢, day three it's 4¢, and then it's 8¢. At the end of 31 days, you don't have 31¢. You have over $10,700,000.
 
 [00:49:12] Art Bell:  
 Well, I'm not. I'm not good for very many days. And.
@@ -741,10 +741,10 @@ That's it.
 But Harry, that's a lot of energy.
 
 [00:56:43] Harry Braun:  
-Well, if it's a penny per kilowatt hour, that means it's 45 cents in electricity cost.
+Well, if it's a penny per kilowatt hour, that means it's 45¢ in electricity cost.
 
 [00:56:50] Art Bell:  
-45 cents in electricity cost, and one gallon of water to produce the equivalent of one gallon of gasoline.
+45¢ in electricity cost, and one gallon of water to produce the equivalent of one gallon of gasoline.
 
 [00:56:56] Harry Braun:  
 2.3 gallons of water are needed. Roughly, there's 50,000 BTUs in a gallon of water, and a gallon of gasoline has 120,000 BTUs. So you need about 2.3 gallons of water.
@@ -799,7 +799,7 @@ Yes.
 What does it cost to produce that 45 kilowatts of electricity right now? Forget the alternative side of things for a moment. Let's just stay with the economics of this as it is today. 45 kilowatts? What's the rough cost of that?
 
 [01:00:04] Harry Braun:  
-Well, that depends on when you use electricity. If you use it in the middle of the night, for example, when power plants are mostly sitting idle, right, you can buy electricity for less than one cent per kilowatt hour all night long.
+Well, that depends on when you use electricity. If you use it in the middle of the night, for example, when power plants are mostly sitting idle, right, you can buy electricity for less than 1¢ per kilowatt hour all night long.
 
 [01:00:15] Art Bell:  
 That's really cheap.
@@ -1777,7 +1777,7 @@ I can do that with a wind machine.
 Can you tell me how much more efficient, or by a factor of what you imagine such an algae would produce hydrogen?
 
 [01:48:58] Harry Braun:  
-Well, if we were talking $2 a gallon with a wind machine, we're talking maybe 60 cents a gallon, maybe 50 cents a gallon with algae.
+Well, if we were talking $2 a gallon with a wind machine, we're talking maybe 60¢ a gallon, maybe 50¢ a gallon with algae.
 
 [01:49:08] Art Bell:  
 Wow.
