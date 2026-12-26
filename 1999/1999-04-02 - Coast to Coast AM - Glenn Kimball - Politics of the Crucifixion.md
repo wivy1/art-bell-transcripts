@@ -167,7 +167,7 @@ They've gotta get us up to a type ten.
 Well, type zero uses coal, oil and resources of the planet to do what they want to do. By the time you get to be a type one, you're using the power of your own sun to accomplish what you want. Now, here's the thing, not too many type zero planets, after the discovery of element 92, survive the experience. A very tiny percentage actually. Most of them, he theorizes, blow themselves to smithereens. First, what do you think about us?
 
 [00:14:04] Jon Voight:  
-Well I think we're in that critical zone, aren't we? As the Doctor says, we're in that area where our technology is advanced of our ability to deal with it maturely, and so we have to catch up in some way. So, we're in a very critical period and I think that we all sense that. If we just have all this possiblity for destruction and all this technology, and we know that beyond some of this technology, are the answers to many other questions.
+Well I think we're in that critical zone, aren't we? As the Doctor says, we're in that area where our technology is advanced of our ability to deal with it maturely, and so we have to catch up in some way. So, we're in a very critical period and I think that we all sense that. If we just have all this possibility for destruction and all this technology, and we know that beyond some of this technology, are the answers to many other questions.
 
 [00:14:38] Art Bell:  
 Oh yes.

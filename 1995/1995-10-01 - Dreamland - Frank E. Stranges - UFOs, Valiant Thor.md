@@ -509,7 +509,7 @@ That's true.
 You agree with that?
 
 [00:40:42] Frank E. Stranges:  
-Absolutely. But you see, an angel of deception is not going to verify the diety of Jesus Christ. As a matter of fact, they'll do everything they can to oppose it!
+Absolutely. But you see, an angel of deception is not going to verify the deity of Jesus Christ. As a matter of fact, they'll do everything they can to oppose it!
 
 [00:41:04] Art Bell:  
 Have you seen the recent autopsy footage?
@@ -578,7 +578,7 @@ Excuse me, excuse me, you do?
 Yes.
 
 [00:47:36] Art Bell:  
-And you believve he came from, was it Venus?
+And you believe he came from, was it Venus?
 
 [00:47:43] Frank E. Stranges:  
 Yes.
@@ -599,7 +599,7 @@ Oh no. I wouldn't say that. Those are the kidnapping and abducting, they're the 
 Ok. What are those entities? The good ones.
 
 [00:49:07] Frank E. Stranges:  
-These entities, I believe that they could be classified as angels of God or placed in the same catagory as Adam before the fall. Created beings.
+These entities, I believe that they could be classified as angels of God or placed in the same category as Adam before the fall. Created beings.
 
 [00:49:26] Art Bell:  
 Created beings.

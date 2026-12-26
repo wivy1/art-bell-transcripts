@@ -260,7 +260,7 @@ Yes, but the sun is pulling on the opposite side.
 The sun is pulling on the opposite.
 
 [00:22:05] Jim Berkland:  
-Yeah, we're in the middle. We're in the tug of war right now, and when the moon is directly overhead, the sun is directly underfoot, and the center line between the three bodies is going right through you when the moon is at the zenith. And so that's when you would expect the maximum deformation of the solid Earth, but many times there's a lag time between the slipage of the fault and the maximum stress. Depends how much water pressure is down there, and which direction the fault is trending. Is there an up and down movement or sideways? It's very, very complicated. But when you see,
+Yeah, we're in the middle. We're in the tug of war right now, and when the moon is directly overhead, the sun is directly underfoot, and the center line between the three bodies is going right through you when the moon is at the zenith. And so that's when you would expect the maximum deformation of the solid Earth, but many times there's a lag time between the slippage of the fault and the maximum stress. Depends how much water pressure is down there, and which direction the fault is trending. Is there an up and down movement or sideways? It's very, very complicated. But when you see,
 
 [00:22:40] Art Bell:  
 Just saying right now, it wants to move. Yeah, 25 feet.

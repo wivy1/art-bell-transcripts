@@ -104,7 +104,7 @@ Barker told me that fishermen in North Carolina, this spring already, have devel
 My God, Linda, what a story.
 
 [00:15:13] Linda Moulton Howe:  
-Yes. This book is extraordinary. I have read the entire "And The Waters Turn To Blood," it is not only accurate and corroborated but you can read it from beginning to end almost as if you were reading a novel, it is written so well. It is, from beginning to end, a chilling story about how a botanist discovers what this is and has nothing but an uphill battle to get any kind of a bureaucratic, an institutional organization to look at the facts and deal with it at a public health level. To me, this is happening at too many levels in too many subject areas that we discuss and it makes me wonder why is it the politicial systems always turn to denial instead of just letting people know what's going on?
+Yes. This book is extraordinary. I have read the entire "And The Waters Turn To Blood," it is not only accurate and corroborated but you can read it from beginning to end almost as if you were reading a novel, it is written so well. It is, from beginning to end, a chilling story about how a botanist discovers what this is and has nothing but an uphill battle to get any kind of a bureaucratic, an institutional organization to look at the facts and deal with it at a public health level. To me, this is happening at too many levels in too many subject areas that we discuss and it makes me wonder why is it the political systems always turn to denial instead of just letting people know what's going on?
 
 [00:16:07] Art Bell:  
 I don't know. I don't know but it's true it does. I don't know what to say about that Linda.

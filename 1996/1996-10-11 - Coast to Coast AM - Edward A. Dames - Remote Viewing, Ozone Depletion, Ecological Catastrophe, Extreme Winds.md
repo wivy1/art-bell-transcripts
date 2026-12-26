@@ -371,7 +371,7 @@ There are a number of points that we're going to plot. We're also going to plot 
 Uh, I got this fax. On a previous show, Ed, you talked about babies dying, human babies dying. That would seem a logical progression, to me, from deformities in frogs &, in other words, we're just higher on the chain here.
 
 [03:18:40] Edward A. Dames:  
-Well, when I referred to human babies dying, I specifically referenced a set of conditions that dealt with, what we perceive to be, a bovine AIDS. The dairy men were inadvertently, or in denial of, transmitting, using the same needle that they use to inject dairy cows with growth hormones, & bovine AIDS will be the killer of a number of human babies. And, that's the kind of thing that we're going to be collaberating on the timeline & we'll post it on our web site & we'll probably get in as many venues as we can, so that SOME Mothers, who will recognize that something might be awry, will switch to goat milk or Mother's milk.
+Well, when I referred to human babies dying, I specifically referenced a set of conditions that dealt with, what we perceive to be, a bovine AIDS. The dairy men were inadvertently, or in denial of, transmitting, using the same needle that they use to inject dairy cows with growth hormones, & bovine AIDS will be the killer of a number of human babies. And, that's the kind of thing that we're going to be collaborating on the timeline & we'll post it on our web site & we'll probably get in as many venues as we can, so that SOME Mothers, who will recognize that something might be awry, will switch to goat milk or Mother's milk.
 
 [03:20:03] Art Bell:  
 You don't have a timeline yet?

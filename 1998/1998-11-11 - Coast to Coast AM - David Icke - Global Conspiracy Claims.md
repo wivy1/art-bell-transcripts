@@ -638,7 +638,7 @@ Ok.
 Whitley, you said the video's very important?
 
 [00:52:48] Whitley Strieber:  
-It's very importent because if he has photographs with negatives and also video, then this object probably was physically there.
+It's very important because if he has photographs with negatives and also video, then this object probably was physically there.
 
 [00:53:02] Jonathan Reed:  
 It WAS physically there!
