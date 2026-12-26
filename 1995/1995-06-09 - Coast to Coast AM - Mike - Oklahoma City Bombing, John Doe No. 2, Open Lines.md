@@ -465,7 +465,7 @@ From the onset, he's a very suspicious individual. He appears to be soldier-like
 Well, there must be dual surveillance going on because you are surveilling as you say the FBI is.
 
 [00:36:53] Mike:  
-I assume they are.
+I assume they are, yes, sir.
 
 [00:36:54] Art Bell:  
 Well, now wait a minute. You, you assume they are. Do you know for sure whether the FBI has this man under surveillance now?

@@ -27,7 +27,7 @@ Well -
 I didn't realize it was confirmed. So, so glad to be on tonight.
 
 [00:03:11] Art Bell:  
-I'm glad to have you. And I know it's a particular stress because I know you're on the Waco hearings committee. And I think they, they on occasion go all night. Congress goes all night, and so it's rough.
+I'm glad to have you. And I know it's a particular stress because I know you're on the Waco hearings committee. And I think they on occasion go all night. Congress goes all night, and so it's rough.
 
 All right, Congressman. Let's go back a little bit before we get to what's happened. And one of the reasons I want to have you on: How in the world did you get involved in the beginning in all of this? In other words, why call for an investigation into what happened in Roswell? What piqued your interest?
 
