@@ -2180,7 +2180,7 @@ But yeah, they know it's they can't get it out. Yeah, they can't get it out.
 So they build a little fence around it.
 
 [03:01:17] Caller 16:  
-Yeah, and they keep guard on it. Great. Another thing, you know, we were all talking about the Y two K thing, and you remember the you know the satellite or the GPS a couple weeks ago, where the week you know ten thousand fifty four clicked around.
+Yeah, and they keep guard on it. Great. Another thing, you know, we were all talking about the Y2K thing, and you remember the you know the satellite or the GPS a couple weeks ago, where the week you know ten thousand fifty four clicked around.
 
 [03:01:33] Art Bell:  
 Yes.

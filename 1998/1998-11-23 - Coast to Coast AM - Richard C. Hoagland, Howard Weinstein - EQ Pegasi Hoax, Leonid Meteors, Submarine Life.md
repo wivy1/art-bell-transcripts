@@ -2675,7 +2675,7 @@ Yes. Hi, Art. A great show you have. I am highly impressed with your guest, and 
 Ah, P-3 Charlies, the -
 
 [02:23:10] Caller 16:  
-Yes sir.
+Yes, sir.
 
 [02:23:11] Howard Weinstein:  
 The ultimate enemy of the submarine.

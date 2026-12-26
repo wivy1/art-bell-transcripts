@@ -260,7 +260,7 @@ Take care. That's very nice of you. A VersaCorder's neat. You can record a whole
 Hello, this is Russell, and I'm calling from Great Bend, Kansas.
 
 [00:32:24] Art Bell:  
-Great Bend, Kansas, yes sir.
+Great Bend, Kansas, yes, sir.
 
 [00:32:26] Caller 5 (Russell):  
 And that's KVGB, and that is 1590.

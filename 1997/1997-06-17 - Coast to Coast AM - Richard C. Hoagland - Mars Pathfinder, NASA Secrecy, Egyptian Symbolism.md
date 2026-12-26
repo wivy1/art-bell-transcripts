@@ -14,16 +14,16 @@ Arthur, this is Steve Burgess from Affiliate Relations, and from me and all the 
 Brian Saylor, Holly Marple, Arthur, Tim Austin, Happy birthday to you, big guy! John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, Ann Fredenberg, Thomas West, Donna, Customer Service, Mike Stafford, Stephanie Smith, Vicki Eastwood, Jose Corona, Omar Corona, Marcelo Corota, Miley Reed, and here's one you haven't heard: Verlin Beard, Kathy Parr, Jennifer Bates, Jim Oaks, Yutta Stensgaard, Julian Hudson, Summer Thompson, Roger Daniels, Valerie Knight, Marvin Pangburn, Douglas Sims Gardner, David Shortreed, Alan Masters, Delaney Conrad.
 
 [00:01:38] Alan Corbeth (recording):  
-Hey Art, happy birthday to you! Just to show you how sophomoric this staff can be, this is what they actually wanted me to recite to you: a poem. Excuse me. Roses are red, violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
+Hey, Art, happy birthday to you! Just to show you how sophomoric this staff can be, this is what they actually wanted me to recite to you: a poem. Excuse me. Roses are red, violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
 
 [00:02:15] Dave Dawson (recording):  
-Hey Art, this is the regular guy here, and I have been informed that now you have become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but the rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owner of nighttime radio, Art Bell. Happy birthday, Art!
+Hey, Art, this is the regular guy here, and I have been informed that now you have become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but the rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owner of nighttime radio, Art Bell. Happy birthday, Art!
 
 [00:02:42] Deborah Ray (recording):  
 Listening to Art Bell is good for your health. It's high in fiber and low in fat. Hi, I'm Deborah Ray from Here's to Your Health, wishing Art Bell the happiest and the healthiest of birthdays. Keep up the good work, Art.
 
 [00:02:55] Ed Nowicki (recording):  
-Hi Art, this is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you happy birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy birthday, Art!
+Hi, Art, this is Ed Nowicki, host of American Crime Line. I want to wish you a happy birthday. I would have sang you happy birthday, but if you ever heard me sing, that's present enough that I didn't sing. Happy birthday, Art!
 
 [00:03:08] Caller 1 (Elvis) (recording):  
 Art, it's your old buddy Elvis, and I've been listening to your show out there, and I have a few of them life after death experiences I'd like to talk to you about. Art, happy birthday!
@@ -56,7 +56,7 @@ Happy birthday, Art. This is David Masters, and it's amazing that you've lived a
 Hi Trey, your listeners may not know you by this name, but this is Dad. And here it is again, another birthday. And may you have had, and may you have, whichever the case may be, the happiest and happiest of all. And from Ricky too.
 
 [00:05:42] Caller 4 (Bryce Zabel) (recording):  
-Hey Art, it's Bryce Zabel. Hey listen, since majestic twelve forced NBC to cancel Dark Skies, had to go underground. I mean I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. Their traces are so good these days. You got less than 30 seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
+Hey, Art, it's Bryce Zabel. Hey listen, since majestic twelve forced NBC to cancel Dark Skies, had to go underground. I mean I'm sure you know what I mean. After all, you're out there hiding in the desert, right? Anyway, I'm calling from a payphone right now, so I can't stay on long. Their traces are so good these days. You got less than 30 seconds, and then they're on you like a cheap black suit chase. So here's the message: Happy birthday, Art. I mean, enjoy it while you can, man, because when they come after you got no time for cake or blowing out candles. Party on, Art. I gotta go.
 
 [00:06:15] Andy Ludlum (recording):  
 Art, it's Andy Ludlum from KABC in Los Angeles. Happy birthday from all of us here in LA. You already got your present last month. That's when you got your best ratings ever, and continued with the number one overnight show in Los Angeles. Happy birthday and continued success, Art.
@@ -98,7 +98,7 @@ It's Whitley. I want to wish you a happy 413th birthday, or whatever it is, mayb
 Art, this is Father Malachi Martin, sending you birthday greetings. Art, this is your birthday, and I do feel, as one man to another, that you have merited great praise and great gratitude from people like me, guests you have had on your show, how much pleasure you gave them, besides giving them the opportunity to speak to a very wide audience, which you have created by your skill as a broadcaster, and so congratulations. May you live and thrive for decades and decades to come. Amen.
 
 [00:10:43] Caller 5 (Tony Howell) (recording):  
-Hey Art, there's one more thing from me, Little Tony Howell.
+Hey, Art, there's one more thing from me, Little Tony Howell.
 
 [00:10:53] Art Bell:  
 That was great. Thank you all. You know, what do you say after something like that? Oh. Hi, that's my wife. Say it again.
@@ -972,10 +972,10 @@ Arthur, this is Steve Burgess from Affiliate Relations, and for me and all the r
 Brian Saylor, Holly Marple, Arthur, Tim Austin, happy birthday to you, big guy. John Newman, Lisa Lyon, Alex Joy, Karen Eddings, Bob Just, Ann Fredenberg, Thomas West. Donna, customer service. Mike Stafford. Stephanie Smith. Vicky Eastwood. Jose Corona. Omar Corona. Marcelo Corona. Miley Reed. And here's one you haven't heard. Verlin Beard. Kathy Pear. Jennifer Bates. Jim Oaks. Yutta Stensgaard. Julian Hudson. Summer Thompson. Roger Daniels. Valerie Knight. Marvin Pangburn. You're the Sims God. David Shortreed. Alan Masters. Delaney Conrad.
 
 [01:22:14] Alan Corbeth (recording):  
-Hey Art, happy birthday to you. Just to show you how sophomoric the staff can be. This is what they actually wanted me to recite to you, a poem. Excuse me. Roses are red. Violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
+Hey, Art, happy birthday to you. Just to show you how sophomoric the staff can be. This is what they actually wanted me to recite to you, a poem. Excuse me. Roses are red. Violets are blue. Some folks are young, but you're 52. Diligently worked on by the staff of your network here. Never mind, you and I share that esteemed age, and it's a real good one. Arthur, from me, Alan Corbeth, president of Chancellor Broadcasting and Talk Radio Network. Happy birthday to you, and many, many, many more. All the best, buddy.
 
 [01:22:51] Dave Dawson (recording):  
-Hey Art, this is the regular guy here, and I have been informed that now you have well become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owners of nighttime radio, Art Bell.
+Hey, Art, this is the regular guy here, and I have been informed that now you have well become older than dirt. As a matter of fact, the rumor in the desert, Art, I don't know if your wife's spreading the rumor or what, but rumor is you're not as good as you once were, but you're as good once as you ever were. Hey, happy birthday! This is Dave Dawson, and to the absolute owners of nighttime radio, Art Bell.
 
 [01:23:16] Deborah Ray (recording):  
 Listening to Art Bell is good for your health. It's high in fiber and low in fat. Hi, I'm Deborah Ray from Here's to Your Health. Wishing Art Bell the happiest and the healthiest of birthdays. Keep up the good work, Art.

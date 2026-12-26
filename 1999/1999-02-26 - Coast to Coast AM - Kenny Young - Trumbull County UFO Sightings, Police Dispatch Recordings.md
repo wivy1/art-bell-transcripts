@@ -1364,7 +1364,7 @@ Yes, ma'am.
 I wonder if they... I heard on the scanner where they were looking for that big blue.
 
 [01:07:17] Unknown Speaker 6 (recording):  
-Right ma'am.
+Right, ma'am.
 
 [01:07:18] Unknown Speaker 11 (recording):  
 Yeah. Did they find anything yet?

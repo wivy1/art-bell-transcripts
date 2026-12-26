@@ -500,7 +500,7 @@ Oh, a month or two. All right. Well, we've got plenty of time. Thank you, Fritz.
 Hey, Art, this is Tim listening to the Mighty 1190 KEX
 
 [00:41:23] Art Bell:  
-In Portland. Yes sir.
+In Portland. Yes, sir.
 
 [00:41:25] Caller 9 (Tim):  
 Hey, I don't know if you heard, but I have a geological update for you.

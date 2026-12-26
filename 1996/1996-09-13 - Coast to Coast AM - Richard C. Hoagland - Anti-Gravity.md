@@ -797,7 +797,7 @@ Yeah. Sure.
 I don't know whether this has any basis in reality, but it appears to be germane. The thing that's always puzzled about the IBM researchers in Zurich, who got the Nobel Prize in record time for their discovery of room temperature, so-called superconductors, although this ceramic.
 
 [01:48:47] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [01:48:48] Richard C. Hoagland:  
 I mean, you can't really call something that's 300 below zero, room temperature, right? But it's a lot warmer that liquid helium. They got the Nobel Prize for finding this in record time. What people don't know is that Billy Meyers, of the famed Pleiadian Switzerland fame, ostensibly gave the IBM folks in Zurich a sample of the metal from his beam ship, that was given to him by the "E.T.'s"

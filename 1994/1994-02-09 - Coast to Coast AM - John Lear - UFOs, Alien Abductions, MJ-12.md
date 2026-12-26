@@ -637,7 +637,7 @@ Run away! Run where? Exactly right, John. Let's take a couple of calls. Interspe
 Edmonton, Alberta CJCA country
 
 [01:03:01] Art Bell:  
-Edmonton Alberta yes sir.
+Edmonton Alberta yes, sir.
 
 [01:03:03] Caller 1:  
 Okay I've been very interested in this for many years because the performance the capability of some of these things seems to have been captured on film and reported by very credible credible eyewitnesses. It defies almost any explanation to apply terms like anti gravity or antimatter conversion to these things because we know about those things how these things move we don't know.
@@ -2109,7 +2109,7 @@ Is that similar to the material that you described a little while ago?
 As the construction,
 
 [02:08:16] Art Bell:  
-Yes sir,
+Yes, sir,
 
 [02:08:17] John Lear:  
 Some of it, some of it.

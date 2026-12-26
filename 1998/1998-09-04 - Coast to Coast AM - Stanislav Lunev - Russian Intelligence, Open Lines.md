@@ -1790,7 +1790,7 @@ Hey, Art. This is Kevin from Rancho Cordova, California.
 Hi there.
 
 [02:57:42] Caller 14 (Kevin):  
-Hey, Don. I want to talk to talk to you about the Y two K.
+Hey, Don. I want to talk to talk to you about the Y2K.
 
 [02:57:46] Art Bell:  
 Sure.
@@ -1865,7 +1865,7 @@ It must be.
 Yeah, but that you know, I was thinking you know halfway.
 
 [02:59:23] Art Bell:  
-The main problem with the Y two K is not with PCs, though there will be problems. There's problems even in brand new PCs. The problem is in mainframes and embedded chips in industrial mainframe computers. That's where the problem is.
+The main problem with the Y2K is not with PCs, though there will be problems. There's problems even in brand new PCs. The problem is in mainframes and embedded chips in industrial mainframe computers. That's where the problem is.
 
 [02:59:39] Caller 14 (Kevin):  
 But wouldn't because my computer is so old, you know, I mean it's like 1994. Wouldn't it have that chip that is bad in it already?

@@ -653,7 +653,7 @@ Can you, can you, Colonel? Can you give me any details? You say hostile acts, ov
 Well, von Braun even wrote of a missile that was thrown off track by them, by electromagnetism. And we were at Ramstein Air Force Base. They shot at them, and it's that's in a book also. And I and the Malmstrom Air Force Base, they flew over that and they knocked out our guidance system on our Minuteman missiles. The guidance system on every one was knocked out. And then at Baikonur, at the Cosmodrome in the Soviet Union,
 
 [00:54:28] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [00:54:29] Philip J. Corso:  
 A UFO came over for 14 seconds, and all their steel towers fell apart. All the welds and the rivets came apart. The Cosmodrome was down for about three weeks, and the UFO only was over 14 seconds, and also we had information that they followed all our Gemini and all the Russian Voskhod. I think a shot in the air. So we had all that evidence.

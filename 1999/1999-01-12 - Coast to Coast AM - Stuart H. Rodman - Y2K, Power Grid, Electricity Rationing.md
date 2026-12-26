@@ -2876,7 +2876,7 @@ Good for you.
 Calling you from KENI up in Anchorage.
 
 [02:44:48] Art Bell:  
-KENI Anchorage, yes sir.
+KENI Anchorage, yes, sir.
 
 [02:44:49] Caller 22:  
 For the lady with the fuel stabilization product problem.

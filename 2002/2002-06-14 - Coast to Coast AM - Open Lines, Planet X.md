@@ -1502,13 +1502,13 @@ Well, it's already doing that under peace time. So, what makes you think it woul
 I have no good argument. I have no good argument for that.
 
 [01:33:32] Caller 22 (Steve):  
-Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y two K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January 2nd, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
+Yeah, I have a suggestion for a show on another open lines. Oh, yeah. We can revisit Y2K, and everybody can look at their local news and their international CNN news and find out what really happened. Because when I read CNN on January 2nd, I find that they're reporting that there were a dozen nuclear power plants that had to shut down worldwide on Y2K night. Yeah, well, there was an emergency. Oh, yeah,
 
 [01:33:56] Caller 22 (Steve):  
 That never got reported.
 
 [01:33:57] Art Bell:  
-I know, I know. Listen, all I know. Look, first of all, again to revisit that, a lot of Y2K was overhyped, but the overhype caused them to spend billions of dollars that did remediate a whole lot of trouble that would have would no absolutely would have occurred, and there was a lot of unreported trouble, but it didn't turn out to be as big a disaster as some were forecasting. Gary North and others, good, I say good. That's great. And by the way, those of you who have saved stuff for Y two K probably can keep it in good shape because here comes Planet X maybe or here comes some people from the Middle East somewhere with bombs and dirty bombs and you know Captain Trips and all the rest of it. I mean, here we are. Either way you look at it, being prepared right now sounds like pretty good idea, doesn't it? First time caller line, you are on the air.
+I know, I know. Listen, all I know. Look, first of all, again to revisit that, a lot of Y2K was overhyped, but the overhype caused them to spend billions of dollars that did remediate a whole lot of trouble that would have would no absolutely would have occurred, and there was a lot of unreported trouble, but it didn't turn out to be as big a disaster as some were forecasting. Gary North and others, good, I say good. That's great. And by the way, those of you who have saved stuff for Y2K probably can keep it in good shape because here comes Planet X maybe or here comes some people from the Middle East somewhere with bombs and dirty bombs and you know Captain Trips and all the rest of it. I mean, here we are. Either way you look at it, being prepared right now sounds like pretty good idea, doesn't it? First time caller line, you are on the air.
 
 [01:35:00] Caller 23 (Will):  
 Hey, Art, how you doing?

@@ -3519,7 +3519,7 @@ Take care. If you can tell us what station you're on, that helps. First time cal
 Hi, Art.
 
 [03:04:02] Art Bell:  
-Hello. Yes sir.
+Hello. Yes, sir.
 
 [03:04:04] Caller 53:  
 Wrong line. Sorry.

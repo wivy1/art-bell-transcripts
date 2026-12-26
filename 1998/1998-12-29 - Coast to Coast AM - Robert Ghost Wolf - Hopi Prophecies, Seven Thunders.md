@@ -2238,13 +2238,13 @@ All right. East of the Rockies, you're on the air with Robert Ghost Wolf. Hi.
 Hey, Art. How's it going?
 
 [03:15:03] Art Bell:  
-Okay sir, where are you?
+Okay, sir, where are you?
 
 [03:15:04] Caller 27 (France):  
 My name is France and I'm calling from Chicago, Illinois.
 
 [03:15:07] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [03:15:08] Caller 27 (France):  
 And I hear you on WLS.

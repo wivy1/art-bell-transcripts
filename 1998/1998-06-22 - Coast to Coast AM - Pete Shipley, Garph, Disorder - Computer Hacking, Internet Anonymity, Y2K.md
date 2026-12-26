@@ -3557,7 +3557,7 @@ All right, west of the Rockies, you're on the air with the group. Hello.
 God, Art, I can't believe it. I'll tell you what, this is phenomenal. KVEN 1450 AM on the dial.
 
 [03:33:55] Art Bell:  
-Down in Ventura, yes sir.
+Down in Ventura, yes, sir.
 
 [03:33:56] Caller 23:  
 Yeah, and I'm starting the Art Bell Chat Club here.

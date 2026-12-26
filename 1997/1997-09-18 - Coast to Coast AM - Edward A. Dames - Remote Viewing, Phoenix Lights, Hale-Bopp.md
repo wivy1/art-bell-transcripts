@@ -1040,7 +1040,7 @@ All right, you brought up the word pulse, Ed. Last week I don't know if you got 
 I know that event and we're we've already begun to attack it. We were interested in it too. I happened to be listening when that happened. Just referring to that caller,
 
 [01:50:56] Art Bell:  
-Yes sir, and not well. The caller was part of it, but the fact that GE Americom has told us they lost Earth Track with GE-1 on fifty of two hundred channels-that doesn't sound right to me. And by the way, it doesn't sound right to the president of my network either.
+Yes, sir, and not well. The caller was part of it, but the fact that GE Americom has told us they lost Earth Track with GE-1 on fifty of two hundred channels-that doesn't sound right to me. And by the way, it doesn't sound right to the president of my network either.
 
 [01:51:20] Edward A. Dames:  
 I thought it was very odd and unique enough to spark my interest.

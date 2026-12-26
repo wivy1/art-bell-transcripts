@@ -1442,7 +1442,7 @@ Correct.
 Now, you say there are pictures of dinosaurs on that site,
 
 [01:42:00] Steve Grohman:  
-Yes sir. It's when you get to our site, it says "Meet our dinosaurs."
+Yes, sir. It's when you get to our site, it says "Meet our dinosaurs."
 
 [01:42:05] Art Bell:  
 Meet our dinosaurs? Does it really say that?

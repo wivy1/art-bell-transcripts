@@ -98,7 +98,7 @@ Mm-hmm. Well, I agree with you. There is a lot right now that we don't know abou
 Hello. Hello. Hi, this is Mark in KCMO 710 country.
 
 [00:20:32] Art Bell:  
-Kansas City, yes sir.
+Kansas City, yes, sir.
 
 [00:20:33] Caller 3 (Mark):  
 That's correct. Yeah. Oh, by the way, since you're on it, the thought of the postal thing was if one of those letters had got torn open, it could have possibly infected the machine that handles all the mail.

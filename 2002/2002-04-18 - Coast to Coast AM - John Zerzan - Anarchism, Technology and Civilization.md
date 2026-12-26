@@ -1070,7 +1070,7 @@ Well, there is certainly some truth in that. Hold on. Any child raised now and e
 Wildcard line, you are on the air.
 
 [01:52:57] Caller 7 (Anne) (recording):  
-Hi, hello Art. This is Anne. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
+Hi, hello, Art. This is Anne. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
 
 [01:53:04] Art Bell (recording):  
 Oh, isn't it dynamite?

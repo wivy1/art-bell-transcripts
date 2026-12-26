@@ -1510,7 +1510,7 @@ Hi.
 This is Todd in Salt Lake.
 
 [01:21:16] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [01:21:17] Caller 3 (Todd):  
 Yes, I had an interesting story that I read recently about Dr. John Lilly, the dolphin guy and the brain researcher.

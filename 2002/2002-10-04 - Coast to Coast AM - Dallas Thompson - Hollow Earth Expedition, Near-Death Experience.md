@@ -3401,7 +3401,7 @@ I actually believe that, Dallas. Wildcard line, you're on the air with Dallas Th
 Yes, this is Mark in Bradley, Illinois, and I'm listening to you through 890 AM WLS in Chicago.
 
 [02:15:33] Art Bell:  
-Oh WLS, yes sir.
+Oh WLS, yes, sir.
 
 [02:15:35] Caller 12 (Mark):  
 Yes, May 24, 2003. I can't help but think your guest must be thinking that he wants to do this before Planet X takes place.

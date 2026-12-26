@@ -2164,10 +2164,10 @@ You're actually wrong about the UFO sightings, and we kind of talked a little bi
 Oh yes, pleasant. Good morning to you from Oklahoma.
 
 [02:14:42] Art Bell:  
-Oklahoma again, yes sir.
+Oklahoma again, yes, sir.
 
 [02:14:44] Caller 33:  
-Yes sir. Well, I was wanting to talk to you and maybe let your listeners know a little bit about some rare occurrences in the night sky coming up this month.
+Yes, sir. Well, I was wanting to talk to you and maybe let your listeners know a little bit about some rare occurrences in the night sky coming up this month.
 
 [02:14:55] Art Bell:  
 Oh, okay.

@@ -1265,7 +1265,7 @@ You should have seen the night here in the desert. The aurora came far enough so
 Is that right?
 
 [01:54:21] Art Bell:  
-Oh, it was a beaut, yes sir.
+Oh, it was a beaut, yes, sir.
 
 [01:54:23] Michio Kaku:  
 I see.

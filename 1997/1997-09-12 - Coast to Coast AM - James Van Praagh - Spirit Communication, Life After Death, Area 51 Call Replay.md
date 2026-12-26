@@ -3594,7 +3594,7 @@ My website didn't crash.
 I thought it crashed last night.
 
 [02:46:36] Art Bell:  
-No sir, the satellite crashed.
+No, sir, the satellite crashed.
 
 [02:46:39] Caller 20:  
 I thought both crashed.

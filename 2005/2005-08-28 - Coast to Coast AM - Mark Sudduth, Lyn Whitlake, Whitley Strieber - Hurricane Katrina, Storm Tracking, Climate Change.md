@@ -2162,7 +2162,7 @@ All right. Well, it looks like you made a good decision. Even at this hour, as t
 Yeah, this is Dennis from Lufkin, Texas, listening to you on 1200 WOAI, San Antonio.
 
 [03:01:40] Art Bell:  
-Of course, yes sir.
+Of course, yes, sir.
 
 [03:01:41] Caller 13 (Dennis):  
 Yeah, coming in real clear tonight, which is a strange thing.

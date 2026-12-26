@@ -1898,7 +1898,7 @@ Which you believe is what?
 Which we will get to. It's not something I can do in one evening. All right, but I can lay the groundwork and give people information as to get their own data to support this. But let me get back to one major conclusion. So Helsinki is not a random choice. So I figured out where if I was standing, if you and I were to go to Helsinki in two weeks, April 1st, when Hale-Bopp is zipping past the sun,
 
 [02:19:17] Art Bell:  
-Yes sir,
+Yes, sir,
 
 [02:19:18] Richard C. Hoagland:  
 At 3:13, ah, in the morning, Greenwich time. All right, is when closest approach to the sun of Hale-Bopp is supposed to occur. Right. At that precise instant, to the second, actually it's 3:13 and change.

@@ -20,7 +20,7 @@ Yeah, this is Scott. I'm calling from Denver.
 Yes, sir.
 
 [00:03:11] Caller 1 (Scott):  
-KHOW 630. KHOW. That's right. Yeah, we're talking about the Y two K deal. Yes. And I went up and I looked at for Gary North's webpage. I also came up with another one, which is www dot.
+KHOW 630. KHOW. That's right. Yeah, we're talking about the Y2K deal. Yes. And I went up and I looked at for Gary North's webpage. I also came up with another one, which is www dot.
 
 [00:03:23] Art Bell:  
 No, I would rather not give it on the air.

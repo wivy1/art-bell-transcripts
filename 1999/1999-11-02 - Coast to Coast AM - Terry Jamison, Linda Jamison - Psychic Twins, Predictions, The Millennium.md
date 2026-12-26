@@ -3188,7 +3188,7 @@ You think so?
 Well, yeah. United Nations peacekeeping soldiers from Germany and Russia are already in place in some of the closed military bases. Yeah,
 
 [02:49:12] Art Bell:  
-But here's the problem. We're not going to really have a Y two K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
+But here's the problem. We're not going to really have a Y2K problem compared to, for example, Russia, which is going to be a complete disaster. So, if UN troops are going to be anywhere, they have to be in Russia, not here.
 
 [02:49:27] Caller 42 (Olin):  
 Well, they should be, but the new world order is going to get started, this crisis for the Y2K might be the perfect opportunity to get people to give in with the idea that it's a computer failure instead of a deliberate takeover by turning off the power plants and blocking the highways in and out of main cities. So you

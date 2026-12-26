@@ -2822,7 +2822,7 @@ And that was.
 Area 51.
 
 [02:07:05] Art Bell:  
-And what did he say about area fifty-one?
+And what did he say about Area 51?
 
 [02:07:07] Caller 36 (Mike):  
 Well, he talked about, of course, the lights in the sky, but even more so than that, they were talking about chemicals or some steam being released.

@@ -511,7 +511,7 @@ Oh, how much stock did you have for Y2K?
 Well, I've been a long time listener to you guys, and I love your program. I bought the year supply that you were promoting at the time. Excellent. Actually, I've kind of dipped into that lately, and that stuff is still good.
 
 [00:43:24] Art Bell:  
-Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y two K, and I want to add before anybody calls up and says, "Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
+Oh yeah, be good for a long time. You know, listen, we were not officially connecting a food supply with Y2K, and I want to add before anybody calls up and says, "Wow, what a hoax, man! Y two K was such a hoax." No, the fact that everybody screamed and yelled about it is what got programmers to fix it so that the world didn't go to berserk. And so, what do they do? They say it was a big hoax.
 
 [00:43:51] Caller 7:  
 My brother was a programmer, and he advised me to you know prepare. Of course, and I just figure you know it's better to have it and not need it than need it and not have it.

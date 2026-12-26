@@ -2937,7 +2937,7 @@ Hey, Art. Hey. How you doing?
 Reasonably well, actually.
 
 [03:19:39] Caller 29:  
-I was wondering, this whole Y two K thing.
+I was wondering, this whole Y2K thing.
 
 [03:19:45] Art Bell:  
 Yes.

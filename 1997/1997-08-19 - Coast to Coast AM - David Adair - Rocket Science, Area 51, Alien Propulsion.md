@@ -665,7 +665,7 @@ It's an area they say doesn't exist. Of course. Now, up the street from me, not 
 Oh goodness!
 
 [00:54:25] Art Bell:  
-And one day I'm going to go up there with a camera and take a picture of that, but I don't really need to because we've got photographs of Area 51. I just got the most remarkable photograph of Area Fifty One.
+And one day I'm going to go up there with a camera and take a picture of that, but I don't really need to because we've got photographs of Area 51. I just got the most remarkable photograph of Area 51.
 
 [00:54:35] David Adair:  
 Oh, I'd love to see that.

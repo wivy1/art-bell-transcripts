@@ -16,7 +16,7 @@ Hi.
 Calling from Winnipeg, Manitoba, Canada.
 
 [00:09:00] Art Bell:  
-Canada, yes sir.
+Canada, yes, sir.
 
 [00:09:01] Caller 1:  
 See you on CJOB here.

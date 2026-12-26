@@ -2725,7 +2725,7 @@ East Texas, okay.
 Yes. Just real quick background lead into the story. Retired Marine Corps Lieutenant Colonel,
 
 [02:45:46] Art Bell:  
-Yes sir,
+Yes, sir,
 
 [02:45:47] Caller 31 (Mark):  
 And Annapolis graduate as well. And first assignment was Twenty Two Area Camp Pendleton with Air Delivery Unit, First Air Delivery, and Airborne, no scuba training, but later got transferred into Recon Section and got scuba training. While I was in Okinawa at Schwab, I was attached to. If you're familiar with Futenma Marine Corps Air Station,

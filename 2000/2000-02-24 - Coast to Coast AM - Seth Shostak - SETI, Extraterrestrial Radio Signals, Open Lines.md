@@ -215,7 +215,7 @@ I suspect what occurred on January 1st will occur on February 29th.
 Not much anything.
 
 [00:22:45] Caller 1:  
-Yes, actually, I was watching a Super Bowl commercial in January 1999. And Apple ran a commercial about Macintosh systems being Y two K compliant while the rest of the world went to hell. The commercial was humorous, not apocalyptic. So I actually found out about this every hundred year business in January 1999.
+Yes, actually, I was watching a Super Bowl commercial in January 1999. And Apple ran a commercial about Macintosh systems being Y2K compliant while the rest of the world went to hell. The commercial was humorous, not apocalyptic. So I actually found out about this every hundred year business in January 1999.
 
 [00:23:15] Art Bell:  
 Huh.

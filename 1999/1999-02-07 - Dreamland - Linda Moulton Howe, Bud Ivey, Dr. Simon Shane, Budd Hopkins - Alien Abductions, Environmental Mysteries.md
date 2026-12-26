@@ -859,7 +859,7 @@ All right, I'd like to try a couple of quick calls. First-time caller line, you'
 Hi, Art.
 
 [01:36:42] Art Bell:  
-Yes sir. Where are you?
+Yes, sir. Where are you?
 
 [01:36:44] Caller 1:  
 I'm in Sumter, South Carolina.

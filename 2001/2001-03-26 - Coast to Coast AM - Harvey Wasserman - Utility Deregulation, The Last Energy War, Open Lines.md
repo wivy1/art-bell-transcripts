@@ -131,7 +131,7 @@ And I'm calling from Knoxville, Tennessee.
 Knoxville, alright.
 
 [00:33:44] Caller 2 (Lee):  
-Yes sir. And I just wanted to say hello. Welcome back.
+Yes, sir. And I just wanted to say hello. Welcome back.
 
 [00:33:49] Art Bell:  
 Thank you. What's your radio station there? Do you know?

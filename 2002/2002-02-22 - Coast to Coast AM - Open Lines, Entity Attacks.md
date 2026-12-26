@@ -1012,7 +1012,7 @@ Maybe you left the water in that bed too long.
 Yeah, but no, honestly, you came out here right, and what was weird about the force was eventually I could feel it coming on. Like one time when I was laying in bed in my grandma's, I could hear like Alice Cooper's "Billion Dollar Baby" song in slow motion, and then I could feel like I go, "Oh, here it comes," and it came. You know, it was almost like I could feel it coming on. But do you have any explanations for forces like that, people? I mean, it wasn't a good thing. It scared me. It wasn't. It was more evil than good. I think.
 
 [01:12:37] Art Bell:  
-No sir, I am bereft of explanations for anything like that. Believe me, I just all I know is that I've opened lines for stories of this kind, and they're coming in nonstop. So something is going on in the world. What Father Malachi Martin said about the increase, the exponential increase in evil, obviously is true and is continuing. It'll be interesting to see where it goes, won't it?
+No, sir, I am bereft of explanations for anything like that. Believe me, I just all I know is that I've opened lines for stories of this kind, and they're coming in nonstop. So something is going on in the world. What Father Malachi Martin said about the increase, the exponential increase in evil, obviously is true and is continuing. It'll be interesting to see where it goes, won't it?
 
 [01:13:03] Caller 12:  
 Yeah, definitely. But I just wanted to share that with you, Art, because it was real. I understand. It did scare me, and it happened numerous times. And I haven't felt it lately, but it was some weird force out there. I just wanted to share that with you.

@@ -322,10 +322,10 @@ You don't have to name them, but I would like to know, in essence, what you told
 Yeah, sure. I felt very privileged. Why they would pick me out of a hat, I honestly don't know. I mean, I'm on the board of several different institutes, and I guess I get fetched up for various reasons. The one thing I spend a tremendous amount of time on is I do, as you had said in the introduction, spend a lot of effort to look at not one or if we made twenty or more different technology vectors simultaneously, and then try to compare that to constantly changing economic trends as well as social.
 
 [00:46:28] Art Bell:  
-Right. Right. So how does that impact Y two K?
+Right. Right. So how does that impact Y2K?
 
 [00:46:31] Charles Ostman:  
-So this is why Y two K is relevant. It's not so much that everything's going to turn off precisely at January one. In fact, roughly about 6% of the expected failures will actually be occurring right then at that moment.
+So this is why Y2K is relevant. It's not so much that everything's going to turn off precisely at January one. In fact, roughly about 6% of the expected failures will actually be occurring right then at that moment.
 
 [00:46:41] Art Bell:  
 Right.

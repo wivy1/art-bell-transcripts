@@ -482,7 +482,7 @@ I've got news for you. It was more than eight states. Okay. They reported it in 
 Well, it could have very well have been HAARP. I mean, it certainly is. You know, it's there, and what happens when you energize? It's following magnetic lines of force. So, you know, could it have been? Maybe so. It's pretty coincidental for all that to happen. But intermittently since then, they've run these various tests. Currently, what's planned for the winter is this Earth-penetrating tomography, and it's kind of hung up in the national budget. They have 15 million budgeted for next year for testing that application. And kind of here's an interesting side note: when they went to the Congress to get the funding for this project,
 
 [01:07:10] Art Bell:  
-Yes sir,
+Yes, sir,
 
 [01:07:11] Nicholas J. Begich:  
 They sold that Congress on this counter-proliferation, non-proliferation application of the technology and the Congress said to him in the Senate report, you can't have any more money till you make that a principal part of your project. In effect, it delayed the project for a year, which has given gave us time to finish our work, get it out in front of the public, and is delaying it long enough for people to react. And maybe they won't get that second round of funding if enough people complain to the Congress.
@@ -624,7 +624,7 @@ That's right,
 And we're familiar with that research. And when you think about the energy, once it hits these magnetic lines of force up here in the subarctic and Arctic regions,
 
 [01:27:04] Art Bell:  
-Yes sir,
+Yes, sir,
 
 [01:27:04] Nicholas J. Begich:  
 It hits those lines of force, and what they found is it then travels those magnetic lines of force all the way to the other end. So the energy actually starts here, and then if you look in the back of our text, and I know you have it have it there, there's a bunch of diagrams, and one of those actually shows this effect creating this envelope around the planet. But what it doesn't indicate is what happens when that energy already reaches an area that everyone knows is destabilized right now, and that's the Antarctic. It's at a point where what happens if? And if you look back on that geophysicist I quoted earlier, J. F. Gordon MacDonald, who was a UCLA geophysicist, science advisor to Johnson, he indicated exactly that. I mean, when you look at his work in the book Unless Peace Comes, he indicates that a very small amount of activity in the Antarctic could cause that shelf to slide into the ocean, causing those ocean heights and basically flooding everything that's on the coast of

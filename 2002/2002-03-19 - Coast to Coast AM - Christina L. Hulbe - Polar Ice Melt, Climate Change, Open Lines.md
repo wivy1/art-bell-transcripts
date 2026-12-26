@@ -1493,7 +1493,7 @@ All right, well that's pretty close, actually, to what Professor Van Flandern ha
 Hey, Art, this is Jeremy in Hayes.
 
 [02:23:43] Art Bell:  
-Yes sir.
+Yes, sir.
 
 [02:23:44] Caller 22 (Jeremy):  
 I was reading something a few months back in Popular Science, something I wanted to ask Dr. Kaku about.

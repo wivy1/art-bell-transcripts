@@ -872,7 +872,7 @@ Hi, where are you, pray tell?
 We're in Ohio.
 
 [01:58:03] Art Bell:  
-Ohio, yes sir.
+Ohio, yes, sir.
 
 [01:58:04] Caller 5:  
 Okay, I was as I said before, I work for a company, and what we do is we do induction melting, and this is induction melting,
@@ -2690,7 +2690,7 @@ Well only you know that for sure. Maybe you and your hairdresser. Yeah.
 Okay, this is Mike. I'm another truck driver. I've been a local — faithful listener for a long time.
 
 [03:50:45] Art Bell:  
-Yes sir. And where are you?
+Yes, sir. And where are you?
 
 [03:50:47] Caller 18 (Mike):  
 I'm currently near Wheat, California and I'm listening to you on KLMO out of Seattle.

@@ -1906,7 +1906,7 @@ No, sir. According to them, when they were here, they had a small colony here 62
 So if they were here 62,000 years ago, or 52,000 years ago, or 2 million years ago, then the evolution of man is has been manipulated through all these years.
 
 [02:32:26] Alex Collier:  
-Not all the years, no sir.
+Not all the years, no, sir.
 
 [02:32:28] Caller 10:  
 Well, I, in other words, if they've been here and as long or for longer than we have been here, there was a manipulation.

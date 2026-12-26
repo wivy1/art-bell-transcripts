@@ -432,7 +432,7 @@ How are you?
 Pretty good. Wayne, Wild Wayne from Vancouver, calling.
 
 [00:35:14] Art Bell:  
-Vancouver, yes sir.
+Vancouver, yes, sir.
 
 [00:35:16] Caller 7 (Wild Wayne):  
 KEX 1190 Country. Two other things you don't want to wake up to hear the, uh, surgeon saying…

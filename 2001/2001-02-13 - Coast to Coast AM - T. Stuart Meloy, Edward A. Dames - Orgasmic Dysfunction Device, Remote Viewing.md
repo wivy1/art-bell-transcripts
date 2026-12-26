@@ -2120,7 +2120,7 @@ Thank you.
 Okay, Mr. Dames. I was like I was wanting to know if you could go into more detail about your encounter with Satan, and if you experienced any telepathy or kind of mind like talking voices going back and forth, if you spoke to him at all, direct communication,
 
 [03:01:43] Ed Dames:  
-No sir. That's not what remote viewing is about.
+No, sir. That's not what remote viewing is about.
 
 [03:01:45] Caller 1:  
 Okay.
