@@ -3456,19 +3456,25 @@ Well, you know, what what what what you kind of keyed in on his talk was about m
 It's a very important question.
 
 [02:44:32] Caller 46:  
-Yeah, and it it seemed clear to me that that he was unaware of something that is a foundation of you know anything that that deals with the matter energy time and space you know and I guess in physics they call it action reaction or
+Yeah, and it it seemed clear to me that that he was unaware of something that is a foundation of you know anything that that deals with the matter energy time and space you know and I guess in physics they call it action, reaction, or
 
 [02:44:52] Art Bell:  
-Right
+Right.
 
 [02:44:54] Caller 46:  
-What you do so shall you reap or in Eastern philosophy karma karma you know whatever you do, or
+What you do, so shall you reap, or in Eastern philosophy, karma.
+
+[02:44:58] Art Bell:  
+Karma. Yeah.
+
+[02:44:59] Caller 46:  
+You know, whatever you do comes back.
 
 [02:45:01] Art Bell:  
-In the '60s vibes,
+Or in the '60s, vibes.
 
 [02:45:02] Caller 46:  
-Yeah,
+Yeah. Yeah.
 
 [02:45:03] Art Bell:  
 It's all the same thing.

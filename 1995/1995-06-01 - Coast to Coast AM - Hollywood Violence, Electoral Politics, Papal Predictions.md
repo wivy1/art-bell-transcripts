@@ -3200,7 +3200,7 @@ I'm naughty.
 We-
 
 [03:12:58] Caller 52:  
-Well, I have my- the excuse I have, it's early in the morning. I'm half asleep.
+Well, I have my- the excuse I have, it's early in the morning. I'm like half asleep.
 
 [03:13:02] Art Bell:  
 Yeah, I think Rush would be an effective candidate.
