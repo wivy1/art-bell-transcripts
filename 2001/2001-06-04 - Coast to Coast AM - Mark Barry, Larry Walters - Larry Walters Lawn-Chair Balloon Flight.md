@@ -465,25 +465,25 @@ Can you cut a few so you can cut it? Start coming down a little more, and then s
 It'd be very hazardous if I did right now, over.
 
 [00:27:03] Carol Van Deusen (recording):  
-We got the glasses, is that right? We got the glasses and they're okay, nothing wrong with the glasses down here, over.
+We got the glasses, did they break? We got the glasses and they're okay, nothing wrong with the glasses down here, over.
 
 [00:27:10] Larry Walters (recording):  
 Well, that's good news.
 
 [00:27:12] Carol Van Deusen (recording):  
-Good news is here, good news will be when you land, if you please. Oh, we can see you over here coming right over us now. Try to, can you see me, can you see us down here, over.
+Good news is here, good news will be when you land, if you please. Oh, we can see you over here coming right over us now. Try to - try to - can you see - can you see us down here? Over.
 
 [00:27:22] Larry Walters (recording):  
 Am I directly over you?
 
 [00:27:24] Carol Van Deusen (recording):  
-You're coming in, you're going to be directly over, so in a minute or two, you can look down and see if you can see us. Over.
+You're coming in, you're going to be directly over us, so in a few - about a minute or two, you can look down and see if you can see us. Over.
 
 [00:27:33] Larry Walters (recording):  
 Okay, I'll be looking for you.
 
-[00:27:40] Carol Van Deusen (recording):  
-We can only see your balloons, but maybe when you get over, you're going to go into a blue star. Can you see us down there?
+[00:27:36] Carol Van Deusen (recording):  
+We can only see your balloons, but maybe when you get over, you're going to go into - you're going to go into a blue stuff. Can you see us down now? Can you see us? Over.
 
 [00:27:45] Larry Walters (recording):  
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.

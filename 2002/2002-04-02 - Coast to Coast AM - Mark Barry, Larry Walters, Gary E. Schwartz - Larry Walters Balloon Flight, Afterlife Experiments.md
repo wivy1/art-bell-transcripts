@@ -477,7 +477,7 @@ Good news will be when you land, if you please. Oh, we can see you over here com
 Am I directly over you?
 
 [00:31:24] Carol Van Deusen (recording):  
-You're coming and you're going to be directly over us. So in about a minute or two, you can look down and see if you can see us. Over.
+You're coming and you're going to be directly over us. So in a few - about a minute or two, you can look down and see if you can see us. Over.
 
 [00:31:33] Larry Walters (recording):  
 Okay, I'll be looking for you.
@@ -489,7 +489,7 @@ We can only see your balloons, but maybe when you get over, you're going to go i
 Carol, I'm almost 6,000 feet. Over. I can't see much of anything except for a lot of houses. Over.
 
 [00:31:52] Carol Van Deusen (recording):  
-When you look down at the houses now, you're looking at our house. You're looking at my house right now. Over. Can you hear me? You're over our house, [unclear] now. Over. Larry, can you hear me? Are you enjoying it? Over. Larry, can you hear me? Over.
+When you look down at houses now, you're looking at our house. You're looking at my house right now. Over. Can you hear me? You're over our house, [unclear] now. Over. Larry, can you hear me? Are you enjoying it? Over. Larry, can you hear me? Over.
 
 [00:32:14] Larry Walters (recording):  
 Now, Carol, let's switch to channel 14. Over.
