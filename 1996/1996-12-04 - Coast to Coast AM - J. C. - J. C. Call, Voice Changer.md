@@ -5,13 +5,31 @@
 **Topics:** J. C. Call, Voice Changer  
 
 [00:00:00] Caller 1 (J. C.):  
-Turn down my radio, cause I have a few comments about your show tonight. You have gone totally over the line tonight. You have gone over the line. I am disgusted with the idea this woman is fornicating with with with who is the devil? It's not. If if if if it's anything, it's a demon coming to her in the middle of the night
+Turn down my radio, cause I have a few comments about your show tonight. You have gone totally over the line tonight.
+
+[00:00:06] Art Bell:  
+Way over the line.
+
+[00:00:07] Caller 1 (J. C.):  
+You have gone over the line. I am
+
+[00:00:08] Art Bell:  
+Way over.
+
+[00:00:08] Caller 1 (J. C.):  
+disgusted with the idea this woman is fornicating with with with who is the devil? It's not. If if if if it's anything, it's a demon coming to her in the middle of the night
 
 [00:00:19] Art Bell:  
 But it's what she wants. It's what- it's what she wants.
 
 [00:00:19] Caller 1 (J. C.):  
-And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this. How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
+And I know this because of the perverted acts that is done not only to women but to men. And God has revealed to me in the New Revelation that now in the end times, the demons will descend upon our women and men, and and in the night and and do horrible things to them. And you are promoting this.
+
+[00:00:35] Art Bell:  
+Only a little.
+
+[00:00:36] Caller 1 (J. C.):  
+How can you sit there and allow this to go on the airwaves of our nation? This is this is this is why I am totally against you. And you have gone too far tonight, and your programs have like have just gone over the edge. You are too far.
 
 [00:00:49] Art Bell:  
 I knew this would get to you. I knew it would get to you.
@@ -98,10 +116,22 @@ You were threatening me.
 I never threaten you. I just [unclear].
 
 [00:01:33] Caller 1 (J. C.):  
-I am a messenger of the new revelations from the Lord. I am the one who receives the anointing of the new commandments, and you break you break all of them every night. Hear me. You you you are a fornicator and a destroyer, a murderer of America's morals. You are and that woman, the idolatry now. Behold her in my sight. I would destroy her for what she is. She is a fornicator with demons. She is a perverter and a fornicator against the Lord. And you, your blasphemy has gone unchallenged and unchecked, and I am here to clamp down on you.
+I am a messenger of the new revelations from the Lord. I am the one who receives the anointing of the new commandments, and you break you break all of them every night. Hear me. You you you are a fornicator and a destroyer, a murderer of America's morals. You are and that woman, the idolatry now.
+
+[00:01:48] Art Bell:  
+Now you've really hurt me.
+
+[00:01:50] Caller 1 (J. C.):  
+Behold her in my sight. I would destroy her for what she is. She is a fornicator with demons. She is a perverter and a fornicator against the Lord. And you, your blasphemy has gone unchallenged and unchecked, and I am here to clamp down on you.
 
 [00:02:04] Art Bell:  
-Say goodnight. Say goodnight. You're done. You're not going to say any more on my program.
+Say goodnight. Say goodnight.
+
+[00:02:04] Caller 1 (J. C.):  
+I will no longer put up with this.
+
+[00:02:06] Art Bell:  
+You're done. You're not going to say any more on my program.
 
 [00:02:09] Caller 1 (J. C.):  
 I command you, and I rebuke you, [unclear: that you stopped it].

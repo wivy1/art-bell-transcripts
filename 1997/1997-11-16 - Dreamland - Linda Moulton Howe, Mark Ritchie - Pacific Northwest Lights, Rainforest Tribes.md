@@ -14,7 +14,10 @@ Another Sunday, another Dreamland. Good evening, everybody. If you want an updat
 Well, hi, Art. And following up your Friday marathon, as the whole country knows by now, that Friday evening, November fourteenth, between 9:12 and 9:15 p.m. Pacific Standard Time, hundreds of residents in Washington and Oregon reported seeing a huge flash of light, followed by what some compared to a Fourth of July fireworks explosion. And in fact, there were eyewitness reports in Canada as well. Some people even captured the event on videotape, and the bright objects have been shown on TV news yesterday and today in Canada and the United States. Police, fire, and sheriff's offices were contacted for an explanation, and here's an example of one sheriff's dispatcher response.
 
 [00:02:30] Unknown Speaker 1 (recording):  
-All right. Right, we did get calls, and we were advised it was a meteor shower.
+All right.
+
+[00:02:32] Unknown Speaker 2 (recording):  
+Right, we did get calls, and we were advised it was a meteor shower.
 
 [00:02:37] Linda Moulton Howe:  
 But one man who disagreed with the meteor explanation should know. He was an eyewitness to the entire event, and is president of the Royal Astronomical Society of Canada, based in Vancouver, BC. Ken Henriksson estimates he has spent 400 hours skygazing, and told me:
@@ -32,7 +35,13 @@ Yeah, there was no way that it was a meteor storm.
 What were you doing that caused you to be able to see this?
 
 [00:03:08] Ken Henriksson (recording):  
-Oh, it's a beautiful night. I was out walking my dog, of all things, and I had walked away from it. I was behind a building from it, and for whatever reason the dog didn't come, so I turned around to go get him, and I looked up, and it just flashed and appeared, and then just shot straight down towards the horizon, and then it traveled about halfway down the sky, almost in a straight line down, very slowly, and then broke up about halfway.
+Oh, it's a beautiful night. I was out walking my dog, of all things, and I had walked away from it. I was behind a building from it, and for whatever reason the dog didn't come, so I turned around to go get him, and I looked up, and it just flashed and appeared, and then just shot straight down towards the horizon, and then it traveled about halfway down the sky, almost in a straight line down, very slowly.
+
+[00:03:30] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:03:31] Ken Henriksson (recording):  
+And then broke up about halfway.
 
 [00:03:34] Linda Moulton Howe (recording):  
 How many pieces?
@@ -97,37 +106,37 @@ They saw close enough to the horizon, just like just the atmospheric diffraction
 [00:05:40] Linda Moulton Howe:  
 Those red objects in formation that I mentioned to the astronomer came from a report that Peter Davenport at the UFO Reporting Center in Seattle received from Tonasket, Washington, in the Okanogan National Forest. Tonasket is almost in the center of Washington and not far from the Canadian border, east and a little south of Vancouver, not north, as the astronomer saw the debris falling. Perhaps the object seen through the lower atmosphere might have looked red to witnesses in Tonasket, or possibly there was something else moving in the sky further east. Here's what the Okanogan County Sheriff's dispatcher told me when I called.
 
-[00:06:19] Unknown Speaker 2 (recording):  
+[00:06:19] Unknown Speaker 3 (recording):  
 That it appeared to be- well, matter of fact, I'll read you what I have.
 
 [00:06:22] Linda Moulton Howe (recording):  
 Thank you.
 
-[00:06:24] Unknown Speaker 2 (recording):  
+[00:06:24] Unknown Speaker 3 (recording):  
 Unidentified red lights flying in a formation through the county in a northward direction. That's it.
 
 [00:06:33] Linda Moulton Howe (recording):  
 And you're reading from what?
 
-[00:06:34] Unknown Speaker 2 (recording):  
+[00:06:34] Unknown Speaker 3 (recording):  
 I'm reading from our main file list.
 
 [00:06:38] Linda Moulton Howe (recording):  
 And how many people called in with that description?
 
-[00:06:41] Unknown Speaker 2 (recording):  
+[00:06:41] Unknown Speaker 3 (recording):  
 I don't have that precise information,
 
 [00:06:44] Linda Moulton Howe (recording):  
 But more than half a dozen?
 
-[00:06:47] Unknown Speaker 2 (recording):  
+[00:06:47] Unknown Speaker 3 (recording):  
 I somewhere right at that number.
 
 [00:06:50] Linda Moulton Howe (recording):  
 And the color was definitely described as red.
 
-[00:06:54] Unknown Speaker 2 (recording):  
+[00:06:54] Unknown Speaker 3 (recording):  
 It says red.
 
 [00:06:55] Linda Moulton Howe:  
@@ -140,7 +149,7 @@ An SL-12 Russian rocket body. The launch was conducted on the twelfth of Novembe
 Was NORAD tracking this Russian?
 
 [00:07:42] Scott Johnson (recording):  
-Yes, we monitor and track and catalog over 8,000 man-made objects in space.
+Oh, yes. Uh-huh. We monitor and track and catalog over 8,000 man-made objects in space.
 
 [00:07:49] Linda Moulton Howe (recording):  
 And how long had you been monitoring, waiting for it to come down?
@@ -155,7 +164,7 @@ And what was like the nature of what people said?
 Well, that's basically a bright object coming in and breaking into many pieces over the city of Vancouver. Seattle, of course, saw from a distance to the north, but primarily, most of the calls have come from Vancouver.
 
 [00:08:22] Linda Moulton Howe (recording):  
-And you never got any calls further east.
+And you never got any calls further east of-
 
 [00:08:25] Scott Johnson (recording):  
 No, no calls further east. Only calls from Seattle, Vancouver, British Columbia, and Victoria, British Columbia, which is an island right off the coast there, next to Vancouver.
@@ -194,34 +203,61 @@ You have these seven bright lights, and every time I describe it, I hold my hand
 Well, how did they go?
 
 [00:10:52] Marty Kellogg (recording):  
-They were just gone. Well, there was no movement. They didn't disappear. They didn't go to the right, go to the left, zoom off. They were gone. It's like if you had seven lights in the sky and you took a switch and you turned off the light instantaneously. The tail, everything, instantaneously was gone.
+They were just gone.
+
+[00:10:54] Linda Moulton Howe (recording):  
+Well-
+
+[00:10:55] Marty Kellogg (recording):  
+There was no movement. They didn't disappear. They didn't go to the right, go to the left, zoom off. They were gone. It's like if you had seven lights in the sky and you took a switch and you turned off the light instantaneously. The tail, everything, instantaneously was gone.
 
 [00:11:15] Linda Moulton Howe:  
 About that same time, back west toward Vancouver, in Abbotsford, British Columbia, apparently pieces of the Russian rocket were falling to the ground. The John and Pat Kramer family even heard and felt huge booms.
 
-[00:11:28] Unknown Speaker 3 (recording):  
+[00:11:28] Unknown Speaker 4 (recording):  
 It sounded like almost fireworks, except they were quite a bit stronger. Like you know, it impacted the walls a little bit more. You know, the percussion. So it was you know fairly strong, and there were about you know maybe four or five or six booms. And I was just actually talking to my daughter since that phone call, and she saw them in the sky. And we actually, the TV stations here showed them. They looked like streaks of light with bright spots and sort of like you know, almost like fireworks.
 
-[00:12:03] Linda Moulton Howe:  
-Abbotsford, I just called the Abbotsford police for you to see if the police- They said that their phones were ringing off the hooks because there was so much shuddering. Like we not only saw it, we felt it. But that they do not have any reports of debris in the fields. However, in the Vancouver Sun, it says debris fell in Burnaby, British Columbia, which is a suburb of Vancouver and Abbotsford and the ocean. So, Art, I think that what has occurred here on Friday was more than one event.
+[00:12:03] Unknown Speaker 5 (recording):  
+Abbotsford, I just called the Abbotsford police for you
+
+[00:12:07] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:12:08] Unknown Speaker 5 (recording):  
+to see if the police- They said that their phones were ringing off the hooks because there was so much shuddering. Like we not only saw it, we felt it.
+
+[00:12:15] Linda Moulton Howe (recording):  
+Hmm.
+
+[00:12:16] Unknown Speaker 5 (recording):  
+But that they do not have any reports of debris in the fields. However, in the Vancouver Sun, it says debris fell in Burnaby, British Columbia, which is a suburb of Vancouver and Abbotsford and the ocean.
+
+[00:12:33] Linda Moulton Howe:  
+So, Art, I think that what has occurred here on Friday was more than one event. I think that-
 
 [00:12:39] Art Bell:  
-Oh, I- No. Listen, Linda.
+Oh, I- No qu- Listen, Linda.
 
 [00:12:41] Linda Moulton Howe:  
 Yeah.
 
 [00:12:43] Art Bell:  
-Let's go back to what the NORAD fellow said for a second. He said, if I heard it correctly, essentially what NORAD said on Friday, and that is that they would have seen it in Seattle, perhaps Vancouver, but anything, any Victoria, anything further east of that, they would be unable to account for, and they're still claiming this went down essentially in the Pacific.
+Let's go back to what the NORAD fellow said for a second. He said, if I heard it correctly, essentially what NORAD said on Friday, and that is that they would have seen it in Seattle, perhaps Vancouver,
+
+[00:12:57] Linda Moulton Howe:  
+And Victoria.
+
+[00:12:57] Art Bell:  
+but anything, any- Victoria, anything further east of that, they would be unable to account for, and they're still claiming this went down essentially in the Pacific.
 
 [00:13:06] Linda Moulton Howe:  
-Well, the astronomer said that this should have been seen for 500 miles at the top where he saw it begin, and maybe the explosion, so it might explain some of the reports. Clearly, if there are booms and shudders in Abbotsford, Burnaby, and that area, it means that some of this did fall in Canada, and this is exactly consistent with the astronomer.
+Well, the astronomer said that this should have been seen for 500 miles at the top where he saw it begin, and maybe the explosion, so it might explain some of the reports. Clearly, if there are booms and shudders in Abbotsford, Burnaby, and that area, it means that some of this did fall in Canada, and this is exactly consistent with the astronomer. He said that-
 
 [00:13:31] Art Bell:  
 But Linda, Linda,
 
 [00:13:32] Linda Moulton Howe:  
-He said that there would be landfall from these objects.
+Yes, that there would be landfall from these objects.
 
 [00:13:34] Art Bell:  
 All right, I talked to... that's the astronomer. Now I talked to- I can't tell you how many people Friday night from Seattle, including the news director of KOMO, who said, "Hey, look, this thing did not land in the ocean. I stood here and watched it pass from west to east over my head and continue east." I talked to people as far east as Eastern Washington who said they saw it going over their heads.
@@ -242,7 +278,13 @@ However, in both cases, we've got firm sightings, many, many, many that occurred
 Right, but I do think that we do have this Russian launch on November twelfth that NORAD was tracking and that they knew it was about to come down. This debris piece and the astronomer who actually watched this entire event with a lot of stargazing experience and knowledge said his first reaction was, "My God, the Mir is finally coming down." Because he emphasized it was so slow that it was consistent with something very low in Earth orbit. That when it does begin to hit the friction of the atmosphere, it's moving slowly. It can break up spectacularly, but you don't have the speed that you have with bolides.
 
 [00:17:20] Art Bell:  
-Absolutely fascinating. I mean, truly fascinating. The whole thing, Linda. We're out of time. So, if you have more, I can hold you briefly. If not, we should terminate now.
+Absolutely fascinating. I mean,
+
+[00:17:22] Linda Moulton Howe:  
+Yeah.
+
+[00:17:23] Art Bell:  
+truly fascinating. The whole thing, Linda. We're out of time. So, if you have more, I can hold you briefly. If not, we should terminate now.
 
 [00:17:31] Linda Moulton Howe:  
 No, there are two really important stories that I'll hold for next week.
@@ -254,4 +296,10 @@ They really are important. I know what they are. I'm not going to tell.
 Okay.
 
 [00:17:39] Art Bell:  
-All right, Linda. Thank you very much. That's Linda Moulton Howe from Philadelphia, and I don't know if that helps you put together what happened Friday, but it's got a lot of people still scratching their heads. I'm Art Bell, and this is Dreamland.
+All right, Linda. Thank you very much.
+
+[00:17:41] Linda Moulton Howe:  
+Yeah.
+
+[00:17:41] Art Bell:  
+That's Linda Moulton Howe from Philadelphia, and I don't know if that helps you put together what happened Friday, but it's got a lot of people still scratching their heads. I'm Art Bell, and this is Dreamland.
