@@ -830,7 +830,7 @@ I think it depends which religion or which culture or which model you look at. I
 Do you have a vision or what you feel is an accurate description of what the other side may be?
 
 [01:50:56] Laurie Nadel:  
-I had a near death experience, and when I was 43, and it was not the traditional near-death experience where you get absorbed into the white light, but there was a looked like a door on the wall, and I knew that that was the tunnel that I had to go through, to get to the white light. And there was a force field in the room, that was like an invisible shield that kept pushing me away from the door, and pushing me back towards my body.
+I had a near-death experience, and when I was 43, and it was not the traditional near-death experience where you get absorbed into the white light, but there was a looked like a door on the wall, and I knew that that was the tunnel that I had to go through, to get to the white light. And there was a force field in the room, that was like an invisible shield that kept pushing me away from the door, and pushing me back towards my body.
 
 [01:51:32] Art Bell:  
 Did you actually have an arrest of breathing and heartbeat and that sort of thing?
@@ -991,7 +991,7 @@ Yes, the one you expect as it were.
 Right. So before you, so you're not shocked.
 
 [02:10:17] Laurie Nadel:  
-Well, that's a fascinating question. When I had my near death experience, I didn't see a priest or a rabbi or even a Native American medicine man. I saw a Chinese or a Tibetan healer or priest who was a -
+Well, that's a fascinating question. When I had my near-death experience, I didn't see a priest or a rabbi or even a Native American medicine man. I saw a Chinese or a Tibetan healer or priest who was a -
 
 [02:10:33] Art Bell:  
 Yes, but you've done a lot of study in that area,
@@ -1054,10 +1054,10 @@ And maybe your intuition was trying to protect you, as it usually is. Very often
 Well said. All right, to Jimmy in Austin, Texas. You're on with Dr. Nadel. Hi.
 
 [02:16:33] Caller 18 (Jimmy):  
-Hello. Good morning. I had a near death experience, and she was describing what I pretty much went through. You know, it was a dark tunnel, and as I kept walking through there, it was kind of like I was getting lost, and then finally I saw the light. But I didn't go to it because I heard my mother's voice calling me, so I came back. But ever since then, I get these strong premonitions that you know one day at work I got real sick, and then came home and found out that my house burned. So these things have been getting, you know, real stronger ever since the near death experience.
+Hello. Good morning. I had a near-death experience, and she was describing what I pretty much went through. You know, it was a dark tunnel, and as I kept walking through there, it was kind of like I was getting lost, and then finally I saw the light. But I didn't go to it because I heard my mother's voice calling me, so I came back. But ever since then, I get these strong premonitions that you know one day at work I got real sick, and then came home and found out that my house burned. So these things have been getting, you know, real stronger ever since the near-death experience.
 
 [02:17:25] Art Bell:  
-All right. Well, that's something we'll pick up on other side of this break. But once you've had a near death experience or something of that magnitude, many say it increases your psi ability. We'll pick up on that when we return. More psi after NDE. So many acronyms. But I wonder if it really does happen. Once you've had something as significant and profound as an NDE, a near death experience, does that sort of I don't know flip a switch that makes you more sensitive to things that we otherwise would not be? We'll ask about that in a moment. Doctor Laurie Nadel's Sixth Sense: Unlocking Your Ultimate Mind Power. Assume it's available. `amazon.com`. So many go there, as well as. Is it still in stores, or is Amazon the place to go?
+All right. Well, that's something we'll pick up on other side of this break. But once you've had a near-death experience or something of that magnitude, many say it increases your psi ability. We'll pick up on that when we return. More psi after NDE. So many acronyms. But I wonder if it really does happen. Once you've had something as significant and profound as an NDE, a near death experience, does that sort of I don't know flip a switch that makes you more sensitive to things that we otherwise would not be? We'll ask about that in a moment. Doctor Laurie Nadel's Sixth Sense: Unlocking Your Ultimate Mind Power. Assume it's available. `amazon.com`. So many go there, as well as. Is it still in stores, or is Amazon the place to go?
 
 [02:18:15] Laurie Nadel:  
 Amazon or Amazon UK. You can request it in stores, and it is available through the distributor. But I think you'll find it faster on Amazon. And if you go to `www.unlockyoursixthsense.com/one-time-offer.html`, you'll see the list of sixteen bonuses that we have that add value to the book. No extra charge after you order the book on Amazon, just go back to that page and you'll sign up and you'll receive your downloadable free bonuses that add value to the book.
@@ -1093,7 +1093,7 @@ From that experience. So I just wanted to tell you guys that quick story. It res
 Thank you, Nigel. That's exactly right. I mean, that's the way it is. It's very strong, very uncontrollable, and very unrepeatable, which is what makes it so tough, Doctor. If only we could learn to reliably repeat these things, we could just put quite an expression on a lot of scientists' faces.
 
 [02:21:31] Laurie Nadel:  
-This is true. But when a scientist has an experience like that, or someone like myself was a journalist who had experiences that I had no predisposition towards the experiences were so compelling that they caused me to want to investigate further and come up with some reasonable explanations. And I we were talking about trauma before, and we do know that when you have a near death experience, when you witness death, especially your own death, even though there may be a peace that emerges as a result of having had a near death experience, it does cause a traumatic impact in the brain and in the nervous system. And they there is plenty of anecdotal evidence that there is a relationship between the aftermath of trauma makes you more sensitive.
+This is true. But when a scientist has an experience like that, or someone like myself was a journalist who had experiences that I had no predisposition towards the experiences were so compelling that they caused me to want to investigate further and come up with some reasonable explanations. And I we were talking about trauma before, and we do know that when you have a near-death experience, when you witness death, especially your own death, even though there may be a peace that emerges as a result of having had a near-death experience, it does cause a traumatic impact in the brain and in the nervous system. And they there is plenty of anecdotal evidence that there is a relationship between the aftermath of trauma makes you more sensitive.
 
 [02:22:33] Art Bell:  
 That's what I was about to ask. Yes, so it is true. It is true. If you have something of that magnitude happen, right? You then, I guess, as a result of belief, or the fact it was demonstrated to you, and just a simple act of now believing that it is so allows the door to be opened and more comes to you.

@@ -1668,7 +1668,7 @@ But that's what it's all about.
 Well, I guess so. But and thinking back on what somebody said here, John Lear really did reference all of this. It may not be quite the same thing, but it's the same track.
 
 [02:50:34] Whitley Strieber:  
-Yeah, it is sort of the same track, except it's a very negative reference to it. And I'm not so sure that it is all that negative. I mean, I think that if you've got heavy things on your soul, you should think carefully about that. You know, my wife's on our website. She's been she's been really working on. She had a near death experience in 2004 that taught her that you need to give up the burdens of life, the hates and the angers and all those things, and she's written some beautiful diaries in the Anne's Diary section of `unknowncountry.com` about forgiveness and that and how to forgive yourself and others, and I think that's a very important part of this whole experience of being human. And
+Yeah, it is sort of the same track, except it's a very negative reference to it. And I'm not so sure that it is all that negative. I mean, I think that if you've got heavy things on your soul, you should think carefully about that. You know, my wife's on our website. She's been she's been really working on. She had a near-death experience in 2004 that taught her that you need to give up the burdens of life, the hates and the angers and all those things, and she's written some beautiful diaries in the Anne's Diary section of `unknowncountry.com` about forgiveness and that and how to forgive yourself and others, and I think that's a very important part of this whole experience of being human. And
 
 [02:51:24] Art Bell:  
 I've come to learn that too, Whitley, but it's easier said than done.

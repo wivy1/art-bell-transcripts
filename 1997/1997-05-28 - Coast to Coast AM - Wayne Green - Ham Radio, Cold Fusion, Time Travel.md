@@ -407,7 +407,7 @@ Out of body.
 Yes.
 
 [00:25:07] Wayne Green:  
-Near death experiences, psychics, auras, Ouija boards, and psi, and so forth. All of these things tie into consciousness, and these are fields that you're not supposed to investigate these days, and you're ridiculed if you do. But they need to be investigated.
+Near-death experiences, psychics, auras, Ouija boards, and psi, and so forth. All of these things tie into consciousness, and these are fields that you're not supposed to investigate these days, and you're ridiculed if you do. But they need to be investigated.
 
 [00:25:25] Art Bell:  
 Well, don't worry about ridicule. Look, I don't worry about it. Look, how close you're very much in touch with the computer world. I had a fellow on named Charles Ostman who was talking about nanotechnology, and we got into the subject of the web, and he contended that he believes in the next few years we will begin to see sentient entities on the web.

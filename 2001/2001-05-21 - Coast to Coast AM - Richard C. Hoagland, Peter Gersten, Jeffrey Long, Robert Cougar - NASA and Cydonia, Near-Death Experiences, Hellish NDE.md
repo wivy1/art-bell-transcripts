@@ -851,7 +851,7 @@ I'm going to give you the research, and I'm going to tell you just absolutely th
 Well, if you really do have some ideas, let's hear them.
 
 [00:57:11] Jeffrey Long:  
-Okay. Well, you know, again, like I said, I think when you follow up with these folks that have had these frightening experiences many, many years later, they don't really look at it as being a punishment. I mean, it's not something where they ultimately felt that they were damned in any way. They don't feel that they were judged. It's just something that they went through. It's just one very difficult part of the trail of this experience we all go through called life. They just happen to take an especially challenging part of this. In fact, you could almost take a look at the flip side and say maybe these people that have these horrific, frightening experiences at some level have some kind of courage that allows them to face experiences that those of the rest of us wouldn't be willing or able to face. So that's the flip side of it, and I mean these are that what they have to face and go through to come to grips with an experience like that is tough. It takes work, it takes time, it takes a tremendous amount of courage. But at the end of all that, I think they come through with some understandings that even most near death experiencers don't.
+Okay. Well, you know, again, like I said, I think when you follow up with these folks that have had these frightening experiences many, many years later, they don't really look at it as being a punishment. I mean, it's not something where they ultimately felt that they were damned in any way. They don't feel that they were judged. It's just something that they went through. It's just one very difficult part of the trail of this experience we all go through called life. They just happen to take an especially challenging part of this. In fact, you could almost take a look at the flip side and say maybe these people that have these horrific, frightening experiences at some level have some kind of courage that allows them to face experiences that those of the rest of us wouldn't be willing or able to face. So that's the flip side of it, and I mean these are that what they have to face and go through to come to grips with an experience like that is tough. It takes work, it takes time, it takes a tremendous amount of courage. But at the end of all that, I think they come through with some understandings that even most near-death experiencers don't.
 
 [00:58:16] Art Bell:  
 Well, I'm in no way mean this to denigrate anybody who's had the courage to come forward with a hellish experience. But is it also possible, doctor, that there are things about their lives that have been unsaid, that aren't part of the research, that might connect all the dots, that would make us understand? Is that one possibility?
@@ -869,7 +869,7 @@ Well, when I came up here in Tacoma here nearly a year and a half ago, I was ver
 Right.
 
 [00:59:46] Jeffrey Long:  
-They have a large number of support groups, and I would emphasize if anybody's had a near death experience or especially a frightening near death experience, please look up Friends of IANDS group in your area. They are tremendous support.
+They have a large number of support groups, and I would emphasize if anybody's had a near-death experience or especially a frightening near-death experience, please look up Friends of IANDS group in your area. They are tremendous support.
 
 [00:59:59] Art Bell:  
 Now that's interesting. You said particularly a frightening one. Are those of particular interest to you, Doctor?
@@ -1118,7 +1118,7 @@ Yes, it was like with spiritual eyes, I can see in the darkness, much as in a he
 All right, Doctor. Most NDEs involve a cessation of vital signs to some degree or another. Was that not the case here?
 
 [01:23:11] Jeffrey Long:  
-Cougar knows what it's like to die. He's had this was his third near death experience, and this had the flavor of all his prior two experiences, actually in the initial feb- and I went through all these questions of course with him too. In his initial febrile episode, he had as a child, you know, he was 105 degrees. Fever is life threatening, and yet he really didn't. He hallucinated, but didn't really go on to basically have cessation of vital signs. At this point, he was sick enough that he was clearly not only unconscious but in a completely different realm. So this was of the flavor and of consistency with his prior two near death experiences.
+Cougar knows what it's like to die. He's had this was his third near death experience, and this had the flavor of all his prior two experiences, actually in the initial feb- and I went through all these questions of course with him too. In his initial febrile episode, he had as a child, you know, he was 105 degrees. Fever is life threatening, and yet he really didn't. He hallucinated, but didn't really go on to basically have cessation of vital signs. At this point, he was sick enough that he was clearly not only unconscious but in a completely different realm. So this was of the flavor and of consistency with his prior two near-death experiences.
 
 [01:23:52] Art Bell:  
 So once again, Cougar, you had a temperature probably right up there around 105 or worse equivalent, life threatening. You were on a you said you're a very narrow bridge.
@@ -1568,7 +1568,7 @@ That so, and then finally the generally when people have mystical experiences, y
 That's right.
 
 [02:03:26] Jeffrey Long:  
-Was sickened trying to resist this overwhelming temptation. The take I got on this, Art, is, and this is what's so chilling about this account, is that this wasn't anything. And like most near death experiencers, the experience really is not what they're expecting. And you can ask them directly, and very, very few will say that this is what they expected. And I ask that on as part of my research. What my take on this is that he encountered a diabolic, markedly intelligent evil being, an evil being that was so cunning that right from the moment they introduced themselves, they used family terms-grandmother, grandfather-to try to make him feel like he was one of them.
+Was sickened trying to resist this overwhelming temptation. The take I got on this, Art, is, and this is what's so chilling about this account, is that this wasn't anything. And like most near-death experiencers, the experience really is not what they're expecting. And you can ask them directly, and very, very few will say that this is what they expected. And I ask that on as part of my research. What my take on this is that he encountered a diabolic, markedly intelligent evil being, an evil being that was so cunning that right from the moment they introduced themselves, they used family terms-grandmother, grandfather-to try to make him feel like he was one of them.
 
 [02:04:06] Art Bell:  
 Oh, oh, yes.
@@ -1675,7 +1675,7 @@ Yeah, I've got a couple of quick questions about your interview past hour.
 Yes,
 
 [02:24:07] Caller 2 (Michael):  
-I hope you can answer these. Kind of remind me. He did. He said there was a 13-year cycle. Is it 13 years between each near death experience?
+I hope you can answer these. Kind of remind me. He did. He said there was a 13-year cycle. Is it 13 years between each near-death experience?
 
 [02:24:16] Art Bell:  
 That's correct. Yes.
@@ -2572,7 +2572,7 @@ Yeah, great, great cue. My thoughts sometimes get scattered as much. Well, the t
 Well, we certainly have the yin and the yang, no question about that. Listen, we've got a break here at the bottom of the hour. I don't know. I just don't get it, and I've never gotten it. And maybe it's my lot never to get it. It's morning, but still of the same day. We say.
 
 [03:14:01] Art Bell:  
-Ever wonder about NDEs? In other words, maybe that's all we have, and that really is all we have. Our NDEs, near death experiences, some closer than others, but never the complete thing. In other words, nobody yet has come back from serious death. Let's say six to twelve hours or more, dead, cold, no vitals, the whole thing, really dead. Nobody yet has ever come back from that. Not a one. When we have the first, that's sure going to be worth a listen. In the meantime, what we've got is the close stuff, and that varies in degree from those who actually have had vital signs completely cease to those who have had some sort of spiritual experience, or maybe something induced by a fever, or food poisoning, or any one of a million different things that would be lesser than all vital signs gone. They do seem to have something all in common, though, don't they?
+Ever wonder about NDEs? In other words, maybe that's all we have, and that really is all we have. Our NDEs, near-death experiences, some closer than others, but never the complete thing. In other words, nobody yet has come back from serious death. Let's say six to twelve hours or more, dead, cold, no vitals, the whole thing, really dead. Nobody yet has ever come back from that. Not a one. When we have the first, that's sure going to be worth a listen. In the meantime, what we've got is the close stuff, and that varies in degree from those who actually have had vital signs completely cease to those who have had some sort of spiritual experience, or maybe something induced by a fever, or food poisoning, or any one of a million different things that would be lesser than all vital signs gone. They do seem to have something all in common, though, don't they?
 
 [03:15:11] Art Bell:  
 That commercial that said, “Is, is that bald spot getting bigger?” One day I took a webcam photo of myself from the rear, and I looked at the screen and I saw a little swirl place where it was sort of looked like it was bald. I went, Oh my god! Oh my god! I mean, I'm fifty-five. I could be losing my hair, right? And I thought, Oh my god! I'm losing my hair. Look at that. And I was later told that everybody has that, those little swirl place right back there at the back of your head. But I'd never looked at it before. I mean, you just don't. When how much time do you ever spend looking at the back of your head? Occasionally, in the barber shop, they will hold a mirror back there so you can see, right? But otherwise, you stare at the front of yourself. You never stare at the back of yourself. Well, try doing that sometime for a shock. Webcam photo. Looked at it and I went, "Oh my God, it's begun." Well, it hasn't really, but it was a. It was quite a shock at the time.
@@ -2698,7 +2698,7 @@ Absolutely.
 I think that's what may have happened to him. I think that's the situation. I think that.
 
 [03:23:08] Art Bell:  
-But you see what I'm saying is, how do we not apply that to all NDEs? Why should we not necessarily? All we have is our near death experiences. Even when we have so-called clinical death, all we have is something that almost happened. We don't yet have anybody who's actually come back from dead, dead.
+But you see what I'm saying is, how do we not apply that to all NDEs? Why should we not necessarily? All we have is our near-death experiences. Even when we have so-called clinical death, all we have is something that almost happened. We don't yet have anybody who's actually come back from dead, dead.
 
 [03:23:30] Caller 17 (Patricia McGill):  
 Oh shoot! I'm trying to turn.

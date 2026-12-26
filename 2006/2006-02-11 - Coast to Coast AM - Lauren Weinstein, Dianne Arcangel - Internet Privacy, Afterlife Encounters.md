@@ -632,7 +632,7 @@ You sound pretty much like me.
 Really, you've done all the research, and I guess you have many stories to tell. I'm sure you do. But that's you, huh? You're not absolutely certain, even after all you've researched.
 
 [00:44:43] Dianne Arcangel:  
-Well, I'll tell you. After all my research, in fact, I have over 10,000 cases in my files. I myself have had a near death experience.
+Well, I'll tell you. After all my research, in fact, I have over 10,000 cases in my files. I myself have had a near-death experience.
 
 [00:44:51] Art Bell:  
 Really?
@@ -1152,7 +1152,7 @@ Fantastic. Bob Bigelow was the founder director.
 I know.
 
 [01:32:08] Dianne Arcangel:  
-He brought in people, the top researchers in every area of survival, was the top researcher in near death experience.
+He brought in people, the top researchers in every area of survival, was the top researcher in near-death experience.
 
 [01:32:17] Art Bell:  
 I'm very, very well aware of that. I chewed up this whole half hour, Dianne. Hold tight. One thing more that I want to get in here because I think it's important and relevant, and Dianne can certainly comment on it. Dianne Arcangel is my guest. She has worked with the best in this field in the world, really, including just over the hill here in Las Vegas, the best in the world. You know, NIDS and on and on, Kübler-Ross, on and on, just the best. So you're hearing the real McCoy here. There is one other occurrence, so I'll just toss it in. It's very quick, and I always liked a cold house-not cool, but at least down to 68 degrees, particularly when I work and, as in being on the air here, if you can call that work. And Ramona would always complain that it's too damn cold. She didn't like cold at all. You got to remember, she was born in Hawaii, raised in Southern California, so she didn't like the cold. But I always had to have it cool, and enjoyed the cool. Always, just a way of life with me. And within a few days of her passing, on two separate occasions, I began to get these horrible, deep chills. Now, maybe it's just a physical manifestation of grieving. I have no idea. But I, when I say horrible deep chills, I mean I went in and pumped the heat in this house up to about seventy-five or six degrees, which for me is almost intolerably warm. And I was still get this. I was I had two instances in which such a deep chill came to me that the only thing that relieved it was going in and turning on the shower, hot water, and getting in the shower and just letting it beat on my head and just standing in the shower or sitting in the shower and letting hot water beat on me until these chills would leave. Now, is it possible that it was just you know a part of the grieving process? Of course it is. Is it possible that Ramona was close, and I was feeling what many people have felt when there are spirits close to them? And I think, of course, it's possible. I mean, I'm telling you, Dianne, that's so impossible for me because I'm always wanting it a little bit cooler. Is just it's never happened to me before, and this was this occurred twice within the first week of her passing, Dianne.
@@ -1755,7 +1755,7 @@ All right. As far as obsessive focus, they only come in here to help. It's for t
 Does mediumship, the ability to see these things and understand them, run in families? Is it apparently genetic?
 
 [02:12:23] Dianne Arcangel:  
-In some cases, Art, it does seem to be genetic. But then, say for instance, George Anderson is an example. Didn't have anyone else in his family. So it really just depends on the individual. Sometimes, early on in life, of course, mediums are born with the ability. But something will happen. Say for instance, in George's case, where he had a very serious illness, I believe what happened with George is that he had a near death experience. He went out, came back. So now it's easy for him to tap into that other world.
+In some cases, Art, it does seem to be genetic. But then, say for instance, George Anderson is an example. Didn't have anyone else in his family. So it really just depends on the individual. Sometimes, early on in life, of course, mediums are born with the ability. But something will happen. Say for instance, in George's case, where he had a very serious illness, I believe what happened with George is that he had a near-death experience. He went out, came back. So now it's easy for him to tap into that other world.
 
 [02:12:58] Art Bell:  
 All right, a couple of extra words about the acclimating period.

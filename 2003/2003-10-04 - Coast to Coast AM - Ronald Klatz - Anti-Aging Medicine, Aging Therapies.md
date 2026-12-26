@@ -1261,7 +1261,7 @@ I am not certain that my I'm not forget certain. I'm very uncertain that my cons
 Yes, sir.
 
 [01:51:28] Ronald Klatz:  
-I don't know that that will continue onward. I really haven't seen any good evidence to support that. Even the people who report near death experiences, it's not at least what I've seen hasn't been overwhelming.
+I don't know that that will continue onward. I really haven't seen any good evidence to support that. Even the people who report near-death experiences, it's not at least what I've seen hasn't been overwhelming.
 
 [01:51:39] Art Bell:  
 Are you are you unsure enough, doctor, that if that moment was there for you and the opportunity to have your head transplanted to a brand new body, new immune system, workable everything came along. You'd go for it.

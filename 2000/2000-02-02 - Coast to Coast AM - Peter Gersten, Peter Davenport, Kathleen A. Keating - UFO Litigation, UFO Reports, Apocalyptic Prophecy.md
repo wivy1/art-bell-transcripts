@@ -3062,7 +3062,7 @@ Fine, thank you. I have thought about many issues. I could take you to task on, 
 I do not believe in it. I know that some Jews think that it's in the Bible. I think that the continuity is not there as far as the teachings of the church, or if you look in the in, it was messed with, as you said. It was in and out, and it was at a time when there was a lot of disturbance in the church about the writings as to whether they were apostle apostle written or not. So no, I don't believe in it. I do think there are things that we don't understand.
 
 [02:54:11] Caller 14 (William):  
-Well, considering all the near death experiences, are these people having demonic visions or how would you?
+Well, considering all the near-death experiences, are these people having demonic visions or how would you?
 
 [02:54:15] Kathleen A. Keating:  
 No, that's a really
@@ -3071,7 +3071,7 @@ No, that's a really
 Good question. Actually,
 
 [02:54:17] Kathleen A. Keating:  
-It is possible. I'm not an authority to say yes. That's definitely what it is. But I think that we are under a deception, and some of these near death experiences may not be accurate.
+It is possible. I'm not an authority to say yes. That's definitely what it is. But I think that we are under a deception, and some of these near-death experiences may not be accurate.
 
 [02:54:29] Caller 14 (William):  
 This is. I feel that now that a lot of the fear people are feeling is the end of the patriarchal age, and a lot of the organized religions are going to be changing, and more of the power of the soul is going to be realized by individuals. I feel the second coming is really going to be a group thing as opposed just to one man coming back like Jesus. I suppose I know it doesn't go with what you're saying, but

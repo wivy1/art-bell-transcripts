@@ -275,7 +275,7 @@ As much as I hate to admit this, for the first time in my life, Art Bell, I have
 Yeah, I know.
 
 [00:30:07] Dannion Brinkley:  
-This is everybody I know, and within the context of this healing institution, this chemistry place I'm in, to be able to put love back in here, and I see the importance of my hospice, but I see the importance of putting a spiritual, practical spirituality, and understanding the near death experience and the dynamics of our energy bodies and how those energy bodies and to be touched and to be cared about. There's nothing to do with faith. We are powerful and mighty, interconnected spiritual beings. We have greatness. We have destiny, and damn it, we have purpose. And we are connected. And I don't care what chemists say and scientists say because I'm coming out of it.
+This is everybody I know, and within the context of this healing institution, this chemistry place I'm in, to be able to put love back in here, and I see the importance of my hospice, but I see the importance of putting a spiritual, practical spirituality, and understanding the near-death experience and the dynamics of our energy bodies and how those energy bodies and to be touched and to be cared about. There's nothing to do with faith. We are powerful and mighty, interconnected spiritual beings. We have greatness. We have destiny, and damn it, we have purpose. And we are connected. And I don't care what chemists say and scientists say because I'm coming out of it.
 
 [00:30:54] Art Bell:  
 I've got a question for you, Dannion. What? I've got a question for you. Remember when you were struck by lightning?

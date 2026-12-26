@@ -677,7 +677,7 @@ Okay. Hey, listen. Now, when are you going to have Doctor Green on again?
 A Doctor Green?
 
 [00:44:03] Caller 8:  
-I'm not sure if he's doctor or professor. He's dealing with near death experiences.
+I'm not sure if he's doctor or professor. He's dealing with near-death experiences.
 
 [00:44:12] Art Bell:  
 Huh. I'm not sure who you're referring to? There is Wayne Green.

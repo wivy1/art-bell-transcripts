@@ -620,7 +620,7 @@ Absolutely. Well, that's a very good point, and it really goes back historically
 Right,
 
 [00:51:56] Sam Parnia:  
-And maybe even at worst people are fabricating these cases. Perhaps people are just making it up for attention. Now, what's been shown is that actually there have been cases that go back historically many, many years. In fact, the first reference to a near death experience is said to come from Plato's Republic.
+And maybe even at worst people are fabricating these cases. Perhaps people are just making it up for attention. Now, what's been shown is that actually there have been cases that go back historically many, many years. In fact, the first reference to a near-death experience is said to come from Plato's Republic.
 
 [00:52:13] Art Bell:  
 Really?
@@ -632,7 +632,7 @@ Yeah, which goes back obviously thousands of years. There's a very interesting p
 That's true
 
 [00:52:45] Sam Parnia:  
-View of how we should die. So certainly these go back. Now, in terms of the your original question, that's really where that has come from. There had been a number of theories put forward by a number of scientists, psychologists, to try and account for why people have near death experiences, and the most common theory is that this may be due to some sort of lack of oxygen to the brain, and what that's doing is causing people to have an illusion of seeing a tunnel with a bright light.
+View of how we should die. So certainly these go back. Now, in terms of the your original question, that's really where that has come from. There had been a number of theories put forward by a number of scientists, psychologists, to try and account for why people have near-death experiences, and the most common theory is that this may be due to some sort of lack of oxygen to the brain, and what that's doing is causing people to have an illusion of seeing a tunnel with a bright light.
 
 [00:53:10] Art Bell:  
 Yes.
@@ -830,7 +830,7 @@ Some of them. There's a point. I have to just mention something here, which is t
 But there was enough in the old studies to identify that. Aha! It's the same thing.
 
 [01:06:14] Sam Parnia:  
-Exactly. Absolutely. For example, the painting by Bosch that I mentioned earlier is fascinating because he's clearly shown a tunnel with a very bright light at the end of it, and various you know people being going towards that light. So that's really a classical description of a near death experience that we now talk about.
+Exactly. Absolutely. For example, the painting by Bosch that I mentioned earlier is fascinating because he's clearly shown a tunnel with a very bright light at the end of it, and various you know people being going towards that light. So that's really a classical description of a near-death experience that we now talk about.
 
 [01:06:36] Art Bell:  
 Are there any NDEs that have gone? I would assume that people go to various stages. In other words, ultimately reaching. I don't know. Do we use the word heaven? I guess what I'm asking is, how much of an NDE have we ever had described? How far have they actually gone all the way, Doctor, to the other side and then come back?
@@ -947,7 +947,7 @@ And the problem is that I don't know about the case you're referring to, but cer
 Well, then there's one other thing that I would have brought up in protest to that example that they gave, and that that is that if you are on a table and you're dying, or excuse me, you're dead, and you float up above the ceiling, probably the very last thing you'd be interested in would be some number or some design or anything of the sort. You're going to be probably riveted on the fact that, hey, that's me down there dying. That's where your attention is going to be.
 
 [01:19:20] Sam Parnia:  
-That's a very valid point. I mean, certainly I have studied hundreds of cases of people who have had out of body and near death experiences, and it's very variable. I mean, some of them will tell you that they were watching themselves, but also they were watching things around the room, and they were just really intrigued as to what was happening. That was such a unusual phenomenon for them to be up there at the ceiling looking down that they were looking around. And some of them were only looking at themselves, and some of them will tell you that actually I just went straight through the ceiling. I didn't even, you know, had a glance, and then I went. So that's why, really, in order for this to work, we would have to look at, you know, over a thousand, maybe 1,500 cardiac arrest survivors, and then to try and see really what people describe and see if they can identify these hidden images and targets.
+That's a very valid point. I mean, certainly I have studied hundreds of cases of people who have had out of body and near-death experiences, and it's very variable. I mean, some of them will tell you that they were watching themselves, but also they were watching things around the room, and they were just really intrigued as to what was happening. That was such a unusual phenomenon for them to be up there at the ceiling looking down that they were looking around. And some of them were only looking at themselves, and some of them will tell you that actually I just went straight through the ceiling. I didn't even, you know, had a glance, and then I went. So that's why, really, in order for this to work, we would have to look at, you know, over a thousand, maybe 1,500 cardiac arrest survivors, and then to try and see really what people describe and see if they can identify these hidden images and targets.
 
 [01:20:10] Art Bell:  
 Well, doctor, with the importance of this question, I mean, I started out the program saying I think it's got to be the biggest question of all for mankind. There is no bigger question than this: Is it all over when it's over, or is there something else? So, why has there not been more study? Why does it take somebody like Dr. Moody or yourself, or you know, a very few others? In other words, there's so little study of the death process itself and NDEs. Why? Why? Why?
@@ -1037,7 +1037,7 @@ Can't say for everybody, obviously. Where we've had accounts given by people who
 Yes,
 
 [01:31:16] Sam Parnia:  
-The difficulty with that is, first of all, they're very rare. Secondly, we know that certainly when people are critically, or for example, let's say when carbon dioxide levels in the blood go up, people can start to have visions or paranoid type of visions, where they start to see things that are coming to get them. So it's very difficult to know whether that really was what we would call a true near death experience, or whether it's simply the person person was very ill. And it goes back to the definition that I gave earlier that we need to be able to define clearly what we mean by near death. It has to be people who are at the point of death.
+The difficulty with that is, first of all, they're very rare. Secondly, we know that certainly when people are critically, or for example, let's say when carbon dioxide levels in the blood go up, people can start to have visions or paranoid type of visions, where they start to see things that are coming to get them. So it's very difficult to know whether that really was what we would call a true near-death experience, or whether it's simply the person person was very ill. And it goes back to the definition that I gave earlier that we need to be able to define clearly what we mean by near death. It has to be people who are at the point of death.
 
 [01:31:52] Art Bell:  
 Got it.

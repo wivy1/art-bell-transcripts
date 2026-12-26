@@ -680,7 +680,7 @@ It's true. It's true. There's a lot of human work involved. At the end of the da
 I know Dannion.
 
 [01:27:20] Art Bell:  
-You know, you know Dannion. Dannion was struck by lightning. He was dead for I don't know, twenty-eight minutes, eighteen minutes. I can't remember many minutes. Clinically dead and very much damaged. His heart was damaged. He has terrible blood problems now, and blah blah blah blah blah. But the bottom line is, after he was struck by lightning, after this near death experience, without question, Dannion acquired a number of abilities that he didn't really want or care for. We could discuss his actual NDE. It changed his life, as I'm sure you're aware. But he certainly acquired a very strong psychic ability that then began to fade. He still has it, but not to the degree, anywhere near the degree he had it immediately after recovering from being struck by lightning. Is it? Have you seen this frequently that people will have severe trauma, and head trauma, for example, and then begin to acquire psychic ability?
+You know, you know Dannion. Dannion was struck by lightning. He was dead for I don't know, twenty-eight minutes, eighteen minutes. I can't remember many minutes. Clinically dead and very much damaged. His heart was damaged. He has terrible blood problems now, and blah blah blah blah blah. But the bottom line is, after he was struck by lightning, after this near-death experience, without question, Dannion acquired a number of abilities that he didn't really want or care for. We could discuss his actual NDE. It changed his life, as I'm sure you're aware. But he certainly acquired a very strong psychic ability that then began to fade. He still has it, but not to the degree, anywhere near the degree he had it immediately after recovering from being struck by lightning. Is it? Have you seen this frequently that people will have severe trauma, and head trauma, for example, and then begin to acquire psychic ability?
 
 [01:28:39] Douglas G. Richards:  
 Well, certainly after near-death experiences, it's quite common. I did a survey of A.R.E. members. They're a great population to do a survey in because a lot of them have had psychic experiences. Being interested in Edgar Cayce,
@@ -701,13 +701,13 @@ For some of them, it's a little bit gentler. One woman that I talk about in my b
 Well, yes. In fact, Dannion told me that in the early years, he could not be in a crowd of people because the images, the sensing, the hearing, telepathically, all of it would come rushing in like a great loud cacophony of noise that drove him crazy, and he really hated it for a long time.
 
 [01:30:12] Douglas G. Richards:  
-Yeah, that sort of thing. It's not always as extreme as his, but is definitely reported by people, and it can often be very difficult to reintegrate into the real world after having a near death experience because of this kind of thing.
+Yeah, that sort of thing. It's not always as extreme as his, but is definitely reported by people, and it can often be very difficult to reintegrate into the real world after having a near-death experience because of this kind of thing.
 
 [01:30:25] Art Bell:  
 Exactly. So certainly difficult on some on anybody who would be close to you-a family member, a wife, a husband, whatever. Very difficult for them to accept, and very traumatic for them to go through.
 
 [01:30:40] Douglas G. Richards:  
-Sometimes you'll have the opposite problem too. That what happens is that people who've read all the books on near death experiences, and expect you to come back with cosmic wisdom. All you're trying to do is get along in life.
+Sometimes you'll have the opposite problem too. That what happens is that people who've read all the books on near-death experiences, and expect you to come back with cosmic wisdom. All you're trying to do is get along in life.
 
 [01:30:51] Art Bell:  
 And then there are also those who do not experience the warm light, the tunnel, the relatives, any of that. It's not very widely reported because people don't like to talk about it. But they had horrid experiences, even hellish experiences. Now, this is one that you really would be unlikely to tell in public.
@@ -731,7 +731,7 @@ Not as extreme as his. I mean, he definitely seems to have taken it all on at on
 He doesn't exactly say God. He was a really nasty guy. I mean, he beat people up. He was physical. He was doing some pretty nasty things during the war, killed a bunch of people, and when he had his NDE, you're quite correct. He came back completely transformed, and spent has now spent I don't know 20 years counseling people who are dying. You know, and talking to them and trying to tell them what's ahead and take away some of the abject fear that anybody with a you know who knows they're about to die carries. And so that's proof that I mean that that is a very significant change. There's no question about it. So something sure happened to him. Is that common?
 
 [01:34:32] Douglas G. Richards:  
-That, as I said, his is perhaps a little more intense than most people's. But he had a pretty intense life before he had his near death experience. But it's certainly common that people will just have a major reorientation of their life after a near death experience.
+That, as I said, his is perhaps a little more intense than most people's. But he had a pretty intense life before he had his near-death experience. But it's certainly common that people will just have a major reorientation of their life after a near-death experience.
 
 [01:34:46] Art Bell:  
 All right. Whether we're talking about NDEs or out of body experiences or remote viewing, are we talking? Do you think about the same realms or perhaps levels of these realms, but sort of in the same area?

@@ -101,7 +101,7 @@ Hello, Russ.
 Hi. I had an encounter with a UFO back in 1977, July 26th, and you know, it was the typical thing that you would see with an with a UFO moving quickly and then stopping and all that. But the main thing I would like to tell you is, when I put it in my telescope and I looked at it through my telescope because it was sitting there for a while. Besides it glowing yellow and orange at the bottom and silver at the top, I got a lot of information from looking at this thing through my scope. Now, take this for what it's worth. I mean, I don't know how I got this information, but as I was looking at this thing, I suddenly understood that gravity was created by frequency, and I was taken not physically, but I guess I was taken mentally out of this entire universe and looking at our universe as a bubble, as a black bubble, and this black bubble was inside of a white, a huge white bubble, which was considered the second dimension of pure white energy, and there were other bubbles also in the second dimension.
 
 [00:18:16] Art Bell:  
-Oh, maybe when those who die and have a near death experience see the light, maybe they're just seeing the next bubble.
+Oh, maybe when those who die and have a near-death experience see the light, maybe they're just seeing the next bubble.
 
 [00:18:23] Caller 2 (Russ):  
 Well, Art, there's a lot more to it, though. I mean,
@@ -113,7 +113,7 @@ I'm sure there is. I'm just offering a possibility.
 Okay.
 
 [00:18:30] Art Bell:  
-I mean, everybody has these near death experiences. They all say they see the tunnel of the blackness and then light, right?
+I mean, everybody has these near-death experiences. They all say they see the tunnel of the blackness and then light, right?
 
 [00:18:38] Caller 2 (Russ):  
 Yes, absolutely.

@@ -1308,7 +1308,7 @@ Oh no!
 And taking a few liberties, I might say. Now this activity has died down in the house since Harriet died. We were talking much earlier about, you know, if you don't know you're dead, can someone who is dead help you make that transition?
 
 [01:48:55] Art Bell:  
-Maybe Harriet got up there and straightened him out, or over there, I don't know, on the other side. I don't know where the other side is. I wish I knew. I guess I wish we all wish we knew. What do you make of people who have near death experiences? Do you think they actually experience the other side, or just sort of a transitional place?
+Maybe Harriet got up there and straightened him out, or over there, I don't know, on the other side. I don't know where the other side is. I wish I knew. I guess I wish we all wish we knew. What do you make of people who have near-death experiences? Do you think they actually experience the other side, or just sort of a transitional place?
 
 [01:49:20] Laurie Jacobson:  
 I think, you know, in my mind, I think they see it from like across a lake. You know, they can see the lights and feel the warmth and the peace and the easiness of it.

@@ -563,7 +563,7 @@ Yes.
 Yeah. Right. So, what kind of dreams do you think they have?
 
 [01:02:35] Lauri Quinn Loewenberg:  
-Well, I would bet they have dreams of God and the people who they love who have died before them. You know how people have had near death experiences. Their loved ones, a lot of times, will come to them and beckon them forward into the light. And I would bet that's what their dream is. It's very similar to a near-death experience, and then becomes one.
+Well, I would bet they have dreams of God and the people who they love who have died before them. You know how people have had near-death experiences. Their loved ones, a lot of times, will come to them and beckon them forward into the light. And I would bet that's what their dream is. It's very similar to a near-death experience, and then becomes one.
 
 [01:03:03] Art Bell:  
 And then becomes one. Yeah.

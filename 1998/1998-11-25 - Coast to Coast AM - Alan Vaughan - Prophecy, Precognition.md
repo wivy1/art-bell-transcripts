@@ -1801,7 +1801,7 @@ Well, it was for her an emotional high point. Now that's very different from, sa
 Could be,
 
 [02:23:16] Alan Vaughan:  
-But you know, most when I take people to meditations, I tell them that you know the people often experience this sort of thing on the threshold of death. They'll have these out of body experiences or near death experiences.
+But you know, most when I take people to meditations, I tell them that you know the people often experience this sort of thing on the threshold of death. They'll have these out of body experiences or near-death experiences.
 
 [02:23:35] Art Bell:  
 That's right,

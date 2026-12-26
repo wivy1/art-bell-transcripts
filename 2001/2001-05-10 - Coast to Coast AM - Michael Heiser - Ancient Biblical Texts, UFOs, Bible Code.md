@@ -1388,7 +1388,7 @@ All right, west of the Rockies, you're on the air with Mike Heiser.
 Hi, Art. I'm really glad that you didn't slough this off on Ian. I like the way you're handling this too. I have a couple of questions. Three of them.
 
 [02:20:00] Art Bell:  
-I wait a minute. I did not slough anything off. I was dying. I had a near death experience with a flu. I want to keep that straight. All right, go ahead.
+I wait a minute. I did not slough anything off. I was dying. I had a near-death experience with a flu. I want to keep that straight. All right, go ahead.
 
 [02:20:11] Caller 8:  
 First of all, I was. I really I recognize just by the way he's talking that Mike Heiser is a scholar in Hebrew. I just started learning Hebrew myself, and but the first question is why do you think that the Trinity is a found is a foundational belief for Christianity?

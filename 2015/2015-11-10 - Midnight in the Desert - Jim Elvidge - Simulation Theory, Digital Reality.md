@@ -453,7 +453,7 @@ Right?
 And energy goes on.
 
 [01:10:03] Jim Elvidge:  
-The word energy, I think, is used in a different context there, and I think that you know our this bigger system does have backups. It does have all of our history. It has you know the quote Akashic record or whatever. It has everything that we've ever experienced is there, which is why we can tap into it at times. So it's all there. So yeah, if you know, if in the current reality we blue screen by you know getting into a car accident, we live on because you know our history is still there, and we can even look back on our life, which is what people experience when they do have those near death experiences. They look back and they replay that backup, if you will. You know, so it all kind of follows.
+The word energy, I think, is used in a different context there, and I think that you know our this bigger system does have backups. It does have all of our history. It has you know the quote Akashic record or whatever. It has everything that we've ever experienced is there, which is why we can tap into it at times. So it's all there. So yeah, if you know, if in the current reality we blue screen by you know getting into a car accident, we live on because you know our history is still there, and we can even look back on our life, which is what people experience when they do have those near-death experiences. They look back and they replay that backup, if you will. You know, so it all kind of follows.
 
 [01:10:51] Art Bell:  
 Well, I'm playing devil's advocate tonight and going way out further on a limb than you are, and I'll get some terrible email, but I don't care. You know, it's kind of fun exploring the possibilities. Yes, and you know, I do consider them to be possibilities. Frankly, is humanity evolving? Is there evidence that we're evolving, and if there is, what is it?
@@ -1424,7 +1424,7 @@ Hi, I'm calling from Massachusetts. I have a question. If we live in the Matrix,
 All right. Okay. Escape first, I guess.
 
 [02:22:38] Jim Elvidge:  
-Yeah. So I think we're outside of the time space continuum that we know of because that time space continuum is a an artifact of the reality learning lab, which is part of this system. So we really exist outside of that. Do we want to escape it? I don't know that we do. You know, if we want to, I don't have a theory on how to do it. But again, like I said before, from the people who have done astral traveling or had out of body experiences or near death experiences or past life regressions or whatever, there isn't a whole lot of desire to escape.
+Yeah. So I think we're outside of the time space continuum that we know of because that time space continuum is a an artifact of the reality learning lab, which is part of this system. So we really exist outside of that. Do we want to escape it? I don't know that we do. You know, if we want to, I don't have a theory on how to do it. But again, like I said before, from the people who have done astral traveling or had out of body experiences or near-death experiences or past life regressions or whatever, there isn't a whole lot of desire to escape.
 
 [02:23:15] Art Bell:  
 Very quickly on Skype, Bill, you're on the air with Jim.

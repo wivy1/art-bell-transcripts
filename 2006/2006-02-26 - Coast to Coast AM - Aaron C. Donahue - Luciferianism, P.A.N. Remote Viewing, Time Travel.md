@@ -644,7 +644,7 @@ Are you speaking about what we perceive of the soul, the one soul we all share, 
 I'm not sure. I'm not sure in your case what I'm talking about?
 
 [00:53:36] Aaron C. Donahue:  
-Well, I can tell you this: at the time of my near death experience, I was a Satanist.
+Well, I can tell you this: at the time of my near-death experience, I was a Satanist.
 
 [00:53:40] Art Bell:  
 I'll tell you, always. Oh, you were. That's a good. That's a good place. I got a break. I've got to do a break. Whenever I get into a very interesting guest, I blow off my break. So hang tough. I'll be right back.

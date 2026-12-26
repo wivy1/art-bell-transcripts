@@ -373,7 +373,7 @@ It's ongoing. It's been going on for 10 years, intensely, probably about fifteen
 You had an NDE, right?
 
 [00:44:33] James Gilliland:  
-Yeah. Yes. That seemed to open the door for these contacts, and after the near death experience, there's about probably 30 years of intense training, meditation techniques, and training with yogis and lamas, and a lot of intersensitivity training classes and ministerial classes as well.
+Yeah. Yes. That seemed to open the door for these contacts, and after the near-death experience, there's about probably 30 years of intense training, meditation techniques, and training with yogis and lamas, and a lot of intersensitivity training classes and ministerial classes as well.
 
 [00:44:53] Art Bell:  
 Okay. What is it that's going on in the history of our planet right now, and as far as mortals are concerned, it's a long history that is bringing it to what you believe to be a peak and disclosure, as you put it, from the sky?

@@ -1824,7 +1824,7 @@ Let's say that. But okay, now let's back up to the International Association of 
 Studies. Yes.
 
 [01:50:36] Albert Taylor:  
-A lot of people, 8 million people in the United States have had near death experiences. Out of that percentage, a small, very, very small, maybe even 1% or less, actually have negative experiences. I mean, maybe, maybe. Let's just say 5%.
+A lot of people, 8 million people in the United States have had near-death experiences. Out of that percentage, a small, very, very small, maybe even 1% or less, actually have negative experiences. I mean, maybe, maybe. Let's just say 5%.
 
 [01:50:53] Art Bell:  
 The most famous, the most interesting that I've ever interviewed was Sarah, who had one hellish experience. It was about a two-hour interview,
@@ -1854,7 +1854,7 @@ But
 That's why you and I are always arguing about this,
 
 [01:51:46] Albert Taylor:  
-Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out of body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
+Right? Now this is the thing, though. This is the kicker that I found. Out of all the people who've had a near-death experience, most of them, except for Dannion, he's so fortunate. He's had three. Most people have one, one experience, and usually they don't understand it at the time, and maybe it was before the term near death was coined, and now they talk about it, and it's been years later on what they remember. One of the things that I found that if I were to just tell you about my first out of body experience, and if that were the only experience I'd ever had, it would be totally wrong and totally based on fear and totally negative because I was so afraid and horrible things happened. But I found out that a lot of the things that happen, I was creating. Because when you get in that state, it's almost like becoming a genie. Any kind of things you think about can manifest, but it doesn't mean that it's real. It can just contaminate the out-of-body experience that you're having.
 
 [01:52:45] Art Bell:  
 So you're saying then that an out-of-body experience is like an acid trip, set and setting. You know,
@@ -3364,13 +3364,13 @@ Right.
 And I have been scared ever since.
 
 [03:24:49] Albert Taylor:  
-Sounds like you had a classic near death experience. You said you were in the hospital.
+Sounds like you had a classic near-death experience. You said you were in the hospital.
 
 [03:24:52] Caller 18:  
 Yeah.
 
 [03:24:53] Albert Taylor:  
-That sounds like a classic near death experience. Something happened to your physical body.
+That sounds like a classic near-death experience. Something happened to your physical body.
 
 [03:24:59] Art Bell:  
 Yeah, but but we're talking black tunnel here, not-

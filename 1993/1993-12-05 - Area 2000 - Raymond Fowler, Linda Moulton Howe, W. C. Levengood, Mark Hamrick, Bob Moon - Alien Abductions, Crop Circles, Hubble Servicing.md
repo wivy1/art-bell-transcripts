@@ -427,7 +427,7 @@ People can put themselves in an altered state, and I wonder, Ray, if you think t
 [00:52:29] Raymond Fowler:  
 That's possible. Usually, I think the altered state comes from the outside upon the abductee. I don't think that the abductee can cause, as far as I know. I mean, I don't know of any case where someone can cause something like this to happen. I think there are some people, and there aren't too many people that can, of their own volition, have an out of the body experience. But even then, I've challenged these people sometimes to do various things for me, and they haven't been able to perform yet. So that the real OBE seems to be something, for the most part, something that comes from the outside.
 
-It may be a near death experience, for example, or someone-I don't know how many cases I've read about-someone who's actually not dead, physically dead or pronounced dead, but is in a situation, for example, a car going over a cliff, and they're in the car, and all of a sudden they're outside of the car and they're watching everything.
+It may be a near-death experience, for example, or someone-I don't know how many cases I've read about-someone who's actually not dead, physically dead or pronounced dead, but is in a situation, for example, a car going over a cliff, and they're in the car, and all of a sudden they're outside of the car and they're watching everything.
 
 [00:53:36] Art Bell:  
 Wow, Ray, we have a break-a five-minute break here at the top of the hour, and then we'll be back. So relax for about five minutes, and we'll be right back to you. That's Ray Fowler, and Ray, I'm going to redial your number during this break.
@@ -513,7 +513,7 @@ I was about to ask you about the possibility of it being dimensional travel as o
 Well, y'all, and this is why I'm interested in the paraphysical aspects of this. Because when a person is taken and his body is left behind, he or she is taken by the same entities. And don't ask me how to explain it. They are physically examined, quote unquote, the same way that they would have been if their physical body had been taken with them. And then they are returned.
 
 [00:58:33] Art Bell:  
-Do you think this will Ray? Do you think this is going to lead you into perhaps some research with the people looking into near death experiences?
+Do you think this will Ray? Do you think this is going to lead you into perhaps some research with the people looking into near-death experiences?
 
 [00:58:43] Raymond Fowler:  
 Already have. In fact, Doctor Ring has just written a new book, and he's probably one of the leading advocates or researchers into this. And he has kind of the same conclusion as I had in The Watchers, where I think that there is a definite connection between. And this sounds incredible. I never thought I'd even be saying this to anybody, let alone on radio.
@@ -542,7 +542,7 @@ I guess I'm going to concentrate on those reports, including the Andreasson Affa
 Mr. Fowler, is there anybody else doing similar work now, and moving down some of the lines that you're anticipating, or have begun to move down?
 
 [01:01:42] Raymond Fowler:  
-I know of, and I was really surprised to hear it is a, Dr. Ring, and again, he has started at the other end, starting from the NDE and working toward the UFO, and I'm working toward the UFO and working toward the NDE and interviewing people who have had out of the body experiences and near death experiences as well. I mean, aside from the UFO phenomenon, as well as people who have had the UFO abduction experience and have had these experiences.
+I know of, and I was really surprised to hear it is a, Dr. Ring, and again, he has started at the other end, starting from the NDE and working toward the UFO, and I'm working toward the UFO and working toward the NDE and interviewing people who have had out of the body experiences and near-death experiences as well. I mean, aside from the UFO phenomenon, as well as people who have had the UFO abduction experience and have had these experiences.
 
 One of the things that have happened to even people who haven't had the abduction experience, I find over and over again, people who have had a close encounter of any kind with a UFO, that they, a lot of them, a large percentage of them, began to experience a variety of psychic phenomena. Some of them had no interest in psychic phenomena; nothing like that had ever happened to them. Sometimes it goes on for a few weeks and it stops, and sometimes it goes on and on and on. Poltergeist phenomena, out of the body experiences, strange synchronistic things happening, and how this connects with the UFO experience they had, I don't know.
 
@@ -908,7 +908,7 @@ So, you know, as an investigator, a reporter, one can only, you know, record wha
 Well, at least you're having a nice, you're holding a nice open mind about all this, and I think that's to be applauded because I'm desperately afraid that a lot of the rest of the UFO community, for years and years, concentrating on a very narrow area of physical evidence, may have missed something very important.
 
 [01:41:55] Raymond Fowler:  
-I think the same thing with medical doctors for years ignored the near death experience because they had been trained that things like that just don't happen. They must be hallucinatory.
+I think the same thing with medical doctors for years ignored the near-death experience because they had been trained that things like that just don't happen. They must be hallucinatory.
 
 [01:42:05] Art Bell:  
 Just as doctors ignore alternative treatments that many times are very effective.
@@ -1000,7 +1000,7 @@ All right, caller, I'm terribly sorry. We're at the end of the program, and I'm 
 Thank you very much for the call. Is that from what you heard, Ray?
 
 [01:47:09] Raymond Fowler:  
-Oh, it's similar to someone who's had a near death experience and has their whole life flash before them. I mean, he, I think what he was going to say that he freaked out and somehow just popped back into his body again before he saw anything else. But I'm not sure exactly what he was going to say.
+Oh, it's similar to someone who's had a near-death experience and has their whole life flash before them. I mean, he, I think what he was going to say that he freaked out and somehow just popped back into his body again before he saw anything else. But I'm not sure exactly what he was going to say.
 
 [01:47:26] Art Bell:  
 All right, well, I guess we're not going to be this week, Ray. It has been a pleasure, and there's just not enough time to explore these sorts of areas fully. You need hours more, maybe days or weeks. But the time is up. The clock is a clock, and I've got to go.

@@ -628,7 +628,7 @@ Stood in the doorway. People came up to me, talked to me, but I didn't respond b
 Okay, well that that really deserves a wow. And so let me ask you, when you were passing through, was there enough time for you to sort of understand what you were feeling from him?
 
 [00:55:21] Caller 9:  
-Yes, it's. I've had the near death experience, so I can only tell you it's similar to that, where your life flows suddenly in front of you, and you have a simultaneous multiple experience on all levels, like an all-knowing experience.
+Yes, it's. I've had the near-death experience, so I can only tell you it's similar to that, where your life flows suddenly in front of you, and you have a simultaneous multiple experience on all levels, like an all-knowing experience.
 
 [00:55:34] Art Bell:  
 Right.

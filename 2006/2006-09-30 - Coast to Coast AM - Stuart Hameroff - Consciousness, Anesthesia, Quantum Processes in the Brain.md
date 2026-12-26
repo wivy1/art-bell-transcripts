@@ -628,7 +628,7 @@ That's a good explanation. Can there be a scientific a way to account for spirit
 I think you know it's the same thing that you asked before about the different types of communication. Because I think if there is at the fundamental level of the universe a vast storehouse, I don't know what to call it, of Platonic information of wisdom and truth and aesthetic values that connect everything to everything else and can guide our actions and our conscious processes. Then that approach is something that could be related to spirituality. At least pull another layer of the onion off of what's underlying it. Because I think there must be some scientific explanation.
 
 [01:32:32] Art Bell:  
-All right, let's jump to near death experiences, out of body experiences. I had one of those, and it was quite remarkable. But near death as well, all in the same ballpark, or not? Is there some sort of separation here, or just all the sort of same quantum function?
+All right, let's jump to near-death experiences, out of body experiences. I had one of those, and it was quite remarkable. But near death as well, all in the same ballpark, or not? Is there some sort of separation here, or just all the sort of same quantum function?
 
 [01:32:52] Stuart Hameroff:  
 Several years ago, the BBC did a show about near death and out of body experience. It's called "The Day I Died." Did you happen to see that?

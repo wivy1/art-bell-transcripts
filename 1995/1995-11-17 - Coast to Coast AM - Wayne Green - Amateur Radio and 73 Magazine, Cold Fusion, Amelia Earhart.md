@@ -1798,7 +1798,7 @@ I have both of those books. And another question I've got is, what do you think 
 All right. Have you had any communication with God on any ham bands?
 
 [01:44:11] Wayne Green:  
-No, not directly. But if you read any of the books, and there are many of them, about near death experiences, you'll find that most of the people who have near death experiences experience God, and they come back quite much more religious. But they come back not adhering to any of the commercial religions.
+No, not directly. But if you read any of the books, and there are many of them, about near-death experiences, you'll find that most of the people who have near-death experiences experience God, and they come back quite much more religious. But they come back not adhering to any of the commercial religions.
 
 [01:44:35] Art Bell:  
 There you are, west of the Rockies. You're on the air with Wayne Green. Hi. Do the wild thing at 702-727-1295. Well, I guess that was a comment. Wildcard line. You're on the air with Wayne Green. Hello.

@@ -1934,7 +1934,7 @@ Yeah, and I was kind of positioning myself with each one of you. I think, Art, y
 Right.
 
 [02:20:29] Caller 11 (Sally):  
-And I think you know I you really come strong from that point of view, but you know then I think about Dannion and I think about my own near death experience and I think man, there were there have been so many times when I've had to face the results of my own actions in the form of somebody else's experience of it.
+And I think you know I you really come strong from that point of view, but you know then I think about Dannion and I think about my own near-death experience and I think man, there were there have been so many times when I've had to face the results of my own actions in the form of somebody else's experience of it.
 
 [02:21:01] Art Bell:  
 Okay, let me go back to what you said. You said that you believe my philosophy is the best defense is good offense. That's not necessarily true. The best defense, I think, is to have lots of good special team players within yourself. In other words, if somebody comes after you, I don't just go after people. But on the other hand, if somebody comes after me, I don't run from the fight.

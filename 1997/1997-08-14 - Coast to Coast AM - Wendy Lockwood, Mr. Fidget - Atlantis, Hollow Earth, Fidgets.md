@@ -74,7 +74,7 @@ Exactly. It is the fourth dimension. Is always right. All dimensions are within 
 Okay, is this dimension, Doctor, the same? Is it connected with those who have had after near death experiences? That is sort of thing.
 
 [00:10:43] Wendy Lockwood:  
-Okay, that is the borderland. We call that the borderland astral. It's not all the way into the fourth dimension. If it would extend all the way into the fourth dimension, they would not come back. So that's the borderland astral, where they have the near death experiences. But it's very inspiring and very uplifting, and many of us do astral projects there, and we meet great souls who help us, the angelic beings and so forth.
+Okay, that is the borderland. We call that the borderland astral. It's not all the way into the fourth dimension. If it would extend all the way into the fourth dimension, they would not come back. So that's the borderland astral, where they have the near-death experiences. But it's very inspiring and very uplifting, and many of us do astral projects there, and we meet great souls who help us, the angelic beings and so forth.
 
 [00:11:14] Art Bell:  
 All right. Then, Atlantis, did Atlantis exist beyond the third dimension? I mean, is there something? Was Atlantis actually physically here?

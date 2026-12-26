@@ -720,7 +720,7 @@ Well, that explains a lot of things. It explains ghosts. It explains near-death 
 Traditions of heaven and hell. Traditions of heaven and hell. That implication of that statement is that there is not heaven and hell as we understand it.
 
 [01:11:21] Peter Novak:  
-Oh no, I just meant that our traditions of heaven and hell go back farther. Our reports of heaven and hell go back farther than merely modern day stories of near death experiences.
+Oh no, I just meant that our traditions of heaven and hell go back farther. Our reports of heaven and hell go back farther than merely modern day stories of near-death experiences.
 
 [01:11:36] Art Bell:  
 So then, your studies would lead you to conclude there is, in fact, a heaven and hell.

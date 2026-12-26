@@ -1024,7 +1024,7 @@ And when we listened to it, I mean, it was just so clear that that's really what
 All right, here we go, folks. Let's see what we've got. Oh God. Oh. Oh. It does sound like our death gate. This was in the mausoleum, and again, you can almost you can hear the effect of being in a mausoleum late at night in the cold in the dark, and it sounds like our death gate. Gee, that just really gets one looking forward to the other side. Listening to that, you know.
 
 [01:22:13] Barbara McBeath:  
-Roger had said to the ghosts that are there to, he had said about our to please excuse our lights because we're flashing cameras. You know, the flash going off and our infrared video cameras and our flashlights, and he had just mentioned he apologized about our lights and to please not let him bother them. That he hoped that our lights didn't bother them, and he had just made that statement when he recorded that voice. And it almost makes me wonder if it's referring, you know, how people when they have the near death experience and they mention going to the light.
+Roger had said to the ghosts that are there to, he had said about our to please excuse our lights because we're flashing cameras. You know, the flash going off and our infrared video cameras and our flashlights, and he had just mentioned he apologized about our lights and to please not let him bother them. That he hoped that our lights didn't bother them, and he had just made that statement when he recorded that voice. And it almost makes me wonder if it's referring, you know, how people when they have the near-death experience and they mention going to the light.
 
 [01:23:01] Art Bell:  
 Yes.

@@ -1865,10 +1865,10 @@ Some of it's and it's very, very remarkable, and I'm fascinated by it. And what 
 Boy, some of it sure does seem like hard science.
 
 [02:07:09] David Darling:  
-Yeah, some of it yeah, some of it looks really really interesting. I'm more kind of interested in at the moment in the near death experience than I am in like mediums and things like that. But the whole business interests me because I think some of these people are tapping into this field of consciousness.
+Yeah, some of it yeah, some of it looks really really interesting. I'm more kind of interested in at the moment in the near-death experience than I am in like mediums and things like that. But the whole business interests me because I think some of these people are tapping into this field of consciousness.
 
 [02:07:25] Art Bell:  
-Well, one large looming question about these near death experiences would be that only a small percentage who code and then come back have them. That's a big looming question.
+Well, one large looming question about these near-death experiences would be that only a small percentage who code and then come back have them. That's a big looming question.
 
 [02:07:41] David Darling:  
 Yeah, but there's enough commonality, I suppose.

@@ -1607,7 +1607,7 @@ Internal medicine. So we had a lot of patients die, and we were talking about, y
 Right. Did you have any instance of anybody who flatlined and came back?
 
 [01:58:53] Tess Gerritsen:  
-No, I've never had anybody with a near death experience, and unfortunately, they when they flatlined, they were pretty much that was it. Yeah. Yeah. And you know, I don't. I have not talked to anybody with an NDE. I know that's something that you've discussed on your show.
+No, I've never had anybody with a near-death experience, and unfortunately, they when they flatlined, they were pretty much that was it. Yeah. Yeah. And you know, I don't. I have not talked to anybody with an NDE. I know that's something that you've discussed on your show.
 
 [01:59:09] Art Bell:  
 Oh yes.

@@ -838,7 +838,7 @@ Well, I think they. I think it.
 What about heaven? What about when a soul goes to heaven?
 
 [00:59:47] Gregory Little:  
-I think it's just close to creation, and I don't think we can really conceive of it. Our minds are so limited; we're just so narrow and so limited, we can't conceive of what it would be like to just be pure energy, and maybe the closest we get is like people when they have a near death experience.
+I think it's just close to creation, and I don't think we can really conceive of it. Our minds are so limited; we're just so narrow and so limited, we can't conceive of what it would be like to just be pure energy, and maybe the closest we get is like people when they have a near-death experience.
 
 [01:00:04] Art Bell:  
 Well, it's almost like you're saying pure free energy versus energy in a kind of a hellish prison. Right. Yeah. Okay.
@@ -1348,7 +1348,7 @@ Yeah.
 That there was a point past which she could not go.
 
 [01:24:50] Gregory Little:  
-And the flip side of that is there are many, many hellish near death experiences. You don't hear as much about them.
+And the flip side of that is there are many, many hellish near-death experiences. You don't hear as much about them.
 
 [01:24:57] Art Bell:  
 You know, near death is one thing. I guess to me, and I really like lots of good hard evidence. But she was dead. She was really dead. I mean, we're talking dead, dead here. And she, without going into detail, was able to describe the linear hour and what occurred in the operating room and what was done with the equipment. Equipment she couldn't have seen. Her doctor verifies all of this. But she also was simultaneously in another place, receiving information dumps, real information dumps, kind of like Cayce in a way, and she had both of these experiences sort of simultaneously. It was really, really, really interesting.

@@ -1849,13 +1849,13 @@ Yes, sir.
 Simple as that. So you can look at it either way. You can take your experience and suggest it was just drug induced, or because you were having poor sleeping patterns. Or you can imagine that those things are simply opening doors, allowing you to know things that you would not know otherwise. Either one could easily be true. West of the Rockies, you are on the air. Hello.
 
 [02:49:38] Caller 20:  
-Hello. Yeah, I wanted to you know talk about some near death experiences.
+Hello. Yeah, I wanted to you know talk about some near-death experiences.
 
 [02:49:41] Art Bell:  
 Ah, you're a little hard to hear, hon.
 
 [02:49:44] Caller 20:  
-Okay, I wanted to talk about the near death experience.
+Okay, I wanted to talk about the near-death experience.
 
 [02:49:50] Art Bell:  
 Near death. Uh-huh. Uh-huh. Where are you?
@@ -2133,7 +2133,7 @@ Holy mackerel!
 And I laid down, went back to sleep.
 
 [03:15:09] Art Bell:  
-Appreciate the story, sir. I don't know what to tell you. Yikes! That would not be to me your average reaction, you know, of somebody who glanced over at Grandma, who's in the casket, who sits up straight. You know, that would produce a near death experience for me. I mean, if somebody sat up straight out of their casket, I'd probably have a heart attack, and I'll bet a lot of other people would too. It just it's wrong. That would probably be a great way to give somebody a heart attack, wouldn't it? Little practical joke. Sit up, maybe with your eyes wide, staring at the person. These are hard to keep out. East of the Rockies, you're on the air.
+Appreciate the story, sir. I don't know what to tell you. Yikes! That would not be to me your average reaction, you know, of somebody who glanced over at Grandma, who's in the casket, who sits up straight. You know, that would produce a near-death experience for me. I mean, if somebody sat up straight out of their casket, I'd probably have a heart attack, and I'll bet a lot of other people would too. It just it's wrong. That would probably be a great way to give somebody a heart attack, wouldn't it? Little practical joke. Sit up, maybe with your eyes wide, staring at the person. These are hard to keep out. East of the Rockies, you're on the air.
 
 [03:16:01] Caller 23 (Dale):  
 Hello.
@@ -2553,7 +2553,7 @@ After 33 days.
 Yeah, after 33 days.
 
 [03:46:16] Art Bell:  
-All right. Well, that's interesting. That's the near death experience of a Christian. Now, I wonder what would happen if he'd been Buddhist. I wonder if it would have been Buddha. Or would a Buddhist be surprised, shocked, and dismayed to find it was Jesus? You ever wonder about that? I've wondered a lot about that. On my clinically dead line, you're on the air. Hello.
+All right. Well, that's interesting. That's the near-death experience of a Christian. Now, I wonder what would happen if he'd been Buddhist. I wonder if it would have been Buddha. Or would a Buddhist be surprised, shocked, and dismayed to find it was Jesus? You ever wonder about that? I've wondered a lot about that. On my clinically dead line, you're on the air. Hello.
 
 [03:46:46] Caller 27 (Crystal):  
 Hi, this is Crystal from Nebraska.

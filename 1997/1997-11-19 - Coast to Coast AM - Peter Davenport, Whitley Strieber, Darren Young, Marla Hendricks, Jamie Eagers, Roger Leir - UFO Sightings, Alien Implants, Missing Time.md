@@ -1232,10 +1232,10 @@ So he left an impression on me that lasted for many, many years. And then I've a
 Oh yes. I know the name.
 
 [02:06:01] Whitley Strieber:  
-Yeah, Dr. My first guest, Doctor Ring, has been at our cabin in upstate New York, and his one of his books, The Omega Project, was the first one that that I believe that studied the close encounter witnesses in comparison to other people like near death experiencers. He's also a remarkable scientist in this field.
+Yeah, Dr. My first guest, Doctor Ring, has been at our cabin in upstate New York, and his one of his books, The Omega Project, was the first one that that I believe that studied the close encounter witnesses in comparison to other people like near-death experiencers. He's also a remarkable scientist in this field.
 
 [02:06:26] Art Bell:  
-There are a lot of people, of course, who believe the NDEs or near death experiences, and a lot of ufology is mixed together. And I think I may be one of those people. I haven't made up my mind about that yet. But, Doctor, somebody at some point, I mean, here you are in a regular practice, even though you had earlier experience, must have approached you about an implant.
+There are a lot of people, of course, who believe the NDEs or near-death experiences, and a lot of ufology is mixed together. And I think I may be one of those people. I haven't made up my mind about that yet. But, Doctor, somebody at some point, I mean, here you are in a regular practice, even though you had earlier experience, must have approached you about an implant.
 
 [02:06:50] Dr. Roger Leir:  
 Well, it turned out that I was covering a UFO conference in the capacity of an investigative reporter for a MUFON periodical called the Vortex. Uh huh. And at that conference, I met a very world famous 27-year researcher in the abduction phenomenon by the name of Derrel Sims.

@@ -1298,13 +1298,13 @@ I'm not surprised with that. It is as
 If you sent a searchlight up into a dark dimension, and the searchlight invite is like is like an open door to a lot of different things that you probably don't want affecting your loved ones and yourself. I would not have a Ouija board in my house.
 
 [01:50:37] Art Bell:  
-I'm not surprised at your answer. I'm really not surprised. Please ask the major if he or his firm has ever targeted either of the following: Art's Parts, those parts delivered to me, and I well know you have, or the near death experience. Now let's forget about Art's Parts for a moment, and what about the near death experience?
+I'm not surprised at your answer. I'm really not surprised. Please ask the major if he or his firm has ever targeted either of the following: Art's Parts, those parts delivered to me, and I well know you have, or the near death experience. Now let's forget about Art's Parts for a moment, and what about the near-death experience?
 
 [01:51:00] Edward A. Dames:  
 We have not targeted that as a as an event. We know a lot about that because there were a lot of background studies that went into the work we did in the military. I had to investigate many, many different types. I was given carte blanche to investigate many, many different areas of phenomenology and the occult.
 
 [01:51:19] Art Bell:  
-Have you looked at it enough to know that the near death experience is real?
+Have you looked at it enough to know that the near-death experience is real?
 
 [01:51:25] Edward A. Dames:  
 Yes, it's real, and it's the descriptions that are generally out there with current books are pretty close to what we know to be true.

@@ -462,7 +462,7 @@ That's correct. Every time managerial authority was altered or changed, they cha
 I was honored to have interviewed in earlier years, Robert Monroe, the Monroe Institute, and I guess you went to the Monroe Institute, correct?
 
 [00:39:13] Joseph McMoneagle:  
-That's correct. Yes, the Army sent me here. In fact, on a couple of occasions, and I ended up working with Bob on long weekends for approximately 14 months in his lab, with the idea that he would teach me to control my out of body events, which were occurring spontaneously since my near death experience in 1970. He also we also expected him to help me reduce some of the problems I was having with my cool down prior to remote viewing, because they were become my cool down periods are becoming extensive as a result of so much remote viewing.
+That's correct. Yes, the Army sent me here. In fact, on a couple of occasions, and I ended up working with Bob on long weekends for approximately 14 months in his lab, with the idea that he would teach me to control my out of body events, which were occurring spontaneously since my near-death experience in 1970. He also we also expected him to help me reduce some of the problems I was having with my cool down prior to remote viewing, because they were become my cool down periods are becoming extensive as a result of so much remote viewing.
 
 [00:39:57] Art Bell:  
 What do you mean cool down periods?
@@ -492,7 +492,7 @@ That period of time in between when you try to empty your mind and prepare for t
 Okay, you said two things that I can't let pass. One, near death experience, and the other out of body experiences. Both are fascinating things for me. And so, really, I you know I can't just let them roll by. What happened? Near death.
 
 [00:41:40] Joseph McMoneagle:  
-In 1970, I had a near death experience, which was actually to cut to the chase. I was sitting in a restaurant having a before dinner drink, and went into convulsions. I well, I got very, very ill feeling, and I didn't want to be projectile vomiting or something in a restaurant, so I excused myself, and I just made the front door and collapsed on the sidewalk. And what I didn't know is that I had gone into convulsions and swallowed my tongue.
+In 1970, I had a near-death experience, which was actually to cut to the chase. I was sitting in a restaurant having a before dinner drink, and went into convulsions. I well, I got very, very ill feeling, and I didn't want to be projectile vomiting or something in a restaurant, so I excused myself, and I just made the front door and collapsed on the sidewalk. And what I didn't know is that I had gone into convulsions and swallowed my tongue.
 
 [00:42:14] Art Bell:  
 Oh God!
@@ -546,7 +546,7 @@ I know it's argumentative for a lot of people. You know, my best friend, he's al
 Wouldn't want you to. I just want to ask you about it. You were gone a long time, so I am exceptionally curious about your near death. It really should be called death. You were on the other side. What happened?
 
 [00:44:43] Joseph McMoneagle:  
-Well, the I don't. It was a classic near death experience. I mean, I found myself out of body watching everything, and when I followed the car and my body to the emergency room, and when they got there, I watched them cart me in and throw me on the table and cut my clothing off and stick things in my body and whatnot. And I floated up near the ceiling, and I felt heat on the back of my neck, and I thought, oh, I must be up against that you know that really bright light they have in the ceilings of emergency rooms, right? And so I turned around to look at it, and found myself falling through a tunnel, and the tunnel walls were made up of people. And I closed my eyes to shut them out and reviewed my whole life, basically in an instant, and popped out of the end of the tunnel and was enveloped in a very intense white light.
+Well, the I don't. It was a classic near-death experience. I mean, I found myself out of body watching everything, and when I followed the car and my body to the emergency room, and when they got there, I watched them cart me in and throw me on the table and cut my clothing off and stick things in my body and whatnot. And I floated up near the ceiling, and I felt heat on the back of my neck, and I thought, oh, I must be up against that you know that really bright light they have in the ceilings of emergency rooms, right? And so I turned around to look at it, and found myself falling through a tunnel, and the tunnel walls were made up of people. And I closed my eyes to shut them out and reviewed my whole life, basically in an instant, and popped out of the end of the tunnel and was enveloped in a very intense white light.
 
 [00:45:46] Art Bell:  
 Was it when you were in review? Was it judgmental?

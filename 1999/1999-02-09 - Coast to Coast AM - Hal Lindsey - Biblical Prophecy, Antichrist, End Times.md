@@ -1823,7 +1823,7 @@ It sure was, Hal. It's an honor to speak to you.
 Thank you.
 
 [02:05:23] Caller 9 (Greg):  
-I just have a couple of quick questions, and I'll jump off and listen. My first one is this: myself personally, Hal, I do have a belief of the near death experience. Now, as you had said in your belief, which I do respect, that Christ is the only person in the flesh that's ever been or come back to life after being dead. Correct?
+I just have a couple of quick questions, and I'll jump off and listen. My first one is this: myself personally, Hal, I do have a belief of the near-death experience. Now, as you had said in your belief, which I do respect, that Christ is the only person in the flesh that's ever been or come back to life after being dead. Correct?
 
 [02:05:48] Hal Lindsey:  
 That that has actually been resurrected. There have been others that have come back from death.

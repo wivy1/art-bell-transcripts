@@ -59,7 +59,7 @@ Right.
 Absolutely. The fact that so many people, when they go through this procedure, come out with this, I'm going to call it enlightenment, for lack of a better word, that when they come out of this, and you're going to explain to us tonight just some of the things that does that to them. But do you see just a dramatic change in their personality?
 
 [00:11:10] Allan Botkin:  
-Well, I wouldn't say that you typically see a dramatic change in the overall personality. Personality structures tend to be pretty resistant to massive change, no matter what you do. Actually, you know, I've talked to number of people in the IONS organization, and people have had near death experiences. Those more dramatically tend to change a person's complete outlook on life. Those are, but with the IADCs that I perform with patients, you don't get that same overall dramatic personality change. What you do get, however, is a dramatic shift in the person's experience of grief. I literally patients and clients come into sessions for this, and they're sobbing and their faces in their hands and so on. And when they leave, they're oftentimes smiling and joyous and certainly. So certainly, all the every aspect of grief is dramatically changed.
+Well, I wouldn't say that you typically see a dramatic change in the overall personality. Personality structures tend to be pretty resistant to massive change, no matter what you do. Actually, you know, I've talked to number of people in the IONS organization, and people have had near-death experiences. Those more dramatically tend to change a person's complete outlook on life. Those are, but with the IADCs that I perform with patients, you don't get that same overall dramatic personality change. What you do get, however, is a dramatic shift in the person's experience of grief. I literally patients and clients come into sessions for this, and they're sobbing and their faces in their hands and so on. And when they leave, they're oftentimes smiling and joyous and certainly. So certainly, all the every aspect of grief is dramatically changed.
 
 [00:12:29] George Noory:  
 On the quick side, you said in about 12 minutes, some people can walk out feeling better. On the long side, what's the longest you think it's ever taken someone to see that change and to get over their grief?
@@ -445,7 +445,7 @@ Well, you know, hopefully science will handle it, and eventually I'm sure they w
 Exactly.
 
 [00:55:59] Allan Botkin:  
-As you mentioned in the introduction, you know, so far near death experiences and spontaneous after death communications have been random and elusive. You know, they just appear to occur by chance or you know, we can't purposefully produce them and study them. With the IADC method, we can now induce people in laboratory settings. We can find out what's going on inside their brain, and so on and so forth. But we now have the means to study it.
+As you mentioned in the introduction, you know, so far near-death experiences and spontaneous after death communications have been random and elusive. You know, they just appear to occur by chance or you know, we can't purposefully produce them and study them. With the IADC method, we can now induce people in laboratory settings. We can find out what's going on inside their brain, and so on and so forth. But we now have the means to study it.
 
 [00:56:31] George Noory:  
 Doctor, when these people are communicating with the dead in their minds, real or otherwise, who initiates the conversation? Do they start it, or do they wait for the deceased to say something? And is that important?
@@ -475,7 +475,7 @@ Yeah, you know, I've been doing this for seven years, and at first it was even h
 Did you really?
 
 [00:58:18] Allan Botkin:  
-I really did. I hadn't even heard of after death communication. I wasn't going for that. I didn't intend to find that. But when my patients were closing their eyes and then opening them with a big smile on their face, and they were telling me what they were seeing and what they heard and so on and so forth. I didn't know what to make out of it. The only I was aware of the whole phenomenon of the near death experience by being familiar with Raymond Moody's work, and what struck me initially was that these experiences my patients were reporting were very similar to near death experiences. You know, they often found themselves going through a tunnel and towards light, and so on, seeing rich and beautiful landscapes.
+I really did. I hadn't even heard of after death communication. I wasn't going for that. I didn't intend to find that. But when my patients were closing their eyes and then opening them with a big smile on their face, and they were telling me what they were seeing and what they heard and so on and so forth. I didn't know what to make out of it. The only I was aware of the whole phenomenon of the near-death experience by being familiar with Raymond Moody's work, and what struck me initially was that these experiences my patients were reporting were very similar to near-death experiences. You know, they often found themselves going through a tunnel and towards light, and so on, seeing rich and beautiful landscapes.
 
 [00:59:09] George Noory:  
 Which some scientists, Allan, would say that it's just a process of the brain.
@@ -994,10 +994,10 @@ That's in your heart, right?
 So what I'm saying is that the IADC procedure can help resolve that deep, deep pain. Although it certainly doesn't bring your daughter back in the way that you would perhaps want or have her back. But even at times like during the year where people would have their greatest difficulty, let's say on a birthday, their daughter's birthday, and she's not here anymore. There's still some sense of loss that she's not there to share these moments with you. But if you have an IADC procedure and resolve deeper pain, those anniversary times of the year, birthdays and holidays and so on, are much easier to tolerate.
 
 [01:50:28] George Noory:  
-And the last is that a lot of your patients have similar experiences to near death experiences, don't they?
+And the last is that a lot of your patients have similar experiences to near-death experiences, don't they?
 
 [01:50:35] Allan Botkin:  
-Yes, they do. I'm absolutely convinced that ADCs or IADCs, either one, and near death experiences are the same phenomenon, although experienced from obviously a different point of view, different perspective.
+Yes, they do. I'm absolutely convinced that ADCs or IADCs, either one, and near-death experiences are the same phenomenon, although experienced from obviously a different point of view, different perspective.
 
 [01:50:53] George Noory:  
 All right, let's go to the phones. I like that answer. Let's go to West of the Rockies. Welcome to Coast to Coast. Hi there. Hello.
@@ -1084,7 +1084,7 @@ Well, I don't know. That's an interesting theory. I don't know. I don't know abo
 Do people ever come back, Allan, and say that they have gathered some information beyond just the grieving that is kind of important about life itself? Do they ever do that?
 
 [01:53:57] Allan Botkin:  
-Yes, there are some lessons that emerge from all these experiences, and just like with near death experience, you know the most important thing is love and our connection with people, and forgiveness is important, and I would say those are the major things.
+Yes, there are some lessons that emerge from all these experiences, and just like with near-death experience, you know the most important thing is love and our connection with people, and forgiveness is important, and I would say those are the major things.
 
 [01:54:28] George Noory:  
 All right, next up, let's go out to the wild card caller in Ohio. You're on Coast to Coast with Dr. Allan Botkin. Go ahead.

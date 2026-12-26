@@ -74,7 +74,7 @@ I was hit in the neck by a bolt of lightning. It went down my spine, well to the
 No.
 
 [00:09:13] Dannion Brinkley:  
-Then I was struck by lightning again in 1978 while talking on the phone, which wasn't really very interesting. It only knocked me unconscious for 45 minutes, and it took me about five months to get over it. Then in 1989, 14 years later, I collapsed from heart failure. Had to have emergency open heart surgery. Ah, they cut my heart out of my chest. They had to replace the aortic valve. Had my second near death experience, and I came back again.
+Then I was struck by lightning again in 1978 while talking on the phone, which wasn't really very interesting. It only knocked me unconscious for 45 minutes, and it took me about five months to get over it. Then in 1989, 14 years later, I collapsed from heart failure. Had to have emergency open heart surgery. Ah, they cut my heart out of my chest. They had to replace the aortic valve. Had my second near-death experience, and I came back again.
 
 [00:09:47] Art Bell:  
 Boy, Dannion, I feel like I should send you a portable phone.
@@ -429,7 +429,7 @@ I didn't sort of, in a way, you know me better than that. When I listened to all
 Right.
 
 [01:00:39] Dannion Brinkley:  
-And I have a future scenarios that I myself saw when I went through my first near death experience.
+And I have a future scenarios that I myself saw when I went through my first near-death experience.
 
 [01:00:45] Art Bell:  
 What did you see?
@@ -1518,13 +1518,13 @@ All right, Mitch.
 Hi, Mitch.
 
 [02:15:20] Caller 7 (Mitch):  
-I wanted to ask him in his, during, in his hospice work if he had ever had any of his friends have any near death experiences, and if he did, if he could share that with us.
+I wanted to ask him in his, during, in his hospice work if he had ever had any of his friends have any near-death experiences, and if he did, if he could share that with us.
 
 [02:15:31] Art Bell:  
 Oh, it is a good question, Dannion. What about that? You've worked with so many dying people.
 
 [02:15:37] Dannion Brinkley:  
-Probably 40 people have had near death experiences.
+Probably 40 people have had near-death experiences.
 
 [02:15:40] Art Bell:  
 40?

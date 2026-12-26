@@ -272,7 +272,7 @@ I think that's what's going to lead to you're going to have oversight committees
 Well, I'll tell you what, my friend. Imagining that the FBI, the CIA, all these other lettered agencies that are responsible for our security, there's so much interagency fighting and jealousy and competition, and this idea is going to hit them like a hunk of lead over the head. I'm telling you, they're going to. There's going to be a big fight.
 
 [00:35:20] Caller 4:  
-That's true. I'd love to kind of change the subject and share with you what my mother told me about a near death experience she had when I was born.
+That's true. I'd love to kind of change the subject and share with you what my mother told me about a near-death experience she had when I was born.
 
 [00:35:28] Art Bell:  
 Yes. You nearly killed her.

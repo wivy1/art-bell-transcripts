@@ -691,7 +691,7 @@ Well, most of the time, the atheist talks about instead of saying I saw Christ o
 Okay, well that's right there. Their atheism is down the tube.
 
 [00:39:19] Albert Taylor:  
-Well, after a near death experience, I don't know any people who've had near death experiences and been an atheist prior to and still remain that. Almost everyone I've known or talked to who had either little or zero beliefs had some kind of very solid understanding of who they were and what was going on after the experience changed them forever.
+Well, after a near-death experience, I don't know any people who've had near-death experiences and been an atheist prior to and still remain that. Almost everyone I've known or talked to who had either little or zero beliefs had some kind of very solid understanding of who they were and what was going on after the experience changed them forever.
 
 [00:39:43] Art Bell:  
 So they're not atheists anymore.
@@ -2878,7 +2878,7 @@ Hello, it's Scott calling from Auburn, California.
 Hello, Scott.
 
 [02:33:23] Caller 15 (Scott):  
-To KSTE 650 in Sacramento. I've had an out of body experience and a near death experience. I was just wondering,
+To KSTE 650 in Sacramento. I've had an out of body experience and a near-death experience. I was just wondering,
 
 [02:33:35] Art Bell:  
 Were they the same?
@@ -3052,7 +3052,7 @@ Yeah, I've heard you. I've heard you mention several times that you have never s
 That's right.
 
 [02:38:58] Caller 16 (Ron):  
-Well, I think probably it's because there's probably a certain amount of time. Whenever you go into state of OBE or near death experience or whatever, that the umbilical cord is cut, and kind of like a woman having a baby. Once that cord is cut, then that entity's on its own. It's it. There's no way that it can go back and be a part.
+Well, I think probably it's because there's probably a certain amount of time. Whenever you go into state of OBE or near-death experience or whatever, that the umbilical cord is cut, and kind of like a woman having a baby. Once that cord is cut, then that entity's on its own. It's it. There's no way that it can go back and be a part.
 
 [02:39:30] Art Bell:  
 Well, that's a reasonable explanation,
@@ -3103,7 +3103,7 @@ Well, you know what's amazing? You know, if you look at a lot of things, Art, es
 Yep. Yep.
 
 [02:41:25] Albert Taylor:  
-Well, it wasn't until in the last maybe two or three decades that people have been coming forward and talking about near death experiences. And in the near death experience, they've been talking about the panoramic past life review. So it's just it's still not 100, but all of these stories about this type of thing and being able to put it together, no matter what the people believe, tends to point towards something going on. Whether we can define it or identify it, you know, remains to be seen.
+Well, it wasn't until in the last maybe two or three decades that people have been coming forward and talking about near-death experiences. And in the near-death experience, they've been talking about the panoramic past life review. So it's just it's still not 100, but all of these stories about this type of thing and being able to put it together, no matter what the people believe, tends to point towards something going on. Whether we can define it or identify it, you know, remains to be seen.
 
 [02:41:55] Art Bell:  
 You and I have only one really major area of disagreement.

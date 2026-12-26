@@ -776,7 +776,7 @@ Yeah, how do you know all this?
 I just do. It's because I remembered what was forgotten?
 
 [00:50:16] Art Bell:  
-You had an NDE, a near death experience.
+You had an NDE, a near-death experience.
 
 [00:50:21] Dallas Thompson:  
 Yes, I did. I had an NDE.

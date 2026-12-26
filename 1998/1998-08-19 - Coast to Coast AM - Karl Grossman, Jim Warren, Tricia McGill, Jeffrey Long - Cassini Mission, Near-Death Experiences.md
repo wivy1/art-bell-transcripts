@@ -341,7 +341,7 @@ Dr. Long.
 I'm here, Art.
 
 [00:39:59] Art Bell:  
-Okay. Let us begin by, I think either one or both of you telling us, and I've heard from many people, what you believe a near death experience is.
+Okay. Let us begin by, I think either one or both of you telling us, and I've heard from many people, what you believe a near-death experience is.
 
 [00:40:11] Tricia McGill:  
 Okay, Art. I might take over there.
@@ -656,7 +656,7 @@ Oh, absolutely. I've talked to people. In fact, it was over 15 years ago. I talk
 Oh, believe me, we will.
 
 [00:54:38] Jeffrey Long:  
-Excellent, excellent, and ultimately was resuscitated. Now, when she described her experience to the nurses and told them in great detail after she'd been revived about exactly what they were talking about. They were very frightened and very concerned, and you know clearly she had she was absolutely accurate in what she was describing. What's interesting is that this experience, as well as the one Tricia's describing, are not rare or isolated events. We keep seeing this time and time and time again, where people have near death experiences and receive some information that is only explicable by their being consciously apart from their body and able to perceive, see, and hear things that are occurring remote from where their physical body is. Not at all unusual.
+Excellent, excellent, and ultimately was resuscitated. Now, when she described her experience to the nurses and told them in great detail after she'd been revived about exactly what they were talking about. They were very frightened and very concerned, and you know clearly she had she was absolutely accurate in what she was describing. What's interesting is that this experience, as well as the one Tricia's describing, are not rare or isolated events. We keep seeing this time and time and time again, where people have near-death experiences and receive some information that is only explicable by their being consciously apart from their body and able to perceive, see, and hear things that are occurring remote from where their physical body is. Not at all unusual.
 
 [00:55:20] Art Bell:  
 All right, doctor, we're at the bottom of the hour break. A quick answer: Can either one of you think of any more important question for mortal man answer than whether this is it or there's more.
@@ -890,7 +890,7 @@ So it's not like the people are easily found, especially in Warsaw, Poland.
 Correct. You're right. You're right. Of course. Yes. All right.
 
 [01:11:14] Tricia McGill:  
-So all I'm doing is I'm going by this woman's word, and believe me, I had to work hard and long, and Jeff can confirm this to get this woman to spill the beans because she told me she'd had a near death experience six months ago, and it took me that long to get it out of her. And the reason she gave it to me at all was because I think she knew that she was going to be going back to Poland to be with her son Michael, who by the way now has a grandchild. Which you know,
+So all I'm doing is I'm going by this woman's word, and believe me, I had to work hard and long, and Jeff can confirm this to get this woman to spill the beans because she told me she'd had a near-death experience six months ago, and it took me that long to get it out of her. And the reason she gave it to me at all was because I think she knew that she was going to be going back to Poland to be with her son Michael, who by the way now has a grandchild. Which you know,
 
 [01:11:46] Art Bell:  
 Amazing story
@@ -947,7 +947,7 @@ So yeah, sure. Go ahead, Jeff.
 Let him.
 
 [01:14:42] Jeffrey Long:  
-Yeah, I think for the listeners, you know, that might be quite startled by a story like that. They may come away wondering, well, how do we know? Is this story unusual or unique in some particular way? And I'd like to assure your listeners that this story is not rare or even particularly unusual. But there are dozens and dozens, hundreds, and certainly with our near death experience research foundation, we're logging more and more of these types of experiences. This is not unusual for people to have experiences where there is this kind of sense of consciousness outside of their body, where they get information that is absolutely not verifiable. You know, that absolutely could not have happened with any other explanation other than a near death experience working. I mean, there's no brain chemistry explanation for this. There's really no alternate explanation other than that this is some kind of a significant phenomenon of a near death experience.
+Yeah, I think for the listeners, you know, that might be quite startled by a story like that. They may come away wondering, well, how do we know? Is this story unusual or unique in some particular way? And I'd like to assure your listeners that this story is not rare or even particularly unusual. But there are dozens and dozens, hundreds, and certainly with our near death experience research foundation, we're logging more and more of these types of experiences. This is not unusual for people to have experiences where there is this kind of sense of consciousness outside of their body, where they get information that is absolutely not verifiable. You know, that absolutely could not have happened with any other explanation other than a near-death experience working. I mean, there's no brain chemistry explanation for this. There's really no alternate explanation other than that this is some kind of a significant phenomenon of a near-death experience.
 
 [01:15:35] Art Bell:  
 Well, Doctor Long, being an oncologist, you're just very much a mainstream medical and so I think that an awful lot of your colleagues, were they to hear what you're saying right now, I've seen them as you have on programs explaining brain death, and that the entire experience is such a crock. It's just brain cells that are dying on the outside, moving inward, and that the light is at the center of this, and so people seeing light is no big surprise. Look, we're at the top of the hour, so when we come back, let's, Dr. Long, would you pick up on that point as we proceed? All right?
@@ -971,7 +971,7 @@ Well, I think that a lot of physicians are closed-minded, and some are fairly op
 Well, what about endorphins? What are endorphins, and why are they not? What occurs? In other words, how are your colleagues wrong in that regard?
 
 [01:22:02] Jeffrey Long:  
-Well, endorphins are a type of naturally produced, if you will, narcotic type substance, and I say that in the sense that they have narcotic type of effects. They reduce pain. They can sort of be associated with a sense of euphoria. People that, for example, joggers that do very vigorous physical activity can raise their endorphin levels in their brain and feel sort of, if you will, a high or a sort of a narcotic type of a sensation as a result of naturally occurring endorphins, and I think, and certainly, with in my clinical practice managing cancer patients, we use an awful lot of narcotics in relieving cancer pain. At no point have I heard anybody that we've treated with these type of narcotic drugs described anything like a near death experience. It simply is not associated with, to the best of my knowledge, either naturally occurring endorphins or synthetic type of medications that we use to relieve pain.
+Well, endorphins are a type of naturally produced, if you will, narcotic type substance, and I say that in the sense that they have narcotic type of effects. They reduce pain. They can sort of be associated with a sense of euphoria. People that, for example, joggers that do very vigorous physical activity can raise their endorphin levels in their brain and feel sort of, if you will, a high or a sort of a narcotic type of a sensation as a result of naturally occurring endorphins, and I think, and certainly, with in my clinical practice managing cancer patients, we use an awful lot of narcotics in relieving cancer pain. At no point have I heard anybody that we've treated with these type of narcotic drugs described anything like a near-death experience. It simply is not associated with, to the best of my knowledge, either naturally occurring endorphins or synthetic type of medications that we use to relieve pain.
 
 [01:22:58] Art Bell:  
 Huh. How many of your colleagues do you think would be would argue with you over this issue?
@@ -1031,7 +1031,7 @@ Now I have heard of that. Yes.
 Okay. Now they obviously were not able to attach the spinal cord. We don't have that kind of ability yet. However, in every other way, the monkey was responsive with eye movement. The monkey would follow you. The monkey was able to function in every other way other than, I suppose, being paralyzed. Obviously, but in every other way, appeared to be normal. Now, I don't know if they can do that kind of experimentation anymore, but it goes to there are a lot of questions What is the soul? What is our consciousness? Is our consciousness and our souls are they the same thing? And as long as the blood keeps flowing, does it remain there? Is it in your brain? Is it within your brain? Care to even address these kinds of questions?
 
 [01:27:22] Jeffrey Long:  
-Yeah, those are some very interesting questions. I think part of what we're doing with the Near Death Experience Research Foundation is we're starting with the premise that we don't know the answers to a lot of those very important questions. You know, Art, we're asking ourselves some of those very same concepts, and our method of research is our belief that the more near death experience research and more near death experience experiencers that we talk to, the more we're going to try to get some idea about the answers to that. We're very early in our work with the Near-Death Experience Research Foundation, and our ideas that we're developing are fairly preliminary. One of the ideas that we have that I think is relatively original is that at the time of many near-death experiences, there's a life review. At the time of life review, very often this is associated with not only perceiving your entire life and understanding how you felt when you interacted with other people, but understanding how the other people felt at that interacted with you throughout your entire life. A concept that occurs about maybe one out of every four near-death experiences that we've run into.
+Yeah, those are some very interesting questions. I think part of what we're doing with the Near Death Experience Research Foundation is we're starting with the premise that we don't know the answers to a lot of those very important questions. You know, Art, we're asking ourselves some of those very same concepts, and our method of research is our belief that the more near death experience research and more near-death experience experiencers that we talk to, the more we're going to try to get some idea about the answers to that. We're very early in our work with the Near-Death Experience Research Foundation, and our ideas that we're developing are fairly preliminary. One of the ideas that we have that I think is relatively original is that at the time of many near-death experiences, there's a life review. At the time of life review, very often this is associated with not only perceiving your entire life and understanding how you felt when you interacted with other people, but understanding how the other people felt at that interacted with you throughout your entire life. A concept that occurs about maybe one out of every four near-death experiences that we've run into.
 
 [01:28:32] Art Bell:  
 All right, here's a controversial question for you. The world is full, and again, I think your phone is now dying, Doctor.
@@ -1073,13 +1073,13 @@ But it is there is going to be a God. There is going to be love, and I, you know
 Okay, I'm with you, but I mean there are a lot of well, for example, there are religions that suggest if you are not baptized in a specific way, you're going to hell. Now that's a good specific example for you. I happen to believe that's a bunch of baloney. That if you've been a good person and if your life review goes well, you're probably going to have the white light and whatever all awaits on the other side that is good.
 
 [01:34:08] Jeffrey Long:  
-Yeah, and you know, in the white light and the you know a positive, if you will, experience occurs in 97, 98% of the people would have this, and so it's certainly very unusual if people have a frightening near death experience.
+Yeah, and you know, in the white light and the you know a positive, if you will, experience occurs in 97, 98% of the people would have this, and so it's certainly very unusual if people have a frightening near-death experience.
 
 [01:34:21] Art Bell:  
 But not unheard of.
 
 [01:34:22] Jeffrey Long:  
-It's not unheard of. Yeah, I would agree with that. You know, getting back directly to your question, you know, I guess what we're saying with our research is, all the people that describe the being of light are talking about a being of love, a being that loves people, that cares, intense compassion. People that have near death experiences, the great majority of them find that this is a very life changing positive event in their life. They lose to a large degree their fear of death. They're much more interested in issues regarding God and their spiritual side. And you know, I think this if this isn't the goal of the major religions, it ought to be.
+It's not unheard of. Yeah, I would agree with that. You know, getting back directly to your question, you know, I guess what we're saying with our research is, all the people that describe the being of light are talking about a being of love, a being that loves people, that cares, intense compassion. People that have near-death experiences, the great majority of them find that this is a very life changing positive event in their life. They lose to a large degree their fear of death. They're much more interested in issues regarding God and their spiritual side. And you know, I think this if this isn't the goal of the major religions, it ought to be.
 
 [01:35:00] Art Bell:  
 But don't they mostly seem to come back? I know I seem to be dwelling on this, and where they might have been involved in a specific religion, they come back, and while they are more spiritual, they tend to drift away from religion. Yes.
@@ -1091,7 +1091,7 @@ I don't know that that's a consistent or persistent pattern. What we're seeing.
 I
 
 [01:35:26] Jeffrey Long:  
-People are certainly more concerned about their spiritual side. All the major religions are, you know, pretty much by definition concerned about the individual spirituality. Sure. I think that has a lot to do with it. Tricia certainly had a lot more experience with near death experiences with her over two hundred near death experiences. Exactly, and she I'd be interested in her comments.
+People are certainly more concerned about their spiritual side. All the major religions are, you know, pretty much by definition concerned about the individual spirituality. Sure. I think that has a lot to do with it. Tricia certainly had a lot more experience with near-death experiences with her over two hundred near-death experiences. Exactly, and she I'd be interested in her comments.
 
 [01:35:45] Art Bell:  
 Right, and we'll get them in a moment. But she did give us one example of the lady who I think converted. She said to a more liberal religion of some sort.
@@ -1421,7 +1421,7 @@ So. Yeah.
 Anyway. Your answer, then, Doctor, is you would be a control for Doctor McGill under these circumstances.
 
 [01:50:21] Jeffrey Long:  
-You know, I think if the proper study were designed to investigate this, absolutely. And in fact, studies like that have already been done. If any drug that is used, and particular drug X, if you do it under controlled circumstances, so that you get the maximal amount of information from its use, I think that might be useful. I think it might help us to understand a little bit about what the effects of drug X are, and try to compare and contrast it with some of the near death experiences that we've shared with your listeners.
+You know, I think if the proper study were designed to investigate this, absolutely. And in fact, studies like that have already been done. If any drug that is used, and particular drug X, if you do it under controlled circumstances, so that you get the maximal amount of information from its use, I think that might be useful. I think it might help us to understand a little bit about what the effects of drug X are, and try to compare and contrast it with some of the near-death experiences that we've shared with your listeners.
 
 [01:50:51] Art Bell:  
 How would you medically want to monitor Tricia if she took drug X? In other words, just now without the panel review, if I were to ask you, what kind of medical monitoring would you want to do while she took this drug in those amounts?
@@ -1622,7 +1622,7 @@ Given the effects of this drug and the fact that some people are using it in an 
 Well, I'm still shocked. I've interviewed Dr. Moody. I've interviewed I could just about every important person in the field, and nobody until you all have mentioned drug X and a chemically induced NDE. Nobody is that. Are you surprised, or do you just think that people wouldn't mention something like that on the radio?
 
 [02:05:56] Jeffrey Long:  
-No, I'm not at all surprised about that, Art, and I'll tell you why. This is a difficult subject to talk about. I think any serious investigators of the near death experience, I think at some time have to face the fact that there is the existence of a drug X, which seems to reproduce some of the aspects of the near death experience. But you know, it's difficult to put on national radio a drug X, you know, which has the potential for abuse. I think it's something that we all kind of you know are concerned about from that level. You know, I hope and trust that your listeners are all mature enough not to want to run out and try substances to induce a near death experience because it's really not that easy.
+No, I'm not at all surprised about that, Art, and I'll tell you why. This is a difficult subject to talk about. I think any serious investigators of the near-death experience, I think at some time have to face the fact that there is the existence of a drug X, which seems to reproduce some of the aspects of the near-death experience. But you know, it's difficult to put on national radio a drug X, you know, which has the potential for abuse. I think it's something that we all kind of you know are concerned about from that level. You know, I hope and trust that your listeners are all mature enough not to want to run out and try substances to induce a near-death experience because it's really not that easy.
 
 [02:06:37] Art Bell:  
 You know what? I'm not exactly sure that it goes if a person made a personal decision to do this. I'm not sure I would respond by saying that person is irresponsible. I would need to know a lot more about their thinking on the subject, but it wouldn't automatically indicate to me irresponsibility. This is there is no greater question in my mind, and I think the minds many out there about whether or not there's something on the other side, and if there's a way to find out, then I'm not sure it's irresponsible. It certainly could be, but it would be on an individual basis.
@@ -1634,7 +1634,7 @@ Okay, well let me address that. I agree with your passionate desire to find out 
 Well, since we're being honest, I'll tell you. If I thought that it would induce an NDE and I could do it with reasonable safety, I'd try it.
 
 [02:07:47] Jeffrey Long:  
-Okay, well, you know, and that's heroic. You have the same. It's not heroic as that Tricia does. However, Art, let me read to you, if you if I might, some writings about what the exact experience that you get with drug X is from people that have actually experienced it. And I invite you and your listeners to compare and contrast this experience with the kind of near death experiences that Tricia and I have been discussing previously.
+Okay, well, you know, and that's heroic. You have the same. It's not heroic as that Tricia does. However, Art, let me read to you, if you if I might, some writings about what the exact experience that you get with drug X is from people that have actually experienced it. And I invite you and your listeners to compare and contrast this experience with the kind of near-death experiences that Tricia and I have been discussing previously.
 
 [02:08:10] Art Bell:  
 Fire away. Good time for that. Yeah, fire away.
@@ -2129,7 +2129,7 @@ Do I scare you? I've had a number of faxes lately. People saying, you know, you 
 I'm so glad you brought that up.
 
 [02:39:50] Art Bell:  
-And the answer is, oh yes, I am. But you know what? I'm a stubborn sucker, and I have to sit here and still wonder, not having experienced an NDE, a near death experience, I have to ask myself if what I experienced is not was not the product of a living mind. It was, and so I haven't answered the question to myself, you know, about existence after death by what I experienced. I believe that our brains have incredible power.
+And the answer is, oh yes, I am. But you know what? I'm a stubborn sucker, and I have to sit here and still wonder, not having experienced an NDE, a near-death experience, I have to ask myself if what I experienced is not was not the product of a living mind. It was, and so I haven't answered the question to myself, you know, about existence after death by what I experienced. I believe that our brains have incredible power.
 
 [02:40:31] Tricia McGill:  
 Oh yeah, way more than we're even vaguely aware of.

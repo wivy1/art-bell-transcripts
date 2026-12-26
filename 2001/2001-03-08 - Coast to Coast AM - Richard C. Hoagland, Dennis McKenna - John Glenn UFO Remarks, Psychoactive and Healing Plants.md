@@ -1280,7 +1280,7 @@ So far.
 All right. First-time caller line. You're on the air with Dr. Dennis McKenna. Hi.
 
 [02:16:40] Caller 6 (Laura):  
-Hi, Art. I'm Laura, and I'm a PhD candidate in a Washington D.C. area university, and I'm doing the first ethnographic, life history narrative based research study with near death experiencers.
+Hi, Art. I'm Laura, and I'm a PhD candidate in a Washington D.C. area university, and I'm doing the first ethnographic, life history narrative based research study with near-death experiencers.
 
 [02:16:55] Art Bell:  
 Oh.

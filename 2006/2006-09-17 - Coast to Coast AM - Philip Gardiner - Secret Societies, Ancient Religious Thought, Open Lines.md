@@ -1114,10 +1114,10 @@ The walk-in experience.
 Huh. You mean okay? Well, you tell me what you think.
 
 [01:51:56] Caller 12:  
-Okay, walk-in experience is when you have a very traumatic experience in your life, and you basically have a near death experience, and then when you come to, you're a totally different person. You know, you have a totally different life experience after from that point on.
+Okay, walk-in experience is when you have a very traumatic experience in your life, and you basically have a near-death experience, and then when you come to, you're a totally different person. You know, you have a totally different life experience after from that point on.
 
 [01:52:24] Art Bell:  
-Yeah. No, it's interesting. I guess my question about that has always been and is now. Let's say you have a the fortunate people who have had NDEs, as you mentioned. When you have a near death experience, you frequently have a life, a complete life review. And as you point out, people coming out of that are frequently completely different people. They are suddenly looking at their own life. They're suddenly contemplating God and contemplating doing the righteous thing. And here's what I've always wondered about, sir. It's what about all the millions of people who are not given this opportunity for life review and for changing their life for the better? What about all of those people? They're in the majority, right?
+Yeah. No, it's interesting. I guess my question about that has always been and is now. Let's say you have a the fortunate people who have had NDEs, as you mentioned. When you have a near-death experience, you frequently have a life, a complete life review. And as you point out, people coming out of that are frequently completely different people. They are suddenly looking at their own life. They're suddenly contemplating God and contemplating doing the righteous thing. And here's what I've always wondered about, sir. It's what about all the millions of people who are not given this opportunity for life review and for changing their life for the better? What about all of those people? They're in the majority, right?
 
 [01:53:13] Caller 12:  
 Not particularly. You -

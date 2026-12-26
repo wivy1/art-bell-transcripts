@@ -350,7 +350,7 @@ I would say making the same subjective evaluation in the category of my nervous 
 Well, you were on the way to now. There's a good question. You were on the way. You were in a seminary, I guess. Is that correct, or were you going to be our?
 
 [00:44:01] Brad Steiger:  
-No, no, no. I announced to the Bible department. Went to a parochial school again. And as a teenager, I would take over for the minister when he was on vacation, oh, and I was so pious that it would make you upset to your stomach. It, but I just felt, I guess, after my near death experience, and I saw that denominations, in my opinion, didn't really mean a whole lot, and the emphasis is on the path of spirit, recognizing those who agree with us all the time, or who sit beside us in the church pew, but other pews and other faiths and other denominations and other churches. There are many, many faces of God. There are many, many paths to God. And that's part of the lesson of Schoolhouse Earth, is to find our path.
+No, no, no. I announced to the Bible department. Went to a parochial school again. And as a teenager, I would take over for the minister when he was on vacation, oh, and I was so pious that it would make you upset to your stomach. It, but I just felt, I guess, after my near-death experience, and I saw that denominations, in my opinion, didn't really mean a whole lot, and the emphasis is on the path of spirit, recognizing those who agree with us all the time, or who sit beside us in the church pew, but other pews and other faiths and other denominations and other churches. There are many, many faces of God. There are many, many paths to God. And that's part of the lesson of Schoolhouse Earth, is to find our path.
 
 [00:45:06] Art Bell:  
 I too believe that, Brad. NDE. When did you have a near death?
@@ -1151,7 +1151,7 @@ I am not pulling your leg.
 Interesting. Did you have any memory? Did you?
 
 [02:11:49] Caller 4 (Jan):  
-No. Now the things that I did recall, I had a near death experience when I was 27. I was anesthetized for the first and last time. I had an allergic reaction to anesthesia. That time, I went out of body and I watched them do the code blue, and which was pretty interesting when they put the paddles on, your body flops around.
+No. Now the things that I did recall, I had a near-death experience when I was 27. I was anesthetized for the first and last time. I had an allergic reaction to anesthesia. That time, I went out of body and I watched them do the code blue, and which was pretty interesting when they put the paddles on, your body flops around.
 
 [02:12:13] Brad Steiger:  
 So you were like in a corner of the room looking down.
@@ -1169,7 +1169,7 @@ I don't recall that.
 Or a light beam?
 
 [02:13:22] Caller 4 (Jan):  
-Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that she had had more than one near death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
+Didn't go as far as the light or any of that. Now this time, and it's interesting because I have visited with a woman just by chance out of Arizona has a publishing company there that she had had more than one near-death experience. Mm hmm. Because she had called on some business and they said, oh, she died of a cardiac, but you know she came back. So she called up and said, wow, I've been there twice. Mm hmm. She went out of body her first time and she did in her second. She had that same, you know, and the only way she could explain is, well, maybe just go to the next level of it quicker, or he don't go through that, or I don't know.
 
 [02:13:57] Art Bell:  
 All right, well, this is quite remarkable, and I think you should be communicating this to Brad.
@@ -1301,7 +1301,7 @@ All right. I really appreciate it, Jan. Thank you so much for the call. Well, th
 Mm hmm, mm hmm. She actually knew she was brain dead. Right. That's it's a very interesting case. Woof. All right. And she told it so, both inarticulate and a very calm and matter of fact way.
 
 [02:18:17] Art Bell:  
-I know. I sat here listening to the two of you, almost feeling left out. But I, you know, I don't necessarily wish to have a near death experience. East of the Rockies, you're on the air with Brad Steiger. Good morning.
+I know. I sat here listening to the two of you, almost feeling left out. But I, you know, I don't necessarily wish to have a near-death experience. East of the Rockies, you're on the air with Brad Steiger. Good morning.
 
 [02:18:30] Caller 5 (Richard):  
 Yes, sir. This is Richard.

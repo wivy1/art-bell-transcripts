@@ -1106,7 +1106,7 @@ And this took all about 15 minutes. Oh. But it was I was wide awake when I got b
 I can appreciate that. You see, that's the thing. I went through some very many different phases of that type of thing. That's why being very much too left-brained, perhaps, I in turn have to get these into a form where we say, well, first experience it, and then after that, get your left brain in to analyze it and control it.
 
 [01:25:57] Art Bell:  
-Mr. Monroe, again referring for a second to the near death experience, there are so many parallels. There are a number of doctors now who say that the classic vision that people have, that is of a very bright light with surrounding darkness, is merely a product of the dying synapses of the brain. That the synapses will die from the out moving inward, and that that's what that white light is.
+Mr. Monroe, again referring for a second to the near-death experience, there are so many parallels. There are a number of doctors now who say that the classic vision that people have, that is of a very bright light with surrounding darkness, is merely a product of the dying synapses of the brain. That the synapses will die from the out moving inward, and that that's what that white light is.
 
 [01:26:26] Robert Monroe:  
 That's as good a definition as any. What we call Focus 22 is that tunnel.

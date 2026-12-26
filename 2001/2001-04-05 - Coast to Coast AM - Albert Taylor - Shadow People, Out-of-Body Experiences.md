@@ -963,7 +963,7 @@ Right.
 Very strange things, and so it was kind of nice.
 
 [01:01:30] Albert Taylor:  
-Well, you seeing your body is the number one key right there. I mean, you can have a lot of out-of-body experiences, but some people don't see their bodies right away. You seeing it is definitely a big clue. And think about this. Think about the similarities to your experience to someone who has a near death experience. It's almost identical, except you haven't had a trauma. So that would lend some credibility or some understanding that maybe this is an out-of-body experience because it is very similar. And then it's happened more than once, and each time none of the times you've been injured or frightened, right?
+Well, you seeing your body is the number one key right there. I mean, you can have a lot of out-of-body experiences, but some people don't see their bodies right away. You seeing it is definitely a big clue. And think about this. Think about the similarities to your experience to someone who has a near-death experience. It's almost identical, except you haven't had a trauma. So that would lend some credibility or some understanding that maybe this is an out-of-body experience because it is very similar. And then it's happened more than once, and each time none of the times you've been injured or frightened, right?
 
 [01:02:07] Caller 3 (Brenna):  
 Right.
@@ -1047,7 +1047,7 @@ Then you may as well. Then you're going to see the light.
 Then you're going to see the light.
 
 [01:06:54] Albert Taylor:  
-Then you got to think about what you've been doing and how you're going to explain some of the mistakes that you made. But yeah, I have heard a lot of people have had near death experiences. Okay, I mean I've talked to there's 8 million people in the United States who've had near death experiences.
+Then you got to think about what you've been doing and how you're going to explain some of the mistakes that you made. But yeah, I have heard a lot of people have had near-death experiences. Okay, I mean I've talked to there's 8 million people in the United States who've had near-death experiences.
 
 [01:07:09] Art Bell:  
 So an OBE could transition directly from an OBE to a death experience.
@@ -2136,7 +2136,7 @@ You may take the trauma for a little while to the other side with you, but it fa
 Are you sure that you are reporting accurately, Doctor?
 
 [02:01:06] Albert Taylor:  
-Well, you know, I have this. I just thought, and this is what I've heard. Now, I have a lot of people. I know this guy who's had a near death experience, who's been blind all of his life, and in the near death experience, he could see. So it doesn't matter very much what is going on in the physical when it comes to being in that state. It's a whole other reality, and as a matter of fact, it may be a real more of a closer reality to what we're in the physical state.
+Well, you know, I have this. I just thought, and this is what I've heard. Now, I have a lot of people. I know this guy who's had a near-death experience, who's been blind all of his life, and in the near-death experience, he could see. So it doesn't matter very much what is going on in the physical when it comes to being in that state. It's a whole other reality, and as a matter of fact, it may be a real more of a closer reality to what we're in the physical state.
 
 [02:01:36] Art Bell:  
 All right, we're on the air. First-time caller line. You're on the air with Dr. Albert Taylor. Hi.

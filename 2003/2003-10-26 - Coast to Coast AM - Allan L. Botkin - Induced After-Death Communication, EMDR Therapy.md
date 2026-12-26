@@ -761,7 +761,7 @@ Right, and some of the people who make that argument about NDEs say that these b
 Right.
 
 [00:57:57] Allan L. Botkin:  
-Well, when I first started inducing these, and I didn't know what they were, they sounded to me like near death experiences because in these ADC experiences, people were often frequently went through tunnels and they very often saw people surrounded by white, beautiful lights and all this kind of stuff. And so at first I thought, you know, geez, this sounds like near death experiences that my patients are having.
+Well, when I first started inducing these, and I didn't know what they were, they sounded to me like near-death experiences because in these ADC experiences, people were often frequently went through tunnels and they very often saw people surrounded by white, beautiful lights and all this kind of stuff. And so at first I thought, you know, geez, this sounds like near death experiences that my patients are having.
 
 [00:58:21] Art Bell:  
 Yes.

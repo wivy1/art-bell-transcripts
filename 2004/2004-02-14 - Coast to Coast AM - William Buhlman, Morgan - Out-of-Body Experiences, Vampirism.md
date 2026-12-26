@@ -2229,7 +2229,7 @@ You know it was something more than that. You may not be able to explain it, but
 All right.
 
 [01:39:21] William Buhlman:  
-The key is to have the experience. Every year, 7 million people in America have near death experiences, based on the last research I've seen. It's over 7 million. And out of these 7 million people that are having near death experiences, they're incredible. You could not, in any way, shape, or form, convince these people that they're having hallucinations and disassociative issues.
+The key is to have the experience. Every year, 7 million people in America have near-death experiences, based on the last research I've seen. It's over 7 million. And out of these 7 million people that are having near-death experiences, they're incredible. You could not, in any way, shape, or form, convince these people that they're having hallucinations and disassociative issues.
 
 [01:39:45] Art Bell:  
 Can I tell you a little story? Maybe maybe you can make some sense out of this. Long, long ago, William, when I was young and pretty stupid, I worked for a rock and roll radio station on the island of Okinawa. I broke a couple of world records there. One of them was I went continuous DJing for a hundred and fifteen hour, 113 hours and 15 minutes. At the time, a record, no sleep during that. That was from like I forget Monday. I think it was Monday afternoon through Saturday morning or something like that. It was incredible. I wasn't allowed to use drugs. I had doctors, Japanese doctors, all around me. I kept myself awake by holding frozen cans of orange juice up against my carotid artery and all over my face. You know, I they were checking me all the time. No drugs, no coffee. Past a certain point, they made me stop because of my heart rate.

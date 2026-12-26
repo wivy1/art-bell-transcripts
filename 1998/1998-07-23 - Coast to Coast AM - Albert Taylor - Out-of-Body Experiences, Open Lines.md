@@ -671,7 +671,7 @@ And to actually, this is what I've been telling people: just because you haven't
 No question about it. No question about it. Now, I can't know for sure that what you say is so. That, in other words, that I did this while I'm alive. Now, I don't know what lies beyond the barrier of death. I have no way of knowing for sure, but I do know that this happened to me, and I do know there is no question about it. My spirit, my essence, was absolutely flat out of my body. It was very short, or at least, it seemed extremely short to me. And there's no real reference of time. I do remember seeing the physical things below me, but they were absolutely secondary to this immense joy that I was having. This immense feeling of oh, God, what's the right word?
 
 [00:53:26] Albert Taylor:  
-Well, you visited home for a brief period of time. That's what it's like to go home. That's our natural state. We forget that in the physical form. So that's what you experience, and it's a wonderful thing. It's equivalent of almost having a near death experience without actually going through the trauma. And there's more. You just touched the tip of the iceberg. There's a lot more to it than that. And that's what. And if you imagine doing that, I've been doing it since I was five years old. I just didn't know what it was until about seven to eight years ago. And since then, I've been experimenting with it and trying different things and flying here and having encounters, and that is that's what's changed my perspective on who and what we are on this planet.
+Well, you visited home for a brief period of time. That's what it's like to go home. That's our natural state. We forget that in the physical form. So that's what you experience, and it's a wonderful thing. It's equivalent of almost having a near-death experience without actually going through the trauma. And there's more. You just touched the tip of the iceberg. There's a lot more to it than that. And that's what. And if you imagine doing that, I've been doing it since I was five years old. I just didn't know what it was until about seven to eight years ago. And since then, I've been experimenting with it and trying different things and flying here and having encounters, and that is that's what's changed my perspective on who and what we are on this planet.
 
 [00:54:08] Art Bell:  
 Maybe a better word would be ecstasy. I mean, it was so astoundingly wonderful that there was a letdown when I got back.
@@ -1361,7 +1361,7 @@ Mm-hmm.
 And I was just wondering if, what Art experienced is similar to what we experienced during death. What could these negative NDEs possibly be?
 
 [01:42:32] Albert Taylor:  
-Well, one thing I you know I haven't had a near death experience, so I'm not going to even pretend to be an expert. I can just say that I have heard hundreds of accounts of near death experiences. Now, what I have my own ideas on it, and what I found out, and I'm relating it to my experiences, is in the beginning when I did travel out of the body, because I brought a lot of fear with me, a lot of things manifest in that form because your thoughts are things. So I would experience these negative situations. If a person is going on the other side or leaving the body for the first time, as usually in a near death experience, they are. Then if they're bringing some of these fearful things with them, then there's a very, very good chance that they're going to have a negative encounter. But most people have a wonderful experience that is life changing, and they come back and it prompts them to do all kinds of incredible work for other people.
+Well, one thing I you know I haven't had a near-death experience, so I'm not going to even pretend to be an expert. I can just say that I have heard hundreds of accounts of near-death experiences. Now, what I have my own ideas on it, and what I found out, and I'm relating it to my experiences, is in the beginning when I did travel out of the body, because I brought a lot of fear with me, a lot of things manifest in that form because your thoughts are things. So I would experience these negative situations. If a person is going on the other side or leaving the body for the first time, as usually in a near-death experience, they are. Then if they're bringing some of these fearful things with them, then there's a very, very good chance that they're going to have a negative encounter. But most people have a wonderful experience that is life changing, and they come back and it prompts them to do all kinds of incredible work for other people.
 
 [01:43:30] Art Bell:  
 Right.
@@ -1490,7 +1490,7 @@ as dead as you get and things like that?
 Oh.
 
 [01:48:36] Albert Taylor:  
-Well, the thing is, is that through the out of body experience, you can have encounters with the light that these that people who have near death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
+Well, the thing is, is that through the out of body experience, you can have encounters with the light that these that people who have near-death experiences talk about. You can matter of fact, not just an encounter. You can actually understand who and what that light really is.
 
 [01:48:53] Art Bell:  
 Hey Al, you know what I'd say? I'd say if you have to ask, it was a dream.

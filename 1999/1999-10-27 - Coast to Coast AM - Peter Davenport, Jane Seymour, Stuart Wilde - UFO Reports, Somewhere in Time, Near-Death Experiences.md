@@ -845,7 +845,7 @@ Definitely.
 I know we're grappling in the dark here, but is it possible that what we think of as life after death and the place we go is the place where some of these beings also go?
 
 [01:25:18] Stuart Wilde:  
-Definitely. I mean, it's definitely there's a transdimensional reality out there, and perhaps after the top of the hour, I could talk to the listeners about how to have a near death experience without having to have a road accident and go to surgery, because there's a way of actually doing it naturally. It takes time. I mean, it took me many years, but if you can entrance yourself and simulate that and stay awake, you can actually see the near death tube.
+Definitely. I mean, it's definitely there's a transdimensional reality out there, and perhaps after the top of the hour, I could talk to the listeners about how to have a near-death experience without having to have a road accident and go to surgery, because there's a way of actually doing it naturally. It takes time. I mean, it took me many years, but if you can entrance yourself and simulate that and stay awake, you can actually see the near death tube.
 
 [01:25:44] Art Bell:  
 Are you aware, Stuart? There are people out there experimenting with drugs, which I will not name, that actually induce near death. Well, did you know about that?
@@ -860,7 +860,7 @@ Dangerous.
 Yeah, I would think they're extremely dangerous, but you can do it naturally, and if you can treat if you can teach yourself to entrance yourself and not fall asleep, and we all entrance ourselves every night.
 
 [01:26:16] Art Bell:  
-Well, you're really talking now about simulation of an NDE, or are you talking about an OBE, or are they talking about an NDE now, a near death experience?
+Well, you're really talking now about simulation of an NDE, or are you talking about an OBE, or are they talking about an NDE now, a near-death experience?
 
 [01:26:22] Stuart Wilde:  
 But you're entranced, your body's catatonic, you cannot feel it, but you can actually see the near death tube. And when I started to see that near death tube, I discovered that at the bottom of the tube there's a singularity. And just to explain that, a singularity is an area of extreme gravity. So, like for example, Hawkins would talk about the singularity inside a black hole. Yes.

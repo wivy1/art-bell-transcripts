@@ -11,7 +11,7 @@ From the high desert in the great American Southwest, I bid you all good evening
 I can't. I can't read this one on the air. Point to another area to find out where the bathroom is. Oh, gee. Questions that really need answers. I have many more, and I'll dribble them in. I liked the first one. The first person to look at the cow and say, "I think I'll squeeze these dangly things here and drink whatever comes out." First-time caller line, you're on the air. Hello.
 
 [00:18:13] Caller 1:  
-Good day, Art. Good day. I was calling about your cat's near death experience. I wanted to share. My cat had died seven times. I was introduced to this cat when I started working at a veterinary hospital, and he was a cat that someone had brought in to basically put down because he was wetting in certain spots of the house, and they were having difficulty in changing him. I love disposable pets. Isn't that great? I'm not. I'm not laying it on thick enough, I guess. Art, isn't that great?
+Good day, Art. Good day. I was calling about your cat's near-death experience. I wanted to share. My cat had died seven times. I was introduced to this cat when I started working at a veterinary hospital, and he was a cat that someone had brought in to basically put down because he was wetting in certain spots of the house, and they were having difficulty in changing him. I love disposable pets. Isn't that great? I'm not. I'm not laying it on thick enough, I guess. Art, isn't that great?
 
 [00:18:42] Art Bell:  
 Isn't that wonderful?

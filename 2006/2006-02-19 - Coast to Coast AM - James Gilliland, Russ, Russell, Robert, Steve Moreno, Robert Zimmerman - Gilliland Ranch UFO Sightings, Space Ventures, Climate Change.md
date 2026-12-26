@@ -56,7 +56,7 @@ Yes, huh? And we've got another guy that was very involved in the aviation indus
 All right. Well, you had a very disproportionately large number of UFO sightings. Now, do you attribute that to this NDE you had?
 
 [00:04:57] James Gilliland:  
-It's part of it. What it's kind of interesting. What happened was I had the near death experience, and it blew me open into interdimensional mind, and I could receive telepathic messages and things of that nature. What's interesting here is there's also a real long history of UFO activity in the area.
+It's part of it. What it's kind of interesting. What happened was I had the near-death experience, and it blew me open into interdimensional mind, and I could receive telepathic messages and things of that nature. What's interesting here is there's also a real long history of UFO activity in the area.
 
 [00:05:15] Art Bell:  
 Now, see if it was just you, I'd say it sounds like you fell out there on the ranch, got a big bump on your head, and began seeing things. The trouble is, we've got a lot of high-class witnesses here, so maybe what you're saying has some weight. I mean, maybe you did. I don't know what you did. I mean, you know, a multiverse and an interdimensional mind; those are different, difficult concepts for the audience to grasp. And it sounds a little nutty on the face of it, but.

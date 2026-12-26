@@ -367,7 +367,7 @@ Uh huh. And you had a good program. I thought the fellow was real interesting th
 Well, what he had was a near death experience, right? Because
 
 [00:31:12] Caller 6 (Cat Lady):  
-Thank you. Yes, a near death experience. Yes, and he wasn't a church goer. In fact, everything that I know about Jim is what he told me first person. It's not third person. But this experience completely changed his life when he went to that service that night, he had a healing there. Threw away his medicine. The doctor thought he was doubling up on his medicine. So to show the doc, to prove to the doctor, that he was that he was not, he agreed to undergo. I guess it's called a catheterization when you go through the groin up into take a picture of your heart.
+Thank you. Yes, a near-death experience. Yes, and he wasn't a church goer. In fact, everything that I know about Jim is what he told me first person. It's not third person. But this experience completely changed his life when he went to that service that night, he had a healing there. Threw away his medicine. The doctor thought he was doubling up on his medicine. So to show the doc, to prove to the doctor, that he was that he was not, he agreed to undergo. I guess it's called a catheterization when you go through the groin up into take a picture of your heart.
 
 [00:31:54] Art Bell:  
 Yes,
@@ -376,7 +376,7 @@ Yes,
 It's either that or an angiogram. I don't remember which, but this was in doctor's hospital here.
 
 [00:32:02] Art Bell:  
-What was the bottom line? I mean, he had a near death experience and became religious as a result of it.
+What was the bottom line? I mean, he had a near-death experience and became religious as a result of it.
 
 [00:32:08] Caller 6 (Cat Lady):  
 Pardon me.

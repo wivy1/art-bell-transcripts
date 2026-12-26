@@ -128,7 +128,7 @@ Okay. I thought it was a screener.
 No, I just- I don't have a screener.
 
 [00:19:14] Caller 2 (Steve):  
-Yeah. Okay. Anyway, hopefully George is listening because I've been trying to get a hold of George for a long time to continue this. I want to talk to you about near death experiences.
+Yeah. Okay. Anyway, hopefully George is listening because I've been trying to get a hold of George for a long time to continue this. I want to talk to you about near-death experiences.
 
 [00:19:24] Art Bell:  
 Okay.
@@ -137,7 +137,7 @@ Okay.
 And I forced myself through them, and I've probably been through hundreds of them.
 
 [00:19:29] Art Bell:  
-You intentionally have near death experiences. Intentionally. And in what manner do you induce them?
+You intentionally have near-death experiences. Intentionally. And in what manner do you induce them?
 
 [00:19:35] Caller 2 (Steve):  
 I don't think I should say that over the air.

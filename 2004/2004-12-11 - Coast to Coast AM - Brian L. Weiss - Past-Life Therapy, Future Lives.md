@@ -1132,7 +1132,7 @@ Yes, that people have described that, and I haven't read it yet. I haven't read 
 Is it stories like these that make you believe that animals have souls? Something that I've, you know, I look at my animals. I have four cats. We love them, and you look into their eyes, watch their behavior, live with them 24 hours a day, and you do become convinced that they have. I mean, everything is there: jealousy, love, hate, like, dislike. All these things are, to some degree or another, can be observed in an animal, and other than consciousness of self, and we have no way of knowing about that one. All the other ingredients that we would attribute to a soul seem to be in these animals.
 
 [01:54:11] Brian L. Weiss:  
-Plus, they seem to be there in the near death experience and the after death experience. And people report on these people like Anne who come back, and so that gives me the belief that animals have souls too, and that they go on. Their consciousness also goes on, and then it gets even more complicated because all of our energies seem to be connected.
+Plus, they seem to be there in the near-death experience and the after death experience. And people report on these people like Anne who come back, and so that gives me the belief that animals have souls too, and that they go on. Their consciousness also goes on, and then it gets even more complicated because all of our energies seem to be connected.
 
 [01:54:34] Art Bell:  
 You said their consciousness.

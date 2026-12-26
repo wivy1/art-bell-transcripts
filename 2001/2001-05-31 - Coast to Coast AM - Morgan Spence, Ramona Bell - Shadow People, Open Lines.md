@@ -659,7 +659,7 @@ Well, yes.
 Question about it?
 
 [00:54:48] Morgan Spence:  
-Of course, and so my basically my theme throughout my education was that this was one of the main areas I studied the paranormal in general. But I couldn't help but notice the connection between the shadow people phenomenon and everything else, including out of body experiences, near death experiences, also including extraterrestrial encounters and abductions and whatnot. So it really does. There seems to be a connection, and yet I think it's a mistake to assume that
+Of course, and so my basically my theme throughout my education was that this was one of the main areas I studied the paranormal in general. But I couldn't help but notice the connection between the shadow people phenomenon and everything else, including out of body experiences, near-death experiences, also including extraterrestrial encounters and abductions and whatnot. So it really does. There seems to be a connection, and yet I think it's a mistake to assume that
 
 [00:55:19] Art Bell:  
 That it's any one thing.

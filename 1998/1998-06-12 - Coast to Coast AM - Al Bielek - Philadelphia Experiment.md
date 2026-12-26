@@ -1205,16 +1205,16 @@ Oh, you're. I'm sorry. KHVH Honolulu,
 Honolulu. All right.
 
 [01:30:42] Caller 7:  
-Yeah. Let's see. Oh, when you time travel, is it like a near death experience or an out of body experience? Would you see a white light or anything like that?
+Yeah. Let's see. Oh, when you time travel, is it like a near-death experience or an out of body experience? Would you see a white light or anything like that?
 
 [01:30:53] Al Bielek:  
 This was not out of body. This was in body.
 
 [01:30:55] Caller 7:  
-In body. Yeah. Did you have any experiences like these near death experiences where they see a white light or go through a tunnel?
+In body. Yeah. Did you have any experiences like these near-death experiences where they see a white light or go through a tunnel?
 
 [01:31:05] Al Bielek:  
-I have not had any near death experiences. No. The business of the tunnel, however, has come up at least once. I have not achieved any good answers to what that was in relation to.
+I have not had any near-death experiences. No. The business of the tunnel, however, has come up at least once. I have not achieved any good answers to what that was in relation to.
 
 [01:31:18] Caller 7:  
 Well, in the movie, it seemed like the whole ship and the whole group did sort of like a group, you know, a near death experience.

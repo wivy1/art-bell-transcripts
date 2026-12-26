@@ -698,7 +698,7 @@ That there's no question about that, Art. That was one of the most gripping prog
 It was so detailed. There was no hesitation. It was so detailed. I mean, this other side that she went through, this maze that she went through, it was amazing. Just absolutely amazing. It utterly captured me. And how are you with this now? In other words, obviously, who you are, you think this all must be true? How does a physician who is a pretty hard nosed guy get to believing that these patients are actually leaving their bodies and going elsewhere,
 
 [00:50:16] Jeffrey Long:  
-You know, that's a great question, Art. As a doctor that treats cancer, I'm well known in the medical community as being very hard nosed about evidence-based medicine. If you want to treat a patient a certain way, my question is, well, what's the evidence? So how could I come to believe in the truth and the reality of near death experience? And that's interesting. Actually, Art, I first heard about near death experience back in the early 1980s. I didn't hear it on the radio or TV because I was in training to be a radiation oncology physician, so I really didn't have time to do much of anything except eat, sleep, and study, basically.
+You know, that's a great question, Art. As a doctor that treats cancer, I'm well known in the medical community as being very hard nosed about evidence-based medicine. If you want to treat a patient a certain way, my question is, well, what's the evidence? So how could I come to believe in the truth and the reality of near-death experience? And that's interesting. Actually, Art, I first heard about near-death experience back in the early 1980s. I didn't hear it on the radio or TV because I was in training to be a radiation oncology physician, so I really didn't have time to do much of anything except eat, sleep, and study, basically.
 
 [00:50:50] Art Bell:  
 Yeah.
@@ -776,7 +776,7 @@ No, if your heart has stopped, and doctors are very good at determining if there
 And your colleagues, Doctor, obviously, since you talk about this so much, you must be a topic of conversation among your colleagues. How do they, when you discuss this with them, how do they process this information?
 
 [00:58:02] Jeffrey Long:  
-Well, like other doctors, they really aren't exposed to near death experience because they're so focused on their medical knowledge, which isn't all bad. They need that to help save lives. But when I talk to my colleagues, if I have a chance to sit down and it's quiet and it's over a supper and they become aware of what I do, by the time you actually start talking to doctors and they lower their initial resistance to near death experience, it's amazing how many doctors are open to this. I haven't had a single doctor yet, after explaining all the details of near-death experience and what happens, not one doctor who's carefully listened to all the evidence believes it's medically explicable.
+Well, like other doctors, they really aren't exposed to near-death experience because they're so focused on their medical knowledge, which isn't all bad. They need that to help save lives. But when I talk to my colleagues, if I have a chance to sit down and it's quiet and it's over a supper and they become aware of what I do, by the time you actually start talking to doctors and they lower their initial resistance to near death experience, it's amazing how many doctors are open to this. I haven't had a single doctor yet, after explaining all the details of near-death experience and what happens, not one doctor who's carefully listened to all the evidence believes it's medically explicable.
 
 [00:58:38] Jeffrey Long:  
 That's really sat down and listened. So it's really quite rewarding.
@@ -797,13 +797,13 @@ Oh, I absolutely do. In fact, longtime listeners may recall the very earliest pa
 Yeah,
 
 [01:00:00] Jeffrey Long:  
-There were beings and there were monsters and there were they seemed to be harming other people and it was just horrible the sounds and the sights. She was floating above this, looking down on this, were very dramatic. Art, frightening near death experiences happen about 15% of the time. Some of the most horrific things that I've ever read in my life are from that very very very small percentage of people that have hellish near death experiences. But there's more to it than that. Even the near death experiencers over time will come to process their experience and actually grow spiritually themselves. That's an interesting topic and perhaps if we have some time to go into that a little bit further, we could explain that.
+There were beings and there were monsters and there were they seemed to be harming other people and it was just horrible the sounds and the sights. She was floating above this, looking down on this, were very dramatic. Art, frightening near-death experiences happen about 15% of the time. Some of the most horrific things that I've ever read in my life are from that very very very small percentage of people that have hellish near-death experiences. But there's more to it than that. Even the near-death experiencers over time will come to process their experience and actually grow spiritually themselves. That's an interesting topic and perhaps if we have some time to go into that a little bit further, we could explain that.
 
 [01:00:42] Art Bell:  
 In a high percentage of the cases of those who face hell, they do change their lives.
 
 [01:00:48] Jeffrey Long:  
-Absolutely, the people that have had these and again, it's a very, very small percentage that even of the people that have frightening near death experiences actually have hellish near death experiences, and they are horrific. I mean, really horrific. But of those that do, they change and they change positively. It takes often years for them to come to grips with what they had experienced, but over time, they ultimately come to believe that the ruling force in this universe is love. That they sort of face their very darkness, but at the end of that passageway of coming to grips with the darkness they face, they see the light and they understand that there really is love. That's really the endpoint for all of us in this world.
+Absolutely, the people that have had these and again, it's a very, very small percentage that even of the people that have frightening near-death experiences actually have hellish near-death experiences, and they are horrific. I mean, really horrific. But of those that do, they change and they change positively. It takes often years for them to come to grips with what they had experienced, but over time, they ultimately come to believe that the ruling force in this universe is love. That they sort of face their very darkness, but at the end of that passageway of coming to grips with the darkness they face, they see the light and they understand that there really is love. That's really the endpoint for all of us in this world.
 
 [01:01:32] Art Bell:  
 In all cases, I think that we've had on the air when we take audience calls, people ask about somebody who might not be sighted. That's why tonight's guest, Vicki Noratuk, I think it is, right?
@@ -848,7 +848,7 @@ All right. Well, then that's coming right up. Hold it right there, Doctor. Docto
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:43] Art Bell:  
-That's what we do: run with the night, play with the shadows. That's Coast to Coast AM, all right. Doctor Jeffrey Long, who's a radiation oncologist, doctor is with us, and coming up in a moment, Vicki Noratuk, somebody he met in the work he does, which is with near death experiencers. It's bound to be quite a story. Stay right there.
+That's what we do: run with the night, play with the shadows. That's Coast to Coast AM, all right. Doctor Jeffrey Long, who's a radiation oncologist, doctor is with us, and coming up in a moment, Vicki Noratuk, somebody he met in the work he does, which is with near-death experiencers. It's bound to be quite a story. Stay right there.
 
 [01:07:12] Unknown Speaker 1:  
 Would you like?
@@ -974,7 +974,7 @@ I'm 53. I'll be 54 in December.
 Are you a religious person?
 
 [01:12:25] Vicki Noratuk:  
-Yes, definitely. Especially since this near death experience happened when I was 22 due to a car accident caused by a drunk driver, and I had a skull fracture, concussion, neck injury, back injury, and leg injury. And I've become even closer to God since that happened.
+Yes, definitely. Especially since this near-death experience happened when I was 22 due to a car accident caused by a drunk driver, and I had a skull fracture, concussion, neck injury, back injury, and leg injury. And I've become even closer to God since that happened.
 
 [01:12:44] Art Bell:  
 And prior to that,
@@ -1223,7 +1223,7 @@ Well, that sounds like you went through hell or a hellish kind of place, followe
 Well, the first one was the confused people, and then I went past the really hellish place, and I thought, oh, I don't want to be anywhere near this place. And immediately my tube speeded up, and I went away from it. But
 
 [01:25:45] Art Bell:  
-Vicki, hold tight, hold tight. We're at the top of the hour. My guests are Doctor Jeffrey Long and Vicki Noratuk, blind since birth. What she's describing right now is the beginning of a near death experience. She coded for four minutes. From the high desert in the middle of the night. I'm Art Bell.
+Vicki, hold tight, hold tight. We're at the top of the hour. My guests are Doctor Jeffrey Long and Vicki Noratuk, blind since birth. What she's describing right now is the beginning of a near-death experience. She coded for four minutes. From the high desert in the middle of the night. I'm Art Bell.
 
 [01:27:50] Ross Mitchell (recording):  
 Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1475,7 +1475,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is, and this is one of those things in life to listen to. And gosh, I don't know, folks, it's going to sink in out there in many different ways. My guest is Vicki Noratuk, and of course, Doctor Jeffrey Long, a radiation oncologist. And you're hearing the story of Vicki's NDE. She's blind from birth, and just a little off topic, but not very far. NBC TV's Maria Shriver interviewed Las Vegas magician, animal tamer, Roy Horn on Wednesday. It was Wednesday, September 15th. And you know, of course, about Roy and what happened to him, right? Well, maybe you've not heard. I just recently heard that Roy was having apparently was having a stroke. Was in the middle of a stroke when that cat picked him up. That cat knew he was having a stroke, and of course damaged him when it picked him up. But it knew he was in distress. It's an incredible whole thing is incredible. Anyway, art it says a procedure was performed in which doctors removed part of Horn's skull so it would allow the brain to swell. The section of skull was sewn into his abdomen, until it was replaced two weeks later on the operating table. Horn told Shriver he had a near death experience. He said, "I saw a bank of white light, then I saw all my beloved animals." Horn said, "For a moment, I stepped out of my body." That's Roy Horn. Once again, Doctor Jeffrey Long, who is a radiation oncologist, and Vicki Noratuk, who blind since birth, had a near death experience in following immediately following a car accident. She was dead, really dead, for four minutes, and she's telling us what happened in those four minutes. And by the way, Doctor Long, had you heard the story about Roy Horn?
 
 [01:51:25] Jeffrey Long:  
-Yes, I was aware of that. Yes, near death experiences happen. I would suspect that the beloved animals he saw that were the tigers were probably the tigers that were deceased that had died previously.
+Yes, I was aware of that. Yes, near-death experiences happen. I would suspect that the beloved animals he saw that were the tigers were probably the tigers that were deceased that had died previously.
 
 [01:51:37] Art Bell:  
 Oh, that's a very interesting point. Yes.
@@ -1523,7 +1523,7 @@ Yes, I was. I was in. I had arrived at paradise, and I was told I couldn't go an
 All of this makes sense to me, but you know, it's so classic in the way I don't know. I guess we all imagine it. You know, a gate of heaven, and life reviews, and the presence of Jesus, and wow, it's just as classic as it can get.
 
 [01:55:50] Jeffrey Long:  
-Yeah, this is a the gate is what's referred to as a boundary in near death experiences. That can be a stream passing a trail. It can be a fence. Actually, gates are less frequent boundaries, but very often in near death experiences, people encounter things that they know they can't pass through. And the sense is, if they pass through this, and sometimes they're told this during the experience, you can't come back.
+Yeah, this is a the gate is what's referred to as a boundary in near-death experiences. That can be a stream passing a trail. It can be a fence. Actually, gates are less frequent boundaries, but very often in near-death experiences, people encounter things that they know they can't pass through. And the sense is, if they pass through this, and sometimes they're told this during the experience, you can't come back.
 
 [01:56:13] Art Bell:  
 Right.
@@ -1619,7 +1619,7 @@ And my best guess is the vision is the same way. It's sort of you see things, bu
 And it's like the foreignness of the physicalness or the foreignness of the physicality of it remained to some degree, but yet I knew what things were, and I briefly had the knowledge of as I said, physics, astronomy, color, but I can't tell you what it was because it was something that was taken when I returned. I remember having the knowledge, but I don't remember it.
 
 [02:02:27] Jeffrey Long:  
-And that's not unusual, Vicki. The great, great majority of near death experiencers that encounter overwhelming knowledge or understanding are basically told that they can't have it when they come back. In fact, one near death experiencer put it this way: they said it's like an ocean of knowledge, and your brain is like a teacup.
+And that's not unusual, Vicki. The great, great majority of near-death experiencers that encounter overwhelming knowledge or understanding are basically told that they can't have it when they come back. In fact, one near-death experiencer put it this way: they said it's like an ocean of knowledge, and your brain is like a teacup.
 
 [02:02:46] Vicki Noratuk:  
 Yeah,
@@ -1652,7 +1652,7 @@ Yes. Well, is there anything else, Vicki, that we should know from your experien
 Oh yes. And another thing that's happened is that I have gotten impressions about people when they are in distress or have needed something that I was to make contact with them, and every single time it's been a major, major thing.
 
 [02:03:42] Jeffrey Long:  
-Yeah, that sounds like some of the after effects that near death experiencers have sort of a heightened intuitive sense.
+Yeah, that sounds like some of the after effects that near-death experiencers have sort of a heightened intuitive sense.
 
 [02:03:49] Art Bell:  
 All right. Well, listen, Vicki, I'm going to thank you and ask the doctor about a million questions. But thank you so much for coming on tonight and telling us this story. It's amazing.
@@ -1706,13 +1706,13 @@ Yeah, very common.
 Okay.
 
 [02:05:55] Jeffrey Long:  
-There's less. Some cultures, particularly the Japanese, are a little bit have a little less probability of going through a tunnel than others, but certainly there's a very distinct percentage of the near death experiences that have that. Lights. You know, different cultures may have somewhat different probabilities of encountering a light, but that's certainly a very important part of it. The feelings of peace, love, and the intensity of those feelings, surpassing anything on earth, is also very, very common. Deceased relatives, again, very, very common.
+There's less. Some cultures, particularly the Japanese, are a little bit have a little less probability of going through a tunnel than others, but certainly there's a very distinct percentage of the near-death experiences that have that. Lights. You know, different cultures may have somewhat different probabilities of encountering a light, but that's certainly a very important part of it. The feelings of peace, love, and the intensity of those feelings, surpassing anything on earth, is also very, very common. Deceased relatives, again, very, very common.
 
 [02:06:27] Art Bell:  
 All right, but Vicki said she met Jesus. She came into the presence of Jesus. Do others report coming into the presence of Buddha or into a presence of a god?
 
 [02:06:38] Jeffrey Long:  
-Right. I had a long discussion about that with a near death experience researcher in Taiwan, and he studied a very large number of near-death experiences, probably more than any other non-Western NDEs that I'm aware of, or I've interacted directly with someone with firsthand knowledge. And I asked him about that directly because Jesus is seen in about 5 to 10% of near-death experiences, not at all unusual in the you know experiences I have. What this physician in Taiwan who studies this said was that yes, it's fairly common that people encounter religious figures there, but their religious figures. And I asked directly, is it Buddha, and they go, well, no, it's some of the other more common than that are the minor religious figures in the Buddhist belief system that they have there, and again, fairly common there, but they're going to be religious figures that the near-death experiencer is going to be comfortable with, and you know, are going to it's going to be if these experiences are to be a product of an interaction between the near-death experiencer and a higher power, a loving higher power, it would make sense that they're going to have an experience that they're going to be familiar with, be able to relate to. It wouldn't, you know, the Buddhist encountering Jesus. I haven't heard that yet, nor have I rarely have encountered Christians encountering Buddha. Although, you know, maybe like one experience.
+Right. I had a long discussion about that with a near-death experience researcher in Taiwan, and he studied a very large number of near-death experiences, probably more than any other non-Western NDEs that I'm aware of, or I've interacted directly with someone with firsthand knowledge. And I asked him about that directly because Jesus is seen in about 5 to 10% of near-death experiences, not at all unusual in the you know experiences I have. What this physician in Taiwan who studies this said was that yes, it's fairly common that people encounter religious figures there, but their religious figures. And I asked directly, is it Buddha, and they go, well, no, it's some of the other more common than that are the minor religious figures in the Buddhist belief system that they have there, and again, fairly common there, but they're going to be religious figures that the near-death experiencer is going to be comfortable with, and you know, are going to it's going to be if these experiences are to be a product of an interaction between the near-death experiencer and a higher power, a loving higher power, it would make sense that they're going to have an experience that they're going to be familiar with, be able to relate to. It wouldn't, you know, the Buddhist encountering Jesus. I haven't heard that yet, nor have I rarely have encountered Christians encountering Buddha. Although, you know, maybe like one experience.
 
 [02:07:57] Art Bell:  
 What about atheists?
@@ -1730,13 +1730,13 @@ The Jesus, and again, we're talking about this telepathic or non physical commun
 But Jesus then allegedly says back, "But it's okay"?
 
 [02:08:47] Jeffrey Long:  
-Words to that, concepts to that effect. I mean, it's basically when people encounter Jesus in near death experiences. First of all, I don't know that I've ever encountered a near death experience where this entity states they are Jesus. That's just simply not reported. What happens is people say this is a knowing or an understanding, like so much else they encounter far along in their near death experience.
+Words to that, concepts to that effect. I mean, it's basically when people encounter Jesus in near-death experiences. First of all, I don't know that I've ever encountered a near-death experience where this entity states they are Jesus. That's just simply not reported. What happens is people say this is a knowing or an understanding, like so much else they encounter far along in their near-death experience.
 
 [02:09:08] Art Bell:  
 They know.
 
 [02:09:09] Art Bell:  
-All right, doctor, hold on. This is fascinating. Doctor Jeffrey Long is my guest. We're talking about NDEs. That would be near death experience around the world.
+All right, doctor, hold on. This is fascinating. Doctor Jeffrey Long is my guest. We're talking about NDEs. That would be near-death experience around the world.
 
 [02:10:13] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
@@ -1745,7 +1745,7 @@ To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The fi
 You see, there is an advantage to being able to pick your own music. How you doing, everybody? Good morning, Doctor Jeffrey Long is my guest. Vicki Noratuk was here and described a very, very detailed, amazing NDE that she had. Blind from birth, she saw the whole thing, as well as hear and other tactile senses. We'll get back to Doctor Long, and guess what? I've got another one of his patients on the phone. We'll be right back. Are you...
 
 [02:12:23] Art Bell:  
-Once again, Doctor Jeffrey Long, who is, by the way, a radiation oncologist and has been compiling data on NDEs, near death experiences, for how long, Doctor?
+Once again, Doctor Jeffrey Long, who is, by the way, a radiation oncologist and has been compiling data on NDEs, near-death experiences, for how long, Doctor?
 
 [02:12:35] Jeffrey Long:  
 About six years, Art. Now we've got about seven hundred at this point.
@@ -1766,19 +1766,19 @@ Yeah, of course, her main thing was religious content was encountering Jesus, en
 And the others?
 
 [02:13:07] Jeffrey Long:  
-The others they may encounter you know have a lot of the other elements of near death experiences, but they don't encounter known religious leaders.
+The others they may encounter you know have a lot of the other elements of near-death experiences, but they don't encounter known religious leaders.
 
 [02:13:16] Art Bell:  
 Are any just devoid of? I mean, are they devoid completely of it?
 
 [02:13:21] Jeffrey Long:  
-Well, of course, you know we're getting it occasionally. We see the hellish near death experience, which is very opposite in terms of the feelings and the sights and that sort of anti love sensation that classic near death experiences have. So that's sort of the polar opposite of these kind of things. But others just have the tunnel or a bright light and encounter deceased relatives.
+Well, of course, you know we're getting it occasionally. We see the hellish near-death experience, which is very opposite in terms of the feelings and the sights and that sort of anti love sensation that classic near-death experiences have. So that's sort of the polar opposite of these kind of things. But others just have the tunnel or a bright light and encounter deceased relatives.
 
 [02:13:40] Art Bell:  
 Well, that's still kind of religion. It's just the opposite, but it's still confirmation of the religious aspect of it.
 
 [02:13:46] Jeffrey Long:  
-Yeah, I think it is. I mean, it certainly has convinced me there's something going on. I mean, if you know, for a near death experiences to essentially always encounter people only people that deceased on the other side, essentially never living people, like you would with a dream or hallucination. But for that to always happen and for them to universally be the prime of their health, happy, delightful. I mean, it's just part of the chain of evidence that is absolutely convinced me that near death experiences are for real.
+Yeah, I think it is. I mean, it certainly has convinced me there's something going on. I mean, if you know, for a near death experiences to essentially always encounter people only people that deceased on the other side, essentially never living people, like you would with a dream or hallucination. But for that to always happen and for them to universally be the prime of their health, happy, delightful. I mean, it's just part of the chain of evidence that is absolutely convinced me that near-death experiences are for real.
 
 [02:14:15] Art Bell:  
 All right. I think I may have a young lady who claims she's a. I want to take out your last name.
@@ -1907,7 +1907,7 @@ In other times where multilocation like that's been reported, a number of these 
 Doctor, how much of this adds up to really hardcore proof? I mean, stuff you can lay down and say: "All right, look, she read me a serial number. Look, she related something somebody said in the operating room that absolutely positively could not have been heard or seen.
 
 [02:19:33] Jeffrey Long:  
-I think the detail with which they bring back when they talk to these folks, they're exactly here. They're you know they may be leaning against a wall. They may have their hands over their head. They may be crying, even though they're not used to seeing them cry. But the depth of the detail that they bring back, which is not just like a snapshot of a picture, but sort of a movie, if you will. I think that the detail like that is highly evidential. And again, obviously, there's absolutely no medical explanation for that at all. And again, the other advantage I have in reviewing about six or seven hundred of these near death experiences, a few percent that have these multilocation things, is that I'm very very you know I'm a scientist, medical scientist also I look very, very hard for any evidence of it not adding up. Is there something that they see that's not plausible or doesn't make sense? Or I've looked very hard over the last six years for experiences where what they saw wasn't real. And did anybody share that at any time? And the answer is no. Anytime that they've confirmed the details that they saw geographically outside of the emergency room operating room, it really happened just exactly as they saw or heard it.
+I think the detail with which they bring back when they talk to these folks, they're exactly here. They're you know they may be leaning against a wall. They may have their hands over their head. They may be crying, even though they're not used to seeing them cry. But the depth of the detail that they bring back, which is not just like a snapshot of a picture, but sort of a movie, if you will. I think that the detail like that is highly evidential. And again, obviously, there's absolutely no medical explanation for that at all. And again, the other advantage I have in reviewing about six or seven hundred of these near-death experiences, a few percent that have these multilocation things, is that I'm very very you know I'm a scientist, medical scientist also I look very, very hard for any evidence of it not adding up. Is there something that they see that's not plausible or doesn't make sense? Or I've looked very hard over the last six years for experiences where what they saw wasn't real. And did anybody share that at any time? And the answer is no. Anytime that they've confirmed the details that they saw geographically outside of the emergency room operating room, it really happened just exactly as they saw or heard it.
 
 [02:20:41] Art Bell:  
 Well, this must touch many emergency room workers. It must touch not just you, but many physicians, those who work with the dying and right on the edge, especially in emergency rooms. They must run into this all the time. Then
@@ -1931,7 +1931,7 @@ Surgical tech. Yeah. The thing of it is, usually people that have had these prof
 I'm sure that's right. Or in other cases, you would think it would just blurt out.
 
 [02:22:48] Jeffrey Long:  
-Yeah, but most of them aren't going to share that immediately because I mean they just basically recovered from being dead, and you know they may be you know they're so overwhelmed with the experience that they just had. I mean they can hardly even verbalize it. And so you know when they're that critically ill and have just recovered from having their heart stop, they're not going to really their probability of them sharing it's fairly low. Very few near death experiencers I've seen actually started talking about it or sharing it immediately, and don't forget, a lot of these people are so sick or ill, frankly, that they really can't talk immediately after their experience.
+Yeah, but most of them aren't going to share that immediately because I mean they just basically recovered from being dead, and you know they may be you know they're so overwhelmed with the experience that they just had. I mean they can hardly even verbalize it. And so you know when they're that critically ill and have just recovered from having their heart stop, they're not going to really their probability of them sharing it's fairly low. Very few near-death experiencers I've seen actually started talking about it or sharing it immediately, and don't forget, a lot of these people are so sick or ill, frankly, that they really can't talk immediately after their experience.
 
 [02:23:21] Art Bell:  
 Ultimately, whenever we hear about it, doctor, how often, how frequently does a full life experience, you know, the movie of your life unrolling before you, like here it is, baby, your life, this is your life.
@@ -1955,7 +1955,7 @@ That the speed with which people think during these near-death experiences is ab
 I'm trying so hard to put it all together in my mind, and that's why I reached out to other parts of the world to try and understand. This phenomena is different, but it's the same.
 
 [02:24:55] Jeffrey Long:  
-You know, I'm glad we brought that up again. Absolutely, it is. That's one of the incredible things we've learned since we have on our website near death experiences in over 20 languages, and we encourage people all over the world to share. We've actually developed the form that people share their near death experience on in you know 20 different languages, foreign languages. So we're actually studying this and understanding this at a very high level,
+You know, I'm glad we brought that up again. Absolutely, it is. That's one of the incredible things we've learned since we have on our website near-death experiences in over 20 languages, and we encourage people all over the world to share. We've actually developed the form that people share their near-death experience on in you know 20 different languages, foreign languages. So we're actually studying this and understanding this at a very high level,
 
 [02:25:20] Art Bell:  
 Doctor Long. When having put all these together, all these stories, how much do we actually understand about what we call the other side?
@@ -1997,7 +1997,7 @@ Er, the soldier who died was placed on top of the funeral pyre, but all of a sud
 Oh boy!
 
 [02:28:54] Jeffrey Long:  
-And immediately got up and immediately started talking about a remarkable near death experience containing a lot of the classic elements that we talk about today. Clearly, a you know a civilization far removed from us, and yet again as far back as Plato, near death experiences have been happening.
+And immediately got up and immediately started talking about a remarkable near-death experience containing a lot of the classic elements that we talk about today. Clearly, a you know a civilization far removed from us, and yet again as far back as Plato, near-death experiences have been happening.
 
 [02:29:12] Art Bell:  
 While he was being burned.
@@ -2021,7 +2021,7 @@ Plato's conclusions, he felt that that was just basically that it was a departur
 But then all that time went by before Doctor Moody suddenly, when the light bulb went on, and he began writing about this and collecting the stories.
 
 [02:30:08] Jeffrey Long:  
-Yeah, and that's interesting. Even though these things, and actually in medieval times, there were quite a few near death experiences documented too. But nobody did what Raymond Moody did. He, instead of having just rare, you know, isolated near death experience reports where you would hear it and you'd go, well, I, you know, I don't know what that means.
+Yeah, and that's interesting. Even though these things, and actually in medieval times, there were quite a few near-death experiences documented too. But nobody did what Raymond Moody did. He, instead of having just rare, you know, isolated near-death experience reports where you would hear it and you'd go, well, I, you know, I don't know what that means.
 
 [02:30:24] Art Bell:  
 Yes.
@@ -2051,7 +2051,7 @@ Yes.
 How many by percent or however you can impart to me? How many are given the opportunity to either go through the gate and go to the other side or come back to Earth. How many get a choice?
 
 [02:35:18] Jeffrey Long:  
-You know, in the fairly detailed near-death experiences, that's not unusual at all. You're getting around, you know, 40% plus are actually involved in this in a decision. Very often, they reach a point during the experience. You know, there may be a stream going across a path. They're walking along. A gate can be described as something. But once they reach this point of no return, there's a decision made. Now, essentially, always it's not a decision they make in isolation. But there's other beings or entities with them, and they dialogue about the decision to go back to Earth. What's interesting is that, and most people have a choice. Only a minority are basically go back to Earth without seeming have an interaction or discussion or dialogue about it, but most of the people and this is very striking in near death experiences, the majority don't want to go back. Art understand these people are having their experience in heavenly realms. They are feeling and knowing love and peace and compassion. Things are perfect. There's no pain.
+You know, in the fairly detailed near-death experiences, that's not unusual at all. You're getting around, you know, 40% plus are actually involved in this in a decision. Very often, they reach a point during the experience. You know, there may be a stream going across a path. They're walking along. A gate can be described as something. But once they reach this point of no return, there's a decision made. Now, essentially, always it's not a decision they make in isolation. But there's other beings or entities with them, and they dialogue about the decision to go back to Earth. What's interesting is that, and most people have a choice. Only a minority are basically go back to Earth without seeming have an interaction or discussion or dialogue about it, but most of the people and this is very striking in near-death experiences, the majority don't want to go back. Art understand these people are having their experience in heavenly realms. They are feeling and knowing love and peace and compassion. Things are perfect. There's no pain.
 
 [02:36:22] Art Bell:  
 Yes,
@@ -2069,7 +2069,7 @@ That's basically it. The number one reason that they give are because they have 
 Okay, lessons that really brings up exactly where I wanted to go. Thank you, and that's reincarnation. Played that song that I love by the Highwaymen, and it's clearly about reincarnation. And reincarnation is a belief system that man a lot of people have. And I wonder if there's anything in NDEs or in the research that would suggest that reincarnation is part of the cosmic scheme,
 
 [02:37:31] Jeffrey Long:  
-Well, you know that I think the answer to that is in the affirmative. Art among the general population, about 20% of people believe in reincarnation. Among people who have had a near death experience, it's about 60%.
+Well, you know that I think the answer to that is in the affirmative. Art among the general population, about 20% of people believe in reincarnation. Among people who have had a near-death experience, it's about 60%.
 
 [02:37:43] Art Bell:  
 Really?
@@ -2081,7 +2081,7 @@ Go to the International Association for Near-Death Studies Board of Directors. I
 Really?
 
 [02:37:49] Jeffrey Long:  
-Yeah, yeah. So I think there is some. The evidence is not as strong as it is with other elements of near death experience, but some of the life reviews, and we've talked about that tonight. A few of these people, when they have life reviews, actually go back to review lives that they had prior to their current earthly life. That's very, very unusual. But I've had people describe even a series of lives they may be describing that they felt had the same sense, the personality they were themselves, and yet they were in different cultures, different times. They may be male, they may be female, and yet they always knew it was themselves.
+Yeah, yeah. So I think there is some. The evidence is not as strong as it is with other elements of near-death experience, but some of the life reviews, and we've talked about that tonight. A few of these people, when they have life reviews, actually go back to review lives that they had prior to their current earthly life. That's very, very unusual. But I've had people describe even a series of lives they may be describing that they felt had the same sense, the personality they were themselves, and yet they were in different cultures, different times. They may be male, they may be female, and yet they always knew it was themselves.
 
 [02:38:26] Art Bell:  
 Isn't that something?
@@ -2093,7 +2093,7 @@ Yeah, that absolutely astounding. And again, these are very, very few numbers, b
 Well, that's a big wow. I mean, that does not fit in with a contemporary Christian view of the cosmos.
 
 [02:38:44] Jeffrey Long:  
-No, this is just what we hear from near death experiencers, and you know, this is the beliefs that they come to have after their experience. Absolutely remarkable how they could relive in detail. And again, the incredible thing, Art, is they're having these incredibly vivid, clear understandings of prior lives at a time they're not having any blood flow to their brain. So, I mean, the whole thing is just astonishing.
+No, this is just what we hear from near-death experiencers, and you know, this is the beliefs that they come to have after their experience. Absolutely remarkable how they could relive in detail. And again, the incredible thing, Art, is they're having these incredibly vivid, clear understandings of prior lives at a time they're not having any blood flow to their brain. So, I mean, the whole thing is just astonishing.
 
 [02:39:09] Art Bell:  
 Okay, I'm going to try and fit someone in. I'm sorry, I haven't been better about this. First time caller line, you're on. You can't give your last name, dear. So,
@@ -2171,7 +2171,7 @@ Uh huh.
 Yet when I tried to explain that, and I have a number of times to my audience and to others, the word there are not words for it. There are not words for it, other than the best I can do. But that still doesn't describe it, and there just aren't words for it. That's all, and I guess that's what we're running into here with all of these folks.
 
 [02:43:00] Jeffrey Long:  
-Yeah, and that's very typical. A very high percentage of people that have near death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out of body experience.
+Yeah, and that's very typical. A very high percentage of people that have near-death experiences because their thought is so speeded up, and you know things are so non ordinary. An awful lot of near death experiencers literally can't put it in words. And Art, I'm you know you certainly can have some empathy with that as much as about anybody for your own out of body experience.
 
 [02:43:22] Art Bell:  
 Yes,
@@ -2189,7 +2189,7 @@ Oh, I don't know how you could have any other belief. The entire website, and by
 Boy, I want to believe that. I sure do want to believe it, and I lean toward believing, but you know, yeah, it's that final push of evidence. I guess that I need.
 
 [02:45:08] Jeffrey Long:  
-I think the final push might come from the fact that you look carefully at what the skeptics have said. Who said no, no, it isn't real? Thought out very carefully why they think it's not real, and published it. That's instructive in itself for the people that think that near death experience is not for real, not for exactly what Vicki's sharing. It is the first thing that jumps out is the skeptics have over twenty different alternative explanations for near death experience. The reason for that is simple: there's no one or several alternative explanations to near death experience that makes sense even to the skeptics. And then you go looking at, like we did with the tunnel vision, how they try to explain it by hypoxia, lack of oxygen to the brain. I mean, it's the arguments not only don't hold water, but they're silly. In fact, you don't need an MD or a PhD to figure this out. My nine-year-old son was hearing a nearly blind near-death experiencer share their experience up in Seattle several years ago.
+I think the final push might come from the fact that you look carefully at what the skeptics have said. Who said no, no, it isn't real? Thought out very carefully why they think it's not real, and published it. That's instructive in itself for the people that think that near-death experience is not for real, not for exactly what Vicki's sharing. It is the first thing that jumps out is the skeptics have over twenty different alternative explanations for near-death experience. The reason for that is simple: there's no one or several alternative explanations to near-death experience that makes sense even to the skeptics. And then you go looking at, like we did with the tunnel vision, how they try to explain it by hypoxia, lack of oxygen to the brain. I mean, it's the arguments not only don't hold water, but they're silly. In fact, you don't need an MD or a PhD to figure this out. My nine-year-old son was hearing a nearly blind near-death experiencer share their experience up in Seattle several years ago.
 
 [02:46:02] Art Bell:  
 Yes.

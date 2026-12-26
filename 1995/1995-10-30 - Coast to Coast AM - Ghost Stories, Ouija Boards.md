@@ -3040,7 +3040,7 @@ Hi, Art.
 Hi.
 
 [02:57:52] Caller 32:  
-Yeah, I just so weird. I just got. It's not really a ghost story. It's about my brother who died, and he died like maybe about five years ago. And when he was younger, he had a car wreck, and I guess what you'd call a near death experience. He was in the hospital for a long time.
+Yeah, I just so weird. I just got. It's not really a ghost story. It's about my brother who died, and he died like maybe about five years ago. And when he was younger, he had a car wreck, and I guess what you'd call a near-death experience. He was in the hospital for a long time.
 
 [02:58:17] Art Bell:  
 Yes.

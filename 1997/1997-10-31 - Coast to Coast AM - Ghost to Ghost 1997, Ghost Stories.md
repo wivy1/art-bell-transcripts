@@ -2548,7 +2548,7 @@ Without a head,
 Naturally. I appreciate your call, ma'am, and your story. And I have always rather disliked headless stories, but they proliferate in the world of ghost stories. Headless stories, bodies without heads. Wildcard line, you're on the air. Good morning.
 
 [04:14:53] Caller 31:  
-Yes, I have a book having to do with near death experiences.
+Yes, I have a book having to do with near-death experiences.
 
 [04:14:57] Art Bell:  
 You do.

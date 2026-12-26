@@ -647,7 +647,7 @@ From the sleep state. Let me say something. The best way to understand this enti
 Are you able to document that an OBE, for example, is in the same realm as an NDE? In other words, do people out of body meet dead relatives?
 
 [01:12:27] J. Timothy Green:  
-Yeah. Actually, there's a wonderful study by two psychiatrists at the University of Kansas, and their book is called *With the Eyes of the Mind*. And they did a very large study of people who reported out of body experiences. One thing they found is that the person, the average person who reports an out of body experience, is pretty typical of the average American in most ways. The other thing that they found is that about a quarter of out of body experiences start to take on transcendental features. For instance, people start going down the tunnel, seeing lights, seeing dead relatives and friends, having this wonderful sense of peace, calm, and painlessness that is described so often by people who have near death experiences.
+Yeah. Actually, there's a wonderful study by two psychiatrists at the University of Kansas, and their book is called *With the Eyes of the Mind*. And they did a very large study of people who reported out of body experiences. One thing they found is that the person, the average person who reports an out of body experience, is pretty typical of the average American in most ways. The other thing that they found is that about a quarter of out of body experiences start to take on transcendental features. For instance, people start going down the tunnel, seeing lights, seeing dead relatives and friends, having this wonderful sense of peace, calm, and painlessness that is described so often by people who have near-death experiences.
 
 [01:13:17] Art Bell:  
 So ecstasy, an interesting term for it. In other words, any time for whatever reason that you're out of your body, you're experiencing ecstasy.
@@ -1031,7 +1031,7 @@ Right. Well, and there are some people who are obviously have for instance are s
 Isn't that interesting? Then, let me ask you this: We have mental health hospitals across the nation filled with people who have been so diagnosed. What percentage of them do you think have been misdiagnosed?
 
 [01:45:08] J. Timothy Green:  
-Well, that would be difficult to say, but I really have not given much thought to that. But I think a better question is: How many can we help? See, for instance, people in the field of near death experiences has always been theoretical and academic. I gave a paper a couple of years ago on the overlap between near death experiences and shamanism.
+Well, that would be difficult to say, but I really have not given much thought to that. But I think a better question is: How many can we help? See, for instance, people in the field of near-death experiences has always been theoretical and academic. I gave a paper a couple of years ago on the overlap between near death experiences and shamanism.
 
 [01:45:36] Art Bell:  
 Right.
@@ -1157,7 +1157,7 @@ And but I think he deserves credit for having come up with the first clinical ap
 Yes,
 
 [01:59:03] J. Timothy Green:  
-And they help somebody. You have given evidence in support of the underlying hypothesis that we have in near death experiences. So, in other words, for a shaman to go into that realm and to come back with some information that's helpful, for instance, as I did with this lady.
+And they help somebody. You have given evidence in support of the underlying hypothesis that we have in near-death experiences. So, in other words, for a shaman to go into that realm and to come back with some information that's helpful, for instance, as I did with this lady.
 
 [01:59:23] Art Bell:  
 Yes,
@@ -1745,7 +1745,7 @@ Uh-huh.
 He would literally hear a cacophony of thoughts and voices and emotions, and it was altogether too much for him. So much so that he could not go within himself and try to do the healing that he was trying to do for himself because he was literally bombarded with all of these other I guess thoughts.
 
 [02:41:28] J. Timothy Green:  
-Yeah, this brings up a very interesting point that is not often discussed. People, if you were going to, if you wanted to have a profound spiritual experience, you probably would not want to have a near death experience because it is so. It comes out of you know people are not prepared for it. Not just the physical injuries that happen, but many many people have a very difficult time adjusting following a near death experience because they are so different following their experience. I had a lady came to me about five years ago, and she described having had a near-death experience. She went to the first psychologist, told her she was crazy. The second one gave her my name, and she all she wanted to do when she came to see me was die. And she was not she wasn't suicidal in the normal sense. She just wanted to go back into that light. But she has a very interesting story. She had had a friend who had died about four years prior to her own experience. She saw this dead friend during her near-death experience. Now, since that time, and it has now been six years since I met this woman.
+Yeah, this brings up a very interesting point that is not often discussed. People, if you were going to, if you wanted to have a profound spiritual experience, you probably would not want to have a near-death experience because it is so. It comes out of you know people are not prepared for it. Not just the physical injuries that happen, but many many people have a very difficult time adjusting following a near-death experience because they are so different following their experience. I had a lady came to me about five years ago, and she described having had a near-death experience. She went to the first psychologist, told her she was crazy. The second one gave her my name, and she all she wanted to do when she came to see me was die. And she was not she wasn't suicidal in the normal sense. She just wanted to go back into that light. But she has a very interesting story. She had had a friend who had died about four years prior to her own experience. She saw this dead friend during her near-death experience. Now, since that time, and it has now been six years since I met this woman.
 
 [02:42:48] Art Bell:  
 Yes,

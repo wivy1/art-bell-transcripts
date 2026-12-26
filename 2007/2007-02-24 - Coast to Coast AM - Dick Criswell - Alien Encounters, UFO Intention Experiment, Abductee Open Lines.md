@@ -2102,7 +2102,7 @@ Art Bell, this is Chris from Murfreesboro, Tennessee.
 Hi, Chris.
 
 [02:29:01] Caller 35 (Chris):  
-And hi, and I want to talk to you about an experience I had contact with aliens when I was younger. I've just recollected this memory. I think it was as a result of a near death experience that when we were kids, I guess I was like twelve or thirteen. We were making ourselves pass out.
+And hi, and I want to talk to you about an experience I had contact with aliens when I was younger. I've just recollected this memory. I think it was as a result of a near-death experience that when we were kids, I guess I was like twelve or thirteen. We were making ourselves pass out.
 
 [02:29:19] Art Bell:  
 Oh, I remember doing that when I was a kid.

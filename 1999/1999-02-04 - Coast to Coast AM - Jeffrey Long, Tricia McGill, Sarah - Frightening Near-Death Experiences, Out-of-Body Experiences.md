@@ -220,7 +220,7 @@ Okay.
 Project, and if you would, just tell us what happened to you, Sarah.
 
 [00:24:13] Sarah:  
-Well, my near death experience happened in 1989. I was bicycling home from a volunteer position, and I got hit by a pickup truck from behind, traveling at about 50 miles an hour. Truck slammed into me, and I was catapulted 60 feet forward.
+Well, my near-death experience happened in 1989. I was bicycling home from a volunteer position, and I got hit by a pickup truck from behind, traveling at about 50 miles an hour. Truck slammed into me, and I was catapulted 60 feet forward.
 
 [00:24:30] Art Bell:  
 Oh.
@@ -1618,7 +1618,7 @@ Yeah, but now that I've grown a little bit and become a little more open-minded,
 How do you just before we go to the lines which we're going to do, then you can both ask questions. How do you rationalize as a physician what Sarah said or what you experienced as being real, knowing all the physiological possibilities?
 
 [01:46:11] Jeffrey Long:  
-Oh, that would be my pleasure to answer, Art. I have known a lot of people that have been near death, that have been in drug overdoses, that have been in a whole variety of situations in which they've been through some extremes of physiology. Let me assure you and your entire listening audience, Art, that people that are hypoxic, if you will, which means low blood oxygen, people that are not breathing well, people that are near death, these people do not have lucid experiences like Sarah's been through, like I've been through, or so many other have been through. They get the state is actually seems to be more of a confused state, and that's not what you hear with near death experiencers. In fact, the very definition of what we have in terms of our study of near death experience involves, as a very first two words, a lucid. That that means a vivid, real, not dreamlike state, and that's what defines the near death experience from being a typical dream, you know, potentially an anesthetic reaction, and that's what really defines what's going on here? The more we know about near-death experience, the more we respect the diversity of spiritual experiences that people have had. There's really, you know, even a good model of what's going on in the brain during a near-death experience really won't explain it away. There's no way that you can explain away what happens in terms of the experience, and there's no way you can explain away the powerful aftereffects commonly reported with near-death experiencers. That being the sense of purpose and the meaning of life that you saw so vividly in Sarah, and it's certainly been such a vivid experience in my life. That's part of what near-death experience really is all about.
+Oh, that would be my pleasure to answer, Art. I have known a lot of people that have been near death, that have been in drug overdoses, that have been in a whole variety of situations in which they've been through some extremes of physiology. Let me assure you and your entire listening audience, Art, that people that are hypoxic, if you will, which means low blood oxygen, people that are not breathing well, people that are near death, these people do not have lucid experiences like Sarah's been through, like I've been through, or so many other have been through. They get the state is actually seems to be more of a confused state, and that's not what you hear with near death experiencers. In fact, the very definition of what we have in terms of our study of near death experience involves, as a very first two words, a lucid. That that means a vivid, real, not dreamlike state, and that's what defines the near-death experience from being a typical dream, you know, potentially an anesthetic reaction, and that's what really defines what's going on here? The more we know about near-death experience, the more we respect the diversity of spiritual experiences that people have had. There's really, you know, even a good model of what's going on in the brain during a near-death experience really won't explain it away. There's no way that you can explain away what happens in terms of the experience, and there's no way you can explain away the powerful aftereffects commonly reported with near-death experiencers. That being the sense of purpose and the meaning of life that you saw so vividly in Sarah, and it's certainly been such a vivid experience in my life. That's part of what near-death experience really is all about.
 
 [01:47:53] Art Bell:  
 All right, let's see what we've got out there. West of the Rockies, you're on the air with Dr. Jeff Long and Tricia McGill. Hi.
@@ -1681,7 +1681,7 @@ Yes.
 Yeah, it is.
 
 [01:50:10] Jeffrey Long:  
-People that have had multiple near death experiences, and we've encountered a number of their stories. Often seem to go through a series of growth as they go through each experience. They seem to have, if you will, more and more of a positive experience, more and more of an understanding, and it seems to be part of the whole growth that we go through. It's very interesting. I'm sure this gentleman's encountered the same thing with his experiences.
+People that have had multiple near-death experiences, and we've encountered a number of their stories. Often seem to go through a series of growth as they go through each experience. They seem to have, if you will, more and more of a positive experience, more and more of an understanding, and it seems to be part of the whole growth that we go through. It's very interesting. I'm sure this gentleman's encountered the same thing with his experiences.
 
 [01:50:36] Art Bell:  
 Okay, first time caller line. You're on the air with Doctors Jeff Long and Tricia McGill. Hi.
@@ -1873,7 +1873,7 @@ Doctor, doctor, hold, hold. That's a good cliffhanger point. Anyway, we're at th
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:01:34] Art Bell:  
-It's exactly what it is, Doctor Jeff Long and Doctor Tricia McGill are here. Doctor Long is a oncologist, and Doctor McGill is a clinical psychologist, and we are discussing NDEs, near death experiences, of the less than fully palatable sort. And we'll be back to it right after this. We are back in communication again. Do we have the two of you back on? Uh-oh.
+It's exactly what it is, Doctor Jeff Long and Doctor Tricia McGill are here. Doctor Long is a oncologist, and Doctor McGill is a clinical psychologist, and we are discussing NDEs, near-death experiences, of the less than fully palatable sort. And we'll be back to it right after this. We are back in communication again. Do we have the two of you back on? Uh-oh.
 
 [02:02:05] Tricia McGill:  
 Oh, are we back on?

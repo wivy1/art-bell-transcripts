@@ -482,7 +482,7 @@ Oh, sure, very, very closely.
 Do you think that the thousands and even even tens or hundreds of thousands of similar reports of what is experienced at that moment. What do they say to you? You know the white light, the tunnel, all that stuff.
 
 [00:39:53] Edgar Mitchell:  
-Well, we have to take each one of those by itself, but the sum total is that this experience is very meaningful to people in terms of the near death experience. It sets people on a different path. It gives them a different set of values for it to come back and go to work and live life differently.
+Well, we have to take each one of those by itself, but the sum total is that this experience is very meaningful to people in terms of the near-death experience. It sets people on a different path. It gives them a different set of values for it to come back and go to work and live life differently.
 
 [00:40:13] Art Bell:  
 Yes, it absolutely does.

@@ -2972,7 +2972,7 @@ Just had a question for Art.
 That would be me.
 
 [03:20:13] Caller 21:  
-Oh, okay. Thanks for taking my call. It's wonderful. Listen, it's because you had a story about what three, four weeks ago, of this one lady that went through a whole life change, with a near death experience, and now she has a whole point of a different point of view of life altogether.
+Oh, okay. Thanks for taking my call. It's wonderful. Listen, it's because you had a story about what three, four weeks ago, of this one lady that went through a whole life change, with a near-death experience, and now she has a whole point of a different point of view of life altogether.
 
 [03:20:32] Art Bell:  
 Well, I'm not exactly sure. I'm going to have another one next week. Are you talking about a lady who-

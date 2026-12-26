@@ -724,7 +724,7 @@ You know, in the beginning they will say that you know they rose from their body
 Oh yes.
 
 [00:52:14] Peter Novak:  
-And usually that's a very brief period of time in a near death experience, and then they move on, you know, to a realm of light.
+And usually that's a very brief period of time in a near-death experience, and then they move on, you know, to a realm of light.
 
 [00:52:22] Art Bell:  
 Out of curiosity, Peter, I once interviewed a young lady named Sarah, who had an NDE that I will never in all my memory forget. All my life, I will never forget it. It was so vivid. How many people experience? She had seen rooms, some rooms with some agonizing people in them, other rooms containing joyful things. Sort of a I don't know what's the right word for it. A panorama of what seemed like good and joy, and then evil and you know both sides of it. Others have reported relatives, that sort of thing. How many report that kind of thing?
@@ -736,7 +736,7 @@ Well, how many report visits to heaven or hell?
 Yes, or you know, visions of, I guess what could be visions of heaven or hell?
 
 [00:53:20] Peter Novak:  
-Actually, it's an interesting distinction. Some people report both. Some people report visions or visits to heaven or visits to hell. Some people will report a visit to heaven and then a vision of hell. They're looking into hell from the outside. How many people do this? How many people have the have? That's what I call the light experience, where they have a period where they encounter a huge area and it's filled with all kinds of forms and structures and meaning and a great deal of memory that they were experiencing, and a great deal of emotion that they were experiencing during this phase. Of all the people that do have the near death experiences, it is less that report this than the people that just report the dark phase. I don't know the exact numbers, but it is less. The majority, the single most commonly reported element of near death experiences is the dark phase, where they're just floating alone.
+Actually, it's an interesting distinction. Some people report both. Some people report visions or visits to heaven or visits to hell. Some people will report a visit to heaven and then a vision of hell. They're looking into hell from the outside. How many people do this? How many people have the have? That's what I call the light experience, where they have a period where they encounter a huge area and it's filled with all kinds of forms and structures and meaning and a great deal of memory that they were experiencing, and a great deal of emotion that they were experiencing during this phase. Of all the people that do have the near-death experiences, it is less that report this than the people that just report the dark phase. I don't know the exact numbers, but it is less. The majority, the single most commonly reported element of near-death experiences is the dark phase, where they're just floating alone.
 
 [00:54:35] Art Bell:  
 Peter, if we were to do a survey in modern America and ask how many Americans believe there is an existence, a consciousness that is after death, what kind of result do you think we would get?
@@ -796,7 +796,7 @@ Of the people. Well, first of all, the life review actually tends to occur at th
 Have you ever had an experience yourself?
 
 [00:59:44] Peter Novak:  
-Have I had a near death experience? Not to my knowledge. Although I am under the impression that an awful lot of people, in the modern age, had have had near death experiences as young children experiencing fevers and whatnot that they don't remember consciously.
+Have I had a near-death experience? Not to my knowledge. Although I am under the impression that an awful lot of people, in the modern age, had have had near death experiences as young children experiencing fevers and whatnot that they don't remember consciously.
 
 [01:00:06] Art Bell:  
 Well, I remember fevers as a youngster. Most young people go through that, 103, and I began to see things and imagine things. But gee, Peter, you know that seems to me if you're going to count that as an after-death experience, it to me it lessens the.
@@ -886,7 +886,7 @@ They are going to believe in something, yes. But my research has convinced me th
 Peter, what did you do? Did you actually go out and interview people who have made these claims?
 
 [01:11:15] Peter Novak:  
-I have interviewed people, and I have done a lot of research of other people, other people's work. I actually look at myself as being the next generation of afterlife research. You know, right now we have tons of people that are out there studying near death experiences.
+I have interviewed people, and I have done a lot of research of other people, other people's work. I actually look at myself as being the next generation of afterlife research. You know, right now we have tons of people that are out there studying near-death experiences.
 
 [01:11:32] Art Bell:  
 Right.
@@ -1126,7 +1126,7 @@ It shows right. It shows that that belief in the second death, the belief in the
 Okay, I can swallow that.
 
 [01:34:55] Peter Novak:  
-Now my research has convinced me that what we are seeing today, being reported about near death experiences and past life regression and ghosts and all the rest, support that ancient belief system. All these ancient, all these modern reports can be explained by that ancient belief that the mind splits apart into two parts. Now, what's amazing to me, Art, what's amazing to me is that you know, 4,000 years ago, the Egyptians and all these other traditions, all these other cultures, they believed that the mind had two parts. And now today, our modern science has come to the same conclusion. Our psychologists have said, well, we have a conscious and an unconscious. Our neurologists have said, oh, we have our left brain and our right brain, and they're very different.
+Now my research has convinced me that what we are seeing today, being reported about near-death experiences and past life regression and ghosts and all the rest, support that ancient belief system. All these ancient, all these modern reports can be explained by that ancient belief that the mind splits apart into two parts. Now, what's amazing to me, Art, what's amazing to me is that you know, 4,000 years ago, the Egyptians and all these other traditions, all these other cultures, they believed that the mind had two parts. And now today, our modern science has come to the same conclusion. Our psychologists have said, well, we have a conscious and an unconscious. Our neurologists have said, oh, we have our left brain and our right brain, and they're very different.
 
 [01:35:45] Art Bell:  
 That's quite true.
@@ -1222,7 +1222,7 @@ Well -
 Is that-?
 
 [01:41:47] Peter Novak:  
-It can be understood as that. It can be understood as that. The other part, actually, what it does is it descends into its own memories and its own emotions, and basically it creates dreams for itself out of its memories and emotions of its own life. It reviews its own life, you know, like the life review that you hear about from near death experiences. It reviews its life again and again and again, and the more it does that, and more, the more it starts to judge itself.
+It can be understood as that. It can be understood as that. The other part, actually, what it does is it descends into its own memories and its own emotions, and basically it creates dreams for itself out of its memories and emotions of its own life. It reviews its own life, you know, like the life review that you hear about from near-death experiences. It reviews its life again and again and again, and the more it does that, and more, the more it starts to judge itself.
 
 [01:42:18] Art Bell:  
 I've got that, Peter. Let me be absolutely straight. The part that splits these two minds, the part that reincarnates, that must be the unconscious part.
@@ -1243,7 +1243,7 @@ Okay, I think I do understand where you're coming from. So the unconscious part 
 That you lose your memory between life -
 
 [01:43:57] Art Bell:  
-That you lose your memory. It's just the here and now part of the mind. That's kind of interesting. So, and then okay, so let's break over to the other part. That part, that unconscious part that has memories, that's what has the near death experience.
+That you lose your memory. It's just the here and now part of the mind. That's kind of interesting. So, and then okay, so let's break over to the other part. That part, that unconscious part that has memories, that's what has the near-death experience.
 
 [01:44:16] Peter Novak:  
 Well, Art, that's what has part of the near death experience. The near death experience. Remember, it has two parts. It has the dark part. It has the dark phase and the light phase. And I believe that these two phases are actually being experienced by the two different parts of the mind. I think that the dark phase is being experienced by the conscious mind. Now, if you look at different reports of people that are going through the dark phase, you'll see something very interesting. You'll see that they have a sudden reduction in their emotional intensity. They seem to suddenly not be very concerned about their family or about their loved ones or really about much of anything. But then, when the story changes and all of a sudden they start describing the light phase, where in the realm of light, everything changes and all of a sudden they are experiencing extreme emotions and they're totally focused on the memories of their past life, and these distinctions reflect the characteristics of the conscious and the unconscious.
@@ -1294,7 +1294,7 @@ Thank you.
 That trick thing is going to bother me until I die, and then definitely afterward. If there's some kind of choice, it's going to drive me nuts. And I hate to hear that there's any substance apparently to it. All right, so our mind divides, right? And is there any modern eyewitness kind of testimony about this, about soul division? Anything? Anybody who's come back and talked about the division of the mind?
 
 [01:54:15] Peter Novak:  
-Actually, there have been a few. I was actually surprised to discover that there were eyewitnesses to this in the modern age. When I had written my first book, I was going purely on circumstantial evidence. I didn't realize that there was actually eyewitness evidence supporting this. I have since discovered that there are a number of near death experience subjects who have reported having their minds splitting apart after they die. Now, some of these subjects they say they will report that they saw themselves splitting in two. They saw another part of themselves separating, going off in another direction. But there are other reports of near death experiences where they would actually describe where when their minds divided apart that they would experience or subjectively being in both halves at the same time, but separating and looking at each other. Very strange.
+Actually, there have been a few. I was actually surprised to discover that there were eyewitnesses to this in the modern age. When I had written my first book, I was going purely on circumstantial evidence. I didn't realize that there was actually eyewitness evidence supporting this. I have since discovered that there are a number of near-death experience subjects who have reported having their minds splitting apart after they die. Now, some of these subjects they say they will report that they saw themselves splitting in two. They saw another part of themselves separating, going off in another direction. But there are other reports of near-death experiences where they would actually describe where when their minds divided apart that they would experience or subjectively being in both halves at the same time, but separating and looking at each other. Very strange.
 
 [01:55:24] Art Bell:  
 Well, again, the half of the mind that becomes reincarnated, the conscious half, seems of you know that's the place where I go. Well, so what? It doesn't mean anything to us since we're not going to remember it. It means nothing. So, but there's the other half of the mind, the subconscious carrying all the memories. Is that the one that gets to the fork in the road between the light and the darkness, or is that fork just fabrication?
@@ -1414,7 +1414,7 @@ Basically, yeah.
 All right, so in their case, what is the what evidence exists of yes? Okay, their consciousness goes flying into another life that doesn't know a damn thing about the prior life. There, but what happens to their subconscious?
 
 [02:02:23] Peter Novak:  
-Well, their subconscious. We see reflections of separated subconsciouses in a number of different afterlife reports. We see that in the light phase of near death experiences. We also see that in reports of haunting ghosts.
+Well, their subconscious. We see reflections of separated subconsciouses in a number of different afterlife reports. We see that in the light phase of near-death experiences. We also see that in reports of haunting ghosts.
 
 [02:02:44] Art Bell:  
 You think that produces such? I don't know. Some of them are so unrested that they simply cannot proceed as they should. Otherwise, and they become ghosts.
@@ -2128,7 +2128,7 @@ Disconnection, and detachment.
 That's right.
 
 [02:45:43] Peter Novak:  
-And disrelation. That changes, of course, in the light phase. But what's interesting to me is that the two phases of the near death experience suggests to me that the mind is in the process of dividing apart. However, you know, the person it's a near death experience they do come back, and I believe that when they come back, the two halves of the mind they were dividing apart they kind of snap back together, kind of like a rubber band that was stretched apart and snaps back. I think that that snap back actually ends up making the mind more whole, more complete, more integrated than it was before, and that increased wholeness, that increased health of the mind after the near death experience, I believe explains a lot of the psychic abilities and psychic phenomena that people very commonly report after going through a near death experience.
+And disrelation. That changes, of course, in the light phase. But what's interesting to me is that the two phases of the near-death experience suggests to me that the mind is in the process of dividing apart. However, you know, the person it's a near death experience they do come back, and I believe that when they come back, the two halves of the mind they were dividing apart they kind of snap back together, kind of like a rubber band that was stretched apart and snaps back. I think that that snap back actually ends up making the mind more whole, more complete, more integrated than it was before, and that increased wholeness, that increased health of the mind after the near-death experience, I believe explains a lot of the psychic abilities and psychic phenomena that people very commonly report after going through a near-death experience.
 
 [02:46:45] Art Bell:  
 Well, that certainly is true.
@@ -2140,13 +2140,13 @@ Mm-hmm.
 I know people that have been hit by lightning, Dannion Brinkley is a very good example. Hit by lightning, and then a remarkable, overpowering ability to know about things and people. And Dannion has told me that over a period of time, it faded. It certainly is far from gone, but the amount of it faded. Initially, it was so bad and so strong that the voices he would hear and the thoughts that he would hear from people near him would overwhelm him to the point of distraction. It began that strongly and then sort of diminished a little bit, at least.
 
 [02:47:30] Peter Novak:  
-Well, now I'm familiar with Dannion's story, and as he reported it before his near death experience, before his first one, he did not describe himself as being a very, very moral person.
+Well, now I'm familiar with Dannion's story, and as he reported it before his near-death experience, before his first one, he did not describe himself as being a very, very moral person.
 
 [02:47:45] Art Bell:  
 Not at all.
 
 [02:47:47] Peter Novak:  
-And because of this, I think that after his near death experience, his mind snapped back together and became stronger and healthier and more integrated and a stronger paranormal perception of the mind. However, if he continued with the same kind of life behavior patterns that he had before, that, according to the binary soul doctrine, that would have eventually redivided his mind, which would have reduced his psychic abilities once again.
+And because of this, I think that after his near-death experience, his mind snapped back together and became stronger and healthier and more integrated and a stronger paranormal perception of the mind. However, if he continued with the same kind of life behavior patterns that he had before, that, according to the binary soul doctrine, that would have eventually redivided his mind, which would have reduced his psychic abilities once again.
 
 [02:48:24] Art Bell:  
 Well, he's still working on it, Peter.

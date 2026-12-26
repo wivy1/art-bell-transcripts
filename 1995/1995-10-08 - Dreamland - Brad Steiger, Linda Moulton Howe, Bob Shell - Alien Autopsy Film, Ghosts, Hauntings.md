@@ -370,7 +370,7 @@ I take it they gave you a general and under you went and away you went.
 [00:29:31] Brad Steiger:  
 Yes. The nun then managed to calm me. My first audience for all of this, Art, in my room was a child who was dying.
 
-When I recovered consciousness in a couple days, and the nuns in this Roman Catholic hospital seemed to understand that I had been someplace, that I'd had this near death experience. Of course, they didn't call it that then, and they asked me to speak to the parents, the child was already in kind of a comatose state, and to assure them, you know, that their child would be going to a beautiful place, that I had been there and I had seen it, and I was able to bring them comfort. And somehow, at age 11, then that's what got me started. I realized if I shared these things, that it could bring people hope, inspiration,
+When I recovered consciousness in a couple days, and the nuns in this Roman Catholic hospital seemed to understand that I had been someplace, that I'd had this near-death experience. Of course, they didn't call it that then, and they asked me to speak to the parents, the child was already in kind of a comatose state, and to assure them, you know, that their child would be going to a beautiful place, that I had been there and I had seen it, and I was able to bring them comfort. And somehow, at age 11, then that's what got me started. I realized if I shared these things, that it could bring people hope, inspiration,
 
 [00:30:25] Art Bell:  
 Yes,

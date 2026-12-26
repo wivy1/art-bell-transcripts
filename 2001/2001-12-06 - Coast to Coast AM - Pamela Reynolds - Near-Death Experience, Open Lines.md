@@ -2654,7 +2654,7 @@ Precise with the exiting of the body and the visual. I'm told that they normally
 Right.
 
 [02:01:04] Pamela Reynolds:  
-And I'm told that yes, I was defibrillated twice, which is highly unusual. And that would have been the end of my near death experience, and also my first heartbeat. So see, in that way, we can put a linear time on it in terms of this world and what was happening here. I left at a time when there was no brain function, and I returned at a time when my body had just started to become active again,
+And I'm told that yes, I was defibrillated twice, which is highly unusual. And that would have been the end of my near-death experience, and also my first heartbeat. So see, in that way, we can put a linear time on it in terms of this world and what was happening here. I left at a time when there was no brain function, and I returned at a time when my body had just started to become active again,
 
 [02:01:33] Art Bell:  
 Were you a spiritual person before this, in the sense of even considering things like our environment, Earth changes, what's happening in the Middle East, all of this information that was downloaded to you?

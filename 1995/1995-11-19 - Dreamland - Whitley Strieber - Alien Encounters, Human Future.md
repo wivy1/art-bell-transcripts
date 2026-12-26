@@ -338,7 +338,7 @@ But here's the thing about time, and about it becoming hyperconscious and gettin
 I was going to say evolutionary leap.
 
 [00:34:30] Whitley Strieber:  
-Absolutely, no question about it. And my guess is that the whole visitor phenomenon and the cracks that have opened up in reality, and the near death experience, like Dannion Brinkley's book, Embraced by the Light. My wife was pointing out to me the other day, Saved by the Light. Pointing out to me the other day, he describes after his near death experience a trip back in time, just like what I had back in nineteen, right before I had my first visitor encounters. I mean, he describes this. I had this in Breakthrough this and in Transformation this thing about these nine knocks that seem to be the harbingers of change coming on the side of my house in three groups of three.
+Absolutely, no question about it. And my guess is that the whole visitor phenomenon and the cracks that have opened up in reality, and the near death experience, like Dannion Brinkley's book, Embraced by the Light. My wife was pointing out to me the other day, Saved by the Light. Pointing out to me the other day, he describes after his near-death experience a trip back in time, just like what I had back in nineteen, right before I had my first visitor encounters. I mean, he describes this. I had this in Breakthrough this and in Transformation this thing about these nine knocks that seem to be the harbingers of change coming on the side of my house in three groups of three.
 
 [00:35:10] Art Bell:  
 Yes.

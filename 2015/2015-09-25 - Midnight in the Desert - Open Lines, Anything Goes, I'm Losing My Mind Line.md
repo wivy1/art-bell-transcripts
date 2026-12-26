@@ -2052,7 +2052,7 @@ Yeah, I do. I think I just the original reason why I called Art was it's kind of
 Yes.
 
 [01:42:36] Caller 24 (Sharon):  
-And the other gentleman was talking about near death experiences.
+And the other gentleman was talking about near-death experiences.
 
 [01:42:40] Art Bell:  
 Yes.
