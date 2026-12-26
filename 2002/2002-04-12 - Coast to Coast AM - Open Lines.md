@@ -1547,7 +1547,7 @@ But I also have a very rare blood type, so they don't mess with me. Anyway, but 
 So you think all of that protects you?
 
 [01:14:26] Caller 12:  
-Oh yes, yes it does. The way they put it to me was, they said, "No one will believe you, so we're not worried about you."
+Oh yes, yes, it does. The way they put it to me was, they said, "No one will believe you, so we're not worried about you."
 
 [01:14:36] Art Bell:  
 Well, you know, they could be right about that. All right. Anything else we should know about Area 51? Any high points that are very important?

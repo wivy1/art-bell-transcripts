@@ -1709,7 +1709,7 @@ Yeah. Well, more than that, we do `theartistfirst.com` as to how you can get ont
 So you know something about these things?
 
 [02:37:32] Robert W. Morgan:  
-Oh well, by osmosis, yes I do.
+Oh well, by osmosis, yes, I do.
 
 [02:37:36] Art Bell:  
 Well, okay then. I've got a really good question for you. I had a gal on the air the other night whose name was Pam, and Pam has been featured on 48 Hours and elsewhere, and she had an aneurysm in her brain. You didn't happen to hear that, did you?

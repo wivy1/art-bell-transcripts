@@ -385,7 +385,7 @@ But I'm serious. That packs a lot more punch than to people when because it.
 No, it doesn't. Look, hits are what pack punch. When you get a hit, like with the earthquake, yeah, people take notice. They start listening harder, whether they like you or not. You know, a lot of people don't like you, Ed.
 
 [00:53:50] Edward A. Dames:  
-Oh yes, yes I know. Yes.
+Oh yes, yes, I know. Yes.
 
 [00:53:53] Art Bell:  
 Why do you? Why do you think that is? Why? I mean, it's not just simple dislike, Ed.

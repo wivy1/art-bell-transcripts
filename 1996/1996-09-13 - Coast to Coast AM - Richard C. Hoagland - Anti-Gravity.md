@@ -14,7 +14,7 @@ Good morning, Art.
 Good morning. It's good to have you on again, old friend. I am so curious about what's going on. I've been bombarded by these, all the Internet stuff on Finland, and, by the way, have you seen it in the press otherwise?
 
 [00:00:29] Richard C. Hoagland:  
-No, no I've not. There was one story that appeared in the Sunday Telegraph, I think on the 30th or 31st of August, and then there was an electronic version that was faxed to me from England direct on the first. And there has been zero reference to any of this in any of our esteemed media coast to coast. It's like we're on another planet, Art. It's like the real world doesn't exist for the USA, for CBS, NBC, ABC, CNN.
+No, no, I've not. There was one story that appeared in the Sunday Telegraph, I think on the 30th or 31st of August, and then there was an electronic version that was faxed to me from England direct on the first. And there has been zero reference to any of this in any of our esteemed media coast to coast. It's like we're on another planet, Art. It's like the real world doesn't exist for the USA, for CBS, NBC, ABC, CNN.
 
 [00:01:02] Art Bell:  
 It's true. It's true. I don't understand it. I mean, anti-gravity. Now Richard, that's a big story. I mean, if somebody has actually reversed the effects, to any degree whatsoever, of gravity, that's a gigantic story.

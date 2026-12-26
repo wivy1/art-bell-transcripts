@@ -959,7 +959,7 @@ But they're small minority. Put it that way, and so you know, the science is goo
 Are you familiar with the name Dr. Michio Kaku?
 
 [01:11:26] Seth Shostak:  
-Yes, yes I am.
+Yes, yes, I am.
 
 [01:11:28] Art Bell:  
 He's at New York City University. He's a theoretical physicist, and he is a frequent guest on this program. And he's commented on SETI, in a somewhat derogatory manner, in the sense that he feels that any civilization that was trying to communicate with us would not do so on any discrete frequency. Even looking at billions of them at once, he views it almost as a waste of time because he thinks, for a signal to get here, it would almost have to come using what I described earlier as spread spectrum technology. That that would be much more powerful. It would have a much better chance of getting here intact, going by other noise sources effortlessly, and so forth and so on. How would you respond to that?

@@ -1687,7 +1687,7 @@ It's let's see what would how would I equate that to? It's sort of like the prin
 Nevertheless, it's historical and apparently accurate, caller.
 
 [02:18:19] Ed Dames:  
-Ah, yes, yes it is.
+Ah, yes, yes, it is.
 
 [02:18:21] Caller 1 (Mike):  
 Okay, well thank you very much.

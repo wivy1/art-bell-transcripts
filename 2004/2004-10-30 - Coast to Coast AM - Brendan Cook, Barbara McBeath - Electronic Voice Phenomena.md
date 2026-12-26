@@ -1876,7 +1876,7 @@ What was that?
 You've tried it a lot.
 
 [02:03:09] Brendan Cook:  
-Oh yeah, yeah we did. Especially when we first started this, we tried that. I would say over 50% of the time, just leaving a recorder and seeing what would happen with it.
+Oh yeah, yeah, we did. Especially when we first started this, we tried that. I would say over 50% of the time, just leaving a recorder and seeing what would happen with it.
 
 [02:03:20] Art Bell:  
 And having very poor results. So that means something about the human presence.

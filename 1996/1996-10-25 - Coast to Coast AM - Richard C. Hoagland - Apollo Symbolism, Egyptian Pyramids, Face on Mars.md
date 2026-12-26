@@ -392,7 +392,7 @@ No, we have not found Mariner 9 Cydonia frames. We have not. But it is logical t
 Do we know that Mariner 9 overflew the area?
 
 [00:32:55] Richard C. Hoagland:  
-Yes, yes we do.
+Yes, yes, we do.
 
 [00:32:55] Art Bell:  
 We do.

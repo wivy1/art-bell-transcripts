@@ -29,7 +29,7 @@ Doctor Reed needed somebody to chronicle this. The chief reason I was brought on
 Are you a writer?
 
 [00:11:56] Robert Raith:  
-Yes, yes I am.
+Yes, yes, I am.
 
 [00:11:58] Art Bell:  
 Okay, so in other words, Doctor, you wanted to finally get a chronology, a documentation of all of this, down.

@@ -1529,7 +1529,7 @@ Yes. The lines that are approaching the circle are rays or plasma from the sun, 
 But again, in terms of the timeline, you did seem to associate it with Y2K, or that it was a an event that overwhelmed Y2K, seemingly placing it at about the Y2K timeline.
 
 [02:01:42] Ed Dames:  
-Yes, yes I did. But in terms of you know geographical or even calendrical time, we're still not that far away from Y2K. Y2K I say would be a dud, a non-event.
+Yes, yes, I did. But in terms of you know geographical or even calendrical time, we're still not that far away from Y2K. Y2K I say would be a dud, a non-event.
 
 [02:01:54] Art Bell:  
 You were right.
