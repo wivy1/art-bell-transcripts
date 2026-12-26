@@ -746,13 +746,13 @@ Yeah, NAMBLA,
 North American Man-Boy Love Association.
 
 [01:19:14] Caller 4:  
-Yeah, use the BTF.
+Yeah, use the B-
 
-[01:19:15] Unknown Speaker 1:  
-Wants
+[01:19:15] Art Bell:  
+It's MAMBLA. NAMBLA.
 
 [01:19:16] Caller 4:  
-The BTF go on something like this.
+Why don't the BTF go on something like that then?
 
 [01:19:16] Art Bell:  
 You know, that's a really good question. I don't have a really good answer.
@@ -811,13 +811,16 @@ And I wonder, do you think that somebody like that has a better chance of gettin
 I have no idea on a question like that.
 
 [01:20:52] Art Bell:  
-Dan, Dan,
+Damn. Damn good question.
 
-[01:20:53] Unknown Speaker 2:  
-Good question.
+[01:20:52] Caller 5 (Bryce):  
+But I wanted to ask you, sir.
 
-[01:20:53] Caller 5 (Bryce):  
+[01:20:53] Art Bell:  
 Yes.
+
+[01:20:54] Caller 5 (Bryce):  
+I wanted to ask you, Art.
 
 [01:20:55] Art Bell:  
 Yes.
@@ -959,8 +962,8 @@ Yes. Huh.
 [01:36:12] Caller 7 (Joe):  
 They wouldn't even show the pictures jury when they were taking the car out of the lake. One of the little baby's hands was on the window. It made me sick. You know the way I feel? They should give her the same kind of death.
 
-[01:36:32] Unknown Speaker 3:  
-Death.
+[01:36:32] Art Bell:  
+Death, huh?
 
 [01:36:32] Caller 7 (Joe):  
 Put her in the back of the car.
@@ -969,10 +972,16 @@ Put her in the back of the car.
 Joe.
 
 [01:36:34] Caller 7 (Joe):  
-Strap her in.
+Strap her in and-
 
 [01:36:35] Art Bell:  
-Joe. Joe. Do you think that when she committed that crime, she was crazy?
+Joe. Joe.
+
+[01:36:36] Caller 7 (Joe):  
+Yeah.
+
+[01:36:37] Art Bell:  
+Do you think that when she committed that crime, she was crazy?
 
 [01:36:41] Caller 7 (Joe):  
 Yes.
@@ -1096,19 +1105,19 @@ I'm sorry.
 You're a mouth breather. All right. Here's DJ in Phoenix. Subject: affirmative action, and the president had to say about subject in general. DJ in Phoenix meets Charles the infamous. Yeah. DJ, go right ahead.
 
 [01:42:59] Caller 9 (DJ):  
-Well, good evening to you, Charlie, and I'll make you a deal right up front.
+Well, good evening to you, Charlie, and I'll make you a deal right up front. If you don't call me any names,
 
-[01:43:04] Unknown Speaker 4:  
-DJ.
+[01:43:04] Art Bell:  
+DJ-
 
 [01:43:06] Caller 9 (DJ):  
 I won't call you any names.
 
 [01:43:07] Art Bell:  
-Well, he can't cut a deal like that.
+Well, he can't cut a deal like that. DJ-
 
 [01:43:08] Caller 8 (Charles):  
-The word is, don't act like any names, and you won't have any problem.
+Oh, the word is, don't act like any names, and you won't have any problems.
 
 [01:43:12] Art Bell:  
 DJ, speak up, good and loud, or you're going to get buried by this guy.
@@ -1161,19 +1170,16 @@ There happens to be something called bigotry. There happens to be something call
 It has always been there, and it will always be there.
 
 [01:45:32] Caller 8 (Charles):  
-These people are don't think it's
+Well, I don't- well, I think it's that-
 
-[01:45:34] Unknown Speaker 5:  
-That.
-
-[01:45:34] Caller 9 (DJ):  
-What do they know or not? It doesn't make any difference.
+[01:45:33] Caller 9 (DJ):  
+These people are wrong, whether they know it or not, and it doesn't make any difference.
 
 [01:45:37] Caller 8 (Charles):  
 Less than it was, say, 30 years ago. You agree with that?
 
 [01:45:39] Caller 9 (DJ):  
-For you, Charlie, there is no law against racism.
+I've got news for you, Charlie. There is no law against racism.
 
 [01:45:42] Caller 8 (Charles):  
 There is a law against racism.
@@ -2334,8 +2340,8 @@ Okay. I don't know what you've done when you were in that state, so it's a littl
 [02:44:40] Art Bell:  
 Well, it's not. I'm not asking. It's not a matter of what was done.
 
-[02:44:45] Unknown Speaker 6:  
-Huh.
+[02:44:45] Caller 26:  
+Uh-huh.
 
 [02:44:45] Art Bell:  
 It's a matter of that loss of control. I'm just asking you: Have you ever been to that state? That kind of loss of total control. And you, you said no.
@@ -2678,20 +2684,20 @@ The difference is that we're not disarmed yet.
 [02:55:37] Art Bell:  
 Well, that's true.
 
-[02:55:39] Art Bell:  
-And
-
 [02:55:40] Caller 30 (Old Joe):  
-And
+And-
 
 [02:55:41] Art Bell:  
-For that matter, the Mexicans are not really. There's a lot of guns in Mexico, sir. I mean, they're
-
-[02:55:45] Unknown Speaker 7:  
-They're
+And for that matter, the Mexicans are not really- there's a lot of guns in Mexico, sir. I mean-
 
 [02:55:45] Caller 30 (Old Joe):  
-Also is unreported revolution.
+Well-
+
+[02:55:45] Art Bell:  
+Believe me.
+
+[02:55:45] Caller 30 (Old Joe):  
+There, there also is unreported revolution.
 
 [02:55:49] Art Bell:  
 All right. Well, thank you. Yeah, that's true. There's a lot of guns in Mexico. What, what do the people think? There are no guns in Mexico? Wrong. Oh. Now there are fewer guns to the north in Canada. I wouldn't say they've been exactly disarmed either, but pretty well along the way up there. There's a lot of guns in Mexico. Plenty of guns.
@@ -2746,40 +2752,40 @@ No, no, no, no, no, no. See, see, you're cheating. That's cheating. See, I'm hol
 
 On my KDXU line, you're on the air. Are you, are you there? No.
 
-East of the Rockies, you're on the air. Good morning,
+East of the Rockies, you're on the air. Good morning.
 
-[02:57:37] Caller 33:  
-Sir Out of Nye. Good morning, Mr. Sky.
+[02:57:37] Caller 33 (Sky):  
+Sir out of Nye, good morning. This is Sky.
 
 [02:57:39] Art Bell:  
-I'm New Orleans. Yes,
+Ah, New Orleans. Yes.
 
-[02:57:41] Caller 33:  
-Yes, sir. Boy, Charlie the Liberal had me laughing earlier. I tell you,
+[02:57:41] Caller 33 (Sky):  
+Yes, sir. Boy, Charlie the Liberal had me laughing earlier, I tell you.
 
 [02:57:45] Art Bell:  
-Oh, one that was a good one.
+Oh, wasn't- that was a good one, wasn't it?
 
-[02:57:46] Caller 33:  
-One, who was that guy in Phoenix?
+[02:57:46] Caller 33 (Sky):  
+Who was that guy in Phoenix?
 
 [02:57:49] Art Bell:  
 DJ.
 
-[02:57:50] Caller 33:  
+[02:57:50] Caller 33 (Sky):  
 DJ, this is for you. I commend you. You were fantastic. You blew his fecal matter out of the proverbial water. I mean, he reminded me of me. That was, he spoke with fact, and Charlie, like all of them, don't want to be confused with fact or misled with the truth. They're ballistic. Just can't handle it. And I got a theory about Charlie. I think it's one of two: either he's practicing for public office and wants to get, you know, the liberal vote, of course, or he's a stealth conservative.
 
 [02:58:19] Art Bell:  
 A stealth conservative?
 
-[02:58:21] Caller 33:  
+[02:58:21] Caller 33 (Sky):  
 Yes, he's playing that role.
 
 [02:58:23] Art Bell:  
-Oh, I see. In order to actually help the conservative cause, don't think that hasn't occurred to me. But the trouble is, he does it too well. Yeah.
+Oh, I see. In order to actually help the conservative cause, don't think that hasn't occurred to me. But the trouble is, he does it too well. And he's-
 
-[02:58:32] Caller 33:  
-You can tell it's him to the core.
+[02:58:32] Caller 33 (Sky):  
+Yeah, it is. You can tell it's him to the core.
 
 [02:58:34] Art Bell:  
 Yeah, that's it. It really is to the core. All right, sir. Thank you. No, I believe that. I used to think Charlie was actually trying to do damage to the Democrats with his rhetoric, and one might imagine that. But no, I'll tell you, it's the truth. He believes, incredibly as it may seem, what he mouths.
@@ -3151,8 +3157,8 @@ Yes, that's George Bush's thousand points of light.
 [03:15:09] Caller 39 (Doctor Democrat):  
 And even Newt Gingrich yesterday said, "We better not move too fast on this."
 
-[03:15:12] Unknown Speaker 8:  
-Huh.
+[03:15:12] Art Bell:  
+Uh-huh.
 
 [03:15:13] Caller 39 (Doctor Democrat):  
 He knows what I know. If you divide this country, if you go back to all this race card stuff again, I don't know if we can survive it.
@@ -3170,15 +3176,16 @@ We cannot survive equal opportunity.
 Yes, sir.
 
 [03:15:27] Caller 39 (Doctor Democrat):  
-I'm talking about people are really emotional about this. The minorities, and just keep in mind that America is made up about one third of America's population is minorities, and you get one third of the people angry at society. What's going to happen to our inner cities? Burner
+I'm talking about people are really emotional about this. The minorities, and just keep in mind that America is made up about one third of America's population is minorities, and you get one third of the people angry at society. What's going to happen to our inner cities?
 
-[03:15:44] Unknown Speaker 9:  
-Doll.
+[03:15:43] Art Bell:  
+Burn- burn- that'd be-
 
-[03:15:44] Art Bell:  
-That's not an issue, believe me.
+[03:15:43] Caller 39 (Doctor Democrat):  
+I mean, this is not a cut-and-dry issue, believe me.
 
-So you're saying they'll burn our cities down?
+[03:15:45] Art Bell:  
+Sure. So you're saying they'll burn our cities down?
 
 [03:15:48] Caller 39 (Doctor Democrat):  
 Republicans are trying to divide us.
