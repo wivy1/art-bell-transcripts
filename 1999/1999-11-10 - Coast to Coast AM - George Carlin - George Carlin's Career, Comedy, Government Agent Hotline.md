@@ -3049,9 +3049,7 @@ Yes, sir. Yeah, from WSMB Sports Radio 1350 AM.
 That's the one, except for me.
 
 [03:23:58] Caller 17:  
-Ah, except for you, yes. Yeah, that's right.
-
-I'm glad they kept you, though.
+Ah, except for you, yes. Yeah, that's right. I'm glad they kept you, though.
 
 [03:24:03] Art Bell:  
 Well, good.

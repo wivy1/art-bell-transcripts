@@ -617,9 +617,7 @@ Oh, I'm sorry. Thanks.
 All right. Hold while he turns off his radio. He's got some hum or something. Well, partner, I don't know what happened to you there. Sorry about that. First-time caller line. You're on the air with Captain Bill Miller. Hello.
 
 [00:44:42] Caller 2 (Mike):  
-Yeah, hi there.
-
-This is Mike from Minneapolis.
+Yeah, hi there. This is Mike from Minneapolis.
 
 [00:44:44] Art Bell:  
 Hello, Mike.

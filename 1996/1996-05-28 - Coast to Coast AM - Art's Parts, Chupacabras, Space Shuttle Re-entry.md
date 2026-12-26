@@ -1810,9 +1810,7 @@ Yeah.
 Yeah. Oh, it's a much better time.
 
 [01:41:20] Caller 29:  
-Yeah.
-
-I think so.
+Yeah. I think so.
 
 [01:41:22] Art Bell:  
 All right. Thank you. There's no question about it. This is a better time. On balance, far better. But you can't tell that to daytime people. You know, they say, "When do you work?" And I say, "Oh well, eleven to four. Those are the hours I've got here on the West Coast. Eleven to four." They go, "Oh my God, you must not even have a life." Oh yes, I do. It's just a different life. That's all. It's not the same as everybody else's, and I wouldn't want it to be. West of the Rockies, you're on the air. Top of the morning.

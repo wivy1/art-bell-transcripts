@@ -1704,9 +1704,7 @@ Basically, I was getting one call after another for the next three days.
 Uh huh. So people are going to, of course, ask if they can contact you again this time. And last time I warned you.
 
 [01:01:52] Mike Marcum:  
-Yeah. Well, last time I was debating whether I should use my address or my phone number.
-
-I should have went with the address.
+Yeah. Well, last time I was debating whether I should use my address or my phone number. I should have went with the address.
 
 [01:01:59] Art Bell:  
 Okay.

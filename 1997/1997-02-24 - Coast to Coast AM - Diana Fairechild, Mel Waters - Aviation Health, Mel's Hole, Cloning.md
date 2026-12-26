@@ -1000,9 +1000,7 @@ That's right, because you're literally in the wash of the last plane that took o
 Yes, you're in a queue usually.
 
 [01:10:25] Art Bell:  
-Oh,
-
-I never thought about that.
+Oh, I never thought about that.
 
 [01:10:27] Diana Fairechild:  
 But also the diesel trucks as they go by, on you know the baggage trucks and the commissary trucks and things like that.

@@ -2619,9 +2619,7 @@ Okay, would it be okay if I took the shark cartilage?
 That's up to you. I'm not a doctor.
 
 [02:33:14] Art Bell:  
-That's right.
-
-We don't give medical advice, caller.
+That's right. We don't give medical advice, caller.
 
 [02:33:16] Wayne Green:  
 All I'm saying, this is information that I've found that looks awfully good.

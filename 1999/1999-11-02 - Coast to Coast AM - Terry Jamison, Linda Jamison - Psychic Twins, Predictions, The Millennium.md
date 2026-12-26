@@ -2601,9 +2601,7 @@ I know that's what everybody says.
 But I was going to ask those remote viewing people about.
 
 [02:20:26] Art Bell:  
-No, they're not.
-
-They're not remote viewers.
+No, they're not. They're not remote viewers.
 
 [02:20:29] Caller 31 (Steve):  
 Not remote viewers.

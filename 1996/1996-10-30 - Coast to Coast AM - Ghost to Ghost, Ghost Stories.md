@@ -169,9 +169,7 @@ And.
 And that's all that was left in the tree was the arrowhead itself, not the-
 
 [00:18:27] Caller 3:  
-Right.
-
-The arrowhead apparently broke off through the years.
+Right. The arrowhead apparently broke off through the years.
 
 [00:18:32] Art Bell:  
 Oh. Oh. Oh.
@@ -1903,9 +1901,7 @@ That's bad.
 And I'm speaking out loud to him.
 
 [01:40:32] Art Bell:  
-Yes.
-
-And he's answering in your head.
+Yes. And he's answering in your head.
 
 [01:40:36] Caller 20:  
 Yeah.
@@ -3712,9 +3708,7 @@ Hi, Art.
 Hello.
 
 [03:06:27] Caller 44 (Jeff):  
-Funnest night of the year on your show.
-
-I love it.
+Funnest night of the year on your show. I love it.
 
 [03:06:31] Art Bell:  
 Well, it depends on your definition of fun. I mean,

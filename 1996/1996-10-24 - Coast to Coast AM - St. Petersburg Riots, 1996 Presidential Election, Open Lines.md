@@ -1525,9 +1525,7 @@ Quick question. Today, on the way home from work, I was listening to NPR, Nation
 Run this by me again, Montana.
 
 [01:23:36] Caller 23:  
-It's in Montana.
-
-I'm not sure. I don't know a city or anything.
+It's in Montana. I'm not sure. I don't know a city or anything.
 
 [01:23:39] Art Bell:  
 And somebody is going to land some kind of experimental craft there?

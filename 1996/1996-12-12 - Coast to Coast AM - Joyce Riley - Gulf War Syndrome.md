@@ -762,9 +762,7 @@ God bless you. I hope you do well and stay in touch with me if I can help you.
 All right, wildcard line. You're on the air with Joyce Riley. Hello.
 
 [01:25:10] Caller 7 (Mitch):  
-Hi, Joyce.
-
-This is Mitch in Seattle.
+Hi, Joyce. This is Mitch in Seattle.
 
 [01:25:12] Art Bell:  
 Hi, Mitch.

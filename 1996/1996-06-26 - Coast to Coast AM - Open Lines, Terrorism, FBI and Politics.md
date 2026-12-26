@@ -2104,9 +2104,7 @@ Okay, good.
 Okay, let me turn it off. My name is Rex, and I'm from San Diego, California.
 
 [02:22:16] Art Bell:  
-Hi, Rex.
-
-Glad to have you.
+Hi, Rex. Glad to have you.
 
 [02:22:18] Caller 31 (Rex):  
 Oh, great, great. Now, I just want to-I have a little, a few philosophies I'd like to express, and well, when was 25 years ago, when I got met my wife, I told her, "Well, maybe someday I'm going to rule the world." But times change, and I came up with an organization back in the '70s. I called Upbase. It stood for United United Peace Foundation and Cultural Exchange. That did that went nowhere. Then I came up with another idea called Ideas, which stood for International Democratization and Equality for All.

@@ -2703,9 +2703,7 @@ Pinsk.
 Never heard of it.
 
 [03:19:49] Caller 46 (Steve):  
-Yeah, it's in Russia.
-
-My grandparents are from there.
+Yeah, it's in Russia. My grandparents are from there.
 
 [03:19:52] Art Bell:  
 I trust you.

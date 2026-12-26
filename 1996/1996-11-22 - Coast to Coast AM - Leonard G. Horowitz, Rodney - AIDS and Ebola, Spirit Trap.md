@@ -3295,9 +3295,7 @@ Ah.
 I mean, there's expert advice. Let it go. You'll die in a car crash or your house will burn down.
 
 [02:45:23] Rodney:  
-That's a tough decision, there, Art.
-
-But I think I'd take my chances with letting it go.
+That's a tough decision, there, Art. But I think I'd take my chances with letting it go.
 
 [02:45:28] Art Bell:  
 Really, with the kids in the house? I'd get the kids out of there.

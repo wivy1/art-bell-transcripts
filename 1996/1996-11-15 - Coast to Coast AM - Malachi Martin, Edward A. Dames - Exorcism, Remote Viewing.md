@@ -2774,9 +2774,7 @@ That's the distinction. But we know, as in exorcisms, there are two very distinc
 That. First-time caller line. You're on the air with Dr. Martin. Hi.
 
 [02:44:00] Caller 14 (Joan):  
-Hello. Good day. Good day, Dr. Martin.
-
-My name is Joan.
+Hello. Good day. Good day, Dr. Martin. My name is Joan.
 
 [02:44:03] Art Bell:  
 Where are you, Joan?

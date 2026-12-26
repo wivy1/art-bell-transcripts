@@ -1320,9 +1320,7 @@ It tends, I think, to point more to incompetence.
 Incompetence. All right. I've got a confidential source who would like me to ask you about something called Halon or Halon, H A L O N. Does that mean anything to you?
 
 [02:33:14] John B. Alexander:  
-Talking about fire retardant.
-
-Halon's a gas. It's used for putting out fires.
+Talking about fire retardant. Halon's a gas. It's used for putting out fires.
 
 [02:33:22] Art Bell:  
 Yes. huh. And engines shutting aircraft engines down.

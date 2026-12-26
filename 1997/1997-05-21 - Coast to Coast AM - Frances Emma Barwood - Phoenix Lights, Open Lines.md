@@ -899,9 +899,7 @@ Hi, how you doing?
 All right, where are you, sir?
 
 [01:05:39] Caller 4 (Kurt):  
-I'm in Phoenix.
-
-My name is Kurt.
+I'm in Phoenix. My name is Kurt.
 
 [01:05:41] Art Bell:  
 Yes, Kurt.

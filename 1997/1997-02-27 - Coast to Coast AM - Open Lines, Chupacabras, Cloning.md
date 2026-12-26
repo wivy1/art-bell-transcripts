@@ -1158,9 +1158,7 @@ Good morning.
 Is this Art?
 
 [01:28:22] Art Bell:  
-Yes.
-
-I'm the only one here. Could only be me.
+Yes. I'm the only one here. Could only be me.
 
 [01:28:25] Caller 15:  
 Are you kidding me? Yeah, there's no screener or nothing?

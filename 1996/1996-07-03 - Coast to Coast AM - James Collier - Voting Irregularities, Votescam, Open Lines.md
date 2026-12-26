@@ -2674,9 +2674,7 @@ Dateline NBC last night. Five hundred and four Americans surveyed by NBC. Now yo
 The story headlines: Hillsboro man arrested for videotaping Toilets. Portland police have accused a 36-year-old man of recording people from below as they used portable toilets. True, Portland police have arrested this man, accused him of taping people from below. This man, 36 years of age, apparently is accused of rigging a video camera to attach inside the tank of the toilet. The tank of the toilet, according to the lieutenant in the Portland Police Department, they used. He used a camera with a wide-angle lens designed for low-light situations. Police believe Townsend has been taping people in that manner for at least the last two years, at waterfront events, the Rose Festival's Pepsi Festival Center, and the Cinco de Mayo Festival. Been to any of those? Maybe you're on record. This guy, a truck driver, is not associated with any of the festivals, or the portable toilet company. Police have seized several tapes from his home. One officer said, "In my years of police work, I can't think of anything more disgusting." And you see everything in police work. This, he said, is almost beyond sick. Quickening stuff. Yikes. So, you might review where you've been in the last couple of years. All right, we're going to go to open lines. And isn't that a horrible story? That's the worst. West of the Rockies, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
 
 [02:13:13] Caller 25 (Harry):  
-Well, hi, Art.
-
-This is Harry in Phoenix.
+Well, hi, Art. This is Harry in Phoenix.
 
 [02:13:15] Art Bell:  
 Hello, Harry.

@@ -2280,9 +2280,7 @@ Fine, okay. So what did they do to him?
 Within two weeks, he had four moving violations.
 
 [01:44:55] Art Bell:  
-Four moving violations within two weeks.
-
-Were these not proper violations? I mean, had he done nothing?
+Four moving violations within two weeks. Were these not proper violations? I mean, had he done nothing?
 
 [01:45:03] Caller 29:  
 Oh, he was just going about his way. Like I said, he only had one moving violation.
@@ -3375,9 +3373,7 @@ What's the headline?
 Yeah.
 
 [02:20:43] Caller 42 (Doc):  
-Headline tonight? Gosh, I don't even know.
-
-I just delivered eight thousand of them. That's pretty sad, isn't it?
+Headline tonight? Gosh, I don't even know. I just delivered eight thousand of them. That's pretty sad, isn't it?
 
 [02:20:51] Art Bell:  
 Yeah, and you didn't look at the headline.
@@ -3822,9 +3818,7 @@ But the shuttle is
 X-33, actually.
 
 [02:40:43] Caller 48:  
-It is, yes.
-
-And it's made to evacuate mankind from the planet.
+It is, yes. And it's made to evacuate mankind from the planet.
 
 [02:40:48] Art Bell:  
 It is not.

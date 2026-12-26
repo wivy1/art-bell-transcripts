@@ -1309,9 +1309,7 @@ Well, Ezekiel is another perfect instance.
 Oh yeah, yeah, yeah. Something that happened that seemed to be a kind of a close encounter of some sort.
 
 [02:10:28] Caller 8 (Hobner):  
-Yeah, he was abducted.
-
-So if they're saying that it's Satanism, how come God's prophet was abducted by a Satanist? You know, if they believe you're Satanists?
+Yeah, he was abducted. So if they're saying that it's Satanism, how come God's prophet was abducted by a Satanist? You know, if they believe you're Satanists?
 
 [02:10:40] Whitley Strieber:  
 I think that the assumption is that if it happens to the other guy, it must be Satan. But if it happens to you, it has to be an angel.

@@ -290,9 +290,7 @@ Right.
 So there's no present class of license that would embrace that.
 
 [00:16:57] Art Bell:  
-No.
-
-So it remains an empty, unoccupied frequency for that distance.
+No. So it remains an empty, unoccupied frequency for that distance.
 
 [00:17:02] Rodger Skinner:  
 Correct. Now, under the current rules, you have to protect not only the channel you're on. Let's give an example. Let's say you're on 96.3, for instance.
@@ -1179,9 +1177,7 @@ Well, no, I'm sorry. I wish I could help you out, but I don't. I can't. No, I ca
 Hello, Art. Super Dave Anchorage, Alaska.
 
 [00:56:32] Art Bell:  
-Hello, Super Dave.
-
-How are you doing?
+Hello, Super Dave. How are you doing?
 
 [00:56:34] Caller 11 (Super Dave):  
 Pretty good, pretty good. Last time I talked to you, you were up here in KENI last summer.

@@ -1597,9 +1597,7 @@ But Art, thank you very much. And I work for Ford Motor Company, and these guys 
 That's super.
 
 [01:18:46] Caller 19 (Wendy):  
-And thank you very much for your program. We really need something like this.
-
-I love the format.
+And thank you very much for your program. We really need something like this. I love the format.
 
 [01:18:51] Art Bell:  
 Take care. It is an open, different kind of format, and we don't concentrate on any single thing here, as you must well know. You've been listening for a while now. First-time caller line, you're on the air. Hello.

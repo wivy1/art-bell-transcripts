@@ -143,9 +143,7 @@ Thank you for asking that question, caller. I'll always remember Charles.
 And what is your birthday, sir?
 
 [00:26:28] Richard C. Hoagland:  
-In April.
-
-You want the exact date?
+In April. You want the exact date?
 
 [00:26:30] Caller 1 (Robert):  
 The day, please.

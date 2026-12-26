@@ -3099,9 +3099,7 @@ It's easy to use something like O.J. and Menendez boys, and you know stuff like 
 Well, it's not exactly. Look, the public will talk about what they're interested in. There are some talk shows that are stuck on O.J. like a bad dream. I'm not one of them.
 
 [02:32:40] Caller 34:  
-I know.
-
-I didn't really want to infect your show with it. I just wanted to make it clear that that's all that's about.
+I know. I didn't really want to infect your show with it. I just wanted to make it clear that that's all that's about.
 
 [02:32:48] Art Bell:  
 All right. Well, you did. Thank you. I don't even want- I don't want to talk about it. I don't care. All right. I will read you one thing that I think is relevant if I can find it about O.J. here. One thing that I think is relevant. Yeah, here it is. See if you agree with this, because I do. All right. Concerning the recent civil lawsuits against O.J. Simpson, which the jury awarded a total of $33.5 million for the plaintiffs, over the last several nights, I recalled a statement that you once made. Quote: "There are many different prisons in one's life." End quote. Yes, I said that. It may be true in Mr. Simpson's situation that civil prison, consisting of losing all of his assets, endorsement income, and future appearances in Naked Gun sequels, will prove worse than spending time in the pokey. Furthermore, even though he'll be free to walk the streets, he'll probably be shunted like a leper. I feel that two wrongs have been mitigated, but I believe also that the Juice has placed himself in the worst prison of all. Mark. And you know what? I agree with it. First-time caller line, you're on the air.

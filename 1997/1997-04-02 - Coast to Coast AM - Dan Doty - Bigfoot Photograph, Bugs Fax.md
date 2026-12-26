@@ -128,9 +128,7 @@ But not very far.
 Not very far.
 
 [00:05:54] Dan Doty:  
-Ace went back to his house to get some sound equipment, something to amplify sound with.
-
-While he's inside, I'm outside waiting.
+Ace went back to his house to get some sound equipment, something to amplify sound with. While he's inside, I'm outside waiting.
 
 [00:06:01] Art Bell:  
 Yeah.

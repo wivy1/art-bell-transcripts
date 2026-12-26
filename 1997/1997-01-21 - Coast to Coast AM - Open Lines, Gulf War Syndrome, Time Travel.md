@@ -4107,9 +4107,7 @@ Yes, he did.
 Okay. Second question: Can reverse speech work in the third person? Do you think?
 
 [02:42:26] Art Bell:  
-No, I don't. No, I don't think so.
-
-Now it has to come from the person expressing the emotions and the feelings.
+No, I don't. No, I don't think so. Now it has to come from the person expressing the emotions and the feelings.
 
 [02:42:34] Caller 58:  
 Okay, I understand. And if you're having- last question, if you're having an out-of-body experience and for some reason your body got jarred or awakened, could you lose your soul or consciousness or whatever's out there? Could that be separated from you?

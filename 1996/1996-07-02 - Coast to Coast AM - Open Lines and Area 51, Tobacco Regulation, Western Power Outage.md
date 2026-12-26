@@ -2079,9 +2079,7 @@ So- In other words, it's not his fault.
 So we can't really hold the 80 or 90% figure against him.
 
 [02:08:56] Caller 38 (Tom):  
-Yeah, I mean, eighty ninety percent of the time he's lying.
-
-You know, but he's a pathological liar.
+Yeah, I mean, eighty ninety percent of the time he's lying. You know, but he's a pathological liar.
 
 [02:09:02] Art Bell:  
 Yeah, that's right.

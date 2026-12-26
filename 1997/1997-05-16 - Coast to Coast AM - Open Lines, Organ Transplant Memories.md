@@ -3218,9 +3218,7 @@ Even though you have not. So that that that if if if that is a riddle, that is t
 Right, and that's what I thought it was.
 
 [02:52:15] Art Bell:  
-All right. Well, let's hear.
-
-I'll hear one more from you.
+All right. Well, let's hear. I'll hear one more from you.
 
 [02:52:17] Caller 34 (Joe):  
 Okay, the second one is: learn to see beyond the end of your nose, and you shall know the ways of life.
