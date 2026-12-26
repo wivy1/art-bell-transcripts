@@ -379,7 +379,7 @@ Well, yeah. What happened was my memory told me that there was a doctor, vague-l
 
 And the next day, I had this little scab on my arm, and it healed just very quickly. And there was like what I described to Budd Hopkins my scars. He said, "You have any unusual scars?" And I described mine as looking like craters on the moon. And I said, "Well, I have these little scars, but mine look like little craters on the moon." And this is what, you know, the one on my arm looks like. It's in the photograph and in the book.
 
-And what I did the next day, of course, was I wanted to show my mother. And I went up to my mother and said, "Oh, look, look, look, look! Isn't this neat?" And I want you to see this little hole in my arm. And she wouldn't even look at it. She she became almost hysterical, you know, from my point of view, and refused to look at it. Kind of threw her arms up and just got away from me as fast as she could.
+And what I did the next day, of course, was I wanted to show my mother. And I went up to my mother and said, "Oh, look, look, look, look! Isn't this neat?" And I want you to see this little hole in my arm. And she wouldn't even look at it. She became almost hysterical, you know, from my point of view, and refused to look at it. Kind of threw her arms up and just got away from me as fast as she could.
 
 [00:35:20] Art Bell:  
 Wow, how odd!

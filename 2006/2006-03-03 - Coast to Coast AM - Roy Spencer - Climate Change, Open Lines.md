@@ -1543,7 +1543,7 @@ Well, when I was 14 years old, I was abducted with two other my friends in Portl
 Why not?
 
 [01:56:45] Caller 13:  
-Well, because it would be really hard to put it in the emotional human terms. I mean, I could explain a little bit of it, but one of them they they gave us a couple warnings.
+Well, because it would be really hard to put it in the emotional human terms. I mean, I could explain a little bit of it, but one of them they gave us a couple warnings.
 
 [01:56:55] Art Bell:  
 So it wasn't just you.

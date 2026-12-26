@@ -1040,7 +1040,7 @@ Anyway, let's go on, Art.
 Let us do that. Now, There have been many studies in which rats have been put together in a tight little area. Inevitably, they end up killing each other, eating each other alive, behaving very badly indeed. Our world population, though the planet can hold many people, I'm not sure it can support many people, and we have many, many, many people. What is your position on birth control?
 
 [01:33:46] Malachi Martin:  
-Well, I'll tell you, first of all, I think that the phrase sustainable development is susceptible of a decent explanation. I mean, I'm sure Hitler would also use sustainable development in a completely different sense, and Stalin would too. I think we we people can use it in a good sense. As regards birth control or the control of population, I'd rather put it in the general plane.
+Well, I'll tell you, first of all, I think that the phrase sustainable development is susceptible of a decent explanation. I mean, I'm sure Hitler would also use sustainable development in a completely different sense, and Stalin would too. I think we people can use it in a good sense. As regards birth control or the control of population, I'd rather put it in the general plane.
 
 [01:34:15] Art Bell:  
 Right.

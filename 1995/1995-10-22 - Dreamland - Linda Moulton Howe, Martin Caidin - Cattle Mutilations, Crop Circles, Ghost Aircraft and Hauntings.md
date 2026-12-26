@@ -604,7 +604,7 @@ Yes.
 I would think any pilot would think several times before trying to ram anything in the middle of the air. What'd you try to ram?
 
 [01:04:30] Martin Caidin:  
-We saw a disc that was glowing during the day, and it seemed to be transparent to some extent. And then one of the discs, discs I investigated over Washington D.C. was one that had been driving the people crazy up there. They they tracked it on radar. They had visuals. They had photographs. And one pilot flying an F-94C Starfire said, "To hell with this." He went to afterburner and he rammed it and flew right through it. All the instruments in the airplane jumped, and he flew right through it as it was nothing more than a picture of a television screen being shown on the clouds. So I tried it. If this guy could get away with it, I figured I'd take a chance on that too.
+We saw a disc that was glowing during the day, and it seemed to be transparent to some extent. And then one of the discs, discs I investigated over Washington D.C. was one that had been driving the people crazy up there. They tracked it on radar. They had visuals. They had photographs. And one pilot flying an F-94C Starfire said, "To hell with this." He went to afterburner and he rammed it and flew right through it. All the instruments in the airplane jumped, and he flew right through it as it was nothing more than a picture of a television screen being shown on the clouds. So I tried it. If this guy could get away with it, I figured I'd take a chance on that too.
 
 [01:05:13] Art Bell:  
 Makes sense.

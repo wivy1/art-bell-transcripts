@@ -1347,7 +1347,7 @@ No, no, no, no. That's absolutely not the message. That's because I mean it come
 Yeah, but what goes around comes around is really based on a faith in something beyond.
 
 [01:55:35] Matthew Alper:  
-Well, I wasn't really saying it as if like you know there's any meaning behind it, but really just that if you hurt another, not because it's fated, not because you're being punished, but just because the way we are made as a social organism, we have to operate as a whole. You know, united we stand, divided we fall. We we are an organism. But
+Well, I wasn't really saying it as if like you know there's any meaning behind it, but really just that if you hurt another, not because it's fated, not because you're being punished, but just because the way we are made as a social organism, we have to operate as a whole. You know, united we stand, divided we fall. We are an organism. But
 
 [01:55:57] Art Bell:  
 Wouldn't there arguably be more people who would say, why should I work? Why should I care about anything society says I should care about? Why shouldn't I rob a bank or do something else that I get away with?

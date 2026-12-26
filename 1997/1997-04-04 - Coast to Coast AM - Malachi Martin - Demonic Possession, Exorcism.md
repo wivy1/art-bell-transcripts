@@ -2333,7 +2333,7 @@ Hold on, caller, hold on.
 Wait a moment. You say that the modern astronomers say that the universe is teeming with intelligent life. Why astronomer says that?
 
 [03:01:50] Caller 10 (Bill):  
-I'm not saying they they know that as a fact. They would say almost certainly is.
+I'm not saying they know that as a fact. They would say almost certainly is.
 
 [03:01:55] Malachi Martin:  
 They're not even saying it.

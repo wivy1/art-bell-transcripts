@@ -294,7 +294,7 @@ Yeah,
 Yeah, barely detectable speck.
 
 [00:29:00] Chet Snow:  
-That's right. And at the same time, it's a speck. And yet, what she was saying was that one outside of the body can fill all of that in in an instant of thought, and that that I guess is something like knowing the mind of God, you might say. She, she, by the way, was a Methodist and then a Baptist. She was a daughter of a Methodist preacher and married the son of a Baptist minister. So that gives you some concept of where she started out from.
+That's right. And at the same time, it's a speck. And yet, what she was saying was that one outside of the body can fill all of that in in an instant of thought, and that that I guess is something like knowing the mind of God, you might say. She, by the way, was a Methodist and then a Baptist. She was a daughter of a Methodist preacher and married the son of a Baptist minister. So that gives you some concept of where she started out from.
 
 [00:29:28] Art Bell:  
 Well, there are a number of things that I don't understand about the kind of work you do. In other words, if she was conscious and aware after death, then at some point we move from that to another life.

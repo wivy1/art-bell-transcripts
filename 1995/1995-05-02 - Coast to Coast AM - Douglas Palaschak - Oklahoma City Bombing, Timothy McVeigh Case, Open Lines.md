@@ -2256,7 +2256,7 @@ Well, now she's pursuing a singing career.
 Singing?
 
 [02:12:20] Caller 39 (James):  
-She, she did a vocal song with some other lady, and she's dedicating it to the people in Oklahoma.
+She did a vocal song with some other lady, and she's dedicating it to the people in Oklahoma.
 
 [02:12:28] Art Bell:  
 Is, wow. Well, I guess Tonya will eventually find her calling. Yeah. Thank you very much for the call. I've been wanting to interview. I still want to interview Tonya. I don't know why she won't come on this program, but. that's life.

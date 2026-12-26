@@ -2445,7 +2445,7 @@ I guess you could call me a bit of an amateur theorist, and you know, your guest
 Good questions. All
 
 [02:16:22] Jan Newcombe Hodges:  
-Yeah, it's a great question. All the we're not measuring the frequencies themselves. What we're doing is saying this is where it's going to go. We, we know that, like hydrogen, we know that it starts at 0.302 ektahertz. Okay. The bandwidth goes up to 0.5, which tritium H3 begins at, and that's the bandwidth basically hydrogen. So the 0.3 up to the 0.5, then we get into the alpha particle separation, which is 0.9 nanometers.
+Yeah, it's a great question. All the we're not measuring the frequencies themselves. What we're doing is saying this is where it's going to go. We know that, like hydrogen, we know that it starts at 0.302 ektahertz. Okay. The bandwidth goes up to 0.5, which tritium H3 begins at, and that's the bandwidth basically hydrogen. So the 0.3 up to the 0.5, then we get into the alpha particle separation, which is 0.9 nanometers.
 
 [02:16:50] Art Bell:  
 Wow.

@@ -3369,7 +3369,7 @@ Yeah, it was a repeat yesterday.
 Yeah, fine.
 
 [03:06:01] Caller 44:  
-Anyway, you know, when people point out that it should be made legal because you know it would be less expensive, we wouldn't have to, and we make money off of it from the revenues if we tax it and all that, they they fail to realize the fact that we're going to end up paying for all those people that go into hospitals on drug overdoses and stuff like that.
+Anyway, you know, when people point out that it should be made legal because you know it would be less expensive, we wouldn't have to, and we make money off of it from the revenues if we tax it and all that, they fail to realize the fact that we're going to end up paying for all those people that go into hospitals on drug overdoses and stuff like that.
 
 [03:06:32] Art Bell:  
 Of course, of course. Just thank you. Just the way we pay for, for example, $100 billion in lost productivity because of alcohol. Imagine if we were to add the drugs. No, that caller is correct. All right. Listen to this. "At the request of the Merlin Group, I..." By the way, this what you what I'm about to read to you comes from Doctor C. M. Milroy, senior lecturer in forensic pathology at the University of Sheffield, and he viewed the film from which the stills that are going to go into our newsletter come.

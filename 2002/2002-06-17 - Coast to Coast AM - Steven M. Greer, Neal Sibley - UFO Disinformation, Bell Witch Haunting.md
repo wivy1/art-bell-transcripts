@@ -960,7 +960,7 @@ Yeah.
 Confess it, not have it told. Oh my God.
 
 [01:22:15] Neal Sibley:  
-Now, probably the strangest and the most bizarre event, it, I think, and of course, it did just about everything. But there was a visitor from England. He was, was. They, they never gave his name because he didn't want to be revealed. But anyhow, he stayed for about three months, and this thing really seemed to like him. And it told him, it said, "You have a a mother and brother in England. Give me a message, and I will deliver it in your voice." And he said, "I'll be back in a few minutes." So, after a few minutes, it comes back and it gives a message to him in his mother's voice, basically said, "Son, we don't know what you're doing over there, but we just had the most disturbing incidents. Please come home or quit and come home."
+Now, probably the strangest and the most bizarre event, it, I think, and of course, it did just about everything. But there was a visitor from England. He was, was. They never gave his name because he didn't want to be revealed. But anyhow, he stayed for about three months, and this thing really seemed to like him. And it told him, it said, "You have a a mother and brother in England. Give me a message, and I will deliver it in your voice." And he said, "I'll be back in a few minutes." So, after a few minutes, it comes back and it gives a message to him in his mother's voice, basically said, "Son, we don't know what you're doing over there, but we just had the most disturbing incidents. Please come home or quit and come home."
 
 [01:22:56] Art Bell:  
 My God.

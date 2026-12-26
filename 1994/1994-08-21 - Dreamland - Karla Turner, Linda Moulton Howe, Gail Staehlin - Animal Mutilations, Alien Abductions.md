@@ -332,7 +332,7 @@ And I contacted my therapist the next morning and said, "You know, my husband re
 
 When he went back and looked, he recalled bits and pieces of what seemed to have been an abduction by non-human little creatures when he was only 11 months old on a trip in the car with his father, and he had never remembered this at all, anything about this ever.
 
-And his parents came from several states away to visit the next month, and we did have a chance to ask them about the situation as he remembered it, without telling them, you know, what he had remembered. And it was confirmed in a number of ways that, yes, the trip had been made under exactly those circumstances in that area at precisely that time. We- we pinpointed the day it happened because it was a memorable event because his father and he were almost two hours later returning from a very short errand that they were supposed to run for business than they should have been, and had no explanation.
+And his parents came from several states away to visit the next month, and we did have a chance to ask them about the situation as he remembered it, without telling them, you know, what he had remembered. And it was confirmed in a number of ways that, yes, the trip had been made under exactly those circumstances in that area at precisely that time. We pinpointed the day it happened because it was a memorable event because his father and he were almost two hours later returning from a very short errand that they were supposed to run for business than they should have been, and had no explanation.
 
 [00:24:27] Art Bell:  
 All right, this was in 1987, and this kind of launched you into an investigation of the entire phenomenon.
@@ -634,7 +634,7 @@ Certainly, if they had been interacting with our species for a long, long time, 
 Sure, they would use them.
 
 [00:47:56] Karla Turner:  
-Wherever they come from, if they came from another planet, if they came from another dimension, if they came from a dimension parallel to ours on this planet, those are all possibilities because we don't have any answers. And they certainly behave as if they dimensional hop. In a sense, they manipulate dimension. They, they manipulate time. There's no doubt about that. And their physical activities, as we've observed them, show they've manipulate spatially.
+Wherever they come from, if they came from another planet, if they came from another dimension, if they came from a dimension parallel to ours on this planet, those are all possibilities because we don't have any answers. And they certainly behave as if they dimensional hop. In a sense, they manipulate dimension. They manipulate time. There's no doubt about that. And their physical activities, as we've observed them, show they've manipulate spatially.
 
 [00:48:19] Art Bell:  
 All right. In your book, Taken, you go into eight separate cases.

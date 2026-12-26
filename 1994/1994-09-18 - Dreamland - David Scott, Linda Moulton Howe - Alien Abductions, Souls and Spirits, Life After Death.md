@@ -316,7 +316,7 @@ At what frequency, David?
 If I knew that, I wouldn't be talking to you right now.
 
 [00:33:46] Art Bell:  
-Now, there you are. I was going to say, like, like Dan Rather, people are going to be stopping you on the street saying, "What's the frequency?" This is true. So we- we don't really know, but you believe that at some level it- it vibrates at a frequency.
+Now, there you are. I was going to say, like, like Dan Rather, people are going to be stopping you on the street saying, "What's the frequency?" This is true. So we don't really know, but you believe that at some level it- it vibrates at a frequency.
 
 [00:34:03] David Scott:  
 Well, you see, what happens is is that when you come here to Earth, you come here with a certain agenda. To- it's personal for each individual who's ever lived, who is living now, who will live in the future. You come here with a certain agenda, and that agenda primarily is to create your own spirituality, to- to progress spiritually. And as you progress spiritually, you raise your vibrational level just a little bit, and just a little bit more, and just a little bit more, and then eventually you're going to be able to see around you the spirits that are tied to this Earth, or you're going to be able to receive direct communication from your spiritual servers or your heavenly father. And you're going to be a clear conduit in that regard. Yes, everything vibrates that way.
@@ -389,7 +389,7 @@ A New Age type of thing?
 New Age, yeah.
 
 [00:38:52] David Scott:  
-Ah, geez, I have a real problem with that. Yes, New Age philosophy and New Age thought is truly the popular thing now, and specifically, it's popular for people who want to justify- Oh, I'm trying to say this in a nice way. Trying to justify their current lifestyle. Instead of calling on their Heavenly Father, they- they call on the universal intelligence. Instead of following after one perfect man, they say, you know, "You create your own reality," and everyone, you know, there- there are great teachers throughout the world: Buddha, Gandhi, you know, all these things.
+Ah, geez, I have a real problem with that. Yes, New Age philosophy and New Age thought is truly the popular thing now, and specifically, it's popular for people who want to justify- Oh, I'm trying to say this in a nice way. Trying to justify their current lifestyle. Instead of calling on their Heavenly Father, they call on the universal intelligence. Instead of following after one perfect man, they say, you know, "You create your own reality," and everyone, you know, there- there are great teachers throughout the world: Buddha, Gandhi, you know, all these things.
 
 [00:39:40] Art Bell:  
 So it's interesting, then. You accept some New Age philosophy, but you don't embrace it to the exclusion of more traditional beliefs. You mix them together, sort of.

@@ -2552,7 +2552,7 @@ And if they're saying that you only have the right to possess a gun but not to o
 Correct?
 
 [02:14:34] Caller 32 (Mark):  
-Where you said that it was a states' rights issue. Well, the Supreme Court has said that on several occasions. They they said it in the case of Twining versus New Jersey, which anybody who goes to the law library can find, Volume Two Eleven of the U.S. Supreme Court Reporter, and they quote the case of Presser versus Illinois, where the Supreme Court said that that the Second Amendment does not apply to a Fourteenth Amendment U.S. citizen. They said very clearly that the state can take that right away from you if they want to, but the federal government can only take it away from U.S. citizens. They can't take it away from state citizens.
+Where you said that it was a states' rights issue. Well, the Supreme Court has said that on several occasions. They said it in the case of Twining versus New Jersey, which anybody who goes to the law library can find, Volume Two Eleven of the U.S. Supreme Court Reporter, and they quote the case of Presser versus Illinois, where the Supreme Court said that that the Second Amendment does not apply to a Fourteenth Amendment U.S. citizen. They said very clearly that the state can take that right away from you if they want to, but the federal government can only take it away from U.S. citizens. They can't take it away from state citizens.
 
 [02:15:14] Art Bell:  
 Right. I've got you, sir. Thank you, and I'm familiar with the argument. Once again, I'm holding our toll-free line right now for a place called Green River, Wyoming. If that's where you are, Green River, Wyoming, then call us at 1-800-618-8255. If not, please hold off on the toll-free line. Hi, where are you calling from, please?

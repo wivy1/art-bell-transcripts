@@ -2507,7 +2507,7 @@ Yeah, they're a techno group.
 No.
 
 [03:22:57] Caller 27 (Jessie):  
-And it's an amazing, amazing version of that song, and they they took it to a whole new level.
+And it's an amazing, amazing version of that song, and they took it to a whole new level.
 
 [03:23:02] Art Bell:  
 I love that. That song.

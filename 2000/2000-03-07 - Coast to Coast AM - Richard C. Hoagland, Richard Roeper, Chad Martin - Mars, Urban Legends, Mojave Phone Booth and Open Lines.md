@@ -1634,7 +1634,7 @@ Now I believe you actually have hit on one that Richard wrote about.
 Yeah, really.
 
 [01:47:30] Richard Roeper:  
-Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
+Yeah, that's a good one. The Love Rollercoaster Death Scream, which actually is also mentioned in the movie Urban Legend. One of the characters is telling a girl this story, and the funky hit from the '70s, Love Rollercoaster, does have this very eerie, high pitched scream at one point on it. And the rumor, you know, these things get so detailed. It was supposedly the woman who actually appears on the cover of the album, dripping in honey, and she supposedly had suffered some burns from from the modeling session, and she was so mad that she showed up enraged and showed up at the studio, wielding a knife, and then was disarmed and stabbed to death herself by the manager of the group. And they loved the sound of her death so much they supposedly put it on the song. And of course, none of this is true.
 
 [01:48:14] Caller 5 (Charles):  
 Oh, it's not true.
@@ -2894,7 +2894,7 @@ Well, both of them are kind of crazy.
 Oh yeah.
 
 [02:49:13] Art Bell:  
-And so they're fun to have on the air. I mean, they're just you know they there's some about country people. You know, they they lead the hard life.
+And so they're fun to have on the air. I mean, they're just you know they there's some about country people. You know, they lead the hard life.
 
 [02:49:20] Caller 12 (Ray):  
 Huh. Oh, and one more thing here. Can you give me that web page for Desert Chad?

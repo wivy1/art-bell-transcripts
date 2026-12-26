@@ -1040,7 +1040,7 @@ And this guy shows up and he's like dressed all in white. It's almost like a uni
 Yes.
 
 [00:33:00] Caller 6 (Bob):  
-I kind of recognized him at the after the conversation, and and I think it was me, but he asked me a lot of questions. He he knew everything.
+I kind of recognized him at the after the conversation, and and I think it was me, but he asked me a lot of questions. He knew everything.
 
 [00:33:14] Art Bell:  
 Oh, that's really intriguing. So in other words, your older self from the future or a future came and met you.

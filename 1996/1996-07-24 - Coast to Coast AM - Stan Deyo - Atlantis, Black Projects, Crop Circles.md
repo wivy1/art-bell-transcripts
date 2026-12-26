@@ -1416,7 +1416,7 @@ Well, I'm not aware of them. If they are, I think they do their fair share of ce
 What about scientific literature that's out on the edge?
 
 [01:36:18] Stan Deyo:  
-Oh, we have heaps of it. Nexus magazine here that I write in is oh they they publish alternate health, cancer cures, technology of you know free energy things. Hey, while we're on that subject, quickly, did you ever see that the video that guy over in California, Steve something, that had that that free energy coil?
+Oh, we have heaps of it. Nexus magazine here that I write in is oh they publish alternate health, cancer cures, technology of you know free energy things. Hey, while we're on that subject, quickly, did you ever see that the video that guy over in California, Steve something, that had that that free energy coil?
 
 [01:36:38] Art Bell:  
 Oh yes, oh yes. Did you see it? As a matter of fact, the Tesla conference is going on now in Colorado. Stan, Stan, here's one for you. Stan is correct. This is from David. There is a difference in the amount of photons released now by the sun. The comet Hale-Bopp will reach its closest point at 0.92 astronomical units in four of 97. It is proposed that carbon monoxide is the driver of the optical activity of the comet. The solar wind has changed. Look at the comet Hayutaki. It is emitting X-rays due to the acceleration of photons from the solar wind.

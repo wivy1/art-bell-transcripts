@@ -1173,7 +1173,7 @@ And he was referring to a group called the State. I don't know if you've heard o
 I see,
 
 [01:33:48] Caller 18 (Charles):  
-And it's an all-white group, and they he recommended to them apparently. It's an article about the group and details in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
+And it's an all-white group, and they he recommended to them apparently. It's an article about the group and details in the article. You recommended to them that they get a black member for ratings, and they asked him why, and he said, "Well, it's important to the late night demographic because there's three reasons why why black people is important to late night demographic. The first would be that black people have nowhere to go in the in the morning, so they can stay up late watching something like this. The second would be that, that CBS - that CBS is, it's free."
 
 [01:34:33] Art Bell:  
 Why isn't that just? Why isn't that just as true of white people?

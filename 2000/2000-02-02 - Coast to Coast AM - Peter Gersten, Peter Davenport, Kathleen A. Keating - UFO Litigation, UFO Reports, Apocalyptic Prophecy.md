@@ -1555,7 +1555,7 @@ It's exactly correct. In fact, that's you took the words right out of my mouth. 
 Kathleen, for many of us, it's very difficult to think of God, and this may be just modern conditioning and the new age wave that has washed over so many, probably including myself. But it's hard to think of God as a jealous, powerful, angry, vengeful God who would do what we're talking about right now. It's just hard to think of God that way.
 
 [01:35:55] Kathleen A. Keating:  
-I don't think that God is God is capable of that. I think He's a very loving God, first and foremost, but he is also just. And there are so many horrors and abominations on earth right now, through abortion and whatever, wars, people that are into drugs, whatever it may be. We have turned away from God. It isn't God that's doing this. We've brought it on ourselves. God has given us, as I said, he he lets you know that he's going to give you a major correction, and he gives you time to change to come back to him. In fact, aren't some of the weather that you've been writing about
+I don't think that God is God is capable of that. I think He's a very loving God, first and foremost, but he is also just. And there are so many horrors and abominations on earth right now, through abortion and whatever, wars, people that are into drugs, whatever it may be. We have turned away from God. It isn't God that's doing this. We've brought it on ourselves. God has given us, as I said, he lets you know that he's going to give you a major correction, and he gives you time to change to come back to him. In fact, aren't some of the weather that you've been writing about
 
 [01:36:31] Art Bell:  
 Yes

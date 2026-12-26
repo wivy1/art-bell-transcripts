@@ -332,7 +332,7 @@ It's just-
 All right. She said-
 
 [00:31:40] Caller 3 (Joe):  
-She came out and said, "It was nice to see a successful motorcade in Dallas for a change." And she she honestly said it, and I don't know if she had been thinking it up for a while or if it was just like a spur of the thing that she thought would be funny, but it was really hilarious. I'll try and get a copy of the tape. And
+She came out and said, "It was nice to see a successful motorcade in Dallas for a change." And she honestly said it, and I don't know if she had been thinking it up for a while or if it was just like a spur of the thing that she thought would be funny, but it was really hilarious. I'll try and get a copy of the tape. And
 
 [00:32:01] Art Bell:  
 Well, there are hilarious things that occur on a live radio and television, and that's why I like this program.

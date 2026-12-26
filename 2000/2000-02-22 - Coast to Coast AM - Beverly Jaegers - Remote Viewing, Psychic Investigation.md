@@ -2849,7 +2849,7 @@ Well, well, the thing that is, he said they went up. He had the actual recording
 Did you hear it?
 
 [02:27:59] Caller 18 (Debbie):  
-Yes, I did. He he said that he came upon this thing that would look like a big black triangle, and it was as big as a football field. It scared the bejesus out of him.
+Yes, I did. He said that he came upon this thing that would look like a big black triangle, and it was as big as a football field. It scared the bejesus out of him.
 
 [02:28:14] Art Bell:  
 This is an F sixteen pilot.

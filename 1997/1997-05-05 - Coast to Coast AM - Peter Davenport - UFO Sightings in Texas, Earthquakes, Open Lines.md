@@ -1087,7 +1087,7 @@ Any idea why they don't make mouse flavored cat food?
 Well, yes, I was thinking about that after you talked about it. Really? Seriously, I think the dogs actually probably don't, or the mice, or the cats probably don't like the taste of a mouse, they just like to play with them.
 
 [01:09:47] Art Bell:  
-Well, there's a lot to be said for that point of view. I appreciate your call, and she's really right because when my cat chases a mouse, and he's found a couple for me. The only thing he does is like he chases it, and then he lays on it to keep it in one place, and it finally wiggles out, runs, and he runs and lays down on it again. But he didn't kill it. He he never kills him. He never eats him. He just chases him. So that lady may have a very good point. East of the Rockies, you're on the air. Good morning.
+Well, there's a lot to be said for that point of view. I appreciate your call, and she's really right because when my cat chases a mouse, and he's found a couple for me. The only thing he does is like he chases it, and then he lays on it to keep it in one place, and it finally wiggles out, runs, and he runs and lays down on it again. But he didn't kill it. He never kills him. He never eats him. He just chases him. So that lady may have a very good point. East of the Rockies, you're on the air. Good morning.
 
 [01:10:20] Caller 20 (Bob):  
 Hi, fellas. This is Bob. I'm a trucker on the Ohio PA line. Listen to you on 1210. That really fills the gap.

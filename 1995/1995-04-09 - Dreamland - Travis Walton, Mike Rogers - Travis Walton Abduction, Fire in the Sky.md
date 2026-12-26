@@ -1152,7 +1152,7 @@ I don't know whether there was some sort of time dilation or contraction effect 
 Maybe, maybe it was your last- it was the last hour before you were actually returned. Maybe you were unconscious for a very long time. I know that in the movie they had- they examined you when you got back, and they said you had not eaten or had anything to drink in five days. Is that accurate?
 
 [00:57:57] Travis Walton:  
-Well, the medical tests are kind of- Yeah, I don't know. I need to look into this, perhaps. But they, they say that if you haven't eaten for five days, that you'll have certain chemicals in your urine that will, you know-
+Well, the medical tests are kind of- Yeah, I don't know. I need to look into this, perhaps. But they say that if you haven't eaten for five days, that you'll have certain chemicals in your urine that will, you know-
 
 [00:58:13] Art Bell:  
 It'll begin to show up in your urine. Yeah.
@@ -1438,7 +1438,7 @@ So in February, first week of February in 1993, just a month and a half before t
 
 And by this time, Cy Gilson had worked to develop equipment and machinery that is unbeatable and is computer-assisted in analysis. And Jerry Black was very convinced that, that the last niche in this investigation was these new polygraph tests. It would, you know, just polish it off.
 
-So we, we finally, reluctantly but finally, agreed to the- to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
+So we finally, reluctantly but finally, agreed to the- to these tests and took them, and Travis, as a matter of fact, took two. He was in there all day long.
 
 [01:13:35] Art Bell:  
 Wow!

@@ -2127,7 +2127,7 @@ Sure.
 And over time, his mom always worried about leaving him there, and he told her, even at a very young age, not to worry because there was always a lady that came and sang to him and rubbed his forehead when he went to sleep at night when his mother wasn't there.
 
 [01:50:59] Caller 17 (Valerie):  
-And as he got older, he would tell his mother that it was his guardian angel. A couple of years ago, they were doing a class project. One of his older brothers was doing a class project, looking through family photos for a family tree. And in the box of photos, Brian picked out this picture and asked his mother how he got the picture of this woman. And she asked him why, and he said, "Well, because this is the lady who sits with me in the hospital." And she she looked at the picture, and it was Brian's great grandmother who had passed away before he was even born.
+And as he got older, he would tell his mother that it was his guardian angel. A couple of years ago, they were doing a class project. One of his older brothers was doing a class project, looking through family photos for a family tree. And in the box of photos, Brian picked out this picture and asked his mother how he got the picture of this woman. And she asked him why, and he said, "Well, because this is the lady who sits with me in the hospital." And she looked at the picture, and it was Brian's great grandmother who had passed away before he was even born.
 
 [01:51:35] Art Bell:  
 Yikes!

@@ -302,7 +302,7 @@ Well, you know, the - oh, the dad.
 Uh-huh.
 
 [00:45:57] Caller 4 (Nomad):  
-Well, he, you know, he, he didn't really want to go and get an abortion. He, he kind of - he was shocked, shocked with it. Shock. You know, I mean, it was this you know sweet little angel, and all of a sudden she comes up to him and says, "Dad, I'm pregnant."
+Well, he, you know, he didn't really want to go and get an abortion. He, he kind of - he was shocked, shocked with it. Shock. You know, I mean, it was this you know sweet little angel, and all of a sudden she comes up to him and says, "Dad, I'm pregnant."
 
 [00:46:11] Art Bell:  
 Uh-huh.
@@ -2143,7 +2143,7 @@ Oh, great! You mean indoctrinates young skulls? How now? How does Charles's anti
 Well, his view is close to that of Clinton's. That is, that police, which you know he would loosely consider himself to be a police person, and the military are the only ones who ought to have guns. That's how it squares.
 
 [03:15:39] Caller 28:  
-Well, I guess they, they never read the Federalist Papers, have they?
+Well, I guess they never read the Federalist Papers, have they?
 
 [03:15:43] Art Bell:  
 Well, probably not.

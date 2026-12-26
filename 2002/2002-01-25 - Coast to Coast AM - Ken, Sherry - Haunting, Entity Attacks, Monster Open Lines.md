@@ -2326,7 +2326,7 @@ Not much,
 No. Yeah, just kidding, buddy. All right, well, listen. I appreciate the story. Do you have any afterthoughts on what you saw, what that was?
 
 [01:59:37] Caller 9 (Albert):  
-No, but I had other phenomenon happen in the same house to where it just we we eventually just moved out of the place. But God, that was the most scariest one of all.
+No, but I had other phenomenon happen in the same house to where it just we eventually just moved out of the place. But God, that was the most scariest one of all.
 
 [01:59:49] Art Bell:  
 Uh huh. Well, it did it for me. Thank you very much. I can only imagine. Of course, everything I own has antennas growing from it, you know my house, my all my cars and the RV. Oh, the RV has a lot of antennas growing from it. And if anything were crunching on my roof, I would react exactly as he did. Maybe. Wildcard line, you're on the air. Hello.

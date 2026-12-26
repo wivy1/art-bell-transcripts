@@ -2606,7 +2606,7 @@ Oh yeah, they got three different kinds. They got a real general medium color re
 When you, yeah, when you looked at it, and when you sit there and look at it, what kind of feeling comes over you?
 
 [02:49:49] Caller 28 (Nick):  
-A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is a pretty amazing sight. And I can't even believe how big this is. I mean, they, they said on the news that this thing-the Earth is one little dot on this page.
+A sheer awesome and power. That's the best way to describe it. And to be honest, I'm not a real religious person, but when I did see that, it did kind of like it looks like almost the hand of God or something like that. That's what I thought. I saw the three fingers, almost like the hand of God, you know, encompassing a star or something. It is a pretty amazing sight. And I can't even believe how big this is. I mean, they said on the news that this thing-the Earth is one little dot on this page.
 
 [02:50:15] Art Bell:  
 Sir, it seems illogical to me that there is not a higher force behind it.

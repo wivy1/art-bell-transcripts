@@ -1395,7 +1395,7 @@ What we're going to do now is pause at the top of the hour, do a little bit of n
 A Friday night, Saturday morning, from the high desert to the nation. This is Coast to Coast AM.
 
 [01:29:35] Art Bell:  
-Get ready. Here comes Open Line Talk Radio. We do not screen calls. We, we don't even know what's coming next. I'm going to give you a couple of things to think about here because there is a lot of news going on for a Saturday morning. Hey, it's the weekend, everybody! But wow, the news.
+Get ready. Here comes Open Line Talk Radio. We do not screen calls. We don't even know what's coming next. I'm going to give you a couple of things to think about here because there is a lot of news going on for a Saturday morning. Hey, it's the weekend, everybody! But wow, the news.
 
 No doubt about it. A legal bombshell. The defense of O.J. Simpson received what is certainly a remarkable boost yesterday when a judge did something that I have never seen a judge do before, and indeed it is confirmed as being very unusual. He went along with a request by Simpson's attorney. He asked members, or queried members, of a grand jury considering an indictment against Simpson for murder if they had been affected by the massive publicity surrounding this case. The answer was yes, and the grand jury was ordered immediately dissolved. Incredibly. So while the case against Simpson goes on, the job of prosecuting just got a lot, lot harder. Attorney Shapiro charged, quote, "prejudicial and improper expressions of personal opinions and uncorrected false and misleading descriptions of evidence uncovered in the investigation of this case." End quote. The judge bought it. The order is done. The grand jury action is ended. The files are sealed permanently.
 
@@ -1566,7 +1566,7 @@ You couldn't miss it. That's right.
 And it strikes me as being very strange. It almost sounds like it could be, it could be a staged phone call. And I say that in just the fact that in the length of time she's on the phone talking to the dispatcher, she doesn't seem really too upset, and, and he's in the back.
 
 [01:56:51] Art Bell:  
-Oh, I don't know where you get that. I mean, she, she was saying, "Look, he's, he's about to come beat the S out of me." You know?
+Oh, I don't know where you get that. I mean, she was saying, "Look, he's, he's about to come beat the S out of me." You know?
 
 [01:56:57] Caller 21 (James):  
 Well, well, no, it's the other call when he was supposedly talking out the back door to the, the person that lived -
@@ -3409,7 +3409,7 @@ Police state empowerment bill, and it will empowerment a police state quite a bi
 Well, if it dies, it's not going to die because it's a police state bill. It's going to die because there are things in it that the Republicans will not swallow and will not allow, and it will be talked to death.
 
 [03:19:33] Caller 45:  
-Well, so far, a couple of appointments have been made in the committee that have have they have not been able to do the committee appointments of, well, they, they just haven't met, and fortunately, and it's very good news that it's not out of committee yet.
+Well, so far, a couple of appointments have been made in the committee that have have they have not been able to do the committee appointments of, well, they just haven't met, and fortunately, and it's very good news that it's not out of committee yet.
 
 [03:20:05] Art Bell:  
 No, and in the way things are going, it may not get out. Thank you.

@@ -789,7 +789,7 @@ Not that kind of prediction.
 I can predict this call is ended.
 
 [01:09:37] Art Bell:  
-So her yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
+So her yeah, that's right. Her question went to absolute naught, and she's obviously not been listening, or she would know that you were not doing those kinds of predictions, west of the Rockies, you're on the air with Doctor Goldberg. Hi.
 
 [01:09:48] Caller 6 (Bonnie):  
 Hi, Art. This is Bonnie from Clear Lake.

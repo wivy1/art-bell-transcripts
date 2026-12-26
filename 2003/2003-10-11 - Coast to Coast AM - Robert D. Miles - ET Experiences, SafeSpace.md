@@ -178,7 +178,7 @@ That's right.
 And there's nothing left for you. That's it.
 
 [00:31:31] Caller 2:  
-You know, I really feel that the crime that's been committed here is that he he failed to be treated adequately because he's been able to perform his job as a talk radio host exemplarily. There's no way that you can. All those days he's been on the air, he wasn't under the influence. He was adequately medicated. The crime he supposedly committed is he chose to medicate himself more than what was prescribed.
+You know, I really feel that the crime that's been committed here is that he failed to be treated adequately because he's been able to perform his job as a talk radio host exemplarily. There's no way that you can. All those days he's been on the air, he wasn't under the influence. He was adequately medicated. The crime he supposedly committed is he chose to medicate himself more than what was prescribed.
 
 [00:31:56] Art Bell:  
 Well, well, he got hooked. He got hooked. I mean, it does happen. He got hooked.
@@ -232,7 +232,7 @@ Well, I don't know, but in the actual physical, in the actual form of a spirit a
 You can't.
 
 [00:35:22] Caller 3 (Walter):  
-And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost passed out when, when he, he thought it was moving.
+And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost passed out when, when he thought it was moving.
 
 [00:35:45] Art Bell:  
 And and well, that actually brings up a pretty interesting subject, sir. And I, you say your friend saw it, and so when you're talking about miracles, then you always have to wonder, I guess a little bit. At least I always have, whether miracles are actually apparent to all, or whether they're visual manifestations that only certain witnesses and people associated with the immediate event see, and that others do not. So you can't know about somebody like this. Oh, by the way, coming up in the next hour, we're going to be interviewing an abductee. I think you know Robert Miles is his name. He doesn't refer to himself as an abductee, but that certainly is what happened to him. And I scheduled this guest myself after he sent me direct information about his experience. He's written a book called *SafeSpace*, which is in part fiction. However, his experience and the experience from which he drew the information to write the book is not. And what you'll be hearing tonight is his personal story. First-time caller line, you are on the air. Hello.

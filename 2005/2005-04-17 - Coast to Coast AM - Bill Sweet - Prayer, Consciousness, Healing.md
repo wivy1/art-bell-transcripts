@@ -1421,7 +1421,7 @@ I do.
 [02:20:02] Bill Sweet:  
 We've talked about it from time to time. Yes, we knew that there were good and bad consequences to this, and it can drive you crazy. In fact, the article that I was mentioned from U.S. News and World Report on this research of the brain.
 
-They they would ask people, "Would you kill your child?" And of course, immediately the brain they would go crazy. No, no, no. Then they gave them a scenario. Well, what about this? What if you were in Germany during World War II, and the Germans were coming in, you were Jewish people,
+They would ask people, "Would you kill your child?" And of course, immediately the brain they would go crazy. No, no, no. Then they gave them a scenario. Well, what about this? What if you were in Germany during World War II, and the Germans were coming in, you were Jewish people,
 
 [02:20:32] Art Bell:  
 And

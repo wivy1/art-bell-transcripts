@@ -581,7 +581,7 @@ I had a friend, a very close friend, who died several years ago, and I went down
 Right?
 
 [00:51:47] Elaine Stevens:  
-And I asked him, "What? Where's your heart? Where's your head? I feel badly that I have my life, and it's obviously going to continue for a while longer than yours. I don't know why you're leaving now, but how do you feel?" And he he said, "My greatest fear is that it will be like when you leave a room and you turn off a light switch.
+And I asked him, "What? Where's your heart? Where's your head? I feel badly that I have my life, and it's obviously going to continue for a while longer than yours. I don't know why you're leaving now, but how do you feel?" And he said, "My greatest fear is that it will be like when you leave a room and you turn off a light switch.
 
 [00:52:15] Art Bell:  
 Yeah.

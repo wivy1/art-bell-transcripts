@@ -1236,7 +1236,7 @@ Well, I'm calling from Salt Lake City, Art.
 Aha, the islands of Salt Lake.
 
 [01:22:42] Caller 11:  
-Well, thank you, and I want to thank Lori for what she's doing tonight and spreading her prophecy. And me and Ma's sitting here in bed. We had a bit of a prophecy ourselves, a bit of a vision. And basically, we came up with the concept that we we can't handle it no more, and we think that the country is a big country, and it's time the country took responsibility for our kids. We're going on welfare, Art, and we think that it's time the country took responsibility for us and our kids and stood up to its responsibilities.
+Well, thank you, and I want to thank Lori for what she's doing tonight and spreading her prophecy. And me and Ma's sitting here in bed. We had a bit of a prophecy ourselves, a bit of a vision. And basically, we came up with the concept that we can't handle it no more, and we think that the country is a big country, and it's time the country took responsibility for our kids. We're going on welfare, Art, and we think that it's time the country took responsibility for us and our kids and stood up to its responsibilities.
 
 That's our vision, and furthermore, Art. I was just wondering if maybe you would want to join us on welfare when people stop working because they're so afraid of everything, meteor showers and all. Maybe they won't be able to afford none of them fancy radios no more, huh?
 

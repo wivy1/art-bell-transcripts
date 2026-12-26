@@ -2268,7 +2268,7 @@ For days. Now that's something that seems a bit unnatural to me, and I'd like to
 Yeah, not, not warm and fuzzy, John.
 
 [02:28:18] John Lear:  
-That's correct. That they- they would not be my idea of warm and fuzzy.
+That's correct. That they would not be my idea of warm and fuzzy.
 
 [02:28:24] Art Bell:  
 John, why do you think so many people, so many ufologists, and people in the various associated fields, I want to present them always as warm and fuzzy. Why? Why?
@@ -2350,7 +2350,7 @@ What it was for, I don't, I don't, I don't know. Some people say it was to elimi
 Well, I know that there was congressional testimony; it's on the record, John. An inquiry of some scientists about whether such a thing could be created that would produce or suppress the human immune system.
 
 [02:32:51] John Lear:  
-Yeah, I've got a copy of that, and that's where they they got their initial $10 million funding to create that.
+Yeah, I've got a copy of that, and that's where they got their initial $10 million funding to create that.
 
 [02:32:57] Art Bell:  
 So that much is at least on the record. All right, on the toll-free line, you're on the air with John Lear. Good morning.
@@ -2712,7 +2712,7 @@ MJ-12, and elaborate on that. Within the MJ-12 intelligence community, there's a
 
 Security clearances work like this: the lowest security clearance you can get is top secret. Above that, there's 28 levels of which is called top secret crypto, and they run through one to twenty-eight, twenty-eight being the highest. Above that, there's 10 names like Umbra, Amber, Ultra, the top being Majestic.
 
-Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They they tell him probably that there's recovered vehicles and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to perform his job.
+Now, the President of the United States has a clearance about top secret crypto seventeen. He doesn't know very much. He doesn't need to know very much. He's kind of a figurehead, so they tell him, you know, a little bit. They tell him probably that there's recovered vehicles and that they maybe have a dead body or so, but he doesn't know the whole story. He doesn't need to know the whole story to perform his job.
 
 [02:49:22] Art Bell:  
 All right, John. This and then we'll go back to the phones from San Clemente, California: "Art, I heard that a nuclear explosion can actually destroy a soul, and I heard Mark McCandless say there is a death ray that can eliminate the soul. Does John know if the soul can die or be destroyed?"

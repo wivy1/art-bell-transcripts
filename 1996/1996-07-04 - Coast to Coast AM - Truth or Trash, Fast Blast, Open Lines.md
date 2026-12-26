@@ -2282,7 +2282,7 @@ To to you know pass them out around this gated community, so my wife and I can g
 I've got you.
 
 [01:39:32] Caller 65 (Eric):  
-So as I fall into the pool, that's the first time I see Rod Stewart, and he comes out in his spiky red hair, and he says, "How can I say this? I can't really say it on the radio." He he basically says, "I bet you feel like a jerk, mate. I bet you feel like a jerk, mate. You know, something like that." I say yeah, and he he ends up giving me his clothes to wear for the rest of the party, and I wear his clothes, and I serve cotton candy to all the little kids. But the story ends up good because I end up, I tell Rod and Rachel that I'm you know going to go home and change my clothes, and I'll bring his clothes back. And I brought the flyers back, and I handed them out around the community.
+So as I fall into the pool, that's the first time I see Rod Stewart, and he comes out in his spiky red hair, and he says, "How can I say this? I can't really say it on the radio." He he basically says, "I bet you feel like a jerk, mate. I bet you feel like a jerk, mate. You know, something like that." I say yeah, and he ends up giving me his clothes to wear for the rest of the party, and I wear his clothes, and I serve cotton candy to all the little kids. But the story ends up good because I end up, I tell Rod and Rachel that I'm you know going to go home and change my clothes, and I'll bring his clothes back. And I brought the flyers back, and I handed them out around the community.
 
 [01:40:16] Art Bell:  
 Did you get anything out of it?

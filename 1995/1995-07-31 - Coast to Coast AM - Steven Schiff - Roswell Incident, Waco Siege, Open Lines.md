@@ -153,7 +153,7 @@ I was meeting with GAO officials on other subjects, and while they were in the o
 I said there ought to be records of all of this, and so I asked the General Accounting Office, still in late 1993, would you be willing to do a, essentially a search for records? And that's what this was all about. It was about the General Accounting Office at my request, trying to find what records exist, if any.
 
 [00:13:44] Art Bell:  
-They, they were receptive to the idea?
+They were receptive to the idea?
 
 [00:13:47] Steven Schiff:  
 Oh, I imagine there was, you know, a little bit of hesitation just because the subject matter was again unusual from a government point of view.

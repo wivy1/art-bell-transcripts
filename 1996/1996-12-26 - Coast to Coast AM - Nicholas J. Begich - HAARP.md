@@ -95,7 +95,7 @@ An amount of energy that again, this is interesting because since we were on whe
 Well, they admit this now.
 
 [00:13:08] Nicholas J. Begich:  
-Yeah, but here's the context in which it occurred: is they didn't know that we had this technical memorandum 195, which is sort of the story on where they wanted to go. And it was an internal planning memorandum. It was 613 pages long, and it wasn't released publicly. And he was confronted on Canadian television by a reporter with the document, and it's clear it's you know where they want it to go and power levels is 100 billion watts and where they are today is again we we don't disagree it's a developmental prototype but we certainly have a different opinion on you know where it goes from here than what they're willing to admit.
+Yeah, but here's the context in which it occurred: is they didn't know that we had this technical memorandum 195, which is sort of the story on where they wanted to go. And it was an internal planning memorandum. It was 613 pages long, and it wasn't released publicly. And he was confronted on Canadian television by a reporter with the document, and it's clear it's you know where they want it to go and power levels is 100 billion watts and where they are today is again we don't disagree it's a developmental prototype but we certainly have a different opinion on you know where it goes from here than what they're willing to admit.
 
 [00:13:45] Art Bell:  
 I'm curious, what did they say when they were confronted with this document? Oh my, where'd you get that?

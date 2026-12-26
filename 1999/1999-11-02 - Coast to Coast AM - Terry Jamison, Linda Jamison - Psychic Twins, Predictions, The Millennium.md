@@ -2765,7 +2765,7 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
+Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
 
 [02:27:34] Art Bell:  
 Sure.

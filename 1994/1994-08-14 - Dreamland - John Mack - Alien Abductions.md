@@ -231,7 +231,7 @@ I wanted to ask him why it is impossible to somehow either audio or videotape re
 All right.
 
 [00:26:42] John Mack:  
-A lot of people have tried to do that. Their question is, you know, why, why don't we have more audio tapes and videotapes? And people try to do that, and, and, you know, it's- they, they will report some buzzing sound or beeping sound, and then you listen to the audio tape, and I'm never quite convinced it's, you know, that, that clear.
+A lot of people have tried to do that. Their question is, you know, why, why don't we have more audio tapes and videotapes? And people try to do that, and, and, you know, it's- they will report some buzzing sound or beeping sound, and then you listen to the audio tape, and I'm never quite convinced it's, you know, that, that clear.
 
 And videotapes. There's one case that Budd Hopkins reports where they had a videotape running all night, and you see people- there's no videotape of the actual abduction, but you see somehow the videotape gets turned off, and you see the people before the abduction, and you see them in a somewhat different relationship or coming back after the abduction, but you never see anything in between.
 

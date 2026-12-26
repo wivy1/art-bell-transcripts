@@ -2086,7 +2086,7 @@ We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art
 [02:22:20] Art Bell:  
 Good morning. It's a dark night out there. This is the annual Halloween program, and it's a good one. Boy, there have been some good stories.
 
-If you want a copy of this program, we can make it available to you, and I can understand you might want to archive this one. You can get a copy of this program by calling 1-800-917-4278. We're getting a lot of faxes already asking about that. Yes, it is one of those that we make available, and they do a very good job of it too. They- they exorcise all of the commercials, and they- they put it on a high-quality tape and get it to you quickly. Indeed, the ordering process has now been speeded up, and we think you will not have trouble getting through because there are a gazillion operators standing by. So, if at any point you decide you want a copy of this program or any guest program we do here, or special program of this sort, the number to call is 1-800-917-4278.
+If you want a copy of this program, we can make it available to you, and I can understand you might want to archive this one. You can get a copy of this program by calling 1-800-917-4278. We're getting a lot of faxes already asking about that. Yes, it is one of those that we make available, and they do a very good job of it too. They exorcise all of the commercials, and they put it on a high-quality tape and get it to you quickly. Indeed, the ordering process has now been speeded up, and we think you will not have trouble getting through because there are a gazillion operators standing by. So, if at any point you decide you want a copy of this program or any guest program we do here, or special program of this sort, the number to call is 1-800-917-4278.
 
 In addition, that is the number you call if you would like to subscribe to our brand-new newsletter called After Dark. Maybe we should call it Beyond the Pale After Dark. 1-800-917-4278 with Visa and Mastercard only.
 
@@ -2211,7 +2211,7 @@ Yes.
 [02:29:39] Caller 33 (Mike):  
 And he described her to his girlfriend, and she said that that was his- that was her grandmother, and she was wearing a pink dress with a bow on it, and she said that's what my grandmother- that's her favorite dress that she wants to be buried in.
 
-And so he told me about this dream. This was a week ago Monday, and two days later, on Wednesday, he- he came into work late, and he says, "Oh, I'm sorry that I'm late. My girlfriend's grandmother just died."
+And so he told me about this dream. This was a week ago Monday, and two days later, on Wednesday, he came into work late, and he says, "Oh, I'm sorry that I'm late. My girlfriend's grandmother just died."
 
 [02:30:16] Art Bell:  
 Wow.

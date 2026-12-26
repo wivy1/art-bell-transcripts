@@ -784,7 +784,7 @@ Well, the same thing other people have done, sir. I was in Las Vegas when the ri
 Well, I have never seen race relations so low in my life since the mid and latter sixties than there are going on right now, and I see neither candidate addressing that issue.
 
 [00:47:02] Art Bell:  
-Well, that's an absolutely fair comment. You're right about that. Neither candidate is addressing this issue. Thank you. And I, you know, he he is correct, And I don't know why race relations are at such a low ab low point right now. I don't know. I really don't know. Why? You tell me. Why? I know that I don't feel it, and maybe that's why I don't understand it. Why should race relations be deteriorating now? Shouldn't they be better? Arguably, after all these years, shouldn't we have sort of reached some new stage of consciousness regarding the way we feel about each other? But apparently not. And race relations are ragged. Why? Wildcard line. You're on the air. Hello.
+Well, that's an absolutely fair comment. You're right about that. Neither candidate is addressing this issue. Thank you. And I, you know, he is correct, And I don't know why race relations are at such a low ab low point right now. I don't know. I really don't know. Why? You tell me. Why? I know that I don't feel it, and maybe that's why I don't understand it. Why should race relations be deteriorating now? Shouldn't they be better? Arguably, after all these years, shouldn't we have sort of reached some new stage of consciousness regarding the way we feel about each other? But apparently not. And race relations are ragged. Why? Wildcard line. You're on the air. Hello.
 
 [00:48:05] Caller 12:  
 Hi. Yeah, I've just seen the report about the Pope and his the talk of the evolution.

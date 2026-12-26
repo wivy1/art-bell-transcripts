@@ -90,7 +90,7 @@ That's fine. I think I appreciate that. What happens to us when we die, Reverend
 [00:09:54] Heber Jentzsch:  
 Well, we come back, Art, and you know that's an interesting concept. I don't not not reincarnation, where the concept people come back as animals or whatever other things. Man, you know, a spiritual being comes back in a body and lives again.
 
-Now, you know, I realize that that sort of goes against a lot of the Western tradition, but it's certainly something which has been billions of people have followed for years and years in the Eastern tradition. So it's more, it's more in the Eastern tradition. You live again, and one has more than one life, and of course, that's kind of interesting too. Because I, again, Mr. Hubbard found this with Dianetics back in 1950, and he he said, "Well, this is a phenomena that people talk about having lived before."
+Now, you know, I realize that that sort of goes against a lot of the Western tradition, but it's certainly something which has been billions of people have followed for years and years in the Eastern tradition. So it's more, it's more in the Eastern tradition. You live again, and one has more than one life, and of course, that's kind of interesting too. Because I, again, Mr. Hubbard found this with Dianetics back in 1950, and he said, "Well, this is a phenomena that people talk about having lived before."
 
 [00:10:42] Art Bell:  
 Yes.

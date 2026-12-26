@@ -1797,7 +1797,7 @@ But I, I am, I, I know.
 Predicting future disaster and hunger and starvation is just a great biz.
 
 [02:14:44] Edward A. Dames:  
-Well, we do good things too. I told you on the last show that we we saved the lives of one of the most prominent physicians in the world.
+Well, we do good things too. I told you on the last show that we saved the lives of one of the most prominent physicians in the world.
 
 [02:14:51] Art Bell:  
 Yes.

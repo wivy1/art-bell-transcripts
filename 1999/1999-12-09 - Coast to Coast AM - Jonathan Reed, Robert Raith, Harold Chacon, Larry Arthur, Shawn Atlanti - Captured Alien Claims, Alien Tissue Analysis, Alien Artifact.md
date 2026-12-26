@@ -203,7 +203,7 @@ Okay.
 Thank you very much.
 
 [00:39:00] Art Bell:  
-You're welcome. Take care. Now, if you ever saw the Seventh Sign, the movie The Seventh Sign, you recall they discussed the guff, and the end days were coming on because the guff was empty. And in the end, the only thing that refreshed the guff, stopped the last days, and the cataclysms that had begun, was this one incredible woman, who gave her life for her child. At that moment of birth, she, she declared her love for her child greater than her love for herself and her will to live, and she gave up her life and thus saved the world, and the guff was refreshed with additional souls. Wildcard line, not a lot of time. You're on the air. Hello. Turn your turn your radio off, please.
+You're welcome. Take care. Now, if you ever saw the Seventh Sign, the movie The Seventh Sign, you recall they discussed the guff, and the end days were coming on because the guff was empty. And in the end, the only thing that refreshed the guff, stopped the last days, and the cataclysms that had begun, was this one incredible woman, who gave her life for her child. At that moment of birth, she declared her love for her child greater than her love for herself and her will to live, and she gave up her life and thus saved the world, and the guff was refreshed with additional souls. Wildcard line, not a lot of time. You're on the air. Hello. Turn your turn your radio off, please.
 
 [00:40:03] Caller 3:  
 Yes, sir.

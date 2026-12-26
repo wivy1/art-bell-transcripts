@@ -1337,7 +1337,7 @@ I see.
 And talked to him just a little bit that day. He appeared to be an intelligent person, what I considered above-average intelligence sometimes. And then he was here in Stanberry. I had calls because people didn't know who he was, a stranger from out of town.
 
 [00:52:24] Art Bell:  
-He, he says he's not particularly welcome in that town now, that a number of people feel as though their appliances may have gone belly up because of his experiments.
+He says he's not particularly welcome in that town now, that a number of people feel as though their appliances may have gone belly up because of his experiments.
 
 [00:52:35] Caller 2 (Tom Hampton):  
 Well, I haven't personally had any comments of that nature. I did hear your earlier part of your broadcast where he browned out the majority of town, which was not right.
@@ -2164,7 +2164,7 @@ Well, what I'd like is if he ever does go to the whole publishing stage, is to s
 But basically, get an overview of, you know, what type of information he's dealing with, what he's doing, what the outcome is, and possibly show it to the public to see if they like it all.
 
 [01:22:54] Art Bell:  
-All right, and that winds into an earlier call. Thank you. We- we will give Michael's number one more time here. You're going to be on the phone a lot, Michael.
+All right, and that winds into an earlier call. Thank you. We will give Michael's number one more time here. You're going to be on the phone a lot, Michael.
 
 Michael, are you take- are- you know, the guy asked, “Are you taking notes?” I mean, are there any notes so that if you stepped into the gap and turned into a French fry, that people could read and see where you went wrong, maybe?
 

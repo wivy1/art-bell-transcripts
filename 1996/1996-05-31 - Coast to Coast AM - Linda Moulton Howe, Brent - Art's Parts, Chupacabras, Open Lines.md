@@ -1764,7 +1764,7 @@ May 10.
 May 10.
 
 [02:35:25] Caller 24:  
-And he says, "I'll just give you a rehearsal here." He he went over it.
+And he says, "I'll just give you a rehearsal here." He went over it.
 
 [02:35:29] Art Bell:  
 But wait a minute, sir.

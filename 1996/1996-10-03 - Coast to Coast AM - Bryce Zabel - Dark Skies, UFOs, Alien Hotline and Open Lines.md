@@ -1118,7 +1118,7 @@ It's so tempting I can't stay away from it. We will be doing, in fact, we have t
 I knew it. I suppose you guys are having fits at the two-week hiatus after just two episodes. How unfair, huh?
 
 [01:17:01] Bryce Zabel:  
-Well, it's nuts, and but on the other hand, I don't necessarily blame NBC because they they wanted to put us on the air and get their new Saturday night lineup launched, so they did the right thing there, and it's I guess it's not their fault that they have to go up against baseball, and I, you know, I guess to their credit, they're not sacrificing us against. Well, I mean, they've got baseball; they have to put it on. So, I think that the one thing that I can say is I don't think NBC will be holding us responsible for having great numbers when we return, and maybe we'll surprise everybody.
+Well, it's nuts, and but on the other hand, I don't necessarily blame NBC because they wanted to put us on the air and get their new Saturday night lineup launched, so they did the right thing there, and it's I guess it's not their fault that they have to go up against baseball, and I, you know, I guess to their credit, they're not sacrificing us against. Well, I mean, they've got baseball; they have to put it on. So, I think that the one thing that I can say is I don't think NBC will be holding us responsible for having great numbers when we return, and maybe we'll surprise everybody.
 
 [01:17:34] Art Bell:  
 Maybe you will indeed. A lot of people be waiting. West of the Rockies, you're on the air with Bryce Zabel. Hi.

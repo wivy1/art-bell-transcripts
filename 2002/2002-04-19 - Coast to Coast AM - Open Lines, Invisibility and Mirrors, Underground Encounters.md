@@ -1970,7 +1970,7 @@ And I'm wondering if that was her ghost, but I just saw the shadow of her footpr
 I wonder if you had been looking directly instead of through that reflection, you would have seen anything at all.
 
 [02:12:46] Caller 24 (Laura):  
-That's what I've always wondered, and they they always said, "Well, you know, you must have got freaked out for whatever reason." But I was calm at the time when I seen it, so afterwards.
+That's what I've always wondered, and they always said, "Well, you know, you must have got freaked out for whatever reason." But I was calm at the time when I seen it, so afterwards.
 
 [02:12:55] Art Bell:  
 No, I'm with you all the way. I hear you. All right, thank you very much. Again, though, I wonder if you had been, if you had had the ability to see directly as well, whether you would have seen it, or if it was only the reflection or the little dip into the beginning of infinity. That's only the beginning of infinity. I'm still somewhat mesmerized by the gentleman calling about the camera into the monitor. That is a trip into infinity, and the higher resolution you would have, as in HDTV or whatever the next step in technology, the further into, in other words, from a pixel point of view, as the resolution increases, the depth into infinity in which you're traveling increases. Right? Wildcard line, you're on the air.

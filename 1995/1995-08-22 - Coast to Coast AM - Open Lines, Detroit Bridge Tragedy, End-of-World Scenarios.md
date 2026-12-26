@@ -1452,7 +1452,7 @@ And the main head fellow who's on the radio every day, who hires at the station,
 I find that hard to believe.
 
 [01:43:01] Caller 19:  
-No, that's what he he said. Yeah, he was very in favor of it, in favor of the person jumping just to clear the traffic. He said they had no right to back up.
+No, that's what he said. Yeah, he was very in favor of it, in favor of the person jumping just to clear the traffic. He said they had no right to back up.
 
 [01:43:10] Art Bell:  
 Well, I refuse to believe somebody would seriously say that.

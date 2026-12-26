@@ -1705,7 +1705,7 @@ All right. So she said what?
 She said, and I she she had absolutely no idea I was talking.
 
 [01:48:23] Art Bell:  
-We we got to get to it, or we're going to lose it. She said what?
+We got to get to it, or we're going to lose it. She said what?
 
 [01:48:27] Caller 20:  
 She said that in a planet that is dense, that they need a they would take an element such that would be very dense, heavily, and try to make it lighter. The thought would never occur to them to take a light metal and go like aluminum and transport in it because they did not have it.

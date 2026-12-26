@@ -957,7 +957,7 @@ Yes, I was.
 All right. What is the story?
 
 [01:12:42] Kevin Randle:  
-Well, it just it was just a gathering that they had in Albuquerque, and there was an op- we we thought we were going to have an opportunity to actually be there, and it just didn't work out for us, given everything else that was going on this week that we had had to do. But we were aware that there was that organization meeting going on in Albuquerque.
+Well, it just it was just a gathering that they had in Albuquerque, and there was an op- we thought we were going to have an opportunity to actually be there, and it just didn't work out for us, given everything else that was going on this week that we had had to do. But we were aware that there was that organization meeting going on in Albuquerque.
 
 [01:13:02] Art Bell:  
 Well, do you know what what were they formed for? What did they do?

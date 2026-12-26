@@ -353,7 +353,7 @@ The point is, is that they couldn't find his tracks anywhere in any of the roads
 Well, now what was his attitude? You said it was sheriff. Now look, you know, our buddy Travis ran out. He got under this flying saucer and it zapped him. That automatically sounds a little suspicious.
 
 [00:25:07] Mike Rogers:  
-Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
+Well, the other two fellows there, the other two policemen, didn't believe it at all, and they don't to this day, I don't think. But the sheriff, it turned out, had had some sort of an encounter himself some time before this, and although he'd never been abducted or anything like that, never even really told us exactly what had happened to him. Something had happened to him some time previous to this that made him somewhat open-minded, but he was pretty sharp anyway. He, you know, he at least took it serious to the extent that he conducted a search and didn't just say, "Ah, you guys leave me alone." You know.
 
 [00:25:43] Travis Walton:  
 Well, they said they could see, you know, the shock and the emotion in these guys' faces. You know, one of the guys was still crying, so they figured something really bad had happened, but maybe not quite what was being said.
@@ -812,7 +812,7 @@ Yeah, he certainly was, and that's the way he approached the makers of the film.
 Ah, so well, this is very interesting. So he decided apparently that he wanted to talk you guys into doing another lie detector test. Is that right?
 
 [00:58:22] Mike Rogers:  
-That's right. He did talk us into it. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they they got that going, and then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
+That's right. He did talk us into it. He talked me into getting Allen Dalis to do it first. Allen Dalis had never actually passed a test, even though I hadn't failed one. And so I got a hold of Allen, and Allen said, "Sure, I'll do that." And so they got that going, and then he wanted me to take one, and I gave in fairly easily. I put up a little bit of fight. My main concern was that wouldn't the new tests sort of say that the old tests weren't valid somehow, you know?
 
 [00:58:52] Art Bell:  
 And actually, as you put it in the book, you had everything to lose and in effect nothing to gain. Exactly. The movie was about to come out.

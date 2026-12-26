@@ -239,7 +239,7 @@ I have seen about eight or nine minutes of the film. I've seen part of the autop
 Sure, I I'd I'd like your take on first the photographs. You've seen them. Do they pretty well coincide with what you saw in the movie, or did you see a different segment?
 
 [00:13:47] Kevin Randle:  
-No, the photographs are clearly from the autopsy scene taken. I guess they they claim in Dallas at, you know, 30 days after after the crash. The photographs are clearly from that segment of the film.
+No, the photographs are clearly from the autopsy scene taken. I guess they claim in Dallas at, you know, 30 days after after the crash. The photographs are clearly from that segment of the film.
 
 [00:14:01] Art Bell:  
 Okay, good. Well, at least we have that established. Now your view of what you saw.
@@ -484,7 +484,7 @@ Mm-hmm. Well, then that's not as much as I had hoped for. In other words, I view
 Oh, well, I mean, I think even people who believe in reincarnation feel that there is another realm beyond the physical where the soul remains for a greater or lesser lesser period of time. That there is a heaven world beyond this one too, and you know that's - it's clear in a lot of the Indian traditions, I mean South Asian traditions, where we get most of us get our reincarnation notions, the idea that you eventually reach reach a point where you don't reincarnate anymore, and then you're presumably hanging out in some heaven world or something like that, that not unlike Western notions of heaven world.
 
 [00:30:14] Art Bell:  
-Okay, well, let's talk about NDEs then, because they they too seem to sort of in a way clash with all of this. In other words, people that have been to death's door or across it, or I don't know if you ever get across it unless you're dead. Maybe you just get to the door, but the classic experience: the white tunnel, the white light, and the tunnel, and the other people who have died, your relatives, people you have loved.
+Okay, well, let's talk about NDEs then, because they too seem to sort of in a way clash with all of this. In other words, people that have been to death's door or across it, or I don't know if you ever get across it unless you're dead. Maybe you just get to the door, but the classic experience: the white tunnel, the white light, and the tunnel, and the other people who have died, your relatives, people you have loved.
 
 [00:30:39] James R. Lewis:  
 Yeah.

@@ -1502,7 +1502,7 @@ There's something I was- fascinated me about what you're talking about. What I w
 Okay, that is a very good question. In fact, it coincides with the fax I've got here, Bob. Hangar 18. Do you or your guest know? Well, I've heard about Hangar 18. I was given to understand the ship or a ship is at Hangar 18 or was and is intact, Don in Wilmington, North Carolina.
 
 [01:29:55] Bob Shell:  
-Well, not according to the cameraman. According to the cameraman, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, it's still there. He, he has not commented about Hangar 18 and possibly has no personal knowledge about this part of the thing, this whole mythology that's been built up later on.
+Well, not according to the cameraman. According to the cameraman, the entire craft was taken to Wright-Patterson and studied and stored there. And as far as he knows, it's still there. He has not commented about Hangar 18 and possibly has no personal knowledge about this part of the thing, this whole mythology that's been built up later on.
 
 [01:30:19] Art Bell:  
 All right, I have. I always thought it was mythology, Bob. But I've got a tape of Mike Murphy in at KCMO in Kansas City, who interviewed Barry Goldwater, and in Barry Goldwater's voice, and I played it several times in the last week. Barry Goldwater says he asked Curt LeMay about Wright-Patterson Air Force Base. General LeMay. General LeMay replied to him in four-letter words that nobody can repeat and said, "Don't you dare ever ask me about this again, ever."

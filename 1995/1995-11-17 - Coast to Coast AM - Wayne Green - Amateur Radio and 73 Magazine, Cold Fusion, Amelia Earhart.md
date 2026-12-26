@@ -659,7 +659,7 @@ So all of a sudden the voice broke in. W2NSD, this is Juliet Yankee One, and it 
 Right.
 
 [00:43:28] Wayne Green:  
-He he said he was going to be in Washington in a few days and would like to meet me, so I went down to Washington and met him at Blair House, and he handed me an envelope with two first class round trip tickets for me and my wife to go to Jordan. He says, "I want you to come over and see what you've done." So we went over, and I met over 400 licensed amateurs, all of them in their teens.
+He said he was going to be in Washington in a few days and would like to meet me, so I went down to Washington and met him at Blair House, and he handed me an envelope with two first class round trip tickets for me and my wife to go to Jordan. He says, "I want you to come over and see what you've done." So we went over, and I met over 400 licensed amateurs, all of them in their teens.
 
 [00:43:54] Art Bell:  
 Wow!

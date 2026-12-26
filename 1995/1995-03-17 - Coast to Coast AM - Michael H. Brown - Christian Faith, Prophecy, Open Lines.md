@@ -716,7 +716,7 @@ Denver. All right.
 [01:08:04] Caller 2:  
 And I used to live up in Jackson, Wyoming, and I ran into a hitchhiker, and I'm not a- I wouldn't call myself a- hate to use the term Bible thumper, but I'm not.
 
-But I picked up a gentleman one day north of Jackson. He was- he, he had very Christ-like features as far as his hair and face. He was wearing a white shirt, tan pants, and sandals. And and I gave him a ride up about five miles to the Jackson airport. He didn't tell me any gloom and doom or anything. He was very quiet.
+But I picked up a gentleman one day north of Jackson. He was- he had very Christ-like features as far as his hair and face. He was wearing a white shirt, tan pants, and sandals. And and I gave him a ride up about five miles to the Jackson airport. He didn't tell me any gloom and doom or anything. He was very quiet.
 
 But, but as he- I let him out at the airport, I said, “You know, do you have- you know, what you need to, to, for- you know, you don't have any baggage?” And he looked at me and he had these really piercing blue eyes, and he said, "I have everything I need right here." And in his hand, he was holding a Bible, and that was strange. I mean, I'm not-
 

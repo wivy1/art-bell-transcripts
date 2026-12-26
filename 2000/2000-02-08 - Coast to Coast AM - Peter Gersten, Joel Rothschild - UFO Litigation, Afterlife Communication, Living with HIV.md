@@ -685,7 +685,7 @@ And you know, and I'd like to tell you about a couple others.
 Please.
 
 [01:07:04] Joel Rothschild:  
-And I, you know, and some of the other ones you might consider a coincidence. Some might be stronger. Some, and and I'm not, you know, there's so many that I don't know where to begin. But I'm going to tell you a small one, and you tell me whether or not you think it's a coincidence or you think it's proof of life after life. One of the things that I've always done is I collect quotes, and I collect quotes for friends. And my quote for Albert was a Benjamin Franklin quote: "Best friends are one soul in two bodies." He he copied me at everything in life. I got a Harley. He got a Harley. I got a tattoo. He got a tattoo. So he found the quote for me. It was an ancient Chinese proverb: Meeting is the beginning of parting. Very sad quote. Hated the quote.
+And I, you know, and some of the other ones you might consider a coincidence. Some might be stronger. Some, and and I'm not, you know, there's so many that I don't know where to begin. But I'm going to tell you a small one, and you tell me whether or not you think it's a coincidence or you think it's proof of life after life. One of the things that I've always done is I collect quotes, and I collect quotes for friends. And my quote for Albert was a Benjamin Franklin quote: "Best friends are one soul in two bodies." He copied me at everything in life. I got a Harley. He got a Harley. I got a tattoo. He got a tattoo. So he found the quote for me. It was an ancient Chinese proverb: Meeting is the beginning of parting. Very sad quote. Hated the quote.
 
 [01:07:48] Art Bell:  
 Well, it's kind of like living is the beginning of dying.
@@ -2157,7 +2157,7 @@ Great, I'll do that.
 Now, how did you come upon these, please?
 
 [02:55:14] Caller 19:  
-I have an employee who works for me who divulged this to me, and I said, "You're kidding." And she, she has no interest whatsoever in these photographs, and showed some to me.
+I have an employee who works for me who divulged this to me, and I said, "You're kidding." And she has no interest whatsoever in these photographs, and showed some to me.
 
 [02:55:25] Art Bell:  
 And she received them ostensibly from where?

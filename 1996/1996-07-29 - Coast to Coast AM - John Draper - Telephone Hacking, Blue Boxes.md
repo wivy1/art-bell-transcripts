@@ -1816,7 +1816,7 @@ I was just going to talk to him to get him off my back. He wanted me to help him
 Yeah.
 
 [01:20:31] John Draper:  
-So to get him off my back, I said, "Look, you know, I don't want to do this, but just to get you off my back, I'll do it just one time, Martha. You know." And he says, "Well, can I try it now on this on this payphone?" He he unfortunately picked the place, you know. As he says, "Can you meet me at this restaurant at such and such a time and place?" And what happened was he made prior arrangements for the FBI to have a phone tap.
+So to get him off my back, I said, "Look, you know, I don't want to do this, but just to get you off my back, I'll do it just one time, Martha. You know." And he says, "Well, can I try it now on this on this payphone?" He unfortunately picked the place, you know. As he says, "Can you meet me at this restaurant at such and such a time and place?" And what happened was he made prior arrangements for the FBI to have a phone tap.
 
 [01:20:53] Art Bell:  
 Oh God! All right, look, you two, caller, hold on the line. We've got a newscast coming up. I'll hold you on, okay? Okay. All right, stay there, and Captain, you stay where you are, all right? I'm right

@@ -944,7 +944,7 @@ I haven't any reference points. It's so far away from me. Other than to say that
 Yes.
 
 [01:08:29] Dorian Weisel:  
-Vesuvius covered itself in ash in 1906. It erupted during World War II in 1944, but just smaller eruptions. It's but it's known to as as all those types of volcanoes that are associated with the plate interaction they they blow up very dramatically.
+Vesuvius covered itself in ash in 1906. It erupted during World War II in 1944, but just smaller eruptions. It's but it's known to as as all those types of volcanoes that are associated with the plate interaction they blow up very dramatically.
 
 [01:08:48] Art Bell:  
 All right. I guess what Gordon Michael Scallion is prophesizing is a total shift, a total change in the Earth's magna- magma, and do you believe that to be occurring?

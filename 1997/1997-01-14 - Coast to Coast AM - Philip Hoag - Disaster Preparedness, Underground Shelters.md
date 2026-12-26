@@ -503,7 +503,7 @@ Right, government. We know about Iron Mountain. I mean, and you know all the oth
 Yes.
 
 [00:48:25] Philip Hoag:  
-We know about those. In fact, there was an interesting story about they they built a lead-lined vehicle for getting government members out of Washington, D.C. I think they finally figured out that they weren't going to be able to get them out by helicopter, and the only thing I could figure that this thing must be a tracked vehicle that can drive over the top of the civilian cars that have jammed up the interstate.
+We know about those. In fact, there was an interesting story about they built a lead-lined vehicle for getting government members out of Washington, D.C. I think they finally figured out that they weren't going to be able to get them out by helicopter, and the only thing I could figure that this thing must be a tracked vehicle that can drive over the top of the civilian cars that have jammed up the interstate.
 
 [00:48:52] Art Bell:  
 Great, great.

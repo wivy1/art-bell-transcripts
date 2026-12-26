@@ -2690,7 +2690,7 @@ Feel
 Like such an asteroid's my only prayer, Lord. Please send one down, otherwise they'll hang my picture up all over town. The media the people up. I hope they're happy now. I quit my job a week ago. Even called my boss a cow. My bridge is burned. My goose is cooked. I'm screwed in every way. It's true, my world ended on New Year's Day. Why was I so worried about Y2K? There was a flaw in my theory. My logic went astray. My one chance for adventure. There's no dragons left to slay. I wasn't the only April Fool on New Year's Day. I don't know. Why was I so worried about Y2K? The world never really changes. And now there's hell to pay. The repo man will take my army surplus tank away. I'm changing my identity. Got no aces left to buddy, want to buy a barely used bazooka?
 
 [03:50:33] Art Bell:  
-That is the Dana Ray Band, and that is their "After the Fact" song. Of course, they they sang a very different tune, so to speak, during this last year, which we played any number of times, and that is their New Year's Day retraction. West of the Rockies, you're on the air. Hello.
+That is the Dana Ray Band, and that is their "After the Fact" song. Of course, they sang a very different tune, so to speak, during this last year, which we played any number of times, and that is their New Year's Day retraction. West of the Rockies, you're on the air. Hello.
 
 [03:50:52] Caller 17 (Robert):  
 Hi. How you doing, Art?
