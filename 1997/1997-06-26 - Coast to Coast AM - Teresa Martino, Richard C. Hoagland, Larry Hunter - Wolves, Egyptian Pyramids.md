@@ -1700,7 +1700,7 @@ Yeah, in the fall of '93.
 So in other words, in a way, he's our guy from that point.
 
 [02:15:31] Richard C. Hoagland:  
-So Larry comes back and he says, " Sorry, Dick, no cigar. Nothing unusual happened on December fifth. It was nada. Zid was
+So Larry comes back and he says, "Sorry, Dick, no cigar. Nothing unusual happened on December fifth. It was nada. Zid was
 
 [02:15:39] Larry Hunter:  
 October twentieth.

@@ -770,7 +770,7 @@ Yeah.
 What do you say to those folks?
 
 [01:36:07] Budd Hopkins:  
-Well, I could just say that if they talk to somebody who had the experience, they probably wouldn't feel that way. Now, this is an interesting thing. I've had. This is a very subtle point, but I've had people say, " Well, even though I was terrified and I went through the, you know, the mill with these experiences, and I've had some physical aftereffects that were unpleasant, et cetera, still, in some level, my horizons have been expanded. That's unmistakable. I have a new sense of the universe that's very different than that that I had before these experiences, and so forth. So, on some level, it's had positive aspects, which, of course, I think, quite true lot of people, but I have never met a single abductee who, when I asked him, "Would you want your child to go through this?" Ever said yes.
+Well, I could just say that if they talk to somebody who had the experience, they probably wouldn't feel that way. Now, this is an interesting thing. I've had. This is a very subtle point, but I've had people say, "Well, even though I was terrified and I went through the, you know, the mill with these experiences, and I've had some physical aftereffects that were unpleasant, et cetera, still, in some level, my horizons have been expanded. That's unmistakable. I have a new sense of the universe that's very different than that that I had before these experiences, and so forth. So, on some level, it's had positive aspects, which, of course, I think, quite true lot of people, but I have never met a single abductee who, when I asked him, "Would you want your child to go through this?" Ever said yes.
 
 [01:36:53] Art Bell:  
 Exactly. Wildcard line, you're on the air with Budd Hopkins. Hi.

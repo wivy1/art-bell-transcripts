@@ -518,7 +518,7 @@ Well, it was quite a story. We could spend a lot of time telling all the details
 Everything is ironic these days, isn't it?
 
 [00:54:30] Eugene Mallove:  
-Yeah, that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was the head of the chemistry department at the University of Utah. Martin Fleischmann was a professor from University of Southampton in England, world famous electrochemist. They basically said, " Look, at this press conference held at the University of Utah, we have a cell that includes water, a special kind of water called heavy water.
+Yeah, that's the honest truth. Basically, doctors Pons and Fleischmann. Pons was the head of the chemistry department at the University of Utah. Martin Fleischmann was a professor from University of Southampton in England, world famous electrochemist. They basically said, "Look, at this press conference held at the University of Utah, we have a cell that includes water, a special kind of water called heavy water.
 
 [00:55:06] George Noory:  
 It's not the kind I'm drinking out of a bottle or anything like that.

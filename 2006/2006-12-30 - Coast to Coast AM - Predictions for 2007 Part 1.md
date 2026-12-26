@@ -55,7 +55,7 @@ I love cats.
 What? Yeah, but how about myself and my wife, and then all those Filipinos who live there?
 
 [00:16:08] Caller 2 (Billy):  
-You must get your kittens out of there, and anybody else that is close to you, because it maybe not that might won't kill them. I didn't think it would kill you, but you would be cut off from everything. And here you're having this new little baby. I tell you, I paced the floor that night. We told about the kitty's not crying. I said, " How am I going to get through to him? He's got to get out the of the Philippines.
+You must get your kittens out of there, and anybody else that is close to you, because it maybe not that might won't kill them. I didn't think it would kill you, but you would be cut off from everything. And here you're having this new little baby. I tell you, I paced the floor that night. We told about the kitty's not crying. I said, "How am I going to get through to him? He's got to get out the of the Philippines.
 
 [00:16:31] Art Bell:  
 Well, I'll tell you what: the big earthquake, the big earthquake.
@@ -67,7 +67,7 @@ He's getting out of that Apartment.
 The big earthquake, the condominium. The big earthquake in Taiwan literally destroyed the communications to the Philippines. And I'll tell you something: my ISDN line would still be down right now. So had I not left, we'd have been out of biz. You still there?
 
 [00:16:57] Caller 2 (Billy):  
-March and June. There, there's going to be such a little bit left of the Philippines. I mean, that won't be tore up. And you said you was getting that house, and I was saying, "Oh, I hope it's somewhere where it's be safe." And then when you got the cat, I was crying, and I said, " He's got to get out of there.
+March and June. There, there's going to be such a little bit left of the Philippines. I mean, that won't be tore up. And you said you was getting that house, and I was saying, "Oh, I hope it's somewhere where it's be safe." And then when you got the cat, I was crying, and I said, "He's got to get out of there.
 
 [00:17:15] Art Bell:  
 Okay, I got it. All right, I appreciate it. Well, it's a cat you apparently had concerned concern for. That's Dolly. Now Dolly, and my other two cats, Abby dos, and Yeti, are going to tentatively be headed for the U.S. here on January eighth, and they are with Shirley, Shirley Pal, I believe she is known as on the Fantastic Forum. Thank you, Shirley, for you know let them hear my voice if you have the opportunity to do that. I talked to them seriously. I know it sounds silly to a lot of you, but before we left, I sat down on a number of occasions with each one of them and explained they are not being abandoned. They'll be with a wonderful lady who loves cats, and they're becoming. They're going to be coming back to the U.S. In the case of the two that originally left here, and Dolly, little Dolly, my goodness, she's going to get to make a trip to the other side of the world. So she even kind of looks Filipina. If you look, if you look at Dolly, and I had her. Her photograph is not up now, but she actually looks sort of Filipino. To be honest with you, she's really cute, really, really, really cute. All right, let's go to west of the Rockies and say, is it Avi?
@@ -433,7 +433,7 @@ Yes, they did. Oh, yes, they did. You get it, like many of us do. It's very nice
 A star.
 
 [00:47:00] Caller 12 (Linda):  
-A star. And what I saw at Christmas Eve, I saw a star go right from well the left side of me. The sky was eclectic. It was just beautiful. It was like a midnight blue, and I thought, " Oh, I'm so lucky to see this beauty and this color is so unusual, and right out of the left hand side of my eye, right across through the clouds, this huge star shot right across.
+A star. And what I saw at Christmas Eve, I saw a star go right from well the left side of me. The sky was eclectic. It was just beautiful. It was like a midnight blue, and I thought, "Oh, I'm so lucky to see this beauty and this color is so unusual, and right out of the left hand side of my eye, right across through the clouds, this huge star shot right across.
 
 [00:47:27] Art Bell:  
 Does this have anything to do with your prediction?

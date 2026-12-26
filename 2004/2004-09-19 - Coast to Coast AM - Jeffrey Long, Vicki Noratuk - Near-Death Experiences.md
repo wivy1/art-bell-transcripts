@@ -1370,7 +1370,7 @@ I understand. I understand. I just somehow have to believe that it would be a di
 Well, I couldn't say what all people would experience because the only thing I can say is what I experienced, and it was very, very clear and detailed to me. And he was there, and I knew immediately who he was, and there was a voice, but it was thought as well. And his voice sounded, and I knew the there were the nail prints in his hands and in his feet too. I saw that, and I saw that there had been a wound in his side, and I saw all those things, and I knew that. But he was perfect. His body was perfect.
 
 [01:40:09] Art Bell:  
-All right. And he said, " Not time yet. Every sparrow I know, and when it falls, and then what?
+All right. And he said, "Not time yet. Every sparrow I know, and when it falls, and then what?
 
 [01:40:16] Vicki Noratuk:  
 And then he said that I needed to go back to have my children to give birth to my children. And another thing he said was, "You have been through many hard things, and you will go through many more. Some of which man will call unforgivable, but you must forgive. Loving and forgiving are the key to life." And he told me that I was to go back and to teach people about loving and forgiving, and that I would be put in many situations where that would be severely tested.
@@ -1904,7 +1904,7 @@ Yes.
 In other times where multilocation like that's been reported, a number of these people do ask them directly: "Were you here? Were you doing this at this time?" And every one of the experiences that I'm aware of has been confirmed.
 
 [02:19:17] Art Bell:  
-Doctor, how much of this adds up to really hardcore proof? I mean, stuff you can lay down and say: " All right, look, she read me a serial number. Look, she related something somebody said in the operating room that absolutely positively could not have been heard or seen.
+Doctor, how much of this adds up to really hardcore proof? I mean, stuff you can lay down and say: "All right, look, she read me a serial number. Look, she related something somebody said in the operating room that absolutely positively could not have been heard or seen.
 
 [02:19:33] Jeffrey Long:  
 I think the detail with which they bring back when they talk to these folks, they're exactly here. They're you know they may be leaning against a wall. They may have their hands over their head. They may be crying, even though they're not used to seeing them cry. But the depth of the detail that they bring back, which is not just like a snapshot of a picture, but sort of a movie, if you will. I think that the detail like that is highly evidential. And again, obviously, there's absolutely no medical explanation for that at all. And again, the other advantage I have in reviewing about six or seven hundred of these near death experiences, a few percent that have these multilocation things, is that I'm very very you know I'm a scientist, medical scientist also I look very, very hard for any evidence of it not adding up. Is there something that they see that's not plausible or doesn't make sense? Or I've looked very hard over the last six years for experiences where what they saw wasn't real. And did anybody share that at any time? And the answer is no. Anytime that they've confirmed the details that they saw geographically outside of the emergency room operating room, it really happened just exactly as they saw or heard it.

@@ -722,7 +722,7 @@ No, nobody. No witnesses saw parachutes or anything.
 No, absolutely. And in fact, I would doubt they would do parachuting at 11:30 at night.
 
 [01:04:04] Art Bell:  
-Well, again, I keep thinking of the Air Force explanation, and these were good-looking people. All right, I saw the dummies, the crash dummies, the Air Force showed. I would not describe them as good-looking people. Moreover, they were fully at least six feet tall. I would say they were as tall as the Air Force officers that were sort of jokingly saying, " Here we are, buddies, with the crash dummies. Is that your take?
+Well, again, I keep thinking of the Air Force explanation, and these were good-looking people. All right, I saw the dummies, the crash dummies, the Air Force showed. I would not describe them as good-looking people. Moreover, they were fully at least six feet tall. I would say they were as tall as the Air Force officers that were sort of jokingly saying, "Here we are, buddies, with the crash dummies. Is that your take?
 
 [01:04:37] John Kirby:  
 Yeah, these. From what Frank describes, they're much different. They're smaller. The dummies I did see in the Air Force report were full size, and so you could not explain the sizes.

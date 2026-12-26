@@ -143,7 +143,7 @@ That I was going to get to that.
 We will protect you.
 
 [00:13:02] Richard C. Hoagland:  
-I offered him my hospitality. Yes. I said, "I hope you're not allergic to cats because I've got three." And well, I was doing anything to try to get him to come back down to the human level because this guy sounded on the edge of forever. He really sounded like somebody who's poised to jump off a bridge. I agree. And that kind of caught him up. And he said, "He says you're really serious about this." I said, "Absolutely," and I had Nick and Dana here, and I said, " You show up. Don't tell me when, what flight, whatever, or what bus. I said you show up and call me, and we'll have you picked up. I said you will be absolutely safe here. Nobody is going to pull anything if you're here. Nobody.
+I offered him my hospitality. Yes. I said, "I hope you're not allergic to cats because I've got three." And well, I was doing anything to try to get him to come back down to the human level because this guy sounded on the edge of forever. He really sounded like somebody who's poised to jump off a bridge. I agree. And that kind of caught him up. And he said, "He says you're really serious about this." I said, "Absolutely," and I had Nick and Dana here, and I said, "You show up. Don't tell me when, what flight, whatever, or what bus. I said you show up and call me, and we'll have you picked up. I said you will be absolutely safe here. Nobody is going to pull anything if you're here. Nobody.
 
 [00:13:41] Art Bell:  
 Right.
@@ -662,7 +662,7 @@ And here we go.
 Sitting there drinking some hot chocolate there when the maintenance tech guy walked in. You know we always we've always seen each other in halls and whatever. You know we've always give the guy greeting of the day. You know and sure everything.
 
 [00:48:36] David John Oates:  
-And okay, now we've got two reversals here. The first one says, " See a war, you're wanting it. See a war, you're wanting it.
+And okay, now we've got two reversals here. The first one says, "See a war, you're wanting it. See a war, you're wanting it.
 
 [00:48:43] Art Bell:  
 Okay, yeah, see a war, you're wanting it. Very clear.
@@ -1244,7 +1244,7 @@ Well, I look. My attitude is once a person is known to have lied to you, that yo
 Well, he did say he was tired of the game. He did say that.
 
 [01:20:10] Art Bell:  
-Yeah, that's what I mean. That's that somebody who sounds like he's ready to say, " I've enough of this, and so here's the truth.
+Yeah, that's what I mean. That's that somebody who sounds like he's ready to say, "I've enough of this, and so here's the truth.
 
 [01:20:17] Richard C. Hoagland:  
 And it would be very nice to hear from him in a truthful manner.

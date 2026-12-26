@@ -683,7 +683,7 @@ Since then,
 But nevertheless, this instrument would be highly, highly sensitive, obviously.
 
 [00:52:14] Ingo Swann:  
-Well, I walked into the place and I said, "Well, where's the detector?" I wasn't told anything, you know, and so they looked at me. There were about nine people there, and they said, "You're standing on it," and I would look down at this cement floor and everything. So I said, " Well, gosh. So I drew it. I used my whatever you want, visualization and everything, and I said, well, I have to try and locate it down there somehow. So I did my little magic on locating it, and I started drawing it. And when I was in process of drawing it, it stopped dead in its tracks.
+Well, I walked into the place and I said, "Well, where's the detector?" I wasn't told anything, you know, and so they looked at me. There were about nine people there, and they said, "You're standing on it," and I would look down at this cement floor and everything. So I said, "Well, gosh. So I drew it. I used my whatever you want, visualization and everything, and I said, well, I have to try and locate it down there somehow. So I did my little magic on locating it, and I started drawing it. And when I was in process of drawing it, it stopped dead in its tracks.
 
 [00:52:51] Art Bell:  
 It stopped.

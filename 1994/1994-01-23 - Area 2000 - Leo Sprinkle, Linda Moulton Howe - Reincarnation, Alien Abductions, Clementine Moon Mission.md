@@ -507,7 +507,7 @@ So that now I think the Cold World is Cold War is over. Cold world. That's a nic
 Well, I hope you're right about that. Events in Russia are a little unsettling, actually.
 
 [00:51:54] Leo Sprinkle:  
-Maybe we're going to warm up a little bit more. But it seems to me that now we're in a position to say, " Hey, we've got satellites out there. We've got rockets going out there. We've reached the moon. We can travel beyond. Now we're growing up. Maybe we are ready for contact.
+Maybe we're going to warm up a little bit more. But it seems to me that now we're in a position to say, "Hey, we've got satellites out there. We've got rockets going out there. We've reached the moon. We can travel beyond. Now we're growing up. Maybe we are ready for contact.
 
 And I think that contact is not likely to be formal right away. I think it's going to be conscious consciousness, dreams, meditation, for a little while longer before there's any kind of formal contact.
 

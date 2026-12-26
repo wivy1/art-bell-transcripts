@@ -397,7 +397,7 @@ Yeah.
 Sure, he would. Yeah. Sure, he would.
 
 [00:39:10] Caller 6 (Derek):  
-I have a feeling that we were backed into a corner. I think he released something, and the government knows about it. They said, " Look, you have like 20 years before you can cure this. If you don't get back off now, I'll release something that you'll have two days. You know, I'm proving to you that I'm crazy enough to do this. Leave me alone now. Do you understand what I'm saying?
+I have a feeling that we were backed into a corner. I think he released something, and the government knows about it. They said, "Look, you have like 20 years before you can cure this. If you don't get back off now, I'll release something that you'll have two days. You know, I'm proving to you that I'm crazy enough to do this. Leave me alone now. Do you understand what I'm saying?
 
 [00:39:30] Art Bell:  
 Clearly.

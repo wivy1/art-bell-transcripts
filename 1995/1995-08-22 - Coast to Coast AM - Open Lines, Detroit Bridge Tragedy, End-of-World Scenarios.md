@@ -3040,7 +3040,7 @@ Hello, this is Mark in Honolulu.
 Hello, Mark.
 
 [03:07:58] Caller 42 (Mark):  
-Hi, how you doing? You've had a really interesting show tonight, and you're absolutely correct. My facts, she did. It was in a total panic. It was absolutely fantastic flowers because she really called me in a panic, and she goes, " I don't know what I'm going to do. I've absolutely ran out of vases. I don't know where I'm going to put all these things. They're absolutely wonderful. I got big marks.
+Hi, how you doing? You've had a really interesting show tonight, and you're absolutely correct. My facts, she did. It was in a total panic. It was absolutely fantastic flowers because she really called me in a panic, and she goes, "I don't know what I'm going to do. I've absolutely ran out of vases. I don't know where I'm going to put all these things. They're absolutely wonderful. I got big marks.
 
 [03:08:23] Art Bell:  
 Thank you for calling and verifying that. Yeah,

@@ -407,7 +407,7 @@ Obviously.
 Obviously, our house is on fire. She was trying to communicate that as best as she could. Now I'm just going to play one other section. A lot of the filing cabinets being shuffled is very difficult to hear, primarily because.
 
 [00:46:22] Art Bell:  
-Oh, just before you play it, I've got a piece of email here. I want to read you. It says, " Dear Art, get real. How can there really be words in reverse? Does this mean that everything that I was taught about music when I was little is true? I want to believe. I can hear it, but I can't believe it. Keep up the good work, Art. So, how do you answer him?
+Oh, just before you play it, I've got a piece of email here. I want to read you. It says, "Dear Art, get real. How can there really be words in reverse? Does this mean that everything that I was taught about music when I was little is true? I want to believe. I can hear it, but I can't believe it. Keep up the good work, Art. So, how do you answer him?
 
 [00:46:47] David John Oates:  
 Well, I answer that very simply. It's the fact that the brain is capable of reversing functions is well documented. Dyslexia, for example, is a condition where the brain reverses the sounds of words. Sight is reversed by the lenses of the eyes before it's processed by the human mind. What I'm saying is not out of keeping with many accepted theories of the way the human mind functions. And all one has to do is just look at the evidence I have compiled, and it's like when any new discovery comes into our society, it takes us by surprise, like the world is round or man can fly. We're just not conditioned to it. And but I don't know how anyone once well he heard the examples and looked at my 14 years of research can even possibly deny this.
@@ -1319,7 +1319,7 @@ Oh, that's the first thing that hit me, and that was a very Star Trekky type rev
 And they have always included that on the list of images that they want to get to try to understand the terrain better and how the features may have been geologically formed and affect.
 
 [01:51:14] David John Oates:  
-Where he stutters, Er Er reversal says, " My answer not up to it. Answer not up to it. Answer not up to it. My answer is not up to it. In other words, this is a washing, you know. Answer not up to it. Answer not up to it.
+Where he stutters, Er Er reversal says, "My answer not up to it. Answer not up to it. Answer not up to it. My answer is not up to it. In other words, this is a washing, you know. Answer not up to it. Answer not up to it.
 
 [01:51:30] Art Bell:  
 Oh, that's so clear.
@@ -1997,7 +1997,7 @@ But a very worthwhile project.
 Groom Lake, there are military personnel who sleep at the base, but at S-4, the staff is is bused in and out on a daily basis.
 
 [02:38:01] David John Oates:  
-And he said forward that he wouldn't tell whether he was moving to Groom Lake or not. Okay, and in reverse he says, " So sad you leave them. So sad you leave them. So sad you leave them.
+And he said forward that he wouldn't tell whether he was moving to Groom Lake or not. Okay, and in reverse he says, "So sad you leave them. So sad you leave them. So sad you leave them.
 
 [02:38:15] Art Bell:  
 Wow.

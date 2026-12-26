@@ -435,7 +435,7 @@ What I was doing is I was playing with a Ouija board alone, a long, long time ag
 Bad idea.
 
 [00:48:39] Caller 7:  
-Bad idea. And I began having an argument with the planchette. Well, you know, I thought, " Ah, this is nonsense. This is my own energy. You know, there's nothing in this. And at one point, every time that I would push the planchette to the S, the phone rang. And so I asked, you know, I asked the board if it were in fact ringing the phone, and it moves to the yes position.
+Bad idea. And I began having an argument with the planchette. Well, you know, I thought, "Ah, this is nonsense. This is my own energy. You know, there's nothing in this. And at one point, every time that I would push the planchette to the S, the phone rang. And so I asked, you know, I asked the board if it were in fact ringing the phone, and it moves to the yes position.
 
 Well, I ran across the room to answer the phone. The phone kept ringing, and there was this. It was a crackling line. It sounded the voice was distant, miles away. Yeah. Ancient voice, and it says, "You shall." And I didn't have the guts to listen to it. I hung the phone up.
 
@@ -691,13 +691,13 @@ Uh huh.
 [01:01:41] Caller 12:  
 And I think I just he had his carbide lamp in his hat, and he turned the corner and came come down a corridor. There, you know, kind of illuminated, was a man buried up almost to his head in cave-in dirt. His arms were free, and he was shaking them and waving his head back and forth. His face was contorted, and obviously a cave-in there.
 
-Our friend was so startled that he turned around and started to run the timber over the top, over the roof of the mine, and he ran into it. That's where he got that knock on the head. Well, when he told the story around town, people just laughed and said, " Well, he must have bumped his head first and had a
+Our friend was so startled that he turned around and started to run the timber over the top, over the roof of the mine, and he ran into it. That's where he got that knock on the head. Well, when he told the story around town, people just laughed and said, "Well, he must have bumped his head first and had a
 
 [01:02:35] Art Bell:  
 Sure, sure."
 
 [01:02:38] Caller 12:  
-Several years later, some mining engineers were looking at the maps of the old mines, and they were examining the ward, and it has all the details. And said, " My goodness, there was a fatal cave-in in the tunnel number so and so. That was the one.
+Several years later, some mining engineers were looking at the maps of the old mines, and they were examining the ward, and it has all the details. And said, "My goodness, there was a fatal cave-in in the tunnel number so and so. That was the one.
 
 [01:02:57] Art Bell:  
 That is really eerie.
@@ -1558,7 +1558,7 @@ So I agreed to go out there with her. We had gone to the old boarded-up farmhous
 
 Well, another five minutes went by, and we were walking through there. And I looked over to Shelley, and I said, "You know, I thought I saw a little boy in here." And she said, "Oh, don't worry about you. You know, you're dreaming. This, that, and the other."
 
-And I walked into another adjoining room where the chandelier was, and had grabbed a little step stool and was getting ready to get up on that. And Shelley let out this blood-curdling scream and came running in, and she said, "There's a little boy in here." And I said, "I thought I saw something too." So we walked around on the bottom floor of the old farmhouse, and I said, " If you'll be real quiet, if we could hear him running through here, you know, we might be able to grab him and find out what's going on. Because if these temperatures, the little guy is going to freeze to death in here.
+And I walked into another adjoining room where the chandelier was, and had grabbed a little step stool and was getting ready to get up on that. And Shelley let out this blood-curdling scream and came running in, and she said, "There's a little boy in here." And I said, "I thought I saw something too." So we walked around on the bottom floor of the old farmhouse, and I said, "If you'll be real quiet, if we could hear him running through here, you know, we might be able to grab him and find out what's going on. Because if these temperatures, the little guy is going to freeze to death in here.
 
 [01:59:29] Caller 26:  
 Mm-hmm. We searched through the house, the stairway. I was standing by the stairway to the second floor, so I know that nobody could have walked past me. And we just decided at that time that maybe we both saw something, or possibly a cupboard door or something caused shadow.

@@ -137,7 +137,7 @@ What was the mission of the Montauk Project? What was the what were they trying 
 [00:09:12] Preston Nichols:  
 Well, after the stealth technology was developed, it was suggested that this is the first time we have definite evidence that the mind of man is under the electromagnetic field. Let's research this further and develop the population control. We can weaponize this thing as to make the enemy surrender. And you know, I'm sure the possibilities are mind boggling at this point.
 
-Congress said, " No, we don't want this. This is mind control. This is too politically active. They were setting up to research literally mind control technologies.
+Congress said, "No, we don't want this. This is mind control. This is too politically active. They were setting up to research literally mind control technologies.
 
 They went to the military and said, "Would you be interested in this kind of a weapon?" Of course, this is every tactician's dream. So the military said, "Yes, we are," and they gave them the old Montauk Air Force Station, which is only about forty miles away from Brookhaven Labs, that they can do this stuff in secrecy and not be under the watchful eye of the congressional committees.
 

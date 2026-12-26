@@ -464,7 +464,7 @@ Are you talking about in the last out in this current outbreak?
 In this current outbreak, right. So this is the largest of them all. But you know, people do know about Ebola. I think because it's gotten so much attention because Ebola is such a killer disease. Ebola being 90% fatal. Well, Marburg seems to be doing a better job than Ebola now, and that's kind of strange because in the past, Marburg outbreaks were about 30% fatal, and so this new exactly
 
 [00:51:01] Art Bell:  
-Exactly. Excuse me, let me interrupt. Geraldine in New York says, " Hey Art, please ask Dr. Klatz why the mortality rate of the current Marburg outbreak is so high. As of four fifteen, the mortality rate is 92%. Every site I've seen has lower mortality rates, including the CDC site, which says 23 to 25%. But sure enough, we're hearing this. This particular is is the right word, strain.
+Exactly. Excuse me, let me interrupt. Geraldine in New York says, "Hey Art, please ask Dr. Klatz why the mortality rate of the current Marburg outbreak is so high. As of four fifteen, the mortality rate is 92%. Every site I've seen has lower mortality rates, including the CDC site, which says 23 to 25%. But sure enough, we're hearing this. This particular is is the right word, strain.
 
 [00:51:30] Ronald Klatz:  
 I think that's right term. Yeah.
@@ -1703,7 +1703,7 @@ Yes,
 Right. Are they? Let me ask you this honestly: Have you talked with them privately, and are they privately concerned about these stories?
 
 [02:25:32] Ronald Klatz:  
-Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, " Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine, and so I don't deal in those dark realms where secrecy is a is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
+Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, "Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine, and so I don't deal in those dark realms where secrecy is a is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
 
 [02:26:20] Art Bell:  
 You're the first-

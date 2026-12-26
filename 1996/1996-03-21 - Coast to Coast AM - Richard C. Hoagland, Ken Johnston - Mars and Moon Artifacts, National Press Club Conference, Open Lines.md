@@ -238,7 +238,7 @@ Well, the answer I just gave is no. I really didn't have a chance to pay that mu
 Hiding in plain sight.
 
 [00:24:46] Richard C. Hoagland:  
-Absolutely. All right. This is very important because a lot of people don't understand. They almost say, " Look, Hoagland, if you're right, you know this stuff should be like New York City. Everybody should have seen it. You can't be right because all of NASA can't be in on the conspiracy. You know, you have to be out, out to lunch.” And what Ken has just described is a crucial piece of information and perspective. We tend to see in life what we expect to see.
+Absolutely. All right. This is very important because a lot of people don't understand. They almost say, "Look, Hoagland, if you're right, you know this stuff should be like New York City. Everybody should have seen it. You can't be right because all of NASA can't be in on the conspiracy. You know, you have to be out, out to lunch.” And what Ken has just described is a crucial piece of information and perspective. We tend to see in life what we expect to see.
 
 [00:25:16] Art Bell:  
 That's right.

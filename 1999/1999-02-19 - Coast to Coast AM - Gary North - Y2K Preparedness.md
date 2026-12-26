@@ -1539,7 +1539,7 @@ That has an outspoken person.
 Yes, we do
 
 [02:20:17] Caller 8 (Dave):  
-On the Y2K problem. She was complaining to me that he was causing all this ruckus and causing a lot of stir up in town. And I asked her, "Well, isn't this the proper venue for something this scary?" And she says, "Oh, it's nothing but a bunch of hype." I says, " Well, you know, from the information I've read and heard, which is mostly on your show, Art.
+On the Y2K problem. She was complaining to me that he was causing all this ruckus and causing a lot of stir up in town. And I asked her, "Well, isn't this the proper venue for something this scary?" And she says, "Oh, it's nothing but a bunch of hype." I says, "Well, you know, from the information I've read and heard, which is mostly on your show, Art.
 
 [02:20:40] Art Bell:  
 Thank you.
@@ -1551,13 +1551,13 @@ It's a very serious problem, and I don't think we can be that lax about it to ju
 Actually, I'm thankful to say it's gone far beyond my program now. The national media finally is just beginning to get traction on the issue now.
 
 [02:20:58] Caller 8 (Dave):  
-Yeah, and well, she says, " Well, we have a Y2K, and I didn't know this. We have a Y2K committee here in town.
+Yeah, and well, she says, "Well, we have a Y2K, and I didn't know this. We have a Y2K committee here in town.
 
 [02:21:07] Art Bell:  
 In Pahrump?
 
 [02:21:08] Caller 8 (Dave):  
-Yeah, and they seem to think there is no problems. I says, "Well, all you have to do is go to the power company and ask them, or your bank and ask them." And she says, " Well, I did. We've gone to the power local power company here, and they stated to her, and this is strictly hearsay, but they stated to her that our power company is totally Y2K compliant. The people who supply power to them, because we are a co op, they can't guarantee, and they won't guarantee power on the first because they don't know if their suppliers are Y2K compliant, but they are Y2K compliant. I says, "Okay, that's all fine and dandy." Go to the bank. She says, "Well, it's just like the power company. They're not going to guarantee you power tomorrow, let alone on January first." I says, "And you think the bank is going to guarantee you money? Not guarantee you money tomorrow, but they will on the first." She says, "No, they won't guarantee it on the first any more than they will tomorrow." So, I ran into a dilemma because I'm trying to find information for her, and I was wondering, Gary, do you have a website that is strictly Y2K material that I can refer to?
+Yeah, and they seem to think there is no problems. I says, "Well, all you have to do is go to the power company and ask them, or your bank and ask them." And she says, "Well, I did. We've gone to the power local power company here, and they stated to her, and this is strictly hearsay, but they stated to her that our power company is totally Y2K compliant. The people who supply power to them, because we are a co op, they can't guarantee, and they won't guarantee power on the first because they don't know if their suppliers are Y2K compliant, but they are Y2K compliant. I says, "Okay, that's all fine and dandy." Go to the bank. She says, "Well, it's just like the power company. They're not going to guarantee you power tomorrow, let alone on January first." I says, "And you think the bank is going to guarantee you money? Not guarantee you money tomorrow, but they will on the first." She says, "No, they won't guarantee it on the first any more than they will tomorrow." So, I ran into a dilemma because I'm trying to find information for her, and I was wondering, Gary, do you have a website that is strictly Y2K material that I can refer to?
 
 [02:22:27] Gary North:  
 Sure yeah. Gary North, it's `garynorth.com`. Let's- One thing you really ought to understand is that Nevada was the first state in the United States almost two years ago to pass a law that said you may not sue any state agency relating to the systemic breakdown of computer systems that take place in the state of Nevada as a result of any state decision.

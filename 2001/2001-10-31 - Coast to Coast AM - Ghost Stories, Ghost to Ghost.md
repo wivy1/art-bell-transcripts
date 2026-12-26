@@ -271,7 +271,7 @@ As a solid being.
 Your real dad?
 
 [00:15:38] Caller 3 (John):  
-I mean, he was. Absolutely, and people, when I tell this story, people always say, " Well, what year did your father die? He didn't die. He's still alive today.
+I mean, he was. Absolutely, and people, when I tell this story, people always say, "Well, what year did your father die? He didn't die. He's still alive today.
 
 [00:15:45] Art Bell:  
 Gotcha.
@@ -2599,7 +2599,7 @@ There is the Cadillac is gone. And now mind you, this rectangle is completely en
 Yes.
 
 [02:10:35] Caller 28 (Austin):  
-We looked around on the ground. I could see my Renault Dauphine tracks in the dirt where we had spun around. We walked over to where the hearse had been parked. No tracks, nothing. My friend walks over to me and he looks me in the eye and he says, " Austin, I think maybe this is an omen about your driving.
+We looked around on the ground. I could see my Renault Dauphine tracks in the dirt where we had spun around. We walked over to where the hearse had been parked. No tracks, nothing. My friend walks over to me and he looks me in the eye and he says, "Austin, I think maybe this is an omen about your driving.
 
 [02:10:57] Art Bell:  
 About your oh
@@ -2971,7 +2971,7 @@ He took. Oh yes, sir. Yeah, he took the whole cast off. Again. Took a long. Yeah
 Yeah, I know. Cast on, cast off.
 
 [02:29:09] Caller 32 (Roger):  
-Continually kept on asking me all these questions, and then he starts out. He says, " Well, you know, what do you do for a living, and all this stuff. You know, and what is some of your history? Not the things that a normal doctor would ask you.
+Continually kept on asking me all these questions, and then he starts out. He says, "Well, you know, what do you do for a living, and all this stuff. You know, and what is some of your history? Not the things that a normal doctor would ask you.
 
 [02:29:21] Art Bell:  
 All right.

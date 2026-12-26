@@ -744,7 +744,7 @@ And so he's on a break right now.
 Okay.
 
 [00:55:10] Art Bell:  
-He did predict, made a prediction on Paranormal Borderline regarding Phobos, and his assistant Harold said, " I'd prefer not to comment until we get an actual script of what Gordon Michael said on Paranormal Borderline. So otherwise, we'll be commenting in the blind. So that's where we are with that.
+He did predict, made a prediction on Paranormal Borderline regarding Phobos, and his assistant Harold said, "I'd prefer not to comment until we get an actual script of what Gordon Michael said on Paranormal Borderline. So otherwise, we'll be commenting in the blind. So that's where we are with that.
 
 [00:55:35] Caller 16 (Phil):  
 One more thing, if you don't mind, on his set of earthquakes that he predicted. It's three sets of four.

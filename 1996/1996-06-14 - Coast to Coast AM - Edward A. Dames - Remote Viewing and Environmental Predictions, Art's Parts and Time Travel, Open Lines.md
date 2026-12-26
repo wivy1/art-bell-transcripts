@@ -5,13 +5,13 @@
 **Topics:** Remote Viewing and Environmental Predictions, Art's Parts and Time Travel, Open Lines  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you good evening or good morning across all these very many time zones, stretching from the Tahitian and Hawaiian Islands in the west, all the way east to the U.S. Virgin Islands in the Caribbean, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Well, I got a fax from Major Dames. No, nothing disappointing. It ended with the phrase " hold on to your hat," and that's what I would advise all of you to do this morning. Hold on to your hat, because what you're about to hear may shock, sadden you, scare you. As a matter of fact, I guess I ought to issue the standard: if this kind of thing scares you, Turn off your radio now. Go listen to something else. Watch television. Occupy your mind with something that that won't bother you because this might. Major Dames is head of PSI TECH, and you're about to find all about. Well, I guess he'll never tell us all about PSI TECH, as much as we can pry from Major Dames. So stand by for that. Welcome, W F T L to the network as we just grow, grow, grow, grow. They are AM 1400 W F T L, Florida's talk leader, Fort Lauderdale, Miami. Good to have you on board, and it is a good night for you to be on board. So, in a moment, PSI TECH Major Ed Dames. Major Dames has a website. It is www dot transition dash three thousand dot de. That's www dot transition dash three thousand dot de. and I know Keith is out there, and we'll rush to put in a link. Right, Keith? `www.transition-3000.de`, and here he is from Southern California, Major Ed Dames. Major, are you there?
+From the High Desert and the Great American Southwest, I bid you good evening or good morning across all these very many time zones, stretching from the Tahitian and Hawaiian Islands in the west, all the way east to the U.S. Virgin Islands in the Caribbean, south into South America, north to the pole, worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Well, I got a fax from Major Dames. No, nothing disappointing. It ended with the phrase "hold on to your hat," and that's what I would advise all of you to do this morning. Hold on to your hat, because what you're about to hear may shock, sadden you, scare you. As a matter of fact, I guess I ought to issue the standard: if this kind of thing scares you, Turn off your radio now. Go listen to something else. Watch television. Occupy your mind with something that that won't bother you because this might. Major Dames is head of PSI TECH, and you're about to find all about. Well, I guess he'll never tell us all about PSI TECH, as much as we can pry from Major Dames. So stand by for that. Welcome, W F T L to the network as we just grow, grow, grow, grow. They are AM 1400 W F T L, Florida's talk leader, Fort Lauderdale, Miami. Good to have you on board, and it is a good night for you to be on board. So, in a moment, PSI TECH Major Ed Dames. Major Dames has a website. It is www dot transition dash three thousand dot de. That's www dot transition dash three thousand dot de. and I know Keith is out there, and we'll rush to put in a link. Right, Keith? `www.transition-3000.de`, and here he is from Southern California, Major Ed Dames. Major, are you there?
 
 [00:03:25] Edward A. Dames:  
 I'm here. It's my distinct pleasure to be here with you.
 
 [00:03:27] Art Bell:  
-Oh, I'm so glad to have you back. You're a lot of fun. Well, fun might not be the right word. You're very interesting to have on the air. Major, I got a fax earlier today from somebody who said, " Art exclamation point! Retired Major Ed Dames is not what he seems. I think you should ask him about connections to military intelligence operations on the air. Well, there has never been any doubt about that. But the last time we had you on, we didn't have time to go into so much of your history. But I think we ought to. This is not something you hide, is it?
+Oh, I'm so glad to have you back. You're a lot of fun. Well, fun might not be the right word. You're very interesting to have on the air. Major, I got a fax earlier today from somebody who said, "Art exclamation point! Retired Major Ed Dames is not what he seems. I think you should ask him about connections to military intelligence operations on the air. Well, there has never been any doubt about that. But the last time we had you on, we didn't have time to go into so much of your history. But I think we ought to. This is not something you hide, is it?
 
 [00:04:08] Edward A. Dames:  
 No, no, it's not. It's not at all.
@@ -400,7 +400,7 @@ Okay. The parts are are actually they're land based, earth based. They're not al
 Okay.
 
 [00:46:59] Edward A. Dames:  
-And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, "How have you gotten a hold of alien technology?" And the scientist says, " Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, " Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
+And but their story is very interesting, and I think I'll illustrate it with a story. Let's call the story hypothetical for the moment. Okay. A certain scientist who I might know is approached one day with some pieces similar to Art's Parts, and he is asked, "How have you gotten a hold of alien technology?" And the scientist says, "Well, I don't have alien technology. Well, we're looking at your blueprints for a specific thing that you submitted to the patent office, specific set of parts. And this happens to be the same thing that crashed in the desert about 1950, alien spacecraft. And the scientist says, "Well, no, I designed this myself. Well, Art's Parts are about 16 years young. This is from a prototype vehicle that's lived back in time. Art's Parts are from a time machine.
 
 [00:48:00] Art Bell:  
 Really?
@@ -1353,7 +1353,7 @@ But really, no, no, real, no, no, no. What he said was that, for example, they h
 That's
 
 [02:09:57] Art Bell:  
-Right, and they later verified that he was dead. On the money, the former head of the Navy said, " I saw the man on screen say, ' Look, yes, these programs are underway,' and he wouldn't answer one other question. He said, ' I will not answer that,' and very directly. So, is there is there real substance to this? The answer is yes. I know, strikes me the same way. Thanks for the call.
+Right, and they later verified that he was dead. On the money, the former head of the Navy said, "I saw the man on screen say, ' Look, yes, these programs are underway,' and he wouldn't answer one other question. He said, ' I will not answer that,' and very directly. So, is there is there real substance to this? The answer is yes. I know, strikes me the same way. Thanks for the call.
 
 [02:10:28] Caller 1 (Dan):  
 Thank you very much.
@@ -1837,7 +1837,7 @@ Were oh, I know. But that has a lot of that information in there, I believe, bec
 Mm
 
 [02:31:19] Art Bell:  
-Well, he said, "Think Mars," and I I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say, " What do you think he'd say? Probably say, he'd probably say, yeah, read that chapter. First time caller line, you're on the air.
+Well, he said, "Think Mars," and I I think that you're exactly on target. Thank you. And if he if if the major was here, he'd probably say, "What do you think he'd say? Probably say, he'd probably say, yeah, read that chapter. First time caller line, you're on the air.
 
 [02:31:41] Caller 8:  
 Hi. Hi. I had a question.

@@ -445,7 +445,7 @@ Thank you very much. Take care. Oh, yes, I'm very pleased about that, and and I 
 So you might enjoy a little bit of the real thing. I don't know why. I guess I'm like everybody else. I kind of like this dumb song.
 
 [00:42:45] Art Bell:  
-This is actually the real, the real Macarena, and it is catchy. All right, here's a fax from Montgomery, Alabama. It says, " Hey, Art, a man walks into an antique store and begins looking around. All of a sudden, he spies a huge brass rat in the corner. He falls in love with it instantly. So he takes it to the cashier. The old grizzly cashier says, ' The rat, eh? Yeah, how much?' Replies our friend, ' Well, 5 bucks for the rat, but $200 for the story.' He replies. So the customer obviously says, "Well, I'll just take the rat, forget the story." He leaves the store, his precious brass rat tucked under his arm. Soon, he begins to notice that a few rats are following him. So he walks a few more blocks, and the number of rats behind him is increased. This continues until there are virtually millions and millions of rats behind him. Afraid of this mass following, the man runs to the sea and throws his brass rat in. All of the rats plunged in after it and met their watery, twitching deaths. The man ran back to the antique store. Of course, the old cashier was chuckling to himself. So, do you now want the story? No, the man says. But have you have you got any brass Democrats? East of the Rockies, you're on the air. Hello.
+This is actually the real, the real Macarena, and it is catchy. All right, here's a fax from Montgomery, Alabama. It says, "Hey, Art, a man walks into an antique store and begins looking around. All of a sudden, he spies a huge brass rat in the corner. He falls in love with it instantly. So he takes it to the cashier. The old grizzly cashier says, ' The rat, eh? Yeah, how much?' Replies our friend, ' Well, 5 bucks for the rat, but $200 for the story.' He replies. So the customer obviously says, "Well, I'll just take the rat, forget the story." He leaves the store, his precious brass rat tucked under his arm. Soon, he begins to notice that a few rats are following him. So he walks a few more blocks, and the number of rats behind him is increased. This continues until there are virtually millions and millions of rats behind him. Afraid of this mass following, the man runs to the sea and throws his brass rat in. All of the rats plunged in after it and met their watery, twitching deaths. The man ran back to the antique store. Of course, the old cashier was chuckling to himself. So, do you now want the story? No, the man says. But have you have you got any brass Democrats? East of the Rockies, you're on the air. Hello.
 
 [00:44:27] Caller 7 (Bruce):  
 Hey, how you doing?
@@ -1725,7 +1725,7 @@ And he got her started on your show about oh a year ago.
 Mm-hmm.
 
 [01:46:23] Caller 22 (Cletus):  
-And now, now he, now she listens like it's a religion, and she won't leave the house. She said, " Well, she made my son and her both carry mace. They both carry mace.
+And now, now he, now she listens like it's a religion, and she won't leave the house. She said, "Well, she made my son and her both carry mace. They both carry mace.
 
 [01:46:35] Art Bell:  
 I mean, she would use mace against the chupacabra?
@@ -3037,7 +3037,7 @@ So he lost part of his roof on his home.
 Sorry to hear that.
 
 [02:44:52] Caller 35 (Beth):  
-And he said so many people, you know, around him. He said, " Thank goodness he didn't have any trees. The trees were uprooted and all, and so the. Where are where
+And he said so many people, you know, around him. He said, "Thank goodness he didn't have any trees. The trees were uprooted and all, and so the. Where are where
 
 [02:45:03] Art Bell:  
 Where are you, dear?

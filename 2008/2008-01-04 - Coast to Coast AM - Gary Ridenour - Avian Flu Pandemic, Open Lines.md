@@ -1058,7 +1058,7 @@ Well, that's what they're looking at. Is that 1918 was estimates go from 50 to 1
 For most diseases, doctor, people say, you know, forget getting a flu shot. For God's sakes, just eat and live a healthy life and bolster your immune system, and you're not going to get these things. But if I'm reading what you've written correctly, you're saying the people with really hot immune systems are going to be the first to go down.
 
 [01:31:17] Gary C. Ridenour:  
-Yeah, that's. I've received a number of emails today from people who've purchased the book and said, " What about selenium? If we take selenium, do you think that would help us to resist this by increasing our immune system,
+Yeah, that's. I've received a number of emails today from people who've purchased the book and said, "What about selenium? If we take selenium, do you think that would help us to resist this by increasing our immune system,
 
 [01:31:32] Art Bell:  
 Right?
@@ -1370,7 +1370,7 @@ Yeah, and I'm going like, Oh my God! They went up and got. That's where they got
 Alive after all that time? Just in other words, frozen and
 
 [01:56:26] Gary C. Ridenour:  
-Happy. They just stay. Yeah, they'll stay frozen. And that's what the German researchers said. They said, " We went, my God, freezing doesn't kill this stuff because the theory was that you know you cold your chickens and then maybe you could freeze them right away and it would get rid of the virus. Well, it doesn't. You know, you have to destroy the chickens.
+Happy. They just stay. Yeah, they'll stay frozen. And that's what the German researchers said. They said, "We went, my God, freezing doesn't kill this stuff because the theory was that you know you cold your chickens and then maybe you could freeze them right away and it would get rid of the virus. Well, it doesn't. You know, you have to destroy the chickens.
 
 [01:56:48] Art Bell:  
 So the chances this year of it going human to human are roughly one in three, and that would stand for next year and the year after that as well.

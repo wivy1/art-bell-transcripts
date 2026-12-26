@@ -787,7 +787,7 @@ And puts Clinton in bind over Libyan funds.
 Well, the government has come back and told Farrakhan he may not have the billion from
 
 [01:04:29] Caller 17 (Clark):  
-Libya. I know. It quotes him though as saying, " If you're going to deny black people the help of their own brother, then we're going to rise up against you. So, and it says we don't have a damn thing to lose but our chains, and that kind of makes me think that maybe that's where our civil war may come within the United States.
+Libya. I know. It quotes him though as saying, "If you're going to deny black people the help of their own brother, then we're going to rise up against you. So, and it says we don't have a damn thing to lose but our chains, and that kind of makes me think that maybe that's where our civil war may come within the United States.
 
 [01:04:50] Art Bell:  
 You think it'd be a racial war?
@@ -1089,7 +1089,7 @@ Yep. But managed to see the guys. He was taken off, and called the police, and t
 Well, what did you do? Did you sort of hang in the shadows and identify him and the vehicle he was in, or how did you you know how did you handle it?
 
 [01:17:56] Caller 24 (Andrew):  
-Well, actually, it like at the beginning, I didn't know that they were that my house had been broken into. I live in an apartment complex. My neighbor called me and said she thought someone was trying to get in her window. So I went next door to check it out, make sure there's nobody in there, and I said, " Okay, I'm going to close up my, I'm going to close up all my windows. Come back over, right? So I I come into my apartment, turn on the the front room light, I see my windows open, and my computer monitor is gone.
+Well, actually, it like at the beginning, I didn't know that they were that my house had been broken into. I live in an apartment complex. My neighbor called me and said she thought someone was trying to get in her window. So I went next door to check it out, make sure there's nobody in there, and I said, "Okay, I'm going to close up my, I'm going to close up all my windows. Come back over, right? So I I come into my apartment, turn on the the front room light, I see my windows open, and my computer monitor is gone.
 
 [01:18:24] Art Bell:  
 Oh boy!
@@ -2759,7 +2759,7 @@ Okay.
 Well, I mean, maybe they are in a way, in the sense that they'll bring life from one planet to another. Scientists have thought of asteroids and meteorites as sort of a space sperm for a long time. Well, in honor of my caller a few moments ago, here you go, sir. This is your song.
 
 [02:52:39] Art Bell:  
-Ah, if that isn't a cat getting its tail stepped on, I don't know what it is. And Walt down in Arizona says, " Hi, Art, for your information, Grand Grandparents Day is Sunday, September eighth. So I blew that one big time. Well, I finally figured out on my own. It takes a village. So thank you out there, village. That grandparents' day is not this Sunday. It would have been too big a crunch because you could not have ordered flowers today except for Saturday delivery, and you could not have done that for forty-two ninety-five. So it's next weekend, but you can order the flowers now so that your grandparents are not, you know, sitting there and weeping, mentally asking themselves how they could have raised a child that was so neglectful of their personal emotional feelings. Hey, no pressure here. First time caller line, you're on the air. Hi. Whoops, you would have been. Wild card line, you're on the air. Hi.
+Ah, if that isn't a cat getting its tail stepped on, I don't know what it is. And Walt down in Arizona says, "Hi, Art, for your information, Grand Grandparents Day is Sunday, September eighth. So I blew that one big time. Well, I finally figured out on my own. It takes a village. So thank you out there, village. That grandparents' day is not this Sunday. It would have been too big a crunch because you could not have ordered flowers today except for Saturday delivery, and you could not have done that for forty-two ninety-five. So it's next weekend, but you can order the flowers now so that your grandparents are not, you know, sitting there and weeping, mentally asking themselves how they could have raised a child that was so neglectful of their personal emotional feelings. Hey, no pressure here. First time caller line, you're on the air. Hi. Whoops, you would have been. Wild card line, you're on the air. Hi.
 
 [02:53:56] Caller 52 (Earl):  
 How are you

@@ -407,7 +407,7 @@ We. I guess the main way I address that is that we try to be as upfront about ev
 Well, it is also fair, Brian, to say that a year ago, if somebody had told me you could clone a human being, I would have told them you are out of your mind. And now, let me tell you, Brian, there's a company already in the Bahamas that, for I think $200,000, will clone you. Now, we may not be doing it here, but you can be damn sure it's being done if it already has not been done elsewhere. So, with that in mind, I've got to say there's a realistic chance in some cases of reanimating a body that has died.
 
 [00:52:43] Brian Shock:  
-Well, yes, and I think so too. But as I said, one of the ways we deal with any sort of ethical consequences here is to be as honest as we can. We try to be forthright about it. We try to be open about what we do and how we do it. Sometimes people will come to us and say, " Well, how do I know you're actually going to keep me frozen? I mean, these the dewars that we keep the patients in are giant steel cylinders. There are no windows, and we certainly aren't going to open them up to the heat so that you can look inside.
+Well, yes, and I think so too. But as I said, one of the ways we deal with any sort of ethical consequences here is to be as honest as we can. We try to be forthright about it. We try to be open about what we do and how we do it. Sometimes people will come to us and say, "Well, how do I know you're actually going to keep me frozen? I mean, these the dewars that we keep the patients in are giant steel cylinders. There are no windows, and we certainly aren't going to open them up to the heat so that you can look inside.
 
 [00:53:16] Art Bell:  
 Especially in Arizona.

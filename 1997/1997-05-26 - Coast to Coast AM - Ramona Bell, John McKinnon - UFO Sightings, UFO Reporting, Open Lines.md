@@ -2481,7 +2481,7 @@ Zen. She's a Buddhist. My mom is a Buddhist.
 Yeah.
 
 [02:20:41] Caller 35:  
-And so the one sister got mad at the other sister, you know, and called up and said, " This it's my cousin. We were raising my cousin, and you know, she had taken him across state lines. Whatever the legal implications were, I'm I'm not sure.
+And so the one sister got mad at the other sister, you know, and called up and said, "This it's my cousin. We were raising my cousin, and you know, she had taken him across state lines. Whatever the legal implications were, I'm I'm not sure.
 
 [02:20:54] Art Bell:  
 Well, that's where the FBI would get involved. Yes.

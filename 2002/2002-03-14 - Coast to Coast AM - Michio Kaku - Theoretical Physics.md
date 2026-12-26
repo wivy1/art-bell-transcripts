@@ -572,7 +572,7 @@ Right. But you know, on a time frame of about 50 years or so, long after Moore's
 Can we imagine how that might be?
 
 [00:38:01] Michio Kaku:  
-We can imagine it. First of all, they could be dangerous. They may begin to realize that our consciousness is the consciousness that came out of the forest. So we want to learn how to dance and laugh and be amused by television and watch pretty girls on TV and stuff like that. And these robots may say, " Well, that's a relic of the forest.
+We can imagine it. First of all, they could be dangerous. They may begin to realize that our consciousness is the consciousness that came out of the forest. So we want to learn how to dance and laugh and be amused by television and watch pretty girls on TV and stuff like that. And these robots may say, "Well, that's a relic of the forest.
 
 [00:38:21] Art Bell:  
 Yes,

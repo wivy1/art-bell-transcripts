@@ -820,7 +820,7 @@ Can you put that in perspective by looking at prior years?
 Yeah, the last year that had anything close was 1965, and it had a hundred and sixty four. And so this was an enormous jump in the amount of large magnitude earthquake.
 
 [01:32:59] Art Bell:  
-Well, another thing, Charles. In 1995, I watched these like a march of something or another. I don't know what, and I would call it to the attention of my audience. I would use the word quickening. Something's quickening here. We are having more earthquakes, and I would inevitably get back to saying, " Oh no, we're not. These we're just paying more attention to them. They're in the media more. We're not having more earthquakes. They've been occurring since time began. There are no more earthquakes now than there ever have been. That's not true.
+Well, another thing, Charles. In 1995, I watched these like a march of something or another. I don't know what, and I would call it to the attention of my audience. I would use the word quickening. Something's quickening here. We are having more earthquakes, and I would inevitably get back to saying, "Oh no, we're not. These we're just paying more attention to them. They're in the media more. We're not having more earthquakes. They've been occurring since time began. There are no more earthquakes now than there ever have been. That's not true.
 
 [01:33:32] Charles Watson:  
 No. Oh, seriously, not. No. There, there have been more earthquakes in 1995, magnitude 6.0 or greater than any time recorded by instruments.

@@ -3341,7 +3341,7 @@ Very skilled mathematician, Doctor John von Neumann.
 Oh yes.
 
 [03:17:12] Garph:  
-He was quoted as saying, " Anyone who considers a mathematical way to get random numbers is, of course, living in sin. So,
+He was quoted as saying, "Anyone who considers a mathematical way to get random numbers is, of course, living in sin. So,
 
 [03:17:22] Art Bell:  
 Wildcard Line, you're on the air. Hello.
@@ -3599,7 +3599,7 @@ All right, well let's ask that. Is this whole Y2K thing? He says it's all BS, ju
 Well, I think it. While Y2K does exist, I personally do believe that it's being hyped, just like many summer movies, to be much bigger and better than they really are.
 
 [03:35:07] Art Bell:  
-That's an interesting comment. Here's somebody who says, " Look, could you ask your guest to comment on what could be accomplished if the hacker community united to accomplish a single goal, in other words, is the power of many greater than the power of one?
+That's an interesting comment. Here's somebody who says, "Look, could you ask your guest to comment on what could be accomplished if the hacker community united to accomplish a single goal, in other words, is the power of many greater than the power of one?
 
 [03:35:22] Disorder:  
 Yeah, like we could all agree on a single thing to do. Hey, why don't we just do world peace while we're at it?
@@ -4304,7 +4304,7 @@ Yes, sir.
 Yeah. Like the I read that hackers were able to get the Dead Sea Scrolls, so they did a great service for society. Maybe they can dig up files about the UFOs from the Majestic 12 or something like that.
 
 [04:13:58] Art Bell:  
-Well, they did. I actually I asked them about that Roswell and all the rest of it, whether they could hack their way in and find out. And they said, " Wow, they're not doing it. There is a group doing that. A specific group doing exactly that. So I'll follow up on that and see what I.
+Well, they did. I actually I asked them about that Roswell and all the rest of it, whether they could hack their way in and find out. And they said, "Wow, they're not doing it. There is a group doing that. A specific group doing exactly that. So I'll follow up on that and see what I.
 
 [04:14:13] Caller 39 (Howard):  
 You can interview that group

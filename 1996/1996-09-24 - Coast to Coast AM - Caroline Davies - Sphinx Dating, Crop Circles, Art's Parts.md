@@ -584,7 +584,7 @@ True.
 That's it.
 
 [00:50:42] Caller 10:  
-But gee whiz, you try to make something or you copy something that somebody's built and it saves you 50% on fuel, and then the government comes along next time you take it to the auto repair shop and says, " Hey, you can't have this on there. This is a $10,000 fine, and not kidding about the $10,000 fine.
+But gee whiz, you try to make something or you copy something that somebody's built and it saves you 50% on fuel, and then the government comes along next time you take it to the auto repair shop and says, "Hey, you can't have this on there. This is a $10,000 fine, and not kidding about the $10,000 fine.
 
 [00:51:02] Art Bell:  
 By the way, plus, we will crush your car.
@@ -2252,7 +2252,7 @@ I was interested in you explaining in what manner or what the methodology is tha
 Good question. So, how do you date them?
 
 [02:17:04] Caroline Davies:  
-Okay, the Sphinx in this particular case has been dated according to geology. When you look at the body of the Sphinx and the Sphinx enclosure, I don't know if you have seen a close-up photograph or if you can bring it to mind. You'll see that the Sphinx is built from a ditch. When you look at the walls of the ditch and the weathering on the body of the Sphinx in the parts that haven't been repaired in our history, there are really very deep fissures, some up to seven feet deep. When a geologist such as Dr. Schoch from Boston looks at this, he looks at it and goes, " Oh, this is interesting. This weathering can only have been caused by large amounts of precipitation. The only time that there was enough precipitation on the plateau was, you know, somewhere between before four and five thousand BC. So that's where the dating is coming from.
+Okay, the Sphinx in this particular case has been dated according to geology. When you look at the body of the Sphinx and the Sphinx enclosure, I don't know if you have seen a close-up photograph or if you can bring it to mind. You'll see that the Sphinx is built from a ditch. When you look at the walls of the ditch and the weathering on the body of the Sphinx in the parts that haven't been repaired in our history, there are really very deep fissures, some up to seven feet deep. When a geologist such as Dr. Schoch from Boston looks at this, he looks at it and goes, "Oh, this is interesting. This weathering can only have been caused by large amounts of precipitation. The only time that there was enough precipitation on the plateau was, you know, somewhere between before four and five thousand BC. So that's where the dating is coming from.
 
 [02:18:00] Caller 29:  
 I've heard time frames as far as 10,000 BC.

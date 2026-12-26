@@ -416,7 +416,7 @@ So the baby is just found dead in the crib the next morning for no apparent reas
 Right.
 
 [00:49:14] Larry Dossey:  
-So these SIDS researchers asked parents of babies who died from SIDS, " Did you ever have a premonition, or a dream, or a dream, or a very strong hunch that your baby was going to die?" And 21% of these parents said, " Yes, We knew it. We saw it coming, and this was so real to us that we made a big deal out of this with our pediatrician.
+So these SIDS researchers asked parents of babies who died from SIDS, "Did you ever have a premonition, or a dream, or a dream, or a very strong hunch that your baby was going to die?" And 21% of these parents said, "Yes, We knew it. We saw it coming, and this was so real to us that we made a big deal out of this with our pediatrician.
 
 [00:49:36] Larry Dossey:  
 So
@@ -620,7 +620,7 @@ One of my favorite examples from history of willing yourself to stay alive is ou
 Tell me.
 
 [01:08:42] Larry Dossey:  
-He died on the on July fourth, which was the 50th anniversary of the signing of the Declaration of Independence, which he drafted. And Jefferson's final words, and we know this because his physician was sitting at the bedside taking all this down. His final words were, " were, " Is it the fourth yet?"
+He died on the on July fourth, which was the 50th anniversary of the signing of the Declaration of Independence, which he drafted. And Jefferson's final words, and we know this because his physician was sitting at the bedside taking all this down. His final words were, " were, "Is it the fourth yet?"
 
 [01:09:02] Art Bell:  
 Yeah.

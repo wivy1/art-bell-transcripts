@@ -1385,7 +1385,7 @@ And various people. I think one of my witnesses, which is living in the Glendale
 Would he have known a flare?
 
 [01:46:00] Bill Hamilton:  
-Yes. In fact, we had experts in demolitions and flares who had seen this object, and they said, " No way were these flares.
+Yes. In fact, we had experts in demolitions and flares who had seen this object, and they said, "No way were these flares.
 
 [01:46:14] Art Bell:  
 This
@@ -1487,7 +1487,7 @@ I would think I mean that that's their mission is to be concerned with air defen
 All right. Again, a similar question to you as the others. Would it be your feeling, Bill, that if something serious was going on, which it must be for this alert to be going on, that we would be told the truth about the reason for the alert?
 
 [01:54:40] Bill Hamilton:  
-No. You too, huh? I'm speaking from my own experience. When I was in Air Force Security Service, and we were briefed on giving cover stories about what we did. So I'm familiar with that. I mean, that's just if somebody approached us and asked us, " What do you do over there at that Air Force Base.
+No. You too, huh? I'm speaking from my own experience. When I was in Air Force Security Service, and we were briefed on giving cover stories about what we did. So I'm familiar with that. I mean, that's just if somebody approached us and asked us, "What do you do over there at that Air Force Base.
 
 [01:55:06] Art Bell:  
 Yeah,
@@ -1792,7 +1792,7 @@ Yeah, that's what we need to hope. All right, I thank you for the call.
 Thanks.
 
 [02:14:08] Art Bell:  
-Take care. But it has been an odd period so far this spring, hasn't it? I have no idea how to explain the Goes nine photographs that we've got up on the website right now. No idea. Can't possibly explain it to you. I got a call that they were there from Peter Davenport. and they're up there. You can go look at them, tear them apart, pixelate them, do whatever you want. I can't begin to explain, nor am I going to try what they are. I'm just going to tell you it's part of what's occurring. Can't you feel it? Things quickening, things beginning to move faster and faster at an exponential rate. Yes, I know you can. Hello, Art. I thought you might find this interesting. Bruce, listening in Denver, says, " I've been attempting to get a radar picture from stations along the west coast over the Internet, every radar site that I tried said radar data temporarily unavailable. Site I was trying were on the Weather Channel website. Usually, I have no problem getting an up-to-date radar image, but tonight, nothing is working. I've not tried other sites in the U.S. yet. I'm going to do that now, but I thought that you might want to know about this, so I dropped you. I dropped offline to let you know. Thank you, Bruce. East of the Rockies, you're on the air. Good morning.
+Take care. But it has been an odd period so far this spring, hasn't it? I have no idea how to explain the Goes nine photographs that we've got up on the website right now. No idea. Can't possibly explain it to you. I got a call that they were there from Peter Davenport. and they're up there. You can go look at them, tear them apart, pixelate them, do whatever you want. I can't begin to explain, nor am I going to try what they are. I'm just going to tell you it's part of what's occurring. Can't you feel it? Things quickening, things beginning to move faster and faster at an exponential rate. Yes, I know you can. Hello, Art. I thought you might find this interesting. Bruce, listening in Denver, says, "I've been attempting to get a radar picture from stations along the west coast over the Internet, every radar site that I tried said radar data temporarily unavailable. Site I was trying were on the Weather Channel website. Usually, I have no problem getting an up-to-date radar image, but tonight, nothing is working. I've not tried other sites in the U.S. yet. I'm going to do that now, but I thought that you might want to know about this, so I dropped you. I dropped offline to let you know. Thank you, Bruce. East of the Rockies, you're on the air. Good morning.
 
 [02:15:57] Caller 21 (Pat):  
 Hi, Art. This is Pat from Fort Worth.

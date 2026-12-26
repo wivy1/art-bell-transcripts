@@ -292,7 +292,7 @@ I feel that way. Maybe it's the other signs that I see in addition to just that.
 All right.
 
 [00:36:26] Art Bell:  
-You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says " Prepare, Plan, Stay Informed." Then it says " Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So don't really
+You know what? I'm on that website right now. It's ready. There's a little check mark there, and it says "Prepare, Plan, Stay Informed." Then it says " Important News Update: New Resolve to be ready in 2007 banners for downloading. Ready. Learn how you and your family can be prepared for emergencies. `www.ready.gov`. You're right. So don't really
 
 [00:36:52] Caller 8 (Tiffany):  
 Tell you too much, or
@@ -400,7 +400,7 @@ Sure,
 That is on our wish list, right at the top of the wish
 
 [00:45:19] Ed Sherwood:  
-List. Exactly. If there's any entrepreneurs out there that can afford that, we would love it because we have mentioned this to a number of producers around us who have cameras or have just just obtained them, and we've said, " Look, you know, we're getting all these sightings. We don't have the best of the best equipment, but so far, no one has really come forward. Except we did have a very interesting offer from MUFON, who asked us if we'd be interested in fixing a permanent camera, a website camera from our location, which I would love to say yes to, because there'd be nothing better than for everyone at home to log on, go online, look at our view, participate in the meditations we've been doing that have preceded many of these sightings, and take part in the meditation at home, and then look at the view we're watching and then see something.
+List. Exactly. If there's any entrepreneurs out there that can afford that, we would love it because we have mentioned this to a number of producers around us who have cameras or have just just obtained them, and we've said, "Look, you know, we're getting all these sightings. We don't have the best of the best equipment, but so far, no one has really come forward. Except we did have a very interesting offer from MUFON, who asked us if we'd be interested in fixing a permanent camera, a website camera from our location, which I would love to say yes to, because there'd be nothing better than for everyone at home to log on, go online, look at our view, participate in the meditations we've been doing that have preceded many of these sightings, and take part in the meditation at home, and then look at the view we're watching and then see something.
 
 [00:46:07] Art Bell:  
 All right, I want to ask you a little both about that meditation. Now, this goes right to the very core of what UFOs might or might not be. A number of groups, not just yours, but a number of groups, are using meditation to try and bring these objects into view, and it apparently works.

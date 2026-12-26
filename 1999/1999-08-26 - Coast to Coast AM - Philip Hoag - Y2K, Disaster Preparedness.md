@@ -523,7 +523,7 @@ Correct. That's correct. But nonetheless, we need federal help here.
 Federal help, yes.
 
 [00:39:39] Philip Hoag:  
-And the president would come on national TV, and he said, " I don't really want to do this, but the governors are twisting my arm. I'm having to declare national martial law so that-
+And the president would come on national TV, and he said, "I don't really want to do this, but the governors are twisting my arm. I'm having to declare national martial law so that-
 
 [00:39:50] Art Bell:  
 Well, he wouldn't put it that way. He wouldn't say the governors are twisting my arm. He would say it is an executive level decision that I feel I must make for the health and welfare of those I serve, all of you, and-

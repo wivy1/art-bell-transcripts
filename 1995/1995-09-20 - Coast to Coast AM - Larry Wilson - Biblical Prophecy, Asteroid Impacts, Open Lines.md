@@ -829,7 +829,7 @@ Yes.
 Mm-hmm. So the part that I'm not grasping is if it is biblically, prophetically, inevitable, then what's the point of the scientists trying to figure out how to stop it, divert it, blow it up, do whatever they could do to, you know?
 
 [00:59:00] Larry Wilson:  
-Well, I understand that the scientist does not behold the biblical perspective. He says, " I see a coming problem.
+Well, I understand that the scientist does not behold the biblical perspective. He says, "I see a coming problem.
 
 [00:59:10] Art Bell:  
 That's true.

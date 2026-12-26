@@ -1100,7 +1100,7 @@ I didn't like it, of course. You know, as a biased opinion, I thought it was ter
 Oh, is it really?
 
 [01:25:45] Aaron C. Donahue:  
-Yes. So I'm technically still there. However, when when it was found out that I was a Luciferian, Ed talked to the director, talked to everyone there, and said, " You got someone here who's evil. You got someone here who's a bad luck person. In fact, I was their only good luck. I was their talisman of good luck. And what happened is when they took me out of the movie, the movie bombed. It was one of the worst rated movies. It just did nothing and make any money on this thing.
+Yes. So I'm technically still there. However, when when it was found out that I was a Luciferian, Ed talked to the director, talked to everyone there, and said, "You got someone here who's evil. You got someone here who's a bad luck person. In fact, I was their only good luck. I was their talisman of good luck. And what happened is when they took me out of the movie, the movie bombed. It was one of the worst rated movies. It just did nothing and make any money on this thing.
 
 [01:26:09] Art Bell:  
 Oh, I hate to disagree with you. I thought it was quite good. I really did. I thought it was quite good.

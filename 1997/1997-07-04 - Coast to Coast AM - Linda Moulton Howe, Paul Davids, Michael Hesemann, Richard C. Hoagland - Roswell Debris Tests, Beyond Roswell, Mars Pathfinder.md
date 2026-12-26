@@ -1430,7 +1430,7 @@ Oh, that's fine. That's fine.
 Richard C. Hoagland, your knowledge is enviable. I tend to agree with you with regard to NASA. Possibly, today's the day. Today, these days, we virtual reality is reality, and it's quite possible.
 
 [02:22:32] Richard C. Hoagland:  
-When I look at these pictures, and I'm thinking to myself, " Okay, if I had the budget, how would I go about faking what we're seeing? Not only for the American people,
+When I look at these pictures, and I'm thinking to myself, "Okay, if I had the budget, how would I go about faking what we're seeing? Not only for the American people,
 
 [02:22:41] Caller 1 (Jim):  
 Right?

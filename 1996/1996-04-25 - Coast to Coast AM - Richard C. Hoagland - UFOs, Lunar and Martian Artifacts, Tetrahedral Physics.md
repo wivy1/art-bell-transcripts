@@ -269,7 +269,7 @@ Yeah, or if something came in at something of an angle, you could get something 
 Actually, the experiments experiments that NASA conducted years ago at Ames and at Johnson indicate that most impacts, even at shallow angles, will create a circular hole. It's because the velocities are so high. We're not talking about bullets into you know furniture or concrete. We're talking about objects that are moving at miles per second. If something is moving at miles per second, when it strikes a solid object, the impact is faster than the speed of sound in the object. Therefore, the dynamics of the resulting conversion of kinetic energy into potential or potential energy into into a thermal energy is very very very high. It creates a round explosion crater. It's like a bomb goes off, even at a very shallow angle. What we're seeing in these approach shots, and we will put them up on the web so people can see them, we are seeing the lunar module Antares landing in what, if I showed this to an anthropologist or an archaeologist, would look like an aerial photograph taken in the Middle East of some of the Sumerian or Babylonian or Assyrian tells and berms and ancient cities drifted over by desert sand.
 
 [00:31:16] Art Bell:  
-All right, let me tell you what a lot of people say, Richard, because this is important. They look at your photographs and or NASA's photographs, enhanced by you, and they say, " But look, this is all pixel stuff. We're down so far into the pixel range and magnified so much that you could-it's almost like a giant space Rorschach test-and you could see anything in this.”
+All right, let me tell you what a lot of people say, Richard, because this is important. They look at your photographs and or NASA's photographs, enhanced by you, and they say, "But look, this is all pixel stuff. We're down so far into the pixel range and magnified so much that you could-it's almost like a giant space Rorschach test-and you could see anything in this.”
 
 [00:31:38] Richard C. Hoagland:  
 But they're wrong.
@@ -1326,7 +1326,7 @@ There might be.
 I'd love to hear that. I mean, that's that's again the quote is the most significant development of the 21st century is going to be the discovery of extraterrestrial life. That's quote from Maggie Thatcher.
 
 [01:31:20] Richard C. Hoagland:  
-She even goes further. She says of present researchers. And then she says, " But we'll have to wait for that. " Not like it may never happen, but we'll just have to wait for that. Like she's somehow determining the curve.
+She even goes further. She says of present researchers. And then she says, "But we'll have to wait for that. " Not like it may never happen, but we'll just have to wait for that. Like she's somehow determining the curve.
 
 [01:31:37] Art Bell:  
 Yes, or knows the curve.
@@ -1379,7 +1379,7 @@ Yes,
 And people like Maggie Thatcher, all right, who is the last person I would have expected to lead off her speech by saying the most surprising and interesting to her discovery is going to be extraterrestrial intelligence. I mean that that's really one for the books. All in the same tight time frame. Oh, and by the way, the same time frame where you are getting metal samples ostensibly from the crash site at Roswell.
 
 [01:34:08] Art Bell:  
-So then, how would you respond when I say, " But Richard, then who's to say that Richard Hoagland and Art Bell, with his samples, Art's Parts, I call them now, are not essentially just useful idiots for promoting the curve accelerating?
+So then, how would you respond when I say, "But Richard, then who's to say that Richard Hoagland and Art Bell, with his samples, Art's Parts, I call them now, are not essentially just useful idiots for promoting the curve accelerating?
 
 [01:34:24] Richard C. Hoagland:  
 Well, the difference between you getting samples and us looking at pictures is that somebody gave you something, and no one's giving us anything. We have to fight for every image, every frame, every data bit, every every.
@@ -1734,7 +1734,7 @@ Fascinating.
 That's what we're here for.
 
 [01:52:09] Art Bell:  
-Absolutely fascinating. All right, off we go into another area, back into an area we've been in, and again it's important for me, Richard. I'm going to read this because of the number of communications I get after we do a show, and people go inevitably to my website, or now your website through my website, and see the photographs. “Good morning, Art and Richard. I have seen the photos on your web page, Art. I think I can give an explanation why so many people can't see what's right in front of their noses. Our government, our school system has spoon-fed us for so long that a lot of us do not have any common sense to make rational decisions from what we see with our own eyes. Even at the college level, we're taught by opinions from books and professors instead of these professors giving us the facts and letting us make our own conclusions by common sense and rational thinking. It never ceases to amaze me how the younger generations cannot make a rational decision on their own.” So that really says just what you said earlier, doesn't it, with regard to people looking at these photographs and just going, " Ah, pixel madness."
+Absolutely fascinating. All right, off we go into another area, back into an area we've been in, and again it's important for me, Richard. I'm going to read this because of the number of communications I get after we do a show, and people go inevitably to my website, or now your website through my website, and see the photographs. “Good morning, Art and Richard. I have seen the photos on your web page, Art. I think I can give an explanation why so many people can't see what's right in front of their noses. Our government, our school system has spoon-fed us for so long that a lot of us do not have any common sense to make rational decisions from what we see with our own eyes. Even at the college level, we're taught by opinions from books and professors instead of these professors giving us the facts and letting us make our own conclusions by common sense and rational thinking. It never ceases to amaze me how the younger generations cannot make a rational decision on their own.” So that really says just what you said earlier, doesn't it, with regard to people looking at these photographs and just going, "Ah, pixel madness."
 
 [01:53:21] Richard C. Hoagland:  
 You know what I find interesting is that people who have gone through a real educational system, meaning people who are in their sixties, seventies, eighties, nineties, if they can get to the internet, all right, they're the ones who see this first, not the twenty-something or the thirty-something. Yes. Yes. It's because the older folks know how to think, to reason, to see, and that's the key. Without reasoning, people, you know, well, without without those people, you're able

@@ -218,7 +218,7 @@ Extinguish your. Oh yes. All right. I see. We have a break. So Paul, you hold on
 Wanna take a ride? Exclusively on the Dark Matter Digital Network. This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:27:55] Art Bell:  
-Or if you have something that you got away scot-free with, call my Scot-Free line at area code 575-208-7787. And I want to reflect a little on the guy in Mississippi. He reminded me actually of an event in my own life. When I was sixteen, I ran away from home, ran, ran, ran, and I hitchhiked to Florida, which is where my grandma was at the time. And I remember, of course, when you're hitchhiking, you know, you don't number one at sixteen have much money, and I sure didn't. Number two, I made it all the way to Georgia, and I remember Georgia because oh, there was red clay everywhere, boy, it grew on you. It's horrible. Anyway, I remember this cop pulled over. You know that was in a day when you could hitchhike, and people actually picked you up and they were nice to you. Anyway, this cop pulls over. It happens a lot when you hitchhike, and he said, " Well, what you doing out here at this time night, boy? I'm trying to get to Florida, sir, where my grandma is. Well, you know it's dangerous out here. He said, " I'll tell you what. You're not in any trouble. How about we take you in, put you in a cell with the door open, or not so much, maybe, 'cause we got about 300 Freedom Riders in jail right now. I said, well, thank you, sir. I appreciate the offer of a good night's sleep, but I think maybe I'll pass. He said, all right, you be careful out here, and took off. Oh yes, yes, yes. Hello on Skype. You're on the air, James. I think it is.
+Or if you have something that you got away scot-free with, call my Scot-Free line at area code 575-208-7787. And I want to reflect a little on the guy in Mississippi. He reminded me actually of an event in my own life. When I was sixteen, I ran away from home, ran, ran, ran, and I hitchhiked to Florida, which is where my grandma was at the time. And I remember, of course, when you're hitchhiking, you know, you don't number one at sixteen have much money, and I sure didn't. Number two, I made it all the way to Georgia, and I remember Georgia because oh, there was red clay everywhere, boy, it grew on you. It's horrible. Anyway, I remember this cop pulled over. You know that was in a day when you could hitchhike, and people actually picked you up and they were nice to you. Anyway, this cop pulls over. It happens a lot when you hitchhike, and he said, "Well, what you doing out here at this time night, boy? I'm trying to get to Florida, sir, where my grandma is. Well, you know it's dangerous out here. He said, "I'll tell you what. You're not in any trouble. How about we take you in, put you in a cell with the door open, or not so much, maybe, 'cause we got about 300 Freedom Riders in jail right now. I said, well, thank you, sir. I appreciate the offer of a good night's sleep, but I think maybe I'll pass. He said, all right, you be careful out here, and took off. Oh yes, yes, yes. Hello on Skype. You're on the air, James. I think it is.
 
 [00:29:43] Caller 4 (James):  
 Hey, Art.
@@ -1292,7 +1292,7 @@ Thank you for the call. Scot-free. Him walking away with that on it stuck to him
 Wanna take a ride? From the high desert and the Great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:16:56] Art Bell:  
-Somebody said, " Well, I didn't let the bee guy get to his whole story. I sure tried. He kept talking about the bee hovering right in front of his face, and something about assimilation. And all I could get out of it is that he's probably now part of the hive mind. He was assimilated. On the first-time caller line, you are on the air. Hello.
+Somebody said, "Well, I didn't let the bee guy get to his whole story. I sure tried. He kept talking about the bee hovering right in front of his face, and something about assimilation. And all I could get out of it is that he's probably now part of the hive mind. He was assimilated. On the first-time caller line, you are on the air. Hello.
 
 [01:17:22] Caller 18 (Dale):  
 Hey, this is Dale from Idaho.
@@ -2288,7 +2288,7 @@ I thought, no, no, this can't be. No, no, Art, it was a huge UFO.
 Yeah. Well, I mean, you are one of millions. So many have seen them. What did it do? Did it just hover there or take off eventually?
 
 [02:01:24] Caller 28 (Randy):  
-It was a very windy night, and it was sort of bobbling, and I thought, " Okay, no, no way! I backed out. I had a hot car. I took off straight north, and I'm chasing after this thing.
+It was a very windy night, and it was sort of bobbling, and I thought, "Okay, no, no way! I backed out. I had a hot car. I took off straight north, and I'm chasing after this thing.
 
 [02:01:36] Art Bell:  
 You wouldn't think a UFO would bobble in the wind.

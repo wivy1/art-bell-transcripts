@@ -95,7 +95,7 @@ And this is typical. This is one of probably five, six hundred similar stories I
 Yeah.
 
 [00:09:36] Whitley Strieber:  
-The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, "Uh-oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, " Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is typical, and they were frantic to know.
+The late at night, ten thirty at night, they've taken the old the dog out for a walk. Now suddenly the dog becomes extremely restless. The wife decides. Well, I'll take him out again. Maybe he's not finished. She goes. She opens the front door. A huge ball of light flies away from the house and across the trees. She yells to her husband, "Uh-oh! You're going to get a call because he's in air the air business. I don't exactly remember which. I think it was an FAA inspector, and she thought it was a burning plane crashing. At that moment, their little seven-year-old runs down the stairs, saying, "Mommy, daddy, mommy, daddy! Little blue men came into my room, and they had his older brother with them, and he said to tell you he's okay. He had died in an auto accident the week before. Now, this isn't unusual, Art. This is typical, and they were frantic to know.
 
 [00:10:34] Art Bell:  
 This is recent.
@@ -524,7 +524,7 @@ Is that wound in the principles, understandings, and teachings of? the practice,
 I believe that every tradition and culture, no matter what the religious teachings are, okay, have the spirit, the soul, and the reincarnation thereof.
 
 [00:48:21] Art Bell:  
-If I was a complete neophyte, which I'm not, because I have personal, close-in experience with the craft, as it were, but if if I were a complete neophyte and I and I said to you, " Come on, magic, give me a break. That stuff I see on TV or in the movies, magic is hooey. Magic is baloney. Magic is a carnival thing. It's not real. It's not real. Convince me. Convince me. It's real.
+If I was a complete neophyte, which I'm not, because I have personal, close-in experience with the craft, as it were, but if if I were a complete neophyte and I and I said to you, "Come on, magic, give me a break. That stuff I see on TV or in the movies, magic is hooey. Magic is baloney. Magic is a carnival thing. It's not real. It's not real. Convince me. Convince me. It's real.
 
 [00:48:51] Evelyn Paglini:  
 Well, if you were talking about the stage magician, I would have to agree.
@@ -1270,7 +1270,7 @@ Yes, yes.
 It predates the Etruscans and the Romans and the Egyptians. It has been found in ancient Mesopotamia. This has been around a long time, and it has been handed down from generation to generation, from culture to culture.
 
 [01:38:41] Art Bell:  
-Let's cross the border one more time, white to black, with regard to black magic. This is David in Bullhead City, Arizona, who says, and this is one I really want you to answer. He says, " Black magic can only affect those who believe it's real. You believe it's phony; it can't touch you.
+Let's cross the border one more time, white to black, with regard to black magic. This is David in Bullhead City, Arizona, who says, and this is one I really want you to answer. He says, "Black magic can only affect those who believe it's real. You believe it's phony; it can't touch you.
 
 [01:38:59] Evelyn Paglini:  
 Magic works, whether you believe it or not. It is the practitioner who makes it happen. You don't have to believe it, and it crosses miles. There is no distance.
@@ -1893,7 +1893,7 @@ That's fantastic.
 And the more you do it, the stronger it will become. One ritual does not make a person move that quickly. You're going to know that the candles will talk to you if you listen. If you see that one of the flames is burning very, very low and hardly, barely burning, then you are meeting with resistance, and you must put more energy and more power there. If it is burning hot and heavy, that means you're getting through. Also, the time you do the ritual, make sure that the subject is in repose. You do not want to try to invite yourself into their psyche during the day when they are up and running, and there's an awful lot of confusion going on. You want to open up your altar when they are in repose, so that you can immediately get into the psyche.
 
 [02:12:57] Art Bell:  
-All right. A quick change here, Frank in Tampa. One of the few males, and that's something I want to address in a minute. Says, " Good evening, Art and Evelyn. Is it possible to address the subject further of the Illuminati, please? Evelyn mentioned them before the break. Mentioned what a dangerous certain infiltrations had become, and she no longer infiltrated them more, please. So, I'll ask you for more, and I'll understand if you can't give it.
+All right. A quick change here, Frank in Tampa. One of the few males, and that's something I want to address in a minute. Says, "Good evening, Art and Evelyn. Is it possible to address the subject further of the Illuminati, please? Evelyn mentioned them before the break. Mentioned what a dangerous certain infiltrations had become, and she no longer infiltrated them more, please. So, I'll ask you for more, and I'll understand if you can't give it.
 
 [02:13:23] Evelyn Paglini:  
 I would like to do a show sometimes on cults and groups and secret societies and the Illuminati,
@@ -1983,7 +1983,7 @@ Also, don't battle. There is no division there. What you're going after is natur
 Thank you so much.
 
 [02:16:31] Art Bell:  
-Thank you for calling. And Evelyn, she said, " Everything happens for a reason, or does every? I guess it was a question. Does everything happen for a reason? Yes, you said. If your life is headed in a certain direction, and events are sending you, you can clearly see events are sending you in a certain direction. Can you change that? Can you change the direction if you really want to?
+Thank you for calling. And Evelyn, she said, "Everything happens for a reason, or does every? I guess it was a question. Does everything happen for a reason? Yes, you said. If your life is headed in a certain direction, and events are sending you, you can clearly see events are sending you in a certain direction. Can you change that? Can you change the direction if you really want to?
 
 [02:16:59] Evelyn Paglini:  
 Yes, you can.

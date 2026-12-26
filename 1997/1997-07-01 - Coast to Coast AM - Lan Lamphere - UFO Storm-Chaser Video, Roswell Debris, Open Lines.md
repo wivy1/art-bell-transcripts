@@ -233,7 +233,7 @@ Jim Dilettoso, yeah. Uh huh. Bill's provided him with a copy, and of course he p
 Well, I'm beginning to see a pattern here, a big pattern with what's seen on the 48 video, the 80 video, the kind of thing that Lan Lamphere talked about. You beginning to see a pattern yourself?
 
 [00:16:56] Caller 3 (John):  
-Well, this is one of the reasons I called when I was listening to Lan Lamphere earlier, talking about the velocity of the object that he recorded. Yes. He said, "Well, I don't know of any object that could travel at that velocity without effects at you know ground level." Sure. He says, " I do know of one aircraft that we have that can travel at that speed, but higher up in the atmosphere. Yes. However, he didn't elaborate on what he was talking about.
+Well, this is one of the reasons I called when I was listening to Lan Lamphere earlier, talking about the velocity of the object that he recorded. Yes. He said, "Well, I don't know of any object that could travel at that velocity without effects at you know ground level." Sure. He says, "I do know of one aircraft that we have that can travel at that speed, but higher up in the atmosphere. Yes. However, he didn't elaborate on what he was talking about.
 
 [00:17:21] Art Bell:  
 Well, it would have been the space shuttle at that kind of speed.

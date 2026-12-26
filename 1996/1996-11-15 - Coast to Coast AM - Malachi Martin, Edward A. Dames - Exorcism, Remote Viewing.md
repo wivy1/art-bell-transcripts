@@ -1270,7 +1270,7 @@ Doctor, hold it right there. We'll be right back to you. Top of the hour. You're
 [01:52:29] Art Bell:  
 Once again, here I am.
 
-My guest is Dr. Malachi Martin, and here's the plan. We're going to ask him a little bit about women in the clergy, and then after that, we're going to open up the lines, and I'm going to turn Father Martin over to you, and you can ask him anything you want, ranging from questions with regard to exorcisms to the church, to Rome, to his attitudes about any number of things, and we'll just see what's out there. Now, back to Dr. Malachi Martin. Dr. Martin, maybe this will set it off properly. I just got a fax. It says, " Art, there is no question that there have been horrible injustices toward women throughout history, but it seems today as if the feminists are so determined to achieve equality with men that they do not care whether they concurrently bring down the very institutions they are trying to achieve equality in. How do you feel about that?
+My guest is Dr. Malachi Martin, and here's the plan. We're going to ask him a little bit about women in the clergy, and then after that, we're going to open up the lines, and I'm going to turn Father Martin over to you, and you can ask him anything you want, ranging from questions with regard to exorcisms to the church, to Rome, to his attitudes about any number of things, and we'll just see what's out there. Now, back to Dr. Malachi Martin. Dr. Martin, maybe this will set it off properly. I just got a fax. It says, "Art, there is no question that there have been horrible injustices toward women throughout history, but it seems today as if the feminists are so determined to achieve equality with men that they do not care whether they concurrently bring down the very institutions they are trying to achieve equality in. How do you feel about that?
 
 [01:53:37] Malachi Martin:  
 I'll tell you. The first thing that strikes me is this, and I've often asked women, very powerful women I know who are leaders in, say, there's a group called Women's Leadership Forum, and I know all the leaders very well personally. I've eaten with them and walked with them and talked with them and discussed things and wobbled with them in a friendly, loving fashion. I've always asked them when they happen to use the expression, "Who wants to be equal to a man?" And if I want to be equal to you, it means that I regard you as superior.
@@ -1285,7 +1285,7 @@ I mean,
 That's right. That's right.
 
 [01:54:17] Malachi Martin:  
-the mentality I started with. First of all, then of course, there comes the fact we must acknowledge the dire effects of male chauvinism. Take medicine alone, Art. I mean, medicine has been created on the male body and for male ailments. And this brought home to me very, very sharply when I had open heart surgery a couple of years ago, and I said to the doctor, Subramanian, a marvelous Indian doctor in Lenox Hill Hospital in New York, is it the same operation for women? And he started laughing. He said, " No, no, this was invented for the male body.
+the mentality I started with. First of all, then of course, there comes the fact we must acknowledge the dire effects of male chauvinism. Take medicine alone, Art. I mean, medicine has been created on the male body and for male ailments. And this brought home to me very, very sharply when I had open heart surgery a couple of years ago, and I said to the doctor, Subramanian, a marvelous Indian doctor in Lenox Hill Hospital in New York, is it the same operation for women? And he started laughing. He said, "No, no, this was invented for the male body.
 
 [01:54:55] Art Bell:  
 Yes,
@@ -1642,7 +1642,7 @@ Yes.
 A person whom I trust, while he was quote out of his body end quote, attempted to enter the secret archives of the Vatican. He said he was repelled by two angels at the archives door and was forced to return to his body. Can you comment on it? Can you tell us who is allowed to enter and read these archives?
 
 [02:11:02] Malachi Martin:  
-The archives are now under the care of a man called the Bibliothecarius, the Papal Librarian or the Vatican Librarian, and it's a position similar to the Librarian of Congress. It's a very honorific job, and it's an earnest job. He actually must sign permission for you to enter the secret archives. And in order to get that permission, you have to have a qualification. Of course, you have to be a historian or a researcher on an authorized mission, and you have to know definitively what you want to get, because there's so much there, and you must know what you're looking for. And you may then get permission to do so. Now, once you get permission, though, it's carte blanche. They give you full facilities and a full easement in your work there. But it's a difficult thing to get. Just right off, you can't get it by simply showing up one day and say, " I'm Stroh, I'm Malachi Martin, I want to enter the secret archives. No, there must be, and usually if it's a priest, he must have a letter from his bishop, or from the rector of the institute which he belongs, the university, an academy, or whatever it is, or a theologian, or a philosopher, or a seminary of some kind or other. In other words, they insist on very closely monitoring the identity of who enters, and it has to be so because there are invaluable things there, and they've had terrible robberies there. People they did trust and came in and they walked away with very valuable manuscripts, you know, and they were eventually caught one way or the other.
+The archives are now under the care of a man called the Bibliothecarius, the Papal Librarian or the Vatican Librarian, and it's a position similar to the Librarian of Congress. It's a very honorific job, and it's an earnest job. He actually must sign permission for you to enter the secret archives. And in order to get that permission, you have to have a qualification. Of course, you have to be a historian or a researcher on an authorized mission, and you have to know definitively what you want to get, because there's so much there, and you must know what you're looking for. And you may then get permission to do so. Now, once you get permission, though, it's carte blanche. They give you full facilities and a full easement in your work there. But it's a difficult thing to get. Just right off, you can't get it by simply showing up one day and say, "I'm Stroh, I'm Malachi Martin, I want to enter the secret archives. No, there must be, and usually if it's a priest, he must have a letter from his bishop, or from the rector of the institute which he belongs, the university, an academy, or whatever it is, or a theologian, or a philosopher, or a seminary of some kind or other. In other words, they insist on very closely monitoring the identity of who enters, and it has to be so because there are invaluable things there, and they've had terrible robberies there. People they did trust and came in and they walked away with very valuable manuscripts, you know, and they were eventually caught one way or the other.
 
 [02:12:32] Art Bell:  
 Oh, you would think that a place you wouldn't want to steal. If there was any place where you wouldn't want to steal, that would be that would be the place.
@@ -2277,13 +2277,13 @@ Yes. Well, he. Well, what he said was this: When Caiaphas, a Jew, I said to him,
 Yes.
 
 [02:32:33] Malachi Martin:  
-And he said, " Yes, I am the Son of God, and you will see the Son of Man (meaning himself),
+And he said, "Yes, I am the Son of God, and you will see the Son of Man (meaning himself),
 
 [02:32:40] Caller 7 (Beverly):  
 Yeah,
 
 [02:32:40] Malachi Martin:  
-Returning on the clouds of heaven." That's referring to he was telling Caiaphas, " Look, you know from the Bible, from your Bible, from the Book of Daniel, you know well the Son of Man comes in judgment on the nations. I'm telling you, I'm that man."
+Returning on the clouds of heaven." That's referring to he was telling Caiaphas, "Look, you know from the Bible, from your Bible, from the Book of Daniel, you know well the Son of Man comes in judgment on the nations. I'm telling you, I'm that man."
 
 [02:32:55] Caller 7 (Beverly):  
 Yes.

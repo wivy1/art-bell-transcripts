@@ -146,7 +146,7 @@ Well, not wonderful about that part, Art, but that there is truly something happ
 Yeah, I agree with you. Somebody either knows that that this will activate what a lot of people believe to be some kind of machine, and something will begin to happen, or maybe it's not so wonderful, Dan. Maybe with the state of the world right now, that capstone is supposed to be replaced, and if it isn't, sentence trails off.
 
 [00:10:14] Dannion Brinkley:  
-I think that's why we're having this radio show tonight, isn't it? You know, and that is cool. You know, maybe it's cool. I saw this stuff and I went, " Zay, that's okay, Zay. We're going to help you find the person who stole this
+I think that's why we're having this radio show tonight, isn't it? You know, and that is cool. You know, maybe it's cool. I saw this stuff and I went, "Zay, that's okay, Zay. We're going to help you find the person who stole this
 
 [00:10:30] Art Bell:  
 Oh, you're kidding. We don't return. Now, now, now. Bear in mind, folks. We're talking about photographs of an archaeological dig that Robert is about to tell us about. Robert Ghost Wolf. These are very, very high res, good photographs of things that. Central America. There's no way in hell or North America that I can see these things could have come up out of our ground. So, Robert, what the hell have you found? How much are you willing to tell us? Other than, I mean, you've got these incredible photographs, including the one Dan's talking about that I want to ask you about. Yeah, and so here they are. What have you found? How'd you find it?
@@ -1829,7 +1829,7 @@ That's why he's not telling anybody right now where it is.
 I think that is an excellent first step. But is there anything further that can be done to make sure that this does not get buried under 8,000 tons of debris?
 
 [02:00:12] Robert Ghost Wolf:  
-The only thing that I can answer that with is a long time ago, I spoke to an Indian grandfather who was me, and he was bringing a lot of people down to watch the ceremony. And I said, "Why are you doing this, grandfather?" And he said, " Because if I do this, then they will think Indian, and we won't go extinct. If they understand that what we're doing is not a game, and that it is as important and as incredible as what they do, then that way will not become extinct. And I think that in this situation, and I've had many conversations with Dannion about this because I was very concerned about bringing it out, which is one of the reasons why I didn't say anything for so many months. Because there's not just one, there's several of these sites. You
+The only thing that I can answer that with is a long time ago, I spoke to an Indian grandfather who was me, and he was bringing a lot of people down to watch the ceremony. And I said, "Why are you doing this, grandfather?" And he said, "Because if I do this, then they will think Indian, and we won't go extinct. If they understand that what we're doing is not a game, and that it is as important and as incredible as what they do, then that way will not become extinct. And I think that in this situation, and I've had many conversations with Dannion about this because I was very concerned about bringing it out, which is one of the reasons why I didn't say anything for so many months. Because there's not just one, there's several of these sites. You
 
 [02:00:57] Caller 14 (Marcus):  
 Said there's a dozen of these sites in this country now.

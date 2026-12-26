@@ -2575,7 +2575,7 @@ Oh yes, yeah, yeah. There were many. Dr. Paul Pearsall. We use one of his storie
 I was afraid you were about to tell me they had a fight.
 
 [02:37:43] Claire Sylvia:  
-No, she resolved it, and after that, the man who lived with the heart said, "This is the first time since the transplant that I feel a lightness in my heart." And he said, "But I have one question for you. I keep hearing this clicking noise going click." She said that was the windshield wipers, and she was able to resolve. She the other thing she said was, " You know, now thank you for letting me do this. I feel that everything is copacetic." And he said, " You know, I've been using that word since the transplant, and I didn't even know that word. I've never used that before,” and she said, “My husband always used to use that word.”
+No, she resolved it, and after that, the man who lived with the heart said, "This is the first time since the transplant that I feel a lightness in my heart." And he said, "But I have one question for you. I keep hearing this clicking noise going click." She said that was the windshield wipers, and she was able to resolve. She the other thing she said was, "You know, now thank you for letting me do this. I feel that everything is copacetic." And he said, " You know, I've been using that word since the transplant, and I didn't even know that word. I've never used that before,” and she said, “My husband always used to use that word.”
 
 [02:38:22] Art Bell:  
 So then, obviously, for these reasons, you're becoming a big advocate of the transplant families and the recipient getting together.

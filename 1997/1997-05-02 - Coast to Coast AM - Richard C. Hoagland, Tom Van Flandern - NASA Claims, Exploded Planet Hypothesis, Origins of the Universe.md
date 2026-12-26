@@ -1511,7 +1511,7 @@ Well, I know it isn't. What I was going to say is, but this is where I'm going. 
 [02:03:57] Tom Van Flandern:  
 Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably. we talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face, tipped the pole of Mars. Uh huh. 
 
-Well, one of your listeners wrote to me through the website and said, " Gee, what about Cydonia on Mars, the face, and so on. He said, "If those things are artificial, then a civilization built them. If a civilization built them, maybe the explosion is what ended that civilization." He said, "With that line of thinking, he asked a very innocent question: Where was the face on Mars before the pole shifted?"
+Well, one of your listeners wrote to me through the website and said, "Gee, what about Cydonia on Mars, the face, and so on. He said, "If those things are artificial, then a civilization built them. If a civilization built them, maybe the explosion is what ended that civilization." He said, "With that line of thinking, he asked a very innocent question: Where was the face on Mars before the pole shifted?"
 
 [02:05:36] Art Bell:  
 Huh.
@@ -1719,7 +1719,7 @@ All right.
 That's right. It's because we're both following a process, or we're trying to. And what we're simply asking NASA to do is follow a process.
 
 [02:18:35] Art Bell:  
-All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for you. They're afraid that I'll have to sit here, and you'll say, " Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it, and you're hiding that from the American public,
+All right, but what I think they are concerned about, Richard, is that I'll be the NASA guy. You be Richard C. Hoagland. That's easy for you. They're afraid that I'll have to sit here, and you'll say, "Look, you guys have been lying to the American people. You're lying to them now. You have spacecraft that are zipping around out there and can do all this stuff. You have anti gravity. You have all the rest of it, and you're hiding that from the American public,
 
 [02:19:01] Art Bell:  
 Aren't you?"

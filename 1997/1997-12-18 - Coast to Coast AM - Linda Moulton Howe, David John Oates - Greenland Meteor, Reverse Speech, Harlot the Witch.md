@@ -800,7 +800,7 @@ Okay, I'm going to play. There's two reversals here. I'm going to play them firs
 Yes, but I don't know what it means.
 
 [01:04:06] David John Oates:  
-No, we'll play the next one, then I'll discuss it. The next one says, " Bring the world a mirror. Bring the world a mirror.
+No, we'll play the next one, then I'll discuss it. The next one says, "Bring the world a mirror. Bring the world a mirror.
 
 [01:04:19] Art Bell:  
 Bring the world a mirror. Bring the world a mirror. That one I heard.

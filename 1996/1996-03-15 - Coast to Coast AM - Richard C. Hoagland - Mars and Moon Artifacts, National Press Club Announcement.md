@@ -450,7 +450,7 @@ Or
 If the human eye unaided could see a something that thin, then we wouldn't have needed the Hubble Space Telescope. This person needs to, since he obviously has a technical background. Sit down and do the calculation. The resolution of the human eye is about one arc minute. Calculate how far away a tenth-inch-wide object has to be before it is smaller than one arc minute on the celestial sphere.
 
 [00:39:18] Art Bell:  
-Well, without the kind of scientific basis, I sort of said that to him last night. I said, " Look, take a thread, hang it from the other side of the living room. Yeah, and the odds are you're not even going to see that.
+Well, without the kind of scientific basis, I sort of said that to him last night. I said, "Look, take a thread, hang it from the other side of the living room. Yeah, and the odds are you're not even going to see that.
 
 [00:39:28] Richard C. Hoagland:  
 Even if you paint the damn thing brilliant white, you're not going to see it. Otherwise, we wouldn't need Hubble. What I tried to do in one of my early shows is to do a kind of a you know a off the back of the envelope calculation to demonstrate that even Hubble would have trouble seeing this thing in orbit if it was on the ground looking up at it. All right. Now I have got video, and I will. I promise. In the next couple of breaks, I'm going to send an image taken by a television crew in Hawaii at sunrise on March 4th. There is a stunning piece of video. I will grab a frame. I will ship it to Keith. We'll put it up on the board in the next few minutes. All right. Without it, without a caption. I don't have time to write a caption for it. But I will show you this thing glowing brilliantly against the background stars. It's brighter than than you know minus or zero magnitude stars.
@@ -921,7 +921,7 @@ Well, now this is circumstantial. I cannot prove this. I do not have a smoking g
 All right.
 
 [01:10:18] Richard C. Hoagland:  
-Hancock was supposed to be in Egypt on the morning of the 21st. So obviously, we can't get him in two places at the same time. Kerry Clark, my esteemed photographic expert and right-hand person came up with a brilliant idea. She said, " Why don't we have Graham participate via satellite from the plateau, which he is going to do?
+Hancock was supposed to be in Egypt on the morning of the 21st. So obviously, we can't get him in two places at the same time. Kerry Clark, my esteemed photographic expert and right-hand person came up with a brilliant idea. She said, "Why don't we have Graham participate via satellite from the plateau, which he is going to do?
 
 [01:10:39] Art Bell:  
 He is.
@@ -1734,7 +1734,7 @@ All right, you sign an oath.
 You bet.
 
 [02:09:54] Richard C. Hoagland:  
-That oath commits you under pain of law to the Constitution of the United States to follow lawful orders from lawful superiors. Now, if those lawful superiors look at you and say, " Look, Mister Astronaut, we believe based on academic study and a lot of thinking by a lot of people above your pay grade that if we were to put this stuff out there, we would destroy the world in which we live.
+That oath commits you under pain of law to the Constitution of the United States to follow lawful orders from lawful superiors. Now, if those lawful superiors look at you and say, "Look, Mister Astronaut, we believe based on academic study and a lot of thinking by a lot of people above your pay grade that if we were to put this stuff out there, we would destroy the world in which we live.
 
 [02:10:22] Art Bell:  
 Yes,
@@ -1989,7 +1989,7 @@ What I think is going on here is if there are extraterrestrial vehicles from som
 Sure.
 
 [02:20:42] Richard C. Hoagland:  
-This is a developing model that we're now, you know, working on. That's why Graham Hancock is going to be very important because Graham has got some pretty credible evidence that there's a lot of stuff on this planet from prior high-tech civilizations that has not been properly acknowledged. In fact, I got a fax here from one of your listeners. It says, " Please mention to tie things together with Graham Hancock. The reason this has all been hidden is that knowledge of prior civilizations also brings to the point: why did these fall?
+This is a developing model that we're now, you know, working on. That's why Graham Hancock is going to be very important because Graham has got some pretty credible evidence that there's a lot of stuff on this planet from prior high-tech civilizations that has not been properly acknowledged. In fact, I got a fax here from one of your listeners. It says, "Please mention to tie things together with Graham Hancock. The reason this has all been hidden is that knowledge of prior civilizations also brings to the point: why did these fall?
 
 [02:21:15] Art Bell:  
 Yes,

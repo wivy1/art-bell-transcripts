@@ -993,7 +993,7 @@ Yes.
 Oh my.
 
 [01:21:49] Patrick Combs:  
-Do you know what the last conversation I had with the bank was? Was like this. It took every ounce of hardest phone call I've ever made in my life, and I called them and I said, " It was the day I was. They expected me to return the money, and I said, ' I'm not going to give the money back unless we reach a different agreement because I know that I gained a legal right to that money, and I am upset because of the way that I've been treated in this situation. And and what I asked him for, and he was in complete agreement to get it get it for me, was a letter, an official letter from the bank, and some new ATM cards.
+Do you know what the last conversation I had with the bank was? Was like this. It took every ounce of hardest phone call I've ever made in my life, and I called them and I said, "It was the day I was. They expected me to return the money, and I said, ' I'm not going to give the money back unless we reach a different agreement because I know that I gained a legal right to that money, and I am upset because of the way that I've been treated in this situation. And and what I asked him for, and he was in complete agreement to get it get it for me, was a letter, an official letter from the bank, and some new ATM cards.
 
 [01:22:24] Art Bell:  
 And in other words, you wanted your account restored.
@@ -1011,7 +1011,7 @@ That's pretty easy for ninety five thousand.
 That's right. So what did they say? They said okay.
 
 [01:22:36] Patrick Combs:  
-He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the 6th, and then on July the 25th, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, " Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
+He said that he would get me a letter, and he said that he would try to get me ATM cards. And granted, that wasn't in his control; that was another department's control. I've never heard from them again. I did. I got a letter from you know that was July the 6th, and then on July the 25th, I got a letter from my bank, and I opened it. Yeah. You know, anxious, nervous, wondering if it was going to be the one that put me in court. It said, "Dear Patrick, we appreciate you being a longtime customer in the bank. You know, we we respect your business. We're glad. We hope you're happy. We're happy with having you, and we want to offer you as a thank you $1,000 worth of accidental dismemberment and death insurance.
 
 [01:23:14] Art Bell:  
 I

@@ -1871,7 +1871,7 @@ Well, I watched. I watched interviews done in Jordan and interviews done in Iraq
 I wish they'd let us in on it.
 
 [02:23:51] Art Bell:  
-Me too. All right. Thank you very much for the call. That's what has kept my mind occupied all day long. Is what are we doing? What are we doing? And I really pounded hard on the ambassador, and he responded absolutely honestly. In the end, you know, it took a while, but in the end, he said, " Look, I don't know. It's a puzzle. I don't know what we're doing either. It's not discernible. Like we had to do something, but what is what is this the precursor to? Very interesting. Very very interesting. First time caller line. You're on the air. Hi.
+Me too. All right. Thank you very much for the call. That's what has kept my mind occupied all day long. Is what are we doing? What are we doing? And I really pounded hard on the ambassador, and he responded absolutely honestly. In the end, you know, it took a while, but in the end, he said, "Look, I don't know. It's a puzzle. I don't know what we're doing either. It's not discernible. Like we had to do something, but what is what is this the precursor to? Very interesting. Very very interesting. First time caller line. You're on the air. Hi.
 
 [02:24:37] Caller 21:  
 Hi, Art. How are you this morning?

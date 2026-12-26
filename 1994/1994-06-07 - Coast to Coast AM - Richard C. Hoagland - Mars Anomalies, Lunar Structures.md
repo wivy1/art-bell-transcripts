@@ -2639,7 +2639,7 @@ Goes up itself.
 [02:15:21] Richard C. Hoagland:  
 It goes up itself, and it shoots the hell out of the moon. One and a half million stunning CCD images of the moon, Art.
 
-Now here's something interesting. When I asked the chief scientist, who was a friend of mine from NASA, who was supposed to kind of orchestrate the science for the mission, I said to him very innocently, because I knew the answer before I asked, " I said, Gene, why aren't you going lower than 400 miles? Remember, the lunar orbiters were put into orbit down to 30 miles, right down on the deck.
+Now here's something interesting. When I asked the chief scientist, who was a friend of mine from NASA, who was supposed to kind of orchestrate the science for the mission, I said to him very innocently, because I knew the answer before I asked, "I said, Gene, why aren't you going lower than 400 miles? Remember, the lunar orbiters were put into orbit down to 30 miles, right down on the deck.
 
 [02:15:52] Art Bell:  
 Right.

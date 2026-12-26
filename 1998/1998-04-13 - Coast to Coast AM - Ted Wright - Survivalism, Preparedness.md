@@ -476,7 +476,7 @@ You're right. The big news could still be tomorrow when they do the city, becaus
 Yeah, me too.
 
 [00:32:07] Art Bell:  
-And he said, "You know, you're beginning to sound more like me than me." And I said, " That may be true, but we went through hell with this last photograph, and so I'm just I'll knock on wood. We'll see. All right, you take care. We'll see. Why am I pessimistic? I don't know. Because of what we went through with this last photograph. Surprised that Richard all of a sudden thinks it's going to be a clean shake this time. I'm not sure I feel that way, but I would be happily proven wrong if they get a good, clear photograph, and it proves unambiguously that these objects are not tricks of light and shadow. Then we are really off to the races in more ways than one, boy, society has got a real paradigm to turn over, don't they? Wildcard line, you're on the air.
+And he said, "You know, you're beginning to sound more like me than me." And I said, "That may be true, but we went through hell with this last photograph, and so I'm just I'll knock on wood. We'll see. All right, you take care. We'll see. Why am I pessimistic? I don't know. Because of what we went through with this last photograph. Surprised that Richard all of a sudden thinks it's going to be a clean shake this time. I'm not sure I feel that way, but I would be happily proven wrong if they get a good, clear photograph, and it proves unambiguously that these objects are not tricks of light and shadow. Then we are really off to the races in more ways than one, boy, society has got a real paradigm to turn over, don't they? Wildcard line, you're on the air.
 
 [00:33:09] Caller 7 (Bob):  
 Yeah, Art, this is Bob in Montana.

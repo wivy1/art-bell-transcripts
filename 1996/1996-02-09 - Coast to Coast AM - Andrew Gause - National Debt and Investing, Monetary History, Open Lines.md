@@ -2203,7 +2203,7 @@ No.
 Yeah, and then I saw a movie tonight, and somebody else, Isabella Rossellini. You could really see Ingrid Bergman in her face. It was amazing. Anyway, it's real good to talk to you. I really appreciate your show, and like I say, it kind of created a incurable insomnia here.
 
 [02:08:44] Art Bell:  
-I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just is, you know, night to night. This program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promos saying, " Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. "It was an unfortunate remark that once it's in print, it looks a lot worse than it actually is," Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
+I appreciate the support. Thank you very much. What we do here is nothing regular. As you heard tonight, we had a very serious program about the economy, about money. And then I'm just as likely to go the other way and do something totally silly. It just is, you know, night to night. This program is not the same. It's kind of funny because they'll come to me and ask me to make a promo for the show. How do you promo what we do here? It is not consistent enough to promo, and I don't want it to be. And so inevitably, I end up in promos saying, "Look, you know, tune in. It's live, interactive, unscreened, provocative, funny, sad, scary. You know, it's different every night what we do, and I wouldn't have it. The only way I could keep going if I had to come on here every day and do do the same damn thing, I couldn't do it. I don't know how Rush does it. I mean, nothing but politics all day. How can he do it? Here are some excerpts from an AP story I saw the other day. Art Bob Kerrey. Oh, I know Bob Kerrey, a Democratic senator from Nebraska, was quoted in the January issue of *Esquire* magazine as saying, "Clinton's an unusually good liar. Unusually good. Do you realize that?" Kerrey said Tuesday he apologized to Clinton in December after learning the quote was made public. "It was an unfortunate remark that once it's in print, it looks a lot worse than it actually is," Kerrey said. But does he think the president is a liar? "I don't really want to comment further," Kerrey replied.
 
 This is from a Russell in L.A. Well, Russell, at least he didn't use the c-word. East of the Rockies, you're on the air.
 
@@ -3144,7 +3144,7 @@ That I believe that it should be decriminalized.
 And what are your bases behind that?
 
 [02:55:00] Art Bell:  
-It is my belief that marijuana is probably less harmful than alcohol. That marijuana, when it is included with the other drugs that really are a problem-cocaine, heroin, PCP, designer drugs, all the rest of those LSD-that we damage our own credibility when we tell our youth that it's in the same class with those other drugs because that's just it's a lie, right? And so we actually damage our own drug war because you know some little tyke takes a couple of hits off a joint of marijuana and says to himself, " Damn, I'm still alive. My my brains aren't fried. I seem to be okay. They lied to me,
+It is my belief that marijuana is probably less harmful than alcohol. That marijuana, when it is included with the other drugs that really are a problem-cocaine, heroin, PCP, designer drugs, all the rest of those LSD-that we damage our own credibility when we tell our youth that it's in the same class with those other drugs because that's just it's a lie, right? And so we actually damage our own drug war because you know some little tyke takes a couple of hits off a joint of marijuana and says to himself, "Damn, I'm still alive. My my brains aren't fried. I seem to be okay. They lied to me,
 
 [02:55:54] Caller 37:  
 Right?
@@ -3282,7 +3282,7 @@ I am. I am not.
 Yeah.
 
 [02:59:07] Art Bell:  
-As I have given you free will, God might say, " I have given you Random occurrences.
+As I have given you free will, God might say, "I have given you Random occurrences.
 
 [02:59:16] Caller 39 (Steve):  
 Yes, that's true.

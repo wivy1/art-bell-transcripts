@@ -531,7 +531,7 @@ All right, coming up in a moment. Boy, have I got something for you. Her name is
 [00:38:01] Art Bell:  
 Well, all right, I think most of the people on this program remember fondly Father Malachi Martin. I was very close to him. We did many, many interviews together. A long, intricate. involved interviews, and I talked to Father Martin on a number of occasions privately. And he did-I've had about a million faxes about this. He did give me some information that he asked not be given out, and so I have not. But I-I-I was privy to some conversation with Father Martin off the air that was pretty interesting. I know, makes you angry, huh? I should blurt it out, but I promised not to tell. It's just that simple. 
 
-Now comes Kathleen Keating, who is an investigative journalist, a former radio talk show personality herself, who's been working on a chilling story for the past seven years. She was also a friend of Father Malachi Martin, who was the technical advisor on two of her works called " Torn Sky" and " The Final Warning." Kathleen is the published author of a suspense novel, " Noise of the Mourning," that's with a U in there, which is based on a true government conspiracy. The book is now under development with a production company. " Torn Sky" is now under development as a major motion picture. The world, she says, is not prepared for this movie, but it is a story that must be told. Being released this spring is Kathleen's book, *The Final Warning*, your survival guide to the new millennium. *The Final Warning*, she says, is our last chance. The book details how politics, prophecy, and people collide with some sort of cataclysm that is just moments away. The countdown, she says, has begun. Here is Kathleen Keating. Kathleen, welcome to the program.
+Now comes Kathleen Keating, who is an investigative journalist, a former radio talk show personality herself, who's been working on a chilling story for the past seven years. She was also a friend of Father Malachi Martin, who was the technical advisor on two of her works called "Torn Sky" and " The Final Warning." Kathleen is the published author of a suspense novel, "Noise of the Mourning," that's with a U in there, which is based on a true government conspiracy. The book is now under development with a production company. " Torn Sky" is now under development as a major motion picture. The world, she says, is not prepared for this movie, but it is a story that must be told. Being released this spring is Kathleen's book, *The Final Warning*, your survival guide to the new millennium. *The Final Warning*, she says, is our last chance. The book details how politics, prophecy, and people collide with some sort of cataclysm that is just moments away. The countdown, she says, has begun. Here is Kathleen Keating. Kathleen, welcome to the program.
 
 [00:40:25] Kathleen A. Keating:  
 Well, thanks, Art. You've had quite a night already, haven't you?
@@ -1859,7 +1859,7 @@ On the mark, huh?
 Yeah, it was. I think where would we be without the antichrist? In some respects.
 
 [01:54:43] Art Bell:  
-Well, here's somebody who says, " Art, maybe it'd be a good idea to have Kathleen tell the listeners exactly what the Antichrist means.
+Well, here's somebody who says, "Art, maybe it'd be a good idea to have Kathleen tell the listeners exactly what the Antichrist means.
 
 [01:54:53] Kathleen A. Keating:  
 Well, that's a really good question. The the Antichrist is can be a group of people. We're talking about one specific person though, who denies the deity of Jesus. He is therefore an Antichrist. He puts himself above Jesus. The number six six six was taken by Lucifer because God's number is three three three for the Blessed Trinity. He puts himself above God, so he doubles it, six six six.
@@ -3328,7 +3328,7 @@ I'm hoping I can. Okay. I'm sure you've heard the phrase "History is written by 
 You have Lucifer's side of the story. You've got Lucifer's side here on Earth. You can see the way it's going.
 
 [03:05:32] Caller 19:  
-Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, " Well, wait a minute, we don't know if he really was have our best does have our best interests in heart. How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?
+Okay, I can sort of see where you're going with that, but that sort of goes towards what people will often say when they're trying to dismiss that. When someone says, "Well, wait a minute, we don't know if he really was have our best does have our best interests in heart. How do we know that the person who won, who we know is God, is the one who was truly looking for our best interests in that?
 
 [03:05:52] Kathleen A. Keating:  
 Well, if you don't believe it now, I think you will believe it when in the warning because God's going to make it abundantly clear, and again in the miracle as to who is who and why and why, and so that there will be no doubts. In fact, there will be many, many healings that will occur with the miracle, so that people that have been sick all their lives do do not make a choice for God or the Antichrist because they're encumbered with an illness. For instance, it's all going to become very apparent.

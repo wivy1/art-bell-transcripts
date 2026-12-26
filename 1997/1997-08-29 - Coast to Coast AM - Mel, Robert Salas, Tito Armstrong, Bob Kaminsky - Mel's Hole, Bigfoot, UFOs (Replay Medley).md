@@ -1538,7 +1538,7 @@ And the area where these creatures were-I'm going to use-I'll explain that a lit
 All right.
 
 [01:14:51] Caller 13 (Dan Doty):  
-And well, we were decided. He goes, " Let's see if we can really get a look at these things, because we both had late night encounters with them.
+And well, we were decided. He goes, "Let's see if we can really get a look at these things, because we both had late night encounters with them.
 
 [01:15:00] Art Bell:  
 Now I want to understand that there had been reports. In other words, you knew the creatures were in the area.
@@ -1604,7 +1604,7 @@ Mm-hmm. And of course, real quick, rationalized in your mind, it's just a tree. 
 Of course.
 
 [01:16:24] Caller 13 (Dan Doty):  
-And then I brought it back, and there's just an empty space between the trees where this thing was. They said, " Oh my God! It is! It was one of them.
+And then I brought it back, and there's just an empty space between the trees where this thing was. They said, "Oh my God! It is! It was one of them.
 
 [01:16:30] Art Bell:  
 Did you see it well enough to describe it at that point, or were you in shock?

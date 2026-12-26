@@ -232,7 +232,7 @@ Okay, the first time I went is right after they arrested Schweitzer and Petersen
 Huh.
 
 [00:31:07] Caller 3 (Steve):  
-And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for about two to three minutes, and then she cut me off. But it was basically I was trying to get her to let me talk to the children, and she he hawed around and she says, " Well, we're going to have to run up by our court system here. So call back in two days. And when I made that attempt, the FBI would not let me do it. They felt that it would be detrimental to their ongoing negotiations.
+And I was allowed to make a phone call to my ex-wife. I spoke to her briefly for about two to three minutes, and then she cut me off. But it was basically I was trying to get her to let me talk to the children, and she he hawed around and she says, "Well, we're going to have to run up by our court system here. So call back in two days. And when I made that attempt, the FBI would not let me do it. They felt that it would be detrimental to their ongoing negotiations.
 
 [00:31:47] Art Bell:  
 All right. Well, when some negotiators went in, namely Bo Gritz, he came out very discouraged, thinking it was probably going to end violently, and base and basically saying that he also had the impression that there were some, at least ten or possibly ten, inside that compound slash farmhouse, whatever it is, who were being held against their will. Do you have anything on that?
@@ -367,7 +367,7 @@ Right.
 And he had a comment that was quite interesting. They asked him about the immigration problem, and he said that his idea is to build a fence.
 
 [00:37:53] Art Bell:  
-Yes. Yes. Well, he's had that idea. Thank you for a long time. As a matter of fact, what is interesting about Mr. Buchanan is a little fracas that went on up in Washington. They apparently sent the Buchanan campaign a note that said, " If you're going to speak up here, you are going to have to wholeheartedly, without reservation, endorse Bob Dole. Well, for Pat, Pat Buchanan answered basically by saying " nuts," like the old general. No, we're not going to do that. I mean, come on, the convention is still months away, and we're not going to do that. Matter of fact, we're not even going to come up to Washington, so they're not going to. Now, Mr. Dole's prospects for election are dependent, of course, on many, many things. One of them is going to be the right wing of the Republican Party very solidly behind Mr. Buchanan. If he gets really angry, and he's kind of angry now, he would take those voters from Bob Dole. Bob Dole can't afford to have those voters taken from him, so his chances go from about two or three in ten (Whitewater aside) to about zero, in my estimation. So, there's going to have to be a healing in the Republican Party, or there is going to be a sweep, and it's not going to have the name Dole at the end of it. East of the Rockies, you're on the air. Hi.
+Yes. Yes. Well, he's had that idea. Thank you for a long time. As a matter of fact, what is interesting about Mr. Buchanan is a little fracas that went on up in Washington. They apparently sent the Buchanan campaign a note that said, "If you're going to speak up here, you are going to have to wholeheartedly, without reservation, endorse Bob Dole. Well, for Pat, Pat Buchanan answered basically by saying "nuts," like the old general. No, we're not going to do that. I mean, come on, the convention is still months away, and we're not going to do that. Matter of fact, we're not even going to come up to Washington, so they're not going to. Now, Mr. Dole's prospects for election are dependent, of course, on many, many things. One of them is going to be the right wing of the Republican Party very solidly behind Mr. Buchanan. If he gets really angry, and he's kind of angry now, he would take those voters from Bob Dole. Bob Dole can't afford to have those voters taken from him, so his chances go from about two or three in ten (Whitewater aside) to about zero, in my estimation. So, there's going to have to be a healing in the Republican Party, or there is going to be a sweep, and it's not going to have the name Dole at the end of it. East of the Rockies, you're on the air. Hi.
 
 [00:39:29] Caller 6:  
 Good morning. I wanted to ask you, whatever happened to that story about the man that killed the two Bigfoots?
@@ -1583,7 +1583,7 @@ Well, they just did it.
 Oh, they did.
 
 [01:35:35] Art Bell:  
-Yeah. Remember, not long ago, they said, " Well, we lied. It was not a balloon. It was a different kind of balloon. Don't you remember that?
+Yeah. Remember, not long ago, they said, "Well, we lied. It was not a balloon. It was a different kind of balloon. Don't you remember that?
 
 [01:35:44] Caller 27:  
 Not anything. Well, I just started listening to your show, so I wasn't really up on Roswell. So
@@ -4188,7 +4188,7 @@ Anyway, so I went out on my back porch because we're on a two level, two story h
 Right.
 
 [03:26:59] Caller 67:  
-So all of a sudden, he said, "There it is!" And I looked, and I said, " You had said it was going to look like an orange ball, and then it would get brighter, and it didn't really look what I would say orange. It was bright and shiny, but it just-it was like it was coming right towards us, and it was so low, it was so incredible, and it wasn't really fast, but it wasn't really slow. It moved rapid, and what was so fascinating too, it left one of those trails, and after it got out of sight, you could just look up there in the sky and see this big white trail that it left, like somebody took a white marker.
+So all of a sudden, he said, "There it is!" And I looked, and I said, "You had said it was going to look like an orange ball, and then it would get brighter, and it didn't really look what I would say orange. It was bright and shiny, but it just-it was like it was coming right towards us, and it was so low, it was so incredible, and it wasn't really fast, but it wasn't really slow. It moved rapid, and what was so fascinating too, it left one of those trails, and after it got out of sight, you could just look up there in the sky and see this big white trail that it left, like somebody took a white marker.
 
 [03:27:36] Art Bell:  
 Listen, dear, I'm glad you saw it. It's incredible. I'm glad I got the word out to you. I have got to go. The show is over. You get the honor. Say

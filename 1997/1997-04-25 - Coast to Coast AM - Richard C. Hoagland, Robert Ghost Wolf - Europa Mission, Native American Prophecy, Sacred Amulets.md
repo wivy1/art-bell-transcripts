@@ -539,7 +539,7 @@ Yes. Okay. And now you just ask for ABC News Nightline.
 Right.
 
 [00:50:55] Richard C. Hoagland:  
-And you talk to a nice person there, and you say, " What's your fax number? We have a an opinion to express on a show you recently did concerning NASA, and they will give you a direct fax number. Now, what I will do, because this all came up so recently, I was not totally prepared. I will find the fax number myself and put it on the web for people who are have access to computers.
+And you talk to a nice person there, and you say, "What's your fax number? We have a an opinion to express on a show you recently did concerning NASA, and they will give you a direct fax number. Now, what I will do, because this all came up so recently, I was not totally prepared. I will find the fax number myself and put it on the web for people who are have access to computers.
 
 [00:51:15] Art Bell:  
 All right, that'll help. In addition, Richard, as I said, you should now open yourself to interviews from CNN and from elsewhere about this. That will lay on additional pressure and legitimize a couple.

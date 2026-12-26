@@ -2661,7 +2661,7 @@ Yes, he appeared on television saying that.
 All right, what were the key questions asked of each of you? That would be important to know.
 
 [02:52:12] Travis Walton:  
-Well, Allen was asked, " Did you see this object? You know, did you see the UFO?
+Well, Allen was asked, "Did you see this object? You know, did you see the UFO?
 
 [02:52:20] Art Bell:  
 Did you?

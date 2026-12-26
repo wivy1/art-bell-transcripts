@@ -317,7 +317,7 @@ Excuse me.
 Personal action, Moira, on what level? In other words, what?
 
 [00:36:11] Moira Timms:  
-Well, any level that draws your interest and your passion, I would think. In the back of my book, for instance, I have a section. I mean, I'm calling it the 12-step program to personal and planetary health, and I'm listing areas where people can plug in and make a difference. I think that individuals tend to feel disempowered. You see, they say, " Well, what can I do? I'm just an individual. These huge forces are in motion. The government's, you know, not serving us the way it should. All of this and all this conspiracy stuff.
+Well, any level that draws your interest and your passion, I would think. In the back of my book, for instance, I have a section. I mean, I'm calling it the 12-step program to personal and planetary health, and I'm listing areas where people can plug in and make a difference. I think that individuals tend to feel disempowered. You see, they say, "Well, what can I do? I'm just an individual. These huge forces are in motion. The government's, you know, not serving us the way it should. All of this and all this conspiracy stuff.
 
 [00:36:46] Art Bell:  
 All right, Moira.

@@ -388,7 +388,7 @@ Those are the numbers. Don't call yet. Hang in there. We'll get to the lines. Th
 Yes.
 
 [00:41:42] Art Bell:  
-I've got something I want to run by you. In America right now, there is a great great controversy about how we can end our lives and whether we can end them a bit prematurely with the aid of a doctor. And I I want to I want to run this by you, Dannion. My wife said something to me once, and I guess every couple talks about death every now and then, the nature of, and all the rest of it. And I've always sort of maintained that whose life is it anyway? And if I were in a great deal of pain and I had a terminal disease, that I might choose an early out, that I might choose a way out at the last minute to avoid all that pain at the end. And my wife said something to me that I've never forgotten, never forgotten. She said, " Oh no, no, no! You can't do that. You have to go through what you were meant to go through. And if you don't, there are sort of cosmic repercussions. In other words, you've got to suffer and go through that pain. You were meant go through it. What is your view about this?
+I've got something I want to run by you. In America right now, there is a great great controversy about how we can end our lives and whether we can end them a bit prematurely with the aid of a doctor. And I I want to I want to run this by you, Dannion. My wife said something to me once, and I guess every couple talks about death every now and then, the nature of, and all the rest of it. And I've always sort of maintained that whose life is it anyway? And if I were in a great deal of pain and I had a terminal disease, that I might choose an early out, that I might choose a way out at the last minute to avoid all that pain at the end. And my wife said something to me that I've never forgotten, never forgotten. She said, "Oh no, no, no! You can't do that. You have to go through what you were meant to go through. And if you don't, there are sort of cosmic repercussions. In other words, you've got to suffer and go through that pain. You were meant go through it. What is your view about this?
 
 [00:42:47] Dannion Brinkley:  
 Well, I have to agree with her.
@@ -908,13 +908,13 @@ Well, that's even better because listen and look at who Neil Armstrong is.
 So you're telling me Neil Armstrong's going to come on Paranormal Borderline May seventh, same show you're on?
 
 [01:26:29] Dannion Brinkley:  
-May seventh at nine o'clock, and he's going to say, " Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell.
+May seventh at nine o'clock, and he's going to say, "Listen, I saw him. I not only know that there are there are unidentified flying objects from somewhere outside. I know it. I saw him. The government took pictures of them. You know, Edgar Mitchell wasn't at Roswell.
 
 [01:26:47] Art Bell:  
 I understand. You're going to say, are you sure of this? I mean, you you were there when he said this.
 
 [01:26:54] Dannion Brinkley:  
-Yes. You watch it. I think that Paranormal Borderline and to be able Scott Catamas, the producer, said, " Listen, Daniel, because I'm really careful. You know the shows that I do, and I don't get myself caught up in controversy. I do, I stay in controversy, but things I know about, I know about death and dying. But when I saw Neil Armstrong, he's going to say, ' Look, I'm tired of it. I'm saw I saw them on my mission. I saw them around. They took pictures. They've known about it. I was there.' Edgar can tell. I know, Mister Mitchell, and he can say anything. Everybody has opinions about what might have been happening. There's a lot of information, and it's been proven that that was that.
+Yes. You watch it. I think that Paranormal Borderline and to be able Scott Catamas, the producer, said, "Listen, Daniel, because I'm really careful. You know the shows that I do, and I don't get myself caught up in controversy. I do, I stay in controversy, but things I know about, I know about death and dying. But when I saw Neil Armstrong, he's going to say, ' Look, I'm tired of it. I'm saw I saw them on my mission. I saw them around. They took pictures. They've known about it. I was there.' Edgar can tell. I know, Mister Mitchell, and he can say anything. Everybody has opinions about what might have been happening. There's a lot of information, and it's been proven that that was that.
 
 [01:27:35] Art Bell:  
 Well, Neil Armstrong has hinted in the past. I mean, he went to the White House for heaven's sakes and said there are things out there you can't imagine, things lying ahead you can't imagine. He's always hinted, but you're
@@ -1081,7 +1081,7 @@ Look at I'm sorry,
 Dannion. No, that was it. I mean, I took a call. Well, how must we be? The said I was leading people to the devil and everything else.
 
 [01:41:44] Dannion Brinkley:  
-Well, and when people ask me, they say, Dannion, what about people who are skeptical and sometimes even the stuff that you say? If I get along with them, great. Because if they think they've got a cynical, skeptical person, then they think they are. They should have met the Dannion Brinkley thing. Art. When you start listening, and I asked him, I said, " Well, do you mean to tell me that something that took so long it's been good to me because I've worked my? "
+Well, and when people ask me, they say, Dannion, what about people who are skeptical and sometimes even the stuff that you say? If I get along with them, great. Because if they think they've got a cynical, skeptical person, then they think they are. They should have met the Dannion Brinkley thing. Art. When you start listening, and I asked him, I said, "Well, do you mean to tell me that something that took so long it's been good to me because I've worked my? "
 
 [01:42:11] Art Bell:  
 Dannion, I can tell you what they'd say. I can be one of say they'd say, Dannion, look at all those people. You're not telling them about God, so you've got to be from the devil. You're misleading these people. You're costing souls.

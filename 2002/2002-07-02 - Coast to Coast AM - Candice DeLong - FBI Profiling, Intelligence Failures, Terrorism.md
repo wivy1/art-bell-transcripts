@@ -1373,7 +1373,7 @@ Yeah. Yeah.
 And I'm told that there is some significance to the number eleven in the Muslim or Islamic world, but I don't know what it is.
 
 [02:17:06] Art Bell:  
-All right, Chris in South Carolina, interesting question for you. He says, " I'd like to know what Candice thinks about the A300 that crashed in New York, New York. You know, it seems to have gone away much too quickly. If it was an A three hundred problem, why didn't they ground A three hundreds?
+All right, Chris in South Carolina, interesting question for you. He says, "I'd like to know what Candice thinks about the A300 that crashed in New York, New York. You know, it seems to have gone away much too quickly. If it was an A three hundred problem, why didn't they ground A three hundreds?
 
 [02:17:24] Candice DeLong:  
 You mean the Airbus?
@@ -1583,7 +1583,7 @@ Keep your eyes up so beautifully.
 You know that's a problem. I think we can all feel it coming in the air tonight. Just about every night lately, you can feel it coming in the air, and you know it's coming. You just don't know when. Somebody who was on the front lines of all of this for 20 years, Candice DeLong, with the FBI, is my guest. She'll be right back.
 
 [02:34:27] Art Bell:  
-Tom in Petaluma, California says, " Hey, did you ever stop to think about how the World Trade Center looks like a giant number eleven on the New York skyline? That was no, I never thought about that. It's very interesting. Okay, I want to really lay into the phones I promised, and so I need to do it with Candice. Candice DeLong, Wild Card Line, you're on the air with Candice DeLong. Hello.
+Tom in Petaluma, California says, "Hey, did you ever stop to think about how the World Trade Center looks like a giant number eleven on the New York skyline? That was no, I never thought about that. It's very interesting. Okay, I want to really lay into the phones I promised, and so I need to do it with Candice. Candice DeLong, Wild Card Line, you're on the air with Candice DeLong. Hello.
 
 [02:34:51] Caller 9:  
 Yes, I heard earlier on the program the former FBI guest mentioned that the anthrax was actually perpetrated domestically by someone with access to the National Security Agency type of anthrax. And I also read in the Covert Action Magazine and some other very unfortunately few mainstream media that Barbara Hatch Rosenberg, the Federation of American Scientists director, specializing in chemical biological weapons, says it came not from any foreign source, but from the only kind that has been produced by the United States military or the CIA using the chemicals in the grade of anthrax. And I think, as the guest pointed out, this was a phony attempt to try to pin this on what would be a target of opportunity for the United States government to go off and attack. And I think even beyond that, we've got to consider that there's this would not be just an individual. This would be someone, people involved with the top levels of government who have a powerful, frantic interest in framing up countries like Iraq around the the Rumsfeld Wolfowitz faction in and out of government, in the media, who are just desperately trying to cook up a pretext to attack Iraq now that Saddam Hussein is no longer a puppet of the United States.
@@ -1868,4 +1868,4 @@ Thank you, and good night.
 Good night.
 
 [02:52:46] Art Bell:  
-All right, that's it. That's how fast it goes. Candice DeLong, an incredibly bright lady. Her book, " Special Agent: My Life on the Front Lines as a Woman in the FBI." My suggestion to you is to indeed make it to `Amazon.com`, where you'll get it at a great discount. I think you'll enjoy that read a lot. This is a very special woman. From the high desert, I'm Art Bell. Good night.
+All right, that's it. That's how fast it goes. Candice DeLong, an incredibly bright lady. Her book, "Special Agent: My Life on the Front Lines as a Woman in the FBI." My suggestion to you is to indeed make it to `Amazon.com`, where you'll get it at a great discount. I think you'll enjoy that read a lot. This is a very special woman. From the high desert, I'm Art Bell. Good night.

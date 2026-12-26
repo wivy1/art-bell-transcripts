@@ -371,7 +371,7 @@ And you know, I've worked moonbounce, so I know what it sounds like.
 Well, are you going back to when they originally did it, or going back to coverage? You know, a video that you've seen since, because obviously they could have taken the delay out for presentation purposes later.
 
 [00:23:12] Wayne Green:  
-Mm-hmm. Right. Yeah, that's possible. One other factor, or a number of other factors. Sure. A ham friend of mine, who has written articles for me and I've known for many years, wrote and said, " Look, that I was the head of data processing for NASA back in the '70s, and that I was looking through one of the storerooms one day, looking for a tape that I could use, and I found one and I put it on to see what was on it.
+Mm-hmm. Right. Yeah, that's possible. One other factor, or a number of other factors. Sure. A ham friend of mine, who has written articles for me and I've known for many years, wrote and said, "Look, that I was the head of data processing for NASA back in the '70s, and that I was looking through one of the storerooms one day, looking for a tape that I could use, and I found one and I put it on to see what was on it.
 
 [00:23:47] Art Bell:  
 Yes.
@@ -1169,7 +1169,7 @@ Well, this is reflected in our factories now. I visited the American manufacture
 Yep.
 
 [00:58:14] Wayne Green:  
-And I go to the research, you know, the laboratory over in Yaesu, and I see a huge room with 50 engineers, and they all come over and say, " Oh, W2NSD. Oh, I'm J so and so.
+And I go to the research, you know, the laboratory over in Yaesu, and I see a huge room with 50 engineers, and they all come over and say, "Oh, W2NSD. Oh, I'm J so and so.
 
 [00:58:31] Art Bell:  
 Yeah,
@@ -1746,7 +1746,7 @@ Well, I had a fellow on from SETI. He was wonderful, great guy.
 Oh, sure.
 
 [01:28:43] Art Bell:  
-And he even really admitted an awful lot of this. For example, Michio Kaku said, " Look, it's insane to imagine we're going to get any sort of analog signal. Why wouldn't they send it by some sort of spread spectrum if they were going to send it? Why wouldn't they send it by mind? By mind would be a notch further down the line. You're absolutely right. East of the Rockies, you're on the air with Wayne Green. Good morning. Where are you?
+And he even really admitted an awful lot of this. For example, Michio Kaku said, "Look, it's insane to imagine we're going to get any sort of analog signal. Why wouldn't they send it by some sort of spread spectrum if they were going to send it? Why wouldn't they send it by mind? By mind would be a notch further down the line. You're absolutely right. East of the Rockies, you're on the air with Wayne Green. Good morning. Where are you?
 
 [01:29:07] Caller 3 (Jay):  
 Good morning, Art. This is Jay from Oklahoma City.
@@ -2657,7 +2657,7 @@ One of the books in my guide to books is Evolution from Space by Sir Fred Hoyle 
 Yes, sir.
 
 [02:08:33] Wayne Green:  
-And he covers this pretty well. Worth reading. There is another book that, if I could find it, somebody swiped my copy. If I could find it would go in my guide called Religion for Scientists. And it's a very interesting concept. He points out that each cell in our body is has an awareness of what's going on around it, but it does not have, as far as we know, any awareness of the whole person. So we put all those cells together, and we have an awareness of the whole person. And he says, " Well, now why doesn't that go to the next level and have an awareness of all of the people on Earth having an awareness? The Gaia hypothesis, perhaps, of Lovelock. And then we may have it so that we have an awareness of each galaxy, of all of the, and so forth. So it's an interesting concept as you get into these things, which, as Lovelock says, we don't have any way to. They're ineffable, as he put it. We're not things that we can investigate.
+And he covers this pretty well. Worth reading. There is another book that, if I could find it, somebody swiped my copy. If I could find it would go in my guide called Religion for Scientists. And it's a very interesting concept. He points out that each cell in our body is has an awareness of what's going on around it, but it does not have, as far as we know, any awareness of the whole person. So we put all those cells together, and we have an awareness of the whole person. And he says, "Well, now why doesn't that go to the next level and have an awareness of all of the people on Earth having an awareness? The Gaia hypothesis, perhaps, of Lovelock. And then we may have it so that we have an awareness of each galaxy, of all of the, and so forth. So it's an interesting concept as you get into these things, which, as Lovelock says, we don't have any way to. They're ineffable, as he put it. We're not things that we can investigate.
 
 [02:09:43] Art Bell:  
 I can't. You know what? It's been too long now, and I can't remember who said this to me. Somebody will write me and tell me. But there was somebody who said, in the beginning, you know, people talk about the Big Bang and all the rest of it. In the beginning, there was but one entity: no space, no matter, nothing-just one entity, God, if you wish.
@@ -3029,7 +3029,7 @@ Yep. Well, of course, I you know started out publishing ham magazines. Well, did
 But our educational system is not turning out people who have inculcated to them the kind of drive that it takes to go after all these things.
 
 [02:30:15] Wayne Green:  
-Well, we have an educational system, and I can go on for hours about that. That was developed on purpose by our religious leaders about 150 years ago to provide just that kind of a result. They took the Prussian military schools and replicated them over here, and then when the industrial revolution came along, they said, " Boy, this is great! We're able to take people, all kinds of people, and turn them out to be exactly the same. This is just what we need to run in our factories. But again, we're still doing it.
+Well, we have an educational system, and I can go on for hours about that. That was developed on purpose by our religious leaders about 150 years ago to provide just that kind of a result. They took the Prussian military schools and replicated them over here, and then when the industrial revolution came along, they said, "Boy, this is great! We're able to take people, all kinds of people, and turn them out to be exactly the same. This is just what we need to run in our factories. But again, we're still doing it.
 
 [02:30:56] Art Bell:  
 To believe this, it requires a belief in a gigantic, horrible conspiracy.

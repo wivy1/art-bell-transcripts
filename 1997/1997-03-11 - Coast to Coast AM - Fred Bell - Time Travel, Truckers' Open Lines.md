@@ -1530,7 +1530,7 @@ Every relationship we have, every marriage is cosmically incestuous. If you want
 I've seen an expert in genealogy recently say that there are only 250 families in the European ethnic groups here in America if you trace them back directly.
 
 [01:33:22] Art Bell:  
-All right. Well, there you go. All right. Thank you very much for the call. Usually, I'm able to peg a guest pretty quickly, and I'm not able to peg Dr. Bell so easily. It would be easy for some people, and I'm sure there are some of you out there who say, " Ah, not case, big time. I I don't think that he hit me that way. He rubbed me that way, but he also hit me as somebody who may well know things that we should know. Do you follow me? So I'm not sure. I'm going to have to think about it. Oh, wild card line, you're on the air. Good morning.
+All right. Well, there you go. All right. Thank you very much for the call. Usually, I'm able to peg a guest pretty quickly, and I'm not able to peg Dr. Bell so easily. It would be easy for some people, and I'm sure there are some of you out there who say, "Ah, not case, big time. I I don't think that he hit me that way. He rubbed me that way, but he also hit me as somebody who may well know things that we should know. Do you follow me? So I'm not sure. I'm going to have to think about it. Oh, wild card line, you're on the air. Good morning.
 
 [01:34:11] Caller 8:  
 KQMS, Redding, California.

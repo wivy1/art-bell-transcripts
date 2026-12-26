@@ -1592,7 +1592,7 @@ Hey, I've been trying to get on. I called KGO in San Francisco.
 Yes.
 
 [01:16:00] Caller 21:  
-And I was trying to say about smoking. Now I'm a Democrat, and I'll tell you what, I'm getting kind of tired of these people against smoking. What what is the biggest problem of of of? I thought the Democrats were supposed to stand up for the smokers' rights, but they're against the smokers, and they're kind of turning against me. And these farmers, people, are just incredible amount of money, campaign money, saying, "Oh, you can't grow this, and you can't grow that." And I'm ready about to go to Kentucky and say, " Hey, wait a minute! Now, now all Democrats are against it, and I'll stand up for those Kentucky farmers if I have to, because where the heck are they going to get the jobs?
+And I was trying to say about smoking. Now I'm a Democrat, and I'll tell you what, I'm getting kind of tired of these people against smoking. What what is the biggest problem of of of? I thought the Democrats were supposed to stand up for the smokers' rights, but they're against the smokers, and they're kind of turning against me. And these farmers, people, are just incredible amount of money, campaign money, saying, "Oh, you can't grow this, and you can't grow that." And I'm ready about to go to Kentucky and say, "Hey, wait a minute! Now, now all Democrats are against it, and I'll stand up for those Kentucky farmers if I have to, because where the heck are they going to get the jobs?
 
 [01:16:43] Art Bell:  
 Are you talking about the Kentucky farmers that are growing marijuana?
@@ -3978,7 +3978,7 @@ For the first time, well, I was absolutely intrigued. I couldn't believe it.
 Yes.
 
 [02:43:32] Caller 51 (Greta):  
-The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the life after. And she stood there and looked at me. She touched my arm and she says, " It's true, Greta. I've been there. I died when I was 23.
+The next morning, I came into my store. When I opened up my store, my first customer was a Hawaiian lady, and we started to talk story about their Hawaiian gods and the gods of India, and then I mentioned your show, and I'm telling about the life after. And she stood there and looked at me. She touched my arm and she says, "It's true, Greta. I've been there. I died when I was 23.
 
 [02:43:55] Art Bell:  
 Many

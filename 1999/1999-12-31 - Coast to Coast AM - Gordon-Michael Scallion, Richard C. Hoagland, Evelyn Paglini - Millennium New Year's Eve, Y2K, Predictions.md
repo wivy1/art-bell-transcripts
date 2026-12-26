@@ -218,7 +218,7 @@ If we had gone, let's say, one of the technologies that Nikola Tesla had had our
 Sure.
 
 [00:31:58] Gordon-Michael Scallion:  
-This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, " Who built the Great Pyramid?" The response was, " Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
+This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, "Who built the Great Pyramid?" The response was, " Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
 
 [00:33:47] Art Bell:  
 Bending time,
@@ -272,7 +272,7 @@ You know what?
 Technology has been. You know, my sources tell me that technology is better he discovered and it's been in use now for thirty, forty years.
 
 [00:38:51] Art Bell:  
-Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, " Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
+Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
 
 [00:39:19] Gordon-Michael Scallion:  
 He is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna we're gonna we're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
@@ -734,7 +734,7 @@ Do? Well, you know, probably nobody has had as much feedback on this type of wor
 Mm. Sure.
 
 [01:34:53] Gordon-Michael Scallion:  
-Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, " Well, I'll tell some of my closest friends, " and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
+Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, "Well, I'll tell some of my closest friends, " and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
 
 [01:35:45] Art Bell:  
 Yeah, here he was with giant fences and 24-hour day guards and all the rest of it, and it happened anyway.
@@ -1626,7 +1626,7 @@ It really felt like a planet, Art.
 Together,
 
 [03:00:40] Richard C. Hoagland:  
-It really was one. And everybody's saying, " Oh, we're making such a big deal of a trivial date change. It's arbitrary anyway. If we have time, I want to go into a couple of reasons why. Apparently, it's not arbitrary. But the thing that came across today was everybody kind of. I mean, the last time I saw an event like this, it was in the control room with forty-two screens, sitting behind Cronkite, watching Neil and Buzz and those guys land on the moon, because the planet was one doing one thing, thinking one thought.
+It really was one. And everybody's saying, "Oh, we're making such a big deal of a trivial date change. It's arbitrary anyway. If we have time, I want to go into a couple of reasons why. Apparently, it's not arbitrary. But the thing that came across today was everybody kind of. I mean, the last time I saw an event like this, it was in the control room with forty-two screens, sitting behind Cronkite, watching Neil and Buzz and those guys land on the moon, because the planet was one doing one thing, thinking one thought.
 
 [03:01:13] Art Bell:  
 You're right.
@@ -5913,7 +5913,7 @@ This is really something. What's going on with population in Alaska? Is it conti
 Well, I guess Anchorage is increasing pretty much, but up here in Fairbanks, it fluctuates. One year it's larger, one year it's lower. Depends on how many people are at the military, how many are up at the college, that type of thing.
 
 [05:49:21] Art Bell:  
-Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, " Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
+Well, I would really like to come back to Alaska, and I told my wife I wanted to come to Alaska, and she said, "Well, fine, buy a fur coat, and if you buy me a fur coat, I'll go. And so I bought her a fur coat, and I really ought to book a flight up to Fairbanks.
 
 [05:49:37] Caller 49 (Chris):  
 Oh, you ought to, especially around actually later this month or early in February.

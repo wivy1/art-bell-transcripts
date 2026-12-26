@@ -211,7 +211,7 @@ Well, what freaked me out is he. I told him I saw this doctor Wong on my left. I
 Exactly.
 
 [00:32:28] Caller 4 (Gerald):  
-I says, "I don't know him. I saw him. I saw his name tag on his green uniform, and it said Doctor Wong." And he says, " Well, he was just called in. He was a cancer specialist. He was waiting to do the biopsy, and they removed a tumor the size of a softball baseball from me. And since then, I've had five other cancer operations without an OBE.
+I says, "I don't know him. I saw him. I saw his name tag on his green uniform, and it said Doctor Wong." And he says, "Well, he was just called in. He was a cancer specialist. He was waiting to do the biopsy, and they removed a tumor the size of a softball baseball from me. And since then, I've had five other cancer operations without an OBE.
 
 [00:32:50] Art Bell:  
 But you are still here.
@@ -921,7 +921,7 @@ All right. Again, going back to Sitchin and others, so many others, they've talk
 Dig out and reboot.
 
 [01:14:00] Art Bell:  
-That dig out and reboot, yeah. And but you know, then there was this `abcnews.com` story that we had up on the website, suddenly signed to saying, " Well, by God, we may have found either a tenth planet or a burned-out sun. We're not sure which, and we're not ready to name it yet. But it's way, way out there, beyond the the orbit of Pluto. And I read that story. I went, " Oh my God! Maybe the myth is not a myth. It would really be useful for many of us to know if this, whatever it is, really is out there, and is on some long period rotation that brings it by our sun and our Earth, and wreaks havoc every four thousand years, thirty-six hundred years, whatever." Think you could look into that?
+That dig out and reboot, yeah. And but you know, then there was this `abcnews.com` story that we had up on the website, suddenly signed to saying, "Well, by God, we may have found either a tenth planet or a burned-out sun. We're not sure which, and we're not ready to name it yet. But it's way, way out there, beyond the the orbit of Pluto. And I read that story. I went, " Oh my God! Maybe the myth is not a myth. It would really be useful for many of us to know if this, whatever it is, really is out there, and is on some long period rotation that brings it by our sun and our Earth, and wreaks havoc every four thousand years, thirty-six hundred years, whatever." Think you could look into that?
 
 [01:14:49] Edward A. Dames:  
 We have already, Art, and I stand by. I stand by our earlier work. Here's that Sitchin is correct. He was a voice in the wilderness. But we see in our lifetime. and I can go into the background if you want. But long the the long story made short is this: this body right now we're looking at the something 2001 KX76. That's international international astronomical union's label on something that may be a candidate for Nibiru or Marduk or this passing space body, this tenth planet, 2001 KX76, heading our way, and it is indeed going to cause Earth to tip, then to topple, and the biblical and the the the biblical one third of the fishes of this in the sea, one third of the plants on land, one third of the people on Earth will die. This is what causes it. This guy coming by and gets two swipes at us, right? One in the inbound, and one as it swings around the sun and comes back. Right. Which way it's going to get us or bulb? It's going to pass by Earth so closely the gravitational field, and this has not been the first time it happened. It sometimes it passes far enough away where it doesn't do that much historically.
@@ -1621,7 +1621,7 @@ I don't know about that. I don't have any experience with outside, just strictly
 Okay, all right, ma'am.
 
 [02:09:38] Caller 6 (Jane):  
-Yes. Okay. Now, and yes, that that was a wonderful answer. I have to dispute a comment that he made, however, about healing with your back. My doctor once asked me, " I have worked with a healer as a biographer. The power of prayer. You asked all of us to pray for Rush Limbaugh.
+Yes. Okay. Now, and yes, that that was a wonderful answer. I have to dispute a comment that he made, however, about healing with your back. My doctor once asked me, "I have worked with a healer as a biographer. The power of prayer. You asked all of us to pray for Rush Limbaugh.
 
 [02:10:04] Art Bell:  
 Yes,

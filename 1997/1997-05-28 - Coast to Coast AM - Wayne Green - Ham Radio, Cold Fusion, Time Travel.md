@@ -2645,7 +2645,7 @@ Ten, fifteen, somewhere.
 Okay. Now, if every one of those got their family to do this, and got their friends as much as possible to do this, you would begin to notice a little bump, right?
 
 [02:22:57] Art Bell:  
-Yeah, but it's not going to happen because people are selfish. Now, let's look at things at the state level. There in New Hampshire, where you are, I don't know who your representative is. You're a senator, but your senator brings back goodies for New Hampshire. New Hampshire people vote their wallets, and their wallets say, " We're going to bring this back because this guy back because he's powerful because he can get new roads for New Hampshire. He can get infrastructure rebuilt. He can do all kinds of things, and no argument from Wayne Green is going to be more powerful than than that process.
+Yeah, but it's not going to happen because people are selfish. Now, let's look at things at the state level. There in New Hampshire, where you are, I don't know who your representative is. You're a senator, but your senator brings back goodies for New Hampshire. New Hampshire people vote their wallets, and their wallets say, "We're going to bring this back because this guy back because he's powerful because he can get new roads for New Hampshire. He can get infrastructure rebuilt. He can do all kinds of things, and no argument from Wayne Green is going to be more powerful than than that process.
 
 [02:23:31] Wayne Green:  
 Well, he is not going to be able to bring back anywhere near as much as we send out.

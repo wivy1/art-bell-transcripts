@@ -884,7 +884,7 @@ Oh, I know why. I know that God gave it to me, and I've always treated it as suc
 Well, why do you think it's been given to you? Why you?
 
 [01:18:12] Sylvia Browne:  
-Well, you see, I'm enough of a scientific bent that I do, and this is absolutely validated. 300 years of psychics, so I have to believe that it's a genetic component part, and I do believe that I chose to do it. And between you and I, it hasn't always been the easiest. You know, people think it's glamorous. It hasn't always been the easiest road to take. I've heard people say, "Oh, I'd love to be you in this world of psychic." I said, " No, not necessarily, you wouldn't. You don't want to find that a child is dead and have to tell the parents and all that. No, that's not fun. That's horrifying.
+Well, you see, I'm enough of a scientific bent that I do, and this is absolutely validated. 300 years of psychics, so I have to believe that it's a genetic component part, and I do believe that I chose to do it. And between you and I, it hasn't always been the easiest. You know, people think it's glamorous. It hasn't always been the easiest road to take. I've heard people say, "Oh, I'd love to be you in this world of psychic." I said, "No, not necessarily, you wouldn't. You don't want to find that a child is dead and have to tell the parents and all that. No, that's not fun. That's horrifying.
 
 [01:18:47] Art Bell:  
 How much do you hold back? I mean, in

@@ -370,7 +370,7 @@ But it was not. It was not presented to the public that way in the previews.
 Well, as a matter of fact, they said during the program conclusively that this is real eight millimeter footage.
 
 [00:40:43] Sean David Morton:  
-Yes. Over and over and over. Over and over and over again. That's right. And they said, "Here's our special effects expert." And at the same time, they then and I had a conversation with Derrel Sims. I called Derrel and said, "You know, did you see the video? You know, how why are you involved in this?" And I said, " Don't you realize that you're you know your credibility is probably just being blown out of the water because Derrel's one of the best people around as far as not only the working with abductees and the abduction scenario, but also working with people like Dr. Leo Sprinkle to actually remove implants from people.
+Yes. Over and over and over. Over and over and over again. That's right. And they said, "Here's our special effects expert." And at the same time, they then and I had a conversation with Derrel Sims. I called Derrel and said, "You know, did you see the video? You know, how why are you involved in this?" And I said, "Don't you realize that you're you know your credibility is probably just being blown out of the water because Derrel's one of the best people around as far as not only the working with abductees and the abduction scenario, but also working with people like Dr. Leo Sprinkle to actually remove implants from people.
 
 [00:41:20] Art Bell:  
 Sure.
@@ -379,7 +379,7 @@ Sure.
 I've actually was kind of it was kind of a shock for me to see Stanton on there because I didn't.
 
 [00:41:26] Art Bell:  
-Well, I covered that base. I picked up the phone called Stanton. I said, "Then my God, what have you done? What's going on here?" He said, "You know what? I haven't even seen the program." He said, " They brought me down there and they had me comment on abduction, which I did. Right. And then they took that and they interspersed my comments where they seemed relevant throughout the program. So I guess what they did was legit, but not really ethical. And Stanton says he's taken all kinds of hits and heat over this whole thing. They're attacking him like crazy.
+Well, I covered that base. I picked up the phone called Stanton. I said, "Then my God, what have you done? What's going on here?" He said, "You know what? I haven't even seen the program." He said, "They brought me down there and they had me comment on abduction, which I did. Right. And then they took that and they interspersed my comments where they seemed relevant throughout the program. So I guess what they did was legit, but not really ethical. And Stanton says he's taken all kinds of hits and heat over this whole thing. They're attacking him like crazy.
 
 [00:41:59] Sean David Morton:  
 Well, it's kind of odd because I'd never seen, you know, I understood that Stanton was a you know was a researcher of you know Roswell and Bentwaters case and some other things. I didn't realize that I'd never seen Stanton ever do anything as far as interviewing abductees or contactees. You know, I'd always thought that he'd been more in the research field of coming up with government documents and all that. So it was kind of shock for me to see Stanton commenting on abductees because I wasn't I didn't realize that that was a field of his expertise.
@@ -1113,7 +1113,7 @@ He's getting active again,
 And oh, that's great.
 
 [02:02:38] Art Bell:  
-You know what he said? He said, " He said, Art, I talked to Bob Lazar, and I pointed all these things out on the moon that I'm seeing that I've documented, and Lazar said, ' Look, if there's stuff up there on the moon, the stuff you show you've got there, I'll kill myself.' And he wrote that down on piece of paper. Lazar did, and then he went and did research, and he found a whole bunch of stuff on the moon. Came back to John. Said, "Look, look what I've got." Of course, John said, "Well, then you've got to kill yourself." And Lazar said, "No, that's the stuff you found on the moon. This is the stuff I found on the moon."
+You know what he said? He said, "He said, Art, I talked to Bob Lazar, and I pointed all these things out on the moon that I'm seeing that I've documented, and Lazar said, ' Look, if there's stuff up there on the moon, the stuff you show you've got there, I'll kill myself.' And he wrote that down on piece of paper. Lazar did, and then he went and did research, and he found a whole bunch of stuff on the moon. Came back to John. Said, "Look, look what I've got." Of course, John said, "Well, then you've got to kill yourself." And Lazar said, "No, that's the stuff you found on the moon. This is the stuff I found on the moon."
 
 [02:03:11] Sean David Morton:  
 There's so much stuff up there; it's not even funny. I'm just I'm glad John's active again because he's one of the great grand old men of this entire field, and everybody owes him a debt.

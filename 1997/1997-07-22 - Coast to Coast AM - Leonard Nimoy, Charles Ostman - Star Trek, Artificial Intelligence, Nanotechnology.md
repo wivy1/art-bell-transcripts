@@ -1562,7 +1562,7 @@ And this is like a virtual terraform of sorts, where these things begin to resid
 Even now, when the government occasionally roars up and makes noises about censoring the internet, the real fact of the matter is there is almost right now no way to do it. Yeah, I mean, they can talk about it, but they can't do it.
 
 [01:52:28] Charles Ostman:  
-Right, and in fact, let me offer a little sideline here, just as a sort of anecdotal note along the lines. I was actually petitioned by a client some number of months ago, who approached me and said, " I represent company. I'm sorry, country X. I can't tell you where the country is exactly. Let's just say it was a Middle Eastern client.
+Right, and in fact, let me offer a little sideline here, just as a sort of anecdotal note along the lines. I was actually petitioned by a client some number of months ago, who approached me and said, "I represent company. I'm sorry, country X. I can't tell you where the country is exactly. Let's just say it was a Middle Eastern client.
 
 [01:52:47] Art Bell:  
 Yes,

@@ -190,7 +190,7 @@ I see.
 But my main comment was,
 
 [00:17:15] Art Bell:  
-Boy, if you're a general, you'd be really ticked, you know. I mean, here come half a million Americans, you know, and the generals go, "Hey, okay, so where is our big weapons?" And he'd he'd do what? He'd say, " Well, you know, there's something about that that I was going to mention to you.
+Boy, if you're a general, you'd be really ticked, you know. I mean, here come half a million Americans, you know, and the generals go, "Hey, okay, so where is our big weapons?" And he'd he'd do what? He'd say, "Well, you know, there's something about that that I was going to mention to you.
 
 [00:17:29] Caller 3 (Jeff):  
 Yeah.
@@ -952,7 +952,7 @@ I'm not sure. That's something that I'm trying to follow up.
 Or more interestingly, even perhaps would be what would the recommendations be if you encounter a UFO? Do the following.
 
 [00:52:54] Nick Pope:  
-Yeah, I think the first thing is is almost before you get to the UFO encounter to make sure that air traffic control is properly looking out for uncorrelated targets. And again, it disturbed me. I spoke obviously predominantly to military radar experts. Yes, and and very often these were people that I would enlist in my investigations. Of course, because one of the first questions in any UFO investigation in the military is, was it tracked on radar? And I would have radar tapes impounded and sent to me. But you know, I heard many times people say, " Well, we get these fireballs on on our radars from time to time. Really? They come in. They do speeds of say 20,000 miles an hour, and then they just disappear. And I said, " How do you know that they're fireballs? " And the answer was, " Well, because they go very fast. "
+Yeah, I think the first thing is is almost before you get to the UFO encounter to make sure that air traffic control is properly looking out for uncorrelated targets. And again, it disturbed me. I spoke obviously predominantly to military radar experts. Yes, and and very often these were people that I would enlist in my investigations. Of course, because one of the first questions in any UFO investigation in the military is, was it tracked on radar? And I would have radar tapes impounded and sent to me. But you know, I heard many times people say, "Well, we get these fireballs on on our radars from time to time. Really? They come in. They do speeds of say 20,000 miles an hour, and then they just disappear. And I said, "How do you know that they're fireballs? " And the answer was, " Well, because they go very fast. "
 
 [00:53:51] Art Bell:  
 That that was it, huh?

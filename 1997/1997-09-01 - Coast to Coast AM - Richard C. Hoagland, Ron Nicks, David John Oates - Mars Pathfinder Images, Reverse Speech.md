@@ -101,7 +101,7 @@ Well, I'm not sure that would be considered something they would want to do. The
 Well, I agree with you. But one of the things that I have noticed over the past few years is that when something like this happens, initially the media seems to be reporting the incident, and then they're sort of reporting on how well they cover the incident. And to me, this is just part of the media being enamored of itself. And I just, I to me,
 
 [00:26:50] Art Bell:  
-Well, I you know, I had very personal experience with the media after the Heaven's Gate business, and what I learned is the media, as soon as story breaks, they pick up on how they're going to cover it and what their angle is going to be. And their angle, they decided, would be the paparazzi. Uh huh. And yes, then they got. I watched CNN very carefully, and they got the National Enquirer, and they got all the rest of them on there as many as they could, and they were all pointing fingers at each other, and they were saying, " Well, we don't do that. Well, we don't bid on that kind of picture. Right. Well, we only had her on the cover forty-seven times. Well, you know, this and that, and blaming each other. And I sat there thinking there's more to it. They ought to wait. Yeah. But they didn't. And the media will decide the way it wants to tell a story. And then when something comes along to spoil their angle on a story, in this case, the fact that the driver was drunk, right? They don't know what to do, and for about oh, I would say eight to ten hours after the news broke about the driver being drunk, they were still on the paparazzi angle because they didn't know how to leave it.
+Well, I you know, I had very personal experience with the media after the Heaven's Gate business, and what I learned is the media, as soon as story breaks, they pick up on how they're going to cover it and what their angle is going to be. And their angle, they decided, would be the paparazzi. Uh huh. And yes, then they got. I watched CNN very carefully, and they got the National Enquirer, and they got all the rest of them on there as many as they could, and they were all pointing fingers at each other, and they were saying, "Well, we don't do that. Well, we don't bid on that kind of picture. Right. Well, we only had her on the cover forty-seven times. Well, you know, this and that, and blaming each other. And I sat there thinking there's more to it. They ought to wait. Yeah. But they didn't. And the media will decide the way it wants to tell a story. And then when something comes along to spoil their angle on a story, in this case, the fact that the driver was drunk, right? They don't know what to do, and for about oh, I would say eight to ten hours after the news broke about the driver being drunk, they were still on the paparazzi angle because they didn't know how to leave it.
 
 [00:28:05] Caller 2 (Sarah):  
 Right. So, well, anyway, well, thank you,
@@ -443,7 +443,7 @@ Well, tell me about it, man. The guy had to, you know, the guy had to better be 
 Tell him to visit `www.getalife.com`.
 
 [00:51:07] Caller 7 (Gina):  
-That's a good one. But I mean, you know, oh, now you of course you could imagine the people that called subsequently. And I was, you know, I was listening to this guy, and I said, " Man, I said, Gloria, get him off before I pick up this phone, because you know it's she, you know, and when somebody actually did challenge him, and you know, people like this are wonderful because this guy called up to challenge him, and he actually did call him back, and they she had him debate. And the guy asked him, " What have you done? You know, you're so good at saying how shallow she is. What have you done for your fellow man? And of course the guy's got no answer.
+That's a good one. But I mean, you know, oh, now you of course you could imagine the people that called subsequently. And I was, you know, I was listening to this guy, and I said, "Man, I said, Gloria, get him off before I pick up this phone, because you know it's she, you know, and when somebody actually did challenge him, and you know, people like this are wonderful because this guy called up to challenge him, and he actually did call him back, and they she had him debate. And the guy asked him, "What have you done? You know, you're so good at saying how shallow she is. What have you done for your fellow man? And of course the guy's got no answer.
 
 [00:51:47] Art Bell:  
 About
@@ -1145,7 +1145,7 @@ About a mile away.
 Yes.
 
 [01:37:23] Richard C. Hoagland:  
-And I had called Ron's attention as a geologist, and I'd sent him, you know, imagery, and I said, " Look at this. Does it make sense geologically to have this degree of what we call rectilinear organization, right angle stuff? And he looked at it, and he looked at the unprocessed frames, and we did a whole five-hour show. And during that show, remember, we discussed a model which had these peaks as ancient archeologies.
+And I had called Ron's attention as a geologist, and I'd sent him, you know, imagery, and I said, "Look at this. Does it make sense geologically to have this degree of what we call rectilinear organization, right angle stuff? And he looked at it, and he looked at the unprocessed frames, and we did a whole five-hour show. And during that show, remember, we discussed a model which had these peaks as ancient archeologies.
 
 [01:37:53] Art Bell:  
 Yes, my model, pyramids,
@@ -2103,7 +2103,7 @@ Have you shown these photographs to any of your colleagues?
 I have. I have shown it to a couple of people that I know fairly well, and that I just ask them to take a look at these things, and they were similarly astounded. They say, "My gosh, you know, it looks like a motor."
 
 [02:58:17] Art Bell:  
-Richard, I'm going to ask you a question that a lot of people have asked, or that NASA has responded with when they're questioned about Cydonia, the possibility of artifacts that are manufactured, all the rest of it. NASA generally says, " My God, if we could only find something like that would be wonderful. We would announce it immediately. We'd have a giant budget. We'd have a manned project to Mars in two shakes of a lamb's tail. All the rest of it. So then, why would NASA be hiding this instead of announcing it and screeching from the rooftops in Pasadena or Houston to get more money?
+Richard, I'm going to ask you a question that a lot of people have asked, or that NASA has responded with when they're questioned about Cydonia, the possibility of artifacts that are manufactured, all the rest of it. NASA generally says, "My God, if we could only find something like that would be wonderful. We would announce it immediately. We'd have a giant budget. We'd have a manned project to Mars in two shakes of a lamb's tail. All the rest of it. So then, why would NASA be hiding this instead of announcing it and screeching from the rooftops in Pasadena or Houston to get more money?
 
 [02:59:03] Richard C. Hoagland:  
 Maybe there's a higher priority.

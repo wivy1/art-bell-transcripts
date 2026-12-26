@@ -622,7 +622,7 @@ Yes, he did.
 Yeah. Now the fact that he was ninety something may or may not have had anything to do with that. But
 
 [00:48:33] Art Bell:  
-That's right. Listen, we're heard all over the world, and I've got a fax here that says, " Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies. So, what about somebody way down in Australia?
+That's right. Listen, we're heard all over the world, and I've got a fax here that says, "Hi, Art Mark from Sydney, Australia. Do you know, or could you please ask Alan whether I can see Comet Hale-Bopp in the southern skies. So, what about somebody way down in Australia?
 
 [00:48:52] Alan Hale:  
 Okay, right now he is out of luck.
@@ -2955,7 +2955,7 @@ Okay.
 Okay. All
 
 [02:47:33] Art Bell:  
-Right. I'll look for that. The top sixteen signs that your cat may be planning to kill you. Sixteen seems mighty chummy with the dog. All of a sudden. Unexplained calls to Effie Bailey's nine hundred number on your bill. He actually does have your tongue. You find a stash of feline of Fortune magazines behind the couch. Cyanide paw prints all over the house. You wake up to find to find a bird's head in your bed. As the wind blows over the grassy knoll in downtown Dallas, you get a faint whiff of catnip. Droppings in litter box spell out R E D R U M. Redrum. You catch him with a new mohawk, looking in the mirror, saying, " Mew, looking at me. Mew, looking at me. Takes attentive notes every time itchy and scratchy are on. You find blueprints for a Rube Goldberg device, that begins with a mouse chased into a hole and ends with flaming oil dumped on your bed. Has taken a sudden interest in the wood chipper. Instead of dead birds, leaves cartons of Marlboros on your doorstep. Ball of yarn playfully tied into a hangman's noose. Cats love yarn, of course. Hangman's noose. You find a paper labeled " My Will," which says leave all to cat, and number one now sharpens claws on your car's brake lines. First time caller line, you're on the air. Hi.
+Right. I'll look for that. The top sixteen signs that your cat may be planning to kill you. Sixteen seems mighty chummy with the dog. All of a sudden. Unexplained calls to Effie Bailey's nine hundred number on your bill. He actually does have your tongue. You find a stash of feline of Fortune magazines behind the couch. Cyanide paw prints all over the house. You wake up to find to find a bird's head in your bed. As the wind blows over the grassy knoll in downtown Dallas, you get a faint whiff of catnip. Droppings in litter box spell out R E D R U M. Redrum. You catch him with a new mohawk, looking in the mirror, saying, "Mew, looking at me. Mew, looking at me. Takes attentive notes every time itchy and scratchy are on. You find blueprints for a Rube Goldberg device, that begins with a mouse chased into a hole and ends with flaming oil dumped on your bed. Has taken a sudden interest in the wood chipper. Instead of dead birds, leaves cartons of Marlboros on your doorstep. Ball of yarn playfully tied into a hangman's noose. Cats love yarn, of course. Hangman's noose. You find a paper labeled " My Will," which says leave all to cat, and number one now sharpens claws on your car's brake lines. First time caller line, you're on the air. Hi.
 
 [02:49:42] Caller 24:  
 Hey Art. Hey, I just want to say I love what you're doing on the show. And number two, hey, in the Midwest, in Illinois, is is can we see hail pop, in the east and north? It's same as you can see it.

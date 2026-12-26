@@ -1157,7 +1157,7 @@ Well, they needed physical evidence. Did they have a search warrant? Go in and.
 Oh yeah, they went into my place and they found all my credit
 
 [00:59:49] Art Bell:  
-Blue boxes. Ah, bad, bad. Well, what did you do? Did you say, " This is not me. I don't have any idea how those damn things got there. Somebody must have come in in the middle of the night and left them in my apartment.
+Blue boxes. Ah, bad, bad. Well, what did you do? Did you say, "This is not me. I don't have any idea how those damn things got there. Somebody must have come in in the middle of the night and left them in my apartment.
 
 [01:00:00] John Draper:  
 Well, after I contacted the attorney, I was told to say nothing.

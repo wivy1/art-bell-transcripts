@@ -207,7 +207,7 @@ Well, what worries me about the way this has changed, and it has changed a lot i
 No, not then.
 
 [00:23:27] Whitley Strieber:  
-No, I know. Now, one of the things, some of I have on my website, which is `unknowncountry.com`, on the homepage, down the left hand column, the first thing you see as you go down there is something that says " What's New," and in " What's New," there is a section called " Quick Watch." You click on it, and that takes you to four or five different data points. The water temperatures in the far North Atlantic, on the East Scotian Slope. This is right in the Gulf Stream,
+No, I know. Now, one of the things, some of I have on my website, which is `unknowncountry.com`, on the homepage, down the left hand column, the first thing you see as you go down there is something that says " What's New," and in " What's New," there is a section called "Quick Watch." You click on it, and that takes you to four or five different data points. The water temperatures in the far North Atlantic, on the East Scotian Slope. This is right in the Gulf Stream,
 
 [00:24:07] Art Bell:  
 Right.

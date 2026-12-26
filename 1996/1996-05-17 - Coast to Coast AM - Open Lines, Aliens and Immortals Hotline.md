@@ -1222,7 +1222,7 @@ This is Laura.
 Hi, Laura. What's up?
 
 [01:08:01] Caller 18 (Laura):  
-Oh, not much. I just love listening to you. Been listening to you for two years, and I called you once before, and we argued. I said you liked rabbits and your bunnies, and you said, " No, I don't. No, I don't.
+Oh, not much. I just love listening to you. Been listening to you for two years, and I called you once before, and we argued. I said you liked rabbits and your bunnies, and you said, "No, I don't. No, I don't.
 
 [01:08:16] Art Bell:  
 No, I don't. I don't like rabbits."
@@ -1878,7 +1878,7 @@ Well, it's very, very disturbing. If they're holding people against their will, 
 Well, it is a real problem. I think that. I think they're really just crybabies who want want money, and I think it's nothing more than that. I think they're crying about people taking stuff away from them. Oh, boo hoo! Oh, the Federal Reserve, etc.
 
 [01:42:52] Art Bell:  
-Yeah, I know. All right, thank you. I don't go along with that. I have people call me constantly and say, " Well, the Freemons are just doing what the Federal Reserve is doing, and we all know that's wrong. They're printing money out of nothing, and if the Fed can do it, then the Freemons can do it. That's what I hear. Well, the argument about the Federal Reserve aside for just a second, maybe it's all wrong. All right. Suppose I concede to you that it's wrong. Does that mean that it's okay for us to do wrong? I don't think so. I don't think so. Wrong is wrong, and if you're bitching and moaning, complaining about the Fed, then how do you figure that individuals have any right, based on that wrong, to commit wrong themselves? Isn't the way it works? You don't justify one wrong with another, or a perceived wrong with a real wrong, or however you want to look at it. Wrong is wrong. East of the Rockies, you're on the air. Hi.
+Yeah, I know. All right, thank you. I don't go along with that. I have people call me constantly and say, "Well, the Freemons are just doing what the Federal Reserve is doing, and we all know that's wrong. They're printing money out of nothing, and if the Fed can do it, then the Freemons can do it. That's what I hear. Well, the argument about the Federal Reserve aside for just a second, maybe it's all wrong. All right. Suppose I concede to you that it's wrong. Does that mean that it's okay for us to do wrong? I don't think so. I don't think so. Wrong is wrong, and if you're bitching and moaning, complaining about the Fed, then how do you figure that individuals have any right, based on that wrong, to commit wrong themselves? Isn't the way it works? You don't justify one wrong with another, or a perceived wrong with a real wrong, or however you want to look at it. Wrong is wrong. East of the Rockies, you're on the air. Hi.
 
 [01:43:57] Caller 28 (Mark):  
 Hey, how's it going?

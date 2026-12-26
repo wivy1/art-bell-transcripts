@@ -112,7 +112,7 @@ Something
 Like to the kangaroos.
 
 [00:32:01] Art Bell:  
-And somebody called yesterday and said, " Well, you know, that doesn't mean it's going to jump to a human. No, it doesn't mean it. But in fact, I said, remember, the hantavirus did jump to humans.
+And somebody called yesterday and said, "Well, you know, that doesn't mean it's going to jump to a human. No, it doesn't mean it. But in fact, I said, remember, the hantavirus did jump to humans.
 
 [00:32:11] Caller 2:  
 Right, right, and also what? Now, what was that about the telescope thing? I missed the first part of your show tonight.
@@ -3282,7 +3282,7 @@ That's correct. So you wouldn't be around to say see.
 Right.
 
 [02:48:29] Art Bell:  
-It's true, and it reminds me. Thank you very much of the old story about the guy in the bar, and I'm sure you've heard this. Talking to the other guy next to them, both of them drinking. One guy says, " You know, the way to keep elephants away is to just snap your fingers like that. The other guy, about half crock, looks over him. Come on, what a bunch! What what a what a crock! The guy's sitting there going. After a while, he turns over the guy who's doing the ace of C. You see any elephants? It's working. West of the Rockies, you're on the air. Hello.
+It's true, and it reminds me. Thank you very much of the old story about the guy in the bar, and I'm sure you've heard this. Talking to the other guy next to them, both of them drinking. One guy says, "You know, the way to keep elephants away is to just snap your fingers like that. The other guy, about half crock, looks over him. Come on, what a bunch! What what a what a crock! The guy's sitting there going. After a while, he turns over the guy who's doing the ace of C. You see any elephants? It's working. West of the Rockies, you're on the air. Hello.
 
 [02:49:16] Caller 30 (Scott):  
 Yes, this is Scott in KX Country.
@@ -3836,7 +3836,7 @@ That's what I was about to say. Who knows? It may have already happened, and tha
 Well, it could happen. I think it's the only way that I mean, there's no there is no other way.
 
 [03:09:50] Art Bell:  
-Now here's a here's a more here's a more important question. Let's say you're on that you're the you're the guy who's got to make the decision. scientists are sitting there advising you, and they're saying, " Look, things are spinning out of control. The environment will not longer, very much longer, support a human life. And if we do not do something, all life will be lost. Do you wish to now release the organism?
+Now here's a here's a more here's a more important question. Let's say you're on that you're the you're the guy who's got to make the decision. scientists are sitting there advising you, and they're saying, "Look, things are spinning out of control. The environment will not longer, very much longer, support a human life. And if we do not do something, all life will be lost. Do you wish to now release the organism?
 
 [03:10:23] Caller 34 (Mike):  
 Well, I would think I would say it's either going to be that, or the Earth is just going to it's going to reach its carrying capacity for mankind.

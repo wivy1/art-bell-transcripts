@@ -1355,7 +1355,7 @@ Yeah, this is Chuck in Fairbanks, Alaska.
 Hi, Chuck.
 
 [01:14:38] Caller 2 (Chuck):  
-Yeah, and I listen to you at night. I carve fossilized ivory and bone, and I also deal in fossils. Oh. And I had a customer who I sold a very, very rare fossil to. It was a bear, and it was a huge monster bear. And he last summer he called and he said, " Look, I got this film crew from England, and they're flying up, and they want to-they want to take pictures of where this bear is. And I showed them around a little bit, and we went to some mines. I took them in an underground mine where there's a mammoth skull. And just to make a long story short, it was real interesting. These are some premier videographers on documentaries and medical things. And they called me oh a few weeks later. They says, "Look, we're looking for," and I really didn't even know what this is all about. But they're looking-we're looking for some meat that is anywhere from a hundred to you know five hundred thousand years old. Now,
+Yeah, and I listen to you at night. I carve fossilized ivory and bone, and I also deal in fossils. Oh. And I had a customer who I sold a very, very rare fossil to. It was a bear, and it was a huge monster bear. And he last summer he called and he said, "Look, I got this film crew from England, and they're flying up, and they want to-they want to take pictures of where this bear is. And I showed them around a little bit, and we went to some mines. I took them in an underground mine where there's a mammoth skull. And just to make a long story short, it was real interesting. These are some premier videographers on documentaries and medical things. And they called me oh a few weeks later. They says, "Look, we're looking for," and I really didn't even know what this is all about. But they're looking-we're looking for some meat that is anywhere from a hundred to you know five hundred thousand years old. Now,
 
 [01:15:34] Art Bell:  
 Why would anybody want that?
@@ -2540,7 +2540,7 @@ About 50 miles north of Tokyo.
 Okay.
 
 [02:16:03] Caller 12 (Dave):  
-And so it was in the middle. We had our house in the middle of a probably a hundred acres of rice paddies. And this track, this double track, ran right through the rice paddies. Nobody, nobody. You never see anybody walking along the tracks. It's just it's just impossible. One day, my mom said, " Dave, go and buy some a dozen eggs at this old farmer's house across the tracks. So I jump on my bike. I pass over the track. I buy my dozen eggs. I'm coming back, and there's this long train. That's I'm coming up probably about 100 feet to the tracks, and I'm timing it. You know, when you're a kid, you're I'm about eight years old. You know, you like to take stupid chances. So I see the caboose coming around. So and this thing's going maybe 65, 70 miles an hour, just chugging and going. And I'm saying, okay, I'm going to see how fast and how close I can get to that caboose. It's a two-lane railroad track,
+And so it was in the middle. We had our house in the middle of a probably a hundred acres of rice paddies. And this track, this double track, ran right through the rice paddies. Nobody, nobody. You never see anybody walking along the tracks. It's just it's just impossible. One day, my mom said, "Dave, go and buy some a dozen eggs at this old farmer's house across the tracks. So I jump on my bike. I pass over the track. I buy my dozen eggs. I'm coming back, and there's this long train. That's I'm coming up probably about 100 feet to the tracks, and I'm timing it. You know, when you're a kid, you're I'm about eight years old. You know, you like to take stupid chances. So I see the caboose coming around. So and this thing's going maybe 65, 70 miles an hour, just chugging and going. And I'm saying, okay, I'm going to see how fast and how close I can get to that caboose. It's a two-lane railroad track,
 
 [02:17:09] Art Bell:  
 Okay? Right.
@@ -2871,7 +2871,7 @@ All right, hold on. Maybe this is what happens when you call into the nighttime.
 That's me, all right, right here on the night shift. I'm Art Bell. This is Coast to Coast AM.
 
 [02:34:11] Art Bell:  
-Back now into the night. Here's an interesting fast blast from Daniel in Reedley, California, who says, referring to the lady on the line here, he says, " You know that happened to me when I was 71. I was walking along a canal. I'm sorry, he was seven, not seventy-one. When I was seven, I was walking along a canal, and as I threw a rock in, I fell in. I was drowning, but then I was lifted out, and nobody was there. That sounds familiar, ma'am.
+Back now into the night. Here's an interesting fast blast from Daniel in Reedley, California, who says, referring to the lady on the line here, he says, "You know that happened to me when I was 71. I was walking along a canal. I'm sorry, he was seven, not seventy-one. When I was seven, I was walking along a canal, and as I threw a rock in, I fell in. I was drowning, but then I was lifted out, and nobody was there. That sounds familiar, ma'am.
 
 [02:34:49] Caller 14:  
 Oh, that sounds that sounds exactly right.

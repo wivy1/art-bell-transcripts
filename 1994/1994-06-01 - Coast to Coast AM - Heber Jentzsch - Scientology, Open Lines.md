@@ -254,7 +254,7 @@ Well, because you know that that's the big promotional push by the psychiatrists
 That's right.
 
 [00:30:34] Heber Jentzsch:  
-I think that's insane. I think that the problem is that look at how many thousands of deaths are created by alcoholism in America, and for them to say, " Well, let's just give people drugs now and go full blast with that. What they're saying is, so let's kill a few thousand more. What the heck? You know, it works with alcohol. Well, the main add another piece to that devastation,
+I think that's insane. I think that the problem is that look at how many thousands of deaths are created by alcoholism in America, and for them to say, "Well, let's just give people drugs now and go full blast with that. What they're saying is, so let's kill a few thousand more. What the heck? You know, it works with alcohol. Well, the main add another piece to that devastation,
 
 [00:30:53] Art Bell:  
 Right? Right, but the main argument appears to be our jails are full. We now have just short of 1 million people in jail in America. About 60% of them are in there on drug-related offenses. America, Reverend, is falling apart.
@@ -897,7 +897,7 @@ So, yes, in Scientology, that concept of clear, and in Dianetics, is the first t
 
 In terms of concept of evolution, No, I don't know that you know evolution is is such a thing. There isn't really, I got to say, the scientific evidence to show it because all those little missing links and a number of mathematical capabilities to have such a thing happen, I think, is pretty pretty far out.
 
-The other thing I always find interesting is where the scientists say that you know a bunch of molecules got together and said, " Hey, listen, what do you think, Harry? Let's just become some genetic material, and we'll grow into something.
+The other thing I always find interesting is where the scientists say that you know a bunch of molecules got together and said, "Hey, listen, what do you think, Harry? Let's just become some genetic material, and we'll grow into something.
 
 [01:25:34] Art Bell:  
 Yes.
@@ -1393,7 +1393,7 @@ Remember that kid. Remember that kid sent the president $1,000 for the national 
 Yes, I do.
 
 [02:01:33] Caller 21 (Vito):  
-And you imagine what his father's saying right now to the kid? He's saying, " Well, gee, you know, well, we didn't know, and I thought that. Can you imagine 1,000 bucks for like a thirteen-year-old kid? That's a lot of money.
+And you imagine what his father's saying right now to the kid? He's saying, "Well, gee, you know, well, we didn't know, and I thought that. Can you imagine 1,000 bucks for like a thirteen-year-old kid? That's a lot of money.
 
 [02:01:44] Art Bell:  
 It sure is. Oh, yes.

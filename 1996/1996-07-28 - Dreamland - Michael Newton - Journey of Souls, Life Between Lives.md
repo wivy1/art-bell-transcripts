@@ -26,7 +26,7 @@ Well, it was a long road. My colleagues, my traditional colleagues, who who occa
 Yes.
 
 [00:02:33] Michael Newton:  
-And frankly, I'm I don't want to say I came kicking and screaming into this, but I did not. I was not someone who did past life regression in terms of the kinds of things that that are in these books that many of your listeners have read. And people would come to me and ask if I would do this for them, and I would imperiously say, " Well, no, I'm terribly sorry. I you know I'm a traditional kind of psychotherapist. I don't do that sort of thing. I work with your childhood traumas, but you know I'm just not involved with with with this kind of thing that you're you're asking me to do.”
+And frankly, I'm I don't want to say I came kicking and screaming into this, but I did not. I was not someone who did past life regression in terms of the kinds of things that that are in these books that many of your listeners have read. And people would come to me and ask if I would do this for them, and I would imperiously say, "Well, no, I'm terribly sorry. I you know I'm a traditional kind of psychotherapist. I don't do that sort of thing. I work with your childhood traumas, but you know I'm just not involved with with with this kind of thing that you're you're asking me to do.”
 
 [00:03:09] Art Bell:  
 At this point, restricting childhood traumas to the ones in this life.
@@ -643,7 +643,7 @@ Have a real problem with that.
 Yes.
 
 [00:59:41] Michael Newton:  
-Let me just say that all of these souls, people who have souls today, who died in the concentration camps of Germany during World War II, all of them had purpose for assignments to those bodies. I mean, one could say, " My God, you take six million people, and are you going to tell me that those people, those souls, all volunteered? Yes, they did. That is the finding I have from all the people that I have interviewed, and incidentally, not just me. I have many colleagues who work in past life regression. They don't do what I do in terms of the spirit world, learning about many aspects of that. But they certainly do a lot of regression work into past lives, and their findings have been very much like my own in that regard. I know it seems heartless and it seems incredible, but nothing happens to us by accident. If you keep that one premise in front of you, you'll find that it almost always holds true.
+Let me just say that all of these souls, people who have souls today, who died in the concentration camps of Germany during World War II, all of them had purpose for assignments to those bodies. I mean, one could say, "My God, you take six million people, and are you going to tell me that those people, those souls, all volunteered? Yes, they did. That is the finding I have from all the people that I have interviewed, and incidentally, not just me. I have many colleagues who work in past life regression. They don't do what I do in terms of the spirit world, learning about many aspects of that. But they certainly do a lot of regression work into past lives, and their findings have been very much like my own in that regard. I know it seems heartless and it seems incredible, but nothing happens to us by accident. If you keep that one premise in front of you, you'll find that it almost always holds true.
 
 [01:00:41] Art Bell:  
 The only part of it that I've always struggled to understand is how you mix into that predestiny, free will.

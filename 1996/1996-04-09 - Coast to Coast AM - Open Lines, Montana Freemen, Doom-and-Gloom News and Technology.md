@@ -100,7 +100,7 @@ Since when? On the basis of what physical evidence?
 I'm not sure. I don't have any details, but maybe one of your listeners does. I have the general information.
 
 [00:24:48] Art Bell:  
-All right. Well, I appreciate the call, thank you. But I know of no scientific way of measuring the presence of a soul. We've had people who have seen souls depart at the moment of death. As I said on yesterday's program, they actually measured a difference in weight at the moment of death. That was really fascinating. But how, through an autopsy, one could determine the presence of a soul, I would not know then or now. I don't think you can do that. I don't think there's any little area of the body that you can cut open and say, " Oh, that's where it was. See, it's empty. East of the Rockies, you're on the air. Hello.
+All right. Well, I appreciate the call, thank you. But I know of no scientific way of measuring the presence of a soul. We've had people who have seen souls depart at the moment of death. As I said on yesterday's program, they actually measured a difference in weight at the moment of death. That was really fascinating. But how, through an autopsy, one could determine the presence of a soul, I would not know then or now. I don't think you can do that. I don't think there's any little area of the body that you can cut open and say, "Oh, that's where it was. See, it's empty. East of the Rockies, you're on the air. Hello.
 
 [00:25:36] Caller 3 (Jamie):  
 Hi, Art. This is Jamie in South Dakota. Let me grab my radio.
@@ -1213,7 +1213,7 @@ Well, he could have. I doubt that it would have engendered the same sort of a re
 Yeah, I Agree.
 
 [01:14:41] Art Bell:  
-Which is, in essence, what he said, by the way, in his little or large, I guess, manifesto. It gave the motivation for it, and he said, " Look, all of these things would not be read, nor and if they were read, they would not be paid attention to, and the only way to get them noticed was to kill. He said that. To me, that would seem to rule out the probable success of any insanity plea which Gerry Spence suggested he might, if he were his lawyer, proffer. Wildcard line, you're on the air. Hello.
+Which is, in essence, what he said, by the way, in his little or large, I guess, manifesto. It gave the motivation for it, and he said, "Look, all of these things would not be read, nor and if they were read, they would not be paid attention to, and the only way to get them noticed was to kill. He said that. To me, that would seem to rule out the probable success of any insanity plea which Gerry Spence suggested he might, if he were his lawyer, proffer. Wildcard line, you're on the air. Hello.
 
 [01:15:24] Caller 17 (Leonard):  
 Good morning, Mr. Bell.

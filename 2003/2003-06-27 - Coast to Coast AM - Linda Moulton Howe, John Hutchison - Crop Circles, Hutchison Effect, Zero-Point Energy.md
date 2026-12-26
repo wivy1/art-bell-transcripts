@@ -544,7 +544,7 @@ Probably what got you raided.
 Oh, that was back in 1980. I got raided in 2002 when I was doing a special for Griffin Film Productions.
 
 [00:56:07] Art Bell:  
-Well, I mean, I don't know how the Canadian government feels about things, but somebody calls up and says, " Hey, my neighbor's got a levitating gun. We got to get in here now. Bring the SWAT team. All right. Anyway, so you actually, you actually stumbled into this while you were just trying to have fun with electronics and Tesla coils and stuff. So I understand that and
+Well, I mean, I don't know how the Canadian government feels about things, but somebody calls up and says, "Hey, my neighbor's got a levitating gun. We got to get in here now. Bring the SWAT team. All right. Anyway, so you actually, you actually stumbled into this while you were just trying to have fun with electronics and Tesla coils and stuff. So I understand that and
 
 [00:56:30] John Hutchison:  
 Surplus, you know, surplus gear like from the good old stuff from Fair Radio.
@@ -1777,7 +1777,7 @@ Yep. Guaranteed.
 When do you think you're going to have such thing on the market, John?
 
 [01:55:14] John Hutchison:  
-Well, it all depends on what friendly investor pops up on the scene. That's the main problem. I've met a number of investors already who've seen the thing, and well, they always ask the question, " Oh, can it power a house?" I'm thinking, " Oh, not one of these problems again. Because to do that, you need to go really into heavy research and R and D to build something like that. You need to go into vacuum depositing type factories where they make microchips to build.
+Well, it all depends on what friendly investor pops up on the scene. That's the main problem. I've met a number of investors already who've seen the thing, and well, they always ask the question, "Oh, can it power a house?" I'm thinking, "Oh, not one of these problems again. Because to do that, you need to go really into heavy research and R and D to build something like that. You need to go into vacuum depositing type factories where they make microchips to build.
 
 [01:55:42] Art Bell:  
 But if it's any part of the basic technology that would lead to that, then that's still a pretty big deal, huh?

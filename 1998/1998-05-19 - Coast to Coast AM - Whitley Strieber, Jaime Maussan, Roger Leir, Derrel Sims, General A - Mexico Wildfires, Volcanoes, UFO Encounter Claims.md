@@ -387,7 +387,7 @@ It is not only accurate. It is put as good as I've ever heard it put. The windsh
 Derrel, when you said reenter like that, exactly how did it go? Was this a horizontally moving object or what?
 
 [00:49:32] Derrel Sims:  
-Well, it was. It did have a decline, but it was so brilliant in the sky and so quick, so quickly how it lit up, which didn't make sense to me. I mean, the meteorite should have lit up from a distance and then gone out or got a little brighter and then gone out. But this thing lit the entire sky. It started very quickly, and it was close. It was so close that I told Roger, says, " Well, that if that's meteorite, I said as soon as it hits the side of that hill out there, there's going to be a fire because the brush there is so dry in Southern California that time of the year that it was. There'd be no question; it'd be a fire. I mean, more-
+Well, it was. It did have a decline, but it was so brilliant in the sky and so quick, so quickly how it lit up, which didn't make sense to me. I mean, the meteorite should have lit up from a distance and then gone out or got a little brighter and then gone out. But this thing lit the entire sky. It started very quickly, and it was close. It was so close that I told Roger, says, "Well, that if that's meteorite, I said as soon as it hits the side of that hill out there, there's going to be a fire because the brush there is so dry in Southern California that time of the year that it was. There'd be no question; it'd be a fire. I mean, more-
 
 [00:50:11] Art Bell:  
 Moreover, 20 to 25 seconds is a very, very long time. You concur with that time?

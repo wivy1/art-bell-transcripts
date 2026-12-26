@@ -56,7 +56,7 @@ Really? And so you told him you explained.
 Oh sure, yeah, that was the only reason he stopped.
 
 [00:07:22] Art Bell:  
-All right, look, a couple of days ago, this is no kidding because I read it on the air, so it's documented in my tape replays. I began to get faxes from people, Jim, saying, " Hey, Art, have you noticed people being on edge? Have you noticed people being weirded out in the last couple of days? We're building towards something. Other people sending faxes saying the hair on the back of my neck is standing up. People are beginning to feel something, Jim's, you know, like something is upon us.
+All right, look, a couple of days ago, this is no kidding because I read it on the air, so it's documented in my tape replays. I began to get faxes from people, Jim, saying, "Hey, Art, have you noticed people being on edge? Have you noticed people being weirded out in the last couple of days? We're building towards something. Other people sending faxes saying the hair on the back of my neck is standing up. People are beginning to feel something, Jim's, you know, like something is upon us.
 
 [00:07:50] Jim Berkland:  
 This is similar to reports I've had many times in the past, and I have getting, I have been getting half a dozen in the last week. I think there is something to it. I had my own transient, an ocular transient. We get the zigzag lines, almost like I had my own seismogram inside my head, and lost visual acuity there for about 20 minutes. I had before. I've never related it to earthquakes before, but I'm going to pay attention to what happens in the next few days. Very much so.
@@ -551,7 +551,7 @@ Question. I would like to know where the fault was, so I had at least I wasn't s
 But other than that, you'd stand relatively at the epicenter.
 
 [00:33:26] Jim Berkland:  
-Oh, absolutely. People say, " Well, are you leaving the state as I will be next week because of this window? And you know, absolutely not. I would hate to miss something. I'm hoping it happens early on before I leave.
+Oh, absolutely. People say, "Well, are you leaving the state as I will be next week because of this window? And you know, absolutely not. I would hate to miss something. I'm hoping it happens early on before I leave.
 
 [00:33:37] Art Bell:  
 All right, now let me up the ante a little bit. Would you stand near the epicenter of a seven?
@@ -563,7 +563,7 @@ Well, I might be a little more judicious on that. I see no reason to be right on
 Yeah, half a mile away.
 
 [00:33:53] Jim Berkland:  
-Okay, I was 20 miles away from the epicenter of the 7.1 World Series quake, and that's the only quake that ever frightened me. But ironically, I was just heading out the door. I was on the seventh floor of the county building here in Santa Clara County in San Jose, and most of the staff had already left to dash home and watch the game. And at three minutes after five, I started out, and then I saw the phone, and I said, " Well, maybe I'll just check with the Berkeley Seismographic Station to see if my quake has happened yet. It could have been a five off the end of the county, and I might have missed it. So I dialed up the numbers, and I was within one or two digits of getting through when the quake struck.
+Okay, I was 20 miles away from the epicenter of the 7.1 World Series quake, and that's the only quake that ever frightened me. But ironically, I was just heading out the door. I was on the seventh floor of the county building here in Santa Clara County in San Jose, and most of the staff had already left to dash home and watch the game. And at three minutes after five, I started out, and then I saw the phone, and I said, "Well, maybe I'll just check with the Berkeley Seismographic Station to see if my quake has happened yet. It could have been a five off the end of the county, and I might have missed it. So I dialed up the numbers, and I was within one or two digits of getting through when the quake struck.
 
 [00:34:30] Art Bell:  
 Oh, brother!
@@ -617,7 +617,7 @@ Well, it's preferable to have an eight on the San Andreas, out by Palmdale or Pa
 Yes,
 
 [00:36:52] Jim Berkland:  
-Than a seven in the Los Angeles Basin, just because everything is like a bowl of jelly, and there are so many additional fault lines that can be triggered into action. That's one thing that geologists used to sort of laugh at. They said, " Oh, earthquakes are all independent events, except for the occasional foreshock and a lot of aftershocks the big quakes. We recognized that, but but a quake in Southern California has nothing to do with the big one in Northern California a week later.
+Than a seven in the Los Angeles Basin, just because everything is like a bowl of jelly, and there are so many additional fault lines that can be triggered into action. That's one thing that geologists used to sort of laugh at. They said, "Oh, earthquakes are all independent events, except for the occasional foreshock and a lot of aftershocks the big quakes. We recognized that, but but a quake in Southern California has nothing to do with the big one in Northern California a week later.
 
 [00:37:20] Art Bell:  
 Right. There is, however, the possibility of a domino kind of effect.
@@ -828,7 +828,7 @@ But but they know that I've been through those things, and so they confide in me
 Very unlikely.
 
 [00:56:30] Jim Berkland:  
-Yeah. So so it went on the going home show that night, and so 10 days later I got this letter out of the blue. Mister Berkland said, Sonia Cuddyback, and I've lost her totally. I hope she contacts me again sometime. She said, " I'm a native New Brunswicker. I'm a school teacher, and I heard you talking about what animals get. I hope you can explain what happened to me. Otherwise, I feel I'm losing my mind. I've never had any kind of sinus problems, and I've also never felt an earthquake before. But four days before that jolt, my head began to stuff up, and I got a tremendous headache that aspirin couldn't touch. I was hyperactive. I couldn't even stay seated at luncheon with some teacher friends. Two days before the quake, the day before the quake, I felt compelled to clean my house from top to bottom, and I'm normally quite content to leave books on the dust balls and dishes in the sink and go to my studio and paint. But she was driven like maybe a pregnant woman was before giving birth, has to make the nest right for something that's coming. The next day, she tried. She went to bed without supper that night. Next morning, tried to get up early and couldn't. She said, " I lay back on the bed and suddenly, as if passing over a mountain peak, why the pressure disappeared and the pain disappeared. And as I marvelled at this first return to normalcy, the first tremors hit. Now that was on a Saturday. The next day, she felt pretty good, and then towards the evening, it began to stuff up again. Headache came, and the next day was this 5.5 aftershock that hit when I was on the phone.
+Yeah. So so it went on the going home show that night, and so 10 days later I got this letter out of the blue. Mister Berkland said, Sonia Cuddyback, and I've lost her totally. I hope she contacts me again sometime. She said, "I'm a native New Brunswicker. I'm a school teacher, and I heard you talking about what animals get. I hope you can explain what happened to me. Otherwise, I feel I'm losing my mind. I've never had any kind of sinus problems, and I've also never felt an earthquake before. But four days before that jolt, my head began to stuff up, and I got a tremendous headache that aspirin couldn't touch. I was hyperactive. I couldn't even stay seated at luncheon with some teacher friends. Two days before the quake, the day before the quake, I felt compelled to clean my house from top to bottom, and I'm normally quite content to leave books on the dust balls and dishes in the sink and go to my studio and paint. But she was driven like maybe a pregnant woman was before giving birth, has to make the nest right for something that's coming. The next day, she tried. She went to bed without supper that night. Next morning, tried to get up early and couldn't. She said, "I lay back on the bed and suddenly, as if passing over a mountain peak, why the pressure disappeared and the pain disappeared. And as I marvelled at this first return to normalcy, the first tremors hit. Now that was on a Saturday. The next day, she felt pretty good, and then towards the evening, it began to stuff up again. Headache came, and the next day was this 5.5 aftershock that hit when I was on the phone.
 
 [00:57:55] Art Bell:  
 Why do you think that the pressure is relieved before the quake is felt?
@@ -2968,7 +2968,7 @@ Oh yes, yeah, and the 5.5 was the strongest quake in 31 years up there. The Moun
 Yes.
 
 [02:58:13] Jim Berkland:  
-And there was a 4.3 quake right under the volcano of Mount St. Helens, which was the strongest quake on the west coast during my window. So I was a bit disappointed, but I was at least you know pointed into Mount St. Helens. Then the next couple of days they had a couple of other threes. One week later, I was being interviewed by a PBS television crew about earthquakes, and I was waving my arms around the Calaveras Fault, and we talked for about half hour. And as they folded up their equipment, we started back to the town. And they said, "Well, speaking of other things, Jim, what do you think about Mount St. Helens?" And I said, " I think that volcano means business. I'd give it a 50-50 chance to erupt this year and become the first one since Mount Lassen back in 1922 in the conterminous 48 states, and it hits. They said you hope you're right, and it began to erupt that very day.
+And there was a 4.3 quake right under the volcano of Mount St. Helens, which was the strongest quake on the west coast during my window. So I was a bit disappointed, but I was at least you know pointed into Mount St. Helens. Then the next couple of days they had a couple of other threes. One week later, I was being interviewed by a PBS television crew about earthquakes, and I was waving my arms around the Calaveras Fault, and we talked for about half hour. And as they folded up their equipment, we started back to the town. And they said, "Well, speaking of other things, Jim, what do you think about Mount St. Helens?" And I said, "I think that volcano means business. I'd give it a 50-50 chance to erupt this year and become the first one since Mount Lassen back in 1922 in the conterminous 48 states, and it hits. They said you hope you're right, and it began to erupt that very day.
 
 [02:59:01] Art Bell:  
 All right, Jim, hold on. Jim Berkland is my guest. He'll be right back.

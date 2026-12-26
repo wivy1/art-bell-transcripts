@@ -930,7 +930,7 @@ Okay, in 1982, there was stories of a red moon, an eclipse happening on June 6th
 I'm aware of what it is. Yes.
 
 [01:56:36] Caller 17 (Karen):  
-Yes. Yes. I just so other people would know. And we weren't allowed to sleep, and we had to dress in garb and do a ritual, protection ritual. And she sat me down. She told me that the third of heaven, on the night that this child was being born, was going to open up, and that all these little demons were going to try and find bodies before the end times, and the seven seals were going to start happening on the earth. And she said, " This AIDS. She said, ' This is one of them, one of the plagues.' As you know, eighty-two is when the news broke about AIDS. And she said, ' And it's going to get worse, and there's going to be earth changes, and the but this evil child was going to be what we know today as the Antichrist, born June 6, 1982.
+Yes. Yes. I just so other people would know. And we weren't allowed to sleep, and we had to dress in garb and do a ritual, protection ritual. And she sat me down. She told me that the third of heaven, on the night that this child was being born, was going to open up, and that all these little demons were going to try and find bodies before the end times, and the seven seals were going to start happening on the earth. And she said, "This AIDS. She said, ' This is one of them, one of the plagues.' As you know, eighty-two is when the news broke about AIDS. And she said, ' And it's going to get worse, and there's going to be earth changes, and the but this evil child was going to be what we know today as the Antichrist, born June 6, 1982.
 
 [01:57:30] Art Bell:  
 So he walks on the earth today and has since June 6, 1982.

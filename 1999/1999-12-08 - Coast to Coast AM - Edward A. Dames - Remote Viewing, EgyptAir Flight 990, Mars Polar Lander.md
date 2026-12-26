@@ -914,7 +914,7 @@ No.
 I've been
 
 [01:30:45] Art Bell:  
-Actually, maybe before we're done, if you get an opportunity. If not, then next time. Listen, one more thing. Someone just sent a message that says, " Hey, Art, tell Ed this. Some people say that the Antichrist will use the Ark, the Ark of the Covenant, as a footstool. I don't think it is such a good idea to find it. Scott in Dayton, Ohio. Any sense of that, Ed?
+Actually, maybe before we're done, if you get an opportunity. If not, then next time. Listen, one more thing. Someone just sent a message that says, "Hey, Art, tell Ed this. Some people say that the Antichrist will use the Ark, the Ark of the Covenant, as a footstool. I don't think it is such a good idea to find it. Scott in Dayton, Ohio. Any sense of that, Ed?
 
 [01:31:21] Edward A. Dames:  
 No, no.

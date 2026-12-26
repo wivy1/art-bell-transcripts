@@ -629,7 +629,7 @@ That's who we are. Good morning. I have with me a whole array of people. It's Di
 At least half the people I see are dead. You mean that's not normal?
 
 [01:13:35] Art Bell:  
-All right. Anyway, I think that the gentlemen on the line right now are going to be happy to hear this because I'm getting a lot of these. This is typical. This is from John listening to WLS in Chicago, and he simply says, " Art, hey, I just downloaded the questions, and when they have a town hall meeting in the state of Illinois here, I plan on going and asking. I'll get back to you with a follow up. So I'm getting a whole lot of that. That's really good news. When we when we left though at the top of the hour, Peter Gersten was expressing some agitation at the fact that we perhaps were not as well prepared going into this as we might have been.
+All right. Anyway, I think that the gentlemen on the line right now are going to be happy to hear this because I'm getting a lot of these. This is typical. This is from John listening to WLS in Chicago, and he simply says, "Art, hey, I just downloaded the questions, and when they have a town hall meeting in the state of Illinois here, I plan on going and asking. I'll get back to you with a follow up. So I'm getting a whole lot of that. That's really good news. When we when we left though at the top of the hour, Peter Gersten was expressing some agitation at the fact that we perhaps were not as well prepared going into this as we might have been.
 
 [01:14:20] Richard C. Hoagland:  
 Art, let me let me address Peter's pessimism.
@@ -809,7 +809,7 @@ Oh yes.
 So we actually made that point. You see, that was the second unprecedented event after the president survives the trial of impeachment, still has a substantial number of months left. And as you know, we were on the show talking about the idea that this may be his legacy. Take this as your legacy. We're ready to help you. Here it is. Take it. Sure. What we didn't know is about the same time, Hillary Clinton was already doing the background discussions with respect to running for the Senate. And so suddenly we have a new unprecedented situation where the spouse of a sitting president is going to run for a major office. And if that president decided to go in the directions we wanted to go, you can bet your bottom dollar it would be a major blow to their campaign.
 
 [01:29:09] Art Bell:  
-Yeah, but Stephen, imagine this. I mean, even if the president had said, " Look, there are things that I'm afraid even I don't know about this subject. The whole thing would have come unzipped. He would have weakened it.
+Yeah, but Stephen, imagine this. I mean, even if the president had said, "Look, there are things that I'm afraid even I don't know about this subject. The whole thing would have come unzipped. He would have weakened it.
 
 [01:29:19] Stephen Bassett:  
 No, but yeah, whatever would have happened would have damaged his wife's campaign. In other words, he was in an impossible position. He's decided to take a path. That means the next president is going to be the discussion.
@@ -1663,7 +1663,7 @@ All right, good. We'll do it. Richard C. Hoagland is here. He'll spend the last 
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:26:27] Art Bell:  
-That's exactly what it is. Good morning, everybody. Richard C. Hoagland is here, and we're about to go to the phones. First, though, the usual required and energetic commercial messages. See, I knew that we would get this kind of fax just real quickly, Richard. It says, " Dear Art, if there is an alien base on Mars, due to the lack of atmosphere, it would certainly be underground. The Mars Lander signal says it's underground. One plus one equals the lander is underground in their base. Thank you, Lonnie.
+That's exactly what it is. Good morning, everybody. Richard C. Hoagland is here, and we're about to go to the phones. First, though, the usual required and energetic commercial messages. See, I knew that we would get this kind of fax just real quickly, Richard. It says, "Dear Art, if there is an alien base on Mars, due to the lack of atmosphere, it would certainly be underground. The Mars Lander signal says it's underground. One plus one equals the lander is underground in their base. Thank you, Lonnie.
 
 [02:27:09] Richard C. Hoagland:  
 Well, I disagree because if it was underground, we wouldn't hear a damn thing. All right, this man has obviously never tried to receive UHF signals. You know, from from

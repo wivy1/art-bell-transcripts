@@ -289,7 +289,7 @@ And the other worrisome thing for me has always been that those who claim to see
 Yes, even the Hopi that gave us.
 
 [00:35:34] Stan Deyo:  
-Oh yes. Well, when Holly and I went down there, they they let us they told us some of the things they don't tell the outside world because of something strange that happened there between us. But anyway, they took us to the edge of a cliff on Second Mesa and said, "Look down and see First Mesa and Third Mesa, where the other parts of the Hopi Nation live." It was several thousand feet down, and I looked down there. I said, "Yeah, desert. Yeah, right." And he said, " Soon, we will go between these mesas by canoe. Now that's in northwest, northeast, I guess, Arizona.
+Oh yes. Well, when Holly and I went down there, they they let us they told us some of the things they don't tell the outside world because of something strange that happened there between us. But anyway, they took us to the edge of a cliff on Second Mesa and said, "Look down and see First Mesa and Third Mesa, where the other parts of the Hopi Nation live." It was several thousand feet down, and I looked down there. I said, "Yeah, desert. Yeah, right." And he said, "Soon, we will go between these mesas by canoe. Now that's in northwest, northeast, I guess, Arizona.
 
 [00:36:10] Art Bell:  
 I too actually had the honor to do a program with Hopi elders. I think you may recall that one in which there had to be translation going on during about the whole program, and they echoed just many of the same things, Stan. And I asked them, I said, "Well, why are you coming on the air? I mean, this is not normally something you discuss with any kind of press at all, much less come on a live radio program." And their answer was because there's not enough time.

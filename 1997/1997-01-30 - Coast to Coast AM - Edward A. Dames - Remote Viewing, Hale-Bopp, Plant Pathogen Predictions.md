@@ -2715,7 +2715,7 @@ Yes, yeah.
 And I mean, actually, be with them during these times because those are the type of people that will survive.
 
 [03:22:07] Caller 29 (Lisa):  
-Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least fifteen occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, " Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
+Yeah, yeah. I mean, I'm not personally concerned about surviving myself. I've escaped death on at least fifteen occasions that I know of, and had the privilege of drowning. And when I realized that I was drowning, panic just hit, and I thought, "Wow, this is really interesting. You know, what a fascinating state to be in. However, in this panic, I can't be aware of anything else,
 
 [03:22:35] Art Bell:  
 Ma'am. We are so short on time. I love your outlook on things, and I would love to have more of a conversation with you. But the program is ending. To get Ed's tapes, you can call 1-800-556-0391, correct?

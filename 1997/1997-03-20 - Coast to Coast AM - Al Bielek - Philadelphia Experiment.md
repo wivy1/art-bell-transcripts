@@ -706,7 +706,7 @@ Absolutely correct, and that, of course, is what we proved, among other things, 
 You know, I wanted to ask you, von Neumann, when he took over the project, was what was his attitude like? Was he totally gung ho on this thing?
 
 [00:50:04] Al Bielek:  
-Yes, he was. He said, " Well, now I'm in charge. Now I'm going to make take a thorough look at this. Now I'm going to make some changes and put in my own idea of the system, namely a pulsed system, 10% duty cycle, transmitter outputs. While they were rated at two megawatts each CW, he put in boosters above what Tesla had. Tesla was half a megawatt with an analog system, and he put a transmitter that was capable of two megawatts CW each, and pulsed. They could go theoretically to much higher power.
+Yes, he was. He said, "Well, now I'm in charge. Now I'm going to make take a thorough look at this. Now I'm going to make some changes and put in my own idea of the system, namely a pulsed system, 10% duty cycle, transmitter outputs. While they were rated at two megawatts each CW, he put in boosters above what Tesla had. Tesla was half a megawatt with an analog system, and he put a transmitter that was capable of two megawatts CW each, and pulsed. They could go theoretically to much higher power.
 
 [00:50:35] Art Bell:  
 Oh, absolutely! You begin to pulse something, and the duty cycle goes down, and you get a whole lot more output.
@@ -1231,7 +1231,7 @@ Yes, with almost no hair on him, white hair. He introduces himself to us and say
 Right.
 
 [01:22:07] Al Bielek:  
-I'm Dr. John von Neumann. I said you couldn't be. We just left him about an hour or so ago. He's a much younger man. He looked at us a little bit sternly and in his typical brogue, says, " Gentlemen, I am the same Dr. von Neumann you knew in 1943. This is 1943. It's 1983, and you're at Montauk, Long Island. Welcome, or something to that effect. Well, we didn't believe him. We thought he was a bit off his rocker, whoever he was.
+I'm Dr. John von Neumann. I said you couldn't be. We just left him about an hour or so ago. He's a much younger man. He looked at us a little bit sternly and in his typical brogue, says, "Gentlemen, I am the same Dr. von Neumann you knew in 1943. This is 1943. It's 1983, and you're at Montauk, Long Island. Welcome, or something to that effect. Well, we didn't believe him. We thought he was a bit off his rocker, whoever he was.
 
 [01:22:36] Art Bell:  
 Yeah, of course. All right, that's a great place for a cliffhanger. Al, hold on, relax, grab a cup of something. We'll be back to you shortly. You're listening to what I think is a historic interview. He's about seventy now, venerable. Al Bielek. I'm Art Bell. This is CBC.
@@ -1285,7 +1285,7 @@ That was after we went down the elevator shaft, an elevator several levels to th
 Oh.
 
 [01:28:17] Al Bielek:  
-And we were approached by this elderly civilian who introduced himself as Doctor John von Neumann, and we didn't believe him. He says, " Well, you're in no longer 1943 or 1983, and as since she had come the hard way and was 40 years older, and we had arrived quickly and were not 40 years older, but we didn't believe them. But nevertheless, they gave us the cook's tour of the underground. We saw all kinds of modern electronic equipment, like IBM 360 and 370 computers, which did not exist in 43. The hard disk drives, tape drives, large screen video displays, graphic displays.
+And we were approached by this elderly civilian who introduced himself as Doctor John von Neumann, and we didn't believe him. He says, "Well, you're in no longer 1943 or 1983, and as since she had come the hard way and was 40 years older, and we had arrived quickly and were not 40 years older, but we didn't believe them. But nevertheless, they gave us the cook's tour of the underground. We saw all kinds of modern electronic equipment, like IBM 360 and 370 computers, which did not exist in 43. The hard disk drives, tape drives, large screen video displays, graphic displays.
 
 [01:29:00] Art Bell:  
 Your eyes, your eyes must have been wide open.
@@ -1335,7 +1335,7 @@ So at this point, we said, well, maybe the old man is right. Maybe we are in 198
 Yeah.
 
 [01:30:41] Al Bielek:  
-Well, daylight. We arrived at about two a.m. in the morning, and we didn't know where or when we were informed that it was the 12th of August, 1983. And with the daylight hours, we did get a small tour of the upstairs above surface base, but not long. We were not allowed off base, and then Doctor von Neumann put it to us. He says, " We got a real problem, gentlemen. We can shut off our equipment here, but we can't control what's going on in the Eldridge. So the Eldridge is in hyperspace. You jumped over and arrived here, how we don't know. But you've got to go back to the Eldridge and shut off the equipment so it can return to its normal location.
+Well, daylight. We arrived at about two a.m. in the morning, and we didn't know where or when we were informed that it was the 12th of August, 1983. And with the daylight hours, we did get a small tour of the upstairs above surface base, but not long. We were not allowed off base, and then Doctor von Neumann put it to us. He says, "We got a real problem, gentlemen. We can shut off our equipment here, but we can't control what's going on in the Eldridge. So the Eldridge is in hyperspace. You jumped over and arrived here, how we don't know. But you've got to go back to the Eldridge and shut off the equipment so it can return to its normal location.
 
 [01:31:26] Art Bell:  
 Why did he think that you could get back to the Eldridge?

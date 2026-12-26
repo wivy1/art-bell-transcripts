@@ -254,7 +254,7 @@ But I'm talking now in terms of a doctor who might be encountering this for the 
 [00:30:00] John Altshuler:  
 I suppose they are, and I will tell you that the fear is unfocused. The fear is not aired in public, and the fear, in fact, is sequestered in the deep recesses of their own minds and their own capabilities of hiding. And they do it very effectively.
 
-And I will tell you, I'm not going to give you names, which I will not do, but I will tell you this: that several years ago, I was invited as a guest speaker in a major city outside of the state of Colorado to give a talk discussing this very matter. And I presented. They were all physicians. I presented the data. I was admittedly frightened, but I said, " Hey, you know, I've been invited to do this, and I'll do it. And I went, and I gave a paper, an hour paper, showing slides, showing photographs, discussing the medical and technical findings, and allowing people to come to their own conclusions, but yet giving them the option of what their conclusions might be based on the information that I gave them.
+And I will tell you, I'm not going to give you names, which I will not do, but I will tell you this: that several years ago, I was invited as a guest speaker in a major city outside of the state of Colorado to give a talk discussing this very matter. And I presented. They were all physicians. I presented the data. I was admittedly frightened, but I said, "Hey, you know, I've been invited to do this, and I'll do it. And I went, and I gave a paper, an hour paper, showing slides, showing photographs, discussing the medical and technical findings, and allowing people to come to their own conclusions, but yet giving them the option of what their conclusions might be based on the information that I gave them.
 
 And at the end of the meeting, at the end of my presentation, which was I think just, if I remember correctly, just before lunch, I didn't have too many people come up. They kind of disappeared into the woodwork. Lunches.
 
@@ -491,7 +491,7 @@ Yes, I've heard that flights, flights of fancy, actually under hypnosis, or tell
 [00:53:35] John Altshuler:  
 Absolutely, and as a therapist, it takes some skill and training to be an effective and a good hypnotherapist to learn not to lead the patient and to avoid the pitfalls that would lead to confabulation.
 
-And these are not easy, but they're essential, especially when you get into reports of somebody under hypnosis saying, " I saw an animal that was raised up into a blue beam, 5,000 feet above the ground, and then suddenly dropped. You know, if you get that kind of information, one has to look at it with a bit of a John the scientist. You have to really consider that this may or may not be true.
+And these are not easy, but they're essential, especially when you get into reports of somebody under hypnosis saying, "I saw an animal that was raised up into a blue beam, 5,000 feet above the ground, and then suddenly dropped. You know, if you get that kind of information, one has to look at it with a bit of a John the scientist. You have to really consider that this may or may not be true.
 
 [00:54:20] Art Bell:  
 Well, have the animal carcasses in the cases where there was allegedly it was dropped, are they typically in a condition you would expect a carcass to be in that was dropped from say 5,000 feet?

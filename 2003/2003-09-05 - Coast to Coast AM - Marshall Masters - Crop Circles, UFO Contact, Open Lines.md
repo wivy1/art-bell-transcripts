@@ -290,7 +290,7 @@ That's right. And in this case, what we have is much pain, but still time. Belie
 You know the only part of that that has ever bothered me is it implies that someone's going to come save our ass from something terrible, and I don't know if I want wish to believe that because if something catastrophic does occur, I think that if we're relying or hoping that somebody will come swooping down out of the sky to save our butts, I you know then we're liable to sit on our butts, and I've always been concerned about that.
 
 [00:26:46] Marshall Masters:  
-Well, I think it's the same here. If they're going to help, then if you're going to help us, help us to help ourselves. You know, we have to be autonomous. We've got to take care of our own shop. I think that that is the thing that really frightens government the most when they look at this whole phenomena. If you have an extraterrestrial race making contact or going through problems, people are going to say, " Hey, these guys got better technology. We'll listen to them. We stop listening to our government. We stop listening to our government.
+Well, I think it's the same here. If they're going to help, then if you're going to help us, help us to help ourselves. You know, we have to be autonomous. We've got to take care of our own shop. I think that that is the thing that really frightens government the most when they look at this whole phenomena. If you have an extraterrestrial race making contact or going through problems, people are going to say, "Hey, these guys got better technology. We'll listen to them. We stop listening to our government. We stop listening to our government.
 
 [00:27:18] Art Bell:  
 Yes.
@@ -344,7 +344,7 @@ They'll be exploitative.
 That's yeah, something short of coming down and eating us, you know. I mean, but not good.
 
 [00:32:19] Marshall Masters:  
-Not good. Well, first off, if anyone lands and they come out and they say, "Take me to your leader," they're brains before they eat your brains, because what they're saying is, " Take me to whoever controls you. I want to control you through them." But I really wrestled with this philosophically and looked at the situation. I said, " Well, let's just imagine we're a humpback whale swimming along the coastline of California, and there's three ships in the water around us. One ship has got a bunch of folks with cameras, and they're taking pictures. And another boat has got a, you know, they've got a gun. You know, they want to shoot a harpoon through it.
+Not good. Well, first off, if anyone lands and they come out and they say, "Take me to your leader," they're brains before they eat your brains, because what they're saying is, "Take me to whoever controls you. I want to control you through them." But I really wrestled with this philosophically and looked at the situation. I said, "Well, let's just imagine we're a humpback whale swimming along the coastline of California, and there's three ships in the water around us. One ship has got a bunch of folks with cameras, and they're taking pictures. And another boat has got a, you know, they've got a gun. You know, they want to shoot a harpoon through it.
 
 [00:32:57] Art Bell:  
 It's an obvious whaler, yeah.
@@ -434,7 +434,7 @@ Well, but that that word covers a lot of territory. I mean, a lot of, awful lot 
 Yes, and
 
 [00:39:27] Art Bell:  
-And the optimists that I listen to, like yourself, tend to think these or sort of gloss over these events, saying, " Well, you know, everything is going to be a wonderful future. Yes, there's going to be a little rough spot there, but then, you know, we'll get over that. Well, in that little rough spot, millions or even billions die.
+And the optimists that I listen to, like yourself, tend to think these or sort of gloss over these events, saying, "Well, you know, everything is going to be a wonderful future. Yes, there's going to be a little rough spot there, but then, you know, we'll get over that. Well, in that little rough spot, millions or even billions die.
 
 [00:39:46] Marshall Masters:  
 That's right. But yeah, yes, it sounds cold and callous. But the question is, is what's better-that we persevere, evolve, become better, or we just become another layer in the fossil record, and some other species winds up digging us out of the ground like we're digging up the dinosaurs?
@@ -1831,7 +1831,7 @@ I was. I had held onto that equation for more than 30 years, and was finally wro
 You included the equation.
 
 [01:55:02] Caller 20 (Gary):  
-Yes, I did, and he basically in short wrote, " I must honestly say that items of information like your equation usually do not prove out. This would not disprove the reality of the experience. How could we know that such an item was not a deliberate red herring of the aliens? Now, he suggested that I contact a Mr. John Carpenter out of Springfield, Missouri.
+Yes, I did, and he basically in short wrote, "I must honestly say that items of information like your equation usually do not prove out. This would not disprove the reality of the experience. How could we know that such an item was not a deliberate red herring of the aliens? Now, he suggested that I contact a Mr. John Carpenter out of Springfield, Missouri.
 
 [01:55:25] Art Bell:  
 Right.

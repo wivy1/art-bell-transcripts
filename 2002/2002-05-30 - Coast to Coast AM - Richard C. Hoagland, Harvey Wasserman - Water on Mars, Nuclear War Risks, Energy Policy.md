@@ -379,7 +379,7 @@ Sixteen by twenty print that I had mounted.
 Yes.
 
 [00:23:40] Richard C. Hoagland:  
-And I pointed to it and I said, " Don't you think we ought to be talking about this today? Because the implication is, if you had little guys, maybe you had enough time to evolve big guys.
+And I pointed to it and I said, "Don't you think we ought to be talking about this today? Because the implication is, if you had little guys, maybe you had enough time to evolve big guys.
 
 [00:23:49] Art Bell:  
 Did they put the camera on it?
@@ -1320,7 +1320,7 @@ Would that be a hazy shade of nuclear winter? Harvey Wasserman, Greenpeace senio
 Well, the point is that in an era where we're talking about terrorist attacks and you know the danger of biological and nuclear and chemical warfare, nuclear power plants are just handing the terrorists a time bomb. I mean, there's just there's no way to defend them. And Chagrin Falls is near Cleveland, and not far from the Perry Nuclear Plant. It's also downwind from the Davis-Besse reactor at Toledo, which just turned up, as we talked about earlier, with a six inch hole in its head. The fact is, Art, that we're actually on the brink, and this is a new kind of area here, but we're on the brink of a technological revolution in solar and wind power and fuel cells, hydrogen. All these things are coming in. Nuclear power is really obsolete. You know.
 
 [01:23:46] Art Bell:  
-Quick question here. Somebody named Azog, that's some name for you, New Orleans, Louisiana, says, " My friend is one of the workers that were contracted to fix the Ohio nuke plant. He actually did the internal inspection and said the container actually eroded to within one half inch of rupture, three eighths.
+Quick question here. Somebody named Azog, that's some name for you, New Orleans, Louisiana, says, "My friend is one of the workers that were contracted to fix the Ohio nuke plant. He actually did the internal inspection and said the container actually eroded to within one half inch of rupture, three eighths.
 
 [01:24:07] Harvey Wasserman:  
 Yeah, that was close.

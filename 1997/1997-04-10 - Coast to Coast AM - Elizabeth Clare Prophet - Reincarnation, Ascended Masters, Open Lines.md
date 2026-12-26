@@ -539,7 +539,7 @@ Yes.
 Or perhaps everybody is the victim. They've decided that at least some of them, no doubt, the elite shall survive. And to some degree, then it is fair to say that what you have built in Montana is your own, what your ex-husband, your former husband, told you to do. To
 
 [00:55:52] Elizabeth Clare Prophet:  
-Build a to build our shelters, to be prepared to survive. So many people today in the United States say, " Well, why should we do anything? Because we don't want to be here. We don't want to. We don't want to be in a world that's that's had a Holocaust and all of this fallout on our heads, on our houses, on our people. So we're not going to worry about building shelters. We're not going to worry about the future
+Build a to build our shelters, to be prepared to survive. So many people today in the United States say, "Well, why should we do anything? Because we don't want to be here. We don't want to. We don't want to be in a world that's that's had a Holocaust and all of this fallout on our heads, on our houses, on our people. So we're not going to worry about building shelters. We're not going to worry about the future
 
 [00:56:16] Art Bell:  
 Because

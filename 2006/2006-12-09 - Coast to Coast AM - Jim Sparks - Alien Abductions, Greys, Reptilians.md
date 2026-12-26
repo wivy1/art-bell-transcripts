@@ -865,7 +865,7 @@ I went and this was during a period when I was just dead set. The next time they
 [01:58:08] Jim Sparks:  
 And
 
-I'm going to kill you. And I cocked the trigger, and I pointed the gun, and my hand was shaking, and I couldn't do it. And telepathically, he didn't even turn around. His back was towards me. He said, " We know you're not a killer.
+I'm going to kill you. And I cocked the trigger, and I pointed the gun, and my hand was shaking, and I couldn't do it. And telepathically, he didn't even turn around. His back was towards me. He said, "We know you're not a killer.
 
 [01:58:26] Art Bell:  
 I guess they did. Yeah, you're not a killer.
@@ -913,7 +913,7 @@ Well, shortly after the, I didn't shoot them. incident or experience. Right. I h
 Now, for understandable reasons, once they firmly understood that you were not murderous, I guess you sort of graduated from some point.
 
 [02:03:57] Jim Sparks:  
-Yeah, I guess you know that's a good way to put it, Art, and oh yeah, and I and I was seeing that, and and and it was and it was and it had taken years to get there, and the girl that was I was looking at the girl, my attention went to that girl that was moaning, in the fetal position, rocking back and forth, and the gray that was standing next in in my pile of people, so to speak, said to me telepathically, " Calm her." And then the next thought that came to my mind was, " Wow, God, you would-they're giving me a task now. What am I part of this thing? You know. Well, this was a mass abduction, you know. So I was like a kid in a way, but I was cool. What we going to blow it?
+Yeah, I guess you know that's a good way to put it, Art, and oh yeah, and I and I was seeing that, and and and it was and it was and it had taken years to get there, and the girl that was I was looking at the girl, my attention went to that girl that was moaning, in the fetal position, rocking back and forth, and the gray that was standing next in in my pile of people, so to speak, said to me telepathically, "Calm her." And then the next thought that came to my mind was, " Wow, God, you would-they're giving me a task now. What am I part of this thing? You know. Well, this was a mass abduction, you know. So I was like a kid in a way, but I was cool. What we going to blow it?
 
 [02:04:40] Art Bell:  
 Now you're a senior abductee.

@@ -976,7 +976,7 @@ Yes, that's right. It heats up and turns red. And I was very had the remarkable 
 His comments?
 
 [00:47:11] Whitley Strieber:  
-He was flabbergasted. He could feel the heat in the ear. He said, " We, you know, we he said we don't have any real means of measuring the temperature difference because you know we weren't in a we weren't in a medical facility. We were in a materials science facility.
+He was flabbergasted. He could feel the heat in the ear. He said, "We, you know, we he said we don't have any real means of measuring the temperature difference because you know we weren't in a we weren't in a medical facility. We were in a materials science facility.
 
 [00:47:26] Art Bell:  
 Now, are you going to try and have it taken out again, or are you going to leave at this point well enough alone?

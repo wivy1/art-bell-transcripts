@@ -816,7 +816,7 @@ Right. And it’s what they got...
 So...
 
 [00:52:16] Sean David Morton:  
-But it is what they got away with, as far as you know. The entire, unfortunately, my case was dismissed. As I said, they never once used the truth as their defense. The case was simply dismissed on the ground that I think the judge just said, " Well, this looks like a you know, this is just kind of a pissing contest, and... But
+But it is what they got away with, as far as you know. The entire, unfortunately, my case was dismissed. As I said, they never once used the truth as their defense. The case was simply dismissed on the ground that I think the judge just said, "Well, this looks like a you know, this is just kind of a pissing contest, and... But
 
 [00:52:32] Art Bell:  
 I mean, why do you think they're after you the way they are? Why come after somebody who's just making predictions? Why?
@@ -1102,7 +1102,7 @@ Well, we're sure going to talk about that, okay? Because I know that's another a
 Well, this was exactly you know again, and I remember you and I speaking about this you know well before this started, almost a year before this began. I talked about the first thing that Bush when I predicted back in here's a prediction made on your show back in 1997 I think it was late 97 when I said George W. Bush was going to be the next president of the United States that you know he'd run against Al Gore that Lieberman would be his vice presidential candidate you know three years before it happened. Then we talked about you know I kept saying you know Bush is going to be president months before this happened and you know I got all the mocking phone calls when you know they announced that Gore was the winner and everybody oh you're wrong you're a big fraud you're a big fake and then of course they turned it around and you know Bush won the election after all and then about a year
 
 [01:22:27] Art Bell:  
-How many of those people wrote back to you and said, " Oh, sorry, Sean. Actually, you hit that right on the money. I'm sorry about that email.
+How many of those people wrote back to you and said, "Oh, sorry, Sean. Actually, you hit that right on the money. I'm sorry about that email.
 
 [01:22:35] Sean David Morton:  
 None.
@@ -1294,7 +1294,7 @@ Right. I don't know. I mean, it's not these guys don't call me on the phone and 
 Right.
 
 [01:41:07] Sean David Morton:  
-Rarely do I ever know what it is. For example, when I'm doing the viewing, rarely do I know what it is I'm viewing. If I'm right, they call me back and say, " Well, you got that. Here's another coordinate. Take a look at this. You know, I don't know. I'm not sure what's in the mindset. I know that from the global game of risk, if you will, that by controlling Iraq, we in fact sort of have the rest of Europe by the cojones. Because the reason France and Germany didn't want us to go in Iraq in the first place is because they were basically subverting a lot of the embargo and getting backdoor deals on oil from Saddam.
+Rarely do I ever know what it is. For example, when I'm doing the viewing, rarely do I know what it is I'm viewing. If I'm right, they call me back and say, "Well, you got that. Here's another coordinate. Take a look at this. You know, I don't know. I'm not sure what's in the mindset. I know that from the global game of risk, if you will, that by controlling Iraq, we in fact sort of have the rest of Europe by the cojones. Because the reason France and Germany didn't want us to go in Iraq in the first place is because they were basically subverting a lot of the embargo and getting backdoor deals on oil from Saddam.
 
 [01:41:38] Art Bell:  
 Yep. Yep.
@@ -1507,7 +1507,7 @@ Once again, I asked. I asked an intelligence operative, a very, very high guy in
 Yes.
 
 [02:06:30] Sean David Morton:  
-And you know, he gave me because he heard me on the radio talk about this and said, " Look, I'm very impressed with your predictions because this is what happened. We found blood samples of this. We discovered that bin Laden was wounded very badly. And I'll just give you the rest of what he said. We had him cornered in a safe house outside of Khost, we sent a Delta Force strike team in. He managed to escape via a series of tunnels underneath the house itself. They blew the house up, which then killed this strike team, which was one of the reasons this led to the decision to actually blow up the house that Osama bin Laden's son, I think, was Uday, was actually in. Was it Uday or? I remember getting them confused.
+And you know, he gave me because he heard me on the radio talk about this and said, "Look, I'm very impressed with your predictions because this is what happened. We found blood samples of this. We discovered that bin Laden was wounded very badly. And I'll just give you the rest of what he said. We had him cornered in a safe house outside of Khost, we sent a Delta Force strike team in. He managed to escape via a series of tunnels underneath the house itself. They blew the house up, which then killed this strike team, which was one of the reasons this led to the decision to actually blow up the house that Osama bin Laden's son, I think, was Uday, was actually in. Was it Uday or? I remember getting them confused.
 
 [02:07:06] Art Bell:  
 Yes,

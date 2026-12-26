@@ -1036,7 +1036,7 @@ And this reversal says, say they must speak. It's helpful, and I think it's a sl
 Because the intelligence process is collect, evaluate, cooperate, and then come forward with your report.
 
 [01:20:04] David John Oates:  
-And reversal says, " Yeah, we have it. Yeah, we are. Yeah, we are.
+And reversal says, "Yeah, we have it. Yeah, we are. Yeah, we are.
 
 [01:20:11] Art Bell:  
 Yes, it does.
@@ -1801,7 +1801,7 @@ Oh, they really were. Made their fingers sore. Made your fingers sore. Yeah, the
 Then set even greater land distance rover records on Mars by going a full six meters in autonomous fashion, as will be described later, over to this region behind these two rocks named Calvin and Hobbs.
 
 [02:15:39] David John Oates:  
-Okay, the rover is out hunting around. Two reversals. The first one says, " Reveal the dark city. Reveal the dark city. Absolutely, once again. Now this next one is freaky. This occurred immediately after. I think it. Well, I hope it's metaphoric. That it says, and the white man's skull. We see it now. Sorry, and the white man's skull. Period. We see it now hidden. And the white man's skull. We see it now hidden. I'll talk it. I'll play it, and I'll talk about what I think it means. And
+Okay, the rover is out hunting around. Two reversals. The first one says, "Reveal the dark city. Reveal the dark city. Absolutely, once again. Now this next one is freaky. This occurred immediately after. I think it. Well, I hope it's metaphoric. That it says, and the white man's skull. We see it now. Sorry, and the white man's skull. Period. We see it now hidden. And the white man's skull. We see it now hidden. I'll talk it. I'll play it, and I'll talk about what I think it means. And
 
 [02:16:18] Unknown Speaker 1 (recording):  
 The white man's skull. We see it now hidden.
@@ -2140,7 +2140,7 @@ Oh yeah. Well, here's one I found on Hillary Clinton on the Larry King show, and
 We're also very pleased by everything that he's been able to do, and we've loved being here. So you know, it's kind of Washington way. Balances it way. It helps out.
 
 [02:31:22] David John Oates:  
-And she says, " Bless the ale. This is the life.
+And she says, "Bless the ale. This is the life.
 
 [02:31:26] Hillary Clinton (reversed recording):  
 Bless the ale. This is no idea. Bless the ale. This the life,

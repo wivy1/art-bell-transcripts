@@ -520,7 +520,7 @@ So we made this plan. There was a pull-down blind on the kitchen door with a win
 Yeah.
 
 [00:33:19] Caller 12 (Beth):  
-And there were two switches by the door. And I said, " Now, when I lift this blind switch up, you turn on both switches. So there's a light in the kitchen and one on the porch. Anyone could have gotten in the house with skeleton key.
+And there were two switches by the door. And I said, "Now, when I lift this blind switch up, you turn on both switches. So there's a light in the kitchen and one on the porch. Anyone could have gotten in the house with skeleton key.
 
 [00:33:35] Art Bell:  
 Gotcha.
@@ -2986,7 +2986,7 @@ Yes.
 All right. Well, there it is. Three people say it's truth. Three out of four is all you need. Raven, they say it's the truth. Is it really the truth?
 
 [02:03:51] Caller 78 (Raven):  
-Well, Art, I've been listening to you for years, and you're going to be hearing me call you again because I'm so shook up about lying. It is the trash. That ivy plant couldn't do anything. I still got Smudge sitting here, and he's looking at me saying, " What are you doing that for? I mean, you're crazy in a pet store. That story. Listen up, folks out there. I mean, good grief. Well, you see from Oregon, what do you expect? You know.
+Well, Art, I've been listening to you for years, and you're going to be hearing me call you again because I'm so shook up about lying. It is the trash. That ivy plant couldn't do anything. I still got Smudge sitting here, and he's looking at me saying, "What are you doing that for? I mean, you're crazy in a pet store. That story. Listen up, folks out there. I mean, good grief. Well, you see from Oregon, what do you expect? You know.
 
 [02:04:17] Art Bell:  
 Oh, listen, Raven. That's how you do it to him, and you did it to him.
@@ -3061,7 +3061,7 @@ And the staff sergeant there asked us what we wanted. We said we wanted to get a
 Yeah.
 
 [02:08:00] Caller 84 (Rich):  
-And he says, " Okay, well here's the map, and you can either camp in area A or area B, but not in between. It says if you go in between there, I will guarantee you you will be killed. It says the A ten tank killers are doing maneuvers there, and there's no road signs. You have to have a USGS map, and you have to stay on these roads. And according to this real rough photocopy that we got,
+And he says, "Okay, well here's the map, and you can either camp in area A or area B, but not in between. It says if you go in between there, I will guarantee you you will be killed. It says the A ten tank killers are doing maneuvers there, and there's no road signs. You have to have a USGS map, and you have to stay on these roads. And according to this real rough photocopy that we got,
 
 [02:08:25] Art Bell:  
 Gotcha.
@@ -3403,7 +3403,7 @@ And so she was unconscious for a full month, and I was really sick. I was in hos
 Yes.
 
 [02:20:52] Caller 92 (Martin):  
-Immediately, she began to tell him that she was going to see her mother and her brother later, and they go, "What are you? What are you talking about?" And she said, " Well, I saw the man with the white hair and the big white beard, and it was Santa Claus. And he said that I couldn't go with my mom and my brother, and he he said I'd see him later, though. But that they they had to go, and and I couldn't go with them, but I could see him later.
+Immediately, she began to tell him that she was going to see her mother and her brother later, and they go, "What are you? What are you talking about?" And she said, "Well, I saw the man with the white hair and the big white beard, and it was Santa Claus. And he said that I couldn't go with my mom and my brother, and he he said I'd see him later, though. But that they they had to go, and and I couldn't go with them, but I could see him later.
 
 [02:21:19] Art Bell:  
 Well, that's it.
@@ -3853,7 +3853,7 @@ About three years ago, I was living in LA, working for Universal Studios, and I'
 All right.
 
 [02:38:51] Caller 105 (Kendall):  
-And so I stood there and I said, "Hi, George," and he said, "Hi, back," and I finished my business and I started to walk out of the bathroom, and all of a sudden he said, "Excuse me, son," says, "Could you give me a hand?" And I said, "Sure, George, what do you need?" And says, " I appear to have my my boxer shorts caught in my zipper, and I can't get them undone. So I'm sitting here, and like, so what do you want me to do? And he says, Well, could he just give a little tug? So I'm standing there, and and he said, and I said, Oh, I suppose there was nobody else in there, so I guess it wasn't a big deal. So I helped him get his fly uncaught from his boxer shorts, and then and then and he says, Well, he says, thanks for anything I can do for you. And I said, Well, do you have an extra cigar? And he said, Yeah, sure. And he gave me a cigar, and that's pretty much a story.
+And so I stood there and I said, "Hi, George," and he said, "Hi, back," and I finished my business and I started to walk out of the bathroom, and all of a sudden he said, "Excuse me, son," says, "Could you give me a hand?" And I said, "Sure, George, what do you need?" And says, "I appear to have my my boxer shorts caught in my zipper, and I can't get them undone. So I'm sitting here, and like, so what do you want me to do? And he says, Well, could he just give a little tug? So I'm standing there, and and he said, and I said, Oh, I suppose there was nobody else in there, so I guess it wasn't a big deal. So I helped him get his fly uncaught from his boxer shorts, and then and then and he says, Well, he says, thanks for anything I can do for you. And I said, Well, do you have an extra cigar? And he said, Yeah, sure. And he gave me a cigar, and that's pretty much a story.
 
 [02:39:46] Art Bell:  
 So you got a cigar from George Burns for fixing his fly. That's the truth. That I will put to a panel. West of the Rockies, you're on the air.

@@ -533,7 +533,7 @@ Hey, you know, Dole's not going to get Clinton, but Whitewater might.
 Well, it, it's. I don't think it's going to get Clinton. If if Whitewater gets anybody, it's going to get Mrs. Clinton.
 
 [01:19:55] Caller 4 (Chuck):  
-Yeah, yeah. It. In as a matter of fact, the Journal did a piece today's called " Non- denial Pardon." And I went. I was talking to my attorney today, and he said Clinton cannot afford to give the denial before the election. But he's probably. I mean, the pardon before the election. But he's probably talking to the McDougals and Jim Guy Tucker right now, saying, " Slow down. Once I'm elected, I'll pardon you guys.
+Yeah, yeah. It. In as a matter of fact, the Journal did a piece today's called "Non- denial Pardon." And I went. I was talking to my attorney today, and he said Clinton cannot afford to give the denial before the election. But he's probably. I mean, the pardon before the election. But he's probably talking to the McDougals and Jim Guy Tucker right now, saying, "Slow down. Once I'm elected, I'll pardon you guys.
 
 [01:20:20] Art Bell:  
 Yeah, it's a good thought.
@@ -1653,7 +1653,7 @@ Yeah. Because whenever you give your daughter away.
 Yeah, I understand, sir. Look, we've got to go because we're at the top of the hour here. But my answer is the same. I have no fixed answer.
 
 [02:12:24] Art Bell:  
-Good morning, everybody! Live overnight talk radio because this radio station cares enough for you to have it on. Now, from Wasilla, Alaska, Bonnie says, " Front fire front line. We are exactly three miles from the fire line, about halfway between Wasilla and Big Lake. We will most likely be one of the next areas to evacuate. The sky glows red. Ash falls all around our home. The car is packed, and we are pacing the floor. The winds have changed from south to southeast to north, making the fire go in a big circle. Imagine a letter C, with the opening facing up. We are in the opening of the C, and the C is the fire. Carload of people on the road now, carrying all they can pack. Their faces are dazed and show fear. The fire is uncontrolled and raging. That's from Bonnie in Wasilla, Alaska. So I imagine they're up late tonight with us in Alaska, and we are praying for you all. East of the Rockies, you're on the air. Hi.
+Good morning, everybody! Live overnight talk radio because this radio station cares enough for you to have it on. Now, from Wasilla, Alaska, Bonnie says, "Front fire front line. We are exactly three miles from the fire line, about halfway between Wasilla and Big Lake. We will most likely be one of the next areas to evacuate. The sky glows red. Ash falls all around our home. The car is packed, and we are pacing the floor. The winds have changed from south to southeast to north, making the fire go in a big circle. Imagine a letter C, with the opening facing up. We are in the opening of the C, and the C is the fire. Carload of people on the road now, carrying all they can pack. Their faces are dazed and show fear. The fire is uncontrolled and raging. That's from Bonnie in Wasilla, Alaska. So I imagine they're up late tonight with us in Alaska, and we are praying for you all. East of the Rockies, you're on the air. Hi.
 
 [02:13:35] Caller 25:  
 Oh, this is wonderful, Art.

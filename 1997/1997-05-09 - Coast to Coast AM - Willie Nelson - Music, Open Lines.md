@@ -17,7 +17,7 @@ I'm doing real well. My wife just few minutes ago. I do the show from home, Will
 Yeah.
 
 [00:01:28] Art Bell:  
-And before we went on the air, she said, " Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine. Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When did it come to you?
+And before we went on the air, she said, "Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine. Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When did it come to you?
 
 [00:01:57] Willie Nelson:  
 Honestly, when I first made a little money playing music, I felt like that I was successful. I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made eight dollars playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
@@ -2038,7 +2038,7 @@ I don't know. Are you serious?
 Oh no, I'm serious. I can. It happened in '85 when I first moved to town.
 
 [01:42:08] Willie Nelson:  
-Well, I can understand why anybody out there who's a really fanatical religious person could look at Willie Nelson and say, " Well, my goodness, you know, keep your kids away from this guy.
+Well, I can understand why anybody out there who's a really fanatical religious person could look at Willie Nelson and say, "Well, my goodness, you know, keep your kids away from this guy.
 
 [01:42:23] Art Bell:  
 Don't let your kids grow up to be like Willie."

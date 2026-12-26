@@ -3983,7 +3983,7 @@ Got an awesome story for you.
 All right.
 
 [03:07:43] Caller 55 (Nathan):  
-Okay. Back where I'm from in Dickenson County, Virginia, there's a lot of rural roads, lots of curves and stuff. My wife's nephew, five years old at the time, lived with his family, riding on a big old curve back at the foot of the hillside, and a lot of coal was hauled out of there in ten-wheel and eighteen-wheel trucks. Okay, the child had been waking up in the middle of night, coming to his parents and telling them there was a little girl in his bedroom, and they kept saying, " Oh, don't worry about it. You know, there's nobody in there. You're just having a dream or whatnot. And countless times he kept doing this. They never heeded it, never checked. Just you know, telling me he's having a nightmare and going back to bed.
+Okay. Back where I'm from in Dickenson County, Virginia, there's a lot of rural roads, lots of curves and stuff. My wife's nephew, five years old at the time, lived with his family, riding on a big old curve back at the foot of the hillside, and a lot of coal was hauled out of there in ten-wheel and eighteen-wheel trucks. Okay, the child had been waking up in the middle of night, coming to his parents and telling them there was a little girl in his bedroom, and they kept saying, "Oh, don't worry about it. You know, there's nobody in there. You're just having a dream or whatnot. And countless times he kept doing this. They never heeded it, never checked. Just you know, telling me he's having a nightmare and going back to bed.
 
 [03:08:25] Art Bell:  
 Yes,
