@@ -130,7 +130,19 @@ I do have a report that, if your listeners are interested in picking it up for m
 Can you? I take it you've seen them. Can you describe this alien body?
 
 [00:15:02] Sean David Morton:  
-It's approximately between eighteen and twenty-four inches tall. Let me see. No, sorry. Did you say specifically? It's well. Okay, I've got the report in front of me. Twenty-two inches tall. It has a very large skull. It has no ears. In other words, slits or apertures on the side. Very long arms with extended forearms. Four fingers with an opposable thumb. A webbing inside and in between the fingers itself. The skull is very large. The skin is sort of a mottled grayish color with very, very large occipital eye holes. No teeth with very hard gums. Very small mouth.
+It's approximately between eighteen and twenty-four inches tall.
+
+[00:15:04] Art Bell:  
+Uh-huh.
+
+[00:15:05] Sean David Morton:  
+Let me see. No, sorry. Did you say specifically? It's- well, okay, I've got the report here in front of me. Twenty-two inches tall.
+
+[00:15:12] Art Bell:  
+Mm-hmm.
+
+[00:15:12] Sean David Morton:  
+It has a very large skull. It has no ears. In other words, slits or apertures on the side. Very long arms with extended forearms. Four fingers with an opposable thumb. A webbing inside and in between the fingers itself. The skull is very large. The skin is sort of a mottled grayish color with very, very large occipital eye holes. No teeth with very hard gums. Very small mouth.
 
 And the case was interesting because it was supposedly a young man who was in the military who was actually hiking in the woods outside of the capital city of Puerto Rico. And according to the story, and it's actually funny the way it's told. He claims that a group of these beings actually came out from underground from a cave. In other words, a group of about twenty of these things knocked him down and were dragging him through the woods, dragging him towards this cave, this underground passage. He apparently woke up during the middle of the abduction, managed to grab onto a tree, pull the branch off the tree, and then turned around and whacked one of these things in the head, and managed to fight off the rest of them. And apparently they ran back underground.
 

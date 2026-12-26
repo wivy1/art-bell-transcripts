@@ -1010,7 +1010,13 @@ We'll call it, and it would do a lot of searching on the web and come to conclus
 No, it's more of a data gatherer at that stage. Then our then once the data comes back here in vast quantities, all of which is text, by the way, because we don't care about images, because what we're really after is an emotional quantity here to be able to quantify the emotions with which people might be dealing with a particular subject. And so once that brings back all that that information, then I have all these prolog programs that go through and compare it. That is, compare the words that have been brought back with a much augmented version of the Oxford English Dictionary. I went through a number of years ago for another software project and obtained a copy of 110,000. English word lexicon from Oxford, and I've supplemented that by putting emotional values to the words. Then we make these little matrices and make some decisions, and populate it in a sort of a CAD program, and then we make conclusions.
 
 [00:53:35] George Ure:  
-Yeah, let me explain so I can and listeners can visualize it a little bit. What ends up happening is after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what thirty feet or so square. Clif, sixty, sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
+Yeah, let me explain so Art can and listeners can visualize it a little bit. What ends up happening is after Clif deploys the webbots, they send back this huge pile of information, and then what Clif does is he goes through based on timestamps and all the other things involved in this, and builds in three-dimensional model space. If you picture a loaf of bread, each slice of bread becomes a layer in what we call model space, and it's actually fairly large. It's what, thirty feet or so square, Clif?
+
+[00:54:17] Clif High:  
+Sixty.
+
+[00:54:18] George Ure:  
+Sixty. Okay, so so so this model space gives you a way of looking at collections of dots, and as the collections of dots change over time, you see entities. An entity is a collection of dots. Where as you look through this loaf of bread, you'll see maybe halfway down the loaf, all of the dots coalesce into a single area of the slice of bread, and over time you can see shifts of language this way.
 
 [00:54:55] Art Bell:  
 Shifts of language.

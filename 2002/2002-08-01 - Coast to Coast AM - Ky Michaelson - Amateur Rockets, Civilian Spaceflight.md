@@ -747,22 +747,22 @@ And that- that-
 It's not that it didn't necessarily work. It's that they didn't think about five G's in his arm.
 
 [01:01:18] Ky Michaelson:  
-That's right actually he came real close to going across the canyon the wind blew him back and I'll tell you what pulling that parachute was the most dangerous thing he ever did so well
+That's right actually he came real close to going across the canyon the wind blew him back and I'll tell you what pulling that parachute was the most dangerous thing he ever did. So-
 
 [01:01:28] Art Bell:  
-I don't think you don't landing or or maybe crashing more likely would be even more dangerous. In other words,
+Well, I don't think- you don't- I would think landing or, or maybe crashing more likely, would be even more dangerous. In other words,
 
 [01:01:36] Ky Michaelson:  
-Well, you know, he had some sort of roll cage type in there, and you know, I don't know if he's falling at fifteen feet feet per second, but I would assume that that would be so. That's relatively nothing. I mean, guys crashing cars at two three hundred miles an hour all the time walk away. So,
+Well, you know, he had some sort of roll cage type in there, and you know, I don't know if he's falling at fifteen feet per second, but I would assume that that would be so. That's relatively nothing. I mean, guys crashing cars at two three hundred miles an hour all the time walk away. So,
 
 [01:01:50] Art Bell:  
 But you give him big points for pushing the button.
 
 [01:01:52] Ky Michaelson:  
-Yeah, I added the Evel. I know Evel. I
+Yeah, I hand it to Evel. I know Evel. I hand it to him, you know.
 
 [01:01:58] Art Bell:  
-I added to him. You know. What is it that would make somebody do something like that? I mean, is it a total disregard for? But since you do it, you explain it to me. I mean, is it a disregard for life, or is it just is it is it like narcotic? You know that you've just gotta you gotta keep putting your life on the line. What is it?
+What is it that would make somebody do something like that? I mean, is it a total disregard for? But since you do it, you explain it to me. I mean, is it a disregard for life, or is it just is it is it like narcotic? You know that you've just gotta you gotta keep putting your life on the line. What is it?
 
 [01:02:18] Ky Michaelson:  
 Well, it's like that spinning saw blade that you know you're told don't touch or don't touch the hot stove.

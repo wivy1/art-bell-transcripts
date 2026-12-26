@@ -1075,13 +1075,13 @@ Are you a meat eater?
 No, sir. I will eat some breast of chicken, meat, turkey kind of things, and occasional fish.
 
 [01:26:18] Art Bell:  
-Because they tell me that beef eaters have like 5 or 10 pounds or 20 pounds of beef, undigested beef. Yeah,
+Because they tell me that beef eaters have like 5 or 10 pounds or 20 pounds of beef, undigested beef.
 
 [01:26:25] George Carlin:  
-It's
+Yeah.
 
 [01:26:26] Art Bell:  
-An ugly thought.
+It's an ugly thought.
 
 [01:26:26] George Carlin:  
 And their bodies smell like it. I don't mean to be disgusting. I just mean that they have a kind of a body odor that's really I think more more noticeable.

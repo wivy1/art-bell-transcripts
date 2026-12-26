@@ -2471,16 +2471,31 @@ I was wondering if you have ever heard of Lyndon LaRouche.
 Oh yes.
 
 [02:52:19] Caller 19:  
-Yeah. I heard you mention the conspirators' hierarchy, and you know, I was wondering if you're aware that a number of his associates are doing prison time in Virginia now, from ten to seven seventy seven years.
+Yeah. I heard you mention the conspirators' hierarchy, and you know, I was wondering if you're aware that a number of his associates are doing prison time in Virginia now, from ten to seven- seventy-seven years.
 
 [02:52:32] Al Bielek:  
 Yes, and Lyndon himself is still in prison.
 
-[02:52:35] Art Bell:  
-Well, I guess he recently got out. Yeah, I think he did. I believe he did recently get out. Yes.
+[02:52:35] Caller 19:  
+Well, I guess he recently got out.
+
+[02:52:37] Art Bell:  
+Yeah, I think he did.
+
+[02:52:37] Al Bielek:  
+Oh, he did?
+
+[02:52:38] Art Bell:  
+I believe he did recently get out. Yes.
 
 [02:52:39] Al Bielek:  
-Okay. Yeah, they were not too happy with some of his political exposes. Yeah. And that seems to be one of the little problems in this country at this time. Freedom of speech is somewhat abridged.
+Okay. Yeah, they were not too happy with some of his political exposes.
+
+[02:52:46] Caller 19:  
+Yeah.
+
+[02:52:46] Al Bielek:  
+And that seems to be one of the little problems in this country at this time. Freedom of speech is somewhat abridged.
 
 [02:52:55] Art Bell:  
 All right, caller, thank you, Al. What do you know about these black helicopters? Anything? A lot of talk about them.
