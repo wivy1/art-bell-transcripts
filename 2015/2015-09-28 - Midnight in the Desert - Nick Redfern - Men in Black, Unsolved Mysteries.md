@@ -231,10 +231,10 @@ That's true. Yeah, I mean, it's one thing to investigate UFOs; it's another thin
 Ding, ding, ding.
 
 [00:42:42] Nick Redfern:  
-Yeah, so you know, I mean, you imagine most people wouldn't open the door at midnight or 11 o'clock to three creepy looking little guys with white faces, but people do let them in, and this suggests to me a degree of
+Yeah, so you know, I mean, you imagine most people wouldn't open the door at midnight or 11 o'clock to three creepy looking little guys with white faces, but people do let them in, and this suggests to me a degree of-
 
 [00:42:57] Art Bell:  
-Control.
+Control?
 
 [00:42:58] Nick Redfern:  
 Something along the lines of mind control, mind manipulation that makes the person lose control of their sort of self awareness and also their common sense factors. Where it's like everything goes out the window, and they just invite these people or these things in, and then they get threatened, and it's almost like the person's in a haze throughout the entire experience, and then when they've left, they start to come out of it as if someone's coming out almost like of anaesthetic, you know? And why did I let them in? Why did I listen to what they had to say?

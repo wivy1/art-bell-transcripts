@@ -707,13 +707,19 @@ Just scary stuff to say the very least. What I'm curious about, I had called you
 Well, one can imagine anything, and believe me, people are. My understanding is HAARP right now is not active. I could be wrong about that, but it certainly was active. Well, the weather across the country stinks. It's been very violent. Alaska very dry. The weather very out of sorts. So it's going to be a natural thing for people to blame it on HAARP, and that that may be unfair, or maybe not. But I understand why you speculate.
 
 [01:03:32] Caller 7:  
-Well, yeah, the speculation being is that it is so drastic, so quick in reaction, and as he pointed out, how subtle events can make major changes in the atmosphere. In reading through the time line in the book by Doctor Nick
+Well, yeah, the speculation being is that it is so drastic, so quick in reaction, and as he pointed out, how subtle events can make major changes in the atmosphere. In reading through the-
+
+[01:03:47] Art Bell:  
+Right.
+
+[01:03:48] Caller 7:  
+The time line in the book by Doctor Nick-
 
 [01:03:52] Art Bell:  
 Begich.
 
 [01:03:54] Caller 7:  
-Yeah, and I heard his interview that you had done with him, and that excellent job. That the timelines in there showing the number of events, everything from rocket engines burning through the ionosphere to the early styles of ionospheric heating units and other projects that both military and government agencies have been doing. They know this stuff affects the weather as well as.
+Begich, yeah, and I heard his interview that you had done with him, and that excellent job. That the timelines in there showing the number of events, everything from rocket engines burning through the ionosphere to the early styles of ionospheric heating units and other projects that both military and government agencies have been doing. They know this stuff affects the weather as well as.
 
 [01:04:22] Art Bell:  
 All right, now listen on the air, sir. I you've brought up an interesting topic. It is a natural thing for people to be speculating now about the weather, the present weather patterns, and a possible effect from HAARP. Now, two ways to look at this. All right, one is Dr. Begich said the initial power levels that HAARP would be using would probably not affect the weather, and that would not come until the later stages when they were going to be using up to 100 billion watts or effective or something like that. So you could argue the present weather change is probably not because of HAARP, or you could argue again, sticking with Dr. Begich's theory, that and he did say that a very small specific change could leverage a very greater change in the ionosphere, and that that would then affect the weather. So one might imagine conspiratorially, of course, that they turned on HAARP at the lower power levels, and oops, we got more of an effect than we thought, and so let's turn it off. You could look at it either way, I think. First-time caller line, you're on the air. Hi.
@@ -2564,7 +2570,7 @@ About these matters.
 Yes.
 
 [02:18:17] Caller 33 (Mitch):  
-I see. That's because that's one thing that I've always kind of. It's always kind of. Made me curious about. The setup for your show, Art, because you've got you know you I think you've got the best overall, information program on the air today, and like you say. When you're promoting yourself, that you think it's the future of talk radio, I think you're right.
+I see. That's because that's one thing that I've always kind of. It's always kind of. Made me curious about. The setup for your show, Art, because you've got you know you I think you've got the best overall, information program on the air today, and like you say, when you're promoing yourself, that you think it's the future of talk radio, I think you're right.
 
 [02:18:41] Art Bell:  
 I am.

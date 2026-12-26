@@ -461,10 +461,10 @@ All right, let me specify. How about something that exists beyond physical death
 Yes, yes. That experience level, in the terms of the model I'm talking about, the answer is the experience or the information about this life's experience is retained. Now, if you want to call that a soul, the answer is yes. It doesn't quite have all the attributes that some would like to attach to the soul, and that's a little different subject matter we can talk about. But if we consider that the experience of this lifetime is not lost, the answer is yes.
 
 [00:39:01] Art Bell:  
-Not lost in the sense that it can
+Not lost in the sense that it-
 
 [00:39:05] Edgar Mitchell:  
-Be tuned into or picked up by another sentient being.
+It can be tuned into or picked up by another sentient being.
 
 [00:39:09] Art Bell:  
 Can be retrieved.
@@ -640,11 +640,8 @@ Get us?
 [00:55:53] Edgar Mitchell:  
 Have our lunch, right?
 
-[00:55:55] Art Bell:  
-And
-
 [00:55:56] Edgar Mitchell:  
-It's not too distant future. It's right upon us.
+And it's not too distant future. It's right upon us.
 
 [00:56:01] Art Bell:  
 I know. I know. That's what I'm concerned about. So how do we? How do we turn it around? Is it even possible? I hate to be on the negative side of things, but gee whiz!
@@ -857,10 +854,10 @@ Oh, you don't?
 No, in the sense that it is a learning universe, apparently, as opposed to an accidental or random mutation.
 
 [01:11:20] Art Bell:  
-Okay. But the process of evolution, nevertheless. The
+Okay. But the process of evolution, nevertheless.
 
 [01:11:24] Edgar Mitchell:  
-Process, a process of evolution. Yes, a continuous change, and it seems continuous learning. And in this model, we can say if we are a learning organism, if animals are learning organisms, and we're in nature, nature produced us. Then nature is a learning organism, also.
+The process, a process of evolution, yes, of continuous change, and it seems continuous learning. And in this model, we can say if we are a learning organism, if animals are learning organisms, and we're in nature, nature produced us. Then nature is a learning organism, also.
 
 [01:11:44] Art Bell:  
 Well, the place I was going with this is, do you think man will eventually evolve to an intellectual rather than a physical being?
@@ -1406,7 +1403,13 @@ But that is the first stage. Being able to grasp it is the first stage, is it no
 Yeah, exactly.
 
 [01:50:22] Art Bell:  
-Moving into it. All right. West of the Rockies. You're on the air with Doctor Edgar Mitchell. Hello.
+Moving into it. All right.
+
+[01:50:24] Edgar Mitchell:  
+Mm-hmm.
+
+[01:50:24] Art Bell:  
+West of the Rockies. You're on the air with Doctor Edgar Mitchell. Hello.
 
 [01:50:28] Caller 6 (Matt):  
 Hello.
@@ -1610,13 +1613,25 @@ Exactly. You know, it's easy to look back on it and not think about the concerns
 Those were all major issues at some point or another in the planning stage, and design stage of the vehicle.
 
 [02:03:37] Art Bell:  
-During the newscast we just had at the top of the hour, they talked about a proud new Cray computer that's just been designed and being delivered. I forget where they're kind of down or somewhere, and Los
+During the newscast we just had at the top of the hour, they talked about a proud new Cray computer
+
+[02:03:43] Edgar Mitchell:  
+Mm-hmm.
+
+[02:03:44] Art Bell:  
+That's just been designed and being delivered. I forget where they're kind of down or somewhere, and-
 
 [02:03:49] Edgar Mitchell:  
-Alamos.
+Los Alamos.
 
 [02:03:49] Art Bell:  
-Los Alamos, thank you. And there, this proud new Cray will sit and think, advisedly. I use that word about whether or not our nuclear weapons are safe. Do you think there will come the day, Doctor, when we will devise some computer that is so fast with so much storage that it will literally break across some sort of barrier and become sentient?
+Los Alamos, thank you.
+
+[02:03:50] Edgar Mitchell:  
+Yeah.
+
+[02:03:51] Art Bell:  
+And there, this proud new Cray will sit and think, advisedly. I use that word about whether or not our nuclear weapons are safe. Do you think there will come the day, Doctor, when we will devise some computer that is so fast with so much storage that it will literally break across some sort of barrier and become sentient?
 
 [02:04:20] Edgar Mitchell:  
 Well, I don't think speed has much to do with it. This whole problem we were talking about earlier of non-locality,
@@ -1760,10 +1775,10 @@ Well, in the model that I present, I view it as unstructured potential and quant
 A creator.
 
 [02:14:04] Edgar Mitchell:  
-A potential. A
+A potential.
 
 [02:14:06] Art Bell:  
-Force. A force.
+A force. A force.
 
 [02:14:08] Edgar Mitchell:  
 A force, if you will, a potential that had the ability to learn to create what we experience.
@@ -2156,16 +2171,22 @@ Hi, Dr. Mitchell. You sound like a sincere American.
 Well, I think I am.
 
 [02:31:50] Caller 18:  
-I haven't heard all that you said because when I hear Major Dames and Courtney Brown, a lot of it is going Pollyanna as far as I'm concerned. They don't tell the whole picture about remote viewing. And I just not too many
+I haven't heard all that you said because when I hear Major Dames and Courtney Brown, a lot of it is going Pollyanna as far as I'm concerned. They don't tell the whole picture about remote viewing. And I just-
 
 [02:32:07] Edgar Mitchell:  
-People really know the
+Well, not too many people really know the-
 
 [02:32:08] Art Bell:  
-The whole picture. That's right.
+The whole picture.
+
+[02:32:08] Edgar Mitchell:  
+The whole picture.
+
+[02:32:09] Art Bell:  
+That's right.
 
 [02:32:10] Edgar Mitchell:  
-I hope.
+I hope they're learning it.
 
 [02:32:11] Caller 18:  
 Well, I've known about it for 30 years, and Art Bell's the first place I've heard about it. Anybody talking about it? It practically destroyed my life.
@@ -2615,19 +2636,19 @@ Yeah, I heard that. That was beautiful.
 Yeah.
 
 [03:04:03] Caller 26 (Scott):  
-I've been having a recurring dream. I was trying to find somebody to give me the answer to. I was hoping to try to get on with Major Dames tomorrow, but here's what happens. It's been happening for about 10 years now. Ten
+I've been having a recurring dream. I was trying to find somebody to give me the answer to. I was hoping to try to get on with Major Dames tomorrow, but here's what happens. It's been happening for about 10 years now.
 
 [03:04:17] Art Bell:  
-Years.
+Ten years.
 
 [03:04:18] Caller 26 (Scott):  
-Waking up in a cold sweat. It's so bad. Now it starts off with me, and I'm old, and I'm sitting in front of a TV. I look out the window, and I see my son, and he's got a some kind of environment suit on. I'm looking at the TV again, and I'm talking. I'm looking at TV again. I'm hearing a man on the TV. He's talking about the year is 2036, and somehow,
+I'm waking up in a cold sweat. It's so bad. Now it starts off with me, and I'm old, and I'm sitting in front of a TV. I look out the window, and I see my son, and he's got a some kind of environment suit on. I'm looking at the TV again, and I'm talking. I'm looking at TV again. I'm hearing a man on the TV. He's talking about the year is 2036, and somehow,
 
 [03:04:48] Art Bell:  
-God, that'll give you a cold sweat, all right? Yeah, it's
+Oh, God, that'll give you a cold sweat, all right. And is he-
 
 [03:04:52] Caller 26 (Scott):  
-Really it really makes me feel really bad about it because
+Yeah, it's really- It really makes me feel really bad about it because-
 
 [03:04:55] Art Bell:  
 Your son's in an environmental suit.

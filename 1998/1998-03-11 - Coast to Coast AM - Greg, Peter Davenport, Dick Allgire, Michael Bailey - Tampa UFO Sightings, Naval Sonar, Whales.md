@@ -695,10 +695,10 @@ All right, that's a good night. That's Peter Davenport at the UFO Reporting Cent
 Yeah, that court case you were talking about was last week.
 
 [01:07:02] Art Bell:  
-Last
+Last week, all right, a week ago.
 
 [01:07:03] Dick Allgire:  
-Week, all right, yeah, that was when they're talking about Wednesday. They're talking about last Wednesday. They challenged this. The judge ruled that it could go on, and this testing started last week and is going to go on for three more weeks. Before we get to the whales, can I ask you a quick question, Art?
+So, yeah, that was when they're talking about Wednesday. They're talking about last Wednesday. They challenged this. The judge ruled that it could go on, and this testing started last week and is going to go on for three more weeks. Before we get to the whales, can I ask you a quick question, Art?
 
 [01:07:20] Art Bell:  
 Of course.
@@ -1175,10 +1175,10 @@ Well, whatever that means that energy is penetrating right to the cells of our o
 I couldn't agree more. Thank you very much, caller. West of the Rockies, you're on the air with Michael Bailey in Hawaii. Where are you, please?
 
 [01:50:11] Caller 4:  
-I'm on the Kona Coast. Morning, Art.
+I'm on the Kona Coast. Morning, Art. Morning, Mike.
 
 [01:50:13] Art Bell:  
-Morning, Very good.
+Very good.
 
 [01:50:17] Caller 4:  
 Question for Mike: As far as Greenpeace monitoring this Navy ship, you guys running 24-hour monitoring on this vessel?

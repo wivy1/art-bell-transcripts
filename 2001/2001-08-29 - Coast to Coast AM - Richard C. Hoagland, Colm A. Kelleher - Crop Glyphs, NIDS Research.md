@@ -649,13 +649,19 @@ Yeah, there was a whole range.
 There were a range, and it was even in each spiral. They were the same size, sir.
 
 [01:08:21] Colm Kelleher:  
-That's right. And the smallest was less than a foot in diameter, and we think it was in the inches diameter, and the largest was over 70 feet. Now the interesting thing also in terms of timing of this is over in the United Kingdom, because of the latitude, that the hours of darkness are not that much. In other words, six to seven hours is the best you can hope for. So if that was done during a rainy night, 409 circles in 6 hours, which is 360 minutes. If you do the math, it means that one circle every 48 seconds would have needed to be done without mistakes in the rain and in the
+That's right. And the smallest was less than a foot in diameter, and we think it was in the inches diameter, and the largest was over 70 feet. Now the interesting thing also in terms of timing of this is over in the United Kingdom, because of the latitude, that the hours of darkness are not that much. In other words, six to seven hours is the best you can hope for. So if that was done during a rainy night, 409 circles in 6 hours, which is 360 minutes. If you do the math, it means that one circle every 48 seconds would have needed to be done without mistakes in the rain and-
 
 [01:09:07] Art Bell:  
-Dark.
+In the dark.
 
 [01:09:08] Colm Kelleher:  
-In the dark. So every 48 seconds a circle, whether it's 70 feet in diameter or 6 inches, but it would have needed to be done without mistakes.
+In the dark. So-
+
+[01:09:09] Caller 1:  
+Well, if you take the-
+
+[01:09:09] Colm Kelleher:  
+Every 48 seconds a circle, whether it's 70 feet in diameter or 6 inches, but it would have needed to be done without mistakes.
 
 [01:09:19] Art Bell:  
 All right, caller. Anything else?
@@ -1284,10 +1290,10 @@ Oh, I see the Milk Hill one.
 Oh, I see. Yes, the galaxy or Milk Hill.
 
 [01:56:32] Colm Kelleher:  
-Okay, and you're saying that there's
+Okay, and you're saying that there's a-
 
 [01:56:35] Caller 12 (Indo):  
-A that there's a lack of
+That there's a problem with-
 
 [01:56:39] Colm Kelleher:  
 A lack of symmetry.
@@ -1467,13 +1473,13 @@ I actually meant to, but I got carried away with the time.
 Seen on radar in the Carteret sightings. Oh my! Oh my!
 
 [02:05:44] Colm Kelleher:  
-In the Carteret sighting, so our initial take was, you know, maybe flares or some such, but that the overwhelming testimony that's come out, plus the new data, preliminary data coming from the FAA, is saying that
+In the Carteret sighting, so our initial take was, you know, maybe flares or some such, but that the overwhelming testimony that's come out, plus the new data, preliminary data coming from the FAA, is saying that-
 
 [02:06:02] Art Bell:  
-Incredible
+Incredible.
 
 [02:06:03] Colm Kelleher:  
-That objects were in the air that did not have transponders that should not have been there.
+That objects were in the air that did not have transponders that should not have been there at the time.
 
 [02:06:08] Art Bell:  
 Well, this is some way to close. Thank you, my friend, and good night.

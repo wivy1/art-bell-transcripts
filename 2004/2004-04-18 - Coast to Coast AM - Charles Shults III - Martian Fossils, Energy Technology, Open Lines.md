@@ -344,10 +344,10 @@ You want to hear an interesting story? I interviewed Seth Shostak, who's the guy
 Well, that's always something we'd have to consider. If we believe they're intelligent aliens, we have to consider whether or not we really want to call them towards us, and that is something that you'd have to think about. But on the other hand, how many years would we have before they get here, if such a thing were to be the case?
 
 [00:35:48] Art Bell:  
-Depends
+Depends on the-
 
 [00:35:48] Charles Shults III:  
-On the signal they sent out. I think was to a star that was something like 50,000 light-years away. So, you know, we've got a long lead time for them.
+The signal they sent out, I think, was to a star that was something like 50,000 light-years away. So, you know, we've got a long lead time for them.
 
 [00:35:56] Art Bell:  
 It depends on the speed of their ride.

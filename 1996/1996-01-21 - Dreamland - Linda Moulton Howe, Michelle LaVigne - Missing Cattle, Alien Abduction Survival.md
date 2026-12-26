@@ -353,16 +353,16 @@ Well, depending on your on the typical abduction that happens with me, I general
 Really?
 
 [00:26:23] Michelle LaVigne:  
-Yeah, I know it sounds really strange, but
+Yeah, I know it sounds really strange, but-
 
 [00:26:25] Art Bell:  
-That's
+No, that's all right.
 
 [00:26:25] Michelle LaVigne:  
-Pretty much the best description. Unfortunately, I don't have all the right words for some of these things
+That's pretty much the best description. Unfortunately, I don't have all the right words for some of these things that they have.
 
 [00:26:31] Art Bell:  
-That they have. Sure, sure, I know.
+Sure, sure, I know.
 
 [00:26:32] Michelle LaVigne:  
 And but they pass that over my body, and I don't exactly know what it does. I was told once that it's aligning the energies of my body. Whether or not that's what it really, what it's really doing or not, I would have to trust that they're telling me the truth.
@@ -646,10 +646,10 @@ And I'm not sure that all of them know how to talk English. I couldn't tell you 
 Then I wonder how it really is possible to discern the difference between hearing something in your mind and hearing it with your ear. Yeah,
 
 [00:45:03] Michelle LaVigne:  
-You know, I thought about that myself at some points. Because if you're half asleep and you're dazed, and they come walking in the room and you hear, and they contact you, it's harder. But if you are in a situation where you've been awake for a little while and you're more conscious of what's going on, it's a lot easier because you can you you hear it inside. It passes by the ears. I'm
+You know, I thought about that myself at some points. Because if you're half asleep and you're dazed, and they come walking in the room and you hear, and they contact you, it's harder. But if you are in a situation where you've been awake for a little while and you're more conscious of what's going on, it's a lot easier because you can you you hear it inside. It passes by the ears.
 
 [00:45:27] Art Bell:  
-Going to ask you a very hard question, Michelle.
+I'm going to ask you a very hard question, Michelle.
 
 [00:45:29] Michelle LaVigne:  
 Okay.
@@ -709,16 +709,16 @@ You have children? How many?
 I have three children.
 
 [00:47:31] Art Bell:  
-Are they all are Are they all yours and your husband's?
+Are they all- Are they all yours and your husband's?
 
 [00:47:34] Michelle LaVigne:  
-Mm-hmm. In
+Mm-hmm.
 
 [00:47:36] Art Bell:  
-Other words, you don't think they ever impregnated you?
+In other words, you don't think they ever impregnated you?
 
 [00:47:39] Michelle LaVigne:  
-I didn't say that. I have three children here on Earth that are mine and my husband's. I don't.
+Well, I didn't say that. I have three children here on Earth that are mine and my husband's. I don't.
 
 [00:47:44] Art Bell:  
 Oh boy. All right.
@@ -775,10 +775,10 @@ Well, you see, you know, you see that there you are, there there you are, Michel
 Yeah, you know, the interesting thing about this particular scenario is that generally they'll bring the piece back to the person. And say to the person, I changed my mind. You can have it again. And they'll keep doing this back and forth until the person finally says, Forget it. I don't even want to see that thing. Get it away from me, okay? And until they really frustrate the person. And sometimes, I mean, these head games don't always make sense. I'll admit that. I know that when I've asked about them, usually I get an answer like, You have to know deception when you see it, or things like that.
 
 [00:53:16] Art Bell:  
-All right. Whether
+All right.
 
 [00:53:18] Michelle LaVigne:  
-Or not those answers are valid, you know, it's hard to say. Often we get answers like, "You know the answer to that," and that's very frustrating. That's more frustrating than the games themselves.
+Whether or not those answers are valid, you know, it's hard to say. Often we get answers like, "You know the answer to that," and that's very frustrating. That's more frustrating than the games themselves.
 
 [00:53:28] Art Bell:  
 Yeah, it really sounds like they do play a lot of games. All right. Will you ask your guest? And I don't know why, after what I just heard, but what exactly the aliens have told her about our future, and what part they will take in it?
@@ -949,13 +949,19 @@ She stated that she gave classes and there were people in the classes that she h
 Right.
 
 [01:03:44] Caller 3:  
-Number one, I'd like to know the gender makeup of the people, and number two, I'd like to know what ethnic types there were. Were they from all around the world, or were they from just the general? Oh,
+Number one, I'd like to know the gender makeup of the people, and number two, I'd like to know what ethnic types there were. Were they from all around the world, or were they from just this general-
 
 [01:03:57] Art Bell:  
-What a really yeah, good good question. What about the other humans, Michelle? A blend, a mix, all white folks. Well, as
+Oh, what a really- Yeah, good, good question. What about the other humans, Michelle? A blend? A mix? All white folks?
 
 [01:04:08] Michelle LaVigne:  
-Far as the gender makeup goes, yes, I've taught classes with mixed genders in the class. I've taught classes like one class I did recently was all boys who were teenagers. Another class might be all older people. Generally, though, you usually see the genders a mix. I've seen as far as races go, I've seen African American, white.
+Well, as far as the gender makeup goes-
+
+[01:04:10] Art Bell:  
+Yes.
+
+[01:04:11] Michelle LaVigne:  
+I've taught classes with mixed genders in the class. I've taught classes like one class I did recently was all boys who were teenagers. Another class might be all older people. Generally, though, you usually see the genders a mix. I've seen as far as races go, I've seen African American, white.
 
 [01:04:33] Art Bell:  
 Okay.
@@ -1288,25 +1294,31 @@ Mhm.
 With a foreword by Marc Davenport and all the rest of it. It's very nice. It's got drawings in it. And one of them, as a matter of fact, is going to make me ask a question here in a moment. But how do they get your book?
 
 [01:23:52] Michelle LaVigne:  
-Well, it is available in bookstores. It can be ordered, but the quickest and most direct way to get it is to order it directly from the publisher, that's Wild Flower Press, and they have an 800 number which is 1-800-366-0264, or you can get it off the internet from Wild Flower Press at Blue Water Publishing or Blue Water P, which is Blue Water Publishing, all one word, B L U E W A T E R P. dot com backslash what do they call that thing a tilde a tilde a little crazy thing I'll
+Well, it is available in bookstores. It can be ordered, but the quickest and most direct way to get it is to order it directly from the publisher, that's Wild Flower Press, and they have an 800 number which is 1-800-366-0264, or you can get it off the internet from Wild Flower Press at Blue Water Publishing or Blue Water P, which is Blue Water Publishing, all one word, B L U E W A T E R P. dot com backslash. What do they call that thing? A tilde? A tilde? You know, the little squiggly thing.
 
 [01:24:36] Art Bell:  
-Tell you you're better off not doing this, dear.
+I'll tell you, you're better off not doing this, dear.
 
 [01:24:39] Michelle LaVigne:  
 Okay.
 
 [01:24:39] Art Bell:  
-No one's going to get it. The 800 number is the best shot. Repeat the 800 number.
+No one's going to get it.
+
+[01:24:40] Michelle LaVigne:  
+All right.
+
+[01:24:41] Art Bell:  
+The 800 number is the best shot. Repeat the 800 number.
 
 [01:24:43] Michelle LaVigne:  
 Okay. The 800 number is 1-800-366-0264.
 
 [01:24:50] Art Bell:  
-All right, good. A lot of, or if not most of the photo or the drawings that you have put in your book that depict human beings depict naked human beings, naked women. And I can't
+All right, good. A lot of, or if not most of the photo or the drawings that you have put in your book that depict human beings depict naked human beings, naked women. And I can't-
 
 [01:25:05] Michelle LaVigne:  
-Make it sound like it's really a nasty picture.
+You make it sound like it's really a nasty picture.
 
 [01:25:08] Art Bell:  
 No, no. As a matter of fact, they're very well formed naked women. That wasn't where I was going with this. I was going even a little further. You talk of children that have come from you, and certainly other abductees that have the same sort of story to tell.
@@ -1330,16 +1342,16 @@ Right, exactly. A lot of times, abductees do find clothing or have clothing. Whe
 So they don't issue belts and stockings.
 
 [01:26:28] Michelle LaVigne:  
-No, no, and
+No, no, and generally-
 
 [01:26:29] Art Bell:  
-Generally a lot
+Just-
 
 [01:26:30] Michelle LaVigne:  
-Of the sex that.
+A lot of the sex that-
 
 [01:26:32] Art Bell:  
-Now that is the question. Now that is the question. When you say sex, you mean sex as we understand it.
+Uh-huh. Now that is the question. Now that is the question. When you say sex, you mean sex as we understand it.
 
 [01:26:39] Michelle LaVigne:  
 Well, generally, if you see the generally when the sex act happens in this environment, it usually is not between two humans.
@@ -1381,25 +1393,43 @@ That's that's yeah. That's right. Actually,
 To be honest with you, no, I haven't. I suppose maybe I'll ask him this evening. Now that you've brought it up.
 
 [01:27:52] Art Bell:  
-Well, I had to ask him. You know, I just really had to ask that question. So I. No, it's a
+Well, I had to ask him. You know, I just really had to ask that question. So I hope I-
 
 [01:27:56] Michelle LaVigne:  
-Valid question. You see, the sex involved with abductions is very real, and it is something that people remember.
+No, it's a valid question. You see, the sex involved with abductions is very real, and it is something that people remember.
 
 [01:28:05] Art Bell:  
-Oh,
+Oh, sure.
 
 [01:28:05] Michelle LaVigne:  
-Sure. People are afraid to mention because they're afraid to be labeled perverts or weirdos or or whatever.
+People are afraid to mention-
+
+[01:28:06] Art Bell:  
+Be very memorable. Be very memorable.
+
+[01:28:08] Michelle LaVigne:  
+Because they're afraid to be labeled perverts or weirdos or-
+
+[01:28:11] Art Bell:  
+Yeah.
+
+[01:28:11] Michelle LaVigne:  
+Or whatever.
 
 [01:28:12] Art Bell:  
-Is it? Gee, dare I delve further? Go
+Uh-huh.
+
+[01:28:12] Michelle LaVigne:  
+You know.
+
+[01:28:12] Art Bell:  
+Is it? Gee, dare I delve further?
 
 [01:28:16] Michelle LaVigne:  
-For
+Go for it. What the heck?
 
 [01:28:17] Art Bell:  
-It. What the hell? Really, go for it. What the hell? Is sex with an alien good?
+Really, go for it. What the hell? Is sex with an alien good?
 
 [01:28:22] Michelle LaVigne:  
 Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body. stares at you intensely in the eyes, and is basically telling you you have to, you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,

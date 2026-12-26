@@ -2192,7 +2192,7 @@ No, I wouldn't decline it. I would take an educated guess to say that that parti
 You believe in God?
 
 [02:04:11] Gabriel:  
-Oh yeah, I believe in
+Oh yeah, I believe in-
 
 [02:04:14] Art Bell:  
 The devil?
@@ -2213,16 +2213,40 @@ In reincarnation, really?
 No way that I could have built up all this stuff that I have in my mind and in my soul and in my spirit without having many lifetimes to build upon.
 
 [02:04:41] Art Bell:  
-There's got to be a big part of you that likes aspects of what you do, or you wouldn't do it. I mean, or it's either that, or you just do it for the money. I mean, there's got to be there's got to be a deeper seated reason in your psyche why you do this stuff. You get off
+There's got to be a big part of you that likes aspects of what you do, or you wouldn't do it. I mean, or it's either that, or you just do it for the money.
+
+[02:04:54] Gabriel:  
+No.
+
+[02:04:54] Art Bell:  
+I mean, there's got to be there's got to be a deeper seated reason in your psyche why you do this stuff. You ever-
 
 [02:05:02] Gabriel:  
-On it.
+Get off on it.
 
 [02:05:03] Art Bell:  
-You get off on it. Well, that's straight out.
+You get off on it.
+
+[02:05:04] Gabriel:  
+Yeah.
+
+[02:05:05] Art Bell:  
+Well, that's straight out.
 
 [02:05:07] Gabriel:  
-I could not be an accountant working nine to five. One, I couldn't get up at nine in the morning. That's when I go to sit behind a desk. I tried it. I've done it. It's not. Not you. No, I'm. My purpose in life that God has given me is to help the people that can't be helped, and to die trying.
+I, um-
+
+[02:05:07] Art Bell:  
+That's for sure.
+
+[02:05:08] Gabriel:  
+I could not be an accountant working nine to five. One, I couldn't get up at nine in the morning. That's when I go to bed. I couldn't sit behind a desk. I tried it. I've done it. It's not-
+
+[02:05:22] Art Bell:  
+Not you.
+
+[02:05:23] Gabriel:  
+No, I'm- My purpose in life that God has given me is to help the people that can't be helped, and to die trying.
 
 [02:05:35] Art Bell:  
 That's a really thin line that you walk, though. And as I mentioned earlier, you're kind. You're more or less a mercenary. And I mean, have there been times that you have been fooled? As somebody presents you with a project to go get somebody who really ought, who does deserve to be in jail? I mean, I'm sure they put a good story, a good wrapping on it for you. If they think you need that to proceed,
@@ -2948,13 +2972,19 @@ Actually, that was a really good line, and you don't want to say it again. You d
 You don't want to take the air away from the world, because then he wouldn't be able to breathe anymore.
 
 [02:44:01] Art Bell:  
-Yourself. Exactly. So in other words, you've got to have some.
+Yourself.
+
+[02:44:02] Gabriel:  
+Exactly.
+
+[02:44:03] Art Bell:  
+So in other words, you've got to have some-
 
 [02:44:06] Gabriel:  
-There's
+There's some common denominator.
 
 [02:44:06] Art Bell:  
-Some common denominator. Yeah, I'm with you there. Sure.
+Standard beliefs. Yeah, I'm with you there. Sure.
 
 [02:44:10] Gabriel:  
 There's always some common denominator. As evil as you think people are, or as anybody might think people are, there is a common denominator that's going to drive that.
