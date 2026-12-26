@@ -1628,7 +1628,7 @@ Yes, Dave. I think I can help you there. That that was the 300-foot telescope. Y
 All right. Now, you know what he mentioned Houston and a bunch of people picking up a broadcast that had been made many, many, many years earlier. I vaguely remember that story. Have you heard stories like it?
 
 [01:55:52] Seth Shostak:  
-I haven't heard that particular story, so I'm not going to be able to help Dave there very much. It's true that, in particular, you know, guys like Nikola Tesla, a hundred years ago, exactly a hundred years ago, was picking up signals that were coming from what he thought was Mars, and these were ionospheric effects, you know, whistlers, things like that. There are such things as long-delayed echoes.
+I haven't heard that particular story, so I'm not going to be able to help Dave there very much. It's true that, in particular, you know, guys like Nikola Tesla, 100 years ago, exactly 100 years ago, was picking up signals that were coming from what he thought was Mars, and these were ionospheric effects, you know, whistlers, things like that. There are such things as long-delayed echoes.
 
 [01:56:15] Art Bell:  
 All right. Now I'm going to stop you. We're both hams, so I'm going to discuss something that I hope doesn't go too far over the head of the audience.

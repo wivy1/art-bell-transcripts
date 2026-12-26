@@ -464,7 +464,7 @@ They pull up cores of ice, and the theory here is that it snows, and then it com
 Right.
 
 [00:37:33] Richard C. Hoagland:  
-It eventually turns to very hard ice. And down near the bottom, if you pick the right place to drill, that ice has not been disturbed. It hasn't moved. Certainly hasn't melted in hundreds of thousands, maybe a million years. That's some of the current models. All right.
+It eventually turns to very hard ice. And down near the bottom, if you pick the right place to drill, that ice has not been disturbed. It hasn't moved. Certainly hasn't melted in hundreds of thousands, maybe 1 million years. That's some of the current models. All right.
 
 [00:37:49] Art Bell:  
 Okay.

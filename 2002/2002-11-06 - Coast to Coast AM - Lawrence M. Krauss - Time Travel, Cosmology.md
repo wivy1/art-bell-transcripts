@@ -1250,7 +1250,7 @@ Exactly. I mean, so the stars in our night sky are not moving away from us. They
 Pretty optimistic.
 
 [01:58:03] Lawrence M. Krauss:  
-Yeah, but well maybe it's optimistic, but in that time frame in a hundred billion years most of the rest of the universe will disappear, and in fact the longer we look, we used to think the longer we look the more we'd see, we now know in 100 billion years from now astronomers will be you know sort of be out of business in the sense that they won't be able to see anything outside of our own galaxy. That's the bad news. The good news is of course I've tried to argue to Congress that we should fund astronomy now while we have a chance to do it.
+Yeah, but well maybe it's optimistic, but in that time frame in 100 billion years most of the rest of the universe will disappear, and in fact the longer we look, we used to think the longer we look the more we'd see, we now know in 100 billion years from now astronomers will be you know sort of be out of business in the sense that they won't be able to see anything outside of our own galaxy. That's the bad news. The good news is of course I've tried to argue to Congress that we should fund astronomy now while we have a chance to do it.
 
 [01:58:31] Art Bell:  
 Using that argument,

@@ -2233,7 +2233,7 @@ Yes, we have.
 What happened at Roswell?
 
 [02:33:01] Ed Dames:  
-There was a very, very advanced race, the so-called Greys, as I mentioned at one point, are appear to be real. They're not figments of someone's imagination or angel bees or anything else like that. Very advanced race, perhaps a hundred thousand, a hundred million years ahead of us on an evolutionary scale. There was a crash, but it was an orchestrated crash, and the bodies were really there, and the debris was really there for about two Earth hours, and some of the debris was, and some of the bodies were loaded onto vehicles. Then a very interesting thing happened. All of a sudden, memories got fuzzy, and people couldn't remember what they just did.
+There was a very, very advanced race, the so-called Greys, as I mentioned at one point, are appear to be real. They're not figments of someone's imagination or angel bees or anything else like that. Very advanced race, perhaps 100,000, 100 million years ahead of us on an evolutionary scale. There was a crash, but it was an orchestrated crash, and the bodies were really there, and the debris was really there for about two Earth hours, and some of the debris was, and some of the bodies were loaded onto vehicles. Then a very interesting thing happened. All of a sudden, memories got fuzzy, and people couldn't remember what they just did.
 
 [02:33:46] Art Bell:  
 That would be the time compression the colonel talked of.

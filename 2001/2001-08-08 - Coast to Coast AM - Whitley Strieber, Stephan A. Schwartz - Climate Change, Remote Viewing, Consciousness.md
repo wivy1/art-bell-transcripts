@@ -1087,7 +1087,7 @@ I haven't thought about the stock market. You know, I don't know if I can answer
 All right. Well, then let me ask you what you have been focused on. What has grabbed your interest recently?
 
 [01:54:24] Stephan A. Schwartz:  
-What I'm really interested in is how individuals and small groups cause social change. That's mostly what I'm focused on. I'm doing two things. I'm writing. I'm putting everything I know about remote viewing into these four books. I'm doing Secret Vaults of Time, Alexandria Project. Secret Vaults is about, which was the first one, is a hundred years of research of remote viewing in practical situations, done all over the world by all kinds of people, not me. The Alexandria Project is a book about a very focused project in Egypt that resulted in the discovery of Cleopatra's Palace. All that stuff I talked about last time.
+What I'm really interested in is how individuals and small groups cause social change. That's mostly what I'm focused on. I'm doing two things. I'm writing. I'm putting everything I know about remote viewing into these four books. I'm doing Secret Vaults of Time, Alexandria Project. Secret Vaults is about, which was the first one, is 100 years of research of remote viewing in practical situations, done all over the world by all kinds of people, not me. The Alexandria Project is a book about a very focused project in Egypt that resulted in the discovery of Cleopatra's Palace. All that stuff I talked about last time.
 
 [01:55:00] Art Bell:  
 Sure, sure.

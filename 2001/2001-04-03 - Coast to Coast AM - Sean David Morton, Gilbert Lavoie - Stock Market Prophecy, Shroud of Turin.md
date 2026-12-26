@@ -833,7 +833,7 @@ No.
 Ever?
 
 [02:02:13] Gilbert Lavoie:  
-No. No. People have tried for a hundred years, one hundred years, and since 1898, better than a hundred years, people have tried to reproduce this using doing the kinds of things you're talking about, and no one has ever been able to do it. It's been tried over and over and over again.
+No. No. People have tried for 100 years, 100 years, and since 1898, better than 100 years, people have tried to reproduce this using doing the kinds of things you're talking about, and no one has ever been able to do it. It's been tried over and over and over again.
 
 [02:02:30] Art Bell:  
 Have they tried it with a woven material that is identical to the woven material shown up here?

@@ -1111,7 +1111,7 @@ You got it.
 I think you're doing great work, Art. Thank you. Take care.
 
 [01:19:49] Art Bell:  
-Take care. How interesting. How very interesting. He's part of the team that's out there looking for one of those rocks that might be headed our way. Now, even after making that request and getting that gracious answer, I'm not sure that I believe it. But he is certainly right about the false alarms. They have been getting out, but they've all been downstream. You know, in 30 years, this might happen. In a hundred years, that might happen. Nobody has yet said, "Oh my God, look, six months-that's the one you've got to really worry about." So I wonder if he'd really call me. I can hope. West of the Rockies, you are on the air. Hello.
+Take care. How interesting. How very interesting. He's part of the team that's out there looking for one of those rocks that might be headed our way. Now, even after making that request and getting that gracious answer, I'm not sure that I believe it. But he is certainly right about the false alarms. They have been getting out, but they've all been downstream. You know, in 30 years, this might happen. In 100 years, that might happen. Nobody has yet said, "Oh my God, look, six months-that's the one you've got to really worry about." So I wonder if he'd really call me. I can hope. West of the Rockies, you are on the air. Hello.
 
 [01:20:32] Caller 18 (Diane):  
 Hi, Art.

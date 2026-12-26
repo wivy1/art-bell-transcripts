@@ -167,7 +167,7 @@ Well, that cannot be ruled out because we became intelligent within a span of 2 
 So, in other words, how frequently does a Type Zero take the leap and become a Type One?
 
 [00:28:24] Michio Kaku:  
-Well, it would take for a Type Zero civilization like ours about 200 years or so to attain Type One status, in other words, to have a real Buck Rogers-type civilizations with you know mile-high cities and you know mining the oceans and stuff like that. But it would take a few thousand years for us to reach Type Two on an exponential curve, and about oh maybe a hundred thousand years after that to reach Type Three.
+Well, it would take for a Type Zero civilization like ours about 200 years or so to attain Type One status, in other words, to have a real Buck Rogers-type civilizations with you know mile-high cities and you know mining the oceans and stuff like that. But it would take a few thousand years for us to reach Type Two on an exponential curve, and about oh maybe 100,000 years after that to reach Type Three.
 
 [00:28:48] Art Bell:  
 Okay, that's timeline if everything went well. My question was, what are the odds of us even getting from zero to one without going through a destructive phase and an utter destruction, destroying ourselves?

@@ -2288,7 +2288,7 @@ No, you can give that tomorrow. If you have a question, ask it.
 I do. What is your prediction of the life of our sun?
 
 [03:03:55] Sean David Morton:  
-Ah. It's fine. It's what, a billion years. It's going to go on a long time. Planet Earth is going to be here a long time. We got to, you know, we the Earth itself has at least another 10,000 to 20,000 years in it.
+Ah. It's fine. It's what, 1 billion years. It's going to go on a long time. Planet Earth is going to be here a long time. We got to, you know, we the Earth itself has at least another 10,000 to 20,000 years in it.
 
 [03:04:08] Art Bell:  
 Question is whether we're going to be here on it.

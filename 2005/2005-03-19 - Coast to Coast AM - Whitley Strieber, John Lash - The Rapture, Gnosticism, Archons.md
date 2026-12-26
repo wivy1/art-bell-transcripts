@@ -652,7 +652,7 @@ Well, well, sure. You could, in a way, equate archons with angels, but the real 
 All right. Of all these texts that were produced, I guess let's see, written texts produced 600 BC and 400 AD.
 
 [01:09:03] John Lash:  
-That's right. For about a thousand years between 600 BC, which was the time of the great Greek philosophers, and 400 AD, when really the Alexandrian Library was destroyed and many others, you have 1,000 years in which these pagan initiates and teachers wrote many, many books on science, physics, geometry, biology. It's known. This is not something that is a marginal piece of information.
+That's right. For about 1,000 years between 600 BC, which was the time of the great Greek philosophers, and 400 AD, when really the Alexandrian Library was destroyed and many others, you have 1,000 years in which these pagan initiates and teachers wrote many, many books on science, physics, geometry, biology. It's known. This is not something that is a marginal piece of information.
 
 [01:09:33] Art Bell:  
 What percentage of them do you think were destroyed?

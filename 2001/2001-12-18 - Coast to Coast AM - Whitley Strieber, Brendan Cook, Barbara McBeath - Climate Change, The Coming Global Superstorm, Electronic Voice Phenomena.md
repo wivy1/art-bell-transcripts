@@ -1785,7 +1785,7 @@ Do you all think that the hauntings are related to specific buildings, old build
 I think the majority could be, and you know, you mentioned the land. There's a popular misconception that you know it's always over an old, ancient Indian burial ground. In fact, we hear that probably 80% of the time when people call us, they will say that their house was built on an ancient Indian burial ground. Right. And you know, it doesn't necessarily mean that that's correct. Who knows what could have happened on that land hundreds, thousands of years ago? I mean, that could cause it to be haunted if it's true that ghosts don't have a concept of time? I mean, they could still be haunting that land, even though they died over 1,000 years ago.
 
 [02:12:09] Art Bell:  
-That's something to think about, isn't it? I mean that. I suppose on the other side, it wouldn't be a bother because there is not that concept of time. Although that's hard for us to understand, a thousand years sounds like a long time to be hanging around anywhere.
+That's something to think about, isn't it? I mean that. I suppose on the other side, it wouldn't be a bother because there is not that concept of time. Although that's hard for us to understand, 1,000 years sounds like a long time to be hanging around anywhere.
 
 [02:12:25] Brendan Cook:  
 Exactly, and you know, like we said, I believe that us as living humans probably won't be capable of understanding the other side. To a point, I think we can understand maybe some aspects of it, but you know, we'll never fully understand it.

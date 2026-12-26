@@ -703,7 +703,7 @@ Mario.
 Oh, Mario,
 
 [00:53:17] Seth Shostak:  
-Mario. Okay, are you super? Okay, Mario. I- Well, you're absolutely right about that. That means that if it was from 1 million light years away, that the signal was sent 1 million years ago, and that means that they would have had to have developed you know powerful radio transmitters 1 million years before we did. That's not impossible. You know, the universe is 13 billion years old. The Earth is four and a half billion years old. In other words, the universe has been here three times as long as the Earth has. So most of the stars out there are billions of years older than our own. So you know what the heck? Why couldn't they be a million years more advanced? But
+Mario. Okay, are you super? Okay, Mario. I- Well, you're absolutely right about that. That means that if it was from 1 million light years away, that the signal was sent 1 million years ago, and that means that they would have had to have developed you know powerful radio transmitters 1 million years before we did. That's not impossible. You know, the universe is 13 billion years old. The Earth is four and a half billion years old. In other words, the universe has been here three times as long as the Earth has. So most of the stars out there are billions of years older than our own. So you know what the heck? Why couldn't they be 1 million years more advanced? But
 
 [00:53:53] Caller 1 (Mario):  
 But okay.

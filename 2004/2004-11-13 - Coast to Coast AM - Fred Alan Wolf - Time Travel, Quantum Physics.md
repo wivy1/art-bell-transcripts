@@ -814,7 +814,7 @@ Well, let's not worry about all that kind of you know where this bada bada bada 
 Right.
 
 [01:19:18] Fred Alan Wolf:  
-And we build it, and we open the door, and maybe something's going on, maybe not. But let's say that that device is allowed to exist for ten years, a hundred years, a thousand years, whatever. Okay, when nobody destroys it during the time that it's existing, then if it's still existing 1,000 years from now in the future, somebody could enter that device in that year 1,000 years from now and travel back through time to our present time and come out.
+And we build it, and we open the door, and maybe something's going on, maybe not. But let's say that that device is allowed to exist for 10 years, 100 years, 1,000 years, whatever. Okay, when nobody destroys it during the time that it's existing, then if it's still existing 1,000 years from now in the future, somebody could enter that device in that year 1,000 years from now and travel back through time to our present time and come out.
 
 [01:19:49] Art Bell:  
 So you're saying time travel will be possible from the moment it's invented,

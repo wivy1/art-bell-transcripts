@@ -1577,7 +1577,7 @@ It's pretty much Art.
 Curious, as John, it's a curiosity. Like John said,
 
 [02:16:45] Caller 10:  
-like if we got so advanced, like Interstellar, the movie, if we got so advanced, another say a thousand years from now, we were able to do these things, we would be curious, kind of hide and seek with them, and trying to find out about them. And I think that's basically what they're trying to do. They really don't want to hurt us, but they know something's up. And the last thing I'll say is that today, NASA just announced that this was the warmest summer in world history, and by a far wider margin than any time in history, the change is beginning, and it's beginning. It's exponential now; it's out of control. So John is correct when he said 2018 to '22.
+like if we got so advanced, like Interstellar, the movie, if we got so advanced, another say 1,000 years from now, we were able to do these things, we would be curious, kind of hide and seek with them, and trying to find out about them. And I think that's basically what they're trying to do. They really don't want to hurt us, but they know something's up. And the last thing I'll say is that today, NASA just announced that this was the warmest summer in world history, and by a far wider margin than any time in history, the change is beginning, and it's beginning. It's exponential now; it's out of control. So John is correct when he said 2018 to '22.
 
 [02:17:27] Art Bell:  
 That is about right.

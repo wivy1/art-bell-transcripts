@@ -1965,7 +1965,7 @@ And so you just told them about it.
 Why? I'll tell anybody who asks.
 
 [02:27:41] Art Bell:  
-Plow forward. Obviously, there was a report last night, Doctor. Last night, scientists it says are now calculating that asteroid four three three, known as Eros, will wander into Earth's orbit. Now it's not a minor little asteroid. It is the size of Manhattan. Scientists are saying eventually a collision with Earth is likely. Maybe not for a million years, but and that's a long time. But they calculate it will probably occur. Now of course that's far larger than the one supposedly took out the dinosaurs. 50%
+Plow forward. Obviously, there was a report last night, Doctor. Last night, scientists it says are now calculating that asteroid four three three, known as Eros, will wander into Earth's orbit. Now it's not a minor little asteroid. It is the size of Manhattan. Scientists are saying eventually a collision with Earth is likely. Maybe not for 1 million years, but and that's a long time. But they calculate it will probably occur. Now of course that's far larger than the one supposedly took out the dinosaurs. 50%
 
 [02:28:18] Edgar Mitchell:  
 Probability.

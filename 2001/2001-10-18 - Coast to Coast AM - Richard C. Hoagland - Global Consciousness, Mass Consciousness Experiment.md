@@ -859,7 +859,7 @@ Well, this gets into the substance of this paper that, as you know, because you 
 No, that's because I'm very excited about this, as you know.
 
 [01:31:56] Richard C. Hoagland:  
-And I said, no, we're not ready yet because I wanted to finish writing this thing that we published on the web on October 9th, which is the it goes by the title "Who's the Enemy Really," where we investigate a whole series of historical connections going back a thousand years, literally a thousand years before the horrible events of September 11th, and we also look at the Princeton experiment in the context of what were they really trying to achieve? And frankly, Art, you have put your finger on a very important aspect because from our work in the HD model and from our work on the alignments, remember all these alignments people keep making terrible noises about screwing up their noses and faces when I bring them up.
+And I said, no, we're not ready yet because I wanted to finish writing this thing that we published on the web on October 9th, which is the it goes by the title "Who's the Enemy Really," where we investigate a whole series of historical connections going back 1,000 years, literally 1,000 years before the horrible events of September 11th, and we also look at the Princeton experiment in the context of what were they really trying to achieve? And frankly, Art, you have put your finger on a very important aspect because from our work in the HD model and from our work on the alignments, remember all these alignments people keep making terrible noises about screwing up their noses and faces when I bring them up.
 
 [01:32:40] Art Bell:  
 Oh yes.
@@ -1035,7 +1035,7 @@ Of all these 39 little guys all over the world feeding their data back through t
 Holy mackerel, Richard! All right, you can get to this by going to `artbell.com`. Go to program tonight's guest info. You'll see the name Richard C. Hoagland. Just click on Who's the Enemy? The End of Days Begun? Question mark. And then, as you go down the screen, you will finally get to this graph that'll blow your mind. That's all of you, folks. That's all of us on that day. That's astounding, Richard.
 
 [01:49:32] Richard C. Hoagland:  
-Well, it's astounding because if you look at the rest of the long article, and it's very long with lots of links, lots of documentation, it goes back 1,000 years. It charts this problem we're having in the Middle East with these maniacs going back to a group called the Order of the Assassins, literally a thousand years ago. Actually, on the very day of the event,
+Well, it's astounding because if you look at the rest of the long article, and it's very long with lots of links, lots of documentation, it goes back 1,000 years. It charts this problem we're having in the Middle East with these maniacs going back to a group called the Order of the Assassins, literally 1,000 years ago. Actually, on the very day of the event,
 
 [01:49:56] Art Bell:  
 Yes.

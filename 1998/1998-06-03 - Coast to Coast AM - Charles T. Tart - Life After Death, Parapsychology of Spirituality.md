@@ -374,7 +374,7 @@ Sure, sure. And then what you're you've got to imagine is it's acting as some so
 Question: Telepathic ability, these other abilities, very old things, new things that are on the increase as we continue to evolve.
 
 [00:24:33] Charles T. Tart:  
-Well, I suspect that there was more of it in olden times because you needed it more. You know, the part of your mind needed to keep track of loved ones at a distance. Now you can call them up on the telephone. But it's all speculation, you know. We didn't have any tests a hundred years ago, two hundred years ago. So you know, I've seen lots of arguments arguing it's evolving or it's degenerating, but it's all very speculative to me.
+Well, I suspect that there was more of it in olden times because you needed it more. You know, the part of your mind needed to keep track of loved ones at a distance. Now you can call them up on the telephone. But it's all speculation, you know. We didn't have any tests 100 years ago, 200 years ago. So you know, I've seen lots of arguments arguing it's evolving or it's degenerating, but it's all very speculative to me.
 
 [00:24:57] Art Bell:  
 All right, something that I've always wanted to try since I saw the movie Altered States is a sensory deprivation chamber. And I would think that in your field of work, you would have worked some with sensory deprivation.

@@ -2712,7 +2712,7 @@ But I think if anybody took a little bit of time to study a little bit of histor
 Right.
 
 [02:19:50] Caller 34 (James):  
-You know, and you look at the world and go back five hundred, a thousand years. This been a crazy place for a long time.
+You know, and you look at the world and go back 500, 1,000 years. This been a crazy place for a long time.
 
 [02:19:55] Art Bell:  
 That's right.

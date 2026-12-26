@@ -1999,7 +1999,7 @@ Well, you can certainly have high efficiency if you're talking about energy conv
 There you are. Wildcard line, you're on the air with Dr. Ralph Merkle. Hi.
 
 [02:14:57] Caller 12:  
-Yes. Hi, Art. Hi, Art. Welcome back. Hi, Dr. Merkle. Dr. Merkle, I have a question about cryogenics in relation to religion. Because I am a non-believer like yourself, I am an atheist. I'm very much fearful of non-existence, which I feel is logically, rationally, what death is-non-existence. And I would like to continue existing a hundred years or a thousand years from now, if possible. So, my question to you specifically is: Could you give me, the whole audience, the name, address, and phone number of Alcor in detail, so me, as an atheist, once I die-I'm 51 now, by the way-once I die years from now, I can continue existing?
+Yes. Hi, Art. Hi, Art. Welcome back. Hi, Dr. Merkle. Dr. Merkle, I have a question about cryogenics in relation to religion. Because I am a non-believer like yourself, I am an atheist. I'm very much fearful of non-existence, which I feel is logically, rationally, what death is-non-existence. And I would like to continue existing 100 years or 1,000 years from now, if possible. So, my question to you specifically is: Could you give me, the whole audience, the name, address, and phone number of Alcor in detail, so me, as an atheist, once I die-I'm 51 now, by the way-once I die years from now, I can continue existing?
 
 [02:15:30] Art Bell:  
 All right. Well, of course, that's available on the web. But if you have the information and want to give it, go ahead.
@@ -2149,7 +2149,7 @@ Oh well, actually, normally I don't comment on who is and is not frozen. But in 
 Okay, thank you.
 
 [02:26:38] Art Bell:  
-All right, thank you very much. That is interesting. What are the options like with what we know presently, Doctor? In other words, in terms of how long you might want to tell them you wish to remain frozen. In other words, fifty years, a hundred years, or a thousand years? Certainly, at 1,000 years, your odds of being successfully brought back, well.
+All right, thank you very much. That is interesting. What are the options like with what we know presently, Doctor? In other words, in terms of how long you might want to tell them you wish to remain frozen. In other words, 50 years, 100 years, or 1,000 years? Certainly, at 1,000 years, your odds of being successfully brought back, well.
 
 [02:27:06] Ralph Merkle:  
 Well, there are two issues. Obviously, you want to stay frozen the entire time, and the other is you want the technology. I think generally most people who are frozen want to get it over with as quickly as possible. They want to be thawed rapidly. I haven't heard a lot of interest in recreational cryonics, just for the heck of it. So it's that's maybe a concept for the future. But right now, I think people are just saying, "Well, this looks like it could save my life." And when you have the technology and it works and it's in place and it's been checked out, restore me to good health.

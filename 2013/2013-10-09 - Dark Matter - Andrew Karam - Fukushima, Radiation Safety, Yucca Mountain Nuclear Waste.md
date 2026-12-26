@@ -799,7 +799,7 @@ And several thousand years to a different civilization might mean something like
 Total science fiction.
 
 [01:19:43] Andrew Karam:  
-Yeah, but then another question to ask is: Is that million year standard something that's reasonable? And that's an answer I can't really give you an answer to that one either. I know that a million years or even something safe for a million years is going to give us a higher degree of safety than designing something to keep us safe for 100,000 years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in a hundred thousand years versus a million years.
+Yeah, but then another question to ask is: Is that million year standard something that's reasonable? And that's an answer I can't really give you an answer to that one either. I know that a million years or even something safe for a million years is going to give us a higher degree of safety than designing something to keep us safe for 100,000 years. But I honestly can't tell you how much the radioactive decay or how much radioactivity will be left in 100,000 years versus 1 million years.
 
 [01:20:12] Art Bell:  
 Sure.
@@ -808,7 +808,7 @@ Sure.
 I just can't give you a good answer on that.
 
 [01:20:15] Art Bell:  
-Well, let's talk about the EPA's number. I mean, they say a million years. It's got to be kept safe for a million years. Why does it have to be kept safe for a million years, or even a hundred thousand?
+Well, let's talk about the EPA's number. I mean, they say 1 million years. It's got to be kept safe for 1 million years. Why does it have to be kept safe for 1 million years, or even 100,000?
 
 [01:20:29] Andrew Karam:  
 That's a really good question, and I, in all honesty, I think that that comes out to be well. Well, first of all, the hundred thousand years. That number was chosen because it was felt that after 100,000 years, the radioactivity in the nuclear waste will have decayed to the point where really it will not pose a risk. Because yeah, like I mentioned before, ten half lives, you're down to about 0.1% of radioactivity that you started with. Well, for a low level or a low amount of radioactivity, ten half lives will do the trick, but for a lot of radioactivity, you might want to go a lot more than that. And so people went through; they did the calculations as far as how much radioactivity is in the radioactive waste, and they said, okay, after a hundred thousand years, this should be at the point where it really does not pose a significant risk to people.
@@ -839,7 +839,7 @@ Well, using the term loosely.
 Very.
 
 [01:22:57] Andrew Karam:  
-Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to a hundred thousand years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
+Yeah. So that takes us to about 1,000 years or so. 10,000 years, we're getting to the point where a lifetime of exposure to the thing and you know like household level proximity to a single spent fuel rod is probably not going to give you that much risk, but you wouldn't want to have an entire spent fuel bundle underneath your house. When you get to 100,000 years, that's to the point at which basically the radioactivity decays away to the point where you probably could spend the better part of a lifetime in reasonably close proximity to a bunch of it, and the risk from that would probably be no greater than the risk of driving.
 
 [01:23:33] Art Bell:  
 Alrighty, then let's use the 100,000 year figure. It's what 10 times less than what the EPA said. What the heck? Let's use 100,000 years. Kind of dangerous for 100,000 years. Agreed?
@@ -952,7 +952,7 @@ Well, you know, if that thinking might have had a tiny flaw in it, why can't we 
 We can, but it's going to take a while because we don't have the infrastructure set up to do that on a large scale. Which means that we would have to take the 5 or 10 or 15 years, however long it would take, to build the reprocessing plants if we do it here. Otherwise, we would have to ship the fuel overseas and let the French or the British or somebody else reprocess it for us and to send it.
 
 [01:35:02] Art Bell:  
-Yeah, but that's not that long. I mean, when you're talking even a hundred thousand or a million years, whatever, you know, what did you say? 20 years to build it?
+Yeah, but that's not that long. I mean, when you're talking even 100,000 or 1 million years, whatever, you know, what did you say? 20 years to build it?
 
 [01:35:10] Andrew Karam:  
 True, but then we're switching between the geologic time frame and the congressional time frame, and I don't know that we can trust Congress to stay interested in something for 20 years.

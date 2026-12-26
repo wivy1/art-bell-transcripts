@@ -104,7 +104,7 @@ Or it's an altering of human DNA, but then again, when the hybrids come out look
 Sure.
 
 [00:23:03] David Jacobs:  
-Which is what everybody describes because our technology is brand new and theirs might be just a touch bit older which might be a million years.
+Which is what everybody describes because our technology is brand new and theirs might be just a touch bit older which might be 1 million years.
 
 [00:23:14] Art Bell:  
 Right.

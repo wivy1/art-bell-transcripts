@@ -1076,7 +1076,7 @@ And now they're banding together. They have to because the economies of the worl
 So clearly, then, the timeline is okay. In other words, they're talking about 1 billion years before we're uninhabitable. If you're talking about the sun's blooming into a red giant, we've got plenty of time to become a Type Two or even better before that happens.
 
 [01:19:21] Michio Kaku:  
-Right, assuming we don't self-destruct. In just about 100 years, we'll be Type One. In a few thousand years, we'll be Type Two, and then there's some debate about this. In perhaps 100,000 to a million years, we'll be Type Three, which is just a twinkling of an eye when you think about the galaxy.
+Right, assuming we don't self-destruct. In just about 100 years, we'll be Type One. In a few thousand years, we'll be Type Two, and then there's some debate about this. In perhaps 100,000 to 1 million years, we'll be Type Three, which is just a twinkling of an eye when you think about the galaxy.
 
 [01:19:41] Art Bell:  
 What's the difference between a Type Three civilization and God?
@@ -1376,7 +1376,7 @@ That's right. That's the hope that intelligent life does not have to die when th
 It sure is.
 
 [01:45:18] Michio Kaku:  
-It only takes, like I said, perhaps 100,000 to a million years to reach Type Three.
+It only takes, like I said, perhaps 100,000 to 1 million years to reach Type Three.
 
 [01:45:24] Art Bell:  
 That's incredible. To even contemplate that-that's amazing. And I-I'm still having trouble with-it-it's not really. If it's something, then it's not nothing.

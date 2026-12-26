@@ -950,7 +950,7 @@ But let's be real about this. Okay, it could set off a panic. It could set off a
 Or even probably superior to us.
 
 [01:40:47] Michio Kaku:  
-Probably they will be because our technology is only 300 years old. You know, 300 years ago we didn't have much technology to talk about at all, and in outer space, 300 years is nothing. Even a million years is nothing when you look at the age of the galaxy. You know, the galaxy is about 10 billion years old. So the chances are that they these civilizations could be 1 million years ahead of us.
+Probably they will be because our technology is only 300 years old. You know, 300 years ago we didn't have much technology to talk about at all, and in outer space, 300 years is nothing. Even 1 million years is nothing when you look at the age of the galaxy. You know, the galaxy is about 10 billion years old. So the chances are that they these civilizations could be 1 million years ahead of us.
 
 [01:41:13] Art Bell:  
 How much do you know about the protocols?

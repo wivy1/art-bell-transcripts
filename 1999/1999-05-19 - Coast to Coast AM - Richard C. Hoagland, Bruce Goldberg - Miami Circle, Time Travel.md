@@ -740,7 +740,7 @@ Right.
 That we're how far away from?
 
 [00:44:18] Bruce Goldberg:  
-Well, remember now, type- We're Type Zero, okay? We're- Type One is only 150 years from now and they're not going to develop time travel. Type Two civilization, according to the estimates of Kaku and other futurists, is only a thousand years, coincidentally. That's the 30th century, the 31st century, which just happens to fit into the year 3050 when time travel is discovered, according to my research with the various nine time travelers that I have had personal communication with, to say nothing of the several- the hundreds of my patients of mine who have had communication.
+Well, remember now, type- We're Type Zero, okay? We're- Type One is only 150 years from now and they're not going to develop time travel. Type Two civilization, according to the estimates of Kaku and other futurists, is only 1,000 years, coincidentally. That's the 30th century, the 31st century, which just happens to fit into the year 3050 when time travel is discovered, according to my research with the various nine time travelers that I have had personal communication with, to say nothing of the several- the hundreds of my patients of mine who have had communication.
 
 [00:44:48] Art Bell:  
 Well, we have now talked about being able to change the nature of time, either that which has occurred or is going to occur. Very interestingly, that which may occur, as in a plane crash or whatever else might come along that you might want to avoid.

@@ -2068,7 +2068,7 @@ The whole camp just sort of appeared in front of my eyes, and I blink. I can see
 It sure is.
 
 [02:11:25] Hank Wesselman:  
-What I was doing is I was tapping into the field of that place in second level, and I was perceiving something recorded in the field of that place, whether it happened a hundred years ago or a thousand years ago, no way of knowing, but I sensed that I was looking through across space and time, into something that happened there a long time ago. This, of course, hinges on what my strange books are about.
+What I was doing is I was tapping into the field of that place in second level, and I was perceiving something recorded in the field of that place, whether it happened 100 years ago or 1,000 years ago, no way of knowing, but I sensed that I was looking through across space and time, into something that happened there a long time ago. This, of course, hinges on what my strange books are about.
 
 [02:11:48] Art Bell:  
 Haven't you ever questioned, though, whether you're just not having, you know, like an archaeologist's field of dreams, whether what you're experiencing is not real, but concocted from all the information that you know so well, with all of your formal training, and that your brain is applying that at that moment. It's not necessarily real, but a proper fantasy from your mind.

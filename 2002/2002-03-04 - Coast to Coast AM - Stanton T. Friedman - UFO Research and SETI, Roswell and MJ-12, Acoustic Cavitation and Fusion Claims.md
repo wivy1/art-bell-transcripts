@@ -665,7 +665,7 @@ Now, some of these-
 Now that folks, that would be he says fifty-four light years. That is, for example, radio or television would arrive at these places in 54 years. Now.
 
 [00:56:00] Stanton T. Friedman:  
-Yeah, but they would have known we're here for a million years, Art. We're already talking about putting a high-resolution, long baseline interferometers systems on the opposite side of the solar system, say at the distance of Jupiter, Saturn.
+Yeah, but they would have known we're here for 1 million years, Art. We're already talking about putting a high-resolution, long baseline interferometers systems on the opposite side of the solar system, say at the distance of Jupiter, Saturn.
 
 [00:56:14] Art Bell:  
 Right.

@@ -1158,7 +1158,7 @@ Well, that I think that's a very real fact. I mean, in general, in the history o
 No.
 
 [02:06:41] Sean Carroll:  
-And it's this tension, this push and pull. When we think about extraterrestrial civilizations, of course we want to find them because it's amazingly fascinating and endlessly intriguing. On the other hand, we don't want to be rubbed out, right? And something that is even 100 years technologically ahead of us, much less a billion years, would be very hard for us to deal with.
+And it's this tension, this push and pull. When we think about extraterrestrial civilizations, of course we want to find them because it's amazingly fascinating and endlessly intriguing. On the other hand, we don't want to be rubbed out, right? And something that is even 100 years technologically ahead of us, much less 1 billion years, would be very hard for us to deal with.
 
 [02:07:08] Art Bell:  
 So for that very reason, Doctor, would you object to the idea of sending a very, very strong signal toward an area of space that we considered suspiciously likely to have life?

@@ -624,7 +624,7 @@ No. In fact, that's a corollary, an implication of this idea that it elapses at 
 Yes,
 
 [00:52:11] Brian Greene:  
-Go out into space, travel near the speed of light. We can't literally do that, but just in our mind's eye, imagine you travel out near the speed of light. You turn around after six months and you come back to Earth. You'll have gone out for six months. You come back for six months. You will have aged one year. But if you were going sufficiently fast, when you return to Earth, 10,000 years will have elapsed, or a hundred thousand, or a million years, depending upon how fast you move.
+Go out into space, travel near the speed of light. We can't literally do that, but just in our mind's eye, imagine you travel out near the speed of light. You turn around after six months and you come back to Earth. You'll have gone out for six months. You come back for six months. You will have aged one year. But if you were going sufficiently fast, when you return to Earth, 10,000 years will have elapsed, or 100,000, or 1 million years, depending upon how fast you move.
 
 [00:52:37] Art Bell:  
 You made a pretty important point not to slide by, and that is, we can't travel near the speed of light. And isn't the brutal, honest truth, if we can't travel near the speed of light or even beyond, then we're not going anywhere relative relative to everything that's out there. Maybe we're not going anywhere. We might go to the moon. We might go to Mars, and maybe the rest of the planets. But beyond that, there is no way, is there?

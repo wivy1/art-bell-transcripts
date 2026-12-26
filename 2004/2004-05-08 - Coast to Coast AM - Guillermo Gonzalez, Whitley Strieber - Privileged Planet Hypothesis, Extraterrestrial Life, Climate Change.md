@@ -1488,7 +1488,7 @@ The beginning of civilization.
 Well, of the beginning of technological civilization.
 
 [02:05:00] Guillermo Gonzalez:  
-Compared to the duration of civilization so far, a civilized society, yes, technology is very young. And but again, if time is eternal into the future, or at least very, very, very, very long. Then compared to that, if you're living now, or a thousand, or a million years from now, it would still look like you're right at the beginning.
+Compared to the duration of civilization so far, a civilized society, yes, technology is very young. And but again, if time is eternal into the future, or at least very, very, very, very long. Then compared to that, if you're living now, or 1,000, or 1 million years from now, it would still look like you're right at the beginning.
 
 [02:05:26] Art Bell:  
 I'm not sure that I can grasp that, but okay. East of the Rockies, you're on the air with Professor Gonzalez. Hello. Hello.

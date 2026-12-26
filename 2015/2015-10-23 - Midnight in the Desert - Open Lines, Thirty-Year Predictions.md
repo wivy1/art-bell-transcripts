@@ -327,7 +327,7 @@ Oh, I wouldn't necessarily say it was a greater thing or equal to that?
 Well, Doctor Michio, no, Doctor Michio Kaku is the one who said that. Theoretical physicist, he said it would be the biggest discovery and biggest story in 500 years.
 
 [00:31:42] Caller 4 (Dave):  
-Yeah, well, maybe about 100 years ago, that was when they figured out that we are just one galaxy out of many billions. They used to believe those were all stars out there, and then they, about a hundred years ago, figured out it was galaxies. But that's not why I called. First of all, I just wanted to tell you how glad I was to hear that you would welcome good evidence for the existence of God. I kind of find very few truly inquisitive agnostics, and that sounds like what you are. And I want to congratulate you for-
+Yeah, well, maybe about 100 years ago, that was when they figured out that we are just one galaxy out of many billions. They used to believe those were all stars out there, and then they, about 100 years ago, figured out it was galaxies. But that's not why I called. First of all, I just wanted to tell you how glad I was to hear that you would welcome good evidence for the existence of God. I kind of find very few truly inquisitive agnostics, and that sounds like what you are. And I want to congratulate you for-
 
 [00:32:20] Art Bell:  
 Really? I didn't think there were congratulations for that. I am an inquisitive agnostic. That's a fair description. I have hopes. You know, that's not the same as having faith. I have hopes. High hopes.

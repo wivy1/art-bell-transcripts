@@ -627,7 +627,7 @@ Well, yes, that's a very good question because what are we going to do? Say, wel
 Will it fail? Is there any way to take good bets on whether it's actually going to fail and reach the groundwater?
 
 [00:58:21] Orrin Pilkey:  
-Oh, I think it will. I think there's no question. I think they assume that it will fail someday, and they're hoping that it won't fail for a million years, of course, but I think we should assume that it will fail. In fact, that's another approach to this thing: assume that it's going to fail. Look at the worst case scenario. Where's that waste going to go? And it's going to go out down a valley, a large valley, and there are people who live there, a few people, and but there are now people coming in, building nice houses and all that.
+Oh, I think it will. I think there's no question. I think they assume that it will fail someday, and they're hoping that it won't fail for 1 million years, of course, but I think we should assume that it will fail. In fact, that's another approach to this thing: assume that it's going to fail. Look at the worst case scenario. Where's that waste going to go? And it's going to go out down a valley, a large valley, and there are people who live there, a few people, and but there are now people coming in, building nice houses and all that.
 
 [00:58:52] Art Bell:  
 Doctor, hold it right there. We're at a break point. We'll be right back.
