@@ -2405,10 +2405,10 @@ Yeah. So you have not really yet told us anything that we discuss the hybrid car
 Yes. But the answer that your reporter gave you was that it has a big engine to get the acceleration, then runs on electricity. That's exactly backwards.
 
 [02:22:18] Art Bell:  
-Okay, but yeah, but that is it. Does have a gas engine too?
+Okay, but yeah, but that is - it does have a gas engine too?
 
 [02:22:22] Caller 18:  
-Yes, it does, and it gets eighty miles an hour because eighty miles per gallon because it's a very small gasoline engine.
+Yes, it does, and it gets 80 miles an hour because - 80 miles per gallon because it's a very small gasoline engine.
 
 [02:22:30] Art Bell:  
 Okay, but again, again, I don't think you. I'm sorry, sir. You didn't tell us anything that we didn't discuss. Yeah, that's exactly the way it was laid out. Now, any engine that's going to take you zero to a zero to sixty in five seconds or something or six seconds is going to take a hell of a lot of horsepower, and during that time, you're probably going to be utilizing the piston engine, you know, the good old gas engine to do it. Right, Mark?

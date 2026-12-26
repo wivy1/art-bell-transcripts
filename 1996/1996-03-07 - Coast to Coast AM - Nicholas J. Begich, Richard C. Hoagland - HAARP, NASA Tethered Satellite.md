@@ -61,13 +61,19 @@ To demonstrate proof of principle. I mean, nowhere in this, either in the cargo 
 All right, can we go back to basics for a second? Here we've got this long tether out there.
 
 [00:09:58] Richard C. Hoagland:  
-9 miles of it.
+13 miles of it.
 
 [00:09:59] Art Bell:  
 Yeah. Do the two of you agree that the length of the tether would lend itself to the acceptance of or the receiving of something from HAARP?
 
 [00:10:12] Richard C. Hoagland:  
-Oh, unquestionably. It is a 13-mile-long tuned resonator. If you irradiate it, let's break in any time you want. But if you if you irradiate this thing, bang away in what's called the F layer of the ionosphere, moving around the Earth every 90 minutes at roughly seventeen miles an hour, if you irradiate it from a transmitter anywhere on the Earth with the appropriate frequency that matches the impedance and the size of the antenna,
+Oh, unquestionably. It is a 13-mile-long tuned resonator. If you irradiate it - Nick, break in any time you want. But if you if you irradiate this thing dangling in what's called the F layer of the ionosphere, moving around the Earth every 90 minutes at roughly 17,500 miles an hour, if you irradiate it from a transmitter anywhere on the Earth with the appropriate frequency
+
+[00:10:40] Art Bell:  
+Mm-hmm.
+
+[00:10:40] Richard C. Hoagland:  
+That matches the impedance and the size of the antenna,
 
 [00:10:43] Art Bell:  
 Right,
