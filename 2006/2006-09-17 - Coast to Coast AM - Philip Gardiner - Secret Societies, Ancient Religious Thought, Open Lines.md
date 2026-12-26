@@ -1138,19 +1138,25 @@ Yeah. Okay. Oh, well that's what I would term it, so that you understand what I'
 Okay, I'm still not quite following. I guess what you're saying. If you have an NDE, frequently, as I mentioned, you have a full life review, and you have an opportunity to change your life for the better. Now you're definitely in the minority, right? You're not in the majority. Very few people come back from NDEs. Well, few people, first of all, have NDEs, so have that opportunity to correct their life. The majority of people don't have that chance.
 
 [01:54:41] Caller 12:  
-It's basically it's fulfilling what you were in a past life,
+It's basically it's fulfilling what you were in a past life. You used the term-
 
 [01:54:48] Art Bell:  
-Reincarnation. Life review?
+Reincarnation.
 
-[01:54:53] Caller 12:  
-Yes, it is, but it's a review of the past life that you lived. Do you understand that?
+[01:54:52] Caller 12:  
+Life- life for you. Yes, it is, but it's a review of the past life that you lived. Do you understand that?
 
 [01:55:01] Art Bell:  
-Yes, I do. I understand the concept, sir, of reincarnation.
+Yes, I do.
+
+[01:55:01] Caller 12:  
+I'm sorry, I guess you-
+
+[01:55:02] Art Bell:  
+I understand. I understand the concept, sir, of reincarnation.
 
 [01:55:06] Caller 12:  
-Okay.
+Okay, yeah.
 
 [01:55:07] Art Bell:  
 But again, let me hit this again. I under I firmly understand the concept of reincarnation. That is to say that in lifetime after lifetime, and this was apparently once in the Bible, until the Council of Nicaea. Right? We are given the opportunity to move toward perfection. When, in essence, we are then told we graduate, and we no longer have to come back as mortal beings. That's the way I've always heard it. What has bothered me about the concept is that without the opportunity to consciously recall what we have experienced in a previous life, how are we to be? How is it to benefit us? In what way are we benefited by past lives that we cannot remember? In what way are we to correct our lives? I hope you all are following me. I've always wondered about this. I don't deny that it might be possible, but it would take some extraordinary means to understand what we had done in a previous life and therefore correct it. West of the Rockies, you're on the air.

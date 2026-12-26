@@ -269,10 +269,34 @@ Nobody's being careful about anything, Jim. Witness the Dallas Morning News stor
 Oh, I know it. I know it. Don't they check their sources before they publish something?
 
 [00:31:50] Art Bell:  
-You know, I'm astounded at what's going on right now. What is going on, by the way, with the American press? I mean, I've
+You know, I'm astounded at what's going on right now. What is going on, by the way, with the American press? I mean, I've wa-
 
 [00:31:57] Jim Marrs:  
-Well, there is no American press now. You could, if you want to get me ranting, raving for several hours up on the soapbox, just get me to talking about the media, and I can do it because I came from it. I worked in it for half my lifetime. I know it. I've seen it from the editing suites of the New York, all the way down to the newspaper in Fort Worth, Texas. I know how the media operates, and there is no major news media. All there is is big, sophisticated corporate advertising delivery systems, and they're totally dependent. Let me tell you how this works, because before you and your listeners start saying, "Well, this guy's just real paranoid and doesn't know what he's talking about," because I got a friend that works for the paper down there. Nobody controls him or her. That's true. Let me tell you how it's done. It is not in the control of the individual reporters and editors out here in the TV and newspapers across this country. Most of them are good, honest, hardworking folks. The control is in the distribution of the information. Let me tell you a quick story. Was a fellow that worked for one of the major TV networks, and on the weekend, his job was to decide what he would take all the feed from the affiliates. Sure, he'd decide what went on the wire, what went on the network feed that went back out to all the stations across the country. Sure, he said there was only two types of stories that he was required to get prior approval on before he could put them on the out on the feed. One was terrorism. Well, okay, I think you and I can understand where maybe there you have to be a little careful about what you say. Don't want to upset people. Don't want to give away you know dangerous knowledge of how to build a bomb or something. Makes sense. Be a little careful. Sure. Okay. He said, but stories generally all came back, occasionally with some minor editing, but mainly they all came back, and they'd go ahead and run the story." He said, "The second type was UFOs." And, Art, those stories never came back. Never came back, and we've seen that happen just that last year. You had the thing over Phoenix on March the 13th. Nobody outside of Phoenix much heard about it until June.
+Well, there is no American press now. You could, if you want to get me ranting, raving for several hours up on the soapbox, just get me to talking about the media, and I can do it because I came from it. I worked in it for half my lifetime. I know it. I've seen it from the editing suites of the New York, all the way down to the newspaper in Fort Worth, Texas. I know how the media operates, and there is no major news media. All there is is big, sophisticated corporate advertising delivery systems, and they're totally dependent. Let me tell you how this works, because before you and your listeners start saying, "Well, this guy's just real paranoid and doesn't know what he's talking about," because I got a friend that works for the paper down there. Nobody controls him or her. That's true. Let me tell you how it's done. It is not in the control of the individual reporters and editors out here in the TV and newspapers across this country. Most of them are good, honest, hardworking folks. The control is in the distribution of the information. Let me tell you a quick story. Was a fellow that worked for one of the major TV networks, and on the weekend, his job was to decide what- He would take all the feed from the affiliates.
+
+[00:33:12] Art Bell:  
+Sure.
+
+[00:33:12] Jim Marrs:  
+And he'd decide what went on the wire, what went on the network feed that went back out to all the stations across the country.
+
+[00:33:18] Art Bell:  
+Sure.
+
+[00:33:19] Jim Marrs:  
+He said there was only two types of stories that he was required to get prior approval on before he could put them on the out on the feed. One was terrorism. Well, okay, I think you and I can understand where maybe there you have to be a little careful about what you say. Don't want to upset people. Don't want to give away you know dangerous knowledge of how to build a bomb or something. You know-
+
+[00:33:41] Art Bell:  
+Makes sense, sure.
+
+[00:33:42] Jim Marrs:  
+Be a little careful.
+
+[00:33:42] Art Bell:  
+Sure.
+
+[00:33:43] Jim Marrs:  
+Okay. He said, "But those stories generally all came back, occasionally with some minor editing, but mainly they all came back, and they'd go ahead and run the story." He said, "The second type was UFOs." And, Art, those stories never came back. Never came back, and we've seen that happen just that last year. You had the thing over Phoenix on March the 13th. Nobody outside of Phoenix much heard about it until June.
 
 [00:34:09] Art Bell:  
 You're aware there's been a second set of sightings now.

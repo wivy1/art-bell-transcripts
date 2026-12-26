@@ -2144,7 +2144,25 @@ Dirk. What kind of spirit did God give Moses when he killed 3,000 people when he
 Well, Moses didn't kill them.
 
 [01:45:59] Caller 21 (Lauren):  
-Oh, he didn't. I think if you, I think if you, I think you haven't read your. I think you need to ground opened up and swallowed them up, Dirk. That was Korah. I think you need to become a lot more. I think you need to get a little more familiar with your Bible, Dirk.
+Oh, he didn't? I think if you-
+
+[01:46:00] Caller 20 (Dirk):  
+No.
+
+[01:46:01] Caller 21 (Lauren):  
+I think if you, I think you haven't read your-
+
+[01:46:02] Caller 20 (Dirk):  
+Moses didn't-
+
+[01:46:03] Caller 21 (Lauren):  
+I think you need to-
+
+[01:46:04] Caller 20 (Dirk):  
+Ground opened up and swallowed them up.
+
+[01:46:06] Caller 21 (Lauren):  
+Dirk, that was Korah. I think you need to become a lot more. I think you need to get a little more familiar with your Bible, Dirk.
 
 [01:46:10] Art Bell:  
 By the way, for both of you, these people who love us in Kabul, demonstrators in Kabul at this hour, according to CNN, angered by prospects of a U.S. attack, have just set fire to the U.S. embassy in Kabul.
@@ -2153,10 +2171,16 @@ By the way, for both of you, these people who love us in Kabul, demonstrators in
 Okay, Dirk. So now what are you going to do?
 
 [01:46:23] Caller 20 (Dirk):  
-I heard about that already.
+I heard about that already. I heard about that already.
 
 [01:46:25] Caller 21 (Lauren):  
-Yeah, so then that doesn't bother you. That doesn't bother you.
+Yeah, so then that doesn't- that doesn't bother you at all?
+
+[01:46:27] Caller 20 (Dirk):  
+You know, they did-
+
+[01:46:29] Caller 21 (Lauren):  
+That doesn't bother you at all?
 
 [01:46:30] Caller 20 (Dirk):  
 No, I'm not surprised.
@@ -2165,16 +2189,28 @@ No, I'm not surprised.
 So what should we do, Dirk?
 
 [01:46:34] Caller 20 (Dirk):  
-Tit for tat, tit for tat. Where's it going to end?
+Tat, tit for tat, tit for tat. Where's it going to end?
 
 [01:46:37] Caller 21 (Lauren):  
-Well, Dirk, I think it's going to end with us having more freedom and more security and the ability to live our lives as we want to.
+Well, Dirk, I think it's going to-
+
+[01:46:39] Caller 20 (Dirk):  
+No.
+
+[01:46:39] Caller 21 (Lauren):  
+End with us having more freedom and more security and the ability-
+
+[01:46:43] Caller 20 (Dirk):  
+More freedom? Are you kidding, buddy?
+
+[01:46:44] Caller 21 (Lauren):  
+To live our lives as we want to.
 
 [01:46:46] Caller 20 (Dirk):  
 My goodness, they're already you know walk up and search you. It's like war on drugs.
 
-[01:46:52] Caller 21 (Lauren):  
-Excuse me.
+[01:46:52] Caller 20 (Dirk):  
+Excuse me?
 
 [01:46:54] Caller 20 (Dirk):  
 CIA goes out and pumps all the money.
