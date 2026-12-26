@@ -1732,7 +1732,7 @@ But they were sufficient that with penalties and interest, I had a lien on my ho
 Sheesh.
 
 [02:03:34] George Carlin:  
-About six months ago, and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere.
+About six months ago, and paid them off, and that's finally over. So I have I earn well. See, I've always had good earning power. I've been blessed with the ability, with the energy. I had a few heart attacks along the way, but that's the only thing. I've had energy and creativity, and I've grown in my art so that I can earn well, and I can continue to earn now, and I can save a little and keep a little of this money now. But I'm not sitting on a big pile somewhere. I- I have a-
 
 [02:03:58] Art Bell:  
 So you're telling me you really couldn't quit right now?

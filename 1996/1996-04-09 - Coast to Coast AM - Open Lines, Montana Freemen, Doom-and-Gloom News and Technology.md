@@ -2101,10 +2101,10 @@ Why- why would you regard animals above people? Why would you step over a human 
 Well, because the people will stab you in the back as soon as you go across the corner.
 
 [02:13:16] Art Bell:  
-Not every.
+Not in every-
 
 [02:13:16] Caller 34 (Gerhart):  
-They will urinate on your porch.
+They- they will urinate on your porch. They w-
 
 [02:13:18] Art Bell:  
 All right. Well, that's enough. Thanks. You know, there is no such thing as this man paints a broad brush, and Leonard paints a broad brush. And that's how I find myself comfortably in the middle. I don't believe in torture of animals, nor am I without compassion for people. Morning, you're on the air on my international line. Where are you calling from, please?
