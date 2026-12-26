@@ -1946,16 +1946,25 @@ Right.
 The thing where you read it cover to cover and look you in the eye and say, "Oh, there's nothing happening," then they're a better man than me.
 
 [02:56:30] Jim Marrs:  
-Yeah, you can order a copy of Alien Agenda by calling 800-905-8367.
+Yeah, you can order a copy of Alien Agenda by calling 800, toll-free, 905-8367.
 
 [02:56:43] Art Bell:  
-All right, give it one more time.
+All right, give it one more time. 1-800 -
+
+[02:56:45] Jim Marrs:  
+905-8367.
 
 [02:56:49] Art Bell:  
-It has been a pleasure having you.
+It has been a pleasure having you on the program.
 
 [02:56:51] Jim Marrs:  
-This has been. This has really been a good time. I know that I've enjoyed it. I think you've enjoyed it, and I hope your audiences enjoyed it.
+This has been - this has really been a good time. I know that I've enjoyed it. I think you've enjoyed it, and -
+
+[02:56:57] Art Bell:  
+You bet.
+
+[02:56:57] Jim Marrs:  
+I hope your audience's enjoyed it.
 
 [02:56:59] Art Bell:  
 Well, that's what it's all about, Jim. Thank you.
