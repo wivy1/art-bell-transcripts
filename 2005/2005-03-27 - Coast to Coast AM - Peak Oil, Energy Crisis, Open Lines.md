@@ -2699,7 +2699,7 @@ Well, I don't know if a question of that magnitude fits into the word convenienc
 Oh, I agree, and I'd rather grow potatoes in a dirt filled tire than than bump someone in the head to steal theirs.
 
 [02:46:22] Art Bell:  
-Got you. All right. Thank you very very much. And that was an exception to the way that that program or that question rather has been answered all through the evening. Pretty rare exception. East of the Rockies, you're on the air.
+Got you. All right. Thank you very, very much. And that was an exception to the way that that program or that question rather has been answered all through the evening. Pretty rare exception. East of the Rockies, you're on the air.
 
 [02:46:35] Caller 33:  
 Hello.

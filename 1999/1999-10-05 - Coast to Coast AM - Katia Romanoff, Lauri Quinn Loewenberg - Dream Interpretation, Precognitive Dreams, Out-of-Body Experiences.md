@@ -923,7 +923,7 @@ Is that then yes? Is that then reflected in their dreams?
 Oh yes, whatever's happening to you in your waking life is gonna come around when you're sleeping.
 
 [01:25:30] Art Bell:  
-Uh huh. Boy, that's really really interesting. Dreams are interesting. All right. Well, look. What I really wanted to do, of course, was to bring on the callers and allow them to ask you some questions because obviously they have dreams and we've talked enough about my dreams. So I want to talk a little bit about their dreams. So if you're up for it, in this next hour, we'll open the lines and let them ask you questions.
+Uh huh. Boy, that's really, really interesting. Dreams are interesting. All right. Well, look. What I really wanted to do, of course, was to bring on the callers and allow them to ask you some questions because obviously they have dreams and we've talked enough about my dreams. So I want to talk a little bit about their dreams. So if you're up for it, in this next hour, we'll open the lines and let them ask you questions.
 
 [01:25:54] Katia Romanoff:  
 Oh yeah. Absolutely.

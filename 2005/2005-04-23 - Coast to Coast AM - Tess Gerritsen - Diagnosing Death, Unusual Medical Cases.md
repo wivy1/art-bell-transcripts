@@ -2015,7 +2015,7 @@ Well, we're not entirely sure about bird flu because you know it does appear to 
 Right. So it could go. The other side of the coin is we have the ability to travel the entire world very quickly now. Airplanes going from continent to continent, and if something like that did get loose fairly widely,
 
 [02:19:23] Tess Gerritsen:  
-It'd be fast. It would be very very fast.
+It'd be fast. It would be very, very fast.
 
 [02:19:26] Art Bell:  
 It would certainly encompass the world quickly, wouldn't it?

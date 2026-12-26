@@ -536,7 +536,7 @@ Well, I find that extremely hard to believe because in outer space, just looking
 Yes.
 
 [00:57:13] Michio Kaku:  
-And we find amino acids. And using our spectrometers, looking at dust clouds, many many light years from Earth, we also find amino acids out there.
+And we find amino acids. And using our spectrometers, looking at dust clouds, many, many light years from Earth, we also find amino acids out there.
 
 [00:57:23] Art Bell:  
 Right.

@@ -3238,7 +3238,7 @@ Yeah. Should be,
 But
 
 [02:10:04] Art Bell:  
-I bet you. I'm telling you, the real reason that men can't have many many wives is simple, true human behavior. That you know there would be, there would be murders, there would be killings, there would be. It would make today's typical family dispute look like a kindergarten battle. Trust me.
+I bet you. I'm telling you, the real reason that men can't have many, many wives is simple, true human behavior. That you know there would be, there would be murders, there would be killings, there would be. It would make today's typical family dispute look like a kindergarten battle. Trust me.
 
 [02:10:25] Caller 42 (Kansas Core Conservative):  
 Well, I think if you tried that with American women, you're probably right. The Mormons back in the old days-they were importing women by the bushel basketful from Europe. Yeah, I think you might be able to get away with that with some Oriental women.

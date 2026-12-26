@@ -1271,7 +1271,7 @@ Well, actually, the stuff that relates to the story or to the gray aspect of it,
 All right, when you say so, the audience will understand that you worked in a black project. That would be, let's pick one out of the air. All right, you worked, let's say, on the stealth fighter project. I'm just picking one out of the air here. Sure. In other words, a real military black project. Yeah. The stealth would have been in that category. So you worked in some kind of black project like that, totally unrelated to the gray area project which we're talking about tonight,
 
 [01:54:45] Dan Sherman:  
-Exactly. And there were people around me who were working on the black project with me that had absolutely no idea what their destiny was. I'm sure. Now there might have been people around me who did know about it, but we didn't know each other because it was so compartmentalized. So I don't know. But there were many many people that worked around me in the black project that had absolutely no idea what the project's destiny was.
+Exactly. And there were people around me who were working on the black project with me that had absolutely no idea what their destiny was. I'm sure. Now there might have been people around me who did know about it, but we didn't know each other because it was so compartmentalized. So I don't know. But there were many, many people that worked around me in the black project that had absolutely no idea what the project's destiny was.
 
 [01:55:09] Art Bell:  
 All right. Can you describe the nature of the debriefing process that you would have subsequently been involved in? Specifically, what questions did your superiors ask about the communications and their content, if any?
@@ -1880,7 +1880,7 @@ Yes.
 And that's when you began to have reservations about what you were doing.
 
 [02:40:44] Dan Sherman:  
-Yes, and I'll be honest. I mean, I wasn't happy in the military and other aspects too. My job was great. I like my job, my regular job, but I just there were other aspects of it, and I did want to get out. But that was the straw that that hit the camel's back there. I mean, the whole abduction scenarios, and then I started feeling really really bad about that. I started to get really depressed about it, and then the captain telling me that I wasn't getting out. That was just. Was just a culmination, you know, of a lot of things.
+Yes, and I'll be honest. I mean, I wasn't happy in the military and other aspects too. My job was great. I like my job, my regular job, but I just there were other aspects of it, and I did want to get out. But that was the straw that that hit the camel's back there. I mean, the whole abduction scenarios, and then I started feeling really, really bad about that. I started to get really depressed about it, and then the captain telling me that I wasn't getting out. That was just. Was just a culmination, you know, of a lot of things.
 
 [02:41:21] Art Bell:  
 All right, Dan, we've got one more hour, and it's all yours if you want it. Can you handle another hour?

@@ -182,7 +182,7 @@ Historically, there's not a lot of actual stuff that has been continually practi
 
 I kind of coined the term eclectic ritualism, which is people, you know, people sampling Tibetan Buddhism, people going like yourself to Thai temples and getting some kind of feeling or experience, people going to Hopi ceremonies, people having some Hopi sage in their house and using that ritual, maybe having Tibetan prayer flags, using those, maybe carrying a cross that their mother gave them.
 
-This is eclectic ritualism, and this I think, to be honest with you, is the great unspoken movement that's sweeping through America right now. And I kind of put a label on it in Global Ritualism. I kind of addressed it, and I don't really claim to be unique, but I guess I have a lot of friends and a lot of contacts in many different levels. I know witches. I know many many different kinds of Christians. I know a lot of New Age people. I know a lot of psychics. I know a lot of academics. I know a lot of psychologists, and they're all really doing the same kinds of things.
+This is eclectic ritualism, and this I think, to be honest with you, is the great unspoken movement that's sweeping through America right now. And I kind of put a label on it in Global Ritualism. I kind of addressed it, and I don't really claim to be unique, but I guess I have a lot of friends and a lot of contacts in many different levels. I know witches. I know many, many different kinds of Christians. I know a lot of New Age people. I know a lot of psychics. I know a lot of academics. I know a lot of psychologists, and they're all really doing the same kinds of things.
 
 [00:09:10] Art Bell:  
 I know that's-

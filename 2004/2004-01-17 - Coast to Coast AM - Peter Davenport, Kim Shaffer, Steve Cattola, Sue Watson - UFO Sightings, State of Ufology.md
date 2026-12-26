@@ -1288,7 +1288,7 @@ Yeah.
 That's right. They don't even tell you how much.
 
 [01:52:50] Peter Davenport:  
-Yeah, in fact, we're looking at yet another of the, in my opinion, many many pitfalls of big government. Once government gets to a certain level, and I think we're there in this country, trying to combat it is like trying to punch the ocean.
+Yeah, in fact, we're looking at yet another of the, in my opinion, many, many pitfalls of big government. Once government gets to a certain level, and I think we're there in this country, trying to combat it is like trying to punch the ocean.
 
 [01:53:07] Art Bell:  
 It happens at the company level. Companies get to a certain size, Peter, and the bureaucracy eventually tumbles itself through inaction. I mean, it just becomes an unworkable mass and collapses in on itself.

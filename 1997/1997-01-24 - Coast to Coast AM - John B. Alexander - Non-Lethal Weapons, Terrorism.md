@@ -958,7 +958,7 @@ So then you've got a lot of people to talk into a lot of things before it's real
 Well, I think it's emerging. The general that ran that a whole operation is General Jack Sheehan, four-star Major Marine General, really far far-sighted and in fact at my last conference he was the keynote speaker and he's just been involved in enough of these operations and says we have absolutely got to have these alternatives and again we're talking alternatives we're not talking either or but the kinds of operations such as uphold democracy demand that we have systems other than lethal you want something between shoot and don't shoot.
 
 [01:57:54] Art Bell:  
-All right, I'm going to go out on the fringe with you a little bit here, Doctor, for a second. Operation Blue Book, that investigated UFOs many many years ago, concluded that UFOs were no threat to national security. End of story. Do you think that conclusion was a practically correct or politically correct? And is it still true today?
+All right, I'm going to go out on the fringe with you a little bit here, Doctor, for a second. Operation Blue Book, that investigated UFOs many, many years ago, concluded that UFOs were no threat to national security. End of story. Do you think that conclusion was a practically correct or politically correct? And is it still true today?
 
 [01:58:24] John B. Alexander:  
 Okay, we're going to change focus. All right, I believe that that answer was, in fact, the correct answer, and I think that's been borne out. No threat. Now you've got to remember where we were at that time. We were still in Vietnam. We were worried about the Russian bear,

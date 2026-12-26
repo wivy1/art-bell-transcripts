@@ -107,7 +107,7 @@ No, but that's why they call it illusion, my friend. You know
 Super. Oh my gosh, it's mind blowing. I you know it's I don't know what to make of it.
 
 [00:26:05] Art Bell:  
-Well, when an act like that, thank you, gets to Las Vegas, then it's got to be pretty damn good, right? We're an entertainment capital, and we've got some really good magicians, but that's what it is. That's why it's called an illusion, you know. And it's entertaining, and it's fun. But unless this individual is claiming that what he's actually doing is magic, which certainly would invite some inquiries, and certainly would pique my interest, then I would assume that it's illusion and very good illusion. I'm sure he's very very good at what he does, but I wouldn't take it beyond that. Wildcard line, you are on the air.
+Well, when an act like that, thank you, gets to Las Vegas, then it's got to be pretty damn good, right? We're an entertainment capital, and we've got some really good magicians, but that's what it is. That's why it's called an illusion, you know. And it's entertaining, and it's fun. But unless this individual is claiming that what he's actually doing is magic, which certainly would invite some inquiries, and certainly would pique my interest, then I would assume that it's illusion and very good illusion. I'm sure he's very, very good at what he does, but I wouldn't take it beyond that. Wildcard line, you are on the air.
 
 [00:26:50] Caller 3 (Norman):  
 Hi. Hi. How you doing? This is not related to tonight's show, but my name is Norman Jackson.

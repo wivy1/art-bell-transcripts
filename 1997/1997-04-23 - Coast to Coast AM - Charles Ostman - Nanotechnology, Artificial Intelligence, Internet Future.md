@@ -637,7 +637,7 @@ Well, I want to fabricate a superconductor that can operate at the temperature r
 Ah.
 
 [01:05:31] Charles Ostman:  
-And this is one really really narrow example. So think of just what that alone does. And people are trying to solve this problem now. I'll offer an example, for instance. There is a company called Mitra. They're huge. They're all over the world. They've got 40,000 employees roughly, and they have labs in different countries as well as here. Most of their budget, by the way, is black, i.e., what e systems is computing. These guys are to physics and specialized materials and all that kind of stuff.
+And this is one really, really narrow example. So think of just what that alone does. And people are trying to solve this problem now. I'll offer an example, for instance. There is a company called Mitra. They're huge. They're all over the world. They've got 40,000 employees roughly, and they have labs in different countries as well as here. Most of their budget, by the way, is black, i.e., what e systems is computing. These guys are to physics and specialized materials and all that kind of stuff.
 
 [01:06:01] Art Bell:  
 Yes.

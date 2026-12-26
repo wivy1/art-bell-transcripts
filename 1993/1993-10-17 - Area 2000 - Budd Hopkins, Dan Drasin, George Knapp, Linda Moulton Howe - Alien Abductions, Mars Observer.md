@@ -224,7 +224,7 @@ Right. What the McDaniel Report pointed out was that NASA had recently published
 So you're suggesting then that they got some early pictures before the orbital maneuvers, they found something shocking, and did something to the observer.
 
 [00:24:22] Dan Drasin:  
-We're suggesting that they already know what's there, and that Mars Observer would have allowed them to get a much much closer look than we've had the opportunity to have in the past, and that they wanted to have the first glimpse to themselves, so to speak, and then decide what to do about it.
+We're suggesting that they already know what's there, and that Mars Observer would have allowed them to get a much, much closer look than we've had the opportunity to have in the past, and that they wanted to have the first glimpse to themselves, so to speak, and then decide what to do about it.
 
 And this report, which made public for the first time, NASA's apparent strategy was received by NASA on the, I believe, on the 20th and on the 21st the spacecraft was lost immediately after receiving its program instructions for orbital insertion. Now the-
 

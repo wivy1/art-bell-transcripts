@@ -2705,7 +2705,7 @@ You're an old soul?
 Yeah.
 
 [02:41:34] James Van Praagh:  
-Yeah, I can tell they've been around. I can tell when they haven't been around. I can tell they've had many many experiences. They're much more aware, and it seems those people, those souls who are more aware, are the ones who are know about love, consciousness, how they treat people with respect, and the ones who are very young souls are the ones who kill people, fight people, those sorts of things.
+Yeah, I can tell they've been around. I can tell when they haven't been around. I can tell they've had many, many experiences. They're much more aware, and it seems those people, those souls who are more aware, are the ones who are know about love, consciousness, how they treat people with respect, and the ones who are very young souls are the ones who kill people, fight people, those sorts of things.
 
 [02:41:58] Art Bell:  
 Really?

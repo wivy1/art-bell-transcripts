@@ -206,7 +206,7 @@ Yes.
 And so then out you went.
 
 [00:27:07] Amy:  
-And from when I when we made it outside, it was coming towards us and it was going really really slow.
+And from when I when we made it outside, it was coming towards us and it was going really, really slow.
 
 [00:27:14] Art Bell:  
 Oh, I meant to ask your mom about that. I'm glad you added that. How slowly would you guess this thing is moving?

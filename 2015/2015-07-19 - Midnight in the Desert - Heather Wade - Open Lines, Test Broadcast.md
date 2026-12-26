@@ -805,7 +805,7 @@ I am, and you know it would be stored until they had a body that you could be do
 If I was on my way out, anyways, yeah, I'd probably go for it. What you got to lose? But I doubt the technology is gonna be there for a long time to reanimate. What are they putting it now?
 
 [00:53:51] Art Bell:  
-You got a lot to lose. I mean, all right, I'm gonna move on. Thank you very very much for the call. It is a really really cool question actually, and let's go over here and say hello. You're on the air.
+You got a lot to lose. I mean, all right, I'm gonna move on. Thank you very, very much for the call. It is a really really cool question actually, and let's go over here and say hello. You're on the air.
 
 [00:54:02] Caller 7 (Andy):  
 Hi, Art.
@@ -1978,7 +1978,7 @@ Would love to. I absolutely would love to. I don't know what she's up to.
 I think that you could get her on here.
 
 [02:07:10] Art Bell:  
-Sorry to say a little bit, but thank you very very much for calling. Let's try Halifax, Nova Scotia. Hello. Yeah, we're trying on the lines here on the phone lines. Halifax, Nova Scotia. Are you- No. Let's try Winnipeg, Manitoba. Winnipeg, are you there? No. Let's try Florida, Brooksville, Florida. I think it is. Hello.
+Sorry to say a little bit, but thank you very, very much for calling. Let's try Halifax, Nova Scotia. Hello. Yeah, we're trying on the lines here on the phone lines. Halifax, Nova Scotia. Are you- No. Let's try Winnipeg, Manitoba. Winnipeg, are you there? No. Let's try Florida, Brooksville, Florida. I think it is. Hello.
 
 [02:07:46] Caller 17 (Michael Smith):  
 Yes. Hello, Art. This is Michael Smith in Spring Hill, Florida. Ooh, I made a boo-boo.

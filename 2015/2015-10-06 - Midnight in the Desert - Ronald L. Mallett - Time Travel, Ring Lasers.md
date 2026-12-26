@@ -81,7 +81,7 @@ Mine too.
 Because it actually speaks to the theme that's the core of my life, and so yeah, that is one of my favorite movies. You're right.
 
 [00:15:26] Art Bell:  
-Yeah, I knew it had to be, and even for me, you know, the ham radio part of it was a big connection. But that brought my wife to tears. That was a very very very touching movie.
+Yeah, I knew it had to be, and even for me, you know, the ham radio part of it was a big connection. But that brought my wife to tears. That was a very, very, very touching movie.
 
 [00:15:39] Ronald L. Mallett:  
 Oh, it was. It really was. And the thing is, is that in that case, he had didn't have really control of it. I mean, except for the fact that it was communication through you know the ham radio set, but the phenomenon that was causing it was you know sun distortion. I mean that was -
@@ -198,7 +198,7 @@ Just part of what is the basis of my work.
 It seemed to just sort of annoy Einstein, and so that he called it spooky action at a distance. Anyway, back to
 
 [00:35:31] Ronald L. Mallett:  
-Well, I should mention the reason why is because the very foundation of the special theory of relativity was to, in a sense, deal with signals that could seem to go going faster than the speed of light. I mean, you have to realize that the foundation of Einstein's general theory of relativity it was to solve a problem that was in Newton's theory of gravity. In Newton's theory of gravity, it had predicted, and this was you know over 300 years ago that the that gravity could travel faster than the speed of light, and Einstein developed a general theory of relativity in order to take care of that particular problem. In other words, to make sure that gravity was consistent with the theory of relativity. So this notion of instantaneous action at a distance was actually in physics many many many years ago. It's just that quantum mechanics brings it up in a different form, but it actually has been part of the root of other aspects of physics for a very long time.
+Well, I should mention the reason why is because the very foundation of the special theory of relativity was to, in a sense, deal with signals that could seem to go going faster than the speed of light. I mean, you have to realize that the foundation of Einstein's general theory of relativity it was to solve a problem that was in Newton's theory of gravity. In Newton's theory of gravity, it had predicted, and this was you know over 300 years ago that the that gravity could travel faster than the speed of light, and Einstein developed a general theory of relativity in order to take care of that particular problem. In other words, to make sure that gravity was consistent with the theory of relativity. So this notion of instantaneous action at a distance was actually in physics many, many, many years ago. It's just that quantum mechanics brings it up in a different form, but it actually has been part of the root of other aspects of physics for a very long time.
 
 [00:36:39] Art Bell:  
 Okay, let's go back to what you're doing, and you're working with light, and I think you're working with lasers and I believe that you are building a time machine. Now that's way getting way ahead, but I want to let people know that you're not just playing around with ideas. You're building hardware, right?
@@ -612,7 +612,7 @@ And the thing is, is that it's a good representation of what will have to happen
 I know. I've always wanted one.
 
 [01:29:47] Ronald L. Mallett:  
-Right, and the thing is, is that when time travel comes online, it's going to be technology of that level. So people aren't going to have their own individual time machines. I mean, that they're going to be able to scoot around in, and it's going to be something that has to be controlled on a government level. So it's going to be a much much more dramatic and much more controlled issue when it does happen, and it will happen. I mean, it's potentially going to happen. Whether I'll see it in my lifetime, I'm not sure, but I know that it is possible within the framework of Einstein's theories of relativity.
+Right, and the thing is, is that when time travel comes online, it's going to be technology of that level. So people aren't going to have their own individual time machines. I mean, that they're going to be able to scoot around in, and it's going to be something that has to be controlled on a government level. So it's going to be a much, much more dramatic and much more controlled issue when it does happen, and it will happen. I mean, it's potentially going to happen. Whether I'll see it in my lifetime, I'm not sure, but I know that it is possible within the framework of Einstein's theories of relativity.
 
 [01:30:27] Art Bell:  
 I've always wanted to actually have what looks like an ICBM in my front yard. It would you know sort of keep everything in order. Every now and then, I could have a little smoke venting from it.

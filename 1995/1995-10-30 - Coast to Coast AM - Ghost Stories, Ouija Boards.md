@@ -2950,7 +2950,7 @@ Yeah. I just wanted to plug that real quick, and then I had a story that I wante
 Okay, real quick.
 
 [02:52:08] Caller 30 (Angela):  
-I guess about six months ago, my little brother came over to my house, and he was telling me that a friend of his, she was a young lady, newlywed, had two really really young children, had just found out she had cancer, and she was going to be passing away soon. The doctor didn't give her more than about two weeks.
+I guess about six months ago, my little brother came over to my house, and he was telling me that a friend of his, she was a young lady, newlywed, had two really, really young children, had just found out she had cancer, and she was going to be passing away soon. The doctor didn't give her more than about two weeks.
 
 [02:52:25] Art Bell:  
 All right, I'll tell you what. That's a good cliffhanger. We're not going to be able to finish, so I'm going to put you on hold, and let you hold. You won't hear anything. Don't let it worry you. And we'll get back to you after the break. All right?

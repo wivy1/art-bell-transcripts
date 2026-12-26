@@ -3025,7 +3025,7 @@ Hi there. How are you, Mister Art Bell?
 I'm okay.
 
 [02:36:00] Caller 42:  
-I'm in high dudgeon and distress. I'm really really unhappy.
+I'm in high dudgeon and distress. I'm really, really unhappy.
 
 [02:36:05] Art Bell:  
 Uh-oh.

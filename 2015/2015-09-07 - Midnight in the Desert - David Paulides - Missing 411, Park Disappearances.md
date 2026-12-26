@@ -983,7 +983,7 @@ Well, persistence pays. I'm sure he gets a lot of email. In fact, how do you han
 It's laborious. We have a policy. We will respond to everyone's email, and I can tell you, we work our butts off doing it. But I think we do. If if I'm if I miss something, I'm sorry, but we do. We, all of us, pitch in and help.
 
 [01:44:13] Art Bell:  
-All right, when another case occurs, and at the rate they're going, there's going to be another one, obviously. And you go to the park rangers to monitor or even help in their investigation because it's another case of the same kind you've been following. Are you going to get an any cooperation, or are you going to meet with very very stiff resistance?
+All right, when another case occurs, and at the rate they're going, there's going to be another one, obviously. And you go to the park rangers to monitor or even help in their investigation because it's another case of the same kind you've been following. Are you going to get an any cooperation, or are you going to meet with very, very stiff resistance?
 
 [01:44:42] David Paulides:  
 I have never, and I would never do that.

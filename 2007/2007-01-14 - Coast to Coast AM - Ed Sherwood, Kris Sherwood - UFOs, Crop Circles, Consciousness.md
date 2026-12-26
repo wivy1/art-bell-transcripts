@@ -640,7 +640,7 @@ Do you think we're created? Do you think the two of you were created beings?
 No. I do think, though. I've always felt that when someone says why do ETS look like a lot of the ETS that I've seen and witnessed look like us, I think really the question should be why do we look like them, and that they preceded us in their history and very likely seeded us. I do think though that the planet Earth has its own natural, you know, over time over millennia was able to produce a hominid form, and they just may have come here, seen that, or known about it beforehand, and tinkered with the DNA to accelerate its development.
 
 [01:20:07] Art Bell:  
-Okay, well, surely there is a time in evolution that was very very fast, a time they cannot account for, when an awful lot of fast things happened. That's probably what you're talking about.
+Okay, well, surely there is a time in evolution that was very, very fast, a time they cannot account for, when an awful lot of fast things happened. That's probably what you're talking about.
 
 [01:20:20] Ed Sherwood:  
 35,000 years ago, just suddenly humanity had fire and was drawing pictures in cave walls and seemed to be developing a simple religion.
@@ -1300,7 +1300,7 @@ It might.
 Yeah, I wonder. I don't know.
 
 [02:18:07] Art Bell:  
-I don't know either. But it's been a very very long controversy ever since we've had hypnosis available. That's been a question, and of course there was this big deal of, you know, a lot of children who thought they were molested and they were hypnotically taken back, and, you know, they described the molestation and all the rest of it, and a lot of that proved to be untrue. So there's a there's there's a lot to ask about that. Christopher in Brighton, Massachusetts, you're on the air.
+I don't know either. But it's been a very, very long controversy ever since we've had hypnosis available. That's been a question, and of course there was this big deal of, you know, a lot of children who thought they were molested and they were hypnotically taken back, and, you know, they described the molestation and all the rest of it, and a lot of that proved to be untrue. So there's a there's there's a lot to ask about that. Christopher in Brighton, Massachusetts, you're on the air.
 
 [02:18:37] Caller 19 (Christopher):  
 How you doing, Art?

@@ -1514,7 +1514,7 @@ Wow!
 And I'm floating, and the screen was white. Everything else around me was kind of a gray, and I could hear them talking. The physician was my uncle, and I know they were concerned, and I was telling him, "I'm right here. Everything's okay. I'm fine." And next thing I know, I woke up in the bed, but I had no bed in the hospital. Back in my room after the operation.
 
 [02:12:43] Art Bell:  
-Boy, this sounds like a very very strongly imprinted memory.
+Boy, this sounds like a very, very strongly imprinted memory.
 
 [02:12:47] Caller 12 (George):  
 Yes, very strong. I'll never forget this. It's just like it was yesterday, and I'm 65, so that was 60 years ago.

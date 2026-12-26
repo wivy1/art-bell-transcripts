@@ -305,7 +305,7 @@ I still do not know. My, my current theory is that it was something that I creat
 Maybe to throw some kind of switch.
 
 [00:25:44] Gordon-Michael Scallion:  
-Yeah, but I don't know. You know, I I thought, is this a, this kind of spirit that came to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really really disturbed me. And
+Yeah, but I don't know. You know, I I thought, is this a, this kind of spirit that came to guide me? Is this somebody who came to warn me about something? But the things that she was saying really scared me. I mean, the things she was showing me and telling me really, really disturbed me. And
 
 [00:26:03] Art Bell:  
 Well, are these things that you likely would have conjured up yourself under any other circumstance, Michael?

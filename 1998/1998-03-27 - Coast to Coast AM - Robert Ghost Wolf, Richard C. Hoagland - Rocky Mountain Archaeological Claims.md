@@ -961,7 +961,7 @@ Well, I'm breathless. I almost don't know what to say. I mean, these pictures st
 Well, Art called me this morning, Robert. He, I was very chastened. It was like I've got to show you this secret stuff, and don't you tell anybody. But oh my God! And I you know logged on the web live when he was on the phone, and sure enough, his awe was vindicated.
 
 [01:41:42] Art Bell:  
-Richard, you and I are going to do a show Tuesday night, Wednesday morning. Yes. And we will go into this and many many other things at that time. I really appreciate your coming on though this morning just to give us your reaction.
+Richard, you and I are going to do a show Tuesday night, Wednesday morning. Yes. And we will go into this and many, many other things at that time. I really appreciate your coming on though this morning just to give us your reaction.
 
 [01:41:56] Richard C. Hoagland:  
 Well, I am heartened that we're making progress. The Cydonia announcement yesterday is good news. If they follow up, this is astonishingly correlative. Robert, you and I obviously need to talk off the air. That would be very good. And to compare some notes.
@@ -1180,7 +1180,7 @@ I can tell you what I saw with remote vision. But is it remote vision, or was it
 Yeah. Winds of change. We sure are having winds of change right now. NASA just released the fact the Earth has actually slowed in its rotation due to the ferocity of El Niño. We have social change continuing. Everybody's heard by now about the in Arkansas, it seems like things are speeding right along, to me, Robert, and maybe this discovery is coming at an appropriate time to cause people to somehow reset the direction they're headed in. I don't know. I don't know. I'm just a talk show host.
 
 [02:01:07] Robert Ghost Wolf:  
-Well, you know, if we go down to the petroglyphs, now here's an interesting phenomenon because somehow Colorado led me to Arizona. Arizona led me to a meeting with the Hopi. The Hopi sat down. We did ceremony for many many days, as you're aware of.
+Well, you know, if we go down to the petroglyphs, now here's an interesting phenomenon because somehow Colorado led me to Arizona. Arizona led me to a meeting with the Hopi. The Hopi sat down. We did ceremony for many, many days, as you're aware of.
 
 [02:01:27] Art Bell:  
 I'm aware because I tried desperately to get you, and they kept telling me, "Sorry, he's in ceremony."

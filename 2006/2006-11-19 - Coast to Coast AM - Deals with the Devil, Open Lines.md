@@ -294,7 +294,7 @@ Well, if you Google the word, you can track down my web page and check it out.
 Oh, you have a website on it. All right.
 
 [00:51:02] Caller 8 (Charles):  
-Yeah, it's called `microlaunchers.com`. The idea is to do with space access what happened with the computer. Today's technology now permits. There's a couple of people who are building little RC model airplanes that weigh less than one gram total. In other words, the parts and techniques to make things that are really small is now readily available, and complete spacecraft with diode laser communication to relay data down to Earth is possible now and has been for about 10 years. And these things can be built and flown by the hundreds at very very low cost.
+Yeah, it's called `microlaunchers.com`. The idea is to do with space access what happened with the computer. Today's technology now permits. There's a couple of people who are building little RC model airplanes that weigh less than one gram total. In other words, the parts and techniques to make things that are really small is now readily available, and complete spacecraft with diode laser communication to relay data down to Earth is possible now and has been for about 10 years. And these things can be built and flown by the hundreds at very, very low cost.
 
 [00:51:39] Art Bell:  
 Well, how? Right. Okay. They're all small. How do you get them together to do something large?
@@ -357,7 +357,7 @@ What kind of - how do you get them? In other words, everything that you get into
 Correct. Yes, and the way is to develop an extremely small launcher. The original notion was a 1,000-pound launcher that weighs 1,000 pounds at liftoff and delivers one pound to escape. That ratio has to be about 1,000 to 1, and it is definitely doable with today's rocket technology. On website, I hint at how that can be done, and I'm in the process of working that out.
 
 [00:54:51] Art Bell:  
-All right, Charles, intriguing idea to be sure, and I you're not the first one to have mentioned it. I just and I still don't fully understand it. I know that to get anything big done up there, you really need weight, and I've had a lot of discussions with people who are in the aerospace industry, and of course, it's all a weight to cost question. It costs so much to get even one pound out of Earth's influence. Even one pound, very very expensive. Let's go to Steve in Brookline, Massachusetts. Hi, Steve.
+All right, Charles, intriguing idea to be sure, and I you're not the first one to have mentioned it. I just and I still don't fully understand it. I know that to get anything big done up there, you really need weight, and I've had a lot of discussions with people who are in the aerospace industry, and of course, it's all a weight to cost question. It costs so much to get even one pound out of Earth's influence. Even one pound, very, very expensive. Let's go to Steve in Brookline, Massachusetts. Hi, Steve.
 
 [00:55:28] Caller 9 (Steve):  
 Oh, hi, Art. Can you hear me okay?

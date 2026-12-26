@@ -29,7 +29,7 @@ Yeah, a lot of it can be struggles. But the ones that I like are the ones that j
 Boy, it does feel right. It feels right for. By the way, you'll be interested to know we had a great vote on this website, and Midnight in the Desert won out hands down. Everybody wanted the program to be called that. Everybody wanted the theme to be that.
 
 [00:05:45] Crystal Gayle:  
-This is great. So we are very honored, very very honored.
+This is great. So we are very honored, very, very honored.
 
 [00:05:50] Art Bell:  
 I'm very honored. What are you doing these days?
@@ -1027,7 +1027,7 @@ Well, since you questioned about marijuana, because this is since you asked me i
 Well, keep going, okay?
 
 [02:08:31] Graham Hancock:  
-Okay. And what happened was that I was a big user of marijuana for many many many many many years.
+Okay. And what happened was that I was a big user of marijuana for many, many, many, many, many years.
 
 [02:08:42] Art Bell:  
 Right.

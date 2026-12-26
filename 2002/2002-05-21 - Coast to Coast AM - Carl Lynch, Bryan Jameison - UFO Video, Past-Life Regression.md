@@ -275,7 +275,7 @@ Up until this time, until recently, I've been against that because I don't know.
 And the other point I'd like to make is, we're living in a society where there shouldn't be hate, and we should be able to get along with everybody we live with. I mean, this is America. It's the land of freedom.
 
 [00:34:16] Art Bell:  
-Well, right now it is, sir. But that's one of the things that we could lose. That's one of the things we could lose if we continue with present policy, which is to give out colors of warnings of you know conditioned green red orange yellow whatever. If we just continue in this on this road, we're going to start to lose our freedoms. And you can argue, you can sit out there all day and all night if you want to, and argue that that's exactly what the government wants. And I know that a lot of people will argue that fine. Doesn't really matter. Fact of the matter is, one way or the other, we will lose our freedoms because we'll be trading it for security. And that means that a large part of the Fourth Amendment, for sure, perhaps even some of the First Amendment and the other amendments and protections that we enjoy are going to dry up and blow away because that's the only way, short of what I'm talking about, that we'll be able to protect ourselves or even try to protect ourselves, but it's cowering down and it's going to be an invasion of the Constitution, and I'm not prepared to see that occur. So I'd much rather blow the hell out of them. We can blow things up much much better than they can, and so we should begin doing that. That's my opinion. West of the Rockies, you're on the air. Hello.
+Well, right now it is, sir. But that's one of the things that we could lose. That's one of the things we could lose if we continue with present policy, which is to give out colors of warnings of you know conditioned green red orange yellow whatever. If we just continue in this on this road, we're going to start to lose our freedoms. And you can argue, you can sit out there all day and all night if you want to, and argue that that's exactly what the government wants. And I know that a lot of people will argue that fine. Doesn't really matter. Fact of the matter is, one way or the other, we will lose our freedoms because we'll be trading it for security. And that means that a large part of the Fourth Amendment, for sure, perhaps even some of the First Amendment and the other amendments and protections that we enjoy are going to dry up and blow away because that's the only way, short of what I'm talking about, that we'll be able to protect ourselves or even try to protect ourselves, but it's cowering down and it's going to be an invasion of the Constitution, and I'm not prepared to see that occur. So I'd much rather blow the hell out of them. We can blow things up much, much better than they can, and so we should begin doing that. That's my opinion. West of the Rockies, you're on the air. Hello.
 
 [00:35:41] Caller 2 (Maureen):  
 Hi, Art.
@@ -824,7 +824,7 @@ People's words for what they're describing.
 Of course, but in general, it would appear as though as many as thousands of years may pass before incarnation reincarnation.
 
 [01:02:28] Bryan Jameison:  
-Now, but we're going back many many hundreds of years here to get that kind of a break.
+Now, but we're going back many, many hundreds of years here to get that kind of a break.
 
 [01:02:33] Art Bell:  
 Understood.
@@ -2210,7 +2210,7 @@ Well, that's one more experience. And what I find with reincarnation is we learn
 That's interesting.
 
 [02:21:24] Bryan Jameison:  
-Because invariably the circumstances were not what they thought they were. Like one lady committed suicide because it was over in the Middle East many many hundreds of years ago, and she was a beautiful woman, and there was enemies attacking their camp, and rather than be ravished by the enemies, she decided to kill herself, which she did. And then once she's out of the body, then it turns out her people won, and she was in no danger at all. And so in this lifetime she incarnated as less than attractive. That's putting it very mildly, because she felt that the reason she had to commit suicide then was because of her beauty. So this time, she you know resembled a mud fence in many respects, and this was a protective device against having to do that again. So
+Because invariably the circumstances were not what they thought they were. Like one lady committed suicide because it was over in the Middle East many, many hundreds of years ago, and she was a beautiful woman, and there was enemies attacking their camp, and rather than be ravished by the enemies, she decided to kill herself, which she did. And then once she's out of the body, then it turns out her people won, and she was in no danger at all. And so in this lifetime she incarnated as less than attractive. That's putting it very mildly, because she felt that the reason she had to commit suicide then was because of her beauty. So this time, she you know resembled a mud fence in many respects, and this was a protective device against having to do that again. So
 
 [02:22:10] Art Bell:  
 That's amazing.

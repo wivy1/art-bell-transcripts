@@ -375,7 +375,7 @@ Oh, this is significant.
 [00:40:59] George Knapp:  
 We are currently editing the third of those programs, and I think it's about the best stuff I've ever done on this topic, and maybe on anything because it's important. It's important to put it in a format that people will take seriously.
 
-We poke fun at it, at some of the aspects of it as well, and I think that's only natural. I'm really really jazzed about this. We've been working really hard.
+We poke fun at it, at some of the aspects of it as well, and I think that's only natural. I'm really, really jazzed about this. We've been working really hard.
 
 We've been traveling all over. Have interviews with basically all of the knowledgeable people in this field. Try to separate the wheat from the chaff. We're leaving out some of the crazies, the zanies, the conspiracy buffs, and the zealots, and getting down to the heart of the matter.
 

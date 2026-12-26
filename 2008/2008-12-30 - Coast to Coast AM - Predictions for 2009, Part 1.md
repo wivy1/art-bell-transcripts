@@ -127,7 +127,7 @@ All right. I hate to put this down, but I will.
 No, I know. I know. I even hate to call it in, but it's something that's just really feeling strong.
 
 [00:19:16] Art Bell:  
-All right. I've got it. Thank you very very much. I certainly appreciate the call. That's horrible. What have we got so far? I'd rather have the aliens landing in Memphis than something detonating in the United States. You have to imagine that's a possibility, though no question about it. Eventually, somebody's going to get their hands on one. All right, east of the Rockies. I think I've got control, and you're on the air.
+All right. I've got it. Thank you very, very much. I certainly appreciate the call. That's horrible. What have we got so far? I'd rather have the aliens landing in Memphis than something detonating in the United States. You have to imagine that's a possibility, though no question about it. Eventually, somebody's going to get their hands on one. All right, east of the Rockies. I think I've got control, and you're on the air.
 
 [00:19:40] Caller 3 (Bill):  
 Yes, hi, Art. This is Bill in West Hartford, Connecticut.

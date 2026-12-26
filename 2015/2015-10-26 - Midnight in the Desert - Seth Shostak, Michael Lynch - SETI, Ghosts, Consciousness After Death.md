@@ -1403,7 +1403,7 @@ You're leading me all over the place here. I'm not.
 Well, I'll tie it up. So these harps are resonating strings, and if each part of my gene is a resonating string, we are a symphony of vibration, a symphony of energy.
 
 [02:07:10] Art Bell:  
-Yeah, I'm going to actually have a guest on audio energy. It's a very very interesting subject. Chat- somebody named Chaz on Skype very quickly. Hi.
+Yeah, I'm going to actually have a guest on audio energy. It's a very, very interesting subject. Chat- somebody named Chaz on Skype very quickly. Hi.
 
 [02:07:20] Caller 5 (Chaz):  
 Hey, Art. Hey, Doctor. I'm calling from Vegas. Quick question: You see all of these shows on TV where these investigators are going out and they're investigating prisons and asylums and that type of thing, but none of them ever talk about the possible attachments that these ghosts or entities or whatever could attach to them and go home with them and cause havoc. I can take my answer off the air, but what are your thoughts on that?

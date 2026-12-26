@@ -755,7 +755,7 @@ Copernicus came along and understood that it was just the. And
 That is exactly why that is
 
 [00:47:27] Josh Grindlay:  
-Exactly the heliocentric view. And we've been on that course ever since. All the all of the misconceptions and things that didn't quite fit in the Ptolemaic view of what our solar system is all about, which was a much much simpler thing to understand. We had no clue that there were galaxies or and everything else going on until the 1920s. So this is the last several hundred years, 500 years, 400 years since Copernicus, when all of this revolution has taken place. But right up through the last 50 years, so what? You're doing the right thing to be skeptical, but this is exactly what science has done.
+Exactly the heliocentric view. And we've been on that course ever since. All the all of the misconceptions and things that didn't quite fit in the Ptolemaic view of what our solar system is all about, which was a much, much simpler thing to understand. We had no clue that there were galaxies or and everything else going on until the 1920s. So this is the last several hundred years, 500 years, 400 years since Copernicus, when all of this revolution has taken place. But right up through the last 50 years, so what? You're doing the right thing to be skeptical, but this is exactly what science has done.
 
 [00:48:06] Jon the Morgile:  
 Doctor, have you ever read Zetetic Astronomy by Doctor Rowbotham?
@@ -1064,7 +1064,7 @@ No, I know you were, but it does. It explains it to the T. And it also explains 
 Well, there's basic understanding of motion. Yeah, I mean, I agree. There are laws like what goes up must come down. I agree, that's a law of physics. But I disagreed that gravity was a simply a theory.
 
 [01:03:56] Josh Grindlay:  
-And what the source of acceleration is, which is gravity, in the case that we're talking about here. Well, so what I'm trying to convince you of is that there is a reasoned approach which has been worked out with great minds, the real heroes of science, people like Newton and then Einstein, much much later. And you can't deny these guys. They weren't. It had nothing to do with the Earth being round. Of course, the Earth being a globe, as we know it is, allowed many other things to be explained by the same basic laws of motion, and allowed us to get to the moon and to get a spacecraft out to the planet Pluto. All of that wouldn't have been possible without the physics that has been developed and understood over the last 350 years.
+And what the source of acceleration is, which is gravity, in the case that we're talking about here. Well, so what I'm trying to convince you of is that there is a reasoned approach which has been worked out with great minds, the real heroes of science, people like Newton and then Einstein, much, much later. And you can't deny these guys. They weren't. It had nothing to do with the Earth being round. Of course, the Earth being a globe, as we know it is, allowed many other things to be explained by the same basic laws of motion, and allowed us to get to the moon and to get a spacecraft out to the planet Pluto. All of that wouldn't have been possible without the physics that has been developed and understood over the last 350 years.
 
 [01:04:44] Art Bell:  
 Well, he thinks all Pluto mission was, you know, fake anyway. So
@@ -1214,7 +1214,7 @@ That's pretty. That's a pretty perfect alignment, isn't it?
 No, it's not perfect alignment. I already told you that 5,000 years ago, it wasn't aligned over the North Pole at all. The Earth's spin axis is wobbling in space.
 
 [01:10:11] Jon the Morgile:  
-So you don't agree that for that thing to be so many hundreds of however billions of miles away, that there's not a very very nicely perfect alignment with our North Pole for it to stay directly above it all year long?
+So you don't agree that for that thing to be so many hundreds of however billions of miles away, that there's not a very, very nicely perfect alignment with our North Pole for it to stay directly above it all year long?
 
 [01:10:25] Josh Grindlay:  
 Jon, the Earth is a gyroscope. Its axis is precisely fixed on the celestial sphere.
@@ -1930,7 +1930,7 @@ I, you know, I. They seem like intelligent, very scientifically minded people wh
 I know, but Joshua, they have to throw away so much. I mean, so much has to be fake for what they believe to be true. Our sun has to be 3,000 miles up for what they believe to be true, and you're right. I mean, they sound intelligent otherwise, and so it's a mystery to me. It's honestly a mystery.
 
 [01:59:24] Caller 8 (Joshua):  
-I think, and it seems that there are a lot of flat earthers listening this morning. I suggest that one of them, who's willing to go on out on a limb, try to crowdfund a meeting of the Flat Earth Society, and actually publish the results. Do this. Try this. See if they fly around the world, or see if they find the edge. Because I'm sure the rest of the scientific community would be very very interested in a well documented discovery of the edge of the world. We'd all love to see that.
+I think, and it seems that there are a lot of flat earthers listening this morning. I suggest that one of them, who's willing to go on out on a limb, try to crowdfund a meeting of the Flat Earth Society, and actually publish the results. Do this. Try this. See if they fly around the world, or see if they find the edge. Because I'm sure the rest of the scientific community would be very, very interested in a well documented discovery of the edge of the world. We'd all love to see that.
 
 [01:59:52] Art Bell:  
 I guess I don't want to stand right there, but yeah, you know, I'd like to see it.
@@ -2095,7 +2095,7 @@ Do me a friend and do me a favor and tell your friends.
 I will definitely do that.
 
 [02:09:34] Art Bell:  
-That'd be like doing me a friend. All right, thank you very very much for calling and take care, all the way from Japan. Wow. Okay. It's hard to know where to go, but Scott is my guy, and that's where I'm going. Scott, hi. Hello, Scott.
+That'd be like doing me a friend. All right, thank you very, very much for calling and take care, all the way from Japan. Wow. Okay. It's hard to know where to go, but Scott is my guy, and that's where I'm going. Scott, hi. Hello, Scott.
 
 [02:09:53] Caller 11 (Don):  
 Yes.

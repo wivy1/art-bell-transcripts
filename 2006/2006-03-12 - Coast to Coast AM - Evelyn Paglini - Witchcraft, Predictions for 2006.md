@@ -845,7 +845,7 @@ Well, that's chastisement to me.
 Well, I guess it is, but, you know, come at it from this way, Evelyn. Is there an actual anger there, or is it simply that we have some things out of balance, and Mother Nature prefers balance?
 
 [00:52:01] Evelyn Paglini:  
-I would have to agree with that. She does prefer balance, and will set things right in a forceful way. If we do not handle it, she handles it. And as I had mentioned, this intensity that I am picking up just with the hurricanes and the tornadoes. Speaking of hurricanes, Art, again, a very very active and long-lived hurricane season we are about to enter, with at least five major hurricanes.
+I would have to agree with that. She does prefer balance, and will set things right in a forceful way. If we do not handle it, she handles it. And as I had mentioned, this intensity that I am picking up just with the hurricanes and the tornadoes. Speaking of hurricanes, Art, again, a very, very active and long-lived hurricane season we are about to enter, with at least five major hurricanes.
 
 [00:52:41] Art Bell:  
 Oh my God! If that you mean five major hurricanes hitting land?

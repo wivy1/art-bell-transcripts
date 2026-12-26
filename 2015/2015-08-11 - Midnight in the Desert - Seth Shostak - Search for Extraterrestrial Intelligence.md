@@ -1223,7 +1223,7 @@ But I agree with you about the woman's image. What that looks like to me is very
 Caller, with the number of pixels that he mentioned, the resolution. How can you possibly be coming up with this analysis?
 
 [01:28:02] Caller 8 (Plasmon Polariton):  
-Well, I have actually many more pixels than that. These are very high resolution pictures taken with the Mastcam, and the data is in there. I've been able to tease it out and look at it at very very many different layers.
+Well, I have actually many more pixels than that. These are very high resolution pictures taken with the Mastcam, and the data is in there. I've been able to tease it out and look at it at very, very many different layers.
 
 [01:28:16] Art Bell:  
 Yeah, yeah, yeah. But when you go too deep with not enough pixels, you're the one who gets teased.

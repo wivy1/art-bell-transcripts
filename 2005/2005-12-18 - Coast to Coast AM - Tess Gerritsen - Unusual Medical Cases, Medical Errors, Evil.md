@@ -937,7 +937,7 @@ Yes.
 That has to affect you.
 
 [01:19:08] Tess Gerritsen:  
-Well, you know, again, there could be a logical explanation for that as well. Is it that she is just a very very good clinician, and you know that she has an instinct? There is something that she is picking up on. Maybe she is able to see that they're a little paler than usual, or there is something about them that looks preterminal, or and the other thing that's interesting is that people who have cancer do give off a certain odor. This is what I've heard that doctor that dogs are actually used sometimes, because they're such, you know, they have such acute senses of a scent that they can. And I don't know what the scientific investigation on this is, but I have heard stories that that sometimes dogs can detect and when somebody is suffering from cancer. Well, is it possible that this particular nurse had a, you know, an advanced olfactory system?
+Well, you know, again, there could be a logical explanation for that as well. Is it that she is just a very, very good clinician, and you know that she has an instinct? There is something that she is picking up on. Maybe she is able to see that they're a little paler than usual, or there is something about them that looks preterminal, or and the other thing that's interesting is that people who have cancer do give off a certain odor. This is what I've heard that doctor that dogs are actually used sometimes, because they're such, you know, they have such acute senses of a scent that they can. And I don't know what the scientific investigation on this is, but I have heard stories that that sometimes dogs can detect and when somebody is suffering from cancer. Well, is it possible that this particular nurse had a, you know, an advanced olfactory system?
 
 [01:20:05] Art Bell:  
 Possibly. Certainly, it has been proven that dogs know when their owners are coming home. They did this experiment that ran on one of the prime time news shows where they kept cameras on dogs. Then they'd have the owner start home at an unusual time of day, and inevitably, and every time the dog would know the owner's on the way and start rushing the door and you know getting agitated and waiting for the owner. They knew the owner was on the way. Now,
@@ -1639,7 +1639,7 @@ You don't know until they actually do it. What you know, all you would know is t
 How concerned are you that you will encounter the wrong kind of fan, the really wrong kind of fan?
 
 [02:00:31] Tess Gerritsen:  
-I think about it. I mean, you know, Anne Rice used to be concerned about it enough so that well, she had a very very strange fan base. She had, you know, the people who were Satanists and -
+I think about it. I mean, you know, Anne Rice used to be concerned about it enough so that well, she had a very, very strange fan base. She had, you know, the people who were Satanists and -
 
 [02:00:40] Art Bell:  
 Oh yes, I can only imagine.

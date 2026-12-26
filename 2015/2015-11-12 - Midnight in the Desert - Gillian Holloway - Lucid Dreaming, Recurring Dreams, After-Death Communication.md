@@ -525,7 +525,7 @@ Yes.
 Like that, like mom walks in. Oh God. Okay. Well, yeah, I suppose so. Those come pretty close to nightmares. And that brings up another good topic too. I've had a few nightmares. Are they more meaningful than you know otherwise silly dreams?
 
 [00:40:38] Gillian Holloway:  
-Well, they can be very important to look at, or to at least consider what might be going on. I don't know that they're always, always meaningful. Sometimes they're stress dreams, they're anxiety. But they can be very very important. And the good news is that they're not always about something terrible going on in your life. The dreaming mind tends to use nightmare imagery as volume control. So this is the equivalent of your own mind shouting at you.
+Well, they can be very important to look at, or to at least consider what might be going on. I don't know that they're always, always meaningful. Sometimes they're stress dreams, they're anxiety. But they can be very, very important. And the good news is that they're not always about something terrible going on in your life. The dreaming mind tends to use nightmare imagery as volume control. So this is the equivalent of your own mind shouting at you.
 
 [00:41:08] Art Bell:  
 Really?
@@ -738,7 +738,7 @@ This will help people to practice just a real quick skill that they can use as t
 Okay, so how is this used? Would you? It is. It's an audio file, I take it, right?
 
 [00:54:22] Gillian Holloway:  
-It is, yeah. You can listen to it. You know, turn it on and sit by your computer and listen to it. Rehearse it a couple of times, and then you'll have it. It's very very simple.
+It is, yeah. You can listen to it. You know, turn it on and sit by your computer and listen to it. Rehearse it a couple of times, and then you'll have it. It's very, very simple.
 
 [00:54:32] Art Bell:  
 How long is it?
@@ -1322,7 +1322,7 @@ Yes. Well, that's Skype for you.
 Exactly. Exactly. Hey, everybody's asking. Do you remember your OBE in Paris, where you shot up above your body?
 
 [01:33:12] Art Bell:  
-I do. I do. And really, I guess that was an OBE, but it was so fast. You know, unfortunately, yeah, I was in Paris on vacation, out of my normal environment. I instantly, and I mean, it was so fast. I left my body, and I was in this place of indescribable beauty and joy. The feeling was incredibly wonderful, and then boom, I was back. So it was very very short. I shocked myself awake.
+I do. I do. And really, I guess that was an OBE, but it was so fast. You know, unfortunately, yeah, I was in Paris on vacation, out of my normal environment. I instantly, and I mean, it was so fast. I left my body, and I was in this place of indescribable beauty and joy. The feeling was incredibly wonderful, and then boom, I was back. So it was very, very short. I shocked myself awake.
 
 [01:33:52] Caller 7 (Dino):  
 Ah yeah, I remember the story.
@@ -2158,7 +2158,7 @@ Thank you. I'm in Scotts Valley, California. Great to have you back, Art. I talk
 All right, well, I've got my finger close to the button, so go ahead.
 
 [02:18:50] Caller 18 (Ren):  
-I a few minutes ago, you had a call from a man who's claimed that he had a recurring dream over the course of 20 years, and that really seemed to surprise your guest and me. Well, I'm 62 now, and ever since my 18th year, I've had off and on a recurring dream, which I often feel has become its own, might be its own particular category of dream. It, when I was 18, my father died, which is the threshold there, and the dream, as I'm sure, is very very common for a lot of people, is that my father was still alive, which surprised us. You know, the hospital made a mistake; he was still there.
+I a few minutes ago, you had a call from a man who's claimed that he had a recurring dream over the course of 20 years, and that really seemed to surprise your guest and me. Well, I'm 62 now, and ever since my 18th year, I've had off and on a recurring dream, which I often feel has become its own, might be its own particular category of dream. It, when I was 18, my father died, which is the threshold there, and the dream, as I'm sure, is very, very common for a lot of people, is that my father was still alive, which surprised us. You know, the hospital made a mistake; he was still there.
 
 [02:19:45] Art Bell:  
 Right.

@@ -1792,7 +1792,7 @@ Plant pathogens, which will kill the greenery on Earth, beginning in Africa and 
 Beginning in equatorial Africa.
 
 [02:28:42] Art Bell:  
-All right, what about the mechanics of how these objects are going to get to Earth? Orbital mechanics dictate the period of the comet is many many years long. The debris accompanying it will not be back in the area of the orbit of the Earth anytime soon, and I don't think we directly cross it. So how does it get here?
+All right, what about the mechanics of how these objects are going to get to Earth? Orbital mechanics dictate the period of the comet is many, many years long. The debris accompanying it will not be back in the area of the orbit of the Earth anytime soon, and I don't think we directly cross it. So how does it get here?
 
 [02:29:00] Ed Dames:  
 It looks like this this cylinder, this this large cylinder does actually separate from the comet, and in fact, our team shows that it has already done so, Art. So how it what its motive forces and those kinds of things. Actually, we don't know, but we do know it's inbound now, and it appears to have already separated. So I'm speculating about the meteor shower, but in fact, this cylinder remains intact and it's on its way.

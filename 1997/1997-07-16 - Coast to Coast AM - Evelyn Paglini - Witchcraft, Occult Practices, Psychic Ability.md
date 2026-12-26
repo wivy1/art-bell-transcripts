@@ -2254,7 +2254,7 @@ That's the question right there because the whole body. I'll say that maybe it w
 Again, my feeling would be one that it is not negative; it is positive. I feel that it would be also something that might also be able to teach you, and so therefore definitely it is attempting to make contact. Get yourself a journal. Start teaching yourself to take down notes. You will see that there will be, oh, I would say, things that may be planted in your mind, and therefore jot them down. They are not thoughts of your own. They are being definitely put in there. Keep a journal and give me a call.
 
 [03:16:52] Art Bell:  
-Huh? Interesting. In other words, many many people may be controlled and certainly wouldn't be aware of it unless they begin to document it.
+Huh? Interesting. In other words, many, many people may be controlled and certainly wouldn't be aware of it unless they begin to document it.
 
 [03:17:04] Evelyn Paglini:  
 Absolutely.

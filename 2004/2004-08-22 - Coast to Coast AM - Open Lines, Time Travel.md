@@ -1096,7 +1096,7 @@ There's no other explanation.
 And we wouldn't know it except perhaps by some dim memory or some happenstance, like your books, right?
 
 [01:42:04] Caller 16:  
-Right, but see, remember, this was the very time it happened, you know. And I mean, this was it was real time, so I mean, it couldn't have happened. That was, I mean, as I talk about it, I become emphatic about it because it was so absolutely incredible. But anyway, great, great programming, Art, and I hope you stay on for many many years to come because it's a fantastic entertainment.
+Right, but see, remember, this was the very time it happened, you know. And I mean, this was it was real time, so I mean, it couldn't have happened. That was, I mean, as I talk about it, I become emphatic about it because it was so absolutely incredible. But anyway, great, great programming, Art, and I hope you stay on for many, many years to come because it's a fantastic entertainment.
 
 [01:42:28] Art Bell:  
 Thank you very much, and take care. Well, right, appreciate that. Yes, those things may be reflective of the fact that something is tampering with our timeline. And as I explained a little while ago, when it does, there's every reason to believe that another bubble is created, another universe in which we plunge headlong, as though nothing had happened. Only now things are going to unfold in a very different way. And of course, we wouldn't begin to be aware of any of this, because to us it just seems like a linear progression of time has occurred. Life has continued as normal, and yet not really, because another bubble formed, and we're now moving down a completely different path than we would have otherwise. Hence, all my interest in time travel. West of the Rockies, you're on the air. Hi.

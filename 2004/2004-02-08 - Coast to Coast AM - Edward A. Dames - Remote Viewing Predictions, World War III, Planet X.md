@@ -866,7 +866,7 @@ There'll be hams, ham radio operators, amateur radio operators, and they will st
 Detroit is gone. Kansas City is gone. New York, L.A., Chicago. But we're here in Pahrump.
 
 [01:11:49] Edward A. Dames:  
-Right, the party will be over for most of the rest of us, but you may still be up and running there. I've tried my best to look over the horizon far enough. The short term is pretty easy in terms of remote viewing as a skill. It's not difficult. In fact, the next thing up is we can talk about that momentarily. But this big event, what I call a grand cataclysm, it appears to happen on the eve of World War III, and you have a massive Earth change. We've talked about this many many years. That these two things, World War III, and this immediate sudden geophysical event where the Earth starts to wobble and shift.
+Right, the party will be over for most of the rest of us, but you may still be up and running there. I've tried my best to look over the horizon far enough. The short term is pretty easy in terms of remote viewing as a skill. It's not difficult. In fact, the next thing up is we can talk about that momentarily. But this big event, what I call a grand cataclysm, it appears to happen on the eve of World War III, and you have a massive Earth change. We've talked about this many, many years. That these two things, World War III, and this immediate sudden geophysical event where the Earth starts to wobble and shift.
 
 [01:12:35] Art Bell:  
 Yes.

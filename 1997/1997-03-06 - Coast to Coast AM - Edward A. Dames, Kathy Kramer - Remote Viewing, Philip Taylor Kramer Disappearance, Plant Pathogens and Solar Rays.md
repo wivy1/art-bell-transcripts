@@ -1006,7 +1006,7 @@ Actually, Ed...
 Lots of problems.
 
 [01:49:22] Art Bell:  
-Actually, Ed, it's not at all unlike MUFON itself or many many other organizations. I have been dealing with ufologists for years, and they're all at each other's throats, constantly accusing each other of being CIA agents and disinformation agents. A lot of
+Actually, Ed, it's not at all unlike MUFON itself or many, many other organizations. I have been dealing with ufologists for years, and they're all at each other's throats, constantly accusing each other of being CIA agents and disinformation agents. A lot of
 
 [01:49:43] Edward A. Dames:  
 Internecine warfare.

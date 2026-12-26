@@ -44,7 +44,7 @@ Yeah, well, that's because they had this guy on who was always trashing them, so
 Is it really? Yeah, I mean, is it really that bad?
 
 [00:09:24] Caller 1:  
-Yeah, it's really really heavy government regulations up here on what you can see on the radio and such.
+Yeah, it's really, really heavy government regulations up here on what you can see on the radio and such.
 
 [00:09:28] Art Bell:  
 So I guess I better not say anything bad about the Canadian government.

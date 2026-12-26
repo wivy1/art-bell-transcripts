@@ -593,7 +593,7 @@ Yes, yeah.
 I'm sorry, I'm struggling with this because I want to understand. Is it like animals?
 
 [00:50:45] Robert Bruce:  
-In a way, yes. A lot of them seem animalistic. Keep in mind, these are my terms for them. I've researched the out-of-body environment quite thoroughly over many many years, and I've obviously spent a lot of time there, and I took a fresh approach to all that, and tried to work things out and discover for myself. So, these are my terms for them. The lowest of the low order would be the types of entities that hang around new projectors, and attempt to scare them and frighten them out of it. Higher up, you get some nastier types, and the stronger they are, the more rare they are. Until you get to evil spirits and things which will actually attack people and harm them for their own reasons.
+In a way, yes. A lot of them seem animalistic. Keep in mind, these are my terms for them. I've researched the out-of-body environment quite thoroughly over many, many years, and I've obviously spent a lot of time there, and I took a fresh approach to all that, and tried to work things out and discover for myself. So, these are my terms for them. The lowest of the low order would be the types of entities that hang around new projectors, and attempt to scare them and frighten them out of it. Higher up, you get some nastier types, and the stronger they are, the more rare they are. Until you get to evil spirits and things which will actually attack people and harm them for their own reasons.
 
 [00:51:36] Art Bell:  
 Well, again, is it really evenly split among those the departed human spirits who are still here on Earth and true representatives, fairly close in the hierarchy to His Majesty of the Lower World, or you know, what?

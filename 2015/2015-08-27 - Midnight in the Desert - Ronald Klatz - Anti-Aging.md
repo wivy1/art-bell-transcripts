@@ -635,7 +635,7 @@ That's fair. That's fair. And I've got a counterpoint, maybe.
 But he was the reason, and he was what showed me and convinced me that radical anti aging was in fact possible, because he had recovered so dramatically in such a short period of time.
 
 [00:41:59] Art Bell:  
-All right, I had a cat. I lost my cat about like a couple of months ago. Now it was very hard, very very hard. My cat's name was Yeti. I had Yeti when you and I interviewed. Yeti died at 23 years of age.
+All right, I had a cat. I lost my cat about like a couple of months ago. Now it was very hard, very, very hard. My cat's name was Yeti. I had Yeti when you and I interviewed. Yeti died at 23 years of age.
 
 [00:42:19] Ronald Klatz:  
 Wow.

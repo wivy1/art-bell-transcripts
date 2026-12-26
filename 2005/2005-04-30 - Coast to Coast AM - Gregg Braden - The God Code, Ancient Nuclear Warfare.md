@@ -1565,7 +1565,7 @@ My sense is that I think we're going to find a replica of some of our most cheri
 You don't suppose they might find what was inscribed on tablets as well as now cells, do you?
 
 [02:19:57] Gregg Braden:  
-It's a possibility, and I'll just be very very clear. Art, I haven't seen that yet, so I don't want to imply that I have. But -
+It's a possibility, and I'll just be very, very clear. Art, I haven't seen that yet, so I don't want to imply that I have. But -
 
 [02:20:05] Art Bell:  
 No, I asked you for speculation.

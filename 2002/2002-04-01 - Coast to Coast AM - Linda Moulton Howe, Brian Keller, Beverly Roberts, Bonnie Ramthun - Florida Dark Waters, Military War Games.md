@@ -2576,7 +2576,7 @@ My question. I've sometimes read in the past the safest places to live, per se, 
 Oh, that's a good question. Safe places, short of all-out nuclear war, Bonnie. Where would be the safest places?
 
 [02:42:18] Bonnie Ramthun:  
-That's a really good question. In fact, the safest place in this country is pretty much anywhere. Even in the area of a nuclear detonation, we're still looking at a situation where the people in the blast zone would die, but we have enough infrastructure to save people out of the blast zone. So even if you were living in the outskirts of Washington D.C. and they got off a nuke in the center Washington D.C. area. Many many people would survive and would in fact, you know, they may be at higher risk for cancer later in life.
+That's a really good question. In fact, the safest place in this country is pretty much anywhere. Even in the area of a nuclear detonation, we're still looking at a situation where the people in the blast zone would die, but we have enough infrastructure to save people out of the blast zone. So even if you were living in the outskirts of Washington D.C. and they got off a nuke in the center Washington D.C. area. Many, many people would survive and would in fact, you know, they may be at higher risk for cancer later in life.
 
 [02:42:54] Art Bell:  
 No, but you're telling me about unsafe places. Where would be a really safe place? All things considered.

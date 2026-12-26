@@ -755,7 +755,7 @@ That's right. And also, once again, what happened when Reagan came into office? 
 George Bush,
 
 [00:48:33] Bruce Rux:  
-George Bush, our CIA president. Yes, sir. Shredding documents on MKUltra stuff as it was coming out. Yeah, as soon as he came into office, there was a different emphasis. Again, it was largely the way it had been during Reagan's administration, but with a much much harder emphasis on solidarity against anything not immediately recognizable as coming from this planet.
+George Bush, our CIA president. Yes, sir. Shredding documents on MKUltra stuff as it was coming out. Yeah, as soon as he came into office, there was a different emphasis. Again, it was largely the way it had been during Reagan's administration, but with a much, much harder emphasis on solidarity against anything not immediately recognizable as coming from this planet.
 
 [00:48:54] Art Bell:  
 And introduction to the concept of one, excuse me, one world government, the new world order.

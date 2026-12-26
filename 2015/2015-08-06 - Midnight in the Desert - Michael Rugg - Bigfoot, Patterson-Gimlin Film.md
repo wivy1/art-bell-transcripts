@@ -1120,7 +1120,7 @@ She was first approached by Josh Gates, Destination Truth television show. He ga
 Right.
 
 [01:33:19] Michael Rugg:  
-So then David Paulides went to her and gave her another sample, which she found to be strange and seemed to be in the human category, but not you know not a human. And she thought, well, you know, we should really start to look into this. So she put out the word, and I, amongst many many other people across North America and Canada, provided her with sample material that we had gathered. I sent her through a long process. Part of the tooth that we have on the website there, she got some of the center of the pulp out of the tooth in a sealed sterile envelope, turned over to her. And she never did use it though in her tests, but she did get over 110 samples. She vetted those down to about the best 30 or so. I don't know exactly, and then gave the samples to three different forensics labs on three different campuses, and asked them to pull full genome sequences.
+So then David Paulides went to her and gave her another sample, which she found to be strange and seemed to be in the human category, but not you know not a human. And she thought, well, you know, we should really start to look into this. So she put out the word, and I, amongst many, many other people across North America and Canada, provided her with sample material that we had gathered. I sent her through a long process. Part of the tooth that we have on the website there, she got some of the center of the pulp out of the tooth in a sealed sterile envelope, turned over to her. And she never did use it though in her tests, but she did get over 110 samples. She vetted those down to about the best 30 or so. I don't know exactly, and then gave the samples to three different forensics labs on three different campuses, and asked them to pull full genome sequences.
 
 [01:34:22] Art Bell:  
 Right.
@@ -1870,7 +1870,7 @@ Well, of course, you know before you go, Google Earth takes pictures of the Eart
 Right. Totally agree. I mean, if we could somehow isolate specific regions, which I think that we probably have. And I don't know. You're talking about vast you know vast quantities of land area, of course, but I just wondered if there wouldn't be a more scientific way to sort of verify the existence of these creatures.
 
 [02:10:38] Art Bell:  
-All right, very very good question. So new science, Mike, what do you think?
+All right, very, very good question. So new science, Mike, what do you think?
 
 [02:10:46] Michael Rugg:  
 Well, the man earlier brought up the drones.

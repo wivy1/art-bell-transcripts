@@ -237,7 +237,7 @@ They are indeed, and you know, a mirror in a dark room, it kind of adds to the e
 Of the shadow people stories that you hear, how many of them result in some sort of physical confrontation?
 
 [00:38:03] David Weatherly:  
-There aren't a lot of accounts where the shadow people make physical contact. Now, there are physical elements occasionally in that you know they will at times cause things to move in the room. Of course, there are accounts where people will, you know, get really frightened and throw something, which inevitably just goes through these beings. So, you know, the physical components when they do show up, as in John's account, tend to be pretty frightening and pretty stunning. But fortunately, there are a very very small number of those at this point. But I have to point out that reports of these shadow beings continue to grow every year. There are more and more encounters showing up across the spectrum.
+There aren't a lot of accounts where the shadow people make physical contact. Now, there are physical elements occasionally in that you know they will at times cause things to move in the room. Of course, there are accounts where people will, you know, get really frightened and throw something, which inevitably just goes through these beings. So, you know, the physical components when they do show up, as in John's account, tend to be pretty frightening and pretty stunning. But fortunately, there are a very, very small number of those at this point. But I have to point out that reports of these shadow beings continue to grow every year. There are more and more encounters showing up across the spectrum.
 
 [00:38:55] Art Bell:  
 Do you want to venture a guess why?

@@ -803,7 +803,7 @@ We'll start the ignition prior to the launching of the catapult, because what th
 Yeah, many times. It just creeps and creeps.
 
 [01:08:56] Brian Walker:  
-That's right. And if you consider the amount of fuel it has consumed just getting itself up to that first 100-mile-an-hour speed mark, right? It's an incredible amount of fuel. And my theory has always been: the faster you can accelerate a rocket before you have to use its own engines, its own fuel supply, the smaller the amount of fuel that you will require. And you also gain a safety factor by already having reached aerodynamic stability. You know, if I was up, if you know, if I really could do this right, I'd build a much much larger launcher than what I'm having done now.
+That's right. And if you consider the amount of fuel it has consumed just getting itself up to that first 100-mile-an-hour speed mark, right? It's an incredible amount of fuel. And my theory has always been: the faster you can accelerate a rocket before you have to use its own engines, its own fuel supply, the smaller the amount of fuel that you will require. And you also gain a safety factor by already having reached aerodynamic stability. You know, if I was up, if you know, if I really could do this right, I'd build a much, much larger launcher than what I'm having done now.
 
 [01:09:35] Art Bell:  
 So you would feel more comfortable with a larger.

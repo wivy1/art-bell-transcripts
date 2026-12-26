@@ -930,7 +930,7 @@ I happen to be a registered nurse, and this already has happened.
 I'm sure it has. There have been nurses arrested for what amounts to murder.
 
 [01:02:36] Caller 12 (Virginia):  
-This was what I would call murder by default. A patient that we had in the hospital that had essentially ruined his own life and had been in the hospital for many many months would probably never be able to go home. I overheard the doctors in the hallway saying,
+This was what I would call murder by default. A patient that we had in the hospital that had essentially ruined his own life and had been in the hospital for many, many months would probably never be able to go home. I overheard the doctors in the hallway saying,
 
 [01:02:56] Art Bell:  
 Listen, hon, I want you to stop your story right there because we're coming up on a break, so hold on through the break. It's our nickel. We'll hold you and come right back to you after the break. All right. Okay, stay right there. We've got a nurse's point of view on euthanasia, or is it doctor-assisted suicide, or is it murder? Now we'll find out.

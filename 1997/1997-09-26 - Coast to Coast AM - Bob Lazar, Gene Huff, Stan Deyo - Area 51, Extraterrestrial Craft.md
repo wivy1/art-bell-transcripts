@@ -1517,7 +1517,7 @@ The other mode is the delta configuration, and this is how it normally travels t
 Ah,
 
 [02:39:51] Bob Lazar:  
-The gravity amplifiers are all brought up to power, and they're focused on a single point. This point now becomes an area of intense gravitational distortion, many many times more than what we were talking about before. And this is where the true warp drive comes into effect. This is where you actually then you begin to distort space and time, and instead of the craft actually flying, you're basically distorting the fabric of space around the craft and move without actually traveling. You're not moving.
+The gravity amplifiers are all brought up to power, and they're focused on a single point. This point now becomes an area of intense gravitational distortion, many, many times more than what we were talking about before. And this is where the true warp drive comes into effect. This is where you actually then you begin to distort space and time, and instead of the craft actually flying, you're basically distorting the fabric of space around the craft and move without actually traveling. You're not moving.
 
 [02:40:35] Art Bell:  
 So if I'm visualizing this correctly, it's kind of like the other mode, except far more intense, and you're constantly moving toward this warp or with this warp. I don't know which way to think.

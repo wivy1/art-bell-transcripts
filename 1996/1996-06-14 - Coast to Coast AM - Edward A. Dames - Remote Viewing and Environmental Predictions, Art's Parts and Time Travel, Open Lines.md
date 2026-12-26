@@ -134,7 +134,7 @@ You would have electrodes hooked up from head to toe, on your head and on your t
 Okay.
 
 [00:21:30] Edward A. Dames:  
-And you can do this with anyone. All of us are naturally gifted to one degree or another, some much much more than others. What we did in the military unit was to take these new discoveries, these protocols, and that are trainable, and to train teams to do this very precisely and very rigid and very rigorous conditions, the same conditions that we train civilians here twenty a year in the Beverly Hills office to do, to become so consistent they can hold a target, a person, place, a thing, or an event in their mind, and preclude the inrush of imagination and personal analysis of the data. So we so the old altered states days are gone as far as operational remote viewing goes, and also.
+And you can do this with anyone. All of us are naturally gifted to one degree or another, some much, much more than others. What we did in the military unit was to take these new discoveries, these protocols, and that are trainable, and to train teams to do this very precisely and very rigid and very rigorous conditions, the same conditions that we train civilians here twenty a year in the Beverly Hills office to do, to become so consistent they can hold a target, a person, place, a thing, or an event in their mind, and preclude the inrush of imagination and personal analysis of the data. So we so the old altered states days are gone as far as operational remote viewing goes, and also.
 
 [00:22:22] Art Bell:  
 Wait wait wait. Was there the use of did you use any chemicals?

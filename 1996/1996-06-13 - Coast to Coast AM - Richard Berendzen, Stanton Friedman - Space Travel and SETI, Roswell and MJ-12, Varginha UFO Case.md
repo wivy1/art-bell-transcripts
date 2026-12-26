@@ -1073,7 +1073,7 @@ Actually, that's a that's a really a very good point, Jerry. And indeed, we inte
 Like like the comet that they just found. They didn't know where it came from, or comets that we know come by every 2,000 years or so. Why not hitch a ride on one of those? Because they go so far out into the solar system, and the data and stuff like that that it could retrieve while traveling and send back that data to Earth.
 
 [01:47:31] Richard Berendzen:  
-Well, that's an interesting idea. In other words, hitch a ride along on a long period comet. I think one of our problems on that, though, Jerry, is is just the orbital mechanics of achieving it. You have such a very short lead time. You don't know when the those long period comets are going to come. You have absolutely zero warning. You don't know that it's going to come two years and three days from now. The shorter period guys are all tabulated in books, and we really know their orbits really quite well. And in order for us to send a probe so that it could go into the right kind of trajectory and latch onto it or travel with it, we'd really have to plan that many many months in advance. And for example, the comet that came by just a few months ago, we had a lead time of all of about a month or so.
+Well, that's an interesting idea. In other words, hitch a ride along on a long period comet. I think one of our problems on that, though, Jerry, is is just the orbital mechanics of achieving it. You have such a very short lead time. You don't know when the those long period comets are going to come. You have absolutely zero warning. You don't know that it's going to come two years and three days from now. The shorter period guys are all tabulated in books, and we really know their orbits really quite well. And in order for us to send a probe so that it could go into the right kind of trajectory and latch onto it or travel with it, we'd really have to plan that many, many months in advance. And for example, the comet that came by just a few months ago, we had a lead time of all of about a month or so.
 
 [01:48:20] Art Bell:  
 By the way, surprise of the detection of X-rays being emitted by Hyakutake?
@@ -1483,7 +1483,7 @@ Yes, it is, and it's been underway for a while. I spoke with Linda Moulton Howe 
 Well, this stuff is no no doubt. This as opposed to the aluminum pieces, which is another matter entirely. This stuff is undoubtedly curiouser and curiouser. It's weird. It's strange. It's different. That doesn't yet make it extraterrestrial, but certainly puts it at center stage to say what in the world is this? In other words, nobody running to the junkyard could come up with this, as far as I know.
 
 [02:26:02] Art Bell:  
-All right. What what application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many many layers. Have you seen the electron scanning-
+All right. What what application can you imagine if you were to conjecture a bismuth magnesium layered substance? And there are many, many layers. Have you seen the electron scanning-
 
 [02:26:15] Stanton Friedman:  
 No.

@@ -89,7 +89,7 @@ Okay. I can see from some of what you've written that that may not be easy.
 Well, yeah. Go ahead.
 
 [00:17:17] Art Bell:  
-I am very very very interested in consciousness, and I wonder. I guess you have you feel that everything is connected, yes?
+I am very, very, very interested in consciousness, and I wonder. I guess you have you feel that everything is connected, yes?
 
 [00:17:31] Nassim Haramein:  
 Absolutely. I you know it's not just a feeling. It's a function of how things are. You can't really isolate anything from anything else. Gravitational field, electromagnetic field, and so on cannot be completely shielded, and so everything is kind of interacting with everything. And we have lots of evidence in quantum field theory and quantum theory, quantum mechanics-that's the case. That things are interacting at a level that's not necessarily obvious.
@@ -140,7 +140,7 @@ That's right, and so it's starting to become obvious, and really we're starting 
 Through what method? In other words, when we get a black hole, we know a sun collapses. But at the atomic level, what can possibly occur to create such a? Well, they're but they're powerful in what they allow, right?
 
 [00:23:31] Nassim Haramein:  
-Yeah, such an energetic event. Yeah, as a black hole. Right. That's a really really good question, Art. And you know, what to understand that we have to bring in something that's called the quantum vacuum fluctuations or the zero-point energy, as it's more popularly known. And it's it has to do that when you look at the very very fine level when you look at like the bases of space-time at the you know way below the atomic structure, way below the nucleus of an atom, like at the very very fine level. What we find is that it's not empty; that space is not empty at that scale. It's actually full of energy, and that energy may be the source of what's fueling these mini black holes that are that we end up experiencing as subatomic particles.
+Yeah, such an energetic event. Yeah, as a black hole. Right. That's a really really good question, Art. And you know, what to understand that we have to bring in something that's called the quantum vacuum fluctuations or the zero-point energy, as it's more popularly known. And it's it has to do that when you look at the very, very fine level when you look at like the bases of space-time at the you know way below the atomic structure, way below the nucleus of an atom, like at the very, very fine level. What we find is that it's not empty; that space is not empty at that scale. It's actually full of energy, and that energy may be the source of what's fueling these mini black holes that are that we end up experiencing as subatomic particles.
 
 [00:24:31] Art Bell:  
 Well, I've heard it's speculated that there are very small, relatively small black holes that one could even, for example, pass through the Earth, and we might not even know it. Is that possible?
@@ -1295,7 +1295,7 @@ The fascinating guest there tonight, and he mentioned CERN earlier, and I had go
 Well, you know, as I was saying earlier, actually, there is an outside possibility in the mathematics that that could occur, and that's what has created so much concern in some of the scientific community and the public. You know, absolutely, you know, more energy you're putting into those things, you know, there is a diminishing return as you get closer and closer to the speed of light, and you know there's more and more space-time variations that are occurring and it gets very complex and it demands a lot of energy. And at the end of the day-and there's other physicists that would agree with this-the whole concept of smashing particles together to figure out how they work may not be a completely valid concept and so it's really not clear that this is leading to something very practical and fundamental in our understanding of the universe.
 
 [02:16:29] Art Bell:  
-Nassim, I want to interject something. When we exploded the first atom bomb, I think there were many many scientists who thought, you know, when they press that button, there is going to be a chain reaction in the atmosphere, and we're all going to die. Now, I'm not saying that everybody thought that, but many many legitimate scientists thought that.
+Nassim, I want to interject something. When we exploded the first atom bomb, I think there were many, many scientists who thought, you know, when they press that button, there is going to be a chain reaction in the atmosphere, and we're all going to die. Now, I'm not saying that everybody thought that, but many, many legitimate scientists thought that.
 
 [02:16:55] Nassim Haramein:  
 Right.

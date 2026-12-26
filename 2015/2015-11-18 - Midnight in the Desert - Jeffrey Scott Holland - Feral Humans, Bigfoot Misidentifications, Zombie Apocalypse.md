@@ -2160,7 +2160,7 @@ I've watched a little bit of it. Why?
 Me and the wife play the zombies part on I don't know which one releases it. Which game it was, but we do. We have a blast, and they start off like Walking Dead zombies, like real slow, and then next thing you know, when you get up there, they're like World War Z zombies, and it's a blast. You get to pick all different guns and blow them up, but that's the extent of it. I don't.
 
 [02:11:28] Art Bell:  
-I don't know. I don't know. World War Z was actually a very very good movie in terms of the way the zombies were depicted and the CGI that was done in World War Z. It was excellent. It was frightening. It was very frightening, and I'm a little bit worried about that. You happen to catch that movie, Jeffrey?
+I don't know. I don't know. World War Z was actually a very, very good movie in terms of the way the zombies were depicted and the CGI that was done in World War Z. It was excellent. It was frightening. It was very frightening, and I'm a little bit worried about that. You happen to catch that movie, Jeffrey?
 
 [02:11:51] Jeffrey Scott Holland:  
 I did indeed. It's a great movie.

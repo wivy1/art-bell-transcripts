@@ -818,7 +818,7 @@ Corrupted people, and with direct links with organized crime groups in Russia.
 Oh, that's a very good answer, actually. Were you a member? I'm sure you were of the Communist Party, right? Yes. Now that Russia is supposedly has many reforms and is much freer. Well, that's what they say. That's what they know. It's even worse than it was when you defected, and now the mafia in Russia seems to control almost everything. So, as bad as it was when you defected, now I think it is even worse. Do you agree?
 
 [01:02:05] Stanislav Lunev:  
-I agree, Art, and you are right because I, in my memory, I return back from time to the mid of eighties, beginning of nineties, and I remember all our hopes for the future changes in Russia about some kind of reforms which could change Russian economy and change way of life for Russian people, but unfortunately nothing happened, and just now situation is becoming more and more difficult for Russian people, and actually much much more dangerous for the international community. Danger which is coming from Russian Federation government activity.
+I agree, Art, and you are right because I, in my memory, I return back from time to the mid of eighties, beginning of nineties, and I remember all our hopes for the future changes in Russia about some kind of reforms which could change Russian economy and change way of life for Russian people, but unfortunately nothing happened, and just now situation is becoming more and more difficult for Russian people, and actually much, much more dangerous for the international community. Danger which is coming from Russian Federation government activity.
 
 [01:03:03] Art Bell:  
 Stan, if you went back to Russia today, what would happen?
@@ -1541,7 +1541,7 @@ All right, good question, Stan. In this country,
 I know, I know.
 
 [02:24:52] Art Bell:  
-We have many many reports of objects that fly very quickly, very strangely, and people believe the government does not tell the truth about these things.
+We have many, many reports of objects that fly very quickly, very strangely, and people believe the government does not tell the truth about these things.
 
 [02:25:02] Stanislav Lunev:  
 Yes, and I remember Russian newspapers publications during last several weeks, and in all these publications, Russian specialists or people who pretend to be specialists, they are talking about that American military established contact with unknown flying objects with aliens came to our ears from another system, space system, and keeping them in very secret camp in Nevada or somewhere else.
@@ -1751,7 +1751,7 @@ But just ask me about Russian missiles are they directed against the United Stat
 That's right.
 
 [02:48:42] Stanislav Lunev:  
-Officially, they are not directed during last, I think, six years, but this is for general public, but for military professionals, it's well known that if computer of missile warhead head target sometimes when it doesn't matter when it go inside this computer to reprogram this computer and to restore the same targets, it's necessary to spend only one part of second. So they could not be directed now, or maybe when we spoke, they could be redirected to different targets many many times.
+Officially, they are not directed during last, I think, six years, but this is for general public, but for military professionals, it's well known that if computer of missile warhead head target sometimes when it doesn't matter when it go inside this computer to reprogram this computer and to restore the same targets, it's necessary to spend only one part of second. So they could not be directed now, or maybe when we spoke, they could be redirected to different targets many, many times.
 
 [02:49:32] Art Bell:  
 Would it be fair? Would it be fair to say that the Cold War is still going on?

@@ -648,7 +648,7 @@ Well, think about it. Right? Why did it tank? I mean, the financial stocks went 
 So you feel we should follow the Swedish model and?
 
 [01:27:19] Michael J. Panzner:  
-Yeah, I mean the problem is it should have been done earlier on. So they've thrown all this money at the problem so far, and that's essentially that money's gone. I mean, you know, some of it got paid out in bonuses, which got people very very upset. But you know, a lot of it went into a sinkhole. So there is a cost involved in biting the bullet, you know, in nationalizing and rationalizing the industry. But that's now going to be on top of all the stupid moves before this,
+Yeah, I mean the problem is it should have been done earlier on. So they've thrown all this money at the problem so far, and that's essentially that money's gone. I mean, you know, some of it got paid out in bonuses, which got people very, very upset. But you know, a lot of it went into a sinkhole. So there is a cost involved in biting the bullet, you know, in nationalizing and rationalizing the industry. But that's now going to be on top of all the stupid moves before this,
 
 [01:27:46] Art Bell:  
 Okay, in the Great Depression, one of the things that the great minds have complained about as a cause was the protectionism that occurred. And you know the stimulus is big; it's a lot of money, and there is in it a buy American provision. Now, I don't know what you'd call that, but it seems somewhat protectionist, frankly. And I was watching the Canadian Prime Minister and President Obama the other day, and that was mentioned. And I noticed the Canadian Prime Minister turned very sharply to President Obama when he was asked about the buy American provision in the stimulus. Now, is that the beginning of protectionism? Despite everybody saying we're not going to do it?
@@ -690,7 +690,7 @@ Well, you make a good point there, and in fact, that's been one of the points of
 Right, and you obviously think this is not going to be healed by the fourth quarter or something. That's going to go on for years.
 
 [01:32:50] Michael J. Panzner:  
-Yeah, maybe the fourth year, or instead of the fourth quarter, but the you know the you have all these other issues that are going on at the same time, and you have this sort of government printing press policy. I mean, it healed may be a very very relative term. Let's put it that way.
+Yeah, maybe the fourth year, or instead of the fourth quarter, but the you know the you have all these other issues that are going on at the same time, and you have this sort of government printing press policy. I mean, it healed may be a very, very relative term. Let's put it that way.
 
 [01:33:08] Art Bell:  
 Okay. Let me try this. We had the great crash this fall. Things sort of went sideways for a while, and it felt a little better as all the bailouts were issued out. And here in the last couple of weeks or so, it's begun to look awfully bleak again. So I guess my question is: In the Great Depression, there was a second great crash. Are we going to have a second great crash? And in your view, if so, how far down the line?

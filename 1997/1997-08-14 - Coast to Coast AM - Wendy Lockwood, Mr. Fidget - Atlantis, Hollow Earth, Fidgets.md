@@ -434,7 +434,7 @@ Wow, that's a lot to digest, Doctor. That's a lot to digest.
 I understand, but we don't have much time to digest it in. We need to learn all we can, and I feel very, I feel very anxious in a way about that with my students to try to teach them as much as I can without blowing their circuits.
 
 [00:33:42] Art Bell:  
-Well, I don't reject, I don't reject the notion that there have been civilizations and peoples here before us, and that many many could have come and gone. Continents certainly could have shifted. The world could have been a very different place. There could have been an Atlantis. I don't reject any of that, but the notion that the inner Earth is full of beings-
+Well, I don't reject, I don't reject the notion that there have been civilizations and peoples here before us, and that many, many could have come and gone. Continents certainly could have shifted. The world could have been a very different place. There could have been an Atlantis. I don't reject any of that, but the notion that the inner Earth is full of beings-
 
 [00:34:11] Wendy Lockwood:  
 Oh, yeah.
@@ -1028,7 +1028,7 @@ You do agree with that, doctor? She agrees.
 Okay. And my question is: Do you believe that there is only one form under the ground, and that the installation they work in is a robot warehouse? And listen off the air.
 
 [01:07:56] Wendy Lockwood:  
-No, there are multi forms down there. There are many many beings down there of different varied races, and those races vary far more than we here on the surface do in their appearance. They don't get along too well either. We get along just fine compared to them and the variations of our races. In fact, we look just alike compared to the differences they have. There are many, many, very, very extreme-looking races down there. There's someone that have several arms and several legs and.
+No, there are multi forms down there. There are many, many beings down there of different varied races, and those races vary far more than we here on the surface do in their appearance. They don't get along too well either. We get along just fine compared to them and the variations of our races. In fact, we look just alike compared to the differences they have. There are many, many, very, very extreme-looking races down there. There's someone that have several arms and several legs and.
 
 [01:08:26] Art Bell:  
 Really, all right, doctor. In the southwest, particularly in the Taos area, there has been a noted hum coming from the earth. A loud hum. It's bothered a lot of people. Actually, here in Nevada, I think I've told this story several times. But I had a very good friend over on the other side of the very valley that I live in here. It's called the Pyramid Valley, and he had he built a porch, and when he did, he sunk the pillars for the porch, you know, into the earth as support. And when he did that, every single day, day in and day out, night in and night out. Worst of all, there was a hum and a vibration that vibrated his whole home to the degree that he couldn't sleep. And actually, I watched it, so it was no joke. This guy tore this porch down.
@@ -2964,7 +2964,7 @@ Okay, that's a very basic fidget, right? Thank you, ma'am.
 That's the original.
 
 [02:32:09] Art Bell:  
-Right, but see what you sent me. These are far more complex than that. Now there may be a keyring here, but there are many many circles within and little spacers, and it's hard to describe really, frankly to the audience. I suppose we can get some pictures up.
+Right, but see what you sent me. These are far more complex than that. Now there may be a keyring here, but there are many, many circles within and little spacers, and it's hard to describe really, frankly to the audience. I suppose we can get some pictures up.
 
 [02:32:27] Mr. Fidget:  
 Yeah.

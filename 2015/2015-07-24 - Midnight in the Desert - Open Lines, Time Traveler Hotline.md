@@ -2076,7 +2076,7 @@ I think you may be talking about the Philadelphia Experiment.
 There you go. You got the nail right on the head there, son.
 
 [01:56:01] Art Bell:  
-Good, good, good, good. All right, well, listen, I truly appreciate your call. I do understand that seeds in time could be a very very important commodity right. If you need seeds, well, that means something pretty dire has occurred. Let's go to how about Ray? Ray, you're on the air on Skype. I hope.
+Good, good, good, good. All right, well, listen, I truly appreciate your call. I do understand that seeds in time could be a very, very important commodity right. If you need seeds, well, that means something pretty dire has occurred. Let's go to how about Ray? Ray, you're on the air on Skype. I hope.
 
 [01:56:29] Caller 21 (Ray):  
 Good morning, sir.

@@ -1018,10 +1018,10 @@ Down. Now the space shuttle has a life of about five years. After that, it's goi
 All right. You know, after you said that, I thought, Ed. Well, okay, if the space shuttle was forced down because of the intensity of a meteor shower or something like it, then what would happen to the International Space Station?
 
 [01:39:10] Edward A. Dames:  
-The same thing. It might come. It will come down not under control, as well as many many other satellites. What I'm saying is that we are looking at the beginning of the end of this particular cycle. This age is about to end, and we just happen to be alive during it. I've been saying this for years. Of course,
+The same thing. It might come. It will come down not under control, as well as many, many other satellites. What I'm saying is that we are looking at the beginning of the end of this particular cycle. This age is about to end, and we just happen to be alive during it. I've been saying this for years. Of course,
 
 [01:39:31] Art Bell:  
-I'm well aware of that. So there'll be some very large event of this sort with many many meteors entering the atmosphere.
+I'm well aware of that. So there'll be some very large event of this sort with many, many meteors entering the atmosphere.
 
 [01:39:41] Edward A. Dames:  
 Yeah, actually coming down to the deck, some of them. But more seriously, is that there's some type of an electromagnetic linkage between the sun and the earth that's created, and I don't understand it physically, and I'm not a geophysicist. And this may be something that's unprecedented as well. But that particular event, those series of events, allows what would normally be an M-class flare or something like that, or a low intensity X-class flare, to penetrate Earth's atmosphere and heat it up greatly.
@@ -1800,7 +1800,7 @@ But no connection to 2012. All right, caller.
 Another question about our moon. I'm not familiar with the exact writings, but it's said that Plato once wrote of a time before the moon. Is it possible, some crazy, some crazy way, that the moon is actually like the original Death Star? I've heard the moon landings were fake. That the moon was hollow, and a you know, some radio waves are bounced off of it. In your opinion, sir, do you see any connection with the moon as a base for graves, whatever?
 
 [02:37:38] Edward A. Dames:  
-There's a lot of things on the moon, on the surface of the moon. And over the last seven years or so, on this show, I've broached some of those things. In fact, there have there has been activity by at least sentient machines on the moon for very very very long periods of time. In fact, things that were there upwards of 1 million years ago and left have left their trash behind. I'm not talking about the U.S. space program either. I'm saying that there have been things on the moon for a long long time.
+There's a lot of things on the moon, on the surface of the moon. And over the last seven years or so, on this show, I've broached some of those things. In fact, there have there has been activity by at least sentient machines on the moon for very, very, very long periods of time. In fact, things that were there upwards of 1 million years ago and left have left their trash behind. I'm not talking about the U.S. space program either. I'm saying that there have been things on the moon for a long long time.
 
 [02:38:16] Art Bell:  
 If that's true, are we? Is our government very much aware of it? NASA aware of it? Has all this information been held from us, Ed?
@@ -2073,7 +2073,7 @@ Yeah, the quick question. A few years ago, me and some friends were playing with
 Well, already you've given us too much. Let's take up Ouija boards for a second, Ed. Most people view them as a portal to open, you know, doors that you might not want open. Do you view them that way? Is there something special about a Ouija board?
 
 [02:53:30] Edward A. Dames:  
-Oh yes, oh yes, they're very special. They replicate a pattern, and they imply an intent. And mind is very powerful. And that particular pattern is something that is very interesting. Allegorically speaking, it's like shining a bright searchlight up into a very very dark world where entities reside, and those entities you do not want coming down into your house.
+Oh yes, oh yes, they're very special. They replicate a pattern, and they imply an intent. And mind is very powerful. And that particular pattern is something that is very interesting. Allegorically speaking, it's like shining a bright searchlight up into a very, very dark world where entities reside, and those entities you do not want coming down into your house.
 
 [02:53:52] Art Bell:  
 All right, good enough. Totally negative. Listen, we're out of time. Show's over. I do want to give out your 800 number again for materials that you can buy at LearnRV. It's `learnrv.com` or toll free number 866-607-8439. Correct?

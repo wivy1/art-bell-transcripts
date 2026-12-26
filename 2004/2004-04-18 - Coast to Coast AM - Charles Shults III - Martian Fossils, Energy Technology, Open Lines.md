@@ -47,7 +47,7 @@ Well, it's because throughout my life I've always been fascinated by space and s
 Mm-hmm. While we're on that subject, since you have studied Mars, what is it that you believe? There's a million theories out there, you know, that perhaps Mars was had a close brush by with some other large planetary body that stripped its atmosphere. There's exploding planet theories. There's all kinds of things out there about what happened to Mars. What do you think happened?
 
 [00:07:50] Charles Shults III:  
-Well, actually, it's much much simpler than that. Mars and the Earth, as well as all the planets, were formed from the same material at the same time, and the only difference is their distance from the sun. Mars is a much smaller world than the Earth, and because of its weaker gravity, it cannot hold onto an atmosphere as well. But it also had another blow dealt to it, and that was that while Earth has a very large core and can drive volcanoes for billions of years, Mars has a very small core, and its volcanoes burned out, and so it can't replenish its atmosphere as well.
+Well, actually, it's much, much simpler than that. Mars and the Earth, as well as all the planets, were formed from the same material at the same time, and the only difference is their distance from the sun. Mars is a much smaller world than the Earth, and because of its weaker gravity, it cannot hold onto an atmosphere as well. But it also had another blow dealt to it, and that was that while Earth has a very large core and can drive volcanoes for billions of years, Mars has a very small core, and its volcanoes burned out, and so it can't replenish its atmosphere as well.
 
 [00:08:21] Art Bell:  
 That's dependent on volcanic action. Right.

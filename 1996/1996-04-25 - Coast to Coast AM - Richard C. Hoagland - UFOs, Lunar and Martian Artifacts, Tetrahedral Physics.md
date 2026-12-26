@@ -1097,7 +1097,7 @@ I mean, AC will work at any frequency. What Tesla did was to leave us a clue. Se
 Oh yes.
 
 [01:19:23] Richard C. Hoagland:  
-When he tried unsuccessfully to get Morgan to fund a global free power system, Where do you think that energy was going to come from? When you look at some of Tesla's old books, which we did many many weeks ago, and the reason we were looking at them is because of the tethered satellite experiment. You'll find that the plans for his you know free energy global generator
+When he tried unsuccessfully to get Morgan to fund a global free power system, Where do you think that energy was going to come from? When you look at some of Tesla's old books, which we did many, many weeks ago, and the reason we were looking at them is because of the tethered satellite experiment. You'll find that the plans for his you know free energy global generator
 
 [01:19:52] Art Bell:  
 Yes

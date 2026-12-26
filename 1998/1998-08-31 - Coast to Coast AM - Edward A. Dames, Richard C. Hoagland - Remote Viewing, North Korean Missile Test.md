@@ -56,7 +56,7 @@ Technically, remote viewing is direct knowledge. So when our outlook for the fut
 So there's no easy way to lay this out. What you believe is going to occur, based on what you've seen, is that the United States government, in effect, is going to default. Is that right?
 
 [00:05:52] Ed Dames:  
-That's correct. It's the second unthinkable in terms of the of financial information. The first one being the economic collapse that people thought was a very laughable thing because of the robust U.S. economy, blah blah blah. Nevertheless, it's right there in front of us when we look at it, and as in terms of technical remote viewing, there it is. We take what we get. The second unthinkable is what I wanted is the warning that I wanted to issue to your listeners, and that is that many many people are running to the perceived haven, the shelter of these long-term U.S. government securities,
+That's correct. It's the second unthinkable in terms of the of financial information. The first one being the economic collapse that people thought was a very laughable thing because of the robust U.S. economy, blah blah blah. Nevertheless, it's right there in front of us when we look at it, and as in terms of technical remote viewing, there it is. We take what we get. The second unthinkable is what I wanted is the warning that I wanted to issue to your listeners, and that is that many, many people are running to the perceived haven, the shelter of these long-term U.S. government securities,
 
 [00:06:31] Art Bell:  
 Bonds.

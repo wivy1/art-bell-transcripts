@@ -2573,7 +2573,7 @@ Okay, great.
 Well, two things with that. One, I first of all, I buy it just because I know enough about him and his past and his family's past that he's kind of the guy that I would believe for that kind of thing. I think with his sort of Skull and Bones kind of history and his CIA involvements, questions about you know the Kennedy assassination, he's not a very squeaky clean guy.
 
 [02:12:13] Art Bell:  
-He ran the CIA and then he was our president. So if anybody would know, he would know. Now this could either be a vicious internet rumor, very very widely reported, one in which the mainstream press decided they would give him a break and not report it, in which case we'll find out about it much later, or it could be just bunk. You know who knows?
+He ran the CIA and then he was our president. So if anybody would know, he would know. Now this could either be a vicious internet rumor, very, very widely reported, one in which the mainstream press decided they would give him a break and not report it, in which case we'll find out about it much later, or it could be just bunk. You know who knows?
 
 [02:12:37] Caller 31 (Michelle):  
 I think it doesn't matter to the mainstream press because who cares about Jeb Bush right now? Is their thoughts? I mean they're all focused on Trump, right?

@@ -790,7 +790,7 @@ And I
 Take the time to look into them when you're not busy.
 
 [01:03:48] Art Bell:  
-Thank you very very much for the call. When I'm not busy, goodness, when is that? When you do a radio program, you're pretty busy a lot of the time. Going outside the country, I think to Ireland. Hello there.
+Thank you very, very much for the call. When I'm not busy, goodness, when is that? When you do a radio program, you're pretty busy a lot of the time. Going outside the country, I think to Ireland. Hello there.
 
 [01:04:05] Caller 9 (Liam):  
 My name's Liam, I'm calling from Cork, Ireland. Correct.
@@ -955,7 +955,7 @@ Actually, yes, they are. Sorry, as soon as you want to make a call, they want to
 I bet it was. What would you, if you had to guess about what it, what was that? An entity, a ghost, a shadow person?
 
 [01:11:11] Caller 10 (Michelle):  
-It had solid form. It was there. I don't think it was a ghost. Somehow, I don't think it was a shadow person. To this day, I don't know what it was. And I'll tell you another experience is when I was in my early 20s. I was living in the city in Sydney with my boyfriend, and I woke up one morning, went and had a shower, and I found a whole lot of squiggles, like somebody had been drawing with red Texta or red pen on my stomach. Now I'm a black girl, and so but it was very very bright.
+It had solid form. It was there. I don't think it was a ghost. Somehow, I don't think it was a shadow person. To this day, I don't know what it was. And I'll tell you another experience is when I was in my early 20s. I was living in the city in Sydney with my boyfriend, and I woke up one morning, went and had a shower, and I found a whole lot of squiggles, like somebody had been drawing with red Texta or red pen on my stomach. Now I'm a black girl, and so but it was very, very bright.
 
 [01:11:54] Art Bell:  
 Wow.
@@ -1577,7 +1577,7 @@ Right?
 Then local communities could set up their own downlink and an internet service provider amongst themselves, like a rural electrical co-op, and then you could have a Ku-band downlink that could feed your shows, so you don't have to have huge bandwidth at your end.
 
 [01:45:24] Art Bell:  
-All right, buddy, I've got to go. I'm at break. Thank you very very much. Thanks. Bye. Take care. He's right, and I'm right too. We'll talk about bandwidth. It's not really so bad for this show.
+All right, buddy, I've got to go. I'm at break. Thank you very, very much. Thanks. Bye. Take care. He's right, and I'm right too. We'll talk about bandwidth. It's not really so bad for this show.
 
 [01:47:18] Ross Mitchell (recording):  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.

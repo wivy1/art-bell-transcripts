@@ -1427,7 +1427,7 @@ Well, I wouldn't know for sure, but I mean, we know the main things that he did.
 All right, okay,
 
 [02:15:37] Caller 18 (Bob):  
-I'll get I'll get him all the way. Okay, the second thing about the alien things, you know, that's really really intriguing.
+I'll get I'll get him all the way. Okay, the second thing about the alien things, you know, that's really, really intriguing.
 
 [02:15:45] Art Bell:  
 Yes.

@@ -66,7 +66,7 @@ The issue in front of me is the bad news out of Iraq again, and unfortunately, t
 Do you have any suppressed good news from Iraq you can tell us about?
 
 [00:19:06] Caller 2 (Pablo):  
-Well, I will tell you a piece of good news. I met with a radio host from KFI up in Los Angeles out today, and Captain Dye is the military guy up there, and he's been very very instrumental in analyzing the situation that we have in Iraq and how we are changing our tactics right now to make sure that we win this particular battle because it's so central to the overall war on terror. And if I might add, parenthetically, on the good side, the good news out of Pahrump, Nevada, is Art Bell is there with his wife and developing child, and I am just ecstatic to hear this news.
+Well, I will tell you a piece of good news. I met with a radio host from KFI up in Los Angeles out today, and Captain Dye is the military guy up there, and he's been very, very instrumental in analyzing the situation that we have in Iraq and how we are changing our tactics right now to make sure that we win this particular battle because it's so central to the overall war on terror. And if I might add, parenthetically, on the good side, the good news out of Pahrump, Nevada, is Art Bell is there with his wife and developing child, and I am just ecstatic to hear this news.
 
 [00:19:49] Art Bell:  
 Well, I'm ecstatic to be here, my friend. But here's what I'll say: I'll say that I still haven't heard any. Unless I were to hear what the new tactics are going to be, I'm not convinced there's any good news out of Iraq. I'll make a little up. Maybe it's not made up. We're killing terrorists over there, and the terrorists we kill in Iraq, we might not have to kill in New York City or Boston or Los Angeles or somewhere else.
@@ -1406,7 +1406,7 @@ Just fine.
 I wanted to make just a couple quick comments. Back, I'm a ham radio operator, and back in over the mid 1970s, I got a letter published in QST suggesting that one of the first letters I saw suggesting the use of amateurs for SETI work, listening and possibly transmitting, and I got a little static from it from some of the local hams. Some of us thought it was ridiculous, and a few other various comments. Now, beyond that, one of the questions I would have: We always talk about as far as people detecting our signals from broadcasting stations and so forth as being something that would alert other civilizations that we're, you know, we're here. And I would think if we had the capability of listening on the same frequencies which we use for broadcasting and for high frequency communications and so forth, we would have a much better chance of actually picking up signals rather than listening just up near the hydrogen frequency, and unfortunately we can't do that from the surface of the Earth because we were jamming our own signals.
 
 [02:07:38] Art Bell:  
-That's a very very interesting point.
+That's a very, very interesting point.
 
 [02:07:40] Caller 13 (Jim):  
 What would be -
@@ -1559,7 +1559,7 @@ But that does tell us that there's something out there that's unexplained. That 
 Yeah.
 
 [02:20:33] Art Bell:  
-Many many are talking about multiple universes, and the time to communicate from one universe to the other may not be measured in light years.
+Many, many are talking about multiple universes, and the time to communicate from one universe to the other may not be measured in light years.
 
 [02:20:41] Seth Shostak:  
 Well, you know, as far as we know, communicating from one universe-it's almost by definition communicating.

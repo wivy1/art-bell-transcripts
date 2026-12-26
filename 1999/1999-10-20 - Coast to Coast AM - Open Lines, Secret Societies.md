@@ -3119,7 +3119,7 @@ Exactly. Now you've heard of, or we used to watch Shogun and all these masters o
 Yes.
 
 [02:16:04] Caller 22:  
-Okay, that's been around for many many many millennia. Those are that that those are some of the things that they do teach to protect the knowledge. That's for sure, spiritual and physical. Being able to magically be in one place fighting and then move to another ability.
+Okay, that's been around for many, many, many millennia. Those are that that those are some of the things that they do teach to protect the knowledge. That's for sure, spiritual and physical. Being able to magically be in one place fighting and then move to another ability.
 
 [02:16:22] Art Bell:  
 All right, listen, I am at the bottom of the hour. Can you hold on?

@@ -2819,7 +2819,7 @@ Sure.
 Anyone you ever interviewed, you know, as a guest, have they ever like vanished or died mysteriously?
 
 [02:43:02] Art Bell:  
-Oh yes, I yes indeed, sure. Father Malachi Martin would be an example, but I could go back, and Colonel Corso would be an example. I could go back and name many many guests that I have interviewed that are no longer with us. Some who died quite naturally, and some who died with some suspicion hanging over the whole thing. West of the Rockies, you're on the air. Hello. Hello. Yeah. Yes, sir. You're on the air. You're on the air.
+Oh yes, I yes indeed, sure. Father Malachi Martin would be an example, but I could go back, and Colonel Corso would be an example. I could go back and name many, many guests that I have interviewed that are no longer with us. Some who died quite naturally, and some who died with some suspicion hanging over the whole thing. West of the Rockies, you're on the air. Hello. Hello. Yeah. Yes, sir. You're on the air. You're on the air.
 
 [02:43:32] Caller 36:  
 Good morning.

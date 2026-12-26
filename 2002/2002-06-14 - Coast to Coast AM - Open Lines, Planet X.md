@@ -1142,7 +1142,7 @@ There's no question in my mind.
 Well, okay, then I have a question for you. Then would you be a slave or a slave owner?
 
 [01:18:32] Caller 16:  
-I believe that that once this event occurs, which I for many many years referred to as the fall, that once this does happen, that men like myself will gather people to them, and they'll kind of sweep across, and there's no one that will really be able to, in the long run, stay outside of any faction, because the people that don't want to fight will be slaughtered by people not saying the like you. And
+I believe that that once this event occurs, which I for many, many years referred to as the fall, that once this does happen, that men like myself will gather people to them, and they'll kind of sweep across, and there's no one that will really be able to, in the long run, stay outside of any faction, because the people that don't want to fight will be slaughtered by people not saying the like you. And
 
 [01:19:00] Art Bell:  
 Let's let's be frank here. You would be, if I'm if I heard you correctly, and I believe I did. You would be a warlord.

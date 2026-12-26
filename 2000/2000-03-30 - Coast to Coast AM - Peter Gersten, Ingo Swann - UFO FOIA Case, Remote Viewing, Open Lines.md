@@ -2426,7 +2426,7 @@ That's a common thing.
 Is it now?
 
 [02:52:11] Caller 4:  
-I've done it many many times myself.
+I've done it many, many times myself.
 
 [02:52:13] Art Bell:  
 Why?

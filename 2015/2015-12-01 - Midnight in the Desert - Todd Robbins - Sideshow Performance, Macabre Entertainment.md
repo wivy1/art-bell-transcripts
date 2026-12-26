@@ -1028,7 +1028,7 @@ Yeah, yeah, and I, you know, with there's darkness in us all, and if you acknowl
 Are you fairly sure that that's the effect that it has? That it doesn't cause people to, I don't know, go off the deep end. We live in a pretty weird society these days. I wonder how many people watch something like that and then emulate.
 
 [01:30:44] Todd Robbins:  
-Well, I don't think that's the case. When you look in the profile of people who are doing dark things, there's usually a great deal of repression there. There's a great deal of you know sitting on top of all this and feeling that you know the world has wronged them, and so therefore they grab a gun and go off and do something very very dark and awful to their fellow man.
+Well, I don't think that's the case. When you look in the profile of people who are doing dark things, there's usually a great deal of repression there. There's a great deal of you know sitting on top of all this and feeling that you know the world has wronged them, and so therefore they grab a gun and go off and do something very, very dark and awful to their fellow man.
 
 [01:31:09] Art Bell:  
 They do.
@@ -1463,7 +1463,7 @@ Welcome to the program.
 I'm really enjoying the show, and Mr. Robbins, I wanted to know. You know, I freak out just swallowing a fish bone, and here you are chewing all these glass bits and whatnot. What happens to your tongue when you're eating? I mean, you know, when we eat, the tongue kind of like mingles with the food and stuff like that, and I just can't wrap my mind around all those bits. How do you not get it shredded?
 
 [01:58:22] Todd Robbins:  
-Well, it you know that's the great thing about it is it's the tongue is very very rubbery and one little piece of glass can actually get lodged. But the irony of it is that when you have a big pile of glass on your tongue, it kind of holds together in such a way that it doesn't cut up the surface there because there is enough give to it. And then when I drink the water, I wash it all down, and it all flushes very quickly. And so that causes there's no real problem there.
+Well, it you know that's the great thing about it is it's the tongue is very, very rubbery and one little piece of glass can actually get lodged. But the irony of it is that when you have a big pile of glass on your tongue, it kind of holds together in such a way that it doesn't cut up the surface there because there is enough give to it. And then when I drink the water, I wash it all down, and it all flushes very quickly. And so that causes there's no real problem there.
 
 [01:58:59] Caller 6 (Nisa):  
 Wow! I'll never see the tongue the same again. Amazing!

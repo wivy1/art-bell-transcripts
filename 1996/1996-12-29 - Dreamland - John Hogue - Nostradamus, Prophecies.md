@@ -286,7 +286,7 @@ Yes.
 All right, and that's a beautiful thing. It can be.
 
 [00:43:53] Art Bell:  
-All right. Well, I have many many people who would like to talk to you. So let us begin to go to the phones and see what's out there. How's that?
+All right. Well, I have many, many people who would like to talk to you. So let us begin to go to the phones and see what's out there. How's that?
 
 [00:44:00] John Hogue:  
 Okay.

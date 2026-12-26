@@ -2927,7 +2927,7 @@ I couldn't. I really couldn't.
 I mean, finally integrating with the UFO itself, then wobbling and you know, it sounds wild, but 14 witnesses.
 
 [02:56:33] Caller 22:  
-Oh, oh, I wouldn't even begin to dispute it. I mean, I was really really young and I had a job. I used to ride my bicycle in the morning out to a farm and milk a couple of cows by hand, and then ride home.
+Oh, oh, I wouldn't even begin to dispute it. I mean, I was really, really young and I had a job. I used to ride my bicycle in the morning out to a farm and milk a couple of cows by hand, and then ride home.
 
 [02:56:46] Art Bell:  
 Right

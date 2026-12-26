@@ -2192,7 +2192,7 @@ Oh, I see. I see.
 Yeah.
 
 [01:50:43] Art Bell:  
-God, it's so incredible. I suppose other methods of power would be much much quieter. You mentioned the fuel cell, for example.
+God, it's so incredible. I suppose other methods of power would be much, much quieter. You mentioned the fuel cell, for example.
 
 [01:50:57] James Cox:  
 Yes, we
@@ -2447,7 +2447,7 @@ You vector it off from the vertical, and it will produce a lateral horizontal th
 Right. Okay. So, so obviously, when it's refined more, then will work more like similar to like a Harrier jump jet,
 
 [02:03:48] James Cox:  
-Pretty much, but with a much much better performance. Wow! The thing that produces the 50 pounds of lift per horsepower.
+Pretty much, but with a much, much better performance. Wow! The thing that produces the 50 pounds of lift per horsepower.
 
 [02:03:56] Caller 1 (Ross):  
 Oh, that's incredible!

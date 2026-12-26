@@ -2792,7 +2792,7 @@ Ah, it's a container relic, pretty much so. Another question I had, and I know t
 We've got the idea. So you'd end up hanging out somewhere.
 
 [03:06:51] Caller 13:  
-Right. One hour of time to go back and out one hour in time. You'd also have to travel many many miles on a very difficult to calculate path. I would think.
+Right. One hour of time to go back and out one hour in time. You'd also have to travel many, many miles on a very difficult to calculate path. I would think.
 
 [03:07:03] Art Bell:  
 Doctor,

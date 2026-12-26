@@ -2318,7 +2318,7 @@ And at first, it was I am the eternal skeptic, and I'm going like, Oh, really? O
 Except there was no choice, and I, you know, I keep saying the same thing, but there was no choice because this thing followed her. It wasn't in the house. It was after her, after mother-in-law. So, there was no choice. It followed them no matter where they would go. Even if they went out for the night, it followed them. So, imagine the horror of that. I for six years, I can't even imagine. You know, this is a freaky story, and I don't get scared easily. Tonight, I don't know why, Debbie, but this scared me.
 
 [02:17:39] Deborah Moffitt:  
-Yeah, you know what, Mr. Entity was a very very evil entity. It was he was evil.
+Yeah, you know what, Mr. Entity was a very, very evil entity. It was he was evil.
 
 [02:17:46] Art Bell:  
 Yeah, well, it wanted to kill.
@@ -2483,7 +2483,7 @@ All right, very quickly in Islam, Iblis is a jinn who refused to bow for Adam. D
 Yes, that is what this is.
 
 [02:23:37] Art Bell:  
-Okay, all right. Well, thank you very very much for the call.
+Okay, all right. Well, thank you very, very much for the call.
 
 [02:23:40] Deborah Moffitt:  
 That's fascinating.

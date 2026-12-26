@@ -2970,7 +2970,7 @@ Oh yes.
 Well,
 
 [03:20:18] Art Bell:  
-Many many have talked of the Anunnaki. Are you talking about Sitchin?
+Many, many have talked of the Anunnaki. Are you talking about Sitchin?
 
 [03:20:25] Caller 29:  
 I'm not sure which guest it was. I remember he said it was ancient Syrian writing.

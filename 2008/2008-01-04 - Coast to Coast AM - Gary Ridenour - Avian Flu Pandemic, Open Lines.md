@@ -521,7 +521,7 @@ It is.
 I'm a big cat lover. We spoke about cats over the years, and Dolly is just very adorable. Adorable.
 
 [00:38:24] Art Bell:  
-She is adorable. Thank you very very much. I'm going to try and squeeze one more in east of the Rockies. You're on the air.
+She is adorable. Thank you very, very much. I'm going to try and squeeze one more in east of the Rockies. You're on the air.
 
 [00:38:31] Caller 15:  
 Hey, Art, has anyone ever thought that Jesus' mother Mary may have been abducted?
@@ -548,7 +548,7 @@ You're welcome.
 That's how all this began. I wonder if it's possible to start by actually having you describe what a virus is. I mean, most people know virus causes a cold, virus causes the flu, and what's a virus?
 
 [00:42:15] Gary C. Ridenour:  
-Well, actually, there are about 80 families of viruses, and twenty families of the virus family infect human beings, and they're classified as viral A, B, and C. A is the bad one. B is a little bit, and not so bad. C has never infected humans. They're about. You could probably line up thirty million viruses to one inch, that's really how small they are. They're about 100 nanometers in diameter, which is a millionth of a millimeter. And they're they come in rods and crystals and helices and polyhedrons and filaments and spears. And the spherical one is the most common for human beings. The problem is is that they're very very special because they're very small. They may be considered the most advanced parasite in the world because they have no locomotion, they have no metabolism, they do not have to go out and find food. The only thing they do is infect and replicate and go out and infect and replicate again. So it's basically they're the ideal parasite.
+Well, actually, there are about 80 families of viruses, and twenty families of the virus family infect human beings, and they're classified as viral A, B, and C. A is the bad one. B is a little bit, and not so bad. C has never infected humans. They're about. You could probably line up thirty million viruses to one inch, that's really how small they are. They're about 100 nanometers in diameter, which is a millionth of a millimeter. And they're they come in rods and crystals and helices and polyhedrons and filaments and spears. And the spherical one is the most common for human beings. The problem is is that they're very, very special because they're very small. They may be considered the most advanced parasite in the world because they have no locomotion, they have no metabolism, they do not have to go out and find food. The only thing they do is infect and replicate and go out and infect and replicate again. So it's basically they're the ideal parasite.
 
 [00:43:30] Art Bell:  
 Okay, we've got this horrible thing in front of us. I'll tell you what. Before I even get to that, is there a difference that you can describe between, say, the common flu, the rhinovirus, and this horrid virus we're going to talk about tonight? Is there a difference that one could actually talk about?
@@ -998,7 +998,7 @@ Yeah, by sneezing and coughing, and because it's in the lungs, and people sneeze
 Why is this bird flu so likely to become airborne, which is, of course, so awful and accounted for the 1918 a pandemic, as opposed to through bodily fluids, for example?
 
 [01:26:22] Gary C. Ridenour:  
-Well, this virus, because it's got such a massive infection in the lungs, the human lungs. If you take them out and open them up and lay them out, they'll they will fill a tennis court, and so that's an awful lot of surface area. So that virus is in there, and when you start to cough, it's going to be coming out of those lungs. And it's a very very small virus, so it spreads well. People sneeze. Some people can get up to 150 200 mile an hour's on 200 mile an hour sneeze.
+Well, this virus, because it's got such a massive infection in the lungs, the human lungs. If you take them out and open them up and lay them out, they'll they will fill a tennis court, and so that's an awful lot of surface area. So that virus is in there, and when you start to cough, it's going to be coming out of those lungs. And it's a very, very small virus, so it spreads well. People sneeze. Some people can get up to 150 200 mile an hour's on 200 mile an hour sneeze.
 
 [01:26:56] Art Bell:  
 Wow!
@@ -1010,7 +1010,7 @@ And can actually blow a virus 10 or 15 feet.
 Yes, but again, there is a difference between. If you look at AIDS, for example, I believe it is well generally known. It is only spread by bodily fluids, intravenous drug users, that sort of thing. But bodily fluids, right?
 
 [01:27:15] Gary C. Ridenour:  
-It is because the virus has a very very tight temperature range. Okay, it can only stay very close to ninety eight point six degrees. So if I had AIDS and I licked a glass and handed it to someone else before it got to them, the temperature would already been dropping. The virus would be dead. But when it was transmitted from inside of a human to the inside of another human being, the temperature drop never occurred.
+It is because the virus has a very, very tight temperature range. Okay, it can only stay very close to ninety eight point six degrees. So if I had AIDS and I licked a glass and handed it to someone else before it got to them, the temperature would already been dropping. The virus would be dead. But when it was transmitted from inside of a human to the inside of another human being, the temperature drop never occurred.
 
 [01:27:46] Art Bell:  
 Okay. Okay. So what about a sneeze, for example? And this particular bird flu, or maybe we ought to talk about the 1918 variety. I'm sure they've done lots of testing on that. How long does it live?

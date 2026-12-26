@@ -442,7 +442,7 @@ However, for individuals that are balanced,
 Yes,
 
 [00:42:16] Edward A. Dames:  
-They can perceive many many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
+They can perceive many, many things, including turning this light on to the very deepest, darkest, scariest aspect of all their own mind. And if they have the courage to look, they can achieve a great leap in spirituality if they choose. But to get back to the subject at hand, I have noticed on the part of my seniors, including a major general, a two star general, and a very high intelligence executive. That remote viewing; these techniques became replacements for religion.
 
 [00:42:54] Edward A. Dames:  
 These were in the; these were people who were in their fifties and sixties, who essentially were men without gods.

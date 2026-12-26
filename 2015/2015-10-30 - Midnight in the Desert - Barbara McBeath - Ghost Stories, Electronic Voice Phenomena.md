@@ -674,7 +674,7 @@ The show, the drowning, I believe.
 Yes, sir. Yes, that's what it was, and that freaked me out. That was that's why I remember it.
 
 [00:46:45] Art Bell:  
-Okay. All right. Thank you very very much for your story. This, of course, is Dead Air. What's going to happen tonight? Well, I don't really know, frankly. Does fear excite you?
+Okay. All right. Thank you very, very much for your story. This, of course, is Dead Air. What's going to happen tonight? Well, I don't really know, frankly. Does fear excite you?
 
 [00:47:00] Ross Mitchell (recording):  
 Welcome to Dead Air. Worldwide on the internet, this is Midnight in the Desert with your host Art Bell. To call the show resolutely dial 1-952-CALL-ART. That's 1-952-225-5278.
@@ -2408,7 +2408,7 @@ Company A, real proud.
 Company A.
 
 [02:25:52] Art Bell:  
-Wow. Wow, that's a real wow. So, and also very clear. So, this is a military man, very very proud of Company A. One more time.
+Wow. Wow, that's a real wow. So, and also very clear. So, this is a military man, very, very proud of Company A. One more time.
 
 [02:26:06] Roger McBeath (recording):  
 Company A, real proud.

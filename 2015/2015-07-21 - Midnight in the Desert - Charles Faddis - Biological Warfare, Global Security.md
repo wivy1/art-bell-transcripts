@@ -236,7 +236,7 @@ I don't think any of this matters. I, you know, he could do flips and flops, and
 Yeah, that's a good point. Well, I would love to. I would love to listen to you interview him. Maybe you could. Maybe we could arrange a Trump Hillary debate on Midnight in the Desert.
 
 [00:23:37] Art Bell:  
-I'll get right on that. Thank you very very much. All the way from Honolulu, and let's try Lakeland, Florida. You're on the air. Lakeland, Florida. Yes, now is your chance.
+I'll get right on that. Thank you very, very much. All the way from Honolulu, and let's try Lakeland, Florida. You're on the air. Lakeland, Florida. Yes, now is your chance.
 
 [00:23:52] Caller 4:  
 Hey, Art, how you doing?
@@ -452,7 +452,7 @@ No, we never reported to Washington that we had found weapons of mass destructio
 That's okay. Gather your thoughts and go. No, that's
 
 [00:50:38] Charles Faddis:  
-I mean I was going to amplify, but quite frankly that that's plenty clear. We did not. We did. We most certainly did not. And I can remember my deputy and I sitting there, many many many months into that adventure, looking at each other and saying, you know, they keep talking about this stuff, and were talking about it before we ever got here, but there was nobody here then, and we haven't picked up any sources since we got here, and we are not telling them that. So where's this intelligence coming from?
+I mean I was going to amplify, but quite frankly that that's plenty clear. We did not. We did. We most certainly did not. And I can remember my deputy and I sitting there, many, many, many months into that adventure, looking at each other and saying, you know, they keep talking about this stuff, and were talking about it before we ever got here, but there was nobody here then, and we haven't picked up any sources since we got here, and we are not telling them that. So where's this intelligence coming from?
 
 [00:51:14] Art Bell:  
 Must have been a real puzzle for you.
@@ -1025,7 +1025,7 @@ It seems like you just asked the question I was going to. I'm sorry. That's all 
 It really would. There you go. So I'm sorry I asked your question, but the caller's right. The electrical grid is part of that, right?
 
 [01:59:45] Charles Faddis:  
-Absolutely. Yeah, we didn't talk specifically about that, but absolutely vulnerable to everything that we talked about. Also vulnerable just to plain old physical sabotage. I mean, it's you know, most of the grid is not hardened in any way. The transformers and the transmission lines and everything else in the world are out there with effectively no security whatsoever. What's what makes it even worse is if you're talking about big substations with very large transformers, a lot of those transformers are not made in the United States anymore. And typically, if you order them, we're talking like 18 months delivery time to replace them. So you take out a component like that, you're not just talking about it's going to be a day or two until they truck in a new one, unless they happen to have stockpiled spares. You're potentially talking about causing problems that will persist for a very very long time.
+Absolutely. Yeah, we didn't talk specifically about that, but absolutely vulnerable to everything that we talked about. Also vulnerable just to plain old physical sabotage. I mean, it's you know, most of the grid is not hardened in any way. The transformers and the transmission lines and everything else in the world are out there with effectively no security whatsoever. What's what makes it even worse is if you're talking about big substations with very large transformers, a lot of those transformers are not made in the United States anymore. And typically, if you order them, we're talking like 18 months delivery time to replace them. So you take out a component like that, you're not just talking about it's going to be a day or two until they truck in a new one, unless they happen to have stockpiled spares. You're potentially talking about causing problems that will persist for a very, very long time.
 
 [02:00:42] Art Bell:  
 Dangerous world, isn't it?

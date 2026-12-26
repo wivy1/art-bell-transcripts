@@ -1152,7 +1152,7 @@ Yeah. Yeah. Well. Well, when I have done my best, not just this time, but in oth
 Now I want to ask a question. How does what you just described, pretty horrible, by the way, construct what we saw in this video?
 
 [01:19:58] Edward A. Dames:  
-That oh, they get it. They're extremely technologically advanced. Are extremely technologically advanced, and I mean I think horrible is anthropocentric. What they probably feel the same way about the way we look. But anyway, very very very technological.
+That oh, they get it. They're extremely technologically advanced. Are extremely technologically advanced, and I mean I think horrible is anthropocentric. What they probably feel the same way about the way we look. But anyway, very, very, very technological.
 
 [01:20:15] Art Bell:  
 We're not flying around their planet; they're flying around ours.
@@ -1380,7 +1380,7 @@ I'd say at the most.
 At the most, that's very close in. All right, black mold.
 
 [01:32:29] Edward A. Dames:  
-This is a big one because it's happening now, and it's a. I want to alert people to this. It's very very important because of all the hurricanes and the water problems in the eastern seaboard and the Gulf Coast. This black mold problem isn't just a problem; it's deadly. There's so much mycotoxins that are being produced from this black mold, and that's the byproduct of the growth that it is going to cause death. And I'm using the D word this time. People are going to die because of this,
+This is a big one because it's happening now, and it's a. I want to alert people to this. It's very, very important because of all the hurricanes and the water problems in the eastern seaboard and the Gulf Coast. This black mold problem isn't just a problem; it's deadly. There's so much mycotoxins that are being produced from this black mold, and that's the byproduct of the growth that it is going to cause death. And I'm using the D word this time. People are going to die because of this,
 
 [01:33:01] Art Bell:  
 And it will begin in the areas that were hit by the hurricanes.

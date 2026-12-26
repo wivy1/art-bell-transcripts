@@ -702,7 +702,7 @@ I can convince you, but it takes time, Art. You know.
 Well, have at it. This is long form talk radio. Do your best.
 
 [01:29:10] Maurice Cotterell:  
-Well, my these people are very very clever. They had progressed beyond radio. They left everything behind in pictures because a picture is worth a thousand words.
+Well, my these people are very, very clever. They had progressed beyond radio. They left everything behind in pictures because a picture is worth a thousand words.
 
 [01:29:19] Art Bell:  
 Yes, now unfortunately we're on the radio.

@@ -209,7 +209,7 @@ We, we. I don't know that we have it for this week. See, this is like when a gir
 You can do. You can do that because believe me, I've got a website that would be jumping all around right now if you were sending that to the website.
 
 [00:32:48] Jimmy Chunga:  
-Absolutely. I have. Well, we have the GIS have video, visual evidence, data of light orbs, light anomalies, whatever you want to call them. Everybody calls them. It's all the same thing. Everybody has different names for them. Flying into maglights to turn maglights on and off. We have them flying in and out of digital recorders at the same time. EVPs are recorded. We have them floating into the spirit boxes. You know, there's a lot of controversy about these spirit boxes, these SB7 spirit boxes, and whether or not you know. This is where Brendan and I we've had some heated discussions about that because Brendan has always been of the opinion that you know this is nothing more than just radio audio coming through a speaker and people using the power of suggestion, which is admittedly very very strong to generate their own opinions about what it is that they're hearing.
+Absolutely. I have. Well, we have the GIS have video, visual evidence, data of light orbs, light anomalies, whatever you want to call them. Everybody calls them. It's all the same thing. Everybody has different names for them. Flying into maglights to turn maglights on and off. We have them flying in and out of digital recorders at the same time. EVPs are recorded. We have them floating into the spirit boxes. You know, there's a lot of controversy about these spirit boxes, these SB7 spirit boxes, and whether or not you know. This is where Brendan and I we've had some heated discussions about that because Brendan has always been of the opinion that you know this is nothing more than just radio audio coming through a speaker and people using the power of suggestion, which is admittedly very, very strong to generate their own opinions about what it is that they're hearing.
 
 [00:33:37] Art Bell:  
 What is a spirit box, please?
@@ -1894,7 +1894,7 @@ I mean, again, it's not like she's not here or she's not doing this. I mean, she
 All right, number twelve, folks. We're going to move on. Bram House, whatever that is.
 
 [02:07:09] Jimmy Chunga:  
-The Bram House is again. This is one of those rare times. You know, keep in mind that you know we're showcasing a lot of EVPs here tonight, and a lot of them come from very evil and dark places. And it's actually very very rare that we ever investigate anything like this, or that we ever accept an invitation to investigate anything like this. But this was a house where the inhabitants, the women inside, were practicing witchcraft. They were witches,
+The Bram House is again. This is one of those rare times. You know, keep in mind that you know we're showcasing a lot of EVPs here tonight, and a lot of them come from very evil and dark places. And it's actually very, very rare that we ever investigate anything like this, or that we ever accept an invitation to investigate anything like this. But this was a house where the inhabitants, the women inside, were practicing witchcraft. They were witches,
 
 [02:07:36] Art Bell:  
 And
@@ -1966,7 +1966,7 @@ That must get very tiring.
 It is so tedious.
 
 [02:10:41] Jimmy Chunga:  
-You know, as the years have gone on, Art, we've found ways to kind of streamline what we do. We're very careful to do what's called tagging, and that's you know when you're walking through a house, you know any sort of noise that you make is identified by you on the recorder. So you hear footsteps, you say that's me making footsteps. I hear Brendan talking in another room. I'm careful to say there's Brendan talking in another room because then you go back hours after the fact, and rather than spending 20 minutes listening to something and then finally determining oh that's Brendan talking in another room, you're able to just move on. So over the years, we've you know we've really been able to kind of trim that down, but it is still very very tedious.
+You know, as the years have gone on, Art, we've found ways to kind of streamline what we do. We're very careful to do what's called tagging, and that's you know when you're walking through a house, you know any sort of noise that you make is identified by you on the recorder. So you hear footsteps, you say that's me making footsteps. I hear Brendan talking in another room. I'm careful to say there's Brendan talking in another room because then you go back hours after the fact, and rather than spending 20 minutes listening to something and then finally determining oh that's Brendan talking in another room, you're able to just move on. So over the years, we've you know we've really been able to kind of trim that down, but it is still very, very tedious.
 
 [02:11:23] Art Bell:  
 Would the two of you, you know, earlier in the program, I suggested people try this for themselves. Is there any danger in doing this?

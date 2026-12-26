@@ -1411,7 +1411,7 @@ You can bet that if it comes out of a major corporation.
 Yes,
 
 [02:00:46] Ronald Klatz:  
-It's going to be suppressed and it's going to be controlled and it's going to be from the top down. It's going to be top down all the way. If it comes from a smaller entrepreneurial organization, if it comes from you know members of the Academy of Anti Aging Medicine, you know, it will be out there much much sooner.
+It's going to be suppressed and it's going to be controlled and it's going to be from the top down. It's going to be top down all the way. If it comes from a smaller entrepreneurial organization, if it comes from you know members of the Academy of Anti Aging Medicine, you know, it will be out there much, much sooner.
 
 [02:01:07] Art Bell:  
 Which is more likely?

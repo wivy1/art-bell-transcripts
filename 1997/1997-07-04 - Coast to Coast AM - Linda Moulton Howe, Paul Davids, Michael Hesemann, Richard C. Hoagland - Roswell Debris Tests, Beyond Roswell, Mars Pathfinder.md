@@ -1349,7 +1349,7 @@ Well, those are qualitative comments. What I'm raising are more profound questio
 Yes.
 
 [02:19:54] Richard C. Hoagland:  
-I have sat up now many many nights and watched those three cameras rotate.
+I have sat up now many, many nights and watched those three cameras rotate.
 
 [02:19:59] Art Bell:  
 Yes.

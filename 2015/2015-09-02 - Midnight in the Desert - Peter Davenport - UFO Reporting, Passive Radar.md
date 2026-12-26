@@ -851,7 +851,7 @@ One would think, but if you no longer trust government, and I don't anymore,
 I can clearly tell that.
 
 [01:52:50] Peter Davenport:  
-Then you look at things a little bit differently, and you start asking yourself, what could an alternative explanation for this be? And this habit of mine may be the result of having worked with the Soviets for so many years. I've been a Russian translator for the last oh, 45 years or so. Worked, spent a lot of time in the Soviet Union on Soviet ships and so on, and what is happening in our government, I'm horrified to see, is very very similar to what we used to ridicule the Soviet government for doing three and four decades ago.
+Then you look at things a little bit differently, and you start asking yourself, what could an alternative explanation for this be? And this habit of mine may be the result of having worked with the Soviets for so many years. I've been a Russian translator for the last oh, 45 years or so. Worked, spent a lot of time in the Soviet Union on Soviet ships and so on, and what is happening in our government, I'm horrified to see, is very, very similar to what we used to ridicule the Soviet government for doing three and four decades ago.
 
 [01:53:30] Art Bell:  
 Ah, how the worm turns. Since you are so familiar with the Russians, I guess I would like to ask you: We had the Great Cold War, lived through that one. We had the ending of the Cold War. We had Russia go into financial ruin. We had the USSR virtually disassembled, and so I would like to get your view on present-day leadership and Russia. What do you see happening?

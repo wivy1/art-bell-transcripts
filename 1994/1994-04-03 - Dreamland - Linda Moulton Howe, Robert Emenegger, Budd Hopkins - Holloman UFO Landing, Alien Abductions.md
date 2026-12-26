@@ -703,7 +703,7 @@ Well,
 Oh,
 
 [01:00:36] Budd Hopkins:  
-The idea of time traveling, of course, has been brought up many many times as a theory, and I don't see that really changes anything.
+The idea of time traveling, of course, has been brought up many, many times as a theory, and I don't see that really changes anything.
 
 [01:00:49] Caller 4:  
 Frankly, I'm really taking a chance on even talking about.

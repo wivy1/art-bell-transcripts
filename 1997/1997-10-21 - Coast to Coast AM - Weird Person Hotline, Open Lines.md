@@ -463,7 +463,7 @@ Yes, and some people feel that as men age and they're it is inevitable that they
 Oh yes,
 
 [00:45:55] Caller 5:  
-And many many doctors feel that if those matters aren't taken care of, that can accelerate the point in time when someone is confronted with that difficulty. So so and also and this is I think it qualifies both as weird and also beneficial, but the Venus II can produce and deliver orgasms even for men who are impotent.
+And many, many doctors feel that if those matters aren't taken care of, that can accelerate the point in time when someone is confronted with that difficulty. So so and also and this is I think it qualifies both as weird and also beneficial, but the Venus II can produce and deliver orgasms even for men who are impotent.
 
 [00:46:25] Art Bell:  
 Wow!

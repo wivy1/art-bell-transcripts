@@ -58,7 +58,7 @@ This is Tony calling from Wichita, Kansas.
 Hi, Tony.
 
 [00:27:21] Caller 1 (Tony):  
-Hey, I really really appreciate your show. I think it's one of the most relevant on the air.
+Hey, I really, really appreciate your show. I think it's one of the most relevant on the air.
 
 [00:27:27] Art Bell:  
 Thank you.

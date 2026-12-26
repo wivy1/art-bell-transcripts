@@ -857,7 +857,7 @@ I was asleep one night and I was having a nightmare that somebody was trying to 
 Oh.
 
 [00:50:11] Caller 11:  
-And that just scared me so bad, and I was struggling really really hard to wake up, and I finally was able to open my eyes, and there was no one on the side of the bed, but at the foot of the bed was I could see a man from the waist up, but he was in lights. It was like it was a negative, but where it should be light, it was
+And that just scared me so bad, and I was struggling really, really hard to wake up, and I finally was able to open my eyes, and there was no one on the side of the bed, but at the foot of the bed was I could see a man from the waist up, but he was in lights. It was like it was a negative, but where it should be light, it was
 
 [00:50:39] Art Bell:  
 dark.

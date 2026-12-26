@@ -813,7 +813,7 @@ Hundreds of years.
 In my experiences, I'm not claiming to be an expert, you know, on that. So
 
 [01:18:21] Art Bell:  
-Okay, going back to animals for just very quickly, I you know I've had cats now for years and years and years and years. Very very close to cats. I have inside cats only. I am convinced, Jeffrey, absolutely beyond any shadow of a doubt, that if we as human beings have souls, and I know that the Bible doesn't necessarily agree with this, but animals have souls too. I look at them. You look at their little eyes. You watch their behavior. They have jealousy, happiness, sadness. They have virtually every emotion that a human being has. You can see in a cat if you live with it 24 hours a day. I absolutely, totally guarantee it. So if we have souls, they have souls.
+Okay, going back to animals for just very quickly, I you know I've had cats now for years and years and years and years. Very, very close to cats. I have inside cats only. I am convinced, Jeffrey, absolutely beyond any shadow of a doubt, that if we as human beings have souls, and I know that the Bible doesn't necessarily agree with this, but animals have souls too. I look at them. You look at their little eyes. You watch their behavior. They have jealousy, happiness, sadness. They have virtually every emotion that a human being has. You can see in a cat if you live with it 24 hours a day. I absolutely, totally guarantee it. So if we have souls, they have souls.
 
 [01:19:03] Jeffrey Wands:  
 Oh, without a doubt, I totally agree with you. Plus, the great part of it is that the majority of animals don't have the issues or the nonsense that we have. They're unconditional love. They're giving it to you, you know, because unconditionally they love you.

@@ -853,7 +853,7 @@ Perhaps, perhaps, but you know the conventional science and you know the scienti
 Oh yes,
 
 [01:11:09] Dan Aykroyd:  
-Certainly. You know, he's got the credentials, military man, and all that. Again, it bears inquiry and investigation. I guess some of the cloaking, the stealth materials, maybe alloys, maybe you know graphite bonds, that type of thing. Maybe there was some insight. Look, hey, you know, there's a theory that, as we all know, in the abduction world, about a hybrid program and about eggs and sperm being taken and about you know an intervention on a genetic level from afar. That happened in history many times, many many years ago, centuries ago, eons ago. And so why not technology too? If-
+Certainly. You know, he's got the credentials, military man, and all that. Again, it bears inquiry and investigation. I guess some of the cloaking, the stealth materials, maybe alloys, maybe you know graphite bonds, that type of thing. Maybe there was some insight. Look, hey, you know, there's a theory that, as we all know, in the abduction world, about a hybrid program and about eggs and sperm being taken and about you know an intervention on a genetic level from afar. That happened in history many times, many, many years ago, centuries ago, eons ago. And so why not technology too? If-
 
 [01:11:53] Art Bell:  
 How do you feel about our doing that? We're taking cells from eggs and then a little hank of hair or a little scrape of skin, and on the verge of creating a human being or a clone.

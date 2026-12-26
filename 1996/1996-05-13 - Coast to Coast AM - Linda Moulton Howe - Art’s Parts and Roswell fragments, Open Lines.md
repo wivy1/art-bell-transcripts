@@ -2310,7 +2310,7 @@ It's a beautiful city. They're doing a lot of refurbishing, a lot of activity go
 Uh huh. Well, I'm looking forward to that, and I'm also filling out my visa now to go on ahead and go into Moscow because I want to see it. I understand it's a little rough, but I do want to see it.
 
 [02:30:43] Caller 49:  
-Moscow is very interesting, and I would recommend going in through Petersburg. But it's much much easier to come in through Petersburg than Moscow.
+Moscow is very interesting, and I would recommend going in through Petersburg. But it's much, much easier to come in through Petersburg than Moscow.
 
 [02:30:51] Art Bell:  
 Ah, exactly, and that's what we're going to do. We'll pull in the ship. I'm going to be on. Is going to pull into St. Petersburg, and we're going to take a flight to Moscow from there.

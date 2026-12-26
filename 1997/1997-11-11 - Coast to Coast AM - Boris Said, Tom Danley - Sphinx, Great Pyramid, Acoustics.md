@@ -1658,7 +1658,7 @@ And the cube?
 The cube, oh, it was nasty. It was pretty disgusting.
 
 [02:45:28] Art Bell:  
-All right, I have heard this. That was well described. Now I've heard this same story from many many people about pyramids anywhere, which may, by the way, account for why we have found pyramids all over the world. Right. An orange is an organic thing. A human being is an organic thing, and it kind of makes you wonder. Do you think there is anything to this business about the power of the pyramidal shape?
+All right, I have heard this. That was well described. Now I've heard this same story from many, many people about pyramids anywhere, which may, by the way, account for why we have found pyramids all over the world. Right. An orange is an organic thing. A human being is an organic thing, and it kind of makes you wonder. Do you think there is anything to this business about the power of the pyramidal shape?
 
 [02:46:05] Boris Said:  
 Do I? Yes.

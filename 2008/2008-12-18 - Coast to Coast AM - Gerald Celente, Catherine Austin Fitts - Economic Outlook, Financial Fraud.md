@@ -852,7 +852,7 @@ If the current rate continues, so what we're watching is the stock market is fal
 Well, you can watch the dollar for that, and the dollar is beginning to show exactly what you would expect. It's beginning to tumble.
 
 [01:40:49] Catherine Austin Fitts:  
-Right, and the in fact the way it's held, its price has been quite amazing up until very very recently.
+Right, and the in fact the way it's held, its price has been quite amazing up until very, very recently.
 
 [01:40:57] Art Bell:  
 So I would take it. The reason for that is the flight to what people have thought of as safety around the world. In other words, money has been flowing into the U.S. from God knows where, everywhere I suppose. If you're a Russian oil guy sitting on a bunch of money, you don't care if you get zero. You're just going to store it, you know, in treasury notes or something until things get better.
@@ -1282,7 +1282,7 @@ Well, Mr. Celente, say there's going to be like bank holidays, and will brokerag
 Anything's possible. And what I try and do is say I can't predict what the future will be, but I can plan to do well in any different scenario.
 
 [02:36:36] Art Bell:  
-And well, you have done, Catherine. We're out of time. Show's over. Thank you so very very much.
+And well, you have done, Catherine. We're out of time. Show's over. Thank you so very, very much.
 
 [02:36:42] Catherine Austin Fitts:  
 Thank you, Art, very much.

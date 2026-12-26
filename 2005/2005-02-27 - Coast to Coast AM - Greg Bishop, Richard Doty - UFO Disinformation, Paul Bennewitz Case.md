@@ -50,7 +50,7 @@ Yes. Well, again, you know, what the listeners on Coast would like to have, and 
 Exactly, and I think Peter Jennings probably believed in what he was doing more than he might have seemed during that second time when he was running down the, you know, 1947 in Roswell. I think that was a pound of flesh that got collected for getting that thing on the air, and I don't think he will miss bringing us a second program.
 
 [00:10:11] Art Bell:  
-That's what I'm hopeful of. Thank you very very much. I'm very hopeful of a second part to that, and then obviously they could get up and go further. But you can't start out at the end of the story, or at least as much as is known by many of you now, but rather at the beginning, and that's what they did. West of the Rockies, you're on the air. Good morning.
+That's what I'm hopeful of. Thank you very, very much. I'm very hopeful of a second part to that, and then obviously they could get up and go further. But you can't start out at the end of the story, or at least as much as is known by many of you now, but rather at the beginning, and that's what they did. West of the Rockies, you're on the air. Good morning.
 
 [00:10:35] Caller 2 (John):  
 Hello.
@@ -2951,7 +2951,7 @@ Yes, I do. But I don't know what you did with regard to them.
 Well, I'm not going to go into details on this. It's kind of a long grind. I couldn't do it within a minute. So, but anyways, you know about it because somebody else mentioned it on one of your programs.
 
 [02:53:33] Art Bell:  
-All right, Richard Doty, thank you very very much for being with us tonight. It was a shock and a surprise brought to me by Greg Bishop. Greg, thank you, and your book is on sale where?
+All right, Richard Doty, thank you very, very much for being with us tonight. It was a shock and a surprise brought to me by Greg Bishop. Greg, thank you, and your book is on sale where?
 
 [02:53:45] Greg Bishop:  
 At `amazon.com` and at just about any bookstore you'd care to go to. Project Beta is the title.

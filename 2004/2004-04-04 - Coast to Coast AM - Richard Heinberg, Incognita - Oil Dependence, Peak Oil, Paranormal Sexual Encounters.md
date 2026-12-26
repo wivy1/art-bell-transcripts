@@ -503,7 +503,7 @@ Well, the controversy is for a number of reasons, and actually, since we have a 
 Can you project when that will occur?
 
 [00:52:35] Richard Heinberg:  
-Well, there are, of course, as you can imagine, many many scientists who are working on this question, literally dozens of petroleum geologists and petroleum economists and physicists and so on. And the emerging consensus seems to be that a global peak in oil production is likely sometime between about 2006 or 2007 at the earliest, and something like 2016 or 2020 at the latest.
+Well, there are, of course, as you can imagine, many, many scientists who are working on this question, literally dozens of petroleum geologists and petroleum economists and physicists and so on. And the emerging consensus seems to be that a global peak in oil production is likely sometime between about 2006 or 2007 at the earliest, and something like 2016 or 2020 at the latest.
 
 [00:53:07] Art Bell:  
 Pretty soon.

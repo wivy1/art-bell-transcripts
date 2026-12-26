@@ -126,7 +126,7 @@ I think we have two years max. Is my call, and that's not as a remote viewer, as
 Okay, well that's interesting. I was ready for doomsday here. Now you're saying maybe a couple of years. In other words, the worst unfolds over a 2-year period.
 
 [00:17:56] Edward A. Dames:  
-Possibly, because what we know as remote viewers looking over the horizon is the worst does not occur until the magnetosphere of the Earth collapses, and then we get the full brunt of any solar flare. That's when it really when many, many people die actually die. Prior to that, you have atmospheric heating and a lot of climate change, drastic climate change, very rapid, but none of this instant instantaneous rotisserie effect that we're going to get when the magnetosphere collapses and the Earth can't protect itself and us from very very dangerous protons and X rays.
+Possibly, because what we know as remote viewers looking over the horizon is the worst does not occur until the magnetosphere of the Earth collapses, and then we get the full brunt of any solar flare. That's when it really when many, many people die actually die. Prior to that, you have atmospheric heating and a lot of climate change, drastic climate change, very rapid, but none of this instant instantaneous rotisserie effect that we're going to get when the magnetosphere collapses and the Earth can't protect itself and us from very, very dangerous protons and X rays.
 
 [00:18:34] Art Bell:  
 I mean that's such an unthinkable thing. I was wondering how quickly it would occur. I mean if this shuttle awful shuttle stuff you know should unfold, the rest of it then maybe two years, huh? Not tomorrow.
@@ -2054,7 +2054,7 @@ Okay, all right. Well,
 They're more interested in oil reserves. They can't, of course, if they don't have our reserves, and then all the only thing they have left is nuclear, so it's a it is a tough question to answer, I guess.
 
 [02:02:05] Art Bell:  
-Yeah, the whole China question is a very very tough one, Jim. They're going to have immense well they're beginning to get now immense requirements for fossil fuels.
+Yeah, the whole China question is a very, very tough one, Jim. They're going to have immense well they're beginning to get now immense requirements for fossil fuels.
 
 [02:02:17] Jim Bell:  
 Yeah, they were you know the whole issue with trying to buy Unocal.

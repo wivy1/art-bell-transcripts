@@ -751,7 +751,7 @@ Yeah.
 For the very same reason, Doctor, I don't think that I could endeavor to do that. I really do know that damn things are hot, and I'd scorch my feet. I'd melt. My flesh would peel off the bottom of my feet.
 
 [00:46:42] Claude Swanson:  
-Yeah, well, Jack Houck, you know, has done studies with taping thermocouples and things to the bottom of people's feet during fire walks, and he sees over 1,000 degrees, sometimes over 2,000 degrees. You know, very very hot temperatures are really down there.
+Yeah, well, Jack Houck, you know, has done studies with taping thermocouples and things to the bottom of people's feet during fire walks, and he sees over 1,000 degrees, sometimes over 2,000 degrees. You know, very, very hot temperatures are really down there.
 
 [00:46:55] Art Bell:  
 All right. Well, you're going to have to describe to me how 1,000 or 2,000 degrees could not burn the flesh off the bottom of feet that walk over these coals. I just don't get it.

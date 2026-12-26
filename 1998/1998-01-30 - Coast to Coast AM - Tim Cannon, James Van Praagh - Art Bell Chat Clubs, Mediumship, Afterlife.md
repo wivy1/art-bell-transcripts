@@ -158,7 +158,7 @@ You know, and we are energy. And I don't know how can you kill energy? I don't t
 Another vibration, another frequency, another dimension.
 
 [00:11:35] James Van Praagh:  
-Another dimension. So it's interdimensional. I think there are many many dimensions. No.
+Another dimension. So it's interdimensional. I think there are many, many dimensions. No.
 
 [00:11:40] Art Bell:  
 I think that a lot of science, a lot of physics, a lot of people like yourself are now beginning to talk about multiple dimensions, and I think that I'm a believer in it, James. I really think I'm a believer in multi dimensions. Now, do you think that science will ever find a way, in effect, to do what you do scientifically, to produce some sort of machine that would produce a frequency that would allow some sort of door to be opened between here and there?
@@ -2030,7 +2030,7 @@ In other words, psychically dense.
 Yeah, psychically dense. A very true and honest believer in God and his gracious creation and all, but a very, very dense that way.
 
 [01:53:23] Art Bell:  
-It is a perfectly proper question, and there are many many many of us walking around like that.
+It is a perfectly proper question, and there are many, many, many of us walking around like that.
 
 [01:53:29] James Van Praagh:  
 You know, spirit calls people down here. They call us the walking dead.

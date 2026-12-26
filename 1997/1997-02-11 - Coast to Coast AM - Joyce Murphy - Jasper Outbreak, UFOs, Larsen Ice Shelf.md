@@ -3902,7 +3902,7 @@ Oh.
 Yeah. And also, my wife and I, we were driving across this valley, and we saw- I've been out here several years, and we saw two lights that were green, and they traveled across the valley real fast.
 
 [03:13:19] Art Bell:  
-Well, believe me, sir, you're not alone. We have, as you well know, this is an area where all kinds of things are going on. From there or here, I don't know. But in the Pahrump Valley, many many things are seen, and everybody in the valley who's been here for any period of time has seen them. A lot of people don't talk about them at all. I don't blame them. But this is an area of let's see how. West of the Rockies, you're on the air. Good morning.
+Well, believe me, sir, you're not alone. We have, as you well know, this is an area where all kinds of things are going on. From there or here, I don't know. But in the Pahrump Valley, many, many things are seen, and everybody in the valley who's been here for any period of time has seen them. A lot of people don't talk about them at all. I don't blame them. But this is an area of let's see how. West of the Rockies, you're on the air. Good morning.
 
 [03:13:53] Caller 47:  
 Oh. Hello. Hi, my name is Currid from LA.

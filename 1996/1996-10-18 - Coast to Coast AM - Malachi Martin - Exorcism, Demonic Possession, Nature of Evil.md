@@ -2029,7 +2029,7 @@ I'll tell you something. My experience as follows: whether as a chaplain in the 
 Yes.
 
 [03:21:32] Malachi Martin:  
-Many many who take the vow of celibacy are really eunuchs. Somebody has put a chastity belt on them and thrown away the key, and they're looking for the key, and sometimes they find it to be to be rude and lewd about it, but genuine celibacy makes you so specialized that people can confide in you,
+Many, many who take the vow of celibacy are really eunuchs. Somebody has put a chastity belt on them and thrown away the key, and they're looking for the key, and sometimes they find it to be to be rude and lewd about it, but genuine celibacy makes you so specialized that people can confide in you,
 
 [03:21:52] Malachi Martin:  
 And they know you belong to them and them alone, and they know you're not going home at night to your wife, and there's nothing wrong with that, but you're not sharing anything with anybody. Your heart, your heart belongs to Christ as a celibate. If you're truly a celibate, but celibacy is a very it's a gift, by the way, and it's a rare thing. The practice of celibacy. There are a lot of celibates who take that vow, but the practice of celibacy does make a man very special because he is uniquely devoted. And by the way, I don't know if you've found this out, but the biggest psychiatrists I know, the biggest surgeons, they're practically celibate.

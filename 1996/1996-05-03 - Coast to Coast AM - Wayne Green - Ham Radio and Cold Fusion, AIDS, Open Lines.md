@@ -1745,7 +1745,7 @@ Well, I don't know what that is, but I have heard about it from my good friend J
 Oh no, sir, have
 
 [01:38:55] Wayne Green:  
-No. Well, he was the editor of Analog Science Fact and Fiction magazine for many many years, and he would tell me about these amazing things that had been tested and proven, but which had not appeared on the market.
+No. Well, he was the editor of Analog Science Fact and Fiction magazine for many, many years, and he would tell me about these amazing things that had been tested and proven, but which had not appeared on the market.
 
 [01:39:14] Caller 1:  
 Absolutely, and if it was it was at a defense research facility, so that would probably explain keeping that idea under wraps.

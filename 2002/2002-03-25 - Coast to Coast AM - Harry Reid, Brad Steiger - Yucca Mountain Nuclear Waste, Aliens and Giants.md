@@ -1160,7 +1160,7 @@ With building blocks 500 tons and more. That nothing we have today, with our ext
 Can do it.
 
 [01:55:30] Brad Steiger:  
-Yeah, and in areas where there are there's no trees, and even taking the very huge stones, and the only place those stones are found are many many miles, sometimes hundreds of miles away. How could they get up to the top of the Andes?
+Yeah, and in areas where there are there's no trees, and even taking the very huge stones, and the only place those stones are found are many, many miles, sometimes hundreds of miles away. How could they get up to the top of the Andes?
 
 [01:55:51] Art Bell:  
 Do you believe that the man who built the Coral Castle down in Florida had an understanding of the perhaps ancient technology that did this?

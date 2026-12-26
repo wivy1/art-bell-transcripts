@@ -974,7 +974,7 @@ They are.
 They absolutely are. I mean, it's not something you can ignore. What you have proposed, I believe, to be possible, but gee, Peter, they're just not going to like it at all.
 
 [02:01:14] Peter Davenport:  
-They're not going to enjoy it. It's going to cause them to lose a lot of sleep, I believe, because we are going to catch them. I believe UFOs are real. That's no surprise to our audience tonight. Anyone who's listened to any of the many many programs that you and I have done, and programs I've done with George on Coast to Coast. It is a given from my vantage point that these things that we call UFOs are real.
+They're not going to enjoy it. It's going to cause them to lose a lot of sleep, I believe, because we are going to catch them. I believe UFOs are real. That's no surprise to our audience tonight. Anyone who's listened to any of the many, many programs that you and I have done, and programs I've done with George on Coast to Coast. It is a given from my vantage point that these things that we call UFOs are real.
 
 [02:01:39] Art Bell:  
 Yes, but so are experimental aircraft, military experimental aircraft. A lot of them fly here where I live, as you well know, and those are real too. And you're going to see those as clearly as you're going to see any UFO, and they're just going to hate that. So, they're not going to like it.
@@ -1397,7 +1397,7 @@ Several years ago, this is something that has been I've been ruminating on for a
 Oh yes.
 
 [02:43:49] Peter Davenport:  
-The continuous wave I'm sure is a very very clean signal as they call it in radio. You know much much more about that than I do. And number two, it stretches from San Diego to Fort Stewart, Georgia. I believe is the easternmost terminus of the system. So we have a broad area over which we have access to a very powerful signal, and you could put any number of stations on both sides of the fence and time synchronize them, and you're going to get a whopping amount of data out of space and out of the atmosphere.
+The continuous wave I'm sure is a very very clean signal as they call it in radio. You know much, much more about that than I do. And number two, it stretches from San Diego to Fort Stewart, Georgia. I believe is the easternmost terminus of the system. So we have a broad area over which we have access to a very powerful signal, and you could put any number of stations on both sides of the fence and time synchronize them, and you're going to get a whopping amount of data out of space and out of the atmosphere.
 
 [02:44:24] Art Bell:  
 Yes, and ultimately, you're going to need volunteers receiving sites, and they're going to be able to need to communicate instantly, probably by the internet or whatever.

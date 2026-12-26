@@ -368,7 +368,7 @@ Oh, many, many times. Yes.
 What did you think of it?
 
 [00:34:53] Art Bell:  
-It's funny. He does a very very funny routine. He's got me down cold.
+It's funny. He does a very, very funny routine. He's got me down cold.
 
 [00:34:58] Caller 7:  
 Yeah, he does. He sounds just like you, but I got a big kick out of it, and I thought you would too. But I don't think
@@ -559,7 +559,7 @@ Well, I don't know if it explains the inexplicable, but it certainly is an intri
 Well, that was a whole mode of travel in Contact, of course.
 
 [00:47:58] Jennifer Ouellette:  
-Exactly, exactly. And in fact, Kip Thorne was a Caltech physicist who came up is I should say is a Caltech physicist came up with the prototype for the wormhole that was used in Contact. Basically, by postulating, well, if we had this form of negative energy that could hold it open long enough to get something through. Very very interesting concept. We have yet to even find any example of negative energy or negative matter anywhere in the universe, but it's certainly an intriguing notion.
+Exactly, exactly. And in fact, Kip Thorne was a Caltech physicist who came up is I should say is a Caltech physicist came up with the prototype for the wormhole that was used in Contact. Basically, by postulating, well, if we had this form of negative energy that could hold it open long enough to get something through. Very, very interesting concept. We have yet to even find any example of negative energy or negative matter anywhere in the universe, but it's certainly an intriguing notion.
 
 [00:48:26] Art Bell:  
 Was that one wormhole or was that a series of wormholes in Contact? It seemed like a series.
@@ -1219,7 +1219,7 @@ Right. Well, I mean, you know, we can't actually afford to do something like the
 Are quantum computers eventually going to be able to create that kind of a world? Do you think?
 
 [01:37:44] Jennifer Ouellette:  
-I'm not sure if it's really a question of processing power, which I think is the main advantage of quantum computing. You get like very very rapid parallel processing, so you can solve things. Computers are always going to be kind of limited. This gets back to the question of consciousness and things like that.
+I'm not sure if it's really a question of processing power, which I think is the main advantage of quantum computing. You get like very, very rapid parallel processing, so you can solve things. Computers are always going to be kind of limited. This gets back to the question of consciousness and things like that.
 
 [01:38:00] Art Bell:  
 Right. In fact, that was going to be my next question: Is artificial intelligence is that going to be part of the quantum world? In other words, at some point, is it a matter of storage? Is it a matter of processor speed? What is it?
@@ -1888,7 +1888,7 @@ Exactly.
 Actually, the big conflict and the and all the killing seems to come about by my God is the only one.
 
 [02:20:38] Jennifer Ouellette:  
-Right. So basically, someone basically saying, but you know, there is a certain branch of a certain type of scientist that does have that same, you know, well, my view is right and yours is wrong, and you know, and that seems to there really does seem to be a very very strong attacking on both sides these days, the two worlds have become very, very badly polarized, and I think it's too bad because it gives the wrong impression. I think of both.
+Right. So basically, someone basically saying, but you know, there is a certain branch of a certain type of scientist that does have that same, you know, well, my view is right and yours is wrong, and you know, and that seems to there really does seem to be a very, very strong attacking on both sides these days, the two worlds have become very, very badly polarized, and I think it's too bad because it gives the wrong impression. I think of both.
 
 [02:21:13] Art Bell:  
 Well, if science can dig down to the bottom and explain the Big Bang, then there might be some serious problems.
@@ -2089,7 +2089,7 @@ Yeah, yeah, and that's just simply too many. I mean, you can't have
 An infinite amount of universes is too many? Well, doesn't that is that really the current? That's not too far out of the mainstream, is it, to think that there are an infinite amount of universes? I mean, yeah, that is pretty. Or supposed to be maybe on the branes they call them membranes and
 
 [02:31:15] Jennifer Ouellette:  
-Yeah, but those aren't infinite in number. I mean, the unusual thing about the many worlds theory is it's saying that every time, say that you have you know a quantum particle or something happens at the subatomic level, a new universe gets created to account for that. You've got billions upon billions upon billions every second being created, and that's just ridiculous. That is not the same thing as the branes and the various multiverse scenarios proposed by string theory by Stephen Hawking and some of the others. They're very very different things.
+Yeah, but those aren't infinite in number. I mean, the unusual thing about the many worlds theory is it's saying that every time, say that you have you know a quantum particle or something happens at the subatomic level, a new universe gets created to account for that. You've got billions upon billions upon billions every second being created, and that's just ridiculous. That is not the same thing as the branes and the various multiverse scenarios proposed by string theory by Stephen Hawking and some of the others. They're very, very different things.
 
 [02:31:45] Caller 19 (Rex):  
 There could be an infinite amount of large universes.

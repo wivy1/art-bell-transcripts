@@ -1331,7 +1331,7 @@ And I sat down and cried at 2:30 our time, and she passed away at 4:30 her time.
 Well, because you must have really identified with the good doctor's description of what happened with Shari Adamiak.
 
 [03:13:15] Caller 4 (Marcy):  
-Yes, I really. My relative lasted a lot longer than anyone because she had many many miracles. She had cancer.
+Yes, I really. My relative lasted a lot longer than anyone because she had many, many miracles. She had cancer.
 
 [03:13:23] Art Bell:  
 Can you can you hold through a break?

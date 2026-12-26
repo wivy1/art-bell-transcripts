@@ -388,7 +388,7 @@ Yeah, yeah, yeah. Ever since the very beginning of my career, yeah, and even bef
 I would think on what, a consultation basis?
 
 [00:40:28] Loyd Auerbach:  
-I've consulted with a bunch of shows. I very often get interviewed for news shows and some of the other you know. I just did a Japanese public broadcasting show on ghosts a couple weeks ago. So we did a segment at a location, a haunted location here. So you know, I often go to the locations and kind of talk about the places and even do a little investigation sometimes for the show. But I have consulted with shows behind the scene and not just you know there have been a few non reality shows that I've consulted with. I consulted on an episode of L.A. Law many many years ago.
+I've consulted with a bunch of shows. I very often get interviewed for news shows and some of the other you know. I just did a Japanese public broadcasting show on ghosts a couple weeks ago. So we did a segment at a location, a haunted location here. So you know, I often go to the locations and kind of talk about the places and even do a little investigation sometimes for the show. But I have consulted with shows behind the scene and not just you know there have been a few non reality shows that I've consulted with. I consulted on an episode of L.A. Law many, many years ago.
 
 [00:41:02] Art Bell:  
 Oh no kidding.
@@ -862,7 +862,7 @@ It's just one other avenue. I think the people are looking at various avenues ri
 No, but let me put it a different way. People are very spiritual. They're just turning from the traditional spiritual avenues of religion to others.
 
 [01:20:18] Loyd Auerbach:  
-I think that's true. I think people are searching for other things, and this is one area because we're really talking about the human spirit in many many different dimensions. Not the paranormal shows so much, but just generally.
+I think that's true. I think people are searching for other things, and this is one area because we're really talking about the human spirit in many, many different dimensions. Not the paranormal shows so much, but just generally.
 
 [01:20:32] Art Bell:  
 That's right. No, we are. So people are not less interested in the spiritual, the paranormal. They're just.
@@ -2161,7 +2161,7 @@ Way better. Yes.
 Okay, so I have a question for your guest. Okay, we all know that a ghost is supposedly a the you know the disembodied spirit of a person. But what happens for those kinds that are non sentient? You know, the kind that seem to appear at a specific time in a specific location. They do an action and they disappear and they don't interact with other people. What do you think those are? You think they're like a quantum echo or something like this?
 
 [03:10:12] Loyd Auerbach:  
-That's one way of putting it. I mean, they are what we call this place memory that the somehow the environment has recorded events that people pick up in various sensory modes. Some people see them, some people hear them, some people feel things that are there. They typically can either be highly emotionally charged events or just day to day things that are very very repetitive, but they are repetitive. They're basically recordings. So you know you can ask the question of whether something is interactive or whether something is just simply a representation of something that happened in the past.
+That's one way of putting it. I mean, they are what we call this place memory that the somehow the environment has recorded events that people pick up in various sensory modes. Some people see them, some people hear them, some people feel things that are there. They typically can either be highly emotionally charged events or just day to day things that are very, very repetitive, but they are repetitive. They're basically recordings. So you know you can ask the question of whether something is interactive or whether something is just simply a representation of something that happened in the past.
 
 [03:10:44] Art Bell:  
 I want to go back for a second to OBEs. Have you researched out of body experiences? And if so, what do you feel? Is it the real McCoy? People really are leaving their bodies.

@@ -130,7 +130,7 @@ Well, they they've ruled that administered that country before the years leading
 You know, it wouldn't be such a bad way for us to get out of the whole thing, would it?
 
 [00:15:45] Caller 3 (John):  
-No, because they have ruled it before. They administered the area. I mean, they install the rupee as the currency in the whole general area, including Arabia and Kuwait. You know, before they started getting money from the oil, they were very very poor. You know, people in that Arabian Peninsula, and so when they ruled Iraq for a few years, they were essentially ruling the whole area, and they ruled it with the rupee, and everybody was making money, and actually everybody was kind of happy there for a while.
+No, because they have ruled it before. They administered the area. I mean, they install the rupee as the currency in the whole general area, including Arabia and Kuwait. You know, before they started getting money from the oil, they were very, very poor. You know, people in that Arabian Peninsula, and so when they ruled Iraq for a few years, they were essentially ruling the whole area, and they ruled it with the rupee, and everybody was making money, and actually everybody was kind of happy there for a while.
 
 [00:16:19] Art Bell:  
 Officially recorded as prediction number fifty-five. Okay, sir John.

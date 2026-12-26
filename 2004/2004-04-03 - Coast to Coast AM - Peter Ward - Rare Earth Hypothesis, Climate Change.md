@@ -1029,7 +1029,7 @@ And the other major thing is that once you live to 150, your ability to make mon
 So you think we will do that sort of thing?
 
 [01:46:35] Peter Ward:  
-Oh, I'm sure we'll do it. But the point is that not everybody will get to do it. I think the reality of the human civilization and human species is that there will always be a few haves and many many more have-nots. And this will certainly go for biotech too. I mean, we're already seeing it. Who gets plastic surgery? Who gets the elective, very expensive genetic aspects? It is certainly not the whole world. It's a very tiny percentage.
+Oh, I'm sure we'll do it. But the point is that not everybody will get to do it. I think the reality of the human civilization and human species is that there will always be a few haves and many, many more have-nots. And this will certainly go for biotech too. I mean, we're already seeing it. Who gets plastic surgery? Who gets the elective, very expensive genetic aspects? It is certainly not the whole world. It's a very tiny percentage.
 
 [01:47:02] Art Bell:  
 People with the money.

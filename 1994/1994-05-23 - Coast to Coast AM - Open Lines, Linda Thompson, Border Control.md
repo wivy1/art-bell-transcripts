@@ -2084,7 +2084,7 @@ That's right. And if Linda Thompson actually were to do what she said she was go
 Definitely, yeah. Do everything in your power. Call the shows like this one. Fax. Write and follow up your letters with calls to your representatives. Do it, folks. Every single one of you. Join organizations like the NRA, even if you don't think they're doing everything in their power. Join another group that you does do feel is doing more.
 
 [01:34:01] Art Bell:  
-Yeah, I'm really really ticked off at the NRA, but I am a member.
+Yeah, I'm really, really ticked off at the NRA, but I am a member.
 
 [01:34:05] Caller 28:  
 Yeah. Likewise.

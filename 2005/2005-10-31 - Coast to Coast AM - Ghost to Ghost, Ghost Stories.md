@@ -376,7 +376,7 @@ Yeah, I do have some very good memories of you know three or four years old arou
 All right. What happened?
 
 [00:22:19] Caller 4 (Kyle):  
-All right. My family lived in Northern California at the time, town of Chico, and we had a motorhome, a very very big motorhome that we would take trips in. And one summer night, I think it must have been a Fourth of July weekend because my parents had decided to just take me and a couple of family friends on a little evening trip to some public park that was a little ways away along the Sacramento River. So we were in the motorhome, and we never ended up making it to the fireworks festival because of this thing that I saw. Still don't know what it is. I'm hoping maybe you or some of your viewers might have an idea.
+All right. My family lived in Northern California at the time, town of Chico, and we had a motorhome, a very, very big motorhome that we would take trips in. And one summer night, I think it must have been a Fourth of July weekend because my parents had decided to just take me and a couple of family friends on a little evening trip to some public park that was a little ways away along the Sacramento River. So we were in the motorhome, and we never ended up making it to the fireworks festival because of this thing that I saw. Still don't know what it is. I'm hoping maybe you or some of your viewers might have an idea.
 
 [00:23:03] Art Bell:  
 I don't have viewers. I have listeners, radio. So you're going to have to describe it.

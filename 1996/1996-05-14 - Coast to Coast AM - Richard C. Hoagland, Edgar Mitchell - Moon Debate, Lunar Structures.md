@@ -377,7 +377,7 @@ So any any structure it doesn't have to be consistent with your dome above the s
 Well, no way. It is consistent with the moon. It doesn't have to be explained by it, but it is consistent with it. And the thing that makes the lunar data so anomalous.
 
 [00:45:07] Edgar Mitchell:  
-Wait a minute, wait a minute. You're misleading here. Let's keep our data separate. The ringing is consistent with many many other properties of the moon, also, not just a structure above the surface.
+Wait a minute, wait a minute. You're misleading here. Let's keep our data separate. The ringing is consistent with many, many other properties of the moon, also, not just a structure above the surface.
 
 [00:45:22] Richard C. Hoagland:  
 Well, it's consistent with proposed models, but the models were created to explain the data. It's like you know, it's like you're explaining. Let's not push our data too far, which is what I accuse you of doing here. On the Earth, when you have seismic impacts, I had lots of discussions with Latham on this. You have a very short time before the Earth crust attenuates the wave and the ringing goes away. The major anomaly on the moon is the moon is struck by some kind of impacting object, meteor, rocket stage, whatever. The lunar module ascent stages were used to probe this. When you when they were deorbited from Houston, you know, as you guys were coming home, and what was instantly apparent is that the moon seismically is radically different than the Earth and rings, regardless of what hits it, for hours and hours and hours.

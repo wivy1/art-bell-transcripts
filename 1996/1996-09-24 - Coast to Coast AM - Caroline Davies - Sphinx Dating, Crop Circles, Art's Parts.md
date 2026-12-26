@@ -131,7 +131,7 @@ I just wanted to share with you. I got that crazy anti-gravity levitator thing, 
 It's called the Levitron.
 
 [00:25:46] Caller 3 (Doctor from cyberspace):  
-It is just really really cool, and I wanted to share that with you and your listeners. I just I'm astounded by it. I looked at it on the web page, and when I got it and I tried it out, I just I think it's great.
+It is just really, really cool, and I wanted to share that with you and your listeners. I just I'm astounded by it. I looked at it on the web page, and when I got it and I tried it out, I just I think it's great.
 
 [00:25:57] Art Bell:  
 It is indeed.
@@ -191,7 +191,7 @@ Sure.
 Okay, Ananya, this is Steve. All the way over here. I used to live in Kauai. Now I'm down in Saint Thomas. Art, take care.
 
 [00:29:33] Art Bell:  
-All right, take care, sir. That's a hello all the way from one island chain to another island chain, many many thousands of miles away. West of the Rockies, you're on the air. Good morning.
+All right, take care, sir. That's a hello all the way from one island chain to another island chain, many, many thousands of miles away. West of the Rockies, you're on the air. Good morning.
 
 [00:29:44] Caller 5:  
 Yes. Is this Art Bell?
@@ -2003,7 +2003,7 @@ That's right. I'm so grateful for it, but that's what you know. When we're talki
 Oh, I understand.
 
 [01:58:20] Caroline Davies:  
-And wait for the light and have those temples. Yeah, it's really really extraordinary.
+And wait for the light and have those temples. Yeah, it's really, really extraordinary.
 
 [01:58:25] Art Bell:  
 All right, east of the Rockies, you're on the air with Caroline Davies. Hi, where are you, please?
@@ -2054,7 +2054,7 @@ Wonderful. We've missed it very much. When she talked about the paralysis in the
 All right, that's a good, fair question. Good fair question. Anything beyond apparent paralysis?
 
 [02:01:03] Caroline Davies:  
-No, other than the eye. And what's been interesting about that eye is that that eye has followed me through my next body of work, which I thought was really really fascinating. I like to delve into a country's psyche as much as I possibly can. I was born in Britain, although I haven't lived there for any length of time. But when I returned to Britain to start working, I've had some really extraordinary experiences with Stonehenge. And the first time, and you know, I've been given access to be able to shoot in Stonehenge.
+No, other than the eye. And what's been interesting about that eye is that that eye has followed me through my next body of work, which I thought was really, really fascinating. I like to delve into a country's psyche as much as I possibly can. I was born in Britain, although I haven't lived there for any length of time. But when I returned to Britain to start working, I've had some really extraordinary experiences with Stonehenge. And the first time, and you know, I've been given access to be able to shoot in Stonehenge.
 
 [02:01:41] Art Bell:  
 Did you see the crop circle?

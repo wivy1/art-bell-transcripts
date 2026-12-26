@@ -173,7 +173,7 @@ Okay, if you go down the bottom, it says click here for stills or footage. Oh ye
 Well, I'm working on getting to the photos here. Oh yes, yes indeed. Here it comes.
 
 [00:11:38] Peter Davenport:  
-The animation is stunning, Art. It leaves no doubt in the viewer of that animated video. The fact you and I have talked about fireballs on many many occasions, we've never talked about a fireball that apparently has something from ground level or close to it streak up away from the ground behind clouds in the distance, and apparently merge with the fireball as it streaks to the south.
+The animation is stunning, Art. It leaves no doubt in the viewer of that animated video. The fact you and I have talked about fireballs on many, many occasions, we've never talked about a fireball that apparently has something from ground level or close to it streak up away from the ground behind clouds in the distance, and apparently merge with the fireball as it streaks to the south.
 
 [00:12:06] Art Bell:  
 Oh my God! Oh, I'm seeing it now. I've got the animation of it now, and clearly something is shot at this fireball. Oh my God!

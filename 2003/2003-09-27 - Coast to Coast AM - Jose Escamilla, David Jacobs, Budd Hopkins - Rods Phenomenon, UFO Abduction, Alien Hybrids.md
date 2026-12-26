@@ -473,7 +473,7 @@ Budd-
 Well, in one of the cases I deal with in Sight Unseen, there seems to be a kind of nurturing of a human abductee over a long period of time. A man who lived, an apparent hybrid, who lived with a family, and in a sense, it would certainly seem was negotiating the abductions of that child with the abductees and taking the child to an abduction site and so forth. And there seems to be a kind of studying of the behavior of human beings too, which they seem to be trying to learn by getting very very close to the texture of real life. But again, some of these things are hard to ascertain. But it seems to be definitely going on.
 
 [00:55:43] Art Bell:  
-We are now several years down line from when I first interviewed both of you, and so many many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
+We are now several years down line from when I first interviewed both of you, and so many, many abductions have now occurred. Do either one of you have any doubts about the phenomena itself?
 
 [00:55:57] David Jacobs:  
 I I everybody has doubts. You can't be human and not have doubts. And but I think that the evidence is not just compelling; it's overwhelming. And and to begin to deny the evidence puts you into a very, very bizarre mental realm, because the evidence keeps piling up. It keeps accruing. It gets stronger and stronger and stronger. And denial of the import of this evidence, in light of the fact that there is no psychological model for it, makes one kind of crazy, actually. So so you just have to go where the evidence leads you, and and it leads you to one place. I think.

@@ -1355,7 +1355,7 @@ Well, see, the thing is though, because of tonight's theme, I can give you one o
 All right, lay it on me.
 
 [01:14:01] Caller 5 (Jack W.):  
-The town I grew up in here, and you know, on the New York Pennsylvania border, is a very very active town, and I have no idea why. All I can guess is that we have a mound.
+The town I grew up in here, and you know, on the New York Pennsylvania border, is a very, very active town, and I have no idea why. All I can guess is that we have a mound.
 
 [01:14:14] Art Bell:  
 A mound.
@@ -1484,7 +1484,7 @@ I see.
 I'm gonna let you go. Let somebody else get out.
 
 [01:17:42] Art Bell:  
-All right. Well, all I can say is that the dope got what he deserved, and maybe he deserved more. That's horrible. Absolutely horrible. All right, my friend. Thank you very very much for the call. And of course, again, excuse the drop. I'm so sorry about that.
+All right. Well, all I can say is that the dope got what he deserved, and maybe he deserved more. That's horrible. Absolutely horrible. All right, my friend. Thank you very, very much for the call. And of course, again, excuse the drop. I'm so sorry about that.
 
 [01:17:57] Caller 5 (Jack W.):  
 Yeah, you got me back on 73s, Art, keep your stick on the ice.
@@ -2137,7 +2137,7 @@ Well, I think it's pretty well known that you know if you can't remember, you kn
 Yep, that was the part that really made it work. Was that I realized this was my chance, and I took it.
 
 [01:51:47] Art Bell:  
-Gotcha. That is wild. Thank you very very much. That actually was a very cool call. Any of the rest of you able to, I don't know, sort of participate in your dream in that way? That's the first I've ever heard of that. James, you're on the air. It's midnight.
+Gotcha. That is wild. Thank you very, very much. That actually was a very cool call. Any of the rest of you able to, I don't know, sort of participate in your dream in that way? That's the first I've ever heard of that. James, you're on the air. It's midnight.
 
 [01:52:05] Caller 20 (James):  
 Hey, Art, how are you tonight?

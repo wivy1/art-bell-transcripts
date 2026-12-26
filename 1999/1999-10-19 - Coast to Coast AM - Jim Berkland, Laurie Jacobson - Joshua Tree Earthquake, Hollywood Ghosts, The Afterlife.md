@@ -1068,7 +1068,7 @@ Oh, it's true. I mean, you know, she said what she said. We did the whole night,
 It was great. Thank you. And thank you, Keith, for working in.
 
 [01:28:54] Art Bell:  
-Yeah, Keith is really really good at this kind of stuff. So, why is it, Laurie, that some manifestations like this one that you're seeing, or the ones you brought forth and offered, can be caught by camera, a camera, sometimes not seen by the human eye, but caught by a camera? You know, as I reflect on it, I have no mirror here. I have no way of knowing whether had I been able to actually see my head, I would have seen that or not, whether it would have been visible to me or not. But yet the camera caught it. How come?
+Yeah, Keith is really, really good at this kind of stuff. So, why is it, Laurie, that some manifestations like this one that you're seeing, or the ones you brought forth and offered, can be caught by camera, a camera, sometimes not seen by the human eye, but caught by a camera? You know, as I reflect on it, I have no mirror here. I have no way of knowing whether had I been able to actually see my head, I would have seen that or not, whether it would have been visible to me or not. But yet the camera caught it. How come?
 
 [01:29:31] Laurie Jacobson:  
 Great question. You know, if we knew the answers, then we could capture these images on film all the time. One of the psychics I worked with said it was like tuning in a radio, and sometimes you can get the station clearly, and sometimes you can't.

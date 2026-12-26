@@ -1206,7 +1206,7 @@ Wow.
 Don't open this door. Don't open this door.
 
 [01:26:52] Art Bell:  
-Very clear, very very clear. Now, perhaps this woman was suggesting that what you were doing was going to open a door.
+Very clear, very, very clear. Now, perhaps this woman was suggesting that what you were doing was going to open a door.
 
 [01:27:05] Brendan Cook:  
 You know,

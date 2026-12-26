@@ -50,7 +50,7 @@ And Petersen wrote to me, and I quote: "I talked to Woolsey this morning, and he
 Oh really?
 
 [00:08:36] Steven M. Greer:  
-Now listen, it's getting better. If we do have dinner with Woolsey, we will have moved this whole thing to a much much higher plane, and in doing so, raise significant red flags for those who don't want to see this succeed. Operation Starlight will become a serious, underlined serious threat to the status quo. You must understand that great principalities and powers will oppose your plans. Then in bold, this whole sentence is in bold. Remember, the most powerful people in the world will have a deep, compelling interest in our activities, and will use everything and all of their disposal to effect their objectives. Now, does this sound like a casual dinner party to you?
+Now listen, it's getting better. If we do have dinner with Woolsey, we will have moved this whole thing to a much, much higher plane, and in doing so, raise significant red flags for those who don't want to see this succeed. Operation Starlight will become a serious, underlined serious threat to the status quo. You must understand that great principalities and powers will oppose your plans. Then in bold, this whole sentence is in bold. Remember, the most powerful people in the world will have a deep, compelling interest in our activities, and will use everything and all of their disposal to effect their objectives. Now, does this sound like a casual dinner party to you?
 
 [00:09:21] Art Bell:  
 No.

@@ -1199,7 +1199,7 @@ Doctor, isn't this likely to totally destroy these speed trap towns?
 I suppose so.
 
 [02:01:06] Art Bell:  
-Somebody asks about diesel as a fuel. Diesel, of course, is a very interesting fuel in many many ways. It's used by truckers to get so much across the nation, and the average person doesn't realize the advantages of a diesel engine versus a piston engine. So, what about diesel as a-
+Somebody asks about diesel as a fuel. Diesel, of course, is a very interesting fuel in many, many ways. It's used by truckers to get so much across the nation, and the average person doesn't realize the advantages of a diesel engine versus a piston engine. So, what about diesel as a-
 
 [02:01:23] Paul Moller:  
 Yeah, we've been running for the last year. We've been running on diesel fuel in our engine.

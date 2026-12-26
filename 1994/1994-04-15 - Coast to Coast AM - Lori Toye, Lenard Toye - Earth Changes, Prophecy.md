@@ -2141,7 +2141,7 @@ All right. While we're on the subject of differences, I understand that you have
 [02:06:20] Lenard Toye:  
 Well, first of all, I know that for a fact Lori has beliefs of things. I don't have beliefs of things. Basically, I'm of the opinion there's either things I know or things I don't know, and it is only based on that that I will take any action.
 
-So from that basis, she has a very strong faith in many many things.
+So from that basis, she has a very strong faith in many, many things.
 
 [02:06:43] Art Bell:  
 So then, when she had this vision and these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.

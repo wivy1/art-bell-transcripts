@@ -2454,7 +2454,7 @@ But all I can do is just a few days before. I can't make no long distance predic
 Well, congratulations! What they were referring to mostly was automatic writing.
 
 [02:17:42] Caller 29:  
-Yeah, I understand about that, but I was just wondering if you know if I continue writing and practicing, that I could become you know really really good, you know.
+Yeah, I understand about that, but I was just wondering if you know if I continue writing and practicing, that I could become you know really, really good, you know.
 
 [02:17:56] Art Bell:  
 Well, I am not the twin, sir, So I don't have the slightest idea. All I would tell you is there's a lot of starving artists out there.

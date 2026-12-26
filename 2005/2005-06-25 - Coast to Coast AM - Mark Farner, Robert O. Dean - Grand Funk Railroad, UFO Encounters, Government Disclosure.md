@@ -668,7 +668,7 @@ Robert, I'm friends with some people pretty high up in ufology, in more ways tha
 Oh, I've known Steven Greer for years,
 
 [00:43:35] Art Bell:  
-And they got very close. It's actually not Steven Greer I'm talking about, though. Certainly, he's fought like crazy for that. I mean, there are a number of people, some of them very very well placed, wealthy, influential, that kind of thing, and it always got canceled, Robert. It always got ditched.
+And they got very close. It's actually not Steven Greer I'm talking about, though. Certainly, he's fought like crazy for that. I mean, there are a number of people, some of them very, very well placed, wealthy, influential, that kind of thing, and it always got canceled, Robert. It always got ditched.
 
 [00:43:55] Robert O. Dean:  
 Well, Art, it seems that we're facing a monolithic problem here. There is what I call, and I think you're probably pretty aware of it, what we would call the black government, and this organization or this group of people actually exist. Now, you don't read about them in the newspaper, and they're not the kind of people that you see elected to the House or to the Senate, and they're not the kind of people that get appointed to national office. These are guys that have tremendous power.

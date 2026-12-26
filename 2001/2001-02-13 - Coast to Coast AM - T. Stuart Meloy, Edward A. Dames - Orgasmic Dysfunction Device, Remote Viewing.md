@@ -941,7 +941,7 @@ You'll drop your jaw when you see it.
 Can you describe it beyond that? I mean, physically, does it look like a scooter? I've seen pictures on the web of a little single... it depicts a single-wheeled scooter, and it's hard to imagine how that would be stable, but I've seen those photographs supposedly from a.
 
 [01:16:37] Ed Dames:  
-It doesn't look like a. In that regard, it does not look like a scooter. It's fatter, much much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
+It doesn't look like a. In that regard, it does not look like a scooter. It's fatter, much, much fatter, and it has an ingenious number of parts, engineering parts. It has torsion bars, things like springs, and again, it has this slinky-like motion as it moves along, very quiet. Whirr and the whirr falls off, the whirr picks up again, that kind of thing, like a flywheel that that is translating energy into the wheels into the movement.
 
 [01:17:06] Art Bell:  
 They advertised that entire communities might be built around this thing, this IT. Does that seem logical to you?

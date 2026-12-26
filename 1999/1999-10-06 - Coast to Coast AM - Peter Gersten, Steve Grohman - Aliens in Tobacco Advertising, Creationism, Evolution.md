@@ -2147,7 +2147,7 @@ What kind of antenna?
 A fixed shortwave listening antenna that where I don't have to string a long wire or dipole.
 
 [02:11:16] Art Bell:  
-Yes, there are several very good ones on the market. They're generally expensive. The disadvantage or downside to an amplified antenna is that you get a much much higher noise level than you would otherwise. But it does allow you to hear things that you would not hear otherwise. So if you live in an apartment or something, yes, Bob Crane has some really good amplified antennas that will work really well.
+Yes, there are several very good ones on the market. They're generally expensive. The disadvantage or downside to an amplified antenna is that you get a much, much higher noise level than you would otherwise. But it does allow you to hear things that you would not hear otherwise. So if you live in an apartment or something, yes, Bob Crane has some really good amplified antennas that will work really well.
 
 [02:11:39] Caller 10 (Ed):  
 Does he?

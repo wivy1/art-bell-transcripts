@@ -179,7 +179,7 @@ Dumb.
 And yep. And I know another guy who was a county official who, but to see this was after these things had occurred, and I've never been able to hook up the time frame with one of these known hoaxers with any of the known sightings. But yeah, this was a guy who was a government official, and he thought that it would be funny to put on a gorilla suit and run across the road. But he only did it once, and it's very dangerous. And I've often thought, really, they're not thinking about they could cause a car to go off the road for all they know, you know. But but there are people who do it. I know that, and
 
 [00:26:08] Art Bell:  
-There are many many county officials Linda that act like gorillas. We'll be back. Linda Godfrey is my guest. She knows about these creatures, for real, the real ones, the real beast types of Bray Road. This is Midnight in the Desert. I'm Art Bell.
+There are many, many county officials Linda that act like gorillas. We'll be back. Linda Godfrey is my guest. She knows about these creatures, for real, the real ones, the real beast types of Bray Road. This is Midnight in the Desert. I'm Art Bell.
 
 [00:26:34] Ross Mitchell (recording):  
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only. Use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
@@ -1004,7 +1004,7 @@ I I do believe that many of these things seem to be perceived that way by people
 All right. How about this? I have heard you now mention any number of times a UFO report connected to a nearby sighting of one of these things that we have talked about. So, how frequently does that connection get made?
 
 [01:42:25] Linda S. Godfrey:  
-Fairly often. That was another thing that I've explored in my forthcoming book. I've been really, really looking at this, and it ties into the idea that a lot of people like to believe that the, especially Bigfoot, possibly Dogman, are actually aliens, and that they're either piloting the UFOs, or that they're sort of left out as agents or pets, or you know there are all sorts of different theories. But very very often, where you've got especially a flap area or a hot spot of sightings, you will also find UFOs or spook lights and or other types of strange lights. And it's kind of like the Skinwalker Ranch in Utah, where they had the whole panorama of things happening. And I actually had a UFO experience myself in this very field I was talking about earlier, where we've been finding the enigmatic footprints and having deer carcasses mutilated and all that sort of thing.
+Fairly often. That was another thing that I've explored in my forthcoming book. I've been really, really looking at this, and it ties into the idea that a lot of people like to believe that the, especially Bigfoot, possibly Dogman, are actually aliens, and that they're either piloting the UFOs, or that they're sort of left out as agents or pets, or you know there are all sorts of different theories. But very, very often, where you've got especially a flap area or a hot spot of sightings, you will also find UFOs or spook lights and or other types of strange lights. And it's kind of like the Skinwalker Ranch in Utah, where they had the whole panorama of things happening. And I actually had a UFO experience myself in this very field I was talking about earlier, where we've been finding the enigmatic footprints and having deer carcasses mutilated and all that sort of thing.
 
 [01:43:28] Art Bell:  
 You know, I interviewed Robert Bigelow.
@@ -1085,7 +1085,7 @@ That's really true. And I have such a great respect for all the people who come 
 We've had actually a pretty good number of pretty good reports. Short the Italian tonight, they've been very good.
 
 [01:49:51] Linda S. Godfrey:  
-I agree, yeah, and I mean especially when I'm sitting there, I can't get over the man talking about the head movement, and then I just happen to have one out because it's very very recent. But yeah, I was afraid she was going to say that the doctor changed into-
+I agree, yeah, and I mean especially when I'm sitting there, I can't get over the man talking about the head movement, and then I just happen to have one out because it's very, very recent. But yeah, I was afraid she was going to say that the doctor changed into-
 
 [01:50:07] Art Bell:  
 No.

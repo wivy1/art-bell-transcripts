@@ -2963,7 +2963,7 @@ Carol Stoker at NASA Ames.
 Yeah, we didn't even get to that. Tell us about the chlorophyll.
 
 [03:16:10] Richard C. Hoagland:  
-Yeah, well, it's relevant to what John was saying. Carol Stoker, who was one of the old underground Martians that created the Mars underground Mars conferences in Boulder, Colorado, many many years ago.
+Yeah, well, it's relevant to what John was saying. Carol Stoker, who was one of the old underground Martians that created the Mars underground Mars conferences in Boulder, Colorado, many, many years ago.
 
 [03:16:23] Art Bell:  
 Yes.

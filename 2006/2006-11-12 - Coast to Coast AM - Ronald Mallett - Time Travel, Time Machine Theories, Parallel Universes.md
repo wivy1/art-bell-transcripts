@@ -501,7 +501,7 @@ That's right. There would, but there would be another universe that led to the n
 There's this butterfly effect thing. Now, if you create a change, you're in another universe in which events unfold in a possibly a completely different way. Now, maybe the change that you make has some large effect on the unfolding of events in this new universe, or maybe it does not. Is that correct?
 
 [01:20:04] Ronald Mallett:  
-That's right. I mean, it's more likely that it will. I mean, if you emerge and you change things, it's likely that the ripple effect is going to have very very significant changes in that new universe.
+That's right. I mean, it's more likely that it will. I mean, if you emerge and you change things, it's likely that the ripple effect is going to have very, very significant changes in that new universe.
 
 [01:20:17] Art Bell:  
 Really?
@@ -588,7 +588,7 @@ But you're telling me it's a one-way ticket.
 That's right.
 
 [01:31:06] Art Bell:  
-Okay, one-way ticket. So that in itself would create a very very difficult decision, Professor. Let's say that you built the machine that you have pictured here, that you actually managed to build it. How much hesitation would you have in going in and taking a you know taking a shot?
+Okay, one-way ticket. So that in itself would create a very, very difficult decision, Professor. Let's say that you built the machine that you have pictured here, that you actually managed to build it. How much hesitation would you have in going in and taking a you know taking a shot?
 
 [01:31:28] Ronald Mallett:  
 None. None. Excuse me.
@@ -633,13 +633,13 @@ Exactly, and that's something that we won't know until we begin time traveling.
 Well, there wouldn't be any danger in time travel as long as we've got infinite parallel universes. But if time travel would only allow us to tamper with what we're living in now, then all of those ethical questions would be gigantic.
 
 [01:36:10] Ronald Mallett:  
-Exactly, and the thing that you have to realize is that see, one of the aspects of Einstein's theories is that we think we are all in sync and in the same marching along at the same time stream because we're all moving at about the same speed and we all find ourselves in about the gravitational field that's about the same strength. But as soon as we start moving very very quickly or find ourselves in gravitational fields that are very different, our time stream separates from everyone else. So we are conscious of what a future would have been like, but once we arrive at a particular point in the past, that past becomes our present. And for everyone else, there is no future that has happened yet. We are the only one who knew about a potential future that could have happened, and so we could change. There's a possibility that we really could change.
+Exactly, and the thing that you have to realize is that see, one of the aspects of Einstein's theories is that we think we are all in sync and in the same marching along at the same time stream because we're all moving at about the same speed and we all find ourselves in about the gravitational field that's about the same strength. But as soon as we start moving very, very quickly or find ourselves in gravitational fields that are very different, our time stream separates from everyone else. So we are conscious of what a future would have been like, but once we arrive at a particular point in the past, that past becomes our present. And for everyone else, there is no future that has happened yet. We are the only one who knew about a potential future that could have happened, and so we could change. There's a possibility that we really could change.
 
 [01:37:08] Art Bell:  
 Professor, how much money would you need to construct what you have pictured for us here? How much money would that take?
 
 [01:37:19] Ronald Mallett:  
-I'm not sure. The thing is that what we're doing is in stages. I'm a theoretical physicist, by the way, and I developed the basic equations. And I'm working with a collaborator who's an experimental physicist. He's an expert in lasers and in physics. There is this very very important difference between theoretical and experimental physics.
+I'm not sure. The thing is that what we're doing is in stages. I'm a theoretical physicist, by the way, and I developed the basic equations. And I'm working with a collaborator who's an experimental physicist. He's an expert in lasers and in physics. There is this very, very important difference between theoretical and experimental physics.
 
 [01:37:39] Art Bell:  
 Yes, of course.
@@ -753,13 +753,13 @@ You see my point.
 So the whole propagated notion actually has brought about the reality of, I guess, telling the African American community that they can't do it, and so it must have, to some degree, worked. In other words, it's kept people out of the field.
 
 [01:54:03] Ronald Mallett:  
-Exactly, you know, why bother? And one of the things that has been important for me with this book, Time Traveler, has been to try to, and I've been very very fortunate to be able to give lectures across the country, and African American groups have invited me as well as the larger community, is to eradicate that notion to encourage young people that African American that they are capable of achieving great things in sciences, and there is no limit.
+Exactly, you know, why bother? And one of the things that has been important for me with this book, Time Traveler, has been to try to, and I've been very, very fortunate to be able to give lectures across the country, and African American groups have invited me as well as the larger community, is to eradicate that notion to encourage young people that African American that they are capable of achieving great things in sciences, and there is no limit.
 
 [01:54:35] Art Bell:  
 And maybe you'd rather go into the future where this crap has ended.
 
 [01:54:39] Ronald Mallett:  
-Well, that's the thing that I'm hoping that I feel like I am doing is by changing the present. I'm hoping to be able to alter one of the possible futures, and it's sometimes very very discouraging. It's not easy. I mean the heroes that are always put up within the African American community, and there are heroes are athletes, you know, and entertainers, and that's fine. But you know, our society is a highly technological society, and I believe that it should be contributed to by everyone. Women, you know, minorities. I mean, everyone needs to contribute to this increasingly sophisticated civilization, and I think that the only thing that inhibits people is the barriers that they put up to themselves, but they sometimes allow society to tell them what they can't do, and that's one of the things that I want to fight, and that's one of the things that I try to point out in my book too.
+Well, that's the thing that I'm hoping that I feel like I am doing is by changing the present. I'm hoping to be able to alter one of the possible futures, and it's sometimes very, very discouraging. It's not easy. I mean the heroes that are always put up within the African American community, and there are heroes are athletes, you know, and entertainers, and that's fine. But you know, our society is a highly technological society, and I believe that it should be contributed to by everyone. Women, you know, minorities. I mean, everyone needs to contribute to this increasingly sophisticated civilization, and I think that the only thing that inhibits people is the barriers that they put up to themselves, but they sometimes allow society to tell them what they can't do, and that's one of the things that I want to fight, and that's one of the things that I try to point out in my book too.
 
 [01:55:42] Art Bell:  
 If you actually got this machine built, and you had a working model, Professor, would you turn it over to the world, or would you, given the opportunity, walk in and disappear?

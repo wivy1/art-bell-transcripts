@@ -1020,7 +1020,7 @@ Well, one of the major things I think that will come crashing home to people as 
 I think that's one of the most humbling lessons of this new material, which is now coming out all around the world, is that it is really possible that our ancestors reached a much higher level of development than we imagine. Perhaps they formed a different kind of civilization to the one we've created, but if they lived in cities, they were certainly a highly developed people. That this could have happened, and then been forgotten.
 
 [01:47:55] Art Bell:  
-Is it possible that along with an older civilization that went much much farther than we imagine, there would have been a technology of some description that we don't fully understand today, perhaps a technology that was able to do things that we almost can't do today, like build pyramids. I don't know, whatever that they developed some sort of probably what we would call magic today.
+Is it possible that along with an older civilization that went much, much farther than we imagine, there would have been a technology of some description that we don't fully understand today, perhaps a technology that was able to do things that we almost can't do today, like build pyramids. I don't know, whatever that they developed some sort of probably what we would call magic today.
 
 [01:48:22] Graham Hancock:  
 Yeah.

@@ -94,7 +94,7 @@ That's correct. Yes.
 I was kind of wondering, how much energy does like a lightning strike produce?
 
 [00:11:50] Art Bell:  
-It produces a very very great deal of energy. However, capturing it and storing it-if that's what you have in mind-is it?
+It produces a very, very great deal of energy. However, capturing it and storing it-if that's what you have in mind-is it?
 
 [00:12:01] Caller 2 (Benjamin Baron):  
 Yes.
@@ -1221,7 +1221,7 @@ How do I like it? It was so good that you heard me begin to respond.
 Hi, this is Lou. I'm from Buffalo. Driving across Ohio, I'm a truck driver.
 
 [01:22:45] Art Bell:  
-And I thought it was very very funny, Lou.
+And I thought it was very, very funny, Lou.
 
 [01:22:50] Caller 24 (Lou):  
 Well, I thought I'd like to share something with the audience. I don't know if it's been in the news or anything, but I have a lot of family members, like three of them, that work for the IRS, and they were off all of last week. And I'm pretty sure they're still off this week. But I was having dinner with them over the weekend. And they got a call from their office, and apparently they're getting back pay for all the time that they're off.

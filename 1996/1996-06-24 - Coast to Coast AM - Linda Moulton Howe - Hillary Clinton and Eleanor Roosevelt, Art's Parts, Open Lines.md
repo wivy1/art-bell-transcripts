@@ -1502,7 +1502,7 @@ You know I will.
 Okay. Thank you very much.
 
 [01:29:42] Art Bell:  
-Take care. Many many people rushed out at just the right moment and had the treat of a lifetime. So yes, if the reentry occurs at an appropriate time, of course I will let you know. West of the Rockies, you're on the air. Hello.
+Take care. Many, many people rushed out at just the right moment and had the treat of a lifetime. So yes, if the reentry occurs at an appropriate time, of course I will let you know. West of the Rockies, you're on the air. Hello.
 
 [01:29:57] Caller 28 (Russell):  
 Yeah, Art, it's Russell in L.A.

@@ -1152,7 +1152,7 @@ Anyone who would attempt to make a prediction about the powers of those kinds of
 Well, it's not impossible to imagine. We'll keep going forward.
 
 [02:24:14] Lauren Weinstein:  
-Well, we will move forward, but exactly where we will end up? I mean, artificial intelligence has been a disappointment for many many years, but there's always breakthroughs. There's always incremental steps. So the machines are going to become very very powerful in that regard. You're sort of faced with a twin dilemma here. On one side, you have the well-known phrase that people that have done nothing wrong have nothing to hide.
+Well, we will move forward, but exactly where we will end up? I mean, artificial intelligence has been a disappointment for many, many years, but there's always breakthroughs. There's always incremental steps. So the machines are going to become very, very powerful in that regard. You're sort of faced with a twin dilemma here. On one side, you have the well-known phrase that people that have done nothing wrong have nothing to hide.
 
 [02:24:40] Art Bell:  
 That was my other question.
@@ -1164,7 +1164,7 @@ We've all heard that. On the other hand, you have the statements of people whom 
 But of course, Benjamin didn't have a high-speed internet connection either.
 
 [02:25:11] Lauren Weinstein:  
-Nor was he dealing with nuclear weapons. But the fundamentals remain pretty much the same. We could create a society that was much more secure than what we have now if we choose to do so. But that society will be very very different than what I suspect most of us want to see. If you want to live in a surveillance police state that can provide a lot of security, I think you trade a different you get a different set of problems. And I don't think most of us would want to live in that police state. And again, as we discussed some time back, have you not lost the war with terror at that point? If you create the world of 1984, haven't you lost?
+Nor was he dealing with nuclear weapons. But the fundamentals remain pretty much the same. We could create a society that was much more secure than what we have now if we choose to do so. But that society will be very, very different than what I suspect most of us want to see. If you want to live in a surveillance police state that can provide a lot of security, I think you trade a different you get a different set of problems. And I don't think most of us would want to live in that police state. And again, as we discussed some time back, have you not lost the war with terror at that point? If you create the world of 1984, haven't you lost?
 
 [02:26:02] Art Bell:  
 Well, a better question might be: Have we not already lost?

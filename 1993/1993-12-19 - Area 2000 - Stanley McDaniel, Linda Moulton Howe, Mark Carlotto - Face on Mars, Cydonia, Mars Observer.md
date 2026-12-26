@@ -635,7 +635,7 @@ Did they offer any definition beyond that?
 [01:10:51] Stanley McDaniel:  
 No, I believe they just simply refused to have anything to do with any article that had to do with possible Martian artifacts.
 
-And as a result, scientists in the United States are not generally privy to, in other words, they're not aware of the nature of the research that's been done. And I think that that influences many many scientists. All they hear is the propaganda put out by NASA that ridicules the researchers, and they don't realize that legitimate research has been done.
+And as a result, scientists in the United States are not generally privy to, in other words, they're not aware of the nature of the research that's been done. And I think that that influences many, many scientists. All they hear is the propaganda put out by NASA that ridicules the researchers, and they don't realize that legitimate research has been done.
 
 [01:11:22] Art Bell:  
 This is so frustrating. Is there, do you find any handle in NASA at all? Are there any people in NASA at all that reach out, or is the attitude fairly similar?

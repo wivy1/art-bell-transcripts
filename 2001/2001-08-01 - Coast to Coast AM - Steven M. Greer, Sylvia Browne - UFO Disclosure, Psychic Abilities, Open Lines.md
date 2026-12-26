@@ -2124,7 +2124,7 @@ And I suggest you work with her, because she also has healing potential, and tha
 Well, as I understood it, if I heard her say it properly, the healing is the psychological aspect of having you come to terms with what happened to you in a prior life, right?
 
 [02:45:33] Caller 8:  
-In many many cases, yes, but also in many cases, there's sometimes a residue that needs to be finished off with it with some healing.
+In many, many cases, yes, but also in many cases, there's sometimes a residue that needs to be finished off with it with some healing.
 
 [02:45:42] Art Bell:  
 You mean?

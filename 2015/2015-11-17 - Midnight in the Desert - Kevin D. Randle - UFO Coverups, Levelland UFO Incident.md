@@ -1619,7 +1619,7 @@ That helped discredit it. But if I would bow to George Earley's expertise on thi
 Okay, well I certainly thank you for your opinion.
 
 [02:24:19] Art Bell:  
-All right. Thank you very much for your call. We're very very short on time. Jeb on Skype, real quick if you have something.
+All right. Thank you very much for your call. We're very, very short on time. Jeb on Skype, real quick if you have something.
 
 [02:24:28] Caller 16 (Jeb):  
 Yeah, I can do it real quick. I'll drop out my second point. You know the one thing I wanted to say is that for a long time I was a proponent of disclosure and that whatever's going on, you know we deserve to know about it. And the more I thought about it, you know what if the situation is something like you know, yeah, they're here and they're abducting us. We can't do anything about it. You know, yeah, they could take your children in the middle of the night and you might not ever see them again. You know, sorry about that. We can't do anything. If that was a situation, I don't know if a lot of people would really want to know that. You might be better off as-

@@ -91,7 +91,7 @@ I know, they have ground sensors. They have, as you point out, night vision. The
 Yeah, because it's a federal offense.
 
 [00:10:15] Art Bell:  
-That's right. Ah, now there's two ways of looking at Area 51. One, is that our country has a right to a really really secret place where we develop things like the F-117 that kind of thing.
+That's right. Ah, now there's two ways of looking at Area 51. One, is that our country has a right to a really, really secret place where we develop things like the F-117 that kind of thing.
 
 [00:10:28] Caller 1:  
 That's right, F-117, seventeen, the B-1B, the B-1C.

@@ -2696,7 +2696,7 @@ Yeah, I can tell you about that. It was really sort of strange. At the time that
 Yeah.
 
 [02:26:29] Art Bell:  
-And we've had many many discussions since then. She doesn't like to talk about it.
+And we've had many, many discussions since then. She doesn't like to talk about it.
 
 [02:26:37] Caller 30 (Fred):  
 Huh.

@@ -2407,7 +2407,7 @@ Him. And also, I wanted to make a comment about last night. I that was really a 
 Yes, it was.
 
 [02:22:41] Caller 38 (Leon):  
-Oh, it was terrific, and Edgar Mitchell. Oh, I really really have a lot more respect for him even than I did before. You know, I really appreciate his approach of of you know he has a real open mind, and but he wants you know the hard proof, and that's a lot like myself. You know, I'm not one to jump to conclusions either, and that was really terrific.
+Oh, it was terrific, and Edgar Mitchell. Oh, I really, really have a lot more respect for him even than I did before. You know, I really appreciate his approach of of you know he has a real open mind, and but he wants you know the hard proof, and that's a lot like myself. You know, I'm not one to jump to conclusions either, and that was really terrific.
 
 [02:23:05] Art Bell:  
 Well, I appreciate that, and I thank you for the call. And I will say to everybody, that was the least expected, most amazing outcome of something that I thought was going to be so volatile that it wouldn't be able to be aired. You know what? Uh, it had such a surprising outcome in the totality of where it went that it's very much it's unlike anything I've really done before. Well, that's not true. We've done some other interviews that were shocks and surprises, but this one really took the cake. Now, if you didn't hear the whole interview, it was three hours between Hoagland and Mitchell. It is well worth archiving, and you can get a copy of it by calling 1-800-917-4278. Let me give that number to you again: 1-800-917-4278. It really was a shocker. Really was quite amazing. All right, let me see. Where should I be going here? Oh, east of the Rockies. You're on the air. Good morning.

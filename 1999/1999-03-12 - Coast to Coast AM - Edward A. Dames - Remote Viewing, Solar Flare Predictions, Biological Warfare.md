@@ -188,7 +188,7 @@ Oh, it was worse than that.
 And then they showed earth-moving equipment burying people alive, and that ran for about 30 minutes, and then all of that stuff got yanked, and you never saw it again.
 
 [00:17:05] Edward A. Dames:  
-It was even Colin Powell had had some problems with that. Of course, Joint Chiefs, but there were many many husbands and brothers and sons that did not go back to Iran. And anyway, that I thought it was time to leave. I mean, you know, I like you was a young man during the Vietnam era in uniform like you.
+It was even Colin Powell had had some problems with that. Of course, Joint Chiefs, but there were many, many husbands and brothers and sons that did not go back to Iran. And anyway, that I thought it was time to leave. I mean, you know, I like you was a young man during the Vietnam era in uniform like you.
 
 [00:17:36] Art Bell:  
 Yep.
@@ -1088,7 +1088,7 @@ Oh, I can do great things for you if you go to Richard C. Hoagland's site, `thee
 Uh huh.
 
 [01:22:24] Art Bell:  
-There are many many photographs of this NEXRAD radar.
+There are many, many photographs of this NEXRAD radar.
 
 [01:22:28] Edward A. Dames:  
 Okay, well that makes life really easy for because now we know. Instead of talking about something, we have a photograph. Number one, we can determine whether a photograph is contrived or not. And if it's not, we can go to the source of the target, which is whatever produced that particular array or pattern.
@@ -1112,7 +1112,7 @@ Well, I would like you to take a look at this if you'd be willing.
 We certainly would, and we'll do that. So I'll take a look at that for you.
 
 [01:23:24] Art Bell:  
-And I think the other thing that I would like you to look at, if you wouldn't mind, is these now many many reports I have from pilots of what appear to be radiation burns. Now X-rays, I can see at altitude during a solar storm, you might be bombarded with X-rays, but nothing that would burn your skin.
+And I think the other thing that I would like you to look at, if you wouldn't mind, is these now many, many reports I have from pilots of what appear to be radiation burns. Now X-rays, I can see at altitude during a solar storm, you might be bombarded with X-rays, but nothing that would burn your skin.
 
 [01:23:44] Edward A. Dames:  
 And that sounds like high power microwaves.

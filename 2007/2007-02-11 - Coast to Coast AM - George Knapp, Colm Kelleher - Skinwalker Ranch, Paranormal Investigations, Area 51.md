@@ -197,7 +197,7 @@ I'm well, sir.
 I'll tell you what. There's a couple different things. When you're in the Philippines, when you get back there, you need that moniker. That you know, like when you're in Nevada, you know, the Kingdom of Nye. Well, there. How about this one from the 19th floor of the tropical rainforest?
 
 [00:28:58] Art Bell:  
-I'm not in a tropical rainforest. I'm right in the middle of Manila. Manila is sort of a rainforest of high rise buildings. It is a very very large city. Now somebody can look it up for me and I'm sure tell me how large compared to some other cities in the world but I can assure you Manila is a gigantic city. It was a serious experience. I still own the condominium there and after we have our baby girl Asia, we of course will make a trip back and utilize the condo for a while and show off the baby to the family, you know that kind of thing. So it will probably come and go a little bit when it comes to the Philippines. East of the Rockies, you're on the air. Hi.
+I'm not in a tropical rainforest. I'm right in the middle of Manila. Manila is sort of a rainforest of high rise buildings. It is a very, very large city. Now somebody can look it up for me and I'm sure tell me how large compared to some other cities in the world but I can assure you Manila is a gigantic city. It was a serious experience. I still own the condominium there and after we have our baby girl Asia, we of course will make a trip back and utilize the condo for a while and show off the baby to the family, you know that kind of thing. So it will probably come and go a little bit when it comes to the Philippines. East of the Rockies, you're on the air. Hi.
 
 [00:29:47] Caller 8 (Kathy):  
 Hello, Art Bell.
@@ -439,7 +439,7 @@ Yeah, that's the name we're using. Yes.
 Yeah. Okay. An obvious question is, you know, with even a fraction of this going on, who in their right minds would stay?
 
 [00:49:57] Colm Kelleher:  
-Well, you know, the Gorman family only lasted 18 months on that property. I mean, they purchased the place in 1994. It had been abandoned for many many years previous to that. They brought their cattle on the property and then, essentially, all hell broke loose. Within the space of 15 to 18 months, they lost up to 18 of their herd of 80 animals.
+Well, you know, the Gorman family only lasted 18 months on that property. I mean, they purchased the place in 1994. It had been abandoned for many, many years previous to that. They brought their cattle on the property and then, essentially, all hell broke loose. Within the space of 15 to 18 months, they lost up to 18 of their herd of 80 animals.
 
 [00:50:26] Art Bell:  
 God.
@@ -559,7 +559,7 @@ Well, we essentially cataloged all of the our many of the phenomena that had hap
 Okay. Did you ever feel that there was a time when you were close to communication with some kind of intelligence, or making a breakthrough of some kind that would be documentable, and you know the smoking gun?
 
 [01:15:54] Colm Kelleher:  
-Yes, we really felt during the summer of 1997 that beginning with that calf incident, right through the summer, there was a tremendous amount of activity. We were interacting with something. It was obvious we had constructed a series of watchtowers that had dogs as biosensors on the ranch. We were getting a tremendous amount of visual sightings, and we were interacting with something that was manifesting in many many different ways. But we definitely had the sense we were interacting, and we even went to the extent of, you know, attempting to be proactive in interacting with whatever was there. You know, leaving messages out, leaving boxes full of bricks and bricks with different symbols on them, and there was many many different attempts to communicate. But it was never the communication never happened on our terms. It was always on whatever was on this property. We were never able to, you know, catch it unaware, so to speak.
+Yes, we really felt during the summer of 1997 that beginning with that calf incident, right through the summer, there was a tremendous amount of activity. We were interacting with something. It was obvious we had constructed a series of watchtowers that had dogs as biosensors on the ranch. We were getting a tremendous amount of visual sightings, and we were interacting with something that was manifesting in many, many different ways. But we definitely had the sense we were interacting, and we even went to the extent of, you know, attempting to be proactive in interacting with whatever was there. You know, leaving messages out, leaving boxes full of bricks and bricks with different symbols on them, and there was many, many different attempts to communicate. But it was never the communication never happened on our terms. It was always on whatever was on this property. We were never able to, you know, catch it unaware, so to speak.
 
 [01:17:08] Art Bell:  
 Were you trusted by your neighbors?

@@ -763,7 +763,7 @@ Well, I don't think they've gotten to that point yet. I think it's much, much, m
 I completely understand.
 
 [01:31:21] David Jacobs:  
-That concerns them. But one of the first things I noticed very very early on when I was doing research for Secret Life is that when these beings talk with abductees on board a UFO, they never ask them questions that have to do with American organizations or institutions or political structure or anything like that, and I thought early on that's so odd, and then I realized the reason that they probably don't ask questions about that is because we will be living under their institutions or top-down governments or whatever it is.
+That concerns them. But one of the first things I noticed very, very early on when I was doing research for Secret Life is that when these beings talk with abductees on board a UFO, they never ask them questions that have to do with American organizations or institutions or political structure or anything like that, and I thought early on that's so odd, and then I realized the reason that they probably don't ask questions about that is because we will be living under their institutions or top-down governments or whatever it is.
 
 [01:32:00] Art Bell:  
 Are there any indications at all, Professor, that they are making final plans to bring this to their logical whatever their logical conclusion is? I guess the end of us in a way.

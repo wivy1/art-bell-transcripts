@@ -364,7 +364,7 @@ Certainly, and one of the advantages is that you can really computerize the vehi
 All right. Now you have, to some degree or another, and perhaps more so since we last spoke, tested the unmanned version. I know of the Skycar. How well did it fly? What kind of test was it? And tell me about it.
 
 [00:45:24] Paul Moller:  
-Well, we of course the Skycar is the end of a series. We had an early aircraft that was much more like the Jetsons. It's easy to describe that way because I think most people have an image of the Jetson car, and we flew that vehicle very successfully many many times. But what it wasn't capable of doing was flying fast, and we really knew that if you're going to make a change in transportation, you're going to have to make a change in the speed at which we get around as well. And so we moved from that Jetson-like vehicle to what we have today, which is often described as a Batmobile-type vehicle.
+Well, we of course the Skycar is the end of a series. We had an early aircraft that was much more like the Jetsons. It's easy to describe that way because I think most people have an image of the Jetson car, and we flew that vehicle very successfully many, many times. But what it wasn't capable of doing was flying fast, and we really knew that if you're going to make a change in transportation, you're going to have to make a change in the speed at which we get around as well. And so we moved from that Jetson-like vehicle to what we have today, which is often described as a Batmobile-type vehicle.
 
 [00:45:59] Art Bell:  
 A Batmobile?
@@ -388,7 +388,7 @@ That's correct. Yeah.
 Okay, that is one beautiful car, and I would urge you all to go up to `coasttocoastam.com` and take a look. I mean, this thing is absolutely beautiful. All right. What do we know now about this car? What is it capable of doing?
 
 [00:47:02] Paul Moller:  
-Well, much of the numbers that I give you are numbers that come out of computer analysis or wind tunnel testing, because this is not the safest career in the world when you're in the early mode of testing because there are a number of things that could go wrong, and it's not like an airplane that can glide somewhere or that you can parachute out of. Because if you're hovering, that isn't an option. So we've had to be very very careful in our initial efforts. But we've flown it a number of times. We've actually run it with a failed engine and landed it safely.
+Well, much of the numbers that I give you are numbers that come out of computer analysis or wind tunnel testing, because this is not the safest career in the world when you're in the early mode of testing because there are a number of things that could go wrong, and it's not like an airplane that can glide somewhere or that you can parachute out of. Because if you're hovering, that isn't an option. So we've had to be very, very careful in our initial efforts. But we've flown it a number of times. We've actually run it with a failed engine and landed it safely.
 
 [00:47:38] Art Bell:  
 Wow!
@@ -607,7 +607,7 @@ So if we can do that kind of thing, we can certainly take you and put you wherev
 Well, why not? So even a blind person could operate it. It would answer a lot of our pollution problems. You say that in the current situation with the current fuel, you're using it actually. You used the term cleans the air. Explain that.
 
 [01:15:02] Paul Moller:  
-Well, the emission levels required under the super ultra low emissions are very very low. They're so they're considered the lowest that any vehicle can achieve. In actual fact, our emissions of two of the three pollutants is only 2% of those emissions that are considered lower than anything they've ever seen in a vehicle. So we have emissions so low that they are less than the ambient conditions in cities like Los Angeles or Sacramento. Certainly, that's not true of all cities, but those two examples are two cities where when our engine is operating, it will actually reduce the emissions in the air that exist already.
+Well, the emission levels required under the super ultra low emissions are very, very low. They're so they're considered the lowest that any vehicle can achieve. In actual fact, our emissions of two of the three pollutants is only 2% of those emissions that are considered lower than anything they've ever seen in a vehicle. So we have emissions so low that they are less than the ambient conditions in cities like Los Angeles or Sacramento. Certainly, that's not true of all cities, but those two examples are two cities where when our engine is operating, it will actually reduce the emissions in the air that exist already.
 
 [01:15:50] Art Bell:  
 That's amazing. If a person owned a Skycar, the way you envision it, would you have to drive it to an airport somewhere and take off from the airport, or could you go out to your driveway slash personal little airport, lift off vertically, and go?

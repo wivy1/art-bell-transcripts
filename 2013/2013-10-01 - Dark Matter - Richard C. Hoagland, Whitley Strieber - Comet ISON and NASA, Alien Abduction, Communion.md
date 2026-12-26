@@ -272,7 +272,7 @@ No.
 Looks really corroded and beat up and.
 
 [00:29:49] Art Bell:  
-Although there is, of course, a shiny part of it, and that's also very very hard to account for.
+Although there is, of course, a shiny part of it, and that's also very, very hard to account for.
 
 [00:29:58] Richard C. Hoagland:  
 Well,

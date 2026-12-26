@@ -2663,7 +2663,7 @@ No,
 But you know, I won't stop attempting to open other people's minds to what's really happening in the world and what's really important.
 
 [02:09:54] Art Bell:  
-Good for you, and you'll get a story or two through. I've got to run, but thank you very very much for the call. I really do appreciate it. By the way, let me take a moment to say that I appreciate the general quality of the callers to this program and if you're a listener to the program, I don't have to tell you how much better it really is. Somewhere up near Omaha, Nebraska, I think you're on the air. Hello.
+Good for you, and you'll get a story or two through. I've got to run, but thank you very, very much for the call. I really do appreciate it. By the way, let me take a moment to say that I appreciate the general quality of the callers to this program and if you're a listener to the program, I don't have to tell you how much better it really is. Somewhere up near Omaha, Nebraska, I think you're on the air. Hello.
 
 [02:10:19] Caller 24:  
 Hi. How are you?

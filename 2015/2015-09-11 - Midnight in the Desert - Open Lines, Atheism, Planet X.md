@@ -160,7 +160,7 @@ Yes, yes, something like that.
 Okay. Well, I was thinking to help me remember, it would go something like this. Yes, I'm Art Bell. This is Midnight in the Desert. A B at M I T D, rocking on, on American Skype Highway M I T D fifty one, from around the world, rocking at you live, on Skype Highway M I T D fifty five. Yes, I'm Art Bell, rocking on and rock steady. So come join me in my own oasis at midnight in the desert, and that's how I'll remember.
 
 [00:12:57] Art Bell:  
-Oh well, that's sweet. Thank you very very much.
+Oh well, that's sweet. Thank you very, very much.
 
 [00:13:01] Caller 4 (Sharon):  
 Well, thank you, Art.

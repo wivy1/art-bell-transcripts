@@ -516,7 +516,7 @@ And how old were you again? I'm sorry at the time.
 I at the time I was. Let's see here. I was 19 years old at the time.
 
 [00:40:54] Art Bell:  
-19\. Boy, that's an interesting age, hormonally. A very very interesting age. So, did you give it due? Excuse me, sir. Did you give it due consideration?
+19\. Boy, that's an interesting age, hormonally. A very, very interesting age. So, did you give it due? Excuse me, sir. Did you give it due consideration?
 
 [00:41:06] Caller 5 (Frank):  
 Well, no, no, no. It was way too grotesque. It was the most disgusting thing you could ever look at. I mean,

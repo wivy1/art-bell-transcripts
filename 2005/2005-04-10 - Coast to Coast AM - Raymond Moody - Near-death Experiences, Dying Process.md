@@ -1260,7 +1260,7 @@ In December 8th, 2002, I was in a very horrible car accident. We smashed through
 Okay, so it's like you were going up one minute and powerful and flying through the white light, and then the next thing you know, boom, you're back into the hospital.
 
 [02:39:42] Caller 15 (Casey):  
-Yeah, yeah, it was really weird. I was traveling very very fast.
+Yeah, yeah, it was really weird. I was traveling very, very fast.
 
 [02:39:46] Art Bell:  
 Got it. All right. Thank you very much. So, are those reports common?

@@ -2330,7 +2330,7 @@ The second question was. We was talking about nuking. We talking about belt, rig
 Well, I think they're definitely searching for it. The Earth, or they're all saying it's out there. You know, certainly speaks for that, and they're looking for what for some asteroid that could threaten the Earth. One sure. And I'm very familiar with biblical prophecy. So being raised as a preacher's kid, oh yes, I know all about it. And actually, the one prophecy I like to quote is that Jesus said in the last days every secret hidden in the heart of man will be shouted from the highest mountain tops and I think that's part of the mission of reverse speech just to get my little religious plug in there.
 
 [02:54:56] Caller 5 (Dan):  
-Well, you're doing a great job and I'm really really fascinated with the program tonight. It's just mind blowing. You know, it's. You're doing a great job too. I'm, you know, I just can't thank you enough for. This is like what this program is like a key that's opened a door and I can just see what's going to happen from this point on.
+Well, you're doing a great job and I'm really, really fascinated with the program tonight. It's just mind blowing. You know, it's. You're doing a great job too. I'm, you know, I just can't thank you enough for. This is like what this program is like a key that's opened a door and I can just see what's going to happen from this point on.
 
 [02:55:18] Art Bell:  
 I agree with you, sir. Thank you very much for the call. Thank you.

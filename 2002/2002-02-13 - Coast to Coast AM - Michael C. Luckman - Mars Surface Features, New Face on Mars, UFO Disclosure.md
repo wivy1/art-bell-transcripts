@@ -1509,7 +1509,7 @@ All right. Fortunately, I've got mine in my cache, so I can immediately refer ba
 If I can, let me, you know, repeat again the other website that does have the photo that they could go to right now, which is `www.shopterra.com`. The people who put out the videotape about this press conference announcing life on Mars.
 
 [01:49:03] Art Bell:  
-Right. Okay. Good. In the meantime, many many people, Michael, have been seeing not one face here, but two.
+Right. Okay. Good. In the meantime, many, many people, Michael, have been seeing not one face here, but two.
 
 [01:49:15] Michael C. Luckman:  
 Yeah.

@@ -866,7 +866,7 @@ Yeah, I've done a lot of research on that. I haven't come to a conclusion yet. A
 Boy, I sure would like to have one of those photographs.
 
 [01:10:33] Kent Hovind:  
-Well, I show all of those photographs and many many more in my video series. Videotape number two is all about dinosaurs.
+Well, I show all of those photographs and many, many more in my video series. Videotape number two is all about dinosaurs.
 
 [01:10:40] Art Bell:  
 Do you happen to have any still photographs, computer friendly, for example, that one could post on a website?

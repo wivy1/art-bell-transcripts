@@ -740,7 +740,7 @@ Thank you.
 Or is it a matter of a shielding from the energy that draws us all to the earth and makes the apple fall on Newton's head?
 
 [01:43:12] Richard C. Hoagland:  
-I don't think it's either. Let me tell what I think it is. Remember, these guys are approaching from tangential theory. That's all they've got to work with. They have forgotten the work of Maxwell and Coxiter and the stuff that we've talked about on your show, many many nights into the wee hours and dawn.
+I don't think it's either. Let me tell what I think it is. Remember, these guys are approaching from tangential theory. That's all they've got to work with. They have forgotten the work of Maxwell and Coxiter and the stuff that we've talked about on your show, many, many nights into the wee hours and dawn.
 
 [01:43:34] Art Bell:  
 All right. Well, lay that out for us.

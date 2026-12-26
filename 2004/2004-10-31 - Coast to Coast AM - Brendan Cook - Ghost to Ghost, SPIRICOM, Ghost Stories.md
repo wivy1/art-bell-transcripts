@@ -1766,7 +1766,7 @@ This sir is a recurring theme tonight. Those who mock seem to well not make out 
 It seems to be that way, definitely.
 
 [02:36:04] Art Bell:  
-Doesn't it? All right. Thank you very very much for the call. Apparently, you can be skeptical and safe, but if you move and cross over the line into mocking, well, you've been listening, right? Yeah. Wildcard line, you're on the air. Hello.
+Doesn't it? All right. Thank you very, very much for the call. Apparently, you can be skeptical and safe, but if you move and cross over the line into mocking, well, you've been listening, right? Yeah. Wildcard line, you're on the air. Hello.
 
 [02:36:23] Caller 25 (Clint):  
 Hello there, Art. How are you doing?

@@ -970,7 +970,7 @@ Methane? Methane as a problem, Diana?
 I don't know about methane. I know that there's a lot of toxic chemicals. In particular, there's chemicals from fuel exhaust and off-gassing of cabin furnishings and things like that. But not methane. I don't know. Okay. All right. I have a report in my files that somebody- it's on the internet and somebody showed me where it was, and I downloaded it. I don't have it in front of me, but it names all the gases and chemicals and things that were found in the air.
 
 [01:09:12] Art Bell:  
-All right. I was on recently going to Mexico. Seven five seven. I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really really strong.
+All right. I was on recently going to Mexico. Seven five seven. I got really lucky or unlucky, I guess, Diana. And I was just you know looking into the back of the engine. Yeah, that's where I was sitting, right, a window seat. At literally looking at the back of the engine, and I almost choked to death before we took off on the smell of kerosene. I mean, it was really strong, really, really strong.
 
 [01:09:38] Diana Fairechild:  
 Yes, jet fuel smell.

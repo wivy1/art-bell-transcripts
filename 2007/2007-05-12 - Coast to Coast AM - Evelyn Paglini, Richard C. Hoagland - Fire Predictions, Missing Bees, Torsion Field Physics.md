@@ -1752,7 +1752,7 @@ That's right.
 Which could affect. I mean, this woman is a genius. She has figured out another potential thing we need to look at.
 
 [02:27:42] Art Bell:  
-Well, HAARP is using harmonics, subharmonics, to get to very very low frequencies that would operate in exactly the range you're talking about. Tony in Las Vegas, you're on with Richard.
+Well, HAARP is using harmonics, subharmonics, to get to very, very low frequencies that would operate in exactly the range you're talking about. Tony in Las Vegas, you're on with Richard.
 
 [02:27:55] Caller 16 (Tony):  
 Art, Richard, it's an honor to speak to both of you, and great to hear you both together. It's like a Beatles reunion. I pray we get to hear this more often. The two of you, I've listened since 1990 to Art and Coast to Coast. In all those years, Richard, I think the former caller, I was going to say something about the two HAARP playing a possible ability in that. And, Art, you broke that huge interview a couple years back with the scientist from HAARP. I think that does play a role. But I wanted to ask you, Richard, in all the years I've listened, I don't recall that I happened to catch a program where you explained how did you make the connection between the sort of Egyptian mystery science religions, Masonic, in the year because you came from a secular background in news. How did you finally make that connection between the Egyptian sort of mystery Masonic 19.5 and connect that with NASA, the missions? Oh God! Please, if there's, I know it's not much time, but I would love to hear. I'll take that off the air. Your answer on that?

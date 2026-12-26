@@ -1963,7 +1963,7 @@ No, there's not on the website. But if you look up Codex on the internet, they w
 All right, that would be C O D E X.
 
 [02:43:48] Ronald Klatz:  
-Right. There's a tremendous amount of information out there because it's being pushed very very heavily by the European pharmaceutical companies, and the suggestion is is that almost everything that's in the GNC or health food store down the block is would be converted into a drug status.
+Right. There's a tremendous amount of information out there because it's being pushed very, very heavily by the European pharmaceutical companies, and the suggestion is is that almost everything that's in the GNC or health food store down the block is would be converted into a drug status.
 
 [02:44:09] Art Bell:  
 Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that the motive behind this, or is there more?

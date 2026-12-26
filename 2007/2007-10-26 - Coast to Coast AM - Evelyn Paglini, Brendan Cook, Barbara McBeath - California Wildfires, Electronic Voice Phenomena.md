@@ -905,7 +905,7 @@ Oh yeah, that wasn't me and it wasn't Jenny. That's the other female member of t
 Right, and you're sure of that.
 
 [01:03:23] Brendan Cook:  
-Oh yeah, yeah. And what's so odd is there are some voices that are so very very clear. It sounds like they're right next to you.
+Oh yeah, yeah. And what's so odd is there are some voices that are so very, very clear. It sounds like they're right next to you.
 
 [01:03:32] Art Bell:  
 Yeah, this was one of them.
@@ -2853,7 +2853,7 @@ No.
 That would be so interesting.
 
 [02:33:48] Art Bell:  
-Well, I haven't done that because you know that it would compromise them in the sense that they would then be in a position of making money. Right, and I'm sure it's very very tempting to want to do that. But the fact that they don't make any money, they don't sell books, they don't sell anything for that matter that I'm aware of.
+Well, I haven't done that because you know that it would compromise them in the sense that they would then be in a position of making money. Right, and I'm sure it's very, very tempting to want to do that. But the fact that they don't make any money, they don't sell books, they don't sell anything for that matter that I'm aware of.
 
 [02:34:08] Brendan Cook:  
 No, no, we present everything that we do as free on our website. You can go there, listen to all the voices that we've recorded, all the videos. We're in the process of doing a forum so people can share their own EVPs, and you know, it's we want to make it as open to everybody as possible.

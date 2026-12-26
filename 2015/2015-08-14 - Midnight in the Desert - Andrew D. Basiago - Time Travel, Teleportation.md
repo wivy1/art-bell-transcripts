@@ -248,7 +248,7 @@ Six and a half,
 And that was. And my brother, my father brought me right into a meeting with Dr. Harold Agnew when my dad was presenting the prospectus to test Tesla teleportation on both adults and children.
 
 [00:36:08] Art Bell:  
-All right. Well, here is my question. It's hard for me to imagine a dad being a dad, allowing his own son to participate in something that you know was potentially very very dangerous. Now, maybe from his point of view, it was not dangerous, but sending your own son into something like this is incredible. As you think back on it now, how do you think your dad justified this to himself?
+All right. Well, here is my question. It's hard for me to imagine a dad being a dad, allowing his own son to participate in something that you know was potentially very, very dangerous. Now, maybe from his point of view, it was not dangerous, but sending your own son into something like this is incredible. As you think back on it now, how do you think your dad justified this to himself?
 
 [00:36:39] Andrew D. Basiago:  
 Well, the Defense Technical Community he was working for was looking at two threats. I call them the Greys and the Reds. Basically, they were concerned about what our extraterrestrial visitors might be presenting. They weren't presuming there was a security threat, but they were mindful that different species from outer space with superior technology and development might present a threat of colonization or domination of the world.

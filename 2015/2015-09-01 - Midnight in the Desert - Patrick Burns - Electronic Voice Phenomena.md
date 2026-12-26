@@ -935,7 +935,7 @@ Yeah.
 I mean, I don't know how you could miss that. Even on a poor speaker, how could you miss that?
 
 [01:15:53] Patrick Burns:  
-And that is not the Ovilus. That's not- The Ovilus has a very monotone computer voice dictionary. You know, it's very monotone, very very electronic sounding. But that one's just really really good.
+And that is not the Ovilus. That's not- The Ovilus has a very monotone computer voice dictionary. You know, it's very monotone, very, very electronic sounding. But that one's just really really good.
 
 [01:16:09] Patrick Burns (recording):  
 Please make your presence known to us.
@@ -2174,7 +2174,7 @@ And maybe a different show too.
 Yes, yes. The reason I asked is some of the EVPs I've heard tonight sound like what's called backwards masking, to where what I hear here sounds like it was actually recorded in reverse and then it's being played forwards.
 
 [02:13:40] Art Bell:  
-Got it. Right. Right. No, you're exactly right, caller. Thank you very very much. That is true, and that could be an entirely different program, right?
+Got it. Right. Right. No, you're exactly right, caller. Thank you very, very much. That is true, and that could be an entirely different program, right?
 
 [02:13:49] Patrick Burns:  
 Indeed, indeed. Yeah, I have a EVP recorded in a cemetery, and we play it forward, it sounds like it's saying shameless, and when we reversed it just on a whim, we reversed on it on a whim, and when it was played backwards, it said, I think it says something like save me, or I'm trying to recall exactly what it did, but it was it made more sense in reverse than it did forward.

@@ -1491,7 +1491,7 @@ I'm calling from New Zealand. My name's Ivan and Happy New Year.
 Happy New Year indeed. New Zealand, great to have you.
 
 [01:05:30] Caller 26 (Ivan):  
-My prediction will be it colludes very well with the last caller. I'm predicting a major figure of the royal family will pass away in this summer period. The reason I make that prediction is I've been having this dream constantly, and the dream starts out I'm standing at the gates of Buckingham Palace and it's a nice summer's day. Then very very dark clouds appear over the palace.
+My prediction will be it colludes very well with the last caller. I'm predicting a major figure of the royal family will pass away in this summer period. The reason I make that prediction is I've been having this dream constantly, and the dream starts out I'm standing at the gates of Buckingham Palace and it's a nice summer's day. Then very, very dark clouds appear over the palace.
 
 [01:05:57] Art Bell:  
 Yeah.
@@ -1752,7 +1752,7 @@ Oh.
 Nobody really talks about it, but you know that the, you know, they're going to spring up and come out with something to just kind of surprise everybody and get everybody on their side again.
 
 [01:20:04] Art Bell:  
-Well, I hope you're right. Thank you very very much for the call. I have felt sorry for this current generation. I mean, when I was a teenager, like every other teenager in the world, I had one thing on the mind. You know, sex. And you know, these days in the modern world, you really have to have more than that on your mind. If you're a teen, or you're a young person, or you're sexually active at all, you've got to have the possibility of death on the mind, because of course AIDS can, though it doesn't as much any more, can certainly kill you. And there was no such possibility hanging over my head as a youth. But this generation has it. What a shame, eh? Wildcard line, you're on the air. Hi.
+Well, I hope you're right. Thank you very, very much for the call. I have felt sorry for this current generation. I mean, when I was a teenager, like every other teenager in the world, I had one thing on the mind. You know, sex. And you know, these days in the modern world, you really have to have more than that on your mind. If you're a teen, or you're a young person, or you're sexually active at all, you've got to have the possibility of death on the mind, because of course AIDS can, though it doesn't as much any more, can certainly kill you. And there was no such possibility hanging over my head as a youth. But this generation has it. What a shame, eh? Wildcard line, you're on the air. Hi.
 
 [01:20:58] Caller 32:  
 How you doing, Art?

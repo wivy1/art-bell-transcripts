@@ -492,7 +492,7 @@ That period of time in between when you try to empty your mind and prepare for t
 Okay, you said two things that I can't let pass. One, near death experience, and the other out of body experiences. Both are fascinating things for me. And so, really, I you know I can't just let them roll by. What happened? Near death.
 
 [00:41:40] Joseph McMoneagle:  
-In 1970, I had a near death experience, which was actually to cut to the chase. I was sitting in a restaurant having a before dinner drink, and went into convulsions. I well, I got very very ill feeling, and I didn't want to be projectile vomiting or something in a restaurant, so I excused myself, and I just made the front door and collapsed on the sidewalk. And what I didn't know is that I had gone into convulsions and swallowed my tongue.
+In 1970, I had a near death experience, which was actually to cut to the chase. I was sitting in a restaurant having a before dinner drink, and went into convulsions. I well, I got very, very ill feeling, and I didn't want to be projectile vomiting or something in a restaurant, so I excused myself, and I just made the front door and collapsed on the sidewalk. And what I didn't know is that I had gone into convulsions and swallowed my tongue.
 
 [00:42:14] Art Bell:  
 Oh God!
@@ -1072,7 +1072,7 @@ That's a really good question. One of the difficulties is it. It was unfortunate
 Okay, sure.
 
 [01:35:42] Joseph McMoneagle:  
-If you talk about the people at the highest level of government, and I'm talking now about senators and congressmen who have many many decades in Washington, very power oriented people who have significant power and aren't afraid of anything.
+If you talk about the people at the highest level of government, and I'm talking now about senators and congressmen who have many, many decades in Washington, very power oriented people who have significant power and aren't afraid of anything.
 
 [01:36:00] Art Bell:  
 Right.

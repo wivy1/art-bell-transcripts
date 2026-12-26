@@ -2022,7 +2022,7 @@ Okay, Al Qaeda hits a cruise ship, and you think it'll be, and you're even predi
 Yes, it will go after a low-level cruise ship like Carnival.
 
 [02:28:09] Art Bell:  
-All right, thank you very very much for the prediction. It is number forty-eight, and if I hurry, we're going to make fifty or better. And I've got that one down. Boy, oh boy, that is a distinct possibility. I think that cruise lines, not just Carnival, but all of them, are pretty much on the alert for a possible problem. They would, I suppose, be considered relatively soft targets compared to something in the continental U.S. All right, let me look at times here and go to the international line and Pamela in Ontario.
+All right, thank you very, very much for the prediction. It is number forty-eight, and if I hurry, we're going to make fifty or better. And I've got that one down. Boy, oh boy, that is a distinct possibility. I think that cruise lines, not just Carnival, but all of them, are pretty much on the alert for a possible problem. They would, I suppose, be considered relatively soft targets compared to something in the continental U.S. All right, let me look at times here and go to the international line and Pamela in Ontario.
 
 [02:28:47] Caller 49 (Pamela):  
 Hi, Art.

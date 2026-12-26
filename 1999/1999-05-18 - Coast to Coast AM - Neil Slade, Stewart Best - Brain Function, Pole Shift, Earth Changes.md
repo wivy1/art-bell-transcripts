@@ -2359,7 +2359,7 @@ Well, there's no no question that the biblical aspect of it that there is in a c
 Sounds like another episode of South Park.
 
 [02:31:16] Stewart Best:  
-It's a deadly battle. And many many human lives are going to be destroyed over this.
+It's a deadly battle. And many, many human lives are going to be destroyed over this.
 
 [02:31:22] Art Bell:  
 Well, that's the part that I have a hard time just sort of glossing over, saying, "Oh yeah, you know, a little rough period, and then things will be better." And but the little rough period means billions of people who are here won't be.

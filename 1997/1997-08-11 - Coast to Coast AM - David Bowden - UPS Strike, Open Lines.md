@@ -1913,7 +1913,7 @@ And I'm a part timer also.
 Yes, sir.
 
 [02:15:41] Caller 20 (Sean):  
-And you know, there's just a couple things that I'd like to point out, when they talk about the average wage being $11.90 an hour, you have to remember that people start out at 8 bucks an hour, correct? And they are working there for many many years before they get to $11.90 an hour.
+And you know, there's just a couple things that I'd like to point out, when they talk about the average wage being $11.90 an hour, you have to remember that people start out at 8 bucks an hour, correct? And they are working there for many, many years before they get to $11.90 an hour.
 
 [02:15:59] Art Bell:  
 Well, that no, that's an average. There are people who make more than that, $17 an hour. So the eleven something an hour.

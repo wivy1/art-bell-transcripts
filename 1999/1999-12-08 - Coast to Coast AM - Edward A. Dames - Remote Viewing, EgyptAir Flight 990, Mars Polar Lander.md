@@ -1443,7 +1443,7 @@ Now, why did you ask that? I'm curious as to why you even asked
 That. I look at that. Well, what prompted that? It was just in the back of my mind. I came across a website quite a while before that, and it kind of lodged in my mind, and it just you know was pushed out or came out. I don't know. It's nothing I really planned, but hey, maybe if we mention something. So maybe that was precognitive in nature. You
 
 [01:52:29] Edward A. Dames:  
-Ask the question. They are unconscious. It's like an iceberg, where our conscious awareness, the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
+Ask the question. They are unconscious. It's like an iceberg, where our conscious awareness, the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many, many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
 
 [01:53:10] Caller 8 (Tim):  
 Or yeah, sure. Or perhaps what's that old saying? Ask and Yeah, exactly.

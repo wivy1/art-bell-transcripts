@@ -424,7 +424,7 @@ Right.
 And it's really a big shock. I mean, I mean, what's Major Ed and Whitley and George and Ian? Everybody's probably going to be just as shocked as I was when I heard it.
 
 [00:36:42] Art Bell:  
-I'm sure that's true. Thank you very very much for calling, and I understand it is a shock. And please understand that I could not really tell anybody anything until I was really sure. It would have been completely foolish to say anything until I was really certain that all this was right. And I'm really certain it is all right. And so as is always been my custom, I'm here to lay the naked truth out for you, so to speak. Wildcard line, you're on the air. Hi.
+I'm sure that's true. Thank you very, very much for calling, and I understand it is a shock. And please understand that I could not really tell anybody anything until I was really sure. It would have been completely foolish to say anything until I was really certain that all this was right. And I'm really certain it is all right. And so as is always been my custom, I'm here to lay the naked truth out for you, so to speak. Wildcard line, you're on the air. Hi.
 
 [00:37:15] Caller 11:  
 Holy moly, that was quick, Art. I am jealous beyond jealous. I've been single for five years. I lost my taste for love five years ago, and I've always thought about foreign countries because I can't trust the women here.

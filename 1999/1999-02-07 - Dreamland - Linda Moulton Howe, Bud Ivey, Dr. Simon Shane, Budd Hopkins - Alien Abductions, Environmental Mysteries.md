@@ -844,7 +844,7 @@ Right.
 I'm suffering with that. Well, all right. So this is a relatively new phenomena. This whole disappearing thing, invisibility, in effect. I've really you're the first to bring this to my attention.
 
 [01:34:03] Budd Hopkins:  
-Well, it's something that actually David Jacobs, I think, was the first person to make this public in a lecture he gave, perhaps eight or nine years ago out of Santa Barbara. It's something that I think many many investigators have suspected, but until we got this evidence via the photographs and the fact that the faucets would not work with their electric eye beam, whatever. That's sort of physical, mechanical evidence that such things are happening. But we've had over the years so many cases of people seeing UFO occupants or abductees or whatnot just disappear before your very eyes, and we never understood whether that was just a person's perception, as if their imaging was somehow damaged, or a reality,
+Well, it's something that actually David Jacobs, I think, was the first person to make this public in a lecture he gave, perhaps eight or nine years ago out of Santa Barbara. It's something that I think many, many investigators have suspected, but until we got this evidence via the photographs and the fact that the faucets would not work with their electric eye beam, whatever. That's sort of physical, mechanical evidence that such things are happening. But we've had over the years so many cases of people seeing UFO occupants or abductees or whatnot just disappear before your very eyes, and we never understood whether that was just a person's perception, as if their imaging was somehow damaged, or a reality,
 
 [01:35:04] Art Bell:  
 Yes.

@@ -565,7 +565,7 @@ Okay, from the samples, first when we try to do the first one after unfreezing t
 Yes.
 
 [01:02:42] Harold Chacon:  
-The first when I saw the samples, they were really really small. They were actually like to give you on a close relationship would be one fifth of a small pencil eraser. They were really really small.
+The first when I saw the samples, they were really really small. They were actually like to give you on a close relationship would be one fifth of a small pencil eraser. They were really, really small.
 
 [01:02:58] Art Bell:  
 Small, yes.
@@ -733,7 +733,7 @@ Yes, yes, yes. This is the only data that we have resemble this type of chromoso
 Is there any way that you can imagine that any creature that we know of could carry such a chromosome structure?
 
 [01:13:01] Harold Chacon:  
-No, that is unique. We check catalogs in many many universities, and we went through a lot of data and trying to find some relationships between these scientific findings with any animal that we know that science actually knows in our planet, and we couldn't find any way to fit it. That was impossible to fit for us.
+No, that is unique. We check catalogs in many, many universities, and we went through a lot of data and trying to find some relationships between these scientific findings with any animal that we know that science actually knows in our planet, and we couldn't find any way to fit it. That was impossible to fit for us.
 
 [01:13:31] Art Bell:  
 Those are astounding findings.

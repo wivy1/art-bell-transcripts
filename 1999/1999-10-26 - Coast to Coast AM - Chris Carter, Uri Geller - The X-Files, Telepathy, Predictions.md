@@ -493,7 +493,7 @@ Well, you see, I don't believe that, Art. I, you know, people ask me. I appear a
 Ice caps melting. We could go on and on.
 
 [00:48:39] Uri Geller:  
-Yeah, but I think that we still have many many millions of years on our beautiful planet, yes, we have to conquer things. I mean, are do you realize that as we speak right now, if I count 3 seconds, one, two, three, someone just died from hunger. Every 3 seconds, someone dies from hunger.
+Yeah, but I think that we still have many, many millions of years on our beautiful planet, yes, we have to conquer things. I mean, are do you realize that as we speak right now, if I count 3 seconds, one, two, three, someone just died from hunger. Every 3 seconds, someone dies from hunger.
 
 [00:49:04] Art Bell:  
 Yes.

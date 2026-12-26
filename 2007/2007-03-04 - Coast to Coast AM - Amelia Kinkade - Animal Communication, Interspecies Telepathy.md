@@ -1332,7 +1332,7 @@ Wow!
 And they do it with a sugar substance. So they're giving them a treat, and the wasps are actually able to smell cancer. So they must have such an acute sense of smell. And my first instinct is that something doesn't smell right.
 
 [02:20:31] Art Bell:  
-Okay, well, if you get a chance to commune with a bee, please let us know. It's very very worrisome, and you might look into it when you get an opportunity. They're disappearing all across the country.
+Okay, well, if you get a chance to commune with a bee, please let us know. It's very, very worrisome, and you might look into it when you get an opportunity. They're disappearing all across the country.
 
 [02:20:42] Amelia Kinkade:  
 Wow.

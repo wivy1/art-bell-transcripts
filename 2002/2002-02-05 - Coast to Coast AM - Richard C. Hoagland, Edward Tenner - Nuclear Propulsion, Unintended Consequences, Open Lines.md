@@ -877,7 +877,7 @@ You can grow. There are lots of eucalyptus trees in the United States, especiall
 Doctor, I'm, we're having terrible phone problems here. I'm just losing you and losing you. I'm sorry. I'll tell you what. There is one other question I'd really be curious. You have down here that a football helmets be promoted seem to be promoting injuries more than they are protecting the football players. I watch a very great deal of football, and seems to me without football helmets that there would be all kinds of crushed skulls out there, and there are anyway. But I mean, they really do protect football players. How is it you think that this works the other way around?
 
 [00:59:56] Edward Tenner:  
-If players played the way they do wearing helmets, but didn't wear helmets. You're absolutely right. It would be that the game would be fatal in many many cases.
+If players played the way they do wearing helmets, but didn't wear helmets. You're absolutely right. It would be that the game would be fatal in many, many cases.
 
 [01:00:15] Art Bell:  
 Then how do football helmets promote injuries?

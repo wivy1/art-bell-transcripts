@@ -1244,7 +1244,7 @@ All right. And Cydonia is along the shoreline of an ancient ocean.
 Okay.
 
 [01:37:48] Richard C. Hoagland:  
-All right. We've known that for many many years. The key thing that this data today does is it makes it inescapable that the tidal model is real. You can't get that distribution of water, Art, any other way. You know why?
+All right. We've known that for many, many years. The key thing that this data today does is it makes it inescapable that the tidal model is real. You can't get that distribution of water, Art, any other way. You know why?
 
 [01:38:03] Art Bell:  
 Why?
@@ -1385,7 +1385,7 @@ So each of these regions is about 3 miles across. These honeycombs.
 Wow.
 
 [01:41:43] Richard C. Hoagland:  
-And the little things are much much tinier. Now look at the crenellations on the sides.
+And the little things are much, much tinier. Now look at the crenellations on the sides.
 
 [01:41:49] Art Bell:  
 Yeah.

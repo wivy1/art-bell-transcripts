@@ -1451,7 +1451,7 @@ Now, that's right. I'm just, I'm actually, I'm being precise.
 But maybe there may. I mean, there's a lot of potential truth in the Prime Directive. People know that as surely as they know right from wrong. In other words, not tampering with what's going to happen.
 
 [02:06:07] Edward A. Dames:  
-Right. Yeah. But there is, there will be, and I stand by this. And even the military team had had this under our belts in terms of information. There is in the out years we're looking at a crisp earth, at a barren terrain in many many places, really stark environment. And then the other race lands. I use that term loosely. They all of a sudden they're here, and they help us rebuild.
+Right. Yeah. But there is, there will be, and I stand by this. And even the military team had had this under our belts in terms of information. There is in the out years we're looking at a crisp earth, at a barren terrain in many, many places, really stark environment. And then the other race lands. I use that term loosely. They all of a sudden they're here, and they help us rebuild.
 
 [02:06:43] Art Bell:  
 And you see them to be a benign or even I'm not well benign. You see them as benign.

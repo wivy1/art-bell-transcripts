@@ -841,7 +841,7 @@ It was a high-pitched tone. Now he also, you also played a NASA measured tone of
 Yes,
 
 [00:43:54] Caller 10:  
-And it was much much lower, if you recall.
+And it was much, much lower, if you recall.
 
 [00:43:56] Art Bell:  
 Yeah. Oh, yes.
@@ -1087,7 +1087,7 @@ I'm. I'm very well. You really made a deal with the horned one.
 Yeah, pretty much similar to the other guy you had on that sex thing.
 
 [00:52:45] Art Bell:  
-Yeah, I'm sure that the sex thing is very very common. I know that you know when you're in your early twenties, for example, you know the hormones are raging. Actually, way before that, I imagine a lot of 16-year-olds made that deal.
+Yeah, I'm sure that the sex thing is very, very common. I know that you know when you're in your early twenties, for example, you know the hormones are raging. Actually, way before that, I imagine a lot of 16-year-olds made that deal.
 
 [00:53:02] Caller 14:  
 So it's weird that you have this topic tonight because just yesterday I have subscribed to you like on YouTube.
@@ -2012,7 +2012,7 @@ Oh, good. Okay. I've got an update on a story that I told you 2 years ago on Dar
 Okay.
 
 [01:23:08] Caller 23 (Mike):  
-Let's see. Where should I start? Well, my parents lived in a house that was probably possessed by the devil. And there was a room upstairs that was could be very hot in the winter, or in the summer it could be very very cold. And let's see. So they went and got some holy water from my very Catholic grandmother over in Illinois.
+Let's see. Where should I start? Well, my parents lived in a house that was probably possessed by the devil. And there was a room upstairs that was could be very hot in the winter, or in the summer it could be very, very cold. And let's see. So they went and got some holy water from my very Catholic grandmother over in Illinois.
 
 [01:23:36] Art Bell:  
 Right.

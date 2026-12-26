@@ -1076,7 +1076,7 @@ But yeah, he does.
 But he told me the truth, and I happen to believe it because we've seen reports from observatories and video has occasionally caught these objects. There's no question about it. There are things moving through the atmosphere, at unbelievable speeds.
 
 [01:54:46] Edward A. Dames:  
-Yes, yes. Now, now some of them are ours. Don't forget, we, you know, Aurora's out there, and it's darn fast. So, if you see something hopping around, that's probably, you know, Aurora, and it's like a bat out of hell. But that's just one of many many things that are out there, and some of them aren't from around here.
+Yes, yes. Now, now some of them are ours. Don't forget, we, you know, Aurora's out there, and it's darn fast. So, if you see something hopping around, that's probably, you know, Aurora, and it's like a bat out of hell. But that's just one of many, many things that are out there, and some of them aren't from around here.
 
 [01:55:08] Art Bell:  
 All right. Well, I want to get you on the phone with some of my people, but I do want to cover the Mexico. You say you did do the Mexico.
@@ -1277,7 +1277,7 @@ Yes.
 All right. And others can.
 
 [02:12:22] Edward A. Dames:  
-In fact, many many people are reaching the skill level now where they are able to do forecasting. Something as simple as the next global catastrophe or the next North American disaster is a very easily doable thing for people who have had module two for four months.
+In fact, many, many people are reaching the skill level now where they are able to do forecasting. Something as simple as the next global catastrophe or the next North American disaster is a very easily doable thing for people who have had module two for four months.
 
 [02:12:41] Art Bell:  
 Well, I've got to give you this. You have acted as you said you would. You said you would move to the Pacific, and you've done it. I mean, you've done it. You're there.

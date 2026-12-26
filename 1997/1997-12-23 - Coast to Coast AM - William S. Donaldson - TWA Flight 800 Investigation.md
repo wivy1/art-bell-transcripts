@@ -83,7 +83,7 @@ You actually said it was structured more like an old Soviet Union show trial. I 
 It's exactly true, and the reason that I said that is that the way they constructed this thing, you have a technical panel which was all NTSB employees, senior people that would ask questions of the witnesses that were brought up, and with Mr. Hall sitting in between the two, acting as a judge if it needs be, I guess, and essentially the witnesses are almost all on the federal payroll. They're either research folks that have been granted large sums of money, or you know folks that are already working for the government, so and remember, I'm a retired naval aviator. I'm on the federal payroll. Okay, I mean that in retirement. So I'm not denigrating anybody for being on the federal payroll. But the point being, it made it appear as if you know all the facts were coming out and all sides were being heard, and that in fact was not true.
 
 [00:18:24] Art Bell:  
-There are a lot of things, Bill, that are interesting to toy with in terms of conspiracy theories and so forth. But there were a lot of people killed here, and a lot of families are grieving, and it's a really really serious incident, and it's a very serious allegation you're making.
+There are a lot of things, Bill, that are interesting to toy with in terms of conspiracy theories and so forth. But there were a lot of people killed here, and a lot of families are grieving, and it's a really, really serious incident, and it's a very serious allegation you're making.
 
 [00:18:46] William S. Donaldson:  
 Sure.

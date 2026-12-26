@@ -1997,7 +1997,7 @@ Yeah, yeah, right. All the answers we don't have.
 There's a lot of those out there.
 
 [01:56:03] Art Bell:  
-I know. I interview many many of them actually. Number eleven.
+I know. I interview many, many of them actually. Number eleven.
 
 [01:56:10] Barbara McBeath:  
 We're going to the mausoleum.

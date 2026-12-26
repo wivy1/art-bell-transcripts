@@ -81,7 +81,7 @@ That's actually pretty good, my friend. J.C. made it in during the latter part o
 I missed it, but, Art, I wish you the best this week.
 
 [00:17:48] Art Bell:  
-Okay, thank you very very much. It is going to be a pretty wild week around here, and I guess that's only the beginning. But there you go, east of the west of the Rockies. I'm sorry, you're on the air.
+Okay, thank you very, very much. It is going to be a pretty wild week around here, and I guess that's only the beginning. But there you go, east of the west of the Rockies. I'm sorry, you're on the air.
 
 [00:18:01] Caller 3:  
 Hello, Art.
@@ -399,7 +399,7 @@ I watched a couple of anti-global warming pieces on the internet earlier today, 
 I see. Well, I also thought there was one other interesting thing about it: how the scientist that was working on it, his question was, "Could where would life be if, if at all, if there was, if the Earth was totally frozen?" And he discovered that when ice, you know, melts at a fast rate, it gets cloudy, but when it melts at a very slow rate. It's very clear, and any sunlight would go straight through to the middle. And he found that there would be some kind of algae or some kind of life somewhere, even if the Earth was completely frozen.
 
 [00:36:13] Art Bell:  
-Oh, I agree with that. Thank you. Certainly, life is incredible. The places life can exist where you never would imagine it to be so. The volcano vents, very very deep in the ocean, harbor life. Life surrounds them. It's just amazing. There are there's life going on in places that well, if you apply the standard of where life can exist here, to even some of the harsher planets that we've examined and declared unlivable, there would be some form of life, assuming that life is abundant. And I do. Wildcard line, you're on the air.
+Oh, I agree with that. Thank you. Certainly, life is incredible. The places life can exist where you never would imagine it to be so. The volcano vents, very, very deep in the ocean, harbor life. Life surrounds them. It's just amazing. There are there's life going on in places that well, if you apply the standard of where life can exist here, to even some of the harsher planets that we've examined and declared unlivable, there would be some form of life, assuming that life is abundant. And I do. Wildcard line, you're on the air.
 
 [00:36:56] Caller 12 (John):  
 Hi, Art. It's John from calling for the Poconos in Pennsylvania?

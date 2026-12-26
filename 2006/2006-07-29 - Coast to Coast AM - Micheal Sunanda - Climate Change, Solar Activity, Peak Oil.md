@@ -1250,7 +1250,7 @@ Yeah, but I think the answer lies somewhere in the middle. In other words, that'
 There's a happy medium. And one more thing before I hang up, just a thought for the day with what's going on in the Middle East. Diplomacy delays the inevitable. That's basically true. It's nice that we have diplomacy, but does it not just really delay the inevitable? What's going to take place sooner or later that way?
 
 [02:29:01] Art Bell:  
-Yeah, it sure does seem that way. Thank you very much. I'm very very concerned about what's going on right now, and whether or not it turns into World War III, or is it the first stages of World War III, as Newt Gingrich seemed to suggest? It's bad, and it seems to get worse every day. I'm waiting for it to turn the corner and get a little bit better. Wildcard line, you're on the air. Hello.
+Yeah, it sure does seem that way. Thank you very much. I'm very, very concerned about what's going on right now, and whether or not it turns into World War III, or is it the first stages of World War III, as Newt Gingrich seemed to suggest? It's bad, and it seems to get worse every day. I'm waiting for it to turn the corner and get a little bit better. Wildcard line, you're on the air. Hello.
 
 [02:29:24] Caller 25 (Garrett):  
 Hello.

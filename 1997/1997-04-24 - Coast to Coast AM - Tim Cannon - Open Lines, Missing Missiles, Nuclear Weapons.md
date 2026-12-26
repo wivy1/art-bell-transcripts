@@ -671,7 +671,7 @@ Okay, and then I had a couple other points. You know, Father Malachi Martin.
 Yes.
 
 [00:33:18] Caller 9:  
-I wish there was some way that you could have him once a month. He fills a need that many many people have, and he's so educated.
+I wish there was some way that you could have him once a month. He fills a need that many, many people have, and he's so educated.
 
 [00:33:29] Art Bell:  
 Well, I've had him on I think about four or five times. So

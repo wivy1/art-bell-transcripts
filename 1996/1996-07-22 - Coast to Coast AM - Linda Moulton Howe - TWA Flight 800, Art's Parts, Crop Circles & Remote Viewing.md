@@ -3357,7 +3357,7 @@ Is it a good book? I just bought it, but my wife's read it and said it's really 
 All right.
 
 [02:43:43] Caller 46:  
-But I personally have had you know several experiences with this. I mean, I got started with that in my soul free book, and have been doing this for over 20 years, and have had many many experiences myself. And
+But I personally have had you know several experiences with this. I mean, I got started with that in my soul free book, and have been doing this for over 20 years, and have had many, many experiences myself. And
 
 [02:44:01] Art Bell:  
 Well, maybe if if I had only read that and perhaps taken some of these courses, I wouldn't have to be taking TWA to Scandinavia. I'd just you don't

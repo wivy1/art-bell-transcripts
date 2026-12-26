@@ -1468,7 +1468,7 @@ Monster Profile, okay.
 [02:13:20] Peter von Puttkamer:  
 Cadborosaurus. And then it you just click once and leave the mouse cursor on there. It's a little awkward, but it stays up, and you should be able to see the picture of this creature.
 
-But I'll tell you in the meantime that you know this creature has been sighted for centuries by Native Indians. It's integral. This is what makes it better to me than Loch Ness, is that you've got you know Native Indian people that I've talked to who've seen it to this day. But it's an integral part of their culture. I mean, it's on drums, it's on their whaling canoes, and it fits the description. Like their image of it fits the eyewitness descriptions that happened much much later of what people actually saw with a horse or camel like head, a kind of a mane and these humps, and this animal has been described as being anywhere from 25 feet to 80, 90, 100 feet in length.
+But I'll tell you in the meantime that you know this creature has been sighted for centuries by Native Indians. It's integral. This is what makes it better to me than Loch Ness, is that you've got you know Native Indian people that I've talked to who've seen it to this day. But it's an integral part of their culture. I mean, it's on drums, it's on their whaling canoes, and it fits the description. Like their image of it fits the eyewitness descriptions that happened much, much later of what people actually saw with a horse or camel like head, a kind of a mane and these humps, and this animal has been described as being anywhere from 25 feet to 80, 90, 100 feet in length.
 
 [02:14:29] Art Bell:  
 Aye aye aye.

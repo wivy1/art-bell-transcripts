@@ -198,7 +198,7 @@ And by the way, no crack here on MUFON. They investigate as best they're able. B
 That's right, and obviously some of them are extremely diligent and extremely good. And quite a few MUFON people are law enforcement. They have law enforcement backgrounds. And hopefully, what we can do in the future is reach out to some of these organisations so that in the future we could join forces. But obviously it's we're just launching this right now, so we're at the very beginning.
 
 [00:30:53] Art Bell:  
-Well, I have ached and ached for answers to these questions over all these years, as have you, I'm sure. And so I'm really really happy you're doing this. I, you know, to devote these kinds of resources and to actually begin to get answers, maybe we really can get to the bottom of a lot of this stuff.
+Well, I have ached and ached for answers to these questions over all these years, as have you, I'm sure. And so I'm really, really happy you're doing this. I, you know, to devote these kinds of resources and to actually begin to get answers, maybe we really can get to the bottom of a lot of this stuff.
 
 [00:31:14] Colm Kelleher:  
 I think we can start. Certainly, we're in a much better position to ask questions, and whether or not we can get answers, obviously time will tell. But I think we're in a very good position to start the whole process. Now I should mention also that we do have our website online reporting capability. There also, in addition to the UFO hotline, people can log on to our website at `www.accessnv.com/nids`.

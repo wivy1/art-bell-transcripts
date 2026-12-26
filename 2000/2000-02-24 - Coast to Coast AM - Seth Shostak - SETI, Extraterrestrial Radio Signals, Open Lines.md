@@ -1349,7 +1349,7 @@ Oh yeah, well if you just aim you know, blast it out in the direction opposite t
 A laser kind of.
 
 [01:34:03] Seth Shostak:  
-Yeah, when you really want a big Hollywood searchlight. So you know it depends a little bit on the technology, but you could reach many many millions, if not billions, of stars this way, and some of them might be interesting indeed.
+Yeah, when you really want a big Hollywood searchlight. So you know it depends a little bit on the technology, but you could reach many, many millions, if not billions, of stars this way, and some of them might be interesting indeed.
 
 [01:34:16] Art Bell:  
 But there is that political consideration, and really, when you think about it, it is a diplomatic act, isn't it?

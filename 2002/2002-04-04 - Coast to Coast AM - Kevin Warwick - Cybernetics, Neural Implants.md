@@ -1280,7 +1280,7 @@ Yeah, I don't know. I think it would have whatever it is. It would have to be an
 Maybe your experiments will drive us toward talking about that. I guess that's what this is all about.
 
 [01:35:30] Kevin Warwick:  
-That's right. I hope so. I hope so. We have to talk about it. It has to be raised. There are enormous moral and ethical issues here, much much greater than the cloning issues. I feel, and we've got to start talking about them because the technology is with us.
+That's right. I hope so. I hope so. We have to talk about it. It has to be raised. There are enormous moral and ethical issues here, much, much greater than the cloning issues. I feel, and we've got to start talking about them because the technology is with us.
 
 [01:35:47] Art Bell:  
 If the wildest thing happens, and you find out that the neural pathways mate, and mate and mate, and as that develops, and as you hook yourself up finally in a bidirectional manner to a computer, professor, and you find out that your neural pathways to your brain are capable of transmitting information that would have nothing to do, perhaps, with the movement of your hand or your arm, but just directly to your brain, and you begin to experience an actual interface with a computer.

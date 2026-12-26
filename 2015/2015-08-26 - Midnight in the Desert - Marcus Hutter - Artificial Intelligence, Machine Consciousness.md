@@ -1012,7 +1012,7 @@ I know, I know, I understand that, but this is just my point of view.
 No, no, even if the soul doesn't exist, I think I forgot your name. You have a point here, and it is most likely not that it is a little bit too naive to think that the programmer yeah does the final touch in sort of whether the system becomes benign or malicious. It's like sort of we build a knife right, and the knife can be used for something good or bad. And the factory, I mean, there are many scenarios, but one scenario is that the factory produces a rather neutral robot, and then it can be used for good or used for bad by the customer. It's less so. It's less likely that the company will design bad robots or good robots. That's sort of the good old fashioned AI approach, which probably will not succeed. The more modern machine learning approach will be that you create a blank baby, and then you raise this robot baby to become what you want it to be, and then of course you have to be careful that we raise it in an appropriate way.
 
 [01:51:10] Art Bell:  
-Okay, all right, ma'am, I've got to leave you. I'm sorry. Thank you for the question, Zoe. It's good. Professor Marcus Hutter is my guest, world class AI. He's coming to us from Australia, and we're discussing a lot of aspects of this very very interesting stuff. Professor, you know what a torrent is, right? In the world of downloading?
+Okay, all right, ma'am, I've got to leave you. I'm sorry. Thank you for the question, Zoe. It's good. Professor Marcus Hutter is my guest, world class AI. He's coming to us from Australia, and we're discussing a lot of aspects of this very, very interesting stuff. Professor, you know what a torrent is, right? In the world of downloading?
 
 [01:51:31] Marcus Hutter:  
 Yeah.

@@ -381,7 +381,7 @@ Well, you had an analogy a while ago of the water, you know, getting ready to bo
 Yes.
 
 [02:16:04] Art Bell:  
-And I couldn't agree more. I can feel it, and I sense that many many many others can feel it as well. Something's getting ready to start bubbling hard.
+And I couldn't agree more. I can feel it, and I sense that many, many, many others can feel it as well. Something's getting ready to start bubbling hard.
 
 [02:16:17] Linda Moulton Howe:  
 Yes, I do.

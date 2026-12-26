@@ -721,7 +721,7 @@ All right. Timeline-wise on this Russian accident, nuclear accident, any you wan
 Yeah, my colleagues and my marketing folks would not like me to do this, but I'm going to do it. I would say a month to two months outside. Outside two months.
 
 [01:17:53] Art Bell:  
-God, that is sticking your neck out. That's very very soon. Outside would be two months.
+God, that is sticking your neck out. That's very, very soon. Outside would be two months.
 
 [01:17:59] Edward A. Dames:  
 Yeah, I'd say no more than two months.
@@ -766,7 +766,7 @@ No, I'm not going to. I take hits for that. People want me to write a book, but 
 Oh yes.
 
 [01:22:12] Edward A. Dames:  
-The Kinross incident, and my students solved that for the Mutual UFO Network, and MUFON was very very happy. These were my students that did that, so I'm proud of them.
+The Kinross incident, and my students solved that for the Mutual UFO Network, and MUFON was very, very happy. These were my students that did that, so I'm proud of them.
 
 [01:22:23] Art Bell:  
 You know, really, Ed, I think that anybody who's been listening to you now for years, in the early years of the dire predictions you made, there was really almost no hint. But if you reflect now on those things that you said, and you reflect on today's news and today's science, the signs are all around us. That they're undeniable now. That these things are upon us, or enough of it is now upon us to make what you're saying, unfortunately, sound legitimate.
@@ -949,7 +949,7 @@ As far as we're concerned, and empirically are based upon 25 years of working lo
 Have you ever actually looked at the nature of time itself, Ed?
 
 [01:42:21] Edward A. Dames:  
-I haven't looked at the nature of time. I don't know how I would attack that, but I've been very very concerned about this thing about locked events. It I don't like the idea of set futures and all of that. But apparently it as far as we're concerned empirically, it appears to be the case. For instance, you know why it doesn't seem fair to me that we can, as remote viewers, can pick the winner of a sports event, a basketball game or a baseball game. You know that doesn't seem fair in some ethical way to me that we can be able to do that every time. It's like, okay, no matter what these teams do, this team is going to win here, and we found that to be the case without fail. And yet, that's the way it is.
+I haven't looked at the nature of time. I don't know how I would attack that, but I've been very, very concerned about this thing about locked events. It I don't like the idea of set futures and all of that. But apparently it as far as we're concerned empirically, it appears to be the case. For instance, you know why it doesn't seem fair to me that we can, as remote viewers, can pick the winner of a sports event, a basketball game or a baseball game. You know that doesn't seem fair in some ethical way to me that we can be able to do that every time. It's like, okay, no matter what these teams do, this team is going to win here, and we found that to be the case without fail. And yet, that's the way it is.
 
 [01:43:08] Art Bell:  
 So, I don't see how that can be though. Ed, let's say, just as an example, that you were able to look ahead and see that Joe Blow is going to walk out into a street and get hit by a car on some certain date or at some certain time. Now, with a warning, Joe Blow could avoid that highway, stay home, stay in bed all day, and conceivably change what cannot be changed.
@@ -1606,7 +1606,7 @@ Yes, because we don't have to worry about the any. It's set. It's locked in ston
 Did you look at the assassination of President Kennedy?
 
 [02:32:56] Edward A. Dames:  
-Absolutely, Mel Riley and I did that together and the JFK was shot through the. Although he was hit by a high caliber round, he was also shot through the Adam's apple by a flashe that was fired from a device in the dashboard of the car, which means that it was a conspiracy, which very very greatly upset me at the time because I didn't believe there was a conspiracy. So again, he was shot through the Adam's apple with a flashe that went straight through, and that was fired from the inside of his car from a device in the dashboard.
+Absolutely, Mel Riley and I did that together and the JFK was shot through the. Although he was hit by a high caliber round, he was also shot through the Adam's apple by a flashe that was fired from a device in the dashboard of the car, which means that it was a conspiracy, which very, very greatly upset me at the time because I didn't believe there was a conspiracy. So again, he was shot through the Adam's apple with a flashe that went straight through, and that was fired from the inside of his car from a device in the dashboard.
 
 [02:33:33] Art Bell:  
 Rick in Nashville, Tennessee, you're on with Major Ed Dames.

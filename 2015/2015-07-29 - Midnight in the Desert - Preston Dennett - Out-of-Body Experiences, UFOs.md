@@ -1669,7 +1669,7 @@ Oh, sort of. I had an experience that was more like going into myself. I was sor
 So you wait a minute. Let me get it straight. You were you exited your body, and you were your young self.
 
 [01:42:33] Caller 6 (Luke):  
-Yeah, it was just so bizarre. It was like I was young again. I was seeing myself as a 10-year-old. I mean, I'm 26 now. This probably happened maybe eight or nine months ago, but it was so bizarre, and I actually felt young again. I sort of felt my mind slow down to how it had when I was you know that age. I was thinking about things that I hadn't thought about for many many years.
+Yeah, it was just so bizarre. It was like I was young again. I was seeing myself as a 10-year-old. I mean, I'm 26 now. This probably happened maybe eight or nine months ago, but it was so bizarre, and I actually felt young again. I sort of felt my mind slow down to how it had when I was you know that age. I was thinking about things that I hadn't thought about for many, many years.
 
 [01:43:01] Art Bell:  
 Wow,

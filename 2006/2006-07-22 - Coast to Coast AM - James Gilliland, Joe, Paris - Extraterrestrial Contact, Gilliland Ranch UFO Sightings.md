@@ -802,7 +802,7 @@ No, I wasn't, but I figured it would be. We've had all kinds of problems even be
 Okay, well, the website is down, so obviously a lot of people, you know, are hearing what we're talking about here, and they want to see some of the videos and photographs that you've taken. Obviously, your website will be back up given a little bit of time and effort. I'm sure. So, what is up there for those unable to get through right now? When they are able to get through, James, what have you got up there in terms of proof?
 
 [01:44:48] James Gilliland:  
-Well, I've got quite a few video clips and a lot of photographs. There's so many photographs up there of just all kinds of phenomenon that are happening here, and we have some with beings coming out of plasma fields, and you can see they're definitely not from Earth. Their faces are much much different.
+Well, I've got quite a few video clips and a lot of photographs. There's so many photographs up there of just all kinds of phenomenon that are happening here, and we have some with beings coming out of plasma fields, and you can see they're definitely not from Earth. Their faces are much, much different.
 
 [01:45:08] Art Bell:  
 You let me stop you right there. You've got beings coming out of plasma fields.

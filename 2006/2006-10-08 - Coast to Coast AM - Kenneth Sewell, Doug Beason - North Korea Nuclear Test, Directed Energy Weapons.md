@@ -957,7 +957,7 @@ Well, I know that about 15 years ago, it was publicized that the possibility of 
 I wonder why. I mean, the neutron bomb, the roughest assessment or description of the neutron bomb was that it explodes. It doesn't destroy any real estate. It just kills all the people. And if it's not in our inventory, I mean, why not? Well, I wonder what the rationale for not putting it in our inventory would possibly be. Because horrible as it is to kill people, it seems to me that not destroying the real estate, making it unlivable for the rest of forever, would be a big advantage over a giant explosion making everything unlivable for generations.
 
 [02:31:52] Doug Beason:  
-Well, you still have an explosion with a neutron bomb because you need to be able to generate it. It's just that that was a policy decision that was made at the highest level of our government many many years ago, over a decade ago. And as a scientist, I really can't, especially as a scientist that's supporting the government now, I really can't go against you know policy type decisions.
+Well, you still have an explosion with a neutron bomb because you need to be able to generate it. It's just that that was a policy decision that was made at the highest level of our government many, many years ago, over a decade ago. And as a scientist, I really can't, especially as a scientist that's supporting the government now, I really can't go against you know policy type decisions.
 
 [02:32:12] Art Bell:  
 Of course not. All right. Let's go. I'm looking at the times here. Let's go east of the Rockies. You're on the air with Doctor Beason. Hi.

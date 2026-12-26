@@ -2471,7 +2471,7 @@ So all I was saying was that he just by saying that he had been contacted earlie
 That's right, but that was intentional.
 
 [02:29:43] Caller 31:  
-Right, right. Well, anyway, I just it's I definitely think he sounded legit. It was just it's kind of scary. I lived in New Mexico for many many years, and I actually one of my best friends when I was growing up in Albuquerque. His dad worked at Sandia Labs, and he was very vehement as far as always saying no, there's absolutely no such, you know, it was a weather balloon. There was nothing, nothing to it. But I guess that's kind of the company line.
+Right, right. Well, anyway, I just it's I definitely think he sounded legit. It was just it's kind of scary. I lived in New Mexico for many, many years, and I actually one of my best friends when I was growing up in Albuquerque. His dad worked at Sandia Labs, and he was very vehement as far as always saying no, there's absolutely no such, you know, it was a weather balloon. There was nothing, nothing to it. But I guess that's kind of the company line.
 
 [02:30:07] Art Bell:  
 The company line, yeah. Well said, sir. Thanks, appreciate your call. Take care. Company line, yeah. Very well said. All right, we're going to take a break here, coming into the final stretch run, and we'll be right back. East of the Rockies, you're on the air. Top of the morning.

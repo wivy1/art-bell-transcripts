@@ -1607,7 +1607,7 @@ Thanks a lot. Have a good show.
 You bet. Take care. Now, now let me make something clear. I don't know when these massive changes are going to occur, but common sense ought to tell anybody out there and all of you out there that you know power is going to go out, things are going to happen. Short of the gigantic earth changes, or certainly on the way to them, there are going to be many interruptions and things that are go going to go wrong. If the you know if what's happened with the weather this year has not taught you that, then you're not educable, in my opinion. So basic preparation is something I constantly preach. I mean, food, water, light, power, if you can, the basics. Do it, you know. Do it based on the reality of today's weather. If you don't do it based on prophecy, it doesn't matter. People ought to be prepared. Do you agree, Lori?
 
 [02:10:42] Lori Toye:  
-Oh yes, and I feel you know preparation again is at many many different levels.
+Oh yes, and I feel you know preparation again is at many, many different levels.
 
 [02:10:48] Art Bell:  
 Yes.

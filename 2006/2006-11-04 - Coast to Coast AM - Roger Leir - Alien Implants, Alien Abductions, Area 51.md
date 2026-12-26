@@ -806,7 +806,7 @@ Well, you've been doing this long enough, Art, to probably get a good sampling o
 Yes, I think we both know who we're talking about. Sure.
 
 [01:28:20] Roger Leir:  
-A very very successful person who is bound and determined to unlock some of the secrets, and now he has another way of doing it, and has been very successful in that endeavor.
+A very, very successful person who is bound and determined to unlock some of the secrets, and now he has another way of doing it, and has been very successful in that endeavor.
 
 [01:28:35] Art Bell:  
 Okay, of the now 12 surgeries that you've done with 11 objects removed, are there any of these objects that you can? Let's see. What's the right way to phrase this? Without qualification, say, are not from Earth?

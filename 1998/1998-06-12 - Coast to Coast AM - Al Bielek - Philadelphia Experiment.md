@@ -1523,7 +1523,7 @@ Well, there's only one thing that we know for sure. When you die, for you, the w
 And one thing that I would like to point out is I have a very imminent feeling about this, and that it's not going to be good for anyone.
 
 [01:45:56] Art Bell:  
-I know many many have that same feeling.
+I know many, many have that same feeling.
 
 [01:46:00] Caller 14:  
 And currently, I'm working on packing my backpack, and I have medications, first aid kit, hatchet, all repacked and ready to go.
@@ -2297,7 +2297,7 @@ That is correct.
 And I wish they would because you do good work.
 
 [02:32:15] Peter Davenport:  
-We are indebted to those many many people who have sent small checks to us that have made a big difference.
+We are indebted to those many, many people who have sent small checks to us that have made a big difference.
 
 [02:32:22] Art Bell:  
 Yeah, buck or two, five bucks, whatever you can afford, folks. To Peter Davenport or to I guess they'd make it out what the UFO National UFO Reporting Center National UFO Reporting Center and the address is

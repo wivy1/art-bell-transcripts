@@ -1965,7 +1965,7 @@ Oh my God, you were there too?
 Oh yeah.
 
 [01:44:41] Art Bell:  
-Well, I spent a year and a half at Kadena, and I liked it so much that I came back. I got discharged, and got on a plane and went right back to Okinawa and worked there as a civilian for many many years, working for KSBK, the radio commercial broadcast station there.
+Well, I spent a year and a half at Kadena, and I liked it so much that I came back. I got discharged, and got on a plane and went right back to Okinawa and worked there as a civilian for many, many years, working for KSBK, the radio commercial broadcast station there.
 
 [01:44:59] Edmund Pankau:  
 Right.

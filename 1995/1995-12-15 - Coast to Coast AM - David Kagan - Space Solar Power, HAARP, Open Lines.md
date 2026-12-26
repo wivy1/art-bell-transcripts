@@ -1805,7 +1805,7 @@ If you're running a gigawatt system,
 Uh-huh.
 
 [02:21:16] Caller 10:  
-Or anything that comes closer, you're running many many times the radiation rate that the sun produces.
+Or anything that comes closer, you're running many, many times the radiation rate that the sun produces.
 
 [02:21:23] Art Bell:  
 Indeed.

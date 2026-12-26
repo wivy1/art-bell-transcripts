@@ -968,7 +968,7 @@ Yes, thank you. I was just up at the High Desert this weekend, up by Joshua Tree
 Yes.
 
 [01:56:35] Caller 7:  
-And I was, you know, I had heard something about the comet on your on our show before about, you know, the prophecy, but I've never heard it related like from the Hopi, the way Morning Sky has presented it. And it was really really weird because right after we went up into this high little valley and there's this one gentleman that was 10 acres and it's just all natural and it's completely secluded and I felt like it was like a I got a really spiritual experience from it, but the main thing was, is this little raven, like you know, circled and and just I was kind of feeling just that great energy. And this little raven came on the rock right next to me, and he just like looked at me, and then he flew like right up. And I had just observed the comet that you know all weekend long. I've seen it like three, four times, but I swear he flew right up at the sky, and then I kind of caught like a shadow of the comet again, and I got a sense of peace. And then I flashed on the Ixtlan the Carlos Castaneda about birds being able to see like a bird would see without being learned without having everything that had been taught to you
+And I was, you know, I had heard something about the comet on your on our show before about, you know, the prophecy, but I've never heard it related like from the Hopi, the way Morning Sky has presented it. And it was really, really weird because right after we went up into this high little valley and there's this one gentleman that was 10 acres and it's just all natural and it's completely secluded and I felt like it was like a I got a really spiritual experience from it, but the main thing was, is this little raven, like you know, circled and and just I was kind of feeling just that great energy. And this little raven came on the rock right next to me, and he just like looked at me, and then he flew like right up. And I had just observed the comet that you know all weekend long. I've seen it like three, four times, but I swear he flew right up at the sky, and then I kind of caught like a shadow of the comet again, and I got a sense of peace. And then I flashed on the Ixtlan the Carlos Castaneda about birds being able to see like a bird would see without being learned without having everything that had been taught to you
 
 [01:57:36] Art Bell:  
 Seeing
@@ -1369,7 +1369,7 @@ And I'm in Fairbanks, and even with the lights, you can see it. It's as clear as
 Sure.
 
 [02:27:31] Caller 17:  
-Morning Sky, I've been to the Hopi Reservation to Old Oraibi many many times, and I have a couple friends there. And I would being up here in Alaska, retired now. I'd like to ask you. Could you please explain the first part? What the white angel is that the people on the in Old Oraibi refer to as the white angels? And the second part is-
+Morning Sky, I've been to the Hopi Reservation to Old Oraibi many, many times, and I have a couple friends there. And I would being up here in Alaska, retired now. I'd like to ask you. Could you please explain the first part? What the white angel is that the people on the in Old Oraibi refer to as the white angels? And the second part is-
 
 [02:28:05] Art Bell:  
 Ho- hold on, one part at a time.

@@ -1277,7 +1277,7 @@ Is a phenomenal drought in southern in Spain and Portugal, and flooding in centr
 So you're describing a situation that's worldwide. You're saying don't just look at this hurricane. Look at everything that's going on in the world and see a pattern.
 
 [02:00:53] Whitley Strieber:  
-You see a definite pattern of rapidly intensifying weather activity. It is getting much much more intense.
+You see a definite pattern of rapidly intensifying weather activity. It is getting much, much more intense.
 
 [02:01:04] Art Bell:  
 I think it's absolutely undeniable, and I think most people would join us in observing that because it's happening before our very eyes. You can't very well deny it. But on the other hand, Whitley, you see the CNN anchors talking to the people at NOAA and the people at NOAA when asked about global warming, just laugh.
@@ -2732,7 +2732,7 @@ Yes.
 And I would like to say one quick thing that we hope and be prepared in the future for the people and also the little souls, the four-legged souls and the thin souls, the animals and the dogs that will need help after this disaster. And the best of luck to everybody. And I just wanted to call and say that the effects are going to be quite large. And we've had floods from several of the storms that we've this deluge of rough storms we've experienced flooding here and tornadoes and a lot of damage here in Georgia as well. But our hearts and prayers go out to these people down in the Gulf because they all need it.
 
 [03:31:30] Art Bell:  
-They all need it indeed. Thank you very very much. Yes, prayers. That's all there is right now is prayers and they are a force. I don't think you find too many people who would disagree with that. That prayers are a force. It may be a force associated with that other force we're examining. They may in fact be synonymous, but they are a force. It's real. First-time caller line, you're on the air. Hello.
+They all need it indeed. Thank you very, very much. Yes, prayers. That's all there is right now is prayers and they are a force. I don't think you find too many people who would disagree with that. That prayers are a force. It may be a force associated with that other force we're examining. They may in fact be synonymous, but they are a force. It's real. First-time caller line, you're on the air. Hello.
 
 [03:31:56] Caller 27 (Ted):  
 Yes. Good morning.

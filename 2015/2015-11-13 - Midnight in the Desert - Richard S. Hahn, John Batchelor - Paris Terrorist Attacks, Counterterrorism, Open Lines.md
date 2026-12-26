@@ -248,7 +248,7 @@ And that's what to go back to your New York question. New York is a lot worse of
 You're saying security is better in Paris than it is in New York.
 
 [00:35:00] John Batchelor:  
-They have the skills. They have North Africa. The Arabic language is integrated into French life. The North Africans have been fighting for the French Empire for hundreds of years. Their families are intermarried. Their literary skills are entangled. The French language and the Arabic language flow back and forth. Have for well, we can reach back to Rome, and the in the commerce of the Mediterranean. We're a new bunch to this of maintaining the watchtowers. I don't want to get paranoid here. I just want to emphasize that Paris is very very good. And what I heard in the course of the evening, because the attack first word of it was about 4:50 p.m. East Coast time.
+They have the skills. They have North Africa. The Arabic language is integrated into French life. The North Africans have been fighting for the French Empire for hundreds of years. Their families are intermarried. Their literary skills are entangled. The French language and the Arabic language flow back and forth. Have for well, we can reach back to Rome, and the in the commerce of the Mediterranean. We're a new bunch to this of maintaining the watchtowers. I don't want to get paranoid here. I just want to emphasize that Paris is very, very good. And what I heard in the course of the evening, because the attack first word of it was about 4:50 p.m. East Coast time.
 
 [00:35:48] Art Bell:  
 Right.
@@ -1019,7 +1019,7 @@ It was in Paris. It was only a few blocks away, actually.
 And so, what's striking me is that the measures that were not taking, given the fact that those armed radicals were with a weapon and at the show, I believe the American band metal band was playing at that time, and they had those AK-47 in inside of that club. That was just kind of a really strange and inconsistent with the previous events that happened. So I would back in Russia when that unfortunate event happened, I knew that things were much more tighter in a sense of security because you can't turn the corner, but there was security all over the place.
 
 [01:35:39] Art Bell:  
-All right, listen, I'm sorry, I've got to run on you. I very very much appreciate your point of view and your call. All right, we're in open lines. Anything is fair game. The story in Paris, the sad story. God, there's a lot of people to be killed in one terrorist strike. It's a Mumbai like strike, right? Just go in with guns, explosives, and kill as many people as you can. That was the entire goal. Whether they still have anybody loose over there or not is entirely another question. Let us go to let's go to Phantom, I guess. Hello there on Skype. Hi.
+All right, listen, I'm sorry, I've got to run on you. I very, very much appreciate your point of view and your call. All right, we're in open lines. Anything is fair game. The story in Paris, the sad story. God, there's a lot of people to be killed in one terrorist strike. It's a Mumbai like strike, right? Just go in with guns, explosives, and kill as many people as you can. That was the entire goal. Whether they still have anybody loose over there or not is entirely another question. Let us go to let's go to Phantom, I guess. Hello there on Skype. Hi.
 
 [01:36:22] Caller 12 (Phantom):  
 How are you? Very all right.
@@ -1097,7 +1097,7 @@ That's the way to do it, brother. I really appreciate you're giving the affiliat
 Yeah, I don't pick it up very well at my house, but when you know when it does fade out, I switch over to the internet. But you sound loud and clear on the AM dial.
 
 [01:38:20] Art Bell:  
-Well, we try. We pride ourselves on audio, on very very clear audio, and I think we've achieved it.
+Well, we try. We pride ourselves on audio, on very, very clear audio, and I think we've achieved it.
 
 [01:38:29] Caller 12 (Phantom):  
 Yeah, and the stuff going on in Paris, you know, I sleep during the day, so I got up. I'm you know I'm just finding out about what's going on.
@@ -1760,7 +1760,7 @@ I know it's political. Look, the whole thing is idiotic. If you look around, ind
 Well, getting back, and that's true. And getting back, but
 
 [02:21:23] Art Bell:  
-But wait, one more thing. Even more important than any of that is the record of people who are who have received instruction and received carry permits is very very exemplary.
+But wait, one more thing. Even more important than any of that is the record of people who are who have received instruction and received carry permits is very, very exemplary.
 
 [02:21:36] Caller 26:  
 Yeah, from what I've heard, yes.

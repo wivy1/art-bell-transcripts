@@ -519,7 +519,7 @@ In the West, there's the expression, "The squeaky wheel gets the grease." So you
 But it still it has to be higher wages. It has to be noted, Professor, that Oriental children, Chinese children, because of no doubt family pressure and many other things, perhaps even genetics, that come to this country tend to get straight A's, and they're absolutely brilliant. And it's true in their home countries, and it's true here.
 
 [01:19:04] Michio Kaku:  
-Well, I think it's a question of culture more than anything. If you're an immigrant coming to the United States, this is your big opportunity. Don't blow it. Immigrants coming to this country hit the ground running, and they work very very hard. They bleed themselves dry so that their kids can get accepted to Harvard and Yale and places like that.
+Well, I think it's a question of culture more than anything. If you're an immigrant coming to the United States, this is your big opportunity. Don't blow it. Immigrants coming to this country hit the ground running, and they work very, very hard. They bleed themselves dry so that their kids can get accepted to Harvard and Yale and places like that.
 
 [01:19:24] Art Bell:  
 Yes.

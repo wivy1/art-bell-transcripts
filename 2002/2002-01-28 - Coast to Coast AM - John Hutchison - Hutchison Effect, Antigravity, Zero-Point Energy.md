@@ -323,7 +323,7 @@ Quite a bit. I had at least in equipment weight from that time period by the mov
 John, if I might ask, equipment of this magnitude would take some amount of financing to put together.
 
 [00:16:34] John Hutchison:  
-That it would. Now, if you were to buy these things off the shelf, you'd be running into many many millions.
+That it would. Now, if you were to buy these things off the shelf, you'd be running into many, many millions.
 
 [00:16:40] Art Bell:  
 Right.

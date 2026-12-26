@@ -2318,7 +2318,7 @@ Hi, Jessica.
 I have a comment about the methane produced by landfills. Here in an adjoining county, there is a business incubator project in conjunction with a local technical college that teaches fine craft, and they've actually set up a building on top of an old landfill using the methane to fire kilns for ceramic work, and also glass, fine art glass kilns. The artists are given a two-year period to use this facility to develop a following for the art that they're creating, and then they are expected to move on and establish their own studios. And then new artists will be allowed to use this facility. But instead of just burning off the methane into the atmosphere, they're actually tapping it. And I can't see where this kind of philosophy can't be applied in other areas, not just you know for craft.
 
 [02:39:42] Art Bell:  
-It's a very very good question. What about methane as a power source itself, Peter?
+It's a very, very good question. What about methane as a power source itself, Peter?
 
 [02:39:48] Peter Ward:  
 Yeah, it's a great point. I think it just shows the ingenuity that we in this country can do, and so many of the problems that we face actually can be tackled on a local basis, and that's a great solution. I know of other people that are trying to do similar sorts of things to use this energy. There's actually so much great energy tied up in the garbage dumps of America, as well as recyclable minerals and metals. I mean, think of all the computers. Every two years, your computer is no longer usable; it's gone obsolete. They all end up in a landfill somewhere, and now a lot of people are trying to recycle some of that stuff. So, it's a great comment.

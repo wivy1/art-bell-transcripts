@@ -827,7 +827,7 @@ This is very important. This this leads up to the third secret of Fatima. If I j
 Well, they may already be thinking that anyway, so don't worry.
 
 [01:05:40] Aaron C. Donahue:  
-I agree. These little aspects are very very important because they're all clues.
+I agree. These little aspects are very, very important because they're all clues.
 
 [01:05:44] Art Bell:  
 All right.

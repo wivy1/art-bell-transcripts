@@ -463,7 +463,7 @@ Oh!
 And so I've done a lot of my research over here, where they lived, and I visited a lot of the famous sacred sites and places where they practiced their religion and so forth.
 
 [00:48:19] Art Bell:  
-Well, as you know, UFOs and aliens are a very favorite subject of mine, of course, and of many many other people. So any evidence that they existed in ancient times would be of intense interest to us. What's the case for it, John?
+Well, as you know, UFOs and aliens are a very favorite subject of mine, of course, and of many, many other people. So any evidence that they existed in ancient times would be of intense interest to us. What's the case for it, John?
 
 [00:48:38] John Lash:  
 Well, there's a very convincing case, I believe. I've currently putting together a book called The Gnostic Legacy, in which I'm going to summarize some of the discoveries I've made regarding what these pagans knew. And as in any discussion of UFOs, the question of evidence arises, and it also comes down to the discussion of what I would call the hardware and the software.

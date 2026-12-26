@@ -2606,7 +2606,7 @@ Yep, I can verify what you're saying. In fact, several were killed by it. Let me
 Right.
 
 [02:36:38] Art Bell:  
-This is now the month of May. Do you know that the temperature here now is in the 40s? That it's in the 40s, sir, and during the day not going better than the 50s, and it's raining, and it's been this way all year so far. I'm telling you something is really really really wrong. And then we hear that in Mexico it's going to 118 degrees, that the air pollution is so bad that they're closing schools and industry.
+This is now the month of May. Do you know that the temperature here now is in the 40s? That it's in the 40s, sir, and during the day not going better than the 50s, and it's raining, and it's been this way all year so far. I'm telling you something is really, really, really wrong. And then we hear that in Mexico it's going to 118 degrees, that the air pollution is so bad that they're closing schools and industry.
 
 [02:37:10] Caller 28:  
 Mr. Bell, I am in agreement with everything you just said, and I'm really shook up. Tonight, 55 counties along the Gulf of the American Gulf of Mexico are in a health warning standard right now. The whole thing is because of an air pollution index, and it's just come about tonight. There are more than 2,000 miles of Mexico on fire, and the country of Guatemala is on fire, and what I'm comes to my mind is that this is solar related. This doesn't have anything to do with people out there lighting fires or lightning. This is solar related. Right now as we speak, I just got the news on WOAI out of San Antonio.

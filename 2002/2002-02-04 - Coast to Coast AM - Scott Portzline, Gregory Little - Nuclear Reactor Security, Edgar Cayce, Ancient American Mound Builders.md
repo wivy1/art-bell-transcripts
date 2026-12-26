@@ -1348,7 +1348,7 @@ Yeah.
 That there was a point past which she could not go.
 
 [01:24:50] Gregory Little:  
-And the flip side of that is there are many many hellish near death experiences. You don't hear as much about them.
+And the flip side of that is there are many, many hellish near death experiences. You don't hear as much about them.
 
 [01:24:57] Art Bell:  
 You know, near death is one thing. I guess to me, and I really like lots of good hard evidence. But she was dead. She was really dead. I mean, we're talking dead, dead here. And she, without going into detail, was able to describe the linear hour and what occurred in the operating room and what was done with the equipment. Equipment she couldn't have seen. Her doctor verifies all of this. But she also was simultaneously in another place, receiving information dumps, real information dumps, kind of like Cayce in a way, and she had both of these experiences sort of simultaneously. It was really, really, really interesting.

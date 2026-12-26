@@ -370,7 +370,7 @@ Okay, that sounds a little like a wiggle, but okay.
 Scripture does mention animals being in the eternal kingdom, the kingdom of God, after the you know the final battle, as everybody knows at Armageddon. You know, it talks about the lion lying down with the lamb. So, you know, will they have? Do they have souls? I can't answer that positively. That's something that I think Scripture is fairly silent on as far as addressing, particularly.
 
 [00:46:04] Art Bell:  
-Okay, it's very very clear about human beings, but animals not so much.
+Okay, it's very, very clear about human beings, but animals not so much.
 
 [00:46:11] Jack Ashcraft:  
 Yeah, and you know I, you know just speaking from opinion here, I would say no, but that doesn't preclude them from being in the kingdom. Obviously, they're going to be there. Scripture has that imagery, but you're right; they are capable of a certain degree of emotion.

@@ -127,7 +127,7 @@ Yeah,
 October. Well, it was getting a little nippy by then.
 
 [00:20:01] Jonathan Reed:  
-Well, it can get crisp late in the afternoon, but it's still we have some late summers, and this happened to be a very warm late summer day. It was a little bit overcast, but for the most part, very very nice fall day.
+Well, it can get crisp late in the afternoon, but it's still we have some late summers, and this happened to be a very warm late summer day. It was a little bit overcast, but for the most part, very, very nice fall day.
 
 [00:20:18] Art Bell:  
 Okay.
@@ -640,7 +640,7 @@ And so when I was putting all this, you know, taking the cameras out of my bag a
 It really works.
 
 [01:01:57] Jonathan Reed:  
-Oh, they really work, and they're very very lightweight. I mean, it's nothing more than a very thick plastic wrap actually, but it's strong. It's got some strength to it. Well, I had pulled this out, and it was all in a little package, you know, all folded up in a little package, and I, it's kind of a silvery gold color, and I'm sitting there with my cameras and putting kind of stuff back in the pack, and I'm thinking, what am I going to do? Now what am I going to do? It's an hour and a half back to my Jeep, from walking comfortably when I arrived. Now I'm crawling on the ground. What am I going to do? So I thought, well, I gotta take this body, and I'm in my mind. I'm thinking I gotta take this body and put it somewhere where the animals won't get to it.
+Oh, they really work, and they're very, very lightweight. I mean, it's nothing more than a very thick plastic wrap actually, but it's strong. It's got some strength to it. Well, I had pulled this out, and it was all in a little package, you know, all folded up in a little package, and I, it's kind of a silvery gold color, and I'm sitting there with my cameras and putting kind of stuff back in the pack, and I'm thinking, what am I going to do? Now what am I going to do? It's an hour and a half back to my Jeep, from walking comfortably when I arrived. Now I'm crawling on the ground. What am I going to do? So I thought, well, I gotta take this body, and I'm in my mind. I'm thinking I gotta take this body and put it somewhere where the animals won't get to it.
 
 [01:02:57] Art Bell:  
 You know, I think I would have been afraid to touch it.
@@ -1615,7 +1615,7 @@ Okay. Well, the important thing to me is you saw Freddie.
 I saw Freddie. Yes.
 
 [02:16:08] Art Bell:  
-Oh, okay. And I will. You know, getting other voices to verify this is very very important, Robert. So.
+Oh, okay. And I will. You know, getting other voices to verify this is very, very important, Robert. So.
 
 [02:16:14] Robert Raith:  
 I agree.
@@ -2530,7 +2530,7 @@ Exactly. In fact, when he would do it, it was like a fire hose being squirted in
 Rein it in for you. Wow, that is fascinating because that just sort of validates my own experience.
 
 [03:12:18] Art Bell:  
-All right, thank you very very much. Yeah, kind of like a massive download, boom like that.
+All right, thank you very, very much. Yeah, kind of like a massive download, boom like that.
 
 [03:12:23] Jonathan Reed:  
 Absolutely, and there are again, I'm going to say this is not just about me. There are thousands of people all over the world who I've spoken to, you know, who have had very similar experiences.

@@ -770,7 +770,7 @@ An hour and 15 minutes.
 An hour and 15 minutes.
 
 [01:24:18] Jamie Eagers:  
-But the interesting thing was, yeah, that's not the kicker. This is the kicker. Just this other the other day, last weekend, her daughter has graduated, but mine was in the state volleyball tournament again in Cody, and so we went up there. And after the game, the girls ended up losing the exact same game at the exact same time as they did 2 years before. After that game, I stopped and bought a medicine cabinet, which they had to take off the wall. They couldn't find the knobs. We just wasted so much time. Then we had to go downtown and clean the paint off of a window that we painted all up for the girls. Then we went to the motel and got the girls all packed up. Then we went to TCBY and couldn't decide what we wanted to have for ice cream. We must have wasted 45 minutes in there. And then we got on the road. And we and I usually drive slower than Marla drives, and I was driving. And we got to Thermopolis, and we had wasted much much more time in Cody than we had the two years before. And when I pulled into Thermopolis, it was three fifteen.
+But the interesting thing was, yeah, that's not the kicker. This is the kicker. Just this other the other day, last weekend, her daughter has graduated, but mine was in the state volleyball tournament again in Cody, and so we went up there. And after the game, the girls ended up losing the exact same game at the exact same time as they did 2 years before. After that game, I stopped and bought a medicine cabinet, which they had to take off the wall. They couldn't find the knobs. We just wasted so much time. Then we had to go downtown and clean the paint off of a window that we painted all up for the girls. Then we went to the motel and got the girls all packed up. Then we went to TCBY and couldn't decide what we wanted to have for ice cream. We must have wasted 45 minutes in there. And then we got on the road. And we and I usually drive slower than Marla drives, and I was driving. And we got to Thermopolis, and we had wasted much, much more time in Cody than we had the two years before. And when I pulled into Thermopolis, it was three fifteen.
 
 [01:25:15] Art Bell:  
 Here we go again.
@@ -1172,7 +1172,7 @@ No. Finally, I got frankly I just got I got very creepy about it and I'm still h
 He went to a doctor and he- go ahead and tell him.
 
 [02:00:24] Whitley Strieber:  
-Well, he knew who I was and he probably knew. He's a great doctor, great guy, a really really good guy. He probably knew what he was taking out, but we didn't talk about it directly. Okay. It was just a foreign object as far as the diagnosis went. That it became irritated when I lay on it at night and woke me up when I was sleeping. He this. He X-rayed it. It did not show up on X-ray, which is not unusual at all in this type of thing. He, but he palpated it and identified its position.
+Well, he knew who I was and he probably knew. He's a great doctor, great guy, a really, really good guy. He probably knew what he was taking out, but we didn't talk about it directly. Okay. It was just a foreign object as far as the diagnosis went. That it became irritated when I lay on it at night and woke me up when I was sleeping. He this. He X-rayed it. It did not show up on X-ray, which is not unusual at all in this type of thing. He, but he palpated it and identified its position.
 
 [02:00:57] Art Bell:  
 Right.

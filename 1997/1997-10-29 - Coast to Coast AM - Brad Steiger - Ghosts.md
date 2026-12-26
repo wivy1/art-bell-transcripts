@@ -1358,7 +1358,7 @@ Take care.
 Suicide.
 
 [02:21:05] Brad Steiger:  
-Suicide. Now that's a tough one. Sherry was suicide counselor for many many years and just kind of burned out on it. She's such a loving, sensitive person, and she had to deal with that, you know, handling the crisis line and so forth. That is such a tough one. Again, judge not, but life is so precious and short.
+Suicide. Now that's a tough one. Sherry was suicide counselor for many, many years and just kind of burned out on it. She's such a loving, sensitive person, and she had to deal with that, you know, handling the crisis line and so forth. That is such a tough one. Again, judge not, but life is so precious and short.
 
 [02:21:34] Art Bell:  
 I think we may have talked of this before. I'm not sure. My wife modified my own views on suicide. I always maintained stoically that if I had some sort of fatal disease, rather than go through the pain, I wouldn't hesitate to take my life. You know, toward the end stages, I wouldn't. I saw no reason for people to suffer. And Ramona said, "No, that isn't the way it's supposed to happen. You're you've got to play the hand out that you were dealt, and if you don't play it out, you're going to end up playing it out later again in some other way." Yeah. Well, that's and that made so you know it made so much sense to me, Brad, that it slowly it changed my view on the whole thing.

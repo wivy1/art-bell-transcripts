@@ -2530,7 +2530,7 @@ Anyway, what else is on your mind, sir?
 Oh, not a lot. Just enjoy hearing you. I'm glad you're back.
 
 [02:15:23] Art Bell:  
-All right. Well, thank you. And you have a very very good night. Let's go to the phones and to a first time caller line. You're on the air. Hello.
+All right. Well, thank you. And you have a very, very good night. Let's go to the phones and to a first time caller line. You're on the air. Hello.
 
 [02:15:35] Caller 35:  
 Hello, sir.

@@ -383,7 +383,7 @@ When you sit down for the test, all you have to do is just write down the dots a
 General class.
 
 [00:22:42] Wayne Green:  
-You want to that is just above a plateau of ten words a minute. And what happens is this: if you go through the process that many many hams do, which can be extraordinarily frustrating, is they learn. Okay, let's see. Da did a dit. That's B.
+You want to that is just above a plateau of ten words a minute. And what happens is this: if you go through the process that many, many hams do, which can be extraordinarily frustrating, is they learn. Okay, let's see. Da did a dit. That's B.
 
 [00:23:02] Art Bell:  
 Yeah.

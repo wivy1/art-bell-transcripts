@@ -878,7 +878,7 @@ One and a half to three years or less. It could be as short as two months.
 Oh my God!
 
 [01:04:47] Howard Bloom:  
-We have a very very tiny window of opportunity.
+We have a very, very tiny window of opportunity.
 
 [01:04:50] Art Bell:  
 Could be as short as two months.
@@ -2284,7 +2284,7 @@ And it's very hard to tell. We do know that British Petroleum has a very active 
 Sir, they probably got that carburetor. They got it deep in Detroit somewhere, and they squeezed the inventor right through it.
 
 [02:18:36] Howard Bloom:  
-I'll tell you something very very fishy in doing the research on biofuels. General Motors announced- Both General Motors and Ford announced that they're going on major programs to make biofuels available at your gas station, at a gas station near you. I told you we've only got something like 187 or 587 pumps in a country with 180,000 gas stations. You know how many new pumps they're putting in this massive effort that they're doing with Sun Oil?
+I'll tell you something very, very fishy in doing the research on biofuels. General Motors announced- Both General Motors and Ford announced that they're going on major programs to make biofuels available at your gas station, at a gas station near you. I told you we've only got something like 187 or 587 pumps in a country with 180,000 gas stations. You know how many new pumps they're putting in this massive effort that they're doing with Sun Oil?
 
 [02:19:08] Art Bell:  
 How many?

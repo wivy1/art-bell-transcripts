@@ -1280,7 +1280,7 @@ Right.
 And you know, it's just crazy to see those things. So.
 
 [01:32:11] Art Bell:  
-You know, I've seen them all the time, or I used to anyway, driving back and forth to Las Vegas, and I would see things big as basketballs and bigger streaking across the sky, leaving actually lighting everything up. Not quite daylight type light, but very very bright. Out here in the desert, you definitely see that sort of thing. It's really cool. And the stars at night, ah, the stars. Let's go right here in Pahrump, Nevada. You're on the air. Hi.
+You know, I've seen them all the time, or I used to anyway, driving back and forth to Las Vegas, and I would see things big as basketballs and bigger streaking across the sky, leaving actually lighting everything up. Not quite daylight type light, but very, very bright. Out here in the desert, you definitely see that sort of thing. It's really cool. And the stars at night, ah, the stars. Let's go right here in Pahrump, Nevada. You're on the air. Hi.
 
 [01:32:44] Caller 19:  
 Hi, Art.
@@ -1442,7 +1442,7 @@ Yeah, yeah. Crazy. Anyway, great to hear you back.
 [01:41:08] Art Bell:  
 Right. Thank you very much. I appreciate the call. No, the question was asked in earnest, and I want to ask it again of all of you. Any of you are certainly welcome to respond to it. And it is this: just think for a moment. Just think about it for a moment. If we get all the way to the convention, and now I'm not talking about votes. I mean, this is a valid way to try and stop Trump. If Rubio and all the rest of them that are left want to try and soak up enough delegates that you know he won't make it, you know, then what happens at an open convention? It could be virtually anything, right? Anything. Once you've got an open convention, look out, baby. Anything could happen.
 
-But if he goes in with just about enough delegates or enough delegates, and then they figure out some way to steal the election from him, that's really an ugly thought. The response to it would be frightening, I think, and I think it's actually likely he may get enough delegates to go ahead and get the nomination. But if he doesn't and they actually steal it from him, that would be a bad moment in America, a very very very bad moment. Hello there, in Atlanta, I believe you're on the air.
+But if he goes in with just about enough delegates or enough delegates, and then they figure out some way to steal the election from him, that's really an ugly thought. The response to it would be frightening, I think, and I think it's actually likely he may get enough delegates to go ahead and get the nomination. But if he doesn't and they actually steal it from him, that would be a bad moment in America, a very, very, very bad moment. Hello there, in Atlanta, I believe you're on the air.
 
 [01:42:43] Caller 21 (Juan):  
 Mega Roswells, Art.
