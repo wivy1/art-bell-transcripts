@@ -1835,7 +1835,7 @@ So you'd sit there and vibrate.
 That's right. You rock back and forth.
 
 [02:43:19] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Kaku. Hi.
+All right. First-time caller line. You're on the air with Dr. Kaku. Hi.
 
 [02:43:22] Caller 8 (Mark):  
 Yes. Good morning, Art. Good morning, Dr. Kaku. This is Mark calling from Honolulu.
@@ -1928,7 +1928,7 @@ Good morning. Dr. Michio Kaku is my guest from New York. He's a theoretical phys
 Yes, right here.
 
 [02:51:15] Art Bell:  
-I believe we've got somebody from Mexico. Let's see if we do. Hello, first time caller line. You're on the air. Where are you calling from?
+I believe we've got somebody from Mexico. Let's see if we do. Hello, first-time caller line. You're on the air. Where are you calling from?
 
 [02:51:23] Caller 9:  
 In Puebla, near the Popocatépetl volcano.

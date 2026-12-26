@@ -483,7 +483,7 @@ Are you generally supportive of laws that are protective of this kind of informa
 No, I'm definitely saying that there have to be laws. There have to be ways in which people can be protected so that they can have access to this medical technology. Now, that's not to say laws won't be broken or laws will not be, you know, inadequately written in this sort of thing. But we got to keep trying. I mean, this information, at least at present, is very powerful in the way people are seen in our society. Since the whole concept of a genetic identity, in a sense, you know, you have a tendency toward this, or this runs in your family, that kind of thing. carries with it a good deal of social stigma, and so people can be, in some ways, injured more just by the idea that there's a genetic condition in their family than they are by the condition itself.
 
 [01:12:21] Art Bell:  
-All right, let's try a few phone calls. First time caller line, you're on the air with Doctor FitzGerald. Hi.
+All right, let's try a few phone calls. First-time caller line, you're on the air with Doctor FitzGerald. Hi.
 
 [01:12:28] Caller 1:  
 Good evening, Art.
@@ -942,7 +942,7 @@ So a revolting prospect on all fronts. It's
 Just one that I think is right. It's definitely a disvalue to everyone involved on all fronts, yes.
 
 [01:54:09] Art Bell:  
-All right. First time caller line, you're on the air with Doctor FitzGerald. Hi.
+All right. First-time caller line, you're on the air with Doctor FitzGerald. Hi.
 
 [01:54:13] Caller 7:  
 Hello.
@@ -1266,7 +1266,7 @@ Right. Right. All right. I'll Is it worth seeing?
 I would see it.
 
 [02:35:56] Art Bell:  
-All right, all right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First time caller line, you're on the air.
+All right, all right, done deal. I will see it, and you look for the good doctor on the show next week. I think. So many important people to interview in so little time. Ah, yeah, the interview we just did was a very rare one with Doctor FitzGerald. Rarely will you ever find an academic with the kind of background this man brought to us-that of a serious genetic scientist, a Jesuit priest, and a bioethicist. Somebody who must constantly be running into himself. It was a fascinating interview. And again, if you would like a and that's one I really would archive. First-time caller line, you're on the air.
 
 [02:36:43] Caller 12:  
 Hi. Hi, Art.
@@ -1758,7 +1758,7 @@ Yes, the rest of us do.
 So, hey, take it easy.
 
 [02:56:03] Art Bell:  
-Take care, my friend. Thank you. And if you if he really has a picture of the Aurora, then we're all in for a treat. I want to see it too. I wonder what they'll do to me when I post that one. Probably draw and quarter me. Oh well. My attitude is you only live once, so live hard. First time caller line, you're on the air. Hello.
+Take care, my friend. Thank you. And if you if he really has a picture of the Aurora, then we're all in for a treat. I want to see it too. I wonder what they'll do to me when I post that one. Probably draw and quarter me. Oh well. My attitude is you only live once, so live hard. First-time caller line, you're on the air. Hello.
 
 [02:56:28] Caller 21 (Chris):  
 Yes, all right. This is Chris from Monroe, Louisiana.
@@ -2160,7 +2160,7 @@ Yeah, good for you. Good for you. And that's it. Good for you.
 Well, thank you, Art. That's all I had to say.
 
 [03:13:33] Art Bell:  
-Thank you, my friend. Take care. I don't want to get angry all over again. So, hi, Art. Perhaps you shouldn't take the rumors of your demise so hard. Of course, you remember the same thing happened to Mark Twain. Yeah, it did, huh? There. Also, there was a rumor a couple years ago Rush had passed away. Oh, I remember that. Said he had a heart attack or something. Given these two examples, seems you're in good company. Well, you know, maybe in retrospect I can look at it that way. But you know, when it's happening, it's really-I can't even describe the feeling. You know, when everybody's calling you up saying we thought you were dead. I mean, it's a really, really weird feeling. First time caller line, you're on the air.
+Thank you, my friend. Take care. I don't want to get angry all over again. So, hi, Art. Perhaps you shouldn't take the rumors of your demise so hard. Of course, you remember the same thing happened to Mark Twain. Yeah, it did, huh? There. Also, there was a rumor a couple years ago Rush had passed away. Oh, I remember that. Said he had a heart attack or something. Given these two examples, seems you're in good company. Well, you know, maybe in retrospect I can look at it that way. But you know, when it's happening, it's really-I can't even describe the feeling. You know, when everybody's calling you up saying we thought you were dead. I mean, it's a really, really weird feeling. First-time caller line, you're on the air.
 
 [03:14:23] Art Bell:  
 Hi.

@@ -305,7 +305,7 @@ Well, the astronauts all went through dramatic survival training.
 This guy is tremendous, and I see him everywhere on the internet, and I think if you get a you can get a hold of him. I know he listens to your show, and I
 
 [00:35:13] Art Bell:  
-Well, then he can get a hold of me. I've got email, `artbell@aol.com`, or you can send me a number or any manner of ways that we might be able to connect. Contact me, get me some contact information, and I will proceed from there. First time caller line, you're on the air. Good morning.
+Well, then he can get a hold of me. I've got email, `artbell@aol.com`, or you can send me a number or any manner of ways that we might be able to connect. Contact me, get me some contact information, and I will proceed from there. First-time caller line, you're on the air. Good morning.
 
 [00:35:32] Caller 4 (Deb):  
 Hi, Art Bell. Hi. This is Deb, Deb from Oakland. I'm listening to you on KSFO.
@@ -1316,7 +1316,7 @@ So to say, $24.
 $24, exactly.
 
 [02:28:22] Art Bell:  
-All right. Very good. First time caller line. You're on the air with Lloyd Pye. Good morning.
+All right. Very good. First-time caller line. You're on the air with Lloyd Pye. Good morning.
 
 [02:28:27] Caller 11 (Ray):  
 Good morning, Mr. Bell.
@@ -1385,10 +1385,10 @@ And to the telephones, I guess we go if you're ready.
 I'm ready. I would like to though to say if Cherry in Harlem is still listening, Cherry, you be sure to call WABC tomorrow morning.
 
 [02:36:11] Art Bell:  
-Thank you, thank you, Lloyd. First time caller line, you're on the air with Lloyd Pye.
+Thank you, thank you, Lloyd. First-time caller line, you're on the air with Lloyd Pye.
 
 [02:36:15] Caller 12 (Al):  
-Hello. Good morning, Arthur. This is Al in San Diego. First time caller.
+Hello. Good morning, Arthur. This is Al in San Diego. First-time caller.
 
 [02:36:19] Art Bell:  
 Yes, Al.
@@ -1601,7 +1601,7 @@ Well, I guess he would like to see. I would imagine both. He's not here. Both.
 Oh, okay. Well, if he wants to see the translations Samuel Kramer did, is good I think, and a lot of Mr. Sitchin's work is based on his translations. Although others worked in the field the same way, he's generally considered the man as far as the tablets themselves or the microfiche of them. They are in libraries all over the world, particularly though in England and Germany, because those were the guys that did the majority of the digging up of the cities of Sumer in the late 1800s.
 
 [02:49:16] Art Bell:  
-Okay, first time caller line, you're on the air with Lloyd Pye. Good morning.
+Okay, first-time caller line, you're on the air with Lloyd Pye. Good morning.
 
 [02:49:20] Caller 16 (Tommy Boy Malloy):  
 Hey, Mr. Bell.
@@ -1700,7 +1700,7 @@ Now again, here I am. Good morning, everybody. Lloyd Pye is my guest. If you hav
 Well, I'm glad to be here. I'm just grateful for the opportunity to talk about these things. I think that they should be more widely disseminated, and I really appreciate that you have a show that allows those of us who are into this to have an opportunity.
 
 [02:57:12] Art Bell:  
-I do. First time caller line, you're on the air with Lloyd Pye.
+I do. First-time caller line, you're on the air with Lloyd Pye.
 
 [02:57:17] Caller 18 (Perry DeAngelis):  
 Hello. Is it me?
@@ -1955,7 +1955,7 @@ Art Bell is talking to first-time callers at area code 702-727-1222. That's area
 Once again, here I am. Good morning, everybody. It is a wonderful world, isn't it? What a wonderful world. Once again, here is Lloyd Pye. Lloyd, yes.
 
 [03:17:02] Art Bell:  
-All right, here we go. First time caller line. You are on the air now with Lloyd Pye. Good morning.
+All right, here we go. First-time caller line. You are on the air now with Lloyd Pye. Good morning.
 
 [03:17:08] Caller 22 (Larry):  
 Oh, it's a pleasure.
@@ -2111,7 +2111,7 @@ Interesting theory. Thank you.
 Okay.
 
 [03:28:52] Art Bell:  
-All right. Thank you. First time caller line, you're on the air with Lloyd Pye. Good morning.
+All right. Thank you. First-time caller line, you're on the air with Lloyd Pye. Good morning.
 
 [03:28:58] Caller 26 (Emo):  
 Yes. Hello. This is Emo out of Minneapolis.

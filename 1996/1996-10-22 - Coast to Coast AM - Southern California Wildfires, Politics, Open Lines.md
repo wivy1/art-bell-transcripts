@@ -421,7 +421,7 @@ Really?
 And yeah, it's real strange music. Just check it out. Dead can dance.
 
 [00:25:59] Art Bell:  
-Dead can dance. Sounds like my kind of music. All right, sir. Thank you. Dead can dance. Flammable drinking water. Now that's a new one. Has anybody else out there seen a story on flammable drinking water? Well, you know, I haven't tried putting a match to mine. Y'all might try it out there. I mean, do it safely, of course. Get a little tin and put some water in, and see if it torches up, bad bad sign. If your water burns, that's a that's certainly a bad sign. First time caller line, you're on the air. Hello.
+Dead can dance. Sounds like my kind of music. All right, sir. Thank you. Dead can dance. Flammable drinking water. Now that's a new one. Has anybody else out there seen a story on flammable drinking water? Well, you know, I haven't tried putting a match to mine. Y'all might try it out there. I mean, do it safely, of course. Get a little tin and put some water in, and see if it torches up, bad bad sign. If your water burns, that's a that's certainly a bad sign. First-time caller line, you're on the air. Hello.
 
 [00:26:32] Caller 6 (Rusty):  
 Art Bell.
@@ -936,7 +936,7 @@ Okay, that'd lighten up some of the traffic jams, wouldn't it?
 It would. It would. It'd clean our environment a little bit, our air, right?
 
 [00:44:53] Art Bell:  
-Well, it might. Thank you very much for the call, and maybe some of that flammable water could be used to power some of the cars out there, heat some of the homes out there. So I suppose it's not a total downside. Still, you don't want to think of your drinking water as something that would catch fire. Not good. Wildcard line, you're on the air. Hello. Hello. No, you would have been. Let's make it the first time caller line. You're on the air.
+Well, it might. Thank you very much for the call, and maybe some of that flammable water could be used to power some of the cars out there, heat some of the homes out there. So I suppose it's not a total downside. Still, you don't want to think of your drinking water as something that would catch fire. Not good. Wildcard line, you're on the air. Hello. Hello. No, you would have been. Let's make it the first-time caller line. You're on the air.
 
 [00:45:23] Caller 13:  
 Hi, Art.
@@ -2106,7 +2106,7 @@ Thank you.
 You bet.
 
 [01:32:31] Art Bell:  
-Take care. First time caller line, you're on the air.
+Take care. First-time caller line, you're on the air.
 
 [01:32:35] Unknown Speaker 3 (recording):  
 First-time callers, call area 702-727-1222.
@@ -2358,7 +2358,7 @@ I would hope that wouldn't be true. I hope it's not true.
 Well, I don't know if it is or not. Oh, I personally, I think it. I think it has a fact or a factor. Another point would be on if I could ask Clinton a question in the debate, I would ask him if you won by 43% of the popular vote last time. That means that there's 40, 57% of the people that don't agree with you. Can you kind of move a little bit towards the right, opposed to going more to the left?
 
 [01:46:52] Art Bell:  
-Well, he did that. He did that. As a matter of fact, he. Thank you. He co-opted just about every conservative position that I that you can think of, and he has. He's moved way over to the right. As a matter of fact, Bob Dole many times had to get out of the way for fear of getting run over by Bill Clinton moving to the right. He's very good at that. Very good at that. First time caller line, you're on the air. Hi.
+Well, he did that. He did that. As a matter of fact, he. Thank you. He co-opted just about every conservative position that I that you can think of, and he has. He's moved way over to the right. As a matter of fact, Bob Dole many times had to get out of the way for fear of getting run over by Bill Clinton moving to the right. He's very good at that. Very good at that. First-time caller line, you're on the air. Hi.
 
 [01:47:21] Caller 36 (Al):  
 Hello, Mr. Bell.
@@ -2895,7 +2895,7 @@ See, I want a real. I know I'm going to catch a lot of flack for this. Every tim
 Well, see this lady here. She was the queen of all the witches involved in black witchcraft in Europe for several years there. So she was heavily involved in it several years ago, and I just thought I'd mention that to you.
 
 [02:09:17] Art Bell:  
-All right. Well, I'm glad you did. Thank you very much. And I will now immediately get faxes saying there is no such thing. There is Wicca, but we're nice witches, and I, I know, I know. I am convinced, nevertheless, that if I keep looking, eventually I will find a real broom riding wicked witch of the north, and I'm going to interview one if it kills me. Well, it just might. First time caller line, you're on the air. Hello.
+All right. Well, I'm glad you did. Thank you very much. And I will now immediately get faxes saying there is no such thing. There is Wicca, but we're nice witches, and I, I know, I know. I am convinced, nevertheless, that if I keep looking, eventually I will find a real broom riding wicked witch of the north, and I'm going to interview one if it kills me. Well, it just might. First-time caller line, you're on the air. Hello.
 
 [02:09:46] Caller 43:  
 Hi, kid.
@@ -3369,7 +3369,7 @@ Well, maybe. I've seen the satellite photos of the of what is said to be Noah's 
 Yeah, that's. Well, I think we ought to do more research up there, but otherwise, you have a good one, Art, and I'll see you.
 
 [02:24:57] Art Bell:  
-All right, take care. First time caller line, you're on the air. Hello.
+All right, take care. First-time caller line, you're on the air. Hello.
 
 [02:25:02] Caller 48 (Harold):  
 Hello.
@@ -4074,7 +4074,7 @@ Ah, yes. Bill Wattenburg exploding. Boom! Thank you very much, sir. Have a
 Good one, Art.
 
 [03:00:27] Art Bell (recording):  
-Take care. Yeah, the explosion of Bill Wattenburg. First time caller line, you're on the air. Hello,
+Take care. Yeah, the explosion of Bill Wattenburg. First-time caller line, you're on the air. Hello,
 
 [03:00:35] Caller 57 (Scott) (recording):  
 Art in Pahrump?
@@ -4278,7 +4278,7 @@ Know, it would be it would be interesting to see what the U.S. Supreme Court wou
 I do you
 
 [03:05:12] Art Bell (recording):  
-Very much. The U.S. Supreme Court says abortion is legal, and I believe, I believe, that any law against smoking outside would be just flat unconstitutional. But what do I know? First time caller line, you're on the air.
+Very much. The U.S. Supreme Court says abortion is legal, and I believe, I believe, that any law against smoking outside would be just flat unconstitutional. But what do I know? First-time caller line, you're on the air.
 
 [03:05:48] Caller 60 (recording):  
 Yes, Art. It's funny because I was just going to call and tell you about my Reel-Talk.

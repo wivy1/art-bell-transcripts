@@ -1511,7 +1511,7 @@ I've got you. All right.
 So without going any more into that, and interestingly enough, the Christian aspect of this shifted significantly in the 12th century. If you go back pre-12th century, it looks very different than the way it's offered today.
 
 [02:13:09] Art Bell:  
-All right. First time caller line, you're on the air with Gregg Braden. Good morning to you. Where are you, please?
+All right. First-time caller line, you're on the air with Gregg Braden. Good morning to you. Where are you, please?
 
 [02:13:16] Caller 4 (Aileen):  
 Hi, Art, this is Aileen in Vancouver, British Columbia.
@@ -1715,7 +1715,7 @@ Top of the morning, everybody. Gregg Braden is my guest, and we are talking abou
 Oh, what a great question! Again, because we haven't experienced it directly, all I can do is share what the ancient traditions and the texts say from those who have gone through apparently something like this before. And what they say is actually, it's one of those options that she gave to us. She said that, or the texts say, is as we move into this, we'll certainly know something's happening as we move up toward it. As we witness all these tremendous changes in the systems around us, and at some point, we essentially go into a waking dream, or we go to sleep, or we move into an altered state, and we may not know that we've even been in that state until we awaken from it. It's like the Hopi talk about: as we wake up in one dream, it's not until we wake up in a new dream that we know the old dream even existed. So I believe, and Art, what you felt in the King's Chamber in the pyramid, that total awakening in your body, that reference, that reference feeling, is what they suggest: is as our bodies tingle with these new magnetic parameters and new frequencies.
 
 [02:27:41] Art Bell:  
-That's a good answer. Okay. First time caller line, you're on the air with Gregg Braden. Hello.
+That's a good answer. Okay. First-time caller line, you're on the air with Gregg Braden. Hello.
 
 [02:27:47] Caller 8:  
 Me?
@@ -1877,7 +1877,7 @@ Lost time. There are people who claim abduction and missing time, lost time. Rig
 Well, certainly, at all. I think very few questions we could have, Art, that wouldn't tie into it tonight. The lost time we measure time through our bodies by the way we perceive those pulses from the Earth, and in the absence of those pulses, that I believe that's what accounts for that lost time phenomenon. The time is relative. When we're out of the fields of that 7.8 hertz, what do we use as our reference? How do we account for time?
 
 [02:36:28] Art Bell:  
-All reference is gone. Right. Gotcha. First time caller line. You're on the air with Gregg Braden. Good morning.
+All reference is gone. Right. Gotcha. First-time caller line. You're on the air with Gregg Braden. Good morning.
 
 [02:36:35] Caller 12 (Frank):  
 Yes, Art. This is Frank from Lima.

@@ -151,7 +151,7 @@ In addition to the well-publicized claims of Worlds in Collision, Velikovsky had
 In just a moment, we'll bring on Dave Talbott, and he'll talk about old myths, or is it old reality? Velikovsky and Worlds in Collision. Next on Dreamland.
 
 [00:16:08] Ross Mitchell (recording):  
-You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:16:30] Art Bell:  
 Was there really a time when people on Earth looked up to see planets in close passes, or perhaps even worse, in contention with Earth? Were planets that close? Was Earth a satellite of Saturn? Let's find out. Dave Talbott is my guest, and he comes to us, I think, from someplace up in Oregon. Dave, are you there?
@@ -421,7 +421,7 @@ Oh, absolutely. I think the Eden paradise is an expression of that same collecti
 All right, Dave, we've got to hold it right there. We're going to take a break here at the bottom of the hour. We'll be back and open the telephone lines for Dave Talbott, who's talking about Velikovsky and more.
 
 [00:55:18] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:42] Art Bell:  
 Worlds in collision? Could they have been? Could the solar system have been aligned, as Dave Talbott, an extension of some of Velikovsky's work suggests. If you have questions, we'd be glad to try and answer them for you, or engage in any discussion you would like. We'll give you the full. All right, back now to Dave Talbott. Dave, you there?
@@ -430,7 +430,7 @@ Worlds in collision? Could they have been? Could the solar system have been alig
 I am indeed.
 
 [00:56:07] Art Bell:  
-All right, Dave. Let me do just one thing. Let me give out a full set of numbers here. We're going to open the lines right now. The first time caller line. In case you have never called the program, is area code 702-727-1222. That's 702-727-1222. 
+All right, Dave. Let me do just one thing. Let me give out a full set of numbers here. We're going to open the lines right now. The first-time caller line. In case you have never called the program, is area code 702-727-1222. That's 702-727-1222. 
 
 We have the wildcard line, several of those available at area code 702-727-1295, 702-727-1295. And finally, for everybody east or west of the Rockies, toll free it's 1-800-618-8255, 1-800-618-8255. 
 
@@ -461,7 +461,7 @@ I've often wondered if there could be a series of planets on the opposite side o
 Okay, this is, this is, I'm sorry to say, outside completely my own area of expertise. All those subjects are very fascinating to me, but I just have to defer to people who are really expert in that area.
 
 [00:58:46] Art Bell:  
-All right, all right, very good. On the first time caller line, you're on the air with Dave Talbott. Hello.
+All right, all right, very good. On the first-time caller line, you're on the air with Dave Talbott. Hello.
 
 [00:58:51] Caller 2:  
 Hello.
@@ -578,7 +578,7 @@ All right. Thank you. In other words, in other words, Dave, if you're working fr
 I will indeed consider any relevant information that is passed on to me, and I do have an interest personally in these other subjects, and will always try to keep an open mind on them. The area of my own research has been on historical material, as I've said. So, I just find these other dimensions fascinating, and would like to know more.
 
 [01:06:33] Art Bell:  
-Well, in pictographs and, or even in mythology, Dave, there's a great deal suggested about extraterrestrial visits or visitors from elsewhere in very ancient times, and so maybe there is some sort of connection. On the first time caller line, you're on the air with Dave Talbott.
+Well, in pictographs and, or even in mythology, Dave, there's a great deal suggested about extraterrestrial visits or visitors from elsewhere in very ancient times, and so maybe there is some sort of connection. On the first-time caller line, you're on the air with Dave Talbott.
 
 [01:06:52] Caller 6 (Dick):  
 Hi.

@@ -1422,7 +1422,7 @@ Yeah, I get a question first. Your first-time caller line?
 Yes.
 
 [01:42:07] Caller 19:  
-How do you know someone's a first time caller when they call on it?
+How do you know someone's a first-time caller when they call on it?
 
 [01:42:10] Art Bell:  
 Well, because I have a really cool memory for voices. Now, occasionally somebody might fool me, but if I catch them fooling me, I bar them for life.
@@ -1959,7 +1959,7 @@ Hello.
 Yeah, I'm calling Art Bell.
 
 [02:16:59] Unknown Speaker 1 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [02:17:04] Art Bell:  
 Oh no, Joseph, Joseph, you're not allowed to give your last name on the air.

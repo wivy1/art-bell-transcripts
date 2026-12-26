@@ -494,7 +494,7 @@ From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 [00:54:09] Art Bell:  
 Good evening. Welcome back to Area 2000. I'm Art Bell. My guest is George Knapp. Most of you know him. Those that don't will soon. He is a journalist. He's a reporter on this program on a weekly basis, and he's respected throughout the entire UFO community. If you would like to speak with George Knapp, this is going to be your opportunity.
 
-Let me give you the relevant telephone numbers in the metropolitan area of Las Vegas, the magic number is 383-8255, 383-8255. Outside the state, toll free. It's 1-800-338-8255, 1-800-338-8255. Then we have the wild card lines at area code 702-385-7214, 7214. And then finally, first time callers at area code 702-385-7213, 7213.
+Let me give you the relevant telephone numbers in the metropolitan area of Las Vegas, the magic number is 383-8255, 383-8255. Outside the state, toll free. It's 1-800-338-8255, 1-800-338-8255. Then we have the wild card lines at area code 702-385-7214, 7214. And then finally, first-time callers at area code 702-385-7213, 7213.
 
 And now back to George Knapp. George, good. One last area, and then we'll take phone calls. And the last area I want to cover with you is crop circles. How much connection? I asked Linda, of course, about this with respect to crop circles and the animal mutilations. We might as well try and cover both. There seems to be more of a connection to the UFOs than not. Is that an opinion you share, or what is your thinking in this area?
 

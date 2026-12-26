@@ -1304,10 +1304,10 @@ Well, I think there's a reason they did it, Fritz. It couldn't truly be that bad
 And I could all I want to say is to the closing here, the display over Phoenix. I have a feeling will repeat over many cities, and you can take that, you can take that to the bank.
 
 [01:46:06] Art Bell:  
-Uh huh. Well, to the bank I shall take it. Fritz says the display over Phoenix is only the beginning. That may well be true. I believe too. There will be more and more and more. First time caller line, you're on the air.
+Uh huh. Well, to the bank I shall take it. Fritz says the display over Phoenix is only the beginning. That may well be true. I believe too. There will be more and more and more. First-time caller line, you're on the air.
 
 [01:46:23] Caller 19 (Rick):  
-Hi. Hi. My name's Rick. I'm a first time caller here, Art.
+Hi. Hi. My name's Rick. I'm a first-time caller here, Art.
 
 [01:46:27] Art Bell:  
 Where are you, Rick?
@@ -1801,7 +1801,7 @@ Is the most amazing dance I've ever seen in my entire life.
 Yeah, it's just real hard to believe after all these years that they're coming out, you know, now with all the stuff you're doing on the air and talking about and just divulging all this information now at this time. After how many years, you know?
 
 [02:18:09] Art Bell:  
-I know. Thank you. Here's another one for you, Art. We have listened to your show for quite some time and thoroughly enjoy your program. I can't visualize or even comprehend how the Air Force could even think that the American public-that's us, Art-could possibly be so stupid as to believe that a batch of, for a better lack of what to call it, crap. And I did study to find the word to properly describe this. And the saddest thing of all is that the American public put our trust for defense in this department. What do you really think? Thanks for taking your busy time out to read our note, Wayne and Liz in Jacksonville, Florida. Well, what I really think, Wayne and Liz, is that it was so bad, so lame, so pathetic, that it was actually designed to make us believe that Roswell did occur. I don't see how you can come to any other conclusion. How can they possibly, possibly give us film from 7 years to 10 years after the incident, and using the colonel's words, spin it together to be the explanation for what occurred in 1947? It is an insult, and yet you know what? I bet a lot of the people swallow it, the American people. I bet they do. Anyway, I will shortly open a line for those who have seen the full news conference. First time caller line, you're on the air. Hi.
+I know. Thank you. Here's another one for you, Art. We have listened to your show for quite some time and thoroughly enjoy your program. I can't visualize or even comprehend how the Air Force could even think that the American public-that's us, Art-could possibly be so stupid as to believe that a batch of, for a better lack of what to call it, crap. And I did study to find the word to properly describe this. And the saddest thing of all is that the American public put our trust for defense in this department. What do you really think? Thanks for taking your busy time out to read our note, Wayne and Liz in Jacksonville, Florida. Well, what I really think, Wayne and Liz, is that it was so bad, so lame, so pathetic, that it was actually designed to make us believe that Roswell did occur. I don't see how you can come to any other conclusion. How can they possibly, possibly give us film from 7 years to 10 years after the incident, and using the colonel's words, spin it together to be the explanation for what occurred in 1947? It is an insult, and yet you know what? I bet a lot of the people swallow it, the American people. I bet they do. Anyway, I will shortly open a line for those who have seen the full news conference. First-time caller line, you're on the air. Hi.
 
 [02:19:54] Caller 27 (Matt):  
 Hi, I'm Matt from Canada. Just, it doesn't have anything to do with the Roswell thing, but I have a song about cloning.
@@ -2173,7 +2173,7 @@ Yeah. I don't know.
 They just they had it all messed up. I. It was so bad that I really did feel sorry for the colonel because I feel he was sent out there against all his better instincts to sell the unsellable.
 
 [02:29:44] Caller 30 (Jim):  
-Yeah, his knees were shaking apparently. So. Yeah. Well, can you blame him? Tell you something, yeah. That's why I wanted to tell you, Art, and I really love your show. And first time caller, by the way.
+Yeah, his knees were shaking apparently. So. Yeah. Well, can you blame him? Tell you something, yeah. That's why I wanted to tell you, Art, and I really love your show. And first-time caller, by the way.
 
 [02:29:53] Art Bell:  
 Thank you. I would like to interview that colonel. I'm sure the Air Force is not going to allow him to be interviewed, but he would be fun to interview, wouldn't he? Now I will put David Oates to work on that news conference. We'll definitely do that. That'll be a fun time, huh? West of the Rockies, you're on the air.
@@ -2347,7 +2347,7 @@ All right.
 All right. Thank you very much. I hope you got to see that news conference at the bottom of the hour. I am going to open a line for those who have seen it.
 
 [02:36:13] Art Bell:  
-All right, here's what I'm going to do. I'm going to open a line, maybe a couple of them, for those of you who have just seen the news conference, and by the way, for those of you who missed it, from Brett in Austin, Texas, one of the disillusioned masses he calls himself: “Art, just wanted to let you know the press conference is going to be on regular old C-SPAN at 6:35 a.m. Eastern time too. So those of us with lame cable companies can get to see it.” That's 6:35 a.m. Eastern, or 9:35 here in the West. Adjust for your own time zone on C-SPAN. Here's somebody who just saw it. “Hey, Art, you're right, right about the Air Force interview. It looks like they're trying to improve upon the big lie strategy. Now we have the dumb lie.” Jeff in Houston. Thank you, Jeff. You're exactly right. And here's another one. I just finished watching the rebroadcast of the Air Force Roswell press conference on C-SPAN 2 at 1 a.m. Pacific. The stumbling, bumbling answers proffered by the military spokesman was a shameful display of the continuing government policy of cover-up and misdirection at any cost, regardless of how ridiculous it may come across. One thing which I can't figure out is why would Mac Brazel, the rancher on whose land the craft landed, have needed to inform the government that a craft had landed or crashed at all? If it was merely a test craft, wouldn't the military have been monitoring the flight of the craft and known where the craft had crashed? Plus, why would the military surround and cordon off the ranch for a mere test craft? It does not compute, Nick in San Diego. All right, I am now going to. You know, I've got to presume that at noontime a lot of you did not get to see it, but the C-SPAN II coverage now should have given you a lot of you an opportunity to have seen it. So, let me open my first time caller line for those of you who just got to see it, because I would like your reaction.
+All right, here's what I'm going to do. I'm going to open a line, maybe a couple of them, for those of you who have just seen the news conference, and by the way, for those of you who missed it, from Brett in Austin, Texas, one of the disillusioned masses he calls himself: “Art, just wanted to let you know the press conference is going to be on regular old C-SPAN at 6:35 a.m. Eastern time too. So those of us with lame cable companies can get to see it.” That's 6:35 a.m. Eastern, or 9:35 here in the West. Adjust for your own time zone on C-SPAN. Here's somebody who just saw it. “Hey, Art, you're right, right about the Air Force interview. It looks like they're trying to improve upon the big lie strategy. Now we have the dumb lie.” Jeff in Houston. Thank you, Jeff. You're exactly right. And here's another one. I just finished watching the rebroadcast of the Air Force Roswell press conference on C-SPAN 2 at 1 a.m. Pacific. The stumbling, bumbling answers proffered by the military spokesman was a shameful display of the continuing government policy of cover-up and misdirection at any cost, regardless of how ridiculous it may come across. One thing which I can't figure out is why would Mac Brazel, the rancher on whose land the craft landed, have needed to inform the government that a craft had landed or crashed at all? If it was merely a test craft, wouldn't the military have been monitoring the flight of the craft and known where the craft had crashed? Plus, why would the military surround and cordon off the ranch for a mere test craft? It does not compute, Nick in San Diego. All right, I am now going to. You know, I've got to presume that at noontime a lot of you did not get to see it, but the C-SPAN II coverage now should have given you a lot of you an opportunity to have seen it. So, let me open my first-time caller line for those of you who just got to see it, because I would like your reaction.
 
 It's area code 702, 727-1222, 702-727-1222. If you just got to see it, I would like your reaction. West of the Rockies, you're on the air. Hi.
 
@@ -2403,7 +2403,7 @@ Byrd. Harley Byrd claims to be a relative of Admiral Byrd. Kind of a strange cat
 Yeah, I don't know. It was a couple years ago. My friend wanted me to ask, but it was something else. But I forgot to do it, so I forgot what it was about. So. All right. Thanks a lot, man.
 
 [02:40:01] Art Bell:  
-Right. Thank you. See you later. And glad you got to see that news conference. First time caller line. You're on the air. Hi.
+Right. Thank you. See you later. And glad you got to see that news conference. First-time caller line. You're on the air. Hi.
 
 [02:40:08] Caller 34 (Shane):  
 Hi. My name's Shane. I'm in just north of San Francisco.
@@ -2499,7 +2499,7 @@ I was just wondering if you could tell us anything about Egypt or whatever.
 Well, no, Ricky. They'd get me if I told now.
 
 [02:44:53] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:44:55] Caller 36 (Super):  
 Hello, Art. How you doing, bud?
@@ -2619,7 +2619,7 @@ Did you see anything?
 No, I didn't. No, I was listening to you last night too.
 
 [02:49:36] Art Bell:  
-All right. Well, I wish somebody had managed to get through. The problem is, of course, that getting through at any given time is very difficult. And I could have a special line here for ongoing reports, but the problem is, like every other line, it would be jammed up, and so it would be useless. I wish I had some kind of line for immediate reports. Ah, but that's what we have, Peter Davenport. Peter Davenport, where were you yesterday? You should have been telling us about this Las Vegas thing. First time caller line, you're on the air.
+All right. Well, I wish somebody had managed to get through. The problem is, of course, that getting through at any given time is very difficult. And I could have a special line here for ongoing reports, but the problem is, like every other line, it would be jammed up, and so it would be useless. I wish I had some kind of line for immediate reports. Ah, but that's what we have, Peter Davenport. Peter Davenport, where were you yesterday? You should have been telling us about this Las Vegas thing. First-time caller line, you're on the air.
 
 [02:50:11] Caller 39:  
 Time machine. I think it was Rod Taylor, where they used to come up from underground and grab the people and pull them down, have them for lunch.
@@ -3201,7 +3201,7 @@ For the show.
 I should do that, so we could broadcast the whole thing right here. Wouldn't that be cool? Still, you've got to get the video. You've got to see the expression on this colonel's face as he's forced to talk about time compression. Time compression. You know, people, they forget dates. A decade here, a decade there. They just, you know, it all gets muddled over together, spun together. I think that's a phrase he used. I'm Art Bell from the High Desert. This is CBC.
 
 [03:11:57] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [03:12:25] Art Bell:  
 I always was a Doobie fan. Morning, everybody. From the high desert, this is Coast to Coast AM, pretty much discussing the news conference, if you want to call it that, yesterday by the Air Force. Was that really a news conference? Or was it a farce? The thing I've got to wonder about is whether the American people actually will buy it or not. All right, back to the phones we go. West of the Rockies, you're on the air. Hi.

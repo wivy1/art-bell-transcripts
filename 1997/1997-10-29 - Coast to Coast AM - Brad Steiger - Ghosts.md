@@ -695,7 +695,7 @@ Objects, different reasons. It just seems to me that an awful lot of what's goin
 Great.
 
 [01:39:42] Art Bell:  
-First time caller line, you're on the air with Brad Steiger. Good morning.
+First-time caller line, you're on the air with Brad Steiger. Good morning.
 
 [01:39:46] Caller 1 (John):  
 Good morning, Art. Good morning, Brad.
@@ -920,7 +920,7 @@ I know. The Egyptians were the first that we know of that appeared to understand
 No, there's no question about it.
 
 [02:01:34] Art Bell:  
-No question about it. Okay, first time caller line. You're on the air with Brad Steiger. Good morning.
+No question about it. Okay, first-time caller line. You're on the air with Brad Steiger. Good morning.
 
 [02:01:39] Caller 3:  
 Howdy.
@@ -1418,7 +1418,7 @@ Whose dream is it anyway?
 That's right. You'll fall down when I shoot. I love it. All right, Brad. Hold tight. We're at the top of the hour. Brad Steiger is my guest, author of 139 books. 139 books. That constantly amazes me. I'm Art Bell, and this is Coast to Coast AM.  Excuse me, got something. Excuse me, down the wrong tube there. And 1500 KSTP.
 
 [02:28:44] Ross Mitchell (recording):  
-Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:29:09] Art Bell:  
 And what a program it has been! Brad Steiger is my guest. He'll be back with you, your questions, your calls, in a moment. What you're listening to, of course, is Cusco. It's Apurimac III: Nature, Spirit and Pride. And I've been playing it for some time. Finally, you can get it. But the deal that I've got for you is going to expire in a couple of days. I said a couple of days, November 1st. It's over. You can order Cusco's new Apurimac III album, $15.98 for a CD, or $9.98 for a cassette. Here's the number. Don't ignore it. 1-800-562-8283. That's 1-800-562-8283, and if you're one of the first twenty-five this night, your album or CD will be autographed by Cusco's own Michael Holm. Now, you can also order the special limited edition three CD box set. This one contains all of the Apurimac, Apurimac I, II, and III, and they all go directly to the soul. $39.95, along with an awesome autographed poster of the Buffalo Spirit Warrior featured on the cover of Apurimac III. So, it's almost over. Once again, Cusco's new Apurimac III, $15.98 CD, $9.98 cassette, the limited edition three CD of Apurimac III, just $39.95. Here's a number again. Don't blow this off. It's just about all over, 1-800-562-8283. Away. Oh boy, that is some piece of music. I've got a kind of a special piece of music at the bottom of the hour too. That I'll tell you about toward the bottom of the hour. Listen, something interesting occurred. Not that you heard it because it occurred during the break. But again, I've got a very interesting telephone system here, the most modern of the modern, that takes a guest and locks the line in so nothing can go wrong. But sometime during the break, Brad Steiger disappeared. Now I got him back. I've got him back now. But sometime during the break, I don't know when he disappeared. Fortunately, before the break was over, I happened to look down and notice the line was dead. And Brad says it just went to some sort of recording or something. Weird.
@@ -1694,7 +1694,7 @@ Yes.
 But as spiritually inspired that they can speak to us as individuals.
 
 [02:57:52] Art Bell:  
-Indeed, first time caller line, you're on the air with Brad Steiger. Good morning.
+Indeed, first-time caller line, you're on the air with Brad Steiger. Good morning.
 
 [02:57:56] Caller 8 (Lee):  
 Good morning, Art and Brad. This is Lee from San Diego County. Yes. And I can speak to the loveliness of the lady Ramona because I met her this weekend.

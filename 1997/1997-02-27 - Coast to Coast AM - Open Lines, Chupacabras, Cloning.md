@@ -1014,7 +1014,7 @@ But what I have gathered from my audience, which is an honest audience, more I t
 Well, the people with money, they ain't gonna think about anything else.
 
 [01:22:57] Art Bell:  
-You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about cloning. But I mean this genie folks is out of the bottle. First time caller line, you're on the air. Good morning.
+You're really exactly right, and I appreciate your honesty. Maybe it's not right, but it's honest, and we all know that facing the decrepit, deteriorating old age, given the opportunity, of brand-spanking-new bodies, especially knowing what you know now. People are going to take that opportunity, particularly rather than die. They're just going to do it because it's the nature of humanity. So that that it really lays out a lot of very basic important questions about cloning. But I mean this genie folks is out of the bottle. First-time caller line, you're on the air. Good morning.
 
 [01:23:42] Caller 14 (Craig):  
 Yes, good morning, Art. This is Craig in Old Town, Maine.
@@ -1477,7 +1477,7 @@ Liquify them. That's how you have them liquefied without with prejudice. Liquefi
 If I were dictator, Art, I would probably have to say that I would make all information that basically can only be found on your show mainstream.
 
 [01:44:03] Art Bell:  
-It might be a more fun world. First time caller line, you're on the air.
+It might be a more fun world. First-time caller line, you're on the air.
 
 [01:44:08] Caller 25:  
 If I were dictator, I would ban commercials that insult your intelligence and waste time.
@@ -3627,7 +3627,7 @@ Oh no, you're not allowed to call back. That's absolutely against... The one way
 Oh.
 
 [03:03:52] Art Bell:  
-No, would have been first time caller line. You're on the air.
+No, would have been first-time caller line. You're on the air.
 
 [03:03:55] Caller 76:  
 Hi, if I was dictator.
@@ -4244,7 +4244,7 @@ The piece-them-out punishment.
 Very much so.
 
 [03:26:14] Art Bell:  
-All right. Thank you very much for the call. And once again, you have proven that women are crueler than men. I am, I'm going to have to save this marriage test for men forever. I now need its counterpart, a marriage test for women, which I suppose, in its own way, could be just as cruel. First time caller line, you're on the air. Hi.
+All right. Thank you very much for the call. And once again, you have proven that women are crueler than men. I am, I'm going to have to save this marriage test for men forever. I now need its counterpart, a marriage test for women, which I suppose, in its own way, could be just as cruel. First-time caller line, you're on the air. Hi.
 
 [03:26:40] Caller 86:  
 Well, wonderful. Good morning, Mr. Art Bell.

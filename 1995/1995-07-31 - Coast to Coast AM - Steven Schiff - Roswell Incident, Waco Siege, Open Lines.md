@@ -2817,7 +2817,7 @@ Really?
 And that's that. The result at Waco didn't really have to happen. We had 52 days where we could have gotten together 20,000 people who believe in the right to free speech, the right to practice religion, the right to keep and bear arms. Pack them onto buses, get them down there, run them, run them through the lines all at the same time, and have them stand there waiting for the tanks, just like Tiananmen Square. Sir, it was our Tiananmen Square, and we blew it.
 
 [03:21:05] Art Bell:  
-What a shock! All right, thank you. To tell me that, I never thought of that, sir. You mean that Waco actually didn't have to happen? God, what a revolutionary thought! Yeah, try and picture Ted Koppel with Mickey Mouse ears. In fact, a good cartoonist. I'll leave it at that. Hey, Benson, there's one for you. Draw us Ted Koppel with Mickey Mouse ears. See, I just gave you a great idea, just in case you've got cartooner's cramp. First time caller line, you're on the air.
+What a shock! All right, thank you. To tell me that, I never thought of that, sir. You mean that Waco actually didn't have to happen? God, what a revolutionary thought! Yeah, try and picture Ted Koppel with Mickey Mouse ears. In fact, a good cartoonist. I'll leave it at that. Hey, Benson, there's one for you. Draw us Ted Koppel with Mickey Mouse ears. See, I just gave you a great idea, just in case you've got cartooner's cramp. First-time caller line, you're on the air.
 
 [03:21:41] Caller 34:  
 Good morning, Art.

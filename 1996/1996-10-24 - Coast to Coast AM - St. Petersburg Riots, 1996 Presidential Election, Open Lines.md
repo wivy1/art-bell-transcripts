@@ -310,7 +310,7 @@ Yes.
 Well, yes, true, but I think we should we we have to take care of the environment, Art, but I think we need to look at the big picture. And before, like I said, we let groups like the Sierra Club in our government scare us. Make sure that what what is happening is is something that we can control.
 
 [00:30:14] Art Bell:  
-All right. Well, all of this, thank you, is not coming from the Sierra Club. Believe me, the story on the frogs is not a Sierra Club press release. The story on the frogs is coming from all over the world. And while it certainly might be true that there's a pollution problem, to have a pollution problem simultaneously across the U.S. all the way to Japan Seems unlikely. I can easily understand that an area, or even a river, or a system, could be polluted, but that doesn't account for these deformities in Vermont, Montreal, California, Texas, Missouri, Minnesota, the Dakotas, in Japan. It just can't account for all of that at once, can it? Or if it can, then explain to me how that could occur. That's all. First time caller line, you're on the air.
+All right. Well, all of this, thank you, is not coming from the Sierra Club. Believe me, the story on the frogs is not a Sierra Club press release. The story on the frogs is coming from all over the world. And while it certainly might be true that there's a pollution problem, to have a pollution problem simultaneously across the U.S. all the way to Japan Seems unlikely. I can easily understand that an area, or even a river, or a system, could be polluted, but that doesn't account for these deformities in Vermont, Montreal, California, Texas, Missouri, Minnesota, the Dakotas, in Japan. It just can't account for all of that at once, can it? Or if it can, then explain to me how that could occur. That's all. First-time caller line, you're on the air.
 
 [00:31:17] Caller 5:  
 Art Bell?
@@ -856,7 +856,7 @@ First hour, 11 o'clock Pacific.
 First hour, okay. I'll be prepared for it.
 
 [00:50:42] Art Bell:  
-Well, if anybody ever is. All right. Thank you very much. Yeah, this is remarkable. And maybe the caller's right. Maybe some of the recent scientific news has pushed the Pope. Maybe the news about discovery of albeit primitive life on Mars billions of years ago, maybe that pushed the Pope the final little bit to begin to suggest that, well, look at what the Pope said. That evolution, he said, quote, "is more than just a theory," end quote. Good heavens to Betsy, that's quite a remarkable statement for a Pope, isn't it? More than just a theory. So the caller may be onto something. It may be the Mars discovery pushed the Pope. What do you think? First time caller line, you're on the air.
+Well, if anybody ever is. All right. Thank you very much. Yeah, this is remarkable. And maybe the caller's right. Maybe some of the recent scientific news has pushed the Pope. Maybe the news about discovery of albeit primitive life on Mars billions of years ago, maybe that pushed the Pope the final little bit to begin to suggest that, well, look at what the Pope said. That evolution, he said, quote, "is more than just a theory," end quote. Good heavens to Betsy, that's quite a remarkable statement for a Pope, isn't it? More than just a theory. So the caller may be onto something. It may be the Mars discovery pushed the Pope. What do you think? First-time caller line, you're on the air.
 
 [00:51:46] Caller 13 (Tom):  
 Yes, this is Tom calling from El Paso.
@@ -1695,7 +1695,7 @@ Yes.
 Oh well, we we could we could perhaps save a few lives if this is the case.
 
 [01:31:56] Art Bell:  
-All right, sir. It's a good idea. It really is a good idea, and it is the kind of thing that he would take up as an issue. I'm certain that is true. It's so mind-boggling, and yet let me tell you something sort of strange. Maybe it's not so strange. I don't know. Wonder how you feel about it. I'm almost getting numb. There is so much going on in so many arenas, so many gotchas, so many things that society seems like it's doing that are wrong. We're eating ourselves alive. Racial problems in Florida, California. Ecological problems that seem absolutely insurmountable. Problems with regard to man doing to man, as we discussed last night. The political situation seems hopeless, and it's just it it gets to the point where you get a little bit numb about it all, at least for me. And then I always manage to reset myself. And as somebody said to me earlier, finally the question is, what's for dinner? You know, first time caller line, you're on the air. Hi.
+All right, sir. It's a good idea. It really is a good idea, and it is the kind of thing that he would take up as an issue. I'm certain that is true. It's so mind-boggling, and yet let me tell you something sort of strange. Maybe it's not so strange. I don't know. Wonder how you feel about it. I'm almost getting numb. There is so much going on in so many arenas, so many gotchas, so many things that society seems like it's doing that are wrong. We're eating ourselves alive. Racial problems in Florida, California. Ecological problems that seem absolutely insurmountable. Problems with regard to man doing to man, as we discussed last night. The political situation seems hopeless, and it's just it it gets to the point where you get a little bit numb about it all, at least for me. And then I always manage to reset myself. And as somebody said to me earlier, finally the question is, what's for dinner? You know, first-time caller line, you're on the air. Hi.
 
 [01:33:13] Caller 26 (Chris):  
 Hi. Boy, I'm surprised. My name is Chris. First time call.
@@ -2091,7 +2091,7 @@ Well, that might be debatable. I don't look at Saint Petersburg this morning.
 But certain certainly, and there's a black lady out with a book where she could, and she owned a one of those office supply companies, and she had to actually get a white guy to go around to different companies to get her to get to get them to loan her money. It goes to show you that that element is still there.
 
 [01:52:33] Art Bell:  
-Yeah, there is still racism. All right, thank you, Charlie. There is still racism. There is absolutely no question about it. But there are people on both sides of the political spectrum using that that horrible, mutilated, mutated human condition for their own political purposes, both from the right and from the left. Charlie, first time caller line, you're on the air. Hello. Going once, going twice, gone. Wild card line, you're on the air. Hi.
+Yeah, there is still racism. All right, thank you, Charlie. There is still racism. There is absolutely no question about it. But there are people on both sides of the political spectrum using that that horrible, mutilated, mutated human condition for their own political purposes, both from the right and from the left. Charlie, first-time caller line, you're on the air. Hello. Going once, going twice, gone. Wild card line, you're on the air. Hi.
 
 [01:53:10] Caller 32 (John):  
 How you doing, Eric?
@@ -2172,7 +2172,7 @@ Yep.
 Right. Okay, Art. Well, thanks a lot. Appreciate it.
 
 [01:55:34] Art Bell:  
-All right. Take care, sir. First time caller line. You're on the air. Hello.
+All right. Take care, sir. First-time caller line. You're on the air. Hello.
 
 [01:55:39] Caller 33:  
 Hello.
@@ -2483,7 +2483,7 @@ Very good. All right. Well, listen. Thank you.
 Thank you.
 
 [02:04:32] Art Bell:  
-Take care and good luck with Courtney. We'll have him back on too. First time caller line, you're on the air. Hello there.
+Take care and good luck with Courtney. We'll have him back on too. First-time caller line, you're on the air. Hello there.
 
 [02:04:44] Caller 36:  
 Hello.
@@ -2534,7 +2534,7 @@ Okay.
 Okay, my friend, take care.
 
 [02:06:17] Art Bell:  
-Tomorrow night, Richard C. Hoagland. And as I told the earlier audience, he won't tell me what he wants to talk about. He's keeping it very close to the vest. And I said, "But Richard," and he said, "Look, it'll just make you ask very good questions." So that's what I'm left with, and that's your tease and mine for whatever it's going to be tomorrow night. First time caller line, you're on the air. Hello.
+Tomorrow night, Richard C. Hoagland. And as I told the earlier audience, he won't tell me what he wants to talk about. He's keeping it very close to the vest. And I said, "But Richard," and he said, "Look, it'll just make you ask very good questions." So that's what I'm left with, and that's your tease and mine for whatever it's going to be tomorrow night. First-time caller line, you're on the air. Hello.
 
 [02:06:48] Caller 37 (Adrian):  
 Hello, Art.
@@ -2854,7 +2854,7 @@ Bye-bye.
 Well, we'll find out on election day how much of the wave of a wave of the future you are. We'll be able to carefully tally up the votes cast for all the various parties and know who is the wave of the future and who is the wave of the present. And I don't need anybody to, you know, put me on or take me off the hook. I will vote as my conscience dictates, and I assume, particularly as a libertarian, you will do the very same.
 
 [02:24:23] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:24:25] Caller 42 (Chris):  
 Ah, this is Chris from New Mexico.
@@ -3848,7 +3848,7 @@ I appreciate the call. Have a good one. Wait a minute. Do you wish to make a mut
 No, I sure don't.
 
 [02:52:37] Art Bell:  
-Well, I can't say I blame you. Thank you very much. First time caller line, you're on the air.
+Well, I can't say I blame you. Thank you very much. First-time caller line, you're on the air.
 
 [02:52:43] Caller 52 (Rick):  
 All right. Hi. Hi. Rick. KPNW. Eleven twenty. That

@@ -596,7 +596,7 @@ All right. Well, I'm going to. What I'm going to do is, when we get back, I'll l
 All right, listen carefully to the numbers. We're about to open the phone lines.
 
 [00:55:08] Ross Mitchell (recording):  
-From the Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:32] Art Bell:  
 Now to Glenn Campbell, a fax from Dick in Honolulu. Glenn, great show. Please tell Glenn thanks for his great Desert Rat online newsletter. It is very well written and it's entertaining. Please ask Glenn to tell us more about is Jarod, the alleged worker, like Bob Lazar, who tells of working on the UFO simulator. Just before we do that, give out your web address for the internet junkies out there and tell them how to get your Area 51 Viewer's Guide.
@@ -930,7 +930,7 @@ That's right, but a cult leader can only can only work if there there are willin
 All right, Glenn, stay right there. We'll be right back to you. I have seen one. Of that, I know it. It gives me no sort of faith in anything, but I do know what I saw. We'll be back with more from the High Desert in a moment. This is CBC.
 
 [01:15:00] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:15:31] Art Bell:  
 The only number we didn't give you there is the east of the Rockies number, which is 1-800-825-5033 1-800-825-5033. My guest is Glenn Campbell. He'll be back in a moment. I'm telling you, grab a pencil. I'm going to give you some important information right now. As you know, the edition of the newsletter about to be mailed to you has in it the five incredible Roswell photographs by exclusive permission of Ray Santilli, and those are coming out here shortly, on their way to you.

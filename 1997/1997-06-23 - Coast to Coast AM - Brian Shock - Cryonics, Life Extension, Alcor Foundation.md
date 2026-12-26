@@ -614,7 +614,7 @@ Ninety-nine.
 So yes, it's all over the board there.
 
 [01:12:41] Art Bell:  
-Wow. All right. Let's take a few phone calls. Fascinating stuff. First time caller line. You're on the air with Brian Shock. Hi.
+Wow. All right. Let's take a few phone calls. Fascinating stuff. First-time caller line. You're on the air with Brian Shock. Hi.
 
 [01:12:48] Caller 1 (Angela):  
 Hi, I'm Angela, and I'm calling from Nashville, Tennessee.
@@ -2447,7 +2447,7 @@ Then just lay it out in the sun.
 And I don't know exactly how one might do that, but I really think it was more of a joke than anything else.
 
 [03:08:16] Art Bell:  
-Maybe it was, but I wonder if he was right about the flies. Now that's tempting to try. I mean, no organization is going to come after you for trying putting a fly in some wine. I mean, they get in there by themselves enough as it is. First time caller on here with Brian Shock. Hello.
+Maybe it was, but I wonder if he was right about the flies. Now that's tempting to try. I mean, no organization is going to come after you for trying putting a fly in some wine. I mean, they get in there by themselves enough as it is. First-time caller on here with Brian Shock. Hello.
 
 [03:08:32] Caller 27 (Debbie):  
 Yes. Good evening, Art. Good evening, Brian. My name is Debbie. I'm calling from Puyallup, Washington, and I'd like to precede my question with a comment on the religious aspects of this. I don't believe that any of this is actually against any of the Ten Commandments.
@@ -2612,7 +2612,7 @@ Has anyone either at your facility or in the field in general considered the ide
 Sure, I mean, we could blow their minds. I mean, we did discuss this a little bit. I guess I could also expand upon what I said before by suggesting that the first people to come out of suspension are probably going to be helping the later people to come out of suspension because it seems likely that everyone won't come out at the same time. The sort of scenario we're looking at now, presumably, is the last in will be the first out, simply because our ability to freeze people is improving as time goes on, so people who went in at the beginning may take 100 years to come out, but people who come in 50 years in the future may only be in for a couple years, and so there'll be a progression of people who have been in suspension, and they may choose to help the people that come after them to adapt, and so it's sort of a little ready-made hierarchy of therapists, I guess.
 
 [03:21:17] Art Bell:  
-I understand. First time caller line, you're on the air with Brian Shock. Hi.
+I understand. First-time caller line, you're on the air with Brian Shock. Hi.
 
 [03:21:21] Caller 31:  
 Hi. I'm just wondering about if anybody, any of your patients or clients, have no intention of being reanimated, if they just want to use as sort of an embalming process, I want to hang up and kind of listen.

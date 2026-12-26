@@ -284,7 +284,7 @@ They're safety in numbers, but the other thing is that most of these people have
 All right, doctor, you've got to hold it right there. We're at the bottom of the hour. Stand by. We'll be right back to you. CSETI's Steven Greer, Doctor Steven Greer, back. This is Dreamland.
 
 [00:39:04] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the Wildcard Line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the Wildcard Line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:39:34] Art Bell:  
 My guest is Dr. Steven Greer from CSETI. Very exciting stuff, and we'll get right back to it after this. GMX is Greer of CSETI, and we're talking about Project Starlight. That is probably going to blow the top right off everything. And I and just so that we might understand where the good doctor stands, doctor, if you don't mind, I've got a quick question for you. Sure. Let us presume that Starlight is the proof that cannot be denied or will force the hand of government people, and I mean force it. Let's assume for a second that you're all set to go and you're going to lay Starlight out to these various high-level people, and you get a knock on your door. Boom, boom, knock, knock, knock. And here is a fellow or two fellows in a suit, and they say, "Let's sit down, Doctor Greer. We've got to have a talk."
@@ -380,7 +380,7 @@ Okay, you know, my uncle designed the damn thing that took Neil Armstrong there.
 All right, we'll hold it right there. We're at the bottom of the hour. Relax. We'll be back to you. And when we do get back, I'm going to ask you, because that's what we all want. I would much prefer they'd be nice guys than bad guys. I think we all would. But we should look rationally at what evidence there is for that, which is what we will do in a moment.
 
 [00:56:56] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:57:20] Art Bell:  
 It certainly is. I'm Art Bell, and my guest for CSETI is Dr. Steven M. Greer. Back in a moment.  In just a moment more, Doctor Greer is back.  Well, all right, a very very compelling case from Dr. Greer. See, said he's Dr. Greer, and Dr. Before I ask you another question, I would like you to, if you don't mind, I know that you've got some things that the average person materials that they can order, or purchase, or whatever. What have you got?

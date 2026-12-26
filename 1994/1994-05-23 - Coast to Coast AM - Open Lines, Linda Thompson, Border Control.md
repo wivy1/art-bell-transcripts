@@ -1068,7 +1068,7 @@ Thank you.
 Thank you.
 
 [00:53:43] Art Bell:  
-I mean, it's really there for me. If you examine our various freedoms, they are perhaps being infringed, or it's close. No matter which one you want to talk about, they're all being challenged. But that's what we do in America. We ride the edge. We challenge. I don't think that it has gone over the edge yet. When it does, then you have a different argument. But the whole idea is to try and utilize the constitutional framework we have now to change what we don't like. First time caller line, you're on the air.
+I mean, it's really there for me. If you examine our various freedoms, they are perhaps being infringed, or it's close. No matter which one you want to talk about, they're all being challenged. But that's what we do in America. We ride the edge. We challenge. I don't think that it has gone over the edge yet. When it does, then you have a different argument. But the whole idea is to try and utilize the constitutional framework we have now to change what we don't like. First-time caller line, you're on the air.
 
 [00:54:26] Caller 16:  
 Hi there. About the smoking.
@@ -1282,7 +1282,7 @@ Oh well, then say that out loud.
 Well, I was getting to that.
 
 [01:01:22] Art Bell:  
-Oh, good. Thank you very much for the call on the first time caller line. You're on the air. Hello. Hello there. Hello. Yes, hello.
+Oh, good. Thank you very much for the call on the first-time caller line. You're on the air. Hello. Hello there. Hello. Yes, hello.
 
 [01:01:32] Caller 18 (Kamala):  
 Is this Art Bell?
@@ -1359,7 +1359,7 @@ Well, I guess I'm thinking if you've got 3,000 UN troops in the United States, t
 All right. Well, I've got to run. I'm at the bottom of the hour. Thank you. Stay out of black helicopters, everybody. We'll be right back.
 
 [01:06:19] Art Bell:  
-Hi everybody, good morning. On the air in Phoenix now, full time on KFYI. Good to be there, along with all the rest of you. Feel free to pick up a telephone and join us. Let me give you the telephone numbers quickly. Please write these down. I don't repeat them that frequently. Our first time caller line for anybody who's never called is area code 702-727-1222. Please, by the way, dial carefully, lest you wake people up in my small desert community. Area code 702-727-1222.
+Hi everybody, good morning. On the air in Phoenix now, full time on KFYI. Good to be there, along with all the rest of you. Feel free to pick up a telephone and join us. Let me give you the telephone numbers quickly. Please write these down. I don't repeat them that frequently. Our first-time caller line for anybody who's never called is area code 702-727-1222. Please, by the way, dial carefully, lest you wake people up in my small desert community. Area code 702-727-1222.
 
 The wildcard direct dial lines. Area code 702-727-1295. 702-727-1295.
 
@@ -2176,7 +2176,7 @@ Well,
 Alvin Toffler once said that power is a combination of three things. He probably wasn't the first to say it. It's wealth, knowledge, and violence. Of those three, information, knowledge, is the most valuable. So, all you folks up there, I say, not only keep your powder dry, keep your notebook computer charged, and your email scrambled.
 
 [01:36:33] Art Bell:  
-Well, that's it. Yeah, keep your email scrambled. That's a good one. Fight the Clipper chip. Well, I let's just go on to the next call. On the first time caller line, you're on the air. Hello. Hello there. Going once. Going twice. Going three times. What a waste of money. On the wild card line, you're on the air. Hello.
+Well, that's it. Yeah, keep your email scrambled. That's a good one. Fight the Clipper chip. Well, I let's just go on to the next call. On the first-time caller line, you're on the air. Hello. Hello there. Going once. Going twice. Going three times. What a waste of money. On the wild card line, you're on the air. Hello.
 
 [01:37:01] Caller 30:  
 Good morning from Seattle.
@@ -2597,7 +2597,7 @@ Mm-hmm. Nothing yet.
 Okay, just wondering.
 
 [01:56:38] Art Bell:  
-Thank you. No, don't know a thing about it yet. Wild card line, you're on the air. Hello there. First time caller line, you're on the air. Good morning.
+Thank you. No, don't know a thing about it yet. Wild card line, you're on the air. Hello there. First-time caller line, you're on the air. Good morning.
 
 [01:56:50] Caller 35 (Dave):  
 Hi, Art. This is Dave from Missoula, Montana.
@@ -2633,7 +2633,7 @@ Well, maybe, maybe it was that you didn't understand enough to listen to their n
 Yeah, actually, right after I left is when the assassination occurred in Tijuana.
 
 [01:59:23] Art Bell:  
-As a matter of fact, NBC is going to do. Thanks for the call. A big piece tonight on the unrest going on in Mexico. Now, you may have felt relatively free, but I think that's just because you weren't hearing the news. There is a lot less relative freedom in Mexico. Not more, less. You can go anywhere and ignore the news and ignore everything that's going around you, on around you, and I suppose feel relatively free. But I'm here to tell you that there's a lot more freedom here than there is there. I don't exactly know where people get these ideas. Let's see. On the first time caller line, you're on the air.
+As a matter of fact, NBC is going to do. Thanks for the call. A big piece tonight on the unrest going on in Mexico. Now, you may have felt relatively free, but I think that's just because you weren't hearing the news. There is a lot less relative freedom in Mexico. Not more, less. You can go anywhere and ignore the news and ignore everything that's going around you, on around you, and I suppose feel relatively free. But I'm here to tell you that there's a lot more freedom here than there is there. I don't exactly know where people get these ideas. Let's see. On the first-time caller line, you're on the air.
 
 [02:00:09] Caller 36 (Sam):  
 Hello, this is Sam from Wasilla, Alaska.
@@ -3813,7 +3813,7 @@ No, I am aware of it. It is true. It's part of the Brady Bill.
 Yeah, well, tell anybody else out there that if they have to pawn a gun, that's what they're up against.
 
 [02:38:42] Art Bell:  
-All right, sir. Thank you. Thank you. Bye bye. It's true. That's nuts, isn't it? In other words, if you are grandfathered and you already own it, oh well. On the first time caller line, you're on the air.
+All right, sir. Thank you. Thank you. Bye bye. It's true. That's nuts, isn't it? In other words, if you are grandfathered and you already own it, oh well. On the first-time caller line, you're on the air.
 
 [02:38:58] Caller 49:  
 Hello, Art.
@@ -3909,7 +3909,7 @@ House and Senate,
 Both the House and the Senate, then if a filibuster doesn't work or if Jack Brooks isn't able to stop this in committee, it will become law. And if you can't own- if they reclassify it and you-
 
 [02:41:57] Art Bell:  
-Well, if yes, if yes, if yes, that's right. Thank you very much for the call. If that happens, if the leaked supposed memo is true, and if they really go out and take guns, then we have a different situation, surely. But the if is an important part. On the first time caller line, you're on the air.
+Well, if yes, if yes, if yes, that's right. Thank you very much for the call. If that happens, if the leaked supposed memo is true, and if they really go out and take guns, then we have a different situation, surely. But the if is an important part. On the first-time caller line, you're on the air.
 
 [02:42:18] Caller 51 (Greta):  
 Hello, Art. This is Greta from Honolulu.

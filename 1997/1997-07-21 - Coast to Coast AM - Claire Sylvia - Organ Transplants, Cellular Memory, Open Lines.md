@@ -124,7 +124,7 @@ Once again, I'd like to urge you to go up, take a look at those crop circles. Th
 Under any other human being. You'd have to go in there to achieve that, uh, with a surveyor, special equipment, and there would be remnants of human presence there. And until you see them with your own eyes, and we'll of course get them in our upcoming newsletter. Until you see them with your own eyes, you simply you simply can't imagine.
 
 [00:25:13] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [00:25:15] Caller 4 (Kelly):  
 Hi there, it's Kelly from Los Angeles.
@@ -352,7 +352,7 @@ All right.
 Okay.
 
 [00:33:53] Art Bell:  
-Thank you very much for the call. No, I have absolutely not confirmed. That is just something somebody said. Of course, by the time it is retold and then retold, it gets to be inscribed in stone. First time caller line, you're on the air. Hi.
+Thank you very much for the call. No, I have absolutely not confirmed. That is just something somebody said. Of course, by the time it is retold and then retold, it gets to be inscribed in stone. First-time caller line, you're on the air. Hi.
 
 [00:34:08] Caller 8 (Michael):  
 Oh, hi. My name's Michael, and I'm calling from Portland, Oregon.
@@ -787,7 +787,7 @@ It was too bad, you know. They should just put them to death and save us.
 Oh, I see. All right, that was your argument then for the death penalty. I think I finally follow you. East of the Rockies.
 
 [00:54:06] Art Bell:  
-Hey, I'm up in a chat room. It's called Chit Chat. That's actually the name of it. Chit Chat. So that's on my website. So if you happen to be on my website checking those new photographs we've got of crop circles, you might want to take a good, careful look at those and then pop over to the Chit Chat room. I thought I would try it, and that's where I am presently. One of my own chat rooms. So there you are, Chit Chat. It's called Chit Chat. Come on in. Water's fine. First time caller line. You're on the air. Hi.
+Hey, I'm up in a chat room. It's called Chit Chat. That's actually the name of it. Chit Chat. So that's on my website. So if you happen to be on my website checking those new photographs we've got of crop circles, you might want to take a good, careful look at those and then pop over to the Chit Chat room. I thought I would try it, and that's where I am presently. One of my own chat rooms. So there you are, Chit Chat. It's called Chit Chat. Come on in. Water's fine. First-time caller line. You're on the air. Hi.
 
 [00:54:44] Caller 16 (Mark):  
 Well, hello, Art.
@@ -1330,7 +1330,7 @@ And they got it, and they saved you.
 Well, I'm just appreciative of the fact that they're publishing a magazine that explains to the novice how intelligent cats are, so they can better understand their own pets. And anyway, I just wanted to mention that fact for those people that are always trying to defend their cats because they love them and they just don't know what to say. And so, anyway, the
 
 [01:12:41] Art Bell:  
-Well, that was that was very nice of you, and I appreciate it. And it's obvious to me, and has been for a long time, that cats are brighter than dogs. Dogs are lovable, happy to see you, and will lick you to death and jump all over you. Cats are far more refined, and they're glad to see you, but they don't have to express it by lapping your face. First time caller line, you're on the air. Hi.
+Well, that was that was very nice of you, and I appreciate it. And it's obvious to me, and has been for a long time, that cats are brighter than dogs. Dogs are lovable, happy to see you, and will lick you to death and jump all over you. Cats are far more refined, and they're glad to see you, but they don't have to express it by lapping your face. First-time caller line, you're on the air. Hi.
 
 [01:13:05] Caller 23 (Terry):  
 Hi, Art. This is Terry from San Diego, California.
@@ -2227,7 +2227,7 @@ Was there ever a moment, Claire, after the operation, when you thought you had d
 No, not a second, not a no, not a regret at all. I wouldn't change one thing, and I talk about that in my book.
 
 [02:17:51] Art Bell:  
-Okay, first time caller line, you're on the air with Claire Sylvia. Hello.
+Okay, first-time caller line, you're on the air with Claire Sylvia. Hello.
 
 [02:17:55] Caller 26:  
 Hello.
@@ -2566,7 +2566,7 @@ Oh, in other words, you hadn't fully made up your mind.
 No, I had. I had lived not knowing what I would really do until that moment, and I really can't say if I would. I would think that probably if that were my only chance of survival, I might just go for it just the way I did. If I knew that it's a possibility of prolonging my life, just the way I did this last time, but I don't know. I never know what I'm going to do, what I'm going to be, what I'm going to say, given a certain situation.
 
 [02:35:13] Art Bell:  
-That's a fair answer, and I don't know what my answer would be either. First time caller line, you're on the air with Claire Sylvia. Good morning.
+That's a fair answer, and I don't know what my answer would be either. First-time caller line, you're on the air with Claire Sylvia. Good morning.
 
 [02:35:20] Caller 32 (Terry):  
 Hi, this is Terry, and I'm calling from Grand Junction, Colorado.
@@ -2980,7 +2980,7 @@ Oh, okay. I just thought that was interesting. Oh, it is. And in Georgia, did yo
 Yes, as a matter of fact. And then I got a message from the Lagrange MUFON guy who said we didn't know anything about it, and he gave me a fax number, and I said I'd be glad to send you all I've got on it, and I tried to, and his fax number was no answer, non-operative during the hours he said it was there. But let me read this to you. "Dear Art, I heard about the Lagrange UFO on your show, but I thought it had been declared to be a hoax. Then I received this week's copy of UFO Roundup, a weekly email publication, and lo and behold, V-shaped UFO appears over Lagrange, Georgia, Last weekend, at the same time, white UFOs were flying over Arizona. Radio station WGST in Georgia reported a UFO being seen over the last few nights over Lagrange. Morning DJ Ian Punnett, is that correct? P-O-N-N-E-T, reportedly interviewed the captain of the Lagrange PD about the incidents. The UFO was seen to hover, quote, for an extended period of time, end quote, on the night of Sunday, July 13, 1997. The object appeared to hover at an altitude of approximately 10,000 feet, or 3,030 meters. It was substantial in size and had the same characteristics V-shaped plus lights of the UFOs recently sighted in Phoenix. It was reportedly seen by thousands of people. On June 24th, pilot Jerry T. encountered unusual phenomena while flying over Lagrange. He reported while flying VFR visual flight rules at 5,000 feet in clear air under a perfectly smooth heavy overcast layer at 8,000. I saw what appeared to be five holes in the clouds about 5 miles east of Lagrange. The holes were perfectly round and approximately 300 yards, 900 feet, or 270 meters in size. Below each cloud was a residue of cloud that was very thin and transparent. It appeared to me that something punched downward, creating the holes and pushing some of the cloud vapor with it. Jerry ruled out air turbulence, pointing out that turbulence, depending on altitude, would cause the clouds to mix, erasing the hole. These openings remained intact for more than half an hour." So there you are.
 
 [03:04:17] Art Bell:  
-First time caller line. You're on the air.
+First-time caller line. You're on the air.
 
 [03:04:19] Art Bell:  
 Hi.

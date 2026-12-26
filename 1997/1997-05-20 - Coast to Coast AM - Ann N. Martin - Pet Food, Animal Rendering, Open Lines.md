@@ -757,7 +757,7 @@ But, but, sir, if they're not, if if vets, for example, are not really doing aut
 Well, we don't.
 
 [00:52:36] Art Bell:  
-I appreciate I appreciate your expertise, and I appreciate your call. But it would appear that Ann is largely correct. First time caller line, you're on the air with Ann Martin. Hello. Hello.
+I appreciate I appreciate your expertise, and I appreciate your call. But it would appear that Ann is largely correct. First-time caller line, you're on the air with Ann Martin. Hello. Hello.
 
 [00:52:49] Caller 2:  
 Yes, sir.
@@ -1326,7 +1326,7 @@ In other words, the answer is a dead animal carcass.
 Right.
 
 [01:16:14] Art Bell:  
-On the first time caller line, you're on the air with Ann Martin. Hello.
+On the first-time caller line, you're on the air with Ann Martin. Hello.
 
 [01:16:18] Caller 10 (Sherry):  
 Hello.
@@ -1587,7 +1587,7 @@ Yep.
 And there were a few things about it, and one of the things is like the what you just read. While cats are carnivorous, they are not cannibalistic.
 
 [01:47:15] Art Bell:  
-Right. Well, again, you know, we're the intelligent ones here, supposed supposed to be right, and deep down, instinctually, we know-I know-it's wrong. It's as wrong. Thank you to feed cats to cats, dogs to dogs, cattle to cattle, or God help us, people to people. It's wrong. Instinctually, you know it's wrong. I know it's wrong. First time caller line, you're on the air. Hello.
+Right. Well, again, you know, we're the intelligent ones here, supposed supposed to be right, and deep down, instinctually, we know-I know-it's wrong. It's as wrong. Thank you to feed cats to cats, dogs to dogs, cattle to cattle, or God help us, people to people. It's wrong. Instinctually, you know it's wrong. I know it's wrong. First-time caller line, you're on the air. Hello.
 
 [01:47:50] Caller 13 (Carl):  
 Hi, Art. This is Carl from Port Clinton, Ohio.
@@ -1596,7 +1596,7 @@ Hi, Art. This is Carl from Port Clinton, Ohio.
 Yes, sir.
 
 [01:47:53] Caller 13 (Carl):  
-I'm a first time caller, and I just had some comments on the situation with the cats and dogs. And dogs. Well, I grew up with cats. I grew up on a farm, and I witnessed probably several generations of cats, and my problem or my solution to euthanizing cats simply to bury my own cat in the backyard, which I've done.
+I'm a first-time caller, and I just had some comments on the situation with the cats and dogs. And dogs. Well, I grew up with cats. I grew up on a farm, and I witnessed probably several generations of cats, and my problem or my solution to euthanizing cats simply to bury my own cat in the backyard, which I've done.
 
 [01:48:18] Art Bell:  
 Yeah.
@@ -2014,7 +2014,7 @@ You want to speak to me about a well? I've got one in my backyard. It's inside a
 Okay. Well, camels will spit at you. Cats will stare you down, and dogs will bite you, only if you let them.
 
 [02:12:19] Art Bell:  
-That's really solid reasoning, sir. You plucked that from the depths of your well, no doubt. First time caller line, you're on the air.
+That's really solid reasoning, sir. You plucked that from the depths of your well, no doubt. First-time caller line, you're on the air.
 
 [02:12:30] Caller 21 (Joe):  
 Hi. Ah, Mr. Bell.
@@ -2881,7 +2881,7 @@ I'm going to give that some thought. Thank you. You know, he's really right in t
 Hi. This is the first time I ever called. Wow, I can't believe it.
 
 [02:58:24] Art Bell:  
-Well, it happens. That's why we have a first time caller line for people like you. Kind of cool. Where are you?
+Well, it happens. That's why we have a first-time caller line for people like you. Kind of cool. Where are you?
 
 [02:58:29] Caller 33:  
 I'm in Kenai, Alaska.
@@ -3004,7 +3004,7 @@ I do, yes.
 And I don't know. I mean, I was most kind people that said I always had dogs. I would never stand a cat. Then this cat got hold of us.
 
 [03:04:58] Art Bell:  
-Well, ma'am, I don't want to turn this into a dog versus cat argument. Dogs are okay, cats are okay. The spirit of the discussion was a lot more profound than that. It was not feeding dogs to dogs, cats to cats, that sort of thing. So you're sort of off on a different track there. Perhaps you only heard part of the show. First time caller line, you're on the air. Hi.
+Well, ma'am, I don't want to turn this into a dog versus cat argument. Dogs are okay, cats are okay. The spirit of the discussion was a lot more profound than that. It was not feeding dogs to dogs, cats to cats, that sort of thing. So you're sort of off on a different track there. Perhaps you only heard part of the show. First-time caller line, you're on the air. Hi.
 
 [03:05:23] Caller 35 (Scott):  
 Hi. This is Scott from Silver City, New Mexico.

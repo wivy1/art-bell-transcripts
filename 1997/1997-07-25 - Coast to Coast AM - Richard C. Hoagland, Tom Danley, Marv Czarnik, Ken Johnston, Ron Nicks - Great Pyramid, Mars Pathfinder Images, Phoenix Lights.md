@@ -164,7 +164,7 @@ No, no. At the time, it was strictly rough hewn stone.
 All right. All right, Tom. Hold on, and Richard, hang tight. Richard is going to be changing to a better phone during this break, and we'll be back, and we'll find out what's going on in Egypt. It is very, very interesting, isn't it? I'm Art Bell and this is CBC reminding you. By the way, my book, The Quickening, is now available just about everywhere in America. Barnes and Noble, bookstores everywhere, Borders, Waldenbooks, that sort of thing. The Quickening by Art Bell, available all
 
 [00:21:11] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:35] Art Bell:  
 Good morning. As the night wears on, those with computers or access, I guess I ought to say, to the World Wide Web are going to have a big advantage because they're going to be able to see what we are going to no doubt be in some dispute about. There's a whole range of photographs taken by the Mars Pathfinder and its little bug friend. Gate Lewis from San Diego writes that KNSD TV, the NBC affiliate in San Diego, ran the same old March 13th video and explained it again as flares. This time they were more explicit. According to the Air Force, they were flares dropped by A-10s over this. Get this, Barry Goldwater Range. So confirming that. Moreover, sorry, no mention of any dummies, but they did say this is worthy of questions. The flares were attached parachutes to keep them aloft for five, one, two, three, four, five minutes. And now all they need to do is account for the other one hundred and one minutes or so that witnesses claim they saw all of this. Once again, Richard C. Hoagland and Tom Danley, a former NASA consultant, an acoustic expert, Richard.
@@ -626,7 +626,7 @@ Cloned. All right, gentlemen, hold on. We're at the bottom of the hour, and we w
 The talk station, AM 1500 KSTP.
 
 [01:01:28] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:52] Art Bell:  
 A stitch in time saves what? Maybe we're about to find out. I'm Art Bell. Three the C. Crane Company. Now again, we're talking about the Mars mission with Richard C. Hoagland, Marv Czarnik, and Ken Johnston. The latter two being NASA experts, long seasoned NASA veterans, and so back to all three of these gentlemen. Richard,
@@ -1499,7 +1499,7 @@ The talk station, AM 1500 KSTP.
 Live on AM 1500 KSTP.
 
 [02:03:54] Ross Mitchell (recording):  
-You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
+You can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first-time caller line at 702-727-1222, and the wild card line is 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air.
 
 [02:05:04] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -2201,7 +2201,7 @@ That's true.
 So Holliman's number is 404-681-3578, 404 in Atlanta, 681-3578 and Ted Koppel's fax number is 202-222-7976 202-222-7976.
 
 [02:49:56] Art Bell:  
-All right. I think it would be worthy to get somebody with some technical expertise with regard to the amount of power being run, the antenna heights, the line of sight capability, so that we could make a judgment about whether this thing really could get over there without losing signal. As you point out, we've had two experts say yes, they believe it could. I would like to have some more technical details and to know that for sure. All right, first time caller line, you're on the air with Richard Hoagland. Hello. Hello there. Going once, twice, gone. Wildcard line, you're on the air with Richard C. Hoagland. Hi.
+All right. I think it would be worthy to get somebody with some technical expertise with regard to the amount of power being run, the antenna heights, the line of sight capability, so that we could make a judgment about whether this thing really could get over there without losing signal. As you point out, we've had two experts say yes, they believe it could. I would like to have some more technical details and to know that for sure. All right, first-time caller line, you're on the air with Richard Hoagland. Hello. Hello there. Going once, twice, gone. Wildcard line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:50:39] Caller 2 (Dan):  
 Hi, this is Dan in Virginia.
@@ -2339,7 +2339,7 @@ Okay, I'll rewrite it and send it to you. Richard, is there any way of calculati
 Excellent question. They're if I'm right, they're the same size as what we're seeing at Cydonia, except the Cydonia pyramids are not buried, and they're also made of pretty stern stuff. If you think of the volume of water and you do the hydrological calculations based on Earth examples like the scablands of Eastern Washington come to mind. The plucking force, this vacuum flow behind water flow in the downstream position, right, is tons per square feet, and it's ripped off that downstream side on the exposed flank of the northern pyramid, which protected because of the inhibition of the vortex formation. The same kind of force being applied to the side we see of the left-hand pyramid, which still retains its covering, and all of this is calculable. All of this is within current physics, and when you strip away in your imagination, the treatise level, it looks as if the size of these things is very comparable, about a mile square to the things we're seeing at Cydonia.
 
 [02:59:14] Art Bell:  
-All right, first time caller line, you're on the air with Richard C. Hoagland. Hi.
+All right, first-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:59:17] Caller 7:  
 Yeah, I've been listening. It's been fascinating, but
@@ -2444,7 +2444,7 @@ And there will be others. I guarantee you, when people of Ron's caliber look at 
 Okay, Richard, if we get more geologists backing up Mr. Nicks, then I would be happy to begin laying the pressure on the media to ask the right questions. No problem with that at all. We're at the bottom of the hour. We're going to take a break and we'll be right back.
 
 [03:03:57] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:04:21] Art Bell:  
 Top of the morning, Richard C. Hoagland is here. If you have questions, that's what we have phone lines for. I called you to call 1-800-444-1050. All right, back to Richard C. Hoagland near Albuquerque. Richard?
@@ -2471,7 +2471,7 @@ Well, it's reasonable to conclude they are listening.
 But we did not. I mean, you're, I don't think it happened just tonight, but maybe it did. Who knows?
 
 [03:05:20] Art Bell:  
-Well, all right. First time caller line, you're on the air with Richard C. Hoagland.
+Well, all right. First-time caller line, you're on the air with Richard C. Hoagland.
 
 [03:05:25] Caller 8:  
 Hi, Rich. I've looked at the site myself. I saw it tonight for the first time, and I'm sorry. To me, it looks like a natural formation. It looks like something I've seen in the Southwest many times. I don't see the details that you have described. Yes, I can see they're in there, but it still is natural to me, and I just have a very hard time buying this whole story.

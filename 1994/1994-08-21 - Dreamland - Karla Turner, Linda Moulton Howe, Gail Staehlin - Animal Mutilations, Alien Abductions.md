@@ -1063,7 +1063,7 @@ Okay, I'll bite. I like that. What do we do?
 I don't know. We haven't all picked up enough yet to perceive it correctly. We are perceiving bits and pieces still, and we are so highly manipulated by these beings that the nature of it is deceptive and elusive, illusionary. And until we can see past that and learn techniques for penetrating that, we're not going to know how to respond.
 
 [01:16:21] Art Bell:  
-All right, on the first time caller line, you're on the air with Doctor Turner. Good evening.
+All right, on the first-time caller line, you're on the air with Doctor Turner. Good evening.
 
 [01:16:25] Caller 4 (Jamie):  
 Yeah, this is Jamie in northeast Oregon listening to OK Gold.

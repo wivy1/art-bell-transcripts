@@ -619,7 +619,7 @@ Kind of a consortium, then.
 Yeah, would seem to be.
 
 [00:56:52] Art Bell:  
-All right, on the first time caller line, you're on the air with Budd Hopkins. Good evening.
+All right, on the first-time caller line, you're on the air with Budd Hopkins. Good evening.
 
 [00:56:56] Caller 3 (Bill):  
 Well, good evening, Art. I can't believe I got through.
@@ -847,7 +847,7 @@ Yes, it really is.
 All right, Budd Hopkins is my guest. This is Dreamland on a Sunday night. I'm Art Bell. If you'd like to join us, pick up a telephone. I know it's very busy, but keep trying. You will get through. You're listening to the CBC Network.
 
 [01:06:31] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the Wildcard Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the Wildcard Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell
 
 [01:07:02] Art Bell:  
 And Budd Hopkins. Good evening, everybody. An unusual opportunity for you to talk to what I think most of us consider to be our nation's premier UFO investigator, Budd Hopkins. Buddy, you still there?
@@ -990,7 +990,7 @@ And as I've pointed out, you know, many years ago, it was believed back in the t
 And of course, now virtually everybody understands that we are just a planet going in a particular solar system, but that has not damaged religion. Religion managed, theologians managed to make sense of this and harmonize this new information with the Bible, and Christianity has not suffered as a result. And I think the same thing can happen with this.
 
 [01:15:42] Art Bell:  
-All right, good. Well, I want to get off course here. On the first time caller line, you're on the air with Budd Hopkins. Good evening. Where are you calling from?
+All right, good. Well, I want to get off course here. On the first-time caller line, you're on the air with Budd Hopkins. Good evening. Where are you calling from?
 
 [01:15:48] Caller 8 (Simon):  
 Oh, Spokane, Washington.
@@ -1555,7 +1555,7 @@ Well, things like that could happen. You know, I obviously the aftereffects of t
 I did look into an automobile accident once that seems to actually a couple of that seem to have had causes related to this, where it would seem nothing was done deliberately, but in one case it seems the car was stopped and the people were switched off or taken, and then the car was started up before the people were fully conscious and an accident occurred.
 
 [01:51:12] Art Bell:  
-All right, on the first time caller line, you're on the air with Budd Hopkins. Good evening.
+All right, on the first-time caller line, you're on the air with Budd Hopkins. Good evening.
 
 [01:51:17] Caller 16:  
 Evening.

@@ -157,7 +157,7 @@ You're welcome.
 Take care. See you next week. All right, there you are. Coming up on tonight's Dreamland is Dannion Brinkley. Yeah, he's really something. Just back from Lima, Peru, and we're going to catch him about an hour and a half or so off the airplane. I'm Art Bell. This is Dreamland.
 
 [00:20:31] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:20:53] Art Bell:  
 Certainly is. Best-selling author and world-renowned speaker Dannion Brinkley lives in South Carolina. That's where he does hospice work, carries on the work he was called to do, and researches alternative medical therapies. Brinkley works closely with the National Institutes of Health, Board of Compatible and Alternative Medicine, to create a better perspective on wellness. Doctor Raymond Moody's most noted student of the near-death experience, Dannion's had two near-death experiences after being struck by lightning and during open-heart surgery, 14 years apart. He is the co-author of the international bestseller "Saved by the Light," and on a regular basis around the national media circuit, he's lectured at numerous colleges and universities, has appeared on such national TV shows as Oprah, Larry King Live, and Unsolved Mysteries. In a moment, Dannion Brinkley. Well, all right, here we go to Dannion Brinkley. I know he's back from Lima, Peru. Hi, Dannion.
@@ -379,7 +379,7 @@ We must become aware. We must be able to handle it like in "At Peace in the Ligh
 All right, Dannion, I've got several questions. Hold it right there, relax. We'll be back to you at the top of the hour. Dannion Brinkley is my guest. *At Peace and Light*, his latest book, and boy, do I have a lot of questions. I bet you do too. Stay right there. This is Dreamland.
 
 [00:40:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:41:26] Art Bell:  
 Those are the numbers. Don't call yet. Hang in there. We'll get to the lines. That thing is always a semi lie when it says we continue with your calls. We'll get to calls. I'm Art Bell. This is Dreamland. Dannion Brinkley back again. Dannion,
@@ -568,7 +568,7 @@ You're not going to run me off, are you?
 No, no. We'll be right back. This is Dreamland.
 
 [00:59:15] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wildcard Line at 702-727-1295. This is the CBC Radio Network.
 
 [01:00:01] Art Bell:  
 Good evening from the High Desert. My guest, Dannion Brinkley. He'll be right back.
@@ -813,7 +813,7 @@ The center of the universe. You can't even imagine. There are so there. You can'
 Dannion, hold tight, hold tight right there. I'm going to go ahead and run this as bumper. This is a group called Cusco, and this was inspired by a trip to Cusco, Peru. You're listening to Dreamland. I'm Art Bell. We'll be right back.
 
 [01:20:58] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:21:26] Art Bell:  
 Here again, I am from the high desert to the world via the internet and this whole great country way beyond. It's good to be here. I guess I'm going to repeat something I said earlier, and it really falls right in with what Dannion has been saying regarding change on the way. Oh, there's change on the way. All right, all right. Back now to my guest, Dannion Brinkley. And during the news, I left some of Cusco on. I just sort of let it go through the news. You didn't hear it, but Dannion did hear it.
@@ -1203,7 +1203,7 @@ Suddenly Dannion like a snowball coming down the hill, gathering more and more w
 The same way with this issue, the same way with near-death experiences, the same way with alternative therapies. Here's what's going to happen: they will either let go and admit that they are wrong, and admit that they've been hiding, and they come up with a really good reason, and you know, or just a crummy reason. I don't care. Let's get on to the truth. Let's get on to the issues. Let's get on to broadening our minds as the spiritual event moves toward us. And who cares? Or they are going to try to control it more, lie to us more, and deceive us more. And it's just which way they go determines how we go.
 
 [01:51:37] Art Bell:  
-All right, Dannion, first time caller line. You're on the air with Dannion Brinkley. Hello.
+All right, Dannion, first-time caller line. You're on the air with Dannion Brinkley. Hello.
 
 [01:51:41] Art Bell:  
 Hello.

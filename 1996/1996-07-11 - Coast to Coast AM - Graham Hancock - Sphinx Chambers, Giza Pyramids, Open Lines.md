@@ -266,7 +266,7 @@ And we are not to open that, are we?
 I would say not. No.
 
 [00:48:43] Art Bell:  
-All right. Let's go to the phones. We promised we've got to do it. First time caller line. You're on the air with Graham Hancock. Hi.
+All right. Let's go to the phones. We promised we've got to do it. First-time caller line. You're on the air with Graham Hancock. Hi.
 
 [00:48:48] Caller 1:  
 Good evening.
@@ -991,7 +991,7 @@ I have this horrible feeling, Graham, that when we and if we ever do learn the s
 I'm sure you're right, Art. I really completely agree with you on this. I think we've been doing it all the wrong way for 2,000 years. I think that we've gone down a side track in the evolution of our consciousness. We've been held back. We've been delayed. We've been prevented by dark forces from moving along. And those dark forces are within ourselves. And it's up to us to overcome them. That we cannot hand over responsibility for this to any external force. It is up to us ourselves to realize the potential for beauty and truth that lies within us. And if we do not realise that potential, then we alone are responsible for it.
 
 [01:57:13] Art Bell:  
-All right. First time caller line, you're on the air with Graham Hancock. Good morning.
+All right. First-time caller line, you're on the air with Graham Hancock. Good morning.
 
 [01:57:17] Caller 13:  
 Good morning to both of you.
@@ -1162,7 +1162,7 @@ Yeah, that's a good guess.
 We have flat underestimated God because we haven't. We've been glorifying ourselves so much that we haven't reached out to bigger things.
 
 [02:13:22] Art Bell:  
-That's true. We may have. You're exactly right, ma'am. Thank you. As I told Graham, I have this horrible feeling that we've been going when we open all this. If we do, we're going to find out that we've been ninety degrees from whatever path was is described in those chambers. I guess we'll find out, won't we? God, what a fascinating three hours! It's going to be a while before I absorb all of that. I'm going to have to sit down and re-listen to all of that myself. First time caller line, you're on the air. Hi.
+That's true. We may have. You're exactly right, ma'am. Thank you. As I told Graham, I have this horrible feeling that we've been going when we open all this. If we do, we're going to find out that we've been ninety degrees from whatever path was is described in those chambers. I guess we'll find out, won't we? God, what a fascinating three hours! It's going to be a while before I absorb all of that. I'm going to have to sit down and re-listen to all of that myself. First-time caller line, you're on the air. Hi.
 
 [02:14:04] Caller 16:  
 Ah, yeah. Hi. Good evening, Art.
@@ -1298,7 +1298,7 @@ All right.
 Thank you.
 
 [02:18:56] Art Bell:  
-Thank you, and have a good morning. West of the Rockies, you're on the air. Hello. Hello. Going, going, going. First time caller line. You're on the air. Hi.
+Thank you, and have a good morning. West of the Rockies, you're on the air. Hello. Hello. Going, going, going. First-time caller line. You're on the air. Hi.
 
 [02:19:08] Caller 20:  
 Hello.
@@ -2044,7 +2044,7 @@ You bet it. You betcha. I look, this is not a president that I favor, nor is the
 Okay. Well, I wish your audience would think about that a little bit.
 
 [02:57:25] Art Bell:  
-Well, I'm sure they will now that you have said it. No, I had not heard that. I had not heard that. And there's no reason. There's no reason for that kind of behavior. And I think that it just. You know, it's about the level of hype, Meister Gerhart. There, same level, same problem, as far as I'm concerned. First time caller line, you're on the air. Hi.
+Well, I'm sure they will now that you have said it. No, I had not heard that. I had not heard that. And there's no reason. There's no reason for that kind of behavior. And I think that it just. You know, it's about the level of hype, Meister Gerhart. There, same level, same problem, as far as I'm concerned. First-time caller line, you're on the air. Hi.
 
 [02:57:53] Caller 31 (Pat):  
 Hi, Art. This is Pat from Colorado.
@@ -2355,7 +2355,7 @@ Yeah, I think that's what we've got here, and maybe that's what you've got. And 
 Okay, you have a good day.
 
 [03:09:38] Art Bell:  
-Yeah, you too. Take care. Tough stuff, huh? First time caller line, you're on the air.
+Yeah, you too. Take care. Tough stuff, huh? First-time caller line, you're on the air.
 
 [03:09:43] Caller 35:  
 Yeah, you didn't ask that guy if he actually saved the cat. the one that

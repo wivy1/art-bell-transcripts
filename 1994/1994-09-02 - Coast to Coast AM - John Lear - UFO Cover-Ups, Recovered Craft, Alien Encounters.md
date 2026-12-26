@@ -1226,7 +1226,7 @@ So you no longer have it, but that's about as close as you've come to hardware.
 That's correct.
 
 [01:40:05] Art Bell:  
-All right, on the toll free line, you're on the air with John Lear. Hello. Hello there. No, you're not. On the first time caller line, you're on the air with John Lear. Good morning.
+All right, on the toll free line, you're on the air with John Lear. Hello. Hello there. No, you're not. On the first-time caller line, you're on the air with John Lear. Good morning.
 
 [01:40:16] Caller 5 (Randy):  
 Hi, Art. This is Randy from Leavenworth, Washington.
@@ -1726,7 +1726,7 @@ Okay.
 All right, relax for a few minutes. You're listening to Coast to Coast AM on the CBC Radio Network. If this kind of information disturbs you (and it does many), reach over and turn your radio off. For everybody else, there will be more.
 
 [02:03:51] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:04:19] Art Bell:  
 It, it certainly is, and for the next 30 minutes, 30 minutes more, we're still going to restrict the toll free line to east of the Rockies. We're going to give it another 30 minutes because of the length of the pre-interview before we got to the phone call. So 30 more minutes east of the Rockies on the 800 line.
@@ -3197,7 +3197,7 @@ Certainly possible. A very good friend of mine, one morning, was-
 John. We'll have to hold the rest of this, I guess. So stay right where you are. We'll be right back to you. You're listening to the CBC Radio Network.
 
 [03:07:33] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [03:08:29] Art Bell:  
 He's the granddaddy of ufology. I wonder if he minds that. John, do you mind that description? Your granddaddy of ufology.
@@ -3424,7 +3424,7 @@ Thank you, sir. Bye bye. Let's see. Very quickly, we'll go to the toll free line
 Yes, this is Philip calling from Champaign, Illinois.
 
 [03:18:18] Art Bell:  
-No, you don't, Philip. First time caller line. You're on the air with John Lear. Hello.
+No, you don't, Philip. First-time caller line. You're on the air with John Lear. Hello.
 
 [03:18:23] Caller 48:  
 Yeah. Good morning. I'm calling from the Kingdom of Valley Center, which is in Southern California at the base of Mount Palomar.

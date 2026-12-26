@@ -909,7 +909,7 @@ How did the Catholic Church get to be as powerful as it is? It got to be that wa
 I didn't mean to touch off again, Jordan. Stand by. We'll be right back to you for another 30 minutes. You're listening to Dreamland on the CBC Radio Network.
 
 [01:16:29] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:17:01] Art Bell:  
 All right, here we go again.
@@ -1039,10 +1039,10 @@ Oh, you'll get some calls.
 So I wish, I wish- hope so. I have videos. I have videos which I have done presentations, which I have. I have slide presentations documenting everything I've been saying. I have audio tapes and materials. So if you're interested in any of this kind of research, I'll make it all available to you. Give me a call or write me at the P.O. Box 7442, Burbank, California, 91510.
 
 [01:23:58] Art Bell:  
-All right. Very good. Back to the lines. First time caller line. You're on the air with Jordan Maxwell.
+All right. Very good. Back to the lines. First-time caller line. You're on the air with Jordan Maxwell.
 
 [01:24:04] Caller 14:  
-Yes, Art. Yes, it is my pleasure. I'm a longtime listener, first time caller, and I just wanted to pass along some things and ask a couple of questions. I'd like to take my answer off the air.
+Yes, Art. Yes, it is my pleasure. I'm a longtime listener, first-time caller, and I just wanted to pass along some things and ask a couple of questions. I'd like to take my answer off the air.
 
 [01:24:16] Art Bell:  
 All right.
@@ -1097,7 +1097,7 @@ Well, Art, can you tell me any of your personal experience with what is publicly
 [01:27:01] Art Bell:  
 Well, it's- I guess, well, that's a little off topic here, but I like exploring areas that that I've not previously explored and things that I don't know about, and that's what makes me have this program and that's what has me seeking Mr. Maxwell on the air as well as others. The unknown ideas that are new to you, many of you. It's the idea. Expose yourself to new things.
 
-First time caller line. You're on the air with Jordan Maxwell.
+First-time caller line. You're on the air with Jordan Maxwell.
 
 [01:27:30] Caller 16 (Randy):  
 Yes, how you doing?

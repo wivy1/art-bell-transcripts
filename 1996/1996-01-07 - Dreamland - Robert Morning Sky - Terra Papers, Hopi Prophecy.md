@@ -227,7 +227,7 @@ Thank you.
 Linda, now back in the middle of the horrendous storm, and it is a bad one now, smashing the Northeast. Dreamland. We'll be right back with Native American Robert Morning Sky. Should be an interesting evening. Stay right there.
 
 [00:17:45] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:18:06] Art Bell:  
 It is coming up in a moment. Native American, Native American Robert Morning Sky from the Hopi Indian Nation, and we will talk of many things. So have a seat at the campfire. How's that? One of the best and shortest ways, I think, to introduce Robert Morning Sky would be to read you what Duncan Roads said about him. He said, "One of the most remarkable people I have ever met is Robert Morning Sky. He has two sides. On one, he is an accomplished American Indian dancer, an artist, and on the other, he contains the ancient knowledge of generations of Hopi Indian elders. He originally came to Australia to attend one of the festivals held every summer. While there, he came across some of the more radical UFO information circulating about the country these days. I say radical in the sense that Bill Cooper, John Lear, etc., are considered radical by orthodox UFO researchers. So he found himself being asked about matters relating to aliens, UFOs, etc., during his talk circles in that area, bombarded with questions. The thing I found most incredible about speaking with this full-blooded Indian medicine man is that he spoke in the presence of aliens in the USA as if they had been here all along. What's more is that he's never read a UFO magazine, never been to a UFO conference, never heard of the main UFO lecturers, and yet he's saying the same things as many of them. What I can say is he impressed me greatly. That's Duncan Roads. Let us go to Robert Morning Sky. Robert, where are you located?
@@ -335,7 +335,7 @@ All right, listen, Robert. We're at the top of the hour, so you can take a rest 
 Robert Morning
 
 [00:39:12] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. 727-1295. In the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. 727-1295. In the seven zero two area code. Now again, here's Art Bell.
 
 [00:39:41] Art Bell:  
 My guest is Robert Morning Sky, Native American Hopi and Apache, I believe, and I'll confirm that in a moment. And we're talking of many things, as I said we would. We were talking of the Blue Kachina Star. You said, "Yes, indeed, it might be Hale-Bopp," and you said it portends the arrival of another.
@@ -575,7 +575,7 @@ It's interesting, Robert. Our nation constitutionally absolutely respects all of
 Yeah, absolutely. And I've got to say that there are elders on the reservation that have scolded me in a much more colorful and dramatic fashion. So I thank the gentleman for you know the way that he put it. But you know, again, as I said, I respect his position, and I hope that he allows us to express our position.
 
 [01:03:21] Art Bell:  
-All right, good. Let's continue to do that then. First time caller line. You're on the air with Robert Morning Sky. Hello.
+All right, good. Let's continue to do that then. First-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [01:03:27] Caller 3 (Maureen):  
 Hi, my name's Maureen, and I'm calling from Kirkland, Washington.
@@ -707,7 +707,7 @@ That that's what's going to happen in the next cycle.
 All right. Well said. We'll be right
 
 [01:15:44] Ross Mitchell (recording):  
-Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
+Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:16:39] Art Bell:  
 Once again. Here I am, Robert Morning Sky, Native American, native to the Hopi and Apache Indian nations. Back with us in a moment. A quick number fest for you. If you would like to order a copy of my book while they are still available, the number to call to order *The Art of Talk* is 1-800-864-7991 1-800-864-7991. We will be giving each of you who register for our big trip coming up to. up to Russia and to Scandinavia, a 12-day excursion on Holland America's Pride and Joy, great big ship, beautiful vacation. Coming August 3rd, call and get the brochure. I don't have time to tell you any more about all of it, but call and get the brochure. If you're in the Eastern time zones, you call 1-800-848-7120. That's 1-800-848-7120. They'll send you a whole brochure on this. Central Mountain times: call 1-800-633-2732, and Pacific time zones: call 1-800-624-7779. All of them at eight a.m. Pacific time. That's once again in the Pacific time zone. 1-800-624-7779. And the brochure is absolutely free. Show you where we're going. It's going to be an awful lot of fun. Another important number is if you would like to order a copy of this program or our newsletter, please make note of this number. Good 24 hours a day. The number is 1-800-917-4278. That's 1-800-917-4278. All right, that was the number fest. Now let me give my guests an opportunity quickly to plug. What would you like to plug if you could plug something? You've got *The Terra Papers*. What would you like to plug, Robert?
@@ -1053,7 +1053,7 @@ It's an interesting premise. I can see where we might be able to argue that. I j
 Okay, right. Thanks a lot.
 
 [01:39:59] Art Bell:  
-Right, thank you very much for the call, sir. And on our first time caller line, you're on the air with Robert Morning Sky.
+Right, thank you very much for the call, sir. And on our first-time caller line, you're on the air with Robert Morning Sky.
 
 [01:40:04] Caller 13 (Mike):  
 Hi, Art. This is Mike in Montana. I've faxed you several times in the past.
@@ -1200,7 +1200,7 @@ I was just speaking myself. I know from the Comanche legends that the sun at one
 So that's correct. And there are several nations that do address, I think, that very very same concept that there has been a changing of the North and South Poles, that the directions were reversed at some point.
 
 [01:48:43] Art Bell:  
-All right. All right. Thank you very much, caller. First time caller line, running out of time. You're on the air with Robert Morning Sky. Hi.
+All right. All right. Thank you very much, caller. First-time caller line, running out of time. You're on the air with Robert Morning Sky. Hi.
 
 [01:48:51] Caller 18:  
 Oh, listen, I wanted to know a little bit more about the Blue Star Kachina. Hale-Bopp, how does that relate?

@@ -666,7 +666,7 @@ Now, East of the Rockies. That is the only number not given out by our little nu
 All right.
 
 [00:42:56] Art Bell:  
-All right. On the first time caller line, you're on the air with Joy Gilbert. Good evening.
+All right. On the first-time caller line, you're on the air with Joy Gilbert. Good evening.
 
 [00:43:02] Caller 1 (Dina):  
 Hello.

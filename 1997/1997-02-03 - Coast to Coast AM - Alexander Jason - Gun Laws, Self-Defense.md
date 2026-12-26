@@ -992,7 +992,7 @@ I know, but we've got to ask.
 Yeah. Well, to tell you the truth, Oswald did it, and there's nothing in the evidence that's inconsistent with the 6.5 millimeter Carcano, Mannlicher-Carcano bullet, which is a very unusual bullet in itself. And there's so much nonsense written. So a lot of people say, "Well, that couldn't have happened because this happened because I read this and I read that." Well, what you read is probably not true. There's just so many things that aren't true in that that it was it was fired. It was Oswald from the Schoolbook Depository, and that's it.
 
 [01:29:18] Art Bell:  
-All right, good answer. First time caller line, you're on the air with Alex Jason. Hi.
+All right, good answer. First-time caller line, you're on the air with Alex Jason. Hi.
 
 [01:29:24] Caller 5 (Ethan):  
 Yes, hello, Mr. Jason, and hello, Mr. Bell.
@@ -1193,7 +1193,7 @@ That's right. That's right.
 And that that you wouldn't predict that happening, but it's happening and seem to be successful. So I know that there's a lot of laws against assault weapons and these silly things that they define as assault weapons. So in one sense, it's growing that way, but we're also getting right to carry a gun. So I don't know. I'm confused, and we can go either way, and that's one reason it's important to vote for the right people.
 
 [01:47:00] Art Bell:  
-Okay, I agree. First time caller line, you are on the air with Alex Jason. Hi.
+Okay, I agree. First-time caller line, you are on the air with Alex Jason. Hi.
 
 [01:47:05] Caller 7 (Kevin):  
 Hi. This is Kevin in Nashville.
@@ -1563,7 +1563,7 @@ Generally tough luck, huh?
 If the dog is running around the street and does that, then I think you'd have a harder time.
 
 [02:11:53] Art Bell:  
-All right, first time caller line. You're on the air with Alex Jason. Hi.
+All right, first-time caller line. You're on the air with Alex Jason. Hi.
 
 [02:11:57] Caller 11 (John):  
 Yes. Good evening, Art. My name's John. Calling from Montana.
@@ -1868,7 +1868,7 @@ All right, a question for you, general question, Alex. Do we have a fair justice
 Well, a deep question, Art. You know, I'm a forensic guy. This is a philosophical thing or political. I think I see a lot of things that aren't fair. I'll tell you that. But if you say, okay, well, how do you how are you going to fix this? What do you want to do? You're in charge. I'm not sure. I know one thing I do is in civil matters, make the loser pay. That would help things quite a bit. But in the criminal things, where you say, yeah, if you have a dream team, you're much better off than the guy who got the public defender. It's true. It's true. But I don't know what to do about it. I mean, I'm not saying that nothing should be done. I'm just not the guy to ask. I don't have all the answers.
 
 [02:31:12] Art Bell:  
-I've got you, and I appreciate that too. First time caller line, you are on the air with Alex Jason. Hi.
+I've got you, and I appreciate that too. First-time caller line, you are on the air with Alex Jason. Hi.
 
 [02:31:19] Caller 15 (Roger):  
 Hi. This is Roger in Clearlake, California.
@@ -2019,7 +2019,7 @@ Big holes are good.
 Big holes are better than small holes, generally.
 
 [02:39:16] Art Bell:  
-West of the Rockies. No, you would have been on the air. East of the Rockies. Nope. Wild card line. First time caller line. Cut. I'll get it straight. You're on the air with Alex Jason. Hello.
+West of the Rockies. No, you would have been on the air. East of the Rockies. Nope. Wild card line. First-time caller line. Cut. I'll get it straight. You're on the air with Alex Jason. Hello.
 
 [02:39:28] Caller 19 (Eric):  
 Yes. This is Eric in Phoenix, Arizona.

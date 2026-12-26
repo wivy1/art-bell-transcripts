@@ -1388,7 +1388,7 @@ I know these are all environmental difficulties that are plaguing us, but I just
 That's of course, as long as we continue discussing the subject of genetics, certainly. And an SCP from a lab, However, there's been no huge manhunt for the creature that I can tell. Of course, there were rumors that the creature had in fact been captured by the civil defense in the early weeks of the phenomenon, the Puerto Rican stage of the phenomenon. But nothing ever came of that; it just remained hearsay. Which, unfortunately, there's been too much of in the whole phenomenon. But that's what we're dealing with.
 
 [02:01:56] Art Bell:  
-Well, as I said, if one were captured, I think it very unlikely the military would go and get it and take it away, and they would dissect it, trying to find out if it was alien or what it was. If they weren't the ones that created it, and they're trying to see how it works. That's exactly right, and cut it into little pieces. I'm sure. First time caller line, you're on the air with Scott Corrales.
+Well, as I said, if one were captured, I think it very unlikely the military would go and get it and take it away, and they would dissect it, trying to find out if it was alien or what it was. If they weren't the ones that created it, and they're trying to see how it works. That's exactly right, and cut it into little pieces. I'm sure. First-time caller line, you're on the air with Scott Corrales.
 
 [02:02:22] Caller 13:  
 Hi. Hi. How you doing?
@@ -2328,7 +2328,7 @@ Okay.
 All right. So happy birthday to you, Art. We love you.
 
 [02:51:07] Art Bell:  
-Well, thank you. And my guess would be, by the way, now that I think about it, you will probably get the first hour as the next hour, maybe. I don't know. First time caller line, you're on the air. Hello.
+Well, thank you. And my guess would be, by the way, now that I think about it, you will probably get the first hour as the next hour, maybe. I don't know. First-time caller line, you're on the air. Hello.
 
 [02:51:21] Caller 30:  
 Hello, Mr. Bell. My great-great-grandfather had slaves in Texas.

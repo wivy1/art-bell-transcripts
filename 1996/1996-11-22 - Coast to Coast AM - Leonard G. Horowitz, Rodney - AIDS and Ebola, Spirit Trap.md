@@ -1032,7 +1032,7 @@ Well, then why aren't you in front of Congress?
 Well, maybe with your help I'll get there. That's my goal.
 
 [01:24:53] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Leonard Horowitz. Hello. Oh,
+All right, first-time caller line. You're on the air with Dr. Leonard Horowitz. Hello. Oh,
 
 [01:24:57] Caller 3:  
 Mr. Bell.
@@ -1152,7 +1152,7 @@ In other words, there's a good wide choice of things out there. All right, docto
 You know, I appreciate that. You know, art that is the most mature. Now, I am a behavioral science expert. I'm not virology expert, or I don't even consider myself an AIDS expert. I can tell you that what you're experiencing, what your listeners are experiencing, that sadness is the most mature, adult, normal human response, appropriate response for this information. The next step is you got to get beyond that to political action.
 
 [01:33:46] Art Bell:  
-Sure. First time caller line. You're on the air with Doctor Leonard Horowitz. Hello.
+Sure. First-time caller line. You're on the air with Doctor Leonard Horowitz. Hello.
 
 [01:33:50] Caller 6:  
 Hello.
@@ -2035,7 +2035,7 @@ Right, seven to eight.
 Yes, either seven or eight. It hasn't been off 7 or 8 degrees difference since we first put it in. It hasn't been six, it hasn't been nine.
 
 [02:11:55] Art Bell:  
-All right, first time caller line. You're on the air with Rodney in Arkansas. Hello. Hi. Hi.
+All right, first-time caller line. You're on the air with Rodney in Arkansas. Hello. Hi. Hi.
 
 [02:12:02] Caller 10 (Fritz):  
 This is Fritz, the other Fritz.
@@ -2503,7 +2503,7 @@ Made by? Do you know?
 I think it's called Red Pest. Red Pest. Red R-I-D.
 
 [02:25:07] Art Bell:  
-Oh, R-I-D. Red Pest. Red Pest, and a model what? 3200. Modified though. Right. Okay. All right. First time caller line. You're on the air with Rodney. Hello.
+Oh, R-I-D. Red Pest. Red Pest, and a model what? 3200. Modified though. Right. Okay. All right. First-time caller line. You're on the air with Rodney. Hello.
 
 [02:25:22] Caller 15:  
 Hello.
@@ -3495,7 +3495,7 @@ That'd be good, caller.
 There you go. And also another thing is on sightings. I want to make this real brief. That if you take a video camera, and again, this this works the same thing as with the snapshot type cameras. If you take a video camera and you filmed the area where it's at, obviously you're not going to see anything because, as they say, naked eye cannot see these types of things. But if you videotape it and you go back and play the videotape in your VCR, if there's something in the picture in the snapshot, you're going to conceivably see it also on the videotape.
 
 [02:53:37] Art Bell:  
-All right. All right. Well, we appreciate the advice. Thank you very much, Rodney. Yes, sir. Rodney, turn off the power. I'll be good. First time caller line, you're on the air with Rodney. Hello.
+All right. All right. Well, we appreciate the advice. Thank you very much, Rodney. Yes, sir. Rodney, turn off the power. I'll be good. First-time caller line, you're on the air with Rodney. Hello.
 
 [02:53:52] Caller 26 (Mike):  
 Yes, hi, Art Bell. This is Mike. I'm calling from Evansville, Indiana.
@@ -3831,7 +3831,7 @@ And what would you say if, if he flipped the switch and tomorrow you read in the
 Well, I'd come up and help him. I sure would.
 
 [03:03:03] Art Bell:  
-All right, all right, sir. Thank you very much. First time caller line, you're on the air with Rodney.
+All right, all right, sir. Thank you very much. First-time caller line, you're on the air with Rodney.
 
 [03:03:08] Caller 30:  
 How you doing, Art? Calling from the other side of the Spring Mountains.

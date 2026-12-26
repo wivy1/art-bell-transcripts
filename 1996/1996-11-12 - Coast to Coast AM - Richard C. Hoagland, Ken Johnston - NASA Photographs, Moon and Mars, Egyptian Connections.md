@@ -1188,7 +1188,7 @@ Weirdo.
 Time is endless.
 
 [01:54:46] Art Bell:  
-All right, time is endless. Thank you. First time caller line, you're on the air with Richard C. Hoagland. Hi.
+All right, time is endless. Thank you. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:54:52] Caller 7 (Diane):  
 Hi, this is Diane from California.

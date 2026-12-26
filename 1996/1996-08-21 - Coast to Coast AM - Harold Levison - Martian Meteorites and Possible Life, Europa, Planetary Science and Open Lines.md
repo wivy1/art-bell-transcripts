@@ -1300,7 +1300,7 @@ HAARP is a project. It's an auroral heater. They intend to bombard the ionospher
 Yeah, I'm sorry, I can't comment on that.
 
 [01:57:36] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
+All right, first-time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
 
 [01:57:41] Caller 5:  
 Houston, Texas.
@@ -1507,7 +1507,7 @@ Okay.
 Mm-hmm. You know, they number in the few to tens, right? They don't. I'm not exactly sure of the number, but they are certainly not in the thousands.
 
 [02:05:55] Art Bell:  
-Okay. First time caller line. You're on the air with Dr. Levison. Good evening. Morning, actually.
+Okay. First-time caller line. You're on the air with Dr. Levison. Good evening. Morning, actually.
 
 [02:06:00] Caller 8:  
 Hello.
@@ -1597,7 +1597,7 @@ They're building the dome now. I don't know when first light on that telescope i
 All righty, thank you.
 
 [02:08:58] Art Bell:  
-All right, thank you very much. Let's try and squeeze one more in. First time caller line, you're on the air with Doctor Levison.
+All right, thank you very much. Let's try and squeeze one more in. First-time caller line, you're on the air with Doctor Levison.
 
 [02:09:06] Caller 10 (Rich):  
 Hi, this is Rich in Upper One, Anchorage, Alaska.
@@ -1663,7 +1663,7 @@ If in the next few years they recover a lot more meteorites, or some more meteor
 Absolutely.
 
 [02:14:55] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Levison. Hi.
+All right, first-time caller line. You're on the air with Dr. Levison. Hi.
 
 [02:14:59] Caller 11:  
 Yes, hello, Dr. Levison. I'm graduating from Texas A&M in the spring with two degrees in physics and meteorology. I'm extremely interested in planetary atmospheres. In fact, I'm applying to University of Colorado, the Astrophysical Planetary and Atmospheric Sciences Department.
@@ -1936,7 +1936,7 @@ Okay, good. So a near miss wouldn't do it.
 No.
 
 [02:36:00] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
+All right, first-time caller line. You're on the air with Dr. Levison. Where are you calling from, please?
 
 [02:36:05] Caller 15:  
 St. Petersburg.
@@ -2752,7 +2752,7 @@ I what?
 Unless you have the winning lot numbers for Saturday night. Not a damn thing you can do for me.
 
 [03:28:30] Art Bell:  
-All right. Well then, have a good morning. First time caller line, you're on the air.
+All right. Well then, have a good morning. First-time caller line, you're on the air.
 
 [03:28:35] Caller 28:  
 Hello.
@@ -2866,7 +2866,7 @@ All right, thank you very much, hon.
 Thank you. Bye bye.
 
 [03:31:20] Art Bell:  
-Take care. I came that close, you know. Actually, almost made the reservations to go into Saigon, but then I didn't. And anyway, there's a whole story there. First time caller line, you're on the air. Good morning,
+Take care. I came that close, you know. Actually, almost made the reservations to go into Saigon, but then I didn't. And anyway, there's a whole story there. First-time caller line, you're on the air. Good morning,
 
 [03:31:37] Caller 29 (Gene):  
 Art Bell.

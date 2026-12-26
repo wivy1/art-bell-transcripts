@@ -835,7 +835,7 @@ Temperate.
 Yeah. And then remelted on the North Pole. The trouble is with this theory is that there doesn't seem to have been enough time. I mean, it seems like the remelting of the polar ice would have been much slower than that, and it would still be- the process would still be going on, but something happened back then that did kill a great number of animals in that area, absolutely, and left it permanently cold.
 
 [01:30:12] Art Bell:  
-So it can happen very quickly. All right, to the phones we go. Let's see what we get. First time caller line, you're on the air with Whitley Strieber. Hello.
+So it can happen very quickly. All right, to the phones we go. Let's see what we get. First-time caller line, you're on the air with Whitley Strieber. Hello.
 
 [01:30:19] Caller 1:  
 Hey, Art, I just wanted to say from everybody in Middle Tennessee, we regard you as the president of Talk Radio.
@@ -1382,7 +1382,7 @@ But it'll be interesting to see how they improve Hubble's vision or what they're
 No, it's not clear. It's not explained. Not, not to my knowledge. It may be explained in, like in the astronomy mag- in *Astronomy* magazine and places like that. I have not seen a recent issue, but it hasn't been explained in the general press very clearly at all.
 
 [02:14:52] Art Bell:  
-All right, first time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
+All right, first-time caller line. You're on the air with Whitley Strieber and Art Bell. Good morning.
 
 [02:14:59] Caller 10 (Zeb):  
 This is Zeb of Minnesota.
@@ -1454,7 +1454,7 @@ Not when it sells out wherever it goes.
 Yeah, and why don't bookstores reorder it? I mean, I've even asked in one case, I asked them why they didn't reorder it, and the lady said, "Well, I just don't know." It's not that there's a conspiracy there, but there's a kind of level of denial. People don't want to grapple with these things.
 
 [02:20:35] Art Bell:  
-I understand. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+I understand. First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:20:40] Caller 12 (Frank):  
 Hi, Art. Hi, Whitley.
@@ -1595,7 +1595,7 @@ The the it's constantly changing. It's a moving target. The more science seems t
 Yes.
 
 [02:32:57] Art Bell:  
-That, I think, is the answer. First time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+That, I think, is the answer. First-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [02:33:03] Caller 14:  
 Good morning.

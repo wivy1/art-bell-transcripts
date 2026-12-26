@@ -689,7 +689,7 @@ I think they would. I think they would at the drop of a hat, especially the pilo
 All right, now comes the question of security oaths, and this is one that Dr. Greer has been struggling with. A lot of people who know about these things have definitely signed these. Is
 
 [01:08:25] Ross Mitchell:  
-Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:08:49] Art Bell:  
 Once again, here I am. This is why I love live talk radio so much. You're never going to guess who I've got on the line. John Bro. John Bro. John Bro. He's the man who took the photograph we've got on the website tonight. This incredible photograph. I have always been in high doubt about people. You know, people have been taking photographs. It all began in Mexico City, really, with the eclipse down there, and tens of thousands of people seeing these craft in the corona of the sun. And I've always doubted that, thinking, well, there you are with a video camera taking pictures of the corona of the sun, and you're going to get artifacts. You know, I mean, video cameras, even CCDs produce artifacts. But this photograph that John Bro sent me blew my mind. These are not artifacts. There's no question about it, and I've been hoping John would call, and he has. So with Lee and Brit Elders just back from Mexico City, I'm going to add to the mix John Bro in a moment, and I'm going to ask him about this photograph. If you want to see it, go to my website now. It's under New Items, the John Bro photograph. Take a look. For those of you without computers, I can only say get our newsletter, or stand by for the description that you're about to get. To me, these craft, whatever in the hell they are, look like.
@@ -1412,7 +1412,7 @@ Yes.
 Like I was just wondering, is you know, is that a common thing? Like, does that happen a lot?
 
 [01:46:16] Art Bell:  
-I really don't know. I'm nobody to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. And I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First time caller line, you're on the air. Hi.
+I really don't know. I'm nobody to know that. Thank you for the call. I have no idea. All I know is what I saw, and I would say I saw that three or four times in the years that I commuted to Las Vegas. And I'm telling you, it was heartily impressive. So, you know, I don't know. I don't know. I saw him. First-time caller line, you're on the air. Hi.
 
 [01:46:43] Caller 9 (Nancy):  
 Yeah, hi, Art. I love your show. This is Nancy from Vancouver, Washington.

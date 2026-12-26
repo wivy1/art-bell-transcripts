@@ -850,7 +850,7 @@ All right, Professor. I would like to open the phone lines for just a few moment
 Yeah.
 
 [01:30:51] Art Bell:  
-All right, good. Let's do it. In the local area, everybody, metropolitan area, it's 383-8255, 8255. Toll free out of state, it is 1-800-338-8255. The wildcard lines area code 702-385-7214, and the first time caller line 702-385-7213.
+All right, good. Let's do it. In the local area, everybody, metropolitan area, it's 383-8255, 8255. Toll free out of state, it is 1-800-338-8255. The wildcard lines area code 702-385-7214, and the first-time caller line 702-385-7213.
 
 And let's see what we've got here. Good morning from Jackie Gaughan's. Good evening from Jackie Gaughan's Plaza Hotel. You're on the air with Professor Stanley McDaniel.
 

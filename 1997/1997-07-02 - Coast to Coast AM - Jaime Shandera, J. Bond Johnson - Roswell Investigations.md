@@ -266,7 +266,7 @@ We can do it and unwind it with him.
 All right, let's let us do that then. All right. Sure. For those of you who really want to know what happened at Roswell and did not buy what the Air Force said the other day, stay tuned. Over the next several nights, we are going to be doing things that I think will astound you. This night will be no exception. From the high desert, I'm Art Bell, and this is CBC.
 
 [00:40:42] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:41:18] Art Bell:  
 Good morning. My guest is Jaime Shandera. He is an investigative journalist, and he has been working on Roswell for 30 years. Joining us shortly is J. Bond Johnson, Ph.D., who shot most of the photographs in General Ramey's office, and in fact handled the debris. He even arranged for the photographs. He asked General Ramey what the material was, and General Ramey stated, "quote We don't know what the hell it is." End quote. Johnson was there because he was a reporter photographer for the Fort Worth Star Telegram. His city editor had, as you learned this last hour, if you've been with us, had sent him over to the base because of a wire story saying that parts of the flying disc recovered in Roswell were now in General Ramey's office. His testimony is supported by General Ramey, General DuBose, and Major Marcel J. Bond Johnson, Ph.D., U.S. Army Colonel retired. Now holds his doctorate in psychology and is an undergraduate has an undergraduate degree in journalism. Served four tours of duty at the Pentagon and one tour of duty at the White House with the National Security Council. At NSC, he was under Generals Haig and Scowcroft in psyops. Certainly. Concurrently, he is a clinical psychologist, and get this, a United Methodist minister. He'll join us in a moment and talk about the photographs that he took in General Ramey's office, the material that he handled. This all relates now to the entire Roswell story that we're going to try to unwind for you, as the Air Force did not in their a news conference the other day. So back to it in a moment. North American Trading, America's trusted name in private hard assets. You don't have to be rich to own gold, just smart. Once again, back now to Jaime Shandera, Jaime, to recap for those who might be joining us this hour, an explosion at Roswell, July 2, 1947. Debris found in a farmer's field there. A collection of the all that material, and then, if I've got it correct, that material apparently was flown to Fort Worth first, and then on to Wright Field, now known as Wright Patterson. Correct. During the time that it was at Fort Worth in General Ramey's office.
@@ -614,7 +614,7 @@ Sure.
 All right, done deal. Jaime Shandera and J. Bond Johnson, who actually was in General Ramey's office, talking with the general and taking photographs of the material that had just been flown in from Roswell, again, in 1947, not 1953. The story will continue from the High Desert. I'm Art Bell, and this is CBC.
 
 [01:22:50] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:36] Art Bell:  
 Good evening from the High Desert. I am here and I have two guests. Guest one is Jaime Shandera. He is a 30-year investigative journalist who's been looking into what occurred at Roswell. We have been weaving the story for you and will continue to do so. I have a second guest. He is J. Bond Johnson. Doctor Johnson, who shortly after that people explosion, July 2nd over Roswell, working for the Star Telegram, in Texas, went and was assigned to go take pictures of the debris that had just been flown in from Roswell, and in fact did that. Went to General Ramey's office, not a hangar, where all of this material was laid out on the floor. He took those photographs and then took them back to the Star Telegram and had them developed. And there was a machine waiting there, which then, of course, transmitted them immediately nationwide. I presume to all the newspapers for the story that was then front page news, just about every day. Air Force recovers crashed flying disc. We'll pick the story up with somebody who was really there in a moment. That's back in 1947, by the way, not 1953. Let me talk to you for a second about the World Wide Web. On my website, we have a very unique thing going called the live webcam, and you can actually see me sitting here doing the program. However, at the moment earlier today, by request, several people requested that I do it. My son was here, so I opened up the live cam this afternoon and took a you know quick snap with my son in the picture, and that's what's up there right now. And I'll leave it up there for about another half hour or hour, and then I will bring back the live cam. That's just one little piece of technology that is now on the web. The web is a growing, doubling every few months, resource of material that is so large, so comprehensive, that it puts any. Remember the old dictionary salesman come to your house trying to sell you This puts all of that to shame. The C. Crane Company. Back now to Jaime Shandera and to Doctor Bond Johnson. Are you both there?
@@ -1073,7 +1073,7 @@ Yes, sir.
 When we get back, I would like, if I could, to open the phone lines and allow the audience to begin asking questions, because we are going to begin to we're going to begin to frankly move off into areas that now go way past what you have just heard and begin to talk about the actual crash of the craft, and that's where we're going to pick all this up when we continue with Jaime Shandera, and I hope I'm beginning to get that correct.
 
 [02:02:26] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:03:22] Art Bell:  
 If you listen carefully, we will take your breath away. She sings about a secret place in time. A secret place in time. That kind of defines Roswell in 1947, doesn't it? A secret time, Roswell, 1947. Very secret. My guest is Jaime Shandera. I think I'm finally getting his name down. And with us for the last couple hours has been Bond Johnson. Bond Johnson was the photographer who took the pictures of the debris in General Ramey's office. He at that time was a reporter for the Fort Worth Star. And so that history doesn't get mixed up, we've spent a couple of hours detailing what really did happen. In a moment, the story continues to, if you will excuse the grab of the book title, a day or two after Roswell. That's eight eight eight G O L B K R C. All right, Jaime Shandera is an investigative journalist. He is on his way now to Roswell, has made a stop in Southern California. That's where he is now, and by tomorrow, Jaime, I take it you'll be in Roswell.
@@ -1352,7 +1352,7 @@ Well, tomorrow night I will have a guest on this subject, so we will and then of
 I hope so. And you know the next step, of course, is then the laying of that foundation. My approach is you have to look at an investigation like it's a crime scene. You've got to be able to find out who got into this area, who got out of this area, and where did everything go. If you can't build a solid base for making that determination, you're never going to find the perpetrator or what went on.
 
 [02:25:17] Art Bell:  
-All right, let's go to a few calls. And first time caller line, you're on the air with Jaime Shandera.
+All right, let's go to a few calls. And first-time caller line, you're on the air with Jaime Shandera.
 
 [02:25:23] Caller 1 (Roberta):  
 Hi. Hi. This is Roberta from Media, Pennsylvania.
@@ -1568,7 +1568,7 @@ Right. And so, so here's what would happen. What would happen next is they would
 All right, hold tight, Jaime. We'll be right back to you. I'm Art Bell. This is CBC.
 
 [02:42:23] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:43:11] Art Bell:  
 Good morning. I am Art Bell, and my guest is Jaime Shandera. We are discussing what really happened at Roswell. If you are interested in the truth, keep listening. Otherwise, good night. All right, back now to Jaime Shandera.
@@ -1748,7 +1748,7 @@ Okay, well that's a good question and that's a good answer, caller.
 Okay, thank you very much. I sure appreciate it.
 
 [02:58:10] Art Bell:  
-Right, take care. First time caller line. You're on the air with Jaime Shandera.
+Right, take care. First-time caller line. You're on the air with Jaime Shandera.
 
 [02:58:15] Caller 9 (Paul):  
 Hi, Shandera. How you doing, Art?
@@ -1886,7 +1886,7 @@ Well, they have all sorts of security in place in that area. Believe me, you can
 Oh, absolutely, absolutely.
 
 [03:11:57] Art Bell:  
-First time caller line, you're on the air with Jaime-
+First-time caller line, you're on the air with Jaime-
 
 [03:12:00] Caller 11:  
 Hi. Yeah, let me turn my radio down.
@@ -1982,7 +1982,7 @@ But if he knows that much, Jaime, he can say I'm holding a news conference tonig
 But what he's shown is that it is in the best interest of the nation to not do that. To not do that, and he is left in the same position at that point that anybody else was. That would go to the media. He has nothing to back up his statement, it would be in essence political suicide for him to do that.
 
 [03:19:33] Art Bell:  
-All right, first time caller line, you're on the air with Jaime Shandera.
+All right, first-time caller line, you're on the air with Jaime Shandera.
 
 [03:19:36] Caller 12 (Cheyenne):  
 Hi there, Art. This is Cheyenne in the city of the falling angels.

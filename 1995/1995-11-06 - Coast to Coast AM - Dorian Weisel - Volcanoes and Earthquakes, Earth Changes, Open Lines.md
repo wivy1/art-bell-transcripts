@@ -85,7 +85,7 @@ Hello.
 Hello.
 
 [00:13:06] Caller 2:  
-Hi. I'm calling from Rochester, New York. First time caller.
+Hi. I'm calling from Rochester, New York. First-time caller.
 
 [00:13:09] Art Bell:  
 All right, turn your radio off, sir.
@@ -331,7 +331,7 @@ Thank you very much.
 Thank you.
 
 [00:18:53] Art Bell:  
-You know the commercial, right? Here's your brain on drugs. As a matter of fact, I've got something that simulates that very well. This outside part of it. Here's your brain on drugs. It's a cigarette crinkle pack. Try it yourself. Works great. Your brain on drugs. First time caller line. You're on the air.
+You know the commercial, right? Here's your brain on drugs. As a matter of fact, I've got something that simulates that very well. This outside part of it. Here's your brain on drugs. It's a cigarette crinkle pack. Try it yourself. Works great. Your brain on drugs. First-time caller line. You're on the air.
 
 [00:19:15] Caller 4 (Jeff):  
 Hey, Art.
@@ -461,7 +461,7 @@ Where'd you go? He got cut off in mid-sentence. Just when we were getting, you g
 
 Now several good faxes here. I feel that you are correct in saying the people are not excited about Bob Dole. I also feel that the reason that we're not excited about Bob Dole is that we are waiting for Newt Gingrich to announce his candidacy. Well, I could get excited about Newt Gingrich. I really, I really like Newt Gingrich. That's it. Whether he's going to get in, I don't know. He goes on. Do I believe in God? Yes. Do I believe in the devil? Hell yes. Says Ray from Bellingham, California. P.S. Love your book. 
 
-And then this is the couch story of all couch stories. It just cleared my fax machine, Art. I mailed this to town so it could be faxed to you. You said go look in my couch to see how much. See, I found 78¢ in my couch last week, and I thought I would ask everybody what they found. Anyway, Art, you said go look in your couch, see how much you could find, report back to you. Well, I have a place many miles deep in the woods for trapping. I lent it out for a couple of years to a hip couple. Now you must promise not to tell any one of my whereabouts, but you may read my finding. First, the couch is a deep seven-foot couch. It's good to sleep on, as many have. I have had it for 20 years. When I went digging, I first found a Smith & Wesson .44 Mag. Next, halfway to middle, I found a double plastic bag full with five kilos of pot. Seeing that I am not a user, I deplore youth getting the stuff. I buried it in my wood stove. Oh, 'I burned it in my wood stove.' Huh? At the other end of the couch, I found no change. But again, in a plastic bag, much smaller. As I counted it, the bills inside came to $10,100. If I put it into a CD, the feds would snoop. The owners hope the owners hope they're not listening. I've had it for eight years, so that is what I found in my couch. P.S. I have no electricity. I listen to your talk show on a battery operated radio. And though he did include where he is, I will not. Now, what does that do to the average? $10,100, a Smith and Wesson, and a couple kilos of pot that he burned in his stove, probably stoning birds for miles around. First time caller line, you're on the air.
+And then this is the couch story of all couch stories. It just cleared my fax machine, Art. I mailed this to town so it could be faxed to you. You said go look in my couch to see how much. See, I found 78¢ in my couch last week, and I thought I would ask everybody what they found. Anyway, Art, you said go look in your couch, see how much you could find, report back to you. Well, I have a place many miles deep in the woods for trapping. I lent it out for a couple of years to a hip couple. Now you must promise not to tell any one of my whereabouts, but you may read my finding. First, the couch is a deep seven-foot couch. It's good to sleep on, as many have. I have had it for 20 years. When I went digging, I first found a Smith & Wesson .44 Mag. Next, halfway to middle, I found a double plastic bag full with five kilos of pot. Seeing that I am not a user, I deplore youth getting the stuff. I buried it in my wood stove. Oh, 'I burned it in my wood stove.' Huh? At the other end of the couch, I found no change. But again, in a plastic bag, much smaller. As I counted it, the bills inside came to $10,100. If I put it into a CD, the feds would snoop. The owners hope the owners hope they're not listening. I've had it for eight years, so that is what I found in my couch. P.S. I have no electricity. I listen to your talk show on a battery operated radio. And though he did include where he is, I will not. Now, what does that do to the average? $10,100, a Smith and Wesson, and a couple kilos of pot that he burned in his stove, probably stoning birds for miles around. First-time caller line, you're on the air.
 
 [00:28:02] Caller 4 (Jeff):  
 Hi, Art.
@@ -2389,7 +2389,7 @@ Well, let's stick with the science. He said the water is getting hotter in that 
 Well, that makes sense. I told you that it is understood that there is an increase in volcanism underneath Yellowstone. So, I mean, what what I basically have been trying to say is look at all these pieces as as symptoms of one thing, as as something. So, if you're reporting the same type of behavior somewhere in between point A and point B, but are both behaving the same, just consider that you know somehow it fits in there. I don't know about your area specifically.
 
 [02:50:01] Art Bell:  
-All right, interesting. First time caller line, you're on the air with Dorian Weisel. Hi.
+All right, interesting. First-time caller line, you're on the air with Dorian Weisel. Hi.
 
 [02:50:05] Caller 24 (Dave):  
 Art, this is Dave up in Sumas, Washington.

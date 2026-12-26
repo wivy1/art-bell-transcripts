@@ -342,7 +342,7 @@ And I didn't talk about that in public until for five years until we published M
 All right, hold it right there, Richard. Relax for a few minutes. We'll get back to you. Since you mentioned Memphis, of course I have an affiliate right there in Memphis, a WMC, the mighty WMC, and I would like to invite anybody who attended that particular talk to give us a call right now at 1-800-825-5033. If everybody else would be so kind as to hold off, 1-800-825-5033. If you happen to be one of the people that were in the audience there in Memphis, that would be a useful bit of input to get from you as we continue this morning with Richard C. Hoagland, science advisor to Walter Cronkite, Angstrom Science Award winner. There'll be more coming up next. Stay right there.
 
 [00:38:42] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:39:06] Art Bell:  
 Once again, here I am. My guest, as promised, is Richard C. Hoagland, Angstrom Science Award winner, science advisor to Walter Cronkite, advisor to NASA, and because of recent events, so many of them, we decided to have him back, and he is here this morning. Tomorrow night, Apollo fourteen astronaut, the man who walked on the moon, Doctor Edgar Mitchell, is going to be here. So it should be an interesting double shot. Now going back to Richard C. Hoagland, but first this little bit of email. Richard will like this.
@@ -1791,7 +1791,7 @@ Terrific.
 All right, hold on, Richard. We'll be back to you when we come back. We'll be opening the lines, opening the phone lines for any questions, hard ones, if you want. They need not be softballs. If you have hard questions, now is the time. So get on the phone. We'll give you a rendition of the numbers when we come back. You are listening to the American CBC Radio Network. I'm Art Bell.
 
 [01:56:20] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:56:50] Art Bell:  
 Top of the morning, everybody. Good to be here. As we go back now to Richard C. Hoagland, I'm reminding you that we're about to open the lines. If you're trying to call us internationally, we've got a toll-free line. And the way you call us, what no matter how you're hearing us outside the USA, is to get the AT&T USA direct operator, or dial the USA direct AT&T access code for your country, and then the nation's first completely international toll-free line, which is 800-893-0903, and it will be for you toll-free from any point in the world. 800-893-0903. Now this might be fun as we go back Richard C. Hoagland, “Art, let’s drive Richard C. Hoagland nuts. Just suppose he says our government back engineered some wreckage or whatever and produced flying craft that utilize zero point energy. If the government admits Roswell, it would naturally lead to more stonewalling on the research and development. If the drive system of UFOs for our craft is zero point technology, these secrets must prevail as long as possible. Why? Well, if some unnamed third world nation should figure it out, we'd be dealing with weapons systems a thousand times worse than our present nightmares. The whole thing would be a Pandora's box, no matter how you look at it.” That's an interesting perspective, and I'm sure it's true, isn't it?
@@ -2088,7 +2088,7 @@ Oh, to Richard C. Hoagland, science advisor to Walter Cronkite, Angstrom Science
 Go ahead.
 
 [02:16:16] Art Bell:  
-All right, good. We've got to do that. On our first time caller line, you're on the air. Where are you calling from, please?
+All right, good. We've got to do that. On our first-time caller line, you're on the air. Where are you calling from, please?
 
 [02:16:22] Caller 4 (Janet):  
 Yes, this is Janet from Portland, Oregon.
@@ -2370,7 +2370,7 @@ Come on, wake up out there!
 Don't touch that dial.
 
 [02:35:15] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:35:38] Art Bell:  
 Once again, here I am reminding you. At any point outside the U.S., Canada, and Mexico, you can call us toll free internationally by getting hold of your AT&T Direct Access number or the AT&T operator, and then calling 800-893-0903. That's 800-893-0903. Now back to Richard C. Hoagland. Hi,
@@ -2385,7 +2385,7 @@ Are you still awake?
 I'm still here.
 
 [02:36:07] Art Bell:  
-All right, you're a real trooper. I'll sure give you that. You really are a trooper. Let's go back to the phones. Lots of people waiting. First time caller line. You're on the air with Richard C. Hoagland. Where are you, please?
+All right, you're a real trooper. I'll sure give you that. You really are a trooper. Let's go back to the phones. Lots of people waiting. First-time caller line. You're on the air with Richard C. Hoagland. Where are you, please?
 
 [02:36:17] Caller 7:  
 Indiana.
@@ -3101,7 +3101,7 @@ Right,
 And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next 10 to 40 million years, I underscore 40 million years, it will crash onto the surface of Mars. Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about 200,000 years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
 
 [03:10:03] Art Bell:  
-All right, first time caller line, you're on the air with Richard C. Hoagland.
+All right, first-time caller line, you're on the air with Richard C. Hoagland.
 
 [03:10:06] Caller 13 (Jim):  
 My radio dial.

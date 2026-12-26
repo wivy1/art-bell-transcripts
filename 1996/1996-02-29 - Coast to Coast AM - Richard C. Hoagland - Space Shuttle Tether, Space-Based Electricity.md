@@ -338,7 +338,7 @@ Indicating strongly. Now this is only visual evidence. All right, we got no inst
 All right, hold it right there. We'll come right back. We're going to be adding stations, including San Francisco and some others. So we'll give them a brief update and continue with Richard C. Hoagland and the real story of what happened to that satellite. Interested? I'll bet you are. Stay right there. You're listening to the CBC Radio Network.
 
 [00:19:47] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:20:28] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.

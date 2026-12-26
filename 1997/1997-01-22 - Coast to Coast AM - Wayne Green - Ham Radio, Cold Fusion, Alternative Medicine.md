@@ -282,7 +282,7 @@ Yeah, quite a stroke, and it never recovered.
 I was never so angry in my whole life. I've been on Okinawa as KR6BK, and I had all these privileges, and I came home, found out about incentive licensing, and almost went out of my mind.
 
 [00:20:22] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:43] Art Bell:  
 Tally ho! My guest is Wayne Green. We are going to cover many, many subjects. So stay tuned. All right, back down to New Hampshire and Wayne Green. Wayne, somebody during the break sent me a fax that spelled out in Morse code: "Boring."
@@ -926,7 +926,7 @@ I know, and we'll talk about that in a moment. Stay right there.
 This is CBC.
 
 [01:02:15] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:39] Art Bell:  
 Once again, here I am. Now back to New Hampshire and Wayne Green. Wayne, I'm going to read you a short fax I just got. "Art, our radio club went out and bought two complete sets of ARRL study books with the intention of donating a set to each of the two high schools in town. To our shock, the librarians at one of the schools boxed up the books and sent them back with a letter on official school letterhead thanking us for our generosity and our good intention, but said the material was, quote, 'above the reading comprehension level of most of the students' and further, quote, 'had no discernible use in the educational future of the students.'" He signs it, "You've got to be kidding, a ham in California."
@@ -1295,7 +1295,7 @@ Yes, and all of a sudden now mainstream science has embraced it, and they're tre
 Right. Not, but not until there was a big article in the New Yorker magazine.
 
 [01:26:10] Art Bell:  
-First time caller line, you're on the air with Wayne Green. Hi.
+First-time caller line, you're on the air with Wayne Green. Hi.
 
 [01:26:15] Caller 1 (Dave):  
 Hello.
@@ -1531,7 +1531,7 @@ It's going to get better.
 All right, so that's good news for people who like listening to shortwave as well. All right, Wayne Green is my guest, and if you have questions, come now. We will be back in a moment. You're listening to the American CBC Radio Network along with everything else. We're talking about my favorite subject, radio.
 
 [01:41:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:42:07] Art Bell:  
 Wayne Green, who has been a rebel all his life, back again. Wayne, you there?
@@ -1728,7 +1728,7 @@ Well, if Wayne Green and you'd make a good czar, Wayne. If you were the ham radi
 Okay, well, I would declare I would have every ham club in the country make it their business to get into the schools and talk about amateur radio to the fifth and sixth graders, and explain what fun they can have and how inexpensive it is to get started, and what the benefits are. You know, why should they do that? And get them, get them, poison their dirty little minds with amateur radio. All right, that's what I do.
 
 [01:49:23] Art Bell:  
-First time caller line, you're on the air with Wayne Green. Hi.
+First-time caller line, you're on the air with Wayne Green. Hi.
 
 [01:49:26] Caller 4 (Ken):  
 Hi, I'm Ken in San Jose.
@@ -2307,7 +2307,7 @@ Yes.
 Wow. I want to hear more about the scooter too. So hold on. We're at the bottom of the hour. My guest is 73 Magazine’s Wayne Green. Really saying that does not do justice to what he has done. Byte magazine. He's had so many magazines, so many publications on so many topics. He's a rebel, and he's here this morning. He's Wayne Green. I'm Art Bell, and this is the American CBC Radio Network.
 
 [02:21:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:36] Art Bell:  
 Once again, here I am. Wayne Green will be with us for the entire period. So if you have questions, come ahead. All right, back now to Wayne Green, 73 Magazine. Wayne Green. Oh yeah, and Wayne, here we go again. There's a lot of people who want to talk to you. So let us begin. West of the Rockies, you're on the air with Wayne Green. Hi there. Where are you, please?
@@ -2627,7 +2627,7 @@ We don't give medical advice, caller.
 All I'm saying, this is information that I've found that looks awfully good.
 
 [02:33:21] Art Bell:  
-All right. First time caller line. You are on the air with Wayne Green. Hello. Where are you, please?
+All right. First-time caller line. You are on the air with Wayne Green. Hello. Where are you, please?
 
 [02:33:26] Caller 17:  
 I'm in Provo, Utah.
@@ -2972,7 +2972,7 @@ Would you offer yourself up as an example?
 Yes, I think I can offer myself as an example of insane. Sure.
 
 [02:51:14] Art Bell:  
-All right. First time caller line. You're on the air with Wayne Green. Hi.
+All right. First-time caller line. You're on the air with Wayne Green. Hi.
 
 [02:51:17] Caller 22:  
 Hi. How are you today?
@@ -3146,7 +3146,7 @@ All right, thank you very much.
 Thank you, sir. Have a good morning.
 
 [02:57:20] Art Bell (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [02:57:26] Art Bell:  
 No, no, no, Anne. No last name.
@@ -3305,7 +3305,7 @@ Sure.
 Hold on, we'll be right back. Wayne Green is my guest. I'm Art Bell. Stay right there.
 
 [03:03:01] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:04:03] Art Bell:  
 Ah, good morning. Wayne Green is my guest, all the way from New Hampshire, where the sun is probably getting ready to come up. Must be getting kind of gray out there. Brightening a little bit. He'll be here for another half hour. If you have a question, come now. If you really want to know about the decline of the American dollar, take a quick trip to Tokyo, or if that's not enough for you, try flying to Paris, and you'll break your American dollar. I'm so glad to get back to the U.S., where a dollar still relatively spends like a dollar. I hope that holds up. Wayne, are you still there?

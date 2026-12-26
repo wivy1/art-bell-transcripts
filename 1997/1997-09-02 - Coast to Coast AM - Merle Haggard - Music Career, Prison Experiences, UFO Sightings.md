@@ -1133,7 +1133,7 @@ All right. Well, look. If you get if you start getting tired, you let me know.
 No, I'm fine. I'm just I was involved and listened to what you were saying there, and it's remarkable. I don't know exactly how to react to that.
 
 [01:59:21] Art Bell:  
-Yeah, I don't either. I just I knew this change was on the way, and now it's sort of here. Let's try the phone and see what's out there. First time caller line. You're on the air with Merle Haggard. Hi.
+Yeah, I don't either. I just I knew this change was on the way, and now it's sort of here. Let's try the phone and see what's out there. First-time caller line. You're on the air with Merle Haggard. Hi.
 
 [01:59:30] Caller 1 (Melissa):  
 Hello, Art.
@@ -1652,7 +1652,7 @@ All right. Question.
 Well, my question was, I wanted to be able to get in contact. We're asking that. Did they have? Did have they ever experienced spiritual like awakening or spiritual movement?
 
 [02:28:05] Art Bell:  
-Uh huh. All right. Do is to call the tape number. You can get a tape, Ram, and from that get all the information that was on it. That's best I can do for you right now. Hundred, nine one seven four two seven eight one seven four two seven. Hope that helps you. I'm sorry, I didn't immediately. First time caller line. You're on the air with Merle Haggard. Hi.
+Uh huh. All right. Do is to call the tape number. You can get a tape, Ram, and from that get all the information that was on it. That's best I can do for you right now. Hundred, nine one seven four two seven eight one seven four two seven. Hope that helps you. I'm sorry, I didn't immediately. First-time caller line. You're on the air with Merle Haggard. Hi.
 
 [02:28:25] Caller 6:  
 Oh. Okay. I'm on the air.
@@ -2075,7 +2075,7 @@ I think it's terrible. What's it doing to the tobacco companies? The smokers are
 Yeah, you know, your guys going to pay it. They're going to get it out of your pocket.
 
 [03:00:39] Art Bell:  
-I'm sure. First time caller line, you're on the air with Merle Haggard. Good morning.
+I'm sure. First-time caller line, you're on the air with Merle Haggard. Good morning.
 
 [03:00:43] Caller 12 (Becky):  
 Hi, is it? I'm on. Am I on the air?

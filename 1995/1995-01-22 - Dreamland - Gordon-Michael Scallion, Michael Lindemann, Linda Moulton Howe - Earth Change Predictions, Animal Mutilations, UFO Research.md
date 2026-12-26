@@ -634,7 +634,7 @@ Okay. Good evening.
 Take care. Well, there's a lot for you all to think about, Gordon-Michael Scallion, and I guess I have no comments on the predictions made. They're really not needed, are they? Good evening. I'm Art Bell, and this is Dreamland. We'll be back.
 
 [01:03:22] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:03:46] Art Bell:  
 It certainly is. Good evening. Dreamland underway for a Sunday night. Gordon-Michael Scallion was our first guest. That hour and a half speaks for itself.

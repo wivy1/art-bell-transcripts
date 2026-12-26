@@ -3188,7 +3188,7 @@ Good talking to you. Take care.
 Ooh, that sounds like a similar shot, but if the foliage is different, then obviously, taken at a different place. Wow.
 
 [02:54:27] Art Bell:  
-First time caller line. You're on the air. Good morning.
+First-time caller line. You're on the air. Good morning.
 
 [02:54:30] Caller 29:  
 Yes, I heard. I just wanted to talk about anything, you know.
@@ -3668,7 +3668,7 @@ It's not there by accident.
 I know it isn't, and you're doing a wonderful job. People need to have this in their home, just like that Baygen radio. You must have access to news as well as survival, because there are people who have been losing everything in an instant.
 
 [03:18:16] Art Bell:  
-Yes, I know. We see it daily on the television. There's no question about it. All right. Wildcard line, you're on the air with Dr. Evelyn Paglini. Whoops, nope. You're a dial tone. You can't go on the air. First time caller line, you're on the air. Hi.
+Yes, I know. We see it daily on the television. There's no question about it. All right. Wildcard line, you're on the air with Dr. Evelyn Paglini. Whoops, nope. You're a dial tone. You can't go on the air. First-time caller line, you're on the air. Hi.
 
 [03:18:28] Caller 33:  
 Oh, oh, hi, Art.

@@ -677,7 +677,7 @@ Well, in actuality, we are all downwind of some hazard or another, whether it's 
 That's the only thing that you can do to protect yourself besides running away from the direction of the release.
 
 [01:08:05] Art Bell:  
-Very strange. All right, first time caller line. You're on the air with Scott Portzline. Hi.
+Very strange. All right, first-time caller line. You're on the air with Scott Portzline. Hi.
 
 [01:08:10] Caller 3:  
 Hi. I'm calling from North Virginia. Thank you, Art, for having Scott on, I lived in the 20-mile radius of Three Mile Island when it had when its occurrence was our experience, and I wanted to mention that we left the area and got to Springfield, Virginia, in the D.C. area, and felt relieved that we had gotten there, only to learn we would have needed to be beyond Atlanta to have been safe had the worst scenario been the case. So the reports about Maine sound quite believable to my ear, and and I hope that everyone who might be tempted to be critical of this gentleman and his courageous efforts to let the American people know what indeed the realities are. I hope that somehow, perhaps through your wonderful, wonderful office of art, we might know how we can address this nationwide. Something in the future that we might be able to do and have the impetus through your program, even.
@@ -970,7 +970,7 @@ Right, Scott. No guarantees on the audience. These are open lines, so. Oh, that'
 Fine. I get my dander up because when somebody accuses me, not know what I'm talking about. I definitely don't know all the safety issues, but as you saw, we ended up agreeing on more things than we disagreed. And he started out with an absurd statement that most plants are built underground. I don't know of one.
 
 [01:24:42] Art Bell:  
-Okay. First time caller line. You're on the air with Scott Portzline. Hi.
+Okay. First-time caller line. You're on the air with Scott Portzline. Hi.
 
 [01:24:47] Caller 7:  
 Hi, Doctor Scott.
@@ -1390,7 +1390,7 @@ Oh, it really is a good question. A nuclear detonation of the type that we had a
 First of all, the main difference is there's no chance of a nuclear explosion at a commercial nuclear power plant. Understood. That could only happen at the enrichment plants, and they're very careful with that. Although they do have problems and they do have fires every now and The primary difference is the initial burst. If it were above ground, the direct shine of radiation, it would be an enormous amount. And then for the first few hours, it's quite a large amount of radiation. But at a nuclear power plant, you have more than 1,000 times the radioactive source term contained in these plants compared to one single burst. So over the long run, especially, there's just no comparison to the radioactive damage that can happen. So that's what is hard to get into a lot of people's head. So I appreciate
 
 [01:51:35] Art Bell:  
-That question. All right, good. I appreciate it too. First time caller line, you're on the air with Scott Portzline. Hi.
+That question. All right, good. I appreciate it too. First-time caller line, you're on the air with Scott Portzline. Hi.
 
 [01:51:42] Caller 18 (Tom):  
 Hi, Tom from Kansas.
@@ -1480,7 +1480,7 @@ That is a good question. That really is a good question. 100,000 years. How dare
 What if the Egyptians put something in those pyramids that we are constantly spending $1 billion a year to maintain? We'd be mad at them, wouldn't we?
 
 [01:55:29] Art Bell:  
-Ah, That's an understatement. First time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,
+Ah, That's an understatement. First-time caller line, you're on the air with Scott Portzline. Hi. Yes, good morning,
 
 [01:55:36] Caller 21 (Clark):  
 Art. To tell you to speak with you and your guest, this is Clark from Chicago.
@@ -1744,7 +1744,7 @@ That's a Bigfoot scream.
 Oh yeah. Oh, I get 'em mixed up.
 
 [02:12:48] Art Bell:  
-Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it causes domestic animals to have bad moments, and I hear about it always when I do it. First time caller line, you're on the air.
+Yeah. Right. Well, I'll try and get it on for you. Yes, I've got it here, but it causes domestic animals to have bad moments, and I hear about it always when I do it. First-time caller line, you're on the air.
 
 [02:13:01] Caller 26:  
 Hi, this is Chicken over here, the beach Delaware.
@@ -1774,7 +1774,7 @@ I know.
 Because it wouldn't just be the wind that took the radiation with the water.
 
 [02:13:35] Art Bell:  
-The water. Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done 13 years of research as he has. But I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First time caller line, you're on the air. Hi. Hello.
+The water. Yeah, I think this is a very serious, very serious danger, and I think Scott is right on target. And I don't care what anybody has to say. We should examine possibilities and prepare for them, because the alternative is horrible if something would occur. You know, big deal that we thank you would increase budgets later. That we should have the National Guard surrounding nuclear plants. I don't know if we need all that. I don't know. I haven't done 13 years of research as he has. But I'm thoughtful on the matter, and if you matter, and if you listen to this program, you should be too. First-time caller line, you're on the air. Hi. Hello.
 
 [02:14:28] Caller 27 (Dorothy):  
 Hello.
@@ -2259,7 +2259,7 @@ Like, uh, they will probably find like the king still there in meditation.
 [02:33:41] Art Bell:  
 Well, if you listen very carefully, Richard Hoagland, the last time he was on, suggested they have already found the statue of a black man holding an ankh. That was how long ago was that? About three weeks. Has it been three weeks? I would say.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:34:12] Caller 35 (BJ):  
 Hi, Art. This is BJ in West Covina, California. Good evening.
@@ -2457,7 +2457,7 @@ Oh well, on the other hand, if I get word that a bunch of my listeners seem to h
 Well, if I get one, I'll be more than happy to be one of those judges for
 
 [02:39:28] Art Bell:  
-You. All right. Thank you. Nobody would ever believe anybody who looks up from a Pink Floyd concert. That was the best part of that call. First time caller line. You're on the air. Hi.
+You. All right. Thank you. Nobody would ever believe anybody who looks up from a Pink Floyd concert. That was the best part of that call. First-time caller line. You're on the air. Hi.
 
 [02:39:41] Caller 37:  
 Good morning, Art.

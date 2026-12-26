@@ -113,7 +113,7 @@ And there was another thing.
 All right, the other thing we'll have to hold until after the break, as will you. Stay right there. This is CBC.
 
 [00:19:57] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:20:21] Art Bell:  
 Now that's Ross Mitchell, and you can't really ask him a question. I was joking. I said if you could ask God or Ross Mitchell a question, what would it be? He just sounds like God. And you know something? I've talked to Ross a million times on the phone, and he never-that is his voice. That's not a put-on or deepened voice. When you talk to him on the phone, and you hear that voice, you go, "Oh my God, that really is your voice." Anyway, open lines all night long tonight, and I've got a couple of items for you here in a moment. Right now, back to my caller. You're back on the air, sir.
@@ -398,7 +398,7 @@ I'll be darned.
 They- they were telling me about it.
 
 [00:36:01] Art Bell:  
-All right, first time caller line. You're on the air with Stan Deyo in Perth, Australia. Good morning.
+All right, first-time caller line. You're on the air with Stan Deyo in Perth, Australia. Good morning.
 
 [00:36:06] Caller 5:  
 Hi, Stan. Are you familiar with the Aborigines, Indians down there?
@@ -503,7 +503,7 @@ Wow!
 I have friends who have clocked them in their F/A-18s down here. I have pilots that feed me information from their data on board, and it's rather spooky. I mean, you think you're in an F-18, F/A-18 that you're you know pretty much kingpin in your airspace, but you lock onto one of these babies and say, "Hey, there it is." Let's go get it, and your wingman and you go zeroing in on it with your flare pods on it, and as soon as your your targeting computer locks onto it. The thing just goes straight up, not sideways. Straight up, hundred thousand feet in 11 seconds. Well, that's fairly impressive. When you pack your bags and go home.
 
 [00:46:39] Art Bell:  
-That's right. All right, let's go back to the lines. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
+That's right. All right, let's go back to the lines. First-time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [00:46:46] Caller 6 (Jason):  
 Yeah.
@@ -727,7 +727,7 @@ Anybody take a good look at the sun lately?
 This is CBC, and we'll be right back.
 
 [01:00:46] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:11] Art Bell:  
 My guest is Stan Deyo. A surprise visit. Stan is in Perth, Australia. Stan has one of the wildest backgrounds you'd ever want to hear about, and that is what you're hearing about this morning. I'm just sort of holding on to him. He happened to call, so it's one of those things. That's what talk radio is all about. If it's planned, it's generally poop. If it just happens, it's fun. Back now to Perth, Australia, and Stan Deyo. And Stan, I would like to read you a bit of the report. Here's what happened. We've got a scientist, a very prestigious scientist, working on what we call Art’s Parts. It got to the point, Stan, where there were only about three or four locations that could do an isotope study on these parts, specifically the magnesium bismuth layered piece, the very strange piece we've got. So, Linda Moulton Howe and myself split the costs. Linda flew down to Washington D.C. to the Carnegie Institute in Washington D.C., where they did an isotope analysis. Now the metals generally checked out to be within range of that which you would expect to find on Earth. But I'm reading now from the report: most striking anomaly of the testing was the amount of ions emitted by our sample. As Dr. Erik Hauri states in paragraph one of his report, the bismuth magnesium sample gave count rates of Mg plus ions, which were enhanced by 60 times normal over pure magnesium metal standard, so it is a very very striking anomaly indeed. I mentioned to Richard Hoagland the results, and he said, "Well, you know what you've got there, don't you?" He said, "The next thing you've got to do is a crystalline test, which they are going to perform." And he said, "What you're probably going to find is if they apply a high voltage, up to a million volts, to this piece, that sucker is going to rise right up off the kitchen table."
@@ -1269,7 +1269,7 @@ Heavens!
 And they make some tremendous waves.
 
 [01:31:23] Art Bell:  
-All right. On our first time caller line, you're on the air with Stan Deyo. Where are you calling from, please?
+All right. On our first-time caller line, you're on the air with Stan Deyo. Where are you calling from, please?
 
 [01:31:28] Caller 17:  
 Phoenix, Arizona.
@@ -1449,7 +1449,7 @@ Well, okay.
 Well, okay. All right. It's consider it twisted. Once again, the other area I want to hear from yet is the Caribbean. So, if you're in the Caribbean, please call us at area code 702-727-1222. And if everybody else would please cooperate to allow them to get through from the Caribbean, 702-727-1222. We'll be right back.
 
 [01:39:58] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:40:22] Art Bell:  
 Once again, here I am. Good morning, everybody. With Stan Deyo in Perth, Australia. Stan, are you still there?
@@ -1734,7 +1734,7 @@ Yes.
 Ah, that's bad. Well, I know that's what they teach, but certainly let me ask you this: Does the velocity of light change in a different density medium? Yes, it does. Right. If space is not uniform, will it change its velocity through space? If it passes through another medium, yes. But it's not because. Okay. I think what our caller, I think what that caller meant that you're talking to before was probably the density, the photon density has increased rather than the velocity, but I understood what he was saying.
 
 [01:51:47] Art Bell:  
-All right, and and I think I almost do now myself. Very good, thank you, Stan. And our first time caller line, you're on the air with Stan in Australia. Where are you, please?
+All right, and and I think I almost do now myself. Very good, thank you, Stan. And our first-time caller line, you're on the air with Stan in Australia. Where are you, please?
 
 [01:51:57] Caller 25 (Shane):  
 Hello, Art.
@@ -2121,7 +2121,7 @@ I don't know.
 If this man already has this information, you know the government's already had and covering it up.
 
 [02:09:05] Art Bell:  
-All right. Well, yeah, but listen, believe half of what you hear, or even a little less, from unnamed sources, and credit taken after an event. I appreciate the call, sir, but I don't a lot attach a lot of weight to that. That doesn't mean it's not true. That doesn't. Let me say it again. It doesn't mean it's not true, but after an event, anonymous source, you know, I don't know that it represents an exclusive breaking piece of news. Of course, then on the other hand, it could prove to be true. You never know. First time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line. You're on the air.
+All right. Well, yeah, but listen, believe half of what you hear, or even a little less, from unnamed sources, and credit taken after an event. I appreciate the call, sir, but I don't a lot attach a lot of weight to that. That doesn't mean it's not true. That doesn't. Let me say it again. It doesn't mean it's not true, but after an event, anonymous source, you know, I don't know that it represents an exclusive breaking piece of news. Of course, then on the other hand, it could prove to be true. You never know. First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone. Wild card line. You're on the air.
 
 [02:09:52] Caller 31 (Teodora):  
 Hello, Art. This is Teodora in Reno.
@@ -2241,7 +2241,7 @@ And zip code is eight nine zero four one dash four seven five five.
 All right. I appreciate that. Thank you very much.
 
 [02:16:58] Art Bell:  
-Well, thank you, and I'll look forward to hearing from you. First time caller line, you're on. Would would have been on the air. Wild card line, you're on the air. Hi.
+Well, thank you, and I'll look forward to hearing from you. First-time caller line, you're on. Would would have been on the air. Wild card line, you're on the air. Hi.
 
 [02:17:07] Caller 34 (Wayne):  
 Yeah, Art.
@@ -2286,7 +2286,7 @@ Okay.
 All right. Thanks. He's onto it, really. It is a simple reverse of polarity. Not really quite so simple, but that's the idea. All right. We're going to break here at the bottom of the hour. Man, what a night this has been. Just again, goes to show you when you don't plan it, it always turns out better. That's why we don't screen calls. You're listening to the CBC Network.
 
 [02:19:10] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:35] Art Bell:  
 Item one: Just talked to John Purdy, my board op at KOMO K O M O one thousand on the dial fifty thousand on the watts in Seattle, and heard more or less everywhere. And they've been getting calls, taking at least a dozen calls on what I've been saying about. And Stan Deyo's been saying about the earthquakes in Hawaii, and he printed out earthquake info for me, confirming there have been about fifteen hundred earthquakes actually off the coast of the Big Island in Hawaii. And I read you an article also confirming scientists are saying this could lead to volcanic activity, possibly tsunamis for the Hawaiian Islands. So scientists are watching it very carefully. John says we've got a lot of Hawaiian natives living here in Seattle, and so they're concerned. That's the information as we have it. It doesn't mean it's going to happen, but certainly it's swarming. That's what it's called, swarming. Also, so thank you, John from KOMO in Seattle. Also, this from Parkland, Florida. Nobody is quite sure what it is that's been lurking during the night in this quiet rural community, leaving its teeth marks in a Lexus bumper and possibly in a dead rabbit, cat, and raccoon. And then there's the missing guinea pigs and birds and clawed up truck wires. Wow! But an answer could be coming as soon as Friday. That's when tests on hair samples from the damaged Lexus could return from the University of Florida in Gainesville. Aha! According to Lieutenant John West of the Florida Game and Freshwater Fish Commission, we don't have any idea what it is. This hair will definitely tell us a lot. Residents are eager to know. And the article goes on. It shows a photograph of the scratches in the Lexus. Holy mackerel! Ah, it says up here, Pine Tree Estates resident, Belinda Kaiser wonders what kind of creature might have made a meal out of a plastic underpan on her Lexus. Her neighbors have also reported signs of a hungry beast. Oh boy! So there you have it. Something's going on in Florida, and we should have word, I guess, as early as tomorrow. Today being Thursday, on the hair samples west of the Rockies. You're on the air. Hi.
@@ -2463,7 +2463,7 @@ I'm going to look forward to that. I'm waiting for the day when I go to the post
 Well, we're going to mail to Art as soon as we bag it. We got to get back out there now and do some hunting.
 
 [02:27:09] Art Bell:  
-All right, thank you. I'll be looking forward to that. Remember, just wound him. You know, I joke about this kind of thing, but it's going to happen one of these days. I'm going to go to the post office. There's going to be something rattling back and forth. I'm going to get this panicked call from the post office. First time caller line, you're on the air. Hi.
+All right, thank you. I'll be looking forward to that. Remember, just wound him. You know, I joke about this kind of thing, but it's going to happen one of these days. I'm going to go to the post office. There's going to be something rattling back and forth. I'm going to get this panicked call from the post office. First-time caller line, you're on the air. Hi.
 
 [02:27:34] Caller 39:  
 Hello.
@@ -2757,7 +2757,7 @@ All right, wonderful. I appreciate your call, and they're putting us on the air,
 Hey, thank you, thank you, Art.
 
 [02:37:24] Art Bell:  
-Right. He was about to call me Stan. First time caller line. You're on the air.
+Right. He was about to call me Stan. First-time caller line. You're on the air.
 
 [02:37:29] Caller 42:  
 Hi.
@@ -3084,7 +3084,7 @@ Of course, now they've got the black boxes, so I would hope for everybody's sake
 Okay. Well, it's just the caveat that they threw on the news that they're hoping they can get some stuff out is what it amounts to. So they even leaving themselves an out in the event that they're damaged or to such a point where they can't even.
 
 [02:48:01] Art Bell:  
-It's always, yeah, it's always possible. But I, you know, I think. Thank you. They. I'm again. I don't know a lot about black box technology. Actually, I think they're orange. But I believe they are built to withstand the very worst kind of impact on land or into a mountain or something like that. And certainly to withstand water. The ravages of water, seawater, because planes are likely to come down in the water. Two thirds of the earth is water, isn't it? So, I would hope that information can be gleaned. For the sake of everybody concerned, the families, the American people. We've got to learn what's happened here pretty soon. We really do. So, if they get if they glean information quickly, I hope they release it. I'm sure there will be a lot of pressure to do so. First time caller line, you're on the air. Hi.
+It's always, yeah, it's always possible. But I, you know, I think. Thank you. They. I'm again. I don't know a lot about black box technology. Actually, I think they're orange. But I believe they are built to withstand the very worst kind of impact on land or into a mountain or something like that. And certainly to withstand water. The ravages of water, seawater, because planes are likely to come down in the water. Two thirds of the earth is water, isn't it? So, I would hope that information can be gleaned. For the sake of everybody concerned, the families, the American people. We've got to learn what's happened here pretty soon. We really do. So, if they get if they glean information quickly, I hope they release it. I'm sure there will be a lot of pressure to do so. First-time caller line, you're on the air. Hi.
 
 [02:49:03] Caller 46:  
 Hi. How you doing?
@@ -3285,7 +3285,7 @@ Well, it's not real. I don't know if a fish can be accused of murder, nor if the
 Yeah. Hey, I got one more thing. By golly, this thing only rang about three times and you answered it, so.
 
 [02:54:27] Art Bell:  
-That's why we have the first time caller line.
+That's why we have the first-time caller line.
 
 [02:54:29] Caller 49:  
 It's great. Yeah, all you other people out there eat your heart out. So enjoying the show, Mr. Bell. You have a good morning.
@@ -3375,7 +3375,7 @@ At least I hope it's dying.
 Well, for our sake. Well, you have a good morning, Art.
 
 [02:55:55] Art Bell:  
-All right, you too. Talk to you later. Take care. That's Phoenix, Arizona. Phoenix, first time caller line. You're on the air.
+All right, you too. Talk to you later. Take care. That's Phoenix, Arizona. Phoenix, first-time caller line. You're on the air.
 
 [02:56:02] Caller 51:  
 Good morning, Art. Kevin with Bakersfield, California.
@@ -3513,7 +3513,7 @@ All right, I just wanted to give him some credit.
 Okay, well thank you very much. Thank you. Have a nice day.
 
 [03:03:55] Art Bell:  
-Take care. If you can tell us what station you're on, that helps. First time caller line, you're on the air.
+Take care. If you can tell us what station you're on, that helps. First-time caller line, you're on the air.
 
 [03:04:02] Caller 53:  
 Hi, Art.

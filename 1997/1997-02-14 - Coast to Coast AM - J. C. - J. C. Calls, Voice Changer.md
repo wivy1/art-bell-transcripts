@@ -274,7 +274,7 @@ No, in fact, I'm very close with God.
 [00:08:37] Art Bell:  
 Uh huh.
 
-First time caller line, you're on the air with J. C.
+First-time caller line, you're on the air with J. C.
 
 [00:08:40] Caller 2 (Charlie):  
 Good morning, Art. Good morning, J. C. I'm Charlie. I'm calling from Medford, Oregon, and I've heard you call in and give Art a ration of hell a number of times.

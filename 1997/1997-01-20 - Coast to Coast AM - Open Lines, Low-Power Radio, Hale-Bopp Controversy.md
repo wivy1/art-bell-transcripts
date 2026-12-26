@@ -19,7 +19,7 @@ Last week we talked for a while about the first words an intelligent computer wo
 And also last week we talked toward the end of the week a little bit about micro broadcasting, or in other words, the ability of everybody out there to have their own little broadcast station without license and the requirements and all the rest of that. And I received the following from Adam: "Art, I heard some discussion on your show concerning micro broadcasting. I attempted to call in but couldn't get in. Wanted to mention a few things. One, the FCC has two primary arguments against micro broadcasting. They are interference, pirate signals bleed into other parts of the band." Well, that is a reasonable objection. And I think that micro broadcasting could not, could not, occur in the present broadcast bands. That is not what I am suggesting. I don't think it would work. Ah, two, lack of bandwidth. There's only so much space on the dial. Well, there is an area actually between the top of the broadcast band and say three megahertz, where you could set up a band, a small band, albeit, for micro broadcasting. Same deal in the VHF range for FM. Yes, it could be done. Ah, the FCC rejects micro broadcasting because it represents competition with already licensed broadcasters who don't want any more competition. Well, that's valid, but I don't know it's a reason not to do it. I don't worry about that. Things that are popular find their way to whatever medium distributes. Doesn't matter, computers, satellites, radio, television. If something is popular, it finds its way, you know, to a popular format and is heard by many people. And that would apply to micro broadcasting as well. If something became very popular, then it would be on commercial broadcasting very quickly, more popular, syndicated further beyond that, and so forth and so on. So it would be a breeding ground for new talent and people with new ideas. No, I'm. I think that I'm in favor of the concept of micro broadcasting. However, not in the present AM or FM bands. They're pretty full. It would be a zoo. Instead, assign a new band, maybe one in AM above the present AM band, and another one somewhere in VHF. In other words, FM, and allow people without license, without regulation, well, I guess there might have to be some, but basically without regulation, to broadcast a short distance, maybe you know a mile, two miles, three miles, five, whatever. I think it's a good idea, and I wonder how the rest of you feel about that. All right, I want to lay this out a little more. I'm beginning to get behind the idea of micro broadcasting, and what I'm talking to you about now could end up being a multi-billion-dollar industry. Here are my ideas: A new AM band, small. It would not have to be large because there would not be that many stations that would go that far. Somewhere between the top of the present broadcast band and say about three megahertz, cut out a piece somewhere there, and that would be the AM portion. In VHF, cut out a piece somewhere near the present FM band. I don't know. You could look just below or just above. It wouldn't matter. And allow the American civilian population to, in effect, start their own small broadcast station. You'd have to work things out. 50 watts, 100 watts, 20 watts - I don't know what the power level would be. Allow it to be commercial. In other words, if you could get enough listeners, you want to go out and sell commercials? Fine, go do it. But these would be very small radio stations. They would not interfere with the present broadcast bands (AM or FM). It would spur an entire new industry for companies to produce radios that would receive these bands, and you could pretty much allow them to go on with only the barest of regulation. In other words, no regulation regarding program content, whatsoever, beyond the seven deadly words, and to not allow legal defamation, that sort of thing. But beyond that, not regulate them, and then sell radios to the public. Imagine, imagine all of the industries that would profit: people who would make and sell the transmitters, the associated radio gear and antennas, and all the rest of it. The companies that would make the receivers that would receive it on AM and FM both. People who would learn about the art of broadcasting, the talent pool that would be created. Inevitably, stars would be found and would rise from micro broadcasting into commercial broadcasting, or into the second level of commercial broadcasting, kind of like a baseball's AAA league and then on to the majors. Whatever. In other words, it would, and then there's just one more little thing. It would be a tremendous community service, because inevitably these small, little, tiny micro broadcasters would deal very nearly with neighborhood-level issues, that kind of thing, or whatever they wanted to do. I don't know. I thought I would run the idea by you and see what you thought. So, a lot of people talk about micro broadcasting in the present bands. My idea is to get some new bands. What do you think? Less competition, less opposition, and boy, would it make a lot of people a lot of money. We will be right back.
 
 [00:20:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:51] Art Bell:  
 Once again, here I am. Hi, Art. First words of a sentient computer from Scott in Butte Creek Farm, Oregon. He thinks it would say, "Kneel, sucker." It might. I can think of a few myself. Anyway, good morning, everybody. Anything you want to talk about is fair game, including a continued review of the Courtney Brown, Whitley Strieber thing from last week. So anything you want to talk about, open lines, unscreened, unreliable at times, strange most of the time. Talk radio. Here we go. West of the Rockies, you're on the air. Good morning.
@@ -230,7 +230,7 @@ Are we going to sit there and listen to the radio, or are we going to turn it of
 I'll turn it off.
 
 [00:31:39] Art Bell:  
-That'd be good. Well, he didn't turn it off. First time caller line, you're on the air. Hi.
+That'd be good. Well, he didn't turn it off. First-time caller line, you're on the air. Hi.
 
 [00:31:46] Caller 4 (Spartacus):  
 Hi there. Yeah, I've got the radio off there. Yeah, just calling in on the Newt Gingrich payoff or whatever.
@@ -693,7 +693,7 @@ All right, sir. I think I've got the message, and the answer is that he's not go
 
 But because of the human element in all of this, I began to sit down and really review what I have done, and I don't find fault with what I've done. I was honest with him, and I was honest with you. I told you all along, despite what the professor now says, that I would not hold on to that photograph forever. That I damn well would share it with the audience at some point. You know, if there was not a news conference, if the professor, so-called top ten, didn't come forward, I was going to release it. Everybody knew that. Whitley knew it. All of you knew it. Professor Brown knew it. I never made any promise in public or private. Otherwise, never.
 
-Now, when I did release it, I released. And by the way, for those of you who have questions, I had an electronic image that was originally sent to me, and so did Whitley by electronic media. In other words, came as I think a JPEG or a GIF, I forget. And I printed that out, so I had copies of it here. And I still have that original image. As a matter of fact, that original image is one that is now posted on the website, labeled fraud. The other image from the University of Hawaii has not been in any way modified, other than to crop it so it's similar size or field of view, and turn it 90 degrees. And they are labeled real and fraud up there. Now you take a look for yourself. It really is not disputable. And I really, I don't want to rehash this whole thing, except to tell you that it made me very reflective on the power of mass media broadcasting, my own position in it, and I'll tell you what I finally concluded after agonizing and agonizing because I don't like what's happened as a result of all this. A lot of people got hurt. But as long as I'm honest with you, with myself, I guess first, and you guys second, and importantly, you guys, as long as I tell you the truth, then I don't have anything to worry about, and that's why this turned out okay for me, because I was just honest with you all along. But it doesn't mean that it turned out all right, and there's been an impact. There's been a tremendous - I mean, you have no idea. I have hundreds of emails. I have not caught up, and I'm probably not going to catch up for a week with my email and the letters. You just cannot imagine. So the impact of all of this has been incredible, and so I spent a very careful weekend, such as my weekends are, in contemplative review of the whole thing, and I am amazed and humbled by power broadcast, the mass media, and I'll leave it at that. First time caller line, you're on the air. Hello.
+Now, when I did release it, I released. And by the way, for those of you who have questions, I had an electronic image that was originally sent to me, and so did Whitley by electronic media. In other words, came as I think a JPEG or a GIF, I forget. And I printed that out, so I had copies of it here. And I still have that original image. As a matter of fact, that original image is one that is now posted on the website, labeled fraud. The other image from the University of Hawaii has not been in any way modified, other than to crop it so it's similar size or field of view, and turn it 90 degrees. And they are labeled real and fraud up there. Now you take a look for yourself. It really is not disputable. And I really, I don't want to rehash this whole thing, except to tell you that it made me very reflective on the power of mass media broadcasting, my own position in it, and I'll tell you what I finally concluded after agonizing and agonizing because I don't like what's happened as a result of all this. A lot of people got hurt. But as long as I'm honest with you, with myself, I guess first, and you guys second, and importantly, you guys, as long as I tell you the truth, then I don't have anything to worry about, and that's why this turned out okay for me, because I was just honest with you all along. But it doesn't mean that it turned out all right, and there's been an impact. There's been a tremendous - I mean, you have no idea. I have hundreds of emails. I have not caught up, and I'm probably not going to catch up for a week with my email and the letters. You just cannot imagine. So the impact of all of this has been incredible, and so I spent a very careful weekend, such as my weekends are, in contemplative review of the whole thing, and I am amazed and humbled by power broadcast, the mass media, and I'll leave it at that. First-time caller line, you're on the air. Hello.
 
 [00:52:07] Caller 10:  
 Hello.
@@ -1106,7 +1106,7 @@ Maybe, maybe this time permanently.
 Right. I like it, man.
 
 [01:10:39] Art Bell:  
-All right. Thank you very much. I- that's the other thing that's created so much email. Oh my gosh, that thing on time travel. If I can find somebody else, anybody else, working on a time machine, I will have them on. It is such an interesting topic. God, it's absolutely fascinating. First time caller line, you're on the air.
+All right. Thank you very much. I- that's the other thing that's created so much email. Oh my gosh, that thing on time travel. If I can find somebody else, anybody else, working on a time machine, I will have them on. It is such an interesting topic. God, it's absolutely fascinating. First-time caller line, you're on the air.
 
 [01:11:01] Caller 15:  
 All right. All right, Bob Bell. Bob Bell.
@@ -1115,7 +1115,7 @@ All right. All right, Bob Bell. Bob Bell.
 Yes.
 
 [01:11:03] Caller 15:  
-Glad to hear from you. Anyway, I called you. I'm first time caller, of course. I've got, well, for several nights this impression about the fraud deal.
+Glad to hear from you. Anyway, I called you. I'm first-time caller, of course. I've got, well, for several nights this impression about the fraud deal.
 
 [01:11:13] Art Bell:  
 Yes.
@@ -1531,7 +1531,7 @@ Good suggestion.
 That's about all I had.
 
 [01:38:19] Art Bell:  
-All right, sir. Thank you. As good an idea as any. First time caller line, you're on the air. Hi.
+All right, sir. Thank you. As good an idea as any. First-time caller line, you're on the air. Hi.
 
 [01:38:26] Caller 21 (Dave):  
 Hi, Eric.
@@ -2160,7 +2160,7 @@ I agree. But there's even super glue gel, and that's a little better. But it doe
 Well, there's a thing for all the inventors out there right now. I mean, let's come up with a tube that can actually make the stuff come out right.
 
 [01:55:39] Art Bell:  
-Well, I guess the original stuff was really bad because it was just like you know water, liquid, and it flowed that easily. And of course, it hardened immediately. So you're doomed. All right, sir. Thank you very much for the call. I've tried, and I love superglue. I mean, I use it for a variety of things. Super glue is wonderful. Except, it is not possible to use it without gluing yourself. Then you're sitting there going, huh? Wring it off, huh? Acetone, sure, but I mean, then you know it's pretty rough on your skin. First time caller line, you're on the air. Hi.
+Well, I guess the original stuff was really bad because it was just like you know water, liquid, and it flowed that easily. And of course, it hardened immediately. So you're doomed. All right, sir. Thank you very much for the call. I've tried, and I love superglue. I mean, I use it for a variety of things. Super glue is wonderful. Except, it is not possible to use it without gluing yourself. Then you're sitting there going, huh? Wring it off, huh? Acetone, sure, but I mean, then you know it's pretty rough on your skin. First-time caller line, you're on the air. Hi.
 
 [01:56:17] Caller 29:  
 Hello, Art. How are you today? All right. Or this morning.
@@ -2312,7 +2312,7 @@ As far as I know, yes.
 Because I think that might just take over the media hype. Well, that the remote viewers were attempting to expose just the asteroids in general that are out there.
 
 [02:01:38] Art Bell:  
-Well, there's going to be thank you for the call, Gene. Now you can't hear me, can you? There's going to be a program called Asteroid on NBC in February. Have you seen the trailers, the promos for it? The sky is falling, Asteroid in February, and they're beginning to show some of the scenes from it. Pretty cool, actually. First time caller line, you're on the air. Hello. Going once. Going twice, gone. East of the Rockies, you're on the air. Good morning.
+Well, there's going to be thank you for the call, Gene. Now you can't hear me, can you? There's going to be a program called Asteroid on NBC in February. Have you seen the trailers, the promos for it? The sky is falling, Asteroid in February, and they're beginning to show some of the scenes from it. Pretty cool, actually. First-time caller line, you're on the air. Hello. Going once. Going twice, gone. East of the Rockies, you're on the air. Good morning.
 
 [02:02:14] Caller 31 (Terry):  
 Good morning. Have a statement about Courtney Brown. Personally, I'm Terry in San Antonio, by the way.
@@ -2366,7 +2366,7 @@ Okay. Well, I appreciate it.
 Okay.
 
 [02:03:33] Art Bell:  
-Thank you, and take care. First time caller line, you're on the air.
+Thank you, and take care. First-time caller line, you're on the air.
 
 [02:03:37] Caller 32 (Ken):  
 Hello, Art. This is Ken going to Grande Cache in Alberta, Canada.
@@ -2426,7 +2426,7 @@ It's called Midnight Express. It is from a movie of the same name.
 Okay. Thank you very much.
 
 [02:05:31] Art Bell:  
-You're welcome. That was easy, easy, easy. Wildcard line, you're on the air. No, you're not. First time caller line, you're on the air.
+You're welcome. That was easy, easy, easy. Wildcard line, you're on the air. No, you're not. First-time caller line, you're on the air.
 
 [02:05:39] Caller 35 (Marie):  
 Hello, Art.
@@ -2660,7 +2660,7 @@ No, it's not good. It's just a- it's another way of saying a bunch of baloney.
 Oh, okay. All right. All right. Well, I guess that's about it. But sure appreciate the time and look forward to the interview with Ed Dames.
 
 [02:15:57] Art Bell:  
-All right. Take care. Yes, on the 30th, Ed Dames. He's got a major announcement to make. We'll see what it is. First time caller line, you're on the air.
+All right. Take care. Yes, on the 30th, Ed Dames. He's got a major announcement to make. We'll see what it is. First-time caller line, you're on the air.
 
 [02:16:11] Caller 38:  
 Hi. Hi, Art.
@@ -2893,7 +2893,7 @@ Okay.
 Thank you very much. But you've got to remember there was commercial editing. In other words, they prepared that for a commercial broadcast and it was presented in clips, so it was, in fact, edited. For what it's worth, the autopsy has never been absolutely proven by anybody or anything to be a fake. Yet nobody knows. This is CBC.
 
 [02:26:18] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:26:42] Art Bell:  
 East of the Rockies, you're on the air.
@@ -3166,7 +3166,7 @@ That's the job of astronomers.
 Right, and that's kind of their background. When I checked into a bunch of the people that they've got with this, they're mathematicians, they're physicists, and a lot of them became Jesuits after they had done their work in mathematics and physics.
 
 [02:37:49] Art Bell:  
-I see. Well, I suppose you know they can do anything they want, but with regard to the observatory Mount Graham, I am not satisfied that I understand the motivation for having that there. For the incredible political clout that was required from Rome to get all that done, past the environmental regulations, on native land, right past it. Got it all done, in and operating. By the way, I've got some photographs of it. First time caller line, you're on the air.
+I see. Well, I suppose you know they can do anything they want, but with regard to the observatory Mount Graham, I am not satisfied that I understand the motivation for having that there. For the incredible political clout that was required from Rome to get all that done, past the environmental regulations, on native land, right past it. Got it all done, in and operating. By the way, I've got some photographs of it. First-time caller line, you're on the air.
 
 [02:38:22] Caller 46:  
 Hi, Mr. Bell.
@@ -3448,7 +3448,7 @@ I thought maybe a Da-da-Gates.
 Well, that's true.
 
 [02:46:14] Art Bell:  
-All right. Thank you very much for the call. Take care. First time caller line. You're on the air.
+All right. Thank you very much for the call. Take care. First-time caller line. You're on the air.
 
 [02:46:20] Caller 48 (Rose):  
 Yes. My name is Rose, and I live in the Bay Area of California.
@@ -3890,7 +3890,7 @@ For what?
 For make up and a reason. They were walking down the street.
 
 [03:01:57] Art Bell:  
-You mean just no reason at all? Well, that's as bad as- that's awful, sir. That's absolutely awful, and you're stooping to a level that you should not be stooping to. This is from Bill, who is a ham, and who I believe runs the Amateur Radio Newsline? Art, your idea of creating a new micro broadcasting band makes sense, but I doubt that it would satisfy the current crop of micro broadcasters like Stephen Dunifer, Radio Free Berkeley. This is because it would be years before there'd be an audience to hear the broadcast. And as I understand, most micro broadcasters want to attract existing audiences. I suspect they would be the most vocal in opposition. Also, the ITU International Radio Telecommunications Conference. Well. My comment would be that you might be right, and it might not satisfy them. That doesn't mean it's not a good idea ultimately, and that if implemented ultimately, it would not solve the problem. And again, I feel like there is spectrum becoming available as more and more services begin to utilize them, satellites and various other forms of more reliable communications rather than HF. So there would be room. I think it's a good idea. First time caller line, you're on the air.
+You mean just no reason at all? Well, that's as bad as- that's awful, sir. That's absolutely awful, and you're stooping to a level that you should not be stooping to. This is from Bill, who is a ham, and who I believe runs the Amateur Radio Newsline? Art, your idea of creating a new micro broadcasting band makes sense, but I doubt that it would satisfy the current crop of micro broadcasters like Stephen Dunifer, Radio Free Berkeley. This is because it would be years before there'd be an audience to hear the broadcast. And as I understand, most micro broadcasters want to attract existing audiences. I suspect they would be the most vocal in opposition. Also, the ITU International Radio Telecommunications Conference. Well. My comment would be that you might be right, and it might not satisfy them. That doesn't mean it's not a good idea ultimately, and that if implemented ultimately, it would not solve the problem. And again, I feel like there is spectrum becoming available as more and more services begin to utilize them, satellites and various other forms of more reliable communications rather than HF. So there would be room. I think it's a good idea. First-time caller line, you're on the air.
 
 [03:03:40] Caller 52 (Diana):  
 Yes, my name is Diana, and I'm from Anchorage.
@@ -4072,7 +4072,7 @@ That's a long way.
 That's true, but anyway, the subtitle of this book is "Search for the Million Megaton Menace That Threatens Life on Earth." And this guy worked for NASA on the detection and looking for these things and how to deal with them.
 
 [03:13:53] Art Bell:  
-I see. Well, listen, the threat from comets and asteroids, particularly asteroids. Asteroids are really worse. Comets are generally thought to be dirty snowballs. However, asteroids are large, dark hunks of rock, generally thought to be rocks, basically rocks made up of who knows what, but rocks, hard. And if a large asteroid hit Earth, that would be not good. That is going to be the subject of a movie coming up in February. I'm sure you've seen the promos. First time caller line, you're on the air. Hello, hello, hello.
+I see. Well, listen, the threat from comets and asteroids, particularly asteroids. Asteroids are really worse. Comets are generally thought to be dirty snowballs. However, asteroids are large, dark hunks of rock, generally thought to be rocks, basically rocks made up of who knows what, but rocks, hard. And if a large asteroid hit Earth, that would be not good. That is going to be the subject of a movie coming up in February. I'm sure you've seen the promos. First-time caller line, you're on the air. Hello, hello, hello.
 
 [03:14:39] Caller 57:  
 Oh, I can't believe I'm on the air.
@@ -4420,7 +4420,7 @@ Listen, I'm running out of time here.
 Okay, they brought the alphabet, Dogronieries. They may be the Phoenicians. In fact, may even have been down in Egypt.
 
 [03:26:38] Art Bell:  
-All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First time caller line, you're on the air.
+All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First-time caller line, you're on the air.
 
 [03:26:48] Caller 63 (Henry):  
 Hello. Hi, this is Henry calling from Hawaii.

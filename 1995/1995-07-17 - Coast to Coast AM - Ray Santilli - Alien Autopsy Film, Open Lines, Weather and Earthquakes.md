@@ -2294,7 +2294,7 @@ I thought that on some points he beat Buchanan because Buchanan had to sit there
 
 Prayer in school. I don't think there should be a constitutional amendment that would mandate prayer in school. I don't think there ought to be mandated prayer in school. I think a moment of silence is fine, and I think the president, for all the wrong reasons, political, basically did have it correct the other day when he said, "Look, the U.S. Supreme Court has not said there may be no religion in school. It's gone too far." I mean, actually, the president was right about that. It was utterly political on his part, but he was right. So I don't think we need a constitutional amendment for that, and so forth and so on. So it is strange. I agreed with Specter more than I did Buchanan, but I'm not comfortable with Specter, and I'm sorry I can't tell you why.
 
-East of the Rockies, you're on the air. Hello. No, I guess you're not. First time caller line. We'll put you on. You're on the air. Hi.
+East of the Rockies, you're on the air. Hello. No, I guess you're not. First-time caller line. We'll put you on. You're on the air. Hi.
 
 [02:09:09] Caller 31:  
 Yes.
@@ -3093,7 +3093,7 @@ I hope you're wrong.
 Oh, I hope I am too. I definitely do because, you know, if I'm not, that means this country's headed in a sad, sad direction.
 
 [02:54:34] Art Bell:  
-Thank you, sir. First time caller line. You're on the air. Hi.
+Thank you, sir. First-time caller line. You're on the air. Hi.
 
 [02:54:39] Caller 41:  
 Good morning, Art.
@@ -3129,7 +3129,7 @@ And so yes, call them.
 Alrighty. Well, thank you very much. Art, enjoy your program.
 
 [02:55:36] Art Bell:  
-Take care, sir. By all means. Why do you suppose they want to delay the hearings? Is it so? Well, it's an obvious answer, isn't it? So they could do something with the content. You would hate to think something like that would happen, but why would C-SPAN, which exists to allow the American public to see what's going on in Congress, not broadcast live one of the items of great interest to the American public? Good question. First time caller line, you're on the air.
+Take care, sir. By all means. Why do you suppose they want to delay the hearings? Is it so? Well, it's an obvious answer, isn't it? So they could do something with the content. You would hate to think something like that would happen, but why would C-SPAN, which exists to allow the American public to see what's going on in Congress, not broadcast live one of the items of great interest to the American public? Good question. First-time caller line, you're on the air.
 
 [02:56:16] Caller 42 (Steve):  
 Yeah, all right. This is Steve, KPNW country.
@@ -3221,7 +3221,7 @@ Take care.
 [02:58:21] Art Bell:  
 Take care, thank you. Now, I hesitate to believe that only because that would mean the Secret Service lied or kept that information from all of the other inquiries that have gone before, and I find that a little difficult to believe. So, interesting.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:58:49] Caller 43 (Danny):  
 Hi, this is Danny calling from Bakersfield.
@@ -3616,7 +3616,7 @@ And if they get a whole lot of phone calls,
 That could do it.
 
 [03:23:16] Art Bell:  
-That was my point. All right, thank you very much for the call. All right, take care. We're about out of time here. East of the Rockies, only got a second. Hello. Hello there. No, huh? First time caller line. We're almost out of time. Hi. Hello there. Oh, am I? I wasn't pushing the right button. I'm sorry. Wildcard line, you're on the air. Hi.
+That was my point. All right, thank you very much for the call. All right, take care. We're about out of time here. East of the Rockies, only got a second. Hello. Hello there. No, huh? First-time caller line. We're almost out of time. Hi. Hello there. Oh, am I? I wasn't pushing the right button. I'm sorry. Wildcard line, you're on the air. Hi.
 
 [03:23:39] Caller 50 (Scott):  
 Good morning, Art.

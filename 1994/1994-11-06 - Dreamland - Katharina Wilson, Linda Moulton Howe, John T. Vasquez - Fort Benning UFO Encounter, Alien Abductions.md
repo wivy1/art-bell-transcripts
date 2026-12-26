@@ -460,7 +460,7 @@ That's- yeah, that's a tough question. I feel on one level that I do know the re
 All right, Katharina, hold that thought. We're going to go do the news. You won't hear anything. Don't let that worry you. We'll be right back to you, Katharina Wilson. We'll pick it up at that point. This is Dreamland.
 
 [00:42:04] Ross Mitchell (recording):  
-We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:42:35] Art Bell:  
 Now again, here I am. My guest is Katharina Wilson. She is author of a book called The Alien Jigsaw, just picked up by Barnes and Noble. So you'll be able to get it anywhere. And we're going to find out more about her experiences in just a moment. Back now to Katharina Wilson. Katharina,
@@ -1379,7 +1379,7 @@ Now as far as the government goes, I'm not by any means saying that it's okay fo
 All right, Katharina, hold that thought. We're at the bottom of the hour. We'll be right back. Katharina Wilson is my guest, and when I meant as a third party, Katharina, you might think about this as we come back from the break. I meant as a non-human third party. We'll be back.
 
 [01:43:46] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:44:10] Art Bell:  
 It is, and we're interviewing Katharina Wilson this evening, very very interesting guest, and this is beginning to head in a direction that is particularly fascinating. We'll get back to her in just a moment. First, a word.

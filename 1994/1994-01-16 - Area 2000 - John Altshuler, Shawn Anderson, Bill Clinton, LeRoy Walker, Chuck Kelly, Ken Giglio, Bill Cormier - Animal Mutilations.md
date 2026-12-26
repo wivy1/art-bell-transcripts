@@ -734,7 +734,7 @@ Would they be something you'd publish with your book?
 Very likely, yes.
 
 [01:14:35] Art Bell:  
-All right. Very good. Good evening on the first time caller line. You're on the air with the. Sorry about that, doctor. Wildcard line three. You're on the air with Dr. Altshuler.
+All right. Very good. Good evening on the first-time caller line. You're on the air with the. Sorry about that, doctor. Wildcard line three. You're on the air with Dr. Altshuler.
 
 [01:14:45] Caller 2:  
 Hi.
@@ -956,7 +956,7 @@ Well, I haven't personally tried it, but I will tell you that the following tale
 However, I know of one of the more recent mutilations that took place in Colorado in the Alamosa area with cattle. It was in a ranch where this particular rancher has now lost seven seven cows, which has been an expensive and devastating event for him. And the last one, there were coyotes that came within I don't know what the range I can't give the exact feet, but very close to the carcass. Maybe twenty or thirty people would not go to the carcass itself, and they had seen the coyotes, and you see him come up and then stop, and not when he closes. Why? I don't know. But that's been an observation by folks who told me about it, and I think he's really honest. I think he knows. Don't the man's been doing quite
 
 [01:28:01] Art Bell:  
-Well? Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first time caller line. You're on the air with Dr. Altshuler.
+Well? Well, that's really bizarre and deserves more investigation. No question about that. Good evening on the first-time caller line. You're on the air with Dr. Altshuler.
 
 [01:28:10] Caller 10:  
 Yes. Hi. Oh. I'll tell you. I think that the government is doing it, and the reason I say that is because I know that they have UFOs because I was stationed at Dugway Proving Ground, and there's a mountain there called B Mountain, and I used to see the UFOs go down behind B Mountain.

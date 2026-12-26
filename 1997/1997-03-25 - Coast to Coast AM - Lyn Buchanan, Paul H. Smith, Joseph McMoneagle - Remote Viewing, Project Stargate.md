@@ -1247,7 +1247,7 @@ Good night. Thank you for letting us talk.
 Right, stay right there, Lyn.
 
 [02:12:22] Art Bell:  
-Good morning. My guest is Lyn Buchanan, and now we are going to open the phone lines. If you have questions, come now. East of the Rockies, 1-800-825-5033. First time callers, area code 702-727-1222. Lyn Buchanan and you, coming up. Well, all right, here we go. This is your opportunity. My guest is Lyn Buchanan. We have had Lyn, Joe McMoneagle, and Paul Smith with us for the previous three hours. And Lyn caught a little bit of a nap. I hope enough of a nap to make it through the next hour. How are you doing out there, Lyn?
+Good morning. My guest is Lyn Buchanan, and now we are going to open the phone lines. If you have questions, come now. East of the Rockies, 1-800-825-5033. First-time callers, area code 702-727-1222. Lyn Buchanan and you, coming up. Well, all right, here we go. This is your opportunity. My guest is Lyn Buchanan. We have had Lyn, Joe McMoneagle, and Paul Smith with us for the previous three hours. And Lyn caught a little bit of a nap. I hope enough of a nap to make it through the next hour. How are you doing out there, Lyn?
 
 [02:13:06] Lyn Buchanan:  
 Oh, I have enough coffee in me to go for a week now.
@@ -1301,7 +1301,7 @@ Good enough. And under my scheduled guest section on my website, as I thought he
 Good.
 
 [02:15:21] Art Bell:  
-All right, off to the races we go. On the first time caller line, you're on the air with Lyn Buchanan. Hello.
+All right, off to the races we go. On the first-time caller line, you're on the air with Lyn Buchanan. Hello.
 
 [02:15:28] Caller 1:  
 Hello. Hi, Mr. Buchanan. Hi, Art.
@@ -2209,7 +2209,7 @@ I see. All right.
 Yeah.
 
 [03:17:49] Art Bell:  
-I understand that. Really, I do. First time caller line. You're on the air with Lyn Buchanan. Hello.
+I understand that. Really, I do. First-time caller line. You're on the air with Lyn Buchanan. Hello.
 
 [03:17:54] Caller 14 (John):  
 Yes, sir. Am I on?

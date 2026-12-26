@@ -699,7 +699,7 @@ Right, right. And what happened was, you see, that down at the Bermuda Triangle,
 Absolutely, Doctor. Hold it right there. We'll be back to you, and when we do come back, we will talk about the Philadelphia experiment and what you know about it. Gee, I wish I'd seen that machine in Long Beach before he had to tear it down. You're listening to the American CBC Radio Network. I'm Art Bell.
 
 [00:41:48] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:42:13] Art Bell:  
 All right. Once again, here I am. My guest is Doctor Fred Bell. He built a time machine down in Laguna Beach, and we've been talking to him about that. He's going to tell us a little bit about the Philadelphia experiment, and I believe he knows something about that. And then we are going to take some calls from you. Well, all right. Back now to Doctor Fred Bell, Doctor,
@@ -1092,7 +1092,7 @@ And he was either going to move through time or fry himself alive.
 Yeah, that could happen.
 
 [01:04:08] Art Bell:  
-Yeah, I know, and I considered about equal possibility either way. So let's take a few calls, see what people have to say. First time caller line, you're on the air with Doctor Fred Bell.
+Yeah, I know, and I considered about equal possibility either way. So let's take a few calls, see what people have to say. First-time caller line, you're on the air with Doctor Fred Bell.
 
 [01:04:18] Caller 1:  
 Hey, Artie, how you doing tonight?
@@ -1314,7 +1314,7 @@ All right, Doctor Fred Bell, Wildcard Line One. You're on the air.
 Yes. Am I three?
 
 [01:16:44] Art Bell:  
-First time caller line, actually. Yes. Yeah. First
+First-time caller line, actually. Yes. Yeah. First
 
 [01:16:46] Caller 6:  
 Time caller.
@@ -1467,7 +1467,7 @@ Very good.
 All right, Doctor Fred Bell. We'll be back. This is is CBC. Anybody remember?
 
 [01:23:30] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:24:04] Art Bell:  
 Don't know. You tell me. What did you think of Dr. Fred Bell? I'm not sure. An interesting individual. And you really, on the one hand, you're sort of tempted to say, "Oh, come on now." You know, you spent too much time with Timothy. But on the other, a lot of what he said made some sense. So I don't know. If you're just joining us, this bumper music kind of just a tribute to what we just did, and I'm not sure what that was. He built a time machine. He probably nearly fried himself alive. He's done a lot of other stuff, and I'm sure we'll get comments. He worked with the Moody Blues, New Timothy Doctor, not Doctor Timothy Leary, passed away recently. I don't know. Worked with the Moody Blues, and I'm going to have to do some thinking on this. But you know, I kind of like the guy. We're about to move into open lines. Let me take care of a couple of things here. God, this brings back memories. Look, as you know, Hale-Bopp is up there. As a matter of fact, yesterday morning at about 4:30 or so, I went out, and boy, I'll tell you that thing had to be 40 degrees in the sky. It was way up there, just burning away through cold space, and it is the sight to be seen. Hale-Bopp is going to be visible and increasing in brightness, possibly through the middle, if not the end, of April. So, this is something in your lifetime that I'm telling you, I'm telling you, go and see. Well, all right, we're about to go to open lines here. The lead news story is five female soldiers from the U.S. Army's Aberdeen Proving Grounds now say investigators coerced them in seeking statements that the women had been raped by higher-ranking soldiers. Oh my! The women now say it was consensual sex. Consensual sex. In other words, translated, they said, "Okay, let's rock." There was no rape, there was no force, there was no pressure under color of rank or authority. They went for it. Interesting reversal here. A proposal to outlaw nude sunbathing on some Florida beaches was nipped in the bud by lawmakers, who only have turned it down because they say it will hurt the state's tourism industry. It was a measure that would have made it illegal to go in the buff at 10 federal parks across the state. But it looks as though oh, I see why they wouldn't pass that. A especially hard hit, it says, would be the state's European market, whose travelers, as a group, are more accustomed to nude sunbathing than their U.S. counterparts. Hey, no kidding. I was in Europe last year, and Scandinavia, and I must tell you, the fashions there, for example. I know you're not going to believe this. Doesn't matter. People who were along with me on the trip know. The fashion there was on the street now, mind you, see-through dresses. Swear you, it's true. See-through dresses. So, the European ideas of morality and so forth are a little bit different than we hold here. Compared to a lot of places, despite what you may recall about the so-called sexual revolution, Americans are actually rather prudish compared to our European cousins. FBI has seized a Federal Aviation Administration radar tape that allegedly showed an object speeding toward TWA Flight 800 seconds before the plane exploded. This is the Associated Press. The tape is to be reviewed by a federal grand jury as soon as Wednesday. The FBI is and crash investigators are saying this is baloney. Though a missile remains as one of the three principal areas of investigation with regard to what took down 800, they say this is nothing more than the same internet stuff. So I don't know. You tell me. I've got a lot more here, but I think we're going to go to open lines now. And I'm going to be thoughtful for a while on what Dr. Bell had to say. On the one hand, you could dismiss it as astral goobily-goop, you know. But on the other hand, a lot of what he had to say made some sense. And I'm going to be a while thinking about what he said. What about you, east of the Rockies? You're on the air.
@@ -2167,7 +2167,7 @@ If you're listening, I love you.
 All right. Stay the hell out of my closet, believe me. That would not be a safe astral journey for you at all. Well, from the radio program that will do anything at all, we'll be back and do more of it. Open lines. Anything you want to talk about is fair game. I'm Art Bell, and this is CBC.
 
 [02:03:53] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:04:26] Art Bell:  
 All right, onward west of the Rockies. You're on the air.
@@ -2530,7 +2530,7 @@ I do too.
 That's an interesting animal. All right. Well, it's nice talking to you.
 
 [02:16:30] Art Bell:  
-Good talking to you. Thank you very much. I would be a bird, I do believe. I'm going to prove something to you. And what I told told that caller, there are a lot of truckers' networks out there right now, so-called truckers' networks, and they somehow think they cater to truckers. You know, they play some country and western music, and I guess they talk about traffic jams. I don't know what the truckers' networks do, frankly. But for a long time, I've known that we have gazillions of truckers listening. So I'm going to ask why I do this. I don't know, but I want to prove a point. So for the next 30 minutes, I want everybody out there to hang up, stop calling on all lines. Stop calling. That means on the first time caller line, the wild card line, the international line, the east of the Rockies line, the west of the Rockies line, hang up.
+Good talking to you. Thank you very much. I would be a bird, I do believe. I'm going to prove something to you. And what I told told that caller, there are a lot of truckers' networks out there right now, so-called truckers' networks, and they somehow think they cater to truckers. You know, they play some country and western music, and I guess they talk about traffic jams. I don't know what the truckers' networks do, frankly. But for a long time, I've known that we have gazillions of truckers listening. So I'm going to ask why I do this. I don't know, but I want to prove a point. So for the next 30 minutes, I want everybody out there to hang up, stop calling on all lines. Stop calling. That means on the first-time caller line, the wild card line, the international line, the east of the Rockies line, the west of the Rockies line, hang up.
 
 [02:17:30] Art Bell:  
 Okay, and I want to open all my lines for truckers only, for truckers. I want to prove a point. You should see I get hundreds, thousands of letters and email from truckers, and there is no question about it. And what I would like is the view of truckers. In other words, do you guys sit out there and listen to the truckers network because you're a trucker, or do you listen to this program because of the subject material?
@@ -2629,7 +2629,7 @@ Right. I'm trying to prove a point, and you're really helping me. I appreciate i
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. Truckers only 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:23:52] Art Bell:  
-It is. You know I hear a lot of these trucker shows begging for calls. Well, I'm going to prove a point to you right now. Truckers only for the next half hour. All telephone numbers. Everybody else, hang up. Truckers talk to each other. They've got CB. They've got other communication devices. They sit at truck stops. They know what they listen to. So you watch and you listen carefully because we're about to prove a point. First time caller line, you're on the air. Good morning.
+It is. You know I hear a lot of these trucker shows begging for calls. Well, I'm going to prove a point to you right now. Truckers only for the next half hour. All telephone numbers. Everybody else, hang up. Truckers talk to each other. They've got CB. They've got other communication devices. They sit at truck stops. They know what they listen to. So you watch and you listen carefully because we're about to prove a point. First-time caller line, you're on the air. Good morning.
 
 [02:24:22] Caller 20:  
 Morning.
@@ -2779,7 +2779,7 @@ Yikes! Well, truckers are not exactly stereotyped anymore, are they? In other wo
 No, you get tired of the music. It music gets to the point where you get sleepy. But I don't have that trouble listening to you.
 
 [02:29:00] Art Bell:  
-All right, my friend. Thank you very, very much, and I appreciate the support. First time caller line, you're on the air. Good morning.
+All right, my friend. Thank you very, very much, and I appreciate the support. First-time caller line, you're on the air. Good morning.
 
 [02:29:07] Caller 24:  
 Good morning.
@@ -2953,7 +2953,7 @@ Okay. Well, what about you? Obviously, you're listening to this program now. But
 I've been on here for two years, and I've only listened to it once. I don't really care for it at all. I don't like the music or anything. Only complaint that I have about your show is when I'm going down the road, I usually have to go through two or three stations to keep keep listening to your show. I love your show.
 
 [02:32:42] Art Bell:  
-I thank you. Thank you very much. I'm just simply trying to prove a point. Thank you very much for making the call. First time caller line, you're on the air. Hi.
+I thank you. Thank you very much. I'm just simply trying to prove a point. Thank you very much for making the call. First-time caller line, you're on the air. Hi.
 
 [02:32:51] Caller 28 (John):  
 Hi. This is John from Highland, California.
@@ -3103,7 +3103,7 @@ So you listen when you're on the road?
 Yes. Yeah, I drive a snowcat out to the wilderness and then hop in that and do my thing. I was actually out there when you played your Yeti yell, and you're right. You don't want to be in the middle of nowhere.
 
 [02:35:38] Art Bell:  
-No, you don't. Thank you. First time caller line, you're on the air. Hi.
+No, you don't. Thank you. First-time caller line, you're on the air. Hi.
 
 [02:35:43] Caller 32 (Wade):  
 Hey, Art. This Wade down here in Turnful, Florida.
@@ -3121,7 +3121,7 @@ Hi, Joe.
 Just want to say that the reason that I listen to the show is because there's no-it's an uppity show. Nobody wants to listen to this crap and this politics about everybody, you know, sad things and people putting everybody down. I like to listen to people that are talking about positive things, like Gil Gross and you and Bruce Williams and things that make you happy. And the show keeps me interesting. And for all the other truck drivers, I do like to say that.
 
 [02:36:27] Art Bell:  
-All right, we'll get back to more truckers in a moment. We're going to do that through the top of the hour. All right, I'm just trying to prove a point, and I think I'm doing it very well. Let me continue through the top of the hour. First time caller line, you're on the air. Hello.
+All right, we'll get back to more truckers in a moment. We're going to do that through the top of the hour. All right, I'm just trying to prove a point, and I think I'm doing it very well. Let me continue through the top of the hour. First-time caller line, you're on the air. Hello.
 
 [02:36:49] Caller 34 (Nick):  
 Oh, Art.
@@ -3223,7 +3223,7 @@ I understand. It's not easy to get.
 Yeah. Just wanted to say too that the trucker networks are always so boring. It's you know road conditions and trucker stuff. You know like motors and transmissions. Who cares? You know I just want to drive my truck and listen to you. You know, I can keep my mind going.
 
 [02:39:48] Art Bell:  
-All right, my friend, I I appreciate the support. Thank you very much. First time caller line, you're on the air.
+All right, my friend, I I appreciate the support. Thank you very much. First-time caller line, you're on the air.
 
 [02:39:54] Caller 38 (John):  
 Hi. Hey, Art.
@@ -3364,7 +3364,7 @@ If they would put these millions of dollars towards lobby groups, you know, in C
 You are exactly right, my friend. Thank you. But of course, temporarily, you know, they get very attracted by the money, and they think that that's what the truckers are listening to because they call it a truckers' network. They think that's what truckers are listening to. Well, I could have taken a million more, but I thought I'd give you 30 minutes of an example of what the truckers are listening to. So, guys and gals, thank you. And if you listen to a station, take a minute, call them up, and let them know what you really
 
 [02:44:16] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:44:42] Art Bell:  
 All right, we're open for anything. Open lines once again. Thank you, everybody. Just wanted to prove a point. That's all. I've been hearing about this for years. You know, truckers networks. Like you start a trucker's network, and automatically the truckers come. Sort of like in Field of Dreams, build it and they will come. It's not that way, you know. Truckers are no different than anybody else, and they like interesting talk radio the same as anybody else does. All right, there are a lot of things on my website right now that you really, really, really need to see. For one thing, we've got a cat page, some of the cutest cat photographs you've ever seen in your life. You know, I like cats. We've got more Hale-Bopp photos, and we're posting them as they come in. Feel free to send one. We have got an artist conception of the aurora, and we have what we believe are the precursors to the aurora, the X aircraft. Very, very, very interesting photographs of experimental aircraft that probably are what became the Aurora. Take a look, decide for yourself. We've got the Darwin page now. Those who contribute to humanity's gene pool purity by eliminating themselves in spectacular and sometimes very humorous ways. We have an aura taken with Kirlian photography. And I want a guest on that subject. Please give me a guest on that subject. We have in Kansas there is a Virgin Mary crying tears of blood. That's on the web page. We've got meteor impact images. We've got recording recordings of harp. All of that is up on the website right now at `www.artbell.com`. That's `www.artbell.com`, and I notice that Keith has just put up there, right under my photograph, "We are the Truckers Network." Thank you, Keith. Now, look, if you don't have a computer, and I know a lot of you don't, we've got a newsletter, and we publish all of these photographs in our newsletter because we know you all don't have a computer. So the newsletter is called Art Bell After Dark. What does it have? It has all the photographs we put on the website and more. It has articles on guests that we interview that go into detail that you don't hear on the air. In other words, they ask additional questions. So how do you get the newsletter? Well, you call 1-800-917-4278 right now if you want to 1-800-917-4278. Art Bell After Dark. West of the Rockies. You're on the air. Hello.
@@ -3550,7 +3550,7 @@ Well, I was simply trying to prove a point that these truckers' networks that th
 I agree. You know, there is one old trucker's network, I guess you would say, that I was born in that city. So every now and then I catch to see what the weather's like or whatever if I'm on that side or whatever. But if I'm going down the road and everything and I want to listen to something besides the clock box, I turn that sucker off and listen to you. If it's daytime, you know, I listen to some doctor shows or whatever, but I'm not really into music that much.
 
 [02:55:32] Art Bell:  
-I hear you. I hear you. Thank you very much for the call and the support. Look, music is all right, and you know me-I love music, but it's only good for a while, and it kind of wears on you after a while. And what will really pass the hours is talk radio. So you know, after you've musicked out, and that doesn't take very long, then you're ready for something a little more stimulating that keeps your mind going instead of just going thump thump thump. First time caller line, you're on the air. Hi.
+I hear you. I hear you. Thank you very much for the call and the support. Look, music is all right, and you know me-I love music, but it's only good for a while, and it kind of wears on you after a while. And what will really pass the hours is talk radio. So you know, after you've musicked out, and that doesn't take very long, then you're ready for something a little more stimulating that keeps your mind going instead of just going thump thump thump. First-time caller line, you're on the air. Hi.
 
 [02:56:05] Caller 46 (Kim):  
 Hey, Art.
@@ -4012,7 +4012,7 @@ Good eye, good eye. All right, take care. And
 And good eye, Ramona, as well. And you guys keep up the good work.
 
 [03:10:44] Art Bell:  
-Appreciate it. Take care. Very nice. First time caller line. You're on the air. Good morning.
+Appreciate it. Take care. Very nice. First-time caller line. You're on the air. Good morning.
 
 [03:10:50] Caller 53 (Mike):  
 How you doing, Art? This is Mike in Billings, Montana, listening to you on 910 KBLG.
@@ -4045,7 +4045,7 @@ Take care. Six thirty, Western Rockies. You're on the air. Hi.
 Hi. I just I just wondered if you ever realized that, or has anybody ever realized that all the predictions, all these people make, the scientists and everything, the poll, the polls shifting, all that. Yep. It's being generated through the media and it's like building in everybody's head and it's reality is being created right before everybody's eyes and it's the blind truth that nobody knows.
 
 [03:11:54] Art Bell:  
-You know what? I've wondered about the same thing myself, sir. In other words, are we, in effect, creating our own reality? Are we creating it? Are we observing it? Or are we, in effect, creating it? That is a topic unto itself, and we'll spend a lot of time on that one night. I'm not sure myself. I don't have all those answers. First time caller line, you're on the air, huh?
+You know what? I've wondered about the same thing myself, sir. In other words, are we, in effect, creating our own reality? Are we creating it? Are we observing it? Or are we, in effect, creating it? That is a topic unto itself, and we'll spend a lot of time on that one night. I'm not sure myself. I don't have all those answers. First-time caller line, you're on the air, huh?
 
 [03:12:25] Caller 55:  
 Hey, Art, this is a trucker calling you. How you doing?
@@ -4476,7 +4476,7 @@ Yes, sir.
 I just want to compliment you on that rerun show, John Zajac. On Sunday, yes. He was right on with a lot of stuff, but I think a real interesting show would be on insects because insects will be here when we all die, and they'll be here long after the world has come to an end. They tell us when.
 
 [03:24:42] Art Bell:  
-Well, you know something. Just thinking, just thinking about that is a good reason to step on a couple today. First time caller line, you're on the air. Hello.
+Well, you know something. Just thinking, just thinking about that is a good reason to step on a couple today. First-time caller line, you're on the air. Hello.
 
 [03:24:50] Caller 62:  
 Hey, Art, how you doing?

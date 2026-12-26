@@ -290,7 +290,7 @@ Okay.
 Hang tight. My guest is James Collier. His book is Votescam. Votescam: The Stealing of America. We're going to let it unwind before your ears. So stay right where you are. This is CBC.
 
 [00:20:29] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:53] Art Bell:  
 About 30 minutes on the west coast from Independence Day, are we? Does your vote count? Votescam is the book. James M. Collier is my guest. Back now to James Collier. James, all righty. So here you are with two guys: one a cop saying, "Yep, forgery." The other, a handwriting expert, saying, "No, it's the real thing." You're looking at his books in his home. What happens?
@@ -928,7 +928,7 @@ We have a lawsuit out right now. That's going to one of the candidates, Pat McMi
 All right, very good, James. Hold on, we'll be back to you in a moment. We're at the bottom of the hour. We're talking with James Collier. Why can't I get that right? James Collier, who authored Votescam along with Kenneth Collier, and we'll be back in a moment. This is CBC.
 
 [01:01:05] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:29] Art Bell:  
 James Collier is my guest. He wrote "Votescam" along with Kenneth Collar. Collier, back now to James Collier, who wrote "Votescam." James, I I want to hit you with this. Most Americans are good Americans. The majority of Americans are good Americans. My mom worked for the League of Women Voters. I remember when I was young, and I find it very hard to believe that you would get a group like the League of Women Voters or whoever might be counting the votes to sit there and participate in this massive fraud.
@@ -949,7 +949,7 @@ All right.
 I mean, I've seen I've seen fire lifeguards lifeguards who had elections, and one of the you know there were two factions, and one faction actually had control of the ballot box and debated in front of me whether they should rig the election?
 
 [01:03:01] Art Bell:  
-All right, first time caller line. You're on the air with James Collier. Hi, where are you, please?
+All right, first-time caller line. You're on the air with James Collier. Hi, where are you, please?
 
 [01:03:05] Caller 2:  
 I'm in Las Vegas.
@@ -1300,7 +1300,7 @@ Right. Yeah, me too. Thank you.
 Victoria House Press in New York City.
 
 [01:14:47] Art Bell:  
-All right. First time caller line. You're on the air with James Collier. Hi.
+All right. First-time caller line. You're on the air with James Collier. Hi.
 
 [01:14:51] Caller 8:  
 Hi. You have an interesting program tonight.
@@ -1735,7 +1735,7 @@ All right, so it was just rigged to go. And it was
 Mainly Rush Limbaugh hyping
 
 [01:26:03] Art Bell:  
-Them. huh. All right, first time caller line. You're on the air with James Collier. Hello.
+Them. huh. All right, first-time caller line. You're on the air with James Collier. Hello.
 
 [01:26:08] Caller 12:  
 Hi, Art. Hi. Enjoy your show.
@@ -2113,7 +2113,7 @@ Lorain, Ohio.
 All right. When we come back, James, I'm going to ask you about the Russian elections, the ones that just concluded with Boris Yeltsin having angina pains and yet clearly winning. I think it was about 55, something like that. So that, when we come back, James Collier, the author of Votescam. When we return, I'm Art Bell.
 
 [01:40:49] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell,
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell,
 
 [01:41:14] Art Bell:  
 The author of Votescam, James Collier, is my guest for the remainder of the half hour. Next time you go to vote, you'll probably remember this program. Back now to James Collier. James, you're back on the air again.
@@ -2174,7 +2174,7 @@ No, no, not asking you what
 Is. I would say 90%.
 
 [01:44:57] Art Bell:  
-90%. All right. First time caller line. You're on the air with James Collier. Hello.
+90%. All right. First-time caller line. You're on the air with James Collier. Hello.
 
 [01:45:01] Caller 17:  
 Yes, there was another news magazine article that if someone doesn't want to invest the $10 up front in the book, which I have read and I think is excellent, there's an article in Science News, October 30, 1993. The title is "Making Votes Count: How to Steal an Election the Modern Way."
@@ -2745,7 +2745,7 @@ Yeah,
 Yeah, when I grew up. All right, look, we've got to cut it off there. Thank you very much. You're listening to the CBC Radio Network. We'll be right back.
 
 [02:18:12] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:18:37] Art Bell:  
 Bet we're catching a lot of you out on the road, huh? There's more Americans on the road right now than nearly any other day of the year, everybody's traveling except me. I'm right here, and by the way, we're going to be here live tomorrow night, the next night, and so forth. So, just wanted you to know through the holiday live talk radio, not regurgitated repetitive repeats will continue right here. East of the Rockies, you're on the air. Hi.
@@ -3573,7 +3573,7 @@ I see.
 It has to be a reason for that. Where does it come from?
 
 [02:49:43] Art Bell:  
-I I don't I don't know, ma'am. I don't know. I've got to run. Thank you very much for the call. And that's the first time I've heard volcanic. That was awful. Where did she get that? Where Where did these people get these things? First time caller line. You're on the air. Hello.
+I I don't I don't know, ma'am. I don't know. I've got to run. Thank you very much for the call. And that's the first time I've heard volcanic. That was awful. Where did she get that? Where Where did these people get these things? First-time caller line. You're on the air. Hello.
 
 [02:50:01] Caller 37 (Bill):  
 Good evening, Mr. Bell. This is Bill from Portland.
@@ -3779,7 +3779,7 @@ You know what I've got? A very good old friend of mine who used to call the prog
 Morning, everybody. This is my mental get it back together song.
 
 [02:58:30] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:58:54] Art Bell:  
 You're not going to believe this one. I've got a fax from Bugs. Man, it's been a long time, dear Art. Remote view two dead Bigfoots. He says feet. I'm not sure which is right. Code word Bugs, and I recognize the handwriting. This indeed is from Bugs. Oh Bugs, where have you been? Wonder if he's about ready to resurface.
@@ -3880,7 +3880,7 @@ And what happened so long ago on this day?
 Oh, perhaps it was the independence of the country.
 
 [03:02:53] Art Bell:  
-That day, yes, indeed. All right, thank you very much. Wildcard line, you're on the air. Hi. Hello. Well, first time caller line. You're on the air. Good morning.
+That day, yes, indeed. All right, thank you very much. Wildcard line, you're on the air. Hi. Hello. Well, first-time caller line. You're on the air. Good morning.
 
 [03:03:04] Caller 42 (George):  
 Good morning, Art. This is George in the San Francisco Bay Area.
@@ -4369,7 +4369,7 @@ No.
 No,
 
 [03:16:09] Art Bell:  
-Don't. That's a racket. Anybody who sends a quarter will be given that. That's terrible, sir. You lay out this story and then you try to solicit a quarter for a photograph of this little waif of a cat and your daughter. It's disgusting. It's absolutely disgusting. You're going to do that on national radio? Man, now I've heard it all. First time caller line, you're on the air.
+Don't. That's a racket. Anybody who sends a quarter will be given that. That's terrible, sir. You lay out this story and then you try to solicit a quarter for a photograph of this little waif of a cat and your daughter. It's disgusting. It's absolutely disgusting. You're going to do that on national radio? Man, now I've heard it all. First-time caller line, you're on the air.
 
 [03:16:32] Caller 48 (Mike):  
 Hey, Art.

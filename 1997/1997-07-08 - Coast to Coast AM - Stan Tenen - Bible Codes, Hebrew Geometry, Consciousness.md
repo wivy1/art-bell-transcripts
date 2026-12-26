@@ -965,7 +965,7 @@ The material being presented this morning is something that you apparently eithe
 I'm here.
 
 [02:06:36] Art Bell:  
-All right, anything can happen once we open the phone line. So let's see what the audience has to say. All right, first time caller line, you're on the air with Stan Tenen. Good morning.
+All right, anything can happen once we open the phone line. So let's see what the audience has to say. All right, first-time caller line, you're on the air with Stan Tenen. Good morning.
 
 [02:06:46] Caller 1:  
 Good morning, Art and Stan. How are you?
@@ -1181,7 +1181,7 @@ Yeah.
 I think that we are the agent, assuming that I'm an Orthodox Jew, so I can say assuming there is a God, but I don't think you have to believe that. I'm saying assuming there's a God, that we are the agents by which God works. That if God made the pyramids, He used us to do it, because I don't see any need for a miracle there. We didn't get into the physics that explains some of these legends about meditation and initiation, but in fact there are rational explanations for the alleged properties of the pyramid that are much more spiritually sound than simply jumping to a miracle. That's part of the problem with the Bible codes: jumping to this prophetic level and jumping over the empowering level of real understanding.
 
 [02:31:34] Art Bell:  
-All right, first time caller line. You're on the air with Stan Tenen.
+All right, first-time caller line. You're on the air with Stan Tenen.
 
 [02:31:40] Caller 5 (Rebecca):  
 Yes, you want me now?
@@ -1295,7 +1295,7 @@ Yeah,
 I would say, Jeff, that maybe you want to go to some local college and take it to some math professor and have them look over what you did, and maybe they can give you some clues as to whether it's a meaningful thing to do and what it might mean.
 
 [02:38:17] Art Bell:  
-All right, first time caller line, you're on the air with Stan Tenen. Good morning.
+All right, first-time caller line, you're on the air with Stan Tenen. Good morning.
 
 [02:38:21] Caller 7 (John):  
 Good morning. Good morning. My name is John from Columbus, Ohio.
@@ -1436,7 +1436,7 @@ Yes, I have it.
 There's a show on there I wanted to recommend to you. That's a really wild cartoon show called Kablam! But they have like five different cartoon features that are on there on every one. And there's one that's called Prometheus and Bob. That is a it's an a gray alien who this is done in claymation who is trying to teach a Neanderthal man different things, and the titles of the episodes are done like in crop circles. It's really interesting. It's on Friday and Saturday evenings, and you got to check it out. It's pretty entertaining.
 
 [02:48:33] Art Bell:  
-All right, if I get a chance, I certainly will. Thank you very much for the call. I had heard that might be the new AudioNet building in Dallas. That may or may not be true, but it is intriguing. A first time caller line, you're on the air. Hi.
+All right, if I get a chance, I certainly will. Thank you very much for the call. I had heard that might be the new AudioNet building in Dallas. That may or may not be true, but it is intriguing. A first-time caller line, you're on the air. Hi.
 
 [02:48:52] Caller 9 (Dwight):  
 Hi, Art. This is Dwight in Anaheim.
@@ -1811,7 +1811,7 @@ Yeah, yeah, it is.
 Second thing is real quick. I mentioned this before, but if you consider in history the amount of damage that has been done by people suppressing information versus people making information too widely available, I think you'll find that most of the tyrannies of humankind have been involved in the suppression of information. A lot of true. The more you open that up, the safer in the long run. Counting the bumps of people losing their paradigms and precious pet theories and all the rest of it is going to be err on the side of what you're doing right now, which is spreading the information out.
 
 [03:11:26] Art Bell:  
-I appreciate the call, sir. Thank you. And I do. That is what this program is all about. But I'm also pretty pragmatic. And again, referring back to the situation with Mars, I'm sorry, but I just can't go along with what Richard says. He knows that, so I told him when he was on the program. I am in disagreement. We are on Mars, and we're not faking it. We're really there. We've really done it. It could have occurred as Richard had suggested, but it didn't. We landed on Mars on the fourth. I am convinced, and I'm afraid that puts me at odds with Richard, who is holding on. It seems to me desperately to the conclusion that it's all faked. East of the Rockies, you're—whoops—would have been on the air. First time caller line, you're on the air. Good morning.
+I appreciate the call, sir. Thank you. And I do. That is what this program is all about. But I'm also pretty pragmatic. And again, referring back to the situation with Mars, I'm sorry, but I just can't go along with what Richard says. He knows that, so I told him when he was on the program. I am in disagreement. We are on Mars, and we're not faking it. We're really there. We've really done it. It could have occurred as Richard had suggested, but it didn't. We landed on Mars on the fourth. I am convinced, and I'm afraid that puts me at odds with Richard, who is holding on. It seems to me desperately to the conclusion that it's all faked. East of the Rockies, you're—whoops—would have been on the air. First-time caller line, you're on the air. Good morning.
 
 [03:12:39] Caller 16 (Randy):  
 Good morning, Art. This is Randy from Mountlake Terrace, Washington.

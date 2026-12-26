@@ -1556,7 +1556,7 @@ Are
 Happy to come here,
 
 [03:12:19] Art Bell:  
-Doctor. We've got to take a couple of calls. All right, go ahead. I've got people waiting, so let's do it. First time caller line, you're on the air with Professor Brown. Hello.
+Doctor. We've got to take a couple of calls. All right, go ahead. I've got people waiting, so let's do it. First-time caller line, you're on the air with Professor Brown. Hello.
 
 [03:12:28] Caller 1:  
 Good morning, Art. You absolutely outdone yourself this time. This is incredible, Doctor Brown. Good morning to you.
@@ -1684,7 +1684,7 @@ I mean, really touching base and intensity here.
 I have no, you know, one of the good things about being a professor is you have the authority to say you don't know, and to be quite honest, I don't know. We haven't had any experiences of seeing anything like that. That doesn't mean something like that doesn't occur. I know some people in the military, in the official military remote viewing project, have stated to me on occasion that they think such things go on. And some of the, I don't know, but I don't know anything about it.
 
 [03:18:28] Art Bell:  
-Okay, good enough. Let's continue. We only have a very few moments, and I've kind of ignored the phones. First time caller line, you're on the air with Dr. Brown. Hello. Oh, wait a minute. Now let's try it. Hello there.
+Okay, good enough. Let's continue. We only have a very few moments, and I've kind of ignored the phones. First-time caller line, you're on the air with Dr. Brown. Hello. Oh, wait a minute. Now let's try it. Hello there.
 
 [03:18:43] Caller 5:  
 Good morning.

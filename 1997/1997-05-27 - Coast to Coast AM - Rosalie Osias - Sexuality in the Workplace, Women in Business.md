@@ -334,7 +334,7 @@ Absolutely!
 Don't worry about me.
 
 [00:54:05] Art Bell:  
-All right. First time caller. You're on the air with Rosalie Osias. Hello.
+All right. First-time caller. You're on the air with Rosalie Osias. Hello.
 
 [00:54:11] Caller 1 (Chris):  
 Good morning, Art. This is Chris from Nashville.
@@ -631,7 +631,7 @@ All right, sir.
 I'm sorry.
 
 [01:16:34] Art Bell:  
-All right, sir. Thank you very much for the call. I'm going to change that right now. I'll tell you what I want, Keith. If you're out there listening, I just sent you a second scan. Now that's pretty good. I'm a guy who can actually scan photographs, and talk on the radio at the same time, and do an interview and take calls, and maybe even chew gum. I haven't tried that yet. So we've got a second scan on the way up to the web right now, Keith. You'll find that in your email right now. Now I'm going to take a quick break, and what I want to do, Rosalie, stay right there. Is all the guys who are calling right now, hang up. Hang up. We'll get back to you. Don't worry, guys. We'll get back to you. Women only. Women only for the next few minutes. Let's see what we get. Are you listening now? So, if you're a guy out there calling, hang up. Let the ladies get through. Let's see what they've got to say because she's exactly right. I don't think we've had one woman yet, so here they come. First time caller line. You're on the air with Rosalie Osias. Hi.
+All right, sir. Thank you very much for the call. I'm going to change that right now. I'll tell you what I want, Keith. If you're out there listening, I just sent you a second scan. Now that's pretty good. I'm a guy who can actually scan photographs, and talk on the radio at the same time, and do an interview and take calls, and maybe even chew gum. I haven't tried that yet. So we've got a second scan on the way up to the web right now, Keith. You'll find that in your email right now. Now I'm going to take a quick break, and what I want to do, Rosalie, stay right there. Is all the guys who are calling right now, hang up. Hang up. We'll get back to you. Don't worry, guys. We'll get back to you. Women only. Women only for the next few minutes. Let's see what we get. Are you listening now? So, if you're a guy out there calling, hang up. Let the ladies get through. Let's see what they've got to say because she's exactly right. I don't think we've had one woman yet, so here they come. First-time caller line. You're on the air with Rosalie Osias. Hi.
 
 [01:17:45] Caller 5:  
 Well, hi.
@@ -979,7 +979,7 @@ And that helped in your career.
 Absolutely. And the only problem I ever had was really with a woman. And Rosalie was right. Women are very difficult to work with. I love your people.
 
 [01:36:49] Art Bell:  
-Well, you know, I thank you, ma'am. I think I have a very enlightened audience. I'm beginning to believe. However, the last word has not been said. First time caller line. You're on the air with Rosalie Osias. Hi.
+Well, you know, I thank you, ma'am. I think I have a very enlightened audience. I'm beginning to believe. However, the last word has not been said. First-time caller line. You're on the air with Rosalie Osias. Hi.
 
 [01:37:01] Caller 9 (Donna):  
 Hi. First of all, I am a woman.
@@ -2287,7 +2287,7 @@ All right. Well, that says it very well. I mean, that he really is exactly right
 Absolutely. I mean, what's more powerful and overwhelming than a sexy, smart woman? Nothing.
 
 [02:46:20] Art Bell:  
-I have no argument for that. First time caller line. You're on the air with Rosalie Osias. Hi.
+I have no argument for that. First-time caller line. You're on the air with Rosalie Osias. Hi.
 
 [02:46:26] Caller 21:  
 Hi. I actually happen to disagree with the last caller, but I have a question for Rosalie.

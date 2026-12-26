@@ -494,7 +494,7 @@ All right, caller.
 Okay, thank you.
 
 [00:56:36] Art Bell:  
-Thank you very much for the call. And let's go to our first time caller line. You're on the air with Reverend Jentzsch. Hello, where are you calling from, please?
+Thank you very much for the call. And let's go to our first-time caller line. You're on the air with Reverend Jentzsch. Hello, where are you calling from, please?
 
 [00:56:45] Caller 2:  
 Yeah. KNZR.
@@ -575,7 +575,7 @@ You can read a book and you can make up your own mind as to whether or not it's 
 All right, Reverend Jentzsch, hold on. We're at the bottom of the hour. We'll be right back to you.
 
 [01:04:54] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:05:21] Art Bell:  
 My guest is the President of the Church of Scientology, Heber Jentzsch. He's in the Los Angeles area, and he's up for your questions. So, if you have one, pick up a telephone and join us. Reverend, are you there?
@@ -836,7 +836,7 @@ And I think that, I mean, this is insane. I think that it's time for some morali
 And Mr. Hubbard wrote, by the way, a non-religious moral code which has basic principles of morals. And by the way, that's had millions of copies of that around the world, translated in a lot of different languages. It's really become, I think, one of the most popular works of his writings.
 
 [01:19:32] Art Bell:  
-All right, Reverend, let's keep moving. Not a lot of time, but a lot of calls on the toll free line. You're on the air with Reverend Jentzsch. Where are you calling from, please? Hello there. Going once, going twice, three times gone. And on the first time caller line, you're on the air. Hello.
+All right, Reverend, let's keep moving. Not a lot of time, but a lot of calls on the toll free line. You're on the air with Reverend Jentzsch. Where are you calling from, please? Hello there. Going once, going twice, three times gone. And on the first-time caller line, you're on the air. Hello.
 
 [01:19:49] Caller 12 (Ken):  
 Ah, yeah, that's Ken calling from San Diego.
@@ -1360,7 +1360,7 @@ Well, I'm glad you made it. Thank you.
 Thank you.
 
 [02:00:59] Art Bell:  
-Take care. From San Jose. Back to the lines now. On the first time caller line, you're on the air.
+Take care. From San Jose. Back to the lines now. On the first-time caller line, you're on the air.
 
 [02:01:05] Caller 21 (Vito):  
 Hey, Art. Good morning. This is Vito in Alaska.
@@ -1603,7 +1603,7 @@ That's what I think, and it's just it's the spontaneous nature of not knowing wh
 Anyway, that's our brand of talk radio. It's called Coast to Coast AM on the CBC Radio Network, and it's growing like crazy. So we must be doing something right. I'm Art Bell. We'll be right back.
 
 [02:08:19] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:08:46] Art Bell:  
 It is all night long. Ah, come on, Larry, stay up late. I thought some of you might enjoy hearing this, so let me read you this very quickly.
@@ -2010,7 +2010,7 @@ Christian attorneys alarmed by the proposal feel the EEOC is unnecessarily broad
 It means that if you talk to somebody about religion at work, you could be dubbed a religious harasser, and you could actually get in trouble. So they're taking comment on that right now. If you have any, this would be one good place to make it. We'll be back.
 
 [02:28:07] Ross Mitchell (recording):  
-To talk with Art Bell, first time callers dial 702-727-1222, 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
+To talk with Art Bell, first-time callers dial 702-727-1222, 702-727-1222. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:28:42] Art Bell:  
 Absolutely, it is. Hi, everybody. Welcome to the best talk radio in the nighttime, growing all across America, leaps and bounds. Glad it is. Not surprised that it is. It ought to, and this is the way talk radio ought to be. Just open. You never know what's coming next. Like this line, on the wild card line. You're on the air. Hello.

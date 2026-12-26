@@ -674,7 +674,7 @@ It would make a lot of things easier.
 Definitely.
 
 [00:58:10] Art Bell:  
-All right, first time caller line, you're on the air with Tito Armstrong in Princeton. Hi.
+All right, first-time caller line, you're on the air with Tito Armstrong in Princeton. Hi.
 
 [00:58:14] Caller 4:  
 Hi. Yeah, you're talking about the chupacabra?
@@ -1337,7 +1337,7 @@ What is it?
 It's the ghost of Richard Nixon.
 
 [01:37:35] Art Bell:  
-Richard Nixon. You know, you joke. People are joking, but this animal, this creature, this thing, is real. Moreover, it's here. First time caller line, you're on the air. Hello.
+Richard Nixon. You know, you joke. People are joking, but this animal, this creature, this thing, is real. Moreover, it's here. First-time caller line, you're on the air. Hello.
 
 [01:37:55] Caller 16:  
 Hi.
@@ -1586,7 +1586,7 @@ All right, you got in your plug.
 Okay, bye.
 
 [01:48:40] Art Bell:  
-Thanks, bye. Ray's a good guy, actually. Ray is every inch the liberal on in San Francisco, and I've listened to Ray for years. It's the only radio I ever kicked. Once I kicked a radio listening to Ray, it was a horrible thing to do. I regret it to this day. He's something else. Anyway, by request, here it comes. Get any cats you have off your lap. I hereby warn you. Get them off your lap, or they're going to do a peel out on your lap that you're not going to like one bit. Because here comes the. This is so good, so good. I even my cats, who have heard it now a million times, react the same way every time they hear it. They go absolutely nuts. I am convinced the following is a real true sound of a cat getting its tail stepped on. And you just you've got to see the expression on your cat. Dogs like it. Dogs like it. They seem to enjoy it when the sound. You know, it's obviously a cat in great distress. I really suspect a tail being crunched or something. I don't know. I don't know how they got it, but I bet that's how they got it. Anyway, check this out. Turn the volume up and watch your cat's face. Here it comes. Absolutely guaranteed. First time caller line. You're on the air.
+Thanks, bye. Ray's a good guy, actually. Ray is every inch the liberal on in San Francisco, and I've listened to Ray for years. It's the only radio I ever kicked. Once I kicked a radio listening to Ray, it was a horrible thing to do. I regret it to this day. He's something else. Anyway, by request, here it comes. Get any cats you have off your lap. I hereby warn you. Get them off your lap, or they're going to do a peel out on your lap that you're not going to like one bit. Because here comes the. This is so good, so good. I even my cats, who have heard it now a million times, react the same way every time they hear it. They go absolutely nuts. I am convinced the following is a real true sound of a cat getting its tail stepped on. And you just you've got to see the expression on your cat. Dogs like it. Dogs like it. They seem to enjoy it when the sound. You know, it's obviously a cat in great distress. I really suspect a tail being crunched or something. I don't know. I don't know how they got it, but I bet that's how they got it. Anyway, check this out. Turn the volume up and watch your cat's face. Here it comes. Absolutely guaranteed. First-time caller line. You're on the air.
 
 [01:50:11] Caller 20:  
 Hello, Mr. Bell.
@@ -2111,7 +2111,7 @@ Thank you.
 Take care. Damn. You know, I don't know what to say to that. Except, I guess I've been expecting it. You know how serious this is.
 
 [02:15:31] Art Bell:  
-Are you ready for this? Are we ready for this? Do the people who are about ready to do this understand what they're going to be doing? God help us. On my first time caller line, you're on the air. Yes, now you're on the air. Hello.
+Are you ready for this? Are we ready for this? Do the people who are about ready to do this understand what they're going to be doing? God help us. On my first-time caller line, you're on the air. Yes, now you're on the air. Hello.
 
 [02:15:57] Caller 28 (DJ):  
 Hello, calling from La Grande, Oregon. My name is DJ.

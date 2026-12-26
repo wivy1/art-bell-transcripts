@@ -215,7 +215,7 @@ Okay.
 And so stay right there. Doctor Richard Boylan is my guest. Close Extraterrestrial Encounters, his book. More in a moment.
 
 [00:20:04] Ross Mitchell:  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:35] Art Bell:  
 Now again, here I am. Good evening, everybody. I'm Art Bell. My guest is Dr. Richard Boylan.
@@ -394,7 +394,7 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell.
 This is a prerecorded, previously broadcast program.
 
 [00:42:55] Ross Mitchell:  
-1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:43:12] Art Bell:  
 It is. Sunday evening means Dreamland. My guest is Doctor Richard J. Boylan, PhD, clinical psychologist, and author of Close Extraterrestrial Encounters. And that is indeed what we're talking about. We'll get back to him in just a moment.

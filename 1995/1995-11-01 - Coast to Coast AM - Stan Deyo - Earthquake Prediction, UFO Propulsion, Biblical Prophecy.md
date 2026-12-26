@@ -1224,7 +1224,7 @@ So well, all right. Thank you very much for the call. I think it is the foreign 
 
 You know the way to foil this. The way to foil this is everybody begins to use keywords that will cause the Cray to go crackers. In other words, whatever it is, let's see FBI, bomb would be good. I'm sure bomb would kick out a conversation. See, the Cray looks through a zillions of conversations and it looks for keywords FBI, ATF, McVeigh. We could come up with a million keywords that would stop that Cray cold. And if everybody would simply insert some of these words into the middle of each conversation they have, well, here I'll show you. 
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [01:12:59] Caller 14 (Dean):  
 Art, great to get in touch with you. Dean from Maui.
@@ -1390,7 +1390,7 @@ Right.
 Okay.
 
 [01:18:37] Art Bell:  
-I know. Okay. I appreciate the call, sir. Okay, bye-bye. Thank you. First time caller line, you're on the air.
+I know. Okay. I appreciate the call, sir. Okay, bye-bye. Thank you. First-time caller line, you're on the air.
 
 [01:18:44] Caller 16 (Dominic):  
 Hey, Art. Yes, my name is Dominic. I used to drive cab in Las Vegas.

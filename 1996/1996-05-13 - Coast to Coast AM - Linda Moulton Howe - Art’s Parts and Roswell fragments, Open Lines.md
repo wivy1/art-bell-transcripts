@@ -632,7 +632,7 @@ Yes,
 That sounds like an advertisement for the new Jack Kevorkian Jado assist suicide with internment.
 
 [00:55:16] Art Bell:  
-All right, thanks. By the way, that that story about the Chevy with the Jado attached to it is now up on the internet on my web page. And by the way, the Report on the materials from Roswell. I intend replay. We had it on Dreamland Sunday, and Linda Moulton Howe gave us a detailed preliminary report on the materials, and I'm going to replay that at the top of this next hour. That I've got a second letter from the man who sent the materials. That letter is also now on my web page. There's a lot of stuff up there on my web page. If you want to go take a look, it is `www.artbell.com`. The cat scream is up there now as a wave file, and so you can do as I do and have that cat scream when you come and go from Windows if you use a computer. And I'm telling you, drive the cats in your house absolutely crackers. First time caller line, you're on the air. Hello.
+All right, thanks. By the way, that that story about the Chevy with the Jado attached to it is now up on the internet on my web page. And by the way, the Report on the materials from Roswell. I intend replay. We had it on Dreamland Sunday, and Linda Moulton Howe gave us a detailed preliminary report on the materials, and I'm going to replay that at the top of this next hour. That I've got a second letter from the man who sent the materials. That letter is also now on my web page. There's a lot of stuff up there on my web page. If you want to go take a look, it is `www.artbell.com`. The cat scream is up there now as a wave file, and so you can do as I do and have that cat scream when you come and go from Windows if you use a computer. And I'm telling you, drive the cats in your house absolutely crackers. First-time caller line, you're on the air. Hello.
 
 [00:56:28] Caller 16 (Chris):  
 Hello. Yes. Yes, I'd like to talk about the issue of the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
@@ -1436,7 +1436,7 @@ Why Why do you believe that?
 Well, that's a good question. Because of the of the like you said the Roswell incident or The other sightings, the Betty Hill incidents, where she's been taken up numerous times.
 
 [01:49:38] Art Bell:  
-Okay, well, I appreciate the call, sir, but none of that does it for me. It may surprise all of you to know that, despite my intimate involvement with all of this, I would not say I believe. I've seen something I can't explain, personally, close up, but I wouldn't say I believe. I would say I am interested. I'm fascinated. It may well be, but I don't have any absolute evidence, none. So, I am intrigued, and I will continue to pursue this topic, hoping for some smoking gun or whatever you want to call it. But in terms of, I believe, I couldn't say that. Does that surprise you? I know it will many. First time caller line, you're on the air. Hi.
+Okay, well, I appreciate the call, sir, but none of that does it for me. It may surprise all of you to know that, despite my intimate involvement with all of this, I would not say I believe. I've seen something I can't explain, personally, close up, but I wouldn't say I believe. I would say I am interested. I'm fascinated. It may well be, but I don't have any absolute evidence, none. So, I am intrigued, and I will continue to pursue this topic, hoping for some smoking gun or whatever you want to call it. But in terms of, I believe, I couldn't say that. Does that surprise you? I know it will many. First-time caller line, you're on the air. Hi.
 
 [01:50:33] Caller 32:  
 Yeah.
@@ -1936,7 +1936,7 @@ Yes.
 How come they can't like? How come they don't set a camera, you know, like a to try to catch it on camera?
 
 [02:12:45] Art Bell:  
-Well, they have tried that, and in every instance, thank you, that I've heard of, the person themselves, in their sleep or in a trance, gets up, turns the damn thing off, or it simply doesn't come on that night. But I understand. Matter of fact, they've tried video cameras as a prevention for abduction, and generally it does not work. First time caller line, you're on the air. Hi.
+Well, they have tried that, and in every instance, thank you, that I've heard of, the person themselves, in their sleep or in a trance, gets up, turns the damn thing off, or it simply doesn't come on that night. But I understand. Matter of fact, they've tried video cameras as a prevention for abduction, and generally it does not work. First-time caller line, you're on the air. Hi.
 
 [02:13:14] Caller 42:  
 Hi.
@@ -2367,7 +2367,7 @@ All right, my friend. Thank you very, very much.
 You're welcome.
 
 [02:32:00] Art Bell:  
-Take care. There, St. Petersburg. Rush quarter to three. Quarter three. Wow. So there's what 11 hours difference. 11 hours difference to St. Petersburg. Yikes. That'll be interesting. So, in other words, with an appropriate satellite hookup, and I'm not making any promises, but well, I don't want to say anything about that yet. First time caller line, you're on the air. Hello.
+Take care. There, St. Petersburg. Rush quarter to three. Quarter three. Wow. So there's what 11 hours difference. 11 hours difference to St. Petersburg. Yikes. That'll be interesting. So, in other words, with an appropriate satellite hookup, and I'm not making any promises, but well, I don't want to say anything about that yet. First-time caller line, you're on the air. Hello.
 
 [02:32:32] Caller 50:  
 Yes. Good evening, sir.

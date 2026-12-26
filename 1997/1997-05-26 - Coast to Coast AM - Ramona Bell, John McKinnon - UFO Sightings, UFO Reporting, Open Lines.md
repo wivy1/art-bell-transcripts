@@ -194,7 +194,7 @@ All right. Once again, my wife Ramona is present and accounted for.
 Here I am.
 
 [00:22:29] Art Bell:  
-And we're going to take some calls and see if anybody else out there saw anything like we just spent the last 20 minutes describing. First time caller line, you're on the air. Hi.
+And we're going to take some calls and see if anybody else out there saw anything like we just spent the last 20 minutes describing. First-time caller line, you're on the air. Hi.
 
 [00:22:40] Caller 1 (Tracy):  
 Hi, Art.
@@ -332,7 +332,7 @@ All right. Well, look, we very, very much appreciate your report. Thank you. We 
 It couldn't be a reflection, but it looked like someone shining a flashlight off a mirror.
 
 [00:28:59] Art Bell:  
-Yeah, exactly right. That bright. First time caller line, you're on the air. Good morning.
+Yeah, exactly right. That bright. First-time caller line, you're on the air. Good morning.
 
 [00:29:04] Caller 4:  
 Yeah, good morning, Art. I live in Henderson, Nevada.
@@ -443,7 +443,7 @@ You don't understand.
 We don't understand. And if I can be accepting of it, but yet be disturbed like this, I can imagine what it's going to do to people who see it and don't accept it.
 
 [00:33:47] Art Bell:  
-Actually, I experienced what I think a lot of other people experience who have seen these things. You know, you get on the phone and you start calling people, and you get absolutely nowhere fast. And I didn't want to use my name. It was kind of humorous. I didn't want to use my name, simply because of the kind of program that I do, that deals with this kind of material. So I didn't use my name. And the guy at Edwards, at the end of the conversation, said, "Do you mind if I ask your name?" And I said, "Art Bell." And he said, "Oh, I know you. I used to listen to you in Alaska." So that came out of the blue, as well as the object we saw. First time caller line. You're on the air. Hi.
+Actually, I experienced what I think a lot of other people experience who have seen these things. You know, you get on the phone and you start calling people, and you get absolutely nowhere fast. And I didn't want to use my name. It was kind of humorous. I didn't want to use my name, simply because of the kind of program that I do, that deals with this kind of material. So I didn't use my name. And the guy at Edwards, at the end of the conversation, said, "Do you mind if I ask your name?" And I said, "Art Bell." And he said, "Oh, I know you. I used to listen to you in Alaska." So that came out of the blue, as well as the object we saw. First-time caller line. You're on the air. Hi.
 
 [00:34:27] Caller 6 (Ron):  
 Art, my name is Ron, and I've got a little bit of a shocker for you. We saw about four or five of them.
@@ -1175,7 +1175,7 @@ That's all, right?
 Yeah, just a fair shot. I wasn't. I wasn't there to judge her or her beliefs, but actually, in the long run, I found her philosophy and her personality to be very humanistic and quite beautiful.
 
 [01:15:06] Art Bell:  
-Life affirming, actually. First time caller line. You're on the air with John McKinnon. Hello.
+Life affirming, actually. First-time caller line. You're on the air with John McKinnon. Hello.
 
 [01:15:11] Caller 14:  
 Good morning, Art. Art. Good morning, John.
@@ -1509,7 +1509,7 @@ Well, I saw the broadcast here, and it came through clearly, so that would indic
 Yeah. Well, I was listening to it, and it was the audio part, and it was a radio station. I was unable to get the call letters or anything, but I did manage to figure out from the way they were talking. It was like a light rock FM station. It sounded like it was coming from Las Vegas.
 
 [01:38:39] Art Bell:  
-Pretty weird. I wouldn't know what to say about that. Here it was clear, so it was a local phenomenon. Whatever it was, I watched the network feed, and as a matter of fact, I also saw the local feed on the UPN network from Las Vegas. First time caller line, you're on the air. Hi.
+Pretty weird. I wouldn't know what to say about that. Here it was clear, so it was a local phenomenon. Whatever it was, I watched the network feed, and as a matter of fact, I also saw the local feed on the UPN network from Las Vegas. First-time caller line, you're on the air. Hi.
 
 [01:39:00] Caller 22 (Bill):  
 Yes, sir. Art, this is Bill from Cleveland Heights, Ohio.
@@ -2847,7 +2847,7 @@ And passed through them?
 Yes, and I thought it was like a meteor or something. I go, no, meteors are not that color.
 
 [02:31:59] Art Bell:  
-Well, it may have passed behind them and not through them. Count yourself among the millions, just like- like me, just like my wife, millions of Americans that have seen things in the sky, for which there is no rational, nor conventional explanation. Period. They are there. That's not to say they're not ours. I cannot come to that conclusion, but I can tell you this: either way, it's a big, big story. In other words, either we have things so far advanced that you would be shocked, surprised, and we all would, in our arsenal, or they are from somewhere else, or some time else, or you know, who knows? God, who knows? All I know is that millions and millions of Americans, in fact, even a majority, have either seen or definitely believe these things exist. Eternally, I suppose we're going to have to wonder what they are. First time caller line, you're on the air. Hi.
+Well, it may have passed behind them and not through them. Count yourself among the millions, just like- like me, just like my wife, millions of Americans that have seen things in the sky, for which there is no rational, nor conventional explanation. Period. They are there. That's not to say they're not ours. I cannot come to that conclusion, but I can tell you this: either way, it's a big, big story. In other words, either we have things so far advanced that you would be shocked, surprised, and we all would, in our arsenal, or they are from somewhere else, or some time else, or you know, who knows? God, who knows? All I know is that millions and millions of Americans, in fact, even a majority, have either seen or definitely believe these things exist. Eternally, I suppose we're going to have to wonder what they are. First-time caller line, you're on the air. Hi.
 
 [02:33:18] Caller 41 (Mark):  
 Hello.
@@ -3212,7 +3212,7 @@ Ah, no, not at all.
 Okay.
 
 [02:50:46] Art Bell:  
-No, I only had to go thank you on what Stanton had to say, and he interviewed some of the eyewitnesses, and it seemed very clear and unambiguous. So that's all I can tell you right now. First time caller line, you're on the air. Hello. Hello.
+No, I only had to go thank you on what Stanton had to say, and he interviewed some of the eyewitnesses, and it seemed very clear and unambiguous. So that's all I can tell you right now. First-time caller line, you're on the air. Hello. Hello.
 
 [02:51:04] Caller 46 (Kevin):  
 Hi, how are you doing?
@@ -3424,7 +3424,7 @@ And these things were shooting out of the bottom. It was like an upside down tri
 No, I understand. I appreciate your report. That's what you want to do is try and get somebody else to verify it. I don't think I would have gone on the air tonight or the first time for that matter if my wife had not been there, you know, to back me up. I just wouldn't do it. And what I'm hoping now is that somebody got some video or a good photograph of what I saw yesterday. Believe me, I'll know it if I see it. And one last time, this is the big opportunity. Since our second printing is here, if you want a copy of my book, *The Quickening*, autograph copy that is, you should order soon, or as soon as you can get in. And if you cannot get in tonight because we're just starting all this out again, continue to try during the day, and you will eventually get through. I'm Art Bell.
 
 [03:08:01] Art Bell:  
-Listen to this from Reuters, Dateline Miami, Memorial Day, the unofficial start of summer. This year heralds for coastal residents a quote bleaker than normal Atlantic hurricane season, six months of torrential rains, deadly winds, and pounding waves. Forecasters expect more tropical storms and hurricanes than average during the '97 season, prompting Colorado State University professor and weather forecaster Bill Gray to exclaim, "This does not bode very well for the U.S. Southeast and Caribbean." Should the storm forecast for 1997 prove accurate, the three-year period would be the busiest ever, ushering in what could be decades of increased storm activity. That is from UPI, and then there's several stats in the middle of the story. Are you surprised? Not me. First time caller line. You're on the air. Hi.
+Listen to this from Reuters, Dateline Miami, Memorial Day, the unofficial start of summer. This year heralds for coastal residents a quote bleaker than normal Atlantic hurricane season, six months of torrential rains, deadly winds, and pounding waves. Forecasters expect more tropical storms and hurricanes than average during the '97 season, prompting Colorado State University professor and weather forecaster Bill Gray to exclaim, "This does not bode very well for the U.S. Southeast and Caribbean." Should the storm forecast for 1997 prove accurate, the three-year period would be the busiest ever, ushering in what could be decades of increased storm activity. That is from UPI, and then there's several stats in the middle of the story. Are you surprised? Not me. First-time caller line. You're on the air. Hi.
 
 [03:09:08] Caller 50 (Dave):  
 Yeah. Hi, Art. How are you doing?

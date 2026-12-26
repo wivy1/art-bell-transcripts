@@ -46,7 +46,7 @@ All right.
 Right now it's looking kind of unusual.
 
 [00:06:52] Art Bell:  
-First time caller line, you're on the air with Whitley Strieber and Art Bell trying to make sense out of all this. Where are you, please?
+First-time caller line, you're on the air with Whitley Strieber and Art Bell trying to make sense out of all this. Where are you, please?
 
 [00:06:58] Caller 1:  
 I'm in Redmond, Washington.

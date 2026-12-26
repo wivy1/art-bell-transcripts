@@ -1205,7 +1205,7 @@ Huh. So that is something they could try.
 They could try, but it's not what's going on.
 
 [02:44:49] Art Bell:  
-That's not the answer. First time caller line. You're on the air with Richard Hoagland. Where are you, please?
+That's not the answer. First-time caller line. You're on the air with Richard Hoagland. Where are you, please?
 
 [02:44:57] Caller 10 (Travis Taylor):  
 Yeah. This is Travis. I'm in Huntsville, Alabama. I've been investigating Art's parts for Linda Howe for about the last three months, and I've been trying to contact Richard Hoagland on his Internet for months.
@@ -1457,7 +1457,7 @@ All right. Well, it would be very hard for Richard to comment on that.
 It's a radical shift of subject, and I think we ought to reserve that for another show.
 
 [02:55:51] Art Bell:  
-I quite agree. Let's see. First time caller line. You're on the air with Richard C. Hoagland. Hi.
+I quite agree. Let's see. First-time caller line. You're on the air with Richard C. Hoagland. Hi.
 
 [02:55:58] Caller 13 (Diamond):  
 Hi. This is Diamond from Grass Valley. Richard was saying that they needed to have ordinary people get involved in this. This is something I can do. I'm an ordinary person that's been having some extremely extraordinary experiences that both of you have been very much involved in. It's really eerie. I have had no formal education other that graduation from high school. What I have been doing is for the past three years I have been putting together a project that is one of the, the first part of this project has been an anti-gravitic solar type vehicle. And I had not been aware of any of you people until just the past few months.

@@ -533,7 +533,7 @@ Okay. The face on Mars, Bryce. Will you deal with things like that?
 Yeah, I love the face on Mars. I wrote a feature film about the face on Mars called The Face 10 years ago, and Joel Silver, who you probably remember from Lethal Weapon pictures and all that, was going to produce it. And along came Detain and kind of messed up the movie because it was about a race between the Russians, the Americans, to get there and find out what was going on. Things like that. I'm very interested in tying into the Dark Skies scheme of things, and you will be seeing something about the face on Mars at some point.
 
 [00:45:47] Art Bell:  
-All right, let us begin to sprinkle in some calls here and see what people have to say. First time caller line, you're on the air with Bryce Zabel. Hi.
+All right, let us begin to sprinkle in some calls here and see what people have to say. First-time caller line, you're on the air with Bryce Zabel. Hi.
 
 [00:45:54] Caller 1:  
 Good morning.
@@ -824,7 +824,7 @@ You bet.
 Mini skirts and yes, I use music all the time, Bryce. Hold tight. We're going to use a little of it right now to get out of here. Very good. And we'll be right back. Bryce Zabel is my guest, executive producer of Dark Skies. If you have questions, we've got answers. Stay right there.
 
 [01:01:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:02:24] Art Bell:  
 Tally ho! Top of the morning to you. My guest is Bryce Zabel. He's executive producer of Dark Skies, and there are a million questions. We'll get back to them in a moment. Back now to Bryce Zabel. Bryce,
@@ -863,7 +863,7 @@ Somebody sends me a fax and wants to know what if a bunch of dark suits, bunch o
 I think we can. I think that's our goal, and we certainly intend to do that. Your listener may be referring to the fact that you can't trot out Roswell and JFK in the same episode every week, and to that extent, that's clearly true. We can't do that. What we hope to do, though, is build our world of Dark Skies to such a degree, and our characters that inhabit the world of Dark Skies to such a degree, that we don't need Roswell and Kennedy every week for you to stay interested. We thought that we the Roswell Kennedy connection was a very strong way to get the show started because that way you have a really interesting story to watch while you're getting used to the world of Dark Skies.
 
 [01:04:56] Art Bell:  
-That's true. First time caller line, you're on the air with Bryce Zabel. Hi.
+That's true. First-time caller line, you're on the air with Bryce Zabel. Hi.
 
 [01:04:59] Caller 6 (Jim):  
 Yes. Hello. Hi. Jim calling from I'm in Redding, California. KQMS.
@@ -1250,7 +1250,7 @@ You did it, Bryce.
 No, no, no, no, no. Caught me. Take that transcript, will you? I guess what I'm saying is, I think that had we set out to make an alien autopsy film that would look like it came from Roswell and had a reasonable budget and reasonable time, I saw that special and I never quite understood exactly why these effects people were saying, "Boy, that's just so good." I don't know how we would do it. I I see things routinely that are more convincing.
 
 [01:27:40] Art Bell:  
-All right, first time caller line. You're on the air with Bryce Zabel. Hi,
+All right, first-time caller line. You're on the air with Bryce Zabel. Hi,
 
 [01:27:44] Caller 10 (Charles):  
 Art.
@@ -1796,7 +1796,7 @@ I say the same thing. I'm not part of it. I'm just a guy doing a radio show.
 Yeah.
 
 [01:54:12] Art Bell:  
-First time caller line, you're on the air with Bryce Zabel. Hi.
+First-time caller line, you're on the air with Bryce Zabel. Hi.
 
 [01:54:15] Caller 16 (Wayne):  
 Good morning, gentlemen. How are you?
@@ -1979,7 +1979,7 @@ How you handle that?
 I don't have a specific response. Anything the caller just said, except that It is going to be clear and become clear to people watching our show that the framework that we're tying our show into is not a limited one that has to do only with our current day, but is going to expand into the future and into the past.
 
 [01:59:33] Art Bell:  
-And into the past. All right. One more, if we can fit it in. First time caller line. You're on the air with Bryce Zabel. Hi.
+And into the past. All right. One more, if we can fit it in. First-time caller line. You're on the air with Bryce Zabel. Hi.
 
 [01:59:40] Caller 19:  
 Hey, Art. How's it going?
@@ -2255,7 +2255,7 @@ All right.
 All right, thank you,
 
 [02:14:09] Art Bell:  
-Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. First time caller line, you're on the air. Hi.
+Sir. Thank you. As soon as we are able to tell you more, we will. But there's a lot going on. I can say that. I just I can't say any more. I'm sorry. It will become apparent to you in near time. That's all I can say. And I'm really sorry. I know. I'm I will be absolutely as open as can be with regard to the materials that I have. I can promise you that. With respect to additional evidence, there's going to be some very serious information developing, and I can't say any more than that. All right. But with respect to my materials, and the ongoing testing, be assured you will know as we know. First-time caller line, you're on the air. Hi.
 
 [02:15:04] Caller 23:  
 Yeah, hi, Art. I saw that flash last night.
@@ -2384,7 +2384,7 @@ The lights through the sky, and they said it was real close. They thought it was
 Huh.
 
 [02:19:41] Art Bell:  
-Well, apparently it was big and bright, and that translates to people thinking that it was very close. I appreciate the information. Did anybody else out there experience a power loss or a power jog at the moment this thing passed over? Whatever it was, first time caller line, you're on the air. Hello.
+Well, apparently it was big and bright, and that translates to people thinking that it was very close. I appreciate the information. Did anybody else out there experience a power loss or a power jog at the moment this thing passed over? Whatever it was, first-time caller line, you're on the air. Hello.
 
 [02:20:03] Caller 26:  
 Is this Art Bell?
@@ -2441,7 +2441,7 @@ Right.
 All right. Take care. Yes. So there you are. And again, they don't really know what it is, and the guesses range from a meteorite, big one, to a part of a asteroid, part of a or a fragment of a comet, or something re-entering the atmosphere. Meaning, of course, meaning of course that we had sent it up first. So I don't know, but something streaked into our atmosphere tonight. What do you suppose it might have been? More talk radio to come. Stay right there.
 
 [02:22:58] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:23:22] Art Bell:  
 Once again, here I am, and always being first tonight, this morning will be no exception. In the next half hour, we'll be interviewing one of the beings that came to us in that green fireball hours ago. Look forward to it. That's next hour. Here we go, east of the Rockies. You're on the air. Hello.
@@ -2654,7 +2654,7 @@ All I know is the reverse speech business is going to rock you back on. Did you 
 Yes, I did. And it stunned me.
 
 [02:27:46] Art Bell:  
-Yeah, very thought provoking, isn't it? Yeah, very scary. Well, we're going to repeat some of that for those who didn't hear it, and that's why I'm starting the program tomorrow night at midnight, because I'm telling you, this will blow your mind. This is something new under the sun, and David John Oates really has his act together. So look forward to that. Barring, of course, some major news event or something that will sweep us off our collective feet, we'll be doing that tomorrow night. Now, once again, don't forget: in the next half hour, in all likelihood, we will be interviewing somebody who actually came down on this green fireball. You're not going to want to miss that, so don't tune out. First time caller line, you're on the air. Hello.
+Yeah, very thought provoking, isn't it? Yeah, very scary. Well, we're going to repeat some of that for those who didn't hear it, and that's why I'm starting the program tomorrow night at midnight, because I'm telling you, this will blow your mind. This is something new under the sun, and David John Oates really has his act together. So look forward to that. Barring, of course, some major news event or something that will sweep us off our collective feet, we'll be doing that tomorrow night. Now, once again, don't forget: in the next half hour, in all likelihood, we will be interviewing somebody who actually came down on this green fireball. You're not going to want to miss that, so don't tune out. First-time caller line, you're on the air. Hello.
 
 [02:28:36] Caller 29:  
 Hi, Art Bell.
@@ -2864,7 +2864,7 @@ Too bad you missed Bryce on there tonight. Well, maybe you can hear Bryce on the
 I wanted to find out how can I? I belong to the Southern Oregon Film and Video Association. We would like to invite him to come to one of our meetings.
 
 [02:36:21] Art Bell:  
-All right. Well, then you listen on Saturday night, and or get on the web, and you will you'll see his website there. You can jump over from mine. I think you still can. I'm not sure. And or go to the Dark Skies website and issue your invitation. First time caller line. You're on the air.
+All right. Well, then you listen on Saturday night, and or get on the web, and you will you'll see his website there. You can jump over from mine. I think you still can. I'm not sure. And or go to the Dark Skies website and issue your invitation. First-time caller line. You're on the air.
 
 [02:36:43] Caller 33:  
 Hi. I had a question. I'm calling from Denver, Colorado.
@@ -2900,7 +2900,7 @@ No more than normal. I've been getting harassed like this for 13 years. I'm used
 I
 
 [02:37:43] Unknown Speaker 1 (recording):  
-First time callers area 702-727-1222.
+First-time callers area 702-727-1222.
 
 [02:37:49] Caller 33:  
 That was kind of interesting.

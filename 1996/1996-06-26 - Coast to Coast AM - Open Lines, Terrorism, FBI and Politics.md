@@ -41,7 +41,7 @@ And then this from Sean in Yucca Valley. Art, Bob Dole's twitchy television pers
 So I'm down on politics, and after watching the hearings yesterday, even more so. And oh, there was somebody who said they did ask Craig Livingstone who hired him, and he couldn't remember. I didn't see that. Maybe it's the part I missed when CNN kept kept cutting away. I don't know why in the hell I didn't go to C-SPAN. I sat there getting more and more angry by the minute. Every time CNN would cut away, which they mostly did, so I probably missed that. But I did see a range of other people all trying to answer who had hired him with long pages and paragraphs, and I began to get sympathy with the chairman. A simple yes or no will do. Do you know who hired him? Nobody was willing to give a yes or a no. It made me crazy the whole day. Did.
 
 [00:24:15] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [00:24:18] Caller 1 (Mark):  
 Hi, this is Mark, Marysville, Washington.
@@ -469,7 +469,7 @@ Well, you're correct.
 And you know, but at the same time, at least those supposed convictions I agree with, and it's very disappointing to me. You know, I really wish that we had another choice. I just I can't see myself voting for Bob Dole. I don't know what his vision is for America, and I'm not sure he knows either. I
 
 [00:38:35] Art Bell:  
-Love the fax, by the way. I did too. Thank you very much for the call. Look, I basically agree with you, not in sharing the convictions that you wish Bill Clinton had, but I agree with you with regard to his personality and that of Bob Dole. And anyway, I'm fed up with politics again. Took me how long? One day, one day, and I'm fed up. First time caller line, you're on the air. Hello.
+Love the fax, by the way. I did too. Thank you very much for the call. Look, I basically agree with you, not in sharing the convictions that you wish Bill Clinton had, but I agree with you with regard to his personality and that of Bob Dole. And anyway, I'm fed up with politics again. Took me how long? One day, one day, and I'm fed up. First-time caller line, you're on the air. Hello.
 
 [00:39:06] Caller 8:  
 Hello.
@@ -742,7 +742,7 @@ Pretty pretty good looking gal.
 Yes, oh, very nice looking. She said that that file, that list, was in the vault, and she said it was distinct, Secret Service computer printout, green and white.
 
 [00:58:56] Art Bell:  
-You know, I I know, but the Secret Service, sir, said it could not possibly have. They specifically said, as a matter of fact, it could not possibly have come from any of their computers. You know what? It's getting to the point where I don't care. How about that? It's getting to the point. I swear to you, where I don't care. It's not going to make any difference. Obviously, nobody's going to get nailed. Livingstone has quit, and I'm feeling very apathetic about it once again. And I'm tempted to read this about Bob Dole again. It's pretty. It's pretty eerily and hurtfully right on. And maybe after the bottom of the hour, maybe at the top, I'll read it. First time caller line, you're on the air.
+You know, I I know, but the Secret Service, sir, said it could not possibly have. They specifically said, as a matter of fact, it could not possibly have come from any of their computers. You know what? It's getting to the point where I don't care. How about that? It's getting to the point. I swear to you, where I don't care. It's not going to make any difference. Obviously, nobody's going to get nailed. Livingstone has quit, and I'm feeling very apathetic about it once again. And I'm tempted to read this about Bob Dole again. It's pretty. It's pretty eerily and hurtfully right on. And maybe after the bottom of the hour, maybe at the top, I'll read it. First-time caller line, you're on the air.
 
 [00:59:46] Caller 12 (Mark):  
 Hey, how's it going there, Mr. Bell?
@@ -1381,7 +1381,7 @@ Interesting. That would be interesting. Yes.
 Thank you, Art.
 
 [01:40:33] Art Bell:  
-All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can I get this tape out and not back in again? There. All right. First time caller line. You're on the air.
+All right. Take care. Yeah, that that would be interesting. I did ask him about that, and I ought to ask him about Satan too. What do you think? Is there a real Satan, a real true evil force, as real as people believe God to be? It is an intriguing question, isn't it? And I tend to believe there is that there really is an evil force out there. There really is a Satan. I've always thought so. Why can I get this tape out and not back in again? There. All right. First-time caller line. You're on the air.
 
 [01:41:08] Caller 22 (Joe):  
 Hi, Art Bell.
@@ -2056,7 +2056,7 @@ Oh, I don't. I'm probably not scholarly enough to argue that out. But I love you
 [02:20:59] Art Bell:  
 Thank you. I don't want anybody's left or right or anybody else. I don't want anybody's faith jammed down my throat. I'm sure that those of you who listen to me for an extended period of time know that I'm pretty much a live and let live guy. I don't. I don't. I'm not at all comfortable with homosexuality, but then again, I don't go hunt them down either. And what they want to do in the sanctity of their own bedroom is their business. Hand off my knee, that's okay. I'm a pretty much live and let live guy. 
 
-I have my own views on religion and our Maker, and I don't want anybody else's jammed down my throat. Whose life is it anyway? Yes, it is mine. And if I choose to end it, then I'm going to do that, and it's damn well not anybody else's business. I just chose that particular example, so that you know stalks me out in some sort of libertarian slash conservative middle ground. That's where I am. That's me. First time caller line, you're on the air.
+I have my own views on religion and our Maker, and I don't want anybody else's jammed down my throat. Whose life is it anyway? Yes, it is mine. And if I choose to end it, then I'm going to do that, and it's damn well not anybody else's business. I just chose that particular example, so that you know stalks me out in some sort of libertarian slash conservative middle ground. That's where I am. That's me. First-time caller line, you're on the air.
 
 [02:22:08] Caller 31 (Rex):  
 Hello, hello. Let me turn down my radio.
@@ -2279,7 +2279,7 @@ Well, that's winding its way through the juvenile court system, and I wouldn't h
 Well, well, good. It sounded like a good deal. Thank you.
 
 [02:34:59] Art Bell:  
-Yes, sir. Thank you. First time caller line, you're on the air.
+Yes, sir. Thank you. First-time caller line, you're on the air.
 
 [02:35:03] Caller 36 (Karen):  
 Hi, this is Karen in Fresno.

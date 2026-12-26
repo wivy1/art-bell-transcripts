@@ -593,7 +593,7 @@ Fish AIDS. Fish. Because they have found that you know it's hard to get human su
 All right. What did? What was determined? I remember when you were talking to Linda Moulton Howe, she asked you something about they did an experiment with this animal and human blood. They put human blood, I guess, in a petri dish or something like that. And if you'll hold on, after the bottom of the hour, we'll tell everybody what happened. And so, if you think this is not a serious problem, I suggest you stick around for a moment. The book is, and the waters turned blood. We will tell you how to get that. It's absolutely an incredible story, and everybody should know about it. Now he's been on ABC's Good Morning America, and I believe CNN. But you know, until Brokaw says it, as you all know, it just isn't true. Sit back, listen, and decide for yourself. this is CBC.
 
 [00:53:41] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:54:06] Art Bell:  
 I'm afraid what we are discussing this morning is worse than science fiction. I wish it was science fiction. It's not. It's what's happening in our oceans, and while the people in the Carolinas apparently know about it, I'm afraid you may be finding out about it for the first time. There's something new, alive, part plant, part animal, or in this case, animal, killing fish. Ah, in fact, giving fish what's being called fish AIDS sores that will not heal. many other symptoms if in a human being, and it's airborne will cause cognitive difficulties. Will cause immune system suppression, and it is airborne. And in a moment, we're going to tell you what it does to human blood. My guest is Rodney Barker, and he wrote "And the Waters Turned to Blood." And art wishes this was science fiction. It is not. Give me. Oh, by the way, on my website right now, a link to the Charleston Post and Courier, which has an article entitled "Scientists Track the Phantom," the phantom you're about to hear about. All right. Well, this may have nothing to do with anything, but Art ABC News at the top of the hour just ran a story that girls are developing sexually at an extremely young age in North Carolina. Report said doctors believe it is because of elevated levels of estrogen in diet. 50% of black and 15% of white girls are affected in North Carolina. Does that strike you as odd, Rodney?
@@ -1145,7 +1145,7 @@ Yeah. Is there any danger of that organism being in the mountain streams in West
 No, no. Let me let me reassure you about that. I mean, you may have other sources of pollution in your mountain streams, but in terms of Western or North Carolina, I mean, I know there's paper mills up there, and I know there's been some spraying up there, so that might be the source of your problem. This particular organism, no. I mean, I don't want to alarm you about it. That doesn't seem to be. I mean, you don't need to worry about this causing those problems.
 
 [01:35:59] Art Bell:  
-All right. First time caller line. You're on the air with Rodney Barker. Hi.
+All right. First-time caller line. You're on the air with Rodney Barker. Hi.
 
 [01:36:04] Caller 9 (Francis):  
 Hi.

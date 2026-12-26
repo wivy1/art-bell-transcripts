@@ -471,7 +471,7 @@ How do they get your book?
 Okay, yeah. Let's get to the punchline here. Yes, you can get Miracle in the Void in the states for $25 postpaid by calling 800-842-8338, and I'll repeat that for you. That's 800-842-8338. And I'm also offering a special of my trilogy of books, which really describes the full gamut of my explorations over the last 10 years, and that includes my books, *Exploring Inner and Outer Space*, *The Second Coming of Science*, and *Miracle in the Void*. And that can be obtained for $55 postpaid by calling the same eight hundred number. That is 800-842-8338.
 
 [00:56:04] Art Bell:  
-Very good. All right, I've got a bunch of people that would like to ask you questions, so let's take a couple. First time caller line, you're on the air with Dr. O'Leary. Where are you calling from, please?
+Very good. All right, I've got a bunch of people that would like to ask you questions, so let's take a couple. First-time caller line, you're on the air with Dr. O'Leary. Where are you calling from, please?
 
 [00:56:15] Caller 1:  
 I'm calling from San Diego. My name is Chat.
@@ -944,7 +944,7 @@ Well, do you know of Wayne Green?
 Yes, I know of him, and we exchange our magazines, and I respect or not magazine, my books for his magazine and and his books, and and I respect his work a lot. I think that we're all like pioneers, sometimes lonely, attempting to bring in a new paradigm. Because boy, do we ever need it. We need it for the earth, and as I said before, I you know I think Wayne's ideas are truly revolutionary, and a number of other people. The government, such as it is now, is not really helping us move into this new era. It needs vision and needs leadership, and we, at the very least, in terms of science and technology, need a free energy research and development laboratory.
 
 [01:30:46] Art Bell:  
-Well, we are truly rudderless in the in in the. What was it they had with Bush, President Bush, the vision thing? We we don't do the wild thing. It's 702-727-1295. Okay, first time caller line. You're on the air with Doctor O'Leary.
+Well, we are truly rudderless in the in in the. What was it they had with Bush, President Bush, the vision thing? We we don't do the wild thing. It's 702-727-1295. Okay, first-time caller line. You're on the air with Doctor O'Leary.
 
 [01:31:05] Caller 11:  
 Hello. How you doing?

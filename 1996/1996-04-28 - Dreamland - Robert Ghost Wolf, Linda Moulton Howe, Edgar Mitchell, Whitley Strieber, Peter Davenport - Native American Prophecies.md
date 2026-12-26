@@ -482,7 +482,7 @@ Yes, there is. I think that first of all, this society, which is going through i
 All right, Robert, we've got to hold it there. Stand by. We'll be right back to you. My guest is Robert Ghost Wolf. I'm Art Bell.
 
 [00:56:01] Art Bell:  
-All right, I'm going to give you a brief rendition of the phone numbers. We're going to open the lines for Robert Ghost Wolf here in a moment. The first time caller line is area code 702-727-1222. The wildcard lines are area code 702-727-1295. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Art from Jody in Hawaii. Great start to your show tonight. It's a little unnerving, isn't it? You coined the quickening phrase, and as I observe the world and listen to your guests, I have no doubt something is going on. It can be somewhat disconcerting. From Mary, listening in San Francisco, dear Art, please ask your guest about the meaning of a ceremony for quote dissolving the boundaries end quote that is supposed to take place within the Navajo Nation in the Four Corners area in the next couple of months, do you know anything about that, Robert?
+All right, I'm going to give you a brief rendition of the phone numbers. We're going to open the lines for Robert Ghost Wolf here in a moment. The first-time caller line is area code 702-727-1222. The wildcard lines are area code 702-727-1295. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Art from Jody in Hawaii. Great start to your show tonight. It's a little unnerving, isn't it? You coined the quickening phrase, and as I observe the world and listen to your guests, I have no doubt something is going on. It can be somewhat disconcerting. From Mary, listening in San Francisco, dear Art, please ask your guest about the meaning of a ceremony for quote dissolving the boundaries end quote that is supposed to take place within the Navajo Nation in the Four Corners area in the next couple of months, do you know anything about that, Robert?
 
 [00:57:05] Robert Ghost Wolf:  
 I don't know enough about it to speak intelligently. I've been asked to go down there, but my work in that area is with the Hopi, and unfortunately, they don't communicate that well with each other sometimes. But there are ceremonies also going on on the Hopi reservation to do this, and amongst the other nations to ease this shifting through, so that humanity does not go through this emotional pain and resort to self destruction, resort to the only way to solve the confusion is through violence.
@@ -743,7 +743,7 @@ There's also an antidote for every poison within 20 feet of whatever that poison
 All right. Well then, Robert, for me that would mean I'm going to have to learn to eat rabbits in quick, because that's what we've got here-lots of them. This is Dreamland. I'm Art Bell. We'll be right back.
 
 [01:15:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:16:04] Art Bell:  
 Boy, the news from Australia ought to be causing the back of your hair to kind of curl up a little bit on the back of your neck. There, what they're referring to now is a massacre in Australia. Thirty two dead, one gunman who went crazy. I want to remind everybody, as we quicken, that our newsletter is on deadline. If you would like our newsletter, is it not time that you took the plunge? The Portland book signing, the Roswell artifact, a comprehensive and fascinating article on crop circles with eleven beautiful full-color crop circle photographs, and so much more. The way to get our newsletter is simply to call 1-800-917-4278, and the deadline is literally tonight. By the time the sun is up in the morning, it'll be too late. But if you want this issue, I would begin now. In the following issue, the alleged pieces of Roswell debris will also be depicted. 1-800-917-4278. Right now, if you'd like our newsletter, Also, would like to welcome KLDI in Laramie, Wyoming, 1210 on the dial in Laramie. Welcome to the program. Good to have you on the network as we continue to grow. I would like to be able to tell you that I know where this is. Maybe some of you can help me out. And Robert, I want you to listen to this. Linda Moulton Howe, for a number of weeks now, has been reporting on a creature called the goat sucker, or La Chupacabra, I believe it is. But I just got this fax, and maybe we can work it in. Dear Art, the goat sucker struck West Bexar County, B E X A R County, last night and mutilated nine goats. Three goats are also missing. One goat survived the attack with wounds and scratches. The news team also interviewed an eyewitness from an attack earlier this year. The creature described as having wings and an alien head. Contact Channel Twelve K S A T Television for more information. Well, I would if I knew where they were. But Robert, what do you know about these? We keep getting reports on these creatures. They're there, alien creatures. More and more of them. It began in Puerto Rico and it is spreading. What's going on?
@@ -1087,7 +1087,7 @@ So the clock. The clock is ticking already.
 It's ticking very fast. The quickening is really speeding up.
 
 [01:37:43] Art Bell:  
-It haunts me to hear my own words come back at me. I'm just an observer. I'm not one who understands. I observe, and I observed, and used that word, and it's been coming back to me ever since. First time caller line.
+It haunts me to hear my own words come back at me. I'm just an observer. I'm not one who understands. I observe, and I observed, and used that word, and it's been coming back to me ever since. First-time caller line.
 
 [01:37:57] Art Bell:  
 You're on the air with Robert Ghost Wolf. Hello. Hello. Going once. Going twice. Gone. East of the Rockies. You're on the air with Robert Ghost Wolf.
@@ -1272,7 +1272,7 @@ Yes, it is. Okay.
 I'll call back later.
 
 [01:46:31] Art Bell:  
-Not while we're here. First time, first time caller line. You're on the air with Robert Ghost Wolf.
+Not while we're here. First time, first-time caller line. You're on the air with Robert Ghost Wolf.
 
 [01:46:36] Caller 14:  
 Hello. Hello.
@@ -1320,7 +1320,7 @@ All right. How does Christianity, Robert, mix in with everything else?
 Everything's a truth, Art. Everything's a truth. I just wish that they hadn't eliminated most of the information that Jesus tried to give to the people. I wish that people could look at the story of this incredible master for all that he was, and realize the connection between him and Buddha and Krishna and Ganavida and the calf woman. I think that we, if if we stop our separation between ourselves as people, we also have to stop it between ourselves as spiritual understanding. Everyone's got a different perspective. Everyone sees the buffalo skull from a different point of view.
 
 [01:49:55] Art Bell:  
-Maybe time for one more first time caller line. You're on the air with Robert Ghost Wolf. Hello, hello,
+Maybe time for one more first-time caller line. You're on the air with Robert Ghost Wolf. Hello, hello,
 
 [01:50:00] Caller 16:  
 Hello.

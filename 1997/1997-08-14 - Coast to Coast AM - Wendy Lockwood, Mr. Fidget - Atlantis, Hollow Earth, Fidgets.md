@@ -494,7 +494,7 @@ Not a bit.
 No, anger is just frustration.
 
 [00:42:57] Art Bell:  
-Huh. All right. First time caller line. You're on the air with Doctor Lockwood. Good morning.
+Huh. All right. First-time caller line. You're on the air with Doctor Lockwood. Good morning.
 
 [00:43:02] Caller 1 (Jean):  
 Good morning, Art. This is Jean from Wichita.
@@ -944,7 +944,7 @@ Is ancient Greece the same as present day Greece?
 No, the ancient Greece was a colony of Atlantis.
 
 [01:05:35] Art Bell:  
-Of Atlantis, all right. First time caller line, you're on the air with Dr. Wendy Lockwood. Hi.
+Of Atlantis, all right. First-time caller line, you're on the air with Dr. Wendy Lockwood. Hi.
 
 [01:05:40] Caller 5 (Russ):  
 Hi, Art. This is Russ near Chicago.
@@ -1202,7 +1202,7 @@ I got you all right, and I guess that is what you're saying too.
 Well, there's good and bad among all of them.
 
 [01:16:59] Art Bell:  
-All right, first time caller line. You're on the air with Doctor Lockwood.
+All right, first-time caller line. You're on the air with Doctor Lockwood.
 
 [01:17:03] Caller 10 (Bill):  
 Hi. Yeah, hi. This is Bill from Nebraska.
@@ -2385,7 +2385,7 @@ Ten thousand.
 No, I'm going to give it to my great grandkids.
 
 [02:16:09] Art Bell:  
-No, all right, back to our public here. First time caller line, you're on the air with the fidget guy.
+No, all right, back to our public here. First-time caller line, you're on the air with the fidget guy.
 
 [02:16:15] Caller 16 (Bill):  
 Well, I have a comment about Doctor Lockwood. This is Bill from Cleveland Heights, Art. Well,
@@ -3396,7 +3396,7 @@ You wouldn't argue with them necessarily?
 Well, I wouldn't argue with them necessarily, no, because I've had a real traumatic background. But you know I challenge them to do what I do based on what I've done. You know what I'm saying is I continue to show up every day in my life and do the little things that it takes to get through.
 
 [02:55:03] Art Bell:  
-All right, let's go back to the phones here. Yes, sir. All right, first time caller line, you're on the air with Mr. Fidget,
+All right, let's go back to the phones here. Yes, sir. All right, first-time caller line, you're on the air with Mr. Fidget,
 
 [02:55:09] Caller 22 (Phil):  
 Hi, this is Phil from Santa Cruz.
@@ -3651,7 +3651,7 @@ Okay. Yeah. Got a question for actually you, Mr. Art Bell.
 Okay.
 
 [03:00:04] Caller 24 (Zach):  
-Yeah, the third time I've listened to your station. First time caller.
+Yeah, the third time I've listened to your station. First-time caller.
 
 [03:00:09] Art Bell:  
 Yes.
@@ -3768,7 +3768,7 @@ All right.
 It's okay.
 
 [03:05:39] Art Bell:  
-All right. All right. You know best. First time caller line. You're on the air with Mr. Fidget. Hello.
+All right. All right. You know best. First-time caller line. You're on the air with Mr. Fidget. Hello.
 
 [03:05:47] Caller 25 (Brian):  
 Hello.
@@ -3909,7 +3909,7 @@ Well, well, from a manufacturer's perspective, Art, it would be very imprudent f
 Yeah, I'll tell you one thing for sure, though, it's a damn sight easier to drop a fidget in your lap than it is a cigarette.
 
 [03:09:47] Mr. Fidget:  
-That's for sure. Can we do something? Would you be willing to like hold open the first time caller line for somebody that's already met me and has a fidget? And we already did that. And look,
+That's for sure. Can we do something? Would you be willing to like hold open the first-time caller line for somebody that's already met me and has a fidget? And we already did that. And look,
 
 [03:09:59] Art Bell:  
 I know they're out there because I got a million emails from them.
@@ -4044,7 +4044,7 @@ All right, west of the Rockies, you're on the air with Mr. Fidget. Hello.
 Yes, Mr. Fidget.
 
 [03:13:50] Art Bell:  
-No, I don't like that voice. Change the voice. Yeah, that's right. I don't deal with those people. First time caller line, you're on the air with Mr. Fidget.
+No, I don't like that voice. Change the voice. Yeah, that's right. I don't deal with those people. First-time caller line, you're on the air with Mr. Fidget.
 
 [03:13:57] Caller 30 (Dan Bull):  
 It's really amazing. Is this Shaz on the other end?
@@ -4320,7 +4320,7 @@ You're talking about two nights ago. Well, you know that could be a local statio
 KOH, KOH, KPNW, and also KNRY.
 
 [03:21:55] Art Bell:  
-Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first time caller line, you're on the air with Mr. Fidget.
+Well, then it had to be a network thing. Yeah, had to be a network thing. You know, you know, someday. Like one more, we're out of time here. You know, first-time caller line, you're on the air with Mr. Fidget.
 
 [03:22:04] Mr. Fidget:  
 Hello.

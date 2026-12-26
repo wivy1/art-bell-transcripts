@@ -488,7 +488,7 @@ Here's Larry in Abilene, Kansas. Larry writes, it may disturb and/or surprise yo
 Probably a lot of people said that in the Weimar Republic too. After World War One in Germany, there were a lot of people that were really upset with the chaos that came to Germany, and they were thinking it's time for a revolution. Some wore brown shirts and helped Adolf Hitler restore order, and that is a thing to be aware of. Is the Aquarian Age is actually the next 20 centuries? We're going to have to watch out for the Hitlers and the Stalins because those are aspects of the future. I'm, you know, Adolf Hitler was actually quite a good prophet, even though he was quite dark. And he predicted the Cold War a few days before he committed suicide. To a T, he predicted it, and he also talked about the rise of fascism. He would come again in a hundred years by the 2040s, and one could almost see the danger of that if the whole world behaves like the chaotic Weimar Republic, breaking down and in chaos, people in their unconsciousness will demand order.
 
 [01:03:42] Art Bell:  
-All right, well, there will be chaos if I don't go back to the phone. So, first time caller line, you're on the air with John Hogue. Good evening.
+All right, well, there will be chaos if I don't go back to the phone. So, first-time caller line, you're on the air with John Hogue. Good evening.
 
 [01:03:49] Caller 4:  
 Yes,
@@ -626,10 +626,10 @@ Well, they call it in some cases the Akashic Records. I remember when I had a ne
 Well, all of this begins to sound a little New Agey, but what I'm saying is, what if something awful happens and it turns out that maybe millions of people were having similar dreams, and somehow, because we never compared, never collected, we missed it. The message was there. We were all being warned. But we missed it, John. All right, hold on. We're at the bottom of the hour, and we'll be right back. My guest is John Hogue. He's a Nostradamus scholar, and there will be more. From the High Desert, an area near Dreamland, this is Dreamland.
 
 [01:11:41] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:12:07] Art Bell:  
-Facing a brand new year shortly, talking about the future. John Hogue is my guest, a Nostradamus scholar. Back to him in a moment. Is left to it. First time caller line. You're on the air with John Hogue. Hi. Hi.
+Facing a brand new year shortly, talking about the future. John Hogue is my guest, a Nostradamus scholar. Back to him in a moment. Is left to it. First-time caller line. You're on the air with John Hogue. Hi. Hi.
 
 [01:12:23] Art Bell:  
 Where are you, sir?

@@ -562,7 +562,7 @@ All right, Doctor. We are once again at the top of the hour, so I'm going to ask
 I guess you can. At this hour, it's your show, Art.
 
 [00:55:18] Art Bell:  
-Well, that's they'll string me up. So here we go. First time caller line. You're on the air with Doctor Michael Newton. Hi.
+Well, that's they'll string me up. So here we go. First-time caller line. You're on the air with Doctor Michael Newton. Hi.
 
 [00:55:25] Caller 1:  
 Hi.
@@ -913,7 +913,7 @@ Okay.
 Okay. Thank you.
 
 [01:16:04] Art Bell:  
-Thank you. East of the Rockies, you're on the air with Dr. Michael Newton. Hi. Hello there. No, you're not. First time caller line. You're on the air with Michael Newton, Dr. Michael Newton. Hi.
+Thank you. East of the Rockies, you're on the air with Dr. Michael Newton. Hi. Hello there. No, you're not. First-time caller line. You're on the air with Michael Newton, Dr. Michael Newton. Hi.
 
 [01:16:15] Caller 7 (Ron):  
 Yeah, hi.

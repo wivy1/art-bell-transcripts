@@ -1253,7 +1253,7 @@ It has been, and so tell her why are you asking?
 Well, I kind of had a personal experience, and I really don't want to comment too much on it.
 
 [01:18:58] Art Bell:  
-All right, well that's fine, sir. We appreciate it. Without your comment, though, it's hard to respond. First time caller line, you're on the air. Hi.
+All right, well that's fine, sir. We appreciate it. Without your comment, though, it's hard to respond. First-time caller line, you're on the air. Hi.
 
 [01:19:08] Caller 5:  
 Thank you, Bill.
@@ -1650,7 +1650,7 @@ Well, much in life does.
 So I think maybe you could take medication.
 
 [01:58:41] Art Bell:  
-Okay. Well, thanks for the suggestion. You have passed it on. First time caller line, you're on the air.
+Okay. Well, thanks for the suggestion. You have passed it on. First-time caller line, you're on the air.
 
 [01:58:48] Caller 12:  
 Hi, Art. How are you this morning?
@@ -1953,7 +1953,7 @@ All right. Do you care to tell them how old you are?
 No.
 
 [02:09:36] Art Bell:  
-No. Okay. All right. First time caller line. You're on the air with Ma Bell.
+No. Okay. All right. First-time caller line. You're on the air with Ma Bell.
 
 [02:09:41] Caller 17 (Peter):  
 Good morning.
@@ -1992,7 +1992,7 @@ Well, right, but I was see, I was the oldest, and I think it's the hardest for t
 I do too.
 
 [02:10:28] Art Bell:  
-Yeah, because it's like I had to break you in for everything, and then they slid right in behind me. All right, west of the Rockies, you're on the air with Ma Bell. Hi. Hello there. Goodbye. First time caller line. You're on the air with Ma Bell.
+Yeah, because it's like I had to break you in for everything, and then they slid right in behind me. All right, west of the Rockies, you're on the air with Ma Bell. Hi. Hello there. Goodbye. First-time caller line. You're on the air with Ma Bell.
 
 [02:10:43] Caller 18:  
 Well, good morning, Art. Good morning, Mrs. Bell. How are you?
@@ -2359,7 +2359,7 @@ It's true. We're doing very well, and I have a lot of people to thank for that. 
 You're thank you.
 
 [02:19:41] Art Bell:  
-All right, we're a little short on time here to the bottom of the hour. First time caller line. You're on the air with Ma Bell.
+All right, we're a little short on time here to the bottom of the hour. First-time caller line. You're on the air with Ma Bell.
 
 [02:19:48] Caller 25:  
 Hi, Ma Bell.
@@ -2653,7 +2653,7 @@ Ah, perspective, huh? You know, perspective. That's right. In other words, my dr
 And he shouldn't turn his back, right?
 
 [02:30:26] Art Bell:  
-Ah, definitely. First time caller line, you're on the air with Ma Bell.
+Ah, definitely. First-time caller line, you're on the air with Ma Bell.
 
 [02:30:31] Caller 30:  
 Hello. Yeah, Ma Bell. How are you doing?
@@ -2707,7 +2707,7 @@ This is remarkable technology.
 Oh, fascinating!
 
 [02:32:47] Art Bell:  
-I'm going to have to remember not to pick my nose or scratch. First time caller line. You're on the air with Ma Bell. Hi.
+I'm going to have to remember not to pick my nose or scratch. First-time caller line. You're on the air with Ma Bell. Hi.
 
 [02:32:55] Caller 33 (Bob):  
 Hi. How you doing there, Art?
@@ -3805,7 +3805,7 @@ Oh, it did.
 Yeah.
 
 [02:58:52] Art Bell:  
-Well, as Tom Brokaw, thank you for the call, sir. As Tom Brokaw said, we are running out of words to describe this winter. There were, I'll tell you, the people, even though all the hurricanes didn't hit last summer, there were really almost not words to describe the hurricane season, one after another. One one day, I looked at a picture in the Atlantic from Africa on over, and they were just lined up like pin pins. It was the most amazing thing I've ever seen. Our weather is being manipulated or changing or something. First time caller line, you're on the air with Art and Ma.
+Well, as Tom Brokaw, thank you for the call, sir. As Tom Brokaw said, we are running out of words to describe this winter. There were, I'll tell you, the people, even though all the hurricanes didn't hit last summer, there were really almost not words to describe the hurricane season, one after another. One one day, I looked at a picture in the Atlantic from Africa on over, and they were just lined up like pin pins. It was the most amazing thing I've ever seen. Our weather is being manipulated or changing or something. First-time caller line, you're on the air with Art and Ma.
 
 [02:59:26] Caller 49:  
 Hi, Balman delivering papers in King County, Washington. Hi, Ma Bell.

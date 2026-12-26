@@ -1242,7 +1242,7 @@ Well, this latest Challenger, this latest shuttle mission released a German sate
 That's right, and as the person correctly pointed out, the shuttles, the shuttlecrafts, do emit a tremendous amount of ozone-gobbling chemicals. Not enough to create the effect, however, it will accelerate the effect. And NASA right now is looking at the problem. By the way, this is a serious problem. The shuttle flights release a lot of chemicals way up there, and can in fact accelerate the ozone depletion problem. It's not the cause of it, but it will greatly accelerate it.
 
 [02:23:53] Art Bell:  
-All right, back to the phones. First time caller line, you're on the air with Professor Kaku. Hi.
+All right, back to the phones. First-time caller line, you're on the air with Professor Kaku. Hi.
 
 [02:23:58] Caller 4:  
 Hi. Good morning, Mr. Bell and Mr. Kaku.
@@ -1665,7 +1665,7 @@ All right, hang tight, doctor. We are once again at the bottom of the hour with 
 Oh, well, no problem. It's a lot of fun, in fact.
 
 [02:54:44] Art Bell:  
-It is fun. Radio is actually a blast. Here we go again. First time caller line. You're on the air with Professor Kaku. Hi.
+It is fun. Radio is actually a blast. Here we go again. First-time caller line. You're on the air with Professor Kaku. Hi.
 
 [02:54:52] Caller 10 (Yvonne):  
 Hi. I'm calling from Philadelphia, Pennsylvania. My name is Yvonne.

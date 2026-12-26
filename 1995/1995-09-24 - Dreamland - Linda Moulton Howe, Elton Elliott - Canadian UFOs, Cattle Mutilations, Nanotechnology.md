@@ -251,7 +251,7 @@ Yes, Yes, I will be here.
 All right, talk to you then. Nine eight four two.
 
 [00:17:30] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:17:58] Art Bell:  
 Oh, it certainly is, and the east of the Rockies line is the only one they're not given. It is 1-800-825-5033 1-800-825-5033. Now zero nine. Now I'm going to read you the back of Nanodreams. This is Elton's book. Listen to this and let your hair stand on end. Nanodreams. Welcome to the world of the micro miniaturized future where all things are possible, but only human wisdom stands between us and unspeakable disaster. Nanodreams, virus-sized self that can fabricate a spaceship from seawater, eliminate disease, reverse aging, and increase human intelligence. But devices that can create anything from anything and are too small to detect are of necessity, of course, a two-edged sword. So in your future, imagine nano nightmares, microscopic assassins that self-replicate like a plague as they skip from body to body, searching for that one special victim or racial type devices that are physically that physically invade high security computers and hack them into little data bits. Nano machines that go anywhere, do anything, and have no mercy. Pretty chilling stuff, huh? Elton Elliott. He is a graduate of Willamette University, class of 1980. Lives in Keizer, Oregon, with an ever-expanding family of computers. He is many, many times published. His stories have been nominated for the Nebula Award. Dr. Gregory Benford in the science column of in the May 1995 issue of the magazine of fantasy and science fiction called called his anthology Nanodreams a good example of firm thinking. We'll find out what he's published as we go to him now. From where is this in Oregon? Give us the name of your city again. I may have slaughtered it, Elton. Where are you?
@@ -683,7 +683,7 @@ Absolutely.
 Uh huh. All right. Well, this is really something. Elton, stand by. We're headed again toward the top of the hour. I'm Art Bell, and this is a program called Dreamland, dealing with things like you're hearing this evening. That's why we're here. Happy to be here. So, from the high desert, don't go away. We'll be right back.
 
 [00:51:10] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:51:35] Art Bell:  
 Nanotechnology makes one wonder if there's going to come a day when mankind will no longer work or toil. It really does.
@@ -1333,7 +1333,7 @@ Gee, maybe we'll be looking back at these as the good old days, back when we had
 Well, I don't know if that would be considered good,
 
 [01:37:01] Art Bell:  
-But well, but compared to what could be in terms of the massive destructive power of nanotechnology if used incorrectly. First time caller line, you're on the air with Elton Elliott. Hello.
+But well, but compared to what could be in terms of the massive destructive power of nanotechnology if used incorrectly. First-time caller line, you're on the air with Elton Elliott. Hello.
 
 [01:37:13] Caller 14 (Jerry):  
 Hi, Art. This is Jerry in Alturas, California. Listening program.

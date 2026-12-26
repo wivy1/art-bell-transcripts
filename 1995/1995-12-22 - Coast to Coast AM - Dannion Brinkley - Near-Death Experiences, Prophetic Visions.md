@@ -364,7 +364,7 @@ Yes. And so will everyone else. The way I'm describing is the way it happened. O
 All right. Hold it. That's the place to hold it. When we come back, we'll go down the Scallion alley a little bit here and see what you can say about that. Dannion Brinkley is my guest in South Carolina. You're listening to the CBC Radio Network.
 
 [00:43:33] Ross Mitchell (recording):  
-Wild Card line at 702-727-1295. At 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Wild Card line at 702-727-1295. At 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:43:54] Art Bell:  
 My guest is Dannion Brinkley. If you have missed the first hour, there's no way I can encapsulate it for you properly. Dannion Brinkley is known to you by reputation worldwide. He lives in South Carolina.

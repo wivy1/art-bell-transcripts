@@ -577,7 +577,7 @@ It was specifically written out in 500 and something at a council that took plac
 Sort of like the 16th Amendment, which a lot of people say never was ratified. All right, Doctor Snow, stay right there. Break time, bottom of the hour. From an area very near Dreamland, this is Dreamland.
 
 [00:53:14] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:53:59] Art Bell:  
 It is indeed Dreamland underway. Doctor Chet Snow, just back from France, is my guest, a doctorate in sociology and history, and man who's talking to us about, well, this evening prophecy, which is a fascinating area, based on future life progression, and worryingly in agreement with a lot of other people who have recently predicted near-term events. And we'll get back to him in just a second. 
@@ -842,7 +842,7 @@ The benefits, of course, come in many different parts of your life. I find peopl
 All right. On that note, we'll lay it down for the news here at the top of the hour, and come back and lay heavily on the phones when we do. From an area near Dreamland, this is Dreamland.
 
 [01:12:19] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:12:50] Art Bell:  
 Now again, here I am. My guest is Doctor Chet Snow, a doctorate in sociology and history. Not bad, huh? And he espouses, teaches past life regression, future life progression. It's all very interesting, and we're beginning to sort of get a meld now into prophecy, which I find very interesting in view of what near term prophecy seems to be saying. 
@@ -1316,7 +1316,7 @@ Yes.
 The main force goes on into the light and then on from there, but part of it is remaining, and then we see that like a tape loop, as I said.
 
 [01:47:50] Art Bell:  
-All right. One quick call. I think that's all we're going to have time for. First time caller line, you're on the air with Doctor Snow.
+All right. One quick call. I think that's all we're going to have time for. First-time caller line, you're on the air with Doctor Snow.
 
 [01:47:56] Caller 13:  
 Yeah, how you doing?

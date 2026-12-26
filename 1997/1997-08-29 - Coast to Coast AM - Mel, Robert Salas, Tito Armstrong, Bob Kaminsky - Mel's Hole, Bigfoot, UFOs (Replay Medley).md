@@ -359,7 +359,7 @@ I did. Well, I mean, sort of.
 Oh well, I was calling about something else.
 
 [00:16:36] Art Bell:  
-All right. Well, thank you. First time caller line. You're on the air with Mel. Hello.
+All right. Well, thank you. First-time caller line. You're on the air with Mel. Hello.
 
 [00:16:40] Caller 2:  
 Mel.
@@ -377,7 +377,7 @@ Yeah, you are.
 I'm sorry. That's the 222 line.
 
 [00:16:50] Art Bell:  
-1222 is first time caller line.
+1222 is first-time caller line.
 
 [00:16:53] Caller 2:  
 That's what I thought I was calling.
@@ -1019,7 +1019,7 @@ All right, you'll report back to us on that.
 Yeah, I can sure definitely.
 
 [00:32:35] Art Bell:  
-All right. First time caller line, you're on the air with Mel. Hello.
+All right. First-time caller line, you're on the air with Mel. Hello.
 
 [00:32:39] Caller 9:  
 Yes.
@@ -2357,7 +2357,7 @@ All right, sir. I've got to take off. Thank you very much, Bugs.
 You're welcome.
 
 [01:50:21] Art Bell:  
-Get a good night's sleep, if you can. Well, there. Surprise! Surprise! Surprise! This is CBC. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle, but a promise is a promise. I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters, and you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man, oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Police in New York say Samuel, it's C-A-L-L-E-A of Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, "quote I'm going to kick your ass, I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the a person if he had a weapon. Police say he replied, "Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First time caller line, you're on the air. Good morning.
+Get a good night's sleep, if you can. Well, there. Surprise! Surprise! Surprise! This is CBC. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle, but a promise is a promise. I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters, and you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man, oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Police in New York say Samuel, it's C-A-L-L-E-A of Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, "quote I'm going to kick your ass, I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the a person if he had a weapon. Police say he replied, "Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First-time caller line, you're on the air. Good morning.
 
 [01:53:28] Caller 15 (Mark):  
 Yeah, hi, Art. This is Mark in Seattle.
@@ -2477,7 +2477,7 @@ Hunters-
 About what they're shooting at.
 
 [01:55:53] Art Bell:  
-Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who took down a couple of Bigfoot, or something like a Bigfoot. First time caller line, you're on the air. Hello.
+Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who took down a couple of Bigfoot, or something like a Bigfoot. First-time caller line, you're on the air. Hello.
 
 [01:56:55] Caller 17:  
 Hi, Art.
@@ -2717,7 +2717,7 @@ Oh, good.
 We're all worrying for nothing.
 
 [02:02:40] Art Bell:  
-All right. Thank you. Strange. First time caller line. You're on the air. Hello.
+All right. Thank you. Strange. First-time caller line. You're on the air. Hello.
 
 [02:02:45] Caller 21:  
 Hello. Art.
@@ -3113,7 +3113,7 @@ Yeah. Oh, Yes.
 Down in Puerto Rico, I was currently and previously in the Navy, and we were stationed down there for reasons I don't need to get into. And there was a time when there was a lot of rain and there was a flood in Ponce, and we were walking down a road, and all of a sudden the chupacabra jumped out of the ground, and it jumped into the front of us, and we proceeded to circle the chupacabra, and it spun around in circles and started hissing at us and this and that and everything else. We didn't quite know what it was, and there were some Puerto Rican nationals around there, that saw us encounter this thing and ran over and told us to get away from it because it's a blood sucker.
 
 [02:29:11] Art Bell:  
-Right. First time caller line, you're on the air.
+Right. First-time caller line, you're on the air.
 
 [02:29:14] Caller 27:  
 Hello, Mr. Bell. Bell.

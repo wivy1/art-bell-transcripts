@@ -5,7 +5,7 @@
 **Topics:** Area 51, UFOs, Alien Propulsion
 
 [00:00:10] Unknown Speaker 1:  
-You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255. 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214 385-7214. And finally, if you've never called the show before, try the first time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
+You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255. 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214 385-7214. And finally, if you've never called the show before, try the first-time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
 
 [00:01:50] Art Bell:  
 From the flagship station of the CBC and BRN radio networks, KDWN, the 50,000-watt clear-channel voice of Las Vegas on 720. Good morning. We're just up past a full moon. We're here for all night talk radio, and we have on the telephone our guest for the evening, John Lear. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM, and we're going to be here from now until 6 o'clock in the morning with some of the very strangest information that you've ever heard.
@@ -138,7 +138,7 @@ Would you urge them to?
 Yeah, come on, guys, call in and tell us what makes the rhythmic beat.
 
 [00:19:28] Art Bell:  
-You know, don't you, John? If such person exists out there, we'll let them call on the first time caller line because the line long since locked up here, John. That would be area code 702-385-7213. Is this Aurora aircraft, in your opinion, John? Our technology.
+You know, don't you, John? If such person exists out there, we'll let them call on the first-time caller line because the line long since locked up here, John. That would be area code 702-385-7213. Is this Aurora aircraft, in your opinion, John? Our technology.
 
 [00:19:52] John Lear:  
 No, it's our technology and probably burns liquid hydrogen or maybe liquid methane. Is probably air launched by another aircraft and probably made by Lockheed.
@@ -434,7 +434,7 @@ Are are you? Is that one of those things you're certain about, or does that hang
 Well, it's looking more and more correct. Who knows what the truth is?
 
 [00:51:28] Art Bell:  
-Huh. What I want to do, I want to start taking a few calls, John, and we'll kind of hopscotch our way through the night here. A lot of people that want to talk to you, and I should service some of these blinking lines. So let us sporadically begin doing that. Good morning, on the first time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Hello.
+Huh. What I want to do, I want to start taking a few calls, John, and we'll kind of hopscotch our way through the night here. A lot of people that want to talk to you, and I should service some of these blinking lines. So let us sporadically begin doing that. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Hello.
 
 [00:51:50] Caller 1:  
 Yes, I'm here.
@@ -1132,7 +1132,7 @@ John, Any explanation for the kind of technology that
 I don't know how they do that?
 
 [01:43:18] Art Bell:  
-Some sort of hypnosis, mass hypnosis, or you know, who I guess could guess. Anyway, you don't know. Okay. Good morning, first time caller line. You're on the air with Art Bell and John Lear in Las Vegas.
+Some sort of hypnosis, mass hypnosis, or you know, who I guess could guess. Anyway, you don't know. Okay. Good morning, first-time caller line. You're on the air with Art Bell and John Lear in Las Vegas.
 
 [01:43:32] Caller 10:  
 Yeah, I'd like to ask John Lear if he's familiar with Zecharia Sitchin and any of his writings regarding the Sumerian tablets.
@@ -1182,7 +1182,7 @@ All right, pretty dark opinion. Pretty awful to imagine our own government would
 Well, when you say population reduction, it seems that they want to infect people, but it would certainly seem that there would be a better, a faster way of getting rid of large numbers of people. We would suppose they did affect- infect everybody in the next five years. AIDS doesn't kill immediately; it takes 1 to 10 years, and you would certainly overtax the hospital's ability to respond to so many people long before you'd be seeing a number of deaths.
 
 [01:46:41] Art Bell:  
-It's an awfully good point, right? First time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Hi,
+It's an awfully good point, right? First-time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Hi,
 
 [01:46:47] Caller 11:  
 Yes, Art. Thank you very much. Let me give you a short story. I'm a somewhat of a theologian and an amateur ufologist.
@@ -1207,13 +1207,13 @@ Billy Meier and the Pleiades and something else. I forgot.
 [01:50:15] Art Bell:  
 Well, okay. Now I have too. I know Billy Meier was the third question. I tried to hold on to that figure and you tackle them in order.
 
-All right. I want to ask my audience something, John. I'd like to give some of the people you talked about at the beginning of the program who have seen these craft, including Bob Lazar, an opportunity to call in. So I'm asking everybody on the first time caller line to please hold your calls, please hold your calls, and if Bob Lazar or any of the other people that John spoke about are out there, please try to call us at area codes 702-385-7213 7213. How does that sound, John?
+All right. I want to ask my audience something, John. I'd like to give some of the people you talked about at the beginning of the program who have seen these craft, including Bob Lazar, an opportunity to call in. So I'm asking everybody on the first-time caller line to please hold your calls, please hold your calls, and if Bob Lazar or any of the other people that John spoke about are out there, please try to call us at area codes 702-385-7213 7213. How does that sound, John?
 
 [01:51:03] John Lear:  
 That sounds great. You know, Bob has taken so much flack from the public that you know he's just he's real gun shy. So I'm not sure whether he'll call in, but it would sure be nice.
 
 [01:51:12] Art Bell:  
-Well, perhaps not, but it's legitimate discussion we're having, and I would hope he would decide to do so. All right, let let's see what we've got on the first time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
+Well, perhaps not, but it's legitimate discussion we're having, and I would hope he would decide to do so. All right, let let's see what we've got on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
 
 [01:51:25] Caller 12:  
 Hi. Hi.
@@ -1284,7 +1284,7 @@ Would you endeavor do it.
 It's interesting how it works. You could do go forward, but then you'd have to come back. So I don't know whether, unless I could come back, whether I'd want to go forward in time.
 
 [01:58:27] Art Bell:  
-All right. Good morning, on the first time caller line, you're on the air, Coast to Coast AM with Art Bell and John Lear.
+All right. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM with Art Bell and John Lear.
 
 [01:58:34] Bob Lazar:  
 Hi, this is Bob Lazar.
@@ -2396,7 +2396,7 @@ Yeah, sure.
 You can do that? Good. I'm sure that some people are pretty hot to talk to you after all this. So stay right where you are. In fact, everybody, stay where you are. There is yet one more hour to go. You're listening to Coast to Coast AM on BRN and CBC radio networks.
 
 [03:18:45] Unknown Speaker 1:  
-You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255, 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214, 385-7214. And finally, if you've never called the show before, try the first time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
+You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show locally, dial 383-8255, 383-8255. To call toll-free all across the West, dial 1-800-338-8255. The wildcard direct lines are area code 702-385-7214, 385-7214. And finally, if you've never called the show before, try the first-time caller line at 702-385-7213. We invite you to participate on the Talk of the West, KDWN, and the CBC network. When your call is entered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in.
 
 [03:19:58] Art Bell:  
 Good morning again from the high desert, Great American Southwest, Las Vegas, from the studios of KDWN Radio, our flagship station. I'm Art Bell. This has been all you've asked for and more. Bob Lazar has been with us for the last two hours. Been fascinating. John Lear's still with us now, and we'll get back to him in just a moment. Let me just take a moment now to remind you the watches are here. They're available. There are two of them. The Ross Perot '96 watch, gold-plated, beautiful leather watchband, guaranteed for a year. Quartz movement. Image of Ross Perot in '96 on the front. Sold a lot of both before, and we're the only ones that have it. Also the Art Bell watch. I guarantee we're the only ones that have that. You want either one of them? They're $24.95 individually. And I am again flattered. So many of you ordered these. It's remarkable. $24.95 each while they're here. $4 shipping and handling. Or together, you get a free Art Bell T-shirt when you order. The number is 1-800-257-3825, 1-800-257-3825. And now back for another hour in what has been an incredible show with John Lear. And John, you there?
@@ -2411,7 +2411,7 @@ Boy, this has been something, hasn't it?
 Yeah, it sure has. I really enjoyed having Bob on, and the only thing that really irritates me about Bob is he's so gracious. People can ask him the dumbest questions and he never gets irritated. He just goes from back to ground zero and patiently explains, you know, where they're wrong. And it's the mark of a good teacher. I have a very short temper with people with dumb questions, but Bob is always really, really gracious.
 
 [03:21:58] Art Bell:  
-Yes, he is. And it was rare to get an interview with him, as you've suggested. He just doesn't do them. All right, back to the phones for John Lear. Good morning. On the first time caller line, you're on the air, Coast to Coast AM with Art Bell. Hello.
+Yes, he is. And it was rare to get an interview with him, as you've suggested. He just doesn't do them. All right, back to the phones for John Lear. Good morning. On the first-time caller line, you're on the air, Coast to Coast AM with Art Bell. Hello.
 
 [03:22:13] Caller 23:  
 Hi.
@@ -2453,7 +2453,7 @@ Maybe there is something to it. And one other question, John, keying on what he 
 I've already proved myself a terrible prophet, so I'll just stick to research.
 
 [03:24:00] Art Bell:  
-All right. Good morning. On the first time caller line, you're on the air, Coast to Coast AM with Art Bell and John Lear.
+All right. Good morning. On the first-time caller line, you're on the air, Coast to Coast AM with Art Bell and John Lear.
 
 [03:24:06] Caller 25:  
 Good morning.
@@ -2542,7 +2542,7 @@ All right, thank you.
 I'm not inclined to believe it. I've I try to stick to kind of nuts and bolts and things that I can see and stuff that Bob's told me, and I just don't. I know Al, and I haven't talked to him very much about that, but I just somehow I just I just don't believe it.
 
 [03:27:52] Art Bell:  
-All right, first time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Good morning.
+All right, first-time caller line, you're on the air, Coast to Coast AM with John Lear and Art Bell. Good morning.
 
 [03:27:58] Caller 27:  
 Hi, I have two questions.
@@ -2723,7 +2723,7 @@ Can anybody really explain it? That actually is a very good question. What the h
 Well, I, not being a physicist, I don't know, but according to Bob, there's two forms of gravity: gravity A and gravity B. Gravity A is the small atomic force, and gravity B is the large force, like the Earth and the planets in orbit around the of the sun.
 
 [03:33:13] Art Bell:  
-All right, very good. Let's see, first time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
+All right, very good. Let's see, first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear.
 
 [03:33:20] Caller 30:  
 Hello.
@@ -2773,7 +2773,7 @@ All right, hold on right there, John. We're going to do another quick break. You
 KDWN Las Vegas.
 
 [03:35:15] Art Bell:  
-From the home of S-4, an area, Area 99, Area 51, areas that don't even have numbers. They're so secret. Las Vegas, the desert, in the Great American Southwest. Welcome back to Coast to Coast AM. I'm Art Bell, and I'm going to give a quick version of the numbers. Something I've not even had time to do this morning. If you're in the metropolitan area of Las Vegas, you can reach us at 383-8255, 8255. If you're out of state, toll free, it's 1-800-338-8255. The wildcard direct dial lines area code 702-385-7214. And if and only if you're a first time caller, should you call area code 702-385-7213.
+From the home of S-4, an area, Area 99, Area 51, areas that don't even have numbers. They're so secret. Las Vegas, the desert, in the Great American Southwest. Welcome back to Coast to Coast AM. I'm Art Bell, and I'm going to give a quick version of the numbers. Something I've not even had time to do this morning. If you're in the metropolitan area of Las Vegas, you can reach us at 383-8255, 8255. If you're out of state, toll free, it's 1-800-338-8255. The wildcard direct dial lines area code 702-385-7214. And if and only if you're a first-time caller, should you call area code 702-385-7213.
 
 John, you there? All right, we'll hopscotch, and this morning will be done before you know it. Okay. Wildcard line three, you're on the air, Coast to Coast AM with Art Bell and John Lear. Hi.
 
@@ -3118,7 +3118,7 @@ All right, element 115, John.
 Element 115 is the fuel that they use in an annihilation reaction, which creates the positive voltage and the somehow they get the gravity B wave, which is channeled and amplified to provide the travel that they use.
 
 [03:56:14] Art Bell:  
-All right. Good morning on the first time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear. Good morning.
+All right. Good morning on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and John Lear. Good morning.
 
 [03:56:20] Caller 39:  
 Good morning. I have a couple of questions for John.

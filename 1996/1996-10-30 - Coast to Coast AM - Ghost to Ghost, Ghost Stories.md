@@ -70,7 +70,7 @@ Yes.
 And I called her up and I said, "Turn on the TV. The guy who disappeared on this, this is him."
 
 [00:14:11] Art Bell:  
-There he is. All right. Thank you very much for that. Well, exactly. So he proves my point. You see, people, souls - maybe we ought to call them souls - who are abruptly terminated when even they don't expect it, don't seem able to find their way to where they ought to be going. Instead, they remain, or seem to remain, acting out as if from the damned. This surprising end to their life, like a big tape loop. I guess all we can hope for them is that it's not really them. That it's some sort of weak echo. Of an unexpected death, first time caller line. You're on the air. Hi.
+There he is. All right. Thank you very much for that. Well, exactly. So he proves my point. You see, people, souls - maybe we ought to call them souls - who are abruptly terminated when even they don't expect it, don't seem able to find their way to where they ought to be going. Instead, they remain, or seem to remain, acting out as if from the damned. This surprising end to their life, like a big tape loop. I guess all we can hope for them is that it's not really them. That it's some sort of weak echo. Of an unexpected death, first-time caller line. You're on the air. Hi.
 
 [00:15:09] Caller 2 (Fred):  
 Hey, Art.
@@ -300,7 +300,7 @@ I don't. If I had to bet, I would bet she had been killed on that road.
 It's very possible. That was at least I know. Oh my gosh! I even had an uncle who committed suicide on that road. He was mail carrier, a real mail carrier, and he pulled up on the top of one of the higher hills, parked his car, shot himself through the head, and then rolled on down the hill.
 
 [00:25:42] Art Bell:  
-Well, there's a thing about places. I don't know what it is, but there is a thing, sir, about places. I appreciate your call. I appreciate your story. And of particular interest is that this haunting went on until the road was paved. Now, what does that tell us about the nature of hauntings? How could a paving stop it? First time caller line, you're on the air. Good morning.
+Well, there's a thing about places. I don't know what it is, but there is a thing, sir, about places. I appreciate your call. I appreciate your story. And of particular interest is that this haunting went on until the road was paved. Now, what does that tell us about the nature of hauntings? How could a paving stop it? First-time caller line, you're on the air. Good morning.
 
 [00:26:12] Caller 5 (Stan):  
 Happy Halloween. Art, this is Stan in Las Vegas.
@@ -630,7 +630,7 @@ All right, this is Ghost to Ghost, ghost stories all night long. When we return 
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:41:01] Art Bell:  
-On the first time caller line, you're on the air on Ghost to Ghost AM. Good morning.
+On the first-time caller line, you're on the air on Ghost to Ghost AM. Good morning.
 
 [00:41:06] Caller 8 (Laura):  
 Good morning.
@@ -916,7 +916,7 @@ Oh, bad!
 He had been within 5 feet of me, and the police came and they found his footprints all around my house. And I kept thinking, well, maybe it was just - maybe I was lucky.
 
 [00:52:28] Art Bell:  
-I appreciate the call, thank you. Yes, creepy in both circumstances. What was that man at the foot of her bed? I don't know, but the pressure that she felt indicates that there could have been an attack by a ghost. No, by an evil entity. Yes, possibly so. First time caller line, you're on the air. Hi.
+I appreciate the call, thank you. Yes, creepy in both circumstances. What was that man at the foot of her bed? I don't know, but the pressure that she felt indicates that there could have been an attack by a ghost. No, by an evil entity. Yes, possibly so. First-time caller line, you're on the air. Hi.
 
 [00:52:56] Caller 12:  
 Hi, I'm calling from Kalispell, Montana.
@@ -1040,7 +1040,7 @@ Thanks a lot.
 [00:57:56] Art Bell:  
 You take care. This is Ghost to Ghost AM, and we'll be back. Remember this. Anybody out there, remember this?
 
-All right, this is Ghost to Ghost AM. It is all night long, nothing but your real ghost stories. And so back to it we go. First time caller line, you're on the air. Top of the morning to you.
+All right, this is Ghost to Ghost AM. It is all night long, nothing but your real ghost stories. And so back to it we go. First-time caller line, you're on the air. Top of the morning to you.
 
 [00:58:56] Caller 13:  
 Yes, good morning, Art, and my mom says hello too. We both love your show.
@@ -1813,7 +1813,7 @@ No, thank you.
 Back.
 
 [01:38:35] Art Bell:  
-To the lines we go. First time caller, line, you're on the air. Hi.
+To the lines we go. First-time caller, line, you're on the air. Hi.
 
 [01:38:39] Caller 20:  
 Good morning, Mr. Bell.
@@ -2270,7 +2270,7 @@ And she was running a mile a minute you know back to the car and she had tears r
 Well, I too lived there many years, sir, at Kadena first Kadena Air Force Base, then Naha, and I can tell you, there were many bloody battles on that island. Many people died. Very violent deaths on that island. That's Okinawa, and it's a haunted island. We will be back.
 
 [01:57:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:58:12] Art Bell:  
 Ghost to Ghost, it's the real thing, and that's why it's scary. How can you listen to all of this and not believe? Or perhaps you're beginning to change your opinion as the evening goes on. I'm Art Bell, and we'll get back to our stories from you. Nothing you want to meet in the woods late at night, believe me. East of the Rockies, you're on the air. Good morning. Where are you calling from, please?
@@ -2355,7 +2355,7 @@ I believe that animals can sense them.
 Right, and I'll tell you what. None of us, the rest of that night, got any sleep whatsoever. And within, I think the next day or so, I don't remember exactly how many days it was, but I'm pretty sure it was like the next day when my dad got home. We called the priest and had a priest come over and bless the house and everything. And ever since that time, we've never felt, you know, never had any problems with it.
 
 [02:04:44] Art Bell:  
-Well, it works, and thank you. Things do haunt places. There is no question about it. Personally, I never liked closets. I still don't. When I was young, well, I really don't want to relate all of the story. Suffice it to say that as an adult, I don't go to sleep with open closets. I close them. I'd really rather not relate the experience that has me doing this, but I close closets. I will absolutely, even if I'm on the edge of sleep and I detect there is an open closet, I will. I guarantee you. I guarantee you go and close it first. Get up and go close it. First time caller line, you're on the air. Good morning.
+Well, it works, and thank you. Things do haunt places. There is no question about it. Personally, I never liked closets. I still don't. When I was young, well, I really don't want to relate all of the story. Suffice it to say that as an adult, I don't go to sleep with open closets. I close them. I'd really rather not relate the experience that has me doing this, but I close closets. I will absolutely, even if I'm on the edge of sleep and I detect there is an open closet, I will. I guarantee you. I guarantee you go and close it first. Get up and go close it. First-time caller line, you're on the air. Good morning.
 
 [02:05:33] Caller 27 (Heather):  
 Hello.
@@ -2809,7 +2809,7 @@ Demons. Yeah. How does a person who doesn't see a lot of these entities, like yo
 Well, you can't really tell.
 
 [02:20:37] Art Bell:  
-Well, you've made my point for me. Thank you very much for the call. You can't really tell. First time caller line, you're on the air. Hi.
+Well, you've made my point for me. Thank you very much for the call. You can't really tell. First-time caller line, you're on the air. Hi.
 
 [02:20:48] Caller 31:  
 Hi, good morning.
@@ -3177,7 +3177,7 @@ The only thing about these are that they are real, and that's why they scare you
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:36:41] Art Bell:  
-On the first time caller line, you're on the air. Hi.
+On the first-time caller line, you're on the air. Hi.
 
 [02:36:44] Caller 35:  
 Hi, how are you?
@@ -3447,7 +3447,7 @@ Doesn't surprise me.
 Yeah.
 
 [02:49:16] Art Bell:  
-Take it for what it's worth. Thank you very much for the call. First time caller line. You're on the air. Hello. Hello.
+Take it for what it's worth. Thank you very much for the call. First-time caller line. You're on the air. Hello. Hello.
 
 [02:49:24] Caller 39 (Marcy):  
 Hello.
@@ -3515,7 +3515,7 @@ And later on she found out that the woman had had a priest come in. She never ba
 [02:52:43] Art Bell:  
 Story of the babysitter. All right, thank you, dear. From Juneau, Alaska. That's the capital, by the way, of Alaska. You can only get to it by air or water. Did you know that about Juneau and Alaska? I'm Art Bell, and this is CBC.
 
-Hey, Art. Two cousins of mine, who are brothers, slept in the basement of an old house about 25 years ago, both were teenagers. The younger was very angry with his father, who was divorced from his wife. One night, the boys drew a pentagram on the basement floor, surrounded by candles, and tried to raise a spirit to perform some evil act against their father. Well, after a while, with nothing having happened, the boys went to bed. In the basement, there was an anvil that was so heavy the boys together couldn't even budge it an inch. Early in the morning, the boys were awakened by the sound of that anvil scraping across the basement floor. They turned on the lights, and indeed, the anvil had moved several feet. Needless to say, they were frightened out of their wits. The elder of the boys never again would go anywhere near the basement. That's from Dennis in Kansas City. On our first time caller line, you're on the air. Good morning.
+Hey, Art. Two cousins of mine, who are brothers, slept in the basement of an old house about 25 years ago, both were teenagers. The younger was very angry with his father, who was divorced from his wife. One night, the boys drew a pentagram on the basement floor, surrounded by candles, and tried to raise a spirit to perform some evil act against their father. Well, after a while, with nothing having happened, the boys went to bed. In the basement, there was an anvil that was so heavy the boys together couldn't even budge it an inch. Early in the morning, the boys were awakened by the sound of that anvil scraping across the basement floor. They turned on the lights, and indeed, the anvil had moved several feet. Needless to say, they were frightened out of their wits. The elder of the boys never again would go anywhere near the basement. That's from Dennis in Kansas City. On our first-time caller line, you're on the air. Good morning.
 
 [02:54:16] Caller 40 (Brad):  
 Good morning, Art. This is Brad calling from San Diego.

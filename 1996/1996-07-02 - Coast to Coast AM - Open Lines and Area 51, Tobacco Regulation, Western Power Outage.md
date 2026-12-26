@@ -27,7 +27,7 @@ The Menendez brothers, Lyle and Erik, got life in prison without parole, and the
 Somebody sent this to me earlier in the day, and I could not resist reading it. It is political humor. Some will find it distasteful, but I found it humorous. Some positions have opened up on the White House staff. Should you apply for them? Well, let's see if you have the right stuff. Do you suffer from convenient memory loss at opportune moments? Do you have an irresistible compulsion to shred incriminating documents, especially after they're subpoenaed, can you lie at will, convincingly under oath in court and before Congress? Can you lie convincingly enough to beat a polygraph test? When the next scandal hits, can you take the blame, even though it's actually HRC's fault? That'd be Hillary Rodham Clinton. Do you know what fetch the soap means, and are you willing to grab your ankles first and ask questions later? Will you share your drugs with others? If you answered yes to all these questions, then maybe you too can be one of the few, the proud, the unindicted co-conspirators. Yes, a member of the White House staff, the few, the proud, the unindicted. All right, we're going to break here at the bottom of the hour, and then we will launch into the unknown, unscreened, two-way talk radio.
 
 [00:19:46] Art Bell:  
-Now, I don't like to harp on this power thing, but you don't suppose our friends up in Alaska might have thrown the switch earlier today, huh? Yeah. HAARP, or maybe it was a publicity stunt for the opening of ID4. Actually, it would have come at the time that a lot of people would have been watching ID4, and I wonder how many projectors ew, went down as the lights in the theater went off. Haven't thought about that. I'll have to give it a little thought. The top ten things that might have caused the power outage earlier in the day. Anybody want to take a shot at that? All right, open line talk radio. We'll see what kind of trouble we can get into tonight. First time caller line. You are upon the air. Hello.
+Now, I don't like to harp on this power thing, but you don't suppose our friends up in Alaska might have thrown the switch earlier today, huh? Yeah. HAARP, or maybe it was a publicity stunt for the opening of ID4. Actually, it would have come at the time that a lot of people would have been watching ID4, and I wonder how many projectors ew, went down as the lights in the theater went off. Haven't thought about that. I'll have to give it a little thought. The top ten things that might have caused the power outage earlier in the day. Anybody want to take a shot at that? All right, open line talk radio. We'll see what kind of trouble we can get into tonight. First-time caller line. You are upon the air. Hello.
 
 [00:20:36] Caller 1 (Tony):  
 Good evening, Art. My name's Tony in El Paso.
@@ -117,7 +117,7 @@ Well, he does, but he goes out on the balcony, I'm told, to do it.
 Well, he's at the White House.
 
 [00:22:55] Art Bell:  
-Thank you, thank you very much for the call. Why does Bill Clinton merit four more years? Well, he doesn't, in my opinion. But those of you who have watched Bob Dole time and time and time and time and time again, somebody sent me a copy of a speech he made earlier today by email, and I'm not even going to read it to you. It's pathetic. You know, it's basically, "Hi, I'm Bob Dole." Bob Dole wants to be president. Bob Dole has wanted to be president for a long time, and Bob Dole's American dream is to be president, and on and on. Boy, I'll tell you, I'll say it again tonight. I have had, and I still have, an open invitation to Bob Dole to come on this program. Not for a short little interview, but to spend two or three hours with us. And it's his only chance. Not this program. I mean, he can do it with somebody else with a good national audience. But he better do it. He better, you know, maybe sitting at home, relaxed, not under pressure, and he better let the American people get to know him, or this man does not stand a chance, not a chance. So the invitation remains open. First time caller line, you're on the air. Hi. Well, you would have been. A click. West of the Rockies, you're on the air. Good morning.
+Thank you, thank you very much for the call. Why does Bill Clinton merit four more years? Well, he doesn't, in my opinion. But those of you who have watched Bob Dole time and time and time and time and time again, somebody sent me a copy of a speech he made earlier today by email, and I'm not even going to read it to you. It's pathetic. You know, it's basically, "Hi, I'm Bob Dole." Bob Dole wants to be president. Bob Dole has wanted to be president for a long time, and Bob Dole's American dream is to be president, and on and on. Boy, I'll tell you, I'll say it again tonight. I have had, and I still have, an open invitation to Bob Dole to come on this program. Not for a short little interview, but to spend two or three hours with us. And it's his only chance. Not this program. I mean, he can do it with somebody else with a good national audience. But he better do it. He better, you know, maybe sitting at home, relaxed, not under pressure, and he better let the American people get to know him, or this man does not stand a chance, not a chance. So the invitation remains open. First-time caller line, you're on the air. Hi. Well, you would have been. A click. West of the Rockies, you're on the air. Good morning.
 
 [00:24:27] Caller 2:  
 Hey, Art. Hello. I called because I just got back from Independence Day.
@@ -488,7 +488,7 @@ Okay. Thank you very much.
 [00:47:08] Art Bell:  
 Take care. And that was the spirit of the comment, if you recall the conversation, which I do.
 
-It is said, actually, that one out of four people in the country are, or do suffer, some form of mental illness. Now, maybe that's just the psychiatrist's hopeful number, or maybe there is some truth to it. I suspect there may be some truth to it. I mean, I'm not even sure we know what full sanity is, and maybe we are the ones. Maybe three out of four who think they're sane actually are the ones who are, you know, not playing with a full deck. Maybe there is not really such a thing as playing with a full deck, and maybe a lot of the people that are presently in asylums thought to be hopelessly antisocial and mentally disturbed are actually simply in a bit of a different place than we are. Who knows? First time caller line, you're on the air.
+It is said, actually, that one out of four people in the country are, or do suffer, some form of mental illness. Now, maybe that's just the psychiatrist's hopeful number, or maybe there is some truth to it. I suspect there may be some truth to it. I mean, I'm not even sure we know what full sanity is, and maybe we are the ones. Maybe three out of four who think they're sane actually are the ones who are, you know, not playing with a full deck. Maybe there is not really such a thing as playing with a full deck, and maybe a lot of the people that are presently in asylums thought to be hopelessly antisocial and mentally disturbed are actually simply in a bit of a different place than we are. Who knows? First-time caller line, you're on the air.
 
 [00:48:31] Caller 7:  
 Yeah, about the attention deficit disorder, like mental illness and things. I was just thinking that maybe everyone has it to some degree in a different area, and people are using it as a crutch?
@@ -740,7 +740,7 @@ You don't. You don't think. You don't think the Sphinx would hold something grea
 Well, I was thinking of something else. You know what I think might be in there? What? The Sphinx's nose.
 
 [01:05:14] Art Bell:  
-All right. Thank you very much for the call. Sphinx's nose, or an empty bottle? I don't know. I'd like to know what's in there. I wonder if we will ever know, and I have serious doubts that we will. First time caller line, you're on the air. Hi.
+All right. Thank you very much for the call. Sphinx's nose, or an empty bottle? I don't know. I'd like to know what's in there. I wonder if we will ever know, and I have serious doubts that we will. First-time caller line, you're on the air. Hi.
 
 [01:05:32] Caller 14:  
 Hi. I got in a little late this evening. I'm calling from Colorado, but wondered if anybody had mentioned what a kink in the works that Richard Lamm's candidacy for the Perot political party might be.
@@ -868,7 +868,7 @@ No, I don't think so.
 No,
 
 [01:10:43] Art Bell:  
-Huh? I suppose, I suppose, sir. Thank you. That there could be a last-minute movement toward an open convention. That would be very exciting, but it's not going to happen. Bob Dole is going to be the nominee. He is now the presumptive nominee. He's got everything locked up. The Republican convention, more than the Democrat convention, is a kind of done deal. Now I'm not going to be here for the convention. I will be on vacation. But short of a Buchanan revolution, which I do not expect, it's going to be-I'm sorry to say-a kind of boring rubber stamp on Bob Dole's back, and he's going to be the nominee. God, I'd like to interview Bob Dole. He's got to stay away from the Katie Courics, and he's got to get to some people like me. And this is no big brag statement, but I would just give him a good interview, and it would have to be long enough. And we've got to get to know Bob Dole. I just don't know what it is about the kind of interview that Katie Couric would give, but I and I also don't know where his advisor's heads can be, sending him to Katie Couric, knowing exactly what would occur, and predictably it did. First time caller line, you're on the air.
+Huh? I suppose, I suppose, sir. Thank you. That there could be a last-minute movement toward an open convention. That would be very exciting, but it's not going to happen. Bob Dole is going to be the nominee. He is now the presumptive nominee. He's got everything locked up. The Republican convention, more than the Democrat convention, is a kind of done deal. Now I'm not going to be here for the convention. I will be on vacation. But short of a Buchanan revolution, which I do not expect, it's going to be-I'm sorry to say-a kind of boring rubber stamp on Bob Dole's back, and he's going to be the nominee. God, I'd like to interview Bob Dole. He's got to stay away from the Katie Courics, and he's got to get to some people like me. And this is no big brag statement, but I would just give him a good interview, and it would have to be long enough. And we've got to get to know Bob Dole. I just don't know what it is about the kind of interview that Katie Couric would give, but I and I also don't know where his advisor's heads can be, sending him to Katie Couric, knowing exactly what would occur, and predictably it did. First-time caller line, you're on the air.
 
 [01:12:19] Caller 17:  
 Let me implement standard operating procedure and turn down my radio.
@@ -1194,7 +1194,7 @@ I mean, with Haiti, Bosnia, Somalia, all of these disasters, Dole went along wit
 [01:26:40] Art Bell:  
 Best thing to hope for. All right, thank you, Hype Meister. Thank you. Look, maybe something will happen. That's the best thing he said. Something to hope for. I don't think so, though, and I believe the convention is going to nominate Bob Dole. And I again, I would ask those of you who have listened to Rush: Has he really been positive on Bob Dole? That's what somebody faxed me and said. Boy, you know, Rush has been so positive on Bob Dole, and you have been so negative. And I'm, I'm, neg. I guess I am negative. I am. I admit it. I am so negative, frankly, that I'm bored with the whole political process.
 
-Not all that interested in even talking about it. But you know, this interview with Katie Couric earlier today pointed out and just again underlined for me all the problems I have with Bob Dole. Do I think that Buchanan? Buchanan, of course, is great in argument, Buchanan is great in debate. But believe me, Bill Clinton would have chewed up into little indecipherable pieces, Mr. Buchanan on a number of issues. Mr. Buchanan self-destructed, and the fact that Mr. Buchanan couldn't keep it together long enough to take Bob Dole tells you that in a very different sort of way, it would have been a very contentious, interesting campaign with Buchanan. But he would have lost, and he would have been painted as a radical. Successfully painted, every rough thing that that Mr. Buchanan had ever said would be dredged up and used against him. And in the primaries, Mr. Buchanan self destructed. Now the Buchanan supporters that are out there would say it was vote fraud. No, it wasn't. Mr. Buchanan in Arizona self destructed. First time caller line, you're on the air.
+Not all that interested in even talking about it. But you know, this interview with Katie Couric earlier today pointed out and just again underlined for me all the problems I have with Bob Dole. Do I think that Buchanan? Buchanan, of course, is great in argument, Buchanan is great in debate. But believe me, Bill Clinton would have chewed up into little indecipherable pieces, Mr. Buchanan on a number of issues. Mr. Buchanan self-destructed, and the fact that Mr. Buchanan couldn't keep it together long enough to take Bob Dole tells you that in a very different sort of way, it would have been a very contentious, interesting campaign with Buchanan. But he would have lost, and he would have been painted as a radical. Successfully painted, every rough thing that that Mr. Buchanan had ever said would be dredged up and used against him. And in the primaries, Mr. Buchanan self destructed. Now the Buchanan supporters that are out there would say it was vote fraud. No, it wasn't. Mr. Buchanan in Arizona self destructed. First-time caller line, you're on the air.
 
 [01:28:45] Caller 22 (Ketzel):  
 Well, hello, Art. This is
@@ -1511,7 +1511,7 @@ Yes, sir.
 You got it.
 
 [01:44:22] Art Bell:  
-Thank you. A lot of people very excited about ID4 Independence Day, and I'm going to go see it. I don't know when. I'm going to go on and work through the holiday. I'm not going to take any time off. I'll be here live on Independence Day and the day before and the day after and so forth. And why not? First time caller line. You're on the air.
+Thank you. A lot of people very excited about ID4 Independence Day, and I'm going to go see it. I don't know when. I'm going to go on and work through the holiday. I'm not going to take any time off. I'll be here live on Independence Day and the day before and the day after and so forth. And why not? First-time caller line. You're on the air.
 
 [01:44:45] Caller 28:  
 Hello, Art Bell.
@@ -1765,7 +1765,7 @@ I agree.
 Okay, thanks a lot.
 
 [01:52:59] Art Bell:  
-Thank you, and I wish I could be, I would feel different about it, but I don't. Maybe that's why I just don't talk about politics that much. Although in the last few days I have been, it's unavoidable. When something like the Couric interview occurs, it's unavoidable. It underscores again to me the relative hopelessness of the situation, and I'm just not happy about it. Not going to pretend with you. I'm not happy about it. First time caller line, you're on the air. Hi.
+Thank you, and I wish I could be, I would feel different about it, but I don't. Maybe that's why I just don't talk about politics that much. Although in the last few days I have been, it's unavoidable. When something like the Couric interview occurs, it's unavoidable. It underscores again to me the relative hopelessness of the situation, and I'm just not happy about it. Not going to pretend with you. I'm not happy about it. First-time caller line, you're on the air. Hi.
 
 [01:53:40] Caller 33 (Cliff):  
 Art Bell.
@@ -1827,7 +1827,7 @@ Well, that saves water, doesn't it?
 [01:55:50] Art Bell:  
 That's right. I have desert. Thank you very much. And I'm one of those people who believes that the natural environment should be maintained, the natural ecology of the area. And what we have here is desert. And I think people who bring in and plant large areas of greenery, even though it can be sustained with water, are doing the wrong thing. It is abnormal, unnatural, not right. So I don't do it. 
 
-Yeah, I sometimes I don't even know why I get off on this. You know, I the problem is I care about politics. I care about our country. I care about our future. And so I guess I just cannot help it. And I think about it. And when I see something like the Couric interview earlier today, it depresses me. It reminds me of what's about to happen. And I'm almost getting to the point where I consider it to be inevitable. And I probably shouldn't dwell on it, or I should find a way to avoid it. I'm not sure there is a way. You know, it's coming on like a freight train. And I wish I saw it in a different way. Maybe I wish I was the kind of person who could come on here and sort of be a cheerleader for the team when it's down. But I'm not that. I'm very realistic with myself. I don't lie to myself, and I'm sure as hell not going to lie to you. And what I see coming is an absolute unmitigated disaster, and I'm not happy about it. First time caller line, you're on the air. Hi. Hello. Hello.
+Yeah, I sometimes I don't even know why I get off on this. You know, I the problem is I care about politics. I care about our country. I care about our future. And so I guess I just cannot help it. And I think about it. And when I see something like the Couric interview earlier today, it depresses me. It reminds me of what's about to happen. And I'm almost getting to the point where I consider it to be inevitable. And I probably shouldn't dwell on it, or I should find a way to avoid it. I'm not sure there is a way. You know, it's coming on like a freight train. And I wish I saw it in a different way. Maybe I wish I was the kind of person who could come on here and sort of be a cheerleader for the team when it's down. But I'm not that. I'm very realistic with myself. I don't lie to myself, and I'm sure as hell not going to lie to you. And what I see coming is an absolute unmitigated disaster, and I'm not happy about it. First-time caller line, you're on the air. Hi. Hello. Hello.
 
 [01:57:34] Caller 34 (Raynard):  
 Hey.
@@ -2138,7 +2138,7 @@ Yes,
 Lawyers are good.
 
 [02:10:08] Art Bell:  
-Lawyers are good. All right, sir. Thanks for the call. Have a good morning. Lawyers are good. Juries are bright. Lawyers are good. Yeah, I watched the Couric thing, and this expresses my reaction to it. First time caller line, you're on the air.
+Lawyers are good. All right, sir. Thanks for the call. Have a good morning. Lawyers are good. Juries are bright. Lawyers are good. Yeah, I watched the Couric thing, and this expresses my reaction to it. First-time caller line, you're on the air.
 
 [02:10:25] Caller 39 (David):  
 Yeah, Art, it's David, the artist from Bakersfield.
@@ -2305,7 +2305,7 @@ And you have a nice morning.
 [02:14:28] Art Bell:  
 All right. I'll try. Thank you. Actually, I'm I am beginning to feel better. I don't know why. Maybe it's because I hit rock bottom. Can't feel any worse. Got to start to feel better, right? It really was the Couric interview that did it to me. I sat there and I watched Bob Dole. I thought, Oh my God, we're dead. We're just absolutely dead. 
 
-Now, a lot of you will have missed it. Probably. I'll tell you what. Try and catch it. I'm sure CNN is carrying part of it. I'm sure NBC on their overnight shows repeating it. You need to see it. That way, you can be as depressed as I am. First time caller line, you're on the air.
+Now, a lot of you will have missed it. Probably. I'll tell you what. Try and catch it. I'm sure CNN is carrying part of it. I'm sure NBC on their overnight shows repeating it. You need to see it. That way, you can be as depressed as I am. First-time caller line, you're on the air.
 
 [02:15:07] Caller 42 (Max):  
 Yeah, Art, this is Max in Phoenix. How you doing?
@@ -2567,7 +2567,7 @@ You don't remember that? Well, you're probably too young. Anyway, maybe like tha
 Well, I don't particularly want to embrace Bill Clinton, but I know that we probably end up with him again. But you know, worrying about it isn't going to change it.
 
 [02:25:39] Art Bell:  
-You're right. You're absolutely correct. It is not going to change it. It is going to happen. It is becoming more and more clear to me every day. First time caller line. You're on the air.
+You're right. You're absolutely correct. It is not going to change it. It is going to happen. It is becoming more and more clear to me every day. First-time caller line. You're on the air.
 
 [02:25:50] Caller 47:  
 Well, hey, Art. Hey. Trying to cheer you up a little bit and everything. Trying to tell you that it's still plenty four months. It's still four months away from the election, and there's is a long way to go.
@@ -2715,7 +2715,7 @@ Well, that's going to be a great film.
 I think so. Yeah, but I hate to be in the theater when it opens. You know.
 
 [02:31:15] Art Bell:  
-You hate to be in the theater. Well, we lost him. First time caller line, you're on the air.
+You hate to be in the theater. Well, we lost him. First-time caller line, you're on the air.
 
 [02:31:23] Caller 51:  
 How do you know that I'm on the air?
@@ -2972,7 +2972,7 @@ All right.
 Have a nice Fourth, man.
 
 [02:37:16] Art Bell:  
-Right. Thanks. See you later. Homemade fireworks. A dry ice bomb. No, I've never heard of that. Never have heard of that. It's a new one. First time caller line. You're on the air. Hi,
+Right. Thanks. See you later. Homemade fireworks. A dry ice bomb. No, I've never heard of that. Never have heard of that. It's a new one. First-time caller line. You're on the air. Hi,
 
 [02:37:30] Caller 56 (Tim):  
 Art Bell.

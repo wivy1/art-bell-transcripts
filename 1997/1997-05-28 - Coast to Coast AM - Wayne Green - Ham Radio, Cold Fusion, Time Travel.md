@@ -1339,7 +1339,7 @@ What about the sixth international conference and the failures there? Have you h
 No, I have not heard of the failures. They have not been reported. I have heard, of course, that pardon me, that Patterson was there with Dennis Cravens demonstrating their cell, and as they have demonstrated at conferences here in the United States, showing that it is generating about one thousand times more heat out than the energy going into it. And up to four thousand times now.
 
 [01:26:35] Art Bell:  
-Okay, first time caller line.
+Okay, first-time caller line.
 
 [01:26:37] Wayne Green:  
 Wait a minute! One more thing.
@@ -1441,7 +1441,7 @@ It's embarrassing.
 I know. I've been out there. I've heard it. It's terrible. CB, in all of history, we've had two people that were arrested, tried, convicted, and put in prison for bad language. Both of them were Extra Class hams.
 
 [01:32:02] Art Bell:  
-Well, figures. All right, look, we're going to take a few calls here, and we'll do other things. First time caller line, you're on the air with Wayne Green. Hi.
+Well, figures. All right, look, we're going to take a few calls here, and we'll do other things. First-time caller line, you're on the air with Wayne Green. Hi.
 
 [01:32:10] Caller 1 (Dave):  
 Hi. Thank you for taking my call.
@@ -3590,7 +3590,7 @@ And so, how the hell do you separate the wheat from the chaff?
 Well, that's what I'm trying to do, and that's what my guide is pointing out where the wheat is. And I've spent a lot of time trying to dechaff things.
 
 [03:08:49] Art Bell:  
-Dechaff. Right. That's that may be a new word. First time caller line, you're on the air with Wayne Green. Hello.
+Dechaff. Right. That's that may be a new word. First-time caller line, you're on the air with Wayne Green. Hello.
 
 [03:08:56] Caller 14:  
 Hello, Wayne. I was great to hear you speak about George Meinig because I've had the experience, and I could tell you after reading his book, as bad as amalgam is, this problem with wisdom teeth, not wisdom teeth, the root canals, is a national outrage. It is far worse than amalgam and far more dangerous. Although amalgam is bad news, anybody who reads Meinig's book, as you will surely agree, will certainly see, with all the proof he puts in there, this is very dangerous. And these dentists who say that they can seal it, Meinig clearly points out that they cannot seal it, and these dentists don't even realize why.

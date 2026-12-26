@@ -333,7 +333,7 @@ So they're kind of like Commodore computers, the old Commodore 64.
 Yes, I have one too, the Executive 64, the portable model.
 
 [00:28:27] Art Bell:  
-All right. Well, thank you very much for your call. I don't know if I believe a word of what you said. But that is interesting. Men in Black. He's the auditor, and they are out of date, and some of them are beginning to fail and not doing their jobs properly. How interesting! All right, I'm going to once again, since I've got open lines, I am going to restrict my first time caller line to the following: Men in Black, time travelers. Now, when I say time travelers, I mean real dial twisting, lever pulling, Orson Welles type time travelers, not people who have gone in your mind, but people who have gone in machines only, or people who possess, or who are presently building, a time machine. Any of those people can call area code 702-727-1222. All right, east of the Rockies, you're on the air.
+All right. Well, thank you very much for your call. I don't know if I believe a word of what you said. But that is interesting. Men in Black. He's the auditor, and they are out of date, and some of them are beginning to fail and not doing their jobs properly. How interesting! All right, I'm going to once again, since I've got open lines, I am going to restrict my first-time caller line to the following: Men in Black, time travelers. Now, when I say time travelers, I mean real dial twisting, lever pulling, Orson Welles type time travelers, not people who have gone in your mind, but people who have gone in machines only, or people who possess, or who are presently building, a time machine. Any of those people can call area code 702-727-1222. All right, east of the Rockies, you're on the air.
 
 [00:29:40] Caller 4:  
 Hi, is this Art Bell?
@@ -1605,7 +1605,7 @@ Took me 12 hours to build. The $1 fidget took me 15 seconds.
 All right, that clears it up for me. I appreciate your call, and I'm going to now listen for others who are fidget holders. And who can confirm or deny your story? I mean, you said I will hear from many, many people who have these fidgets, and we'll see. What a night! All right, we're going to break here. I've been asked to play this by so many people. I love this thing. You know what it is, don't you? The theme from the movie Top Gun. Listen to the reference to a secret place in time. Fits right in, doesn't it?
 
 [01:22:44] Art Bell:  
-Good morning, everybody. We are back. Might have time. We're doing more or less nothing. It's Friday night, Saturday morning, and I'm sort of laying back. Now, look, we've got one special line open for weirdness. Well, heightened weirdness. How about that? It's normally our first time caller line, but tonight it is reserved for people in the following categories: men in black. We've already had several time travelers, or those in possession of a time travel machine. Otherwise, anything you want to talk about is fair game, and we will get back to all of this wherever it is we're going in a moment.
+Good morning, everybody. We are back. Might have time. We're doing more or less nothing. It's Friday night, Saturday morning, and I'm sort of laying back. Now, look, we've got one special line open for weirdness. Well, heightened weirdness. How about that? It's normally our first-time caller line, but tonight it is reserved for people in the following categories: men in black. We've already had several time travelers, or those in possession of a time travel machine. Otherwise, anything you want to talk about is fair game, and we will get back to all of this wherever it is we're going in a moment.
 
 [01:24:06] Art Bell:  
 All right, there are new photographs on my website, including one of Dannion Brinkley when he was here, Richard Hoagland when he was here, Mr. 19.5. Photographs of mundane things like our garden, our very proud garden here at the house. But most of all, there is a photograph. My wife took it. I give her full credit. I merely scanned it. Probably the most unusual photograph that I've ever seen. In fact, we may even submit it to National Geographic or something. It occurred when the storms were here, and there was a large double rainbow. It was beautiful. Beautiful. And suddenly, there was a gigantic bolt of lightning, and my wife was using ASA 400 film. And no time, what do they call it? A time exposure. She just went out there and clicked the camera, and she happened to catch this incredible double rainbow with a bolt of lightning going right through it. It is one of the most remarkable photographs I've ever seen. You'll see a little portion of my property there, and it is simply a one. It's like hitting the lottery or something. God, what a beautiful photograph that is! Take a look. I would very much like to know what you think of it. That's up there. All kinds of new stuff on the website, including the PEAR Inc. software that we talked about last night, we've got that up on our website now.
@@ -2009,7 +2009,7 @@ I appreciate the information. Thank you.
 Sure, I love your show. Thank you.
 
 [01:41:13] Art Bell:  
-180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First time caller line, you are on the air. Hi.
+180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First-time caller line, you are on the air. Hi.
 
 [01:41:53] Caller 16:  
 Hi. Hi. I have laryngitis.
@@ -3791,7 +3791,7 @@ All right. Good, good enough.
 Okay. Thank you, Art.
 
 [03:00:40] Art Bell:  
-Yep. You bet. Take care. Yeah, that's a special line. Just tonight only. Men in black. Boy, we've had a lot of those. In fact, a shockingly high number of those. And while I was ready to dismiss the men in black with a chuckle. I'm not sure that I am. Don't forget, I'm going to be on TV Sunday, and it'll be a rare appearance because you're not going to see me on TV for the most part anymore. I've sort of sworn off TV, but CNN was here a couple of months ago. This was two months ago, and they filmed a show we did late at night here in the studio on why people distrust government. Would have been easier to do one on who trusted government anymore, but it was very revealing, and it sort of fit into what they were doing. So they tell me it's going to be on WTBS this coming Sunday, August 10th at 7 o'clock Pacific. Right in the middle of Dreamland. So run, you know, set a video cassette tape to run. It will be repeated at 11:50 p.m. Pacific time. And I will remind people on Sunday that it is on at the risk of competing with myself. Shh. First time caller line, actual utility line. You're on the air. Hello.
+Yep. You bet. Take care. Yeah, that's a special line. Just tonight only. Men in black. Boy, we've had a lot of those. In fact, a shockingly high number of those. And while I was ready to dismiss the men in black with a chuckle. I'm not sure that I am. Don't forget, I'm going to be on TV Sunday, and it'll be a rare appearance because you're not going to see me on TV for the most part anymore. I've sort of sworn off TV, but CNN was here a couple of months ago. This was two months ago, and they filmed a show we did late at night here in the studio on why people distrust government. Would have been easier to do one on who trusted government anymore, but it was very revealing, and it sort of fit into what they were doing. So they tell me it's going to be on WTBS this coming Sunday, August 10th at 7 o'clock Pacific. Right in the middle of Dreamland. So run, you know, set a video cassette tape to run. It will be repeated at 11:50 p.m. Pacific time. And I will remind people on Sunday that it is on at the risk of competing with myself. Shh. First-time caller line, actual utility line. You're on the air. Hello.
 
 [03:02:14] Caller 29:  
 Hello.
@@ -4037,7 +4037,7 @@ All right. Well, you consider that and get back to me.
 Thanks, Art. Have a great night.
 
 [03:08:41] Art Bell:  
-Right. Take care. First time caller. Actually, utility line. You're on the air.
+Right. Take care. First-time caller. Actually, utility line. You're on the air.
 
 [03:08:45] Caller 33:  
 Hey, Art Bell.

@@ -101,7 +101,7 @@ Yeah. Okay. Well, what happened is I brought General Trudeau, what we called the
 All right, this is obviously going to get fairly complicated, and with all our phone troubles, we've made our way to the bottom of the hour. So this is exactly where I want to pick it up when we come back. So everybody just relax for a few moments, and back we will be. The story you are going to hear unfold is an absolutely amazing one. The background you're getting now is absolutely necessary to establish exactly who Colonel Corso is. By the way, his book debuts, no doubt, on the bestseller list at about number twelve. It's called The Day After Roswell. And what you're going to learn this evening is how we put our hands on technology from those crashes, and even more interestingly, what we did with it. All of that coming up next. I'm Art Bell.
 
 [00:17:40] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:05] Art Bell:  
 Good morning. Well, that was a bit of phone shuffling we went through. The hotel where the Colonel is sent a maintenance man up, and we finally, I think, have everything straightened away. My guests are Doctor John Alexander and Colonel Philip J. Corso. And the story that is about to unfold, if you listen carefully, will for many of you remove all doubt of what has happened with regard to our technology, whether we've been visited by alien life, all of that wrapped up into what you're about to hear. So hang in there. Back now to, respectively, Doctor John Alexander in Las Vegas and Colonel Philip Corso. Gentlemen, you're both back on the air again. And Colonel, the comment was made that you got your boss fired.
@@ -722,7 +722,7 @@ And the brain is affected too.
 As a matter of fact, there are some very interesting developments with regard to Mir and other space flights in which the crews have begun to get out of control, and I think we are not hearing all about Mir right now. This crew is not in control. They've been basically told, "Stop what you're doing. Just rest. We're going to get you out of there and get a new crew up there." So obviously, this crew is barely fit to be sitting where they're sitting inside Mir right now. So what you're saying does make sense. All right, both of you, hold on. We're at a break point. It's interesting to contemplate, isn't it, that even we, when we finally achieve long spaceflight, may have to create the kind of creatures, the colonel says, we dissected, and they may be the ones who may have to fly in space, because over a long period of time we can't. This is CBC.
 
 [00:59:21] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:59:45] Art Bell:  
 Once again, here I am, and I suggest you listen very closely. Colonel Philip J. Corso is my guest. He wrote The Day After Roswell, probably one of the hottest books in the country right now. Doctor John Alexander is with us. Both of them in Las Vegas. Back now to my two guests, Doctor John Alexander and Retired Colonel Philip Corso. Gentlemen, you're back on the air again. John, where would you think it would be appropriate we take the story now?
@@ -1364,7 +1364,7 @@ I don't know. Maybe I'm. Maybe I don't know any better. I don't know. I can't an
 All right, Colonel. Hold on. We'll be back to you in a moment. Doctor John Alexander and Colonel Philip J. Corso are my guests. Sit back, listen. You're hearing history. I'm Art Bell from the High Desert. This is CBC.
 
 [01:39:33] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:39:57] Art Bell:  
 Once again, here I am, Philip J. Corso, retired Colonel, and Dr. John Alexander are my guests. Listen closely. What you're hearing, you may not have another opportunity to hear. At any rate, back to our guests in a moment. Back down to my guests, Colonel Corso. What you have said, what you're saying in your book and here on the air, is so incredible, so fantastic that you would have to imagine that there would be elements within the government and out of it that are aware of your information, and there must be some kind of battle going on between the people who know about whether it should become public or not. I mean, this affects all of our recent history, Colonel. Is there a battle going on? Will there be others? Are you the last? What do you think?
@@ -1978,7 +1978,7 @@ But your suggestion is a valuable one, and I will pursue it.
 Thank you, Art. We love your show.
 
 [02:26:14] Art Bell:  
-Thank you. Take care. Why not? And I'll bet you. I'll bet you anything it comes out congruent. Anybody want to lay a little bet on that one? I guess we're not supposed to do that kind of thing, huh? But I bet. I bet all the time on things. I've got a couple of bets going right now that I really can't tell you about. First time caller line, you're on the air. Hello. Hello there.
+Thank you. Take care. Why not? And I'll bet you. I'll bet you anything it comes out congruent. Anybody want to lay a little bet on that one? I guess we're not supposed to do that kind of thing, huh? But I bet. I bet all the time on things. I've got a couple of bets going right now that I really can't tell you about. First-time caller line, you're on the air. Hello. Hello there.
 
 [02:26:43] Caller 7 (Matt):  
 Hi.
@@ -2833,7 +2833,7 @@ Got the plan on paper. They've got that. Yes.
 So I was wondering if he thought and the other man thought that in ’69 we actually went to the moon because there was a debate about whether we went to the moon.
 
 [03:18:52] Art Bell:  
-Yeah, NASA Moon, Moon America, that sort of thing. I don't know. He did not say that plan was executed. He said that there was a plan on paper to put a base on the moon. And in fact, John Dr. Alexander confirms that they've got that. That's not up for dispute. First time caller line, you're on the air. Hi. Hello there. Wildcard line, you're on the air. Good morning.
+Yeah, NASA Moon, Moon America, that sort of thing. I don't know. He did not say that plan was executed. He said that there was a plan on paper to put a base on the moon. And in fact, John Dr. Alexander confirms that they've got that. That's not up for dispute. First-time caller line, you're on the air. Hi. Hello there. Wildcard line, you're on the air. Good morning.
 
 [03:19:23] Caller 23:  
 Good morning, Art. I just wanted to give you one movie. You talked yesterday about the computer that came to life. If you should see the movie Colossus.

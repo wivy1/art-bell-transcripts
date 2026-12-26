@@ -38,10 +38,10 @@ That should do it.
 All right, Dave. Thanks for the call, and have a good morning. Yes, it's worth reminding you that we do that. It is a ritual, a ritualistic, and you know what? The audience, I must say, has been doing very, very well in recent years in predicting things. Now, I wonder if that indicates, when you think about it, maybe a general increase in psychic ability in the population. Now, there's an interesting thing to contemplate as we get closer to event, or if you wish discontinuity. It may well be that more people out there are getting more intuitive, and maybe that's the way it was supposed to happen. Anyway, bottom of the hour, we'll be right back. This is Coast to Coast AM.
 
 [00:21:15] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, 1-800-618-8255. That's 1-800-618-8255. First time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:21:45] Art Bell:  
-I appear to be here once again. Good morning, everybody. This, of course, is you know Thanksgiving week. Matter of fact, see what is today anyway? Tuesday going into Wednesday. Ah, did you send flowers? If you didn't, then you still can, and you can do it because I've got a great sponsor named Absolutely Fresh Flowers. They are, of course, a flower farm in Southern California that sells flowers to all of you, straight to you. And I don't know that flowers will help head off the great discontinuity, whatever it's going to be. But one small step, you know, little steps, a step at a time. Individual action. And believe me, when you send flowers to somebody you love for Thanksgiving or for any reason, birthdays, anniversaries, whatever, it's one definite small step for mankind and you. When I say mankind, I mean that metaphorically and literally. $42.95 is the price, and it's a good deal. It includes delivery by FedEx, and they get this giant box, a triangular box full of flowers and a card from you with whatever you want to say and your name at the bottom, handwritten. Good deal, huh? So, call them. What else can I say? 1-800-562-6438. That's 1-800-562-6438. Absolutely Fresh Flowers now. Okay, first time caller line. You're on the air. Good morning.
+I appear to be here once again. Good morning, everybody. This, of course, is you know Thanksgiving week. Matter of fact, see what is today anyway? Tuesday going into Wednesday. Ah, did you send flowers? If you didn't, then you still can, and you can do it because I've got a great sponsor named Absolutely Fresh Flowers. They are, of course, a flower farm in Southern California that sells flowers to all of you, straight to you. And I don't know that flowers will help head off the great discontinuity, whatever it's going to be. But one small step, you know, little steps, a step at a time. Individual action. And believe me, when you send flowers to somebody you love for Thanksgiving or for any reason, birthdays, anniversaries, whatever, it's one definite small step for mankind and you. When I say mankind, I mean that metaphorically and literally. $42.95 is the price, and it's a good deal. It includes delivery by FedEx, and they get this giant box, a triangular box full of flowers and a card from you with whatever you want to say and your name at the bottom, handwritten. Good deal, huh? So, call them. What else can I say? 1-800-562-6438. That's 1-800-562-6438. Absolutely Fresh Flowers now. Okay, first-time caller line. You're on the air. Good morning.
 
 [00:23:25] Caller 2:  
 Good morning. How are you?
@@ -1280,7 +1280,7 @@ I think the precursor would. My best guess is that, and it's only a guess, is th
 All right, hold it right there. We're at the top of the hour. We'll break here, and when we come back, we'll try to get to the phone lines. My guest is PSI TECH's Major Ed Dames. One month, huh? I'm Art Bell, and this is Coast to Coast AM. Stay right where you are, don't touch that dial.
 
 [02:04:25] Ross Mitchell (recording):  
-Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:05:43] Art Bell:  
 It is, and again, obviously I'm issuing the warning that this really is very, very serious, disturbing material being presented tonight. If you can't handle it, tune away. If you have children in the room, get them out. I just got the following letter. Hi, Art. We've always had the feeling that the events Major Ed Dames has described will come to pass. These huge solar events will cause another polar shift to occur, and we puny human beings are going to have to start all over again, just as we've done every ten thousand years or so. No need to be afraid, Art. We mortals have always known that we're not going to leave this Earth alive. Major Dames is merely stating that we're going to be recycled in a more interesting method than previously believed. Truth from the mouths of babes. I asked my 11-year-old if he felt it was true that we are living in the final days, I also asked him if he felt there would be any signs of the forthcoming event. Being an avid Nintendo game player, he quickly answered the Almighty would simply arrange the clouds in the sky to read "Game Over." Oh, listen. Christmas is coming, and I'm sure you have at least one or two already. I've got everything kind of people on your Christmas list. List well, in all likelihood, anyway. They don't own or have a star named after them. Three, Tom like a joke, but it is a star named for 45 bucks. Actually, you can get a star named after anybody you wish. Just call International Star Registry at 1-800-282-3333, and they'll send a beautiful and it really is beautiful, full color parchment certificate of record, sky charts to help locate the star, and a fascinating booklet on astronomy. The new star name is entered in the registry's book and recorded with the U.S. Copyright Office. So you can get a real you really get a star named after you. For more information, call toll free 1-800-282-3333. That's 1-800-282-3333. This year, give to give a gift that's truly out of this world. Now, I've got. If my dear wife is listening in the other room and she is awake, she wanted to know like everybody else what this discontinuity was. If she would be kind enough to bring my certificate and my location of my star, I will put it on my cam, on my studio cam, so you can see it. It is pretty cool. Then one more thing, particularly if our months are limited, I suspect that if you arrive at the Pearlies, if you get that far, in all likelihood, the good things that you have done in your life are going to be in the credit column. I mean, you know how that works. And I consider one of the good things to do in life to be sending flowers to somebody. Absolutely fresh flowers is the best deal in flowers in the whole world. They sell flowers wholesale to the American public directly from a flower farm. The price is $42.95. The delivery is magungus in this great big triangular box with more flowers than you can imagine. And inside there, there's a card from you with a handwritten message. I said handwritten. Who does that kind of work anymore? With your message and your name, all inside, and then delivery, and that's all part of the price. Call them. It's a good thing to do. The number is 1-800-562-6438. I try to do it slowly so you can write it. 1-800-562-6438. Absolutely fresh flowers. Are you over? All right. Actually, I'm going to hold up my International Star Registry frame. It comes in. It's really beautiful. It comes in a frame, and I guess I'm going to try to get a picture of it here shortly. It's a beautiful frame, and I'm going to hold that up and try to get a good photograph of it. It's all signed and sealed and all that, and then I will hold up the location where my actual star is. So I'll try and do both. Here is once again Major Ed Dames. Well, Ed, you've really outdone yourself this time.
@@ -1397,7 +1397,7 @@ All right. Some.
 Except geologically.
 
 [02:20:10] Art Bell:  
-Sure. Some phone calls. We must. First time caller line, you're on the air with Major Ed Dames. Hi.
+Sure. Some phone calls. We must. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:20:15] Caller 9 (Dan):  
 Hi, Major, and hi, Art. How are you doing?
@@ -1493,7 +1493,7 @@ Yes, or they can go to our website or mail us. Our website is `www.trv-psitech.c
 Okay, let me give out those numbers again. In the U.S., save Alaska. It's 1-800-556-0391. Canada and Alaska 1-888-878-0333. And when we come back, we're going to bear in on the lines on the phone calls. So stay right where you are. I'm Art Bell, and of course, this is Coast to Coast AM.
 
 [02:27:45] Ross Mitchell (recording):  
-Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:28:25] Art Bell:  
 Guess not. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM with Major Ed Dames, PSI TECH's Ed Dames, as a guest, and we are going to bore in on the phones this hour. Stores everywhere, indeed. All right. I have, I've got that photograph on my live studio cam. If you go to my website and click on the studio cam, you'll see the Star Registry frame. It's a great big thing. I mean, it's probably like sixteen by twenty or something. Big. I've also got in front of me somebody just refaxed it again from the Washington Post. I guess you can check this out if you want at `washingtonpost.com`. Associated Press story with regard to Malaysia Kuala Lumpur. Anxious to clear its skies, Malaysia will try Russian technology touted to create cyclones that chase away haze. The state-owned Russian company, state-owned, yeah, right, has promised that the first demonstration will be free. Malaysia says, quote, since it doesn't cost us anything, there is no harm in allowing them to demonstrate it to us. Skies from Thailand to Australia have been clogged with thick haze for four months now, endangering the health of millions. The Russians claim they have a satellite that can do this, and they're about to try it. And no, it does not come under the treaty that bars weather modification because Malaysia is allowing it. With regard to the major's presentation tonight, Darrell in LA says, "Art, quick note for what it's worth. I'm listening like a hawk for speech patterns and other indicators with respect to Ed Dames. This and my gut tells me he is convinced of what he speaks and is demonstrating the intended stress. Major Dames, how much chance is there that you could be wrong?
@@ -1526,7 +1526,7 @@ Yeah.
 That would appear to me to be thick enough. I'd say yes.
 
 [02:31:52] Art Bell:  
-Okay. First time caller line. You are on the air with Major Ed Dames. Hello.
+Okay. First-time caller line. You are on the air with Major Ed Dames. Hello.
 
 [02:31:56] Caller 10:  
 Hello.
@@ -1808,7 +1808,7 @@ All right.
 Now, now, I'm a very spiritual man, and Christ is a very powerful figure in my mind. But I have never, as a remote viewer, explored the idea of the second coming.
 
 [02:51:45] Art Bell:  
-Okay, first time caller line. You're on the air with Major Ed Dames. Hello.
+Okay, first-time caller line. You're on the air with Major Ed Dames. Hello.
 
 [02:51:51] Caller 17 (Michelle):  
 Hi, my name is Michelle. I'm calling from Portland, Oregon. I'm Michelle. Hi. Basically, just wanted to thank you for disseminating one the news that doesn't make the news. Listen to you all over here in Portland. I tell all my friends, and even my mom listens to you religiously. It's great. I have a question for Ed. Sure. I was wondering if he could elaborate on the beginning of technical remote viewing, how it started, and what was the process for screening students, and how young were they, and what happened to some of those students if they were interested.
@@ -1949,7 +1949,7 @@ Particularly dreams.
 Because that's where unconscious can start rolling very accurately. Of course, the dream picks up color and trash as it rolls along, but they all start the same way with direct knowledge.
 
 [02:59:48] Art Bell:  
-Mm-hmm. All right. First time caller line. You're on the air with Major Ed Dames. Good morning.
+Mm-hmm. All right. First-time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [02:59:53] Caller 21:  
 Good morning, Art Bell.
@@ -2192,7 +2192,7 @@ Well, that would seem a very specific way of dating.
 It's pretty good. It's a it gives us a good mean, a good average, that kind of a thing. And by doing that, April '99, around '99-ish, is one of the better figures that we've got.
 
 [03:18:29] Art Bell:  
-Well, people are always bugging us for timelines, so this one's awfully specific. All right, first time caller line, you're on the air with Major Ed Dames. Good morning. Where are you?
+Well, people are always bugging us for timelines, so this one's awfully specific. All right, first-time caller line, you're on the air with Major Ed Dames. Good morning. Where are you?
 
 [03:18:40] Caller 26 (David):  
 Hello, Art. Yes, hello. Yes, this is David from Sacramento.

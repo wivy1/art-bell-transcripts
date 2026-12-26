@@ -196,7 +196,7 @@ Well, it is the most popular operating environment, and so many companies and in
 That's a careful statement. I've heard one. All right, Brian. We're at the bottom of the hour. I've got one other item I want to ask you about before opening the lines, and that's about artificial intelligence and when we might see some real artificial intelligence. Anyway, stay right where you are, Brian. Brian Hammerstein, formerly of Microsoft, and here to talk to us about computers. So if you have a question, if you're interested in this subject, pick up a telephone and join us. I'm Art Bell. The program is called Coast to Coast AM. Computers on your mind. Now's the time.
 
 [00:21:54] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Net.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Net.
 
 [00:22:22] Art Bell:  
 Certainly is good. Good evening. Good morning. Whatever the case may be, I have an expert on computers here, Brian Hammerstein, and I have them here because computers fascinate me, and I have them here because they ought to begin to fascinate you. You ought to begin thinking about getting into computers yourself, since it is the biggest growth industry in the United States, and it is the future. And so, I thought we should expose ourselves to a little information about this. And Brian, what I want to ask you is this: as these processors begin to get blindingly fast, and information is processed faster and faster and faster and faster, is the day going to come, Brian, when some machine is going to, in essence, come alive?
@@ -223,7 +223,7 @@ It's a pretty interesting, possibly frightening question. But I suppose the huma
 Certainly they will be able to mimic a great deal of human behavior, and as they mimic it more and more effectively, will we be able to say that they duplicate it? Perhaps.
 
 [00:25:06] Art Bell:  
-All right. Let's take some calls. Every line's lit up, so there's some computer people out there. I think Brian, on our wild card line, you're on the air with Brian Hammerstein. Hi. Hello there. No, you're not. Not on that line. On the first time caller line, you're on the air. Good morning.
+All right. Let's take some calls. Every line's lit up, so there's some computer people out there. I think Brian, on our wild card line, you're on the air with Brian Hammerstein. Hi. Hello there. No, you're not. Not on that line. On the first-time caller line, you're on the air. Good morning.
 
 [00:25:23] Caller 1:  
 Good morning, Art.
@@ -1474,7 +1474,7 @@ Well, I really don't have the money, but I'm going to go ahead and buy one.
 Well, I've been doing that right along. That's why I don't have the money now. Okay.
 
 [01:32:43] Art Bell:  
-All right. Thank you very much. I'd love to have an AR-15. I've wanted one for a long time. That would complete, you know, kind of round out my collection. Probably ought to buy one. My wife would flip out. She'd totally wig out. That's been my response to these gun bans is to go and buy one of what they want to ban. And I'd like to do it this time too. I feel the pressure. On the first time caller line, you're on the air. Hello.
+All right. Thank you very much. I'd love to have an AR-15. I've wanted one for a long time. That would complete, you know, kind of round out my collection. Probably ought to buy one. My wife would flip out. She'd totally wig out. That's been my response to these gun bans is to go and buy one of what they want to ban. And I'd like to do it this time too. I feel the pressure. On the first-time caller line, you're on the air. Hello.
 
 [01:33:15] Caller 17:  
 Hi, Art.
@@ -1775,7 +1775,7 @@ I'm concerned about it too, and I don't have answers for you. Did you see the 48
 No, I didn't.
 
 [01:41:34] Art Bell:  
-Well, it was one of the most frightening programs I've ever seen. All right, listen on the air. As far as Waco is concerned, my feeling about Waco is that there was wrong on both sides. That those people didn't have to die, should not have died, shouldn't have died, not not over the issue of guns that were stored, that were longer or shorter or more powerful or not registered or not taxed or whatever it was. Those people shouldn't have died over that. That's what I think about Waco. Otherwise, a lot of it's up in the air. I don't know what else to tell you. That's all I know in my heart. Those people shouldn't have died for that. On the first time caller line, you're on the air.
+Well, it was one of the most frightening programs I've ever seen. All right, listen on the air. As far as Waco is concerned, my feeling about Waco is that there was wrong on both sides. That those people didn't have to die, should not have died, shouldn't have died, not not over the issue of guns that were stored, that were longer or shorter or more powerful or not registered or not taxed or whatever it was. Those people shouldn't have died over that. That's what I think about Waco. Otherwise, a lot of it's up in the air. I don't know what else to tell you. That's all I know in my heart. Those people shouldn't have died for that. On the first-time caller line, you're on the air.
 
 [01:42:28] Caller 20 (Jerry):  
 Hi.
@@ -2471,7 +2471,7 @@ It is true, so it could be true.
 Yeah, that's the thing that I think is it's like that poll that they did with Clinton's popularity here a few months back, where he was 54 or something. Right. And I would love to see the demographics on that because you know they had to bend off Capitol Hill.
 
 [02:10:22] Art Bell:  
-I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. They seem cockeyed, but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first time caller line, you're on the air.
+I agree. All right, sir. I appreciate the call. Thank you. Yeah, the polls. I don't know what to say about that. The polls. They seem cockeyed, but there really is a scientific basis to the way they do it. You don't want to believe that, or you want to believe they're cheating, or you want to believe something or another. But I think that I believe that the poll is roughly accurate. Sorry to say. Sad, isn't it? You imagine that seven out of ten people in this country think there will be a big difference in crime if they ban assault weapons. Let that sink in. On the first-time caller line, you're on the air.
 
 [02:11:01] Caller 29:  
 Hi, I just called from Columbia. This that would have been my first time for calling, but I just had to jump into that debate. I'm listening on KFRU.
@@ -2621,7 +2621,7 @@ Take care, sir.
 Keep it up.
 
 [02:17:46] Art Bell:  
-Bye bye. Well, okay. Been on for 10 days in Green River. How about that? Two calls from Green River police officers. Two. Hear that? He's rank and file. He doesn't support this thing. Good morning, first time caller line. You're on the air.
+Bye bye. Well, okay. Been on for 10 days in Green River. How about that? Two calls from Green River police officers. Two. Hear that? He's rank and file. He doesn't support this thing. Good morning, first-time caller line. You're on the air.
 
 [02:18:04] Caller 34 (James):  
 Hey, Art, how you doing? James J. Eugene, Oregon.
@@ -2785,7 +2785,7 @@ KONA in Tri Cities, right? All right. Well, listen. Thank you very much for the 
 
 It's a behavior problem. It's a people problem. It's not a hardware problem. We're blaming the hardware, an ugly hardware at that. At least the people who don't like the assault weapons think they're ugly. Actually, they have a sort of symmetry to them.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:24:27] Caller 36:  
 Yeah, Art Bell?
@@ -2818,7 +2818,7 @@ A short jail term would probably do it. They'd never do it again.
 Interesting. I've never heard that proposed before. All right. Thank you very much. No returning to the scene of the original crime. Presumption being you're going to commit another. Actually, that has some merit. I don't know about 1,000 miles, but it may have some merit. People tend to repeat crimes in roughly the same places. We'll be back.
 
 [02:26:27] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:26:54] Art Bell:  
 It certainly is, and I'll tell you what I'm going to do. I'm going to give a good half hour of nothing but calls on our toll-free line to people listening to KPNW in Eugene, Oregon, celebrating their reacquisition of the show. And indeed, the show went early. They began it at 11 o'clock. Then it was ending at two, and they were doing rush replays. And now they've extended it to five.
@@ -3804,7 +3804,7 @@ I'm listening.
 And you know what? You know what? These punk corporations who think that they're going to move. Hey, you know what? All these people that moved their companies down south of the border, we weren't gonna let them back across the border.
 
 [03:09:53] Art Bell:  
-All right. Well, you've drifted. You started off with gun control, and now you're off to companies that moved across the border. You drifted, sir. You said you didn't care about other things, and then you started talking about them. Eject. Hello, first time caller line. You're on the air.
+All right. Well, you've drifted. You started off with gun control, and now you're off to companies that moved across the border. You drifted, sir. You said you didn't care about other things, and then you started talking about them. Eject. Hello, first-time caller line. You're on the air.
 
 [03:10:09] Caller 53:  
 Well, hi, Art. Boy, I've been trying to get you since midnight.

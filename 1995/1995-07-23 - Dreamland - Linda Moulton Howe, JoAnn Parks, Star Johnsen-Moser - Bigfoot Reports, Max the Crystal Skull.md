@@ -187,7 +187,7 @@ We well understand most of you don't have a computer, so in the next issue of ou
 Max, the Crystal Skull, is next.
 
 [00:19:54] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222 or the wild card line at area code 702-727-1295 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:20:25] Art Bell:  
 Now again, here I am, and into the land of crystal skulls in just a moment. Should be an interesting one. JoAnn, you are gonna tell us. We got a couple of minutes here. The scientists, what have they found out?
@@ -847,7 +847,7 @@ I admit there is some sort of drawing, or you feel drawn. I've got an extremely 
 It's like he's got lost keys, and you are part of those keys, and he's finding keys to the puzzle.
 
 [00:57:10] Art Bell:  
-Yeah, it's really weird. First time caller line, you're on the air with JoAnn and Star. Hi.
+Yeah, it's really weird. First-time caller line, you're on the air with JoAnn and Star. Hi.
 
 [00:57:14] Caller 9:  
 How are you doing tonight?
@@ -943,7 +943,7 @@ That's also odd. Some of them have moving or even detachable mandibles?
 That's the Mitchell-Hedges skull in Canada. It was found in not it was not found in Guatemala. It was found in British Honduras, which is Belize now, beneath a collapsed altar, and the jawbone was found three months later. It has the moving jaw. Most of the other ones do not have moving jaws. They're all in one piece.
 
 [00:59:42] Art Bell:  
-Fascinating. First time caller line. You're on the air with JoAnn and Star. Hi. Hello.
+Fascinating. First-time caller line. You're on the air with JoAnn and Star. Hi. Hello.
 
 [00:59:49] Caller 11:  
 Hi.

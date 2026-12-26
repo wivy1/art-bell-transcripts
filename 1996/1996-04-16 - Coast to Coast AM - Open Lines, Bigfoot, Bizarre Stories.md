@@ -232,7 +232,7 @@ Well, I would say order the Al Bielek program that we did. Yes, Al Bielek was pa
 Okay. And do you have any information on what happened to that tether thing we sent up in space?
 
 [00:27:27] Art Bell:  
-Yes, it burned up in the atmosphere about what is it now, folks? About three weeks ago. As it came back in, first time caller line, you're on the air. Good morning.
+Yes, it burned up in the atmosphere about what is it now, folks? About three weeks ago. As it came back in, first-time caller line, you're on the air. Good morning.
 
 [00:27:39] Caller 4 (Don):  
 Ah, good morning, Art. This is Don in Mount Vernon, Washington, listening to 50-kilowatt KOMO.
@@ -972,7 +972,7 @@ You're welcome.
 Get a good night's sleep. If you can. Well, there. Surprise! Surprise! Surprise!
 
 [01:06:33] Art Bell:  
-It is. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle. But a promise is a promise. So I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters. And you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Please, in New York, say Samuel. It's C A L L E A of Buffalo, Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, "I'm going to kick your ass. I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the person if he had a weapon. Police say he replied, "Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First time caller line. You're on the air. Good morning.
+It is. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle. But a promise is a promise. So I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters. And you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Please, in New York, say Samuel. It's C A L L E A of Buffalo, Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, "I'm going to kick your ass. I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the person if he had a weapon. Police say he replied, "Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First-time caller line. You're on the air. Good morning.
 
 [01:09:10] Caller 12 (Mark):  
 Yeah. Hi, Art. This is Mark in Seattle.
@@ -1092,7 +1092,7 @@ Hunters-
 About what they're shooting at.
 
 [01:11:34] Art Bell:  
-Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who who took down a couple of Bigfoot, or something like a Bigfoot. First time caller line, you're on the air. Hello.
+Yeah. Well, all of that aside, I mean that's fine. Not responsible, and maybe not. I don't know, but I would think that if you saw something that was fully hairy, that your presumption without clothes, your presumption certainly would be that it was not a human being. And I'm not going to sit here and defend the morality of taking a shot, or you know, of his taking the shot. Nor am I going to criticize it. What I wanted to get mostly now from y'all is a sense of the story. In other words, did you believe it? I happen to think it's true. I believe it. I think we've got somebody here who who took down a couple of Bigfoot, or something like a Bigfoot. First-time caller line, you're on the air. Hello.
 
 [01:12:36] Caller 14:  
 Hi, Art.
@@ -1286,7 +1286,7 @@ A law that will. I thought that was the bill of the bill of rights.
 Well, true, but this is this is out of the law books, *Crime and Punishment*.
 
 [01:17:21] Art Bell:  
-Well, thank you very much, but we don't read on the air. If you want to have a discussion about something, you're welcome to do it. But I have found generally, when people read on the air, it just doesn't work out. I think most people are aware of what rights they have. As a matter of fact, people are very aware of the rights they have, not so aware of the responsibilities that should come with them. First time caller line, you're on the air.
+Well, thank you very much, but we don't read on the air. If you want to have a discussion about something, you're welcome to do it. But I have found generally, when people read on the air, it just doesn't work out. I think most people are aware of what rights they have. As a matter of fact, people are very aware of the rights they have, not so aware of the responsibilities that should come with them. First-time caller line, you're on the air.
 
 [01:17:51] Caller 17 (Jim):  
 Art, how you doing?
@@ -1376,7 +1376,7 @@ Oh, good.
 We're all worrying for nothing.
 
 [01:19:19] Art Bell:  
-All right. Thank you. Strange. First time caller line. You're on the air. Hello.
+All right. Thank you. Strange. First-time caller line. You're on the air. Hello.
 
 [01:19:24] Caller 19:  
 Hello. Art.
@@ -1600,7 +1600,7 @@ Well, what did you think? Oh, you say you didn't hear the story?
 No, I didn't get a chance to hear that.
 
 [01:34:58] Art Bell:  
-Yeah, that's really a shame. All right. Well, what we may do is we'll pull that half hour in the morning after the program, and prep it and perhaps repeat it for you tomorrow night. somewhere in this hour, so I can be sure that everybody has heard it. I think that what you heard was a significant occurrence. That's my take on it. And if I were a betting man, and I wouldn't-I don't think I would put money on this one way or the other. But if I did, I would bet it was a real thing, and I would bet this man could lead us to those graves. That's what I think. You know, that's just-it's just a feeling. I mean, I listened to his story, and I-I thought I was impressed by it. I thought it was real. As I thought the fax was real, I think the rendition we got on the air was added to my impression that what we're hearing is real. West of the Rockies, you're on the air. Hello, hello there. I guess we missed him. First time caller line. You're on the air. Hello.
+Yeah, that's really a shame. All right. Well, what we may do is we'll pull that half hour in the morning after the program, and prep it and perhaps repeat it for you tomorrow night. somewhere in this hour, so I can be sure that everybody has heard it. I think that what you heard was a significant occurrence. That's my take on it. And if I were a betting man, and I wouldn't-I don't think I would put money on this one way or the other. But if I did, I would bet it was a real thing, and I would bet this man could lead us to those graves. That's what I think. You know, that's just-it's just a feeling. I mean, I listened to his story, and I-I thought I was impressed by it. I thought it was real. As I thought the fax was real, I think the rendition we got on the air was added to my impression that what we're hearing is real. West of the Rockies, you're on the air. Hello, hello there. I guess we missed him. First-time caller line. You're on the air. Hello.
 
 [01:36:03] Art Bell:  
 Good evening, everybody. Good morning. Well, maybe the final act on this story is unfolding. I've got a final communication here from Bugs. I guess after he came on the air, he stayed up all night, and I can't say that I blame him. I know this is from him because of certain things on the fax that I recognize and I know for sure. Having said that, let me read it to you: “Art, after having listened to the rest of your program tonight, I've decided that I will not reveal where they're buried. However, if you wish to come out here, I will take and show you where we shot them, where they're buried. I'm afraid that I'm going to go to jail. I can't take that chance. Please do not replay the interview tomorrow night. I should have never sent you the first fax. Please, I'm scared. Thanks, Bugs.” That's it. I'm not surprised, frankly. I'm not surprised. With regard to replay of the interview, I'm not sure that makes any difference at this point. So I'll consider that, Bugs. That's already aired. It's, you know, public domain at this point. And whether you go ahead with anything further or not, that part of it’s public domain, and I doubt that the replay of it would have any impact on you if you decide to go no further with this. If you don't, frankly, I do understand. Having sat here and listened to myself, I hate to say it, but I guess I understand. Here's a fax that came in right behind it from Las Vegas. “Art, I hope you receive this fax before your broadcast is over this evening. My name is Mike, and I live in Las Vegas. The question my partner and I on patrol ask is this: We both believe that the Bigfoot story is True, and with this probably does the government. The government listens to you nightly for just something like this to happen. The caller Bugs gave too much information about himself, and I'd bet my paycheck that as he spoke, and while I'm typing this, the government people are zeroing in on him. Once found, we will never know the truth about his story. Do you agree or disagree?” Mike in Sin City. Well, I'll tell you what, Mike. I think the story is real. A. I think you're probably right. I don't know whether it'll go any farther than this. I made promises which I will keep. regard to the playback, I will think about it between now and tomorrow night. That's all I can say. I'll think about it. His reaction in this last fax, I do understand. It would scare me too. So, Bugs, you think about it, and I will too. First-time caller line, you're on the air. Hello.
@@ -1726,7 +1726,7 @@ Well, I've got to respect what I promised on a professional level, and that I wi
 Tough call. Okay, thanks a lot.
 
 [01:43:15] Art Bell:  
-Yep, thank you very much for the call. Have a good morning. First time caller line, you're on the air. Hello.
+Yep, thank you very much for the call. Have a good morning. First-time caller line, you're on the air. Hello.
 
 [01:43:20] Caller 26 (Sean):  
 Yeah, this is Sean from Copperopolis, California.
@@ -1747,7 +1747,7 @@ Yeah, that's true. Okay, I just would like Bugs to reconsider, and because if th
 Well, I'll think. I'll think about that part of it. Thank you very much. I really have some thinking I've got to do about that. I mean, I've got a request, sincere request, not to replay it. So maybe I shouldn't. I don't know. I'll think that one over. That that part of it. West of the Rockies. You're on the air. Hello. Hello there.
 
 [01:44:24] Art Bell:  
-I guess we missed him. First time caller line. You're on the air. Hello.
+I guess we missed him. First-time caller line. You're on the air. Hello.
 
 [01:44:24] Caller 27:  
 Yeah, Art. How you doing?
@@ -1963,7 +1963,7 @@ Yeah, so there you are. Interesting. Interesting problem for me in this, and I'v
 Oh yeah, I can see that.
 
 [01:54:47] Art Bell:  
-I appreciate your call, thank you. I just I don't know what I'm going to do with this now. Damn it! I'm I believe the story. I'm not surprised at the reaction, and now I have placed myself in exactly a place I don't want to be in. First time caller line, you're on the air. Hello.
+I appreciate your call, thank you. I just I don't know what I'm going to do with this now. Damn it! I'm I believe the story. I'm not surprised at the reaction, and now I have placed myself in exactly a place I don't want to be in. First-time caller line, you're on the air. Hello.
 
 [01:55:15] Caller 30 (John):  
 Hello, Art.
@@ -2017,7 +2017,7 @@ You do.
 Thanks a lot, Art.
 
 [01:56:20] Art Bell:  
-Yes, but you bet. But not at the expense of the rest of your life behind bars, or even without that, your family being disrupted horribly, and all the things that come along with the kind of attention this would bring. So I, you know, I have to consider his request now. I don't know that I'm obligated not to replay what he, the phone call that he did make. I don't think I'm morally obligated to adhere to that, but I'm thinking about it. I am morally obligated to keep the rest of it to myself. Ethically obligated. First time caller line, you're on the air. Hello.
+Yes, but you bet. But not at the expense of the rest of your life behind bars, or even without that, your family being disrupted horribly, and all the things that come along with the kind of attention this would bring. So I, you know, I have to consider his request now. I don't know that I'm obligated not to replay what he, the phone call that he did make. I don't think I'm morally obligated to adhere to that, but I'm thinking about it. I am morally obligated to keep the rest of it to myself. Ethically obligated. First-time caller line, you're on the air. Hello.
 
 [01:57:10] Caller 31 (Joseph):  
 Yeah, my name's Joseph. I have a question.
@@ -2427,7 +2427,7 @@ Yeah,
 He should have known better. Not only is he a blight to hunters, but he's also a blight to Vietnam veterans. He casts the image: the Vietnam veterans are killers, and that's what he did. Oh, for heaven's
 
 [02:18:16] Art Bell:  
-Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First time caller line, you're on the air. Hello.
+Sakes! All right, enough. Thank you. I was in Vietnam. That's a bunch of crap. He did not. He did not cast some sort of shadow of all Vietnam vets as killers. That's ridiculous. Look, I'm not a hunter. I don't kill things. But that statement is just asinine, and that kind of makes me angry. If you want to know the truth, look. Whatever else you may think of the story, I can easily understand that somebody may have regrets over this. Can't you understand that? Don't you think that you might, if you did such a thing, have regrets about what you did? And the approach that you just came on with that kind of made me angry. I I didn't get that out of it at all. And now I think that your objection to the story is more of one based on some sort of moral judgment that you've made, or perhaps some some guilt that you feel yourself that that tweaked in you. First-time caller line, you're on the air. Hello.
 
 [02:19:32] Caller 37:  
 Hi, Art.
@@ -3095,7 +3095,7 @@ And you've heard those sounds made then?
 At various times.
 
 [02:58:09] Art Bell:  
-Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first time caller line, you're on the air. Hi.
+Well, I'll tell you. I can only tell you this: if I heard that sound, I would be gone, gone, gone. I, I don't have the apparent, what would be the word, guts of a lot of hunters. You know, to stand there with this high caliber gun and plug away at something, it would just scare the, you know, what out of me. Very simply, that sound is just-it's one of the most horrible sounds. Let me see if I've got that one queued up. Yeah, listen to this. My guest Sunday said yes, that that he believes is the absolute legitimate sound of a Bigfoot. For what it's worth, first-time caller line, you're on the air. Hi.
 
 [02:59:10] Caller 48 (Pam):  
 Good morning.
@@ -3280,7 +3280,7 @@ Yes, and I think some people are going to blame. I don't think you'll have anyth
 All right, I agree with that last part. Another Oklahoma-sized incident, God help us, would bring about. He said a semi civil war. I don't know what it would bring. It would bring something awful. It would bring something awful. Is it possible? Yes. Oh, yeah. Is it probable? I don't know that I'd go that far. Possible, definitely. It's got to stop. The collision that I've been warning and talking about for so long is inevitable if we don't if we don't change our direction. I just see it coming, and I've described it as two freight trains coming at each other with unstoppable motion and inertia. And I've not yet seen anything that's going to get in the way or prevent the collision if we continue on this course.
 
 [03:13:55] Art Bell:  
-Now back to the phones. First time caller line, you're on the air. Hi.
+Now back to the phones. First-time caller line, you're on the air. Hi.
 
 [03:14:11] Caller 51:  
 Yes, sir.

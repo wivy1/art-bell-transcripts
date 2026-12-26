@@ -109,7 +109,7 @@ I think that's pretty much of a brain dead person to think something like that.
 Well, anything is possible. Short of I appreciate your call, sir, but we've got to consider it is possible. It is possible. I mean, for all the research we're doing on Art's Parts. Oh, by the way, somebody sent me a photograph of a store down in Phoenix, Arizona, called Arts Parts. I about fell off the couch. I had to scan it and put it up on the internet. There it is. Arts parts. It's a store in Phoenix, next to a convenience store or something. It was really funny. Look, short of proof about little gray guys or any other colored guys coming down in saucers. I mean, real smoking gun proof. And right now, I may be holding the material that is closest to that. And in the end, I doubt that we're going to be able to prove that it has come from elsewhere. You never know. Maybe, but I doubt it. So, short of absolute proof, you have to embrace the possibility that we are alone. I don't really like that, and I don't think most people do. Do you? It wouldn't be sort of sad for all these worlds and all these suns and all these Saganish billions and billions of planets out there, no doubt, and we would be the only intelligent life. It's possible.
 
 [00:35:20] Art Bell:  
-On the first time caller line, you're on the air. Hello.
+On the first-time caller line, you're on the air. Hello.
 
 [00:35:25] Caller 3 (Steve):  
 Hello.
@@ -3598,7 +3598,7 @@ Relatively, they train CIA people. Aha! Got to run, sir. Thank you.
 Thank you.
 
 [03:07:50] Art Bell:  
-See you later. And it was great fun telling you absolutely nothing. West of the Rockies, you're on the air. Going once, going twice, gone. First time caller line, you're on the air.
+See you later. And it was great fun telling you absolutely nothing. West of the Rockies, you're on the air. Going once, going twice, gone. First-time caller line, you're on the air.
 
 [03:08:02] Caller 48 (Mike):  
 Hello, Art. This Mike in Spokane.

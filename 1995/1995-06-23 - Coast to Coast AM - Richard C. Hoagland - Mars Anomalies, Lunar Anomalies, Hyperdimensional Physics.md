@@ -1009,7 +1009,7 @@ And up until McDaniel, you know, assiduously did his work, all we could do was s
 All right, hold it right there. It's good cliffhanger, actually. So I like cliffhangers. Hold it right there. Richard C. Hoagland is my guest. We are discussing now the Mars mission, still ahead, the big stuff, the new stuff, the pictures, the new ones of the moon. Wait till you hear about that. Stay right where you are.
 
 [00:58:38] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:01] Art Bell:  
 Here again, I am. We will get to phone calls. Richard C. Hoagland is my guest, and we'll be back to him in just a moment. All right, we will get to the phone lines, but we've got much more to get on the air. Richard? All right. Where were we? Somewhere, something about a civilization, I believe, that might have existed on Mars, and why they wouldn't want us to know, or why we couldn't know, or what was the big secret?
@@ -2147,7 +2147,7 @@ Okay.
 All right, Richard C. Hoagland. Richard C. Hoagland indeed is here. And we're going to move on now, as you can quickly tell, to the moon. Coming up next on CBC.
 
 [01:55:26] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild-card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild-card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:55:49] Art Bell:  
 This has been a very, very interesting show so far because while we have retrenched a lot of ground we've covered previously, it's been with a lot of new information. And as someone once said, "you ain't seen nothing yet," because here comes the moon.
@@ -2890,7 +2890,7 @@ Anyway, so we started looking at an atlas through an industrialist friend of min
 But it's, it's, yeah, it's good enough. It's good enough. What's still there. True, what you're saying. All right, hold on, Richard. We'll be right back to you, Richard C. Hoagland, on the CBC Radio Network.
 
 [02:32:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:33:26] Art Bell:  
 Normally this program is very caller intensive. Obviously this morning it has not been, and my antenna has just been to get a very great deal of information out, and we certainly have accomplished that. And there is more, some critical information yet to come. A couple of quick announcements. One, if you want a copy of this program, I can understand that you would. You can get one now by calling 1-800-917-4278. Let me repeat that number: 1-800-917-4278. That line is open 24 hours a day, and you're going to want to request the Richard C. Hoagland program. Richard, all right. Let us try and begin moving quickly to cover information we've covered in previous shows. You have found large crystalline glass structures. I don't know whether you want to call them apartment buildings or office buildings or structures of some kind.

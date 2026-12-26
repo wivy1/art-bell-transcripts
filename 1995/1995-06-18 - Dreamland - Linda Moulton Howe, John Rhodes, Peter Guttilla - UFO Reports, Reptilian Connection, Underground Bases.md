@@ -445,7 +445,7 @@ Right, Eden. And these types of little pieces of information are all over the pl
 All right, John, we've got a pause here at the top of the hour. Okay, we'll be back. Relax for a few moments. Eden. That's- boy, that's quite a jump, huh? A little emphasis, but big meaning. We'll be right back. As we can, reminding you, the East of the Rockies line is 1-800-825-50.
 
 [00:40:26] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222. Or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222. Or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:40:56] Art Bell:  
 Now again, here I am, my guest John Rhodes, the Human Reptilian Connection, and it sounds kind of strange at first, but as you listen, it begins to sound a little less strange. This, of course, is a program where we examine different sorts of things, things you don't hear about elsewhere. In a moment, I've got a couple of- one very good fax and a question for John. Now, you too could be sending me a fax if you would like. As a matter of fact, if you have a question for John Rhodes, my fax number is area code 702-727-8499, 702-727-8499.
@@ -1057,7 +1057,7 @@ As far as Lemuria and Mu and Atlantis, I do believe that yes, I do believe that 
 All right, fascinating. Hold on, John. Remember to get a copy of this program, which I can understand you might want. Call 1-800-917-4278. 1-800-917-4278.
 
 [01:33:47] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:34:11] Art Bell:  
 Well, it sure is. A lot of interest around what John Rhodes is discussing: the human reptilian connection, underground tunnels, bases, perhaps even civilizations. Back to it in a moment. 
@@ -1157,7 +1157,7 @@ Hi, Michael.
 And I have a material comment about blackouts in the coast, both coasts, and if that has anything to do with Project HAARP that I've heard related to on your show before.
 
 [01:43:36] Art Bell:  
-Okay, I would answer that. I think not. I don't know that for sure, but I don't think the blackouts relate to HAARP. They occurred actually prior to HAARP's beginning its activity. So I will leave that one there. First time caller line, you're on the air with John Rhodes. Hi.
+Okay, I would answer that. I think not. I don't know that for sure, but I don't think the blackouts relate to HAARP. They occurred actually prior to HAARP's beginning its activity. So I will leave that one there. First-time caller line, you're on the air with John Rhodes. Hi.
 
 [01:43:56] Caller 6:  
 Hi, Art. Congratulations for a great show. This is New Orleans calling.

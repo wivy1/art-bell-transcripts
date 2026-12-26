@@ -398,7 +398,7 @@ No, I understand.
 Yes.
 
 [00:55:05] Art Bell:  
-I don't listen, ma'am. I don't-I don't think you're a nut. I believe this, and and I thank you for the call. I listen, everybody. I do believe we have souls. I have always believed that, and I have my own belief in God. No matter who may think I'm the Antichrist, and I'm convinced we have souls. Human beings have souls. Now, there have been actual experiments. I wonder if you knew this, in which people at the moment of death have been measured, their weight carefully monitored, and at the very moment of death, there has been a detectable three-ounce change in their weight. People have variously tried to describe this as exhalation of gases and a lot of other things, but what I'm telling you is scientifically established fact. Now you can do with that what you want. You can believe it, you can disbelieve it, but it is true. Science has discovered there is an actual change in weight At the moment of death. So, a soul. Yes, I'm not surprised. Do I think you're a nut? No, I don't. First time caller line, you're on the air. Hello.
+I don't listen, ma'am. I don't-I don't think you're a nut. I believe this, and and I thank you for the call. I listen, everybody. I do believe we have souls. I have always believed that, and I have my own belief in God. No matter who may think I'm the Antichrist, and I'm convinced we have souls. Human beings have souls. Now, there have been actual experiments. I wonder if you knew this, in which people at the moment of death have been measured, their weight carefully monitored, and at the very moment of death, there has been a detectable three-ounce change in their weight. People have variously tried to describe this as exhalation of gases and a lot of other things, but what I'm telling you is scientifically established fact. Now you can do with that what you want. You can believe it, you can disbelieve it, but it is true. Science has discovered there is an actual change in weight At the moment of death. So, a soul. Yes, I'm not surprised. Do I think you're a nut? No, I don't. First-time caller line, you're on the air. Hello.
 
 [00:56:29] Caller 8 (Jay):  
 Art.
@@ -1459,7 +1459,7 @@ Yeah,
 Listen to this guy. This is a whole different kind of talk radio, which it is.
 
 [01:42:01] Art Bell:  
-It is that, and I'll see what I can do for you. Thank you very, very much for the call, and I'm-I will see. I'll see what I can do for you. My book. You know, I've really got to organize myself. My book, my book, my book. You ought to see the pile I've got about 2,000 pieces of paper in front of me. You can buy actually buy my book on the internet now, on my web page. There's a way you can take a jump from my web page to my book page, or my book part of my web page, or I don't exactly know how it works, but you can go up there and actually buy the book on the web page. Isn't that wild? That really is pretty cool. First time caller line, you're on the air. Hi.
+It is that, and I'll see what I can do for you. Thank you very, very much for the call, and I'm-I will see. I'll see what I can do for you. My book. You know, I've really got to organize myself. My book, my book, my book. You ought to see the pile I've got about 2,000 pieces of paper in front of me. You can buy actually buy my book on the internet now, on my web page. There's a way you can take a jump from my web page to my book page, or my book part of my web page, or I don't exactly know how it works, but you can go up there and actually buy the book on the web page. Isn't that wild? That really is pretty cool. First-time caller line, you're on the air. Hi.
 
 [01:42:49] Caller 18:  
 Yes. I'm calling in regards to Friday's last Friday show.
@@ -1693,7 +1693,7 @@ Do I believe in evolution and the progress? Well, technology is obviously progre
 And if you believe in evolution, what if there's supposed aliens and aliens, but time travelers?
 
 [01:53:03] Art Bell:  
-Could be. I don't rule that out. Do I believe in evolution? Yes, I do. Do I believe the hand of God may be the creative force behind evolution? Yes, I do. So, do I have a great internal conflict, as so many people do, between creation and evolution? No, I don't. First time caller line, you're on the air. Hello there.
+Could be. I don't rule that out. Do I believe in evolution? Yes, I do. Do I believe the hand of God may be the creative force behind evolution? Yes, I do. So, do I have a great internal conflict, as so many people do, between creation and evolution? No, I don't. First-time caller line, you're on the air. Hello there.
 
 [01:53:28] Caller 21:  
 Hello.
@@ -1833,7 +1833,7 @@ Well, in some instances, but I think a lot of people at times feel that way. The
 Why did we come this far?
 
 [01:59:27] Art Bell:  
-All right, no, you're absolutely right. And what I said, I sort of stand by, and that is that technology makes it possible for us to not interact, or to have the choice to not interact with people one to one, face to face. There was a time in this country where if you wanted the latest rumor, you had to go to the barber shop. At the very least, you had to hang over your fence and talk to your next door neighbor. Now, the latest news, the latest rumors, the latest everything can come to you at the speed of light, right into your own home, in one of zillions of ways: interactive cable, computers, you name it. And the information is just like that if you want it, and it enables you to do everything you want without moving, without interacting socially. So think about that a little bit. It's true. First time caller line, you're on the air.
+All right, no, you're absolutely right. And what I said, I sort of stand by, and that is that technology makes it possible for us to not interact, or to have the choice to not interact with people one to one, face to face. There was a time in this country where if you wanted the latest rumor, you had to go to the barber shop. At the very least, you had to hang over your fence and talk to your next door neighbor. Now, the latest news, the latest rumors, the latest everything can come to you at the speed of light, right into your own home, in one of zillions of ways: interactive cable, computers, you name it. And the information is just like that if you want it, and it enables you to do everything you want without moving, without interacting socially. So think about that a little bit. It's true. First-time caller line, you're on the air.
 
 [02:00:37] Caller 23:  
 Oh my goodness! Hi. Hi. Greetz ninety ninth. How are you doing?
@@ -1845,7 +1845,7 @@ Ah, very well, thank you.
 I've got a couple of things to put to you tonight.
 
 [02:00:46] Art Bell:  
-You're a first time caller, sir.
+You're a first-time caller, sir.
 
 [02:00:47] Caller 23:  
 No, I'm not.
@@ -1911,7 +1911,7 @@ Do you think the internet is evil?
 Yes, I do believe. I believe it's evil in its own way. But other than that, you have a good one, Art, and it's good. Good talking to you.
 
 [02:03:14] Art Bell:  
-All right, take care. There. Who does that sound like? Computers are evil. The internet is evil. Who's to say? Maybe, huh? Have you thought about it very much? Have you read that manifesto of the Unabomber, or even parts of it? It is, without a doubt, thought-provoking. I don't think you can read it without sitting down to do some serious questioning, and that's not to make a hero out of somebody who killed, is just to consider academically the statements made, and a lot of people, even over the weekend, very thoughtful people, George Will and others, suggested Jerry Spence, others who looked at this and talked about it, suggested these are things that many Americans may agree with these this attack on technology. First time caller line, you're on the air. Hello.
+All right, take care. There. Who does that sound like? Computers are evil. The internet is evil. Who's to say? Maybe, huh? Have you thought about it very much? Have you read that manifesto of the Unabomber, or even parts of it? It is, without a doubt, thought-provoking. I don't think you can read it without sitting down to do some serious questioning, and that's not to make a hero out of somebody who killed, is just to consider academically the statements made, and a lot of people, even over the weekend, very thoughtful people, George Will and others, suggested Jerry Spence, others who looked at this and talked about it, suggested these are things that many Americans may agree with these this attack on technology. First-time caller line, you're on the air. Hello.
 
 [02:04:25] Caller 25 (Derek):  
 Hey, Art, how you doing? This is Derek in Fremont.
@@ -2554,7 +2554,7 @@ Along with the person.
 That makes sense. Anyways, I don't want to take up too much time because, well, I'm working. So.
 
 [02:25:36] Art Bell:  
-I see. Well, thank you very much for the call, and take care. Appreciate it. Always glad to let people know what the real story is. First time caller line, you're on the air.
+I see. Well, thank you very much for the call, and take care. Appreciate it. Always glad to let people know what the real story is. First-time caller line, you're on the air.
 
 [02:25:48] Caller 33 (Fred):  
 Art, this is Fred calling from the mighty KOMO in Seattle.

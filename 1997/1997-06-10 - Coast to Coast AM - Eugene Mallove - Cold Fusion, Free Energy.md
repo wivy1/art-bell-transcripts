@@ -85,7 +85,7 @@ Yes, indeed, that is exactly what happened. There was a tremendous controversy B
 All right, Doctor, hold it right there, and we'll come back and have more time to get in this into this in great deal detail. So if you really want to understand what's going on with cold fusion, keep it right where it is. I'm Art Bell, and this is CBC.
 
 [00:20:37] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:02] Art Bell:  
 Once again, here I am. It is a completely non-trivial topic. We are talking about our future. If you look at the pall of air hanging over our cities right now, no matter whether you're right, left, or whatever you are politically, you cannot be happy. That pall of air is coming from the use, or some might suggest misuse of fossil fuels. If we don't do something about it, it's going to do something about us. And so we're talking about energy, an alternative form of energy, the real thing. If you want to really know what's going on, you won't budge from where you are right now. Back to Dr. Eugene Mallove in a moment. Now back to Eugene Mallove, and I hope I'm am I getting your name correct? Is it Mallove?
@@ -368,7 +368,7 @@ Report issued almost immediately. The summer of '89, they had their conclusion. 
 Doctor, hold on. We're at the bottom of the hour. We'll be right back. Doctor Mallove is my guest. I'm Art Bell. This is CBC.
 
 [01:01:20] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:55] Art Bell:  
 Good morning, everybody. Music is good; it soothes, you know. When you're simmering, it soothes. You know, I could expect that perhaps the oil companies, with all their power, the energy companies, the utility companies, would want to suppress something like cold fusion. But to imagine cold fusion was, in essence, back then anyway, killed because of jealousy over grant money, is almost too much to bear. And that is exactly the story that we've been hearing from Dr. Mallove. And we're going to get back to him right now, Doctor. I've got a fax here that asks at some point, could you please discuss this form of energy production as it relates to the second law of thermodynamics? In other words, entropy-you cannot break even, as in decay-and then he goes on to say, believing exactly what you're saying. I wonder how many people out there actually realize what all this means on many levels. It is indeed astounding news.
@@ -1148,7 +1148,7 @@ And so we don't want to see anything that would spoil that theory, right?
 So 400 years later, it's great. We see the same thing.
 
 [02:04:27] Art Bell:  
-Science hasn't changed. First time caller line, you are on the air with Doctor Mallove. Hi.
+Science hasn't changed. First-time caller line, you are on the air with Doctor Mallove. Hi.
 
 [02:04:33] Caller 7 (Richard):  
 Good morning. How do you do? Have a couple questions for you.
@@ -1541,7 +1541,7 @@ Thank you so much, Art.
 Good night. That's Doctor Eugene Mallove, editor in chief of Infinite Energy Magazine. They are not minor stakes, are they? Well, I thank you all. And in some markets, we will be back with more in a moment. In other markets, it's good night. I'm Art Bell, and this is CBC.
 
 [02:37:38] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:38:12] Art Bell:  
 Open lines just ahead. Good morning, everybody. It's been funny how old songs come back to haunt you. Would you like to take her breath away? I know how. All right, we are going to open line radio now. Anything you want to talk about is fair game. It's up to you. So if you have something on your mind, that is what this hour is going to be devoted to. Tomorrow night, we're going to be talking to Jim Marrs, who has authored a very, very controversial book called *Alien Agenda*. I'm sure that many of you have heard about it. If not, you certainly will tomorrow night. You're not going to want to miss that. Jim Marrs and *Alien Agenda*. East of the Rockies, you're on the air. Good morning.
@@ -2060,7 +2060,7 @@ Yes.
 You know, that'd be like shooting a spitball at a missile.
 
 [02:58:47] Art Bell:  
-Well, that's always yeah, that's always been my view too. Stupid, stupid thing to if you see an anomalous object, a saucer, or something that appears to be defying gravity, or something that appears to be not fully visible in our dimension, shooting at it is not your best first choice, or should not be, because assuming they have the technology to be doing what they appear to be doing, you don't want to get them angry. Basic stuff. First time caller line, you're on the air.
+Well, that's always yeah, that's always been my view too. Stupid, stupid thing to if you see an anomalous object, a saucer, or something that appears to be defying gravity, or something that appears to be not fully visible in our dimension, shooting at it is not your best first choice, or should not be, because assuming they have the technology to be doing what they appear to be doing, you don't want to get them angry. Basic stuff. First-time caller line, you're on the air.
 
 [02:59:26] Caller 23:  
 Hi. Right. Hello, Art. Hello. Been listening to your show about six months. I'm in Denver, Colorado.
@@ -2096,7 +2096,7 @@ Well, he was on a track. Anyway, all right. Thank you very much for the call. No
 Hello.
 
 [03:01:17] Art Bell:  
-Going once, going twice, gone. First time caller line, you're on the air.
+Going once, going twice, gone. First-time caller line, you're on the air.
 
 [03:01:20] Caller 25 (Anthony):  
 Hi.
@@ -2219,7 +2219,7 @@ Okay.
 My disagreement would be that belief in spells, and you asked her this question, in my view, only serves to one empower that person who's been harassing you, and two, as well as you know, opening up psychological problems on yourself and bringing you down to their level, and I think that atheists and Christian truths, you know, science and God, state that whatever that person sent you, whether it be a letter, a doll, etc., it will always belong to them and not to you. And rather than engage in an arms race of upgrading salts and etc., that you just trust the good Lord that you believe in to take care of business. And who knows, maybe that good Lord will pay them a visit with a ski mask and high-powered rifles and kick in some doors or something. But
 
 [03:05:27] Art Bell:  
-Yeah, maybe so. But on the other hand, I have always felt that the good Lord helps those who help themselves. So when I have a score to settle. Well, you know, I really don't want to get back into that again. But I don't depend on karmic solutions. I don't depend on spells. I'm curious about them. I don't depend on magic. I depend on my own action. And so, if I have a score to settle, I settle it. And I hope that I'm doing the righteous thing. And I depend on the old God helps those who help themselves. He does not, I think, at least the kind of God that I think about, expect you to sit on your butt and request for him to do what you should be doing for yourself. First time caller line, you're on the air. Hi.
+Yeah, maybe so. But on the other hand, I have always felt that the good Lord helps those who help themselves. So when I have a score to settle. Well, you know, I really don't want to get back into that again. But I don't depend on karmic solutions. I don't depend on spells. I'm curious about them. I don't depend on magic. I depend on my own action. And so, if I have a score to settle, I settle it. And I hope that I'm doing the righteous thing. And I depend on the old God helps those who help themselves. He does not, I think, at least the kind of God that I think about, expect you to sit on your butt and request for him to do what you should be doing for yourself. First-time caller line, you're on the air. Hi.
 
 [03:06:21] Caller 28 (Al):  
 Hello.
@@ -2297,7 +2297,7 @@ Yes, all of this to try and determine a mass or weight change.
 Well, no, he didn't do that. He was surprised with the diamagnetism because, unlike paramagnetism, he couldn't induce a magnetic property. However, the it would go to the southwest northeast or northwest southeast and not be any kind of polarity, but would always go diagonal to the lines of force in the electromagnet.
 
 [03:10:15] Art Bell:  
-All right. Well, that's interesting. But again, if you're experimenting with diamagnetic or anti-magnetic materials, or materials you believe to have those properties, you are trying to measure or need to measure either a reduction in mass or weight, which would indicate a resistance to, no matter how you view gravity as a push or a pull, a resistance to or a shield from it. Hence, you would look for a change in the weight or the mass of the object suspended. First time caller line. You're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
+All right. Well, that's interesting. But again, if you're experimenting with diamagnetic or anti-magnetic materials, or materials you believe to have those properties, you are trying to measure or need to measure either a reduction in mass or weight, which would indicate a resistance to, no matter how you view gravity as a push or a pull, a resistance to or a shield from it. Hence, you would look for a change in the weight or the mass of the object suspended. First-time caller line. You're on the air. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.
 
 [03:10:58] Caller 30 (Bob):  
 Hi, Art. This is Bob from Northeastern Pennsylvania.

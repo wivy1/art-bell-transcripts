@@ -271,7 +271,7 @@ What's up in Central Illinois? Just listen for Central Illinois Spotlight from T
 The unexplained, the unusual, the unknown. This is Dreamland on Talk Radio 102 FM.
 
 [00:26:15] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:26:40] Art Bell:  
 He heads up the 2020 Group. His name is Michael Lindemann, and we're talking about, at the moment, things military, our defense budget, and he brings up an awfully good point. If the threat is largely - underlining that word - gone, then what are we doing spending billions and billions - so, tip of the hat to Mister Sagan - of dollars on new weapons systems? We were discussing the Aurora. Michael, you're back on the air.

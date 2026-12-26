@@ -157,7 +157,7 @@ Yes.
 What conclusions did you come to about what he told you, and all of us out here?
 
 [00:29:41] Art Bell:  
-All right. Well, now listen on the air. Look, I don't come to conclusions about things guests say. Maybe that has occurred to you by now after listening to the show for I don't know how long. I listen to and allow guests to unwind their story. It does not mean that I buy into it. Frequently, the audience, because I allow my guests to tell their story, assume this means I acquiesce, I agree. It is not necessarily the case. I am not one of these people running around in deep fear of a one-world government. That's just the way it is. I'm not, and so I don't necessarily, didn't necessarily at all agree with all Norio had to say. I nevertheless gave him a forum in which to say it, and that is the way I do business here on the air. In case you haven't figured that out yet, I don't bring a guest in here and put a third-degree light on him and batter him, and with everything he says, I just don't do it. It's not my style. With a guest, I have all of you for that. When I have a guest in here, I let him say what he wants to say. First time caller line, you're on the air. Hello.
+All right. Well, now listen on the air. Look, I don't come to conclusions about things guests say. Maybe that has occurred to you by now after listening to the show for I don't know how long. I listen to and allow guests to unwind their story. It does not mean that I buy into it. Frequently, the audience, because I allow my guests to tell their story, assume this means I acquiesce, I agree. It is not necessarily the case. I am not one of these people running around in deep fear of a one-world government. That's just the way it is. I'm not, and so I don't necessarily, didn't necessarily at all agree with all Norio had to say. I nevertheless gave him a forum in which to say it, and that is the way I do business here on the air. In case you haven't figured that out yet, I don't bring a guest in here and put a third-degree light on him and batter him, and with everything he says, I just don't do it. It's not my style. With a guest, I have all of you for that. When I have a guest in here, I let him say what he wants to say. First-time caller line, you're on the air. Hello.
 
 [00:30:57] Caller 3 (Don):  
 Hello.
@@ -325,7 +325,7 @@ Mm-hmm.
 Okay, thanks, sir.
 
 [00:33:12] Art Bell:  
-Thank you, sir. Take care. Silver chaff falls from sky, kills chickens, kills plants, and he sends it to me. Yikes! First time caller line. You're on the air.
+Thank you, sir. Take care. Silver chaff falls from sky, kills chickens, kills plants, and he sends it to me. Yikes! First-time caller line. You're on the air.
 
 [00:33:26] Caller 5 (Dan):  
 Well, hello.
@@ -1482,7 +1482,7 @@ But the coating, the outside coating.
 Ah, the coating, because I know there's a certain type of armor called a Chobham armor, and it's used on tanks and I think on aircraft too, and it has bismuth in it as well. So it might be interesting to check that out. But I was thinking about a couple of good candidates for an independent political party: the Chupacabra for blood sucking politicians, and the Bigfoot to stamp out government corruption.
 
 [01:46:26] Art Bell:  
-Very, very good, sir. I particularly like Bigfoot to stamp out government corruption. That would take big feet, all right, wouldn't it? First time caller line, you're on the air.
+Very, very good, sir. I particularly like Bigfoot to stamp out government corruption. That would take big feet, all right, wouldn't it? First-time caller line, you're on the air.
 
 [01:46:36] Caller 17 (Pat):  
 Hi, Art. Pat from Canyon Country.
@@ -1614,7 +1614,7 @@ No, we don't. That's not true. No, no, I'll take all opinions here.
 But I want to talk about the movie and kind of the premise. And this was a point that my wife brought up.
 
 [01:52:34] Art Bell:  
-Oh, he was obviously on a cellular phone, and we just lost him. Sorry about that, sir. I think you dropped out of a cell and just sort of dropped into the ozone there. First time caller line, you're on the air. Good morning.
+Oh, he was obviously on a cellular phone, and we just lost him. Sorry about that, sir. I think you dropped out of a cell and just sort of dropped into the ozone there. First-time caller line, you're on the air. Good morning.
 
 [01:52:51] Caller 20:  
 Good morning.
@@ -2029,7 +2029,7 @@ Maybe we do.
 That's all I wanted to call and say, Art, and thank you for taking my call.
 
 [02:09:44] Art Bell:  
-Appreciate your call. Thank you. That was a very serious program, and I don't know that I bought into all of it, and I don't know that I want to buy into all of it. So I bought into some of it, and you'll get to hear that what we've been doing, so that you might know, we've been taking the very best programs, the ones that we've done in the past few months, and saving them up like little chestnuts, so that when I go on vacation, you'll get the best of it all. It should be quite a time to monitor. And rather than replaying them on the weekends, which we have done in the past, we've saved them. So when I do go on vacation, look forward to a collage. Here's what we're going to do. There will be repeats of the very best of, generally the interview shows, not entirely, but mostly interview shows. Now, the Republican convention will be going on during a portion of the time that I'm gone. Should there be any large breaking news, the network will scratch up somebody to come on live, and they will cover that breaking news. And I would fully expect them to do that. If, as expected, the convention is basically boring, and the presumptive nominee is indeed the nominee without a bunch of raucous, then we will not interrupt the repeats, and we will be here as an alternative to the drumbeat of otherwise boring political news. So you could expect, depending on events, radio is an unsure thing. For there to be some live, if the news warrants it. Otherwise, you're going to get the best of repeats, and there's going to be some very good shows run during the time I'm in Europe. On the first time caller line, you're on the air. Hi.
+Appreciate your call. Thank you. That was a very serious program, and I don't know that I bought into all of it, and I don't know that I want to buy into all of it. So I bought into some of it, and you'll get to hear that what we've been doing, so that you might know, we've been taking the very best programs, the ones that we've done in the past few months, and saving them up like little chestnuts, so that when I go on vacation, you'll get the best of it all. It should be quite a time to monitor. And rather than replaying them on the weekends, which we have done in the past, we've saved them. So when I do go on vacation, look forward to a collage. Here's what we're going to do. There will be repeats of the very best of, generally the interview shows, not entirely, but mostly interview shows. Now, the Republican convention will be going on during a portion of the time that I'm gone. Should there be any large breaking news, the network will scratch up somebody to come on live, and they will cover that breaking news. And I would fully expect them to do that. If, as expected, the convention is basically boring, and the presumptive nominee is indeed the nominee without a bunch of raucous, then we will not interrupt the repeats, and we will be here as an alternative to the drumbeat of otherwise boring political news. So you could expect, depending on events, radio is an unsure thing. For there to be some live, if the news warrants it. Otherwise, you're going to get the best of repeats, and there's going to be some very good shows run during the time I'm in Europe. On the first-time caller line, you're on the air. Hi.
 
 [02:11:43] Caller 26 (Bruce):  
 Yes, sir. I took me all night to do it, but I got in. I'm on a cell phone right next door over in Las Vegas.
@@ -2106,7 +2106,7 @@ Hello. How you doing?
 I'm okay.
 
 [02:15:11] Caller 27:  
-I'm a first time caller.
+I'm a first-time caller.
 
 [02:15:12] Art Bell:  
 Yes, sir. Where are you?
@@ -2600,7 +2600,7 @@ Well, not not a lot, but I would be interested in talking to him, in interviewin
 Oh, wonderful! And a great show, and I applaud your courage, man. You take care, okay?
 
 [02:33:54] Art Bell:  
-Take care. Sure, you know me. I'm nuts. I'll interview anybody. If you haven't figured that out yet, I'll do any topic. Who cares? Getting too old to care. I just, you know, if it comes along, it's interesting. I will do it, as I'm sure you have learned by now. I am the crazy man of late night radio. First time caller line, you're on the air. Hi.
+Take care. Sure, you know me. I'm nuts. I'll interview anybody. If you haven't figured that out yet, I'll do any topic. Who cares? Getting too old to care. I just, you know, if it comes along, it's interesting. I will do it, as I'm sure you have learned by now. I am the crazy man of late night radio. First-time caller line, you're on the air. Hi.
 
 [02:34:19] Caller 34 (Lynn):  
 Yes, this is Art Bell?
@@ -2618,7 +2618,7 @@ Yes, sir.
 I taped that Wayne Green show you had of him and Bob Beck. My
 
 [02:34:28] Unknown Speaker 1 (recording):  
-First time callers call area 702-727-1222.
+First-time callers call area 702-727-1222.
 
 [02:34:34] Caller 34 (Lynn):  
 Went from about five up to about fifty-five.

@@ -1133,7 +1133,7 @@ And that's not so long ago as mankind goes, this was four five hundred years ago
 I couldn't agree with you more, but I really, really, really wonder, Boris, about what would happen to all of our religious and scientific institutions. There would be a period, no doubt, of extreme chaos if such information were revealed. Boris, hold on. We're at the top of another hour, and you can relax for a while. Boris Said is my guest, and when we come back, we will go to the phones. This is Coast to Coast AM.
 
 [02:06:44] Ross Mitchell (recording):  
-Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, New Mexico at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, New Mexico at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:07:50] Art Bell:  
 Here again I am, and in a moment I think I've got something for Boris to chew over. Really chew over? I certainly would, and I think you would too after you hear what I'm about to read. I'm going to read some of what Edgar Cayce said about the opening of the Hall of Records. Back now to Boris. Hey, Boris.
@@ -1226,7 +1226,7 @@ Yes.
 Where there's no vibration at all. It's like a Faraday cage. And I think that place has great significance, and nobody studied it yet. So what do I think it means? I think I don't. Gosh, I don't know. I don't see huge giant boulders and stakes and, you know, poisoned gases and stuff. I don't see anything sinister in it. I think it's just that it's going to be difficult to figure it out, and I think that in order to figure it out we're going to have to find our clues in places like the Great Pyramid that I believe.
 
 [02:16:04] Art Bell:  
-All right, let us begin to take some calls. I'd like to open the lines and since you know so much about the pyramids, Sphinx, and you'd be a good one qualified to answer listeners' questions. First time caller line, you're on the air with Boris Said.
+All right, let us begin to take some calls. I'd like to open the lines and since you know so much about the pyramids, Sphinx, and you'd be a good one qualified to answer listeners' questions. First-time caller line, you're on the air with Boris Said.
 
 [02:16:19] Caller 1 (David):  
 Hello. Hi, Art, this is David from Phoenix.
@@ -1409,7 +1409,7 @@ Yeah, I. You could be right. I mean, or it could be the pyramid itself. It's rea
 Well, cautious is a better word than frightened. Yeah. You know that Sir Francis Chichester, the great round-the-world sailor, once said that the only thing worse than fear was being prevented from doing something that one really wanted to do by fear. And I think that caution is the answer here, but I think that given the opportunity, I don't can't imagine anybody saying I'm not going down there.
 
 [02:32:27] Art Bell:  
-I don't know if I would agree with that. I'd have to think about that a little bit. First time caller line, you're on the air with Boris Said. Hello.
+I don't know if I would agree with that. I'd have to think about that a little bit. First-time caller line, you're on the air with Boris Said. Hello.
 
 [02:32:34] Caller 5 (Eric):  
 Hello, Art and Boris.
@@ -1628,7 +1628,7 @@ Well, it may be you'll get down to some point about halfway down that tunnel tow
 How do we find out what these seven chords are?
 
 [02:43:32] Art Bell:  
-I don't know. That's a good question. First time caller line. You're on the air with Boris Said. Good morning.
+I don't know. That's a good question. First-time caller line. You're on the air with Boris Said. Good morning.
 
 [02:43:40] Caller 9 (Rod):  
 Good morning, Art.
@@ -1727,7 +1727,7 @@ Here I am, and we have one line, a marginally available maybe, the first-time ca
 I'm here.
 
 [02:51:17] Art Bell:  
-All right, good. Lots of people want to talk to you. So, first time caller line, you're on the air with Boris Said. Hello.
+All right, good. Lots of people want to talk to you. So, first-time caller line, you're on the air with Boris Said. Hello.
 
 [02:51:23] Caller 11 (Josh):  
 Hello, Art. This is Josh in Oregon.
@@ -1985,7 +1985,7 @@ Yeah, absolutely. I know Richard well, and that's been his thesis all along. He 
 Quite correct, Boris. Hold tight. We'll be right back to you. It is the bottom of the hour.
 
 [03:09:42] Ross Mitchell (recording):  
-Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [03:10:55] Art Bell:  
 Once again, here is Boris Said. Boris?
@@ -2012,7 +2012,7 @@ If you're in Seattle or outside the U.S., when can they call these numbers?
 Anytime. It's a 24-hour service. I think they have an answering service on at night, but it's a 24-hour fulfillment service. You leave your credit card number or whatever, and they send you the tape. And you can either buy it by credit card, or you can order by fax, by mail. You can send them a check or whatever.
 
 [03:12:36] Art Bell:  
-Okay. All right. Here we go. $25 plus $3 shipping and handling. First time caller line. You're on the air with Boris Said.
+Okay. All right. Here we go. $25 plus $3 shipping and handling. First-time caller line. You're on the air with Boris Said.
 
 [03:12:44] Caller 16 (Dan):  
 Thank-
@@ -2114,7 +2114,7 @@ That's true.
 First, if I believe that if I demonstrate to Zahi that Zahi is going to, Zahi is going to embrace it. I think he's open to that.
 
 [03:21:06] Art Bell:  
-All right. First time caller line. You're on the air with Boris Said. Hello. Hello.
+All right. First-time caller line. You're on the air with Boris Said. Hello. Hello.
 
 [03:21:14] Caller 18 (Carol):  
 Hello. Hello. Hi. My name is Carol. I'm calling from Sacramento.

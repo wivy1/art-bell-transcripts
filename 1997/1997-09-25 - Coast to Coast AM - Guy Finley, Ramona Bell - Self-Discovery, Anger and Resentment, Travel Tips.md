@@ -1817,7 +1817,7 @@ Uh-huh.
 And the story that he was just cracked up over was this: a first wife, sewed popcorn shrimp into the hem of the drapes before she left. And wife number two, you know, a little babe, redid the carpet, the septic tank, and finally moved, taking those drapes along.
 
 [02:12:22] Art Bell:  
-Well, all right, thank you very much. Yes, yes, yes, yes. Well, it is true, I do not walk on water, and popcorn shrimp sounds like my kind of idea. First time caller line, you're on the air. Hello.
+Well, all right, thank you very much. Yes, yes, yes, yes. Well, it is true, I do not walk on water, and popcorn shrimp sounds like my kind of idea. First-time caller line, you're on the air. Hello.
 
 [02:12:46] Caller 9 (Jim):  
 Hello, Art. How are you?
@@ -1901,7 +1901,7 @@ Listen to. Well, it's a lot easier when you talk about specifics and how you sho
 I think that he did agree with what you were saying on some points, and I don't think that it was, you know, I mull over these things a lot myself, and I think first for our nation you got to have a big stick. It's the only thing they're going to understand, and then personally too, when you bring Jesus into it, he said, "Be on guard, watch out for him, don't trust him." And I think the best thing for me to do is to try and keep myself in a position where I'm not going to be hurt. That's the best defense, and I'll let it go at that. Keep up the good work.
 
 [02:18:32] Art Bell:  
-All right, thank you very much. But if you apply that, for example, to a relationship, then you will miss a lot. In other words, if in a relationship you cannot open up to love because you are afraid that if you do, you'll be wounded. Then you will miss the intimate relationship that otherwise would have occurred. And I perfectly well understand that. So you've got to let it hang out sometimes, folks, or you're going to miss life. But on the other hand, you don't have to. When wrong, a wrong is perpetrated upon you don't have to hang your head and just say that's my cosmic fate and sort of hang your head and walk away. That is not the way I react to difficulties and bumps in life as I go along. But that's me. I'm Type A. First time caller line, you're on the air. Hi.
+All right, thank you very much. But if you apply that, for example, to a relationship, then you will miss a lot. In other words, if in a relationship you cannot open up to love because you are afraid that if you do, you'll be wounded. Then you will miss the intimate relationship that otherwise would have occurred. And I perfectly well understand that. So you've got to let it hang out sometimes, folks, or you're going to miss life. But on the other hand, you don't have to. When wrong, a wrong is perpetrated upon you don't have to hang your head and just say that's my cosmic fate and sort of hang your head and walk away. That is not the way I react to difficulties and bumps in life as I go along. But that's me. I'm Type A. First-time caller line, you're on the air. Hi.
 
 [02:19:31] Caller 11 (Sally):  
 Yes. Hi, Art.
@@ -2238,7 +2238,7 @@ All right. Well, thanks for the call, and you call me again, please.
 Okay. Thank you.
 
 [02:51:40] Art Bell:  
-Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First time caller line, you're on the air.
+Take care. That's the island of Okinawa, where the day is different, and believe me, the life is very different. First-time caller line, you're on the air.
 
 [02:51:52] Caller 16:  
 Hi. Hello, Mr. Bell. Yes, all in Fresno, California.
@@ -2379,7 +2379,7 @@ No. No, although we are in the middle of a deal with British Radio, that wouldn'
 Okay, well keep my eye on the computer market then.
 
 [02:57:12] Art Bell:  
-All right. Thank you very much for the call. The internet pretty much takes care of things internationally, and as a matter of fact, is beginning to rapidly replace the need for shortwave, which of course is spotty at best. We're not in a good part of the sun cycle right now. Shortwave is a little difficult. The internet seems to be in effect replacing shortwave as a reliable means of international communications. First for broadcast, first time caller line. You're on the air. Hi.
+All right. Thank you very much for the call. The internet pretty much takes care of things internationally, and as a matter of fact, is beginning to rapidly replace the need for shortwave, which of course is spotty at best. We're not in a good part of the sun cycle right now. Shortwave is a little difficult. The internet seems to be in effect replacing shortwave as a reliable means of international communications. First for broadcast, first-time caller line. You're on the air. Hi.
 
 [02:57:46] Caller 19 (Steve):  
 Art Bell, how you doing, buddy?

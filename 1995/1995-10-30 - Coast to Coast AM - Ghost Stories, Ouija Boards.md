@@ -62,7 +62,7 @@ Brace yourself. If you've got a cat on your lap, get it off now. I'm telling you
 
 The real thing. If you've got a ghost story and you can tell it well, then I encourage you to pick up the telephone. And I guess I better cover the phone business right now, and then we'll go to the lines.
 
-All right. Here it is. If you have never called this program before, call. Feel free to call our first time caller line. It is area code 702-727-1222, 702-727-1222, or you may wish instead to try what we call the wild card lines. Area code 702-727-1295, 702-727-1295. Toll-free from west of the Rockies, anywhere west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. East of the Rockies, anywhere east of the Rockies, toll-free, it's 1-800-825-5033, 1-800-825-5033. Now here's the trick: let them ring until they're answered. If you have not been picked up, they'll cut you off. The phone company does that. We don't. Pick it up, redial, try again. Persistence is power, and eventually you will get through. So let us begin. The night is yours. Ghost to Ghost AM is on the air, and you will be the first caller, first time callers. Area 702-727-1222. We don't take last names on the air.
+All right. Here it is. If you have never called this program before, call. Feel free to call our first-time caller line. It is area code 702-727-1222, 702-727-1222, or you may wish instead to try what we call the wild card lines. Area code 702-727-1295, 702-727-1295. Toll-free from west of the Rockies, anywhere west of the Rockies, it's 1-800-618-8255, 1-800-618-8255. East of the Rockies, anywhere east of the Rockies, toll-free, it's 1-800-825-5033, 1-800-825-5033. Now here's the trick: let them ring until they're answered. If you have not been picked up, they'll cut you off. The phone company does that. We don't. Pick it up, redial, try again. Persistence is power, and eventually you will get through. So let us begin. The night is yours. Ghost to Ghost AM is on the air, and you will be the first caller, first time callers. Area 702-727-1222. We don't take last names on the air.
 
 [00:29:13] Caller 1 (Jeff):  
 Okay.
@@ -762,7 +762,7 @@ Okay.
 All right. Stay right where you are. We will shortly be back. You're listening to an annual event called Ghost to Ghost AM. I'm Art Bell. Put your seatbelts on, everybody. It's going to be a rough ride.
 
 [01:00:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:39] Art Bell:  
 Top of the morning, everybody. Good to be here. It's ghost stories and Ghost to Ghost all night long. Tell you what, let me take care of business here at the beginning. Then we'll jump back into. How's that? Clear sailing, right on up, or would that be broom riding to the top of the hour?
@@ -1679,7 +1679,7 @@ I can't blame you. Thank you. Will not go. Thank you very much for the story. Th
 This is Ghost to Ghost AM. I'm Art Bell. For some, we'll be right back.
 
 [02:00:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:38] Art Bell:  
 Good morning. It's Halloween all across America. And we are doing what we do every Halloween. We're doing Ghost to Ghost. If you've got a good ghost story, we're here for you.
@@ -2396,7 +2396,7 @@ Okay.
 [02:30:53] Art Bell:  
 Thank you. I have no idea what to say about that. No idea. The manifestations of whatever it is on the other side are nearly endless. You've heard how many tonight. How can you not wonder, as our scientists wonder about the 100 million planets that they say inhabit have inhabited intelligent life? How can you not wonder about the kind of stories you're hearing this morning? How can you not?
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:31:35] Caller 25:  
 Hi, Art.
@@ -2561,7 +2561,7 @@ And I really do. I'm giving you good advice here when I tell you. Don't don't pl
 You're listening to a collection of real, now you can hear the voices, real stories of the supernatural, ghost stories, stories of other dimensions, other realities, other times. I'm not really sure what it is. I'm just sure that it is. We'll be right back.
 
 [02:36:39] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:37:03] Art Bell:  
 I can sure tell you how to send good spirits. Send flowers. You never mistake those for evil. You never mistake flowers for a bad message. It's always warmth, love, caring, feeling, and believe me, it works. East of the Rockies, you're on Ghost to Ghost AM.
@@ -2761,7 +2761,7 @@ I can imagine.
 And I couldn't wait to get through.
 
 [02:44:00] Art Bell:  
-Well, I'm glad you made it through, sir. Thank you, and again. That's weird. It's like, do you think it was the spirit of the person who originally had that truck? or or our machines and things, energy in the sense that people have energy, or maybe in a different but similar sense. I don't know. So many questions, so few answers, huh? So many questions. On our first time caller line, you're on the air.
+Well, I'm glad you made it through, sir. Thank you, and again. That's weird. It's like, do you think it was the spirit of the person who originally had that truck? or or our machines and things, energy in the sense that people have energy, or maybe in a different but similar sense. I don't know. So many questions, so few answers, huh? So many questions. On our first-time caller line, you're on the air.
 
 [02:44:42] Caller 28:  
 Oh, Mr. Bell.
@@ -3019,7 +3019,7 @@ Well, I mean that's fine. I guess you can get them if you want to get them. Go a
 You don't have to tell me. Actually, I kind of think it's a stupid thing that they're doing. I'm an occultist myself, so I studied this field, and so.
 
 [02:56:48] Art Bell:  
-Okay. Look, it's just a board. If Parker Brothers wants to sell it, that's fine. It's like sitting down. It doesn't matter whether, in my opinion, whether it's a Ouija board or some other instrument that you're inviting, you're concentrating on, and you're consciously inviting an entity to you. You know not what you do. It's not like Monopoly. It's not like playing Monopoly where you're worried about getting a hotel to wipe the other guy out. You're sitting down to consciously invite an entity to direct you. It is not a good idea, whether it's a Ouija board or whether it's a Monopoly board or anything else. If the intent is to invite something in, you be damn sure you think hard about it before you invite something in. You don't want to keep you company. First time caller line, you're on the air. Hello. Hello. Hi.
+Okay. Look, it's just a board. If Parker Brothers wants to sell it, that's fine. It's like sitting down. It doesn't matter whether, in my opinion, whether it's a Ouija board or some other instrument that you're inviting, you're concentrating on, and you're consciously inviting an entity to you. You know not what you do. It's not like Monopoly. It's not like playing Monopoly where you're worried about getting a hotel to wipe the other guy out. You're sitting down to consciously invite an entity to direct you. It is not a good idea, whether it's a Ouija board or whether it's a Monopoly board or anything else. If the intent is to invite something in, you be damn sure you think hard about it before you invite something in. You don't want to keep you company. First-time caller line, you're on the air. Hello. Hello. Hi.
 
 [02:57:42] Caller 32:  
 Yeah, I want to speak to Bart.

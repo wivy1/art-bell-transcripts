@@ -1213,7 +1213,7 @@ Well, that's a good answer, short, sweet answer. But you would say it is impossi
 That's what I would say because you know the whole dating system and the sedimentary system that we have goes way beyond that age, way beyond.
 
 [01:00:31] Art Bell:  
-All right, on the first time caller line, you're on the air with Preston Nichols. Hello.
+All right, on the first-time caller line, you're on the air with Preston Nichols. Hello.
 
 [01:00:35] Caller 6:  
 Yes, I have two questions. One of them, I was interested in Al Bielek. He talked about an age regression, and I was interested if Preston Nichols knew exactly how to pull this off.
@@ -2463,7 +2463,7 @@ And because I can imagine that, I don't think he would do it. I think no matter 
 
 So my inclination is to believe that it is not true. Could be wrong.
 
-Hello there, on the first time caller line, you're on the air.
+Hello there, on the first-time caller line, you're on the air.
 
 [02:02:00] Caller 26 (Lynn):  
 Oh, I'm on the air.
@@ -3174,7 +3174,7 @@ All right. Thank you. Actually, I'd rather have it go slow.
 
 When I'm, you know, when I'm doing a show, when I'm really having fun, and that's most of the time, because I love talk radio. It gets to the point where I don't want it to end, and I get upset with it when it's ending. There's not enough time.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:37:08] Caller 37 (Leonard):  
 Good morning, Mr. Bell. It's Leonard in South Dakota. On the I would like to stand up for your guns.

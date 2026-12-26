@@ -830,13 +830,13 @@ Thank you.
 I just wanted to tell your guest that I certainly agree with everything you said about you know stockpiling your food and all that stuff. Very important. But as far as investing, do you place any importance, sir, on investing in the book *Miss America* by Howard Stern.
 
 [00:55:26] Unknown Speaker 1 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [00:55:34] Andrew Gause:  
 Howard strikes again.
 
 [00:55:35] Art Bell:  
-Yeah, that's right. First time caller line, you're on the air with Andrew Gause. Hi.
+Yeah, that's right. First-time caller line, you're on the air with Andrew Gause. Hi.
 
 [00:55:39] Caller 5:  
 Okay. Hello.
@@ -1220,7 +1220,7 @@ Right.
 In 1985, you're looking at 240 yen to the dollar, and you know they meet in the Plaza Hotel in New York City, the G7, and they decide amongst themselves that they're going to allow the yen to fall to a hundred and seven. Wouldn't you have loved to been a fly on that wall, Art? Could you imagine the inside information that left that room, and certainly fortunes were made. As and that's really my problem with this whole system. If we would give this power back to Congress, they were going to change the value of the dollar. They would have to do it on the floor of Congress. They couldn't do it behind closed doors. What the system that they have now, Art, enables them to point to the Federal Reserve Bank and say it's all their fault. We don't have anything to do with it, and we need to make them act responsible because that's what we intend them to be.
 
 [01:18:49] Art Bell:  
-All right, back to the phones. First time caller line on the air with Andrew Gause.
+All right, back to the phones. First-time caller line on the air with Andrew Gause.
 
 [01:18:54] Caller 10:  
 Hi. Hello. I was just curious to ask Andrew Gause about what exactly UN sanctions would be.
@@ -1805,7 +1805,7 @@ And at times he's very funny. But-
 No comparing him to you, Art.
 
 [01:52:03] Art Bell:  
-Well, I guess in some ways. Thank you, I appreciate that badge of honor. First time caller line, you're on the air with Andrew Gause.
+Well, I guess in some ways. Thank you, I appreciate that badge of honor. First-time caller line, you're on the air with Andrew Gause.
 
 [01:52:11] Caller 18 (Gary):  
 Andrew Andrew Gause.
@@ -2517,7 +2517,7 @@ Oh, I think-
 And I don't see where he got that from. I mean, a butt-dragger calling someone a knuckle-dragger.
 
 [02:25:49] Art Bell:  
-All right, sir. Thank you. Another way of getting another shot in. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, gone. First time caller line. You're on the air. Hi.
+All right, sir. Thank you. Another way of getting another shot in. East of the Rockies, you're on the air. Hi. Hello there. Going once, twice, gone. First-time caller line. You're on the air. Hi.
 
 [02:26:03] Caller 28:  
 Art, I made it.
@@ -2838,7 +2838,7 @@ Do not underestimate the power of delay.
 Yeah, but this story ran national. It didn't just pop up in the Washington Times. It ran national, so I keep an eye on this thing. I think they're going to get him.
 
 [02:47:03] Art Bell:  
-I'll do it, sir. Thank you. Well, maybe maybe not. If I were a bet man, other than on football, I would put my money on his being able to delay any real difficulties until after the election. That's where my money would go because I know the power can be wielded from the White House, not to necessarily forestall something forever, but to keep it buried past a certain date. Remarkable things can be done. God, I'm getting so cynical. First time caller line, you're on the air.
+I'll do it, sir. Thank you. Well, maybe maybe not. If I were a bet man, other than on football, I would put my money on his being able to delay any real difficulties until after the election. That's where my money would go because I know the power can be wielded from the White House, not to necessarily forestall something forever, but to keep it buried past a certain date. Remarkable things can be done. God, I'm getting so cynical. First-time caller line, you're on the air.
 
 [02:47:42] Art Bell:  
 Hi.
@@ -3240,7 +3240,7 @@ Well, let me think about number three. I mean, I had to get the important ones o
 Well, I'm very grateful that you're out there
 
 [02:57:44] Art Bell:  
-For it. Thank you. Take care. You know, I don't know who would. It's a good question for the rest of you. I really don't know. I would have to consider that that question to answer it honestly. But even after a thoughtful moment of a deep reflection, it still might be shining out front. See, I say these nice things, even though she's probably not going to do an interview with me. First time caller line, you're on the air.
+For it. Thank you. Take care. You know, I don't know who would. It's a good question for the rest of you. I really don't know. I would have to consider that that question to answer it honestly. But even after a thoughtful moment of a deep reflection, it still might be shining out front. See, I say these nice things, even though she's probably not going to do an interview with me. First-time caller line, you're on the air.
 
 [02:58:11] Caller 39 (Steve):  
 Yes, Art.
@@ -3420,7 +3420,7 @@ Such an intense. And they did it. They did it so realistically. You know, thank 
 Okay, and if anybody and anybody knows where I can get a copy of this, I would love to know.
 
 [03:02:26] Art Bell:  
-Okay, thanks. Thing of it is, thing of it is, I hate that expression. The it was a television production. It was done for television. Therefore, I'm not sure of its status on videotape. And I've not seen it on videotape, so it may not have been released and may not be. You know what else I've got a Copy of? You want to really be envious? I've got a copy. Somebody sent me a copy of The High and the Mighty with John Wayne. That is impossible to get. This guy taped it apparently back when it ran one time on television. And that movie is not in release; has not been released. And it is one of my prouder possessions, The High and the Mighty by John Wayne. My friend, thank you. First time caller line, you're on the air.
+Okay, thanks. Thing of it is, thing of it is, I hate that expression. The it was a television production. It was done for television. Therefore, I'm not sure of its status on videotape. And I've not seen it on videotape, so it may not have been released and may not be. You know what else I've got a Copy of? You want to really be envious? I've got a copy. Somebody sent me a copy of The High and the Mighty with John Wayne. That is impossible to get. This guy taped it apparently back when it ran one time on television. And that movie is not in release; has not been released. And it is one of my prouder possessions, The High and the Mighty by John Wayne. My friend, thank you. First-time caller line, you're on the air.
 
 [03:03:25] Caller 41 (Terry):  
 Art.
@@ -3492,7 +3492,7 @@ All right, my friend. Take care.
 Okay, Art.
 
 [03:04:43] Art Bell:  
-See you. I yeah, I think I do. It's becoming fairly obvious to me. But we're going to leave it alone, not change it, let it be whatever it is, and let it go wherever it's going to go. And I am thankful to the man up there, all of you, that it has gone. You know that it's gone nuts the way it has. I try not to think a lot about it. I try not to let it affect me, and I'm going to just keep doing that. So we'll see. I mean, who knows where these things are destined to end up? The only thing I know for sure is not on TV. And somebody sent me a fax a little while ago and said, you know, Art, when you do your book signing, you're going to have to let the TV station in that sent you the whale story. And that one really went to work on my conscience. I might have to do that. First time caller line, you're on the air.
+See you. I yeah, I think I do. It's becoming fairly obvious to me. But we're going to leave it alone, not change it, let it be whatever it is, and let it go wherever it's going to go. And I am thankful to the man up there, all of you, that it has gone. You know that it's gone nuts the way it has. I try not to think a lot about it. I try not to let it affect me, and I'm going to just keep doing that. So we'll see. I mean, who knows where these things are destined to end up? The only thing I know for sure is not on TV. And somebody sent me a fax a little while ago and said, you know, Art, when you do your book signing, you're going to have to let the TV station in that sent you the whale story. And that one really went to work on my conscience. I might have to do that. First-time caller line, you're on the air.
 
 [03:05:46] Caller 42 (Ralph):  
 Yeah, this is Ralph from Fairbanks.

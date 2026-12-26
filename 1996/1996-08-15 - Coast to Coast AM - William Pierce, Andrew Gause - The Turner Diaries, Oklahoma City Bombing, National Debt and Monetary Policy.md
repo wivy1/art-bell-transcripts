@@ -1430,7 +1430,7 @@ So you would rather see it based on consumption?
 Absolutely, because you know what? If I decide I'm going to go in my yard and grow a garden, so I don't have to buy fruits and vegetables and pay a tax on that, then I'm going to do it. If I decide to recycle stuff or to you know, it will just encourage a drop in consumption, which is what we need. We need more production, more savings, less consumption. We cannot be the world's consumer. We cannot have other nations producing their goods and then bringing them here for us to consume. We need to produce.
 
 [02:07:23] Art Bell:  
-All right, on the first time caller line, you're on the air with Andrew Gause. Hi.
+All right, on the first-time caller line, you're on the air with Andrew Gause. Hi.
 
 [02:07:28] Caller 1:  
 Yes, I'm calling from Vancouver, Washington.
@@ -1859,7 +1859,7 @@ And at times he's very funny. But-
 No comparing him to you, Art.
 
 [02:30:22] Art Bell:  
-Well, I guess in some ways. And thank you, I appreciate that badge of honor. First time caller line, you're on the air with Andrew Gause.
+Well, I guess in some ways. And thank you, I appreciate that badge of honor. First-time caller line, you're on the air with Andrew Gause.
 
 [02:30:30] Caller 8 (Gary):  
 Andrew Gause.
@@ -2003,7 +2003,7 @@ There you go. A straight,
 He's much more intelligent. Yeah.
 
 [02:35:30] Art Bell:  
-A straight-on answer. First time caller line. You're on the air with Andrew Gause. Hi.
+A straight-on answer. First-time caller line. You're on the air with Andrew Gause. Hi.
 
 [02:35:35] Caller 11:  
 Good morning. How you doing?

@@ -203,7 +203,7 @@ This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home
 Very quick update. "Art, just heard on KOMO-TV that the sonic boom was an SR-71 Blackbird coming into the Pacific Northwest and landing at Oak Harbor Naval Air Station." That's from a listener quoting KOMO. Now take a listen to this. Coming up, a fascinating interview. We'll be right back.
 
 [00:21:16] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:21:40] Art Bell (recording):  
 And now comes Steve Forbes. He is editor-in-chief of *Forbes*, the nation's leading business magazine. He, of course, was a candidate for the Republican presidential nomination in 1996. He is now honorary chairman of Americans for Hope, Growth and Opportunity. I've heard that somewhere before. A new national issues advocacy organization promoting issues like the flat tax, a new social security system for younger Americans, and medical savings accounts. And we're going to get to all of that. Steve Forbes, welcome to the program.
@@ -415,7 +415,7 @@ Oh, thank you so much.
 All right. Well, there you have it. That was my interview with Steve Forbes late yesterday morning, and I know a lot of you didn't get an opportunity to hear it, so I thought I would squeeze it in for you. Well, obviously at the top of the hour, we will delve quickly into the Los Angeles area and find out what's going on down there. I hear it's quiet. We will confirm that and then move on to other business from the high desert. This is the American CBC Radio Network.
 
 [00:44:21] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:45:19] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -424,7 +424,7 @@ Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. E
 It absolutely is top of the morning. You know about OJ by now.
 
 [00:46:03] Art Bell:  
-The actually 16 months after OJ Simpson was cleared of murder charges, legally, a civil trial jury unanimously blamed him Tuesday for the brutal killings of his ex-wife and her friend. They ordered him to pay point five million in compensatory damages. The rest of the damages are yet to be determined. Jury will reconvene on Thursday and there will be no doubt billions more. The only question worth asking was or has justice now been done, and I, I don't think so. I can't say I think so. I've always thought that he was guilty, and as you know, and justice done with an order for money to be paid. Well, it may mitigate things a bit, but I wouldn't go so far as to say justice has been done. The president gave his State of the Union address as usual. Not much comment on that. People never seem to want to comment on the president's State of the Union address. There must be a reason for that. In Texas, a there's been a recommendation that Darlie Routier die by lethal injection. She is the one who allegedly stabbed her two children to death. This is for the first charge. She faces a pending charge for killing her six-year-old son Devon. In other words, both of them with a butcher knife. Now, what I'm going to do for this half hour is open my West of the Rockies line and my first-time caller line for Los Angeles. Let us query the people in Los Angeles and see if all is quiet. Now, the reports I have indicate that all is quiet. The night, though, is fairly young, and so I just thought I'd try and get a bit of feedback from the people in Los Angeles, and see if it is so. So is it so? Los Angeles only, please, at 1-800-618-8255. La only, this half hour. Also La only on the first time caller line, at area code 702-727-1222. 702-727-1222. Both those lines, Los Angeles callers only, please. At the bottom of the hour, since my I'm going to be taking about three days vacation here, and I'm going to an undisclosed resort location in Mexico. By the way, there are some earthquake, very unsettling earthquake predictions for the west coast of Mexico or the U.S. These coming from Jack Coles, and I'll tell you more about those over the next few days. It figures. Inevitably, when I take vacation, any sort of vacation, stuff happens. That's the way it is. So I'm going to bring my my mom is here visiting, and I promise. And so at the bottom of the hour, and I will bring her on the air. You can talk to Ma Bell. Here we go. Let us find out what is going on in Los Angeles. First time caller line. You're on the air. Good morning.
+The actually 16 months after OJ Simpson was cleared of murder charges, legally, a civil trial jury unanimously blamed him Tuesday for the brutal killings of his ex-wife and her friend. They ordered him to pay point five million in compensatory damages. The rest of the damages are yet to be determined. Jury will reconvene on Thursday and there will be no doubt billions more. The only question worth asking was or has justice now been done, and I, I don't think so. I can't say I think so. I've always thought that he was guilty, and as you know, and justice done with an order for money to be paid. Well, it may mitigate things a bit, but I wouldn't go so far as to say justice has been done. The president gave his State of the Union address as usual. Not much comment on that. People never seem to want to comment on the president's State of the Union address. There must be a reason for that. In Texas, a there's been a recommendation that Darlie Routier die by lethal injection. She is the one who allegedly stabbed her two children to death. This is for the first charge. She faces a pending charge for killing her six-year-old son Devon. In other words, both of them with a butcher knife. Now, what I'm going to do for this half hour is open my West of the Rockies line and my first-time caller line for Los Angeles. Let us query the people in Los Angeles and see if all is quiet. Now, the reports I have indicate that all is quiet. The night, though, is fairly young, and so I just thought I'd try and get a bit of feedback from the people in Los Angeles, and see if it is so. So is it so? Los Angeles only, please, at 1-800-618-8255. La only, this half hour. Also La only on the first-time caller line, at area code 702-727-1222. 702-727-1222. Both those lines, Los Angeles callers only, please. At the bottom of the hour, since my I'm going to be taking about three days vacation here, and I'm going to an undisclosed resort location in Mexico. By the way, there are some earthquake, very unsettling earthquake predictions for the west coast of Mexico or the U.S. These coming from Jack Coles, and I'll tell you more about those over the next few days. It figures. Inevitably, when I take vacation, any sort of vacation, stuff happens. That's the way it is. So I'm going to bring my my mom is here visiting, and I promise. And so at the bottom of the hour, and I will bring her on the air. You can talk to Ma Bell. Here we go. Let us find out what is going on in Los Angeles. First-time caller line. You're on the air. Good morning.
 
 [00:49:38] Caller 5:  
 Yeah, I'm calling from Hollywood, and ABC reported there was a car bomb.
@@ -989,7 +989,7 @@ CBC, Chancellor Broadcasting Company. For the strange and unusual, it's *Dreamla
 What do we discuss on *Dreamland*? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [01:07:13] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [01:07:37] Art Bell:  
 And oh, by the way, I would like to add, if you're out there in the international community, anywhere else in the world, would like to reach us, we have an international line available for you. And here's how you get to it: you call the AT&T operator and ask her to please connect you to the United States with a toll-free number, which is 800-893-0903. I'll give that again in a second here. The other way to do it is to get the AT&T USA direct country code for the country you're in, and then dial 800-893-0903. All right, coming now from Long Island, New York. My mom. And here she is. Hello, Ma.
@@ -1178,7 +1178,7 @@ Ah, that's right. That's right. All doctored up, sir.
 All right.
 
 [01:12:15] Art Bell:  
-Thank you very much for the call. Take care. All right. First time caller line. You're on the air with Art Bell and Ma Bell. Hi.
+Thank you very much for the call. Take care. All right. First-time caller line. You're on the air with Art Bell and Ma Bell. Hi.
 
 [01:12:21] Caller 15 (Todd):  
 Yes. Hello there, Art. Hi. How are you tonight?
@@ -1361,7 +1361,7 @@ Yeah, we have coyotes here, folks. No question about it. But they don't bother y
 No, I'm not about to bother.
 
 [01:16:26] Art Bell:  
-If you don't chase down a coyote and kick him or bite him, he'll be just happy to slink around and not bother you. First time caller line, you're on the air with Art Bell and Ma Bell. Hi, where are you?
+If you don't chase down a coyote and kick him or bite him, he'll be just happy to slink around and not bother you. First-time caller line, you're on the air with Art Bell and Ma Bell. Hi, where are you?
 
 [01:16:37] Caller 18:  
 I'm calling from Mesa, Arizona.
@@ -1508,7 +1508,7 @@ Oh yeah.
 *The Tenth Insight* is the follow-up book.
 
 [01:19:40] Art Bell:  
-Okay. Glad to hear it, sir. Thank you very much. East of the Rockies, you're on the air with Art Bell and Ma Bell. Hello there. Going once, going twice, gone. First time caller line, you're on the air. Hi.
+Okay. Glad to hear it, sir. Thank you very much. East of the Rockies, you're on the air with Art Bell and Ma Bell. Hello there. Going once, going twice, gone. First-time caller line, you're on the air. Hi.
 
 [01:19:53] Caller 21 (Dean):  
 Yes, it's my first time. This is Dean. They call me Doctor Dean.
@@ -1894,7 +1894,7 @@ I don't know. I- she seems to be doing all right for herself if she has you coug
 Right.
 
 [01:34:34] Art Bell:  
-First time caller line, you're on the air with Art and Ma Bell. Hi.
+First-time caller line, you're on the air with Art and Ma Bell. Hi.
 
 [01:34:37] Caller 28:  
 Hi there, Art. I'm from Stockton.
@@ -2032,7 +2032,7 @@ No, no, no, no. I've got it.
 Well, I'm dying to know the first two hours of the show.
 
 [01:38:31] Art Bell:  
-All right, thank you very much. We'll see if we can get hold of him. West of the Rockies, you're on the air with Art Ma Bell. Hi. Hello there. Going once, twice, three times gone. First time caller line. You're on the air.
+All right, thank you very much. We'll see if we can get hold of him. West of the Rockies, you're on the air with Art Ma Bell. Hi. Hello there. Going once, twice, three times gone. First-time caller line. You're on the air.
 
 [01:38:43] Caller 31 (Gary):  
 Hi. Hi, Art.
@@ -2457,7 +2457,7 @@ Yeah, they go to court. That's right. So it wasn't a big deal then.
 I didn't think so.
 
 [01:47:41] Art Bell:  
-Or at least it was just handled between men and women. All right, first time caller line. You're on the air with Art and Ma Bell.
+Or at least it was just handled between men and women. All right, first-time caller line. You're on the air with Art and Ma Bell.
 
 [01:47:49] Caller 38 (Skip):  
 Hi. Hi. How you doing? This is Skip calling from Madison, Wisconsin.
@@ -2517,7 +2517,7 @@ All right. That's it. We're going to break here at the bottom of the hour, and w
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:50:46] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:51:10] Art Bell:  
 Once again, here I am. Good morning. Yes, I'm probably inclined, as an adult as I was as a child, toward trouble. It's my nature.
@@ -2613,7 +2613,7 @@ So slow. Unfortunately, no. I wish I had.
 But that thing was just absolutely awesome, and it was so silent going over, and then when it you know it went several miles out and of course you know turned around to come back, and when it came back it was just it was like thunder, and my mom up in Altadena could see it, going past the Rose Bowl, and she's by miles from the Rose Bowl, and she could hear it from where she was. The thing was absolutely awesome, and it gave me the idea of what the mothership would look like, you know.
 
 [01:55:29] Art Bell:  
-Like that, but mucho bigger. I've got you. All right, first time caller line, you're on the air. Hi.
+Like that, but mucho bigger. I've got you. All right, first-time caller line, you're on the air. Hi.
 
 [01:55:35] Caller 40:  
 Hey, I was kind of wondering what exactly is remote viewing?
@@ -3018,7 +3018,7 @@ You're beginning to really hurt. Your liver is on its last legs. You've got to m
 Oh. I suppose once I started feeling the pain, I suppose I'd probably take it.
 
 [02:07:27] Art Bell:  
-All right. All right. A good, honest answer. Goodbye, clone. Hello, liver. First time caller line. You're on the air. Hello.
+All right. All right. A good, honest answer. Goodbye, clone. Hello, liver. First-time caller line. You're on the air. Hello.
 
 [02:07:36] Caller 48 (Sam):  
 Yes. Hi.
@@ -3177,13 +3177,13 @@ Exactly.
 Flew right over our heads, just like in *Close Encounters*. Blocked out the moon, the stars, and came directly over our heads. My one and only, and very close UFO experience. Just one. 51 years old, folks, and one experience. But it was close up and real. And so I guess I decided I would report one of those things. Coming up at the top of the hour, this is CBC.
 
 [02:11:30] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:12:43] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:13:05] Art Bell:  
-Hey hey hey from the high desert. Good morning everybody. I'm Art Bell. Great to be here. And we've got about two hours of open lines ahead, and then. Well then I'm off to a undisclosed Mexican resort community where I'm going to have fun. All right, back to the lines we go. First time caller line, you're on the air. Hi.
+Hey hey hey from the high desert. Good morning everybody. I'm Art Bell. Great to be here. And we've got about two hours of open lines ahead, and then. Well then I'm off to a undisclosed Mexican resort community where I'm going to have fun. All right, back to the lines we go. First-time caller line, you're on the air. Hi.
 
 [02:13:25] Caller 49:  
 Art.
@@ -3600,7 +3600,7 @@ Really?
 And the next day he was transferred.
 
 [02:28:19] Art Bell:  
-Figures. All right, sir. Well, I appreciate the call. Thank you. Project Blue Book in Great Britain. See, they always get transferred. The evidence always gets confiscated. At the last minute, men in black run in and take it. First time caller line, you're on the air. Hello.
+Figures. All right, sir. Well, I appreciate the call. Thank you. Project Blue Book in Great Britain. See, they always get transferred. The evidence always gets confiscated. At the last minute, men in black run in and take it. First-time caller line, you're on the air. Hello.
 
 [02:28:39] Caller 56:  
 Good morning, Art. How are you?
@@ -4215,7 +4215,7 @@ So need I say more?
 No.
 
 [02:49:08] Art Bell:  
-All right, there you are. Thank you very much for the call, and have a good morning. First time caller line, you're on the air. Hello.
+All right, there you are. Thank you very much for the call, and have a good morning. First-time caller line, you're on the air. Hello.
 
 [02:49:17] Caller 66 (Jim):  
 This is Jim from Lenoir City, Tennessee. This Art Bell?
@@ -4362,7 +4362,7 @@ Well, I mean, let's face facts here. It could be some sort of time travel, somet
 Well, maybe so. I don't know. Anyway, have a good morning.
 
 [02:55:22] Art Bell:  
-Right, thank you. I mean, who knows what it is? But it's the kind of thing that you know I will look into. Could it be? Yeah, it could be. I mean, I had earlier information in the evening from somebody, and then I had a follow-up call here about an hour ago from somebody in Wilmington. And I guess the story is making the rounds in Wilmington. I'll confirm something's going on. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. First time caller line, you're on the air.
+Right, thank you. I mean, who knows what it is? But it's the kind of thing that you know I will look into. Could it be? Yeah, it could be. I mean, I had earlier information in the evening from somebody, and then I had a follow-up call here about an hour ago from somebody in Wilmington. And I guess the story is making the rounds in Wilmington. I'll confirm something's going on. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. First-time caller line, you're on the air.
 
 [02:55:59] Caller 68 (Bill):  
 Hi. Hi, Art Bell.
@@ -4512,7 +4512,7 @@ All right. Thank you. Bye
 Bye.
 
 [02:59:04] Art Bell:  
-Take care. Yeah, Comet so far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, "Oh my God, you probably eat cats, don't you?" And then he takes off. First time caller line. You're on the air. Hi.
+Take care. Yeah, Comet so far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, "Oh my God, you probably eat cats, don't you?" And then he takes off. First-time caller line. You're on the air. Hi.
 
 [02:59:34] Caller 70 (Chris):  
 Hey, Art, how you doing?
@@ -4824,7 +4824,7 @@ That's right.
 I've talked to the Florida Secretary of State myself, and I can tell you that there is no big crime problem over there. And you can read the studies, and you've made the point before. So anyway, thanks for your help on that.
 
 [03:10:22] Art Bell:  
-Well, thank you for your call, and you're absolutely right, and so is my guest. Take care, sir. That's right. You would have heard all kinds of things about it by now, but you haven't, and that certainly has meaning, lots of meaning. First time caller line, you're on the air. Hi.
+Well, thank you for your call, and you're absolutely right, and so is my guest. Take care, sir. That's right. You would have heard all kinds of things about it by now, but you haven't, and that certainly has meaning, lots of meaning. First-time caller line, you're on the air. Hi.
 
 [03:10:40] Caller 76:  
 Oh, how you doing?
@@ -4869,7 +4869,7 @@ This is CBC.
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:13:03] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:13:27] Art Bell:  
 Getting myself in the mood for Mexico. Morning, everybody. I'm Art Bell, and you're listening to the CBC Radio Network. All right, back to it we go. Final segment, and thank you for waiting. You're back on the air.
@@ -4974,7 +4974,7 @@ Well, I'm glad it worked out well for you.
 It wasn't that that ritual was never meant to be that way for the Marine Corps. It was meant to be a ritual where they come in, you know, put the pin on you, touch you, salute you, congratulations. But it's it turned out to be a really bad situation for the Marine Corps, and I hope this Secretary of Defense gets things taken care of.
 
 [03:20:50] Art Bell:  
-I do too, sir. And thank you very much for the call. Glad you made it back through. First time caller line, you're on the air. Hi.
+I do too, sir. And thank you very much for the call. Glad you made it back through. First-time caller line, you're on the air. Hi.
 
 [03:20:56] Caller 78:  
 Hey, howdy. How you doing?
@@ -5340,7 +5340,7 @@ All right.
 Okay, Art. Thanks. Have a good time.
 
 [03:31:27] Art Bell:  
-Thank you. See you later. First time caller line, you're on the air. Hello.
+Thank you. See you later. First-time caller line, you're on the air. Hello.
 
 [03:31:31] Caller 85 (JT):  
 Hello.

@@ -1075,7 +1075,7 @@ If you'd like to speak with him, let's do it in the metropolitan area of Las Veg
 
 If you're calling from outside the state, our toll free number is 1-800-338-8255, 8255.
 
-The wildcard lines area code 702-385-7214, and then of course, finally, if you have never called the program, we have a first time caller line at area code 702-385-7213, 7213, and if you're ready, Michael Lindemann, are you ready?
+The wildcard lines area code 702-385-7214, and then of course, finally, if you have never called the program, we have a first-time caller line at area code 702-385-7213, 7213, and if you're ready, Michael Lindemann, are you ready?
 
 [01:31:51] Michael Lindemann:  
 Yes.

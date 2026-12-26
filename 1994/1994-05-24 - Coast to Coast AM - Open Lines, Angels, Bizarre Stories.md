@@ -1553,7 +1553,7 @@ And if if it is so, then then they should be treated and treated immediately.
 Well, I could not agree more. Thank you, and I am going to follow this story closely. I did hear another version of it that U.S. authorities are beginning to conclude that that occurred. And it certainly wouldn't surprise me. Saddam, capable of using a chemical warfare or biological warfare, not only yes, but hell yes. So it is not a surprise to me. We'll find out.
 
 [01:40:16] Art Bell:  
-And on the first time caller line, lo and behold, you're on the air.
+And on the first-time caller line, lo and behold, you're on the air.
 
 [01:40:20] Caller 20 (Craig):  
 Yeah, Art Craig from Lawton, Oklahoma, listening to you from KFH. or Wichita, I guess it is.
@@ -1961,7 +1961,7 @@ All right.
 All right. Thanks.
 
 [01:55:50] Art Bell:  
-Thank. Thanks very much for the call. It was very very good. Did any of the rest of you catch that program? It was an NBC special, two hours long on angels, and it was very, very good. And I guess here is where I would like to stop for a second and note and don't you? Why do you suppose we're beginning to see so many programs about this? About past life regression, about life after death or near-death experiences and UFOs. Why is there so much suddenly in the media about this subject that almost nobody until recently would touch? On the first time caller line, you're on the air.
+Thank. Thanks very much for the call. It was very very good. Did any of the rest of you catch that program? It was an NBC special, two hours long on angels, and it was very, very good. And I guess here is where I would like to stop for a second and note and don't you? Why do you suppose we're beginning to see so many programs about this? About past life regression, about life after death or near-death experiences and UFOs. Why is there so much suddenly in the media about this subject that almost nobody until recently would touch? On the first-time caller line, you're on the air.
 
 [01:56:34] Caller 25 (Ron):  
 Hello, Art.
@@ -2066,7 +2066,7 @@ It sounds very interesting. Well, I'll definitely be listening. I never miss Dre
 Good.
 
 [01:58:12] Caller 25 (Ron):  
-And I would like to compliment you. I am a first time caller. You are very patient with your people, and it's that's one of your big selling points. I think on your show is your personality. You're one of those kind of guys that nobody couldn't like.
+And I would like to compliment you. I am a first-time caller. You are very patient with your people, and it's that's one of your big selling points. I think on your show is your personality. You're one of those kind of guys that nobody couldn't like.
 
 [01:58:26] Art Bell:  
 Well, I hope that's true, but believe me, it is not true. Well, you should see really you should see some of the letters I get.

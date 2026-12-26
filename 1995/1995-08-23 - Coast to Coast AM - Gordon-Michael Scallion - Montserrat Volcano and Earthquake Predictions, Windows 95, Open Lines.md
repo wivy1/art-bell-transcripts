@@ -229,7 +229,7 @@ Yes. And I was seriously wondering how many other women in the country were affe
 Well, it's hard to know. Actually, thank you. That was the year of my birth, 1945. Thank you very much. And I, boy, I'll tell you, that's a bit of a reach. There was atomic testing. Arguably, there was, there were higher levels of radioactivity in the atmosphere, and some of them, no doubt, reached Earth. But how on Earth you would conclude that this affected you or your mom? I'm not sure, and I'm not sure how you would ever ever make such a connection. West of the Rockies, you're on the air. Hi.
 
 [00:35:19] Caller 5 (Andy):  
-Hi, Art. This is Andy. I'm one time, first time caller from Boise.
+Hi, Art. This is Andy. I'm one time, first-time caller from Boise.
 
 [00:35:23] Art Bell:  
 Well, good, Andy. Glad to have you.
@@ -309,7 +309,7 @@ All right, I'll tell you what I would like to do now. During this coming newscas
 And we've got a lot of information coming in right now about Earth activity. I got a call just prior to the show about a possible eruption in the Caribbean, Montserrat, I believe it is. And I thought I would invite my listeners in the Caribbean, in the U.S. Virgin Islands, to try and get through. So I'm going to hold the line open now for the U.S. Virgin Islands only. Only. Let's see if we can do that. Everybody else, hold off. Let's see if we can hear from the Caribbean, the U.S. Virgin Islands only, asking about possible volcanic activity. Not in the Virgins, but in the Caribbean, and I would imagine there'd be a lot of news of it there.
 
 [00:48:45] Art Bell:  
-All right, I guess, ask and ye shall receive. On our first time caller line, actually our Virgin Islands line. You're on the air. How you doing?
+All right, I guess, ask and ye shall receive. On our first-time caller line, actually our Virgin Islands line. You're on the air. How you doing?
 
 [00:48:55] Caller 7:  
 Hi, I'm okay.
@@ -488,7 +488,7 @@ Yes. So I my theory is that if it rain like we have tree, tree storm right now i
 All right, thank you very, very much for the call. There's the U.S. Virgin Islands again, so that's what's going on. And it seemed to me that what Mr. Scallion had to say was particularly relevant. Accept it or reject it as you will. That's up to all of you. But that is the latest news.
 
 [01:10:35] Art Bell:  
-Good morning, everybody. We will now open all lines to everybody as normal, first time callers to the program, no matter where you are. Anybody out there have any psychic hairs standing up this morning? West of the Rockies, you're on the air. Hi.
+Good morning, everybody. We will now open all lines to everybody as normal, first-time callers to the program, no matter where you are. Anybody out there have any psychic hairs standing up this morning? West of the Rockies, you're on the air. Hi.
 
 [01:10:53] Caller 9 (Terry):  
 Hello, Mr. Bell.
@@ -557,7 +557,7 @@ Mm-hmm.
 And that is the only mention of the United States during the last days, which is perceived by a lot of people that the United States isn't going to be around when all the turmoil really starts happening.
 
 [01:13:02] Art Bell:  
-Well, I appreciate your call, sir. I don't want it to be so, and I don't want to see the demise of this country. And I imagine most of you don't either. The signs probably are not really good. The destination is not absolute, but the signs along the way here, along the road, are not very good presently. I would say that. On our first time caller line, you're on the air. Good morning,
+Well, I appreciate your call, sir. I don't want it to be so, and I don't want to see the demise of this country. And I imagine most of you don't either. The signs probably are not really good. The destination is not absolute, but the signs along the way here, along the road, are not very good presently. I would say that. On our first-time caller line, you're on the air. Good morning,
 
 [01:13:30] Caller 10:  
 Good morning, Art. Baker, San Diego, listening on KOGO Country on the road here. I'll make it quick.
@@ -1139,7 +1139,7 @@ Because the two are not always mutually exclusive, Charles. They're simply not. 
 The people who wrote the Bible had very limited knowledge. Even if they were scientists back then, you're talking about 2,000 years ago. There's things that they simply did not understand. Doesn't mean the Bible is bad. It doesn't mean God doesn't exist. It does mean that there were things that these guys simply could not have known. And there's nothing wrong with that. And actually, if you look at if you investigate the real world, if you really want to find out who God is, then then you don't put blinders on and say, okay, the Earth is 6,000 years old. Human beings have been here. We're the first created animals. You don't do that. If you really want to know who God is, you look at the facts and you direct yourself toward the facts. And actually, if you do that, you see a you actually see a rather awesome God. If you believe in God, you see a you see a planet that's almost 5 billion years old. You see a God that's capable of creating an entire species, letting it rule the planet for 143 million years, and then getting rid of that species and putting mammals on the earth. I think that's rather impressive.
 
 [01:58:57] Art Bell:  
-I do too, Charlie. And if you really feel that way about it, then I suggest you begin showing him more reverence. First time caller line, you're on the air.
+I do too, Charlie. And if you really feel that way about it, then I suggest you begin showing him more reverence. First-time caller line, you're on the air.
 
 [01:59:10] Caller 21 (Elizabeth):  
 Alright, this is Elizabeth in Vancouver.
@@ -2075,7 +2075,7 @@ So if that's the case, then how come we don't have places and hospitals offering
 [02:45:19] Art Bell:  
 Well, that's a very good question. Maybe we ought to have. I was giving you, sir, a ridiculous example to try to tell you why our government shouldn't be in these businesses, prostitution or drugs or anything else. That's not the purpose of our government. We need to have a long talk one night about why we have government, what government should be doing, legitimately, and what it sure as hell ought not be doing. And it should not be in the drug business, nor should it be in the prostitution business.
 
-First time caller line, you're on the air. Hi. Oh hello. Oh I'm sorry. You're this is my Windows 95 line.
+First-time caller line, you're on the air. Hi. Oh hello. Oh I'm sorry. You're this is my Windows 95 line.
 
 [02:46:05] Caller 35:  
 You better believe it.
@@ -2705,7 +2705,7 @@ I'm blowing you. I'm blowing. I can't listen any more of this.
 Okay. Well, have a good evening, Art, and all you guys with the 95s, have fun.
 
 [03:10:43] Art Bell:  
-First time caller line. No, no, no, no. On my Windows 95 line, you're on the air.
+First-time caller line. No, no, no, no. On my Windows 95 line, you're on the air.
 
 [03:10:50] Caller 45 (Douglas):  
 Hello.

@@ -209,7 +209,7 @@ Yeah, and we certainly did that back in August.
 Well, you did. 1996. Yeah, you did. I listen, guys. We're at the bottom of the hour, and I've got to break away. Networks demand exact clockwork, so we'll get back to this right after the break. Relax, everybody, and we will be back. Don Savage and Ray Villard, both NASA people, are my guests. There'll be more from the High Desert. This is CBC.
 
 [00:20:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:21:37] Ross Mitchell (recording):  
 Now here again, Art Bell.
@@ -449,7 +449,7 @@ Well, the scientific position, I guess, is that we have a very limited data set.
 Gee, looks like a face. Listen, I've got to ask you both to pause. We're once again at the bottom of the hour. Okay. I believe it was Dr. Goldin himself who has suggested that the public interest in the face on Mars may indeed affect the way NASA proceeds in trying to examine it. In other words, public pressure, and and we'll ask about that, and more about the face on Mars when we return. This is CBC.
 
 [01:02:58] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:03:23] Art Bell:  
 Once again, here I am. Good morning. There are millions of Americans who have cellular phone out there. From NASA, Don Savage and Ray Villard will be right back. Do you three pure call right now? One eight hundred three one three P U R E. Back now to my guests, Don Savage and Ray Villard, let us return to the subject of the face on Mars. To most Americans, they look at it and they say, "Boy, that looks like a face." And it seems like it is intended to be seen from at the very least Mars orbit or with our telescopes like Hubble. I don't know what we can see. I guess we can't resolve Ray. That would be a good question for you. Can Hubble resolve the Cydonia region to any effect?
@@ -719,7 +719,7 @@ Well, it's going to take us a number of years. We're working with the Air Force,
 All right, I've got to stop you right there. I'm sorry. Clock says I've got to stop. Bottom of the hour, we'll be right back with Don Savage and Ray Villard from NASA. I'm Art Bell, and this is CBC.
 
 [01:44:07] Ross Mitchell (recording):  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:44:31] Art Bell:  
 Well, once again, here I am. My guests are Don Savage and Ray Villard from NASA, and we'll get right back to them. Do you drink bottled water from Alaska or Hawaii? Call 918-687-0404. All right, back to my guests now, Don Savage and Ray Villard from NASA. And Don, I would like to again say, with regard to these asteroids, many of them, as you mentioned, that cross our orbit, one of these days one of them is going to head toward us. And my question to you was: In your opinion, are we doing enough right now in trying to observe them and know if one is headed our way?
@@ -791,7 +791,7 @@ Yes, my name is Steve in Indiana.
 Okay, go ahead, Steve.
 
 [01:54:11] Caller 1 (Steve):  
-Yes, I'm a first time caller, but and and I have a question for your guests. And I know this may be a little bit going back off the subject a little bit, but I was kind of wondering about the probe from the Galileo spacecraft that actually plunged into the Jovian atmosphere. And I was wondering, I hadn't heard any information from that, and I was wondering if they had, you know, what did they find from that probe?
+Yes, I'm a first-time caller, but and and I have a question for your guests. And I know this may be a little bit going back off the subject a little bit, but I was kind of wondering about the probe from the Galileo spacecraft that actually plunged into the Jovian atmosphere. And I was wondering, I hadn't heard any information from that, and I was wondering if they had, you know, what did they find from that probe?
 
 [01:54:42] Art Bell:  
 All right, good question. What did you guys find from that probe?
@@ -1115,7 +1115,7 @@ Yes.
 Yes. All right, stand by. We'll bring you back right after the break. This is CBC.
 
 [02:30:03] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:31:01] Art Bell:  
 This is Coast to Coast AM, proving on a nightly basis there is more to life than politics. I'm Art Bell, and in a moment we'll continue with open lines. As a matter of fact, when you're talking about life, she's singing about probably the most important part of it right now. That's love. We'll be right back. Well, all right, back we go. Thank you for holding on. You're back on the air again.
@@ -1382,7 +1382,7 @@ I don't want to get. Don't don't rule me out. I still may be around it in 2006.
 Hey, I hope so. I don't know what I'd do without you.
 
 [02:40:15] Art Bell:  
-I thank you, my friend. Yeah, I might still be around. My attitude about this is to continue to do it for as long as it's fun, and it's a lot of fun, you know. First time caller line, you're on the air.
+I thank you, my friend. Yeah, I might still be around. My attitude about this is to continue to do it for as long as it's fun, and it's a lot of fun, you know. First-time caller line, you're on the air.
 
 [02:40:29] Caller 14 (Claudia):  
 Hi. My name is Claudia Guzman from Santa Cruz, California.
@@ -1632,7 +1632,7 @@ Go away now. So you'll be able to build your own. All right, sir. Thank you. Hav
 Right, bye.
 
 [02:47:08] Art Bell:  
-First time caller line. You're on the air. Hi.
+First-time caller line. You're on the air. Hi.
 
 [02:47:11] Caller 17 (Kevin):  
 Hi. This is Kevin. I'm calling from the Roaring Fork Valley in Colorado.

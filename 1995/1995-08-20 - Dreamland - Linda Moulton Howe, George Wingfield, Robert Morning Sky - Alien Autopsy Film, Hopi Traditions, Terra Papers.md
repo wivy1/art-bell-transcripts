@@ -416,7 +416,7 @@ Nor can I. Madness, kindness. You're right. All right, stay right there. My gues
 Issues and ideals, conversation and controversy, you have it all on Talk One and Two.
 
 [00:59:01] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:59:27] Art Bell:  
 My guest, Robert Morning Sky, Native American of the Hopi Nation. Back in a moment. We're about to talk about the new comet. Now, Robert, there has been, as a matter of fact, let me take one more second and say we have the most remarkable photograph of a comet called Hale-Bopp, which is at its smallest, 100 miles in diameter or larger. Estimates going up to 10 times that size. It's big. It's out beyond the orbit of Jupiter. It will, by present estimates, now miss Earth, but they say it may be the astronomical show of all time, and it's coming this way, due in March or April of '97. We have the most remarkable photograph of it, going in our next newsletter.
@@ -491,7 +491,7 @@ And well, is femininity even the right term? Maybe just not in intuition or the 
 That's... I really, I think you're correct. I think that's true. I really have a tough time with the labels male, female, femininity, and certainly passive and aggressive, the intuitive and and the logical, those kind of things. I think are appropriate. So I do agree with that. Yes.
 
 [01:13:40] Art Bell:  
-All right. On my first time caller line, you're on the air with Robert Morning Sky. Hi.
+All right. On my first-time caller line, you're on the air with Robert Morning Sky. Hi.
 
 [01:13:46] Caller 2:  
 Yeah. This is Vancouver, Washington.
@@ -568,7 +568,7 @@ I hate to attribute it to nature. I would simply say that it is a natural part o
 All right, Robert Morning Sky, stay right there. He's our guest, and what a program it is, Dreamland. If you want to order our newsletter, get through one eight hundred.
 
 [01:19:51] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:20:15] Art Bell:  
 It absolutely is. One more time, please, with emphasis. Our newsletter that is going to have a remarkable photograph of a comet called Hale-Bopp out beyond the orbit of Jupiter, taken with a 90-inch telescope, in the next newsletter. The newsletter price is getting ready to go up. At this moment, you may subscribe at the present price of twenty-nine ninety-five. It's going to be going to thirty-nine ninety-five. That is a one-year subscription. Don't let it go. Get on the phone now and keep at it until you get through. The number is 1-800-917-4278. 1-800-917-4278. Still time to get the edition with the photograph of the comet, and in a moment of what I promise you is going to be a remarkable segment with our guest Robert Morning Sky, a Native American of the Hopi Nation, because I have the person who sent the fax, Steve, from Santa Barbara, on the line. He sent another one. This time he sent a phone number, so I called it. Steve is here.
@@ -799,7 +799,7 @@ The ending of the cycle. You know, I wish I didn't believe that. Somehow, I worr
 Robert, stand by. We're breaking here at the top of the hour. Robert Morning Sky, a Native American of the Hopi Nation, is our guest, and we are honored to have him, as we are you. This from the High Desert is Dreamland.
 
 [01:40:30] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:50:37] Jim Metzner:  
 Scientists may one day be able to permanently reverse the effects of arthritis by altering a patient's DNA. I'm Jim Metzner, and this is the Pulse of the Planet. We're listening to the sounds of a sonicator, a device that breaks apart cells with high-frequency sound in order to study their DNA.
@@ -885,7 +885,7 @@ Where?
 Boston.
 
 [01:55:45] Art Bell:  
-You're Boston. Well, you're on our West of the Rockies line, so thanks for the shot. First time caller line. You're on the air with Robert Morning Sky.
+You're Boston. Well, you're on our West of the Rockies line, so thanks for the shot. First-time caller line. You're on the air with Robert Morning Sky.
 
 [01:55:53] Caller 11:  
 Hello. How are you?
@@ -912,7 +912,7 @@ Yes, I'm calling from Memphis, Tennessee.
 All right.
 
 [01:56:02] Caller 11:  
-First time caller.
+First-time caller.
 
 [01:56:03] Art Bell:  
 Yes, sir.
@@ -1003,7 +1003,7 @@ Yes, or perhaps consciousness is the perception of time, Doctor?
 Yes, definitely. I think that time is a layer of consciousness. It's a degree of consciousness, and since we're, I feel here all about learning in some way or another, we are here in fact to learn about time as well.
 
 [02:05:28] Art Bell:  
-A good, good answer. First time caller line. You're on the air with Dr. Snow. Hi.
+A good, good answer. First-time caller line. You're on the air with Dr. Snow. Hi.
 
 [02:05:33] Caller 14 (Terry):  
 Hi, Art. This is Terry from Monterey, California.

@@ -686,7 +686,7 @@ It's the end of privacy.
 It is the end of secrets.
 
 [01:02:23] Art Bell:  
-First time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
+First-time caller line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, going twice, gone. East of the Rockies, you're on the air with Major Ed Dames.
 
 [01:02:36] Caller 6 (Mike):  
 Hi.
@@ -836,7 +836,7 @@ I was just thinking about this, Major. About 100 years ago, they would have burn
 I've been burned pretty badly.
 
 [01:15:25] Art Bell:  
-But they would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First time caller line, you're on the air with Major Ed Dames.
+But they would have. I mean, you would have been declared a witch, a sorcerer, whatever. But in modern America, with all the news that's out about what the government did, all of a sudden, what you are doing is quite accepted. We've got. You're getting your wish. The phone lines are burning up. We've got a million calls. So, to them, we go. First-time caller line, you're on the air with Major Ed Dames.
 
 [01:15:48] Art Bell:  
 Hi.
@@ -1334,7 +1334,7 @@ I take it the AMA has not embraced this method just yet.
 No, I don't deal with the
 
 [01:54:30] Art Bell:  
-AMA. I'm sure not. First time caller line, you're on the air with Major Ed Dames. Hi.
+AMA. I'm sure not. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [01:54:35] Caller 14:  
 Hi.
@@ -1598,7 +1598,7 @@ Okay.
 This is the CBC Radio Network.
 
 [02:12:53] Art Bell:  
-All right, back to the lines on the first time caller line. You're on the air with Major Ed Dames.
+All right, back to the lines on the first-time caller line. You're on the air with Major Ed Dames.
 
 [02:12:59] Caller 17:  
 Hi. Hello. Hi, Art. I love your show.

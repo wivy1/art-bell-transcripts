@@ -1405,7 +1405,7 @@ The other reason is political, and for people who've been listening to this enti
 All right, Richard, we will. I know where you're going, and we'll go there right after the break. We're up against clock here. Stay right there, Richard C. Hoagland is my guest. This is Coast to Coast AM.
 
 [03:08:15] Ross Mitchell (recording):  
-Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:08:56] Art Bell:  
 Once again, here I am. Richard C. Hoagland is my guest remaining for this final half hour, and we're going to go to the phone shortly. Alaska, Hawaii, or Canada? Call area code 918-687-0404. Well, all right. Back now to Richard C. Hoagland, and obviously a series of difficulties and troubles going on, and it sounds as though you could use some help, Richard, and I think that's where you were going.
@@ -1420,7 +1420,7 @@ Okay.
 I've checked with them. It is not tax deductible because this is a political activity, and we do not want to put ourselves in the same box that Newt Gingrich inadvertently got into. But you know, five, ten, twenty dollars would help enormously spread across the millions of people who are interested in what we are finding out. That should be sent to the Enterprise Mission, P.O. Box 1130. That's 1130 Placitas, P-L-A-C-I-T-A-S, New Mexico. Placitas means little plaza. 87043. And believe me, it will be of an estimable help. Whatever you can the data we have, and we haven't even begun to scratch the surface tonight on the new data, particularly the political paper trail, we are now zeroing in. Which, of course, is why we're having all these problems on who has been obstructing justice and knowledge and disclosure for all these years. We have had an archivist in Washington, a researcher living at the National Archives for the last six months. Part of our enterprise expenses literally go to paying for solid research work in the archives in Washington. Which, of course, is why I was so intrigued when I heard Linda's story about the wholesale destruction of vital records. He, this individual, has turned up such extraordinarily important data, which now connects the dots as to who has been obstructing within NASA, within the system, the disclosure of this kind of information. Unfortunately, that process also cannot continue because all our resources are now tied up in these extraordinary and egregious legal problems that we should not be having and only are having because we're getting close.
 
 [03:13:09] Art Bell:  
-All right. I hope you get some help, Richard. You certainly deserve it. First time caller line. You're on the air with Richard C. Hoagland.
+All right. I hope you get some help, Richard. You certainly deserve it. First-time caller line. You're on the air with Richard C. Hoagland.
 
 [03:13:17] Caller 1:  
 Hello, Art.

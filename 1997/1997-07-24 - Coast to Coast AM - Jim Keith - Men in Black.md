@@ -608,7 +608,7 @@ Well, then let's translate this to a question for Jim. That's kind of goes down 
 As surprising as it might be, a minimal number. Most of the men in black sightings that I have run across tend to be the ones that people want to talk about or get into print or are very significant. And usually the kind of waking dream or the ambiguous ones don't really get communicated that much. So in fact, the number that has to do with dreaming, in what I have dug up, is minimal, pretty small.
 
 [00:59:44] Art Bell:  
-All right, first time caller line. Whoops, you would have been east of the Rockies. You're on the air with Jim Keith. Good morning.
+All right, first-time caller line. Whoops, you would have been east of the Rockies. You're on the air with Jim Keith. Good morning.
 
 [00:59:49] Caller 3 (John):  
 Ah, good morning, Art. This is John from Long Island, New York again.
@@ -698,7 +698,7 @@ Of course, you might not.
 That's true.
 
 [01:02:50] Art Bell:  
-Because how would anyone know? The old saying goes, "Dead men tell no tales." How would anyone know? Yes, first time caller line. You're on the air with Jim Keith. Hello.
+Because how would anyone know? The old saying goes, "Dead men tell no tales." How would anyone know? Yes, first-time caller line. You're on the air with Jim Keith. Hello.
 
 [01:02:58] Caller 6:  
 Hi. So glad to talk to you. Let me tell you about something that I saw, and then you tell me.
@@ -830,7 +830,7 @@ You know, it's interesting you should say that because I've got a fax here that 
 Or a lot of them look Asian. There, I don't necessarily think that they're Orientals because there are other factors involved here too. Many of them have very long fingers, elongated faces. Their temperatures are cold, but indeed that Oriental or even Tahitian is a very common element in men in black stories.
 
 [01:11:19] Art Bell:  
-Well, I suppose that anything that would describe a being or a person with slanted eyes might be described by most people in a generalized way as Oriental. It could be. First time caller line. You're on the air with Jim Keith. Hi.
+Well, I suppose that anything that would describe a being or a person with slanted eyes might be described by most people in a generalized way as Oriental. It could be. First-time caller line. You're on the air with Jim Keith. Hi.
 
 [01:11:37] Caller 8 (Gina):  
 Hi, Art. This is Gina from Sacramento.
@@ -1106,7 +1106,7 @@ I would not like that. Why do you think, Jim, that a subject that you have writt
 You know, I don't really want to slip over into paranoia and say it's a big cover up. And so my tendency is to say that well, it was taken from a comic book. In fact, this Men in Black movie started out as a comic book, and I think they were just playing quite loose with the idea of Men in Black, and perhaps really didn't know anything about the Men in Black. Now, if they had made, let's say, a case for government mind control operations or a case for a government cover up, perhaps it would have been a little bit harder to obtain the financing. But as to whether there anything sinister shaped the film to begin with? Probably not. Okay.
 
 [01:31:38] Art Bell:  
-First time caller line, you're on the air with Jim Keith. Good morning.
+First-time caller line, you're on the air with Jim Keith. Good morning.
 
 [01:31:41] Caller 12 (Roxanne):  
 Good morning, Art. Good morning, Jim.
@@ -1400,7 +1400,7 @@ Yup, the difference between truth and myth. All right, hang tight. We'll be righ
 You know, I'm very impressed by the quality of response in terms of people who have called in. Almost one for one. Yeah. They sound credible and spooky, and I'm very impressed as well. I mean, I'm surprised. And thinking about this, if a survey was done, there must be hundreds of thousands of stories about Men in Black around the world. I mean, I personally had no idea that there were so many encounters.
 
 [01:54:06] Art Bell:  
-I'm still trying to contemplate the Knights of the Apocalypse. All right, first time caller line. You're on the air with Jim Keith. Good morning.
+I'm still trying to contemplate the Knights of the Apocalypse. All right, first-time caller line. You're on the air with Jim Keith. Good morning.
 
 [01:54:14] Caller 16 (Linda):  
 Good morning. This my name is Linda.
@@ -2075,7 +2075,7 @@ Yeah, I think you that guy was real. Sure. I absolutely buy into what you just s
 
 And I will even extend it beyond that. I'm disappointed in that reason that I would like to know his motivation. I mean, are we beginning to get more and more people? I refer to my quickening, thank you, and you'll find a chapter in the book on this, who just don't care about life. Life means nothing. I'm into pure speculation now, but Cunanan seemed to be taunting the police. Always a bad idea, into catching him, saying leaving clues, getting close, catch me, come on, get me, and there is a certain amount of ego involved in law enforcement, and they wanted to get his tail end. And I don't, and I think from society's point of view, we've got to begin to understand why you're getting these people who crave attention and murder to get it. He literally turned from whatever he was into a serial killer for attention. Took life without thinking about it to get attention. We need to be able to understand something about these people. So, from that point of view, I think it was very disappointing that he was not taken alive. And as for the police, it is-and I understand their disappointment at not getting him one way or the other. It's a natural reaction. It's not a big secret. It was one of the biggest man hunts in all of history, and I'm sure they wanted to get their man.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:41:03] Caller 27:  
 Hello.

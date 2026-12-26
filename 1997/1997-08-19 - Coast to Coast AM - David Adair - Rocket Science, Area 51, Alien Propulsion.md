@@ -488,7 +488,7 @@ Right.
 Fascinating. All right, hold tight, we're at the top of the hour, and we will be right back. David Adair is my guest. I'm Art Bell. This is CBC.
 
 [00:40:09] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:41:46] Art Bell:  
 Good morning everybody. We're talking about space and we're just getting started. My guest is David Adair. He's a rocket scientist. We'll get back to him in a moment. It says, "No art, don't do it. Art rockets that blew up, broken bones, hang gliding. Don't try ultralights. Take it from an ex rocket builder. I used FFG grade gunpowder. An ex hang glider pilot. I flew ultralight products in Pacific Windcraft and ex ultralight pilot. With your record art, you will kill yourself. Have fun. Stay away from the trees and remember, ultralight engines love to quit working at very inappropriate times. Yeah, but I want to fly. Really, really, really want to fly. Here once again is David Adair. David. Hi.
@@ -1010,7 +1010,7 @@ So all these things came up, and I thought, I've never seen that before. I'm goi
 All right, hold that thought. We're at a very critical juncture here, so we'll be back to you after the break. David Adair is my guest, and if you want to know the hanger he's talking about, take a look at the picture. In fact, grab it. The Area 51 picture that I've got up on the web right now. Before somebody grabs it from me, you'll see the center hanger he's talking about, right hand side of the photograph. Absolutely incredible. This is CBC.
 
 [01:23:13] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:37] Art Bell:  
 Once again, here I am. My guest is David Adair, and this is getting absolutely wild. David, as a young child, was a rocket scientist, building rockets. Eventually, he began consulting with Stephen Hawking, people of that caliber. Built a rocket engine, a fusion engine. Took it to White Sands. I'm going through this very quickly now. Launched from White Sands, it came down in a place known as Groom Lake. His rocket came down in Groom Lake. They put him on a black DC-8, black of course, right? And transported him from White Sands to Groom Lake. David got out of the airplane, tried to go to his rocket, was prevented from doing that. Taken to the center hangar at Area 51, the center hangar, the one in the middle. I've got a picture of Area 51 up there for now until they get me. So you go up there and look, and you'll see the center hangar. That's the one he's talking about. Big hangar. He'll tell you how big in a moment. Went inside, and the hangar was empty. Suddenly, the floor began to lower, just like that of an aircraft carrier. It was a gigantic elevator, and that's where the story will be picked up in a moment. I just condensed two hours. David Adair is a very, very interesting individual. Yes, Area 51. Go take a look at that picture. Couple of announcements. Nice to be on our new affiliate in Tucson, Arizona, which is KNST. KNST in Tucson. They're 790 on the dial, and I suspect you can hear us real well. We'll be here from 10 to 3. That is the full show, Tucson. So you ought to call them up and thank them. In this photograph of Area 51, you can tell the person was hiding behind a rock that took it. You can't get that close anymore to get this kind of photograph. That's up on my website. Also, I want to say go buy Art Bell stock in the Rogue Market. You'll see it right there under the new items. Click on it; it'll take you over to the Rogue Market. Answer their little questionnaire, and they'll give you ten thousand Rogue dollars. Answer more, and they'll give you fifteen thousand Rogue dollars. Buy Art Bell stock because Art Bell's trying to catch up and pass certain other people in the talk radio area. You'll see when you get there. Bye, bye, bye. All right, this is an incredible story, absolutely an incredible story. But you know, David Adair testified under oath in front of Congress, April 9th, 1997, about what I guess you're about to hear. So remember that he testified under oath to Congress. David, welcome back.
@@ -1424,7 +1424,7 @@ Ah well, I've lived it, so it doesn't seem that big a deal to me.
 Well, it does to me. Hold on, and we'll let the audience ask questions. Holy macker! Independence Day times, dude. We'll be right back.
 
 [02:01:49] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:02:39] Art Bell:  
 Good morning. My guest is David Adair, and oh man, what a story! What a story! But you know what? You've got to remember it passed Steven Greer's tests, and you've got to remember Steven Greer had this man testify in front of Congress. Let me read you a couple of faxes from Dick in Hawaii. Symbiotic engine-that's exactly what Colonel Corso described. This is all being verified now as different sources begin to fill in the gaps. From Stan Perth. Stan Perth. Stan Deyo in Perth, Australia. Stan Perth. Listening to David Adair right now, Art. I'm aware of at least-we cover a lot of ground here. I'm aware of at least one public patent covering the Möbius strip plasma core containment concept. It also utilizes a mirror filed field generated by induction from the spinning plasma in the core. Also, David, the lighting was probably a high frequency one, much like the plasma globes sold in stores. The Tesla radiated field can induce nitrogen to ionized levels, which would give light from all angles. Ergo, no shadows until you get too close to an object. That's why your hand made patterns on the engine's surface. It was an HF field, I am sure. Even if it was a symbiotic engine. Regards, Stan in Perth, Australia. So Stan is verifying, as indeed possible, a lot of this. David Adair and you and your questions shortly. All right, back now to David Adair. And David, it's a split mix on the faxes I'm getting. Some people think you're totally flipped out.
@@ -1799,7 +1799,7 @@ Got out.
 That's exactly how it got out because some of these people in that crowd, Steven Greer lives in Asheville, North Carolina, and some of these were his neighbors, and they went over and told him. So that's how it happened. That's how it happened.
 
 [02:32:10] Art Bell:  
-I've got you. All right, first time caller line. You're on the air with David Adair. Hello.
+I've got you. All right, first-time caller line. You're on the air with David Adair. Hello.
 
 [02:32:15] Caller 5:  
 Good evening.
@@ -2018,7 +2018,7 @@ Thank you.
 I'm sure you can use it. What an incredible story! If you have questions for David Adair, we've got another hour to let you ask them. The best radio made today, anywhere in the entire world, is the Sangean ATS-909. That's just a flat statement. Now, as a matter of fact, the World Radio TV Handbook independently gave the Sangean 909 a five-star rating, and named it the best shortwave portable for 1997. Before they ever did, I did. I said I've never seen a radio of this quality, never. And it's the truth. I have never seen a radio of this quality in my life. It's a portable. It's relatively small, comparatively small. I'll say up against the 818 CS, smaller than certainly the Grundig Satellit 700, and probably closer to the size of the Sony 2010. But the important part is, it puts them all in the dirt. Performance-wise, it puts them in the dirt. And I know a lot of people sitting out there shaking their heads, saying, "Oh, come on. I've heard a 2010." Well, so have I. I've got one, and put them side by side, and the 2010, given antenna input, overloads. The 909 does not. That's construction, baby. Sensitivity, selectivity. It's the very best RDS reception on FM, down to 40 hertz resolution on sideband. It is virtually a communications radio in the body of a portable, and a high grade one at that. It is the best radio you can buy. Period. The number to call. Oh, the price. $269.95. And trust me when I tell you it's worth every single penny. The number to call in the morning is 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. Now, one other item: we may have crashed the rogue market. Keep trying. If you can't get through this morning, then by all means, tomorrow during the day, or whenever you can manage to get through, go by my web page, which is where the Area 51 photograph is: `www.artbell.com`. And there you will see the rogue market, where you can jump over, go to Talk Radio, and buy some shares. I'm in a very competitive situation over there, and I'm having more fun with this than I've had with anything in a whole long time. So, it's not real money, but you can trade it like it's real money, and you can actually buy stock in Art Bell. So I'm saying buy, buy, buy, and the sooner you get in there, the sooner, well, the more money you make because it's going nothing but straight up, like David's rockets, straight up. We'll be right back.
 
 [02:43:12] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:43:37] Art Bell:  
 Once again, I am here. My guest is David Adair. What a wild night! And I want to remind the audience once again to avoid having to answer the questions a million by email. I'm getting them already by fax. If you want a copy of this program, the number to call is 1-800-917-4278. You can begin calling now. It's going to be a five-hour program. 1-800-917-4278. It'll be a classic, no doubt about it. Tomorrow night. In fact, we've got a whole bunch of classics coming up tomorrow night. James Collier, he wrote a book called "Votescam," and now has written a second book saying we never went to the moon. Never went to the moon. He will be here to debate Richard C. Hoagland. That's right, Richard C. Hoagland, who knows damn well we went to the moon, because that's when he was working for Walter Cronkite. That'll be tomorrow night. The next night there is a guest so sensitive that I can't even talk to you about him right now. Assuming that it all goes through, and you know what happens when you assume. The following night, from the City University of New York, a professor of theoretical physics named Michio Kaku. You're really going to enjoy that one. And then Monday, James Van Praagh. So we've got a lot of stuff on tap coming up. A whole bunch of stuff on tap coming up. It's going to be a wild time. All right, back to David in a moment. Well, this is kind of a story that'll change your life. David Adair, back on the air again. David, how you holding up?
@@ -2027,7 +2027,7 @@ Once again, I am here. My guest is David Adair. What a wild night! And I want to
 I'm still here. I'm on autopilot, but I'm still here.
 
 [02:45:39] Art Bell:  
-All right, all right. Well, we've got lots of people out there that want to ask questions. First time caller line, you're on the air with David Adair. Hello.
+All right, all right. Well, we've got lots of people out there that want to ask questions. First-time caller line, you're on the air with David Adair. Hello.
 
 [02:45:46] Caller 8 (Charlie):  
 Good morning, Art. I have a bad connection, so I'll ask a question and hang up to listen to the answer.
@@ -2369,7 +2369,7 @@ All right. To the phones. We're coming down the home stretch here, so you'll be 
 No, I must be a lightweight here.
 
 [03:06:48] Art Bell:  
-First time caller line, you're on the air with David Adair. Hello.
+First-time caller line, you're on the air with David Adair. Hello.
 
 [03:06:51] Caller 12 (Francis):  
 Hello.
@@ -2633,7 +2633,7 @@ There you are, caller.
 Okay, thanks for the recommendation.
 
 [03:19:59] Art Bell:  
-Right, thank you very much for the call. Have a good morning, first time caller line. You're on the air with David Adair. Hello.
+Right, thank you very much for the call. Have a good morning, first-time caller line. You're on the air with David Adair. Hello.
 
 [03:20:05] Caller 17 (Wade):  
 Good morning, Art. This is Wade in Sandpoint, Idaho.

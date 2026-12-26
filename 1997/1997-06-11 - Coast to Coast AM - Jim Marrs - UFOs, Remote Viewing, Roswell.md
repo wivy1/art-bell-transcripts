@@ -1409,7 +1409,7 @@ Well, the chupacabra would appear to be, based on the reports, a kind of a creat
 Right. Well, you know, I guess what it comes down to is that I think there's a whole lot going on that we, meaning humans, I mean, every all of us, either are not aware of, or just barely aware of, or it has nothing to do with us, but it's going on in our space-time continuum. You know, there's just a lot going on. It's like Shakespeare said, a lot more things under heaven's sun than are dreamt of in our philosophies.
 
 [02:23:29] Art Bell:  
-That's for sure. First time caller line, you're on the air with Jim Marrs. Good morning.
+That's for sure. First-time caller line, you're on the air with Jim Marrs. Good morning.
 
 [02:23:33] Caller 10 (Phil):  
 I can't believe I made it.

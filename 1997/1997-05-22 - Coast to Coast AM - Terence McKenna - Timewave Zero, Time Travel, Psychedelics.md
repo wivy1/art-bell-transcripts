@@ -173,7 +173,7 @@ Yes, well what I'm saying is this is built into the laws of physics.
 Oh I think you're right, Terence. We're at the bottom of the hour. I think you're exactly right, Terence. Stay right where you are. Oh, interesting, very interesting. Terence McKenna, from the Big Island of Hawaii, is my guest. I'm Art Bell, and this is CBC.
 
 [00:20:46] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
 
 [00:21:11] Art Bell:  
 Once again, here I am. Good morning, everybody. It's great to be here, and we have a very, very interesting fellow on the line. His name is Terence McKenna, and he's from the Big Island of Hawaii. And he has just described to me in language that you had to listen very carefully to exactly what I wrote about the quickening, and we'll pick up on that in a moment. It's fascinating. My God, it's like hearing my own theory amplified, coming back at me, or an explanation of what I wrote about. Wow. Anyway, in a moment, back to Terence. Back now to Hawaii, and Terence McKenna. Terence, I thought we lost you for a moment, but I think we have you back. Are you there?
@@ -497,7 +497,7 @@ Well, that's what it is, dimethyltryptamine. It occurs in a number of plant spec
 All right, all right, hold tight, Terence. We're at another break point. Stay put. We'll be right back to you. This is CBC.
 
 [01:00:16] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:41] Art Bell:  
 Well, when I tell you we have different shows, maybe you're beginning to believe me. Terence McKenna is my guest. What a totally interesting individual he is! You've got to sit by the radio, turn the volume up a little bit, put down your book or whatever else you're doing, and listen. Back now to the Big Island of Hawaii and a very unusual individual named Terence McKenna. Terence, I've got a question for you. Have you ever watched Star Trek?
@@ -778,7 +778,7 @@ Sure, we dare say that no problem, and I think it's fascinating. So it, again, i
 Yes, absolutely. Yes.
 
 [01:29:05] Art Bell:  
-All right. I would like to begin taking some calls here and let them ask you some questions. First time caller line, you're on the air with Terence McKenna in Hawaii.
+All right. I would like to begin taking some calls here and let them ask you some questions. First-time caller line, you're on the air with Terence McKenna in Hawaii.
 
 [01:29:15] Caller 1:  
 Yes, Terence, I got so many ideas I wanted to question you about, but I'll try to limit it. As far as souls go, would we agree that the electrochemical energy in the brain has to go somewhere after death?
@@ -901,7 +901,7 @@ There you go.
 All right, hold on, Terence. Rest, and when we come back, we'll tackle the second part of the question, which involves remote viewing and the realm in which that occurs. Fascinating stuff. Terence McKenna, right back. This is CBC.
 
 [01:40:06] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:40:30] Art Bell:  
 Once again, here I am. Good morning, Terence McKenna is my guest, and oh, what a wide variety of reactions indeed we're receiving. To some, Terence is a heretic. He's dabbling in the black arts, witchcraft, magic, perhaps even the Antichrist. To others, this kind of reaction, Art. I'm a computer artist programmer. Consider myself a very intelligent person. I've been listening with absolute fascination. I think that your guest is right on the mark. It explains everything very succinctly. It's brilliant. Period. That's Dave in Milwaukee, and we'll get back to Terence in a moment.
@@ -1021,7 +1021,7 @@ Well, there you go, Art. There's an apocalypse that would shake our world and le
 The day the drug war ends.
 
 [01:50:36] Art Bell:  
-Yeah. First time caller line. You're on the air with Terence McKenna on the Big Island of Hawaii. Hello.
+Yeah. First-time caller line. You're on the air with Terence McKenna on the Big Island of Hawaii. Hello.
 
 [01:50:42] Caller 5:  
 Hi, Art.
@@ -1213,7 +1213,7 @@ Good morning. I've always been so in love with that. All right, Terence McKenna,
 Well, he did want to prove that you can take it with you.
 
 [02:02:49] Art Bell:  
-All right, first time caller line, you're on the air with Terence McKenna. Hello.
+All right, first-time caller line, you're on the air with Terence McKenna. Hello.
 
 [02:02:56] Caller 8:  
 Hi there.
@@ -1570,7 +1570,7 @@ Well, that's right. You want to ask? I think everybody needs to know. You should
 Animal shelter takes the crematory, heats the building, goes into a heat pump under a heat pump under the building, and that's what heats the animal shelter.
 
 [02:29:19] Art Bell:  
-All right, I appreciate. Oh, that's what heat. So they use it as fuel? Huh. Great. Well, I think I prefer that a disposal method certainly to the one described the other night. In other words, recirculation. In other words, cannibalism. But you know, I don't. I really don't want to get back into that right now. I'm going to try and avoid that. That was rough to do. First time caller line. You're on the air. Hi.
+All right, I appreciate. Oh, that's what heat. So they use it as fuel? Huh. Great. Well, I think I prefer that a disposal method certainly to the one described the other night. In other words, recirculation. In other words, cannibalism. But you know, I don't. I really don't want to get back into that right now. I'm going to try and avoid that. That was rough to do. First-time caller line. You're on the air. Hi.
 
 [02:29:48] Caller 15 (Dave):  
 Hi. Yes. This is Dave. Dave from Tracy, California.
@@ -1774,7 +1774,7 @@ Yeah, but you open yourself up. Why can't you imagine that you open yourself up 
 Because I do, and but the Holy Spirit is the good, and every other definition that follows suit. I mean, you know, when Pharaoh and the old people of old stood up against God by using their mysticism of science, I mean that tells us right there.
 
 [02:35:54] Art Bell:  
-Okay, well I would not in a million years, sir, argue with you or try to convince you otherwise. That is me, and I'm happy to listen to you and your views, which I just did. And I am sorry that you are threatened by discussion of anything that doesn't quite fit into that very, very narrow specific a belief system. First time caller line, you're on the air. Hi.
+Okay, well I would not in a million years, sir, argue with you or try to convince you otherwise. That is me, and I'm happy to listen to you and your views, which I just did. And I am sorry that you are threatened by discussion of anything that doesn't quite fit into that very, very narrow specific a belief system. First-time caller line, you're on the air. Hi.
 
 [02:36:21] Caller 18:  
 Art.
@@ -1837,7 +1837,7 @@ And our conclusions are just our conclusions. They don't mean anything. Just lik
 Well, I know, but we also, at the same time, do not want to be blind to the possibility that there are avenues other than the ones we have yet traveled down. If you follow me, this is CBC.
 
 [02:40:47] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:41:11] Art Bell:  
 Once again, here I am. Top of the morning, everybody. Great to be here in these waning moments. Flew by, didn't it, Terence McKenna? That was fun. All right, don't forget tomorrow night. Sean David Morton will be here at eleven o'clock, and then at the midnight hour, the witching hour here on the West Coast, we will have with a voice changing device, Victor. If everything goes as planned, now it doesn't always. Victor is the person responsible for taking the video that is alleged to be that of a alien creature being interrogated at Area 51 and smuggled out. It will be a one-hour opportunity to ask Victor questions. Now, that photograph, the second photograph, is on my website right now. It is a world-wide exclusive. It is nowhere else. So take a look at it if you can between now and tomorrow night show. Take a look at the photograph. It is what we will be discussing. Actually, it'll be a wider discussion, but it is relevant in the sense that it's from the video that Victor smuggled out of Area 51. My website, and of course you can jump to Terence's from my website as well, is `www.artbell.com`. And I noticed that it has just now gone over two and a half million main page hits since the first of the year. I think it's 2,504,832 as I read it right now. So there you are. Anyway, make it on up there and take a look for heaven's sakes. I think you'll be at the very least intrigued, and certainly you don't want to miss Sean David Morton, nor do you want to miss Victor.
@@ -1992,7 +1992,7 @@ Well, JJ, your feet are now dangling in the volcano. What? What? What's point nu
 Two is I believe that the definition of a pagan is a religion of tribal origin from ancient, you know, like even Native Americans.
 
 [02:48:26] Art Bell:  
-Well, that might be a little narrow. I mean, it might fit, but I think the definition of a pagan is a lot broader than that. JJ. First time caller line, you're on the air.
+Well, that might be a little narrow. I mean, it might fit, but I think the definition of a pagan is a lot broader than that. JJ. First-time caller line, you're on the air.
 
 [02:48:35] Caller 23 (Reed):  
 Am I?
@@ -2082,7 +2082,7 @@ What do you think we've been living here in a vacuum?
 Yeah, well, okay. Anyway, getting back to the condemnation thing on Terence, you know, I want you guys out there that are listening, my brothers and sisters in Christ, to concentrate on the love of Jesus. You know, there is now no condemnation, that kind of thing. And I also want to talk about substances and things. After an acid trip that I had back during my teens, I realized that there were no evil things. You know, you don't give a child a gun, right? Because it's a dangerous object. Yes. And so you don't give people who are full of fear things like LSD or DMT or any of the other psychedelic drugs, because they're going to have, like Ted called her a couple callers ago, bad experiences. You got to be well grounded to, you know, what do you call it, the ally.
 
 [02:52:06] Art Bell:  
-And that's a reasonable comment. Thank you. It really is one of the more reasonable comments you've ever made. And of course, we all know guns don't kill people. Rarely do they leap on up off the table and spray. That's the popular phrase. Spray bullets about the room, putting holes through Christian believing people. They just don't do that. It's the Christian believing people and others who do that. First time caller line, you're on the air. Hello. Going, going, gone. East of the Rockies, you're on the air. Good morning.
+And that's a reasonable comment. Thank you. It really is one of the more reasonable comments you've ever made. And of course, we all know guns don't kill people. Rarely do they leap on up off the table and spray. That's the popular phrase. Spray bullets about the room, putting holes through Christian believing people. They just don't do that. It's the Christian believing people and others who do that. First-time caller line, you're on the air. Hello. Going, going, gone. East of the Rockies, you're on the air. Good morning.
 
 [02:52:50] Caller 25 (Clint):  
 Hi, Art. It's Clint from Bismarck, North Dakota again.

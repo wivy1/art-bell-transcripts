@@ -785,7 +785,7 @@ Yep.
 They were coming in and parking.
 
 [01:11:01] Art Bell:  
-I've got you. All right. Thank you. Thank you very much. First time caller line, you're on the air with Peter Davenport and Art Bell.
+I've got you. All right. Thank you. Thank you very much. First-time caller line, you're on the air with Peter Davenport and Art Bell.
 
 [01:11:10] Unknown Speaker 3:  
 Hey.
@@ -1765,7 +1765,7 @@ Well, thanks for scaring the hell out of everybody in Louisville.
 Yeah, well, better they know than not knowing, you know.
 
 [02:12:22] Art Bell:  
-I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First time caller line, you're on the air. Good morning.
+I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First-time caller line, you're on the air. Good morning.
 
 [02:12:50] Caller 20:  
 Hey, Art, I'm calling from Colorado.
@@ -1831,7 +1831,7 @@ Why do you think? Why do you think it is this weekend?
 Because on the 23rd of March, I heard these words when I was waking up. I heard my I heard myself telling this woman in 27 days she was going to die, and I didn't think a whole lot about it. And my husband's sick, and he didn't think about it either. But on the I just found this note, and I didn't even realize this because we had been sick. But on the 26th, I heard, and we let this thing fall on us, and so then we figured out what 27 days was, and it is this weekend. I you know I don't know if you should count that day or the next day or how you should do it.
 
 [02:17:01] Art Bell:  
-Well, I have a young man, thank you, that predicts earthquakes by the amount of radon coming from a well, and we're dead center in the middle of that prediction right now, and he's calling for a central California earthquake in mid six range. So we'll monitor that. These are strange times. They really are totally abnormal. And I know that you can feel it. And yes, yes, we're building toward something. I don't know that it will be this weekend, or next, or next month, or next year. But I know that soon something is going to change, and again and again and again. That's why I wrote that book. It's very important to me that you get an opportunity to read this book called The Quickening. It is proof. It is documented. It is painstakingly documented to show you that in every single area of human activity, things are speeding up. It's not an artifact of the media. It's not simply because we have mass communication, but things are changing at a very radical pace, and that process is going to continue until an event occurs-spiritual, geophysical. I don't know. That's the part I can't call. I'm not not a prophet, but something's going to happen. Mark my words. First time caller line, you are on the air. Good morning.
+Well, I have a young man, thank you, that predicts earthquakes by the amount of radon coming from a well, and we're dead center in the middle of that prediction right now, and he's calling for a central California earthquake in mid six range. So we'll monitor that. These are strange times. They really are totally abnormal. And I know that you can feel it. And yes, yes, we're building toward something. I don't know that it will be this weekend, or next, or next month, or next year. But I know that soon something is going to change, and again and again and again. That's why I wrote that book. It's very important to me that you get an opportunity to read this book called The Quickening. It is proof. It is documented. It is painstakingly documented to show you that in every single area of human activity, things are speeding up. It's not an artifact of the media. It's not simply because we have mass communication, but things are changing at a very radical pace, and that process is going to continue until an event occurs-spiritual, geophysical. I don't know. That's the part I can't call. I'm not not a prophet, but something's going to happen. Mark my words. First-time caller line, you are on the air. Good morning.
 
 [02:18:51] Caller 22 (Susan):  
 Well, you're home, Art.
@@ -2224,7 +2224,7 @@ In other words, the time is nigh.
 I believe so. It meant nothing to me when I first read it, but after everything else, and especially after tonight, I become very alert about this.
 
 [02:35:12] Art Bell:  
-Well, good for you, as you should be. One of these days, that is going to be true. One of these days, the people who say the time is now or near are going to be correct. Whether it's now or later, I don't know, but I sure know we are building to something, aren't we? First time caller line, you are on the air. Good morning. Wow, you would have been. You're a dial tone. Wild card line. You're on the air. Good morning.
+Well, good for you, as you should be. One of these days, that is going to be true. One of these days, the people who say the time is now or near are going to be correct. Whether it's now or later, I don't know, but I sure know we are building to something, aren't we? First-time caller line, you are on the air. Good morning. Wow, you would have been. You're a dial tone. Wild card line. You're on the air. Good morning.
 
 [02:35:40] Caller 28 (Carol):  
 Good morning. This is Carol in Tempe.

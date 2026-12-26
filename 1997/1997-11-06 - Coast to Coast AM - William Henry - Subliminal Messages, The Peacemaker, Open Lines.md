@@ -632,7 +632,7 @@ Playing a little too fast and loose with the facts.
 Possibly. Yeah. First-time caller line. You're on the air with William Henry. Hello.
 
 [00:52:55] Caller 4:  
-Well, thank you, Art. You startled me when you called me a minute ago because I was not expecting to be called. I'm a long time listener and a first time caller, and I'm enjoying Mr. Henry quite a lot tonight. I'm enjoying him for a very special reason. First of all, if there's anything we should have learned as people in the last few years, is that the Hubble Telescope has shown us that any idea that we may have about the creator of the universe is wrong, purely and simply has to be wrong.
+Well, thank you, Art. You startled me when you called me a minute ago because I was not expecting to be called. I'm a long time listener and a first-time caller, and I'm enjoying Mr. Henry quite a lot tonight. I'm enjoying him for a very special reason. First of all, if there's anything we should have learned as people in the last few years, is that the Hubble Telescope has shown us that any idea that we may have about the creator of the universe is wrong, purely and simply has to be wrong.
 
 [00:53:29] Art Bell:  
 What is it the Hubble has shown us?

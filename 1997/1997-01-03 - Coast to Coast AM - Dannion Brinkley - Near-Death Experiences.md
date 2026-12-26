@@ -507,7 +507,7 @@ And I came home from there.
 I really, really want to ask you about that. So stay right there. As you know, I'm going to Egypt with many of you next October 1st. And so in a moment we'll get Dannion's impressions as he did-
 
 [01:09:53] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:10:16] Art Bell:  
 Once again, here I am. My guest is Dannion Brinkley. He'll be right back.
@@ -1155,7 +1155,7 @@ That must be a hard work.
 Well, it is the most rewarding work that I can find to do. Because if I have been through this, I've been through this, gone through it. I'm not afraid of death. I know the wonders and the glories of it. And if I have been through this, and I wasn't out here every day writing books about it and talking about it and lecturing about it, trying to help those of us born between 1940 and 1964 deal with that loss, then who am I? So for Sean, the Bible is a great book. But the spiritual advancement and the growth each of us determine our own way. And yes, there's a hell. It's a hell when you have to face yourself, knowing what you are capable of doing, and then not doing it, which is something we all change in faith each day.
 
 [01:52:49] Art Bell:  
-That's right. All right, first time caller line. You're on the air with Dannion Brinkley. Good morning.
+That's right. All right, first-time caller line. You're on the air with Dannion Brinkley. Good morning.
 
 [01:52:54] Caller 4 (Adam):  
 Good morning, and thank you so much for the work you're doing.
@@ -1224,7 +1224,7 @@ I'm afraid of failing myself. That makes sense. There's nothing else that you wo
 I've got you. All right, Dannion, hold on. We're at the bottom of the hour, and we will be right back. I'm Art Bell, and you're listening to the American CBC Radio Network.
 
 [01:56:41] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:57:05] Art Bell:  
 Once again, here I am. My guest is Dannion Brinkley, and he'll be back in a flash. Back now to Dannion Brinkley. Dannion, I'm not going. I've been doing this lately with guests. I'm not going to give you the easy faxes. There are many, many friendly faxes coming in. I'm going to give you the tough ones.
@@ -1269,7 +1269,7 @@ Sure.
 The Dannion long course is listen, read the books, and then when I'm on Art's show, call me up, fax me, threaten me, do whatever you want to do because that's what I'm here for.
 
 [02:04:59] Art Bell:  
-All right. Well, let's do more of it. First time caller line, you're on the air with Dannion Brinkley. Hi.
+All right. Well, let's do more of it. First-time caller line, you're on the air with Dannion Brinkley. Hi.
 
 [02:05:04] Caller 5 (Jim):  
 Hi.
@@ -1683,7 +1683,7 @@ Dannion, there's a quickening going on.
 Oh yes, and that's the most wondrous part about it. While we were discussing the things that's dealing in Egypt and what we're looking at in Bosnia in the room, now that the church is sided, the Christian church is sided with Serbia. I mean, now it's a church issue where the Muslim, the Bosni, the Bosnian Muslim and the Bosnian Serb issue now is being polarized by the issues of the church. The church is now entered into it, which you know I write about that stuff and we talk about it all the time. But we are in the quickening. We are in the change. Thanks to Art Bell and the people who sponsor him, it allows all of us to listen and to be able to take it in, form our own opinions about it, but at least to be aware, because what happens? And on top of that, we find out that our whole cultural and religious history is different. We look at Israel, where the Hebron issue, there are all these issues that are coming about. These are the issues that, you know, three thousand year celebration of Jerusalem, in the third millennium of Christianity, in the coming of a new millennium, in the in in events and eras that are coming about. We must be informed. My specialty is death and dying. I find myself in dealing with issues like Egypt and Dr. Hawass, and with John and with Gordon and with Graham and with all these things that come about, but what's so wonderful about it, Art, is that we can talk about it.
 
 [02:30:07] Art Bell:  
-We can indeed, and we better, because there's people waiting. First time caller line, you're on the air with Dannion Brinkley. Hello.
+We can indeed, and we better, because there's people waiting. First-time caller line, you're on the air with Dannion Brinkley. Hello.
 
 [02:30:14] Caller 8 (Dick):  
 Hi, Art. This is Dick in Houston.
@@ -1908,7 +1908,7 @@ All right.
 So just thanks, Mark. First, thanks to everybody else that thinks about me, that worries about me, that sends me their prayers and surrounds me with light. I appreciate it because that's how I keep going.
 
 [02:49:02] Art Bell:  
-First time caller line, you're on the air with Dannion Brinkley. Hello.
+First-time caller line, you're on the air with Dannion Brinkley. Hello.
 
 [02:49:06] Caller 11 (Sun Spirit):  
 Hi, Dannion. Hi, Art.
@@ -2511,7 +2511,7 @@ All right, but my way of saying, hey, everybody, this is me. We're up together. 
 I'll tell you what. When we come back, I'm going to ask you exactly what you think it is. I understand you don't know for sure. Ancients? Is it us? Aliens? What? Who was here before we were here, or was it us? We'll ask when we come back.
 
 [03:29:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:30:44] Art Bell:  
 My guest is Dannion Brinkley. You should know Dannion by his works, *Saved by the Light*, *At Peace in the Light*, and I believe him to be. Next week, I'm going to interview the only politician I can stand to talk to anymore, Harry Browne, who is a libertarian. Now, I don't utterly agree with Harry Browne, as many of you know, but he's got a lot to say about the recent marijuana issue. As a matter of fact, I think I want to talk to Dannion about that too. Dannion?

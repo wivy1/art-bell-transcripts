@@ -1148,7 +1148,7 @@ It's like 315 pages or more. It's a big book.
 326 pages with 312 pictures, illustrations, and charts.
 
 [01:39:04] Art Bell:  
-Mm-hmm. And it shows exactly how you build all this. It really is very, very, very instructional. All right. Back to the lines. First time caller line. You're on the air with Philip Hoag.
+Mm-hmm. And it shows exactly how you build all this. It really is very, very, very instructional. All right. Back to the lines. First-time caller line. You're on the air with Philip Hoag.
 
 [01:39:16] Caller 7 (Dick):  
 Hi. Hey, Art. How you doing? All right. Let me turn my radio off.
@@ -1968,7 +1968,7 @@ I see.
 I apologize for the way I'm doing it, but I think sometimes asking questions of people is better than just giving them the answer.
 
 [02:18:33] Art Bell:  
-I see. All right. Well, the answers are obvious. Barbara Boxer, as a matter of fact, just introduced a bill that will put, interestingly seeks to put quality controls on U.S. manufactured weapons, quality controls. And she makes a case that we have quality controls for imported weapons. Why not for those made here? First time caller line, you're on the air.
+I see. All right. Well, the answers are obvious. Barbara Boxer, as a matter of fact, just introduced a bill that will put, interestingly seeks to put quality controls on U.S. manufactured weapons, quality controls. And she makes a case that we have quality controls for imported weapons. Why not for those made here? First-time caller line, you're on the air.
 
 [02:19:09] Caller 21:  
 Hi. Hi. Hi. My question pertains to that. The guy was talking earlier in the evening. He said that one of the things that we would want to hang on to would be gold. And I never could understand what use that would be. You know, hanging on to something that, like, you know, you can't eat, you can't burn it. It's not fuel or nothing. What good would it be?
@@ -2940,7 +2940,7 @@ You hear that? I'm not sure exactly what that is. That's 2.850, and this fellow 
 [02:53:43] Art Bell:  
 All right, and again, generally I would like you to look between five and about eight megahertz. Those of you who like searching, and if you find something, please let me know. There may be a good explanation for a lot of these, but that's a kind of a modulation I've never heard.
 
-Boy, I'll tell you, I'm going to tell you the truth. I really feel like crap. I've been trying to fight off a cold or something for several days now, and I just don't feel good. You know, sort of a general sense of unwellness. Not exactly anything disastrous, just not well and not alert. I think that I have a low-grade fever, and I'm trying to fight something off. I don't know what it is. It kind of got to me last what was it Thursday when we had a replacement show here. And it's whatever is going around, and whatever it is that's going around, continues to go around. In other words, it's being passed back and forth. Any of the rest of you notice that? You get it. You get clear of it. Somebody you know gets it. They give it back to you. First time caller line, you're on the air. Hi.
+Boy, I'll tell you, I'm going to tell you the truth. I really feel like crap. I've been trying to fight off a cold or something for several days now, and I just don't feel good. You know, sort of a general sense of unwellness. Not exactly anything disastrous, just not well and not alert. I think that I have a low-grade fever, and I'm trying to fight something off. I don't know what it is. It kind of got to me last what was it Thursday when we had a replacement show here. And it's whatever is going around, and whatever it is that's going around, continues to go around. In other words, it's being passed back and forth. Any of the rest of you notice that? You get it. You get clear of it. Somebody you know gets it. They give it back to you. First-time caller line, you're on the air. Hi.
 
 [02:55:14] Caller 34 (Max):  
 Good morning, Art.

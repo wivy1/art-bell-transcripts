@@ -113,7 +113,7 @@ Boy, I wonder what they're worried about. Richard, hold on. We're at the bottom 
 I'm Art Bell, and this is CBC.
 
 [00:15:22] Ross Mitchell (recording):  
-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:15:39] Ross Mitchell (recording):  
 Now here again, Art Bell.
@@ -404,7 +404,7 @@ The reason I'm saying that is because I have grave suspicions that these people 
 Oh, my God! All right, well that's yet another twist. Hold on, we'll come back and pick up on that point. Did not commit suicide. Well, and yet another can of worms is opened in the early morning. Good morning, everybody. I'm Art Bell, and from the High Desert, this
 
 [00:56:10] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:56:31] Art Bell:  
 Good morning, everybody. My guest is Richard C. Hoagland, and we are at a critical moment. Which which he interjected just before the break. We'll get back to it in a moment. The Heaven Gate, Heaven's Gate suicides, not suicides. We'll be right back on that one. Believe me, commodities six nine. Tell them Art Bell told you to call. That's 1-800-406-0469. All right, right. Here we go. Back to Richard C. Hoagland in Manhattan. Richard, an immediate pickup from where we left off. You said that the Heaven's Gate suicides may not have been suicides. On on oh, we've lost Richard C. Hoagland. Now how did that happen? That was I was assured that was impossible. That we could lose Richard C. Hoagland, but we have done that. So I'm going to have to get back in touch with him. Oh my! So it goes. So I'm going to take another quick break of break on necessity. We'll call it here and get Richard back on the telephone again. So stay right where you are. Well, every time you say something a little sensitive, we get cut off. Hi, Richard. All right, now look. Right back to it. We have to go right back to it. You said the suicides may not have been suicide. What do you mean?
@@ -1454,7 +1454,7 @@ All right, hold it right there. To get Richard's materials or to get my book, Th
 Parents.
 
 [02:14:15] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:14:39] Art Bell:  
 Well, a lot of hot information on this show this morning. If you would like a copy of this program, it's going to be a five-hour program, no doubt about that. You can begin ordering it now at 1-800-917-4278. That's one eight hundred nine one seven four two Richard C. Hoagland, back in a moment. Why is it a good idea? Seven four six two seven. That's 1-800-557-4627. You've got nothing to lose but the fat. All right. Now we're going to talk a bit about Hale-Bopp, and I think the key question is again, why it would be important whether a comet like Hale-Bopp or other comets would be made up of one single entity, one dirty snowball, burning its way across the cosmos, or many orbiting items that appear to be one item. Richard, why is it important?
@@ -1925,7 +1925,7 @@ All right, another data point we shall get to shortly. If you would like Richard
 The talk station, AM 1500 KSTP.
 
 [02:52:46] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:53:12] Art Bell:  
 Good morning, everybody. Richard C. Hoagland is my guest, and this morning's program has not been, as you can tell, a caller-driven program. We may get to a few calls here. I don't know. I've got something that I think Richard is going to very much enjoy in a moment, or maybe not.
@@ -2168,7 +2168,7 @@ Sure.
 It's very difficult to get precision in terms of times. All we can say is it happened before and they will happen again. The problem is pinning down when.
 
 [03:07:42] Art Bell:  
-All right. First time caller line. You're on the air with Richard C. Hoagland. Hi.
+All right. First-time caller line. You're on the air with Richard C. Hoagland. Hi.
 
 [03:07:47] Caller 5:  
 Hello.

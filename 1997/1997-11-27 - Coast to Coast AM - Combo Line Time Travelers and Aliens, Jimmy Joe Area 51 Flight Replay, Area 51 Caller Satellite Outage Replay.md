@@ -2083,7 +2083,7 @@ What did you break through to?
 Well, when I was 14 or 13, when I was 13 years old, I had a vision, I think, or I thought it was.
 
 [01:42:41] Unknown Speaker 1 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [01:42:47] Art Bell:  
 All right, now you use one more word like that, and I will cut you off, Rebecca.
@@ -2551,7 +2551,7 @@ Discharge. I started getting really strange, very strange word. Discharge appear
 To talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers to the U.S.A. Then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:01:15] Art Bell:  
-Actually, let me modify that international thing a little bit. If you're trying to get through, it's hard to direct dial it. Get the AT&T operator on the line, then you tell her to call 800-893-0903. It's easiest way to do it. Don't try to direct dial it. Get the AT&T operator on the line, and then call. Have her call 800-893-0903, and it will be toll free from anywhere in the known universe. Anyway, welcome back. Well, I'll tell you, everybody is a director, Art. If you let me read this from Lincoln, Art, if you could get a time traveler on the phone, maybe you could ask about historical facts that wouldn't affect the future. For example, who killed Kennedy? How did they build the pyramids? What in heaven's name gives you any idea, sir, that they would have the answer to those questions that far into the future? I don't think we're ever going to know who killed Kennedy. I don't think we're ever going to know who. Well, we might someday know who built the pyramids. Now he asks one good question: the guy from 2018 should have asked him who was president. See, 2018 still be a Clinton by then. Maybe a Gore. Maybe the son of Gore. First time caller line. No, no, no. On my combo line, you're on the air. Hello.
+Actually, let me modify that international thing a little bit. If you're trying to get through, it's hard to direct dial it. Get the AT&T operator on the line, then you tell her to call 800-893-0903. It's easiest way to do it. Don't try to direct dial it. Get the AT&T operator on the line, and then call. Have her call 800-893-0903, and it will be toll free from anywhere in the known universe. Anyway, welcome back. Well, I'll tell you, everybody is a director, Art. If you let me read this from Lincoln, Art, if you could get a time traveler on the phone, maybe you could ask about historical facts that wouldn't affect the future. For example, who killed Kennedy? How did they build the pyramids? What in heaven's name gives you any idea, sir, that they would have the answer to those questions that far into the future? I don't think we're ever going to know who killed Kennedy. I don't think we're ever going to know who. Well, we might someday know who built the pyramids. Now he asks one good question: the guy from 2018 should have asked him who was president. See, 2018 still be a Clinton by then. Maybe a Gore. Maybe the son of Gore. First-time caller line. No, no, no. On my combo line, you're on the air. Hello.
 
 [02:02:56] Caller 22 (Yhoen):  
 Hello. Hello. Yes, my name is Yhoen.
@@ -3472,7 +3472,7 @@ All right.
 Turn that radio off.
 
 [02:33:34] Caller 29:  
-I'm a first time caller.
+I'm a first-time caller.
 
 [02:33:35] Art Bell:  
 Well, that's okay. Where are you?

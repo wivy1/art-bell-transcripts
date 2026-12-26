@@ -388,7 +388,7 @@ Yeah.
 Man, that thing's ugly. All right, Linda, stay where you are. We'll be right back. Linda Moulton Howe is my guest. This is CBC.
 
 [00:41:47] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:42:11] Art Bell:  
 Good evening across the nation. My name is Art Bell, and my guest is Linda Moulton Howe. She is an Emmy Award-winning documentary producer, investigator, scientist. Look, looks has looked into crop circles, animal mutilations, the chupacabra mystery, long before it became as popular as it is today, and most recently into those pieces of metal, those very now anomalous pieces of metal that I received, purporting to be from the Roswell crash, it's been a careful plotting, one-hour presentation of scientific evidence that would seem, at this point, to leave us in a completely anomalous, strange, unexplainable position with these pieces of metal. The density is wrong, the weight is wrong, and it's quite a mystery. And now the latest materials that are even in some ways-I don't know if you'd say they're more mysterious-but they certainly are mysterious. We'll get back to it and your questions in a moment. I've got some faxes. And Linda, as we come back to this, let me read you a couple of faxes, and you can react to them if you want. One says, "Golly, Art, bismuth is in the same periodic table of the elements column as would be element 115, which would be just below it. Element 115 is, of course, the element that Mr. Lazar claims powered some flying saucers. Now, that's followed by this one: Art, bismuth melting point is 544.52 kelvin degrees. Bismuth is the most diamagnetic of all metals, and the thermal conductivity is lower than any metal except mercury. It has high electrical resistance, and has the highest Hall effect any metal of any metal, the greatest increase in electrical resistance when placed in a magnetic field. Now that's fascinating. The melting point is five hundred and forty-four point five two Kelvin,
@@ -749,7 +749,7 @@ They've got to try now some tests that could look at the crystal structure, that
 Unless the big unless. All right, hold on, Linda. We'll be right back.
 
 [01:22:06] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:22:30] Art Bell:  
 Once again, here I am. Good morning, everybody. We're talking with Linda Moulton Howe, Emmy Award-winning documentary producer, a science investigator, crop circles, animal mutilations, and most recently, what may be the smoking gun-or in this case, smoking aluminum-and more parts that we've received that are really tremendously anomalous. It's kind of freaky. If you want to ask Linda Moulton Howe a question, I promise, as soon as we get back to her in a moment, we're going to open the lines, and it's your turn. So, you know the phone numbers. Back now to Linda Moulton Howe. Linda, welcome back.
@@ -1021,7 +1021,7 @@ Yes.
 And he made the statement that the objects you're, you know, fusing are dealing with. you start out with a less than twenty atomic weight, and after you progress for some days, I didn't write down all the details, but you have an above eighty, an atomic weight of above eighty, from below twenty to above eighty. So anyway, I just thought I'd throw that in.
 
 [01:38:34] Art Bell:  
-All right. Well, we appreciate it. Thank you. On the first time caller line, you're on the air with Linda Moulton Howe. Hello.
+All right. Well, we appreciate it. Thank you. On the first-time caller line, you're on the air with Linda Moulton Howe. Hello.
 
 [01:38:41] Caller 9:  
 Yes. My question is for Linda. Linda, have you dealt with Stanton Friedman at all?
@@ -1078,7 +1078,7 @@ All right. In the meantime, as the inquiries come, I'll send them your way.
 Okay.
 
 [01:43:47] Art Bell:  
-All right. First time caller line, you're on the air with Linda Moulton Howe in Philadelphia. Hello.
+All right. First-time caller line, you're on the air with Linda Moulton Howe in Philadelphia. Hello.
 
 [01:43:51] Caller 10:  
 Yes, Art. I've been trying to get in touch with you for a couple days since I've been hearing about this aluminum deal.
@@ -1255,7 +1255,7 @@ In Puerto Rico. What my request was is that would it be possible for you to comm
 Well, you're thinking about them because they would be relevant to what? I don't know that anybody in Jacques Cousteau's organization would have been investigating land-based unusual creatures. They are basically focused in the water.
 
 [01:53:36] Art Bell:  
-All right. First time caller line. You're on the air with Linda Moulton Howe. Hello.
+All right. First-time caller line. You're on the air with Linda Moulton Howe. Hello.
 
 [01:53:40] Caller 16 (Nathan):  
 Hi, Art.
@@ -1357,7 +1357,7 @@ Take care.
 Good night.
 
 [02:03:25] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:03:49] Art Bell:  
 Good morning, everybody. Well, I felt I owed my audience what I just gave you all-a careful, plodding, meticulous, scientific explanation of what we know so far. It's getting strange. So make of it what you will. We've obviously got something on our hands, or I've got something on my hands, and I don't know what the hell to do with it. But I did promise you all that, however this investigation came out, I would give you the straight stuff, and I'm doing that, no matter where it may lead. And I'm not sure. I. I'm not. I'm personally. This is me. I'm not sure. that where we're going with this or what it may prove may be good. All right, I'm the guy who agrees basically with the Brookings report. You'll recall, but I did promise you I'd tell you what we found, and I am doing that. Now we're going to enter an open phone line session here. Let me give you headline form news here. Netanyahu has, from my point of view, happily been declared the winner in Israel. The Clinton administration has congratulated Netanyahu publicly. Privately, I doubt they're very happy about the whole thing, but they have congratulated Netanyahu, and everybody is tenuously saying they will continue to pursue the peace process at some level. We'll have to wait and see what level that is. Timothy Leary has died. Timothy Leary, the counterculture guru of the '60s, who urged a generation of Americans to turn on, tune in, and drop out, died Friday. The 75-year-old Leary, who suffered from prostate cancer, had spoken in recent months of taking his own life while hooked up to the internet. That did not occur. I am so sorry. I had been in arrangements to interview Timothy Leary, and obviously that will now not occur. But that was in the process, and I'm sorry to hear he's died. Timothy Leary gone. The Freeman developments are significant, as you know. In recent days, they the FBI has brought generators onto the scene. They are now to the point where they can turn the power off to the Freeman. There have been additional developments: armoured vehicles, three of them, as well as a helicopter, now also on the scene. Clearly, there is a message of one sort or another going out to the Freeman, or a plan, or this is being done as a precaution. But but clearly, there is a message here, and it is that this is a little closer to being ended, in one way or another. So dangerous and and ongoing, and I don't know what else to say. But they've got paramilitary equipment now on the scene. Where it's going to go, we don't know. We'll all have to watch carefully. But I'm sure we can all see more or less where it's headed. Art. It seems as though the Freeman situation is finally coming to a head. When the FBI moves in, we will quickly learn what the Freemans' true motives were. Are they anti-government nuts or just common criminals doing what criminals do best, and that is to manipulate the system to their advantage. If they are only criminals out to make a profit, then they will quickly surrender when the FBI makes their move. If, on the other hand, they are truly zealous about their kooky beliefs, then anything could happen. I'm betting on the former. I would argue that the tactics being used in this standoff have been just as inappropriate as those used at Waco. As in most things, our president has let political experience dictate tactics-a stupid and dangerous combination. That's from Scott in Oregon. Ah, yesterday we had a very incredible segment that we did with Major Edward Dames, who now runs PSI TECH, who did government work, in remote viewing, and as a matter of fact, did a Nightline program in which it was, it was shown, or explained that our government has been involved for some time now in remote viewing, officially involved in it. And what he had to say was nothing short of shocking. The segment with Major Dames is going to be repeated tomorrow night. If you get a Saturday night, Sunday morning version of Coast, you will hear it repeated. I strongly suggest that you listen. I received the following today. Art, I fly in the Air Force Reserve on the C-5 Galaxy. For some time now, we've been having problems with fuel conservation. That is, whenever we fly westbound, which means into headwinds, we are constantly baffled by the unusually strong winds. We have almost lost a couple of transports due to these winds. The only reason you have not read about an unfortunate loss is due to our pilots defying the drummed-in fuel conservation plan and loading extra fuel. I just finished a trip out west where we landed at Okinawa, with under seventeen thousand pounds of gas for the C-5. That means you do not have enough to make one missed approach, and have enough to cool the hydraulic systems. Low fuel problems never happened in the eleven previous years that I have been flying. The weather patterns are way out there. You'll never hear about this from anyone who is worried about how they might raise questions about this. I have copies of our squadron safety newsletters, which mention two earlier incidents. I'm tired of giving all my extra time to defending the USA, and watching incidents that ruin good officers' careers, the recent cashiering of three commanders over the T-43 crash. Anyway, keep up the good work, Mister Bell, Sergeant, and I won't give his name. Ah, so there you have it. people confirming strange anomalous weather patterns. Otherwise there was some news of O.J. Now we haven't talked about O.J. Simpson in a long time, but in the civil suit, Marcus Allen gave his deposition yesterday, and you may recall there was testimony in the Simpson trial that Marcus Allen had an affair with Nicole, and it was held by O.J. Simpson that even after that occurred, his friendship with Marcus remained intact, and that in fact he hosted Marcus's wedding. Well, Marcus Allen yesterday gave testimony suggesting that O.J. Simpson, in fact, he said, is a liar. He said he had no affair with Nicole Simpson, and that in fact, get this, O.J. Simpson called him from jail, asking him to lie for him. This is very, very, very serious testimony, and I'm sure the O.J. Simpson jurors are reflecting hard on this sort of thing that is now being heard in the civil trial, that would tend to say that O.J. Simpson flat out lied. At least that's certainly what what was said in a deposition yesterday by Marcus Allen. So those of you that have reflected, as I did, on the entire Simpson trial, now may wish to consider this new evidence. And I wonder if it affects your thinking on the O.J. Simpson trial, either in confirming what you thought all along, or if you were one of those who maintained the strong possibility of his innocence, does it affect your thinking about that? And I guess is what I would ask you. All right, away we go, folks. It is your turn. West of the Rockies, you're on the air.
@@ -1833,10 +1833,10 @@ Well, anyway, did you know that you were going to be a part of
 That? I don't know that I am. This whole thing is driving me nuts. Maybe I am. I mean, you know, who knows, sir? Maybe I am. You're absolutely right. Thank you. You're listening to the CBC Radio Network.
 
 [02:43:41] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:44:05] Art Bell:  
-Top of the morning, everybody. Good to be here, and I want to let everybody know I have just gone into America Online, into the Grassy Knoll chat area, and you're welcome to join us in there. It's the first time I've done it in a couple of weeks, I would guess. It's been about that long, hasn't it? So if you want to come into a chat area, I'll be watching. I can't obviously say very much while I'm on the air, but if you have America Online, what you can do is now very simple. Simply go onto America Online and go to keyword and enter Art Bell, A R T B E L L, no space in there, and it'll take you straight to the area where I'm located. Enter the Grassy Knoll, great name, huh? Chat room, and there I shall be, along with some other people that appear to be discussing how one might kill a chupacabra. So, if you want to get in on that, and you have a computer, just go onto America Online and enter keyword Art Bell, and away you go into the Grassy Knoll chat room. Or I guess you can click on that, and you'll be in there, and you'll find me in there. Wildcard line, you're on the air. Hello. Hello there. First time caller line, you're on the air.
+Top of the morning, everybody. Good to be here, and I want to let everybody know I have just gone into America Online, into the Grassy Knoll chat area, and you're welcome to join us in there. It's the first time I've done it in a couple of weeks, I would guess. It's been about that long, hasn't it? So if you want to come into a chat area, I'll be watching. I can't obviously say very much while I'm on the air, but if you have America Online, what you can do is now very simple. Simply go onto America Online and go to keyword and enter Art Bell, A R T B E L L, no space in there, and it'll take you straight to the area where I'm located. Enter the Grassy Knoll, great name, huh? Chat room, and there I shall be, along with some other people that appear to be discussing how one might kill a chupacabra. So, if you want to get in on that, and you have a computer, just go onto America Online and enter keyword Art Bell, and away you go into the Grassy Knoll chat room. Or I guess you can click on that, and you'll be in there, and you'll find me in there. Wildcard line, you're on the air. Hello. Hello there. First-time caller line, you're on the air.
 
 [02:45:25] Caller 28 (Sherry):  
 Hi, Art.
@@ -1880,7 +1880,7 @@ It's true that magnetics do very, very interesting things, and there may be appl
 Well, she's been wearing it about two weeks, and the other night she went to bed without it on, and sure enough, she woke up with an asthma attack. So I just thought you might be interested to know, and maybe you know you can always try it.
 
 [02:46:33] Art Bell:  
-You bet. Thank you. I appreciate the suggestion. It was a close call. It was a very close call. It was a very serious, very serious asthma attack, and it scared the hell out of me. And I, you know, I've been through a lot of them with her. She's had it since she was a child, but nothing of this magnitude. And it was close. You know, it was close. First time caller line. You're on the air. Hello.
+You bet. Thank you. I appreciate the suggestion. It was a close call. It was a very close call. It was a very serious, very serious asthma attack, and it scared the hell out of me. And I, you know, I've been through a lot of them with her. She's had it since she was a child, but nothing of this magnitude. And it was close. You know, it was close. First-time caller line. You're on the air. Hello.
 
 [02:47:02] Caller 29 (Doug):  
 Hi.
@@ -2219,7 +2219,7 @@ People people complain. People people come. No, there's no disagreement. People 
 Well, it still isn't. I think it's a good thing. Okay, I'm not saying that. I I, other than getting a you know, who wants to get suntan in 10 minutes? You know, when you go outside, right? Obviously, it's. shoot. Can I? I'll bring up something else too, if you don't object to this. There's one other thing, and this is the way it was sold to us as air conditioning and refrigeration mechanics. Fellas came around from various companies and said, "Look, this is an opportunity for you guys to make a lot of money here." You know, I don't know if you want to air this, but I mean, it's the truth. You know, you guys shouldn't look at this as a negative thing. We don't like the stuff, Art. Frankly, a lot of us guys just hate this stuff. The new refrigerants that are out there, there's a lot of problems with them, and that's the truth. The toxicity kind of thing is still up in the air. You know, as far as their effect on us, and the oils that we've got to work with are a nightmare, and we've just got a lot of problems with this stuff.
 
 [03:01:28] Art Bell:  
-All right, sir. Well, I appreciate the call. I've heard that from others. Somebody on AOL is telling me that Tamlyn Tomita is it. Her credits include the Joy Luck Club. I saw that. That was actually, you know, a chick's movie, but it was good, including Picture Bride and the pilot for Babylon 5. And then she quit. So there's somebody on AOL with information requested a few moments ago. First time caller line, you're on the air.
+All right, sir. Well, I appreciate the call. I've heard that from others. Somebody on AOL is telling me that Tamlyn Tomita is it. Her credits include the Joy Luck Club. I saw that. That was actually, you know, a chick's movie, but it was good, including Picture Bride and the pilot for Babylon 5. And then she quit. So there's somebody on AOL with information requested a few moments ago. First-time caller line, you're on the air.
 
 [03:01:59] Caller 37 (Rick):  
 Hi, Art. This is Rick. I'm in Honolulu. How are you doing?
@@ -2378,7 +2378,7 @@ No, maybe it is.
 And it ties right in with what that guy was saying Friday morning.
 
 [03:08:50] Art Bell:  
-Maybe maybe it's a fallen angel. I mean, who knows? We could speculate till the cows come home. The mutilated cows. It could be from another dimension. It could be a simple product of evolution, or a step back. It could be something from the past. It could be something from who knows. I certainly don't. All I know is there is significant evidence that something really is going on. You can take it from there. First time caller line, you're on the air.
+Maybe maybe it's a fallen angel. I mean, who knows? We could speculate till the cows come home. The mutilated cows. It could be from another dimension. It could be a simple product of evolution, or a step back. It could be something from the past. It could be something from who knows. I certainly don't. All I know is there is significant evidence that something really is going on. You can take it from there. First-time caller line, you're on the air.
 
 [03:09:21] Caller 40 (Jeff):  
 Hi, Art. This is Jeff up in Wausau, Wisconsin.
@@ -2644,7 +2644,7 @@ See you.
 Bye-bye.
 
 [03:20:13] Art Bell:  
-First time caller line. You're on the air. Hello.
+First-time caller line. You're on the air. Hello.
 
 [03:20:15] Caller 47:  
 Hello, Art Bell.

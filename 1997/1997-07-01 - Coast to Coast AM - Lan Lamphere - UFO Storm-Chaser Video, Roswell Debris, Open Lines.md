@@ -86,7 +86,7 @@ Yes.
 Imagine diving into something like that. Yeah. Anyway, that's all I wanted to say.
 
 [00:10:15] Art Bell:  
-All right. Well, thank you very much for saying it. Have a good morning, first time caller line. You're on the air. Good morning.
+All right. Well, thank you very much for saying it. Have a good morning, first-time caller line. You're on the air. Good morning.
 
 [00:10:21] Caller 3 (John):  
 Good morning.
@@ -245,7 +245,7 @@ Yeah, it would seem so, except for the space shuttle is out of the atmosphere. A
 All right. Well, listen. Hold on a moment. We'll get right back to you. This is CBC,
 
 [00:17:59] Ross Mitchell (recording):  
-That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:41] Art Bell:  
 Once again, here I am. Back to my caller on hold. From Ron in Birmingham, Alabama: "Dear Art, looking at a list of scheduled shuttle launches for 1997. According to it, the current mission ought to be STS-84, not 94." Hello? Yes.
@@ -344,7 +344,7 @@ Well, I kind of feel the same way. I mean, it was so ridiculous that it was almo
 Well, you know, beforehand I was an iffy. No, I know it was true. And then after your announcement there, that even more makes me feel that this is all very true.
 
 [00:22:21] Art Bell:  
-Well, if they have, thank you. If they have materials, there is no question about this. If they have materials that indicate have manufactured a manufactured item in debris, which shows isotopic tests that absolutely prove this is not terrestrial material, that it is not of Earth. Then they've got the smoking gun, and time compression or not, my friend, they've got the smoking gun, and it's going to be announced at 9 a.m. July 4th in Roswell. First time caller line, you're on the air.
+Well, if they have, thank you. If they have materials, there is no question about this. If they have materials that indicate have manufactured a manufactured item in debris, which shows isotopic tests that absolutely prove this is not terrestrial material, that it is not of Earth. Then they've got the smoking gun, and time compression or not, my friend, they've got the smoking gun, and it's going to be announced at 9 a.m. July 4th in Roswell. First-time caller line, you're on the air.
 
 [00:23:10] Caller 5 (Bob):  
 Hi. Art Bell.
@@ -623,7 +623,7 @@ Well, we did it before.
 Yeah. So we're going to do it again, maybe. Okay. All right.
 
 [00:35:30] Art Bell:  
-All right. Thank you. Now, there's a lot that can go wrong. And now we have word again. I'll read the headline without going through the whole story. Dust storm menaces Mars probe landing site. This is an unusual, never before seen at this time of year, massive dust storm that could turn into a global event on Mars. Now, Pathfinder is not going to see much if it is enveloped in a dust storm, is it? First time caller line, you're on the air.
+All right. Thank you. Now, there's a lot that can go wrong. And now we have word again. I'll read the headline without going through the whole story. Dust storm menaces Mars probe landing site. This is an unusual, never before seen at this time of year, massive dust storm that could turn into a global event on Mars. Now, Pathfinder is not going to see much if it is enveloped in a dust storm, is it? First-time caller line, you're on the air.
 
 [00:36:10] Caller 10 (David):  
 Hi, Mr. Bell.
@@ -892,7 +892,7 @@ Right. Well, this was probably actually like a thing they put out on a periodica
 Okay, well that fits right in, of course, with what Richard Hoagland has been saying. Thank you. New Phoenix. Listen, I want to mention this. This is the last week that you're going to be able to get a signed copy, a first edition copy, of my book, The Quickening. I'm going to let slip a little something. Soon it is going to be available in bookstores nationwide in hardcover form. I'm probably not supposed to say that. Ah, but two things are happening. One, the second edition is just about sold out. And number two, as of this Sunday, Dreamland, this Sunday, you will no longer be able to get an autographed edition of my book. So there's good news and bad news. The good news, you'll be able to get it in bookstores nationwide. Of course, you won't get a signed copy. If you want a signed copy, call right now. 1-800-864-7991. That's 1-800-864-7991. Sunday is the end of it all for a while. Take a listen to this. No, wait a minute. That isn't what I wanted you to hear. What am I doing? Ah, doggone it. That is not what I wanted you to hear at all. I'll dig that out and do it after the break. So let me just go ahead and keep enlarging on what I'm saying. I had a significant discussion with my publisher yesterday. The industry people are clamoring to get the book, and it is going to be available shortly, as I just said, nationwide in just about any major bookstore. We are on the edge of doing that. This is the final week. In other words, Sunday I will stop signing copies of The Quickening and will not do it anymore. Until perhaps Christmas, and maybe not even then. So this may be it entirely. If you want a signed first edition copy of The Quickening, call now 1-800-864-7991. That's 1-800-864-7991. For those of you who have wanted to get a copy of the Highwayman, I'll tell what, get out your recorders and get them ready because I've got so many requests. I'm going to play it after the bottom of the hour. It's all about reincarnation. It's one of the prettiest songs that I think I've ever heard. Willie Nelson was one of them. It's called The Highwayman. It's about reincarnation. It's coming up after the break.
 
 [01:00:11] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:00:34] Art Bell:  
 There is a last night for everything. The last night for my autographed book, The Quickening, is going to be this coming Sunday. And by the way, there then will be a delay before it hits the bookstores. I'm not saying you won't be able to get copies. You won't be able to get signed copies, and there may be a dry period altogether. And then it's going to be massively distributed nationwide. In August, probably late August or early September. So what I'm doing now, I'm doing for my listeners, all of you. Those of you who want copies, 1-800-864-7991. 1-800-864-7991. And by the way, the price is a bit better getting it direct than it's going to be in the stores. The GE Super Three. By the way, get your recorders ready. I promise the highwaymen, they're coming up. All right, Art. Your quickening seems to be interplanetary. That is, we here on Earth are experiencing unusual and unseasonable weather. It seems that Mars is also experiencing unusual weather with the dust storms that possibly jeopardize the Mars Pathfinder mission. Good call. What are the odds of the dust storm blowing the airbag laden rover over to the Cydonia site? Rob in Pasadena. Interesting. You should mention that, Rob. I have no idea. The odds of that would be fairly astronomical. All right. What I am about to play for you is a very unusual record, as far as I'm concerned. It is Waylon Jennings, Willie Nelson, Johnny Cash, and Kris Kristofferson, and a very unlikely combination to sing about what I believe this song to be firmly about, and that is reincarnation. It's one of the prettiest songs I've ever heard, and here it is. It's called The Highwayman.
@@ -982,7 +982,7 @@ Nothing, You're absolutely perfect, just the way you are.
 Well, in forward, I just said, "Well, you get mad at me too much sometimes." But in reverse, it just it said things like, "I really love you," "I value you," "and I appreciate you," and "I really love your symbolism." Just all kinds of really cool stuff. And I just want to say that, yeah, the reverse speech is awesome.
 
 [01:10:53] Art Bell:  
-It is. I appreciate your call. Thank you. It could also potentially be extremely dangerous, however. So I do not recommend that you try at home what he just described. First time caller line, you're on the air. Hi.
+It is. I appreciate your call. Thank you. It could also potentially be extremely dangerous, however. So I do not recommend that you try at home what he just described. First-time caller line, you're on the air. Hi.
 
 [01:11:10] Caller 18 (Bill):  
 Well, hi, Art.

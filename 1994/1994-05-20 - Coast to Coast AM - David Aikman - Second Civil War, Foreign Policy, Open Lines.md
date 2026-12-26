@@ -1073,7 +1073,7 @@ I'm telling you, David, I've got my ear pretty close all the time, and I realize
 Well, I'm glad to hear this kind of stuff because it's informative, and I'm learning a lot.
 
 [01:20:51] Art Bell:  
-Well, it is on our first time caller line. You're on the air with David Aikman. Good evening.
+Well, it is on our first-time caller line. You're on the air with David Aikman. Good evening.
 
 [01:20:56] Caller 15:  
 Hi. Good evening, sir.
@@ -1194,7 +1194,7 @@ That sounds fine.
 All right, David Aikman is my guest, senior foreign correspondent for Time Magazine. It is an unusual opportunity for you to ask a question of such a person. We'll be back with more from the High Desert.
 
 [01:27:13] Ross Mitchell (recording):  
-Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:27:40] Art Bell:  
 Top of the morning, everybody. Those of you who just join us at this hour, you're fortunate. I've been able to hold David Aikman over. He is a senior foreign correspondent for Time Magazine. We're interviewing him. He's written a book called When the Almond Tree Blossoms. It's a great book. I. It's great read. I'm reading it right now. It is a political thriller about America's next civil war, and I guarantee it will curl your hair. And again, it's When the Almond Tree Blossoms, or I have subtitled it When Push Comes to Shove.
@@ -1283,7 +1283,7 @@ That's right.
 And fortunately, more and more people are saying, "Well, this is ridiculous. People have to start taking responsibility for their own situations." It's not that everybody is a bootstraps Horatio Alger, but let's not just say everybody can sit and cry and expect the government to come and help them.
 
 [01:32:47] Art Bell:  
-All right, on the first time caller line, you're on the air with David Aikman. Where are you calling from, please?
+All right, on the first-time caller line, you're on the air with David Aikman. Where are you calling from, please?
 
 [01:32:53] Caller 18:  
 Eugene, Oregon.
@@ -1610,7 +1610,7 @@ Well, there's so many ways it could fall apart.
 Right.
 
 [01:50:50] Art Bell:  
-On the first time caller line, you're on the air with David Aikman. Whoops, would have been on the wild card line. You're on the air now with David Aikman. Hello.
+On the first-time caller line, you're on the air with David Aikman. Whoops, would have been on the wild card line. You're on the air now with David Aikman. Hello.
 
 [01:50:58] Caller 25:  
 Hello, Art, Mr. Aikman, I had a comment and a question. I just like to tell you, Art, that Larry Nichols was on Downey. I think Monday night, Monday afternoon.
@@ -2216,7 +2216,7 @@ Thank you.
 Bye. That was a good call. Open talk radio, cruising to the bottom of the hour now. We'll break for the local stations to do their biz, and we'll come back with more talk radio. So, grab a telephone and join us. The toll free number 1-800-618-8255.
 
 [02:29:10] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:29:37] Art Bell:  
 How many of you think that our president might be contemplating a pardon of Dan Rostenkowski? Could he? Would he? Should he? On the wildcard line, you're on the air. Good morning.
@@ -2617,7 +2617,7 @@ Thank you very much. Should have been doing that years ago. Now, there's a prett
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [02:47:48] Art Bell:  
-And the other numbers, the ones he didn't cover, the wildcard direct dial lines. There are several of those. Are and please listen. Dial carefully, will you, everybody? We've got some poor people here in Pahrump that have numbers near these, and we're waking them up. They're getting, on average, dozen, fifteen telephone calls in a night. Be careful how you dial. The wild card lines are area code 702-727-1295, 702-727-1295. The first time caller line is area code 702-727-1222. That's a single one and then three twos. 1222.
+And the other numbers, the ones he didn't cover, the wildcard direct dial lines. There are several of those. Are and please listen. Dial carefully, will you, everybody? We've got some poor people here in Pahrump that have numbers near these, and we're waking them up. They're getting, on average, dozen, fifteen telephone calls in a night. Be careful how you dial. The wild card lines are area code 702-727-1295, 702-727-1295. The first-time caller line is area code 702-727-1222. That's a single one and then three twos. 1222.
 
 But I guess with so many people out there, and some of them dyslexic. In just a very tiny percentage, they get the numbers all scrambled, and we wake people up. Try and dial carefully. I realize mistakes are. I do the same thing. I call wrong numbers. I get them backwards too. The wild card line. You're on the air. Hello.
 
@@ -3447,7 +3447,7 @@ Actually, I think she's almost right on with every issue. To be honest with you,
 Right. Well, what would you suggest? Like the couple, like the.
 
 [03:17:36] Art Bell:  
-Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First time caller line, you're on the air. Good morning.
+Well, I would think in the case I'm going to okay all right I'm going to give you the answer. Listen on the air, please. I think instead of mixing it up with everything else, though, I consider her complaints legitimate. She did her best work on Waco, and had she called for a march, to demand an investigation into Waco, I think something very positive would have occurred. You asked my opinion; I'm giving it to you. And instead of hurting her credibility, in my opinion, by what she did on this program, I think had she called for a march in Washington to demand, to demand a peaceful march, to demand a an investigation, I would have been there myself, and so would have a lot of other Americans. So, if you're asking me what I think she should have done, that's it. We'll be right back. First-time caller line, you're on the air. Good morning.
 
 [03:18:35] Caller 50:  
 Hi, Art. I was just wanted to comment about that guy. I was for Rostenkowski.

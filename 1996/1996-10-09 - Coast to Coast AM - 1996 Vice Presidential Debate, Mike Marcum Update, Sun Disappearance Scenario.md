@@ -787,7 +787,7 @@ It's done, sir.
 Yeah, you're probably right. Okay, thanks, sir. I
 
 [01:10:28] Art Bell:  
-Appreciate your call. Have a good morning, thank you. My conclusion, and I began to conclude this a long time ago, is that the country is going to make it through four more years of Bill Clinton. It's going to make it through it. It's not going to be a tragic going off the cliff kind of deal. Mr. Clinton, no doubt, will begin to do some of the things in the final four years that he wanted to do in the first. But assuming the American people go for a check in the check and balance system and generally return Congress intact, and I think they are going to. It's going to. It's going to move along okay in the next four years. It's not going to be the end of the world. The sun will indeed come up, probably. First time caller line, you're on the air. Hello.
+Appreciate your call. Have a good morning, thank you. My conclusion, and I began to conclude this a long time ago, is that the country is going to make it through four more years of Bill Clinton. It's going to make it through it. It's not going to be a tragic going off the cliff kind of deal. Mr. Clinton, no doubt, will begin to do some of the things in the final four years that he wanted to do in the first. But assuming the American people go for a check in the check and balance system and generally return Congress intact, and I think they are going to. It's going to. It's going to move along okay in the next four years. It's not going to be the end of the world. The sun will indeed come up, probably. First-time caller line, you're on the air. Hello.
 
 [01:11:16] Caller 12 (Claude):  
 Hello, Art. How are you?
@@ -1569,7 +1569,7 @@ Have you?
 I've been thinking that. I always wonder if they gave an election, nobody voted.
 
 [01:45:35] Art Bell:  
-Well, this may be the time for me. Thank you, dear. You know, I'm going to say that for the first time in my life. You know, I thought I was going to vote for Bob Dole, but I don't think I'm going to. I like Harry Browne a lot, but there are a couple of critical areas of disagreement I have with Harry. I may not vote. I voted for Ross Perot in the last presidential election. I still kind of wish he he made it to office. He would have really, really shook him up, and they'd have shaken him up. He wouldn't have lasted long, but he'd have gone in there and raised hell, you know. So, I'm actually to the point for the first time, actually the first time in my adult life, when I'm not sure that my vote. I'm not going to say my vote wouldn't make a difference, but I'm not sure that I would cast it with any clear understanding of what I was doing. Or yeah, I suppose I could even say that it would make a difference because I'm not sure it does make a difference. I'm really not sure. Gun control, critical core issues-I'm not sure it makes a difference. And if it doesn't make a difference, if I really can't understand in my mind why there would be a real difference, I'm not even sure. You know, the argument-I know. Are the Supreme Court appointments? I'm not sure there's a difference there. Both of these candidates are liable to appoint very a middle of the road Supreme Court justices. I do believe there's going to be a Republican Congress. I do believe. So I'm, you know, I'm kind of lost for the first time in my entire political adult life. I'm lost, and I'm just sort of sitting out there, twisting slowly in the breeze right now. First time ever. First time caller line. You're on the air. Hello.
+Well, this may be the time for me. Thank you, dear. You know, I'm going to say that for the first time in my life. You know, I thought I was going to vote for Bob Dole, but I don't think I'm going to. I like Harry Browne a lot, but there are a couple of critical areas of disagreement I have with Harry. I may not vote. I voted for Ross Perot in the last presidential election. I still kind of wish he he made it to office. He would have really, really shook him up, and they'd have shaken him up. He wouldn't have lasted long, but he'd have gone in there and raised hell, you know. So, I'm actually to the point for the first time, actually the first time in my adult life, when I'm not sure that my vote. I'm not going to say my vote wouldn't make a difference, but I'm not sure that I would cast it with any clear understanding of what I was doing. Or yeah, I suppose I could even say that it would make a difference because I'm not sure it does make a difference. I'm really not sure. Gun control, critical core issues-I'm not sure it makes a difference. And if it doesn't make a difference, if I really can't understand in my mind why there would be a real difference, I'm not even sure. You know, the argument-I know. Are the Supreme Court appointments? I'm not sure there's a difference there. Both of these candidates are liable to appoint very a middle of the road Supreme Court justices. I do believe there's going to be a Republican Congress. I do believe. So I'm, you know, I'm kind of lost for the first time in my entire political adult life. I'm lost, and I'm just sort of sitting out there, twisting slowly in the breeze right now. First time ever. First-time caller line. You're on the air. Hello.
 
 [01:48:01] Caller 21 (Mary):  
 Hi, Art.
@@ -1721,7 +1721,7 @@ All right, have a good one.
 Take care, dear Art. Tuesday night, I took my astronomy class outside to look through the telescope. While we were out there, among the people who stopped by to see what we were doing, was a member of the campus police force, who told me that they had just come from the other side of the campus, where they had been called to investigate some people fighting with swords. So maybe we really do need sword control, Ron in Birmingham, Alabama. We were talking about swords earlier. On guard, you know, going into a Seven Eleven with a sword. You're a—candy or your life, swab. West of the Rockies, you're on the air.
 
 [01:56:11] Art Bell:  
-Oh, never mind. Okay, first time caller line, you're on the air.
+Oh, never mind. Okay, first-time caller line, you're on the air.
 
 [01:56:16] Caller 23:  
 Hi. Hi, Art. Hello. How you doing?
@@ -3124,7 +3124,7 @@ Well, then there's hope.
 Yeah.
 
 [03:06:39] Art Bell:  
-Thank you. Thank you very much for the call. There's hope. If the young people, or at least some of them, do, then there is hope. But I'm afraid that we are a receptive audience for the hollow promises of those who would give us what we are seen to want. First time caller line, you're on the air. Hello.
+Thank you. Thank you very much for the call. There's hope. If the young people, or at least some of them, do, then there is hope. But I'm afraid that we are a receptive audience for the hollow promises of those who would give us what we are seen to want. First-time caller line, you're on the air. Hello.
 
 [03:07:03] Caller 45:  
 Hey, Art.
@@ -3286,7 +3286,7 @@ Well, I don't know about that. He was a proponent of tax cuts, more money in the
 Yeah. Well, thanks for the call.
 
 [03:12:57] Art Bell:  
-Thanks for the call. Thank you for the call. I think you called me. First time caller line. You're on the air. Hello. Hello. Hi.
+Thanks for the call. Thank you for the call. I think you called me. First-time caller line. You're on the air. Hello. Hello. Hi.
 
 [03:13:06] Caller 48:  
 This Art Bell.

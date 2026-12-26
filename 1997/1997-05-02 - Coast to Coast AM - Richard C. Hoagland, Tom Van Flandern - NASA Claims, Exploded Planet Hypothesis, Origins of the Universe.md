@@ -392,7 +392,7 @@ That's right.
 All right, gentlemen, stand by. We'll be right back. Top of the hour. This is the CBC Radio Network.
 
 [00:38:01] Ross Mitchell (recording):  
-First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again.
+First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again.
 
 [00:38:11] Art Bell:  
 Last night it was Don Savage and Ray Villard from NASA. This night it is Dr. Tom Van Flandern, who is an astronomer, PhD from Yale in 1969, and Richard C. Hoagland. Back in a moment. All right, now back to Richard C. Hoagland and Dr. Tom Van Flandern. Doctor, I have a question for you. It comes from, I believe it's Joan. Art, please ask the good doctor if light is redshifted when passing near great masses like galaxies. If this is true, could the tremendous redshifts that have been reported to be at least partly due to the mass redshifting the light light, rather than the speed of the object emitting the light, or the expansion rate of the universe, and if true, would not the Hubble constant be much lower than reported?
@@ -819,7 +819,7 @@ It and it it can be overridden. And what's interesting is apparently the night i
 All right, hold it right there. I was going to ask about that. If it was delayed, in other words, why did we ever get to see?
 
 [01:15:00] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:15:30] Art Bell:  
 Well, here we are. My guests are Richard C. Hoagland and Dr. Tom Van Flandern, who is an astronomer, and we will get back to them. We're about to dive into Europa and Cydonia on Mars. So. all of that coming up. It has begun.
@@ -1392,7 +1392,7 @@ Well, yes, and I can spend a whole program discussing what kind of life I really
 All right, hold it there, Richard. We're at a break point. We'll be right back. This is CBC.
 
 [01:53:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:54:36] Art Bell:  
 Straight ahead, Cydonia seven four six two seven. All right, back now to my guest, Dr. Tom Van Flandern, he is an astronomer, PhD. His PhD from Yale in 1969 in celestial mechanics, and he specializes in origins of things like comets and meteors and man. And of course, Richard C. Hoagland from Manhattan, and they're both back. And what I would like to talk about now is, I guess, what got you started, Richard? Isn't isn't doesn't this really trace the beginnings of what you've done, the face on Mars, the artifacts in the Cydonia region? Is that fair to say?
@@ -1953,7 +1953,7 @@ All right. And when Richard C. Hoagland comes back, we're going to open up the l
 I'm Art Bell, live on AM 1500 KSTP.
 
 [02:33:12] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:33:37] Art Bell:  
 Once again, here I am. Top of the morning, everybody. Great to be here. In a moment, Richard C. Hoagland is back for this hour, and what I'm going to try to convince him to do is to take as many calls as possible. Fast questions, fast answers. It should be a lot of fun. We've had a very productive evening, I should say. The B B one three P U R E. All right, I think this summarizes things very well as we go back to Richard.
@@ -2054,7 +2054,7 @@ I've got you.
 In other words, Hubble could have in multiple wavelengths, and that's not including the new infrared camera they went up and just put on in February, which would allow us to penetrate the coma, sure, the scattering of light that the previous facts are on Halley was was intrigued with, and to get down to the nitty gritty. In other words, the bottom line is that Hubble was the one instrument that could have resolved several crucial scientific questions, and it was not apparently to our knowledge.
 
 [02:37:44] Art Bell:  
-All right. Well, look, I have no argument for you there, and I think that would be a good subject for debate. On the first time caller line, you're on the air with Richard C. Hoagland. Hi.
+All right. Well, look, I have no argument for you there, and I think that would be a good subject for debate. On the first-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:37:54] Caller 2 (Doc):  
 Okay. This is me. Then.
@@ -2370,7 +2370,7 @@ It's a line of detectors, and the cross motion, the other axis of the image, is 
 All right, and that's why you can get 25 mile long pictures.
 
 [02:55:56] Art Bell:  
-All right. First time caller line, you're on the air with Richard C. Hoagland. Hi.
+All right. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:56:02] Caller 7 (Joe):  
 Hello.
@@ -2512,7 +2512,7 @@ I think. Yeah, here it is. May 8th. May eighth is correct, sir. Do you have a qu
 No, I have a comment for you, though, Art.
 
 [03:05:31] Art Bell:  
-Well, make that when we've got open lines, if you would, because we've got a guest right now. First time caller line, you're on the air with Richard C. Hoagland. Hi.
+Well, make that when we've got open lines, if you would, because we've got a guest right now. First-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [03:05:39] Caller 12:  
 Hello.

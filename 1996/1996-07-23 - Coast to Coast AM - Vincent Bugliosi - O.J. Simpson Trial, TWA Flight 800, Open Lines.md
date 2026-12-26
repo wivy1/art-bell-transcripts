@@ -798,7 +798,7 @@ Are you referring to something specific here? Or just just Democrats in general?
 Just in general, because what they're saying is that we don't want to hurt the children. Every every political argument, it's about the children. And on Clinton's air on on the on the 800 airplane, you're going to start seeing seeing the president's plane using. They're going to be dropping flares on takeoff from now on.
 
 [01:34:23] Art Bell:  
-Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a '94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a '94 Lexus? No kitty cat, big or little, that I know about. I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our McGungus affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, 1-800-825-5033. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First time caller line, you're on the air. Hi, how
+Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a '94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a '94 Lexus? No kitty cat, big or little, that I know about. I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our McGungus affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, 1-800-825-5033. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First-time caller line, you're on the air. Hi, how
 
 [01:37:08] Caller 6:  
 You doing,
@@ -1279,7 +1279,7 @@ Explanation for what otherwise seems illogical, but what if? It is the chupa. We
 Okay, have a good night.
 
 [01:56:32] Art Bell:  
-Yeah, take care, Florida again. God, it's not one thing; it's another. First time caller line, you're on the air. Hello.
+Yeah, take care, Florida again. God, it's not one thing; it's another. First-time caller line, you're on the air. Hello.
 
 [01:56:45] Caller 15:  
 Hi. How you doing?
@@ -2001,7 +2001,7 @@ Oh well, under those circumstances, good for us. I appreciate your call, but the
 Simpler times in America. Today? Missiles. Bombs. Airplanes coming down. Creatures, E. coli, big debt. I call it the Quickening.
 
 [02:29:02] Ross Mitchell:  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:29:27] Art Bell:  
 West of the Rockies, you're on the air. Hello. Hello there? Going once. Going twice. Gone. East of the Rockies, you're on the air.
@@ -2196,7 +2196,7 @@ Well, I thanks for the call.
 Have a good trip.
 
 [02:38:44] Art Bell:  
-Yeah, thank you. Right, and stay away from the veal, huh? First time caller line, you're on the air. Hi.
+Yeah, thank you. Right, and stay away from the veal, huh? First-time caller line, you're on the air. Hi.
 
 [02:38:52] Caller 27:  
 Hi, let me turn off my radio.
@@ -2663,7 +2663,7 @@ I didn't say I believed in buying weapons. I said I believed in a good defense.
 And people that buy weapons and put all their stake in building weapons, if there's no war, they will make war.
 
 [02:58:50] Art Bell:  
-Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. But don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First time caller line, you're on the air.
+Goodbye. You know I'm just not going to put up with that. If you want to call me and have an intelligent conversation with me, which he could have had, with regard to the difference in philosophy between defense dollars as a priorities, fine, we'll do that. But don't you dare call up and tell me that my being in favor of a good defense translates to I want to have a war and I want to spend all my money on weapons because you're full of crap. First-time caller line, you're on the air.
 
 [02:59:32] Caller 31:  
 Hello.
@@ -2762,7 +2762,7 @@ All right. Try to soundtrack here.
 Okay, I sure will. My first thought on that-I heard about it later. usually get it, but I just moved, you know. And I heard about it, and believe it or not, the missile. I honestly thought of Independence Day.
 
 [03:04:38] Art Bell:  
-All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. But I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first time caller line. You're on the air.
+All right, well, that's where we'll hold it. Wasn't Independence Day, Steve. Turn the air conditioner down some more. There are, you know, I'm as I get older, I'm fairly even tempered. I try to be most of the time. But the one thing that can really get to me is people telling me what I'm saying. I refuse to put up with that. I refuse to put up with that. I will speak for myself. You callers, you speak for yourselves, and we can have fights. We can have discussions. We can do whatever you want. But I will not allow people to put words that I did not say into my mouth. Period. That's all there is to it. And I will not allow that woman or any other to translate for me my meaning when I say that the strong survive and the weak inevitably are trampled upon. I will not allow her to twist that into a meaning. I am. I want a war. I'm a war monger. I want to build weapons and go kill people. I will not allow it to be translated to that. If you want to have a discussion about a fine, if you want to try to put words in my mouth, you're going to have yourself a real tangle, you know, and you're not going to be on the air very long Because I got control of the buttons, so there you are, first-time caller line. You're on the air.
 
 [03:06:04] Caller 33 (Steve):  
 All right, this is Steve from Selma, California.
@@ -2903,7 +2903,7 @@ Well, see, so there. If you've been living there all your life, all
 My life, and I didn't know nothing about it.
 
 [03:17:43] Art Bell:  
-So then, poor art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first time caller line, you're on the air.
+So then, poor art here in Nevada can't help you. All right, appreciate it. Thanks for the call, Pulaski, Tennessee. Now I don't know if that's where the Klan began. I don't know. I don't know. I just think those guys have too much time on their hands. It's my opinion. The client, first-time caller line, you're on the air.
 
 [03:18:05] Caller 37 (Katie):  
 Oh wow! Oh wow!

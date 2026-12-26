@@ -986,7 +986,7 @@ You wouldn't?
 No, because I don't believe that people elect presidents to be their how should I put it their Sunday school teacher. I don't think that that is the purpose of the president. The president can do far more for family values in this country by repealing the income tax, by getting the federal government out of education, by getting the federal government out of welfare and doing things that are really positive instead of just going around blowing smoke at people.
 
 [01:51:51] Art Bell:  
-All right. At least you seem very, very true to your values. First time caller line, you're on the air with Harry Browne. Hello.
+All right. At least you seem very, very true to your values. First-time caller line, you're on the air with Harry Browne. Hello.
 
 [01:51:59] Caller 8 (Rock):  
 Hello. This is Rock from San Diego.
@@ -1199,7 +1199,7 @@ Hi, George. You finally answer the phone before it ran out of time. Let me get t
 Turned off. Yes, get that turned
 
 [02:14:49] Caller 12:  
-Off. Oh man, long time. I've tried the first time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
+Off. Oh man, long time. I've tried the first-time caller line one night and I don't know what happened, but it's been at least a year I've been trying to get you, and now I finally did.
 
 [02:14:59] Art Bell:  
 You did. Where are you?
@@ -1612,7 +1612,7 @@ I guess it would, Leonard. Yeah.
 I was intrigued with your libertarian. I've never been interested in it much because they seem to be interested in legalizing drugs, and I couldn't swallow that. But he sure hit the nail on everything else, right on the button, especially about the Federal Reserve and about the money. And
 
 [02:41:32] Art Bell:  
-He didn't say a word about the Fed, Leonard. He did hit the nail on the head, and he was the real thing. There's no question about it. Harry Browne was the real thing. If you, if you're interested in libertarianism, if you're interested in freedom, pure freedom, that's what libertarians believe in. I can't say that's what I believe in. I believe in some semblance of order. For example, believe it or not, I believe in the Federal Communications Commission. I believe that without it, there would be anarchy on the airwaves. I believe in the FDA. Certainly, there need to be reforms, but I don't want every Tom, Dick, and Harry with some drug that nobody's looked at poisoning people. No. I believe in stop signs. All right, they stop people from getting into horrible collisions. It's why we have traffic laws. In other words, I am not a libertarian. But I wanted you to be able to hear the real thing. And with Harry Browne, you heard the real thing. That was pure libertarianism. And if you've ever wondered what it is about, there it is. First time caller line, you're on the air. Hello.
+He didn't say a word about the Fed, Leonard. He did hit the nail on the head, and he was the real thing. There's no question about it. Harry Browne was the real thing. If you, if you're interested in libertarianism, if you're interested in freedom, pure freedom, that's what libertarians believe in. I can't say that's what I believe in. I believe in some semblance of order. For example, believe it or not, I believe in the Federal Communications Commission. I believe that without it, there would be anarchy on the airwaves. I believe in the FDA. Certainly, there need to be reforms, but I don't want every Tom, Dick, and Harry with some drug that nobody's looked at poisoning people. No. I believe in stop signs. All right, they stop people from getting into horrible collisions. It's why we have traffic laws. In other words, I am not a libertarian. But I wanted you to be able to hear the real thing. And with Harry Browne, you heard the real thing. That was pure libertarianism. And if you've ever wondered what it is about, there it is. First-time caller line, you're on the air. Hello.
 
 [02:42:57] Caller 18 (Steve):  
 Hi, Art.
@@ -2164,7 +2164,7 @@ Okay.
 Take care. That is a voice that has not called in many years. We'll be right back.
 
 [03:03:55] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [03:03:57] Caller 25:  
 Good morning, Art. KEX, Portland. What a pleasure to get through.

@@ -264,7 +264,7 @@ Well, in the mathematical sense, when I say means, I mean identifying.
 I get. I've got to ask you to stand by, Stan. We'll be right back. This is CBC.
 
 [00:38:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:39:43] Art Bell:  
 Well, okay, here again I am. My guest is Stan Tenen. We're talking about the Bible Code. Now he agrees with Michael Drosnin that there is a Bible Code. I don't think that I fully understand it, and that probably means a lot of you don't either. So we're going to try it again here from the beginning. It's a difficult concept to grasp visually, and so I think it's even more difficult to grasp when you're trying to form word pictures of what all this means. We'll try it again in a moment. Here once again is Stan Tenen. Stan, this is very rough stuff. Let's
@@ -690,7 +690,7 @@ All right. Are you ready for some calls?
 Absolutely.
 
 [01:27:31] Art Bell:  
-All right, let's do it. First time caller line, you're on the air with Stan Tenen. Hi.
+All right, let's do it. First-time caller line, you're on the air with Stan Tenen. Hi.
 
 [01:27:36] Caller 1 (Alan):  
 Yes. Hi. Thank you. This is Alan in Eugene, Oregon. Yes. Oh, on KPNW. Art, thanks again. I listened for a long time, and it's the first time I've been able to get through. Someday I hope to get to bed before two in the morning. But this is this kind of got me excited because, quickly, over the last 30, 35 years or that long ago, growing up with my father, he was kind of a blue collar mystic, and I got exposed to the works of Manly Hall and Edgar Cayce. So this idea of coding in the Bible and other sacred texts has been around for me for a long time, but I've been lazy about it. I didn't want to really study it myself, but I knew there was something there and was hoping to learn more about it. So I want to thank Mr. Tenen.
@@ -926,7 +926,7 @@ It has been replicated by a senior codebreaker at the U.S. Department of Defense
 There is some minor argument about the methodology in terms of some of the codes that have lower statistical probability of being true. But the most robust codes and the simplest cases, which predominate, there is no question.
 
 [01:49:15] Art Bell:  
-All right, back to the lines. First time caller line. You're on the air with Stan Tenen. Hi. Hi. Yes, ma'am. Go ahead.
+All right, back to the lines. First-time caller line. You're on the air with Stan Tenen. Hi. Hi. Yes, ma'am. Go ahead.
 
 [01:49:23] Caller 4 (Christie):  
 This is Christie in Bellingham.

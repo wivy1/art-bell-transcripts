@@ -182,7 +182,7 @@ Well, let me make one correction. The STS forty video was also with a camera in 
 All right, hold that description. We're at the bottom of the hour. I knew this was going to be quick, and we'll come back and get into whatever trouble you deem we should get into. We're going to try and talk about Egypt. I know that one will get us in trouble. Richard C. Hoagland is my guest tonight, and there's a lot coming up. I'm Art Bell, and from the High Desert, this is the American Independent CBC Radio Network.
 
 [00:19:55] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:38] Art Bell:  
 Richard C. Hoagland is here. Troubles on the way. We're going to talk a little more about. We're going to drag a couple of little things about STS eighty out of Richard because I saw some things that blew my mind. I mean, absolute mind blowers, and we've got to at least tease a little bit. Say something about it. I can't stand. I hate secrets. And lately I've had to keep so many. It's driving me absolutely crazy. Back to Richard C. Hoagland, Richard. Before we leave STS-80, can't we tell them a little bit about it? I mean, just a little bit. I mean, the video was so amazing, Richard. I just can't contain myself. The one shot, for example, from the ground, what do you say?
@@ -1521,7 +1521,7 @@ That's called radio.
 Called radio. That's called radio. Well, it was worth it. It was worth the wait to get here. This is an incredible prediction. All right, stay where you are. When we come back, we'll talk about this. I'm Art Bell, and you're listening to CBC.
 
 [01:59:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:44] Art Bell:  
 What an absolutely incredible resolution to a very frustrating buildup. I know it had to be done that way, and I have some significant questions for Richard. He is making a very profound short-term prediction, and that is that Mars Pathfinder will, within the next two or three days, be lost. Everybody will go crazy, and then suddenly it will be found again. But instead of landing on Mars on December fourth, if everything Richard has been talking about is correct, Pathfinder instead will land on July 20th, and it will not land where it was going to land. It will land instead at Cydonia. That's where we'll pick it up in a moment.
@@ -1874,7 +1874,7 @@ So you're suggesting whatever it is, it would be a diversion.
 Absolutely.
 
 [02:26:03] Art Bell:  
-All right. Excellent. All right. Really, let's go to the lines. First time caller, line. You're on the air with Richard C. Hoagland. Hello.
+All right. Excellent. All right. Really, let's go to the lines. First-time caller, line. You're on the air with Richard C. Hoagland. Hello.
 
 [02:26:09] Caller 7 (Susan):  
 Yes.

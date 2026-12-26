@@ -671,7 +671,7 @@ What I do want to do is open one line for those of you in Roswell, either invest
 All right, we're going to go to open lines now, and anything you want to talk about is certainly fair game. There's enough going on. Heaven knows, there is enough going on. To the phones we go. East of the Rockies, you're on the air. Hi.
 
 [01:32:16] Caller 1 (Ed):  
-Good morning, Art. First time caller.
+Good morning, Art. First-time caller.
 
 [01:32:17] Art Bell:  
 Yes, sir. Where are you?
@@ -1648,7 +1648,7 @@ Oh thank you
 That you know this sounds to be kind of on the same all the same avenue as
 
 [02:29:47] Art Bell:  
-Well only if you classify the avenue is weird. In other words, I don't see the connection to bismuth magnesium layered materials in micron levels, but Layered micron levels, I might add, but what you described is really interesting. I wonder what that is. It does not sound natural to Earth, and I wonder if they've done any testing with regard to isotope ratios. First time caller line, you're on the air. Hi. Hello. Going once, going twice, go on. Wild card line, you're on the air. Good morning.
+Well only if you classify the avenue is weird. In other words, I don't see the connection to bismuth magnesium layered materials in micron levels, but Layered micron levels, I might add, but what you described is really interesting. I wonder what that is. It does not sound natural to Earth, and I wonder if they've done any testing with regard to isotope ratios. First-time caller line, you're on the air. Hi. Hello. Going once, going twice, go on. Wild card line, you're on the air. Good morning.
 
 [02:30:27] Caller 19 (Mark):  
 Yes, Art.

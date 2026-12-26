@@ -1949,7 +1949,7 @@ Right, right. So the information is not of great use when you can't
 Because we don't know when the people who are naturally talented and gifted are on and when they're off because they themselves don't have that. And that's what we teach our students: know when you're on and when you're off.
 
 [02:47:23] Art Bell:  
-I've got you. First time caller line. You're on the air.
+I've got you. First-time caller line. You're on the air.
 
 [02:47:25] Caller 9 (Matt):  
 Hi. Yeah. Good good morning.
@@ -2021,7 +2021,7 @@ Okay. In hours, how would that be? I mean, are you talking a certain amount of h
 Yes, yes, I am. About an hour a day for three months.
 
 [02:50:06] Art Bell:  
-Okay. All right. Excellent. Thank you very much. Thank you very much for the call. First time caller line, you're on the air with Major Ed Dames.
+Okay. All right. Excellent. Thank you very much. Thank you very much for the call. First-time caller line, you're on the air with Major Ed Dames.
 
 [02:50:12] Caller 11 (Mike):  
 Hi. Hi. How's it going? This is the first time I've ever gotten to go through. My name is Mike. I'm calling from Tennessee.

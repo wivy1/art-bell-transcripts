@@ -785,7 +785,7 @@ No.
 No. Okay, maybe I'm misunderstanding it then.
 
 [01:35:53] Art Bell:  
-All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First time caller line, you're on the air.
+All right. Thanks very much for the call. Maybe you're just not expressing it properly. I don't know, but I'm unable to understand what you mean. There are all kinds of numbers that are used to measure things like time or dates or times that we revolve around the sun. But I don't see it all connected with some unexplainable circles that touch each other, which is what you were trying to talk about. It is just a fog to me. I'm sorry. First-time caller line, you're on the air.
 
 [01:36:24] Art Bell:  
 Hi. Hello.
@@ -1257,7 +1257,7 @@ And
 He was communicating. And really, there. Thank you very much. There was nobody else up there that did that, or at least to the degree, even near the degree, Keyes did. I thought it was a runaway myself. God, Keys was good, really good. And he's not a player in this election. At least I don't think he is, unless New Hampshire folks reacted the way I did. And there's a miracle in the New Hampshire primary. I bet he goes up. I'll bet she goes up. What I think Keyes is is a player in the next election. Maybe not this one. Maybe Keyes is a vice presidential player. There are many possibilities, but I'll tell you, his showing last night is not going to go unnoticed and unremembered, most of what Doctor Keyes does is remembered well, and believe me, last night is no exception.
 
 [02:06:02] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:06:05] Caller 13 (Mark):  
 Yeah, hi. This is Mark in California.
@@ -1769,7 +1769,7 @@ He talks.
 He's very good at it.
 
 [02:31:06] Art Bell:  
-Well, he is good at it, sir. I have no idea whether he is as you are a a Leo. I don't even know what he is. First time caller line, you're on the air.
+Well, he is good at it, sir. I have no idea whether he is as you are a a Leo. I don't even know what he is. First-time caller line, you're on the air.
 
 [02:31:19] Caller 21:  
 Hey, it's me, Art.
@@ -2186,7 +2186,7 @@ Yes, and and the moral fiber of a people is at stake. I mean, is a factor here.
 Absolutely, sir. Our whole, thank you very much. Our whole way of life, our whole, the whole idea that is America is at stake. Everything. It's all on the line ultimately. And if we continue the way we are now, we're going to turn ourselves into another Yugoslavia or worse.
 
 [02:51:07] Art Bell:  
-Back to the lines we go, and the first time caller line, you're on the air.
+Back to the lines we go, and the first-time caller line, you're on the air.
 
 [02:51:12] Caller 26 (Nomad):  
 Yeah, how you doing, Art?

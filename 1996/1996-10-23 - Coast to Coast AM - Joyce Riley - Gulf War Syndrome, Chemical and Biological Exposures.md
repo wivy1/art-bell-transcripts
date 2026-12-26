@@ -653,7 +653,7 @@ Could there have been strategic reasons why we didn't tell them take cover, folk
 I would only have to guess that there is, because for no other reason can I imagine why we would put our troops in harm's way in the fashion that they were. I have no answer to that particular situation. I think it is abominable. I think there is no excuse for it, and I think that it would have to be only of a negative nature that one would do that. So I'm sorry, Art. I have no idea why they would do it.
 
 [01:05:43] Art Bell:  
-All right, first time caller line. You're on the air with Joyce Riley. Where are you, please?
+All right, first-time caller line. You're on the air with Joyce Riley. Where are you, please?
 
 [01:05:47] Caller 2:  
 La Grande, Oregon.
@@ -821,7 +821,7 @@ Back now to Houston, Texas, and Joyce Riley. Joyce, you there?
 Yes, I am.
 
 [01:19:10] Art Bell:  
-All right, I want to move through some calls here, if we can. On the first time caller line, you're on the air with Joyce Riley. Good morning.
+All right, I want to move through some calls here, if we can. On the first-time caller line, you're on the air with Joyce Riley. Good morning.
 
 [01:19:17] Caller 3 (Bob):  
 Hi, Joyce. My name is Bob, and I'm in Southern Oregon, and I'm a Gulf War vet. And since I've been back, my wife's been having some really weird symptoms. She's been having incapacitating headaches with numbness of the hands, and her feet and ankle joints have been really sore to the point where she could barely walk. And I was wondering if I could be asymptomatic and a carrier.
@@ -1097,7 +1097,7 @@ Well, that's for sure. All right, hold on, Joyce. We'll be right back to you. My
 Yes, I
 
 [01:37:23] Art Bell:  
-Am. I know it's getting late. We're in the stretch run. Here we go again. First time caller line. You're on the air with Joyce Riley. Hello.
+Am. I know it's getting late. We're in the stretch run. Here we go again. First-time caller line. You're on the air with Joyce Riley. Hello.
 
 [01:37:31] Caller 8 (Peter):  
 Hi, my name is Peter. I live in East Alabama. I'm a Gulf War vet, and I spent about a month in Kuwait during and immediately after the war.
@@ -1250,7 +1250,7 @@ Well, I guess they carry things as UPS and others. I mean, they don't even know 
 Hi, Art. This is Pat from Southern Oregon. And this is kind of a little bit off the subject in way, but kind of in the same way, same line of what you've been talking about about the government's capable of. I was drafted in 1968, and I became really aware when I was in infantry training in AIT that the people around me were very low on the intelligence scale, and so I kind of checked into it. I found out that these people all had the same prefix, the first two numbers of the prefix, of the U.S. number, and it meant that no way, shape, or form could these guys ever join the service or begin it. And they drafted these guys by hundreds of thousands, trained them like the most cowboys, gave them a rifle, sent them over there to get the heads blown off. And they had a code number on it and a code name. The code name was Operation Clean Sweep, but I can't remember what the code number was. But I've had this confirmed twice by two people that were in intelligence in the service, and they talked to me and they told me that that was really what that really went on. One one guy was in the Air Force, one guy was in the
 
 [01:44:48] Art Bell:  
-Army. You're right. You're kind of off off the track a little bit here. That's interesting information, but a little bit off the track. First time caller line. You're on the air with Joyce Riley. Hello.
+Army. You're right. You're kind of off off the track a little bit here. That's interesting information, but a little bit off the track. First-time caller line. You're on the air with Joyce Riley. Hello.
 
 [01:44:57] Caller 12 (Lori):  
 Hi, I'm Lori calling from Spring, Texas.

@@ -113,7 +113,7 @@ Oh, I just think we got to do something about it before it gets too late.
 All right, sir. Thank you very much. There is a vote for going ahead and doing something. Mine would not be for that. My vote would be - my vote would be to wait. My vote was to wait at Waco, and we didn't. Here, there is more, not less, of a reason to wait. In Waco, there had been federal agents killed and Davidians killed. There were dead bodies. It was different. This is not Waco. There is no reason at this point to use deadly force. Now, if somebody in the compound slash farmhouse, whatever, if they're calling it a compound, it's, I suppose, in the sense that it's barricaded now and they've got stockpiles. It's compound in that sense. But if they were to begin shooting, then it would, you know, quickly become something else. Right now, there's no reason to turn a non presently anyway a non deadly situation into a deadly one. So I hope they don't.
 
 [00:11:24] Art Bell:  
-"Dear Art, I have several points to discuss. The police in Riverside, obviously, in my opinion, police brutality. Police have no business doing this to anyone. However, the illegal aliens put themselves in a bad situation by breaking the law. Latin Americans are trying to make this a race anti-immigrant issue. That's what I say. This is the equivalent of vultures picking over a dead corpse. These groups don't care about these individuals. They're only looking for an excuse to raise their lame banners and fly them." Well, I absolutely agree with you, and they can try to turn it into anything they want to, but it was a serious breach of the law, probably involving several felonies. It's not a race issue; it's a law issue. First time caller line, you're on the air. Hi.
+"Dear Art, I have several points to discuss. The police in Riverside, obviously, in my opinion, police brutality. Police have no business doing this to anyone. However, the illegal aliens put themselves in a bad situation by breaking the law. Latin Americans are trying to make this a race anti-immigrant issue. That's what I say. This is the equivalent of vultures picking over a dead corpse. These groups don't care about these individuals. They're only looking for an excuse to raise their lame banners and fly them." Well, I absolutely agree with you, and they can try to turn it into anything they want to, but it was a serious breach of the law, probably involving several felonies. It's not a race issue; it's a law issue. First-time caller line, you're on the air. Hi.
 
 [00:12:17] Caller 3:  
 Well, hi, Art. Hi. I'm calling from Elko.
@@ -193,7 +193,7 @@ Okay. Thank you. Bye bye.
 [00:14:12] Art Bell:  
 Take care. It is a good deal. It really, really is a good deal. "Art, up here in Montana, we love the bad publicity." This is from Bozeman. We need all the help we can get to stop A River Runs Through It yuppie crowd from migrating here. Landon, in Bozeman. Well, other is that I love that movie. Remember that movie, A River Runs Through It? Made me want to go to Montana, and I guess it made a lot of other people want to go to Montana too. Stuck in all the big cities, looking at all that big old Big Sky country, beautiful, beautiful country, and so I guess a number of people, based on that movie, went to Montana. This fellow likes a bad publicity. This is just about more publicity than Montana's had since it joined the Union. Near as I can calculate.
 
-The Unabomber. They think they may have the Unabomber. I, for one, am rather glad. I hope they do. I was always a little concerned, being on the cutting edge as we are of technology. It concerned me a little bit. Vidian teleconferencing, telecommunications, computers. We're right smack into the middle of all of it. It is an incredible tool. Now, technology, despite what the man said yesterday, I had a caller yesterday. Later in the show, you may not have heard it, and he said, as far as he's concerned, all technology, all technology, is from the devil. And it was only later that that we had some calls and people reminded me that for him to say that he had to have a telephone and a radio, and was using satellite technology and all kinds of things to even say that on the radio, it is definitely a two-edged sword. I read the Unabomber's manifesto, and he had some good points. He punctuated them in a perfectly awful way, of course, but he had some good points, and I have been thoughtful on the subject of technology while embracing it, because it allows me to share things with all of you. You know the web pages and the internet and all the rest of it. It's an incredible resource, and there was a day when somebody on the radio like myself could only hope to build the best word pictures that he could for all of you, with regard to whatever subject we talk about. Now I have the ability to, through a digital photo processing, to send you pictures and to show you and let you digest and think for yourself and see what we're talking about, and so it's a great tool, but it's also of some concern. First time caller line, you're on the air. Hello.
+The Unabomber. They think they may have the Unabomber. I, for one, am rather glad. I hope they do. I was always a little concerned, being on the cutting edge as we are of technology. It concerned me a little bit. Vidian teleconferencing, telecommunications, computers. We're right smack into the middle of all of it. It is an incredible tool. Now, technology, despite what the man said yesterday, I had a caller yesterday. Later in the show, you may not have heard it, and he said, as far as he's concerned, all technology, all technology, is from the devil. And it was only later that that we had some calls and people reminded me that for him to say that he had to have a telephone and a radio, and was using satellite technology and all kinds of things to even say that on the radio, it is definitely a two-edged sword. I read the Unabomber's manifesto, and he had some good points. He punctuated them in a perfectly awful way, of course, but he had some good points, and I have been thoughtful on the subject of technology while embracing it, because it allows me to share things with all of you. You know the web pages and the internet and all the rest of it. It's an incredible resource, and there was a day when somebody on the radio like myself could only hope to build the best word pictures that he could for all of you, with regard to whatever subject we talk about. Now I have the ability to, through a digital photo processing, to send you pictures and to show you and let you digest and think for yourself and see what we're talking about, and so it's a great tool, but it's also of some concern. First-time caller line, you're on the air. Hello.
 
 [00:17:21] Caller 4:  
 Yes. Good evening, Art.
@@ -202,7 +202,7 @@ Yes. Good evening, Art.
 Good evening to you, sir.
 
 [00:17:23] Caller 4:  
-I'm not only a first time caller, but a first time listener. I wanted to make a couple comments. You mentioned the Prime Directive, Star Trek, a little while ago.
+I'm not only a first-time caller, but a first time listener. I wanted to make a couple comments. You mentioned the Prime Directive, Star Trek, a little while ago.
 
 [00:17:34] Art Bell:  
 The Prime Directive, yes.
@@ -283,7 +283,7 @@ I got that.
 But
 
 [00:22:04] Art Bell:  
-Bye. First time caller line, you're on the air. Good morning. I think we missed them. A wild card line, you're on the air. Hello.
+Bye. First-time caller line, you're on the air. Good morning. I think we missed them. A wild card line, you're on the air. Hello.
 
 [00:22:13] Caller 6 (Charlie Liberal):  
 Charlie, liberal in California. First of all, the guy who made the point that someone breaking the laws the way these individuals did would be punished a lot worse than in Mexico. Well, he's absolutely right in that point. There's no question about that.
@@ -1005,7 +1005,7 @@ And coconuts, huh? All right, my friend. Well, listen, you feel free to call any
 Okay, well, you're getting in pretty good down here in Belize, and it's nice to hear you on a telephone receiver. I don't have to keep wiggling you around to keep picking you up. Keep good at work.
 
 [01:20:36] Art Bell:  
-Thank you very much, and and good day to you. Take care. That's a Belize, and you can go consult your local map and find out where that is. Well, there you go. All right, looks like we're cooking here. If you're in a foreign country, Belize or the Philippines or wherever you are, all you do is dial your AT&T USA direct access number, then 800-893-0903. That's your AT&T USA direct access number. Then 800-893-0903. We have the first true toll-free international line ever installed in America. First time caller line, you're on the air. Hi.
+Thank you very much, and and good day to you. Take care. That's a Belize, and you can go consult your local map and find out where that is. Well, there you go. All right, looks like we're cooking here. If you're in a foreign country, Belize or the Philippines or wherever you are, all you do is dial your AT&T USA direct access number, then 800-893-0903. That's your AT&T USA direct access number. Then 800-893-0903. We have the first true toll-free international line ever installed in America. First-time caller line, you're on the air. Hi.
 
 [01:21:23] Caller 15 (Bowman):  
 All right, Bowman from KOMO Country delivering my newspaper. How are you?
@@ -1134,7 +1134,7 @@ All right. All right.
 Thank you.
 
 [01:32:31] Art Bell:  
-Thank you, and your band. Write a song about me. The name Bell ought to lend itself to all kinds of poetic license if you're with lyrics. But then again, you see, I don't play a lot of songs. Some songs with lyrics, occasionally. If I'm really stuck on it, but usually it's instrumentals. First time caller line, you're on the air. Hello.
+Thank you, and your band. Write a song about me. The name Bell ought to lend itself to all kinds of poetic license if you're with lyrics. But then again, you see, I don't play a lot of songs. Some songs with lyrics, occasionally. If I'm really stuck on it, but usually it's instrumentals. First-time caller line, you're on the air. Hello.
 
 [01:32:53] Caller 18 (Charles):  
 Yes, Art.
@@ -1889,7 +1889,7 @@ Yes. Well, maybe he figures what he has to say deserves to be paid for by the ta
 His whining and sniveling, oh, that's the most irritating thing I can think of.
 
 [02:18:36] Art Bell:  
-Except for the fact that you pay for part of it. Well, I mean, every time you hear him sniveling and whining and doing his thing, think about your tax dollars paying for that. I'm going to be sick. All right. Well, thank you very much for the call. Yeah, actually, Charles' calls of late have been worrisome. We've been in agreement. This has to come to an end, or I'm going to begin to worry. However, I do not. I really do not condone. You know, even the sheriff of the police department down there has now come out this morning and said it was obviously excessive violence, and I believe it was excessive force. Actually, first time caller line, you're on the air. Hello.
+Except for the fact that you pay for part of it. Well, I mean, every time you hear him sniveling and whining and doing his thing, think about your tax dollars paying for that. I'm going to be sick. All right. Well, thank you very much for the call. Yeah, actually, Charles' calls of late have been worrisome. We've been in agreement. This has to come to an end, or I'm going to begin to worry. However, I do not. I really do not condone. You know, even the sheriff of the police department down there has now come out this morning and said it was obviously excessive violence, and I believe it was excessive force. Actually, first-time caller line, you're on the air. Hello.
 
 [02:19:32] Caller 25 (James):  
 Hi, this is James from Great Falls. Listening to you on the missile.
@@ -2114,7 +2114,7 @@ Okay.
 All right.
 
 [02:33:32] Art Bell:  
-Take care, Marilyn. Good luck with the volcano. First time caller in the line. You're on the air. Hello.
+Take care, Marilyn. Good luck with the volcano. First-time caller in the line. You're on the air. Hello.
 
 [02:33:39] Caller 27 (Mark):  
 Greet ninety nine.
@@ -2465,7 +2465,7 @@ We don't have the problem with millions coming across as we do on our southern b
 How do you know you can't identify them?
 
 [02:49:55] Art Bell:  
-Yes, you can. Okay. Eh. They say ‘eh’. Oh, he hung up. They say that a lot. You can always tell a Canadian. You make them say a sentence or two, and you've got them nailed. No problem. Canadians are easy. Look, there just simply is not the same problem on the northern border that is on the southern. Not to say there isn't a problem, not, not anywhere near the same gravity. Well, what's happened to my time? First time caller line, you're on the air. Hello. Hello,
+Yes, you can. Okay. Eh. They say ‘eh’. Oh, he hung up. They say that a lot. You can always tell a Canadian. You make them say a sentence or two, and you've got them nailed. No problem. Canadians are easy. Look, there just simply is not the same problem on the northern border that is on the southern. Not to say there isn't a problem, not, not anywhere near the same gravity. Well, what's happened to my time? First-time caller line, you're on the air. Hello. Hello,
 
 [02:50:31] Caller 32:  
 Art.

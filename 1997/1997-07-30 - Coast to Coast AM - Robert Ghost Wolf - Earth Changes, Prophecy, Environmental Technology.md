@@ -217,7 +217,7 @@ Got it.
 All right, stay right there. Robert Ghost Wolf is my guest, and we are just beginning.
 
 [00:27:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell. Once again, here I am.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell. Once again, here I am.
 
 [00:28:33] Art Bell:  
 I get more mail. The BayGen radio, email, snail mail, faxes. People keep sending me things about this radio, as well. They should. One fellow earlier tonight said I've had about every kind of radio you can imagine, and this is at the center of my collection. This is my favorite. Sure it is. The BayGen Freeplay Radio is a remarkable invention. It's a new idea. You've never seen. I guarantee anything like it in your life. It is a full size portable, and it has something inside called the Baylis clockwork generator that has a very, patent on it for very good reasons. CNN showed it in one of their segments. Actually, pulled it out and showed the generator itself. On the side of the radio, there is a crank, and you turn that crank for 30 seconds, and this radio then plays at full room volume for 30 minutes. Yeah, 30 seconds equals 30 minutes. AM, FM, and shortwave. And with the changes that we're going through right now, every single one of you should have some sort of emergency provision set aside. Nothing fantastic. Whatever you can manage, a radio like this. Flashlight, emergency supplies, a medical kit, that kind of thing. These things just make common sense if you're even listening with half an ear. So the BayGen Freeplay Radio ought to be for you. $119.95 gets it to your door. The BayGen. Call Bob Crane in the morning, and I'm telling you, get one on the way before we have shipment interrupt us. The number to call in the morning is 1-800-522-8863. 1-800-522-8863. The BayGen. Now, another thing you might want to have on hand, should things begin to turn a bit south, gold, G O L D, gold. In 1907, President Roosevelt commissioned an artist to go design the most beautiful coin in U.S. history. He did. It is the Saint Gaudens Double Eagle, and any collector knows what that is. Now listen to me, David North, David Hall's North American Trading has bought up a whole bunch of these at a very good price because the price of gold right now is very good. This is a great time to be in. These are graded as MS62 by PCGS, and they can be yours. You can get one of these per family, and they really mean that-one per family at their cost. They're selling them at cost. No, they're not nuts. They know once you've laid hands on one, you'll want two. That's the idea, and it's a good idea. They're $445 each, plus $9 shipping. The number to call is 1-800-359-4255. That's 1-800-359-4255. Now, again, Native American, Lakota, Iroquois, Little European, Robert Ghost Wolf. Robert, what is the ghost? What is ghost dance?
@@ -373,7 +373,7 @@ I was devastated, being the fact that I'm an officer and it's something that cou
 Union officials have been pressing for body armor to be supplied to their members since February. 15 Mexican prison guards needed hospital treatment Wednesday after inmates who cooked their meals spiked the food with drugs in a failed escape plan. None of the inmates at the prison managed to escape. Most of the guards were treated and released, but one remains in the hospital. It's a tradition for inmates to prepare the meals for the guards, but this was the first escape attempt of its kind. Heather Fraley, USA Radio Network.
 
 [00:58:46] Unknown Speaker 5 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:00:07] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -696,7 +696,7 @@ Police raided a five-story, multi-million-dollar mansion in exclusive Bel Air, w
 A new study says women may be able to reduce their risk of breast cancer by adopting a Japanese-style diet rich in fish oils, vegetables, and soy products, researchers say that women were able to change the composition of their breast tissue and plasma after three months on the altered diet. This is Heather Fraley on the USA Network.
 
 [01:58:53] Unknown Speaker 5 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:00:40] Art Bell:  
 It is. Good morning, everybody. Hi, Art Bell, and we're talking just before the break about web TV, and I want to finish that off. Let me again say, on my website right now, you will find a link to Robert Ghost Wolf. On my website right now, you will find some of the most spectacular crop circle formations you've ever seen in your whole life. On my website right now, you will find that we are approaching or have surpassed the four million mark, probably this night. On my website, you will find new tonight a link to something called the Rogue Market, where people are, you know, having a lot of fun. I guess it doesn't cost you a penny, and you sign up, and you get so many shares, and you can buy shares in things and people, and you can trade without risk because there's no money involved. Now, one of the items being traded up there would appear to be-I just found out today-me and other talk show hosts. You can actually buy stock in this rogue market in these various talk show hosts, and I had no idea. Somebody sent me a piece of email saying you're in this rogue's market, so I thought, well, that's all right, fine. Let's put a link up so my folks know where it is. So that link is up. I mean, there's just a whole world of stuff on the web. My tricam is going. You can sit there when you're on the web, for example, if you have web TV and you could be looking at me doing the program right now, technology is absolutely incredible, and web TV is right at the cutting edge because you don't need a big computer setup. And I don't know, these people have lost their minds or something. Not only are they still selling web TV for two forty nine ninety five with two months of free internet access, but now they're adding this wireless keyboard too. You're talking now about $130 worth of freebies, and the price on this is too low. I really think they're losing money now. This is only going to be a special for about two weeks. If you've ever even considered web TV, the wireless keyboard. I've got one and it's incredible. I mean, you sit on the couch, no wires, no hassle. It's beyond belief. The number to call is one. It's the Lewis Brothers. They're the ones you want to talk to. It 1-800-659-2669. That's 1-800-659-2669. It's kind of like they must have lost their minds or something to be including that. I hope they're not losing money. All right, now one other item, and that is the best, of course. What else would you expect from the C. Crane Company? But the best-that's all they sell. It is the APS nine zero Radio. It's the best portable radio in the world. It receives AM, FM, shortwave from longwave all the way to 30 megahertz, 40 hertz resolution in sideband, RDS reception on FM, of course in stereo. It has greater selectivity and sensitivity than any radio I have ever tested. It comes with every accessory you can imagine. It's got one button you can push that automatically logs all the local AM, FM stations into its memories. With just I mean you just push one button. It's amazing. Nothing even gets close to this radio. It operates on batteries or you can plug it into the wall. Now it is not cheap. Good things are not. You generally get what you pay for. In this case, certainly it is true. $269.95. $269.95. Call Bob Crane in the morning at 1-800-522-8863. 1-800-522-8863. The C. Crane Company. Well, here is a fact that I wish to deal with. It says Art Bell. We're discussing Robert Ghost Wolf is my guest, and we are discussing the state of the environment and things related, which is pretty awful. I admit, and so I wanna actually I want to deal with this. It says Art Bell. What if it was discovered that radio waves? You know, I always wonder why people eliminate their fax number and they sign it without a name and stuff. But I guess anyway, I'll read it. Usually I don't read these, but Art Bell. What if it was discovered that radio waves and satellite emissions were causing deformities in animals and climatic changes? Would you immediately go off the air and shut down the network? I know you won't read this because, as a typical media hypocrite, it's easier to blame so-called environmental damage on something else that someone else does. Signed, screw the planet in California. No name, just screw the planet in California.
@@ -762,7 +762,7 @@ On Dreamland this weekend, Jim and Pat Fregia, authors of Know Your Dreams, Know
 Wow! If you're as curious about this kind of stuff as I am, join me right here for Dreamland.
 
 [02:27:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:28:40] Art Bell:  
 Anybody want to dance? I think we're about to dance. If you missed one of the great investment opportunities of this century: the cell phone industry. Listen to me. Due to the new computer technology, now there's a prepaid cellular telephone. Second chance to invest in this great market. Think of how many people will rush to get a cell phone. They can use it their convenience with a prepaid number of minutes on them. No more credit hassles for these people. Just easy, renewable use on demand. How's that for a hot investment opportunity? Now you can own a piece of the cellular system that taps into this giant new market. Of course, this is an important investment opportunity for you, involving some pre-qualifying and requiring a minimum participation of $8,400. But you can evaluate the risk and the rewards for yourself by getting their free investment kit and video cassette outlining this explosive opportunity that could potentially earn thousands of dollars plus yearly income for the rest of your life. Call for the free material at 1-800-444-1050. That's 1-800-444-1050. Find out how it can be part of your IRA or retirement account. The folks at Wireless Communications have already completed two cities. Don't miss the next one. 1-800-444-1050. All right. My guest is Robert Ghost Wolf, and we are about to go to the phones, and we will talk more of Hopi prophecy because there is more. Three days of darkness in the next four years are on the way. You know we've heard that somewhere else, haven't we? Robert has a manuscript which is about to be a book, and either way, it's going to be important. But it is the most beautiful manuscript I have ever seen in my whole life. For those of you with access to the web, if you'll go to the studio cam, I'm holding up a copy of the manuscript, and I'm going to leave that photograph up there for about the next half hour or so. So if you want to see what the last prime manuscript looks like, it's up there on the webcam right now, I just sort of held it up. It's not a really good picture of it, but it's good enough. You'll get the idea. This is astoundingly beautiful inside. All of it hand done, and it's what's coming out prior to the book. And he's only got fifty of them left. I suspect those are going quickly. Robert, if they want to get a manuscript, what is the number again, please?
@@ -864,7 +864,7 @@ Yes.
 Pretty powerful sign. So, you know, I would say that you could consider yourself quite fortunate that spirit communicated with you in that way.
 
 [02:36:30] Art Bell:  
-All right. First time caller line, you're on the air with Robert Ghost Wolf. Hello.
+All right. First-time caller line, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:36:34] Caller 2 (Renine):  
 Yes. Hello. My name is Renine, and I'm calling from Seattle.
@@ -900,7 +900,7 @@ Well, I have not a big problem with the fact that there are corporations. Corpor
 No, we're not, and I think that you know. 500 years ago, we had kings. 500 years before that, we had emperors. 500 years before that, we had pharaohs, and now we have bankers.
 
 [02:39:11] Art Bell:  
-We have bankers. That's a good answer. First time caller line. No wild card line. You're on the air with Robert Ghost Wolf. Hi.
+We have bankers. That's a good answer. First-time caller line. No wild card line. You're on the air with Robert Ghost Wolf. Hi.
 
 [02:39:17] Caller 3 (Leona):  
 Hi, it's Leona from Whittier, and I called before Art when you had on. I think it was Linda Howe about the Pfiesteria bacteria.
@@ -1110,7 +1110,7 @@ That's absolutely right. There is a crystal, and it determines a frequency, and 
 Nothing runs, and we are basically the most incredible biological computers in the universe. One of the things that I know that some of the my experiences with the ETs was they didn't understand how we weren't aware of what we could do with our minds and how thought literally programs everything in our planet. So, in a further conclusion to what the lady was just asking us from Nebraska, how can we change things? Is is by reprogramming our vision. We have forgotten that we are the world, and what we are inside, individually as people, is what changes things. If you change your attitude, you change everything. If you wake up on a bad hair day, I don't care what you're wearing, you're not going to look good. But if you change your attitude, and your friend calls up and you laugh, suddenly you feel different about everything, and your physical appearance changes. It's that simple. It doesn't have to be high-level science to understand this.
 
 [03:08:17] Art Bell:  
-Gotcha. All right, let's go back to phones. First time caller line, you're on the air with Robert Ghost Wolf.
+Gotcha. All right, let's go back to phones. First-time caller line, you're on the air with Robert Ghost Wolf.
 
 [03:08:24] Caller 6 (Ashley):  
 It's Ghost Wolf. My name is Ashley. I'm calling from Cincinnati. Hi. And the processes and the radical changes that you're speaking about can all really be very frightening. On a more positive note, I'd like to ask what the purpose of all these changes will be.
@@ -1278,7 +1278,7 @@ All right, caller, we're going to have to go, but contact him privately on via t
 We will.
 
 [03:20:40] Art Bell:  
-All right. Thank you very much, and have a good morning. First time caller line, you're on the air with Robert Morning Sky. Hi.
+All right. Thank you very much, and have a good morning. First-time caller line, you're on the air with Robert Morning Sky. Hi.
 
 [03:20:47] Robert Ghost Wolf:  
 I'm not Morning Sky, right?
@@ -1317,7 +1317,7 @@ I was listening earlier to the show, where Robert was talking about the power of
 All right, that's a very good question. Hang on through the bottom of the hour, or rather, listen on the radio, and we'll try and address that with regard to music when we come back. It is the bottom of the hour. Robert Ghost Wolf is my guest. This is CBC.
 
 [03:27:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:28:31] Art Bell:  
 Good morning. I am Art Bell, and my guest is Robert Ghost Wolf. He'll be back in moments. Let me talk to you about your daily life, nine to five, the grind, that kind of thing. There is a way out, but only you can do it. We can offer help, but only you can do it. It's commodities, and a lot of people think commodities is a very risky, dangerous thing, and it is. If you don't know what you're doing, as a matter of fact, more people lose than make money trading commodities. But Ken Roberts is a man who I'm telling you right, multi millionaire. I might add, who's made his money that way, who can teach you to do what he has done, and be consistently one of the people that makes money. It's a no risk approach. As you learn, you trade on paper. Only when you know you're ready do you switch and begin using real money. So pick up the phone and give them a call. It's 1-888-GOLD-KRC. Now what do you get when you call that? Without obligation, without cost, even the call's free. You get all the information you're going to need, including an audio tape that explains everything. That's a pretty good deal. That's 1-888-GOLD-KRC. The Ken Roberts Company. That's what that stands for. K R C. Ken Roberts Company. And I am pleased to say I have had many many calls and letters from people who have made a lot of money using his methods. At any rate, the information is free. You look, you listen, you decide.
@@ -1382,7 +1382,7 @@ Yeah, that's it.
 This is the magic of the drum.
 
 [03:36:01] Art Bell:  
-All right, first time caller line. You're on the air with Robert Ghost Wolf.
+All right, first-time caller line. You're on the air with Robert Ghost Wolf.
 
 [03:36:07] Caller 10:  
 Hi, Art. Hi, Robert.
@@ -1586,7 +1586,7 @@ It's very handy, very prudent to have a crew member on board who can act as a ba
 NASA says Lawrence will still fly on this U.S. shuttle mission to pick up Michael Foale, but Dr. David Wolf will remain aboard Mir for the extended stay. The Justice Department says three Columbia HCA healthcare executives have been charged with fraud in a federal probe into an alleged billing scam, a federal grand jury in Florida indicted the executives on five counts of alleged conspiracy to submit false cost reports under U.S. healthcare programs, Medicare fraud, and making false statements. Heather Fraley, USA Network.
 
 [03:58:43] Unknown Speaker 5 (recording):  
-You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:00:34] Art Bell:  
 It is. I'm Art Bell, and this is yet another cut from a fir mat tree. Nobody's got their hands on this one yet, but I do. Thanks to Hierarchus. The name of this cut is Grump. Thank you very much, Michael Holm. It's called Grump Big Water. Good morning, everybody. Robert Ghost Wolf will be right back. He's going to hand it to the people at Wireless Communications Corporation. They've already completed actually the first two cities. So if you've been considering this investment opportunity, I would not wait a moment longer. In the 1980s, people made fortunes investing in cellular technology. Now there is prepaid cellular. This means people will be able to use cell phones at their convenience, even though they have no credit, because they'll pay cash, and there'll be a pre amount of use loaded into the cell phone. So people who otherwise would never get them can. For you, it represents a very important investment decision, which involves some pre qualifying and a minimum participation of $8,400. But you can evaluate the risk and the rewards for yourself by getting their free investment kit and video cassette outlines the whole thing. It could provide a yearly income for you for the rest of your life. Call and get the material. It's 1-800-444-1050. Yes, it can be part of your IRA or retirement account. That number again, 1-800-444-1050.
@@ -1690,7 +1690,7 @@ Well, you know they will, and we'll get reports. So let's see what we get.
 Kind of ironic. Thank you, gentlemen.
 
 [04:11:21] Art Bell:  
-Thank you, and have a good morning. First time caller line, you're on the air with Robert Ghost Wolf. Good morning.
+Thank you, and have a good morning. First-time caller line, you're on the air with Robert Ghost Wolf. Good morning.
 
 [04:11:29] Caller 14:  
 Good morning. I'm very surprised you mentioned the Bering Glacier. I'm sitting 60 miles from it.
@@ -1852,7 +1852,7 @@ Well, the next book is called "The Return of the Nowhere." It has to do with a l
 Robert, hold tight. We're about there. We'll be right back. I'm Art Bell. This is CBC.
 
 [04:28:41] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [04:29:10] Art Bell:  
 Well, good morning. My guest is Robert Ghost Wolf, and he'll be back in a moment. If you experience fading in your radio signal at night, here's something that'll cut out 90% of it. That's right, 90% of the fading gone. It's called Select-A-Tenna, and it's probably the very best product on the market you can buy radios. We've got the very best radios. We'll sell them to you too, no problem. But for the dollar, the Select-A-Tenna will give you more improvement with any single kind of radio, short of a car radio, than anything else you can spend your dollar on. It's round, has one little knob, no batteries, no wires. Just sits next to the radio. It's $57.95. It's worth every penny. You'll have it all the rest of your life, and it'll change radio listening for you. That, ladies and gentlemen, is the Select-A-Tenna from the C. Crane Company. You'll love it. What can I say? Everybody who has it says you've got to have one. Select-A-Tenna, $57.95. Call in the morning at 1-800-522-8863. Again, that number 1-800-522-8863. The C. Crane Company.
@@ -1947,7 +1947,7 @@ Yes, I was just
 Just changes the direction. Exactly.
 
 [04:42:11] Art Bell:  
-All right, sounds like you agree. First time caller line, you're on the air with Robert Morning Sky.
+All right, sounds like you agree. First-time caller line, you're on the air with Robert Morning Sky.
 
 [04:42:17] Caller 20 (Gale):  
 Hello.

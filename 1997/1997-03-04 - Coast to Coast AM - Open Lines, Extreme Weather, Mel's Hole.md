@@ -303,10 +303,10 @@ That seems like a very cheap trade to me, sir. You're selling out cheap. I mean,
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [00:20:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:59] Art Bell:  
-See, it's all it takes is music like this to put me back in a better mood. I really had a very frustrating day, and now I have a caller who says he's got a meteorite in a swimming pool, and will trade it for a Tickle Me Elmo doll. I think he's got other rocks as well, not in his pool. This administration, Art has consistently advocated abortion of every kind. Clinton today said that he morally and spiritually opposed cloning. In both cases, it's an opposition to the creation of life, and in the case of abortion, it's literally advocating the destruction of human life. That's something to wonder about, isn't it? Caller has a factor, rather has a point. Charlie in Houston, thanks, Charlie. First time caller line, you're on the air. Hi.
+See, it's all it takes is music like this to put me back in a better mood. I really had a very frustrating day, and now I have a caller who says he's got a meteorite in a swimming pool, and will trade it for a Tickle Me Elmo doll. I think he's got other rocks as well, not in his pool. This administration, Art has consistently advocated abortion of every kind. Clinton today said that he morally and spiritually opposed cloning. In both cases, it's an opposition to the creation of life, and in the case of abortion, it's literally advocating the destruction of human life. That's something to wonder about, isn't it? Caller has a factor, rather has a point. Charlie in Houston, thanks, Charlie. First-time caller line, you're on the air. Hi.
 
 [00:21:55] Caller 4 (Mark):  
 Hi, Art. This is Mark from Nashville, Tennessee.
@@ -930,7 +930,7 @@ Yeah. In other words, is it that bad out here that so many people are turning to
 Apparently it is because there are so many people using drugs that we have to fight this big war on drugs and ruin people's lives on a daily basis. But the most important thing that this has really, really bothered me is that it's infinitely easier for me to believe that aliens gave us religion to guide us and and possibly more than to believe in God as men in the Bible. And really, as an added bonus, how easy is it to conquer a world that believes in seeing angels, holographic projections maybe, to make Christians kill non-Christians, thus leaving only faithful slaves? Pretty cunning plan. I can believe that, and I can believe in aliens a lot more than I can believe in the concept of a God as in the Bible. And
 
 [00:44:48] Art Bell:  
-All right, all right. Well, that makes sense to me. That's clear. All right. Thank you. I don't agree with you. I think there is substantial reason to believe in the God of the Bible. I don't think that I necessarily believe every word in the Bible is absolutely as we as was originally said that it was recorded totally faithfully. I don't believe that, but I believe there is substantial reason to believe in the God of the Bible, as much reason or more than there is to believe that a flying saucer crashed at Roswell. I don't dismiss either possibility, and I am suspicious of people who do. There is good reason to believe the God of the Bible. Good reason, documentation. records, lots of them. More frankly than we have to sub- I'll say it substantiate an alien crash at Roswell. First time caller line, you're on the air.
+All right, all right. Well, that makes sense to me. That's clear. All right. Thank you. I don't agree with you. I think there is substantial reason to believe in the God of the Bible. I don't think that I necessarily believe every word in the Bible is absolutely as we as was originally said that it was recorded totally faithfully. I don't believe that, but I believe there is substantial reason to believe in the God of the Bible, as much reason or more than there is to believe that a flying saucer crashed at Roswell. I don't dismiss either possibility, and I am suspicious of people who do. There is good reason to believe the God of the Bible. Good reason, documentation. records, lots of them. More frankly than we have to sub- I'll say it substantiate an alien crash at Roswell. First-time caller line, you're on the air.
 
 [00:46:01] Caller 11 (Doug):  
 Yes.
@@ -1074,7 +1074,7 @@ I'm listening.
 This guy, friend of mine, told me after he heard about it, couldn't get to sleep the night before. He kept counting. Sheep one, one, one.
 
 [00:50:21] Art Bell:  
-Yeah, the same one again and again and again. Dolly, Dolly, Dolly, Dolly, Dolly. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, gone. First time caller line, you're on the air. Good morning.
+Yeah, the same one again and again and again. Dolly, Dolly, Dolly, Dolly, Dolly. Wildcard line, you're on the air. Hi. Hello there. Going once, going twice, gone. First-time caller line, you're on the air. Good morning.
 
 [00:50:35] Caller 15 (Tom):  
 Good morning, Art. Hi. Great to speak to you. This is Tom.
@@ -1180,7 +1180,7 @@ I agree with you, and I will ask Alan Hale about that, and I hope you will call 
 I hope so, sir.
 
 [00:54:41] Art Bell:  
-All right, thank you. The caller is correct. That there are many who believe that Hale-Bopp was found on plates dating way back. Now that doesn't mean it was discovered. It means that after the recent discovery of Hale-Bopp, I believe they then went back and looked at old plates and found it. First time caller line, you're on the air.
+All right, thank you. The caller is correct. That there are many who believe that Hale-Bopp was found on plates dating way back. Now that doesn't mean it was discovered. It means that after the recent discovery of Hale-Bopp, I believe they then went back and looked at old plates and found it. First-time caller line, you're on the air.
 
 [00:55:06] Caller 17 (Ron):  
 Yeah, this is Ron in Bremerton, Washington.
@@ -1434,7 +1434,7 @@ Well, we had quite a conversation, Tim. And look, this comet is too big and too 
 Well, we're putting together a party to go out on an early morning here in the next couple weeks and view it. So I agree with you. I think it's very important.
 
 [01:18:35] Art Bell:  
-It is very important. Thank you very much. You have never seen anything like it. I dragged my wife out at about 4:30 in the morning, and she doesn't much like cold weather. It gets pretty cold here in the desert, you know, early morning hours. And I, she said, "Holy smokes!" Actually, a derivative of that that I can't say on the air when she saw it. I mean, it is that impressive. Take the time, set your alarm clock, get up, you know, before you go to bed. Go outside, look. Be sure you've got a clear sky, and get up about an hour before sunrise and go look at this comet. Ooh, it's something. First time caller line, you're on the air. Hi.
+It is very important. Thank you very much. You have never seen anything like it. I dragged my wife out at about 4:30 in the morning, and she doesn't much like cold weather. It gets pretty cold here in the desert, you know, early morning hours. And I, she said, "Holy smokes!" Actually, a derivative of that that I can't say on the air when she saw it. I mean, it is that impressive. Take the time, set your alarm clock, get up, you know, before you go to bed. Go outside, look. Be sure you've got a clear sky, and get up about an hour before sunrise and go look at this comet. Ooh, it's something. First-time caller line, you're on the air. Hi.
 
 [01:19:21] Caller 23 (Jan):  
 Oh hi. I'm Jan from Agoura, and I just had a question about.
@@ -1701,7 +1701,7 @@ Oh, all right. I don't think we're allowed to love each other. All right, all ri
 Okay. See you later.
 
 [01:34:01] Art Bell:  
-That was metaphoric, you twit. First time caller line. You're on the air. Hello.
+That was metaphoric, you twit. First-time caller line. You're on the air. Hello.
 
 [01:34:07] Caller 27 (Carl):  
 Yeah. Hi. Or how you doing?
@@ -1779,7 +1779,7 @@ Well, I guess I shouldn't say that, huh? Probably never. I don't want no. I don'
 Pick the regular.
 
 [01:36:46] Art Bell:  
-Thanks. Yeah, I, yeah, I've seen the trailers of the Stern movie, and I don't think that I would have picked that scene to advertise private parts. I mean, that's all I've seen is Stern standing there, and someone throws a frisbee, and he doesn't raise his arms to try to do anything, and it hits him in the face. And that is supposed to be a riotous trailer to entice one to go see the movie. Okay. First time caller line, you're on the air. Hi.
+Thanks. Yeah, I, yeah, I've seen the trailers of the Stern movie, and I don't think that I would have picked that scene to advertise private parts. I mean, that's all I've seen is Stern standing there, and someone throws a frisbee, and he doesn't raise his arms to try to do anything, and it hits him in the face. And that is supposed to be a riotous trailer to entice one to go see the movie. Okay. First-time caller line, you're on the air. Hi.
 
 [01:37:18] Caller 29 (Nancy):  
 Cool. I can't believe it.
@@ -2010,7 +2010,7 @@ By all means, please do, and we'll get it up. You know, you know us. We'll make 
 Okay. All
 
 [01:42:53] Art Bell:  
-Right. Thank you. Right. Heck yeah. If you've got information on the Aurora, send it along. Anybody with a photograph of the Aurora, send it along. We'll put it up there. You know us. We'll do anything. First time caller line. You're on the air. Hi.
+Right. Thank you. Right. Heck yeah. If you've got information on the Aurora, send it along. Anybody with a photograph of the Aurora, send it along. We'll put it up there. You know us. We'll do anything. First-time caller line. You're on the air. Hi.
 
 [01:43:11] Caller 31:  
 Hi, Art.
@@ -2118,7 +2118,7 @@ Yes, I'm going to be part of the ruling class. Thank you. Oh my God. We'll be ri
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:45:16] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:46:00] Art Bell:  
 Well, here we go again. Here's a fax from Tom in Lancaster, California. Art, I heard the radio program you're talking about with respect to the Trilateral Commission. The show was last night, 3/4/97 on KXNT, Las Vegas, on the Lou Epton show, and it was stated as fact, heard directly from your mouth by Lou's guest, a female whose name I cannot remember. However, she claims to be an investigative reporter, formerly with Media Bypass, and now with a Huntington Beach-based magazine called Investigative Reporter. The implication was that you could no longer be trusted, that you were overjoyed at receiving the invitation, and that you would immediately accept or have accepted, and are now an agent of the new world order and the one world government. 73s, Tom, Lancaster. Then I sold out. How much do you think I got? How much do you think they paid me to join? I mean, you've got to imagine I'm becoming a fairly big media force here, and we all know the Trilateral Commission doesn't mess with the little guys. They only come to the big media outlets, right? And I believe you know if you look at the chart, I think Peter Jennings is a member, isn't he? Tom Brokaw may be the only non-member of a big network. So I mean, what is your guess out there? Did they pay me $1,000? Was I cheap? Did I sell out cheap? Did I get $25,000, $50,000, $100,000? Well, I'm on. Let's see, 332 affiliates now. I ought to be worth quite a bit of money. Five reasons to declare war on Canada aren't one. Now they plan to invade us, and they can't afford to. So we'd win a country. We'd go into debt rebuilding. Two. They're close, so it would be an affordable war. Three. No bugs to deal with. You fight in the winter. Four. We could get France to help out too. Their economy needs a war as badly as we do. And five. More room, plus energy to utilize for HAARP. That's Mike and his five good reasons to declare war on Canada. We do. We need a good war. West of the Rockies, you're on the air. Hello.
@@ -2415,7 +2415,7 @@ Okay.
 Okay.
 
 [01:56:13] Art Bell:  
-So not to worry. That's substantially further away than our sun. So the comet is way out there. Nevertheless, it's going to put on quite a show. First time caller line, you're on the air. Hello.
+So not to worry. That's substantially further away than our sun. So the comet is way out there. Nevertheless, it's going to put on quite a show. First-time caller line, you're on the air. Hello.
 
 [01:56:33] Caller 36 (Felix):  
 Hi, this is Felix in San Antonio.
@@ -2463,7 +2463,7 @@ Oh, that's bad.
 Yeah, I never ran the next mile so fast in my life.
 
 [01:58:03] Art Bell:  
-I'll bet. All right, well, you watch yourself down there, because there have been some fairly impressive recent reports in the San Antonio area. That, of course, being Whitley Strieber's home. First time caller line, you're on the air. Hello.
+I'll bet. All right, well, you watch yourself down there, because there have been some fairly impressive recent reports in the San Antonio area. That, of course, being Whitley Strieber's home. First-time caller line, you're on the air. Hello.
 
 [01:58:21] Caller 37:  
 Yeah, the other night you had on some rules for cats.
@@ -2790,7 +2790,7 @@ Thanks, sir.
 Right, thank you. From a member. We'll be right back. Here's a little song about the devil. That's right, is.
 
 [02:07:51] Unknown Speaker 1 (recording):  
-You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You’re listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:08:59] Ross Mitchell (recording):  
 Call Art Bell toll free. West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2832,7 +2832,7 @@ Yeah.
 Okay, thank you.
 
 [02:11:28] Art Bell:  
-Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Beekman has no sense of humor. Ah well. I really should feed this. First time caller line.
+Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Beekman has no sense of humor. Ah well. I really should feed this. First-time caller line.
 
 [02:11:57] Unknown Speaker 2 (recording):  
 Call us toll free at 1-800-618-8255.
@@ -3243,7 +3243,7 @@ Who cares? I appreciate it. Thank you.
 All right.
 
 [02:22:11] Art Bell:  
-See you later. Yeah, sure. There's a lot of talk show hosts squawking about me, and that's all right. Who cares? It's like they must not have much better to do, and the answer is really they don't. After they finish finish their hours of bashing the president or praising the president, they run out of things to talk about. about. So, they talk about me, and that's all right too. I have sort of learned not to let it bother me, and for some time now, it has not. First time caller line, you're on the air.
+See you later. Yeah, sure. There's a lot of talk show hosts squawking about me, and that's all right. Who cares? It's like they must not have much better to do, and the answer is really they don't. After they finish finish their hours of bashing the president or praising the president, they run out of things to talk about. about. So, they talk about me, and that's all right too. I have sort of learned not to let it bother me, and for some time now, it has not. First-time caller line, you're on the air.
 
 [02:22:43] Caller 47:  
 Hi.
@@ -3376,7 +3376,7 @@ That's true. Thank you very much for the call. And my cat Comet, by the way, Com
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:28:53] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:29:17] Art Bell:  
 Here I am once again, Mister Trilateral. You know what I've got? I've got plans. I've got the actual maps of where all the concentration camps are going to be located. You ought to see it. Looks like a rose garden or something. So many pins in the map. It's where we're going to take the uncooperative out there and retrain them, or ensure they never see the light of day. They'll be delivered there by black helicopter and trained by those that will report me and those like me. So there you are, Bixman. Take that and run with it. East over the Rockies, you are on the air.
@@ -3487,7 +3487,7 @@ What?
 A Bible verse, Jeremiah, thirty-two, twenty.
 
 [02:32:21] Art Bell:  
-All right, thank you very much, Mike. First time caller line, you're on the air.
+All right, thank you very much, Mike. First-time caller line, you're on the air.
 
 [02:32:27] Caller 51:  
 Yeah, Art Bell. This is like playing Russian roulette with this redial.
@@ -3832,7 +3832,7 @@ For the weather. Definitely.
 It's a good answer.
 
 [02:41:17] Unknown Speaker 2 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [02:41:24] Unknown Speaker 2 (recording):  
 Call the wild card line, area 702-727-1295.
@@ -4228,7 +4228,7 @@ Pick it up. I commanded it be written and just like that. Thank you.
 All right. Have a good one.
 
 [02:53:39] Art Bell:  
-See you later. East of the Rockies. You're on the air. Good morning. Hello. Goodbye. First time caller line. You're on the air.
+See you later. East of the Rockies. You're on the air. Good morning. Hello. Goodbye. First-time caller line. You're on the air.
 
 [02:53:48] Caller 62:  
 Yeah, Artala. How's it going?
@@ -4402,7 +4402,7 @@ All right.
 All righty.
 
 [02:57:36] Art Bell:  
-Bye. Sorry. Just a little cross. One little tiny genetic. First time caller line, you're on the air. Hello.
+Bye. Sorry. Just a little cross. One little tiny genetic. First-time caller line, you're on the air. Hello.
 
 [02:57:48] Caller 64 (Chris):  
 Hi, Art.
@@ -4903,7 +4903,7 @@ Interesting. All right. Well, listen. I got a break at the bottom of the hour. T
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:10:08] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:10:32] Art Bell:  
 She is classy. Very classy, isn't she?

@@ -944,7 +944,7 @@ They do that, huh?
 Yes.
 
 [01:08:03] Art Bell:  
-All right. First time caller line. You're on the air with Diana Fairechild.
+All right. First-time caller line. You're on the air with Diana Fairechild.
 
 [01:08:07] Caller 4:  
 Good evening. How are you doing?
@@ -2205,7 +2205,7 @@ I bet.
 When he saw that. Now, how did a cat know?
 
 [02:13:39] Art Bell:  
-Sense- they sense these things. There's something about it. First time caller line. You're on the air with Mel. Hello.
+Sense- they sense these things. There's something about it. First-time caller line. You're on the air with Mel. Hello.
 
 [02:13:46] Caller 13 (Scott):  
 Hey, Art, this is Scott from Kirkland, Washington.
@@ -2322,7 +2322,7 @@ What do you think about the idea of you're not even going out, but sending the m
 I you know I could do that as in terms of you know saying I think there's something interesting going on over there and you know send them out there and and what I assume that'll happen is if they did go, if they thought it was a valid story, they'll say look we're conducting military exercises on this land here and there's nothing for you to see you know and and I think that'll be it. Again, this guy was very clear to me. He said, look, I asked him. I said, "Look, I suppose you don't want me to talk to anybody about this," and he said, "Hey, no one's going to believe anyway. You know, you can tell them anything you want. You know, why? Why are they going to believe you?"
 
 [02:19:49] Art Bell:  
-All right. Well, you know, first time caller line, you're on the air with Mel. Hello.
+All right. Well, you know, first-time caller line, you're on the air with Mel. Hello.
 
 [02:19:55] Caller 15 (Maxine):  
 Hello there.
@@ -2667,7 +2667,7 @@ All right, here's Daryl in Rancho Mirage who says, "Kidding aside, Mel's hole. I
 That that is that is exactly what I believe. And again, I have something on the property. I have an old prowler trailer out there that's been gutted, and it's where I do a lot of the work I do with the plants I have. And you know, I have solvents there. I have alcohol there. I have drying equipment out there. And you know, it you know it would take them 30 seconds to make it look like a you know a methamphetamine lab or whatever it is. I mean, it it just you know it's already my lab. I mean, that's where I do my work.
 
 [02:35:06] Art Bell:  
-I hear you. All right, first time caller line. You're on the air with Mel. Hello. Hello. Hello. Where are you?
+I hear you. All right, first-time caller line. You're on the air with Mel. Hello. Hello. Hello. Where are you?
 
 [02:35:13] Caller 19:  
 Hello, I'm calling from Reno, Nevada.
@@ -2736,7 +2736,7 @@ Exactly.
 Your glue stuff, you know, was developed for surgery for smashed spleens and kidneys. It made to glue skin better than anything else.
 
 [02:41:23] Art Bell:  
-Yeah, well, trust me, it works real well, sir. Thank you very much. It even glues carts into racks. I don't want to talk about it. First time caller line, you're on the air with Mel. Hello. Oh, I think we just missed him. Wildcard line, you're on the air with Mel. Good morning.
+Yeah, well, trust me, it works real well, sir. Thank you very much. It even glues carts into racks. I don't want to talk about it. First-time caller line, you're on the air with Mel. Hello. Oh, I think we just missed him. Wildcard line, you're on the air with Mel. Good morning.
 
 [02:41:38] Caller 21 (Aaron):  
 Hi, Art and Mel.
@@ -3108,7 +3108,7 @@ All right, sir.
 Have a good night.
 
 [02:59:10] Art Bell:  
-Take care. I understand your skepticism. You have every right to be skeptical about anything you hear on the radio, and you should be. Now, does that mean that I will stop doing the unusual, the strange, the bizarre? No, exactly the opposite. I'm more likely to go in this direction more and more and more. 'Cause I like it. 'Cause it's interesting. First time skeptical? Yes, you should be skeptical. First time caller line. You're on the air. Hi. Hello. Hello.
+Take care. I understand your skepticism. You have every right to be skeptical about anything you hear on the radio, and you should be. Now, does that mean that I will stop doing the unusual, the strange, the bizarre? No, exactly the opposite. I'm more likely to go in this direction more and more and more. 'Cause I like it. 'Cause it's interesting. First time skeptical? Yes, you should be skeptical. First-time caller line. You're on the air. Hi. Hello. Hello.
 
 [02:59:44] Caller 29 (Max):  
 Max out of Salt Lake.
@@ -3372,7 +3372,7 @@ maybe that's exactly, you know, in a way, I felt guilty because I'm the one who 
 Well, you know, he was the one who sent you the fax, and so he chose to answer your call and go on there. Don't feel guilty over that one.
 
 [03:12:08] Art Bell:  
-All right, thank you very much for the call. In a way, and I hope nothing untoward happens to him. You know, it's a kind of a believe it or not deal. I mean, it's up to you. You can believe it or not, as you will. First time caller line, you're on the air.
+All right, thank you very much for the call. In a way, and I hope nothing untoward happens to him. You know, it's a kind of a believe it or not deal. I mean, it's up to you. You can believe it or not, as you will. First-time caller line, you're on the air.
 
 [03:12:24] Caller 34 (John):  
 Yes, Art. This is a, this is John from Cottage Grove.
@@ -3438,7 +3438,7 @@ There's a lot of scientific mainstream thinking now that backs that up. By the w
 Yeah, and what I've heard is that they use this they use this force. I won't get into what they use it for, but there also there are several of these holes across the Earth. There's supposedly one in the Andes, one in Tibet. one in the southwest. The Native Americans talk about these.
 
 [03:15:37] Art Bell:  
-Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First time caller line, you're on the air. Hello. All right. Yes, turn your radio off, please.
+Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First-time caller line, you're on the air. Hello. All right. Yes, turn your radio off, please.
 
 [03:16:37] Caller 35:  
 I did. Hey, Art, where's all your callers from around Las Vegas area that know how this stuff goes on down here?

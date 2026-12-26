@@ -1319,7 +1319,7 @@ Ah.
 It's called a dissociated state. It's very common.
 
 [01:08:41] Art Bell:  
-All right, got you. Back to the lines we go. First time caller line, your turn with Dr. Bruce Goldberg. Hi.
+All right, got you. Back to the lines we go. First-time caller line, your turn with Dr. Bruce Goldberg. Hi.
 
 [01:08:46] Caller 5 (Randy):  
 Hi, all right.

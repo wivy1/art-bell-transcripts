@@ -613,7 +613,7 @@ All right. Well, listen. Let's hold it there. I think we've got enough to know w
 Karen, to start with, I don't recognize the the article that you're saying. I mean, certainly, if it has my name on it, it doesn't necessarily mean I wrote it. We have been finding a lot of stuff that people have been trying to write on my behalf, floating around. I am aware of the Masonic organizations around the planet, particularly the Grand Orient Lodge in Europe, and their relationship to the so-called Illuminati or the New World Order. Certainly, I still hold to that position. But the conflict I'm talking about is what in the Bible Belt we call the angelic conflict, or the conflict up in the heavens, out there amongst the beings that that created us back in the Garden of Eden type experiment or courtroom or whatever. That's that is where I would be coming from, Karen.
 
 [01:11:06] Art Bell:  
-All right. On the first time caller line, you're on the air with Stan Deyo. Hello.
+All right. On the first-time caller line, you're on the air with Stan Deyo. Hello.
 
 [01:11:13] Caller 3:  
 Hi, Stan the Gecko.
@@ -685,7 +685,7 @@ The adjunct question would be, you know, Thomas Saine's dealings with France the
 Actually, I'll probably get a hand slap for this, but I think so. I know that he thought Hitler hung the moon. He studied everything about him, including his esoteric scientist. So yes, I think he does.
 
 [01:14:41] Art Bell:  
-All right, first time caller line. You are
+All right, first-time caller line. You are
 
 [01:14:43] Caller 6 (Dan):  
 Dan calling from San Antonio, Texas.
@@ -1051,7 +1051,7 @@ All right, I've heard of projects that actually talk about launching rockets or 
 Yeah, I did hear something about that.
 
 [01:37:57] Art Bell:  
-So maybe we better begin thinking about something like that. First time caller line, you're on the air with Pat New Orleans. Hi.
+So maybe we better begin thinking about something like that. First-time caller line, you're on the air with Pat New Orleans. Hi.
 
 [01:38:04] Caller 12:  
 Good morning. I'm calling from Houston.
@@ -1364,7 +1364,7 @@ All right. Well, of course, we did finally enter the fray, as you well know.
 Yeah, but it took a bomb being dropped on us to do that. And I think the philo, I think the world philosophy is changing, and I think that's good.
 
 [02:13:30] Art Bell:  
-Right. Thank you very much for the call. I think what we're about to do in Bosnia is tragically, profoundly wrong. I do think that we are probably capable of bombing them to the table. We've done that. We're probably capable of enforcing a peace, making them all sit down and sign a peace agreement, and then we're going to march eighteen thousand of our people into that country to enforce it, to keep it, and it's going to be the sorriest damn thing we've ever done. It's going to be like, well, I won't use that analogy. I'm just telling you that it's not going to work, in my opinion. First time caller line, you're on the air. Hello.
+Right. Thank you very much for the call. I think what we're about to do in Bosnia is tragically, profoundly wrong. I do think that we are probably capable of bombing them to the table. We've done that. We're probably capable of enforcing a peace, making them all sit down and sign a peace agreement, and then we're going to march eighteen thousand of our people into that country to enforce it, to keep it, and it's going to be the sorriest damn thing we've ever done. It's going to be like, well, I won't use that analogy. I'm just telling you that it's not going to work, in my opinion. First-time caller line, you're on the air. Hello.
 
 [02:14:23] Caller 18 (Bob):  
 Good morning, Art.

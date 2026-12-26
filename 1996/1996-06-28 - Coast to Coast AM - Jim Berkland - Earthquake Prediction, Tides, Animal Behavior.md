@@ -969,7 +969,7 @@ Yeah. All right.
 I had to decide: was I going to inform or conform?
 
 [01:06:02] Art Bell:  
-That's right, and I'm, and and you wouldn't be nearly so interesting had you decided to conform. All right. I've got a lot of calls here. A lot of people want to talk to you. So let us go to the lines. First time caller line. You are on the air with Jim Berkland. Hi. Where are you, please?
+That's right, and I'm, and and you wouldn't be nearly so interesting had you decided to conform. All right. I've got a lot of calls here. A lot of people want to talk to you. So let us go to the lines. First-time caller line. You are on the air with Jim Berkland. Hi. Where are you, please?
 
 [01:06:15] Caller 1 (Casey):  
 Hi. I'm Casey from Modesto, California.
@@ -1280,7 +1280,7 @@ Well, people have been bugging me for a couple of years. I don't know why it too
 Well, perfect timing with this window, the transparent window that just opened at midnight.
 
 [01:28:37] Art Bell:  
-All right, we will. Yeah, that's about an hour and fifteen minutes ago, West Coast time. We'll tell everybody about that again because we had a lot of stations just join us top of this hour. We're in a big window. It's big strange time we're in right now. I will tell you about it in a moment. Phone calls waiting. Let's get to these first. First time caller line. You're on the air with Jim Berkland. Hi.
+All right, we will. Yeah, that's about an hour and fifteen minutes ago, West Coast time. We'll tell everybody about that again because we had a lot of stations just join us top of this hour. We're in a big window. It's big strange time we're in right now. I will tell you about it in a moment. Phone calls waiting. Let's get to these first. First-time caller line. You're on the air with Jim Berkland. Hi.
 
 [01:28:56] Caller 5:  
 Hi there, Art.
@@ -1471,7 +1471,7 @@ They
 The governor was so in Southern California was so shaken to their core by the 6.3 quake in which dozens of schools collapsed. the old unreinforced masonry schools that were so typical. They did a quick study. They hired a commission. Within three weeks, the commission reported to Governor I think Olson at the time, and they said, had that earthquake not occurred at 5:45 in the afternoon, but around two o'clock in the afternoon when all of the schools were in full session, we would have lost between 10,000 and 30,000 kids. Now that's the reason the legislature got off its dust and adopted the field act that same month. And and the field act said you something special about schools. We've got kids in here. We and that's our future. And so we're going to design these to a much higher standard. And through the years since 1933, The post-field act schools have done very well, and the pre-field act schools have almost been wiped out by subsequent earthquakes. But one real caveat there: the field act only applies to public schools. So those parochial and private schools, to whom the buildings have been sold at bargain prices, they still have the same risk.
 
 [01:40:25] Art Bell:  
-Boy, first time caller line. You're on the air with Jim Berkland. Hi.
+Boy, first-time caller line. You're on the air with Jim Berkland. Hi.
 
 [01:40:28] Caller 7 (Linda):  
 Hi. This is Linda in Carson City, Nevada.
@@ -1651,7 +1651,7 @@ Well,
 And they went to the city council and the geologist saying, "Hey, what kind of a lesson does it take here?" And the city council person said, "Don't you have any faith in Alaska?"
 
 [01:52:09] Art Bell:  
-Totally irrelevant. Ah, that's a great comment. First time caller line, you're on the air with Jim Berkland. Hello.
+Totally irrelevant. Ah, that's a great comment. First-time caller line, you're on the air with Jim Berkland. Hello.
 
 [01:52:16] Caller 9:  
 Hi. Hi. How are you guys? Fine. I'm calling from Bakersfield. All right. And I'm wondering, you know, living in California, I've always heard about the big one, and I'm wondering how likely is it that California will break up into small pieces and the shoreline will be at Arizona?
@@ -3040,7 +3040,7 @@ Yes.
 And I brought in at the start of my talk a whole list of scientific pronouncements over the previous 15 years that we are 10 years away from effective earthquake prediction. In the next year, we're still a decade away from earthquake prediction, and kept every year the goal would recede 10 years, and then I brought out this clipping from Russia, and it said the Soviet scientists now believe they are five years away from effective earthquake prediction. And I leaned over this table with all these graybeards around, and I said, "Gentlemen, we have an earthquake prediction gap." And nobody laughed, and I realized when I was up again.
 
 [03:05:49] Art Bell:  
-Yeah, you're exactly right. First time caller line. You're on the air with Jim Berkland. Hi.
+Yeah, you're exactly right. First-time caller line. You're on the air with Jim Berkland. Hi.
 
 [03:05:55] Caller 21 (Ann):  
 Hi, Jim.

@@ -5,7 +5,7 @@
 **Topics:** Earth Changes, Prophecy  
 
 [00:00:02] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now, enjoy Coast to Coast AM with Art Bell.
+You're listening to Coast to Coast AM with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first-time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now, enjoy Coast to Coast AM with Art Bell.
 
 [00:01:20] Art Bell:  
 From the high desert and the great American Southwest, I bid you good evening or good morning, depending on where you are, and welcome to another edition of Coast to Coast AM/PM, that hour that's kind of in the twilight zone, at least here on the West Coast. Good morning, everybody. I think you're going to find this a fascinating program this morning.
@@ -642,7 +642,7 @@ Great.
 All right, stay right there, Lori Toye from I Am America, and we'll talk more about it next hour. And yes, we'll begin to get the phones open next hour. The subject is prophecy. It's a hot one right now, and she certainly has some prophecy, doesn't she? My guest, Lori Toye, back after the news.
 
 [00:46:23] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now enjoy Coast to Coast AM with Art Bell.
+You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first-time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now enjoy Coast to Coast AM with Art Bell.
 
 [00:47:36] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
@@ -654,7 +654,7 @@ Lori says that all of this can either be true or not be true, depending on. well
 
 We're going to go back to Lori Toye, and I'm going to have her briefly catch us up once again. And I'm going to open the telephone lines to you if you have any questions. I can imagine you would have.
 
-The first time caller line, if you'd like to call, is area code 702-727-1222. Let me repeat that: area code 702-727-1222. The wildcard direct dial lines or area code 702-727-1295. What I think we're exposing you to here is a little new age stuff. 702-727-1295.
+The first-time caller line, if you'd like to call, is area code 702-727-1222. Let me repeat that: area code 702-727-1222. The wildcard direct dial lines or area code 702-727-1295. What I think we're exposing you to here is a little new age stuff. 702-727-1295.
 
 Toll free from the rest of the country. You can call at 1-800-618-8255. 1-800-618-8255. In just one moment, Lori Toye. Hi, Lori.
 
@@ -1022,7 +1022,7 @@ Or you're attracted,
 Or you follow it.
 
 [01:09:25] Art Bell:  
-I understand. All right. Well, let's move on the first time caller line. You're on the air with Lori Toye.
+I understand. All right. Well, let's move on the first-time caller line. You're on the air with Lori Toye.
 
 [01:09:32] Caller 6:  
 Hi. Hi. How you doing?
@@ -1175,7 +1175,7 @@ But what happens in the process of dealing with fear, and this has happened for 
 That's why I want to I laid so much groundwork in the beginning of this interview with the spiritual insights on or changes on what that that potentially holds for us. This map, in terms of a prophetic teaching, which is a prophecy of change and a prophecy of choice, is is that we are dealing with moving from fear and into love.
 
 [01:19:24] Art Bell:  
-All right, on our first time caller line, you're on the air with Lori Toye.
+All right, on our first-time caller line, you're on the air with Lori Toye.
 
 [01:19:28] Caller 10:  
 Hi.
@@ -1415,7 +1415,7 @@ Thanks, Art.
 All right, Lori Toye in Arizona. Prophet, and some of it's pretty serious stuff. I'll tell you. We'll be right back.
 
 [01:29:05] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now enjoy Coast to Coast AM with Art Bell.
+You're listening to Coast to Coast AM with Art Bell live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. The wildcard direct lines are area code 702-727-1295. That number is 702-727-1295. And if you've never called the show, try the first-time caller line at area code 702-727-1222. Anybody east of the Rocky Mountains can use the first time caller line at area code 702-727-1222. When your call is answered, please turn down your radio. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now enjoy Coast to Coast AM with Art Bell.
 
 [01:29:59] Art Bell:  
 Most of what's left of the Rockies, west of the Rockies, is pretty much gone. Nevada is prophesized to be hit by a meteor, and there's a great big old central chunk. I guess we're ground zero for that here. Most of the northwest is gone. The Mississippi River has swollen and taken with it a large chunk of the middle part of America, and the eastern part of America is splintered and broken, with about a third of Florida at the bottom gone, and other areas gone or turned into islands.
@@ -1691,7 +1691,7 @@ Yeah, we don't really have the funds to do a lot of advertising. We're not a rea
 That's how our information, you know, travels.
 
 [01:43:53] Art Bell:  
-I under. Believe me, I understand. On our first time caller line, you're on the air with Lori Toye. Hello.
+I under. Believe me, I understand. On our first-time caller line, you're on the air with Lori Toye. Hello.
 
 [01:43:59] Caller 18:  
 Hello. I have two comments. One for you, Art, and one for your guest.
@@ -1907,7 +1907,7 @@ Thanks for sharing your heart.
 Okay, honey.
 
 [01:55:04] Art Bell:  
-Okay, take care. Well, at least she was pleasant. On the first time caller line, you're on the air with Lori Toye. Hello.
+Okay, take care. Well, at least she was pleasant. On the first-time caller line, you're on the air with Lori Toye. Hello.
 
 [01:55:13] Caller 22:  
 Hello.

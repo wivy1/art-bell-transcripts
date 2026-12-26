@@ -211,7 +211,7 @@ I appreciate you telling it or in this case retelling it. Thank you, my friend.
 Art, we love you here in Denver.
 
 [00:50:12] Art Bell:  
-Thank you. Take care. That will haunt me forever, with regard to this subject. Now, truly, it seems impossible to believe. Though I suppose it is possible that an innocent youngster dying way before his time would have his spirit trapped through some horrible cosmic joke here on Earth. I don't want to believe that. First time caller line, you're on Ghost to Ghost AM. Hello.
+Thank you. Take care. That will haunt me forever, with regard to this subject. Now, truly, it seems impossible to believe. Though I suppose it is possible that an innocent youngster dying way before his time would have his spirit trapped through some horrible cosmic joke here on Earth. I don't want to believe that. First-time caller line, you're on Ghost to Ghost AM. Hello.
 
 [00:50:48] Caller 4:  
 Hello.
@@ -335,7 +335,7 @@ We want all Americans to know that trade and trade with China means a better and
 That's Boeing CEO Phil Condit. On Wall Street Thursday, Dow Industrials lost 125 points. Very heavy trading. The Nasdaq, meanwhile, was down 32 points. Be wary of those scanners in some stores in California. Consumer group says people in that state are being overcharged $250 million annually because of mistakes by the checkout scanners. Jason Walker with news on the USA Radio Network.
 
 [01:00:56] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:02:20] Ross Mitchell (recording):  
 You're hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax Art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
@@ -419,7 +419,7 @@ Uh huh.
 I opened the door. There was absolutely no one in the room. The phone was on the hook, and it occurred to me that maybe what happened was this gentleman's mother had come to visit him in room number three in spirit, found that he wasn't there, became confused and decided to look into room number four, and somehow managed to manipulate the phone to work. And I have no other explanation.
 
 [01:11:58] Art Bell:  
-I appreciate the story. Thank you. Interesting, because of course a motel phone system is utterly private. In other words, that call could not have come from anywhere else but room four. So I don't know. I don't know what to make of that. There are many accounts of spirits making phone calls. First time caller line, you're on the air.
+I appreciate the story. Thank you. Interesting, because of course a motel phone system is utterly private. In other words, that call could not have come from anywhere else but room four. So I don't know. I don't know what to make of that. There are many accounts of spirits making phone calls. First-time caller line, you're on the air.
 
 [01:12:29] Caller 6:  
 Hi there. Good evening.
@@ -917,7 +917,7 @@ And many times spirits are apparently identified by odor. I don't know why that 
 Well, thank you.
 
 [01:49:19] Art Bell:  
-Thank you very much for the call. It's one of our senses and one of the ways that a presence could make itself known. No question about it. First time caller line. You're on Ghost to Ghost AM. Hello.
+Thank you very much for the call. It's one of our senses and one of the ways that a presence could make itself known. No question about it. First-time caller line. You're on Ghost to Ghost AM. Hello.
 
 [01:49:32] Caller 11 (Lauren):  
 Good morning. Good morning. How are you?
@@ -1052,7 +1052,7 @@ On Wall Street Thursday, Dow Industrials lost 125 points, closing at 7381. Very 
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:02:26] Ross Mitchell (recording):  
-Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:02:52] Art Bell:  
 I bid you welcome to Ghost to Ghost AM. If you're just joining us at this hour, this is that day of the year. Now in this time zone, officially All Hallows Eve. When we tell ghost stories, we don't have a guest. We turn it over to you, the audience, and we let you tell those stories-real ghost stories. You think they exist? I know they do. I don't know what they are, but I know they're real. There is something real occurring. There is no question about it. And so this is the night we tell those stories, and we have been doing so for the last two hours, and we'll probably do so to some degree tomorrow night as well. We do this every year. You're invited to participate if you have the intestinal fortitude. You're invited to listen if you have the intestinal fortitude. We're looking for real ghost stories, really scary and true ghost stories. If you want to participate, well, we're as close as your telephone. We'll get back to it all in a moment. Oh, one other thing. It's not a ghost, but it damn sure almost looks like one. I spoke earlier in the day with Renee from Strange Universe, and they have received more video of a purported alien. It's going to be shown on Strange Universe tomorrow night. So, Renee sent me a still grab photograph of this. You know, she says alien, but in the still photograph, I think it's something closer to a monster. I don't. I hesitate to say Chupacabra doesn't exactly look like that, but it sure is nothing you'd want to meet up with. You go take a look and let me know. It's on my website right now. You'll get kind of a sneak preview of what you're going to see on Strange Universe tomorrow night. It's ugly. There is no question about that. It's on my website as of about an hour and a half ago. At `www.artbell.com`. `www.artbell.com`. Go take a look. Let me know what you think. Anyway, we'll get back to Ghost to Ghost stories in a moment.  All right, the following short story by fax comes from a fellow ham, John, and it reads as follows: "Aren't years ago, I lived in eastern Oklahoma, operated a recording studio for a well-known rock star at his remote lakeside facility. Famous musicians would come to visit, stay at the house, which was built to accommodate them. The recording studio was built high on a hill, with a view of the lake, cove, and surrounding hills. I had been in charge of building the studio and had spent a lot of time in solitude there. One night, while I was drifting off to sleep, a very dark cloud formed in the upper corner of my room. Its presence was so malevolent and frightening that I literally thought I was going to die. It felt as if it was going to suck the very soul out of my body. I stayed up all night long, praying, crying, trying to dodge this damn thing. As it approached my, approached me time and time again, its presence was palpable in the room. It was freezing cold in there. Whenever this thing, whatever this thing was, whether on the ceiling or drifting along the wall, solid matter seemed to disappear. It was as if this thing was coming from an entirely different dimension and somehow was coming through or out of my ceiling and wall. By morning, it had gone. Months went by, and the studio was finished and ready for its guests. The first guests arrived and went into their rooms for the night in preparation for the next day's recording sessions. My room was located several hundred feet away. In the middle of the night, I heard screams and shouting, and went to see what was the matter. The guests were running out of their rooms, yelling about something unseen terrorizing them. When I went into the house to investigate, I heard chains rattling. It was ice cold. Cupboard doors were banging uncontrollably. It was a scene out of a B horror picture. The guests got in their cars and left. Right at that moment, never to return again. In the following months, others did come to stay. Few were bothered, but if the in-grotes spirit that lived at this facility took a disliking to anyone there, it made their lives a living hell until they left. East of the Rockies, you're on the air. Good morning.
@@ -1689,7 +1689,7 @@ All right. Well, I've got something that will go right with that.
 
 Dear Art, back in the early '80s, I was living in the fast lane in Miami. The fast lane. At that time, I knew my lifestyle was morally unacceptable. Nevertheless, I was young and foolish and thought that I had the tiger by the tail. Of course, don't all 21-year-olds think that way? Anyway, as I was drifting off to sleep one night, I saw something which will remain with me for the rest of my life. I awoke to the vision of a face in my darkened bedroom. The face was coming toward me, mouth wide open with teeth showing. The eeriest part of this whole experience was that I could hear a kind of an electrical discharge coming from the face. Well, I'm not a particularly religious person, but I did the first thing that came to my mind at the time. Began to recite Psalm 23, you know, the one that goes, "The Lord is my shepherd; I shall fear no evil." The face disappeared. The sound of an electric discharge echoed in my mind. I jumped up, turned on every single light in the house. Didn't go to sleep again until it was daylight. I did not sleep at night for several weeks. Within about a month or two, I had left Florida and began a new life, one that has never caused the face to return, if you follow me.
 
-And I thought that sounded similar. First time caller line, you're on the air. Hi.
+And I thought that sounded similar. First-time caller line, you're on the air. Hi.
 
 [03:18:47] Caller 20 (Colin):  
 Hi, this is Colin from Wichita.
@@ -2052,10 +2052,10 @@ Former railway worker Andrei Sawoniuk is accused of murdering five Jewish civili
 At least 30 people have been killed in the capsizing of a boat in southern China. There were 11 survivors. In Santa Ana, California, opening arguments have begun in the so-called Good Twin, Evil Twin trial. One woman accused of plotting to kill her identical twin sister. Jason Walker with news on the USA Radio Network.
 
 [04:00:56] Unknown Speaker 1 (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [04:02:24] Ross Mitchell (recording):  
-Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [04:02:48] Art Bell:  
 Actually, actually it's Ghost to Ghost AM tonight and then at least a portion of tomorrow night as well. So don't despair if you've not been able to get in. Lines are going nuts. We're taking ghost stories-the scarier, the better-but only those that are true. There's a reason for all this because if you listen to the program collectively, it begins to get to the point where you cannot ignore the obvious, and that is that we are more than our physical presence in the short cosmic blink of a mortal life. Anyway, we'll get back to it in a moment. We are electrical beings. Our human body is a machine with a very complicated electrical system, and that's one of the reasons, by the way, that I'm sure, I'm certain, we do not die. We remain as some form of energy. All right, back now to our caller who's going to finish a story for us. Go ahead.
@@ -2283,7 +2283,7 @@ Yes, I'm trying. So what happened was, he, my father, bought him a bike. He rode
 Well, that sounds exactly right. Thank you very much for the call. The Catholic Church does not like to admit that these things occur. But any of you who have ever heard Father Malachi Martin, who freely talks of these things, he is a an exorcist and has been for a long time, many years. Father Martin will tell you without equivocation that they absolutely do occur. Now, I think that priests who are not used to dealing with these sorts of things are perhaps frightened of them, and perhaps with good cause. But soon you will hear Father Martin on the program again. He is presently writing three books simultaneously, so he's pretty busy. But you will hear Father Martin again, and when you hear him, there will be no doubt in your mind, none whatsoever, that evil exists and inhabits the bodies of those who live on this earth until somebody like Father Martin comes along.
 
 [04:30:14] Ross Mitchell (recording):  
-Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [04:30:45] Art Bell:  
 Here again is Art.
@@ -2361,7 +2361,7 @@ Well, similar but different.
 Yeah, my husband just-he's too chicken to call you. We love you to death, and we take you all over the world. Have a good night.
 
 [04:39:52] Art Bell:  
-Thank you. Take care. Oh, that was quite a story. Obviously, that woman had to have that ring. Understandable. I wonder why. I wonder why. After death, we seem to complete things that are uncompleted in life. Last acts. First time caller line. You're on the air, huh?
+Thank you. Take care. Oh, that was quite a story. Obviously, that woman had to have that ring. Understandable. I wonder why. I wonder why. After death, we seem to complete things that are uncompleted in life. Last acts. First-time caller line. You're on the air, huh?
 
 [04:40:24] Caller 29 (Janice):  
 Well, hi there. This is Janice, and I'm from Oroville, California.

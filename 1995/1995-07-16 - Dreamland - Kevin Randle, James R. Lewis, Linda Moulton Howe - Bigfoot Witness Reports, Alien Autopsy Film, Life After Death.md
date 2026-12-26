@@ -316,7 +316,7 @@ Right, Kevin Randle, co-author of The Truth About the UFO Crash at Roswell. I'm 
 Talk is cheap, so get your money's worth. We're Talk 102.
 
 [00:18:36] Ross Mitchell (recording):  
-8255\. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+8255\. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:18:53] Art Bell:  
 Certainly is Sunday evening, Dreamland underway. Ahead, Dr. James R. Lewis, who has written among other things, I understand, the Encyclopedia of Afterlife Beliefs and Phenomena, and I think that'll be well worth our exploration. It is, as you well know, one of my favorite subjects. Also, just to add to, and I think he'll probably have some comment on the larger picture here. A fax that just came in. Hi, Art. In the last 24 hours, there have been four, count 'em, small earthquakes centered about a mile north of Bellevue, Washington, Bellevue, of course, a Seattle suburb, directly across, east across Lake Washington. These are quakes in the 2.7 to 3.1 range. However, as you know, there has been some recent concern about geologic activity near Mount Rainier, so I thought I would note that for you.
@@ -593,7 +593,7 @@ But you know, if you are actually depriving somebody else of life so that you ca
 All right, we're at a break point here, but in fact, let's just break it off here and we'll come back. Relax for about seven minutes or so, and we'll talk about exorcism some more. Very interesting topic, rarely touched on on this program. Doctor James R. Lewis is my guest. This is Dreamland.
 
 [00:38:24] Ross Mitchell (recording):  
-You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio.
+You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio.
 
 [00:38:47] Art Bell:  
 That's exactly what it is. Sunday evening Dreamland underway. My guest is Doctor James R. Lewis. He has written the Encyclopedia of Afterlife Beliefs and Phenomena.
@@ -1072,7 +1072,7 @@ Good evening, and here's the Talk 102 forecast for Central Illinois tonight. A 3
 This is Talk 102. Think of us as food for the mind.
 
 [01:18:45] Ross Mitchell (recording):  
-From Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:19:09] Art Bell:  
 Dreamland in the nighttime from the High Desert. Doctor James R. Lewis is my guest, author of The Encyclopedia of Afterlife Beliefs and Phenomena. We'll get back to him in just a moment.

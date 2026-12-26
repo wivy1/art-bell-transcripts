@@ -163,7 +163,7 @@ Within two weeks.
 Within within one week.
 
 [00:30:12] Art Bell:  
-One week. One week. All right, sir. Now there is a promise you can vote for. Thank you. There is a man who promises to end all drugs and drug use in this country in one week following his election. Now, by God, there is something you could vote for, huh? Yes, siree, sir. First time caller line. You're on the air. Hello.
+One week. One week. All right, sir. Now there is a promise you can vote for. Thank you. There is a man who promises to end all drugs and drug use in this country in one week following his election. Now, by God, there is something you could vote for, huh? Yes, siree, sir. First-time caller line. You're on the air. Hello.
 
 [00:30:33] Caller 3:  
 Hello.
@@ -928,7 +928,7 @@ Yes.
 Chupacabra Airlines.
 
 [01:07:13] Art Bell:  
-Chupacabra Airlines. Please. All right. Thank you very much, Chupacabra Airlines. Oh, the international line. He mentioned that, so that jogs me to mention it. You can call us from anywhere in the world. Anywhere in the world, boy, I've got some announcement I wish I could make. Some information I know about regarding Europe and this show, but I can't. I'm not allowed, I think, to talk about yet. Actually, I don't know, but I've got to err on the side of caution. I'll find out about that if I can announce it. I will. Anyway, if you're outside America and you want to call us, you can do it from any country in the world. Any of you listening to real audio out there on your computer right now, or hearing us because some of our big fifty thousand watt stations go all over the world when the conditions are right. Either way, wherever you are, you can call us toll free. We have got the first truly toll-free worldwide line, and the way you do it is call where in whatever country you're in, you call the AT&T operator. Get the AT&T operator for your country, or get my. We've got a list of the country codes on my webpage, and the international number is 800-893-0903. Give it a try. We'd love to hear from you wherever you are in the world. Again, the number is 800-893-0903. Now it's got to come through AT&T, either by dialing the country code or getting the AT&T operator and have her call that number 800-893-0903. First time caller line, you're on the air. No, you're not. Wild card line, you're on the air.
+Chupacabra Airlines. Please. All right. Thank you very much, Chupacabra Airlines. Oh, the international line. He mentioned that, so that jogs me to mention it. You can call us from anywhere in the world. Anywhere in the world, boy, I've got some announcement I wish I could make. Some information I know about regarding Europe and this show, but I can't. I'm not allowed, I think, to talk about yet. Actually, I don't know, but I've got to err on the side of caution. I'll find out about that if I can announce it. I will. Anyway, if you're outside America and you want to call us, you can do it from any country in the world. Any of you listening to real audio out there on your computer right now, or hearing us because some of our big fifty thousand watt stations go all over the world when the conditions are right. Either way, wherever you are, you can call us toll free. We have got the first truly toll-free worldwide line, and the way you do it is call where in whatever country you're in, you call the AT&T operator. Get the AT&T operator for your country, or get my. We've got a list of the country codes on my webpage, and the international number is 800-893-0903. Give it a try. We'd love to hear from you wherever you are in the world. Again, the number is 800-893-0903. Now it's got to come through AT&T, either by dialing the country code or getting the AT&T operator and have her call that number 800-893-0903. First-time caller line, you're on the air. No, you're not. Wild card line, you're on the air.
 
 [01:09:11] Caller 15:  
 Hey, you are.
@@ -1762,7 +1762,7 @@ Just think of it. What fun could there be in life if you couldn't lie?
 Exactly. That's all I wanted to say.
 
 [01:59:03] Art Bell:  
-All right. What fun in life if you can't lie? We live with lies, don't we? Sure, we do. And that brings me back to my topic of a prime minister or a president's lie to the people. If you could lie any lie, tell the people what they want to hear, with no intention whatsoever of keeping your promise. To get elected, what lie would you tell? I still like the guy who said, "I will give each and every individual in this country $1,000 every day of my administration." Of course, he'd be impeached within what do you figure, a few weeks? But it's a hell of a promise. First time caller line, you're on the air. Hi.
+All right. What fun in life if you can't lie? We live with lies, don't we? Sure, we do. And that brings me back to my topic of a prime minister or a president's lie to the people. If you could lie any lie, tell the people what they want to hear, with no intention whatsoever of keeping your promise. To get elected, what lie would you tell? I still like the guy who said, "I will give each and every individual in this country $1,000 every day of my administration." Of course, he'd be impeached within what do you figure, a few weeks? But it's a hell of a promise. First-time caller line, you're on the air. Hi.
 
 [01:59:46] Caller 27 (Mark):  
 Hello, Art Bell. How are you?

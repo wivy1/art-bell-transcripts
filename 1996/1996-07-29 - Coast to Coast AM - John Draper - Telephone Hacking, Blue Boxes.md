@@ -2512,7 +2512,7 @@ Do they? Have they now turned around to the point where they're saying, "What a 
 I've had quite a few hackers say that.
 
 [01:45:43] Art Bell:  
-Yeah. I bet. First time caller line, you're on the air with Captain Crunch. Where are you, please?
+Yeah. I bet. First-time caller line, you're on the air with Captain Crunch. Where are you, please?
 
 [01:45:48] Caller 6 (Dark Knight):  
 Yes, this is Dark Knight from 503 Oregon.
@@ -2956,7 +2956,7 @@ Back now to the captain. Are you there?
 Yeah.
 
 [01:59:14] Art Bell:  
-All right. Excellent, Captain. Here we go. First time caller line, you're on the air with Captain Crunch. Where are you calling from, please?
+All right. Excellent, Captain. Here we go. First-time caller line, you're on the air with Captain Crunch. Where are you calling from, please?
 
 [01:59:22] Caller 13:  
 Ah, I'm calling from Hawaii.
@@ -3417,7 +3417,7 @@ I'm trying to help you here, Captain.
 Oh, I appreciate that.
 
 [02:10:43] Art Bell:  
-First time caller line, you're on the air with Captain Crunch. Hello.
+First-time caller line, you're on the air with Captain Crunch. Hello.
 
 [02:10:46] Caller 18:  
 Hi, all right. I'd like to ask the captain. I was back in the '70s. I was doing it too.
@@ -4177,7 +4177,7 @@ In a code. Yeah, and that nails a line.
 I'm sure it identifies the line somehow. Marks it, as it were.
 
 [02:34:45] Art Bell:  
-First time caller line. You're on the air with Captain Crunch. Hello.
+First-time caller line. You're on the air with Captain Crunch. Hello.
 
 [02:34:49] Caller 26 (Dave):  
 Hello.
@@ -4870,7 +4870,7 @@ Yeah, but I'm talking. We're now talking about the later versions.
 The later versions of PGP, the commercial versions of PGP, I would tend to not trust as much because usually commercial versions of software do not provide you with source code.
 
 [02:55:01] Art Bell:  
-That's right. They don't. All right. First time caller line, you're on the air with Captain Crunch. Hello.
+That's right. They don't. All right. First-time caller line, you're on the air with Captain Crunch. Hello.
 
 [02:55:07] Caller 35 (Bill):  
 Hi. This is Bill, and I'm calling from area code six hundred two. I love doing that. I have two questions. One is the commercial devices that you can buy in stores that'll tell you if your phone is bugged.
@@ -4963,7 +4963,7 @@ Somebody different.
 Somebody different. Yeah, yeah, you got. And so that term could have been derived from that as well. So it's sort of like could be this, so could be that.
 
 [02:59:10] Art Bell:  
-No, no, I've got it. No, that's that's I've always wanted to know about that. You just told me. Thank you. First time caller line, you're on the air with Captain Crunch. Hi.
+No, no, I've got it. No, that's that's I've always wanted to know about that. You just told me. Thank you. First-time caller line, you're on the air with Captain Crunch. Hi.
 
 [02:59:18] Caller 36:  
 Hi. I'm calling because I'm one of those phone phreaks from back in the '50s. Oh
@@ -5190,7 +5190,7 @@ That that I was about to say. That's one case where those little devices that ar
 That's correct. Yeah, that that would definitely would indicate that.
 
 [03:08:34] Art Bell:  
-Interesting. First time caller line, you're on the air with Captain Draper. Hi.
+Interesting. First-time caller line, you're on the air with Captain Draper. Hi.
 
 [03:08:38] Caller 41 (Jeff):  
 Hi. I have a question. I'm Jeff calling from the Seattle area.
@@ -5259,7 +5259,7 @@ Um.
 All right, captain, don't say it.
 
 [03:09:57] Unknown Speaker 2:  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [03:10:03] Art Bell:  
 No, wait, wait, wait, wait, wait, wait, wait. The one thing you're not allowed to do is give your last name on the air, sir.

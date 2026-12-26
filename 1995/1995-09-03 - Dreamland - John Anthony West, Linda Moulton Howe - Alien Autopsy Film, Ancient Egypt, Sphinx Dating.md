@@ -185,7 +185,7 @@ Okay.
 However, they are built. They either replace or, in one case, certainly, are superimposed upon earlier structures. And the Sphinx, of course, which is central to this whole investigation, dates almost certainly from.
 
 [00:24:35] Ross Mitchell (recording):  
-Talk with Art Bell. First time callers to Dreamland dialed 702-727-1222. This is Dreamland on the CBC Radio Network.
+Talk with Art Bell. First-time callers to Dreamland dialed 702-727-1222. This is Dreamland on the CBC Radio Network.
 
 [00:24:45] Art Bell:  
 It is indeed. My guest is John Anthony West. We'll be back to him in just a moment. The deal is almost over. If you would like to get in on UFO facts-
@@ -627,7 +627,7 @@ That's what they say.
 But nevertheless, as a means of accessing information, it's brilliant. However, information is just information. It's not understanding, and understanding isn't wisdom. The machine isn't going to give you wisdom. Only study and work, and lots of stuff is going to give you wisdom.
 
 [01:12:23] Art Bell:  
-All right, let's go back to the phones. First time caller line. You're on the air with John Anthony West.
+All right, let's go back to the phones. First-time caller line. You're on the air with John Anthony West.
 
 [01:12:29] Caller 4:  
 Hi. Yes, hi. Hello. You know, in the Secrets of the Great Pyramid, he discusses in that book that once the pyramids were faced with granite stone and perhaps coated with a gold film and topped with a crystal, and I just wonder if your guest has any information on that.
@@ -698,7 +698,7 @@ Yeah, I'm pretty sure there will be. Actually, I mean, just even even I mean, ou
 Blows all of history out. All right. Well, there's a good line to hang on. We are at the break point. You've got about four minutes. We'll be right back. This is Dreamland.
 
 [01:17:38] Ross Mitchell (recording):  
-We're at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+We're at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:18:03] Art Bell:  
 The only number not given there was the east of the Rockies number. Anywhere is 1-800-825-5033. That's 1-800-825-5033.

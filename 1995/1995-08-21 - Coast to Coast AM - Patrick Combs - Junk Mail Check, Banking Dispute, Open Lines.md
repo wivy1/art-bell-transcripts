@@ -56,7 +56,7 @@ How's it going?
 Okay.
 
 [00:29:29] Caller 1 (Earl):  
-Yeah, great. Hey, first time caller, a long time listener. Really, really enjoy your show.
+Yeah, great. Hey, first-time caller, a long time listener. Really, really enjoy your show.
 
 [00:29:35] Art Bell:  
 Thank you.
@@ -71,7 +71,7 @@ That's it, huh?
 Yeah, that's it.
 
 [00:29:44] Art Bell:  
-Well, hi. Hi. See you later, sir. Okay. Bye, bye. Wanted to see if you could get through, huh? They think that they have found Noah's Ark. I was going to mention this. I was going to hold this, but I won't. They think they found Noah's Ark on Mount Ararat. This story was on Encounters last night. By the way, the promo at the end of Encounters, Eric, who sent me a fax from Grants Pass on the alien autopsy footage, is indeed the Roswell supposed film, or is it Roswell? Whatever it is, yes, they were promoing that on the 28th. You're not going to want to miss it. At any rate, they think they found Noah's Ark on Mount Ararat. It occurred after a May 15th, 1948 earthquake. That was the day of the birth of the nation of Israel. By the way, a military satellite found it with a surveillance photo, and you can quite clearly see it. It is a ship. An archaeologist is just about to begin digging to dig it up. He is the archaeologist who was used as the model for Indiana Jones in all the Indiana Jones movies. So they're going to begin to dig up the Ark. Now get this, folks. It's larger than the Queen Mary. The odds of it being anything in nature, as they look at the satellite photographs, the odds of it being anything formed by nature are about a hundred thousand to one. What if this really is the Ark? What if it is evidence of what what once occurred to the world before? What if it really is the Ark? How will it change the world the way people view the world? Do you think it will? First time caller line, you're on the air.
+Well, hi. Hi. See you later, sir. Okay. Bye, bye. Wanted to see if you could get through, huh? They think that they have found Noah's Ark. I was going to mention this. I was going to hold this, but I won't. They think they found Noah's Ark on Mount Ararat. This story was on Encounters last night. By the way, the promo at the end of Encounters, Eric, who sent me a fax from Grants Pass on the alien autopsy footage, is indeed the Roswell supposed film, or is it Roswell? Whatever it is, yes, they were promoing that on the 28th. You're not going to want to miss it. At any rate, they think they found Noah's Ark on Mount Ararat. It occurred after a May 15th, 1948 earthquake. That was the day of the birth of the nation of Israel. By the way, a military satellite found it with a surveillance photo, and you can quite clearly see it. It is a ship. An archaeologist is just about to begin digging to dig it up. He is the archaeologist who was used as the model for Indiana Jones in all the Indiana Jones movies. So they're going to begin to dig up the Ark. Now get this, folks. It's larger than the Queen Mary. The odds of it being anything in nature, as they look at the satellite photographs, the odds of it being anything formed by nature are about a hundred thousand to one. What if this really is the Ark? What if it is evidence of what what once occurred to the world before? What if it really is the Ark? How will it change the world the way people view the world? Do you think it will? First-time caller line, you're on the air.
 
 [00:32:12] Caller 2 (Dave):  
 Yeah, my first name is Dave. I'm from Kansas City, Missouri. A short-term listener. I just got turned on by my uncle the other night, and I heard a conversation about, say, aliens creating the human race.
@@ -1634,7 +1634,7 @@ Yeah, I'm wondering. Are you afraid that this incident will become, you know, so
 No, no, no. I'm not afraid of that. You know, this this isn't my first 15 minutes of fame either.
 
 [01:57:29] Art Bell:  
-That's a good line, first time caller line. You're on the air with Patrick Combs. Hi.
+That's a good line, first-time caller line. You're on the air with Patrick Combs. Hi.
 
 [01:57:35] Caller 16 (Lori):  
 Hi, I'm Lori from Layton, Utah.
@@ -1763,7 +1763,7 @@ Oh, I see. Would there be that's interesting? Would there be anything to that, P
 I don't know. I have no idea.
 
 [02:03:51] Art Bell:  
-Okay, good answer. First time caller line, you're on the air with Patrick Combs.
+Okay, good answer. First-time caller line, you're on the air with Patrick Combs.
 
 [02:03:56] Caller 20 (Cindy):  
 Hello, Art. This is Cindy in Kansas City, Missouri.
@@ -1903,7 +1903,7 @@ Well, it proved that that part of the Bible is true.
 That's that you said it all, sir. You said it all. It proves that part of the Bible is true, and with real scientific proof, that a major portion, frankly, an unbelievable portion of the Bible, for a lot of people, is true. The whole Noah's Ark story. You think that'll have an impact? You bet it will. If we are on the at that magic moment when we're about to prove aliens are real, will that have an effect? Oh, you bet your bottom dollar it will. There are a number of stories right now that are really, really interesting. Wildcard line, you're on the air.
 
 [02:18:22] Caller 22 (Carl):  
-Hi, Art. I'm Carl. First time caller.
+Hi, Art. I'm Carl. First-time caller.
 
 [02:18:24] Art Bell:  
 Yes, sir.
@@ -2507,7 +2507,7 @@ Because he published that article. Yeah. Well, was he under exclusive contract t
 Here's what they told him. I'm not sure, but they told him you can publish it somewhere else, but we can't publish it. But then he said that Forbes went on to publish it. I tried to get hold of the magazine. I don't know when they come out. I don't know. But anyway, the White House. This is what the last I heard yesterday. The White House told him, told Forbes not to publish it, to quash this. They didn't want this out. You know that is a damn shame.
 
 [02:41:08] Art Bell:  
-Well, it is. It's not. I cannot confirm any aspects of that story, of course. I guess Forbes. It would depend on the nature of the contract that he had with Forbes. I don't know whether he was just under contract or whether he was a freelance journalist that did work for Forbes, actually on the payroll. It's going to depend on a lot of facts, and we're going to have to wait and see. First time caller line, you're on the air. Hello.
+Well, it is. It's not. I cannot confirm any aspects of that story, of course. I guess Forbes. It would depend on the nature of the contract that he had with Forbes. I don't know whether he was just under contract or whether he was a freelance journalist that did work for Forbes, actually on the payroll. It's going to depend on a lot of facts, and we're going to have to wait and see. First-time caller line, you're on the air. Hello.
 
 [02:41:41] Caller 28 (Marian):  
 Hi.

@@ -400,7 +400,7 @@ Well, that is in the hands of the police now, and until it comes out of the hand
 Right. Okay.
 
 [00:35:28] Art Bell:  
-All right. So the moment we get anything on that, you'll get it west of the Rockies. You're on the air. Hi. Hello there. Going once, going twice, gone. First time caller line. You're on the air. Good morning.
+All right. So the moment we get anything on that, you'll get it west of the Rockies. You're on the air. Hi. Hello there. Going once, going twice, gone. First-time caller line. You're on the air. Good morning.
 
 [00:35:41] Caller 7 (Daniel):  
 Hello, Art. This is Daniel from Ventura, California.
@@ -763,7 +763,7 @@ I appreciate the call.
 Okay,
 
 [00:57:05] Art Bell:  
-Thank you, dear. That's Anchorage again. You know I'm a cat person. I have three cats. Does anybody out there have any idea why there is not mouse flavored cat food? Now I probably just gave somebody a gazillion dollar idea, but I don't know what a mouse tastes like, nor do I want to know. But cats seem to love mice, so why not make? I mean, they make chicken. You go on, you look at cat food. Go to the store, right? Chicken, all kinds of things, liver, things that cats apparently like. Why not make mouse flavored cat food? They would love it, wouldn't they? First time caller line, you're on the air. Hello.
+Thank you, dear. That's Anchorage again. You know I'm a cat person. I have three cats. Does anybody out there have any idea why there is not mouse flavored cat food? Now I probably just gave somebody a gazillion dollar idea, but I don't know what a mouse tastes like, nor do I want to know. But cats seem to love mice, so why not make? I mean, they make chicken. You go on, you look at cat food. Go to the store, right? Chicken, all kinds of things, liver, things that cats apparently like. Why not make mouse flavored cat food? They would love it, wouldn't they? First-time caller line, you're on the air. Hello.
 
 [00:57:47] Caller 15 (John):  
 Oh, hello, Art.
@@ -1297,7 +1297,7 @@ So you wouldn't get water spouts; you'd get sand spouts.
 Oh, I know. But they were shooting water bowling balls.
 
 [01:16:53] Art Bell:  
-What water bowling balls? All right. Water bowling balls from water spouts in the desert. Tony, get some rest. First time caller line. You're on the air. Hello. Hello. Hello.
+What water bowling balls? All right. Water bowling balls from water spouts in the desert. Tony, get some rest. First-time caller line. You're on the air. Hello. Hello. Hello.
 
 [01:17:08] Caller 26 (Ron):  
 Howdy. Howdy.
@@ -1372,7 +1372,7 @@ Art Bell.
 Yes, sir.
 
 [01:22:25] Caller 28:  
-I'm a first time caller, by the way.
+I'm a first-time caller, by the way.
 
 [01:22:27] Art Bell:  
 Where are you?
@@ -2760,7 +2760,7 @@ Well, mouse in a can. Yeah, I mean, mushed mouse.
 Yeah, but still, it'd be a mouse overpopulation because if you're a cat, what would you rather do? Walk to the bowl or chase it?
 
 [02:32:24] Art Bell:  
-Well, I know we already tackled that that issue. Thank you, thank you very much for the call, and it would be better, of course, if it ran. But even not, and assuming that cats do like, we had a big argument about whether cats actually eat their prey. When yes, they do, is the answer. More people faxed me and said, "Oh, yes, they do." All right, to the first time caller line, you're on the air. Hi.
+Well, I know we already tackled that that issue. Thank you, thank you very much for the call, and it would be better, of course, if it ran. But even not, and assuming that cats do like, we had a big argument about whether cats actually eat their prey. When yes, they do, is the answer. More people faxed me and said, "Oh, yes, they do." All right, to the first-time caller line, you're on the air. Hi.
 
 [02:32:48] Caller 48 (Terry):  
 Art.
@@ -2979,7 +2979,7 @@ We don't get Philadelphia here in Omaha.
 Finally. Yeah. All right. Thank you. Thanks. Take care. Of course you don't.
 
 [02:38:07] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:38:09] Caller 51:  
 Oh my god.
@@ -4032,7 +4032,7 @@ Okay.
 And that was just my comment. Keep it up.
 
 [03:19:01] Art Bell:  
-Okay, take care. People listen for all kinds of different reasons. First time caller line, you're on the air. Hi.
+Okay, take care. People listen for all kinds of different reasons. First-time caller line, you're on the air. Hi.
 
 [03:19:08] Caller 68:  
 Hi, Phil.

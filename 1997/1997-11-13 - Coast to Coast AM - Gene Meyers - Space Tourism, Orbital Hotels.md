@@ -1061,7 +1061,7 @@ Yeah, you give me a call tomorrow and we'll set all this up. Okay.
 Okay.
 
 [01:55:46] Art Bell:  
-All right. We're on the fly here. That's how you do radio. First time caller line. You're on the air with Gene Meyers.
+All right. We're on the fly here. That's how you do radio. First-time caller line. You're on the air with Gene Meyers.
 
 [01:55:52] Caller 1 (Eichos):  
 Hello. Is that me?
@@ -1697,7 +1697,7 @@ Yeah, I don't know my way around you know financial mechanisms like this I've ha
 That yeah, I think you should try to maintain control of this company and at some time bring it into the stock market. I think that'd be a great idea. Yeah, Art, I could just picture me, you, and Richard Hoagland, Art, six miles from the moon surface, surveying the Apollo landing sites and looking for those glass structures that Richard talks about. That's just the Men in Black haven't already got.
 
 [02:57:31] Art Bell:  
-And hopefully not bumping into one of them. Yes, indeed. First time caller line, you're on the air with Gene Meyers. Hi.
+And hopefully not bumping into one of them. Yes, indeed. First-time caller line, you're on the air with Gene Meyers. Hi.
 
 [02:57:38] Caller 10:  
 Hi, this is [unclear: the pool] at San Fran.
@@ -1799,7 +1799,7 @@ It's tough. I know my brother and his wife finally gave it up here a couple mont
 All right. A little more to go, Gene, and we're all done. Gene Meyers is my guest, and he will be right back from the High Desert. This is Coast to Coast AM.
 
 [03:04:48] Ross Mitchell (recording):  
-Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [03:05:16] Art Bell:  
 It is, and I keep interrupting Ross. Sorry about that. That's Ross, the voice of God. "Wanna take a ride?" I'm never going to forget that in Contact. It seems to apply. Gene Meyers is my guest, and we're talking about Space Islands Project. Now, literally putting something up there that actually many somethings ultimately that would accommodate 300 guests at once. Two weeks a month, circling the Earth in zero g or half g. How does that sound? I know your dad. Maybe going to the moon. Another one that you could hitch a ride with and go to the moon, literally skimming the surface of the moon, and then returning to Earth. All of this possible in a very few years, for real, folks. For real, not science fiction, but what could be science fact in a very, very short time. So, if you have any questions or comments for Gene, you're welcome to make them. We've got a final segment coming up. Absolutely. Now, again, back to Gene Meyers, who's probably getting heavy lidded by now and beginning to slowly get tired, huh?
@@ -1901,7 +1901,7 @@ Well, movies have a lot of power, Gene, and they love doing things. I mean, look
 Oh, sure, it's enormous, and it's going to get more. It's going to get, I think, more powerful as the millennium approaches.
 
 [03:11:58] Art Bell:  
-So do I. First time caller line, you're on the air with Gene Meyers. Good morning.
+So do I. First-time caller line, you're on the air with Gene Meyers. Good morning.
 
 [03:12:03] Caller 15:  
 Hello.

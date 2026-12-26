@@ -205,7 +205,7 @@ A pleasure, Art.
 Thank you so much. Take care. That's Danuta. Five years, folks, with Pat Robertson, and that's the story that I thought we ought to get out that you needed to hear. Coming up, Richard C. Hoagland, James Collier, and we're going to be debating about whether the U.S. actually did or did not go to the moon.
 
 [00:20:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:21:56] Ross Mitchell (recording):  
 Now here again, Art Bell.
@@ -724,7 +724,7 @@ No, we're talking only six people who could. Twelve people could ever prove they
 All right, break time, you guys. Hold tight, and I'm not going to let you hold. I'm not going to let you talk. Not during the break, anyway. We'll pick it up where we left off. Did we go to the moon? What do you think? That's what we're talking about, James Collier, Richard C. Hoagland.
 
 [01:04:10] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:04:32] Art Bell:  
 The debate: Did we or did we not go to the moon? The participants: Richard C. Hoagland from Albuquerque and James Collier from New York. I thought, this is my opinion. Round one on the size of the moon in the photographs and the camera angles. With regard to the pictures taken by the astronauts from the chest cameras, not anything on their heads, went clearly to Richard C. Hoagland. Round two regarding the film, tentatively I would have to give to James because how can that film disappear for 30 years. Round three, which we began just before the break on the angles of the sun, I would like to pursue before we move on. So that's what's coming up. Did we or did we not go to the moon? I'm Art Bell, and all this gets started again in a moment. All right, gentlemen, we're back on. One brief observation for both of you. I think James, you tend to want to move on too quickly, and Richard occasionally wants to try and tell us about how the guy was born who invented the film. So somewhere in between is where we probably want to be. Let's not leave this sun angle thing for a bit. Just a moment, Richard. How can you explain? The lack of a long shadow? I mean, doesn't that indicate the reference point of the sun to the human being standing there?
@@ -1531,7 +1531,7 @@ Okay, so let me in 30 seconds. I'm going to tell them this.
 Well, you can't. You don't have 30 seconds. You will when we come back. We're at the bottom of the hour. We spent a lot of time giving out numbers and information and stuff. All right. Right. So everybody hold tight, and we'll be right back. James Collier from New York, Richard C. Hoagland from an area near Albuquerque. Did we or did we not go to the moon? That's the question.
 
 [01:43:30] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:56] Art Bell:  
 Did we or did we not go to the moon? James Collier in New York. Richard C. Hoagland near Albuquerque. We'll get back to them in a moment. All right, back now to James Collier and Richard C. Hoagland. James, you wanted to do a 30-second recap. Let's hear that.
@@ -2136,7 +2136,7 @@ No, sir. I know Rene personally. I met him. I vetted his book, and I know where 
 All right, gentlemen, hold it right there. Bottom of the hour, we're going to break, and we'll be right back and see what other big guns await examination. The moon. Did we go?
 
 [02:24:16] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the Wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [02:24:35] Ross Mitchell (recording):  
 Now here again, Art Bell.
@@ -2646,7 +2646,7 @@ I know, but I got photos of that. They're wired. I show it in the video. I show 
 All right, let Richard consider that, if you would please. We're at the bottom of the hour, and we'll come back and do the stretch run. Very, very, very interesting. If you would like to get a copy of this program, and I can imagine you might want that, you can get one by calling 1-800-917-4278. That applies to any show we do with a guest here. 1-800-917-4278 from an area near Dreamland, this is Coast to Coast AM.
 
 [03:06:37] Ross Mitchell (recording):  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [03:07:02] Ross Mitchell (recording):  
 Now here again, Art Bell.

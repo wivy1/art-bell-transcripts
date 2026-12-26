@@ -1643,7 +1643,7 @@ Okay, good. We've got a good half hour to finish up here, and a lot of people wh
 Great. Well, let's go to the phone.
 
 [01:44:51] Art Bell:  
-All right. First time caller line. You're on the air with Art Bell and Whitley Strieber. Hi.
+All right. First-time caller line. You're on the air with Art Bell and Whitley Strieber. Hi.
 
 [01:44:56] Caller 2 (Brad):  
 Hi. My name is Brad.

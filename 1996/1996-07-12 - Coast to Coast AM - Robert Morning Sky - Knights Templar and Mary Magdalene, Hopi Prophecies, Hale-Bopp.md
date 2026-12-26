@@ -296,7 +296,7 @@ You know, like you need your neck any further out than it is.
 You know, somebody who came over this afternoon asked, "Are you really going to do this?" And I said, "You know, if there's any forum where I'm going to get a fair chance, it's with Art Bell." And so if perhaps what I can do is portray myself as so far out that it's not worth listening to me, save for the handful of you know truly dedicated researchers and people who want to know. Maybe that's what I need to do: is is to you know really sound like I'm so far out that they'll leave me alone. And perhaps I'm grasping at straws here, but the one thing that I want to do in the remaining time that I have with my research is is to simply present the material and let people take a look at it and let them decide for themselves. I have no problems with anyone who examines it and rejects it or sets it aside. I obviously have a problem when people won't even look at it or label it before they even examine it. All, all I hope to do is to present some material and then let the world run with it from there. I, I frankly, am extremely proud of the response we've had from the public. As I said in the letter that you read, I think the general public is a lot smarter than our world leaders and supposed messiahs would have us believe. I mean, we are much smarter than that.
 
 [00:41:43] Art Bell:  
-All right. Stay good and close to the phone, Robert. We're going to take a few calls here, and they are unscreened calls. Let's see what we get. First time caller line. You're on the air with Robert Morning Sky. Hello.
+All right. Stay good and close to the phone, Robert. We're going to take a few calls here, and they are unscreened calls. Let's see what we get. First-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [00:42:00] Caller 1:  
 Hello.
@@ -508,7 +508,7 @@ She was staying way out. I think that'd be a good idea. She was she was talking 
 I think that's probably very plausible to sit and to narrate or read from the papers. What we have is very plausible. I think it it's very likely. I mean, again, that once we get past the medical bills and these other things, that we can do that. Yeah.
 
 [00:52:46] Art Bell:  
-Yep. All right. First time caller line. You're on the air with Robert Morning Sky. Hello.
+Yep. All right. First-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [00:52:52] Caller 5 (Cheryl):  
 Hi. This is Cheryl from Tacoma.
@@ -703,7 +703,7 @@ Sure.
 Some of the phone calls that we've gotten there were certainly, as you know, you described at one point, I have been scolded both gently and harshly. That, as you said, does not compare to what our research has found, and I find this a mixed a mixed bag here. It's a blessing and a curse because for me, I have suddenly had several historical problems, you know, unlocked, and it directly ties into what is happening today nineteen ninety six nineteen ninety seven What is occurring, and I I cannot tell you how difficult it is to be sitting on this material and not know whether I want to publish this or not.
 
 [01:06:52] Art Bell:  
-I understand. First time caller line, you're on the air with Robert Morning Sky. Hello.
+I understand. First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:06:58] Caller 8:  
 Oh, hello, Robert.
@@ -976,7 +976,7 @@ Show's not over yet.
 Thank you, thank this gentleman very, very much. I don't want to take his faith away again. All I want to do is to present the information and let the public decide you know what they want to do with it. So thank him very much.
 
 [01:25:23] Art Bell:  
-I I am Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First time caller line, you're on the air with Robert Morning Sky. Hello.
+I I am Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:25:38] Caller 12:  
 Yes, I'd like to ask Robert Morning Sky if he's referring to the Merovingian dynasty of France, and if Jesus was supposedly not crucified on the cross, escaped and went to France, and the dynasty was from Charlemagne on, and does that have something to do with it? Sounds about right.
@@ -1197,7 +1197,7 @@ exactly what he said.
 Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to the sons of the gods of long ago, and so I hesitate almost to mention it in the very, very brief time. But Nibiru I suggest is linked with the Hale-Bopp comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.
 
 [01:44:40] Art Bell:  
-All right, first time caller line, you're on the air with Robert Morning Sky. Good morning.
+All right, first-time caller line, you're on the air with Robert Morning Sky. Good morning.
 
 [01:44:46] Caller 18 (Clyde):  
 Oh, this is Clyde from Memphis.
@@ -1338,7 +1338,7 @@ Exactly,
 Because I do believe that the CFR, the California Foreign Relations, is a front for the family. I do believe that's the case. I do believe that the powers in the White House behind the throne in England, et cetera, are a part of the secret family. So it's a very qualified. Yes, they are not specifically the P2, the Knights of Malta, Knights Templar, the CFR, the Trilateral Commission. They are not specifically that. These organizations are the front for the family.
 
 [01:58:07] Art Bell:  
-All right. First time caller line, you're on the air with Robert Morning Sky. Hello.
+All right. First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:58:13] Caller 23 (Morning Star):  
 Good morning.
@@ -1494,7 +1494,7 @@ Years has not changed a damn thing. And those people who gave their lives gave t
 Right, art, right, correct and what I'm just suggesting is that when I was very young, going into the service, as many of us do in any country, we are perhaps induced to do so, only to find out later that there was a slightly a twist in the operation, and not to demean the reason and cause for which we died for. Yes. Thank you very much.
 
 [02:06:21] Art Bell:  
-All right. Thank you. Let's see. First time caller line. You're on the air with Robert Morning Sky. Hello.
+All right. Thank you. Let's see. First-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [02:06:29] Caller 26:  
 Yes. Hello. My only question is, I don't really see where the conflict is between the Bible or Christians and what Mr. Morning Sky is saying in terms of say if a Christian says that Jesus died, therefore he could have had children, he can't be a Christian because the Bible says that Jesus didn't die. He was he was dead for three days, but his physical body. The Bible says that
@@ -1646,7 +1646,7 @@ All right, that's a good statement of absolute faith, and I don't think anybody'
 Question it at all. As I said earlier in the program, I speak for no one other than myself, and I would not dare dream about taking this gentleman's faith away from him.
 
 [02:17:32] Art Bell:  
-First time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hello. Turn your radio off.
+First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hello. Turn your radio off.
 
 [02:17:39] Caller 30:  
 Off.
@@ -1691,7 +1691,7 @@ Well, I'm not sure we can tell you what to tell her, Robert. Would you offer any
 No, I agree with you. Whether it's religion, faith, discipline, whatever you want to call it, that that is purely subjective, and and I could not. There is no way that I could say anything as to you know what you can tell your daughter. I agree with you, Art. There's nothing we can say to her except wish her you know the best.
 
 [02:18:53] Art Bell:  
-Sure. West of the Rockies. You're on the air with Robert Morning Sky. Hello. Going once. Going twice. Gone. First time caller line. You're on the air.
+Sure. West of the Rockies. You're on the air with Robert Morning Sky. Hello. Going once. Going twice. Gone. First-time caller line. You're on the air.
 
 [02:19:03] Caller 31:  
 Good morning, Sky. Hello. Good morning. Good morning. Hello.
@@ -1805,7 +1805,7 @@ Well, that's obvious. He has not read him. He admitted that. So,
 Well, a lot of people out there with a lot of questions. I think that if they do want to find out the answers to their questions, a lot of questions that I've heard asked are answered in his books.
 
 [02:28:13] Art Bell:  
-All right. Well, there's another another reference for everybody then. First time caller line. You're on the air with Robert Morning Sky.
+All right. Well, there's another another reference for everybody then. First-time caller line. You're on the air with Robert Morning Sky.
 
 [02:28:21] Art Bell:  
 Hi.
@@ -2071,7 +2071,7 @@ Just for the listeners out there, there's an old saying: when the student is rea
 Thank you, Sparkster. Ah, buddy.
 
 [02:40:01] Art Bell:  
-All right, take care. First time caller line. Not a lot of time left. You're on the air with Robert Morning Sky.
+All right, take care. First-time caller line. Not a lot of time left. You're on the air with Robert Morning Sky.
 
 [02:40:08] Caller 41 (Vicki):  
 Hello, my name is Vicki. I'm phoning from Revelstoke, British Columbia, Canada.

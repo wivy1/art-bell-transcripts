@@ -569,7 +569,7 @@ Pardon me. Why did he skirt the question about time travel?
 Yeah,
 
 [00:38:07] Art Bell:  
-He didn't. He simply suggested to Prime Time when they interviewed him that he had had a discussion about time travel, and Prime Time chose to use that comment at the end of the interview to an effect dilute the material presented prior to that moment, and it did a very good job of that. Mr. Corso cleared that up in his interview with me. It is one we will repeat. I believe the colonel is not doing interviews. I said he's not going to do any more interviews, and frankly, I don't blame him. First time caller line, you're on the air. Hi. Hello there.
+He didn't. He simply suggested to Prime Time when they interviewed him that he had had a discussion about time travel, and Prime Time chose to use that comment at the end of the interview to an effect dilute the material presented prior to that moment, and it did a very good job of that. Mr. Corso cleared that up in his interview with me. It is one we will repeat. I believe the colonel is not doing interviews. I said he's not going to do any more interviews, and frankly, I don't blame him. First-time caller line, you're on the air. Hi. Hello there.
 
 [00:38:56] Caller 8 (Rod):  
 Hi.
@@ -1454,7 +1454,7 @@ And if you can get it over to him, he'll get it up on our website, and we'll be 
 We got it. We'll… we'll do it.
 
 [02:07:27] Art Bell:  
-Hot stuff. All right. First time caller line. You're on the air with Dr. Haaland. Hi.
+Hot stuff. All right. First-time caller line. You're on the air with Dr. Haaland. Hi.
 
 [02:07:31] Caller 10:  
 Hello.
@@ -1958,7 +1958,7 @@ Correct.
 Just there's no way to avoid the fact that things are happening faster, more consistently, and humans are causing most of them.
 
 [02:48:13] Art Bell:  
-I thought so. First time caller line, you're on the air with Dr. Haaland. Good morning.
+I thought so. First-time caller line, you're on the air with Dr. Haaland. Good morning.
 
 [02:48:19] Caller 15 (Matt):  
 Hi, this is Matt in Fresno.
@@ -2345,7 +2345,7 @@ One one three.
 One one three. Got it. And if I've got it, then I suppose they do. Good deal.
 
 [03:08:13] Art Bell:  
-First time caller line. You're on the air with Doctor Haaland. Good morning.
+First-time caller line. You're on the air with Doctor Haaland. Good morning.
 
 [03:08:17] Caller 19 (Leroy):  
 Hello. Hello. Oh, hi. My name is Leroy. I'm from St. Paul, Minnesota.

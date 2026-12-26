@@ -298,7 +298,7 @@ It is and it isn't because they're talking about Area 6413, which is up in White
 We've got photographs of those on the website. All right, Sean, hold on. We'll be right back. This is CBC.
 
 [00:37:31] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:38:27] Art Bell:  
 It is going to be a very interesting morning. Coming up sometime this hour, not yet, maybe shortly. The mysterious Victor, the Area 51 employee Victor, who claims he smuggled a video out of Area 51 of an interrogation, of a questioning of an actual alien, and we back that up with photographs. I have a second photograph now on my website, and you are more than welcome to take a look. They're up there for your perusal. We have otherwise described them as best we can. With me also is Sean David Morton, and I'm keeping my eye on a special line here, waiting for it to ring. Victor will be using a voice changer, as you can imagine. If he is a current or just a relatively current employee of Area 51, he does not want his voice recognized. So we're going to get a chance to ask him some questions about this very mysterious base. I live so close to. Coming up, I think, sometime this hour. All right, here we go, folks. We do have Victor, I believe, on the line. If you want to see the photographs from the alien interview interrogation, we'll find out what it is. They are at `www.artbell.com`. That's `www.artbell.com`. These photographs come to us courtesy of a video allegedly smuggled from Area 51 by the man I think you're about to hear from, Victor. Now let us first discern whether we have Sean here. Sean,
@@ -703,7 +703,7 @@ Well, you caught me in the middle of my larger statement, I suppose. So I will h
 Very good. Stand by, Victor. Stand by, Sean David Morton. I'm Art Bell. This is CBC.
 
 [01:17:32] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:17:58] Art Bell:  
 Good morning. My guests are Sean David Morton and the mysterious, and for a good reason, Victor, who brought out, got out, took out, managed to somehow get out a digital version of the alien interview that can be seen in single picture form, at least a couple of photographs, on my website now at `www.artbell.com`. We'll get back to Victor in a moment. Now, back to Sean David Morton and Victor, gentlemen, welcome back.
@@ -1174,7 +1174,7 @@ Yeah.
 I wish you a safe, healthy life. You've answered everything to the best of your ability, and we've asked just about everything we can. So be safe, my friend. Be safe. When we come back, Sean David Morton, and we got oh boy, did we get a lot more from that than I thought we were going to. You have good days and you have bad days, and this is a good day. We will continue in a moment from the High Desert. I'm Art Bell, and this is CBC.
 
 [01:59:30] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:59:55] Art Bell:  
 Good morning, everybody. It's great to be here. Wow, that's my first comment to the last two hours. Much more than I expected. Wow, and I think I want to give you my impressions. Then we'll get Sean's. Sean David Morton remains with us as a guest. In the beginning of the interview, in the first I think half hour, I sensed that I was getting a kind of a runaround, or that I was not satisfied with the quality of the answers that I was being given. But as the interview progressed, and Victor to some degree began to relax, I began to get a different sense, and that was that he was telling me the truth. I think Victor was scared. I think Victor really is scared. And so I, my judgment of the interview after about the first, oh maybe 20 minutes, half hour, is that we began to get some real information. It was a significant milestone. There's no question about that. In broadcasting, I don't know that this really has been done before. Those are my impressions. So I really think, my sense was that we were getting the truth.
@@ -1376,7 +1376,7 @@ And I also think that the very bad news is that you're going to see a revitalize
 All right, Sean, I'm going to stop you there for a second and take care of catch up a little bit. We are going to open up the phones after the top of the hour. Again, you're getting just a wealth of material tonight. If you want a copy of this program, you can get it by calling beginning now. It's a five-hour program. You can call 1-800-917-4278. That's 1-800-917-4278. You remember the spiritual event that Ed Dames talked about around 2012? The one that he could not define because he could not properly see it. Do you remember Terence McKenna's Time Wave Zero, at about 2012, the one he could not look past, the one in which he says there is in essence a sort of a rebirth. And now what you're hearing from Sean David Morton. All right, we're going to take a break here, folks, and we'll be back and do an hour and lay heavily into the phones. My book, The Quickening, which I believe documents the process that's kicking all of this off, is now available for immediate shipment. Finally, second printing, autographed copy guaranteed, first edition. The number is 1-800-864-7991. I know I've been getting a lot of messages. I know you've been waiting. Here it is, The Quickening. 1-800-864-7991.
 
 [02:39:54] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:40:18] Art Bell:  
 Good morning. I'm just getting absolutely flooded with requests for that number again. So if you want a copy of the program you're hearing now, it will be a five-hour program. Obviously, it will include the two-hour segment, the incredible two-hour segment with Victor, and what you're hearing now from Sean David Morton. The number to call, please make note of it, is 1-800-917-4278. That's 1-800-917-4278 as of right now. Back now to Sean David Morton. Sean,
@@ -1625,7 +1625,7 @@ That's what I'm suggesting.
 Okay, well, hold on. There's some other stuff too.
 
 [02:52:39] Art Bell:  
-Well, that'll do for now. Just send that off to me, sir. Either by snail mail, fax it to me, whatever. If you've really got documents, send them to me. We will post them. First time caller line. You're on the air with Sean David Morton. Hi.
+Well, that'll do for now. Just send that off to me, sir. Either by snail mail, fax it to me, whatever. If you've really got documents, send them to me. We will post them. First-time caller line. You're on the air with Sean David Morton. Hi.
 
 [02:52:54] Caller 4 (Chris):  
 Hi, my name's Chris.
@@ -1713,7 +1713,7 @@ They were requesting that the AOE the office I'm sorry the DOE the Department of
 I just wanted to briefly explain for those with apocalyptic visions, there's something that fits directly into it. Dreamland, standing for data repository and electronic amassing management or establish establishment management, specifically is a spy base. The SR programs like the SR-71 Blackbird and the SR-75 Penetrator stand for surveillance and reconnaissance, and they have a space-based supercomputer that they call the Beast, which stands for Battle Engagement Area Simulation and Tracking, their eventual goal is to put chips into either the back of the hand, the forehead, directly behind the ear, or the buttock, and track everything from Humvees to tanks to people on the ground. And I eventually believe that these chips will then be introduced as part of a global positioning system to the rest of the population. Well, gee, that's exactly what the Book of Revelation talks about, as far as the mark of the beast, and that the first of the great plagues that comes out happens directly after those people who take that mark. Eight months later, they break out in some sort of skin disease, which looks like leprosy, that I think is because of the power supply actually leaking into the bloodstream of anybody who takes this chip. I mean, you know, if you want something really scary, that's exactly what it is they're doing out there.
 
 [03:06:47] Art Bell:  
-God. All right. A lot of phone calls. First time caller line. You're on the air with Sean David Morton. Hi.
+God. All right. A lot of phone calls. First-time caller line. You're on the air with Sean David Morton. Hi.
 
 [03:06:52] Caller 5:  
 Yeah. Hi. First of all, where's Sean born?

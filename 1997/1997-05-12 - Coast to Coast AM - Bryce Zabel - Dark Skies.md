@@ -239,7 +239,7 @@ You know, it's very interesting. You know, it is, I think, one of our largest, i
 All right, my guest is Bryce Zabel, the producer of the freshly canceled Dark Skies. But folks, it may not be all over. So if you have a question for Bryce, come now. I'm Art Bell, and this is the American Independent Network.
 
 [00:21:56] Ross Mitchell (recording):  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:22:18] Art Bell:  
 Once again, here I am. Good morning. A little late, but better late than never. We were trying desperately in those last seconds to get this letter up there, and we may have succeeded. We'll know shortly. on the website. So when Bryce is talking about by the year 2002 - well, all right. I think that we may have Bryce. Are you there?
@@ -317,7 +317,7 @@ I remember last time I asked you about taping it. You said you didn't have a pro
 Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is part of the problem, and that NBC was not measuring them, and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you.
 
 [00:26:03] Art Bell:  
-Thank you very much for the call, and have a good morning. First time caller line, you're on the air with Bryce Zabel.
+Thank you very much for the call, and have a good morning. First-time caller line, you're on the air with Bryce Zabel.
 
 [00:26:08] Bryce Zabel:  
 Hi.
@@ -524,7 +524,7 @@ Well,
 And I'd be open any any way.
 
 [00:37:45] Art Bell:  
-All right, all right, very good. First time caller line, you're on the air with Bryce Zabel. Hi.
+All right, all right, very good. First-time caller line, you're on the air with Bryce Zabel. Hi.
 
 [00:37:50] Caller 5 (Jim):  
 Hi, Art. This is Jim, Lexington, Kentucky.

@@ -2884,7 +2884,7 @@ Yes. Heaven forbid, nutrition should keep people healthy. In doctors' offices, w
 Well, he said there should you know, use the same kind of stuff we use on veterinary science to cure people. Because if they had to do the same thing for the animals, we'd never have any food.
 
 [02:33:56] Art Bell:  
-I see. All right. Well, thank you. I've been told there are a lot of people who use veterinary medicine for human conditions. I'm not sure it's a really good idea. I mean, the dosage, for example, for an elephant would have to be carefully computed for a human, and if you didn't do that, why? You know, use your own imagination on that one. First time caller line, you're on the air. Hi. Well, I think we just missed him. So sorry. Wild card line, you're on the air.
+I see. All right. Well, thank you. I've been told there are a lot of people who use veterinary medicine for human conditions. I'm not sure it's a really good idea. I mean, the dosage, for example, for an elephant would have to be carefully computed for a human, and if you didn't do that, why? You know, use your own imagination on that one. First-time caller line, you're on the air. Hi. Well, I think we just missed him. So sorry. Wild card line, you're on the air.
 
 [02:34:29] Caller 21 (Terry):  
 Hi, Art, this is Terry from Washington.

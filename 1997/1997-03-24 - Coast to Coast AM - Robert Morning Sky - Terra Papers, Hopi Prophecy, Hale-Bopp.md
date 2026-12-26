@@ -110,7 +110,7 @@ I can only suggest to him that if it is just a comet, then I would, I would find
 Well, listen, I can tell you what Dr. Hale would say. He would say, "You're getting a white tail and a blue tail because it's burning two different substances as it, you know, as it nears the sun." Hold on a moment, Robert. Robert Morning Sky, Hopi Apache, nobody. He'll be back with us. He is not nobody. This is CBC.
 
 [00:22:11] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:22:35] Art Bell:  
 Once again, here I am. Good morning, everybody. My guest is Robert Morning Sky, Apache and Hopi, and we're talking prophecy, specifically this blue and white comet called Hale-Bopp, or the Blue Kachina, or whatever else you want to call it. It definitely is a comet. By the way, it has now passed at its closest point to the Earth. However, according to Doctor Hale and others, it is distinctly possible that as it approaches its closest point to the Sun, it is going to get by a magnitude yet brighter in the next couple of weeks. It is in our skies an absolutely astounding sight. It really is. I'm up every single night now and every single morning, watching it. There is something about it. Just a comet. I understand the scientists say that just a comet. Meaning deeper than just a comet. I kind of lean toward thinking so myself, and I'm not any part Hopi or Apache. Back now to Robert Morning Sky. Robert, I'm curious on your website, and we've got a link up to your website from mine tonight. What do you have up there?
@@ -398,7 +398,7 @@ Remarkably, and again, I mean no disrespect, but when I saw that the announcemen
 Oh, we'll get to that. Hold on, we're at the bottom of the hour, so sit tight. We definitely must get to this crop circle business. It would be the key for those who are going to remain somehow, and I don't know, I don't know how. So we're going to ask. This is CBZ.
 
 [01:01:53] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:18] Art Bell:  
 Robert Morning Sky is my guest, half Hopi, half Apache, and we're talking about prophecy. I've got kind of an interesting little story to tell you here in a moment. All right, here are a couple of comments on Robert Morning Sky. One, Art, I had the opportunity to meet Robert Morning Sky at his recent appearance at the prophecy conference in Los Angeles. It was a big one. For over a year before and subsequent to this, I have familiarized myself with his work. When one sees the totality of his research, which extends from the very origins of man, through our religious conditioning, New Age dogma, UFO, alien phenomena, culminating in prophecy. It becomes very clear he is far from a nobody. His information is the result of hard, extensive research, and his tapes are accompanied by transcripts and a bibliography of his references and documentation. Sorry about that. Since most people have to be hit over the head with a tree before they realize they're standing in a forest, Robert does not hesitate to swing the tree. Agree with him or not, he challenges you to think and take a hard look for yourself. This is not the description of a nobody. That's from Darrell in Rancho Mirage, and just one other quick one from Rod in Sacramento. Art, wouldn't a comet heading straight for Earth appear to pause? That's a very good question. You know, it might. What about that, Robert? Normally, a comet is on a trajectory grazing Earth in some way or grazing the Sun, and so we see it moving. But if something were headed directly for us, indeed, it would appear to be as a fuzzy star only, without apparent movement otherwise, wouldn't it?
@@ -569,7 +569,7 @@ I know.
 According to the prophecy, the first calf was going to turn brown and it would pass away, and in fact that also occurred. So do I find any great significance in the white buffalo calf? Absolutely, it was the twins, just another confirmation that something is happening. One of the first things that I remember admiring about Mr. Bell was his using the word the quickening, and that is precisely what I had been talking about in Australia years ago, before I even knew Mr. Bell existed, in which we were saying that time is going to be speeding up. Everything's going to be it's going to appear to be going helter skelter. And I'm not talking about as you get older that things seem to go faster. No, I'm talking about the children are aging more quickly. Even the youngsters who are walking in the malls today are wondering, you know, what's happening? Why is everything going so quickly? And the term the quickening is absolutely apropos to what the prophecies are saying.
 
 [01:32:17] Art Bell:  
-All right, Robert. Here it comes. First time caller line. You're on the air with Robert Morning Sky. Good morning.
+All right, Robert. Here it comes. First-time caller line. You're on the air with Robert Morning Sky. Good morning.
 
 [01:32:24] Caller 1:  
 Good morning.
@@ -695,7 +695,7 @@ All right. Well, that certainly coincides with what everybody seems to be saying
 We're at the bottom of the hour, and we will be right back with Robert Morning Sky.
 
 [01:40:25] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:40:49] Art Bell:  
 Once again, here I am. Good morning, everybody. My guest is Robert Morning Sky, and we're very, very proud to have him with us this morning. If you have questions for him, I would suggest you come now. Phone banks are all lit up as they have been since the beginning of the show, but we are going to begin concentrating more on the phones. So get your dialer ready, and we'll dig in. Coming up next. Back now to Robert Morning Sky, and if you're ready, a lot of people have questions. So let's see what we can do. Wildcard line, you're on the air. Hi.
@@ -770,7 +770,7 @@ That's true.
 And Mr. Bell, we mentioned about the Steves of the world. I like you or Robert. Maybe I'm to join with you in helping to keep the Steves from taking over this world. To do the right thing.
 
 [01:43:04] Art Bell:  
-All right. Well, that's the joke. I I wish I had caught that thing on KOMO. Yeah. First time caller line. You're on the air with Robert Morning Sky. Hello.
+All right. Well, that's the joke. I I wish I had caught that thing on KOMO. Yeah. First-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [01:43:15] Caller 4 (Mal):  
 Hi. I'm Mal from Missoula.
@@ -935,7 +935,7 @@ Oh no,
 I agree. I've not heard the name, and I haven't heard the prediction.
 
 [01:56:15] Art Bell:  
-All right, first time caller line. You're on the air with Robert Morning Sky. Hello.
+All right, first-time caller line. You're on the air with Robert Morning Sky. Hello.
 
 [01:56:20] Caller 7:  
 Hi.
@@ -1013,7 +1013,7 @@ Well, it is. I was trying to give some poor fellow in Miami the place where he c
 Good morning, sir.
 
 [02:01:59] Art Bell:  
-Hi. All right, here they come. First time caller line. You're on the air. Where are you calling from, please?
+Hi. All right, here they come. First-time caller line. You're on the air. Where are you calling from, please?
 
 [02:02:05] Caller 8 (Jonathan):  
 Aloha. This is Jonathan on the Big Island.
@@ -1172,7 +1172,7 @@ Well, they can't resist.
 However, one of the prophecies, and we touched on it last time I was on your program. But one of the prophecies that may be disturbing suggests that we will see. The wording is very clear: warriors descending from the sky, and a second part or another part of the prophecy, I should say, suggests that we will see balls of light, silver balls of light descending in the west. And so, I would suggest this indicates certainly some sort of visitation, and certainly the appearance of some sort of extraterrestrial with some sort of contact.
 
 [02:14:56] Art Bell:  
-All right, first time caller line. You're on the air with Robert Morning Sky. Good morning.
+All right, first-time caller line. You're on the air with Robert Morning Sky. Good morning.
 
 [02:15:01] Caller 12 (Danny):  
 Good morning. My name is Danny. I'm calling from Jacksonville, Florida. Yes, sir. My question is about the crop circles. Now I may be wrong, but I mean, I it's obvious that they're made by someone or something intelligent trying to communicate. If I was trying to communicate with another planet, I would try to give them something basic to start with interpreting, and then maybe first the warning, and then after that the message about what to do. Do you think that that possibly could be why the first crop circles were so basic, and then now they've become more detailed?
@@ -1238,7 +1238,7 @@ Yes,
 Thank you. Stay right where you are. We'll be right back. This is CBC.
 
 [02:19:10] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:47] Art Bell:  
 Would I like a pointer, sisters? Ha ha! A poster. What a silly question. I love them, as you know. Good morning, everybody, and welcome in. My guest is Robert Morning Sky, Native American, Hopi and Apache. If you have a question, now's a good time to come. If you'd like to get a copy of the program, we can arrange it. 24 hours a day. This one will be a four-hour program. Call 1-800-917-4278. That's 1-800-917-4278. If you would like to join me in a chat room, all you've got to do is get onto America Online right now. Go up and hit the go to thing and keyword and enter Art Bell A R T B E L L. And when you get there, click on the Grassy Knoll chat room and we'll see you in there. They're talking about the program in there. That's the Grassy Knoll chat room on AOL. All right, back now to Robert Morning Sky. Robert, you there?
@@ -1417,7 +1417,7 @@ All right, let me just take one quick break to say this before we continue.
 I'm not even going to describe the Alaska cruise to you. August 23rd, we're going to Alaska in the best, I think the best Alaskan cruise ever devised by anybody ever. If you would like to come with us, they now have a way for you to finance immediately your trip because it's on the Princess Lines. And so they have this immediate way to finance. If you're interested in coming on the trip, there are two phone numbers east of the Rockies. Call 800-633-2732. That's 1-800-633-2732 west of the Rockies. It's 1-800-848-7120. And I say this because, you know, we're about to run out of space. We're almost booked. West of the Rockies. Quickly call in the morning, 1-800-848-7120.
 
 [02:31:57] Art Bell:  
-Back now to the lines, first time caller line. You're on the air with Robert Morning Sky.
+Back now to the lines, first-time caller line. You're on the air with Robert Morning Sky.
 
 [02:32:02] Caller 18:  
 Hi, how are you doing, Art?
@@ -1663,7 +1663,7 @@ Yes.
 Oh well, great. That that sounds great.
 
 [02:41:55] Art Bell:  
-All right, sir. Glad I was able to answer. You know, look, I don't open my mouth about something unless I've tried it, I just don't do it. You know, I don't accept advertising without trying the product, unless it is a product that I don't have a need for, and then I advertise it usually only with a guarantee. In other words, if it doesn't do what it claims it does, you get your money back. I can't use everything, but when you hear me say, I endorse this, I'm telling you I've tried it. Then I'm telling you the truth. I don't BS about that kind of thing. First time caller line, you're on the air. Hi. Hello.
+All right, sir. Glad I was able to answer. You know, look, I don't open my mouth about something unless I've tried it, I just don't do it. You know, I don't accept advertising without trying the product, unless it is a product that I don't have a need for, and then I advertise it usually only with a guarantee. In other words, if it doesn't do what it claims it does, you get your money back. I can't use everything, but when you hear me say, I endorse this, I'm telling you I've tried it. Then I'm telling you the truth. I don't BS about that kind of thing. First-time caller line, you're on the air. Hi. Hello.
 
 [02:42:38] Caller 20:  
 Howard.
@@ -1771,7 +1771,7 @@ Go anywhere else, but do not touch Europa.
 Isn't that beautiful? Isn't that amazing?
 
 [02:47:23] Art Bell:  
-Well, I don't know if it is or not. We'll find out. I suppose we'll land something on Europa and we'll get vaporized. Something about Arthur. I, you know, there is somebody I'd like to interview from Sri Lanka, and I would too, all the way from Sri Lanka. I'd spend lots of network money interviewing Arthur C. Clarke. I'd love to. Maybe I will. First time caller line, you're on the air. Hi.
+Well, I don't know if it is or not. We'll find out. I suppose we'll land something on Europa and we'll get vaporized. Something about Arthur. I, you know, there is somebody I'd like to interview from Sri Lanka, and I would too, all the way from Sri Lanka. I'd spend lots of network money interviewing Arthur C. Clarke. I'd love to. Maybe I will. First-time caller line, you're on the air. Hi.
 
 [02:47:48] Caller 23:  
 Hi, Art.
@@ -1927,7 +1927,7 @@ Pretty strange stuff, huh?
 Absolutely.
 
 [02:50:39] Art Bell:  
-Yeah, we are in strange times, very strange times. And for many, many, many, many months, I have quietly, secretly, been working on a book called The Quickening. I am told. not for you necessarily, but I'm going to get my first copies of the book on the 4th, on April 4th. Shortly thereafter, you're maybe even that day. I'm not sure. Got to talk to my publisher. You're going to be able to get copies of it. But between now and then, please do not call my publisher. Do not call my network. Do not fax me. I will let you know on the radio when it becomes available. And I think you will find it a very, very good read, well documented, and in it I lay out very specifically what the quickening is. It is chilling. It is true. It is controversial. It's hard hitting, and I think it's going to blow a lot of people away. And maybe it's going to begin to open some eyes. I don't know, but that's why I wrote it. First time caller line, you're on the air. Hi. Hello there. No, I guess we missed you east of the Rockies. You're on the air.
+Yeah, we are in strange times, very strange times. And for many, many, many, many months, I have quietly, secretly, been working on a book called The Quickening. I am told. not for you necessarily, but I'm going to get my first copies of the book on the 4th, on April 4th. Shortly thereafter, you're maybe even that day. I'm not sure. Got to talk to my publisher. You're going to be able to get copies of it. But between now and then, please do not call my publisher. Do not call my network. Do not fax me. I will let you know on the radio when it becomes available. And I think you will find it a very, very good read, well documented, and in it I lay out very specifically what the quickening is. It is chilling. It is true. It is controversial. It's hard hitting, and I think it's going to blow a lot of people away. And maybe it's going to begin to open some eyes. I don't know, but that's why I wrote it. First-time caller line, you're on the air. Hi. Hello there. No, I guess we missed you east of the Rockies. You're on the air.
 
 [02:52:20] Caller 25 (JJ):  
 Hey, Art. This is JJ from Austin. Hi. How you doing? I was hoping I would have been able to get through with Robert on the air. I was wanting to ask him. I guess now I'll just ask you, what do you think of Carlos Castaneda, and the writings that he? From what point of view? Well, for one thing, as I understand it, the guy that introduced me to these books has recently told me that Carlos Castaneda has fallen in with some really dark forces, and no longer can anything that he says be taken seriously. But as I read these first three books, I kind of took them to.
@@ -1945,7 +1945,7 @@ Yes.
 I suspected that would be the case. Where would you go? And would you go somewhere to hang out and live?
 
 [02:53:33] Art Bell:  
-I'll tell you. I'll give you my answer. I first would go back to the 1950s. I think the '50s, maybe the '40s, maybe the immediate post-war years, as an experimental little jump. My second jump, once I was assured that I could, you know, go back and come back. My second jump would be to the time of Christ. I've thought about that very carefully, and I cannot think of any more life-altering event than going back to the time of Christ. So, if time travel was possible, that's my answer. Jump one would be a little jump, comparatively. Jump two would be the big one, and I can't think of any event more worth documenting personally than that. Can you? Change your life. First time caller line. You're on the air. Hi.
+I'll tell you. I'll give you my answer. I first would go back to the 1950s. I think the '50s, maybe the '40s, maybe the immediate post-war years, as an experimental little jump. My second jump, once I was assured that I could, you know, go back and come back. My second jump would be to the time of Christ. I've thought about that very carefully, and I cannot think of any more life-altering event than going back to the time of Christ. So, if time travel was possible, that's my answer. Jump one would be a little jump, comparatively. Jump two would be the big one, and I can't think of any event more worth documenting personally than that. Can you? Change your life. First-time caller line. You're on the air. Hi.
 
 [02:54:45] Caller 26:  
 Hello, Art.
@@ -1972,7 +1972,7 @@ Yeah, but in blood plasma, I'm sure there's a rather large content of sodium chl
 Well, I just I I think it's really strange the levitation of biological organisms or nuts or flowers. Have they all got that much salt in them? Diamagnetic material? No, I don't know.
 
 [02:56:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:57:46] Art Bell:  
 Well, every now and then somebody in one of these chat rooms comes up with a gem. I've got to explain this so that it'll come out right. But the way it works is they have these chat rooms on America Online. The one we're using is called the Grassy Knoll chat room. And when they get enough people in there, or when the room reaches its maximum, which I think is 46 people in this case, something like that, it automatically clones itself. In other words, it creates a second chat room. The room clones itself. Somebody a few minutes ago said something that I thought was a riot. They said, "When the room clones, you know, they ought to call it Dolly." Dolly the clone chat room. I think it's great. AOL ought to take it under consideration. Dolly one, Dolly two, Dolly three. You know, does it not? Does it not affect you as it does me? Now I realize not all of you can catch all of the programs, but as we interview various people, Ed Dames, Robert, I'm not even going to go through them all. Morning Sky, Father Malachi Martin. By the way, he'll be on this week, oh, I ought to tell you what's coming up, shouldn't I? Coming up, March 28th, or in other words, this Friday, is Sarah McClendon. She is the Duchess of the White House News Corps. Call her the Dean of the White House News Corps, but Duchess would be more appropriate. I'll ask her about that. Sarah McClendon. Coming up tonight is Lyn Buchanan. Now he was very much involved in Project Stargate, and he is a remote viewer that we have never talked to. So I thought you'd be interested in hearing from him. I certainly am. And then April 10th, Elizabeth Claire Prophet, and between now and then, who knows what, whatever it is that we set up, and I'm going to fit in several nights of just open lines, so that you can talk about anything you want, as we are doing now. Wildcard line, you're on the air. Hello,
@@ -2197,7 +2197,7 @@ You bet.
 Bye.
 
 [03:06:37] Art Bell:  
-First time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone like the wind. East of the Rockies, you're on the air. Hi.
+First-time caller line, you're on the air. Hi. Hello. Going once. Going twice. Gone like the wind. East of the Rockies, you're on the air. Hi.
 
 [03:06:50] Caller 31:  
 How you doing? I remember a couple hours back, you had some guy from New Jersey.

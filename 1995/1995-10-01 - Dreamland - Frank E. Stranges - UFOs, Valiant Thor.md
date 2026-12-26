@@ -1610,7 +1610,7 @@ I like that. I never thought of God as having a horse whip myself.
 Yes. People do, believe me!
 
 [01:43:03] Art Bell:  
-I know. I know. East of the Rockies, you're on the air with Dr. Stranges. Hi. Hello there? Going, going, gone. West of the Rockies, you're on the air with Dr. Stranges. Hi, he says having, I guess, pushed the wrong button, I'm so sorry to those two people. First time caller line, you're on the air with Dr. Stranges. Hello.
+I know. I know. East of the Rockies, you're on the air with Dr. Stranges. Hi. Hello there? Going, going, gone. West of the Rockies, you're on the air with Dr. Stranges. Hi, he says having, I guess, pushed the wrong button, I'm so sorry to those two people. First-time caller line, you're on the air with Dr. Stranges. Hello.
 
 [01:43:40] Caller 10:  
 Yeah. I was wondering have you considered this Thor character to be the Anti-Christ?

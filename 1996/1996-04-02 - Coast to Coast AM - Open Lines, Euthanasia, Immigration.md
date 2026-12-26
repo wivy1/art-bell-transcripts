@@ -477,7 +477,7 @@ Yeah, the two million time of war. The two million time of war.
 Yeah.
 
 [00:40:24] Art Bell:  
-All right. Thanks for the call. Well, I think you told me basically what I suspected you would tell me, based on what you said, just a couple million. It's war. You know, when there's a war, why you can march people in showers and gas them. You, sir, are a white Aryan. You, sir, are a white supremacist. You, sir, are probably a Nazi as well. If not, have sympathy with Nazis. That's what I would conclude from what you tiptoed about and tried to say. So that's what I think. First time caller line, you're on the air. Hello.
+All right. Thanks for the call. Well, I think you told me basically what I suspected you would tell me, based on what you said, just a couple million. It's war. You know, when there's a war, why you can march people in showers and gas them. You, sir, are a white Aryan. You, sir, are a white supremacist. You, sir, are probably a Nazi as well. If not, have sympathy with Nazis. That's what I would conclude from what you tiptoed about and tried to say. So that's what I think. First-time caller line, you're on the air. Hello.
 
 [00:41:14] Caller 6 (TJ):  
 Hi, Art. It's finally good to talk to you. How are you doing?
@@ -1028,7 +1028,7 @@ Okay. Yes.
 [01:07:45] Art Bell:  
 All right. Thank you very much, and I'll look forward to that. Well, that that would seem to be, although we don't know the medical particulars, that would seem to be a bit of a slide down the slippery slope, on the face of it. That brings up the opposite point of view: somebody who wants to live, who wants to live, expresses a vocal desire to live, and is denied the measures to attempt to achieve that. So that's a pretty serious story, and I don't want that, and you shouldn't want that, and nobody should want that. But I don't know that that changes my view, which is that the New York and Washington decisions were correct. We just have to be very careful.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [01:08:49] Caller 13 (Tom):  
 Hi, Art. This is Tom from Phoenix.
@@ -1346,7 +1346,7 @@ Against the law to desecrate the flag.
 Yeah, and I wish that would have passed.
 
 [01:32:48] Art Bell:  
-Well, I appreciate your call. It's a-it's down in Arizona, and that's something else we can talk about, as if we didn't already have enough. But yeah, I saw it. Sucks. You know, they've got-they call it art. They call it art, and the American flag is in a toilet, and it's supposed to represent the protest years with regard to Vietnam. But I'm sorry I saw it. I'm sorry I saw it. Now, I-I don't know about-I don't really necessarily support a constitutional amendment against flag desecration because I, you know, to me, my protest is to just stay away. I wouldn't go to see that. I'm sorry, I saw it on my television, and it just causes my blood pressure to rise, and I get really angry. But I've thought about it, you know, a constitutional amendment. Now, these are fools-just absolute fools. Anybody would do that. It's just disgusting. So, you want to know what I think about it? That's what I think about it. It's really disgusting, and it raises your blood pressure. And I guess that's exactly what it's designed to do. So, my way to protest it is, I wouldn't go in there. They couldn't pay me to go in there. First time caller line, you're on the air.
+Well, I appreciate your call. It's a-it's down in Arizona, and that's something else we can talk about, as if we didn't already have enough. But yeah, I saw it. Sucks. You know, they've got-they call it art. They call it art, and the American flag is in a toilet, and it's supposed to represent the protest years with regard to Vietnam. But I'm sorry I saw it. I'm sorry I saw it. Now, I-I don't know about-I don't really necessarily support a constitutional amendment against flag desecration because I, you know, to me, my protest is to just stay away. I wouldn't go to see that. I'm sorry, I saw it on my television, and it just causes my blood pressure to rise, and I get really angry. But I've thought about it, you know, a constitutional amendment. Now, these are fools-just absolute fools. Anybody would do that. It's just disgusting. So, you want to know what I think about it? That's what I think about it. It's really disgusting, and it raises your blood pressure. And I guess that's exactly what it's designed to do. So, my way to protest it is, I wouldn't go in there. They couldn't pay me to go in there. First-time caller line, you're on the air.
 
 [01:34:25] Caller 18:  
 I just had a comment to make about aliens coming to Earth.
@@ -1546,7 +1546,7 @@ What about cars? What about automobiles, sir? Are they from the devil? Is that a
 I, I think it all is. It all.
 
 [01:43:21] Art Bell:  
-All right. All right. I appreciate your call. Thank you. Now that seems to me that would represent probably the Unabomber's position, wouldn't? All technology is from the devil, all of it. And if there are any ships up there, they're from the devil. And this caller was sent from heaven. Because he absolutely proves what I've been telling you about the reaction to anything new. Anything that he wouldn't understand is either magic, witches of the devil, or all technology beginning with the wheel forward is the devil's work. Now, think about it. What do you think that man would do if they ever showed up? First time caller line, you're on the air. Hello.
+All right. All right. I appreciate your call. Thank you. Now that seems to me that would represent probably the Unabomber's position, wouldn't? All technology is from the devil, all of it. And if there are any ships up there, they're from the devil. And this caller was sent from heaven. Because he absolutely proves what I've been telling you about the reaction to anything new. Anything that he wouldn't understand is either magic, witches of the devil, or all technology beginning with the wheel forward is the devil's work. Now, think about it. What do you think that man would do if they ever showed up? First-time caller line, you're on the air. Hello.
 
 [01:44:16] Caller 21 (Laura):  
 Hello. Hello. Art Bell?
@@ -2629,7 +2629,7 @@ Oh, there's absolutely thank you. There's no question about it. And I, I was don
 Who writes this stuff?
 
 [02:52:53] Art Bell:  
-First time caller line, you're on the air. Hi. Hello.
+First-time caller line, you're on the air. Hi. Hello.
 
 [02:52:56] Caller 32 (Geneva):  
 Hi.

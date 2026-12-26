@@ -134,7 +134,7 @@ Ark of the Covenant Institute. You don't get that either. No. So, sure, I will t
 Right. Somebody might know somebody out there that might have information on that.
 
 [00:29:35] Art Bell:  
-I'm interested in any and all of that, as you well know. And so, yes, folks, I'll tell you what. If anybody out there is an expert on Atlantis or the Ark of the Covenant or any of the rest of these very interesting things, contact me by mail or email. I'm Art Bell at AOL dot com, or send me a fax. Three-page limit. Anybody sending more than three pages, it'll never print out, and I'll never see it, and it is a waste. So otherwise, my fax number is area code 702-727-8499, 702-727-8499. A first time caller line, you're on the air. Cheerio.
+I'm interested in any and all of that, as you well know. And so, yes, folks, I'll tell you what. If anybody out there is an expert on Atlantis or the Ark of the Covenant or any of the rest of these very interesting things, contact me by mail or email. I'm Art Bell at AOL dot com, or send me a fax. Three-page limit. Anybody sending more than three pages, it'll never print out, and I'll never see it, and it is a waste. So otherwise, my fax number is area code 702-727-8499, 702-727-8499. A first-time caller line, you're on the air. Cheerio.
 
 [00:30:26] Caller 3 (Richard):  
 Good evening, Art. Richard in Vancouver.
@@ -818,7 +818,7 @@ Well, that's horrible. Horrendous. This is a line open only for people who have 
 Oh no, I was trying to get across.
 
 [01:01:14] Art Bell:  
-No, no, no, no, no. I appreciate your call, but this is now a special line. Only if you have a recording of or an animal that talks, should you call the following number. Otherwise, do not call. Area code 702-727-1222. Normally, the first time caller line now, restricted only to people, with recordings of animals talking or the real thing live. That's it. East of the Rockies, you're on the air. Hi.
+No, no, no, no, no. I appreciate your call, but this is now a special line. Only if you have a recording of or an animal that talks, should you call the following number. Otherwise, do not call. Area code 702-727-1222. Normally, the first-time caller line now, restricted only to people, with recordings of animals talking or the real thing live. That's it. East of the Rockies, you're on the air. Hi.
 
 [01:01:47] Caller 16 (Vince):  
 Yeah, Art. It's Vince in Chicago.
@@ -860,7 +860,7 @@ No, not there. But back on March 13th, it's really strange, especially when you 
 You know, I didn't get a chance to ask Richard, but you know, the thing about the guess Larry Hunter's out in Giza, or he was out in Giza, looking over the Great Pyramid there, yes, to see if there was this ceremony that was going to be going on. Right. I really find that kind of I don't understand what the heck you know. Richard Hoagland had said that there's some high profile people that were in the pyramid due to this secret dig, and I just can't understand what that's all about. Do you have any idea?
 
 [01:03:27] Art Bell:  
-Yes, I have an idea. I don't understand it either. It has to do with Masonic ritual, and frankly, I can't give you details except to say that it is Richard's contention that Events at Giza, dates and things going on at Giza have driven the NASA program. Very specifically, have driven the NASA program. So you would have to listen very carefully to his show to understand that, and I'm certainly not the right guy to explain it. First time caller line, you're on the air. Hi.
+Yes, I have an idea. I don't understand it either. It has to do with Masonic ritual, and frankly, I can't give you details except to say that it is Richard's contention that Events at Giza, dates and things going on at Giza have driven the NASA program. Very specifically, have driven the NASA program. So you would have to listen very carefully to his show to understand that, and I'm certainly not the right guy to explain it. First-time caller line, you're on the air. Hi.
 
 [01:04:04] Caller 17:  
 Hello, Art. How you doing?
@@ -1340,7 +1340,7 @@ Well, that's one way to get it.
 Yeah. Do you all have any? Are you broadcast on any shortwave frequencies?
 
 [01:19:39] Art Bell:  
-Well, the first thing I would suggest that you do is check 1260 WIBV there in St. Louis. That'd be the first option, and then move on from there in case you can't copy them. First time caller line, you're on the air. Hello.
+Well, the first thing I would suggest that you do is check 1260 WIBV there in St. Louis. That'd be the first option, and then move on from there in case you can't copy them. First-time caller line, you're on the air. Hello.
 
 [01:19:55] Caller 26:  
 Hi. This is talking animal line, right?
@@ -2421,7 +2421,7 @@ What do you think it is?
 Well, I heard that it's a device that was created in the early part of the century by a physicist that alters electric magnetic fields, and supposedly they're suggesting that it's for defensive reasons. But who knows what it's for?
 
 [02:38:29] Art Bell:  
-Well, Dr. Nick Begich knows what it's for. HAARP is not as you described. HAARP is an antenna array in Alaska. We've got photographs of it. As a matter of fact, on my website, if you ever want to go look, just enter HAARP, and I'm sure it'll take you to where there's a photograph of the HAARP antenna arrays. It is an ionospheric heater. That's what it's called. Stated goals of HAARP are testing of communication and mapping of underground tunnels and bunkers. Now that, of course, means there would be a very, very great deal of radiation that would start out as a wide signal from Earth, but would focus at the ionosphere a very incredibly large amount of RF energy at certain frequencies, literally heating, if not punching a hole through the ionosphere. There are people concerned that this will cause Weather modification, possibly bio effects on human beings who will experience the returned radiation from the ionosphere. And I have interviewed some number of times Dr. Nick Begich, who wrote a book called Angels Don't Play This HAARP. And maybe it's time we did that again, since many of you apparently are unsure of what HAARP is and what it isn't. And we don't know for sure whether it will have the effects described as possible by Dr. Begich. But the project is indeed going forward, so we shall see. First time caller line, you're on the air. Hello.
+Well, Dr. Nick Begich knows what it's for. HAARP is not as you described. HAARP is an antenna array in Alaska. We've got photographs of it. As a matter of fact, on my website, if you ever want to go look, just enter HAARP, and I'm sure it'll take you to where there's a photograph of the HAARP antenna arrays. It is an ionospheric heater. That's what it's called. Stated goals of HAARP are testing of communication and mapping of underground tunnels and bunkers. Now that, of course, means there would be a very, very great deal of radiation that would start out as a wide signal from Earth, but would focus at the ionosphere a very incredibly large amount of RF energy at certain frequencies, literally heating, if not punching a hole through the ionosphere. There are people concerned that this will cause Weather modification, possibly bio effects on human beings who will experience the returned radiation from the ionosphere. And I have interviewed some number of times Dr. Nick Begich, who wrote a book called Angels Don't Play This HAARP. And maybe it's time we did that again, since many of you apparently are unsure of what HAARP is and what it isn't. And we don't know for sure whether it will have the effects described as possible by Dr. Begich. But the project is indeed going forward, so we shall see. First-time caller line, you're on the air. Hello.
 
 [02:40:31] Caller 32 (Elvis Presley):  
 Yeah, I've been trying to get through for quite a long time there.

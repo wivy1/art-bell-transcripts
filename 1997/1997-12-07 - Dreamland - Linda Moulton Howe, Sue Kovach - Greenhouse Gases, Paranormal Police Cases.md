@@ -1181,7 +1181,7 @@ At CompuServe dot com.
 Right.
 
 [01:27:16] Art Bell:  
-Okay. I have a feeling you're going to be getting quite a few calls, quite a few emails rather. First time caller line, you're on the air with Sue Kovach and Art Bell.
+Okay. I have a feeling you're going to be getting quite a few calls, quite a few emails rather. First-time caller line, you're on the air with Sue Kovach and Art Bell.
 
 [01:27:26] Caller 6:  
 Hi. Hi. Good afternoon. Good evening, Art.

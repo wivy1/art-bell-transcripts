@@ -209,7 +209,7 @@ Now he, sir, is yours. He's your cat. Good luck. He's now your responsibility.
 I believe. I believe in fate. Do you believe in fate? I believe in fate. Not predestination so much. There is a difference, I believe, between predestination and fate, and I do believe in fate. And it was fate that brought this cat to me, fate that placed him under my house, and fate that I've got him now. And so he is my cat. He is now my responsibility, as that little fur ball is now yours.
 
 [00:43:48] Art Bell:  
-Back to the lines. First time caller line. You're on the air. Hi.
+Back to the lines. First-time caller line. You're on the air. Hi.
 
 [00:43:52] Caller 4 (Nomad):  
 Hello. How are you doing tonight?
@@ -314,7 +314,7 @@ I see.
 There, we're more on a conservative side than you know, a liberal side. It just shocked me that.
 
 [00:46:56] Art Bell:  
-Well, let me let me give you my answer. I would give absolutely in this case not one word of advice. First time caller line, you're on the air. Hi.
+Well, let me let me give you my answer. I would give absolutely in this case not one word of advice. First-time caller line, you're on the air. Hi.
 
 [00:47:06] Caller 5 (Sam):  
 Hi, Art. This is Sam from Lexington Kentucky.
@@ -1539,7 +1539,7 @@ Our, by the way, while I'm on the subject, I, my mom, you know, I'm writing this
 
 But there was one picture I found that I just fell in love with. It's of my dad, and my dad was the with the First Marine Division that hit Guadalcanal, and that was a hell of a fight, I'll tell you. And it was faded to the point where you could barely detect the photograph. And I took the program in my computer that I work with. I pride myself now in my scanning abilities, and I resurrected this photograph, and I brought it back. And I tell you, here's my dad. In must been, I guess a lieutenant then. I know when he came back from Guadalcanal, he was a captain at that point, but must have been a lieutenant then, and he's sitting, I guess, at Guadalcanal, and he's got his rifle in his hands, and he's got a hat, you know, typical Marine hat for those days, on decorated with all kinds of bushes. I mean, he looked in in fatigues, and if this isn't John Wayne, I don't know that I've ever seen John Wayne.
 
-So that photograph is now on the bulletin board. It is sort of a teaser for some of the ones that are going to be in the book. This is really cool. I think it's cool. So if you want to download a photograph of my dad at Guadalcanal, all you've got to do is dial up the bulletin board, and the name of the file is Dad, D-A-D-M, Dad M. That to me just meant Dad Marines. Dot G-I-F, Dad M. Dot G-I-F. It now is on the bulletin board, and I'd love to get your opinion when you get the photograph. First time caller line, you're on the air.
+So that photograph is now on the bulletin board. It is sort of a teaser for some of the ones that are going to be in the book. This is really cool. I think it's cool. So if you want to download a photograph of my dad at Guadalcanal, all you've got to do is dial up the bulletin board, and the name of the file is Dad, D-A-D-M, Dad M. That to me just meant Dad Marines. Dot G-I-F, Dad M. Dot G-I-F. It now is on the bulletin board, and I'd love to get your opinion when you get the photograph. First-time caller line, you're on the air.
 
 [02:33:23] Caller 22 (Barb):  
 Art, this is Barb in Phoenix.
@@ -1695,7 +1695,7 @@ Actually, he's not as emaciated as you might expect, and I think it's from you k
 All right.
 
 [02:36:04] Art Bell:  
-Thank you very much for the call. One can only imagine what kind of diet he's been subsiding on, subsisting on under the house. Everything I suspect that crawls. But you got to do what you got to do, right? First time caller line, you're on the air.
+Thank you very much for the call. One can only imagine what kind of diet he's been subsiding on, subsisting on under the house. Everything I suspect that crawls. But you got to do what you got to do, right? First-time caller line, you're on the air.
 
 [02:36:26] Caller 24 (Chris):  
 Hi. Hello. This is Chris. I'm from Sterling. I'm listening to you on WSDR.
@@ -2250,7 +2250,7 @@ Yeah, I mean, you know. Okay, Art. Nice talking to you. Have a good evening.
 [03:21:05] Art Bell:  
 Thank you. So I hope it works. You know, they've been looking for that for years. But the basic human condition is one that craves escape, craves pleasure, and it's a very complicated, complex thing. Separating somebody from a true addiction because it is physical and psychological.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [03:21:41] Caller 30:  
 Yeah, Art. Hello. It's nice to talk to you. You got a great show.
@@ -2488,7 +2488,7 @@ All right.
 Thank you, and it will eventually shake out.
 
 [03:39:27] Art Bell:  
-First time caller, you're on the air.
+First-time caller, you're on the air.
 
 [03:39:30] Caller 33 (Dave):  
 Hi, Art.
@@ -2554,7 +2554,7 @@ You've got it.
 Okay.
 
 [03:41:23] Art Bell:  
-Thanks for the call. And if anybody in Oklahoma City can straighten us out on the latest, I would like to hear it. First time caller line, you're on the air. Hello.
+Thanks for the call. And if anybody in Oklahoma City can straighten us out on the latest, I would like to hear it. First-time caller line, you're on the air. Hello.
 
 [03:41:35] Caller 34 (Jackie):  
 Hello.
@@ -2789,7 +2789,7 @@ Thanks for the call.
 Okay, bye-bye.
 
 [03:46:40] Art Bell:  
-You take care. Yeah, I'm looking forward to that. I'm sure they'll go tearing around this house. A 17-pound cat, however many pounds my cat weighs, you know when it runs real fast, sounds like a galloping horse. It's really incredible. First time caller line, you're on the air.
+You take care. Yeah, I'm looking forward to that. I'm sure they'll go tearing around this house. A 17-pound cat, however many pounds my cat weighs, you know when it runs real fast, sounds like a galloping horse. It's really incredible. First-time caller line, you're on the air.
 
 [03:47:00] Caller 36:  
 Yes, Eric. Regarding your guest on Sunday about past life regression.

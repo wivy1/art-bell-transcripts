@@ -1777,7 +1777,7 @@ But don't get it
 Because there's just too much to be done.
 
 [01:43:27] Art Bell:  
-I understand. First time caller line. You're on the air with Father Malachi Martin in Manhattan. Hello. Yes. I can barely hear you.
+I understand. First-time caller line. You're on the air with Father Malachi Martin in Manhattan. Hello. Yes. I can barely hear you.
 
 [01:43:36] Caller 5 (Keith):  
 Yes, my name is Keith.
@@ -1903,7 +1903,7 @@ I see.
 Simple things.
 
 [01:47:58] Art Bell:  
-Simple things, sure. All right, first time caller line. You're on the air with Father Malachi Martin. Good morning.
+Simple things, sure. All right, first-time caller line. You're on the air with Father Malachi Martin. Good morning.
 
 [01:48:05] Caller 6 (Ken):  
 Hello, this is Ken from Steubenville, Ohio.
@@ -2332,7 +2332,7 @@ Okay, we're in the stretch run. It really is amazing how time runs away.
 Oh, it runs away.
 
 [02:05:01] Art Bell:  
-Yes, sir. First time caller line, you're on the air with a guy who runs away with time. Father Martin, hi.
+Yes, sir. First-time caller line, you're on the air with a guy who runs away with time. Father Martin, hi.
 
 [02:05:08] Caller 10 (Paul):  
 Hi, this is Paul in Denver.

@@ -2858,7 +2858,7 @@ But for me, the answer will remain not. I will not like it.
 No, I won't like it either. I personally don't like the whole idea of any couple being able to reap all kinds of special benefits because they decide to get married.
 
 [02:44:46] Art Bell:  
-Well, that's what you. But see, really, the academic argument's on their side because they will not receive special benefits. That is to say, not any more special than you receive for being married if you are, or any heterosexual couple receives, they simply want equal benefits, and the academic argument is really on their side, and the lawful argument ultimately may be on their side, and the only arguments against them, frankly, are prejudicial, emotional, conditioned, and very real, but they just don't hold water in court. First time caller line, you're on the air. Hi.
+Well, that's what you. But see, really, the academic argument's on their side because they will not receive special benefits. That is to say, not any more special than you receive for being married if you are, or any heterosexual couple receives, they simply want equal benefits, and the academic argument is really on their side, and the lawful argument ultimately may be on their side, and the only arguments against them, frankly, are prejudicial, emotional, conditioned, and very real, but they just don't hold water in court. First-time caller line, you're on the air. Hi.
 
 [02:45:33] Caller 18:  
 Hi, Art.

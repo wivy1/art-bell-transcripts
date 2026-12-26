@@ -702,7 +702,7 @@ From Jackie Gaughan's Plaza downtown, this is KDWN Las Vegas.
 [01:18:52] Art Bell:  
 It is, and this is Area 2000. Good evening. I'm Art Bell. My guest is Chad Deetken, and I'm going to open up the telephone lines now. So let me give you a quick version of the numbers. You're welcome to call us with a question if you like.
 
-In the metropolitan area of Las Vegas, the number is 383-8255 or 8255. Toll free outside the state is 1-800-338-8255. The wildcard direct dial lines are area code 702-385-7214. And finally, if you have never called the program at all, use this line, the first time caller line at area code 702-385-7213, 7213.
+In the metropolitan area of Las Vegas, the number is 383-8255 or 8255. Toll free outside the state is 1-800-338-8255. The wildcard direct dial lines are area code 702-385-7214. And finally, if you have never called the program at all, use this line, the first-time caller line at area code 702-385-7213, 7213.
 
 With all the long distance lines, please allow them to ring until they're answered. We'll come to you as soon as we can. If you're disconnected, pick it up and try again.
 
@@ -1058,7 +1058,7 @@ Fascinating. All right. Well, hopefully you'll update us. I'd sure like to keep 
 There are constant developments.
 
 [01:41:31] Art Bell:  
-All right. Good evening. Good evening, on the first time caller line. You're on the air with Chad Deetken.
+All right. Good evening. Good evening, on the first-time caller line. You're on the air with Chad Deetken.
 
 [01:41:36] Caller 8:  
 Hello.

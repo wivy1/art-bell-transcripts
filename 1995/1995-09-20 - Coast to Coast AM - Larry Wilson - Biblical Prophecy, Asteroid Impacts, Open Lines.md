@@ -5,7 +5,7 @@
 **Topics:** Biblical Prophecy, Asteroid Impacts, Open Lines
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest. I bid you all good morning across much of the nation, or good evening as the case may be, moving west. Actually, coverage from the Tahitian and Hawaiian Islands to the U.S. Virgin Islands in the Caribbean, Saint Thomas specifically, covering all the islands. And if you all are with us this morning, I would appreciate. As a matter of fact, I will for a time. I've got a feeling they're probably not with us, but I want to try it. The U.S. Virgin Islands, specifically Saint Thomas, have been absolutely decimated by, as you know, by a hurricane. Now I'm going to open my first time caller line. Right now, to anybody in the U.S. Virgin Islands. So if you guys are back up and in biz yet, we'd like to get a call from you. We know some telephone communications was to be restored today, and I would like to get a report. I've got a lot of listeners out there, relatives in the Virgin Islands, and they'd like word, and I would like word. So, if you're in the U.S. Virgin Islands, call us at area code 702-727-1222. If anybody out there hears us and is able to get out on the phones, which I kind of doubt. Once again, it's area code 702-727-1222. We'd sure like to know how you all are doing. So that, when our affiliate is on the air, is our eastern limit down into South America and north. We believe fully to the North Pole.
+From the high desert and the great American Southwest. I bid you all good morning across much of the nation, or good evening as the case may be, moving west. Actually, coverage from the Tahitian and Hawaiian Islands to the U.S. Virgin Islands in the Caribbean, Saint Thomas specifically, covering all the islands. And if you all are with us this morning, I would appreciate. As a matter of fact, I will for a time. I've got a feeling they're probably not with us, but I want to try it. The U.S. Virgin Islands, specifically Saint Thomas, have been absolutely decimated by, as you know, by a hurricane. Now I'm going to open my first-time caller line. Right now, to anybody in the U.S. Virgin Islands. So if you guys are back up and in biz yet, we'd like to get a call from you. We know some telephone communications was to be restored today, and I would like to get a report. I've got a lot of listeners out there, relatives in the Virgin Islands, and they'd like word, and I would like word. So, if you're in the U.S. Virgin Islands, call us at area code 702-727-1222. If anybody out there hears us and is able to get out on the phones, which I kind of doubt. Once again, it's area code 702-727-1222. We'd sure like to know how you all are doing. So that, when our affiliate is on the air, is our eastern limit down into South America and north. We believe fully to the North Pole.
 
 Now, we are going to have a guest this evening. He's going to be a very interesting guest. His name is Larry Wilson. And I guess I would like to begin by warning people that if the kind of material we're going to, Larry believes that a couple of comets are going to be within a few short years plowing into Earth. To put it bluntly, if this kind of material disturbs you, this would probably be the right time for you to tune out. I won't mind. I don't want to disturb you. I don't want to scare you. And so I'm issuing this little warning right up front.
 
@@ -1156,7 +1156,7 @@ And so I wanted, I really did want to bring you on the air this morning to get t
 You know something, Art? I think you were more profound in what you said than perhaps you might realize, and that is, God, who does the saving, of humanity ultimately in the end, is far more generous, in what He considers good and bad, than, religious people are.
 
 [01:19:11] Art Bell:  
-Well, I sometimes wondered what if, what if the great moment comes and the only people left down here are the Christians. But there would be a lot of well anyway. First time caller line, you're on the air with Larry Wilson. Hello.
+Well, I sometimes wondered what if, what if the great moment comes and the only people left down here are the Christians. But there would be a lot of well anyway. First-time caller line, you're on the air with Larry Wilson. Hello.
 
 [01:19:27] Caller 9:  
 Hi. Are you there?
@@ -1771,7 +1771,7 @@ Probably.
 All right, sir. All right, all right. I'm. I'm going to hold it there. I look. Try the approach yourself. Try the approach yourself. Ask yourself. I know it. Person never really should put themselves in a position of God. But suppose you were. In other words, all powerful, the creator. And you looked down now on your created, your creation. And you sort of looked around and you read the L.A. Times, this morning's edition, I might add, and and or the the Bee here with the story about the child. Or you read about mothers tossing kids out of windows and all the rest of it. And you read about the young lady in South Carolina and all the rest of it. I could really go on and on and on, and won't, because it just depresses me. But I mean, if you were looking down on all this as a creator, what would you do? Ask yourself. Really, really, ask yourself that question.
 
 [02:26:23] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:26:25] Caller 18 (Gwen):  
 Hi, Art. This is Gwen. I'm calling from Las Vegas.
@@ -2125,7 +2125,7 @@ This is Craig from Anchorage, Alaska.
 Hi, Craig.
 
 [02:58:41] Caller 24 (Craig):  
-Kill this thing. A great show tonight. I just had to call you, first time caller, and I just had to call you considering the subject and all. And I am a Bible scholar, and you had some questions about the end warnings and people predicting the time, and I'd like to reply to that.
+Kill this thing. A great show tonight. I just had to call you, first-time caller, and I just had to call you considering the subject and all. And I am a Bible scholar, and you had some questions about the end warnings and people predicting the time, and I'd like to reply to that.
 
 [02:59:11] Art Bell:  
 Don't quote scripture.

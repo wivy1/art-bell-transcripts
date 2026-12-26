@@ -972,7 +972,7 @@ To give people a look at it,
 Isn't that isn't that sad?
 
 [01:15:05] Art Bell:  
-I think it is. Yes, so that's my comment on it. I think it's sad. Yes, taking cruise ships out, show people the wreck of the Titanic. First time caller line, you're on the air. Hello.
+I think it is. Yes, so that's my comment on it. I think it's sad. Yes, taking cruise ships out, show people the wreck of the Titanic. First-time caller line, you're on the air. Hello.
 
 [01:15:18] Caller 11:  
 Hello.
@@ -990,7 +990,7 @@ Yes.
 This is videotape. I've been wanting to send you, and I need the address to.
 
 [01:15:29] Art Bell:  
-Are you a first time caller?
+Are you a first-time caller?
 
 [01:15:30] Caller 11:  
 Yes, I am.
@@ -1403,7 +1403,7 @@ Yes, I use a specific logon with my name followed by a number that nobody else c
 Oh, okay, that's good.
 
 [01:40:48] Art Bell:  
-And thank you. And yes, you're right. With regard to AOL, I haven't been on there because somebody figured out how to assume a screen name, and I'm waiting to hear from AOL that they have that problem solved. Until then, the only thing I could do once that occurred was to say whatever Art Bell goes in there isn't me, you know, because I'm not going in there until this gets solved. So you can be damn sure that it's not me if you see somebody in the AOL chat room claiming to be Art Bell. Just isn't so because I'm not going on until I get some official word that that problem is solved. And you can imagine why I don't want somebody using my name, saying things that are in effect putting words in my mouth. I don't want that to happen. It's just a cyber problem. On the first time caller line, you're on the air. Hello.
+And thank you. And yes, you're right. With regard to AOL, I haven't been on there because somebody figured out how to assume a screen name, and I'm waiting to hear from AOL that they have that problem solved. Until then, the only thing I could do once that occurred was to say whatever Art Bell goes in there isn't me, you know, because I'm not going in there until this gets solved. So you can be damn sure that it's not me if you see somebody in the AOL chat room claiming to be Art Bell. Just isn't so because I'm not going on until I get some official word that that problem is solved. And you can imagine why I don't want somebody using my name, saying things that are in effect putting words in my mouth. I don't want that to happen. It's just a cyber problem. On the first-time caller line, you're on the air. Hello.
 
 [01:41:46] Caller 18 (Harris):  
 Yeah, I'm from La Jolla.
@@ -1772,7 +1772,7 @@ It'll ruin this country. Absolutely, will ruin this country.
 East of the Rockies, you're on the air. Hello. Going once, gone.
 
 [02:05:07] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:05:09] Caller 26 (John):  
 Art.
@@ -1882,7 +1882,7 @@ Oh well, that that may be so. We'll never know, I guess.
 I know, but the victim, the cutting and everything else, because I'm into forensics and the way they said that was cut, the cutting and everything. I happen to look up look up one of a.
 
 [02:09:26] Art Bell:  
-Well, there was some interesting testimony. thank you, regarding single blade slashes versus dual blade slashes and all the rest of that sort of thing. But the legacy, aside from the civil trial going on now of the whole O.J. business, is going to settle into American history pretty much the way the killing of Kennedy has. There'll be a gazillion theories for a hundred years, and nobody will ever ever know the truth. First time caller line, you're on the air.
+Well, there was some interesting testimony. thank you, regarding single blade slashes versus dual blade slashes and all the rest of that sort of thing. But the legacy, aside from the civil trial going on now of the whole O.J. business, is going to settle into American history pretty much the way the killing of Kennedy has. There'll be a gazillion theories for a hundred years, and nobody will ever ever know the truth. First-time caller line, you're on the air.
 
 [02:10:05] Caller 28 (Brian):  
 Hi, Art. This is Brian in St. Louis.
@@ -2224,7 +2224,7 @@ Yes,
 I didn't get a time frame on that.
 
 [02:27:29] Art Bell:  
-Tomorrow. I know I didn't get a time frame on it either because it was not made here. It was made on Paranormal Borderline, sir. Thank you for the call. Out on the road somewhere. That prediction was made, I believe, on Paranormal Borderline, not here. So I don't know the specifics. First time caller line, you're on the air.
+Tomorrow. I know I didn't get a time frame on it either because it was not made here. It was made on Paranormal Borderline, sir. Thank you for the call. Out on the road somewhere. That prediction was made, I believe, on Paranormal Borderline, not here. So I don't know the specifics. First-time caller line, you're on the air.
 
 [02:27:53] Caller 34:  
 Hi, Art.
@@ -2643,7 +2643,7 @@ Yes.
 And you essentially stated that you thought it was due to more or less of a blame-centered orientation and that kind of collective paranoia in society, which I thought was a very good point. I'm wondering, as to regress back even further, what you have in mind with regards to how you perceive this, as having gotten to the serious proportions that it has, what's engendered this?
 
 [02:47:10] Art Bell:  
-All right, I'll try and address that. Thank you. In a simple sentence, I think we've had it too easy too long. Okay. Now, what do I mean by that? Well, there was a day in America when everything was harder, when everything required more initiative, more work, more personal responsibility, more attentiveness to being responsible for your own situation. What has brought us to where we are? The ideology of liberalism, to a great degree. Its effect on the educational system, our technological revolution, our dependence on government, the gimme generation, the end of the war, and the forgetfulness of what it was like when times were hard. The expectation that you are owed things. These things have contributed to a sense that we're owed, you know, by virtue of the fact that we are born here, we are owed, and therefore we don't put forth the kind of effort we once did, and so fewer of us succeed. And when we fail, we blame it on the first available or most easily available group, whether it be the government, somebody who's got black skin or brown skin, or has a particular religion or worship. In other words, we begin infighting and like the rats chewing each other alive. That's what I think is feeding it. So that's the best answer to the question I can give you. Beyond that, I'm not sure. But I think that accounts for the increasing time spent hating, the increasing energy devoted to hating. I think all of that contributes to it. I'm not sure it's the totality of it, but that's the best I can do. First time caller line, you're on the air.
+All right, I'll try and address that. Thank you. In a simple sentence, I think we've had it too easy too long. Okay. Now, what do I mean by that? Well, there was a day in America when everything was harder, when everything required more initiative, more work, more personal responsibility, more attentiveness to being responsible for your own situation. What has brought us to where we are? The ideology of liberalism, to a great degree. Its effect on the educational system, our technological revolution, our dependence on government, the gimme generation, the end of the war, and the forgetfulness of what it was like when times were hard. The expectation that you are owed things. These things have contributed to a sense that we're owed, you know, by virtue of the fact that we are born here, we are owed, and therefore we don't put forth the kind of effort we once did, and so fewer of us succeed. And when we fail, we blame it on the first available or most easily available group, whether it be the government, somebody who's got black skin or brown skin, or has a particular religion or worship. In other words, we begin infighting and like the rats chewing each other alive. That's what I think is feeding it. So that's the best answer to the question I can give you. Beyond that, I'm not sure. But I think that accounts for the increasing time spent hating, the increasing energy devoted to hating. I think all of that contributes to it. I'm not sure it's the totality of it, but that's the best I can do. First-time caller line, you're on the air.
 
 [02:49:49] Caller 40:  
 Hi, Art. Thank you very much for your show.
@@ -2691,7 +2691,7 @@ Yes.
 Which takes the heroes out of history. And and implants things like the Ku Klux Klan and all of this. So these people that are getting this money sit back and say, Yeah, it's not my fault. It's not my fault." Well, then whose fault is it? That's what they think, and then they come up with federal government starts pushing affirmative action programs. They're providing the answer right there for the people that are asking whose fault is it.
 
 [02:51:05] Art Bell:  
-Well, we have, sir. Thank you. Extracted competitiveness. There was a day in America where competitiveness was admired, even encouraged. Today, we've replaced that with excuses of all manner for failure, and we'll even eliminate finally the word failure. I don't know what we'll replace it with, but there'll be some politically correct term that we'll come up with. I'm sure. Winning is not the thing; playing the game is the thing. You played the game, so you're a winner. Well, that's not really true. Not in a world where, not in our world, I hope anyway. Not in a world where you've got the kind of economy that we've got-free-wheeling, market-oriented, success-driven. But see, we've begun to change all that from the very beginning in our educational system, in every every walk and avenue of life, we've begun to replace that with a sort of "there's not a need to succeed," and even with with some government regulation in law, we, including that of the IRS, we punish success. So, if you want to know generally why I'm conservative politically, certainly economically, those are the reasons. That's just good old-fashioned solid logic, in my opinion. We've drifted from that, and in that drifting, our social attitudes have been replaced by the ones you hear on the air frequently. First time caller line. You're on the air.
+Well, we have, sir. Thank you. Extracted competitiveness. There was a day in America where competitiveness was admired, even encouraged. Today, we've replaced that with excuses of all manner for failure, and we'll even eliminate finally the word failure. I don't know what we'll replace it with, but there'll be some politically correct term that we'll come up with. I'm sure. Winning is not the thing; playing the game is the thing. You played the game, so you're a winner. Well, that's not really true. Not in a world where, not in our world, I hope anyway. Not in a world where you've got the kind of economy that we've got-free-wheeling, market-oriented, success-driven. But see, we've begun to change all that from the very beginning in our educational system, in every every walk and avenue of life, we've begun to replace that with a sort of "there's not a need to succeed," and even with with some government regulation in law, we, including that of the IRS, we punish success. So, if you want to know generally why I'm conservative politically, certainly economically, those are the reasons. That's just good old-fashioned solid logic, in my opinion. We've drifted from that, and in that drifting, our social attitudes have been replaced by the ones you hear on the air frequently. First-time caller line. You're on the air.
 
 [02:53:35] Caller 41:  
 Live to take these guys into custody, and the thing is, is that the full assault, you'd probably get control, but you'd probably lose maybe three or four people. Why would you want to do that? My, I think the thing is, is that if these guys refuse to surrender, I think we should pull the FBI out completely and have a military assault. A with tanks.
@@ -2736,7 +2736,7 @@ It is, and in a few moments I'm going to tell you what I think ought to be done 
 And then I'd cut the services off, and I'd wait for some specified time. And then, God help us all, if they did not at some point come out, I would do exactly what I said I would do.
 
 [03:02:00] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [03:02:02] Caller 42:  
 Oh, hello. Let me do the radio off thing.

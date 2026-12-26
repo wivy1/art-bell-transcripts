@@ -346,7 +346,7 @@ And that would be,
 And that would be, well, thanks to New York Magazine, a lot more unsuspecting Americans now know that the polio vaccines grown on the kidney tissues of monkeys have been contaminated with viruses, and the federal government public health agencies have known this all along and have covered it up.
 
 [00:32:02] Art Bell:  
-All right, I appreciate the call, sir, and I know exactly what you're speaking about. However, I think that there's a big difference because I don't think they knew that from the beginning. Now, from the point, and we have no way of knowing when they realized that in doing that they would contaminate vaccines with things that would be passed from animals to humans. From the point they really knew, then you could talk about a cover-up. But look, it's not in the same category as the Tuskegee experiment, and the difference is premeditation. In Tuskegee, there was premeditation, not to treat 400 black men who we knew to have syphilis, see what would happen. Now, my question was: 50 years from now, from today, what do you imagine a president, if by then we still have one, will be apologizing for? In other words, it's another way of saying, what do you think we're doing today? First time caller line, you're on the air.
+All right, I appreciate the call, sir, and I know exactly what you're speaking about. However, I think that there's a big difference because I don't think they knew that from the beginning. Now, from the point, and we have no way of knowing when they realized that in doing that they would contaminate vaccines with things that would be passed from animals to humans. From the point they really knew, then you could talk about a cover-up. But look, it's not in the same category as the Tuskegee experiment, and the difference is premeditation. In Tuskegee, there was premeditation, not to treat 400 black men who we knew to have syphilis, see what would happen. Now, my question was: 50 years from now, from today, what do you imagine a president, if by then we still have one, will be apologizing for? In other words, it's another way of saying, what do you think we're doing today? First-time caller line, you're on the air.
 
 [00:33:22] Caller 6 (Wes):  
 Hi. Hi, Art.
@@ -657,7 +657,7 @@ Not yet, but I sure do want it.
 But I also want to make comment that do appreciate you being on the air. Enjoy listening to you. Have a lot of people here in the Birmingham area that listen to you regular, and we really we're really glad you're there.
 
 [00:54:58] Art Bell:  
-Thank you, my friend, and take care, Birmingham, Alabama. Yeah, glad to be on the air there and everywhere. And it is simply a sort of a different kind of talk radio. You know, it's different. There's rumors about the Giffords, Frank Gifford and Kathie Lee. Anybody out there hearing that? I won't go any further with it until I know what's going on here. First time caller line, you're on the air. Hi.
+Thank you, my friend, and take care, Birmingham, Alabama. Yeah, glad to be on the air there and everywhere. And it is simply a sort of a different kind of talk radio. You know, it's different. There's rumors about the Giffords, Frank Gifford and Kathie Lee. Anybody out there hearing that? I won't go any further with it until I know what's going on here. First-time caller line, you're on the air. Hi.
 
 [00:55:28] Caller 9 (Bob):  
 Yes, my name is Bob. Calling from St. Petersburg, Florida.
@@ -927,7 +927,7 @@ And
 You mean you have never called in previously?
 
 [01:08:21] Caller 13 (Stephen):  
-No, I haven't. And I didn't use the first time caller line, but
+No, I haven't. And I didn't use the first-time caller line, but
 
 [01:08:24] Art Bell:  
 Ah, that's all right. No, however you get in doesn't matter.
@@ -1518,7 +1518,7 @@ Well, I wish them well. It's a hell of a deal to be flooded.
 But I just wanted to call and let you know we're back on the map. The city is starting to take place again, and things are starting to happen. We've got water, and many homes now have electricity. But it was terrible.
 
 [01:31:55] Art Bell:  
-All right, my friend. Thank you so very much, and please, folks, if you can give us any information on the status of our affiliate there, I would appreciate it. Obviously, I'm, you know, they're racing to get themselves back on the air again. But that you saw the photographs, it was horrible. I mean, it was horrible, and so it may be a little while before they can get studios and transmitters and towers operational once again. Let us know, please. First time caller line, you're on the air. Hi.
+All right, my friend. Thank you so very much, and please, folks, if you can give us any information on the status of our affiliate there, I would appreciate it. Obviously, I'm, you know, they're racing to get themselves back on the air again. But that you saw the photographs, it was horrible. I mean, it was horrible, and so it may be a little while before they can get studios and transmitters and towers operational once again. Let us know, please. First-time caller line, you're on the air. Hi.
 
 [01:32:31] Caller 20 (Randy):  
 Hi, Art Bell. Thank you for taking my call. Listen, my name is Mark. I'm an aspiring actor here in Los Angeles. The reason for my well, I've had a couple of parts, but nothing real important, so I'm still kind of a struggling artist, as they call it. But I'm calling your show because I had my first out-of-body experience, and I was wondering if any of your listeners out there can describe a couple of things that's going on that I'm having a bit of trouble with. I've read about this thing for like 15 years now, and I've always tried it for years and years, and it never.
@@ -1794,7 +1794,7 @@ All right, my friend.
 Take care.
 
 [01:52:05] Art Bell:  
-Take care. I also have on the website tonight a worldwide exclusive. I said worldwide. It is the second photograph of an alien, alleged from Area 51. The interrogation of an alien at Area 51. Now, the photograph is there for you to see. Now, ah, there is a doctor. You can see him with his white gloves. His face has been intentionally erased, and he has got his finger and glove into the alien's mouth. God, what a photograph! And these are photographs that have been taken from about a three-minute video. Nobody has ever seen the one we've just put up there tonight. You've got to get to see it. A week from today, Victor will call the program with a voice changer, and for one hour, one hour, we're going to have the opportunity to interview Victor about exactly what happened at Area 51, what he saw. I want to, as I do with all of my guests, I want to let the story unfold as Victor will unfold it for us, and just let him tell us what happened, when it happened, how he got the video, why he got the video, and so that's a week from tonight. You don't want to miss it. In the meantime, get to my website and take a look. It's an incredible photograph. It's `www.artbell.com`. `www.artbell.com`. First time caller line, you're on the air.
+Take care. I also have on the website tonight a worldwide exclusive. I said worldwide. It is the second photograph of an alien, alleged from Area 51. The interrogation of an alien at Area 51. Now, the photograph is there for you to see. Now, ah, there is a doctor. You can see him with his white gloves. His face has been intentionally erased, and he has got his finger and glove into the alien's mouth. God, what a photograph! And these are photographs that have been taken from about a three-minute video. Nobody has ever seen the one we've just put up there tonight. You've got to get to see it. A week from today, Victor will call the program with a voice changer, and for one hour, one hour, we're going to have the opportunity to interview Victor about exactly what happened at Area 51, what he saw. I want to, as I do with all of my guests, I want to let the story unfold as Victor will unfold it for us, and just let him tell us what happened, when it happened, how he got the video, why he got the video, and so that's a week from tonight. You don't want to miss it. In the meantime, get to my website and take a look. It's an incredible photograph. It's `www.artbell.com`. `www.artbell.com`. First-time caller line, you're on the air.
 
 [01:54:00] Caller 23 (Lee):  
 Art Bell?
@@ -2094,7 +2094,7 @@ So maybe someone else has seen it.
 We'll find out right now. Thank you. If anybody else in that area saw what this man saw, call now. The numbers you would use would be, I guess, east of the Rockies at 1-800-825-5033, or the wild card line 702-727-1222.
 
 [02:06:13] Art Bell:  
-That's first-time caller and the wildcard line at 702-727-1295. That sounds like a pretty serious sighting. From what he described, it almost sounds like the Star Trek, you know, something out of Star Trek when they would go into a warp drive. The way he described it, I should have asked him if that was roughly accurate. First time caller line, you're on the air. Hi. Whoops, wait a minute, didn't press button. There we go. First time caller line. You're on the air. Hi.
+That's first-time caller and the wildcard line at 702-727-1295. That sounds like a pretty serious sighting. From what he described, it almost sounds like the Star Trek, you know, something out of Star Trek when they would go into a warp drive. The way he described it, I should have asked him if that was roughly accurate. First-time caller line, you're on the air. Hi. Whoops, wait a minute, didn't press button. There we go. First-time caller line. You're on the air. Hi.
 
 [02:06:47] Caller 27 (Juanita):  
 Hi. This is Juanita in Fresno.
@@ -3214,7 +3214,7 @@ Grasshopper. That's the second one. Grasshopper.
 Well, no, my dad was half Native Indian.
 
 [02:52:29] Art Bell:  
-I see. All right. Well, that's something that would have been said to Grasshopper, probably in one of the early grades, right? Something about the nose. Sounds Chinese. First time caller line. You're on the air. Hello.
+I see. All right. Well, that's something that would have been said to Grasshopper, probably in one of the early grades, right? Something about the nose. Sounds Chinese. First-time caller line. You're on the air. Hello.
 
 [02:52:46] Caller 35 (Brian):  
 Yes. Good morning, Art.
@@ -3226,7 +3226,7 @@ Good morning.
 This is my first attempt this morning to call you.
 
 [02:52:51] Art Bell:  
-We'll see. Now, see, you get people on here that have been saying, "I've been trying for a year and a half," and then you get somebody. Of course, that's why we have the first time caller line.
+We'll see. Now, see, you get people on here that have been saying, "I've been trying for a year and a half," and then you get somebody. Of course, that's why we have the first-time caller line.
 
 [02:53:00] Caller 35 (Brian):  
 Well, I will tell you, it's not without great diligence this morning. My name is Brian, and I'm calling from Friendswood, just near Houston.
@@ -3550,7 +3550,7 @@ All right, I'm. I'll listen.
 Okay, thank you, Art.
 
 [03:04:49] Art Bell:  
-Right. Take care. I'll certainly listen. We were touching on that last night, the flight eight hundred business with Richard Hoagland, and Richard did point out something kind of interesting. On television, they have never shown the other side of the plane. They always, they always say there is no apparent impact or exit point, as you know. In other words, if a missile hit an airplane, presumably there would be an impact showing an inward flexing of the metal of the fuselage as they put it back together again. And he did point out something that is, I think, right, and that is, whenever they show the plane, they only show one side of it. You never get a camera look around of the entire plane. That doesn't mean that there is something they're hiding, but he did make a pretty good point. First time caller line, you're on the air. Hello.
+Right. Take care. I'll certainly listen. We were touching on that last night, the flight eight hundred business with Richard Hoagland, and Richard did point out something kind of interesting. On television, they have never shown the other side of the plane. They always, they always say there is no apparent impact or exit point, as you know. In other words, if a missile hit an airplane, presumably there would be an impact showing an inward flexing of the metal of the fuselage as they put it back together again. And he did point out something that is, I think, right, and that is, whenever they show the plane, they only show one side of it. You never get a camera look around of the entire plane. That doesn't mean that there is something they're hiding, but he did make a pretty good point. First-time caller line, you're on the air. Hello.
 
 [03:05:49] Caller 39:  
 Hi. I was just.

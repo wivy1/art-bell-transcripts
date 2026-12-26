@@ -909,7 +909,7 @@ Yes, that had that was 90% of it.
 Boy, a lot of this is pretty chilling stuff, Sean. All right, stand by. We're going to the news at the top of the hour. We'll be right back. My guest is Sean Morton. I sense you're listening carefully. We'll be back.
 
 [01:26:15] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:26:44] Art Bell:  
 It absolutely is. Good morning everybody, and a lot of stations now join us, and so I'm going to have to do a little catch up here. I will begin by, I guess, warning you that I have a guest. It is a warning. His name is Sean Morton, and it is a warning because of some of the because of the nature of some of the things that he's saying, predicting and talking about. If you are disturbed by hearing predictions, if you are disturbed by hearing things that challenge you, then this would be a good opportunity for you to tune out. This is a very interesting individual, a BA in political science, a Bachelor of Fine Arts in drama, the London Academy of Music and Dramatic Arts, the British University of Cairo, Egypt, and a man who lived in a Tibetan monastery at the foot of Mount Everest for seven months, a man who spent time with lived in the compound with the Dalai Lama, somebody who's worked on Star Trek and Star Trek: The Next Generation, and has been intimately involved in any number of UFO issues, the Billy Meier case, for one. He has a psychic background, and he's just a fascinating individual. His name is Sean Morton, and we're going to go back to him right now. We've been talking for two hours. It would be impossible to catch you up on everything. We spent an hour, the first, on Area 51. The second has been spent primarily in discussing predictions. I should tell you that Sean has co-authored a book with my guest the other evening, Vance, who was one of the military six. He's co-author of a book with Vance, and now once again Sean Morton. Sean, I had to go through that because we've got a lot of affiliates just joining.
@@ -1315,7 +1315,7 @@ Call us toll free at 1-800-618-8255.
 Because I.
 
 [01:55:14] Unknown Speaker 1 (recording):  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [01:55:20] Caller 6 (Craig):  
 You're going to confirm or deny that?
@@ -1426,7 +1426,7 @@ All right, back to the telephones. A lot of people hanging in to talk to you.
 Okay.
 
 [02:00:08] Art Bell:  
-First time caller line, you're on the air with Sean Morton. Hi.
+First-time caller line, you're on the air with Sean Morton. Hi.
 
 [02:00:12] Caller 8 (Al):  
 Yes, Mr. Morton, Spokane, Washington, KSBN.
@@ -1622,7 +1622,7 @@ All right, well, that's not a very good reason not to do what he promised.
 Correct. Well, who knows? Maybe we'll go next year. I don't know.
 
 [02:07:02] Art Bell:  
-Yeah, maybe. All right, a quick call, first time caller line on the air with Sean Morton in about a minute. Hello there.
+Yeah, maybe. All right, a quick call, first-time caller line on the air with Sean Morton in about a minute. Hello there.
 
 [02:07:08] Caller 11:  
 Oh yes, I was calling to get the fax number. I hit you shocked me. I'm sorry.
@@ -1907,7 +1907,7 @@ That we will destroy the planet, and the great shakings will begin to destroy pr
 Bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's going to be a great future, everybody. This is Coast to Coast AM.
 
 [02:27:36] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:28:03] Art Bell:  
 Sean Morton is my guest. Hi everybody, I'm Art Bell. This is Coast to Coast AM, and yes, this is some heavy stuff-prediction, prophecy-and I don't know what to say. Just keep listening. If you're so inclined, if it scares you, turn it off. Here is a Sean, if you're there. Here is a fax. Hello, Art. Would you please ask your guest the following question: Did Lee Harvey Oswald killed Kennedy.
@@ -2049,7 +2049,7 @@ All right, good. Hold on just a moment, Sean. We'll be right back to you. Sean M
 I'm here.
 
 [02:43:07] Art Bell:  
-All right, back we go. On the first time caller line, you're on the air with Sean Morton. Hi.
+All right, back we go. On the first-time caller line, you're on the air with Sean Morton. Hi.
 
 [02:43:13] Caller 16 (Hound Dog):  
 Yeah, so I'm talking to Morton.
@@ -2215,7 +2215,7 @@ Would you advise people get out of the cities?
 It would. I don't think they have to do it right away. I mean, I'm trying to. I'm trying to point out that there are going to be a number of events that will occur as triggers. You know, of course, my my ultimately suggestion would be is to get to a place where you have access to water, access to land, and a place to grow food, and eventually one way or the other, people are going to come start coming out of the cities as they are now, and begin to grow food and begin to form primarily physical, social, and spiritual communities, and those who get out of the cities first and begin to form those communities first, they will notice that many, many other people will also begin to come out of the cities and follow their example.
 
 [02:52:39] Art Bell:  
-All right, on the first time caller line, you're on the air with Sean Morton.
+All right, on the first-time caller line, you're on the air with Sean Morton.
 
 [02:52:43] Art Bell:  
 Hi.

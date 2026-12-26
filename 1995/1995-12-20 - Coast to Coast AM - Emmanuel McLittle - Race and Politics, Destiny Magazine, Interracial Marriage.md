@@ -997,7 +997,7 @@ All right. Where are you, sir? Call the Wild Card lines. Area 702-727-1295.
 I don't know who he is.
 
 [01:20:37] Art Bell:  
-We'll just- that was just a stupid waste of time, Emanuel. On the first time caller line, you're on the air with Emmanuel McLittle.
+We'll just- that was just a stupid waste of time, Emanuel. On the first-time caller line, you're on the air with Emmanuel McLittle.
 
 [01:20:45] Caller 4:  
 Hello, Mr. McLittle.

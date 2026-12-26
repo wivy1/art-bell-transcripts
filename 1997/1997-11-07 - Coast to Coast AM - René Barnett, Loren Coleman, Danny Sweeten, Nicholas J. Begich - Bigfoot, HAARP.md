@@ -621,7 +621,7 @@ Okay. Good. Do you have any other materials that you've produced since the book 
 Actually, we do. We produce a Flashpoints series, which is a micro book series covering diverse sciences, but it also contains the updates on HAARP. There's a series of actually the last six are available. The full series is $19.95, and we pay the freight. And it's a very good series covering a lot of different areas. We've written another book called Towards a New Alchemy, which you mentioned, and we also are starting to publish other people's work. So, if people are just interested in a catalog, they can certainly contact us. We'd be happy just to give them one.
 
 [01:24:14] Art Bell:  
-All right, excellent. Let us begin taking questions from the audience because now I'm sure they have them. First time caller line, you're on the air with Dr. Nick Begich in Alaska. Hello.
+All right, excellent. Let us begin taking questions from the audience because now I'm sure they have them. First-time caller line, you're on the air with Dr. Nick Begich in Alaska. Hello.
 
 [01:24:25] Caller 1:  
 Good evening. Good show.
@@ -771,7 +771,7 @@ Well, your critics will say, ah, but television stations, for example, many of t
 And the other point is that energy, as you said, is dissipating very rapidly. I mean, it's becoming less and less dense. Here you have a system that's doing the opposite. It's focusing the energy. It's manipulating the energy not to communicate a verbal message necessarily, but to communicate in a different way, to affect a change, to create a reaction, to create a triggering event. And depending on how they sweep the spectrum and what they cover within the spectrum determines what effects are going to come from it. It's a mixing of a chemical soup using an electromagnetic wand. I mean that would be a dramatic way of describing what's involved here. It's a very very different system than a standard radio broadcasting system.
 
 [01:39:19] Art Bell:  
-All right, a lot of people waiting to talk to you. First time caller line. You're on the air with Dr. Nick Begich in Alaska. Hello.
+All right, a lot of people waiting to talk to you. First-time caller line. You're on the air with Dr. Nick Begich in Alaska. Hello.
 
 [01:39:27] Caller 3:  
 Yes, hello, Art. I would also like to say I would say hi to all the ham radio operators out there worldwide. Hopefully on full scale.
@@ -972,7 +972,7 @@ Oh, wonderful!
 So it is operating. It has been there actually before HAARP. In fact, HIPAS used to operate in Colorado, and it created too much interference and problems there, so they moved it to our neighborhood. Yes. Well, here we have it.
 
 [01:56:47] Art Bell:  
-So the next time your ice fog up there starts glowing blue, give us a call. All right, thank you very much. First time caller line, top of the morning. You're on the air with Art Bell and Doctor Nick Begich. Now, Bert from Evansville, Indiana. Hi, Bert.
+So the next time your ice fog up there starts glowing blue, give us a call. All right, thank you very much. First-time caller line, top of the morning. You're on the air with Art Bell and Doctor Nick Begich. Now, Bert from Evansville, Indiana. Hi, Bert.
 
 [01:57:03] Caller 7 (Bert):  
 Thank you so much, Art, for your service to yourself and mankind regarding the protection of the individual. Can lead or copper or any other metals be used to protect oneself from these adverse energies?
@@ -1002,7 +1002,7 @@ Yes, sir.
 Dr. Begich, sir. Yeah. When and if HAARP goes up, how will it affect Howard Stern and Baba Booey?
 
 [01:59:10] Art Bell:  
-I missed the very end of that. Oh, too bad. It was the typical Howard Stern question, and the answer-the answer to your question, caller-is that an intense HAARP signal could only improve Howard. What about Baba Booey's teeth? Same thing. All right. Thank you. West of the Rockies, you're on the air with Doctor Nick Begich. Hello. Hello there. Now they're listening to the radio. First time caller line. You're on the air with Doctor Nick Begich.
+I missed the very end of that. Oh, too bad. It was the typical Howard Stern question, and the answer-the answer to your question, caller-is that an intense HAARP signal could only improve Howard. What about Baba Booey's teeth? Same thing. All right. Thank you. West of the Rockies, you're on the air with Doctor Nick Begich. Hello. Hello there. Now they're listening to the radio. First-time caller line. You're on the air with Doctor Nick Begich.
 
 [01:59:38] Caller 9:  
 Yeah. Hi. How you doing tonight?

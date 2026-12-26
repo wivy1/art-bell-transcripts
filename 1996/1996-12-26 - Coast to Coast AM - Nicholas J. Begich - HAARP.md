@@ -524,7 +524,7 @@ I mean, suppose they fire up the hundred billion watt model and they blow a hole
 You know, and this is not a, you know, this. Look at this in these terms: the ozone hole that we all think, or at least we've been led to believe, are created by aerosol cans is the big villain. Yet, when they launched Skylab in the early '70s, they discovered that it made a hole in the ozone layer. That every time you launch a rocket or satellite, it creates a hole, and it's not like an aerosol can. It is a huge, millions and millions of aerosol cans worth of hole. And what they said about that was, oh, don't worry, because we wash it for several hours, and then it gradually dissipated. It's like you know, pulling a cup of water out of a pond repeatedly and saying, "Oh look, everything looks same level," but eventually the pond's dry. It's the same analogy, only it took 20 years of satellite launches to make a hole big enough to now create huge problem that they want to blame on aerosol cans, and I think they're just as culpable, and yet they fail to measure up to being accountable for their culpability with that problem, and yet they're willing to take on new technologies, experiment again, and who are they going to blame next for things that they contribute to as a consequence of experimentation?
 
 [01:35:44] Art Bell:  
-All right, let us try a few phone calls here. First time caller line, you're on the air with Dr. Nick Begich. Where are you calling from, please?
+All right, let us try a few phone calls here. First-time caller line, you're on the air with Dr. Nick Begich. Where are you calling from, please?
 
 [01:35:50] Caller 1 (Chris):  
 Oh, this is Chris in Ashland, Oregon.

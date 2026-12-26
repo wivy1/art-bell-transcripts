@@ -441,7 +441,7 @@ I keep my ear to the ground. Now, I've not seen one here yet, and I assume one h
 Okay, okay, I appreciate that.
 
 [00:49:15] Art Bell:  
-All right, thank you. Yeah, the chupacabra. They now-it's really becoming a cult thing, and there are chupacabra T-shirts, chupacabra coffee cups, probably chupacabra tie clips. Wonder if they make a chupacabra choker. First time caller line. You're on the air. Hi.
+All right, thank you. Yeah, the chupacabra. They now-it's really becoming a cult thing, and there are chupacabra T-shirts, chupacabra coffee cups, probably chupacabra tie clips. Wonder if they make a chupacabra choker. First-time caller line. You're on the air. Hi.
 
 [00:49:40] Caller 8 (Paul):  
 Hi, Art. How are you doing?
@@ -1050,7 +1050,7 @@ Thank you.
 See you later.
 
 [01:19:18] Art Bell:  
-First time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello.
 
 [01:19:21] Caller 17:  
 Hello, Art.

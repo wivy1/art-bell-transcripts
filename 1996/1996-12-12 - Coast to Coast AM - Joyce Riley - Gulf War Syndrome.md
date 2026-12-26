@@ -603,7 +603,7 @@ All right, Joyce, the man has a point. I've heard a great deal about the deplete
 I am not an expert on depleted uranium. I do want to say though that the government does recognize this as having been a problem. And anyone who wants to get a GAO report, there's a report that's declassified, Operation Desert Storm. The Army was not adequately prepared to deal with depleted uranium contamination. And that GAO report is 93-90. And I would encourage people to get that. That's a whole different area. Yes, do I believe it's a problem? Absolutely. But I just am not dealing with that mainly because I'm more concerned about the contagious disease right now that's being brought home.
 
 [01:17:50] Art Bell:  
-All right. Well, that makes sense. First time caller line. You're on the air with Joyce Riley.
+All right. Well, that makes sense. First-time caller line. You're on the air with Joyce Riley.
 
 [01:17:54] Caller 4:  
 Hi.
@@ -696,7 +696,7 @@ France.
 France did two things differently. They did not inoculate their troops, number one, and second, they gave prophylactic, preventative doxycycline on a daily basis. Now, I've talked with those that served under the French flag, and they told me they were given 400 milligrams of doxycycline in the morning and 500 at night. It's a huge, huge dose, and they told me they had to eat three MREs, the meals ready to eat, just to keep it down. But they seem to be pretty clear of the disease. Now, did they know something? Well, I think they did, and they are the only ones not reporting sick or dying Gulf War veterans. Now, Britain has a real problem right now. Out of the 50,000 troops that they sent, 3,500 of them are now ill. I don't have a number of the ones that have died right now, but I know they're having a serious problem in Britain. I've been talking with the British Gulf War Veterans Association there, and they're fighting the issue now. The British Gulf War veterans have filed a lawsuit collectively against the Ministry of Defense. They have sued their government for having placed them in harm's way. I don't know how that particular case is coming out, but as you know in the U.S. you can't do that, so they have sued the makers of all the biological and chemical agents. I'm glad you're doing well, and I hope you continue to do well. Just let me ask you, do you have the night sweats?
 
 [01:24:05] Art Bell:  
-No, he's not here. He's not here now. Let's go to one more call. First time caller line. You're on the air with Joyce Riley. Hi.
+No, he's not here. He's not here now. Let's go to one more call. First-time caller line. You're on the air with Joyce Riley. Hi.
 
 [01:24:12] Caller 6 (Matt):  
 Hi, Art. This is Matt in eastern Montana.
@@ -1049,7 +1049,7 @@ Sure.
 These guys are committing vicious acts of violence, and it is not like them. They don't know who they murdered, and they don't know why. And I want any of those people to contact me because we're trying to put together the number of Gulf War veterans that are on death row right now or serving prison sentences.
 
 [01:56:14] Art Bell:  
-Boy, we'll get the numbers out again, Joyce. First time caller line. You're on the air with Joyce Riley. Hello.
+Boy, we'll get the numbers out again, Joyce. First-time caller line. You're on the air with Joyce Riley. Hello.
 
 [01:56:21] Caller 12 (Gale):  
 Hi, Joyce.
@@ -1220,7 +1220,7 @@ Good morning,
 Dan Rather, and CBS is listening to you, Art, and we, the people, because this last night evening news, he, Dan Rather, mentioned for first time mysterious lights being seen near Long Island by two different airline pilot crews on two different airlines.
 
 [02:05:22] Art Bell:  
-Right, sir. Well, that has nothing to do with me. That is a report by a commercial airliner that saw something that they are concerned might have been. They didn't say it a missile, something, but that doesn't relate to what we're talking about. First time caller line, you're on the air. Hello.
+Right, sir. Well, that has nothing to do with me. That is a report by a commercial airliner that saw something that they are concerned might have been. They didn't say it a missile, something, but that doesn't relate to what we're talking about. First-time caller line, you're on the air. Hello.
 
 [02:05:37] Caller 17 (Dave):  
 Hi.
@@ -1355,7 +1355,7 @@ If it stays on, I got to move on.
 Oh, I got it. We're on the air.
 
 [02:19:45] Art Bell:  
-Bye. First time caller line, you're on the air.
+Bye. First-time caller line, you're on the air.
 
 [02:19:49] Caller 20:  
 Hi, I'm calling from Illinois, and I can't believe I got through like everyone, everyone else does. You were talking about people must be going insane that they've passed this bill to arbitrarily spray the civilians.
@@ -1439,7 +1439,7 @@ I've heard a lot of good things about colloidal silver.
 Yeah, and I really think that that might be one of our only hopes. And also another substance called Immunol 500, that's a liver oil from the deep sea sharks off the coast of Scandinavia. And if I could mention it, it's one of the most effective things to boost the immune system, it has alkoxyl glycerols, and those are the main things found in our human immune system that boost our immune system.
 
 [02:24:25] Art Bell:  
-All right. Well, I appreciate the word, sir. Thank you. Well, there are a lot of alternative treatments that have a lot of value out there. There's absolutely no question about it. The problem is there are so many now that you know, like, what's a mother to do? How do you know what to turn to? Everybody makes claims, and there are so many that it's becoming very confusing for somebody trying to figure out what kind of treatment in the alternative arena to pursue. First time caller line, you're on the air.
+All right. Well, I appreciate the word, sir. Thank you. Well, there are a lot of alternative treatments that have a lot of value out there. There's absolutely no question about it. The problem is there are so many now that you know, like, what's a mother to do? How do you know what to turn to? Everybody makes claims, and there are so many that it's becoming very confusing for somebody trying to figure out what kind of treatment in the alternative arena to pursue. First-time caller line, you're on the air.
 
 [02:24:58] Caller 23 (Gary):  
 Yes. Hi, Art. Let me get my radio. Man, I wish I could have gotten a hold of earlier. This is Gary out in Modesto, California.
@@ -1469,7 +1469,7 @@ Yes.
 And I've this has been remarked in a couple members of my family that you know my anger has-I mean, it's like, as they put it, my Bravo Sierra tolerance has gone way down. And did she? I mean, I-I don't show any other symptoms as far as I know,
 
 [02:26:01] Art Bell:  
-But no, nothing about length of exposure. But it sounds to me as though you, just based on what you told me, you probably ought to call that number. I'll give it out again for Gulf War vets. It's 281-587-5437. She'll give you a copy of that tape if you're a Gulf War vet, free of charge. 281-587-5437. First time caller line, you're on the air. Hello, East of the Rockies, you're on the air. Good morning.
+But no, nothing about length of exposure. But it sounds to me as though you, just based on what you told me, you probably ought to call that number. I'll give it out again for Gulf War vets. It's 281-587-5437. She'll give you a copy of that tape if you're a Gulf War vet, free of charge. 281-587-5437. First-time caller line, you're on the air. Hello, East of the Rockies, you're on the air. Good morning.
 
 [02:26:35] Caller 24:  
 Hello.
@@ -1541,7 +1541,7 @@ Well, fortunately, you've kept your mouth shut.
 Yeah.
 
 [02:28:15] Art Bell:  
-All right, sir. Thank you very much. I think it's becoming pretty clear that they were used. Did we use them? I don't have evidence of that. I don't know. Were they used? Obviously. A government that would test biological and chemical agents against its own population, its own population. This is not the America I knew. First time caller line, you're on the air. Hello.
+All right, sir. Thank you very much. I think it's becoming pretty clear that they were used. Did we use them? I don't have evidence of that. I don't know. Were they used? Obviously. A government that would test biological and chemical agents against its own population, its own population. This is not the America I knew. First-time caller line, you're on the air. Hello.
 
 [02:28:50] Caller 25 (Don):  
 Hello, Art.
@@ -1838,7 +1838,7 @@ This is not the quickening; it is the quickened.
 But you're looking at it right there. It's about power and who shall rule. And if things are going to go, you know, in a disorganized fashion, of course the government wants these little rules to whip out of their black book.
 
 [02:47:55] Art Bell:  
-Little rules, little rules, little rules. I'm flabbergasted. This week has been too much. First time caller line, you're on the air. Hello.
+Little rules, little rules, little rules. I'm flabbergasted. This week has been too much. First-time caller line, you're on the air. Hello.
 
 [02:48:09] Caller 33 (Greg):  
 Hi, Art. This is excuse me. This is Greg in San Francisco.
@@ -1847,7 +1847,7 @@ Hi, Art. This is excuse me. This is Greg in San Francisco.
 Yes, hi, Greg.
 
 [02:48:13] Caller 33 (Greg):  
-Long time listener, first time caller.
+Long time listener, first-time caller.
 
 [02:48:15] Art Bell:  
 Yes, sir.
@@ -1856,7 +1856,7 @@ Yes, sir.
 The reason that I was calling, I was listening tonight, and excuse me, I'm a little nervous. When I hear about like the Gulf War disease, it always reminds me of people like going back to the time before the war when they first heard about it, and they were upset that we were even going there. And Saddam Hussein is still there, and you know these people like are soldiers, and we sent them over there to fight a war, and people get hurt. And I'm not advocating that that these people are sick. You know, I mean, sorry, I'm just really passionate about this. It just makes me mad because it's not, you know, I mean, I listen to your show, and you know, like I hear people talking about, you know, the government dupes us or people dupes, and it's like, man, you know, I have like so many instances where this has happened to people year after year. There's always something that comes up, and you know,
 
 [02:49:18] Art Bell:  
-I mean, you know, let me put it to you this way, sir. There was a time when at least we had the illusion that our government was fairly moral. Fairly moral. We had that illusion. We had the illusion that when the FBI said something, you could generally believe it. We had the illusion that when we, as a nation, did something, there was a moral principle behind it. Try and explain to me, if you can, the morality of a provision, a statute that allows experimentation with biological weapons on civilian populations. Good God! East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. First time caller line. You're on the air.
+I mean, you know, let me put it to you this way, sir. There was a time when at least we had the illusion that our government was fairly moral. Fairly moral. We had that illusion. We had the illusion that when the FBI said something, you could generally believe it. We had the illusion that when we, as a nation, did something, there was a moral principle behind it. Try and explain to me, if you can, the morality of a provision, a statute that allows experimentation with biological weapons on civilian populations. Good God! East of the Rockies, you're on the air. Hello. Going once. Going twice. Gone. First-time caller line. You're on the air.
 
 [02:50:17] Caller 34 (Brian):  
 Hi, Art. How you doing?
@@ -1922,10 +1922,10 @@ I see what you're driving at, and I, you know, it's not unreasonable to imagine.
 Exactly, and I've you know I've talked to friends around the country, and I just brought that up, and I didn't indicate that that's what I had that's what I had thought, and they and I talked about them, they and a lot of them, one in Miami said, yeah, you know, I felt real fatigued, tired, you know, we're on the same time, and I thought to myself, you know, just little things that you put together and it kind of gives you a big, you know, kind of gives you a big picture. But in my mind, I always had that, I always had that idea that maybe the urban areas, the larger urban areas, that they might have done something like that to call the populace down.
 
 [02:52:17] Art Bell:  
-Well, maybe that's just one of the that would be. Well, listen. Thanks for the call. I've got to calm down to try to get my thoughts together. I'm too angry. I'm too angry. I'll listen. If you want to read a copy of the letter that was the subject matter discussed during yesterday's program, it's on the web page. If you want to see this utter insanity that seems so impossible but is obviously true, The link there to Cornell, to the Cornell Law School, is on my webpage now. I really, really, really, before they take the link down or something, suggest you go get it, print it out, show it to your friends, stew about it yourself. I really don't know what I'm going to do about this, but I'm going to do something. They've lost their minds. Absolutely, have lost their minds. So that's on the website, and I, you know, I haven't even really had an opportunity to say this because I've been so angry. There were three really nice guys down at Disneyland who did a really nice thing for me, and there's a photograph of them up on the website, so you can go take a look at that too. It's something a little lighter in this heavy, heavy week. That's on the website. You take a look at that. The website is `www.artbell.com`. `www.artbell.com`. First time caller line, you're on the air. Hi.
+Well, maybe that's just one of the that would be. Well, listen. Thanks for the call. I've got to calm down to try to get my thoughts together. I'm too angry. I'm too angry. I'll listen. If you want to read a copy of the letter that was the subject matter discussed during yesterday's program, it's on the web page. If you want to see this utter insanity that seems so impossible but is obviously true, The link there to Cornell, to the Cornell Law School, is on my webpage now. I really, really, really, before they take the link down or something, suggest you go get it, print it out, show it to your friends, stew about it yourself. I really don't know what I'm going to do about this, but I'm going to do something. They've lost their minds. Absolutely, have lost their minds. So that's on the website, and I, you know, I haven't even really had an opportunity to say this because I've been so angry. There were three really nice guys down at Disneyland who did a really nice thing for me, and there's a photograph of them up on the website, so you can go take a look at that too. It's something a little lighter in this heavy, heavy week. That's on the website. You take a look at that. The website is `www.artbell.com`. `www.artbell.com`. First-time caller line, you're on the air. Hi.
 
 [02:54:03] Art Bell:  
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:54:06] Caller 35:  
 Hello.
@@ -2123,7 +2123,7 @@ Yeah, I don't think I could either.
 But anyway, what I'm trying to get at is This, if it's ever misused or abused against the American people, this recently anti-terrorism bill that was recently passed, could easily create the exact same type of scenario that happened during the Inquisitions. These types of things aren't isolated incidences.
 
 [03:03:20] Art Bell:  
-I appreciate your call, sir. You know, I look. I'm telling you that this, this actually, it makes me so angry that if I were to be able to find the person and persons who did this, I'd really, really like to just rearrange them physically. You know. First time caller line, you're on the air.
+I appreciate your call, sir. You know, I look. I'm telling you that this, this actually, it makes me so angry that if I were to be able to find the person and persons who did this, I'd really, really like to just rearrange them physically. You know. First-time caller line, you're on the air.
 
 [03:03:47] Caller 38:  
 Yes, Art Bell.
@@ -2417,7 +2417,7 @@ All right, I'll see what I can do.
 Okay.
 
 [03:20:15] Art Bell:  
-Thank you very much, dear. And Richmond, Virginia, first time caller line, you're on the air.
+Thank you very much, dear. And Richmond, Virginia, first-time caller line, you're on the air.
 
 [03:20:20] Caller 43:  
 How you doing? I want to talk to you about the retired Air Force general the other day. You said you didn't agree with him about banning the-
@@ -2657,7 +2657,7 @@ Well, usually when you get a cold or the flu, it starts in the throat and the ey
 Right. Well, this is just the reverse. It starts in the chest. It does not go to the nose or the eyes. And this happened well during the last two weeks of November up here. I mean, I know a number of people who had it. I've never seen anything quite like it. I knew a couple of people who got it. I left town. I was gone for a week. I came back. Both of them had been in the hospital, and one day they just woke up and they couldn't breathe, and they went to the hospital. And neither one of them ever got a cold with it. And it's not just two people. There's several other people I know who had it in Seattle. And this was immediately after that the goo was found in Grace Harbor again. So that's one point I wanted to make.
 
 [03:30:13] Art Bell:  
-Well, I'm glad you did. That's horrible. Horrible. Yeah, sure. If you're going to normally, if you're going to get a chest cold, it makes its way there. After you've had a stuffy nose and you've had your sneezing and probably a sore throat and a headache, then it finally makes its way to your chest, where it generally resides until you think you're going to die. First time caller line, you're on the air. Hi. Hello. Now there's something wrong with your phone, sir. Boy, that's like a no exit. All right. Hello. Yeah, whatever it was, you were on. Throw it away.
+Well, I'm glad you did. That's horrible. Horrible. Yeah, sure. If you're going to normally, if you're going to get a chest cold, it makes its way there. After you've had a stuffy nose and you've had your sneezing and probably a sore throat and a headache, then it finally makes its way to your chest, where it generally resides until you think you're going to die. First-time caller line, you're on the air. Hi. Hello. Now there's something wrong with your phone, sir. Boy, that's like a no exit. All right. Hello. Yeah, whatever it was, you were on. Throw it away.
 
 [03:30:50] Caller 50:  
 Oh, I'm sorry. Hey, yeah. The guy that just called. Gosh, dang it. Sorry about that. I touched my book. The guy that just called about the wings thing.
@@ -2765,7 +2765,7 @@ Well, it looks to me like there's a lot standing in the way of that.
 I know. Hopefully, there is, because you know, he was privy to that arms shipment via Croatia.
 
 [03:34:48] Art Bell:  
-Oh, he's got look. He's got a lot of skeletons that are going to have to walk out ahead of this nomination. We'll see. First time caller.
+Oh, he's got look. He's got a lot of skeletons that are going to have to walk out ahead of this nomination. We'll see. First-time caller.
 
 [03:34:56] Caller 54:  
 I can't believe it.

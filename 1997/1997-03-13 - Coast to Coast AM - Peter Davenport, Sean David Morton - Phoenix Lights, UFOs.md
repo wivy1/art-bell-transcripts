@@ -1620,7 +1620,7 @@ I also believe that that's a pyramidal structure because it doesn't say it's cub
 You're absolutely right. It's a it's a gigantic mothership of a pyramid of some kind, and that happens according to the Great Pyramid prophecies. That doesn't happen until the year. Geez. two thousand nine hundred eighty nine.
 
 [03:01:50] Art Bell:  
-All right, not a lot of time left. First time caller line, you're on the air with Sean David Morton. Hi.
+All right, not a lot of time left. First-time caller line, you're on the air with Sean David Morton. Hi.
 
 [03:01:57] Caller 11:  
 Hey, Art. Hello.
@@ -1659,7 +1659,7 @@ Alan Hale. Alan Hale, the co-discoverer of the comet.
 Oh, okay. I thought you were talking about the skipper on Gilligan's Island.
 
 [03:03:19] Art Bell:  
-No, no, no. First time caller line. You're on the air with Sean David Morton.
+No, no, no. First-time caller line. You're on the air with Sean David Morton.
 
 [03:03:23] Art Bell:  
 Hi.

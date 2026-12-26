@@ -929,7 +929,7 @@ And I next week going to be editing together a 45-minute documentary, which will
 All right, we will tell people how to get involved with that in a moment. Stand by, it's the bottom of the hour. We'll be right back. Boris Said is my guest, telling you now what he has been unable to tell you for two years. All about the pyramids, Boris Said. Right back.
 
 [01:40:11] Ross Mitchell (recording):  
-Art Bell is talking to first time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
+Art Bell is talking to first-time callers at area code 702-727-1222. That's area code 702-727-1222. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Now again, here's Art.
 
 [01:40:30] Art Bell:  
 All right. Back now to Boris Said. And Boris, if I understand everything correctly, in frustration over Mr. Schor having part of this and you having part of this and not being able to get it out to the American people, you're going to do, in essence, an end run around Schor, and you're going to produce this video independently and distribute it.
@@ -1175,7 +1175,7 @@ So it could go years.
 It could go years. Okay, and I think that is unconscionable. I think that's a disservice to certainly to all the people that have supported me. Art, I've got psychics and mystics and teachers and gurus and friends who have supported this thing from the very beginning, and they all of them said to me, "Why don't you go public? Why don't you go out there and see if there are little people out there someplace that want to help?" And that's why I haven't put a price on the tape. I mean, the tape is priceless. I mean, how much is it? $19, $39. It's whatever people want to send me to help continue this work.
 
 [02:03:49] Art Bell:  
-All right, let's go to the phones. First time caller line. You're on the air with Boris Said. Hello.
+All right, let's go to the phones. First-time caller line. You're on the air with Boris Said. Hello.
 
 [02:03:55] Caller 2:  
 Greetings, Art and Boris.
@@ -1433,7 +1433,7 @@ I'd love to send you a tape.
 Okay. Good night.
 
 [02:14:37] Art Bell:  
-All right. That's KFRE, of course, in Fresno. First time caller line. You're on the air with Boris Said. Hello.
+All right. That's KFRE, of course, in Fresno. First-time caller line. You're on the air with Boris Said. Hello.
 
 [02:14:43] Caller 6:  
 Hi. How you doing?
@@ -1577,7 +1577,7 @@ All right, here they...
 I hope they all want cassettes.
 
 [02:21:21] Art Bell:  
-First time caller line. You're on the air with Boris Said. Hi.
+First-time caller line. You're on the air with Boris Said. Hi.
 
 [02:21:24] Caller 8:  
 Hi.
@@ -1715,7 +1715,7 @@ All right, here's a fax. "Art, great program. In his book The 12th Planet, Dr. S
 Yes.
 
 [02:29:46] Art Bell:  
-All right. First time caller line, you're on the air with Boris Said. Good morning.
+All right. First-time caller line, you're on the air with Boris Said. Good morning.
 
 [02:29:51] Caller 12 (Dan):  
 Yes, good morning, Art. This is Dan in Virginia.
@@ -1961,7 +1961,7 @@ Oh, I'm ready. I'm waking up.
 All right, good. All right, good. Boris Said is my guest, and if you have questions, he'll be right back. This is Coast to Coast AM.
 
 [02:40:07] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:40:44] Art Bell:  
 Once again, here I am. My guest is Boris Said. We're talking about the pyramids, the Sphinx. We're talking about the Schor Expedition, his silence for two years and why he's now speaking out. If you have questions that involve the pyramids and Egypt, it's a good time to give us a call at one of the numbers you just heard. Now back to Boris Said. Boris, are you there?
@@ -2018,7 +2018,7 @@ I see.
 One of the things we wanted to do was run some tests in front of those pyramids where we knew there was a tunnel, to demonstrate how the radar actually delineated the tunnel on the screen. And we were never given permission to do that.
 
 [02:44:11] Art Bell:  
-All right. First time caller line, you're on the air with Boris Said. Hello.
+All right. First-time caller line, you're on the air with Boris Said. Hello.
 
 [02:44:17] Caller 14:  
 Yes, hello.
@@ -2207,7 +2207,7 @@ Right.
 That's a fascinating suggestion.
 
 [02:50:46] Art Bell:  
-Yeah. First time caller line, you're on the air with Boris Said. Hello.
+Yeah. First-time caller line, you're on the air with Boris Said. Hello.
 
 [02:50:51] Caller 17 (Brian):  
 Hello, this is Brian in Portland.
@@ -2240,7 +2240,7 @@ There are changes going on. And by the way, I got several faxes from people earl
 Wow.
 
 [02:51:42] Art Bell:  
-Yeah, I know. It's a whole separate subject, or not. First time caller line, you're on the air with Boris Said. Hello.
+Yeah, I know. It's a whole separate subject, or not. First-time caller line, you're on the air with Boris Said. Hello.
 
 [02:51:48] Caller 18 (Sela):  
 Yes, hello.
@@ -2318,7 +2318,7 @@ Well, the other carp probably dissed him until he committed carp suicide.
 Yeah, really.
 
 [02:54:01] Art Bell:  
-First time caller line, you're on the air with Boris Said. Hello. Hello there.
+First-time caller line, you're on the air with Boris Said. Hello. Hello there.
 
 [02:54:06] Caller 19 (Sven):  
 Yeah, hello.
@@ -2357,7 +2357,7 @@ Do you get the same sense of wonder, Boris, every time you go back to Giza?
 Every time. It gets bigger. It gets more. I have an apartment that's at the foot of the pyramids, sort of down below the plateau, and I look out of my living room window and it's just full of the pyramid. I'm looking up at it. And every time I look at it, it becomes more awesome and more extraordinary. And I dream about it at night sometimes, and I've got a photograph of the Sphinx that was taken at eye level from a tower that we erected, and it's looking right at me in the morning, and it just becomes more awesome every time I see it.
 
 [02:55:50] Art Bell:  
-First time caller line, you're on the air with Boris Said. Good morning.
+First-time caller line, you're on the air with Boris Said. Good morning.
 
 [02:55:54] Caller 20:  
 Good morning, Art. Good morning, Boris.
@@ -2459,7 +2459,7 @@ All right, hold on. We'll be right back.
 This is Coast to Coast AM.
 
 [02:59:51] Ross Mitchell (recording):  
-Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [03:00:23] Art Bell:  
 Well, I'm here, and so is Boris Said, and ready for your questions in this next half hour. And we'll get back to him in a moment. There is so much on my website to see. The photographs that Boris sent to me next day that I scanned for you and got up there, whoosh, today, earlier today, they're up there. A new ghost photograph is up there, and a doggone good one, too. Take a look at it and please let me know what you think. So a brand-new ghost photograph. There are a couple of photographs from Florida of tornadoes that are absolutely incredible. Those are up there. And I might add, we just went sailing already over the 10,000 mark in the Rogue Market, which means to me we're probably, by the end of the week, headed toward 15,000. And so what I recommend to you is, on the left side as you go into my website at www.artbell.com, you'll see the Rogue Market there. Now you're going to have to go fill out two forms, and you'll get 15,000 Rogue dollars. You want to buy Art Bell stock now, because by the end of the week it's going to be worth an awful lot more. So obviously, having gone over the 10,000 mark, it's really going to rip now. So you want to get in there and buy stock now. The earlier, the better. And by the end of the week you'll be able to take profit or win prizes or whatever. The Rogue Market, just click on it. Go over there, fill out two forms, you'll end up with 15,000 Rogue dollars. Remember your password, and just watch your stock grow. I've been having more fun with that. All right, here we go once again. Boris, are you there?
@@ -2480,7 +2480,7 @@ All right,
 This is exactly what I was hoping would happen, Art. Is that we would connect some people who are interested and maybe give them a way to express some of this stuff. You know, I mean, she's in Mexico. She may be able to come to one of our expedition sites.
 
 [03:02:35] Art Bell:  
-Exactly. All right, first time caller line. You're on the air with Boris Said. Hello.
+Exactly. All right, first-time caller line. You're on the air with Boris Said. Hello.
 
 [03:02:39] Caller 21 (Lou):  
 Hello. Thank you for taking my call. I'm from Las Vegas. My name is Lou, and I would like to ask you if the information that you will discover will destroy the financial institutions around the world, like money, would you release that information?
@@ -2744,10 +2744,10 @@ So he may have had the same secret.
 Sure. I mean, why not? I the thing is that again, I don't think this stuff is buried. And I think if you look at those pyramids and don't see a tomb, and you have the kind of mind it takes to decipher this sort of stuff, which is not me. I'm the documentarian, but all I'm trying to do is get enough people interested so that the people with the specialized education that you need to fathom this sort of thing can figure it out.
 
 [03:13:30] Art Bell:  
-Makes sense. All right. First time caller line. You're on the air with Boris Said. Good morning.
+Makes sense. All right. First-time caller line. You're on the air with Boris Said. Good morning.
 
 [03:13:35] Caller 26 (Scott):  
-Good morning. This is the first time caller. My name is Scott from Washington, D.C.
+Good morning. This is the first-time caller. My name is Scott from Washington, D.C.
 
 [03:13:40] Art Bell:  
 Yes.

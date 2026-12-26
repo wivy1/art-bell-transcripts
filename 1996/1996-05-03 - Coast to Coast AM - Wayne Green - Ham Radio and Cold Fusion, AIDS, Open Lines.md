@@ -452,7 +452,7 @@ Yes, it works, and boy does it work. And of course, yes, there were a few labs t
 To prove it didn't work. Hold that thought, Wayne. That's a good hook. It's what we call a hook, and we'll come back and talk about that right after the news. Wayne Green of 73 Magazine is my guest, and when we come back, we're going to talk about the story that fell apart that should not have, because cold fusion is real.
 
 [00:41:21] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:41:45] Art Bell:  
 Once again, here I am. Good morning, everybody. Good to be here. We'll fill you in in the one o'clock hour or about an hour from now on some of the latest survey results that I gave the earlier audience. I've got a couple things I want to tell you about right now, and then back to Wayne Green and cold fusion. And that was for your cat. Watch your cats, folks. All right, back to Wayne Green now. Wayne Green is the editor-in-chief, chief guy at 73 Magazine. Is that right? Are you editor?
@@ -1271,7 +1271,7 @@ Because I keep reading books and I say, gee, people should know about this book.
 All right, well, we'll talk about those things and get calls coming up after the break. Good morning, everybody. Rolling along with Wayne Green, editor of Seventy Three Magazine, Ham Radio Magazine, and so much more. You're listening to the American CBZ Radio Network.
 
 [01:22:42] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:23:06] Art Bell:  
 Once again, here I am. My guest is Wayne Green, editor in chief of 73 Magazine, the ham magazine. And we're very, very glad to have him here this morning. Talks about all kinds of wild stuff, but stuff that actually works. That's the thing. Listen, once again, I want to thank everybody in the audience for making this program so number one in so many places. More surveys coming in, folks. Number one at WHAM in Rochester, New York. Number one at KOMO, KVI, Seattle. Number one in Portland, Oregon, at KEX. Number one in Detroit, Michigan. Number one in Los Angeles. That's right. This program has now, in this time slot, displaced the ever number one KFI in Los Angeles and KABC. KABC is number one. So I'm going to be popping the cork on some champagne this weekend and celebrating. It's all very good news. Thank you all. Back now to Wayne Green. Wayne, a few fax questions to dispose of quickly, if we can. Art and Wayne, how about Ebola? Isn't that a virus? From Tamra in Los Angeles.
@@ -1991,7 +1991,7 @@ Yes.
 Our people have only been there during sunlight. They have not been there at night. So it's very hot there, and those suits are cannot possibly hold a cooling system that would take care of the amount of heat that there is there.
 
 [01:49:05] Art Bell:  
-All right. First time caller line. You're on the air with Wayne Green. Hi.
+All right. First-time caller line. You're on the air with Wayne Green. Hi.
 
 [01:49:09] Caller 3:  
 Hi, Art. I was, I just kind of dozed off listening to your show. I was wondering.
@@ -2159,7 +2159,7 @@ Hello, where are you?
 Well, I think I got the wrong number.
 
 [01:52:07] Art Bell:  
-Okay, bye. First time caller line, you're on the air with Wayne Green. Hello.
+Okay, bye. First-time caller line, you're on the air with Wayne Green. Hello.
 
 [01:52:11] Caller 7:  
 Hello. I'd like to ask Mister Green if he has any information about treating cancer.
@@ -3235,7 +3235,7 @@ It sure would.
 But if you can generate it at home, you don't have to have wires anymore.
 
 [02:25:46] Art Bell:  
-Yeah, that's a very good point. First time caller line, you're on the air with Wayne Green. Where are you, please?
+Yeah, that's a very good point. First-time caller line, you're on the air with Wayne Green. Where are you, please?
 
 [02:25:51] Caller 16:  
 Pleasanton, California.
@@ -3337,7 +3337,7 @@ Okay, good.
 Most of the books I would say, with one or two exceptions, the books that I recommend that people read are not books that I sell because I'm recommending them because you want to read them, not because I make any money out of it. All right.
 
 [02:30:24] Art Bell:  
-First time caller line, you're on the air with Wayne Green. Hi. Wayne Garrett. Wayne Green. Oh,
+First-time caller line, you're on the air with Wayne Green. Hi. Wayne Garrett. Wayne Green. Oh,
 
 [02:30:30] Caller 19:  
 Green. Like in red. Red green.
@@ -3475,7 +3475,7 @@ All right, sir. Thank you.
 Thank You.
 
 [02:33:40] Art Bell:  
-Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First time caller line, you're on the air with Wayne Green. Hello.
+Take care. Call the Wild Card Lines area 702-727-1295. Thank you. East of the Rocky, call toll free 1-800-618-8255. First-time caller line, you're on the air with Wayne Green. Hello.
 
 [02:34:00] Caller 23 (Steve):  
 Good morning, Art. Good morning, Wayne.
@@ -3643,7 +3643,7 @@ Well, thank you, Art. I've had a wonderful time. Just really enjoyed it. Looking
 73s. See you later, Wayne. Wayne Green. We'll be right back. Hey, out there! Watch that cat! One more time! Hope it wasn't on your lap. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:41:58] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:42:22] Art Bell:  
 Hey everybody, good morning. Wasn't Wayne Green fun? All right. Well, once again, I wanted to take an hour here and just have open lines for a variety of reasons. One is I'm kind of celebrating. The surveys began to sort of come out the other day. We got a wonderful note from the program director in Wichita, KFH, saying, "Holy mackerel, you should see what you've done here and gave us the numbers, and we've received similar messages. Got one earlier tonight from Nashville, WWTN in Nashville, going gangbusters there, way up, way up in Las Vegas, number one in Rochester, New York, number one in Seattle, Washington, number one in Portland, Oregon, number one in Detroit, Michigan, number one in Los Angeles, California. That's that's the one. We're really particularly happy to see. I am. It kind of brings home a lot of things for me, and I want to thank everybody. Displacing KFI in this time slot, displacing it hard, as a matter of fact. KABC in Los Angeles now a resounding number one, all night long. How about that? Now there's a little bit of news to talk about, so I'm going to break open some champagne later, and I'm going to have a champagne-filled Saturday night. I think and celebrate a little bit. All right. Real world stuff. The FBI says it has warned law enforcement agencies nationwide of possible violence by militia groups in the event of any move against the Freeman in Montana. Federal, state, and local agents have surrounded the Freeman compound outside Jordan. The FBI says several of its field offices have received threatening messages sent by shadowy militia groups, FBI bulletin to law enforcement agencies says the threats are targeted at IRS offices among other sites. Talks to end the five-week standoff have, as you know, or should know, broken down. Just a couple of other items, and then we'll move on. A big NBC story yesterday on three strikes and you're out. That locks up repeat offenders. A lot of people saying it's not working. We're going to have to do something else. The jails are now clogged with people for drugs that will be in there for 25 years or more or less the rest of their natural life. A remarkable story from Reuters Saying that gorillas and chimpanzees should be reclassified into the same species group as humans, because of the closeness of their DNA, that's according to a team of Australian and New Zealand scientists. And they are prepared to do that. They say if the species classification is to have any sort of meaning in standard, we should be in the same genesis. So they are prepared. It looks like to to suggest that we're all in the same family. Here is a kind of a strange story. I'm sorry to say, San Luis Obispo, California, three high school boys who formed a music group to glorify Satan, drugged, raped, tortured, and murdered a 15-year-old girl in hope that a virgin sacrifice would earn earn them a ticket to hell. A ticket to hell. A ticket to hell. I suppose if you're a Satanist, that's what you want-a ticket to hell. And I suspect this is an AP story, by the way, Associated Press. And I suspect that torturing, raping, and murdering a 15-year-old girl will get you the ticket you want. Also, one other story worthy of note: there has just been a ruling, a federal ruling, in New York, that victims of handgun violence may proceed with a lawsuit against firearms industries to discover whether or not they took proper steps or enough steps to prevent weapons from being sold to illegal buyers like teenagers. And you've got to wonder how in the world a weapons manufacturer is going to have any say at all. I can't figure it out over how a gun is going to be sold or who a gun is going to be sold to. Check me if I'm wrong, but would that not fall to the retailer of the weapon, not the manufacturer? Nevertheless, they're going to sue the manufacturers, and perhaps as they appear to be doing now with the tobacco industry. Anti-gunners are going to be able to have gun control de facto gun control by suing the manufacturers out of business. What do you think? All right, let's do open line talk radio. To the phones, we go west of the Rockies. You're on the air. Hello.
@@ -4222,7 +4222,7 @@ Yeah, whatever you want to call it, they call it. And transponder number five, f
 Thank you very much, Art.
 
 [03:05:07] Art Bell:  
-You're welcome. Yeah, you have a good night too. Sorry, didn't mean to cut you off. First time caller line, you're on the air.
+You're welcome. Yeah, you have a good night too. Sorry, didn't mean to cut you off. First-time caller line, you're on the air.
 
 [03:05:14] Caller 34:  
 Hi.

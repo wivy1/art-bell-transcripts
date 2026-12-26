@@ -239,7 +239,7 @@ And also, well, if you're in bear country too, you want to really watch where th
 I'm sure that's true. All right, Teresa, stand by. We'll get back to you in a moment. Her book is The Wolf, the Woman, and the Wilderness. And she actually took a wolf back to the wilderness and taught it how to be a wolf again. Can you imagine? I'm Art Bell. This is CBC.
 
 [00:19:20] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:44] Art Bell:  
 Once again, here I am. Good morning, everybody. Good to be here at midnight Pacific time. Richard C. Hoagland and Larry Hunter are going to be my guests, and we're going to blow the top off what's going on in Egypt. Good luck to us. This is the program you've been waiting for. In addition, right now we've got Teresa Martino. Teresa took a wolf back to the wild, and only if you have ever worked with a wild animal? Can you understand what it's like? It requires more patience, more love, more understanding than I think any chore that I've ever undertaken in my whole life, and that's from my cat. I can barely imagine a full-sized wolf. That's what she did. Back to the wild with it. We'll get back to her in a moment.  Back to Teresa Martino. Teresa, hi.
@@ -836,7 +836,7 @@ And I was really more into it in the personalities and the love of the animals a
 I have had horses as well and love them. So wonderful. We've been down some of the same roads. All right, we're going to open the phone lines when we come back and let people ask you questions if that would be all right. Great. All right, Teresa Martino, T for Teresa Martino, is my guest. Her book, The Wolf, The Woman, The Wilderness, and it's really a good read, folks. I'm Art Bell, and from the high desert, this is the CBC Independent American Network.
 
 [00:59:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:42] Art Bell:  
 In about 30 minutes, Richard C. Hoagland and company, and the lid gets blown off what's been going on in Egypt. It is the program you've been waiting for tomorrow night. David Oates, reversals Haines, the master of ceremonies at the Roswell news conference the other day. That's the other one you've been waiting for. I just can't wait. Humphrey. And if you want something that will take you back to the way things ought to be and sort of do a reset button for you, get Teresa's book, The Wolf, The Woman, The Wilderness. You can get it by calling area code 503-695-2211. 503-695-2211. Now back to Teresa. Teresa, we've got a lot of people who would like to speak to you. So, are you ready?
@@ -845,7 +845,7 @@ In about 30 minutes, Richard C. Hoagland and company, and the lid gets blown off
 Yep, I'm ready.
 
 [01:00:48] Art Bell:  
-Okay, here we go. First time caller line. You're on the air with Teresa Martino.
+Okay, here we go. First-time caller line. You're on the air with Teresa Martino.
 
 [01:00:52] Caller 1 (Spike):  
 Hi, how are you?
@@ -1043,7 +1043,7 @@ How did she react to you when you saw her again after all that time?
 Well, the first time, I'm not going to give it away too much because it's in the back, the end of the book. But okay, the first time, I didn't think I would see her again, and I went up there and was very disappointed. And she actually surprised me, and that was kind of a very touching moment for me to have had her surprise me.
 
 [01:09:34] Art Bell:  
-Oh, I bet it was. First time caller line, you're on the air with Teresa Martino.
+Oh, I bet it was. First-time caller line, you're on the air with Teresa Martino.
 
 [01:09:41] Caller 5:  
 Hi. Yes, hi, Art. How are you?
@@ -1370,7 +1370,7 @@ All right, hold it right there. We'll be right back, and when we get back, folks
 The talk station, AM 1500, KSTP.
 
 [01:39:21] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:46] Art Bell:  
 Once again, here I am, top of the morning, everybody. My guest is Richard C. Hoagland and Company, Agent Provocateur. who just got back from Egypt, and in a moment, that's what we're going to launch. So get ready.  All right, from Carol in Mesa, Arizona, and I don't want to dwell on this because as Richard has told you, there's going to be a big confab in Phoenix. But according to Carol in Phoenix, yes, Senator McCain is indeed calling for an investigation with regard to what occurred above the city of Phoenix on March thirteenth. Continues that one of KFYI's daytime talk show hosts has been ridiculing people about all of this, including Jim Dilettoso, and calling people nitwits and so forth, and calling for people in Phoenix to get their feet back on the ground. Interesting, and I wonder how he imagines that this incident did not occur, and I wonder why whoever it is thinks that people who want to know what's going on are nitwits. That's a word that I probably would not choose to use with regard to those who want investigation of what occurred over Phoenix, or for that matter, what occurred over the skies recently of an area right next to me, Las Vegas. As a matter of fact, we had Mr. Dilettoso, who's been on CNN repeatedly on this program, along with an Arizona MUFON member, and I rather thought the Arizona MUFON member did not much have his act together in trying to challenge Mr. Dilettoso, but that's another story. Richard,
@@ -1751,7 +1751,7 @@ Or the policeman either. Yes, but I got their stories and I cross referenced it 
 All right, gentlemen, we've got a pause right there. When we come back, the big news. This has been leading up to what we're about to tell you is going on inside the pyramid, with nobody's knowledge, has secretly been going on for some time. So brace yourself. I promise you that coming up in this next half hour, because I realize we'll lose many of you at the end of this half hour. So it's all coming together. Stay right where you are. This is CBC.
 
 [02:18:56] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:20] Art Bell:  
 Once again, here I am, and we're going to get right down to it in a moment, folks. I promise. If I have to ring next, we're going to get down to it because I realize we've got just about a half hour here, and that's it. Before some of you will lose us,  All right, now back to Richard C. Hoagland and Larry Hunter. Larry's in L.A. Richard is in or near Manhattan. And gentlemen, we have got to get to it. That's it. We got to get to it now.
@@ -2363,7 +2363,7 @@ Be in my notes because over the last, well, ever since I exposed the sabotage ag
 Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.
 
 [02:59:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:00:20] Art Bell:  
 Top of the morning, everybody. I am Art Bell, and in a moment we'll get back to our guests, and we'll sort of wrap this up, and we'll kind of put it in perspective so you understand the significance of what you're hearing.  All right. Just side note. This in from Reuters, and Richard will no doubt find this interesting. An unmanned progress cargo craft carrying vital repair supplies to the damaged Mir space station is going to be launched on July fourth, or at latest July fifth, but in all probability July fourth. They just announced. So interesting date, eh, Richard?

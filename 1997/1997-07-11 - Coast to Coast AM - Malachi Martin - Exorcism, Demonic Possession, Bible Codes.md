@@ -1811,7 +1811,7 @@ God bless you. Take care, and thank you very much for the call. Repeat your addr
 Yes, I will. 217, 217 East 66th Street, New York, New York 10021.
 
 [02:11:02] Art Bell:  
-Good. All right. First time caller line. You're on the air with Father Malachi Martin.
+Good. All right. First-time caller line. You're on the air with Father Malachi Martin.
 
 [02:11:07] Caller 10:  
 Oh, it's an honor, Art. Thank you.

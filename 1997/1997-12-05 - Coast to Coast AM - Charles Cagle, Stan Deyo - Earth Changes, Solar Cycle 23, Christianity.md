@@ -413,7 +413,7 @@ Okay. Here's another one. When all these earth changes occur, as being suggested
 No, that's kind of an interesting question because it's sort of, you know, it has the same spirit behind it that the first question was, which is that these people have no concept of what God, what the, with the whole plan, you know, I want to say what part of the word God don't you understand? You know, it means that He's sovereign, and you know what He's doing is is perfectly righteous, and in fact, you know, the people who are who make such comments about blaming God, well, you know, the scriptures are full of that. They said they're going to curse God. You know, for example, when it says when the fourth angel pours out his vial under the sun, unto him will given power to scorch the earth, and men are going to blaspheme God.
 
 [00:59:59] Art Bell:  
-All right, I'll tell you what. Let's for either one or both of you. Let us take a few calls and see what we get. On the first time caller line, you're on the air with Charles Cagle and Stan Deyo. Hi.
+All right, I'll tell you what. Let's for either one or both of you. Let us take a few calls and see what we get. On the first-time caller line, you're on the air with Charles Cagle and Stan Deyo. Hi.
 
 [01:00:10] Caller 1:  
 Hi, Mr. Art Bell.

@@ -1817,7 +1817,7 @@ So years ago. Technically, there's no question about their ability to do it. Is 
 Not from my point of view, of course not.
 
 [02:41:21] Art Bell:  
-Okay, straight answer. First time caller line. You're on the air with Richard C. Hoagland.
+Okay, straight answer. First-time caller line. You're on the air with Richard C. Hoagland.
 
 [02:41:25] Caller 5:  
 Hi. Yes. Good evening, Art. Good evening, Richard. Evening. Just wanted to make a comment and want you both of you to think about this. And Richard, good idea on the reversals, by the way. Remind yourselves of the reversals of the NASA people and Haynes. Richard, what you said about Egypt, Phoenix, and Cydonia, Ty, and Larry Hunter, and that ceremony, which he did not go into when you were talking about it. That ceremony is a key, gentlemen. Good evening.
@@ -1970,7 +1970,7 @@ Gotcha. All right, east of the Rockies, you're on the air with Richard C. Hoagla
 Yeah, I just wanted to know why didn't NASA just come out on the 20th or say that they were going to land on the 20th, instead of saying, okay, it's going to be on July 4th, and you know, do all this.
 
 [02:48:06] Art Bell:  
-Well, the answer to that is a long drawn out one that we have covered extensively in five-hour programs. The answer is, and I can give it, saving a lot of trouble here, that there are things that they want to look at in the Cydonia region that they don't want us to look at. Put simply, things that would indicate that we are not alone, or that at one time we were not alone. However, you want to look at it. First time caller line, you're on the air with Richard C. Hoagland.
+Well, the answer to that is a long drawn out one that we have covered extensively in five-hour programs. The answer is, and I can give it, saving a lot of trouble here, that there are things that they want to look at in the Cydonia region that they don't want us to look at. Put simply, things that would indicate that we are not alone, or that at one time we were not alone. However, you want to look at it. First-time caller line, you're on the air with Richard C. Hoagland.
 
 [02:48:35] Caller 11 (Chad):  
 Hi, Art. This is Chad of Dallas, Texas.

@@ -947,7 +947,7 @@ That may be true.
 So I really believe that there are time experimentations that are going on, and that we know a great deal more than what has been revealed to most people.
 
 [01:29:22] Art Bell:  
-I agree again. Let us go to the phones. First time caller line. You're on the air with Barbie Taylor. Hi.
+I agree again. Let us go to the phones. First-time caller line. You're on the air with Barbie Taylor. Hi.
 
 [01:29:27] Caller 5:  
 Good morning. Good morning, Tino Tindobrid.
@@ -1181,7 +1181,7 @@ Right.
 Yet a shaman is being trained at a very spiritual level, and some of the remote viewers, their training was more scientific, and I'm sure it was quite confusing.
 
 [01:49:34] Art Bell:  
-All right, first time caller line, you're on the air with Dr. Barbie Taylor. Hello, hello, hi, where are you?
+All right, first-time caller line, you're on the air with Dr. Barbie Taylor. Hello, hello, hi, where are you?
 
 [01:49:41] Caller 10 (Matt):  
 I'm in Savoy, Illinois. This is Matt.
@@ -1550,7 +1550,7 @@ Yeah, yep, yep, yep.
 Oh, he's been doing a good job.
 
 [02:08:18] Art Bell:  
-Don't, don't, don't encourage him. I don't want to encourage him. He's an idiot. First time caller line. You're on the air.
+Don't, don't, don't encourage him. I don't want to encourage him. He's an idiot. First-time caller line. You're on the air.
 
 [02:08:25] Caller 17:  
 Hi, Art. How you doing today?
@@ -2153,7 +2153,7 @@ Thank you, my friend.
 Take care.
 
 [02:31:32] Art Bell:  
-Yeah, he's right. Some nights it's just weird. I mean, you go to open lines, and the audience is in a very strange, bizarre mass sort of mood. Any of the rest of you sense that? And it's all in one night. It's as though everybody is affected the same way. Which, by the way, brings me back to my discussion about the quickening, and I think it's affecting everybody in a very similar way. First time caller line, you're on the air.
+Yeah, he's right. Some nights it's just weird. I mean, you go to open lines, and the audience is in a very strange, bizarre mass sort of mood. Any of the rest of you sense that? And it's all in one night. It's as though everybody is affected the same way. Which, by the way, brings me back to my discussion about the quickening, and I think it's affecting everybody in a very similar way. First-time caller line, you're on the air.
 
 [02:32:15] Caller 27 (Robert):  
 I apologize. I, my name is Robert from Santa Cruz. I just wanted to reach both of you, but I, I didn't.
@@ -2255,7 +2255,7 @@ Yes. Yes.
 You know, could it be that if there are time traveling astronauts, couldn't they use instead of these crop circles, couldn't they use an astronomical event like an eclipse as a great place to mark a particular place in time where they should look?
 
 [02:35:02] Art Bell:  
-Well, they could. It would, yeah, to be like a marker in time. Sure, sure, that's possible. I am pursuing a group of people who have been working on a time machine for some years. I said this on the program yesterday, and I'm saying it again now. And I am going to contact. I have contacted these people. I don't want to say a lot more right now, but if one day I'm just gone, first time caller line, you're on the air. Hello.
+Well, they could. It would, yeah, to be like a marker in time. Sure, sure, that's possible. I am pursuing a group of people who have been working on a time machine for some years. I said this on the program yesterday, and I'm saying it again now. And I am going to contact. I have contacted these people. I don't want to say a lot more right now, but if one day I'm just gone, first-time caller line, you're on the air. Hello.
 
 [02:35:46] Caller 30 (Chuck):  
 Hello.
@@ -2273,7 +2273,7 @@ Yes, it is.
 Hey, Art.
 
 [02:35:54] Unknown Speaker 2 (recording):  
-First time callers, call area 702-727-1222.
+First-time callers, call area 702-727-1222.
 
 [02:35:59] Caller 30 (Chuck):  
 Out here in Salem, Oregon.
@@ -2345,7 +2345,7 @@ Well, it is generally believed we do go through a pole shift. Yes.
 Sure. No. Yeah. And that's- but during that period of time, see, there's- that's the whole record of the Atlantic Ocean opening up in the last, you know, geologically 200 million years. And so there's two schools of thought on this, and the popular school of thought today has to do with subduction. And if you got a chance to take a look at Carey's book, I mean he's a well known, he's a professor emeritus at University of Tasmania in Hobart. He's a, you know, fairly old fellow right now. He's in his 80s, mid-80s, but he's sharp as a tack. He's- he did his field work down in Borneo, you know, and-
 
 [02:38:57] Art Bell:  
-All right. Well, I will say this: that area known as the Bermuda Triangle, which has had many, many, many severe magnetic anomalies that have caused aircraft and boats within it to lose navigational capability with spinning compasses and that sort of thing, has been said to be no longer there. That that area has moved, and there are some who speculate it may be now near Long Island, New York. I'll leave the rest to your imagination. First time caller line, you're on the air. Hi.
+All right. Well, I will say this: that area known as the Bermuda Triangle, which has had many, many, many severe magnetic anomalies that have caused aircraft and boats within it to lose navigational capability with spinning compasses and that sort of thing, has been said to be no longer there. That that area has moved, and there are some who speculate it may be now near Long Island, New York. I'll leave the rest to your imagination. First-time caller line, you're on the air. Hi.
 
 [02:39:39] Caller 31 (Ron):  
 Art.
@@ -2831,7 +2831,7 @@ Yeah, that may be. That may be in Ventura.
 Okay. Thanks much.
 
 [02:59:14] Art Bell:  
-Right. You bet. I hope I gave her the right information. There's so many stations in California now that I'm trying to figure that out, but I'm pretty sure that's on KVEN in Ventura. Well, it'll take me a moment, and I'll have to do some looking, but I'm pretty sure that is the case. I might have had the call letters incorrect. First time caller line, you're on the air. Hi.
+Right. You bet. I hope I gave her the right information. There's so many stations in California now that I'm trying to figure that out, but I'm pretty sure that's on KVEN in Ventura. Well, it'll take me a moment, and I'll have to do some looking, but I'm pretty sure that is the case. I might have had the call letters incorrect. First-time caller line, you're on the air. Hi.
 
 [02:59:40] Caller 41 (Bob):  
 Hey, Art, Bob, San Diego.
@@ -2840,7 +2840,7 @@ Hey, Art, Bob, San Diego.
 Yes, sir.
 
 [02:59:42] Caller 41 (Bob):  
-Long time listener, first time caller.
+Long time listener, first-time caller.
 
 [02:59:44] Art Bell:  
 Glad to have you.
@@ -2908,7 +2908,7 @@ It is indeed. Top of the morning, everybody. I'm Art Bell. From our affiliate in
 [03:05:59] Art Bell:  
 Well, is that something or what? Somebody once said we are not human beings on a spiritual journey, but spiritual beings on a human journey.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [03:06:34] Caller 42 (Joshua):  
 Hey man, the first was Willie Nelson. The second was Johnny Cash.
@@ -3013,7 +3013,7 @@ Much better, I'm telling you. But if I may tell you, the one thing that crossed 
 Maybe you perhaps should have considered that you were once there before.
 
 [03:14:30] Art Bell:  
-All right, here we go. First time caller line, you're on the air.
+All right, here we go. First-time caller line, you're on the air.
 
 [03:14:34] Caller 43 (Bob):  
 Hello, Art.

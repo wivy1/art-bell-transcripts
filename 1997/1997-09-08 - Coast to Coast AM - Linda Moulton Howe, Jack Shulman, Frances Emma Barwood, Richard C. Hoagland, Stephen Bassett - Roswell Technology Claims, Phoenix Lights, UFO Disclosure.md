@@ -938,7 +938,7 @@ Thanks, Art.
 All right, and Steve, you're going to stick around for a while, all right? When we come back, I like to get into the particulars of this politics of UFOs. I'll probably take you somewhere you don't want to go. We'll be right back. This is Coast to Coast AM.
 
 [02:06:59] Ross Mitchell (recording):  
-To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:59] Art Bell:  
 Once again, here I am.

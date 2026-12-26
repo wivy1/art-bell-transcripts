@@ -352,7 +352,7 @@ All right, you rest. We'll be back to you, Luba Brezhnev, the niece of Leonid Br
 Top of the morning to you. My guest is the niece of Leonid Brezhnev, Luba Brezhnev, and we're talking about Russia. We're talking about nuclear weapons because that's frankly why we care about Russia, isn't it? And what's going on right now that is not very well being reported in the American press? The American people don't even have a clue about what's going on, and that is dangerous. We'll get back to her in a moment.
 
 [00:42:55] Art Bell:  
-This is a very, very unusual opportunity for you to speak with Luba Brezhnev. She's in the Bay Area. She's in the U.S. She is the niece of Leonid Brezhnev, who ruled the Soviet Union for a couple of decades. She is not, and nor has she been, a communist. She was beaten by the KGB. She lost a baby because of the KGB. Suffered severe bodily harm, as a matter of fact, from the KGB, and has a lot to say about what's going on in Russia right now. So if you would like to ask her a question, here you go. First time callers, 702-727-1222. The wild card line, 702-727-1295. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. Just one thing for you, Luba. We have an expression here in America that desperate people do desperate things, and the Russian people are certainly desperate right now, aren't they?
+This is a very, very unusual opportunity for you to speak with Luba Brezhnev. She's in the Bay Area. She's in the U.S. She is the niece of Leonid Brezhnev, who ruled the Soviet Union for a couple of decades. She is not, and nor has she been, a communist. She was beaten by the KGB. She lost a baby because of the KGB. Suffered severe bodily harm, as a matter of fact, from the KGB, and has a lot to say about what's going on in Russia right now. So if you would like to ask her a question, here you go. First-time callers, 702-727-1222. The wild card line, 702-727-1295. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. Just one thing for you, Luba. We have an expression here in America that desperate people do desperate things, and the Russian people are certainly desperate right now, aren't they?
 
 [00:44:12] Luba Brezhneva:  
 Yes, that's absolutely true. And you mean that they can give their vote to the communists, so it will be desperate things that they will do.
@@ -594,7 +594,7 @@ I know that there was some, a radioactive materials that were buried in a park, 
 Oh, now it is. It seems to me that nuclear weapons are, you know, are moving around the world. It's very free. It's very free, and it can and can be found everywhere, even even in America.
 
 [01:02:42] Art Bell:  
-Great. All right, first time caller line. You're on the air with Luba Brezhnev. Hi.
+Great. All right, first-time caller line. You're on the air with Luba Brezhnev. Hi.
 
 [01:02:48] Caller 3:  
 Hi.
@@ -1204,7 +1204,7 @@ Well, he's not here now.
 Yeah, I know. He's saying he used Calvary as one of his targets. And the thing I was going to ask him is if the Spear of Longinus was ever, or the Holy Grail was ever used as a target.
 
 [01:56:02] Art Bell:  
-All right. Well, if he gets back on, you can ask him that. But he's not here now, so you sure can't. First time caller line, you're on the air. Hello.
+All right. Well, if he gets back on, you can ask him that. But he's not here now, so you sure can't. First-time caller line, you're on the air. Hello.
 
 [01:56:09] Caller 18:  
 Yeah. Hi there, Art. Hi. Wow, I'm amazed I got through. I had one question for you first before I made my comment. The other night you made a, you were holding something in your hand there. Have you ever announced what that is?
@@ -1430,7 +1430,7 @@ All right.
 That's all I wanted to say.
 
 [02:13:16] Art Bell:  
-There's some high humor, a dark kind of humor, albeit in the White House now. No pun intended, or maybe it was. I don't know. Ah, see, that's why I don't talk about politics much anymore because that is exactly the way I feel. I feel that we've got a good man who can't win, and we've got a bad man who can win. It's exactly how I feel, and I'm not going to not say it because of party loyalty or something. That's that's just not me. You can get that elsewhere. It's you won't get it here. I'm going to tell you what I think. That sums it up in in a in a good sentence for you, huh? We've got a good man who can't win and a bad man who can. First time caller line, you're on the air.
+There's some high humor, a dark kind of humor, albeit in the White House now. No pun intended, or maybe it was. I don't know. Ah, see, that's why I don't talk about politics much anymore because that is exactly the way I feel. I feel that we've got a good man who can't win, and we've got a bad man who can win. It's exactly how I feel, and I'm not going to not say it because of party loyalty or something. That's that's just not me. You can get that elsewhere. It's you won't get it here. I'm going to tell you what I think. That sums it up in in a in a good sentence for you, huh? We've got a good man who can't win and a bad man who can. First-time caller line, you're on the air.
 
 [02:14:12] Caller 23:  
 Hi, Art. I'm actually not a first first-time caller, but I wanted to ask you: Do you know who Morris Dees is?

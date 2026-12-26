@@ -1849,7 +1849,7 @@ That was my exact point. My exact point. It's unfair.
 I agree. I think that men should have some. I mean, there is a time and a place for racist to commit. I mean, excuse me for the worst sexist can make and stuff. But I mean, everyone needs their space at some point, and sometimes men need a place to gather, just like women do.
 
 [01:43:03] Art Bell:  
-I agree. Thank you, sir. I mean, there are some things that are just guy things, and I really don't care if you want to call that sexist or whatever you want to call it. It's like the gal who called a little while ago and said, yes, she'd like to play with dynamite. I didn't believe her. She just said that because of what she was about to say about Faulkner. Most women would not want to play with dynamite. When I say play, that means go out into the desert somewhere where you're not going to hurt anybody and may blow a big hole in something, or blow something way up into the air, or otherwise note and enjoy the large explosion. That's a guy thing. 99.9% of the women would not want to do that, right? But I bet you, I'll bet you, 70% of the guys out there would like that. On the first time caller line, you're on the air. Good morning.
+I agree. Thank you, sir. I mean, there are some things that are just guy things, and I really don't care if you want to call that sexist or whatever you want to call it. It's like the gal who called a little while ago and said, yes, she'd like to play with dynamite. I didn't believe her. She just said that because of what she was about to say about Faulkner. Most women would not want to play with dynamite. When I say play, that means go out into the desert somewhere where you're not going to hurt anybody and may blow a big hole in something, or blow something way up into the air, or otherwise note and enjoy the large explosion. That's a guy thing. 99.9% of the women would not want to do that, right? But I bet you, I'll bet you, 70% of the guys out there would like that. On the first-time caller line, you're on the air. Good morning.
 
 [01:44:06] Caller 27 (Mike):  
 Hey, good morning, Art Bell.
@@ -2757,7 +2757,7 @@ Yeah, I'm glad you told it. Thank you.
 Oh,
 
 [02:26:12] Art Bell:  
-There's another good one. How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First time caller line, you're on the air.
+There's another good one. How many of you would do something like that? I mean, catch somebody in a fairly reasonably minor kind of crime and turn it to your own benefit, make them at the point of something or another do some work. I wonder if they'll charge him. First-time caller line, you're on the air.
 
 [02:26:36] Caller 39 (Joanne):  
 Oh, my! I got in right away.
@@ -3016,7 +3016,7 @@ Not bad, huh?
 Terrific. Enjoy your show.
 
 [02:35:45] Art Bell:  
-Thank you. Bye bye. Where's my 200th station? How could anybody have missed that? On the first time caller line, you're on the air. Hi.
+Thank you. Bye bye. Where's my 200th station? How could anybody have missed that? On the first-time caller line, you're on the air. Hi.
 
 [02:35:56] Caller 42:  
 Hi there. How are you, Mister Art Bell?
@@ -3359,7 +3359,7 @@ Me too. Dynamite is cool. That's all I had to say.
 [02:47:43] Art Bell:  
 All right, sir. Take care. Right. Only see generally only man. I don't care what that lady said. Only man would really think dynamite is cool. I think. Be so much fun. Just a stick or maybe two out into the desert. One of those big aluminum trash cans. Oh man! People think it was a UFO.
 
-First time caller line, you're on the air. Hello? Going once, twice, three times, gone. Wild card line, you're on the air. Hi.
+First-time caller line, you're on the air. Hello? Going once, twice, three times, gone. Wild card line, you're on the air. Hi.
 
 [02:48:17] Caller 47 (Marty):  
 Hi, Art. This is Marty in Oakland.

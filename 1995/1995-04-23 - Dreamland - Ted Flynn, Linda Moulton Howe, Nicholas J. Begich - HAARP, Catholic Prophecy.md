@@ -162,7 +162,7 @@ Now, that date, April 28th, may have been changed to May 5th. Linda Moulton Howe
 Also, I want to drop this in very quickly. There are about 14 pictures or photographs now, computer photographs that are available, and there are now four or five what are called nodes to serve you. So if you have had a different, difficult time getting through to get these computer GIFs, try again. Here's the information. The bulletin board service with all of these related photographs, ghost photographs, the photographs of the Mexican UFOs, the Roswell film photograph, the face on Mars photograph, the ghost in Louisiana photograph, the Billy Meier saucer photograph, and so many more. Many photographs of myself, my wife, and as a matter of fact, there's one in there of me when I was 13. Here's how you get them. It should be easier to get through now with more nodes. Area code 702. 027271709. It's open 24 hours a day. 702. Let's see. Area code 702-727-1709. When you get to the main menu, after giving your name and such, simply hit J space 11. J space 11. We'll be right back.
 
 [00:19:09] Ross Mitchell (recording):  
-You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:19:32] Art Bell:  
 It certainly is. Good evening, everybody. Dreamland underway. Ted Flynn coming up in a moment.
@@ -720,7 +720,7 @@ That that really does not seem true. The Catholic Church has has it not, Ted, sa
 Up until Vatican II, you know most of the priests knew about Fatima and Lourdes and La Salette, but really if you look at a lot of the messages of people like Father Gobbi, they're really speaking about the Church in a state of apostasy, and this is why where we are today.
 
 [01:07:20] Art Bell:  
-All right, on the first time caller line, you're on the air with Ted Flynn. Good evening.
+All right, on the first-time caller line, you're on the air with Ted Flynn. Good evening.
 
 [01:07:25] Caller 5:  
 Hi.

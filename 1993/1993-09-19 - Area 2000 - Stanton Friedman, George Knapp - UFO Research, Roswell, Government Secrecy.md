@@ -493,7 +493,7 @@ Good morning again. Good evening. Let's make it. I'm never going to get that rig
 
 If you have a question for Mr. Friedman, here are the ways to contact us in the metropolitan area of Las Vegas. The number is 383-8255 or 8255. Toll free outside the state 1-800-338-8255.
 
-The wildcard direct lines are area code 702-385-7214. And if you have never called the program at all, we have a first time caller line which is area code 702-385-7213 or a 7213. And we'll get to the phones in just a moment. Mr. Friedman, are you still there?
+The wildcard direct lines are area code 702-385-7214. And if you have never called the program at all, we have a first-time caller line which is area code 702-385-7213 or a 7213. And we'll get to the phones in just a moment. Mr. Friedman, are you still there?
 
 Good. There are a couple of other questions I certainly have for you. There's a lot of researchers now that are talking about the possibility of other dimensions as a source of these visits, as opposed to travel from another planet, and I wonder how you feel about those theories.
 
@@ -551,7 +551,7 @@ Okay.
 At 2g is half a year. I mean, you know. So what I'm saying is that effectively, many times faster than the speed of light, you go out and come back and marry your granddaughter's best friend and repeat the process. It's the gift of immortality for those biblically inclined. That's probably how Methuselah lived 900 years. You know, that's good physics. It may be lousy.
 
 [01:00:42] Art Bell:  
-All right, there are a lot of people who would like to ask you questions. Our lines are loaded, so let's see what we've got out there. Good evening. On the first time caller line, you're on the air with Stanton Friedman in Las Vegas. Where are you?
+All right, there are a lot of people who would like to ask you questions. Our lines are loaded, so let's see what we've got out there. Good evening. On the first-time caller line, you're on the air with Stanton Friedman in Las Vegas. Where are you?
 
 [01:00:55] Caller 1:  
 I'm in Oceanside.
@@ -932,7 +932,7 @@ Stop over there. Thank you. Go ahead and respond to that.
 Yeah, you know the date format in the briefing is indeed a little unusual. 18 November, comma 1952. It's the comma that bothers some people. I have found that identical format used by two directors of the CIA, and they're members of MJ-12, and around the same time frame, it's not that unusual a date format.
 
 [01:33:05] Art Bell:  
-All right, all right, let's hold it there then, Stan. We've got a first time caller here. Where are you calling from, please?
+All right, all right, let's hold it there then, Stan. We've got a first-time caller here. Where are you calling from, please?
 
 [01:33:11] Caller 6:  
 I'm calling from Berkeley,
@@ -1114,7 +1114,7 @@ And a guest on my show a couple of weeks ago.
 And I consider Bruce one of the top researchers in the world, frankly, and a man of complete integrity. He's very impressed with the footage and how difficult it would be to fake it. And nobody, I haven't heard anybody say that they were impressed with the Guardian material. So we've got this strange situation of interesting footage and lousy stories.
 
 [01:39:34] Art Bell:  
-All right, well glad to get your comment on the first time caller line. You're on the air, Stanton Friedman. Good evening.
+All right, well glad to get your comment on the first-time caller line. You're on the air, Stanton Friedman. Good evening.
 
 [01:39:41] Caller 10:  
 Evening.
@@ -1181,7 +1181,7 @@ All right, your gray basket must be very full.
 It's overloaded.
 
 [01:42:39] Art Bell:  
-I see. All right. Good evening, on the first time caller line, you're on the air with Stanton Friedman. Where are you calling from, please?
+I see. All right. Good evening, on the first-time caller line, you're on the air with Stanton Friedman. Where are you calling from, please?
 
 [01:42:45] Caller 12:  
 I'm calling from Eugene, Oregon.

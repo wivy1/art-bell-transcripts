@@ -161,7 +161,7 @@ Yes, and and where we drew this from is from the this technical memorandum 195. 
 Doctor, hold that. It's a good hold point. Anyway, we're at the top of the hour. Relax for a few minutes. We'll be right back to you. Doctor Nick Begich is my guest. Angels do not play this HAARP.
 
 [00:38:52] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:39:15] Art Bell:  
 Here again, I am with continuing apologies to Dr. Begich for stealing his time, fortunately with radio we've got a lot of time. There's some things I'm going to have to catch you up on quickly here. Somebody sent me a fax. It hits the mark. Art, hang in there, buddy. You're in the right place at the right time for the right reason. It gets scary as hell at times, but I'm also sure you've been through scary times before. I read your book. Talk to you soon, Larry in Medford. Well, Larry's right, and I'm just going to read you sort of a combination of what I've got here. All right. We began the program this morning, confirming a volcano hazard for the Mammoth Lake area in California. And I'll read you what I've got as confirmation now, dear Art, on Fox Television Channel, on the Fox Television Network, 10 o'clock news, transcribed from the tape we recorded. USGS says the recent earth movement and other signs of unrest around Mammoth Lake prompted them to issue, get this, a low level, what they call a low level, volcano hazards alert. Officials emphasize there's no indication of an imminent eruption. We called USGS hotline in Menlo Park in the past 24 hour period ending at 8 a.m. Friday, 2/16. Seventy-five earthquakes in the northern and central California area. Fourteen of a magnitude equal or larger than two in the Mammoth Lake area, four magnitude three or larger, largest three dot seven. So thank you for that. 
@@ -367,7 +367,7 @@ Right. And you know, this is you know going a little further, that same document
 All right. Well, I'll tell you what. We're at a break point, so we'll touch on that. I want to ask you about the effects of HAARP with regard to the weather, and there certainly has been plenty of that lately, and the biological effects that it may have on human beings if it were targeted on human beings. So relax for a few moments, and we'll get back to you. Eight plus earthquake near Indonesia between eight and eight point two. We're awaiting final word at 33 kilometers depth. We'll be right back.
 
 [01:17:31] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:18:21] Art Bell:  
 Once again, here I am. My guest is Dr. Nick Begich. He's the author of Angels Don't Play This HAARP. He refers to the HAARP Project in Alaska, a project designed to throw immense amounts of concentrated energy into the ionosphere for various stated reasons, depending on who you listen to. Slightly eclipsing this, or perhaps going along with it, is some of the news, breaking news of the morning, and I am astounded, absolutely astounded, that CNN and other broadcast organizations have not been running this, but there are two interesting things going on this morning. One is that USGS says the recent earth movement and so many earthquakes around the Mammoth Lake area have actually now prompted USGS to issue what's called a low-level volcano hazard alert. In other words, if I read this correctly, and I'm sure I do, they are saying there is some possibility that there may be a volcano born shortly. They think in the Mammoth Lakes area, and I've never heard of such thing issued before. Maybe you have. I haven't. In an area where there has not been a volcano previously, for what that's worth, and then more serious, even more serious news, that near Indonesia, there has just been recorded a somewhere between an eight and an eight point two magnitude on the open-ended Richter scale earthquake. That's a very very serious earthquake. It is for those of you who follow it, in the area that Mr. Scallion said such a quake of that particular magnitude would occur. Worrysome. We're talking with Dr. Begich also about HAARP and its resonant effect. A remarkable piece of information that he had for us is that during the large Alaskan earthquake, the government noticed an ionospheric disturbance concurrent with the Alaskan earthquake, tying the ionosphere and events on Earth up above, down below, as he said, together. So all of this does tie together.
@@ -719,7 +719,7 @@ Okay, because here's what happens: is when you if you have in every human being 
 [02:10:20] Art Bell:  
 Oh, and G, could that be why we're at the bottom of the hour here? We've got this massive controversy about this illness called the Gulf War Syndrome that nobody can quite put their finger on, that science can't define, and yet clearly, in thousands of GIs returning, exists. We'll be back.
 
-All right, we're going to concentrate on the phone lines, east of the Rockies. It's 1-800-825-5033. If you have never called the program, first time callers at area code 702-727-1222. My guest is Dr. Nick Begich. He's up in Alaska, and he's back. And here we go, Doctor. East of the Rockies, you're on the air with Dr. Nick Begich.
+All right, we're going to concentrate on the phone lines, east of the Rockies. It's 1-800-825-5033. If you have never called the program, first-time callers at area code 702-727-1222. My guest is Dr. Nick Begich. He's up in Alaska, and he's back. And here we go, Doctor. East of the Rockies, you're on the air with Dr. Nick Begich.
 
 [02:11:12] Caller 5:  
 Hi, Art. Hi, Doctor Begich. Can I ask you, is the HAARP project is it able to trigger the New Madrid fault earthquake? And can you comment on the Oregon floods? And thank you.
@@ -809,7 +809,7 @@ A lot of people think what you're talking about is pure science fiction. They th
 That's right.
 
 [02:22:36] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Nick Begich. Hello. No, I think we just missed that person. East of the Rockies. You're on the air. Hello.
+All right, first-time caller line. You're on the air with Dr. Nick Begich. Hello. No, I think we just missed that person. East of the Rockies. You're on the air. Hello.
 
 [02:22:45] Caller 7:  
 Morning, Art. morning, Art.
@@ -926,7 +926,7 @@ Yeah, and there's more and more evidence. In fact, I believe the evidence is con
 All right, boy. Does that ever bring up a question? And we'll get to it right after the news. Relax, have another cup of coffee. And I guess we'll take you the whole way. I'm going to ask the doctor about something Wayne Green said when he was on the program. When we come back.
 
 [02:30:25] Ross Mitchell (recording):  
-On the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+On the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:30:47] Art Bell:  
 Here again, I am. This will be a five-hour program. Obviously, Dr. Nick Begich is my guest. Very patient, a well informed man. If you would like a copy of this program or to order our newsletter, which is going to have nearly an entire issue devoted to the HAARP project, along with photographs and the whole ball of wax. The number is 1-800-917-4278. That's 1-800-917-4278. Now back to Doctor Begich. Doctor, are you still with us? You betcha. All right. I want to briefly ask you, and then we'll go back to the phones. I had Wayne Green, who's a never say die kind of guy, a ham radio operator, runs 73 Magazine. You may or may not have ever heard of him.
@@ -1019,7 +1019,7 @@ Does any of that make sense to you, doctor?
 In terms of sound, of sound waves or sonic effects, we're not talking about the same thing here. We're talking about a radio frequency effect. In terms of crediting Tesla, he actually occupies the place, and our subtitle is the subtitle is Advances in Tesla Technology. In terms of biomedical effects, yes, we're talking about all of that. In terms of sort of the positive applications of the base science that feeds this kind of weapon system, you know, really the flip side is the military has spent, you know, billions of dollars developing the radiofrequency weapons in various places across the country to damage health. While that same basic research, if it were released and open to the public, would advance electromedicine probably many decades, which otherwise is happening slowly by independent researchers, which is very, very unfortunate. In terms of radon gas, I really can't answer that part of the question.
 
 [02:39:53] Art Bell:  
-All right, first first time caller line, your turn with Doctor Nick Begich. Where are you calling from, please?
+All right, first first-time caller line, your turn with Doctor Nick Begich. Where are you calling from, please?
 
 [02:39:58] Caller 13:  
 Is this this area in Pomona?

@@ -730,7 +730,7 @@ I don't know. I don't know how many times. I couldn't give you an exact number o
 Well, there's a reason for that question because other abductees have actually been introduced to what they suppose to be their ultimate goal. Just relax, Michelle.
 
 [00:48:29] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222 or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First-time callers, area code 702-727-1222 or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:48:54] Art Bell:  
 It is, and my guest is veteran abductee Michelle LaVigne. I say veteran; it's been going on all her life, literally hundreds of times, and so she finally settled in and wrote the Alien Abduction Survival Guide, and that's kind of what we're talking about. I've got a number of interesting questions, many of them coming in by fax. Kind of, some of them sort of silly, like she said the aliens' humor is on occasion. At least I consider them that way, but we will nevertheless ask them in a moment. How many of you remember a time, Helvine? You are a veteran, aren't you?
@@ -1189,7 +1189,7 @@ He had a good point, and we'll be right back to you, Michelle. Michelle LaVigne,
 I'm still awake.
 
 [01:18:19] Art Bell:  
-Yeah, that's right. It's getting late. First time caller line. You're on the air with Michelle LaVigne.
+Yeah, that's right. It's getting late. First-time caller line. You're on the air with Michelle LaVigne.
 
 [01:18:23] Caller 8 (Ed):  
 Hello, Art.

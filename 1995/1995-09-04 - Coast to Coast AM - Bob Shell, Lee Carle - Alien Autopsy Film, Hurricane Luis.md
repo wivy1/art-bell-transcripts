@@ -541,7 +541,7 @@ I'm beginning to get the distinct feeling that you feel as I do about this, Bob.
 Well, I'm not, I'm not going to say that, that I'm giving it the thumbs up yet. My, my gut feeling is that it's the real thing, but I have not established that to my own satisfaction yet.
 
 [00:30:19] Art Bell:  
-All right, that's I would say that's about my position. West, whoops, whoops, whoops. First time caller line. You're on the air with Bob Shell. Hi.
+All right, that's I would say that's about my position. West, whoops, whoops, whoops. First-time caller line. You're on the air with Bob Shell. Hi.
 
 [00:30:27] Caller 2:  
 Hello. How are you doing tonight? Las Vegas calling in.
@@ -2853,7 +2853,7 @@ That's the sensitivity. Listen, I've got to run, but thanks for the endorsement.
 Thank you.
 
 [02:50:38] Art Bell:  
-Take care. That's a fellow ham radio operator, and yeah, the 818CS. Look, it is what I say it is. Otherwise, I wouldn't advertise it. First time caller line, you're on the air.
+Take care. That's a fellow ham radio operator, and yeah, the 818CS. Look, it is what I say it is. Otherwise, I wouldn't advertise it. First-time caller line, you're on the air.
 
 [02:50:51] Caller 23 (Randy):  
 Yeah, Art, this is Randy from Tacoma.

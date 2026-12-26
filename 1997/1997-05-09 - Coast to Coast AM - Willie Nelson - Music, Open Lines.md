@@ -897,7 +897,7 @@ You know, it's like I had my little isolated part, compartmentalized part, and I
 Well, it happens both ways, you know. And some, if I get a chance to really work with the actors and the script and everything, well, then that's one thing. But and you're all shooting it there together and working together every day for weeks. But then when I did this King of the Hill show a few weeks ago. We met somewhere in some hotel or something, some building somewhere. Me and this guy and I read my lines, and he faked everybody else's lines, and then they went somewhere else and put it all together. So I had no idea what that was going to look like until it came out.
 
 [00:55:52] Art Bell:  
-Yeah, and it's a surprise. Yeah. First time caller line, you're on the air with Willie Nelson. Where are you, please?
+Yeah, and it's a surprise. Yeah. First-time caller line, you're on the air with Willie Nelson. Where are you, please?
 
 [00:55:58] Caller 4 (Dave):  
 Yeah, I'm Dave, and I'm in Long Beach, California.
@@ -1110,7 +1110,7 @@ Yeah. because you do a lot of work, you know, for people who are in the joint, a
 Sure, I do. Well, you know, a lot of my friends and relatives are in there.
 
 [01:04:51] Art Bell:  
-Yeah. All right, first time caller line. You're on the air with Willie Nelson. Hi.
+Yeah. All right, first-time caller line. You're on the air with Willie Nelson. Hi.
 
 [01:04:56] Caller 6 (Brian):  
 Hello.
@@ -1464,7 +1464,7 @@ And I'm sure same with you. But how big is Spicewood?
 It's just a few disturbed people.
 
 [01:15:16] Art Bell:  
-All right, first yes, few disturbed people. First time caller line, you're on the air with Willie Nelson. Well, you would have been, but you're a dial tone. West of the Rockies, you're on the air with Willie Nelson. Hi.
+All right, first yes, few disturbed people. First-time caller line, you're on the air with Willie Nelson. Well, you would have been, but you're a dial tone. West of the Rockies, you're on the air with Willie Nelson. Hi.
 
 [01:15:29] Caller 10:  
 Yeah, Willie, I think it's great on your farm aid you do for the farmers and everything.
@@ -1578,7 +1578,7 @@ I understand there. There are, as you said, you watch probably sleep right now. 
 Yeah, a whole lot of it, and it's and don't get-I don't want it to go away. I like it.
 
 [01:19:56] Art Bell:  
-Yeah, I feel exactly exactly the same way about it. First time caller line, you're on the air with Willie Nelson. Good morning.
+Yeah, I feel exactly exactly the same way about it. First-time caller line, you're on the air with Willie Nelson. Good morning.
 
 [01:20:05] Caller 11 (Cindy):  
 Good morning, Art.
@@ -1856,7 +1856,7 @@ Yeah, so am I. And I, I, he says so much of exactly what's on his mind that I th
 Well, you know, we've had a few guys around. All politicians haven't been bad. I think I like. Well, I like Barry Goldwater and I like Jimmy Carter and I like Harry Truman. I mean, these were some and Lyndon Johnson. I like these guys who would stand up and and say, "Wait a minute, you know, this is the way it is."
 
 [01:31:59] Art Bell:  
-That's exactly what Barry Goldwater did. First time caller line, you're on the air with Willie Nelson. Hello. Hello there. Oh, whoops! I didn't push the button, so that's not going to work. First time caller line. Now you're on the air. I think.
+That's exactly what Barry Goldwater did. First-time caller line, you're on the air with Willie Nelson. Hello. Hello there. Oh, whoops! I didn't push the button, so that's not going to work. First-time caller line. Now you're on the air. I think.
 
 [01:32:12] Caller 15:  
 Yeah, I was calling earlier about the idea I had to run by you.
@@ -2071,7 +2071,7 @@ Feels that way to you when you're doing it?
 Yeah, yeah. It's really not a lot of acting involved in those kind of parts, really.
 
 [01:43:09] Art Bell:  
-Yeah, that's what I thought. First time caller line, you're on the air with Willie Nelson. Good morning.
+Yeah, that's what I thought. First-time caller line, you're on the air with Willie Nelson. Good morning.
 
 [01:43:14] Caller 19 (Gary):  
 Yeah, this is Gary from Richland, Washington.
@@ -2365,7 +2365,7 @@ I've often wondered about that myself, Willie. Mercifully, he seems to be gone, 
 Am I a proud subversive? Hell
 
 [01:53:38] Art Bell:  
-Yeah! Yeah, I know. That's the way I feel about it too. First time caller, you're on. You're on the air with Willie Nelson. Hello there.
+Yeah! Yeah, I know. That's the way I feel about it too. First-time caller, you're on. You're on the air with Willie Nelson. Hello there.
 
 [01:53:48] Caller 24:  
 Hello.

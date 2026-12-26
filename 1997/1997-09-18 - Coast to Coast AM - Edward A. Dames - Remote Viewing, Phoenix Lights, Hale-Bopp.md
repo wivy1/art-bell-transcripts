@@ -128,7 +128,7 @@ Well, nor have I. And the reason it was out of context was because there were mi
 All right. The only other question I had was, did you have a feedback into your transmitter that blew any part of your transmitter, any component in your transmitter?
 
 [00:28:20] Art Bell:  
-No part of my transmitter blew up. No. Thank you. It absolutely appeared to be blown up in every way. As a matter of fact, the technicians at the network, I gave them immediate modem access to my transmitter uplink setup, and they took a look and said it's blown up. To all appearances, there you know the see when it is seeing a satellite, if the transmitter is properly operating, there is feedback. Everything, all the sync lights and so forth and so on are all on. In this case, every one of them was off, indicating that there was no signal being received at the satellite, and in fact there was not. We have never seen anything like that before, so there was no precedent for it, as far as we were concerned. In the early moments of that failure, the transmitter had had a massive stroke and died. There is simply no precedent for being properly aimed at a geosynchronous satellite, and I might add a pretty new one at that, GE-1, and having no return. There's no precedent for it. It just doesn't happen. And so, as far as we were concerned, the transmitter was as dead as a doornail. See, the last thing you expect is that there is, in effect, no satellite there, and that is, in effect, what was occurring. Weird, weird, weird. First time caller line, you're on the air. Hi. Hello.
+No part of my transmitter blew up. No. Thank you. It absolutely appeared to be blown up in every way. As a matter of fact, the technicians at the network, I gave them immediate modem access to my transmitter uplink setup, and they took a look and said it's blown up. To all appearances, there you know the see when it is seeing a satellite, if the transmitter is properly operating, there is feedback. Everything, all the sync lights and so forth and so on are all on. In this case, every one of them was off, indicating that there was no signal being received at the satellite, and in fact there was not. We have never seen anything like that before, so there was no precedent for it, as far as we were concerned. In the early moments of that failure, the transmitter had had a massive stroke and died. There is simply no precedent for being properly aimed at a geosynchronous satellite, and I might add a pretty new one at that, GE-1, and having no return. There's no precedent for it. It just doesn't happen. And so, as far as we were concerned, the transmitter was as dead as a doornail. See, the last thing you expect is that there is, in effect, no satellite there, and that is, in effect, what was occurring. Weird, weird, weird. First-time caller line, you're on the air. Hi. Hello.
 
 [00:30:03] Caller 3 (Steve):  
 Greetings, Mr. Bell. This is Steve.
@@ -1706,7 +1706,7 @@ You sound pretty alert for this time of night yourself.
 Actually, more sleep than you did.
 
 [02:32:53] Art Bell:  
-It is funny when you're doing something you like. It sort of energizes you somehow, and you get a second or third, or in this case, probably about a fourth win, and it just comes naturally. All right, here we go. First time caller line. You're on the air with Major Ed Dames. Hi.
+It is funny when you're doing something you like. It sort of energizes you somehow, and you get a second or third, or in this case, probably about a fourth win, and it just comes naturally. All right, here we go. First-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:33:08] Caller 14:  
 Hi, how you doing, Art?
@@ -1823,7 +1823,7 @@ I wonder if the somewhat less than Amazing Randi would consider the sealed envel
 Probably not. I mean, if you think about it, I've been engaging in some Amazing Randi stuff tonight, viz. the Phoenix Lights. That's kind of stuff.
 
 [02:42:06] Art Bell:  
-You have. Yeah, he does. No, it's absolutely true. Wildcard line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, twice, three times, gone. That's one more than I usually give him. First time caller line, you're on the air with Major Ed Dames. Hi.
+You have. Yeah, he does. No, it's absolutely true. Wildcard line, you're on the air with Major Ed Dames. Hi. Hello there. Going once, twice, three times, gone. That's one more than I usually give him. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:42:23] Caller 16:  
 Hi.
@@ -1964,7 +1964,7 @@ Uh-huh.
 All right. Well, there's a lot to think about. All right, Ed, hold on. We've got a half hour to go. Stay right there. My guest is Major Ed Dames, PSI TECH's Ed Dames, and he was in the military remote viewing program, and now is in the civilian private sector. And he is a fascinating guy with some pretty worrisome things to say. If you have a question, come now.
 
 [02:49:52] Art Bell:  
-Good morning, everybody. My guest is Major Ed Dames. PSI TECH's Ed Dames, a remote viewer who came from the military program to the private sector, and has been a frequent guest here. Somehow that song really works if you listen to the words, doesn't it? Anyway, good morning. Glad to have you along on the show this morning. Here we go once again, Major Ed Dames, back there. You're in position, and let me push this button. First time caller line, you're on the air. Hi.
+Good morning, everybody. My guest is Major Ed Dames. PSI TECH's Ed Dames, a remote viewer who came from the military program to the private sector, and has been a frequent guest here. Somehow that song really works if you listen to the words, doesn't it? Anyway, good morning. Glad to have you along on the show this morning. Here we go once again, Major Ed Dames, back there. You're in position, and let me push this button. First-time caller line, you're on the air. Hi.
 
 [02:51:03] Caller 19:  
 Hi. Am I on?
@@ -2120,7 +2120,7 @@ No problem, folks. Just go to `www.artbell.com` and you'll see Ed's.
 And again, we have a we have staff there all the time in chat rooms and bulletin boards, assisting individuals who are learning TRV via the tapes. So there's always a presence there.
 
 [02:55:44] Art Bell:  
-Very good. All right, first time caller line. You're on the air with Major Ed Dames. Hi.
+Very good. All right, first-time caller line. You're on the air with Major Ed Dames. Hi.
 
 [02:55:49] Caller 21 (Catherine):  
 Hello. Hello. Hi, this is Catherine from Hollywood, California.

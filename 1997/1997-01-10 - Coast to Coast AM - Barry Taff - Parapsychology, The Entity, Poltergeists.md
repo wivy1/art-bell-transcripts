@@ -1429,7 +1429,7 @@ And what is the title going to be?
 An Unknown Encounter.
 
 [02:05:45] Art Bell:  
-An Unknown Encounter. So everybody needs to watch for that. All right, to the phones quickly, I guess. First time caller line, you're on the air with Dr. Taff. Where are you calling from, please?
+An Unknown Encounter. So everybody needs to watch for that. All right, to the phones quickly, I guess. First-time caller line, you're on the air with Dr. Taff. Where are you calling from, please?
 
 [02:05:56] Caller 1:  
 I'm calling from Kentucky.
@@ -1555,7 +1555,7 @@ I'll listen on the air.
 That's an excellent question, and I thank you for asking it. We assumed that the manifestation might have been caused by an interplay, psychokinetic interplay between Mrs. B. and her three male children. As I implied, the implications of having three children and the volatile relationship and whatever incestuous, you know, libido, all of that involved at a psychokinetic level theoretically could have produced such a manifestation. But again, that's almost as weird as saying an alien did it. So I mean, but that's- it's intriguing because you're one of the first people that's ever asked me that in any talk show. I'm impressed by that question.
 
 [02:11:51] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Taff. Where are you calling from, please? Hello there. I can barely hear you, sir. Something wrong with your line? I'm sorry. Wildcard line, you're on the air. Whoops, would have been west of the Rockies. You're on the air with Doctor Taff. Where are you calling from, please?
+All right, first-time caller line. You're on the air with Dr. Taff. Where are you calling from, please? Hello there. I can barely hear you, sir. Something wrong with your line? I'm sorry. Wildcard line, you're on the air. Whoops, would have been west of the Rockies. You're on the air with Doctor Taff. Where are you calling from, please?
 
 [02:12:09] Caller 5 (Jake):  
 This is Jake in Yakima.
@@ -1735,7 +1735,7 @@ Denver. All right. Thank you very much. Everybody has experienced that, what you
 Right.
 
 [02:19:12] Art Bell:  
-First time caller line. You're on the air with Doctor Taff. Hi.
+First-time caller line. You're on the air with Doctor Taff. Hi.
 
 [02:19:15] Caller 9 (Brian):  
 This is Brian from Boise.

@@ -91,7 +91,7 @@ Thank you, my friend. Good morning. East Coast ghosts. Another place where there
 Again, the reason I find all of this so utterly fascinating is that obviously any proof of ghosts, any confirmation of spirits, is in effect confirmation of life after death. And I know that many of us, not just me, are totally fascinated by that possibility. So that was a good setup call for what we're going to be doing this morning. I guess you've got the idea. If you've got a story, you know what the numbers are. We'll be back with more.
 
 [00:22:28] Art Bell:  
-I'm Art Bell. Back to the phones and good morning, first time caller line. You're on the air. Where are you calling from?
+I'm Art Bell. Back to the phones and good morning, first-time caller line. You're on the air. Where are you calling from?
 
 [00:22:35] Caller 2:  
 Good morning, from Alameda, California, right outside of San Francisco.
@@ -227,7 +227,7 @@ Why is it, do you think, that people always compulsively, almost, do what they'v
 
 Maybe the answer is that we want return to a rational thought pattern. If something disturbs us, we want to deny it. We want a rational explanation for it. So instead of caving into the natural fear of the moment over what just happened, you proceed to get a try to get a rational. Oh, it was the cat, or something like that. You search automatically, or you feel a compulsion to go and search for a rational explanation that might make sense.
 
-Top of the morning on our first time caller line. You're on the air.
+Top of the morning on our first-time caller line. You're on the air.
 
 [00:33:38] Caller 4:  
 Hi, is this art?
@@ -763,7 +763,7 @@ It's been said: be careful what you wish for.
 Yeah, it might come true.
 
 [01:08:33] Art Bell:  
-Thank you for the story. Take care. That's- that was quite a story. That's a local story too. That's a road I travel every day, and it's a dark road, and it's a dangerous road that I travel. Highway 160. I do about 120 miles a day on it. There have been a lot of people killed. There are a lot of crosses placed on the roadside to designate the place where it's occurred, but I've never seen anything, not yet. Good morning on the first time caller line. You're on the air.
+Thank you for the story. Take care. That's- that was quite a story. That's a local story too. That's a road I travel every day, and it's a dark road, and it's a dangerous road that I travel. Highway 160. I do about 120 miles a day on it. There have been a lot of people killed. There are a lot of crosses placed on the roadside to designate the place where it's occurred, but I've never seen anything, not yet. Good morning on the first-time caller line. You're on the air.
 
 [01:09:12] Caller 14 (Chris):  
 Hi, I'm calling from Genoa, Nevada.
@@ -893,7 +893,7 @@ We're about to run out of time.
 I went up the stairs slowly, and I got to the head of the stairs. There were two bedrooms. I could not enter either of the bedrooms. I just had to leave. It was became unbearable to be there, even though my mind was saying, "There's nothing wrong here. There's nothing wrong here." I just couldn't stay. It was extremely uncomfortable.
 
 [01:16:50] Art Bell:  
-All right, we're going to have to hold it there. Thank you very much for the call, and good morning. Have you ever had that happen? Something inside of you so strongly compelling you to leave, telling you that something is urgently, terribly, profoundly wrong. Good morning, first time caller line. You're on the air.
+All right, we're going to have to hold it there. Thank you very much for the call, and good morning. Have you ever had that happen? Something inside of you so strongly compelling you to leave, telling you that something is urgently, terribly, profoundly wrong. Good morning, first-time caller line. You're on the air.
 
 [01:17:12] Caller 16 (Pavo):  
 Morning, Art Bell.
@@ -1026,7 +1026,7 @@ Oh, hi.
 Hi there.
 
 [01:23:21] Caller 19 (Don):  
-My name's Don. I'm a first time caller.
+My name's Don. I'm a first-time caller.
 
 [01:23:23] Art Bell:  
 Hi, Don.
@@ -1537,7 +1537,7 @@ Thank you for the story.
 You're welcome.
 
 [01:55:38] Art Bell:  
-Good morning. Well, what do you think about that? Sound credible to you? Sound like someone who's just calling to jerk our chain? I don't think so. Same way I feel about most all the calls we've had this morning. This has been very good. If you've listened to all this, I think that you've got to be sitting there wondering about all this. Hi there, first time caller line. You're on the air. Hello? No, you're. Are you there? Last chance.
+Good morning. Well, what do you think about that? Sound credible to you? Sound like someone who's just calling to jerk our chain? I don't think so. Same way I feel about most all the calls we've had this morning. This has been very good. If you've listened to all this, I think that you've got to be sitting there wondering about all this. Hi there, first-time caller line. You're on the air. Hello? No, you're. Are you there? Last chance.
 
 [01:56:24] Caller 26:  
 Yes.
@@ -1739,7 +1739,7 @@ Unmistakable message. Nevertheless,
 Nevertheless.
 
 [02:15:04] Art Bell:  
-Thank you very much for your call. And adding to our list of incredible stories this morning, some of these have been truly incredible. And I'm going to have to sit down and listen to a tape of this program myself. We'll be right back. Good morning, first time caller line. You're on the air.
+Thank you very much for your call. And adding to our list of incredible stories this morning, some of these have been truly incredible. And I'm going to have to sit down and listen to a tape of this program myself. We'll be right back. Good morning, first-time caller line. You're on the air.
 
 [02:15:32] Caller 30:  
 Good morning.
@@ -1843,7 +1843,7 @@ Well, you've told that story on the right morning, sir. Thank you.
 Thank you very much.
 
 [02:21:16] Art Bell:  
-Take care. And I just I know that a lot of you sitting out there listening to all this this morning have got to be going through some changes because I sure am. These aren't nuts. These people are literate, obviously well educated, articulate, young, old, middle aged. That last caller was just another example. How can you ignore it? Good morning on our first time caller line. You're on the air.
+Take care. And I just I know that a lot of you sitting out there listening to all this this morning have got to be going through some changes because I sure am. These aren't nuts. These people are literate, obviously well educated, articulate, young, old, middle aged. That last caller was just another example. How can you ignore it? Good morning on our first-time caller line. You're on the air.
 
 [02:21:55] Caller 32 (John):  
 Hello, Art. Hi. Hi, this is John calling from Fairbanks, Alaska.
@@ -2120,7 +2120,7 @@ Thank you.
 You're welcome.
 
 [02:35:08] Art Bell:  
-Thank you for the story. A lot of stories like that, variations of it. People who have left didn't get finished with their business before they had to go. Good morning, on the first time caller line, you're on the air.
+Thank you for the story. A lot of stories like that, variations of it. People who have left didn't get finished with their business before they had to go. Good morning, on the first-time caller line, you're on the air.
 
 [02:35:28] Caller 32 (John):  
 Art, this is John calling you back from Fairbanks.
@@ -2374,7 +2374,7 @@ That's a great story. Those great stories. Thank you for the call.
 Good evening.
 
 [02:48:54] Art Bell:  
-You take care. Now, sailors particularly wouldn't sail under those conditions. And you know that goes for sailors today too. It hasn't changed. You don't venture out to sea with that sort of thing around you. You don't do it. You just don't do it today or then. Good morning, on the first time caller line, you're on the air.
+You take care. Now, sailors particularly wouldn't sail under those conditions. And you know that goes for sailors today too. It hasn't changed. You don't venture out to sea with that sort of thing around you. You don't do it. You just don't do it today or then. Good morning, on the first-time caller line, you're on the air.
 
 [02:49:23] Caller 41 (Mark):  
 Hi, this is Mark again from KERN, Bakersfield.

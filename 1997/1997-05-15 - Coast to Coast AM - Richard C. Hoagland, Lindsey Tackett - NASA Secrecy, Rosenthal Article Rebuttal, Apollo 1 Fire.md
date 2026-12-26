@@ -107,7 +107,7 @@ Well, thanks. You know what really struck me about last night, and I must admit 
 Well, we are going to tend to that tonight, caller and Richard. Hold tight. We're at the bottom of the hour. We really are going to get into this in great depth this morning because the implications go far beyond a hit piece, Richard, written about Richard. Richard C. Hoagland far beyond that, it goes to the very essence of what the American press is all about, yesterday and today. What does that mean for America? I'll leave that one
 
 [00:23:26] Ross Mitchell (recording):  
-Calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:23:49] Art Bell:  
 Once again, here I am. Good morning. It's going to be a heavy telephone morning, and we don't do a lot of that with Richard, but this morning we are going to do so. After the top of the hour we're going to talk to a man named Lindsey Tackett, who's the only one we know who got through to Mr. Rosenthal all day long. Had about a 30-minute conversation with him. And again, you might be sitting there saying, "Well, yeah, you know, they blasted Richard. So what? What's the big deal?" Well, the big deal goes to journalistic integrity. It goes to what's happening to journalism in America. It goes to what you hear and what you see and what you read every day, and whether people are telling you the truth or whether you're reading somebody's agenda. Now look, I do a talk show, and I make no pretense about it. I've got lots of agendas, lots of times, and I come at you with specific things and with opinions. However, when you read something in a newspaper, when you see it on the evening news, you have a reasonable right to expect that what you're seeing is objective, investigative, informed journalism. In other words, the straight story. And that is not what you always receive here. I mean, you get opinions here, but when you read news, I think you have a right to expect that it reasonably resembles the facts. And so, why is it important? That's why. And so we'll be back to Richard Hoagland and caller in a moment. Once again, Richard C. Hoagland and a caller. You're both back on the air. Caller, you said you had a couple of questions.
@@ -160,7 +160,7 @@ We'd like to remember you on your birthday, sir. My final question, if I may ask
 Right. Ah, both. Both. There are layers. This is like an onion. Harry Rosenthal is not in on the cover-up. Harry Rosenthal is a guy doing a job who is, you know, he rubs shoulders with folks that he admires and you know likes to pal around with and is best buddies with. And when they call him up and ask him to do something, he does it because they're authority figures. They represent truth, justice in the American way, and they know how to pull Harry's string. The folks that are really the villains in this piece is not Harry Rosenthal. I am not mad at Harry Rosenthal. Harry Rosenthal, as you'll hear later, has some problems. He's not checked lately with what it is internally to be a journalist. Why you start out with a pencil and a typewriter, wanting to write about truth about what's really going on. He is merely a minor player in a much bigger problem, which is people inside who are manipulating the Harry Rosenfels of the world, getting them to do their dirty work while they get away scot free. Those are the people we have to be concerned about.
 
 [00:28:06] Art Bell:  
-All right. Let's see. First time caller line. You're on the air with Richard Charles Hoagland.
+All right. Let's see. First-time caller line. You're on the air with Richard Charles Hoagland.
 
 [00:28:12] Caller 2 (Nicole):  
 Hello, guys.
@@ -609,7 +609,7 @@ Well, he said that he couldn't see anything. You were just pointing out to him n
 All right. On that note, both of you hold on a moment. We have reached the bottom of the hour. We have a man, Lindsey Tackett, who talked with Mr. Rosenthal earlier today. And some conversation it was indeed. I'm Art Bell, and this is CBC.
 
 [01:04:11] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 seven two seven two seven one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 seven two seven two seven one two two two. Now here again, Art Bell.
 
 [01:04:35] Art Bell:  
 Once again, here I am. Good morning, Lindsey Tackett is with us along with Richard C. Hoagland. Lindsey Tackett talked with Mr. Rosenthal at the Associated Press in Washington earlier today. Something neither Richard nor myself was able to accomplish. I think you'll find what what Lindsey is saying to be very revealing regarding how these stories are constructed, and and this really, as I'm trying to explain to everybody, goes far behind, a far beyond rather, Richard's hide or my hide else, it goes to whether or not we are getting the truth in what we read, or whether there's even an effort to construct the truth, or whether most ominous of all, there is an agenda to simply a mind control, and that's a very strong term, mind control the American people because they are what they read, as we are what we eat. And so we'll get back to Lindsey in a moment.
@@ -1271,13 +1271,13 @@ Well, I don't know. I think we need to talk to Betty Grissom, and I hope she res
 Huh? All right, look. We're going to go to the phones. We're at the bottom of the hour. Sit tight, Richard. Nobody ever said this would be a rose garden, and whoever it was who told me that all those years ago when I began doing talk radio, sure was correct. And by the way, Mister Rosenthal, Harry Rosenthal's fax number, if it's out of paper by now, try tomorrow. Is area code 202-776-9570. That's 202-776-9570.
 
 [02:01:05] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:01:54] Art Bell:  
 Once again, I do appear to be here. Good morning, everybody. Well, I'll tell you, some nights this job is a rough one.
 
 [02:02:04] Art Bell:  
-All right, we are going to go to the phones now. Back to Richard C. Hoagland. Richard, let's go to the phones and let's cover as much as we can between now and the end of the program. On the first time caller line, you're on the air with Richard C. Hoagland. Hi.
+All right, we are going to go to the phones now. Back to Richard C. Hoagland. Richard, let's go to the phones and let's cover as much as we can between now and the end of the program. On the first-time caller line, you're on the air with Richard C. Hoagland. Hi.
 
 [02:02:23] Caller 5:  
 Yeah, this is a calling from Spokane, Washington.
@@ -1807,7 +1807,7 @@ Nor have I. I'm simply astounded that they are just now getting around to testin
 Well, no, no, no. What I recall is that the claim at the time was because the bullets were so shattered that they could not do meaningful ballistics on the bullets that came out of King's body. They could not compare them against bullets fired from this gun. And the claim now from Ray's attorney, again this is second hand, is that the science of ballistic forensics has come that far has come far enough that we're now able to, like with these images from NASA, pull information and data out of the noise that was unavailable to technology.
 
 [02:36:45] Art Bell:  
-Well, it certainly it is certainly true in other areas. There are rapists convicted in jail that are now on a regular basis getting set free because of DNA analysis that we can now do. First time caller line, you're on the air with Richard C. Hoagland.
+Well, it certainly it is certainly true in other areas. There are rapists convicted in jail that are now on a regular basis getting set free because of DNA analysis that we can now do. First-time caller line, you're on the air with Richard C. Hoagland.
 
 [02:37:03] Caller 10 (Rick):  
 Hello. Hi, my name is Rick from Long Beach.

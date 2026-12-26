@@ -516,7 +516,7 @@ And the ones who didn't get sick.
 Absolutely, it's kind of interesting.
 
 [01:13:25] Art Bell:  
-All right, we've got some calls. Let us take them. First time caller line. You're on the air with Joyce Riley. Hi.
+All right, we've got some calls. Let us take them. First-time caller line. You're on the air with Joyce Riley. Hi.
 
 [01:13:31] Caller 1:  
 Hi, Art.
@@ -849,7 +849,7 @@ It occurred during the administration of George Bush. If these things that Joyce
 Right, right. You have your whole circle, and influential, creeping in, infiltrating, and another thing, all of the way they make it easy for the people to come in, and they have more privileges. The immigrants have more privileges than the Americans, and they eat up the American taxes and money and everything.
 
 [01:35:12] Art Bell:  
-Well, yes. All right. Thank you. That too has been going on through many administrations. I do not think Bill Clinton is a Nazi fascist, nor do I think was George Bush. However, we well know that our government does all kinds of things and has done all kinds of things that most Americans would have thought to be totally, completely, utterly unthinkable. My God, to experiment on children, pregnant women, that sort of thing. People don't talk about it a lot because it's almost beyond the pale, not almost is beyond the pale, and they don't want to believe that of their own government. I have come to see very little difference between administrations at the top. How much real difference is there between George Bush and Bill Clinton? Barely any that I can delineate, and I mean barely any. First time caller line, you're on the air.
+Well, yes. All right. Thank you. That too has been going on through many administrations. I do not think Bill Clinton is a Nazi fascist, nor do I think was George Bush. However, we well know that our government does all kinds of things and has done all kinds of things that most Americans would have thought to be totally, completely, utterly unthinkable. My God, to experiment on children, pregnant women, that sort of thing. People don't talk about it a lot because it's almost beyond the pale, not almost is beyond the pale, and they don't want to believe that of their own government. I have come to see very little difference between administrations at the top. How much real difference is there between George Bush and Bill Clinton? Barely any that I can delineate, and I mean barely any. First-time caller line, you're on the air.
 
 [01:36:31] Caller 8 (Gary):  
 Oh, hi. Hi. You haven't talked about the- this is Gary from Tanana.
@@ -885,7 +885,7 @@ Okay. I'm glad you said that. Depleted depleted uranium, indeed, in a mist form 
 Waste.
 
 [01:37:44] Art Bell:  
-Exactly correct. Yes, that may be a factor. There is no question about it. But it's a far cry from a nuclear tipped shell, a field nuke. In other words, depleted uranium, I guess, is used for penetration. You're trying to penetrate armor, and there is something of a danger to that. First time caller line. You're on the air. Hi.
+Exactly correct. Yes, that may be a factor. There is no question about it. But it's a far cry from a nuclear tipped shell, a field nuke. In other words, depleted uranium, I guess, is used for penetration. You're trying to penetrate armor, and there is something of a danger to that. First-time caller line. You're on the air. Hi.
 
 [01:38:13] Caller 9:  
 Yeah. Hey, Art.
@@ -1020,7 +1020,7 @@ I agree.
 I appreciate the call, sir. Bye. He's exactly correct. We have softened, of course. Do you honestly think that the gimme generation today, and I include not just Generation X, but to a large degree my own generation, if it really, really came down to sacrifice, do you think they would sacrifice? Well, I don't think so.
 
 [01:48:03] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [01:48:06] Caller 13 (Tom):  
 Ah, yes, sir.
@@ -1056,7 +1056,7 @@ I'm not sure.
 That's the scary thing. It's the same people that they're stepping on are the people that they're going to expect to, you know cover them when the shooting starts if it does start I hate to see an armed revolution in this country
 
 [01:49:35] Art Bell:  
-I would hate to see that myself and I don't rule out that possibility it unfortunately does not take that many revolutions don't take many very, very small percentage of the people so it could happen it would be an awful thing truly it would be an awful thing and the militia problems have for a time now been relatively quiet and I hope it stays that way because that is the one thing sure to rip us apart very. very quickly. First time caller line, you're on the air.
+I would hate to see that myself and I don't rule out that possibility it unfortunately does not take that many revolutions don't take many very, very small percentage of the people so it could happen it would be an awful thing truly it would be an awful thing and the militia problems have for a time now been relatively quiet and I hope it stays that way because that is the one thing sure to rip us apart very. very quickly. First-time caller line, you're on the air.
 
 [01:50:20] Caller 14 (Stu):  
 Yes, this is Stu in Phoenix.
@@ -1349,7 +1349,7 @@ Wow, that's a new one. That sure is a new one. All right, thank you.
 Thank you.
 
 [01:59:00] Art Bell:  
-The latest chupacabra, camels, three camels. My, I had not heard about that one. First time caller line would have been on the air west of the Rockies. Uh-oh, here we go again. Hold on a second. We'll put you over here, west of the Rockies. You're on the air. Hi.
+The latest chupacabra, camels, three camels. My, I had not heard about that one. First-time caller line would have been on the air west of the Rockies. Uh-oh, here we go again. Hold on a second. We'll put you over here, west of the Rockies. You're on the air. Hi.
 
 [01:59:17] Caller 18 (Jim):  
 Hi, Art. Jim from Fresno, California.
@@ -1492,7 +1492,7 @@ You know, in your soul. To think that the United States government would turn th
 [02:09:24] Art Bell:  
 There was a day, sir, when I thought too it could not be true that the people that worked in our military, particularly with regard to those who were in the military service, they would be, if anything, extremely protective of them.
 
-By the way, this just in from Steve Art. what? There is a new Hale-Bopp photo now on the Vatican Observatory's image server, and he gives the address here. He says it does not show Hail Mary, but it is a nice picture of Hale-Bopp. Of course, the Vatican has absolutely no interest in this comet, do they? Really? This is from the Arizona Observatory. No kidding, Steve. I'll have to go take a look. First time caller line, you're on the air. Hi.
+By the way, this just in from Steve Art. what? There is a new Hale-Bopp photo now on the Vatican Observatory's image server, and he gives the address here. He says it does not show Hail Mary, but it is a nice picture of Hale-Bopp. Of course, the Vatican has absolutely no interest in this comet, do they? Really? This is from the Arizona Observatory. No kidding, Steve. I'll have to go take a look. First-time caller line, you're on the air. Hi.
 
 [02:10:23] Caller 21 (Joe):  
 Oh. Hello.

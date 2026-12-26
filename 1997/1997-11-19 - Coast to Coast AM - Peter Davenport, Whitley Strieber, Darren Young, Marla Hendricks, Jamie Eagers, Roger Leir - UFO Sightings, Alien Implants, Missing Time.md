@@ -1595,7 +1595,7 @@ That's correct. Yes, the boxes will be autographed.
 Excellent. All right. This tape is called Pure Balance, and you want to order it by that name, Pure Balance. Art Bell is calling it Pure Dynamite because that's obviously what it is. $24.90. Twenty-four ninety. That includes the you know the shipping and handling to get it to you. And the number again is one eight hundred three five zero six three nine, footage never ever seen by the American public before that Whitley's been holding on to. And I think the most dynamic part of it is, if you want it, it will lead you toward a way to having a close encounter. My only caution would be, be careful what you wish for. But as far as an opportunity to get you know this tape, even if you get it, don't look at it, put it in the corner and wait. I'd do it now. 1-800-350-4639. We'll be right back.
 
 [03:12:27] Ross Mitchell (recording):  
-Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [03:12:49] Art Bell:  
 It is, and my guest is Whitley Strieber. What an amazing night this has been once again, huh? Anyway, we are going to take calls coming up in a moment. All right, now back to San Antonio, Texas, and a man who is just about done it again. That is made it through the full program, Whitley Strieber. You're really

@@ -5,7 +5,7 @@
 **Topics:** Sphinx Excavation, Giza Pyramids  
 
 [00:00:26] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:00:50] Art Bell:  
 Here again, I am. My guests are Graham Hancock, Robert Bauval, and Richard C. Hoagland. The subject is the Sphinx, Giza, in Egypt. Robert Bauval and Graham Hancock were without ceremony booted off Giza recently. They believe the opening of the Sphinx has been canceled. Richard C. Hoagland has new information. We're going to continue with this discussion in a moment. The cast of characters includes the man with the money. Mr. Schor, and of course the Egyptian government, and the curator and the caretaker of all of that ancient knowledge awaiting to be opened. And one must wonder if all of this perhaps might not boil down to Mr. Hancock, Mr. Bauval, Mr. Hoagland, and other Americans and Germans and others are simply not going to be welcome when this ancient artifact is opened. We'll find out.

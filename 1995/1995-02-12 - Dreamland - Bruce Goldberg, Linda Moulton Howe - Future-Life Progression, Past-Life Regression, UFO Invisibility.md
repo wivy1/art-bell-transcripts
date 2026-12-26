@@ -141,7 +141,7 @@ Okay, take me off. All right, doctor, hold on. We'll be right back to you. Docto
 We're Talk 102.
 
 [00:17:26] Ross Mitchell (recording):  
-Talk with Art Bell. First time callers to Dreamland dial 702-727-1222. This is Dreamland on the CBC Radio Network.
+Talk with Art Bell. First-time callers to Dreamland dial 702-727-1222. This is Dreamland on the CBC Radio Network.
 
 [00:17:43] Art Bell:  
 It is, and I've got some information just in from USGS, the Alaska Information Center. Brace yourselves. There was a 6.2 earthquake today, felt over a large area of Alaska. I've got a second fax on it as well. It was 6.2 in. Let me see. Well, here's another fax. We listen to you on KFAR, Fairbanks, Alaska. There was a 6.2 earthquake in South Central Alaska today, and that's from Dan and Susan.
@@ -563,7 +563,7 @@ Dreamland.
 All right, we're about to open the phone lines, so listen carefully.
 
 [00:55:17] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:55:50] Art Bell:  
 Now again, here I am. The number given, the 800 number was for west of the Rockies. That's 1-800, 1-800. Let's see, 618-8255. I confuse myself. 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. East of the Rockies, 1-800-825-5033. 
@@ -867,7 +867,7 @@ And and to me, it's a clinical discipline. So to me, although I do agree and bel
 And using these techniques and energy cleansing techniques, which by the way are backed by hard science, simply helps them to resolve issues, to grow, to empower themselves. Which is my main point here is having people become independent of drugs and of people like me, even therapists, is to go on with your lives. And to me, hey, if that's evil, then you know, sign me up for it.
 
 [01:12:52] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Bruce Goldberg. Hello.
+All right. First-time caller line. You're on the air with Dr. Bruce Goldberg. Hello.
 
 [01:12:57] Caller 6:  
 Hello.
@@ -927,7 +927,7 @@ The light people basically are extraterrestrials, if you will, who actually came
 All right, that's it. We're out of time for this hour. We'll be back with Dr. Bruce Goldberg. Boy, I'm glad I'm I've asked. We'll come back and talk more about the light people in a moment. This is CBC.
 
 [01:15:19] Ross Mitchell (recording):  
-Five five, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+Five five, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:15:35] Art Bell:  
 Indeed, it is Sunday night. Dreamland underway. East of the Rockies, east of Rockies only. It's 1-800-825-5033, 1-800-825-5033.
@@ -1010,7 +1010,7 @@ I'm not. I'm not a protagonist about her. She's not a scientist. She's entitled 
 For example, she once made a comment in a Playboy interview, which I read, which says that the crystals that were the source of energy, by the way, on Atlantis, and I'll agree with that. My regressions are used on NASA space capsules. Let me tell you something. I work with NASA scientists. Some of them are patients of mine. There are no crystals on our space modules. None, none whatsoever. So statements like that are incorrect. They make, they make the field shall we say laughable, and it does not help the credibility of the field. However, if you look at the good points about what she's done by bringing the numbers of people into the field via, I think the sales of all metaphysical books or New Age books in those days in the early '80s, something like increased by 35% after her bestseller Out on a Limb came out. So in that case, God bless her for that. But she's not exactly somebody I refer to when I write a scientific article.
 
 [01:25:25] Art Bell:  
-All right, good. First time caller line, you're on the air with Dr. Goldberg. Hello. Turn your radio off, please.
+All right, good. First-time caller line, you're on the air with Dr. Goldberg. Hello. Turn your radio off, please.
 
 [01:25:31] Caller 8 (Linda):  
 Hi.

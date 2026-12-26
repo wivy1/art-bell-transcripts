@@ -318,7 +318,7 @@ Yeah, I mean, I don't deny that it's a funny picture. All I'm saying is that it 
 [00:23:49] Art Bell:  
 Well, I would recommend that you read Mr. Brown's statement. We have a link to it on our web page now, and in it, you see, when we did the show with Whitley Strieber, Courtney Brown, and myself last week, Whitley reasonably suggested that there be a private examination of the film that Courtney Brown said he had. Courtney Brown, in his statement, is refusing publicly or privately to release any of that film, so such an examination is not going to be possible. He will not pursue the examination, nor the trail of evidence with regard to any physical evidence, and that is in his statement. Now you can go read it for yourself.
 
-First time caller line, you're on the air. Hello? Going once, going twice, gone. Wildcard line, you're on the air. Good night.
+First-time caller line, you're on the air. Hello? Going once, going twice, gone. Wildcard line, you're on the air. Good night.
 
 [00:24:53] Caller 8:  
 Yeah, evening, Art.
@@ -522,7 +522,7 @@ That may be.
 Okay.
 
 [00:30:20] Art Bell:  
-That may be. Thank you. They certainly see invisible things. My new cat, Comet, is becoming more sociable by the day, and he will, for no reason, no reason, jump straight up into the air. He has a lot of leg power, and you'll suddenly he'll make a sort of a gurgling internal noise, and jump straight up in the air like a pogo stick. No real reason. There's a reason I'm sure inside his little cat head, but from a human point of view, can't discern what it might be. First time caller line, you're on the air. Hi.
+That may be. Thank you. They certainly see invisible things. My new cat, Comet, is becoming more sociable by the day, and he will, for no reason, no reason, jump straight up into the air. He has a lot of leg power, and you'll suddenly he'll make a sort of a gurgling internal noise, and jump straight up in the air like a pogo stick. No real reason. There's a reason I'm sure inside his little cat head, but from a human point of view, can't discern what it might be. First-time caller line, you're on the air. Hi.
 
 [00:31:02] Caller 12:  
 Thank you very much.
@@ -1112,7 +1112,7 @@ I threw my hands over my chest. I said, "Oh no, you don't. This is my souvenir."
 That's excellent. Hey, well, you have a good night, man.
 
 [00:44:00] Art Bell:  
-All right, thank you. I'll talk to you later. Take care. First time caller line, you're on the air. Hi.
+All right, thank you. I'll talk to you later. Take care. First-time caller line, you're on the air. Hi.
 
 [00:44:05] Caller 18 (Beth):  
 Hi, Mark.
@@ -1334,7 +1334,7 @@ Well, again, if one is real, though, if Travis Walton was abducted, and there we
 How much? No, I'm not. I'm not debating that that wasn't real. I'm just saying that these other people-
 
 [00:51:03] Art Bell:  
-Okay, but what I'm saying is, yeah, I understand. No, I understand what you're saying. You're saying that a lot of them may be attributed to other things, and I think you're exactly right. But if one, or five, or ten, or a hundred, out of thousands are real, then there is something real going on. Was, I guess, my point. First time caller line, you're on the air.
+Okay, but what I'm saying is, yeah, I understand. No, I understand what you're saying. You're saying that a lot of them may be attributed to other things, and I think you're exactly right. But if one, or five, or ten, or a hundred, out of thousands are real, then there is something real going on. Was, I guess, my point. First-time caller line, you're on the air.
 
 [00:51:26] Caller 21:  
 Hello.
@@ -1892,7 +1892,7 @@ It wa- it is.
 Yeah, because I heard on the radio just not too long ago you were saying that you seen one.
 
 [01:11:27] Art Bell:  
-Just one. Yes, one. And but it was a real doozy, real close-up, very, very. I mean, reach out and touch it, kind of close, you know. Really, kind of like Close Encounters of the Third Kind, you know, where the ship pulls over you and the moon and the stars disappear and they're blanked out. That close, that big, and that will modify your thinking on the subject. I guarantee you forever. Now, considering that I went to be almost 50 years old before I ever saw anything, I can easily imagine that a lot of people will go their entire lives and never see a thing, never. It's odds. First time caller line, you're on the air.
+Just one. Yes, one. And but it was a real doozy, real close-up, very, very. I mean, reach out and touch it, kind of close, you know. Really, kind of like Close Encounters of the Third Kind, you know, where the ship pulls over you and the moon and the stars disappear and they're blanked out. That close, that big, and that will modify your thinking on the subject. I guarantee you forever. Now, considering that I went to be almost 50 years old before I ever saw anything, I can easily imagine that a lot of people will go their entire lives and never see a thing, never. It's odds. First-time caller line, you're on the air.
 
 [01:12:12] Caller 26:  
 Hello.
@@ -1964,7 +1964,7 @@ Right.
 And then when I got to work, I learned that the, you know, the Sioux City flight had crashed, and that made perfect sense to me. And there have been other things that have happened, you know, since then, premonitions, you know, these feelings. I was just wondering if you could tell me any way that I could, maybe develop this talent further or find out what it's about or what's happening here.
 
 [01:13:57] Art Bell:  
-No, I know of no way to do that. Thank you. I have had two, one episode in my life of absolute premonition, no question about it. But I haven't the slightest idea how you would encourage that talent, cause it to happen again. I've always wondered about that. I didn't want it to happen. I couldn't stop it when it did, and it's never happened since. And I've tried to bring it on with absolutely zero success. So, you're barking up the wrong tree. I cannot answer that. First time caller line. You're on the air. Hi.
+No, I know of no way to do that. Thank you. I have had two, one episode in my life of absolute premonition, no question about it. But I haven't the slightest idea how you would encourage that talent, cause it to happen again. I've always wondered about that. I didn't want it to happen. I couldn't stop it when it did, and it's never happened since. And I've tried to bring it on with absolutely zero success. So, you're barking up the wrong tree. I cannot answer that. First-time caller line. You're on the air. Hi.
 
 [01:14:37] Caller 27:  
 Hi, Art. How are you?
@@ -2105,7 +2105,7 @@ Right. As you go so many billions of light years away, relative to you, those th
 You know, that doesn't make any sense. What you just said to me anyway makes no sense. That doesn't mean it isn't right. I just absolutely positively do not understand it. If they are moving away at the speed of light, or excuse me, sublight, then they are moving at sublight. Relative to me or to Earth, they are still moving away at sublight. So somewhere, either you didn't explain it or I didn't get it. One of the two. All right, we're going to break here at the top of the hour. Open lines. Anything you guys want to talk about? Fair game. Tomorrow night, Wayne Green is going to be here, and Wayne Green, believe me, is something to behold. I'm Art Bell, and this is CBC.
 
 [01:19:29] Ross Mitchell (recording):  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:20:54] Ross Mitchell (recording):  
 Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -2399,7 +2399,7 @@ To sign my show?
 Yeah, for the deaf people.
 
 [01:34:07] Art Bell:  
-I see. All right, thank you. Well, that's one practical use for it, I suppose. We are contemplating all kinds of video things that I can't really tell you about right now that would relate to the web page, and we'll see what develops. First time caller line, you're on the air. Hi.
+I see. All right, thank you. Well, that's one practical use for it, I suppose. We are contemplating all kinds of video things that I can't really tell you about right now that would relate to the web page, and we'll see what develops. First-time caller line, you're on the air. Hi.
 
 [01:34:28] Caller 35 (Marlene):  
 Oh wow! Is this Art Bell?
@@ -3351,7 +3351,7 @@ Yes.
 I wrote a letter to him and to get his catalog and stuff. I have a project that I have been working on some time. It's still on paper. I have not even started to build a model, and I call it my dream recorder. And what it's what I'm going to do is to pick up brain waves in the rapid eye movement period of sleep and process them into digital information, and then, oh, then turn around and process that into so I can put it on a computer screen.
 
 [02:14:27] Art Bell:  
-Well, that would be excellent. Considering the dreams some people have, that would be very entertaining indeed, wouldn't it? And we will be able to do that one day. And if you think that's interesting, imagine the reverse. After managing to store the digital data on a computer, you would then, in effect, be able to download a dream to somebody, to somebody else's brain. Going to take a lot of the fun out of reality. First time caller line, you're on the air. Hi.
+Well, that would be excellent. Considering the dreams some people have, that would be very entertaining indeed, wouldn't it? And we will be able to do that one day. And if you think that's interesting, imagine the reverse. After managing to store the digital data on a computer, you would then, in effect, be able to download a dream to somebody, to somebody else's brain. Going to take a lot of the fun out of reality. First-time caller line, you're on the air. Hi.
 
 [02:15:09] Caller 50:  
 Hello, Art.
@@ -3531,7 +3531,7 @@ That's not fair. That's not even true. I'm less inclined to get close to the mic
 Okay.
 
 [02:22:19] Art Bell:  
-Thank you very much for the call. Oh, geez. Hey, listen, guess what, folks? They have opened a bulletin board on my web page, a bulletin board service. Now the mailing list is no more. We now have a bulletin board. It is now officially open, and let me read you some of the topics: Coast to Coast AM topics, Dreamland guests, Linda Moulton Howe, Lisa's odds and ends, whoever Lisa is. Oh my God, whatever that is. Politics, the quickening, the registry of dreams. Ooh, cool. Truth or trash, wild card line, first time caller line, message board news, and the funny bone. All of those have message threads in them, and you can go up there and read them. So we now have an official bulletin board online on the web page: `www.artbell.com`. Cool. I just found it myself. I knew it was coming, but I didn't know when it would officially be there. It is now officially there on my webpage, `www.artbell.com`. Now that's the way to do a message board. First time caller line, you're on the air. Hi.
+Thank you very much for the call. Oh, geez. Hey, listen, guess what, folks? They have opened a bulletin board on my web page, a bulletin board service. Now the mailing list is no more. We now have a bulletin board. It is now officially open, and let me read you some of the topics: Coast to Coast AM topics, Dreamland guests, Linda Moulton Howe, Lisa's odds and ends, whoever Lisa is. Oh my God, whatever that is. Politics, the quickening, the registry of dreams. Ooh, cool. Truth or trash, wild card line, first time caller line, message board news, and the funny bone. All of those have message threads in them, and you can go up there and read them. So we now have an official bulletin board online on the web page: `www.artbell.com`. Cool. I just found it myself. I knew it was coming, but I didn't know when it would officially be there. It is now officially there on my webpage, `www.artbell.com`. Now that's the way to do a message board. First-time caller line, you're on the air. Hi.
 
 [02:23:37] Caller 52 (Kyle):  
 Hi, Art Bell.
@@ -4199,7 +4199,7 @@ I know.
 You have a great one. I hope your wife feels great.
 
 [02:47:14] Art Bell:  
-Thank you, and take care. There was an adjustment made at KABC so that we could have a block of programming that runs from 9 o'clock at night through 4 o'clock in the morning. And I am bound to some silence at the moment about what will occur. So as soon as I know, I- as soon as I am told that I can tell you, I will. How's that? First time caller line, you're on the air. Hi.
+Thank you, and take care. There was an adjustment made at KABC so that we could have a block of programming that runs from 9 o'clock at night through 4 o'clock in the morning. And I am bound to some silence at the moment about what will occur. So as soon as I know, I- as soon as I am told that I can tell you, I will. How's that? First-time caller line, you're on the air. Hi.
 
 [02:47:48] Caller 61 (Thor):  
 Hey, Art.
@@ -4307,7 +4307,7 @@ Gold fringe.
 All right. That gold fringe is illegal according to Title 4 of the United States Code.
 
 [02:50:50] Art Bell:  
-All right. I appreciate your call, and I'm very very very familiar with all of your arguments. But in reality, the other rights that you suggest you are not able to be part of right now, you are part of. So it's like you answered yes to that. "Well, it would appear so," and just sort of kept on going. Why didn't that stop your argument? First time caller line. You're on the air. Hi.
+All right. I appreciate your call, and I'm very very very familiar with all of your arguments. But in reality, the other rights that you suggest you are not able to be part of right now, you are part of. So it's like you answered yes to that. "Well, it would appear so," and just sort of kept on going. Why didn't that stop your argument? First-time caller line. You're on the air. Hi.
 
 [02:51:20] Caller 62:  
 Yes. Good morning.
@@ -4420,7 +4420,7 @@ Hi, Art. Great stuff. When methane comes up under a ship, it drops straight to t
 That's from Basement John, who declares, "Give him a little time, and later tonight, he intends to remote view the whole thing and report to us." We'll be right back.
 
 [02:57:54] Art Bell:  
-You get an opportunity, you go out and pick this up. It's Best of the Pointer Sisters. Boom! That gets you going. Back to it. First time caller line.
+You get an opportunity, you go out and pick this up. It's Best of the Pointer Sisters. Boom! That gets you going. Back to it. First-time caller line.
 
 [02:58:13] Art Bell (recording):  
 Call us toll-free at 1-800-618-8255.
@@ -4642,7 +4642,7 @@ All right.
 Thanks a lot.
 
 [03:04:15] Art Bell:  
-You're welcome. And you will go to the Periscope area, and then Grassy Knoll is you just click on that. First time caller line. You're on the air. Hi.
+You're welcome. And you will go to the Periscope area, and then Grassy Knoll is you just click on that. First-time caller line. You're on the air. Hi.
 
 [03:04:24] Caller 66 (Todd):  
 Yeah. Hi. My name's Todd from Seattle.
@@ -4807,7 +4807,7 @@ Okay?
 Okay, okay, real good.
 
 [03:09:57] Art Bell:  
-Thank you. There are some very, very serious ethical and moral questions involved in this, but not legal ones, and that is an important distinction with reference to the context of the last conversation. First time caller line, you're on the air.
+Thank you. There are some very, very serious ethical and moral questions involved in this, but not legal ones, and that is an important distinction with reference to the context of the last conversation. First-time caller line, you're on the air.
 
 [03:10:16] Caller 68 (Todd):  
 Hello, this is Todd from Westport.

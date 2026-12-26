@@ -1100,7 +1100,7 @@ I'm going to be interviewing her on April 10th. Is she in a safe area?
 You know, I think she's just right to the outside. Livingston is just right to the outside of the Shalahah vortex.
 
 [01:27:45] Art Bell:  
-All right, first time caller line. You're on the air with Lori Toye. Where are you, please?
+All right, first-time caller line. You're on the air with Lori Toye. Where are you, please?
 
 [01:27:49] Caller 2:  
 Hi, I'm calling from Metlakatla, Alaska.
@@ -1433,7 +1433,7 @@ No. In fact, in the prophecies, there would be a time, of course, that there wou
 Okay. All right.
 
 [01:47:39] Art Bell:  
-Thank you very much, caller. First time caller line, you're on the air. Hi.
+Thank you very much, caller. First-time caller line, you're on the air. Hi.
 
 [01:47:44] Caller 7 (Mike):  
 Hi, my name's Mike. I'm calling from Las Vegas.
@@ -1847,7 +1847,7 @@ Well, it works.
 Yeah, the same with the Freedom Star map. They chose that name as well.
 
 [02:10:26] Art Bell:  
-All right, first time caller line. You're on the air with Lori Toye. Good morning.
+All right, first-time caller line. You're on the air with Lori Toye. Good morning.
 
 [02:10:32] Caller 13 (Elaine):  
 Hi. Good morning.
@@ -1982,7 +1982,7 @@ All right, as much as we can with Lori, we'll concentrate on the phones now. Wes
 Hi, Art.
 
 [02:22:03] Art Bell:  
-Hi. Okay, here we go. First time caller line. You're on the air with Lori Toye.
+Hi. Okay, here we go. First-time caller line. You're on the air with Lori Toye.
 
 [02:22:08] Caller 17:  
 Hi, Art. Great show as always.
@@ -2168,7 +2168,7 @@ No, and that's when I'm, you know. It's like getting a complicated radio without
 Yeah. Why don't you go back in and ask them how to do that and see what they tell you what to do.
 
 [02:30:23] Art Bell:  
-Yeah, I think that's an obvious answer. First time caller line, you're on the air with Lori Toye. Hello.
+Yeah, I think that's an obvious answer. First-time caller line, you're on the air with Lori Toye. Hello.
 
 [02:30:29] Caller 21:  
 Hello, Art.
@@ -2216,7 +2216,7 @@ Well, there's. Believe me, a lot of listeners in Kansas City right now. What do 
 Well, in the prophecies, they said that that was going to be a sort of a major spiritual area after the times of changes, and that the prophecies for Kansas City is that it would be sort of like a intergalactic portal, and that in that area, that that would be an area where we would have maybe intercolonization between our world and other systems, other worlds. Almost like I guess I could sort of imagine like the bar in Star Wars or something like that. But very interesting prophecy that somewhat correlates that Omaha, Nebraska prophecy.
 
 [02:31:58] Art Bell:  
-Well, I can almost hear the people at KCMO going, "Cool, you've got to have a sense of humor about all of this." You do. Yeah, first time caller line. You're on the air with Lori Toye.
+Well, I can almost hear the people at KCMO going, "Cool, you've got to have a sense of humor about all of this." You do. Yeah, first-time caller line. You're on the air with Lori Toye.
 
 [02:32:09] Caller 22:  
 Hi. Good morning.

@@ -1221,7 +1221,7 @@ All right. Well, this was way back September 27, 1975.
 Yeah, we'll see more of it.
 
 [01:28:39] Art Bell:  
-All right, here comes the audience. Let's see what we get. First time caller line. You're on the air with James Van Praagh. Hi.
+All right, here comes the audience. Let's see what we get. First-time caller line. You're on the air with James Van Praagh. Hi.
 
 [01:28:45] Caller 2:  
 Hello.
@@ -1797,7 +1797,7 @@ The higher the plane, the more purely spiritual, purely spiritual, purely love. 
 No, it's harder because they're on such a high frequency, very, very high frequency. So it'd be much easier for me to contact someone who's closer to the earth level. So, for instance, than if someone just passed over two months or three months ago, much easier for me because number one, the memory is still so real to them, and the conditions are still very close. Also, I should add that in the readings that I do, I'm really a slave to the spirit. If they were not very emotional, they won't be very emotional when they come through. If they didn't think in terms of detail, they won't do it this time. I find the best results come with people who are the person who wants to hear from someone who's emotionally attached to that other person, like a mother who lost a son or a husband. Of course, you know it works much, much better.
 
 [01:47:26] Art Bell:  
-All right, first time caller line. You're on the air with James Van Praagh. Hi.
+All right, first-time caller line. You're on the air with James Van Praagh. Hi.
 
 [01:47:29] Caller 5 (Darcy):  
 Hi, Art. Thanks for taking my call.
@@ -2415,7 +2415,7 @@ You know, I do believe that there are those souls that come back much before the
 Thank you very much.
 
 [02:01:37] Art Bell:  
-All right, thank you. First time caller line, you're on the air with James Van Praagh. Good morning.
+All right, thank you. First-time caller line, you're on the air with James Van Praagh. Good morning.
 
 [02:01:43] Caller 9 (Laura):  
 Hi.
@@ -2658,7 +2658,7 @@ Ah, that's correct.
 And who plays the piano? Did you ever learn how to play the piano, the keyboard?
 
 [02:08:48] Art Bell:  
-I tried. I've got piano hands. My mom said, but I've never followed through. First time caller line. You're on the air with James Van Praagh. Hello. Hello. Hello.
+I tried. I've got piano hands. My mom said, but I've never followed through. First-time caller line. You're on the air with James Van Praagh. Hello. Hello. Hello.
 
 [02:09:00] Caller 10 (Oscar):  
 Hi, James. Hi, Art.
@@ -3345,7 +3345,7 @@ Bud. Well, I'm sorry to hear that. I think we're all in for some pretty hard tim
 That's it. That's really it. And the reason I ring it's something that I've never been able to find anyone on a level that I'm on. I read a book once upon a time by Michael Desmarais or Desmaray. It was called A Journey to the Ninth Planet, it's a book that totally shocked my whole view of life because I had an idea about life which was based on we come from outer space and I don't believe in God and I spent my whole life believing in this principle and it's it once you believe in something and you devote your whole life to it and you actually preach it to people that that their way is wrong which I'm now just like and you read and you find a book of this nature that claims that a man who's been to another planet and seen God in suspended animation and has been told by the superior race of people that he actually witnessed the dividing of the seven sorry the sea I've got the so you can see how my knowledge of the Bible but a man that actually witnessed the parting of the sea to let the Jews escape from the Israelites, I suppose, whatever they were called. So, thus, the planet Earth would have some type of spiritualism left on it. So, that the barbarians of the time wouldn't totally devoid this planet of some form of spirituality.
 
 [02:33:17] Art Bell:  
-All right. Well, I listen. I appreciate your call, and here's what I would say about the possibility of other beings. I think there is one Creator. I believe there is a Creator, a force, but I believe that Creator is not focused only on humanity. I believe that Creator is probably responsible for life across distances that we can't even yet imagine millions, billions, even trillions of suns. With how many planets and how much likely life? It's my own personal view that all of this is a single creation. That there are not many creations, many peoples, many gods. There is but one creator. And I guess that's why I am not so challenged by the possibility of life from elsewhere. First time caller line, you're on the air.
+All right. Well, I listen. I appreciate your call, and here's what I would say about the possibility of other beings. I think there is one Creator. I believe there is a Creator, a force, but I believe that Creator is not focused only on humanity. I believe that Creator is probably responsible for life across distances that we can't even yet imagine millions, billions, even trillions of suns. With how many planets and how much likely life? It's my own personal view that all of this is a single creation. That there are not many creations, many peoples, many gods. There is but one creator. And I guess that's why I am not so challenged by the possibility of life from elsewhere. First-time caller line, you're on the air.
 
 [02:34:23] Caller 16:  
 Hi.

@@ -469,7 +469,7 @@ I really don't. I read the original study years ago, about 20 years ago. But it 
 That's incredible. All right, we're at the top of the hour, so I've got to pause here. Dr. Bruce Goldberg is my guest. Past lives, future lives-that incidentally, title of a book he's also written. We'll be back.
 
 [00:46:33] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:47:08] Art Bell:  
 Good evening to all you three quarters of an ounce types. Maybe some with a. I wonder if it varies around. Some have more soul than others. There's a question to ask. We'll get back to Dr. Goldberg and ask it in just a moment. It's yes.
@@ -666,7 +666,7 @@ So I had to wait until the new book. The Search for Grace has three appendices i
 All right, hold it. We'll tackle this when we come back. We've got a bottom of the hour break right now. Dr. Bruce Goldberg is my guest. His book, his latest book, The Search for Grace, was recently a CBS movie. I hope you had an opportunity to see it. We will be opening the telephone lines and taking questions for Doctor Goldberg. So if you're of a mind to ask one, put your dialing finger up to the telephone and get going. Coming up shortly.
 
 [01:07:47] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:08:28] Art Bell:  
 From the high desert. This is Dreamland. Good evening, everybody. I am Art Bell. My guest is Dr. Bruce Goldberg, and we're going to get back to him and more about past and future lives and the nature of time in just a moment. All right, back now to our guest, Doctor Bruce Goldberg, and I was asking him a little bit about the nature of time. After all, if we come back in a succession of lives, both in the past and then into the future, it would certainly suggest, or it seems to me as you follow this, it would begin to suggest something about the nature of time itself. What about it, Doctor?
@@ -1138,7 +1138,7 @@ All right. Thank you. Too bad she missed that first time.
 I was going to ask if she was missing any cattle.
 
 [01:42:02] Art Bell:  
-First time caller line, you're on the air with Doctor Goldberg. Hi.
+First-time caller line, you're on the air with Doctor Goldberg. Hi.
 
 [01:42:06] Caller 10 (Ron):  
 Hello.

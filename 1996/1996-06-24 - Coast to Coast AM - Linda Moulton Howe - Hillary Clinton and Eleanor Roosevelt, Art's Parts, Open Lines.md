@@ -1027,7 +1027,7 @@ Yes, sir. Now I feel that you know, since we are no longer being eaten by lions 
 We would have far fewer liberals, for instance. But I know that Houston is online as I speak, so I'd like to send shout out to the so-called Christian identity types like Jeff in Houston who are listening. Jeff, you're a culturally confused white boy. On one hand, you badmouth Jews up, down, and sideways, but on the other hand, you buy lock, stock, and barrel the Bible, which is a book of Jewish mythology, and you worship this phony YHWH, which is the god of the ancient Jews. Now that's sick.
 
 [01:10:30] Art Bell:  
-All right. Well, you know, why don't you let people worship whoever they want? I don't have a problem with that. If you want to worship $100 bills, even the new ugly ones, go do it. I don't care. Your religion, your faith, that's your business. And I don't. I wouldn't endeavor to do what this man just did, no doubt under the influence of the leaf, taking a blast at somebody's faith. I. You. You know, I'm. I'm sick of it. I'm sick of hearing people like this on the air. How, however weird it may be, a person's faith is their faith, and I don't want to sit here and argue about it. It's dumb. It's a waste of time. It's like racism. First time caller line, you're on the air.
+All right. Well, you know, why don't you let people worship whoever they want? I don't have a problem with that. If you want to worship $100 bills, even the new ugly ones, go do it. I don't care. Your religion, your faith, that's your business. And I don't. I wouldn't endeavor to do what this man just did, no doubt under the influence of the leaf, taking a blast at somebody's faith. I. You. You know, I'm. I'm sick of it. I'm sick of hearing people like this on the air. How, however weird it may be, a person's faith is their faith, and I don't want to sit here and argue about it. It's dumb. It's a waste of time. It's like racism. First-time caller line, you're on the air.
 
 [01:11:17] Caller 17:  
 Hi, I got a quick comment and question. You can answer them both off the air. There's space for time there. First, are you going to ever soon have again that program about you know science with those guests that knew a lot about science, that deep stuff, and also comments about the presidents and psychics? If I could talk to them, I'd want to talk to Herbert Hoover and say, why did you starve the United States but feed the Russians and get fat yourself while you were in office? Thanks.
@@ -1095,7 +1095,7 @@ Yeah, I just thought it was kind of weird.
 [01:13:31] Art Bell:  
 It is weird, and I don't know what to make of what I've got. What do you do with something like this? Telling you, you have no idea. The average person would think, God, great! You know, I'm getting these possibly extraterrestrial parts and pieces, and how cool! Quickly, you realize that you have quite a situation on your hands, and it's not as cool as you thought it was.
 
-Back to it we go. First time caller line, you're on the air.
+Back to it we go. First-time caller line, you're on the air.
 
 [01:14:22] Caller 19:  
 Hi. Hi.
@@ -1466,7 +1466,7 @@ Okay,
 It talks about when one in the first one. It talks about when a comet comes overhead. There's thirst, famine, blood, of man and beast, a laying waste, most dread. That's the first one.
 
 [01:28:51] Art Bell:  
-All right. Well, that that'll do. Thank you. You're quoting from the quatrains, and we don't quote quatrains, nor do we quote the Bible verbatim. First time caller line, you're on the air. Hello.
+All right. Well, that that'll do. Thank you. You're quoting from the quatrains, and we don't quote quatrains, nor do we quote the Bible verbatim. First-time caller line, you're on the air. Hello.
 
 [01:29:06] Caller 27:  
 Yes, Art. I wanted to ask you two questions. I wanted to know, did that man ever send you those seeds?
@@ -1546,7 +1546,7 @@ It's called grand jury forgetfulness. Common disease.
 All right, Art.
 
 [01:31:32] Art Bell:  
-All right, take care. Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, "I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First time caller line, you're on the air. Hello.
+All right, take care. Known to affect brain cells nearly instantaneously, as you turn around and face a grand jury, you know, all the information goes out of your head, and you cannot recall. That is the key operative phrase. If you don't want to say something, you just say, "I don't recall." And if you don't recall, well, you really can't be charged for something you don't recall. And if you don't recall it, then you can't describe it, and you later cannot be shown to be having been untruthful, which would of course land you in jail. So, forgetfulness is a common disease in front of any jury. First-time caller line, you're on the air. Hello.
 
 [01:32:14] Caller 29:  
 Hello, It's good to get you on the air.
@@ -1707,7 +1707,7 @@ That'll double, then double again. Think, sir, how much future crude oil that wo
 Yeah.
 
 [01:38:09] Art Bell:  
-So you want something to think about? Think about that. I mean, using your own hypothetical situation, maybe we are, as we just suggested, the dinosaurs would be being bred right now as nothing more than a future source of petroleum products. First time caller line, you're on the air. Hello.
+So you want something to think about? Think about that. I mean, using your own hypothetical situation, maybe we are, as we just suggested, the dinosaurs would be being bred right now as nothing more than a future source of petroleum products. First-time caller line, you're on the air. Hello.
 
 [01:38:29] Caller 31 (Jenny):  
 Hi.
@@ -2011,7 +2011,7 @@ Hello.
 Hello.
 
 [01:49:22] Art Bell:  
-Going once. Hello. Going twice. Gone. East of the Rockies, you're on the air. Good morning. First time caller line, you're on the air. Hello.
+Going once. Hello. Going twice. Gone. East of the Rockies, you're on the air. Good morning. First-time caller line, you're on the air. Hello.
 
 [01:49:32] Caller 35 (Rich):  
 All right. How the heck are you?
@@ -2290,7 +2290,7 @@ I might go for such thing. Hold on, I'll put you on hold, and we'll see about th
 [02:01:15] Art Bell:  
 George in Tennessee says, "Art, I understand your concern that you are not getting many people aggravated and calling about Filegate. You know what I think? I think the American citizen is so aggravated, in fact, at our government now, that they have literally given up on trying to make it any better. It's like, why make a big deal when the end result will be a pardon or a slap on the wrist? Now I realize it's a cop-out kind of attitude. And just one more thing, as far as I'm concerned, that contributes to the quickening."
 
-Now maybe George has it right. Maybe we have been subjected to one scandal after another, after another, after another, to the point that we're all getting a little numb. Is that possible? First time caller line, you're on the air. Hi.
+Now maybe George has it right. Maybe we have been subjected to one scandal after another, after another, after another, to the point that we're all getting a little numb. Is that possible? First-time caller line, you're on the air. Hi.
 
 [02:02:10] Caller 41 (Angel Eyes):  
 I'll be darned! I won the lottery.
@@ -2345,7 +2345,7 @@ Okay, thank you. I appreciate the call. Yeah, I don't know. It was something sup
 Plotting the pyramids in Pasadena. So glad to hear it went well.
 
 [02:04:20] Art Bell (recording):  
-First time callers call area 702-727-1222.
+First-time callers call area 702-727-1222.
 
 [02:04:26] Art Bell:  
 Now, see, now that you made me hit the button, Robert.
@@ -2569,7 +2569,7 @@ Good morning.
 Good morning to you.
 
 [02:12:50] Caller 47:  
-I'm a first time caller. I've listened to your show for about two months.
+I'm a first-time caller. I've listened to your show for about two months.
 
 [02:12:55] Art Bell:  
 Okay, where are you?
@@ -2608,7 +2608,7 @@ Well,
 I enjoy your show, and I hope it's on for a long time. Have a good morning.
 
 [02:14:32] Art Bell:  
-You, you have a good morning too. I really don't care what people believe. I am not offended that people have beliefs that differ from mine. I am offended that so many people are offended to find out there are others out there with belief that doesn't coincide with theirs. We spend altogether too much time worrying about other people's belief systems. First time caller line, you're on the air. Hi.
+You, you have a good morning too. I really don't care what people believe. I am not offended that people have beliefs that differ from mine. I am offended that so many people are offended to find out there are others out there with belief that doesn't coincide with theirs. We spend altogether too much time worrying about other people's belief systems. First-time caller line, you're on the air. Hi.
 
 [02:14:58] Caller 48 (Greg):  
 Good evening.
@@ -3000,7 +3000,7 @@ But
 I gotta tell you.
 
 [02:24:38] Art Bell:  
-Well, I already knew that, but I appreciate that reinforcement. First time caller line, you're on the air.
+Well, I already knew that, but I appreciate that reinforcement. First-time caller line, you're on the air.
 
 [02:24:44] Caller 54 (Sandy):  
 Yes. Art Bell. This is Sandy from Fort Wayne, Indiana.
@@ -3054,7 +3054,7 @@ Personally.
 Uh huh. Well, I'm glad that you're not that upset about it. But I thought you might be interested in that. That's
 
 [02:26:07] Art Bell:  
-Now four. Yes. Now now four hundred plus files, requested by the White House and delivered by the FBI, that I'm upset about. That you should be upset about. I'm beginning to get the feeling that because these were files on Republicans, people are just not that upset about it, or because their name is your name is not included in those files, you're not that upset about it. I don't know. I'm trying to figure this out. Very interesting. This is one that really should be resonating with the American public. This is one that should have people truly, truly upset. This is one that should have the ACLU climbing the walls. But I haven't heard a word yet from them. First time caller line, you're on the air.
+Now four. Yes. Now now four hundred plus files, requested by the White House and delivered by the FBI, that I'm upset about. That you should be upset about. I'm beginning to get the feeling that because these were files on Republicans, people are just not that upset about it, or because their name is your name is not included in those files, you're not that upset about it. I don't know. I'm trying to figure this out. Very interesting. This is one that really should be resonating with the American public. This is one that should have people truly, truly upset. This is one that should have the ACLU climbing the walls. But I haven't heard a word yet from them. First-time caller line, you're on the air.
 
 [02:26:59] Caller 55 (Brian):  
 Hi, this is Brian in Las Vegas.
@@ -3164,7 +3164,7 @@ All right.
 Thanks a lot.
 
 [02:30:21] Art Bell:  
-Thank you. I'm not in any way down on formal education because it is important if you can absorb it and if you want it. However, if I seem able to respond to a number of diverse topics, it is from my life experience, and it is my experience that those-and I will not name names, but I could-those people I know that have gone on to get masters or doctorates and have spent their entire adult life in an academic atmosphere sometimes come out total social cripples. There is something about the refined academic atmosphere that does something to somebody if they spend too much time in it. Does that make sense to you? First time caller line, you're on the air.
+Thank you. I'm not in any way down on formal education because it is important if you can absorb it and if you want it. However, if I seem able to respond to a number of diverse topics, it is from my life experience, and it is my experience that those-and I will not name names, but I could-those people I know that have gone on to get masters or doctorates and have spent their entire adult life in an academic atmosphere sometimes come out total social cripples. There is something about the refined academic atmosphere that does something to somebody if they spend too much time in it. Does that make sense to you? First-time caller line, you're on the air.
 
 [02:31:26] Caller 57:  
 Good morning, Miss Bell.

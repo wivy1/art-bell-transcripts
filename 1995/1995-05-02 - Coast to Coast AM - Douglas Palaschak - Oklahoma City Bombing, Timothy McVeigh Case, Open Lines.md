@@ -910,7 +910,7 @@ All right.
 Not in the case yet.
 
 [00:53:34] Art Bell:  
-On the first time caller line, you're on the air with Douglas.
+On the first-time caller line, you're on the air with Douglas.
 
 [00:53:38] Caller 12:  
 Hi, I'm calling from Ogden.
@@ -1038,7 +1038,7 @@ No, sir. I'm not. I'm sorry.
 [00:58:50] Art Bell:  
 All right. Thank you. You call back later, and I'd be glad to comment with you on that. We don't have a lot of time here.
 
-First time caller line. You're on the air with Douglas.
+First-time caller line. You're on the air with Douglas.
 
 [00:58:59] Caller 15:  
 All right, Art. Douglas. Yes, sir. You know, I've got a problem. You know, I agree with the fact that, that people are entitled to a zealous defense.
@@ -1049,7 +1049,7 @@ But I'm a military former military man myself from the Marines, and I was a snip
 You know, that's an awfully good point, caller. Thank you. Douglas, we're at the bottom of the hour. I want you to think about your answer to that particular question, and we'll come back and deal with it after the bottom of the hour. Douglas Palaschak is my guest, attorney at law in California, a man who wants to represent Timothy McVeigh.
 
 [01:00:21] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:45] Art Bell:  
 Good morning. Douglas Palaschak is my guest. He is a practicing California attorney at law. He would like to represent Timothy McVeigh. We're discussing it, Douglas. I know you're listening.
@@ -1834,7 +1834,7 @@ Hang on. Hang on. I didn't realize I was on.
 Well, yeah, that's a problem. We put people on the air without warning, so what you're going to have to do now is to hold on because I've got a break at the bottom of the hour, caller. So turn off your radio. Leave it off. All right. You, Douglas, stay right there. We'll be back to both of you. It's about the Oklahoma City bombing. My guest is Douglas, an attorney. We'll be right back.
 
 [01:40:46] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:41:11] Art Bell:  
 Good morning. My guest is Douglas Palaschak. He is an attorney at law, practicing in California. He has indicated a desire to defend Mr. McVeigh. The nature of the defense, as I can gather it, would seem to be that Mr. McVeigh is in effect a prisoner of war, which, by extension, would argue there is a state of war presently existing in the United States. Is that correct, Douglas?
@@ -2328,7 +2328,7 @@ It'd be difficult. I think that it's my feeling that this bombing in Oklahoma wa
 Yeah, that's called escalation, and that's common thing that occurs in war. And thank you, ma'am. And it can occur very quickly. God, don't let it be true. We'll be back.
 
 [02:18:53] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:17] Art Bell:  
 Good morning. I've got a story here on Bo Gritz on a statement allegedly made by Bo Gritz, dateline Andrews, North Carolina, and I am not going to release this until I get confirmation of the source. If anybody else out there has a statement by Bo Gritz and can provide me with a second source on this, a statement he allegedly made in Andrews, North Carolina, fax it to me, and then we will deal with the text of what he had to say.
@@ -2739,7 +2739,7 @@ You've got a good point. A very good point. Thank you very much for the call, an
 
 Yeah, I can't recall ever a more difficult time in talk radio. And you know, the moment I heard about that bombing in Oklahoma City, I began to pray that it wasn't domestic. I knew what was coming. If it was domestic, I knew what was coming, and it's here now. And it's really serious. You know, it's really serious.
 
-How do we begin to get cooler heads to prevail? We appeal to those who call themselves patriots and are going to, you know, pick up the gun and carry the Constitution, go marching off as to war and blowing up buildings and whatever. Do we appeal to the government not to put people in positions that are going to overreact, or that may even have grudges to bear. How do we appeal to get this stopped? How do we keep our America? These are some pretty important questions, aren't they? First time caller line, you're on the air.
+How do we begin to get cooler heads to prevail? We appeal to those who call themselves patriots and are going to, you know, pick up the gun and carry the Constitution, go marching off as to war and blowing up buildings and whatever. Do we appeal to the government not to put people in positions that are going to overreact, or that may even have grudges to bear. How do we appeal to get this stopped? How do we keep our America? These are some pretty important questions, aren't they? First-time caller line, you're on the air.
 
 [02:52:52] Caller 48 (Dave):  
 Good morning, Art. This is Dave calling from Tucson.
@@ -2904,7 +2904,7 @@ Ask any schoolboy, and he'll tell you: when Adolf Hitler invaded Poland, that wa
 All right. Well, on that note, with that many wars, we don't have any more war time here. We'll be right-
 
 [02:57:53] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:58:17] Art Bell:  
 You're listening to unscreened, spontaneous, anything-can-happen talk radio. Believe me, it's a true statement.

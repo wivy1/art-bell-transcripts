@@ -134,7 +134,7 @@ Well, actually, what I have found with a lot of mainstream scientific and media 
 Well, most of them probably did not live through the Manhattan Project. Right. So they would not remember the era of not knowing, or that they might not have known. All right, we've got a lot of territory to cover. I'm staggered, really staggered, that there have been relatively unambiguous signals received at, for example, Harvard, and it does it should make every major newspaper in this country. All right, Doctor Steven Greer is my guest. He's head of CSETI. Can you imagine that? Major signals coming in that nobody can account for, and that you don't find out about until right now. I'm Art Bell, and this is CBC.
 
 [00:20:59] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. Seven two seven one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. Seven two seven one two two two. Now here again, Art Bell.
 
 [00:21:52] Art Bell:  
 Once again, here I am, the head of CSETI, Doctor Steven Greer is here tonight with some rather amazing information. Ah, he'll be back in a moment. I've got a little catch up to do here. Great, America's trusted name in private hard assets. You don't have to be rich to own gold; just smart. And that would be you, I presume. All right, back now to Doctor Steven Greer. Doctor Greer, I would think knowing Congress people and senators, right, that they just they love the camera. They just love the camera, and if there were hearings that would attract many viewers. That would be covered by CNN and C-SPAN and all the normals, and probably the networks as well. With very dramatic testimony, that they would be drawn to that as iron filings to a magnet.
@@ -388,7 +388,7 @@ All right, Doctor, hold it right there. We're at the bottom of the hour. We've g
 AM 1500, KSTP.
 
 [01:01:35] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:58] Art Bell:  
 All right, back now to Doctor Steven Greer. And a lot of people out there, I can tell you, Doctor, are totally blown away. You should see the faxes jamming my machine right now. You are definitely affecting them by what you're saying. Listen, everybody, I have got a link now on my website to Doctor Greer's CSETI website, and I believe Doctor, people are telling me by fax that you've got some kind of form up there that they can use to contact their representatives. Well, it's a

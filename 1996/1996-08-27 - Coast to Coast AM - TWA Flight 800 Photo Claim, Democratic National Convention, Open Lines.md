@@ -79,7 +79,7 @@ All right.
 Hey, all right.
 
 [00:29:37] Art Bell:  
-Thank you very much. And check with you know some stations tape delay it, and which is fine. That's fine as long as you get it. You'll just have to check time-wise and find out when they run it. Yeah, I remember that. Doesn't taste bad. Go ahead, try it. And you can just tell by when you're a child, and really, I haven't changed greatly from that point. I my food has got to look right to me. You know what I mean? How many of you are like that? There are a lot of gourmet eaters out there. My wife is one of them. It doesn't matter. Fish, eggs, ducks with faces. You know, anything. To me, food has got to look right. I mean, I want a hamburger to look like a hamburger. I don't want something looking back at me from my soup. I don't like a lot of unrecognizable mixed things. I think that probably had to do with my years in military. They served a lot of unrecognizable mixed things to me, and I didn't like that. So I'm not a great exotic food eater. I like the, you know, the staples, things that I recognize, and tend to shy away from experimentation with food. So yeah, I remember that one. First time caller line, you're on the air. Hello.
+Thank you very much. And check with you know some stations tape delay it, and which is fine. That's fine as long as you get it. You'll just have to check time-wise and find out when they run it. Yeah, I remember that. Doesn't taste bad. Go ahead, try it. And you can just tell by when you're a child, and really, I haven't changed greatly from that point. I my food has got to look right to me. You know what I mean? How many of you are like that? There are a lot of gourmet eaters out there. My wife is one of them. It doesn't matter. Fish, eggs, ducks with faces. You know, anything. To me, food has got to look right. I mean, I want a hamburger to look like a hamburger. I don't want something looking back at me from my soup. I don't like a lot of unrecognizable mixed things. I think that probably had to do with my years in military. They served a lot of unrecognizable mixed things to me, and I didn't like that. So I'm not a great exotic food eater. I like the, you know, the staples, things that I recognize, and tend to shy away from experimentation with food. So yeah, I remember that one. First-time caller line, you're on the air. Hello.
 
 [00:31:05] Caller 2:  
 Hi, Art.
@@ -358,7 +358,7 @@ Well, the Israelis know a lot about military attacks by accident. I'm recalling 
 By accident. Yeah, right. So, but anyway, I haven't heard anything. But if Jonathan Pollard gets set free, I'm going to be real disappointed.
 
 [00:56:12] Art Bell:  
-I appreciate your call, sir. And I too heard those reports, but I have not actually seen anything in print about that. First time caller line, you're on the air. Hello.
+I appreciate your call, sir. And I too heard those reports, but I have not actually seen anything in print about that. First-time caller line, you're on the air. Hello.
 
 [00:56:24] Caller 12 (Mike):  
 Hi.
@@ -658,7 +658,7 @@ Well, that makes all yeah that makes all of us. I do too.
 Yeah, and as for this is Clinton there, and her little comment, I only got one thing to say to her, and the last gentleman you were talking to was supporting her so well. Is it's time to get real and face reality? It's a whole whole other world.
 
 [01:11:35] Art Bell:  
-All right, I thank you for the call, dear Art. The lights flickered here in East San Diego County for a brief time at 11:55 p.m. Simultaneous with that, the signal from KFMB San Diego, where the transmitters are, they're about 55 miles west of here, dropped to about half strength for five seconds before coming back. About 30 seconds later, the lights flickered again, but KFMB was not affected. So something's going on out there, and I'm getting endless numbers of faxes noting a significant magnetic shift from true north. Weird. Check this out. Police waiting out barricaded man with pet rats, Billings, Montana. Tear gas and a water cannon failed to drive Robert Dorton from his motel home Tuesday, where he had been barricaded for two days, keeping police from confiscating his pet rats. Police evacuated the area around the townhouse motel in downtown Billings because Dorton fired several dozen shots from a room that neighbors said has been his home for eight years. The standoff began Monday after Dorton refused to open his door to an animal control officer who was responding to complaints about the rats? Tenants of the motel said they had seen two rats the size of cats. Ooh! In Doran's room, he was seen kissing one of the rodents and referred to them as my brothers. The neighbors complained. Firefighters tried unsuccessfully to break into the room with a chainsaw. Police fired tear gas into the room when the pepper spray had no apparent effect. Doran, who police suspect has a gas mask, responded with gunshots. Officers also fired water into the apartment with a remote-controlled nozzle elevated on a fire truck ladder. Thornton did not come out. According to Sergeant Ken Dove, we're kind of doing the Freeman thing here, just kind of sitting and waiting. Rats as big as cats, and he's holed up. Ooh, I need to hear from Billings. People in Billings, call me. Is this really going on? Rats as big as cats? Can you imagine a rat as big? I've got a 17-pound cat. You imagine a 17-pound rat? And he's kissing them too. I wonder if a rat really makes a good pet. I mean, they don't look like they make a good pet. They're ugly. That doesn't mean they don't make good pets. Rats, perhaps, are very loving creatures. But I don't know about kissing one of them. I wouldn't do that. First time caller line, you're on the air. Hello.
+All right, I thank you for the call, dear Art. The lights flickered here in East San Diego County for a brief time at 11:55 p.m. Simultaneous with that, the signal from KFMB San Diego, where the transmitters are, they're about 55 miles west of here, dropped to about half strength for five seconds before coming back. About 30 seconds later, the lights flickered again, but KFMB was not affected. So something's going on out there, and I'm getting endless numbers of faxes noting a significant magnetic shift from true north. Weird. Check this out. Police waiting out barricaded man with pet rats, Billings, Montana. Tear gas and a water cannon failed to drive Robert Dorton from his motel home Tuesday, where he had been barricaded for two days, keeping police from confiscating his pet rats. Police evacuated the area around the townhouse motel in downtown Billings because Dorton fired several dozen shots from a room that neighbors said has been his home for eight years. The standoff began Monday after Dorton refused to open his door to an animal control officer who was responding to complaints about the rats? Tenants of the motel said they had seen two rats the size of cats. Ooh! In Doran's room, he was seen kissing one of the rodents and referred to them as my brothers. The neighbors complained. Firefighters tried unsuccessfully to break into the room with a chainsaw. Police fired tear gas into the room when the pepper spray had no apparent effect. Doran, who police suspect has a gas mask, responded with gunshots. Officers also fired water into the apartment with a remote-controlled nozzle elevated on a fire truck ladder. Thornton did not come out. According to Sergeant Ken Dove, we're kind of doing the Freeman thing here, just kind of sitting and waiting. Rats as big as cats, and he's holed up. Ooh, I need to hear from Billings. People in Billings, call me. Is this really going on? Rats as big as cats? Can you imagine a rat as big? I've got a 17-pound cat. You imagine a 17-pound rat? And he's kissing them too. I wonder if a rat really makes a good pet. I mean, they don't look like they make a good pet. They're ugly. That doesn't mean they don't make good pets. Rats, perhaps, are very loving creatures. But I don't know about kissing one of them. I wouldn't do that. First-time caller line, you're on the air. Hello.
 
 [01:15:00] Caller 16 (Chris):  
 Yeah, hang on, Art. Let me get the radio.
@@ -985,7 +985,7 @@ Correct. Well, all right. There
 Were two explosions that occurred.
 
 [01:34:44] Art Bell:  
-Well, yes, that's right. But the first white flash was whatever caused the initial explosion-the impact of a missile, a bomb, exploding fuel tank, main tank, whatever-the second flash at a lower altitude was the apparent ignition of the main body of the jet fuel, and it would burn and produce about that color and a fireball of that sort. So I consider that to be an accurate rendering of what was seen, but not to answer the question about what did the ugly deed. And I think there's significant evidence pointing toward the possibility of some kind of missile. That's why I'm telling you-you have got to get up and take a look at that photograph. First time caller line. You're on the air.
+Well, yes, that's right. But the first white flash was whatever caused the initial explosion-the impact of a missile, a bomb, exploding fuel tank, main tank, whatever-the second flash at a lower altitude was the apparent ignition of the main body of the jet fuel, and it would burn and produce about that color and a fireball of that sort. So I consider that to be an accurate rendering of what was seen, but not to answer the question about what did the ugly deed. And I think there's significant evidence pointing toward the possibility of some kind of missile. That's why I'm telling you-you have got to get up and take a look at that photograph. First-time caller line. You're on the air.
 
 [01:35:38] Caller 20 (Deborah):  
 Yeah, this is Deborah from a little town called Knob Noster, Missouri.
@@ -1126,7 +1126,7 @@ Well, I understand. I wouldn't call Jerry an ass. I understand that there's a ge
 Oh no, it's too much money to be made in dealing drugs.
 
 [01:41:03] Art Bell:  
-Well, no, even if they took it out, they're going to find something else. I mean, they're going to start breaking into homes, they're going to start stealing things or hitting people over the head, whatever it takes. They're not going to go get a legitimate job. So that's my attitude about that. First time caller line, you're on the air.
+Well, no, even if they took it out, they're going to find something else. I mean, they're going to start breaking into homes, they're going to start stealing things or hitting people over the head, whatever it takes. They're not going to go get a legitimate job. So that's my attitude about that. First-time caller line, you're on the air.
 
 [01:41:18] Caller 22 (Leonard):  
 Hi. Hi, Art. This is Leonard in Bonney Lake, Washington.
@@ -2552,7 +2552,7 @@ But that's something for y'all to sleep on.
 All right. Thank you. We're not sleep on. No, he's right. He certainly is correct. It is the worst of all scenarios. When the first when the thing happened in Oklahoma City, I was wishing, hoping, praying that it was foreign. Because of the divisive nature of domestic violence. And now that would be the worst thing that could ever happen. If TWA 800 was brought down by domestic terrorism of some kind, oh God, help us. That'd just rip this country apart. If it was brought down by our own military by mistake and covered up, same deal. Rip this country up. So it's the last thing you want to happen.
 
 [02:50:00] Art Bell:  
-First time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello.
 
 [02:50:02] Caller 43 (Greg):  
 Hi, Art. This is Greg in Oklahoma City. How you doing?
@@ -2648,7 +2648,7 @@ Well, that's that's a that's a very good thing to say of him, and I'm sure when 
 Thank you so much.
 
 [02:53:05] Art Bell:  
-Thank you. Take care. Yeah, I try not to dwell on race problems, and I think that's one answer that we dwell on it too damn much, and that ends up causing problems. You know, there's a little bit of out of sight, out of mind kind of psychology at work here. I'm not saying it shouldn't be discussed when it is a problem. Heaven knows we've done that, but not to dwell on it all the time. First time caller line, you're on the air.
+Thank you. Take care. Yeah, I try not to dwell on race problems, and I think that's one answer that we dwell on it too damn much, and that ends up causing problems. You know, there's a little bit of out of sight, out of mind kind of psychology at work here. I'm not saying it shouldn't be discussed when it is a problem. Heaven knows we've done that, but not to dwell on it all the time. First-time caller line, you're on the air.
 
 [02:53:40] Caller 44 (Carl):  
 Yes. Good morning, Art. This is Carl in KOMO Province.
@@ -2687,7 +2687,7 @@ Oh, I must. God, I must have must have misdialed. As I say, I haven't.
 All right. Well, listen, I've got to run. Then thank you very much for the call, but that is for first-time callers only. Area code 702-727-1222. So you got to actually listen to what people say to West of the Rockies, you're on the air. Hello.
 
 [02:56:08] Caller 45 (Don):  
-Howdy. Here I've been sitting, being good, not calling on the first time caller line. This gag gets through.
+Howdy. Here I've been sitting, being good, not calling on the first-time caller line. This gag gets through.
 
 [02:56:14] Art Bell:  
 Well, I caught him though, didn't I?
@@ -2861,7 +2861,7 @@ I appreciate your call, sir.
 Thank you.
 
 [03:05:50] Art Bell:  
-Thank you, and take care. In the state of Washington. Yeah, I mean it's just common sense. If you're out in the country, it's certain drive time, response time to get to you. And if you have need to protect yourself, you've got to protect yourself. That's all there is to it. Or else, by the time they get there, it's all over. You know, and you're not going to have anything to say. Don't be any court date. You'd be dead. So it's just it's obvious. It's a no-brainer. First time caller line, you're on the air. Hi.
+Thank you, and take care. In the state of Washington. Yeah, I mean it's just common sense. If you're out in the country, it's certain drive time, response time to get to you. And if you have need to protect yourself, you've got to protect yourself. That's all there is to it. Or else, by the time they get there, it's all over. You know, and you're not going to have anything to say. Don't be any court date. You'd be dead. So it's just it's obvious. It's a no-brainer. First-time caller line, you're on the air. Hi.
 
 [03:06:20] Caller 46:  
 Hey.

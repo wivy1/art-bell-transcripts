@@ -17,7 +17,7 @@ When women are raped, when people come home and find their house ransacked, they
 There is, but it's compounded in this situation. I've defined four kinds of traumas that are associated with this: 1) the experience itself: to be taken against your will by little gray beings into an enclosure and being subjected to various procedures-that's traumatic in itself; 2) the person, because this is not supposed to be, learns to keep his mouth shut. Children are likely to hear "Oh, it's just a bad dream"; 3) ontological shock-ontology is the study of what is, of reality - when something happens to us that absolutely cannot be, we undergo what I call ontological shock; 4) unlike most traumas, this is not over when it's over-it can happen again. People will sometimes board up their windows, put all kinds of heavy curtains up and so on, trying to protect themselves from the next time.
 
 [00:01:58] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:02:29] Art Bell:  
 Now again, here I am. My guest is Harvard professor John Mack, and we'll get back to him in just a moment. I would say a million questions to ask. We'll never have time for all of them. I do promise you, we will get the telephone lines open shortly. So stay right where you are, Harvard professor John Mack. Doctor Mack.
@@ -556,7 +556,7 @@ Yeah, I'm sure it is. So, what do you say to that?
 Well, I mean, I just don't. I don't know if any such. I'm not familiar with any such conspiracy. I mean, Mr. Rockefeller is somebody that has been interested in human consciousness, human development, a very quite a progressive, unusual thinker. But I don't know if he's been part of any. I know he's interested in the UFO phenomenon, and I, but I don't know if any, is being part of any kind of conspiracy.
 
 [00:54:17] Art Bell:  
-All right, good. On the on the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not on the first time caller line. You're on the air with Doctor Mack.
+All right, good. On the on the toll-free line, you're on the air with Doctor Mack. Hello, where are you calling from, please? Hello there. No, you're not on the first-time caller line. You're on the air with Doctor Mack.
 
 [00:54:29] Caller 9:  
 Yes, I have two questions.
@@ -605,7 +605,7 @@ There are several quite well-known case in Nebraska where several people were ta
 And I answer the two questions together because I think it points to the fact that the phenomenon has a good deal of subtlety. In other words, it doesn't satisfy us in the kind of gross material way we want. And I don't know the reason for that. I think where it's there, there's evidence for it. There's a lot that can't be explained, but it's not as if a you know a fleet of UFOs came down over Washington and just floated up the Congress or something.
 
 [00:58:35] Art Bell:  
-All right, very good. That's a good answer. On the toll-free line, you are on the air with Doctor Mack. Where are you calling from, please? Hello there. No, you are not on the first time caller line. You are on the air with Doctor Mack. Hello.
+All right, very good. That's a good answer. On the toll-free line, you are on the air with Doctor Mack. Where are you calling from, please? Hello there. No, you are not on the first-time caller line. You are on the air with Doctor Mack. Hello.
 
 [00:58:48] Caller 10 (Carolyn):  
 Hi there.

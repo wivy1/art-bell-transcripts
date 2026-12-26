@@ -563,7 +563,7 @@ Some will not understand clearly, Robert. Some will not.
 Well, that's true, but it's reverse prejudice. And you know, I'm very fortunate to be here. We did have an argument with an automobile. I do believe the the term accident should be in quotation marks. But you and myself and other people who are truly trying to explore the truth, we find ourselves at risk. But there's only one reason why you continue because it's right. We may make mistakes. We may make errors in our judgment, but at least we can. There's an old Native American tradition. Anyone who has seen the movie Little Big Man might remember when Chief Dan George, at the end of the movie, goes out and he challenges death and he raises his staff of life to the heavens and he challenges death to come out and to fight him this one last time. And he says, "It is a good day to die." Yep. Now that that's not wishful thinking. That's not a death wish. That is simply saying, you know, I did everything I could. I have a four-year-old little girl, and I want to be able to look her in the eyes when the Bahana appears. I want to be able to to tell her, daughter, I did everything I could to tell them. I may have made mistakes, but daughter, I tried. History, as far as I am concerned, is not going to repeat itself in my family and with those I care about. We need to explore every single avenue. We must not be so civilized that we refuse to explore these possibilities. So, my apologies, and I hope that I I'm I don't sound like I'm in the soapbox, but thank you, Art Bell, for being a renegade. Thank you, Mr. Shramek. Thank you to all the individuals who are trying to tell what they know, and thank you very much, ladies and gentlemen, for listening to me in the last few minutes.
 
 [01:29:57] Art Bell:  
-All right. Well, here come some of the ladies and gentlemen. First time caller line. You're on the air with Robert Morning Sky. Hi.
+All right. Well, here come some of the ladies and gentlemen. First-time caller line. You're on the air with Robert Morning Sky. Hi.
 
 [01:30:03] Caller 1 (Marco):  
 Good morning.
@@ -797,7 +797,7 @@ All right,
 Thank you,
 
 [01:52:57] Art Bell:  
-Thank you very much, and have a good morning. First time caller line, you're on the air with Robert Morning Sky. Hello.
+Thank you very much, and have a good morning. First-time caller line, you're on the air with Robert Morning Sky. Hello.
 
 [01:53:02] Caller 6 (Mark):  
 Good morning.
@@ -926,7 +926,7 @@ How many people in modern America do you think are prepared for that?
 Oh. Modern America, I boy, I would be hard pressed to think. I would be pleased if it was 2 or 3%. Yeah, that that would be prepared.
 
 [02:12:10] Art Bell:  
-All right, let's go back to the phones. First time caller line, you're on the air with Robert Morning Sky. Good morning.
+All right, let's go back to the phones. First-time caller line, you're on the air with Robert Morning Sky. Good morning.
 
 [02:12:16] Caller 8 (Sam):  
 Hi, this is Sam from St. Joseph.

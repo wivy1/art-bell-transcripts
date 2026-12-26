@@ -1001,7 +1001,7 @@ Toll free outside the state, you're welcome at 1-800-338-8255.
 
 We have the wild card lines at area code 702-385-7214,
 
-and finally, if you have never called this program, you're welcome in as a first time caller at area code 702-385-7213.
+and finally, if you have never called this program, you're welcome in as a first-time caller at area code 702-385-7213.
 
 There, the mechanics are done. Let's do it. Wildcard line three, you're on the air. Good evening, with Doctor Leo Sprinkle.
 
@@ -1100,7 +1100,7 @@ Hello, Doctor. Hello, Art.
 Hi.
 
 [01:39:07] Caller 4:  
-Hi. I'm a first time caller. I called the wrong number, but I had two points I'd like to make regarding Roswell. It just I find it kind of hard to believe that a spacecraft could fly through space and time and then crash in the desert.
+Hi. I'm a first-time caller. I called the wrong number, but I had two points I'd like to make regarding Roswell. It just I find it kind of hard to believe that a spacecraft could fly through space and time and then crash in the desert.
 
 [01:39:27] Art Bell:  
 Right. Well, it's worth noting, caller, that that incident occurred many, many years ago, and there. So, in other words, there has not exactly been a rash of crashes.
@@ -1185,7 +1185,7 @@ And I just have my doubts about it because, according to my memory of a 1940 exp
 So maybe the Frenchman knows what he's saying, but on the other hand, I suspect that UFOs have been around longer than World War II.
 
 [01:44:11] Art Bell:  
-All right, Doctor. Time is short. On our first time caller line, you're on the air with Doctor Sprinkle. Good evening. Where are you calling from, please?
+All right, Doctor. Time is short. On our first-time caller line, you're on the air with Doctor Sprinkle. Good evening. Where are you calling from, please?
 
 [01:44:18] Caller 7:  
 Las Vegas.

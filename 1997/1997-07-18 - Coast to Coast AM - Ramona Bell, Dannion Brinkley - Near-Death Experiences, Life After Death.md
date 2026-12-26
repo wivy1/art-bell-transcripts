@@ -257,7 +257,7 @@ It was hard, but I had begun to pull myself away from it. I mean, it was amazing
 All right, well that's exactly what we're going to talk about next. So Hank, bottom of the hour is here. My guest is Dannion Brinkley. I guarantee you, you're going to be fascinated. What's coming is one of the most amazing stories that you've ever heard. I mean, if you're at all curious about what happens when you die, then stick around. I'm Art Bell from the High Desert. Batching it tonight.
 
 [00:27:51] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [00:28:50] Ross Mitchell (recording):  
 Now here again, Art Bell.
@@ -686,7 +686,7 @@ None. There's no sense of time except in the panoramic life review when you're w
 All right, you said a couple of intriguing things. Crystal cities. You said future events. Let's get into that when we get back. We're breaking here at the bottom of the hour. You're listening to what it's like to die, and not too many people come back.
 
 [01:27:42] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:29:06] Art Bell:  
 Some programs are more important than others. This is one of those. So, just get comfortable, turn your radio up, and listen very carefully to what it's like to die. My guest is Dannion Brinkley, and he'll be back in a moment. I've got a sponsor named North American Trading. Actually, it's David Hall's North American Trading, and they're doing something that, on the face of it, seems a little crazy, but it's not. They are selling this incredible coin. It's a beauty too. I don't know if you've ever seen a Saint-Gaudens double eagle, but it's a beautiful coin, and of course it has about an ounce of gold in it. It's a very good time to buy gold. I said the other day it was three ninety one. I thought a week ago, and several people sent me messages and said, "No, it's lower than that. This is really a good time to buy gold." And they have acquired a bunch of these coins at an incredible price, and they're doing something that I'm not sure why. If I am, they're selling them at cost, which means they don't make any money on the coins. And but there's method to madness. I mean, they know once you've seen one, you want more. The one potato chip theory, I think. It's one per family, and they're very strict. They really mean it about that. They're $445 each plus $9 shipping. So, if you would like one, call 1-800-359-4255. That's 1-800... All right, back now to Dannion Brinkley. A most remarkable experience. So well documented in medical records. Near death. I wonder if that's even a fair term, Dannion. Near death. Is that the right term? It's more
@@ -1145,7 +1145,7 @@ I signed, and I had the second near-death experience. I not only witnessed the o
 All right, we'll get to that, and I promise he's got this really special book deal that he's going to offer you. So as I keep suggesting, we will get to it. I promise. Get a piece of paper and a pencil, and have them handy. This, actually, These are both books that are must reads. My guest is Dannion Brinkley, and this is CBC.
 
 [02:27:22] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's seven zero two seven one two nine five. First time callers can reach Art Bell at seven zero two seven one two two two. Seven zero two seven one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's seven zero two seven one two nine five. First-time callers can reach Art Bell at seven zero two seven one two two two. Seven zero two seven one two two two. Now here again, Art Bell.
 
 [02:28:44] Art Bell:  
 Good morning. Welcome back, everybody. My guest is an incredible person. His name is Dannion Brinkley. He twice died and twice came back, and he really did. The medical records are impeccably accurate. We are in the midst of describing the second occurrence, and then I've got something I'm going to say to him. He's probably not expecting it. I'm batching it tonight, by the way. My wife is down with my in-laws in Southern California, and presently at the Santa Ana P&DC part of the post office, which is where my mother-in-law Julie works. So hello down there at the post office to everybody. It's a big group down there that that listens. Hi. We'll be getting back to Dannion Brinkley in a moment. All right, back now to Dannion Brinkley in Charleston, South Carolina. All right, here you are then, Dannion. Off you go into convince to sign the form into open heart surgery. What happened?
@@ -1408,7 +1408,7 @@ This says, "Dear Art, please ask Mr. Brinkley if he can comment on the following
 That makes a lot of sense. This is a person looking at how to protect their spiritual self, and watching at all the things out there that's hurted. It's like a person who's gone through an experience of being hurt, and yet re finding how to protect themselves, like a bad relationship or something like that. But this person is re establishing her protection and control of herself again. She's bringing back control of herself. You know, a lot of times the dream state is when we put together a lot of our stuff that we go through. You realize how spiritual that you are, Art. Truly spiritual. We are spiritual beings. We function in this environment for a certain period of time, and then we return where we came from. And these that dream, as I listen from, I'm not a psychoanalyst, but as I feel the dream and I listen to it, it's her after being hurt, reprotecting herself and giving herself the permission to guard herself and to bring herself safely back into her own personal self. I'm really glad she had this dream, and I'm happy, and I hope that where it takes her is her always understanding that that dove is her spiritual self, and I thought the broken wing must represent ending your spiritual self so you can better maintain where you are.
 
 [03:09:33] Art Bell:  
-Yeah, I thought it was well said, well written, and I just thought you should hear it. Let's go to the phones, Dannion. There's a lot of people want to talk to you. First time caller line, you're on the air with Dannion Brinkley. Good morning.
+Yeah, I thought it was well said, well written, and I just thought you should hear it. Let's go to the phones, Dannion. There's a lot of people want to talk to you. First-time caller line, you're on the air with Dannion Brinkley. Good morning.
 
 [03:09:45] Caller 1:  
 Hey!
@@ -1579,7 +1579,7 @@ I agree with John a hundred percent, Art. I have no question. Goes right along w
 All right, caller, I've got to say thank you, and I've got to ask Dannion to hold on. Caller, thank you very much. That was a really, really good call. Can you imagine if everything between here and there, broke down. They both think it'll happen. Can you imagine? This is CBC.
 
 [03:28:02] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:28:47] Art Bell:  
 You ever wonder why I like this song so much? It's because we all are going right back where we started from. That's what we're talking about this morning. Has that dawned on you yet? That's where we're all going. And the other part of it, it's all about love. Isn't it? Anyway, that's why. Imagine that you could sit in front of your television set and be on the World Wide Web. Well, you can, and we have the best deal on WebTV. Most people, by now, I think, know what WebTV is. Just in case you don't, it is a black box. It's not a computer. It's like a, I don't know, about the size of a cable box, I guess, and it sits on your TV or maybe on top of your cable box, and you plug it into the wall, and you plug the unit into your TV, and then you plug a phone line into it. You're on the World Wide Web on my website, sitting there watching these photographs of me doing the show, or cruising the web, and we were talking about the web the other day. It is so large now, comprehensive that it's going to put encyclopedia salesmen flat out of business. It's Encyclopedia Plus. The Lewis Brothers are my sponsor. They sell what I consider to be the best in WebTV. There's an optional wireless keyboard. The custom graphics are superb. Even the best of the computer users out there are blown away by the graphics. The modem is 33.6, super fast. They've got a 24-hour toll-free helpline, a money-back guarantee, and no sales tax. Now, I'm going to tell you that we've got the best price in America on WebTV, and I'm going to prove it now. The base price is $249.95, and with it, you get two months of free internet access. Two months of free internet access. So deduct now 40 bucks. So now the price is $209.95, and that is we believe the best price in America. Now here's the guarantee. Here's how we know it is. If you can go out and find a lower price, the Lewis Brothers will not just beat it; they'll beat it by 5%. I mean, you think about that. So if you're going to buy WebTV and you buy it anywhere else, you must just like to spend money. That's all I can say. The number is 1-800-659-2669. It's a much better buy, by the way, than most encyclopedias. I never thought to compare it to that. 1-800-659-2669. And that's the world of WebTV, and I'm getting a lot of thank you letters for the people that are now in it, thanks to the Lewis Brothers.
@@ -1763,7 +1763,7 @@ So you're always close to them, and they're close to you. But we have a job to f
 Okay.
 
 [03:45:46] Art Bell:  
-Yeah, that makes sense. Thank you very much. First time caller line. You're on the air with Dannion Brinkley.
+Yeah, that makes sense. Thank you very much. First-time caller line. You're on the air with Dannion Brinkley.
 
 [03:45:54] Caller 5 (Frankie):  
 Hi. Hi, Dannion. This is Frankie Haynes in Wimberley, Texas.
@@ -2005,7 +2005,7 @@ Sure,
 Who come back and are amazed at that. So love passes all things, and I don't have any doubt that if you love something here and you make that transition into form that it truly is, that love will be there again.
 
 [04:14:06] Art Bell:  
-All right, let's go here. First time caller line, you're on the air with Dannion Brinkley. Hi.
+All right, let's go here. First-time caller line, you're on the air with Dannion Brinkley. Hi.
 
 [04:14:12] Caller 7:  
 Hello. Hello, Dannion.

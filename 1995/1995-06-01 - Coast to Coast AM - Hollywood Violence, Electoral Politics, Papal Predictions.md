@@ -916,7 +916,7 @@ I voted for Ross Perot. I agonized about that. I mean, I got so angry at Ross Pe
 
 I tell you, Newt Gingrich and Bill Clinton. Now there you'd have an election. There you'd have something worth the price of admission. There you'd have something that would be a ripum terum election of the century. If if the O.J. Simpson trial is the trial of the century, this would be the election of the century, no doubt about it.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [01:14:49] Caller 17:  
 Yeah, hi, Art. Let me turn my radio off here real quick.
@@ -1262,7 +1262,7 @@ See you later.
 Okay, bye.
 
 [01:52:01] Art Bell:  
-Somehow I have a feeling you know Poindexter. On the first time caller line, you're on the air. Hello.
+Somehow I have a feeling you know Poindexter. On the first-time caller line, you're on the air. Hello.
 
 [01:52:08] Caller 23 (John):  
 Hi, Art. How you doing?
@@ -2688,7 +2688,7 @@ I don't know.
 As a monkey in the wrench, and Somewhere in Time, as one of my favorite movies.
 
 [02:53:39] Art Bell:  
-Oh, of course, thank you, Christopher Reeve. Somewhere in Time, the '79 penny. Yeah, God, what a movie! You know, Christopher Reeve. I think I've got a late story on him. He's in real trouble, and there was a movie he did called Somewhere in Time that has no equal in its category. It is the most romantic, even for a guy, you know, even for a guy, the most romantic movie done about time travel ever, ever made. So if you have not seen seen Somewhere in Time, go out and rent it. Go out and rent it. It's worth the money. First time caller line, you're on the air.
+Oh, of course, thank you, Christopher Reeve. Somewhere in Time, the '79 penny. Yeah, God, what a movie! You know, Christopher Reeve. I think I've got a late story on him. He's in real trouble, and there was a movie he did called Somewhere in Time that has no equal in its category. It is the most romantic, even for a guy, you know, even for a guy, the most romantic movie done about time travel ever, ever made. So if you have not seen seen Somewhere in Time, go out and rent it. Go out and rent it. It's worth the money. First-time caller line, you're on the air.
 
 [02:54:34] Caller 46 (Rob):  
 Oh, good morning, Mr. Bell.

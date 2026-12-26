@@ -1147,7 +1147,7 @@ We can do it at the end.
 All right. I'll stand by, Ed, and we'll get back to you. We'll be right back.
 
 [02:02:09] Art Bell:  
-And somehow, when Ed is here, this one always seems right on the money, if you know what I mean. Just kind of works, huh? Back now to Major Ed Dames. Major Dames, still here. Still there. Good. Here they come. First time caller line, you're on the air with Major Ed Dames. Good morning.
+And somehow, when Ed is here, this one always seems right on the money, if you know what I mean. Just kind of works, huh? Back now to Major Ed Dames. Major Dames, still here. Still there. Good. Here they come. First-time caller line, you're on the air with Major Ed Dames. Good morning.
 
 [02:03:00] Caller 1:  
 Good morning, Mr. Dames. I have a couple of questions for you. Sure. First of all, I was wondering, are you familiar with Duncan Cameron of the Montauk Experience? Experiment?
@@ -1306,7 +1306,7 @@ Well, he gave you two of them, and if you're too lame to make it to one of them,
 Correct. And anybody that learns the techniques can remote you where I'll be.
 
 [02:13:56] Art Bell:  
-I just don't know what's the matter with people that they can't approach something controversial with a hard question without being rude. It's too bad. It's a sign of the '90s, and maybe it's a sign that we need some biological correction. First time caller line, you're on the air with Major Ed Dames. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+I just don't know what's the matter with people that they can't approach something controversial with a hard question without being rude. It's too bad. It's a sign of the '90s, and maybe it's a sign that we need some biological correction. First-time caller line, you're on the air with Major Ed Dames. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [02:14:21] Caller 5:  
 Yes, calling from Anchorage.
@@ -1486,7 +1486,7 @@ Once again, here I am. Good morning, everybody. Ed Dames back answering question
 Still ready. Still here.
 
 [02:22:34] Art Bell:  
-All right. Still ready on this end too. First time caller line. You're on the air with Major Ed Dames. Good morning.
+All right. Still ready on this end too. First-time caller line. You're on the air with Major Ed Dames. Good morning.
 
 [02:22:40] Caller 9 (Terry):  
 Hi. This is Terry. I'm in Reno.
@@ -1618,7 +1618,7 @@ All right, let me hit you with one close to that, Ed, and that is, biblical scho
 I think that's a pretty good correspondence, according to Ed Dames. I think that I would call that wormwood.
 
 [02:28:53] Art Bell:  
-First time caller line, you're on the air with Major Ed Dames. Hi.
+First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [02:28:57] Caller 12 (Pat):  
 Hi. This is Pat from Oregon.

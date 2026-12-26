@@ -282,7 +282,7 @@ Well, there are a lot of cars out there that ought to be crushed.
 Well, but should there be a tremendous economic incentive to government to do that?
 
 [00:31:51] Art Bell:  
-I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
+I've got a neighbor who's got a car that ought to be crushed. I I've got to run. Thank you very much. This car ought to be crushed. Anyway, I understand. Well, as long as they're going to pay for him, I mean, as long as they're not coming with high powered rifles to clear us to be compounds and big loud speakers and dying rapids and stuff until we give up our cars. First-time caller line, you're on the air. Hello. Whoa, hey, let me turn the radio down. Well, good idea.
 
 [00:32:24] Caller 4:  
 Art.
@@ -387,7 +387,7 @@ Must have been you.
 Yeah, I think you got some excellent guests, and I tell all my friends about your show.
 
 [00:35:02] Art Bell:  
-All right, my friend. Well, you deserve a lot of credit? First time caller line, you're on the air. Good morning.
+All right, my friend. Well, you deserve a lot of credit? First-time caller line, you're on the air. Good morning.
 
 [00:35:07] Caller 6 (Gale):  
 Hey, Art.
@@ -593,7 +593,7 @@ So if you can do that, I'd
 Be happy.
 
 [00:38:58] Art Bell:  
-Old Art is right. All right. Thank you very much. Of old, I'm getting old. 51 years old, my God. Do you know when I started this program, I was in my early 40s. This show, coast to coast. Well, actually, West Coast AM then Coast to Coast. I was in my early 40s, and I've been here ever since. Doesn't seem possible. Anyway, it leads me back to why should we celebrate birthdays? Why wouldn't it be a day instead when you would hang black crape, walk through in a mist of depression, one more year gone, and they go faster and faster and faster and faster as you go too, that's another thing that's hard to account for. First time caller line, you're on the air. Hi.
+Old Art is right. All right. Thank you very much. Of old, I'm getting old. 51 years old, my God. Do you know when I started this program, I was in my early 40s. This show, coast to coast. Well, actually, West Coast AM then Coast to Coast. I was in my early 40s, and I've been here ever since. Doesn't seem possible. Anyway, it leads me back to why should we celebrate birthdays? Why wouldn't it be a day instead when you would hang black crape, walk through in a mist of depression, one more year gone, and they go faster and faster and faster and faster as you go too, that's another thing that's hard to account for. First-time caller line, you're on the air. Hi.
 
 [00:39:50] Caller 8 (Luisa):  
 Happy birthday to you. Happy birthday to you. Happy birthday, dear Art Bell. Happy birthday to you.
@@ -788,7 +788,7 @@ Ah, yes.
 It reminded me of a question that I once had. Can blind people dream?
 
 [00:48:42] Art Bell:  
-Yeah, absolutely, they do. Now, how how they dream and how their dreams differ from ours is a really interesting question, and I would like to talk to a sightless person about that. I would assume, sightless since birth, would be very different. If you had been at one time sighted and lost your vision, then you probably dream fairly normally. But never having been sighted, it's an interesting question. Would it be like you know smells and sounds or? I would think so, but I'm not sure about that. Let's ask. Okay. We'll do that. But I think it is an important question. Why would they put Braille at a drive-up ATM? Good question. Uh huh. It is a good question. Thank you very much for the call. I mean, what it presumes is impossible. So. But he's right. Would a sightless person dream as we dream? Sightless since birth. Would a sightless person please call? I really would like to know myself. That's curious, isn't it? First time caller line. You're on the air.
+Yeah, absolutely, they do. Now, how how they dream and how their dreams differ from ours is a really interesting question, and I would like to talk to a sightless person about that. I would assume, sightless since birth, would be very different. If you had been at one time sighted and lost your vision, then you probably dream fairly normally. But never having been sighted, it's an interesting question. Would it be like you know smells and sounds or? I would think so, but I'm not sure about that. Let's ask. Okay. We'll do that. But I think it is an important question. Why would they put Braille at a drive-up ATM? Good question. Uh huh. It is a good question. Thank you very much for the call. I mean, what it presumes is impossible. So. But he's right. Would a sightless person dream as we dream? Sightless since birth. Would a sightless person please call? I really would like to know myself. That's curious, isn't it? First-time caller line. You're on the air.
 
 [00:49:52] Caller 11:  
 Hi, Art. I wanted to ask. I invented. I'm calling from Stockton.
@@ -1184,7 +1184,7 @@ One for one, huh?
 Yeah, it was pretty strange. Pretty strange.
 
 [00:59:26] Art Bell:  
-All right, sir. Thank you. You know, training accidents. There are a lot of them, and preparation for conflict does not come cheaply or easily, and it requires the sacrifice of human life too. First time caller line, you're on the air.
+All right, sir. Thank you. You know, training accidents. There are a lot of them, and preparation for conflict does not come cheaply or easily, and it requires the sacrifice of human life too. First-time caller line, you're on the air.
 
 [00:59:43] Caller 15:  
 Good morning, Mr. Bell.
@@ -1657,7 +1657,7 @@ No. Nope. Far off. Okay. You didn't concentrate hard enough.
 Okay.
 
 [01:21:46] Art Bell:  
-Thank you. No, it's very specific, very specific. And if anybody gets this, it is going to mean that that remote viewing is real. And all I can promise is, top of the hour, I'm going to concentrate really hard on this. So, be careful about getting your guess out too fast, or your vision out too fast. While the news is on, I will spend intense moments in concentration. First time caller line, you're on the air.
+Thank you. No, it's very specific, very specific. And if anybody gets this, it is going to mean that that remote viewing is real. And all I can promise is, top of the hour, I'm going to concentrate really hard on this. So, be careful about getting your guess out too fast, or your vision out too fast. While the news is on, I will spend intense moments in concentration. First-time caller line, you're on the air.
 
 [01:22:16] Caller 23:  
 Hello.
@@ -1817,7 +1817,7 @@ If you think really hard about it, what he really said was, "Let there be light.
 Yeah. Okay. Well, well, let there be light, but I mean, who, who, who was he talking to when he said, "Let us create man in our in our own image"? And I really how about the angels? Well, did he just have them as companions? I just thought he was kind of all alone in a vacuum.
 
 [01:33:04] Art Bell:  
-Well, look, you're asking me questions that my son asked me, and I can't answer them. I don't know. I just took my best stab at it. Angels, maybe. Archangels. That's a pretty good guess, actually. And and once again, when you consider no time, no light, a good first line is "Let there be light." First time caller line, you're on the air. Hi.
+Well, look, you're asking me questions that my son asked me, and I can't answer them. I don't know. I just took my best stab at it. Angels, maybe. Archangels. That's a pretty good guess, actually. And and once again, when you consider no time, no light, a good first line is "Let there be light." First-time caller line, you're on the air. Hi.
 
 [01:33:32] Caller 26 (Sundae):  
 Oh, hi, Art Bell. I’m so happy to talk to you. This is Sundae in Fairbanks, Alaska.
@@ -1915,7 +1915,7 @@ Oh, that's great!
 This year we're going to have it on a. We're going to be in a caboose on a steam railroad
 
 [01:36:05] Art Bell:  
-Line. Really? They've invited us to throw logs in the steam engine. Really? To keep it going. No kidding. And we expect to have a real good time. So in other words, between contacts, you guys got to go throw logs on the fire. That's it. That's great. Hey, you know, my network just got me a new Yaesu 1000. Neat. For my birthday. Those are super. Yeah, I know. I'm happy. I'm going on the air at 4 a.m. Pacific. I just heard that. So. Thank you very much. All right, my friend. Thank you. Take care. Ham radio. Yeah, what a blast. First time caller line. You're on the air.
+Line. Really? They've invited us to throw logs in the steam engine. Really? To keep it going. No kidding. And we expect to have a real good time. So in other words, between contacts, you guys got to go throw logs on the fire. That's it. That's great. Hey, you know, my network just got me a new Yaesu 1000. Neat. For my birthday. Those are super. Yeah, I know. I'm happy. I'm going on the air at 4 a.m. Pacific. I just heard that. So. Thank you very much. All right, my friend. Thank you. Take care. Ham radio. Yeah, what a blast. First-time caller line. You're on the air.
 
 [01:36:41] Caller 28 (Mike):  
 Mr. Bell, this is Mike from Wilsonville, Oregon.
@@ -2489,7 +2489,7 @@ I don't know. I think I can only imagine, in my mind, that the motive is to begi
 Well, I don't think that they will be successful in that because I really don't think that any any African Americans or whatever, I really don't think they're going to retaliate. I think they're going to feel sorry for these people who are doing this, and even pray for them.
 
 [01:53:50] Art Bell:  
-Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First time caller line. You're on the air. Hello. Hello. Turn your radio off, sir. That's number one.
+Well, I do. I feel very sorry for them. I don't feel like praying for them. Thank you very much for the call. I'm not that much of a Christian. I'm not a good enough Christian. I told you last week, if I was a church-going person and it was my church that burned and I know who did it, I'd go after him. You know, there's no two ways about it. I'd go after him. Naturally, I would be locked up and/or go to the electric chair or something or another. But I would. You know, I'd go after him. There's no question about it. First-time caller line. You're on the air. Hello. Hello. Turn your radio off, sir. That's number one.
 
 [01:54:25] Caller 37 (HF Bob):  
 This is HF Bob. HF Bob. Right. hello there,
@@ -2570,7 +2570,7 @@ Five did not get you ten.
 Ah, yeah, yeah. Well, I'm not that much of a gambler anyway.
 
 [01:58:01] Unknown Speaker 7:  
-First time callers, call area 702-727-1222.
+First-time callers, call area 702-727-1222.
 
 [01:58:06] Caller 38 (Louis):  
 That's the best week that I've ever heard in a long time.
@@ -2895,7 +2895,7 @@ Oh. A beach ball.
 Wrong. Bonk. Thank you, and I'll take that W W address from you in a moment. World Wide Web address. We'll be right back.
 
 [02:11:07] Art Bell:  
-Fast blast, we're going to do it. I'm going to do an hour of fast blast. That's where you get to call up and say about one sentence at the most, one paragraph. All I want is your first name or where you're calling from, and then I want a sentence from you, or a paragraph, and no more. Then we go on to another call. You can call any number you can get through on for fast blast, and the numbers are coming up in a moment. Well, no, I'll give them now. First time caller line: 702-727-1222, 702-727-1222, wildcard lines area 702-727-1295 west of the Rockies it is 1-800-618-8255 1-800-618-8255 east of the Rockies 1-800-825-5033 and it's got to be fast remember that or you're gone so make it a meaningful sentence or a meaningful paragraph at the most now reflecting on the plan to put high explosives on Mount Vesuvius art happy birthday what does a beached whale and a volcano have in common? Answer: Idiots with explosives. Live long and prosper, Robert Roswell. And then there's one more item here. Art, I think you're cheating. I keep picking up that M. C. Escher drawing of a man reflected in a crystal ball which he is holding. The only other image I get is one of you leering. You seem to have horns. That's Lawrence. Thanks, Lawrence. All right, we are now going to do fast blast. And believe me, when we do it here, it is indeed fast. So, if you're ready, away we go. East of the Rockies, you're on the air.
+Fast blast, we're going to do it. I'm going to do an hour of fast blast. That's where you get to call up and say about one sentence at the most, one paragraph. All I want is your first name or where you're calling from, and then I want a sentence from you, or a paragraph, and no more. Then we go on to another call. You can call any number you can get through on for fast blast, and the numbers are coming up in a moment. Well, no, I'll give them now. First-time caller line: 702-727-1222, 702-727-1222, wildcard lines area 702-727-1295 west of the Rockies it is 1-800-618-8255 1-800-618-8255 east of the Rockies 1-800-825-5033 and it's got to be fast remember that or you're gone so make it a meaningful sentence or a meaningful paragraph at the most now reflecting on the plan to put high explosives on Mount Vesuvius art happy birthday what does a beached whale and a volcano have in common? Answer: Idiots with explosives. Live long and prosper, Robert Roswell. And then there's one more item here. Art, I think you're cheating. I keep picking up that M. C. Escher drawing of a man reflected in a crystal ball which he is holding. The only other image I get is one of you leering. You seem to have horns. That's Lawrence. Thanks, Lawrence. All right, we are now going to do fast blast. And believe me, when we do it here, it is indeed fast. So, if you're ready, away we go. East of the Rockies, you're on the air.
 
 [02:13:12] Caller 43:  
 Hi, I'd like to take a wild guess at your object.
@@ -2931,7 +2931,7 @@ All right, thank you. Wildcard line, you're on the air.
 Yes, the American Revolution was caused by the issuance of currency by America. This is what the freemen have done, and they are being persecuted. I call the same lies that the patriots of the early Americas were called by the media today.
 
 [02:14:17] Art Bell:  
-All right, thank you. First time caller line on the air.
+All right, thank you. First-time caller line on the air.
 
 [02:14:20] Caller 48:  
 Yaesu 1000, the best.
@@ -2967,7 +2967,7 @@ I'd say it's a close contest. Wildcard line, you're on the air.
 Gerhard, Oakland, California. If the God of the Bible, if that God did exist, it would be necessary to hang him by the neck until dead for crimes against humanity.
 
 [02:15:10] Art Bell:  
-Thank you. First time caller line, you're on the air.
+Thank you. First-time caller line, you're on the air.
 
 [02:15:14] Caller 53:  
 Yes. Headline: Art Bell. Headline paper. Art Bell believes in UFOs, but has problems with black helicopters. Go figure.
@@ -3015,7 +3015,7 @@ That sounds sounds good. Unless you're in the hospital somewhere, west of the Ro
 Yes, all right, Skip from Placerville, America in turmoil. 50% of the people are worried about losing their jobs. The other 50% are worried that they're going to get one.
 
 [02:17:00] Art Bell:  
-All right, that's probably right. First time caller line, you're on the air.
+All right, that's probably right. First-time caller line, you're on the air.
 
 [02:17:05] Caller 61:  
 Yes, Fort Lauderdale, Florida, calling to tell you and the American public that all voting, voting does is placate the public into thinking that they have an opinion, and also, voting gives you jury duty.
@@ -3069,7 +3069,7 @@ Well, all right. But see, the question was, how do they get to work? Surely they
 Everyone listening to Art Bell during, Fast Blast. Be sure to leave your radio on when you call in.
 
 [02:18:22] Art Bell:  
-Yes. Radio on when you call in. What good advice? Leave your radio on when you call in. First time caller line, you're on the air.
+Yes. Radio on when you call in. What good advice? Leave your radio on when you call in. First-time caller line, you're on the air.
 
 [02:18:29] Caller 67 (Ken):  
 Hello, this is Ken from Houston.
@@ -3135,7 +3135,7 @@ Chupacabra, sir. Say it. Say it. Say. Let me hear you. Chupacabra.
 Not bad. One thing you haven't hit on when it comes to that little creature, for it to avoid humans the way it does and everything, it would have to have an IQ of about three hundred. Well. If that would be the case, we couldn't let it live, and we would have to keep it in the cage if we did.
 
 [02:20:29] Art Bell:  
-All right, sir. Thank you. First time caller line. You're on the air. Well, that wasn't clear.
+All right, sir. Thank you. First-time caller line. You're on the air. Well, that wasn't clear.
 
 [02:20:39] Unknown Speaker 7:  
 Do the wild thing. It's 702-727-1295.
@@ -3207,7 +3207,7 @@ You'll find out late one night. Wildcard line, you're on the air.
 Art, the reason why you're such a good man is because your father was marine.
 
 [02:22:36] Art Bell:  
-He was indeed. East of the Rockies, you're or still is. I guess you're always a marine. First time caller line, you're on the air.
+He was indeed. East of the Rockies, you're or still is. I guess you're always a marine. First-time caller line, you're on the air.
 
 [02:22:43] Caller 82 (Matthew):  
 Hey, Art, how's it going? This is Matthew in Hollywood.
@@ -3443,7 +3443,7 @@ Oh, now don't say that to a 99th. West of the Rockies, you're on the air.
 Hi there, this is ultra conservative TJ from San Clemente. Just a reminder that gun control is hitting what you aim at.
 
 [02:28:03] Art Bell:  
-Ah, it certainly is. As a matter of fact, it's in the Supreme Court right now, and they're going to take a look at Brady. First time caller line, you're on the air.
+Ah, it certainly is. As a matter of fact, it's in the Supreme Court right now, and they're going to take a look at Brady. First-time caller line, you're on the air.
 
 [02:28:11] Caller 96 (Gordon):  
 Happy birthday, Art. This is Gordon from Columbia, Mo. On KFRU fourteen hundred.
@@ -3473,7 +3473,7 @@ Thanks, Bryn. That's so Bryn. West of the Rockies, you're on the air.
 Hey, in Denver, we just had Graham Hancock here, and he had a great speech there. But I wanted to say when you get him in there, you know, he overlooked the fact that the Sphinx is obviously a combination of Virgo and Leo. It did not begin in Leo. It began in Virgo.
 
 [02:29:00] Art Bell:  
-All right, we'll ask him about that. First time caller line.
+All right, we'll ask him about that. First-time caller line.
 
 [02:29:04] Unknown Speaker 7:  
 Call us toll free at 1-800-618-8255.
@@ -3491,7 +3491,7 @@ Hi.
 Love your taste in music and happy birthday to you.
 
 [02:29:18] Art Bell:  
-Thank you, and have a, have a good morning. First time caller line, you're on the air. No, east of the Rockies, you're on the air.
+Thank you, and have a, have a good morning. First-time caller line, you're on the air. No, east of the Rockies, you're on the air.
 
 [02:29:27] Caller 100 (Robert):  
 Robert, Berdakapla, Oil, New Orleans. Happy fifty one, and may you have fifty one more. God bless America.
@@ -3521,7 +3521,7 @@ Packet radio. Well, that's about the last hurdle for me, so expect me there soon
 Hey, everybody, look in the July issue in the back in the classified ads of Pop Mechanics. You can write a letter to Timothy McVeigh, the Freeman, if you want to, but I wouldn't put your return address on there. Thank you.
 
 [02:30:24] Art Bell:  
-You're welcome. First time caller line, you're on the air.
+You're welcome. First-time caller line, you're on the air.
 
 [02:30:27] Caller 104 (John):  
 Is John from Illinois?
@@ -3584,7 +3584,7 @@ More fast blast on the way to the top of the hour in just a moment. A quick note
 This is Ron from Enterprise. Life's the life of war. I only wish I'd read the instructions more before I opened life's front door. But now I know that time will pass and death is after that.
 
 [02:34:04] Art Bell:  
-Ah, well, that's as sure as taxes. First time caller line, you're on the air.
+Ah, well, that's as sure as taxes. First-time caller line, you're on the air.
 
 [02:34:09] Caller 108 (Leona):  
 Yeah, I just wanted to let you know you have a great show. This is Leona from Pueblo, and if Ron's listening, I love you, hun.
@@ -3614,13 +3614,13 @@ Well, on the internet, pretty much that's your only shot down there, as far as I
 Hi, this is Hal from pound Art Bell. I'm just on the IRC. I'm just wishing you a happy birthday from us down there.
 
 [02:34:59] Art Bell:  
-Thank you, and please say hi to everybody on the IRC for me. First time caller line, you're on the air.
+Thank you, and please say hi to everybody on the IRC for me. First-time caller line, you're on the air.
 
 [02:35:04] Caller 112:  
 Artie.
 
 [02:35:05] Art Bell:  
-Yes. Artie. Thank you. Wild card line, you're on the air. Nope, guess not. First time caller line, you're on the air.
+Yes. Artie. Thank you. Wild card line, you're on the air. Nope, guess not. First-time caller line, you're on the air.
 
 [02:35:16] Caller 113:  
 Hi, Art, how are you doing?
@@ -3692,7 +3692,7 @@ That's right. That's right. Yes, yes, yes.
 And I'd also be interested in knowing what-
 
 [02:36:14] Art Bell:  
-Why did you repeat that to me? I know what he said. First time caller line, you're on the air.
+Why did you repeat that to me? I know what he said. First-time caller line, you're on the air.
 
 [02:36:18] Caller 118 (the Seeker):  
 Art, this is the seeker from IRC.
@@ -3758,7 +3758,7 @@ Oh, that's kind of you, Sue. Thank you, and good morning.
 Good morning.
 
 [02:37:32] Art Bell:  
-Liberal Sue, boy, she sends some scorching faxes. First time caller line, you're on the air.
+Liberal Sue, boy, she sends some scorching faxes. First-time caller line, you're on the air.
 
 [02:37:37] Caller 123 (Pat):  
 Good morning, Art. Pat Sanonello, K Y O W E T.
@@ -3794,7 +3794,7 @@ Thank you.
 I got two quick things to say. A gun kills when somebody pulls the trigger, and if you're hungry, out of work, you're an environmentalist.
 
 [02:38:46] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:38:48] Caller 126 (Ellen):  
 Hello, Art.
@@ -3836,7 +3836,7 @@ Thank you, thank you.
 And I want to tell you, when you reach fifty, you are in the old age of your youth. But when you reach fifty-one, you are in the youth of your old age.
 
 [02:39:22] Art Bell:  
-I'll try and bear that in mind as I cry later. First time caller line, you're on the air.
+I'll try and bear that in mind as I cry later. First-time caller line, you're on the air.
 
 [02:39:27] Caller 129 (Rich):  
 All right, Rich from La Habra, California.
@@ -3920,7 +3920,7 @@ A wild card line, you're on the air.
 Hey, I called earlier and I forgot to ask you a question.
 
 [02:40:59] Art Bell:  
-Well, you're not allowed to call back. First time caller line, you're on the air.
+Well, you're not allowed to call back. First-time caller line, you're on the air.
 
 [02:41:02] Caller 138 (Monty):  
 Hi, Art. This is Monty of Michigan.
@@ -3956,7 +3956,7 @@ I got it. Thank you very much. West of the Rockies, you're on the air.
 Thanks to those who love the Earth. Those who don't are missing what's holding them up.
 
 [02:41:30] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:41:32] Caller 140 (Nancy):  
 Hello, Art Bell.
@@ -3995,7 +3995,7 @@ Hello, this is Matt from Farmington, New Mexico.
 Howdy. You know, tonight with your remote viewing thing would be a great chance for Major Dames to put up, to put up or shut up, you know?
 
 [02:42:18] Art Bell:  
-Well, he said he actually put up. He said it's not really remote viewing, and he's of course correct. First time caller line, you're on the air.
+Well, he said he actually put up. He said it's not really remote viewing, and he's of course correct. First-time caller line, you're on the air.
 
 [02:42:26] Caller 143 (Gary):  
 Morning, Art Gary from Santa Rosa, and I just like to say, Gaia, lock and load.
@@ -4019,7 +4019,7 @@ Ah, there's no real answer for that. So it's like, why are there interstates in 
 Wake up, America, and smell the Clintons.
 
 [02:43:10] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:43:13] Caller 147 (Sam):  
 Sam in Nebraska, touchdown, touchdown, touchdown. Bring back Pavelska.
@@ -4055,7 +4055,7 @@ Well, that's a good theory, but I mean, still high explosives on Vesuvius. Come 
 Hell Satan.
 
 [02:43:45] Art Bell:  
-Oh. Now see that that sounded even more evil than some of my stuff, didn't it? First time caller line, you're on the air.
+Oh. Now see that that sounded even more evil than some of my stuff, didn't it? First-time caller line, you're on the air.
 
 [02:43:52] Caller 151:  
 Yes, I just called to see if any famous singer sang you Happy Birthday this year.
@@ -4070,7 +4070,7 @@ Groom the commies out of your hair. Use atomic combs.
 East of the Rockies, you're on the air.
 
 [02:44:08] Unknown Speaker 7:  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [02:44:14] Art Bell:  
 West of the Rockies, you're on the air.
@@ -4124,7 +4124,7 @@ Yes.
 And my hypothesis, I guess, would say is that they said they would be robed in white garments, and also Jesus came down robed in flesh. So I wonder if they can make a correlation of those two.
 
 [02:46:44] Art Bell:  
-Anybody could. Sure. First time caller line. You're on the air.
+Anybody could. Sure. First-time caller line. You're on the air.
 
 [02:46:48] Caller 157:  
 Good morning, Art.
@@ -4172,7 +4172,7 @@ All right,
 It's HAARP. HAARP may need to be done. How would you tell the world when they wake up tomorrow everything would be different? And I just thought if Clinton could pardon Hillary to one of the country club prisons, there could be more golf, state dinners with experts.
 
 [02:47:34] Art Bell:  
-Jeez. Our fax number area code 702-727-8499, wild card line, you're on the air. First time caller line, you're on the air.
+Jeez. Our fax number area code 702-727-8499, wild card line, you're on the air. First-time caller line, you're on the air.
 
 [02:47:48] Caller 160:  
 Art Bell?
@@ -4262,7 +4262,7 @@ Yes.
 Yeah, consolation for Christian doubters. Luke twelve ten basically says.
 
 [02:49:23] Art Bell:  
-No, no, no, no. First time caller line, you're on the air.
+No, no, no, no. First-time caller line, you're on the air.
 
 [02:49:28] Caller 167 (Raymond):  
 Hi, this is Raymond Raymond from Saint Charles, Missouri.
@@ -4310,7 +4310,7 @@ Maybe it is. Maybe we could figure their age from that. Wild card line, you're o
 Happy birthday, Art.
 
 [02:50:20] Art Bell:  
-Thank you. West of the Rockies, you're on the air. Well, he would have been on the air. There's some weird noise there. East. Oh, we've still got it. Oh, we've still got it. Uh-oh. I guess I better use it over here. Let's see. First time caller line. You're on the air.
+Thank you. West of the Rockies, you're on the air. Well, he would have been on the air. There's some weird noise there. East. Oh, we've still got it. Oh, we've still got it. Uh-oh. I guess I better use it over here. Let's see. First-time caller line. You're on the air.
 
 [02:50:34] Caller 172:  
 I support an initiative to put 100,000 more guns on the street.
@@ -4376,7 +4376,7 @@ West of the Rockies, you're on the air.
 It may be the devil's playground, but it's God's rules.
 
 [02:52:17] Art Bell:  
-There you go, first time caller line, you're on the air.
+There you go, first-time caller line, you're on the air.
 
 [02:52:20] Caller 179:  
 Chupas are homeless Republicans.
@@ -4403,7 +4403,7 @@ As I looked up in the sky, let Chupacabra drop white wax in my eye.
 I'm glad the Bigfoot don't fly.
 
 [02:52:46] Art Bell:  
-Yeah, there you go, first time caller line, you're on the air.
+Yeah, there you go, first-time caller line, you're on the air.
 
 [02:52:50] Caller 182:  
 Yes, Art Bell. Save a tree, eat a beaver.
@@ -4595,7 +4595,7 @@ How long is it?
 It's about two pages. Sure. Okay, great. I'll send it to you.
 
 [02:59:58] Art Bell:  
-All right, thanks. I've got a three-page limit. Anybody sending in excess of three pages, it does not print out. So don't send me any more than three pages. My fax number, one more time for the record: area code 702-727-8499, 702-727-8499. First time caller line, you're on the air.
+All right, thanks. I've got a three-page limit. Anybody sending in excess of three pages, it does not print out. So don't send me any more than three pages. My fax number, one more time for the record: area code 702-727-8499, 702-727-8499. First-time caller line, you're on the air.
 
 [03:00:25] Caller 188:  
 Hey. Hey. Fourth Reich rules.
@@ -4661,7 +4661,7 @@ Yeah.
 Well, I'll get one to you in the mail because I only lived up up the desert from you.
 
 [03:01:59] Art Bell:  
-I'll look forward to it. Thank you. Yeah, I'm. I don't know that I'm really. I'm not fat, but I take a large T-shirt, because they shrink down a little bit when you wash them. First time caller line, you're on the air.
+I'll look forward to it. Thank you. Yeah, I'm. I don't know that I'm really. I'm not fat, but I take a large T-shirt, because they shrink down a little bit when you wash them. First-time caller line, you're on the air.
 
 [03:02:12] Caller 191:  
 Good morning.
@@ -4913,7 +4913,7 @@ What against the Republicans? Yeah, D’Amato needs a criminal referral against 
 Why? Because he didn't invite her. Oh, give me a break! That is not a criminal act because he did not invite her to appear before the committee. Now, when did that get to be a criminal act? No, sirree, sir. The legal process will unwind, and either it will come to nothing, to naught, as you hope, or it's going to come to something. And I wouldn't say as I hope. I would say just follow the leads wherever they may go. And I've been saying for a year and a half now that where they're going to go is right up to the first lady's doorstep. Mark my words. We'll see about that. Time will tell, but I bet I'm right. Then it's going to be a very curious thing to watch. What do you think our president will do? Would he issue a pardon for the first lady and then leave, leaving the whole thing to Al Gore? I don't know. We'll see, and I think we're going to see because this is going somewhere. Anyway, as I said, Doc, practice saying that phrase. Criminal referrals. That'll be Thursday. The highlight of Thursday. You'll be hearing a lot today. You're listening to CBC.
 
 [03:09:25] Ross Mitchell:  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:09:49] Art Bell:  
 Top of the morning, everybody. Good to be here. On Art's parts, Dan in Eugene just sent this. "Art, has anyone pointed out the fact that bismuth, that is the substance in some of Art’s Parts, is one of the most powerfully anti-magnetic substances on Earth. It will actually repel a magnet. Check into it; could be important." Dan in Eugene. Yeah, bismuth is really strange stuff. Dan, the more I find out about it, the stranger it seems. It's very high up on the element scale, and it really is strange. Can anybody tell me what what is bismuth? What number is it on the element group? Anyway, we'll get a full report this coming Sunday from Linda Howe on Dreamland. A lot to tell. West of the Rockies, you're on the air.
@@ -5228,7 +5228,7 @@ Okay, well, look at those and call me back and let me know what you think. It's 
 Yeah. Okay. Well, have happy birthday.
 
 [03:16:13] Art Bell:  
-Thank you. Take care. Everybody's trying to figure it out. First time caller on line. You're on the air. Hi.
+Thank you. Take care. Everybody's trying to figure it out. First-time caller on line. You're on the air. Hi.
 
 [03:16:19] Caller 201:  
 Hey, Art. Happy birthday!
@@ -5447,7 +5447,7 @@ That's right. It's all
 all computer. That would aggravate me. And about the church, you know, they can burn all the buildings, but the church stands.
 
 [03:21:46] Art Bell:  
-Well, that's right. But still, you're talking about a very divisive thing. I'm telling you, you burn. I can't think of anything that would drive somebody to violence more than burning their church. And I've got a lot of respect for those people that have just, in effect, turned the other cheek. Because I don't think I could do that. First time caller line, you're on the air.
+Well, that's right. But still, you're talking about a very divisive thing. I'm telling you, you burn. I can't think of anything that would drive somebody to violence more than burning their church. And I've got a lot of respect for those people that have just, in effect, turned the other cheek. Because I don't think I could do that. First-time caller line, you're on the air.
 
 [03:22:07] Caller 205:  
 Yeah, Art. Happy birthday! Hey, look at Glen Canyon water release. That was 60,000 cubic feet per second. I looked up my bill. I do five hundred per month. At that rate, that for water released equated to something like twelve million housing units. I just can't believe the cost of that. I looked at my rate. It equated about six point seven billion. They lost generating power, and also they had filtration.

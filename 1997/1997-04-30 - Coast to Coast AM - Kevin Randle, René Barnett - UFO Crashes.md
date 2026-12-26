@@ -443,7 +443,7 @@ I'll stick around.
 All right, this is where we break at the top of the hour. Everybody, you're listening to the American CBC Radio Network. I'm Art Bell.
 
 [00:37:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:38:09] Art Bell:  
 Ah, top of the morning, everybody. Great to be here. Actually, Kevin Randle is my guest, and we'll get back to him in a moment. This just came in, and I thought it deserved your attention, dear Art. Strange things are going on in Grants Pass, Oregon. There appears to be a man, a not, well, who knows, going around grabbing women and trying to kiss their ankles. He is described as being a good-looking man in his twenties who approaches the women, asks to kiss their ankles, tries to fondle and kiss the forementioned ankles. Two times now in two weeks, this has happened. Each time, he's managed to escape. Attempting to kiss ankles is apparently not a crime, at least at this time, and this fellow has broken no real laws. However, police have officially advised the women Grants Pass to quote keep on their toes. The case remains under investigation. Yeah, strange universe indeed. Last hour we had René Barnett here. Tomorrow night on Strange Universe, there is going to be a segment on the top ten UFO incidents in, I guess, all of history really. And they consulted Kevin Randle to find out what those were, and so Kevin Randle continues to be our guest at this hour, and he'll be back in a minute. The BayGen Free Player, ten fifty. All right, back now to Kevin Randle, and Kevin, you wrote first the history of UFO crashes and then most recently your current book, the Randle Report. Is that correct?
@@ -646,7 +646,7 @@ Well, that's a good point. Doctor Steven Greer, I want to cover that subject. He
 And the internet, unfortunately, there's so many people on the internet that are not qualified to make any kind of pronouncement. You know, you read some of those messages and you wonder how they can actually type in English. But I think Doctor Greer Greer's attempt maybe may have been a tad bit premature. That the news media wasn't ready for that sort of thing, regardless of the list of witnesses that he brought forward. I mean, when you have Jesse Marcel being attacked because his military record does not reflect what he told Bob Pratt some 30 years later, where we're still having to fight those sorts of battles. And I know, of all the people in the debate about Jesse Marcel's record, I'm probably the only one that ever served in Army Aviation. And I know for a fact my record is wrong. That I tell you, I have 41 air medals. I mean, Marcel had five and claimed he had five, and the record showed two. My record shows two, but I can prove the other air medals that just was never an important enough discrepancy for me to bother to correct that sort of thing. And what we're saying is this record that is kept by or created by draftees is somehow a document cast in stone? And what Jess Marcel said some 38 years later to a reporter who may have misunderstood what he said, we we don't have the tapes anymore to compare it. Somehow this proves that Jess Marcel is a liar. I mean, here's a man who is exactly who he said he was in 1947, and we're now we're now arguing over trivia from his record.
 
 [01:02:44] Art Bell:  
-Well, it's like settled law, Kevin. In other words, good law, bad law. As long as it's been law long enough, even the U.S. Supreme Court is willing to say it is settled law. It's a concept I've always had a very difficult time with. So a record, you know, going back that many years, God, it's got to be true. Look at this; it was back in forty so so and so. It's got to be true. Let's try the phones here for a second. All right. First time caller line. You're on the air with Kevin Randle.
+Well, it's like settled law, Kevin. In other words, good law, bad law. As long as it's been law long enough, even the U.S. Supreme Court is willing to say it is settled law. It's a concept I've always had a very difficult time with. So a record, you know, going back that many years, God, it's got to be true. Look at this; it was back in forty so so and so. It's got to be true. Let's try the phones here for a second. All right. First-time caller line. You're on the air with Kevin Randle.
 
 [01:03:09] Caller 1 (Jean):  
 Hi.
@@ -808,7 +808,7 @@ It's kind of like the question of what is so incredible about the Roswell case t
 Or maybe, maybe exactly the same thing. Hold on, we're at the top of the hour. We'll be right back. My guest is Kevin Randle. I'm Art Bell, and this, this is CBC. It
 
 [01:16:26] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:16:54] Art Bell:  
 Once again, here I am. Top of the morning. My guest is Kevin Randle, and we're having a very serious discussion about ufology this evening. If you would like to join in, you're welcome to do so. We are taking calls. Two economic related items. One very vital. North American trading on Sunday, May 4th.
@@ -1006,7 +1006,7 @@ I think we're capable of saving ourselves.
 Well, which is not to say events aren't quickening.
 
 [01:34:16] Art Bell:  
-Oh, that's correct. I believe they are, and I also believe that there is no firm evidence that anybody's going to save our butts but ourselves. And I'm beginning to wonder about us. First time caller line, you're on the air with Kevin Randle. Hi.
+Oh, that's correct. I believe they are, and I also believe that there is no firm evidence that anybody's going to save our butts but ourselves. And I'm beginning to wonder about us. First-time caller line, you're on the air with Kevin Randle. Hi.
 
 [01:34:30] Caller 7 (William):  
 Hi, Art.
@@ -1099,7 +1099,7 @@ Well, they claimed it was a balloon train designed to look for Russian nuclear t
 Well, and one hell of a fine balloon train too. Of course, there's no documentation to prove that. There's no evidence of it, and nobody saw it. But that's okay. We'll buy that one anyway.
 
 [01:40:53] Art Bell:  
-All right. First time caller line. You're on the air with Kevin Randle.
+All right. First-time caller line. You're on the air with Kevin Randle.
 
 [01:40:57] Caller 8:  
 Hi. Hi. Good evening, Art.
@@ -1476,7 +1476,7 @@ I'd be delighted to delighted to stay for another hour if you'd like.
 All right, I would like. So sit right there and we'll be back to you. Got a pretty good break here. It is the top of the hour. I'm Art Bell. I think we've got about one or two openings in our cruise situations. We're going to Alaska, August 23rd. Then we're going to Egypt and elsewhere, October 1st. If you're interested in coming along, call 1-800-633-2732. That's 1-800-633-2732. We'll be right
 
 [01:58:40] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:59:14] Art Bell:  
 Once again, here I am. You are going to send your mother flowers on Mother's Day, aren't you? Just about everybody does. Always. Magic number to call in the morning at seven thirty Pacific time is 1-800-522-8863 1-800-522-8863. The C. Crane Company. Now, don't say I did not give you warning. Tomorrow night, NASA is going to be here. Two NASA people, as a matter of fact. One, Don Savage. He comes from the Office of Space Science, and Ray Villard, who comes from the Hubble Space Sciences Institute. So, if you have specific questions that you would like me to ask, fax them to me sometime between now and tomorrow night's show, or email them. If you want to email, it's Art Bell at aol dot com. That's Art Bell at aol dot com. If you want to fax them, it's area code 702-727-8499 702-727-8499.

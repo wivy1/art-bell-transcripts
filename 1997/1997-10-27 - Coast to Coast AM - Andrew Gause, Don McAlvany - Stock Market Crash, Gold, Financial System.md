@@ -578,7 +578,7 @@ Well, the government will say, "Look, the-" It's always what they say. The econo
 I still think that the state of the economy is very healthy. I would agree with that, but I don't think that it can sustain an 8,000 Dow. It can only sustain a Dow of about five or six thousand, and that's using the profit, the P/E ratios that all those analysts like to use. So you know, the profit to the earnings is just not there. It is absolutely not there, and these earnings statements are still going to start to reflect that.
 
 [01:00:00] Art Bell:  
-All right, first time caller line. You're on the air with Andrew Gause. Good morning.
+All right, first-time caller line. You're on the air with Andrew Gause. Good morning.
 
 [01:00:04] Caller 3:  
 Good morning, Art. Andrew, thank you for taking my call. Two points, one question. U.S. is the only nation that outlaws insider trading. And it's legal in Hong Kong, right? And most other nations in the world,
@@ -1226,7 +1226,7 @@ All right,
 It's tough when you're thirty to know what to do, but anyway.
 
 [02:28:20] Art Bell:  
-Yep, there you are. All right, to the phones. First time caller line, you're on the air with Don McAlvany. Hi.
+Yep, there you are. All right, to the phones. First-time caller line, you're on the air with Don McAlvany. Hi.
 
 [02:28:26] Caller 8:  
 Hi. I had a question.
@@ -1508,7 +1508,7 @@ All right, the networks are doing some interesting stuff. For example: "Art, I j
 Well, Hitler said, "Tell a lie, tell it often enough, and the people will believe it." They've been hyping the people with that stuff, and that's how they've kept the market going a lot longer than we ever thought they could. As far as the underlying economy being good, let me tell you something. In my newsletter, one of the things we talk about is the fact that in the election, Bill Clinton created five million new phantom jobs out of nowhere. They totally distorted the number of jobs that they have created. People are losing jobs by the hundreds of thousands in this country as factories are shutting down and moving to the third world countries, red China, et cetera, et cetera, for a dollar an hour, dollar a day wages, et cetera, et cetera. The American middle class is hurting. Record numbers of people going bankrupt: one point two million last year, one point three to one point five million this year, and that's before this crash. And so you've got two different worlds. You've got the world of Wall Street, Washington, the kind of Disneyland world that says everything is wonderful forever, and then you've got a real world of people out there who have really been hurting. See, we will see who is right, but I believe that the hypesters are going to be proven wrong this time around as economic reality sets in. And and if if if I'm correct about how fragile this system is, this stock market is going to be the shock to the whole economic system that's going to begin to take it down. So they're lying when they say that the American economy has never been better. They're playing with Clinton's numbers, and I know some people would say, well, Clinton would never lie to us, but then maybe he would.
 
 [03:07:53] Art Bell:  
-First time caller line, you're on the air with Don McAlvany. Hi.
+First-time caller line, you're on the air with Don McAlvany. Hi.
 
 [03:07:56] Caller 13:  
 Hello.

@@ -1456,7 +1456,7 @@ And no doubt up there, the church is the way you recall it.
 Yes, of course.
 
 [02:06:10] Art Bell:  
-All right, I would like to begin to take some calls here, if we might. Lots of people want to talk to you. So east of the Rockies, you're on the air with Dr. Malachi Martin. Hi. Hello there. No, I guess I didn't push the right button. First time caller line. You're on the air with Dr. Malachi Martin. Hi.
+All right, I would like to begin to take some calls here, if we might. Lots of people want to talk to you. So east of the Rockies, you're on the air with Dr. Malachi Martin. Hi. Hello there. No, I guess I didn't push the right button. First-time caller line. You're on the air with Dr. Malachi Martin. Hi.
 
 [02:06:29] Malachi Martin:  
 Yes.
@@ -1675,7 +1675,7 @@ Very careful environment.
 Because yes, they have pyramids there. They have ancient books that can fall to pieces merely by being handled.
 
 [02:13:49] Art Bell:  
-I understand. All right, first time caller line. You're on the air with Dr. Martin. Hi,
+I understand. All right, first-time caller line. You're on the air with Dr. Martin. Hi,
 
 [02:13:53] Caller 2 (Eliza):  
 Dr. Martin. Yes, it's an honor and a privilege. Where are you? Japanese. I'm on my knees. Where are you? I'm in unincorporated Fort Lauderdale, Florida. Yes. I have six questions, but I'll narrow it down to four, if at all possible. I perceive the way I perceive the world is as a an apartheid and genocide corporate in America as a corporate American society, how do you perceive this being in the near future?
@@ -1954,7 +1954,7 @@ Thank you.
 That's what I would say, Mike.
 
 [02:22:48] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Martin. Hi.
+All right. First-time caller line. You're on the air with Dr. Martin. Hi.
 
 [02:22:53] Caller 5:  
 Fantastic. Great show.
@@ -2534,7 +2534,7 @@ Because baptism is necessary for salvation. If you and you know about it, and yo
 Thank you very much.
 
 [02:40:35] Art Bell:  
-All right, thank you. First time caller line, you're on the air with Dr. Martin.
+All right, thank you. First-time caller line, you're on the air with Dr. Martin.
 
 [02:40:40] Caller 12:  
 Hi.
@@ -2654,7 +2654,7 @@ Okay.
 That's the distinction. But we know, as in exorcisms, there are two very distinct beings. Very distinct beings. In fact, every demon is distinct from every other demon, but it's by their functions. So Lucifer sent his sidekick to bring the apple to Eve. Yes, he did. I directed all
 
 [02:43:56] Art Bell:  
-That. First time caller line. You're on the air with Dr. Martin. Hi.
+That. First-time caller line. You're on the air with Dr. Martin. Hi.
 
 [02:44:00] Caller 14 (Joan):  
 Hello. Good day. Good day, Dr. Martin.

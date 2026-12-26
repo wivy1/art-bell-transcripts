@@ -368,7 +368,7 @@ Thanks, Dannie, and good night. This one's for you.
 Hearing Coast to Coast AM with Art Bell. International callers may reach Art in the Kingdom of Nye by first dialing their access number to the USA, then 1-800-893-0903, 1-800-893-0903, and you may fax art by calling area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. Now again, here is Art Bell.
 
 [00:40:06] Art Bell:  
-Yes, I am here. Top of the morning, everybody. We spent the last hour incredibly with Dannion Brinkley in a hospital room with four IVs circulating. He's not out of the woods yet. He is facing the possibility of any one of these clots passing through his heart and stopping it cold. But you've been praying for him for the last week, and obviously, from where he was, he has come a long way, and I don't think there could be any better update than for you to hear from him yourself. And I'm not sure, but this may be the first time there's ever been an interview like that from a hospital bed. Pretty remarkable stuff. All right, we are going to do now. I got diverted there for about an hour, but we are going to do an Area 51 line. Now listen to me very closely because I know a lot of you don't listen. So listen to me. Attention, everybody. What is normally my first time caller line is now going to be an Area 51 employee singing line. You know that place that doesn't exist. I was telling somebody who happens to be in the studio with me right now, earlier tonight, that there is a VFW here in Pahrump, Nevada, and if you go up to that VFW about 4:30 in the morning, there will be a number of buses. Unless, because I've talked about it, they've now changed it. I doubt it. I bet they're still there, every morning about 4:30, 5 o'clock or so, and they're sitting there waiting for all these employees to go to Area 51. The funny thing is, right on the side of the buses, it says Area 51. It actually says Area 51, and one of these days, I'm going to go up there with a camera, and I'm going to take some pictures of those buses for you, and I'll put it up on the net. So anyway, we're going to be looking for people who either retired from Area 51 and can now talk, or people who presently work at Area 51 and wish to tell us what's going on up there, because we all have deep suspicions about what's happening up there. So I'm just going to sort of open a line and see what happens. Now we may not get any calls. I have no way of knowing. You know, when I open these lines, I have no way of knowing. It is, however, ringing now. Whether it's ringing from somebody who actually was at Area 51, or it's ringing because somebody isn't listening to me right now, saying, "Don't call that line." I have no way of knowing, but we will find out shortly. Okay, dare I venture forth to my Area 51 line? Sure, I do. Let's see what we get on my Area 51 line. You are on the air. Good, good evening.
+Yes, I am here. Top of the morning, everybody. We spent the last hour incredibly with Dannion Brinkley in a hospital room with four IVs circulating. He's not out of the woods yet. He is facing the possibility of any one of these clots passing through his heart and stopping it cold. But you've been praying for him for the last week, and obviously, from where he was, he has come a long way, and I don't think there could be any better update than for you to hear from him yourself. And I'm not sure, but this may be the first time there's ever been an interview like that from a hospital bed. Pretty remarkable stuff. All right, we are going to do now. I got diverted there for about an hour, but we are going to do an Area 51 line. Now listen to me very closely because I know a lot of you don't listen. So listen to me. Attention, everybody. What is normally my first-time caller line is now going to be an Area 51 employee singing line. You know that place that doesn't exist. I was telling somebody who happens to be in the studio with me right now, earlier tonight, that there is a VFW here in Pahrump, Nevada, and if you go up to that VFW about 4:30 in the morning, there will be a number of buses. Unless, because I've talked about it, they've now changed it. I doubt it. I bet they're still there, every morning about 4:30, 5 o'clock or so, and they're sitting there waiting for all these employees to go to Area 51. The funny thing is, right on the side of the buses, it says Area 51. It actually says Area 51, and one of these days, I'm going to go up there with a camera, and I'm going to take some pictures of those buses for you, and I'll put it up on the net. So anyway, we're going to be looking for people who either retired from Area 51 and can now talk, or people who presently work at Area 51 and wish to tell us what's going on up there, because we all have deep suspicions about what's happening up there. So I'm just going to sort of open a line and see what happens. Now we may not get any calls. I have no way of knowing. You know, when I open these lines, I have no way of knowing. It is, however, ringing now. Whether it's ringing from somebody who actually was at Area 51, or it's ringing because somebody isn't listening to me right now, saying, "Don't call that line." I have no way of knowing, but we will find out shortly. Okay, dare I venture forth to my Area 51 line? Sure, I do. Let's see what we get on my Area 51 line. You are on the air. Good, good evening.
 
 [00:42:48] Caller 1 (Steve):  
 Hello, Mr. Bell.
@@ -1217,7 +1217,7 @@ Yes.
 All right.
 
 [01:13:52] Caller 4 (Boris):  
-Yeah, I'm a first time caller, and I finally got through.
+Yeah, I'm a first-time caller, and I finally got through.
 
 [01:13:57] Art Bell:  
 Sound like you're out of breath.
@@ -1364,7 +1364,7 @@ In other words, you would look down at the present relationship between the race
 Hey, thanks, Art.
 
 [01:18:15] Art Bell:  
-All right, take care. That's it. We're going to break here at the top of the hour. See what's new in the world. I suspect not very much. There's not much new under the sun these days, is there? And we will continue. Don't forget, my first time caller line is not that tonight. It is an Area 51 employee sing-song line at 702-727-1222. This is Coast to Coast AM.
+All right, take care. That's it. We're going to break here at the top of the hour. See what's new in the world. I suspect not very much. There's not much new under the sun these days, is there? And we will continue. Don't forget, my first-time caller line is not that tonight. It is an Area 51 employee sing-song line at 702-727-1222. This is Coast to Coast AM.
 
 [01:20:18] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
@@ -1985,7 +1985,7 @@ Yeah. I'm not sure that's dramatic enough to justify going outside and you know.
 Well, it's- Take a look at it anyway. Pretty impressive sight.
 
 [01:40:46] Art Bell:  
-Might be good practice. Now, if we had a big rock, say about 6 miles wide, bearing down on us, now you're talking good reason for a remote. End of the world broadcast. Well, yeah, I'll take use of it too. Now, how's it tune up? All right. Well, I'll mull that over in my mind. Thank you. First time caller line. You're on the air. Hello.
+Might be good practice. Now, if we had a big rock, say about 6 miles wide, bearing down on us, now you're talking good reason for a remote. End of the world broadcast. Well, yeah, I'll take use of it too. Now, how's it tune up? All right. Well, I'll mull that over in my mind. Thank you. First-time caller line. You're on the air. Hello.
 
 [01:41:08] Caller 11:  
 Hello, Art.
@@ -3734,7 +3734,7 @@ But yeah, you know those cleaning guys didn't mess around. They were pretty seri
 Yeah, I had a fellow a little while ago who called himself a cleaner. So you, I take it you bought that as serious?
 
 [02:48:57] Caller 31:  
-Well, you know it rang a muted bell, and that's why I decided I contribute. But you know, I was going to call you on the first time caller thing, and then when he mentioned the cleaner thing, yep, it rang a bell. Anyhow,
+Well, you know it rang a muted bell, and that's why I decided I contribute. But you know, I was going to call you on the first-time caller thing, and then when he mentioned the cleaner thing, yep, it rang a bell. Anyhow,
 
 [02:49:17] Art Bell:  
 Would you think? May I ask?
@@ -3800,7 +3800,7 @@ This is Nancy in Palm Springs.
 Hi, Nancy.
 
 [02:50:32] Caller 32 (Nancy):  
-Last, I'm a 10-year listener, first time caller.
+Last, I'm a 10-year listener, first-time caller.
 
 [02:50:36] Art Bell:  
 All right.
@@ -4319,7 +4319,7 @@ If it's fake, the timing was unbelievable.
 Yes, and I'm successfully made nervous by it, and you know I wish you well, and I love your show as usual, and that was pretty creepy.
 
 [03:11:34] Art Bell:  
-Pretty creepy. Yes, sir. Thank you very much. Thanks a lot. Take care. It's Paul in Philly, out of here. First time caller. Oh no, I'm not even answering that line. Wildcard line. You're on the air. Hello.
+Pretty creepy. Yes, sir. Thank you very much. Thanks a lot. Take care. It's Paul in Philly, out of here. First-time caller. Oh no, I'm not even answering that line. Wildcard line. You're on the air. Hello.
 
 [03:11:45] Caller 39 (John):  
 Yeah, this is John in Sacramento.

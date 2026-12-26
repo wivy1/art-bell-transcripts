@@ -323,7 +323,7 @@ Anyway, let's just suffice to say you're Dan in Detroit. How's that?
 Okay.
 
 [00:39:44] Art Bell:  
-All right, Dan. What's on your mind? He hung up. First time caller line, you're on the air.
+All right, Dan. What's on your mind? He hung up. First-time caller line, you're on the air.
 
 [00:39:52] Caller 6 (Jack):  
 Good evening, Mr. Bell.
@@ -1150,7 +1150,7 @@ And
 He explains the Tunguska event. And I, I, I have to tend to agree with his assessment that it was an impactor, an asteroid, or something comet.
 
 [01:52:21] Art Bell:  
-All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one? Okay, good. Tim, only your first name, and where are you calling from?
+All right, let's let's try. All right, good. Let's try the phones and see where we go. East of the Rockies, you're on the air with Dr. Rod Lewis. Hello. No, you're not. First-time caller line. You're on the air with Dr. First time callers. Area 702-727-1222. Would you please turn your radio off, number one? Okay, good. Tim, only your first name, and where are you calling from?
 
 [01:52:46] Caller 7 (Tim):  
 I'm calling from Phoenix, Arizona.
@@ -1666,7 +1666,7 @@ Seems like it would be a natural.
 I think it would be.
 
 [02:24:29] Art Bell:  
-First time caller line, you're on the air with Dr. Rod Lewis. Hi.
+First-time caller line, you're on the air with Dr. Rod Lewis. Hi.
 
 [02:24:32] Caller 15 (Tom):  
 Hi. Um-
@@ -1915,7 +1915,7 @@ They may be right.
 In my opinion, they may be.
 
 [02:39:16] Art Bell:  
-Mm-hmm. First time caller line, you're on the air with Dr. Rod Lewis.
+Mm-hmm. First-time caller line, you're on the air with Dr. Rod Lewis.
 
 [02:39:19] Caller 19:  
 Hi, Art. How you guys doing this morning?
@@ -2128,7 +2128,7 @@ Yes, it does.
 Exactly what's happening.
 
 [02:48:30] Art Bell:  
-Yes, it does, and it only adds to, not subtracts from, the kind of information we've been getting. So you see, the answer is thank you. The answer is that I don't find them mutually exclusive. So you see, I have always felt that the hand of God is intricately involved in the process of evolution. I don't find I don't have a difficulty. I guess a lot of people want to think that I do, but I don't. I'm quite comfortable in my own belief system. I think that is what allows me to explore some of the kind of areas that you heard this morning without fear. First time caller line, you're on the air. Hello.
+Yes, it does, and it only adds to, not subtracts from, the kind of information we've been getting. So you see, the answer is thank you. The answer is that I don't find them mutually exclusive. So you see, I have always felt that the hand of God is intricately involved in the process of evolution. I don't find I don't have a difficulty. I guess a lot of people want to think that I do, but I don't. I'm quite comfortable in my own belief system. I think that is what allows me to explore some of the kind of areas that you heard this morning without fear. First-time caller line, you're on the air. Hello.
 
 [02:49:16] Caller 23 (Susan):  
 Hello.
@@ -2236,7 +2236,7 @@ Okay, fine, but the Russian submarines, the nuclear submarines, I assure you, ar
 Well, I'd like to see how you can prove that.
 
 [02:53:59] Art Bell:  
-Remote viewing. I don't. All I know is this. Thanks, Pete. Look, the Russians would not turn over nuclear technology. They've sold some diesels, maybe some old subs to Iran and others. But as far as I know, their front line super quiet submarines are crewed entirely by Russians. And when I say that, I mean Russian nationals, not not a combination of those from other republics, but Russian nationals. That's my general knowledge regarding their submarine program. First time caller line, you're on the air. Hello.
+Remote viewing. I don't. All I know is this. Thanks, Pete. Look, the Russians would not turn over nuclear technology. They've sold some diesels, maybe some old subs to Iran and others. But as far as I know, their front line super quiet submarines are crewed entirely by Russians. And when I say that, I mean Russian nationals, not not a combination of those from other republics, but Russian nationals. That's my general knowledge regarding their submarine program. First-time caller line, you're on the air. Hello.
 
 [02:54:42] Caller 25 (Typen):  
 Thank you.

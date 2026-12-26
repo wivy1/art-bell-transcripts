@@ -358,7 +358,7 @@ Hunches? That's what I can give you at this point. I cannot tell you what it is.
 All right, Whitley, hold it right there. We'll be right back. This is CBC.
 
 [00:18:07] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:18:43] Art Bell:  
 Once again, here I am. In Phoenix, the stonewalling and obfuscation by astronomers and scientists about Hale-Bopp is to be expected. The anomalies that they find challenge their beliefs. The problem arises from their belief that they know how the universe works, and that it is impossible for other beings to traverse the vast distances of space. I submit for your consideration. Remember basic algebra. Remember how many exceptions, special cases, fudge factors there were. Well, if you extrapolate those fudge factors, by the time you get to quantum mechanics and astrophysics, I think the scientific explanations may be just a bit off. And when you begin to challenge a set of beliefs that people have built their identity on, you are basically challenging their religious dogma. Ask Galileo. What do you think about that, Whitley?
@@ -385,7 +385,7 @@ Well, I think clearly, Whitley, we are more approachable than our government is.
 Well, sure. That that the ordinary individual actually has-I've said it many times-from reading all the letters I've gotten, the ordinary person who has this experience, whether they have a good experience or a bad experience, they're more, much more capable of dealing with it than the authorities. The authorities are the ones who are scared. We're not actually. We're much less scared than the. I think that that the average man is far less frightened than the average
 
 [00:23:01] Art Bell:  
-General. Well, I think that's right, and you can fold into that the astronomical community based on what we've told the audience tonight, what we know to be true. They're just frightened out of their wits. All right, everybody wants to talk to you. First time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
+General. Well, I think that's right, and you can fold into that the astronomical community based on what we've told the audience tonight, what we know to be true. They're just frightened out of their wits. All right, everybody wants to talk to you. First-time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
 
 [00:23:18] Caller 2 (Meadow Sweet):  
 Hello. My name is Meadow Sweet. Thank you for taking my call.
@@ -664,7 +664,7 @@ All right, we. I'm going to forward this to you as we speak. I don't know if you
 No, no, I can't do both at the same time from this telephone.
 
 [00:44:01] Art Bell:  
-All right. Let's see. Let's go here. First time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
+All right. Let's see. Let's go here. First-time caller line. You're on the air with Whitley Strieber and Art Bell. Hi.
 
 [00:44:08] Caller 7 (Doug):  
 Hello, Art.
@@ -880,7 +880,7 @@ I'd like to hear some responses.
 All right, you certainly will. Thank you very much, Whitley. Sit tight. We'll be back for a final half hour. Okay. All right. Stay right there, everybody. You're listening to the American CBC Radio Network.
 
 [00:58:48] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:13] Art Bell:  
 Ah, once again here I am. I think the last caller was entirely reasonable with his suggestions regarding Dr. Sagan, Dr. Forward, and Dr. Benford, and we'll pursue those. I think that I do want to say, though, that so far from people of that caliber, we have been unable to get a responsive reply, and in the cases that we have had a responsive reply, it has quickly been taken back. So we are a little suspicious of what information we're able to get from the traditional scientific community, and I think reasonably so. I'm unable to say, as a talk show host, that this object is some great ship coming to take us all home? I have no idea. I simply have said and maintain now there is enough evidence that I would say an examination by the mainstream community is demanded, absolutely demanded. Not enough evidence to say that here we have some some great alien ship headed our way, but certainly enough evidence to suggest there is something utterly anomalous up there that certain people are very much afraid to talk about. And in conclusion, in response to the last caller, I would say if we don't come forward and we don't ask these questions, then who will, Whitley? How would you respond to that last caller?
@@ -889,7 +889,7 @@ Ah, once again here I am. I think the last caller was entirely reasonable with h
 Well, I think you made a couple of quite good points. The first and most important one is not to forget that we don't know what this is. It's like all of the stories that go around where everybody's got all the visitors all figured out and where their planet they're from, et cetera. We don't even know what they are yet. We mustn't forget that nature has proved to be full of quite a number of strange things, and it might be that this object is a natural object of some very strange kind that remains to be seen. The second point that he made in making reference to some of the more notable successes in the history of science, with regard to opening itself to new discoveries, were important too. And I think that it should be remembered that the jury is still out. Initially, the administrations that run these telescopes have backed off of this, probably because they have no support internally and don't know the faintest idea what to say about it. Most likely, it's because some of the astronomers involved have not been studying the matter. On the other hand, Charles Shramek suggests that there has been an effort to conceal the actual condition of the area around the corona of the Hale-Bopp comet, and you can see that in the September the 6th, 1996 Hubble picture that has just been posted of the comet. It does not look like a normal Hubble photograph. It is much less clear. He's right about that. So I feel that that while it's true that science has at times successfully integrated new material, in this particular case, it's important that the pressure be kept up because this is the kind of datum that is easy to just let slide by if you can, because it's too hard to deal with otherwise.
 
 [01:02:58] Art Bell:  
-All right, first time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
+All right, first-time caller line, you're on the air with Whitley Strieber and Art Bell. Hi.
 
 [01:03:03] Caller 11 (Marilyn):  
 Yes. Hi. This is Marilyn calling from North Dakota.

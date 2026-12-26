@@ -158,7 +158,7 @@ I don't know how to answer that question. They certainly wanted to stop reverse 
 All right, come back, you shall. In a moment, we'll take a break here at the bottom of the hour. You've always got to wonder about that. What were they trying to do? He was, after all, in the structure at the time. I'm Art Bell, and this is CBC.
 
 [00:19:04] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:46] Art Bell:  
 Well, good morning. Our guest is David John Oates, and what you have ahead? Oh, what a treat you have ahead! So stay right where you are. Reverse speech night, NASA, Victor coming up. A couple of items that I would consider quickening items: severe weather in Metro Denver. Denver. Two tornadoes touched down in Boulder, Colorado, at about two p.m. Mountain some damage to a couple of homes. Ah, in absolutely incredible, where we're beginning to have some of this weather. A local forecasters are looking for a repeat over the weekend. CDC officials fear an outbreak of hantavirus in the Four Corners area again. According to CBS News, CDC officials are expecting a possible a hantavirus outbreak again this year because heavier than normal rain fell in the region. On a related note, according to KUSA Television, Denver, a Denver woman is now recovering after losing one arm and a leg to the flesh-eating virus Strep A, it begins with flu-like symptoms. One last thing: a 12-year-old boy in the northeastern U.S. was taken into custody after he hacked his way into the NASA website on at least two occasions and rewrote the page to read something like "Stop the cover-up. It's our money. Do what we tell you. Tell us the truth." FBI says charges are pending. So we'll find out about that. All of that relating, well, most of it anyway, to what I call the quickening, and that is a process. Of acceleration in the world that I have written about in my book called The Quickening. Now we're coming down the home stretch on the second printing and on my signing books. So I'm telling you right now, if you want an autographed copy of The Quickening, you must not wait any longer. Like a little rattlesnake warning, don't wait. If you've been procrastinating, they will ship them immediately. They have them in stock, and I'll tell you when that is no longer the case, so you can get a first edition autographed copy if you call now. 1-800-864-7991. That's 1-800-864-7991. Now, let's see. Here is David once again. David, are you there?
@@ -662,7 +662,7 @@ Oh, as you can hear, I'm on the edge of my seat to play these ones.
 I know you are. I know you are. Everybody hold tight. This is CBC.
 
 [01:01:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:09] Art Bell:  
 Here's somebody who sent me email saying, "If the end is coming, of what possible value or interest would an autographed copy of your book be?" It is a point well taken, actually. Except that no man shall know the day, and that includes me. So, you never know. You never know. You can get an autographed copy of The Quickening for however long that value lasts by calling 1-800-864-7991, 1-800-864-7991. Lots of people with a sense of humor out there, David.
@@ -1235,7 +1235,7 @@ Oh really? Okay. All right. Hold on, David. David John Oates, the discoverer of 
 The talk station, AM 1500 KSTP.
 
 [01:40:41] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:41:05] Art Bell:  
 Well, once again, here I am. Good morning, David John Oates is my guest. We are doing reversals now on the NASA guests we had Ray Villard and Don Savage, and these are flat out mind blowers. Oh my! More to come in a moment. All right. Very quickly, I want to alert you to a fact, and it is we have now, as we are close to the payment date. If you've been waiting for it, a couple of openings of these cruises have been full. We're taking two cruises. One is to Alaska. It is the cruise of a lifetime. It comes August 23rd. It begins in Vancouver, BC. There we board a brand new Princess ship and sail through the famed Inside Passage to Ketchikan, Juneau, Skagway, then we sail right up to the face of the towering ice fields in Glacier Bay. I'm really looking forward to that. That's Glacier Bay National Park, and of course, majestic College Fjord. The cruise itself is great, but look, I know Alaska, and let me tell you, please let me tell you, this cruise goes to the interior of Alaska, unlike so many others. So when the ship gets to Seward, we go into Anchorage, we board the Princess Cruise Lines luxurious Ultra Dome railcars, and we head to the famed Denali National Park, and then on to Fairbanks. I mean, take a look at the magnificent trail of this trip. This quintessential Alaska tour? That's August 23rd, and then October 1st we go to oh my gosh we're going to Rome, we're going to Greece, we're going to the Greek islands, we're going to Israel, we're going to Giza and we're going to see the pyramids. There are two openings now in that cruise, so if you would like to come along on either cruise, I know it's getting late and we're just going to fill these as we get openings. So if you're serious and you want to come along, you've got to act fast. So call throughout the weekend, including Monday, and get yourself a spot. It's coming fast now and it's going to be a Both of these will. The number to call is 1-800-848-7120. Please write it down: 1-800-848-7120. 1-800-848-7120. And you can still come along. It's although these will fill again quickly and will be full. And I'll try and let you know if we get any other openings. In the meantime, don't wait. Come on along. We're going to have a lot of fun. I mean, we'll have meetings and signings and photograph sessions and all the rest of that. But the real reason you want to go is not me. I'm just another person. The real reason you want to go is because these are going to be incredible trips. Once again, the number is 1-800-848-7120. Call after 8 o'clock in the morning Pacific time. They are open on the weekends. All right, back to David John Oates. David, yes, sir. All right, back to NASA, we go.
@@ -1817,7 +1817,7 @@ You know, no, that's there, David. That's there. I mean, this is clear as day. T
 The Talk Station, AM 1500 KSTP.
 
 [02:20:26] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:20:52] Art Bell:  
 Why is it I think NASA's come on my program for the last time? I suspect that in press conferences that NASA holds, you're not going to hear these kinds of reversals. But we had these men on the spot for three hours, and so I suspect they're not going to be willing to put themselves on this sort of spot again. So having said that publicly, maybe I'll be surprised, but I bet not. Oh my! To get a copy of this program, it will be a five-hour program. The number is 1-800-917-4278. That's 1-800-917-4278. You can begin calling now. I said, you might as well get it because I don't think it's ever going to happen again. The fact. All right, back now to David Oates. David, are you there?
@@ -2189,7 +2189,7 @@ All right, let's take a couple of calls. Then I know that you've got one of you'
 Yeah, actually, it's one of my regular contributors to my website. They submitted these to me today.
 
 [02:45:25] Art Bell:  
-All right, let's take a couple of calls first, though. First time caller line, you're on the air with David Oates.
+All right, let's take a couple of calls first, though. First-time caller line, you're on the air with David Oates.
 
 [02:45:31] Caller 1 (Tammy):  
 Hi. Yes, my name is Tammy, and I'm from Phoenix, Arizona.
@@ -2309,7 +2309,7 @@ I really couldn't answer that question. I'd just be guessing. I can only go with
 Yeah, I would say he is. When this happened to him, was it in the year of 1994 that he became lost by chance?
 
 [02:52:40] Art Bell:  
-I don't know. Okay, these are yeah, these are questions that are would more properly be asked of Victor, should he be here, which he is not. First time caller line, you're on the air with David Oates. Hi. Hello there. Oh, we missed him. Wildcard line, you're on the air with David Oates. Good morning. Good morning.
+I don't know. Okay, these are yeah, these are questions that are would more properly be asked of Victor, should he be here, which he is not. First-time caller line, you're on the air with David Oates. Hi. Hello there. Oh, we missed him. Wildcard line, you're on the air with David Oates. Good morning. Good morning.
 
 [02:53:00] Caller 5 (Dan):  
 Good morning, sir. Yes, my name's Dan in Virginia. Uh huh. And two things. Did you have a chance to do the reversal on the questions to the NASA officials concerning Hale-Bopp because that was a major part of the original program?
@@ -2537,7 +2537,7 @@ Well, you definitely have my interest up, and I wish you the best of luck.
 Well, thank you very much.
 
 [03:07:30] Art Bell:  
-All right, thank you, caller. First time caller line. You're on the air with David Oates. Hi.
+All right, thank you, caller. First-time caller line. You're on the air with David Oates. Hi.
 
 [03:07:35] Caller 10:  
 Hi, Art. Hey, hey, I just wanted to say I remember one time you said that you wouldn't believe in aliens unless one kicked you in the shin. That's right. Well, I don't know about you, but I just felt like one just kicked me in the shin.

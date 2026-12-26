@@ -109,7 +109,7 @@ Yeah, they lie.
 I think they have lied about it. It's the same type of thing that the Agent Orange
 
 [00:25:46] Art Bell:  
-Thing was. Well, that's why I asked. Thank you. What do we have to look forward to? Do you think that our politic or politicians, the people in power, our government agencies are going to lie more or less? I watched the 800 briefing, last one today, earlier today, and it was a lot of nothing. They had said previously they were not going to have news conferences if they didn't have anything to announce, and they spent a good half hour, maybe more, doing exactly what they said they wouldn't do. They had nothing to say. Fact, as a matter of fact, the journalists in the audience even really ran out of questions. Asked him about photograph, they said can't comment on that. They talked about the percentage of the plane they pulled out of the ocean so far. Said they were working on the upper part of the airplane, but virtually said there is nothing new. It took them a good half hour to do that. First time caller line, you're on the air. Hello.
+Thing was. Well, that's why I asked. Thank you. What do we have to look forward to? Do you think that our politic or politicians, the people in power, our government agencies are going to lie more or less? I watched the 800 briefing, last one today, earlier today, and it was a lot of nothing. They had said previously they were not going to have news conferences if they didn't have anything to announce, and they spent a good half hour, maybe more, doing exactly what they said they wouldn't do. They had nothing to say. Fact, as a matter of fact, the journalists in the audience even really ran out of questions. Asked him about photograph, they said can't comment on that. They talked about the percentage of the plane they pulled out of the ocean so far. Said they were working on the upper part of the airplane, but virtually said there is nothing new. It took them a good half hour to do that. First-time caller line, you're on the air. Hello.
 
 [00:26:51] Caller 3:  
 Hello, Art. I'm calling from Baton Rouge, Louisiana.
@@ -766,7 +766,7 @@ Oh, by the way, you're on KNRY here in Monterey too.
 Huh. China, but look at China. Look at their savings rate. They don't. They're not squeamish when it comes to morality and all this. They've got a 47% or 40% savings rate. The United States, less than 20. It's more like 15%. So unless we address some of these problems, and the only way to do that is to cross this bridge to the twenty-first century, meaning having healthcare, having incentives that are consistent to employing a workforce, having all the things that President Clinton says, and if we don't, if we go with the Dole camp and the supply siders with their contractionary monetary and fiscal policy, you're going to be looking at a $1 trillion deficit every year. What are you going to do then?
 
 [01:03:22] Art Bell:  
-All right. Well, thank you for the call. I think the Dole camp would represent that a large tax cut that you simply regard as something you subtract from what you will otherwise have from the government's point of view is a very simplistic reaction to a tax cut. And I think that if you look at all of history, you'll find that when taxes are cut, ultimately it produces more revenue, not less, for the government. That apparently is an abstract, a concept to you that you cannot grasp because you can only do subtraction. First time caller line, you're on the air.
+All right. Well, thank you for the call. I think the Dole camp would represent that a large tax cut that you simply regard as something you subtract from what you will otherwise have from the government's point of view is a very simplistic reaction to a tax cut. And I think that if you look at all of history, you'll find that when taxes are cut, ultimately it produces more revenue, not less, for the government. That apparently is an abstract, a concept to you that you cannot grasp because you can only do subtraction. First-time caller line, you're on the air.
 
 [01:04:03] Caller 17 (Clark):  
 Hi. Hi. Good morning, Arthur.
@@ -874,7 +874,7 @@ Yeah. Oh, yeah. That's history.
 Well, anyway, love your program. It's a blast. Keeps me up all night, but it's great.
 
 [01:06:49] Art Bell:  
-Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 38.90. Let's make it 38.90 this time, shall we? 3.890 in the 75-meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First time caller line. You're on the air. Hi.
+Keeps me up all night too. It's a good thing. Thank you very much. Congratulations on getting licensed. Ham radio is a lot of fun. As a matter of fact, I think that when I get off the air this morning, I will show up on 38.90. Let's make it 38.90 this time, shall we? 3.890 in the 75-meter band, lower sideband. That's 3.890. Give my new rig a little time. Shortwave is a blast. So congratulations to you. First-time caller line. You're on the air. Hi.
 
 [01:07:34] Caller 19 (Guy):  
 Art. How are you?
@@ -966,7 +966,7 @@ That and how drug use is up and crime is down. That part I still don't have toge
 Yeah, and and one other thing that really struck me was that this isn't this the president who in his last State of the Union address promised us that the era of big government was already over.
 
 [01:11:37] Art Bell:  
-Yes, and he still is saying that. I think though is just a sort of a play on words because the era of the big village is upon us. Thank you very much for the call and have a good morning. On the first time caller line, you're on the air. Hi.
+Yes, and he still is saying that. I think though is just a sort of a play on words because the era of the big village is upon us. Thank you very much for the call and have a good morning. On the first-time caller line, you're on the air. Hi.
 
 [01:11:55] Caller 21:  
 Hi, I'm a little confused, and I was hoping you could help me out.
@@ -1038,7 +1038,7 @@ Juvenile, juvenile age groups.
 Wow.
 
 [01:14:47] Art Bell:  
-Whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First time caller line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+Whoa. Like wow, man. All right, thank you very much for the call. That's true. And so, if what the president said is true, then I am confused. First-time caller line, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [01:15:09] Caller 23:  
 Hey, how you doing, Art?
@@ -2822,7 +2822,7 @@ Yeah, that's about it. That's about it. She's getting better though.
 Yo, I know.
 
 [02:54:47] Caller 52 (Earl):  
-Yeah. No, I just wanted to call here. I'm first time caller.
+Yeah. No, I just wanted to call here. I'm first-time caller.
 
 [02:54:50] Art Bell:  
 Yes, sir.
@@ -3173,7 +3173,7 @@ Cool.
 The what I was wanting to ask you something I've been bothering myself and thought thinking of for several months now. A couple years ago, they did a survey here in Tennessee that said the public sector took home better pay.
 
 [03:05:16] Unknown Speaker 1:  
-First time callers, area 702-727-1222.
+First-time callers, area 702-727-1222.
 
 [03:05:21] Caller 56 (Keith):  
 Here, that might change a little bit with all them million dollar jocks, but being how every time Charlie calls you, he's paying for the line?
@@ -3329,7 +3329,7 @@ That-that's horrible. Not played. I thought it was just tax code manipulation. T
 No, Alicia Munnell is Assistant Secretary of Treasury, appointed by Lloyd Bentsen. She wants to take, initially, and it's in the August issue of the San Francisco Chronicle, Chronicle, 1993, to use 15% right off the top as a surtax on all the pension funds. The only unfunded or unmortgaged money in the United States is between $4 trillion and $4.5 trillion, and that's the only only unmortgaged money in the whole country.
 
 [03:09:08] Art Bell:  
-That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First time caller line, you are on the air.
+That's incredible. Before you know it, thank you, they're going to be going into little kiddies' piggy banks, be signing some sort of executive order, Going after piggy banks, and if you don't yield them up voluntarily, they bring a little crushing unit into your house, put the piggy bank in, crush it, take the money. First-time caller line, you are on the air.
 
 [03:09:42] Caller 58 (Vicky):  
 Hi. Hi, Artie.

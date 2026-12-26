@@ -43,7 +43,7 @@ Okay, one last item, and again, I want to remind you: at at midnight, or that is
 
 So I wonder, would you be for or against a debit card? Is that a good idea or a bad idea? A lot of people are going to regard it as 1984. In 1994, I know, but it is at least one idea, one way to cut down on crime that does not involve, at least initially, the police breaking through your door unannounced to take a look around.
 
-All right. Well, we'll dive into open line talk radio here in just a moment. Here are the relevant telephone numbers. Take them down to get on the air. Call our first time caller line if you have never called before at area code 702-727-1222. that's area code 702-727-1222, or the wildcard lines at area code 702-727-1295. That's the wildcard lines at area code 702-727-1295.
+All right. Well, we'll dive into open line talk radio here in just a moment. Here are the relevant telephone numbers. Take them down to get on the air. Call our first-time caller line if you have never called before at area code 702-727-1222. that's area code 702-727-1222, or the wildcard lines at area code 702-727-1295. That's the wildcard lines at area code 702-727-1295.
 
 And finally, if you're east of the Rocky Mountains, that's right. For a while this morning, we're going to hold our toll-free line open for anybody east of the Rocky Mountains. That number is 1-800-618-8255. Once again, if you're east of the Great Rocky Mountains, it's 1-800-618-8255. Back with a full night of talk radio next.
 
@@ -493,7 +493,7 @@ Yes, yes. The other thing, you take like some hospital charges. If you turn in a
 All right, my friend, I'm going to have to hold it there. Listen on the air from Illinois, and that's one of the reasons we're getting this stupid socialized health care foisted off on us, it's because of a lot of people who are greedy out there, and to a large degree they have brought it on themselves. I've said that for a long time, and I still believe that now. We'll be back.
 
 [00:44:16] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [00:44:44] Art Bell:  
 There's something happening in Colorado, and we're about to find out what it is. You've been hearing about it, no doubt, echoes of it. You've heard about state sovereignty, but you might not know exactly what is meant by state sovereignty. We're about to find out. Here's a letter from somebody involved in the Tenth Amendment Committee to all Coloradans concerned with freedom. House Joint Resolution 94-1035 the Tenth Amendment State Sovereignty Resolution sponsored by Representative Charles Duke and Senator Jim Roberts was approved by the Colorado House of Representatives today. Now, a couple of days ago, by a vote of fifty one to thirteen. We expect a vote in the near future in the State Senate, where eighteen votes are needed for passage. There are six co sponsors in the Senate in addition to Senator Roberts.
@@ -732,7 +732,7 @@ I was told that it was introduced in Texas last week. I'm still trying to confir
 I think when when other states join with us, then I don't think the feds have a choice. They must deal with it.
 
 [01:11:06] Art Bell:  
-All right, let's go to the telephones and see what people have to say to you. On our first time caller line, good morning. You're on the air with Representative Duke of Colorado.
+All right, let's go to the telephones and see what people have to say to you. On our first-time caller line, good morning. You're on the air with Representative Duke of Colorado.
 
 [01:11:17] Caller 7:  
 What an interview, Representative Duke. Congratulations.
@@ -747,7 +747,7 @@ Art, thank you for having him on.
 Sure. Where are you calling from?
 
 [01:11:25] Caller 7:  
-Oh, I'm sorry. I'm first time caller. I don't know the. I'm calling from Wash, Bothell, Washington, KVI.
+Oh, I'm sorry. I'm first-time caller. I don't know the. I'm calling from Wash, Bothell, Washington, KVI.
 
 [01:11:32] Art Bell:  
 All right. Very good.
@@ -1063,7 +1063,7 @@ I'm with you.
 You're listening to the CBC Radio Network.
 
 [01:26:24] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:26:52] Art Bell:  
 Hello, everybody. Those stations just joining us, we have a guest, Representative Charles Duke, is his name from Colorado. He is one of the authors of Colorado's version of the Tenth Amendment, and what he's doing is asserting state sovereignty in Colorado. It is passing; it's through the Colorado House. It's about to go through the Colorado Senate. It does not need the signature of the governor in Colorado, and it is kind of a bloodless revolution, basically telling the federal government, "No more." We may accept some of the mandates that we decide to, but the ones we don't want, well, you can go fish, and you can imagine that may cause some difficulty, either in the U.S. Supreme Court or for Colorado or for Representative Duke. So he's got his neck out pretty far.
@@ -1810,7 +1810,7 @@ It wouldn't work because incorporated in the ten and ten plan, and obviously I h
 The only negative aspect would be rent control, and in my plans, going along with similar with Representative Duke, would be a delegation of authority of the presidency down through the house, down through the senate to our congressmen and state legislatures, and through that delegating that authority, that is giving our states more responsibility to come up with their own incentives, and also this whole healthcare plan that Clinton is proposing could be simplified and reduced to just simply you and I paying for our own healthcare.
 
 [02:18:14] Art Bell:  
-All right, sir. Thank you very much for the call. A lot of that sounds idyllic to me, and it seems to me that when you mandate, mandate again, you're doing what Representative Duke doesn't want. You're mandating things, and you're mandating something particularly stressful for a small business, because how do you mandate that a small business that only makes a certain percentage of profit would have to start paying this $10 per hour for jobs that are only arguably worth $5 or $4 or whatever the minimum wage currently is, and really aren't. Some of them arguably are just barely worth that. So, I don't understand. You'd be mandating a lot of business to either lay people off and kill jobs, or go out of business altogether. And I don't, I don't know what you would achieve by that. On the first time caller line, you're on the air. Hello.
+All right, sir. Thank you very much for the call. A lot of that sounds idyllic to me, and it seems to me that when you mandate, mandate again, you're doing what Representative Duke doesn't want. You're mandating things, and you're mandating something particularly stressful for a small business, because how do you mandate that a small business that only makes a certain percentage of profit would have to start paying this $10 per hour for jobs that are only arguably worth $5 or $4 or whatever the minimum wage currently is, and really aren't. Some of them arguably are just barely worth that. So, I don't understand. You'd be mandating a lot of business to either lay people off and kill jobs, or go out of business altogether. And I don't, I don't know what you would achieve by that. On the first-time caller line, you're on the air. Hello.
 
 [02:19:12] Caller 26:  
 This is Denver, KNUS.
@@ -2555,7 +2555,7 @@ At one time, I considered, and I even actually began to write a science fiction 
 All right, everybody, you are listening to All Night Talk Radio live as it happens on the CBC Radio Network. If you'd like to join us, we're as close as your telephone. We'll be back.
 
 [02:46:30] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:46:58] Art Bell:  
 And we own the night. And this is the fifth of five hours this morning. It is also the hour that we are joined, believe it or not, by WBLY-AM, a brand new affiliate in Springfield, Ohio. Good morning in Ohio. It's actually, I guess, the sun's coming up now in Ohio, isn't it, or is it? I don't, I don't know. It's two hours, two hours difference to Ohio. I think that's right. Maybe it. Okay, it isn't coming up yet.
@@ -2588,7 +2588,7 @@ Mr. Bell, it's my pleasure.
 [02:49:31] Art Bell:  
 Ah, it's good speaking with you, sir. Thank you. I don't know how it would affect health care. It would depend on the attitude, I suppose, in Colorado about health care. In other words, they will consider each individual mandate or initiative from the federal government separately.
 
-On our first time caller line, you're on the air. Good morning.
+On our first-time caller line, you're on the air. Good morning.
 
 [02:49:51] Caller 36 (Damian):  
 Hey, Art. This is Damian calling from 610 KONA in Pasco, Washington.
@@ -3327,7 +3327,7 @@ Okay, bye bye.
 [03:21:57] Art Bell:  
 Springfield, Ohio, and our new affiliate there. And if you're in Springfield, Ohio, it's 1-800-618-8255. Our new affiliate there, WBLY. Is that correct? Oh, where is it? WBLY. I'm pretty sure that's correct. WBLY. Yep, that's it. Purely from memory, and I was correct.
 
-On the first time caller line, you're on the air. Good morning.
+On the first-time caller line, you're on the air. Good morning.
 
 [03:22:28] Caller 51 (Stephen):  
 Yeah, this is Stephen. I'm from Boise, Idaho.

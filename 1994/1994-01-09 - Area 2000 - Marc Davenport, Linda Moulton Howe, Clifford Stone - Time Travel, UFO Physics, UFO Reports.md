@@ -996,7 +996,7 @@ Marc, I would like to open my phone lines, if you wouldn't mind. We don't have a
 Oh yes, I'd be glad to.
 
 [01:34:25] Art Bell:  
-All right, let's do it then. In the metropolitan area of Las Vegas, 383-8255, toll free outside the state 1-800-338-8255, wildcard lines area codes 702-385-7214 and first time callers 702-385-7213 wildcard line three. Good evening, you're on the air with Marc Davenport.
+All right, let's do it then. In the metropolitan area of Las Vegas, 383-8255, toll free outside the state 1-800-338-8255, wildcard lines area codes 702-385-7214 and first-time callers 702-385-7213 wildcard line three. Good evening, you're on the air with Marc Davenport.
 
 [01:34:50] Caller 1 (Fritz):  
 Good evening, this is Fritz. Marc, I haven't had a chance to read your book yet, but it seems to me you've done your homework. You mentioned David Froning, time travel, and contactee. Now let's go to the best source of that. What do you think of the Billy Meier contact case? I'm sure you have your mind expanded on this case. What is your opinion?
@@ -1024,7 +1024,7 @@ All right.
 He has said that the reason that his photographs are clear is that he is taking them at a time when he is instructed. You can take them now, and he has tried to take photographs when he's not instructed to, and they don't turn out. And I think maybe the reason for that is the field around the craft is being manipulated so that he can take good photographs.
 
 [01:36:35] Art Bell:  
-All right. Good. Good evening on the first time caller line. You're on the air with Marc Davenport.
+All right. Good. Good evening on the first-time caller line. You're on the air with Marc Davenport.
 
 [01:36:42] Caller 2:  
 Oh yes, Mr. Bell. I would like to ask Mr. Davenport that he believes that these sightings of UFOs or these entities have anything to do with biblical beings like angels or demons.
@@ -1108,7 +1108,7 @@ Well, I prefer to think that it's that people are not able to interpret the info
 There is information there, but interpreting it and turning it into words and actual predictions is very, very difficult. And I think that that's probably more of the problem rather than than deliberate deceit. I can't see any reason for that because if they wanted to conceal themselves, they could probably just not say anything, and it would probably work just as well.
 
 [01:42:37] Art Bell:  
-All right, we're so short on time here. We could do hours here. First time caller line, you're on the air with Marc Davenport. Where are you calling from?
+All right, we're so short on time here. We could do hours here. First-time caller line, you're on the air with Marc Davenport. Where are you calling from?
 
 [01:42:44] Caller 5:  
 I saw something about three Thanksgivings ago that was really- blew my mind. I was traveling to, uh, to Vegas [unclear] before Thanksgiving.

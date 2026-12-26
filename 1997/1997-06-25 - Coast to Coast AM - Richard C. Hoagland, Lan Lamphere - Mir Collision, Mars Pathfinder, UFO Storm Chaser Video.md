@@ -932,7 +932,7 @@ Well, I don't rule out a religious occurrence. We're headed toward an event. It 
 Yes, it is. Thank you for talking to me, and I'm so anxious to see you in August.
 
 [01:42:11] Art Bell:  
-Okay, thank you very much. And I don't know for sure that I'm going to make it all the way to Fairbanks yet. I don't know what part of the schedule I've got with regard to Alaska. I'm going to be finding out about that shortly. I'm going to be on one leg of the trip, and I'm not sure altogether yet which leg that is going to be. But I sure am looking forward to seeing Alaska again. It has been altogether too long for me. And once you've been to Alaska, as they say, I guess you can take an Alaskan out of Alaska, but you cannot take Alaska out of an Alaskan, and that's an absolutely true statement. First time caller line, you're on the air. Hi.
+Okay, thank you very much. And I don't know for sure that I'm going to make it all the way to Fairbanks yet. I don't know what part of the schedule I've got with regard to Alaska. I'm going to be finding out about that shortly. I'm going to be on one leg of the trip, and I'm not sure altogether yet which leg that is going to be. But I sure am looking forward to seeing Alaska again. It has been altogether too long for me. And once you've been to Alaska, as they say, I guess you can take an Alaskan out of Alaska, but you cannot take Alaska out of an Alaskan, and that's an absolutely true statement. First-time caller line, you're on the air. Hi.
 
 [01:42:58] Caller 5:  
 Hi, Art. How you doing?
@@ -1154,7 +1154,7 @@ So you are not a time traveler.
 No, I was just interested.
 
 [01:58:18] Art Bell:  
-All right, thank you. I've had every form of line you can imagine. The timeline I've got to admit was pretty unique. Time travelers, boy, I had a couple of winners too. Hope to hear from them again. First time caller line, you're on the air. Hi.
+All right, thank you. I've had every form of line you can imagine. The timeline I've got to admit was pretty unique. Time travelers, boy, I had a couple of winners too. Hope to hear from them again. First-time caller line, you're on the air. Hi.
 
 [01:58:40] Caller 8 (David):  
 Hi, Art. My name is David. I'm in Southern Oregon.
@@ -1286,7 +1286,7 @@ Yes, they with 30 days notification to some sort of civilian official, they can 
 Right, and they have done this to school kids without the parents' consent.
 
 [02:04:57] Art Bell:  
-Well, they thank you. They've done it to lots of people without consent, adults and children. It's a kind of a sad thing when you realize that your government is a not so truthful and honest as you, one time thought they were. It's a kind of a sad process to begin realizing that. I still think we've got the best place to live on the planet, but there's a lot of sad things going on out there, and a lot of behavior by our own government that I sure wouldn't be proud of. How about you? A first time caller line. You're on the air. Hi.
+Well, they thank you. They've done it to lots of people without consent, adults and children. It's a kind of a sad thing when you realize that your government is a not so truthful and honest as you, one time thought they were. It's a kind of a sad process to begin realizing that. I still think we've got the best place to live on the planet, but there's a lot of sad things going on out there, and a lot of behavior by our own government that I sure wouldn't be proud of. How about you? A first-time caller line. You're on the air. Hi.
 
 [02:05:46] Caller 11:  
 Hi. How are you?

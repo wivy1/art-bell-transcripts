@@ -290,7 +290,7 @@ Give it a try.
 Oh, thanks a lot.
 
 [00:31:33] Art Bell:  
-All right, take care. It is worth a try. First time caller line, you're on the air. Hi.
+All right, take care. It is worth a try. First-time caller line, you're on the air. Hi.
 
 [00:31:39] Caller 5:  
 Hey, Art Bell.
@@ -1085,7 +1085,7 @@ All right, one question, then we'll go to the phones, and that is with this pole
 They will have a new tectonic system. I've seen that in the future where it doubles literally. So there's more more breakages. You know, we've already discovered new faults that we didn't know existed because of technology, and of course after quakes we've been able to explore and find those things. So we're going to see the thrusting, massive thrusting in a matter of moments around the world, and again the areas that are on the highest stress, which is the Ring of Fire, anywhere along that ring, we will see great releases. And of course, that's the total west coast of the United States, the west coast of South America, Japan is probably going to be one of the very early places that's going to see this disruption because they sit on three three plates, kind of converge there, and so you've got three. You know, you've got more. The percentages are higher that we're going to see greater releases and sooner releases in Japan. So Japan would be kind of like another precursor.
 
 [02:07:27] Art Bell:  
-All right, let's go to the phones. First time caller line. You're on the air with Gordon-Michael Scallion. Good morning.
+All right, let's go to the phones. First-time caller line. You're on the air with Gordon-Michael Scallion. Good morning.
 
 [02:07:33] Caller 8 (Kirk):  
 Good morning. This is Kirk from Benwood.

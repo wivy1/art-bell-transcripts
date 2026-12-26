@@ -400,7 +400,7 @@ I apologize.
 We're at a break. Charles Ostman is my guest, and we will be right back. Are we going to ever go back to where we started from? Keep listening. Not a chance, folks. So you might as well sit back and see where it is we're headed. And I'll tell you, it's a strange place. Keep listening.
 
 [00:40:17] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
 
 [00:40:41] Art Bell:  
 Close your eyes and try and imagine a world where the internet has progressed. It doubles now every two or four months, whatever it is in size, up to the point where it is delivering virtual reality to you, even in a non-direct connection to your brain. Something like a virtual world is right around the corner. To the degree that they now know that a human being surrenders their belief system to a virtual world. Are you grasping that? Well, we'll try and make it a little clearer for you, if possible, in a moment. My guest is Charles Ostman. He is an expert in nanotechnology, but we haven't even launched into that right now. We're still into the middle of this growing neural net. All right, now, who is Charles Ostman? For those of you joining us at this hour, he is a member of the Science Advisory Board of NanoThinc, a privately funded nanotechnology think tank and development research facilitation and Consulting Group, also a senior fellow of the Foresight Institute, a senior fellow of the Institute for Global Futures, currently the science editor and author for Mondo 2000 magazine, technical editor/author for Midnight Engineering, and contributing editor and author of Robotics Digest. He is also currently authoring a piece for IEEE Spectrum on the topic of, get this, biomolecular nanocomputing systems and devices. And the first hour of conversation concerned virtual reality, the net, and the fact that we are virtually right now on the very edge of sentient beings being born on the internet, or created sentient beings, sentient entities, independent thinking, aware entities that are in this giant neural network. It's incredible to even consider. Listen, we have got the first crop circle of the year on our website. You're going to want to see it. It's incredible. It's in a brand new crop of green, and it is beautiful. It comes to us from England, and we were waiting for the air photo. We've got it. It's on my website, `www.artbell.com`. `www.artbell.com`. All right. Once again, here he is, Charles Ostman. Charles, hello. Hi. All right. So, you really think that we're not all that far from the virtual world that we can deliver through the net to people that will cause them to begin to surrender their belief system? When that occurs, then we are at the point where there will be sentient awareness beings traveling that net. Is that?
@@ -799,7 +799,7 @@ Okay.
 Maybe. All right, Charles, stay where you are.
 
 [01:19:12] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now, here again, Art Bell.
 
 [01:19:36] Art Bell:  
 Once again, here I am. This is going to be very interesting. I want to see how the audience reacts to what they've been hearing. I'll tell you, I can give you my reaction right now. I feel like a child listening to somebody who has about a hundred million miles of knowledge more than I do, knowing only enough to know that I think he knows what he's talking about. It's like listening to Einstein and not getting it, but knowing that it's right. Does that come across about? I hope it does. My guest is Charles Ostman. He's here talking about nanotechnology, it is a world and a realm that you've got to sit down and adjust to before you can even begin to think about it, because it has literally-it's the-it's molecular manipulation, and when you can do that, you can do anything. It's a world that's hard to even contemplate. So, coming up at a moment, your questions for him-if you have one-if you understood enough of this to form one, then come on ahead. It's going to be very, very interesting. All right, Charles Ostman is my guest, and it has been quite a couple of hours, and this should be very interesting. Charles, are you there?
@@ -955,7 +955,7 @@ As you listen to what Charles says, how much of it do you absorb?
 I think I can understand. Realistically, probably 70 to 80%, and but he really jumps ahead quite fast.
 
 [01:28:21] Art Bell:  
-Uh huh. All right. Thank you very much. First time caller line. You're on the air with Charles Ostman. Hi.
+Uh huh. All right. Thank you very much. First-time caller line. You're on the air with Charles Ostman. Hi.
 
 [01:28:26] Caller 4:  
 Hello.
@@ -1273,7 +1273,7 @@ So in other words, we're going to be like slowly boiling frogs. The technology i
 That's correct. All right, and there will always be a three-tiered system, sort of with the same political model offered before, only the technology model, right now you have the consumer level stuff that you and I or anyone can have. Clicking a button, buy. You have the military level, which is like supposedly it's always been around 10 to 12 years out from where the consumer level is. Then above that you have the sort of the black level, which is stuff that only a few key people really know about and is fed under extremely controlled conditions to certain key.
 
 [01:44:35] Art Bell:  
-Yeah, they're the ones that I'm worried about. First time caller line, you're on the air with Charles Ostman. Hi. I can barely hear you, sir.
+Yeah, they're the ones that I'm worried about. First-time caller line, you're on the air with Charles Ostman. Hi. I can barely hear you, sir.
 
 [01:44:42] Caller 7 (Tom):  
 Can you hear me out?
@@ -1588,7 +1588,7 @@ Oh, absolutely.
 All right. I don't know if I am, but we'll try. Monsters from me. In other words, once you can manipulate at the molecular level anything you want. Imagine our minds conceive of things sometimes that are not so good. Suppose one of those got built.
 
 [01:59:38] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [02:00:00] Ross Mitchell (recording):  
 Now here again, Art Bell.
@@ -1819,7 +1819,7 @@ Probably not. But we
 Still deserve the chance to try.
 
 [02:13:35] Art Bell:  
-All right. First time caller line, you're on the air with Charles Ostman. Hi.
+All right. First-time caller line, you're on the air with Charles Ostman. Hi.
 
 [02:13:38] Caller 12:  
 Hi there. Thanks for taking my call. Pleasure to be on the air with two such learned gentlemen.
@@ -1972,7 +1972,7 @@ Controls.
 Absolutely correct. And I'm saying, I'm with you on that one. I would very much like to support that way of thinking. All right. Can we protect the autonomy of the net long enough to maintain it? That's a question mark.
 
 [02:27:15] Art Bell:  
-Well, I think we may be past the point of no return. I hope we are. First time caller line, you're on the air with Charles Ostman. Hi. Hi,
+Well, I think we may be past the point of no return. I hope we are. First-time caller line, you're on the air with Charles Ostman. Hi. Hi,
 
 [02:27:24] Caller 14:  
 From Phoenix.
@@ -2185,7 +2185,7 @@ Oh, sure, I'll hang.
 All right, all right. Charles Ostman is my guest, and we're talking about nanotechnology and more.
 
 [02:38:43] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [02:39:14] Art Bell:  
 All right, we're now going back to Charles Ostman on the part of that lady. Again, Charles, is there? Do you acknowledge the possibility that the route you've been talking about, the science route, the one she complained bitterly about and finally lost it altogether, might be the wrong route, and that the right route, the one we're supposed to be on, is not a scientific route. It's not one that leads to molecular manipulation, but one that is spiritual instead.
@@ -2485,7 +2485,7 @@ What about treaties? Useless, huh? They're talking about a chemical ban. Oh come
 It's so ridiculous. All I mean, it's not only ridiculous, but it kind of. How am I going to phrase this carefully? It shows how inept we are at even understanding what's at stake.
 
 [02:55:08] Art Bell:  
-Yeah, you're exactly right. First time caller line, you're on the air with Charles Ostman. Hi.
+Yeah, you're exactly right. First-time caller line, you're on the air with Charles Ostman. Hi.
 
 [02:55:13] Caller 22 (Freeman):  
 Yeah, this is Freeman out in the middle of the South Dakota prairie.
@@ -2761,7 +2761,7 @@ Occurred. There are people who repair things not by understanding how they actua
 And that's kind of a real minimal way of looking. But you're right; that is that is kind of the first one of that kind.
 
 [03:13:36] Art Bell:  
-Yeah, first time caller line. You're on the air with Charles Ostman. Hi. Hello. Hello,
+Yeah, first-time caller line. You're on the air with Charles Ostman. Hi. Hello. Hello,
 
 [03:13:41] Caller 27 (Jamie):  
 Art.

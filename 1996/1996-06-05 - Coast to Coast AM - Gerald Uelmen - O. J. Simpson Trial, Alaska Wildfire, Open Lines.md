@@ -602,7 +602,7 @@ Where are you?
 I'm in Bakersfield.
 
 [01:23:57] Art Bell:  
-Okay. Well, number one, we're holding that line for Alaska. I guess you didn't hear me. Number two, you have your radio on. Wow, first time caller line. You're on the air. Hello.
+Okay. Well, number one, we're holding that line for Alaska. I guess you didn't hear me. Number two, you have your radio on. Wow, first-time caller line. You're on the air. Hello.
 
 [01:24:07] Caller 7:  
 Yeah. All right. Let's get off of this. this politics, man. I mean, Clinton's done. And Clinton's done. He's done. Let's face it. Now,
@@ -1223,7 +1223,7 @@ Yeah, I'm aware of it. I think that eventually all of this had better get turned
 All right. As I went to one of the schools in that county, and you know, for years, you know, we just had prayer and we didn't think nothing twice about it. And I mean, in that county, you found possibly 52 churches.
 
 [01:53:40] Art Bell:  
-I know. Listen, I agree with you, sir. And I, I just said it. You asked for my opinion. There it is. I'm aware that it was overturned. That there's not going to be prayer there. And I'll tell you something. In this country, we're going to have to learn that different states and different localities have very different feelings about things. And when one person can file a lawsuit and get 99.99% of the rest of the people to do something they don't want to do, or prevent them from doing something they do want to do, it's eventually going to lead to trouble. You know, restless trouble. That's what I have to say about it. First time caller line, you're on the air. Hello.
+I know. Listen, I agree with you, sir. And I, I just said it. You asked for my opinion. There it is. I'm aware that it was overturned. That there's not going to be prayer there. And I'll tell you something. In this country, we're going to have to learn that different states and different localities have very different feelings about things. And when one person can file a lawsuit and get 99.99% of the rest of the people to do something they don't want to do, or prevent them from doing something they do want to do, it's eventually going to lead to trouble. You know, restless trouble. That's what I have to say about it. First-time caller line, you're on the air. Hello.
 
 [01:54:33] Caller 18:  
 Yes, sir. I think you may have a solution to your problem, but it's a good news, bad news solution.
@@ -1566,7 +1566,7 @@ Well, you know what I meant.
 But I know what you mean. But anyways, to me, to me, all this stuff that's going on, and I'm considered some kind of a nut because I this this nation is under a curse. All the curses because they don't know where Israel is. They think Israel is in Palestine, and Israel is in Christ.
 
 [02:07:54] Art Bell:  
-All right, sir. And so the end times, and there, there with your fire. Well, this nation is in trouble. The soul of this country is wounded. What did I read an article an hour ago about a 16-year-old raping a one-year-old, which is now in the hospital. And I can pick those stories day by day by day. Actually, I can't even ignore them anymore. I used to just put them aside. I just was, and there are so many of them now, and collectively it adds up to me, to a nation that is in very serious trouble. Very serious trouble. What I call the quickening. It's real. First time caller line. You're on the air.
+All right, sir. And so the end times, and there, there with your fire. Well, this nation is in trouble. The soul of this country is wounded. What did I read an article an hour ago about a 16-year-old raping a one-year-old, which is now in the hospital. And I can pick those stories day by day by day. Actually, I can't even ignore them anymore. I used to just put them aside. I just was, and there are so many of them now, and collectively it adds up to me, to a nation that is in very serious trouble. Very serious trouble. What I call the quickening. It's real. First-time caller line. You're on the air.
 
 [02:08:43] Caller 23:  
 Hi. Art.
@@ -1575,7 +1575,7 @@ Hi. Art.
 Yes. Got you. Yes, that's true.
 
 [02:08:46] Caller 23:  
-I don't believe it. Now listen, I'm a first time caller on this show.
+I don't believe it. Now listen, I'm a first-time caller on this show.
 
 [02:08:50] Art Bell:  
 Right.
@@ -2094,7 +2094,7 @@ All right.
 Bye. We'll be right back.
 
 [02:33:20] Art Bell:  
-I've got a fax here from Fairbanks, Alaska. It's Jeff in Fairbanks, and if my webmaster is listening, Keith, Keith, if you're out there, Jeff in Fairbanks says a website at the University of Alaska, which has an hourly updated satellite pass, where you can see the pall of smoke in the Wasilla Anchorage area, as well as the rest of the state's weather. Check it out. It covers from the North Pole to the North Pacific and includes far eastern Siberia and part of the Yukon Territory. And it's a long, typical address. It is ftp colon forward slash forward slash gis dot l t e r dot alaska dot e d u forward slash l o r e s space archive forward slash daily space composite dot g i f. Good Lord. So I don't know if those spaces ought to be in there. Maybe if you just did a web or a browser search for Alaska, you would come upon it. Archive Daily, some some sort of search there, you'd come upon it. These these we have got to do something about these addresses that are so long. But maybe we can get a copy of this photograph and get it up on our website. We'll see what we can do. First time caller line, you're on the air.
+I've got a fax here from Fairbanks, Alaska. It's Jeff in Fairbanks, and if my webmaster is listening, Keith, Keith, if you're out there, Jeff in Fairbanks says a website at the University of Alaska, which has an hourly updated satellite pass, where you can see the pall of smoke in the Wasilla Anchorage area, as well as the rest of the state's weather. Check it out. It covers from the North Pole to the North Pacific and includes far eastern Siberia and part of the Yukon Territory. And it's a long, typical address. It is ftp colon forward slash forward slash gis dot l t e r dot alaska dot e d u forward slash l o r e s space archive forward slash daily space composite dot g i f. Good Lord. So I don't know if those spaces ought to be in there. Maybe if you just did a web or a browser search for Alaska, you would come upon it. Archive Daily, some some sort of search there, you'd come upon it. These these we have got to do something about these addresses that are so long. But maybe we can get a copy of this photograph and get it up on our website. We'll see what we can do. First-time caller line, you're on the air.
 
 [02:35:05] Caller 32 (Rachel):  
 Hello.
@@ -2337,7 +2337,7 @@ California. Talking, sir. Sir, you're going to have to talk into your phone.
 Yes. I just wanted to tell you that the woman from Salt Lake City, also, just in case she had a premonition, is that also her religion is from. Golob, which is from the Mormons, is from outer space.
 
 [02:45:55] Art Bell:  
-All right, thank you, and so are you. Is from the Mormons? Is from outer space. The walking mental wounded. First time caller line, you're on the air.
+All right, thank you, and so are you. Is from the Mormons? Is from outer space. The walking mental wounded. First-time caller line, you're on the air.
 
 [02:46:13] Caller 37:  
 Hi, Art.
@@ -2430,7 +2430,7 @@ In color,
 Yeah, that's great.
 
 [02:48:05] Art Bell:  
-So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hoagland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of Art's possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First time caller line, you're on the air.
+So there you are. Those, thank you for calling. By the way, those of you that have been wanting to see the Hoagland pictures have not had access to the internet. Guess what? They're going in our newsletter, and that ought to be shipping out to all of you here shortly. If you want to order the newsletter, I keep telling everybody, it's called Art Bell After Dark. Everything we talk about, everything out on the leading edge, some of the strange and unusual, it's in the newsletter. So you should be convinced by now. We've been doing this one for well over a year now, I guess, haven't we? To order the Art Bell After Dark newsletter and get started. Simply call 1-800-917-4278. 1-800-917-4278. Somewhere I've got a kind of a promo of what's coming up in this newsletter. Ah, yes. Here we go. In the June edition of After Dark, expect the following: a comprehensive eight-page spread on Richard C. Hoagland, including an article by Hoagland himself, accompanied by 20 key moon photos, key moon photos, both black and white and color, the Brookings report, and much more. My commentary on where the presidential race is headed. Ha ha ha ha. A photo of my mom with my wife Ramona, along with an excerpt of my interview with my mom, I did that one night. Three color photos of Art's possible Roswell artifacts, accompanied by an extensive explanatory article, an article on the Unabomber, and much more. First-time caller line, you're on the air.
 
 [02:49:51] Caller 38 (Tim):  
 Good morning, Art.
@@ -3180,7 +3180,7 @@ Well, well, anyhow, that wasn't my what what he was predicting is the ozone is g
 Well, I that could turn out to be the case. Let me tell you a theory I have, and you can think this is right or wrong. I've had a lot of people tell me that I look very young for my age. June 17th is my birthday. I will be 51 years of age. I have worked for the better part of my adult life at night and slept during the day, so I don't get a lot of sunlight. Now, I think that aside from fortunate genetics, which I may have, that one of the reasons that I have continued to look young is because I haven't spent a lot of time in the sunlight. Does that seem crazy to you? I don't think so. I think that sunlight. I've always thought this all my life. And I had a couple of sunburns when I was a kid. I went My parents used to take me to Florida, and you know we'd promptly get terribly sunburned, and they say that can come back to haunt you. But by and large, for my adult life, I have stayed out of the sun, and I think a little bit of sun we must have, vitamin intake from the sun, but I'm always I've always been very suspicious of the sun's effect on skin and you know generally on our bodies, and that's just my own cockeyed theory, and it may be totally wrong, but I think it it has something to do with a slower aging process, but that is just.
 
 [03:19:37] Art Bell:  
-First time caller line, you're on the air. Hello. Goodbye. Wild card line, you're on the air. Good morning.
+First-time caller line, you're on the air. Hello. Goodbye. Wild card line, you're on the air. Good morning.
 
 [03:19:45] Caller 49 (Anne):  
 Hi, Art.

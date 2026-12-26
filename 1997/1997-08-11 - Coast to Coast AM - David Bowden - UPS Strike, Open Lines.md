@@ -128,7 +128,7 @@ Maybe he's afraid of a vote.
 I think you're correct. I think he's also afraid of that if they do vote that this plan would be Will be accepted by the Teamsters.
 
 [00:26:17] Art Bell:  
-All right, sir. I absolutely appreciate your call. Thank you. And I'm not even going to be asking these people where they are from, for obvious reasons. I just I want to try to get a picture of where everybody is in this, because if we can, maybe we can begin moving in a direction toward a resolution. Not that radio programs resolve labor disputes, but maybe a public airing of it, what's really going on, will move somebody toward resolving this. Maybe political pressure is needed. I really don't know. 2.4 million or not, this president has an obligation to the country, and if the baseball strike meets the Taft-Hartley trigger requirements, then something that's out there killing small businesses across America sure as hell does. First time caller line, you're on the air. Hello.
+All right, sir. I absolutely appreciate your call. Thank you. And I'm not even going to be asking these people where they are from, for obvious reasons. I just I want to try to get a picture of where everybody is in this, because if we can, maybe we can begin moving in a direction toward a resolution. Not that radio programs resolve labor disputes, but maybe a public airing of it, what's really going on, will move somebody toward resolving this. Maybe political pressure is needed. I really don't know. 2.4 million or not, this president has an obligation to the country, and if the baseball strike meets the Taft-Hartley trigger requirements, then something that's out there killing small businesses across America sure as hell does. First-time caller line, you're on the air. Hello.
 
 [00:27:17] Caller 2 (Jeff):  
 Hi, is this Art?
@@ -1028,7 +1028,7 @@ Would you be angry?
 I would. I would be angry. I would kind of be. It would kind of be like I was let down in a way because you know I'm trying to fight for people's jobs and not letting the company have subcontracting in there and taking over the pension. And that would be a letdown to me, if the president stepped in.
 
 [01:07:32] Art Bell:  
-All right. First time caller line, you're on the air with Byron P. Moore and Art Bell. Hello.
+All right. First-time caller line, you're on the air with Byron P. Moore and Art Bell. Hello.
 
 [01:07:36] Caller 11:  
 Hi. Good morning.
@@ -2015,7 +2015,7 @@ Well, I suppose if it goes, if you know, if the strike goes on and on, that kind
 Oh yeah, I feel for them there. I just don't think it's really a safety issue so much as it is a profit issue, and I do agree we should find some way to stop it. Maybe have you know Congress pass some kind of temporary law, but I don't think Taft-Hartley would be it.
 
 [02:23:35] Art Bell:  
-All right, thank you. I don't know what the answer is either, but I think I have concluded, and I really did want to come into this night looking at both sides, and whatever the issues are, clearly they're intractable at the moment, and it's so serious for our economy that something is got to be done, and then in the longer term, I don't have the answers. I purely don't have the answers. I just know that right now, and pretty soon, it's going to be too late for a lot of small business. And I really do know. You know, you hear a lot of politicians talking about it all the time. It's one thing they're right about: small business is the economy, and you are soon going to see a great big impact on the economy. In other words, jobs. And even though you might not be directly connected with all of this, the odds are pretty good you're going to be affected by it. Your job may be on the line eventually. First time caller line, you're on the air.
+All right, thank you. I don't know what the answer is either, but I think I have concluded, and I really did want to come into this night looking at both sides, and whatever the issues are, clearly they're intractable at the moment, and it's so serious for our economy that something is got to be done, and then in the longer term, I don't have the answers. I purely don't have the answers. I just know that right now, and pretty soon, it's going to be too late for a lot of small business. And I really do know. You know, you hear a lot of politicians talking about it all the time. It's one thing they're right about: small business is the economy, and you are soon going to see a great big impact on the economy. In other words, jobs. And even though you might not be directly connected with all of this, the odds are pretty good you're going to be affected by it. Your job may be on the line eventually. First-time caller line, you're on the air.
 
 [02:24:42] Caller 22:  
 Hello, Mr. Bell.
@@ -2159,7 +2159,7 @@ And since it pays much higher than average wage.
 Yeah, well, I mean the company I work for is too, but I still you know I see the stock reports and the bonuses come out the reports they make. I'm sitting here reading, you know, a couple million dollar bonus to Joe Blow, and but our benefits, you know, they get eroded. They keep getting eroded. All right. Their benefits and everything.
 
 [02:34:45] Art Bell:  
-All right. Well, I appreciate your call. Generally, all things being equal, supply and demand, and our system, CEOs don't get big bonuses unless they're producing great amounts of money for the stockholders. Or if they do, they don't last very long. So I realize that some salaries may seem out of perspective. I'll use that word from the perspective of the hourly wage worker, some CEOs are making too much money, as far as they're concerned. But in time, that situation generally corrects itself, and if they're not, you know, producing earnings, they're out of there. They don't have any union protecting them. If things go south, so do they, very, very quickly. First time caller line, you're on the air.
+All right. Well, I appreciate your call. Generally, all things being equal, supply and demand, and our system, CEOs don't get big bonuses unless they're producing great amounts of money for the stockholders. Or if they do, they don't last very long. So I realize that some salaries may seem out of perspective. I'll use that word from the perspective of the hourly wage worker, some CEOs are making too much money, as far as they're concerned. But in time, that situation generally corrects itself, and if they're not, you know, producing earnings, they're out of there. They don't have any union protecting them. If things go south, so do they, very, very quickly. First-time caller line, you're on the air.
 
 [02:35:37] Caller 25 (Maria):  
 Hello, Art.

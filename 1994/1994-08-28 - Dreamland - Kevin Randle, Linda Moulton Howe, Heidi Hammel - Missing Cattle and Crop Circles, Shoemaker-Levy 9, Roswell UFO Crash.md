@@ -745,7 +745,7 @@ Oh, that it would be so. I hope so, Kevin. Hold on, we're at the bottom of the h
 The unknown. This is Dreamland on Talk Radio 102 FM.
 
 [01:00:20] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard Line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard Line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:00:52] Art Bell:  
 It's widely thought to be the best documented occurrence here on Earth. That is to say, whatever it was that crashed at Roswell, New Mexico. That's what my guest is talking about this evening. His name is Kevin Randle, and he'll be back with more of it in just a moment.
@@ -1385,7 +1385,7 @@ All right, hold it there, hold it there, Kevin. We'll be back. This is Dreamland
 Station for Central Illinois. This is Talk Radio 102 FM.
 
 [01:41:18] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:41:51] Art Bell:  
 Good evening, everybody. Talking about the truth with regard to the UFO crash at Roswell with Kevin Randle, co-author of a book by that same name. We'll get back to him in just a moment. If I gave up at 1-800-400-1999. Do it between eight in the morning and eight at night, please. Mountain Time, 1-800-400-1999. And then there is one more item that I back on the air again. Hi. Hi.

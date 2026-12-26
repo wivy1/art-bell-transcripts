@@ -224,7 +224,7 @@ I do indeed, Art, and it is a most remarkable job, probably the most exciting I'
 All right. Well, we're going to talk about some of them in just a moment. That's our guest. His name is Peter Davenport. Somebody who wakes up in the middle of the night when somebody wants to report an unidentified flying object. That, ladies and gentlemen, is dedication. We'll find out all about it in just a moment.
 
 [00:12:59] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:13:32] Art Bell:  
 Now again, here I am again. That tape making a liar out of me. We do not continue with your calls because we haven't started them yet, but we'll be taking them in a bit. Peter Davenport is my guest, and we're going to begin taking care of the commercial load right here at the beginning of the half hour, so we've got a good straight shot. Now, the DL telephone.

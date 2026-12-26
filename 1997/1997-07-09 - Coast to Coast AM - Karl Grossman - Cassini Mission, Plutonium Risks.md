@@ -1871,7 +1871,7 @@ Right.
 Oh, it's a great product, Art. Talk to you soon.
 
 [02:10:18] Art Bell:  
-All right, take care. He's using a Select-A-Tenna, and at night, the Select-A-Tenna will cut fading. You know that in-out stuff by about 90%. It's a remarkable product. Remarkable. It was actually invented for navigation, and then one day somebody discovered the remarkable effect it had on receiving broadcast. So it's one of those fortuitous accidents. That's how most things are invented. First time caller line, you're on the air. Hi,
+All right, take care. He's using a Select-A-Tenna, and at night, the Select-A-Tenna will cut fading. You know that in-out stuff by about 90%. It's a remarkable product. Remarkable. It was actually invented for navigation, and then one day somebody discovered the remarkable effect it had on receiving broadcast. So it's one of those fortuitous accidents. That's how most things are invented. First-time caller line, you're on the air. Hi,
 
 [02:10:52] Caller 20:  
 Mr. Bell.
@@ -2732,7 +2732,7 @@ No, I'm talking about my Carltons.
 Okay, well, thank you, sir.
 
 [02:43:13] Art Bell:  
-All right, you're welcome. It really is embarrassing. Can I bum a cigarette? Oh, sure, here. Oh, well, no, thank you. And I moved to these years ago. I used to smoke Salems. That was a decade ago or so, and I noticed they were pretty harsh on me. So I switched to the Carltons, and they seemed better, milder, almost not a cigarette in a sense, but still satisfying to the heroin like habitual cravings that I have. First time caller line, you're on the air.
+All right, you're welcome. It really is embarrassing. Can I bum a cigarette? Oh, sure, here. Oh, well, no, thank you. And I moved to these years ago. I used to smoke Salems. That was a decade ago or so, and I noticed they were pretty harsh on me. So I switched to the Carltons, and they seemed better, milder, almost not a cigarette in a sense, but still satisfying to the heroin like habitual cravings that I have. First-time caller line, you're on the air.
 
 [02:43:56] Caller 25:  
 Oh, hello.

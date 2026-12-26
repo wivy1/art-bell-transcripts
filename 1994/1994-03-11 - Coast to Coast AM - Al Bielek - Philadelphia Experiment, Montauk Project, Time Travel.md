@@ -487,7 +487,7 @@ Oh, yeah. You'll find this a fascinating program.
 You're the only one who does it, and it's fantastic. It really is.
 
 [00:35:04] Art Bell:  
-Appreciate your call, sir. Thank you. And on the first time caller line, you're on the air. Hello.
+Appreciate your call, sir. Thank you. And on the first-time caller line, you're on the air. Hello.
 
 [00:35:09] Caller 5:  
 Hi, Art.
@@ -2195,7 +2195,7 @@ Yes,
 He has long left the mortal coil, as they say. I met him personally many years ago in 1954 when I was first in California, and he was a mysterious person. He made many claims, including having been on flying saucers, a flying saucer craft, and speaking with Venusians, and all this sort of thing. I don't know how much credence to give to some of his claims, but he wrote a series of books, and he did have what appeared to be considerable amount of knowledge of what was going on, he was one of the mysterious people from the past that I can't give a really concise answer on, other than to say he was at his stand on the foothills of Mount Palomar for many many years, and had a lot of audience and a lot of interest, and I guess that's about the most I can say about him.
 
 [02:43:06] Art Bell:  
-All right, that's sufficient. Back to the telephone lines on the first time caller line. You're on the air with Al Bielek. Good morning.
+All right, that's sufficient. Back to the telephone lines on the first-time caller line. You're on the air with Al Bielek. Good morning.
 
 [02:43:13] Caller 13 (Ron):  
 Good morning.
@@ -2498,7 +2498,7 @@ Right, and they can include foreign military personnel. They all wear the same u
 All right, hold that thought, Al. We'll be back to you in a moment. Bottom of the hour. Last segment coming up from the High Desert. You're listening to the CBC Radio Network.
 
 [02:53:59] Ross Mitchell (recording):  
-Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
+Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222, or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:54:27] Art Bell:  
 My guest is Al Bielek. The story is that of the Philadelphia Experiment. If you have a question, now's the time to come. We never have enough time. That's certainly true this morning, but it has been a comprehensive look at the Philadelphia Experiment and more. Back now to Al Bielek. Al in Atlanta, Georgia. Are you there?
@@ -2790,7 +2790,7 @@ Great.
 Now there are some people who are psychics claim they can do it on command and on demand, possibly so, but nevertheless, in a very real physical sense, the aliens are now rather reticent to talk with too many humans. There has been a great deal of problems with the U.S. government, and we have our own Star Wars defense systems in place in orbit. And they have let orders out that anyone who comes closer than 250 miles to the surface of the Earth, unless they are invited, will be shot out of the sky.
 
 [03:10:11] Art Bell:  
-First time caller line, you're on the air with Al Bielek. Good morning.
+First-time caller line, you're on the air with Al Bielek. Good morning.
 
 [03:10:15] Caller 27:  
 Good morning, Art.

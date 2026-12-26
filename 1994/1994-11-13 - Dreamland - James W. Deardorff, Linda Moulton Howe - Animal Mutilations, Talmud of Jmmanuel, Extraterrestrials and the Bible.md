@@ -185,7 +185,7 @@ That's Linda Moulton Howe, and she reports on. Well, I don't have to tell you. Y
 All right, coming up, Jim Deardorff and Celestial Teachings. And as I said a moment ago, and I want to say again right now, when- when we boil it all down, I believe that Jim teaches that though it may not be so, there is significant probability after all his years of research, that Jesus actually was, repeat, was an alien. Now, if this kind of thing specifically bothers you, if you are going to be unreasonably disturbed by it, I suggest you tune out. If you are interested in what the man has to say and will listen with an open mind, stay right where you are, because in just one moment, Jim Deardorff. You're listening to the CBC Radio
 
 [00:18:53] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:19:25] Art Bell:  
 Now here here again, I am. Hello, everybody. I think you're going to find this fascinating. Let me read from the back of his book. That might help. Celestial Teachings. "Celestial Teachings explores and analyzes a document called the Talmud of Jmmanuel. It was discovered in 1963 after being buried and encased in resin for nearly 2,000 years. The discoverer was assassinated, and the document was burned. Fortunately, a significant portion of it had already been translated and put into safe hands. Is this the true origin of the Gospel of Matthew? Or is this a cruel hoax? James Deardorff provides the astonishing answers after six years of research." Now we will go as you could with his book and explore it with him. Here is- well, wait a minute. Let me put him over there and put him here. I think Jim Deardorff. Welcome to the program.
@@ -1047,7 +1047,7 @@ Well, every time reincarnation occurred in the Gnostic documents and so on, yes,
 All right, Professor, hold it right there, Professor Emeritus Jim Deardorff. His book, Celestial Teachings. Remember, you've got to get this newsletter ordered now. Get our newsletter ordered now. We're on deadline. The number is 1-800-917-4278. They're open 24 hours a day, including right now. 1-800-917-4278. Dreamland, right back.
 
 [01:19:36] Ross Mitchell (recording):  
-The Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+The Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:20:00] Art Bell:  
 It sure is, and this is Dreamland. Good evening. My guest is Professor Emeritus Jim Deardorff. He's here talking about his research in his book Celestial Teachings, and we'll get back to the professor in just a moment.
@@ -1376,7 +1376,7 @@ There's no way of proving any of that, and I think it's just conjecture to say t
 All right, Professor. On that note, stand by. We'll be back to you, Professor Emeritus Jim Deardorff is my guest. We'll be back.
 
 [01:38:42] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:39:13] Art Bell:  
 Now again, here I am. My guest is Professor Jim Deardorff, Professor Emeritus. The discussion circulating around his book Celestial Teachings, and we'll get back to him in just a moment. Professor Deardorff, are you there?

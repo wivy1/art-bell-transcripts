@@ -1643,7 +1643,7 @@ As is so many- the so many times the case with any discovery, you were simply tr
 Yeah, just like a something fancy to watch, I mean, just to see the spark go up, sort of be something cool to do.
 
 [01:01:35] Art Bell:  
-I- no, I- look, I understand that perfectly. Believe me, I understand that. And it- an unexpected effect occurred. These things happen. First time caller line, you're on the air with Michael Marcum.
+I- no, I- look, I understand that perfectly. Believe me, I understand that. And it- an unexpected effect occurred. These things happen. First-time caller line, you're on the air with Michael Marcum.
 
 [01:01:46] Caller 5 (Chuck):  
 Oh, hello, Art. Hello. This is Chuck in Redmond, Washington.
@@ -2815,7 +2815,7 @@ You wouldn't?
 No.
 
 [01:57:28] Art Bell:  
-Well, that's the note on which we're going to have to end this morning's conversation. I'm gratified to know that. I was concerned. On the first time caller line, you're on the air.
+Well, that's the note on which we're going to have to end this morning's conversation. I'm gratified to know that. I was concerned. On the first-time caller line, you're on the air.
 
 [01:57:37] Caller 21 (Casey):  
 Yeah, this is Casey from Cheyenne.
@@ -3737,7 +3737,7 @@ And I'll tell you, here in Pahrump, Nevada, we have got the biggest birds I've e
 
 I kind of almost hit one one day. They get so bloated, they get so fat eating rabbits that have been squished on the road that they can't even get into the air. You know, they, I mean these are big birds and they start flapping their wings and they're flapping their wings. You know, and you're coming down the road and they're trying to get airborne and they're trying to get airborne and their fat little bellies won't let them get up in the air. And I grazed one one day that way. That sucker couldn't get into the air fast enough. I mean he was lumbering, trying to get in. So we've got these big birds out here. They're big, probably big enough to pick up a cat. Maybe not my cat, but a cat. And they're pretty frightening. That's where the bird in The Stand came from, right here. I've got them all over the place. They're big, they're eerie, and if they ever, they ever got a mind to start doing what this man just said, it would be not tolerable. I'll tell you.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:46:16] Caller 33 (Todd):  
 Yeah, hello. This is Todd in Berkeley again.

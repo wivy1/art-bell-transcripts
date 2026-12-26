@@ -101,7 +101,7 @@ That happened, the Kobe, Japan earthquake.
 The big earthquake. Yes. All right. If you would please hold on, Dr. Turi, we'll be right back to you. So get a pencil, get some paper, and we'll check out the dates and hold Dr. Turi to it. You're listening to Dreamland from the CBC Radio Network.
 
 [00:07:40] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-71295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-71295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:08:23] Art Bell:  
 Now again, here I am. My guest is Dr. Louis Turi. He is an astrologer. He is a scientist. He is a man who makes predictions, and we're about to get to them. So hopefully you've got a piece of paper and a pencil handy.
@@ -421,7 +421,7 @@ In the United States. When you think of your country here being built by Puritan
 Well, many people do here as well. Gee, too bad, too bad you didn't do a chart on Orange County. Doctor, stand by. We're breaking here at the bottom of the hour. We'll be right back to you and shortly to phone calls. This is CBC.
 
 [00:29:36] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:30:00] Art Bell:  
 It absolutely is. I want to remind you, if you're a first-time caller to the program, it's area code 702-727-1222. In addition, if you're east of the Rockies, east of the Rockies, it's 1-800-825-5033. 1-800-825-5033.
@@ -575,7 +575,7 @@ Oh, it is a good question, Doctor Turi. Does our government know?
 Absolutely, they are firmly aware of the presence of UFOs and ETs, and the Roosevelt dilemma is obviously one of the most obvious story that happen out there in Mexico. I'm firmly concerned with people in high position in the government who do not let us know about the reality of UFOs. But I do understand why, though.
 
 [00:37:11] Art Bell:  
-All right, on the first time caller line, you're on the air with Doctor Turi.
+All right, on the first-time caller line, you're on the air with Doctor Turi.
 
 [00:37:15] Caller 4 (Larry):  
 Hi, Doctor, how are you doing?
@@ -810,12 +810,12 @@ Yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hou
 Now, as a public service, Talk 102 presents this radio quiz. Many stations.
 
 [00:49:10] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:49:52] Art Bell:  
 Now again, here I am. My guest is Dr. Louis Turi, and we will lay heavily into the phones this hour. So if you've been trying to get through, this would be a good hour for it.
 
-The east of the Rockies line is 1-800-825-5033. West of the Rockies, 1-800-618-8255. The wild card lines, area code 702-727-1295, and finally first time callers at area code 702-727-1222.
+The east of the Rockies line is 1-800-825-5033. West of the Rockies, 1-800-618-8255. The wild card lines, area code 702-727-1295, and finally first-time callers at area code 702-727-1222.
 
 And I have a very pointed question by fax, a couple of them actually, for Dr. Turi in a moment.
 
@@ -1426,7 +1426,7 @@ All right, thank you. 619-463-8727.
 Yeah, that's my next lecture in California.
 
 [01:21:02] Art Bell:  
-All right, very good. On the first time caller line, you're on the air with Dr. Turi. Hi.
+All right, very good. On the first-time caller line, you're on the air with Dr. Turi. Hi.
 
 [01:21:07] Caller 20 (Clayton):  
 Yes, my name is Clayton. I'm in Laughlin.
@@ -1527,7 +1527,7 @@ Go ahead.
 Rush Limbaugh messed up on his little- little-
 
 [01:23:59] Art Bell:  
-All right. Well, we're not talking about Rush Limbaugh, but thank you. First time caller line, you're on the air with Dr. Turi.
+All right. Well, we're not talking about Rush Limbaugh, but thank you. First-time caller line, you're on the air with Dr. Turi.
 
 [01:24:07] Caller 23:  
 Yes, he mentioned religion a little while ago.
@@ -1607,7 +1607,7 @@ No, he already said that.
 Already answer that question.
 
 [01:26:05] Art Bell:  
-Yes, indeed, we did. First time caller line. You're on the air with Dr. Turi.
+Yes, indeed, we did. First-time caller line. You're on the air with Dr. Turi.
 
 [01:26:09] Caller 25:  
 Yeah. If O.J., like you say, will be considered guilty, will there be a riot?

@@ -2675,7 +2675,7 @@ Once again, here I am. Good morning, David Adair is my guest, rocket scientist, 
 That it is.
 
 [02:45:09] Art Bell:  
-So you're a good trooper. Doing very well. First time caller line, you're on the air with David Adair and Art Bell. Hello.
+So you're a good trooper. Doing very well. First-time caller line, you're on the air with David Adair and Art Bell. Hello.
 
 [02:45:18] Caller 12:  
 Hello.
@@ -2981,7 +2981,7 @@ Yeah, get that 90 seconds of free fall in it.
 Yeah.
 
 [02:57:57] Art Bell:  
-Yeah, and I can imagine why it got its name too. I bet they cleaned up in there a lot. I'm getting right out, guys. Can you ask me if that's me? Do you have friends, or you? Do you have to clean that thing up now and then? He's gone, but you know you don't. I know the answer to that one. Yeah, yeah, they do. First time caller line. You're on the air with David Adair and Art Bell. Good morning.
+Yeah, and I can imagine why it got its name too. I bet they cleaned up in there a lot. I'm getting right out, guys. Can you ask me if that's me? Do you have friends, or you? Do you have to clean that thing up now and then? He's gone, but you know you don't. I know the answer to that one. Yeah, yeah, they do. First-time caller line. You're on the air with David Adair and Art Bell. Good morning.
 
 [02:58:18] Caller 17 (Richard):  
 Good morning. I'm Richard.

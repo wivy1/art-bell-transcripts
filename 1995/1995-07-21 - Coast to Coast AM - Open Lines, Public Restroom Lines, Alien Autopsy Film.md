@@ -628,7 +628,7 @@ Even if it's true?
 All right, I apologize.
 
 [01:07:44] Art Bell:  
-Good, good, good. All right, all right, all right. Goodbye. Before he says anything else I can't air. I've got a. Well, I'm going to hold. I think I'm going to just hold this. It'll start too much trouble. First time caller line. You're on the air. Hello.
+Good, good, good. All right, all right, all right. Goodbye. Before he says anything else I can't air. I've got a. Well, I'm going to hold. I think I'm going to just hold this. It'll start too much trouble. First-time caller line. You're on the air. Hello.
 
 [01:08:05] Caller 10 (Joseph):  
 Hey, hello, Mister Bell. This is Joseph calling from Southern Pines, WEEB land.
@@ -2856,7 +2856,7 @@ Now, see now, how do you? But-
 [03:10:17] Art Bell:  
 Oh, well, all right. I, I, all right. Thank you very much for the call. I appreciate it, but I, I don't believe it. It is unfair and sexist to suggest 99% of the men do not wash their hands. I don't even think that's accurate. I don't even think that's accurate, and it's just another sort of lame offering about why women take longer. It's not true that 99% of the men don't wash their hands. Just not true.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [03:10:49] Caller 41:  
 All right, Bell.

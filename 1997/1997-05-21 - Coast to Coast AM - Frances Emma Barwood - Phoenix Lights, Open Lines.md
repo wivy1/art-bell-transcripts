@@ -890,7 +890,7 @@ It's such an easy, cheap shot to make. I take them all the time, but I think, Fr
 Well, I don't read the polls, so I guess I'm kind of guilty of that myself.
 
 [01:05:22] Art Bell:  
-Well, they should, because it may be that a lot of people in Phoenix and around the country simply don't agree with that kind of chuckle dismissal. That's what I call it. First time caller line, you are on the air with Frances Barwood. Hi.
+Well, they should, because it may be that a lot of people in Phoenix and around the country simply don't agree with that kind of chuckle dismissal. That's what I call it. First-time caller line, you are on the air with Frances Barwood. Hi.
 
 [01:05:37] Caller 4 (Kurt):  
 Hi, how you doing?
@@ -1571,7 +1571,7 @@ Yeah, exactly.
 Well, nice talking to you, Art. Take care, sir. Carry on.
 
 [01:55:44] Art Bell:  
-All right, heroin chicks, yeah, heroin chicks. I've always screwed that up, but actually, in this case, it works, doesn't it? And I, I just don't make the connection the president is making. I have always looked at models coming down the ramp and said to myself, "What's the matter with these people? Why don't they put a little bit of meat on their bones?" And this was years before heroin became chic. And I'm not even sure it is now. Since when did it become so? First time caller line, you're on the air.
+All right, heroin chicks, yeah, heroin chicks. I've always screwed that up, but actually, in this case, it works, doesn't it? And I, I just don't make the connection the president is making. I have always looked at models coming down the ramp and said to myself, "What's the matter with these people? Why don't they put a little bit of meat on their bones?" And this was years before heroin became chic. And I'm not even sure it is now. Since when did it become so? First-time caller line, you're on the air.
 
 [01:56:19] Caller 15:  
 Hi, Arthur. It's been a long time.

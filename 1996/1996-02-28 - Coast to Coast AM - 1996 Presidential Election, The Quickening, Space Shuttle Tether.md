@@ -229,13 +229,13 @@ I wouldn't. Well, probably a high level. In terms of his acting ability.
 Okay. Well, thank you very much.
 
 [00:32:48] Art Bell:  
-You're welcome. That was strange. Bela Lugosi, high in terms of acting ability. But I'm not exactly sure where he was trying to go with that first time caller line. You're on the air. Hi.
+You're welcome. That was strange. Bela Lugosi, high in terms of acting ability. But I'm not exactly sure where he was trying to go with that first-time caller line. You're on the air. Hi.
 
 [00:33:03] Caller 5 (Elizabeth):  
 Hi, Art, it's Elizabeth from Vancouver.
 
 [00:33:04] Art Bell:  
-Well, there's a voice. You're not a first time caller.
+Well, there's a voice. You're not a first-time caller.
 
 [00:33:08] Caller 5 (Elizabeth):  
 Oh my gosh! Did I hit the wrong button?
@@ -247,7 +247,7 @@ You did.
 Oh, I'll try another line.
 
 [00:33:12] Art Bell:  
-All right, thank you, dear. That line. I guess I had to give out the numbers. For we may be confused this morning. The first time caller line for those that have never called before is area code 702-727-1222. The wildcard lines for those that have called before and want to call again, area code 702-727-1295. Let them ring until we answer. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. You get all that? West of the Rockies, you're on the air.
+All right, thank you, dear. That line. I guess I had to give out the numbers. For we may be confused this morning. The first-time caller line for those that have never called before is area code 702-727-1222. The wildcard lines for those that have called before and want to call again, area code 702-727-1295. Let them ring until we answer. West of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. You get all that? West of the Rockies, you're on the air.
 
 [00:34:06] Caller 6:  
 Yeah, hi, Art.
@@ -1126,7 +1126,7 @@ Once again, here I am. There's somebody on video right now that typed me out a m
 
 Ah, "Dear Art, I've worked closely with NASA and the Caltech Jet Propulsion Lab. My field is orbital mechanics." This is the guy I was looking for. "The strain on the satellite tether was expected. The strain comes from the difference in orbital height, slim as it might be." See, that's what my guess was. "Therefore, the velocity to maintain orbit is greater for the shuttle as opposed to the satellite. Remember, the further the object is from the center of the Earth's gravity, the less pull gravity has on it, the less pull equates to a slower velocity needed to keep it in orbit. One of the experiments would have tested the ability for raising the shuttle to a higher orbit by passing an electric current through the conducting tether. This current in the tether, which is passing through a magnetic field, in other words, the Earth's magnetic field, would exert a force or pull on that tether, raising the shuttle to a higher orbit. Obviously, the strain was too much. Sincerely, Dr. Warren." I won't give his last name. And Dr., that is a good explanation of how the tether had a strain. Now the part that I don't get, Dr., and you can put this in another fax if you would like. But, doctor, I saw the tether. That was a pretty big tether, doctor. That was a very strong tether, doctor. And the shuttle itself, it seems to me, a couple of things would have happened. In other words, where you've got a reaction, you should an action. You should have a reaction. Now, explain this to me, doctor. The shuttle should have been exerting a pull, a force, to maintain its position against the drag that you've described of the satellite. So, therefore, when it snapped, It should have had a rubber band kind of effect. The shuttle should have then moved higher in orbit. Orbit, I would presume. Yes, higher in orbit. Suddenly, it should have jerked. It should have begun to spin. In other words, the force exerted to actually snap that should have had an effect on the shuttle. I have heard nothing. So explain that one to me, doctor. 
 
-And then, this, "Dear Art, with respect to the question regarding the tethered satellite failure during deployment of the satellite, dry gas jets are used initially to maintain tension in the tether as it is reeled out. After the satellite reaches a sufficient distance, several hundred meters, gravity gradient differences between the satellite and the shuttle orbiter takes over, resulting in tension in the tether. In addition, the tether tension is maintained within prescribed limits by an active feedback control system located in the tether deployer within the payload bay. This control results in minute reeling out and reeling in of the tether. Hence, the tether is always in tension." Also, a very good explanation from Robert in Denver. Thank you. But again, for both of you, explain to me why there was not more of a reaction when the tether broke. There was obviously established then a pretty severe tension because that was a big mama of a tether. So when it broke, there should have been some kind of reaction. If the forces you describe were in place, then when they were instantly released, there certainly should have been some sort of reaction of the shuttle. Am I not right? I think I am. First time caller line, you're on the air. Hi.
+And then, this, "Dear Art, with respect to the question regarding the tethered satellite failure during deployment of the satellite, dry gas jets are used initially to maintain tension in the tether as it is reeled out. After the satellite reaches a sufficient distance, several hundred meters, gravity gradient differences between the satellite and the shuttle orbiter takes over, resulting in tension in the tether. In addition, the tether tension is maintained within prescribed limits by an active feedback control system located in the tether deployer within the payload bay. This control results in minute reeling out and reeling in of the tether. Hence, the tether is always in tension." Also, a very good explanation from Robert in Denver. Thank you. But again, for both of you, explain to me why there was not more of a reaction when the tether broke. There was obviously established then a pretty severe tension because that was a big mama of a tether. So when it broke, there should have been some kind of reaction. If the forces you describe were in place, then when they were instantly released, there certainly should have been some sort of reaction of the shuttle. Am I not right? I think I am. First-time caller line, you're on the air. Hi.
 
 [01:25:23] Caller 17 (Dennis):  
 Well, hi, Earth. This is Dennis from Seattle.
@@ -1206,7 +1206,7 @@ All right,
 [01:27:37] Art Bell:  
 Thanks a lot. All right, take care.
 
-"Art, I just went and looked at the UFO. Somebody called me and said there was a UFO in Portland. It's flickering, yellow and reddish, and appears stationary. We'll try to get a photo." Well, you know, I think it's probably Jupiter. That's just my guess. Jupiter does that; it blinks, and if you stare at it hard enough, it appears to move around too. "P.S. Had a friend over to see you on Vidian. What a kick, Mike in Oregon." Vidian, of course, is a kick. And here's somebody else who's begging me. Says, "I'll send you $10 if you send me a copy of Vidian." No, there's no charge for the. I'm not going to do that. There's no charge to get Vidian, the demo. When you get it, you load it into your computer as instructed. Yes, read the read me, and then you can click, and it'll dial me up, and you'll see me sitting here doing my program. Or you can call C. Crane Company and get get a demo there, live in color with sound. It is amazing over a regular phone line, or you can go to my worldwide web page, and I understand it is available there as well. And that would be `www.artbell.com`. Can you remember that? Worldwide web `www.artbell.com`. And for those of you who don't know, you have to put http colon forward slash forward slash or something like that before it. But whatever it is, it's the same for all of them. So really, it's `www.artbell.com`, no spaces, and you can get it up there too. First time caller line, you're on the air. Hi. Hello. Hello. Hello. Goodbye. West of the Rockies, you're on the air. Good morning.
+"Art, I just went and looked at the UFO. Somebody called me and said there was a UFO in Portland. It's flickering, yellow and reddish, and appears stationary. We'll try to get a photo." Well, you know, I think it's probably Jupiter. That's just my guess. Jupiter does that; it blinks, and if you stare at it hard enough, it appears to move around too. "P.S. Had a friend over to see you on Vidian. What a kick, Mike in Oregon." Vidian, of course, is a kick. And here's somebody else who's begging me. Says, "I'll send you $10 if you send me a copy of Vidian." No, there's no charge for the. I'm not going to do that. There's no charge to get Vidian, the demo. When you get it, you load it into your computer as instructed. Yes, read the read me, and then you can click, and it'll dial me up, and you'll see me sitting here doing my program. Or you can call C. Crane Company and get get a demo there, live in color with sound. It is amazing over a regular phone line, or you can go to my worldwide web page, and I understand it is available there as well. And that would be `www.artbell.com`. Can you remember that? Worldwide web `www.artbell.com`. And for those of you who don't know, you have to put http colon forward slash forward slash or something like that before it. But whatever it is, it's the same for all of them. So really, it's `www.artbell.com`, no spaces, and you can get it up there too. First-time caller line, you're on the air. Hi. Hello. Hello. Hello. Goodbye. West of the Rockies, you're on the air. Good morning.
 
 [01:29:32] Caller 18 (Chuck):  
 Hey, good morning, Art Bell, Chuck, Mike, Federal Way, Washington, listening to you on the mighty KOMO.
@@ -1233,7 +1233,7 @@ Yeah, I saw it this morning. I missed your first hour, so I don't know if anybod
 I know it was a hatchet job. Yeah. It was a hatchet job without evidence. Thank you very much. They went after John Mack from Harvard, and my guest Budd Hopkins, and John, and all those folks went after him tooth and nail, and it was a hatchet job. And the reason I say that is because they offered no scientific proof, and they had an opportunity to do that. I mean, they were going after these guys, and they had an opportunity to do testing. They had a big budget for it, and they didn't do it. Why didn't they do it? That was the unfair part of that program. I mean, they could have gone for MRIs and X-rays, and had psychological battery tests done, and all kinds of things they could have done to back up their assertion that all of this is some sort of false memory syndrome or mass hypnotic effect. This is Carl Sagan saying that. Whatever it was, they had a grand opportunity to actually do a good exploration of that possibility and have a show with great impact. Instead, they decided to offer a kind of collective opinion without scientific portfolio that it's all baloney. Well, that adds up to hatchet job.
 
 [01:31:51] Art Bell:  
-Back now to the unknown. On the first time caller line, you're on the air. Hi. Hello, hello.
+Back now to the unknown. On the first-time caller line, you're on the air. Hi. Hello, hello.
 
 [01:31:56] Caller 19 (Randy):  
 Hello, Art.
@@ -1386,7 +1386,7 @@ About 87%.
 Well, it's better than a sharp stick in the eye. Thank you very much for the call. And yeah, that phone sounded very good. Matter of fact, it's very rare. Most 49 MHz phones really sound lousy.
 
 [01:35:45] Art Bell:  
-On the first time caller line, you're on the air. Hello.
+On the first-time caller line, you're on the air. Hello.
 
 [01:35:49] Caller 20:  
 Hi. All right. How are you doing?
@@ -2647,7 +2647,7 @@ East of the Rockies, you're on the air. Hi.
 Hello.
 
 [02:35:26] Art Bell:  
-Goodbye. First time caller line. You're on the air. Hi.
+Goodbye. First-time caller line. You're on the air. Hi.
 
 [02:35:30] Caller 38 (Jay):  
 Hi, my name is Jay, and I'm down here in Baton Rouge, Louisiana.
@@ -3130,7 +3130,7 @@ Well, you're calling way the wrong number.
 Oh.
 
 [02:58:01] Art Bell:  
-Listen on the air, and I'll give you the number. If you're west of the Rockies, your number is 1-800-825-503... Oh, whoops. See now you've got me doing it. If you're west of the Rockies, it's 1-800-618-8255. east of the Rockies, is 1-800-825-5033. First time caller line, you're on the air.
+Listen on the air, and I'll give you the number. If you're west of the Rockies, your number is 1-800-825-503... Oh, whoops. See now you've got me doing it. If you're west of the Rockies, it's 1-800-618-8255. east of the Rockies, is 1-800-825-5033. First-time caller line, you're on the air.
 
 [02:58:28] Caller 46 (Rich):  
 Hi, Art. This is Rich from San Jose.
@@ -3480,7 +3480,7 @@ That's it.
 That's it. I'm still confused.
 
 [03:09:53] Art Bell:  
-Well. That's. That's. We depend on that. Confusion. Without that factor, without confusion. We wouldn't be able to do the things we do as 99th degree Masons. First time caller line. You're on the air.
+Well. That's. That's. We depend on that. Confusion. Without that factor, without confusion. We wouldn't be able to do the things we do as 99th degree Masons. First-time caller line. You're on the air.
 
 [03:10:10] Caller 51:  
 Well, hi. Is this Art Bell?

@@ -944,7 +944,7 @@ All right, here we go.
 Money's power.
 
 [01:48:53] Art Bell:  
-Yeah, it is. You're damn right, it is. First time caller line. You're on the air with Evelyn Paglini. Hello. Hello.
+Yeah, it is. You're damn right, it is. First-time caller line. You're on the air with Evelyn Paglini. Hello. Hello.
 
 [01:49:02] Caller 1:  
 Hello.
@@ -1879,7 +1879,7 @@ Well, no. I'm getting to my point. The point is, I have a the female, the nine-y
 Well, well, first of all, the cat seems to be reacting to the loss of a loved one, and therefore it is naturally like any other child, would be clinging to its mother or its authority figure, and so that's why it's not leaving you alone. It's very frightened. Also senses the loss.
 
 [02:55:12] Art Bell:  
-So the answer may be simple: comfort the animal. You know, I don't know what else to say. First time caller line, you're on the air with Dr. Evelyn Paglini.
+So the answer may be simple: comfort the animal. You know, I don't know what else to say. First-time caller line, you're on the air with Dr. Evelyn Paglini.
 
 [02:55:23] Caller 18 (Susan):  
 Hello.
@@ -1978,7 +1978,7 @@ Good morning. Evelyn Paglini, Doctor Evelyn Paglini, is my guest. We are discuss
 Yes, I'm here.
 
 [03:03:44] Art Bell:  
-Okay, so are a lot of people who would like to talk to you. First time caller line. You're on the air with Dr. Paglini. Hello.
+Okay, so are a lot of people who would like to talk to you. First-time caller line. You're on the air with Dr. Paglini. Hello.
 
 [03:03:52] Caller 20 (Jean):  
 Hello, Art. This is Jean from Edmonds, Washington.
@@ -2209,7 +2209,7 @@ A vibration, huh?
 That is right. You are sending off. See, the body, the aura, sends off a vibration. It is emitted, and those that are sensitive immediately will pick up. Those that have a real strong vibration can be repelled by it, can find it offensive. Others will use it as a magnet.
 
 [03:14:23] Art Bell:  
-All right, first time caller line. You're on the air with Doctor Paglini. Good morning.
+All right, first-time caller line. You're on the air with Doctor Paglini. Good morning.
 
 [03:14:28] Caller 24:  
 Good morning to you, or good morning, Doctor.

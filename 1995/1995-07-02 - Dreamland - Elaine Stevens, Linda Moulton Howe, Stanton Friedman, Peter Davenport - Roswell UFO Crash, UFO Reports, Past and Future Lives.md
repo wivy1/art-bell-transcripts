@@ -154,7 +154,7 @@ All right, I actually that one I want to hear about. All right, hold on, stay ri
 Quit the talking and start talking. Call now and get in on the conversation on Talk One O Two.
 
 [00:20:29] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:21:08] Art Bell:  
 It certainly is. Now, back to the director of the National UFO Reporting Center in Seattle, Peter Davenport. And Peter, I've just got a quick fax here. "Art, just wanted to get this in before you bring Mr. Davenport on from Seattle. Unusual flurries of UFO activity, such as is being reported in Seattle, is often, but not always, connected with impending Earth change activity. Is he aware of any seismic activity around Mount Rainier?"
@@ -783,7 +783,7 @@ And that something special and shiny and bright, something we do well, an abilit
 But Elaine, that's more like a genetic memory than it is a consciousness. On that note, we've got a break here at the bottom of the hour, and we will come back to that point because I think it's a pretty important one. If you're concerned about a continuation of consciousness, at least I guess that's a bit better than the switch in the off position. We'll be right back.
 
 [01:02:15] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:02:39] Art Bell:  
 Yes, it is. Dave in Chula Vista just sent me a fax and said I just stated that my newsletter is $29.95 a month. If I did, he goes on. Inflation really has arrived. It's not. If I said that, that's wrong. It's $29.95 a year, and it comes to you every month. That's what I meant to say. Just $29.95 a year, and the reason I'm emphasizing hitting it so hard today is the deadline is midnight tonight to get the one ordered that will get you the new color. We've got this great issue coming out; you really ought not miss it. The number to call is- a year, $29.95 a year. The number to call for the Art Bell After Dark newsletter before midnight, please, is 1-800-917-4278. 1-800-917-4278.
@@ -1073,7 +1073,7 @@ In a Los Angeles suburb, police say a postal worker with an otherwise spotless r
 Ed Dorchuk.
 
 [01:19:42] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222, or the wildcard line at area code 702-727-1295. 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:20:13] Art Bell:  
 Here I am, and back to Elaine Stevens in just a moment, and a question from St. Thomas, all the way out in the Virgin Isle, U.S. Virgin Islands. 
@@ -1789,7 +1789,7 @@ Not now. Not on the conscious level. You're correct. I try.
 But even at a subconscious level, no.
 
 [01:56:32] Art Bell:  
-Okay. Well, okay. No. Good answer. First time caller line. You're on the air with Elaine Stevens. Hi.
+Okay. Well, okay. No. Good answer. First-time caller line. You're on the air with Elaine Stevens. Hi.
 
 [01:56:38] Caller 8 (Bonnie):  
 Hi, Art. Bonnie in Alaska.

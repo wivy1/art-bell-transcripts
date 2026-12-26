@@ -1028,7 +1028,7 @@ Wow,
 That was his request.
 
 [01:08:41] Art Bell:  
-First time caller line, you're on the air with Captain Bill Miller. Hi.
+First-time caller line, you're on the air with Captain Bill Miller. Hi.
 
 [01:08:45] Caller 8:  
 Oh, Art, I'm calling from L.A.
@@ -1309,7 +1309,7 @@ You're not connecting Janis Joplin to it, are you?
 Well, they were both setting the town on fire. What do we? You know, it's fun when you go back through the microfilm to see the difference.
 
 [01:21:05] Art Bell:  
-Good to have sense of humor too. First time caller line, you're on the air with Captain Bill Miller. Hi,
+Good to have sense of humor too. First-time caller line, you're on the air with Captain Bill Miller. Hi,
 
 [01:21:09] Caller 13:  
 How you doing, Art Bell?

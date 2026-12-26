@@ -467,7 +467,7 @@ It's fantastic, and the point is that the potential was there, and now that's on
 The numbers are changing quickly. Father, relax, take care. We'll be back to you after the top of the hour. My guest is Father Malachi Martin. Does it surprise you to know that exorcisms since 1970 are up 800%? Now, just what do you suppose that might mean?
 
 [00:42:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:43:33] Art Bell:  
 Once again, here I am. My guest is the exorcist. He is Father Malachi Martin. For 30 years, he did, and actually still occasionally does exorcisms. Can you imagine that? Try and imagine that since 1970 in America, the need for exorcisms has gone up 800%. Somebody's here, aren't they? We'll get back to Father Martin in a few moments. Again, I want to warn you that some of the material you're going to hear is going to be obviously disturbing. So bear that in mind and exercise your parental control, please. Give me a minute to tell you about GMX, and that's about all I need. So that's one eight hundred gold G O L D K R C one eight hundred gold K R C, or in numbers, it's actually 1-800-465-3572. Now a man who has advised two popes has been performing exorcisms for 30 years. Father Malachi Martin, Father.
@@ -1355,7 +1355,7 @@ All right, Father, hold it right there. I want to remind everybody out there to 
 The devil went down to Georgia. He was looking for a soul to steal. He was in a bind because he was way behind. He was willing to make a deal. When he came across this young man, sawing on a fiddle and playing it hot, and the devil jumped up on a hickory stump and said, " Boy, let me tell you what. I guess you didn't know it, but I'm a fiddle player too, and if you'd care to take a dare, I'll make a bet with you. Now you play pretty good fiddle, boy, but give the devil his due. I bet a fiddle of gold against your soul, ' cause I think I'm better than you. The boy says, " My name's Johnny, and it might be a sin, but I'll take your bet. You're gonna regret, ' cause I'm the best as ever been."
 
 [02:09:18] Ross Mitchell (recording):  
-Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wildcard line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:10:06] Art Bell:  
 Once again, here I am, and we really are going to begin taking your calls here in a moment for the Exorcist, Father Malachi Martin. There's really nobody else that I know of like him anywhere. Did you know that in America, 20 to 30% of all the people who would want a cell phone can't get one because they don't have. You need to make the right decision. And here in a moment. And here in a moment. Human power, you turn it for thirty seconds faster than they can be produced. So there's going to be a shortage shortly. The number to call in the morning at nine o'clock to order one or seven thirty Monday morning is one eight. And by the way, that includes delivery to your house. 1-800-522-8863. There really are some things, you know, that you ought not put off any longer. If you follow me, that's 1-800-522-8863. The C. Crane Company. Now, to Father Malachi Martin, Father, I have a very specific question for you. I suppose it's going to end up sounding like a book plug, but I've written a book that's going to be coming out Monday. Oh, lovely! Tell me the name of it. It's called *The Quickening*. The Quickening. Tell me about it. Quickening. All right, I shall. Here, here we go. This is sort of a culmination. It's something that poured out of me, or had to come out of me. I've been a talk show host doing this radio show in its present incarnation for about 13 years, and I have found that in every every single human area of endeavor, socially, economically, politically, the weather, earth changes, our ecology, which is going absolutely crackers. In every area of human endeavor, things are moving faster exponentially. That's right. And I began to talk about it on the radio, and finally I gave it a name, and I called it the quickening. And everybody was asking me, "Well, what do you mean? What do you mean, the quickening?" Yes, yes. And I've answered it a million times. Finally, I sat down and I wrote a book, Father. I'm just a talk show host. I documented what I mean by the quickening. I think rather well in this book that's coming out. Don't call yet, folks. It's not here yet. And by the way, who's the publisher? Paper Chase Press. Paper Chase Press. I'll get you a copy.
@@ -1460,7 +1460,7 @@ All right, get a little away from the phone for me.
 Yeah, sure.
 
 [02:18:49] Art Bell:  
-And here we go again. First time caller line. You're on the air with Father Malachi Martin. Hi.
+And here we go again. First-time caller line. You're on the air with Father Malachi Martin. Hi.
 
 [02:18:55] Caller 2:  
 Yes, sir. Hi, Reverend Father Martin. Mr. Art Bell.
@@ -1679,7 +1679,7 @@ It is a pretty morning.
 It's a lovely morning, Art.
 
 [02:28:45] Art Bell:  
-All right, off we go to the races. Then, on the first time caller line, you're on the air with Father Martin. Hi.
+All right, off we go to the races. Then, on the first-time caller line, you're on the air with Father Martin. Hi.
 
 [02:28:52] Caller 4:  
 Yes, it's an honor to be talking to both of you, Father and Art. Thank you.

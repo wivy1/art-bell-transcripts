@@ -712,7 +712,7 @@ But the fact that it works at all, even sometimes, has got to be a source of int
 The answer to that is not really. It's fairly mixed. There's still a substantial number of people who said it can't be, therefore it isn't. I have told this story to people who look at me and just say, crap! You know you're lying, and say, well, that's one possibility. However, as I said, in this case, we had about thirty highly qualified observers, and it wasn't a demonstration for people. It happened to one of them. There is, of course, the giggle factor. That's real. There are, you know, the things that happened with, particularly General Stubblebine over it. Certainly, led people who were tacitly supportive to stay out of the line of fire.
 
 [01:31:31] Art Bell:  
-Yeah, I don't blame them. First time caller line. You're on the air with Dr. John Alexander. Hi.
+Yeah, I don't blame them. First-time caller line. You're on the air with Dr. John Alexander. Hi.
 
 [01:31:37] Caller 2:  
 Good morning, Art. Good morning, Doctor Alexander.
@@ -1153,7 +1153,7 @@ Yeah.
 And we said, well, we'd give up Cleveland, but you know, no. The reality is that sorry, Cleveland. Organisms have natural selections, and they die out. We have never encountered something that would continue to grow. This was one of the questions when they started looking at biological attacks on the coca plants. They said, well, if it eats coca, and after that crop is gone, what happens if it mutates to something else? And by and large, they just they have never encountered a system that becomes omnipotent.
 
 [02:17:22] Art Bell:  
-That's fascinating. All right, first time caller line, you're on the air with Dr. John Alexander. Where are you, please?
+That's fascinating. All right, first-time caller line, you're on the air with Dr. John Alexander. Where are you, please?
 
 [02:17:28] Caller 8:  
 I am in Las Vegas, Nevada.
@@ -1168,7 +1168,7 @@ How are you, sir?
 Fine.
 
 [02:17:33] Caller 8:  
-First time caller, and I think I'm almost a fan of your show.
+First-time caller, and I think I'm almost a fan of your show.
 
 [02:17:37] Art Bell:  
 Well, I'm glad.
@@ -1355,7 +1355,7 @@ Missiles still do a better job.
 Yeah, you're back to really. If you want to bring it down, hit the kill is about as good as it gets.
 
 [02:35:14] Art Bell:  
-All right, first time caller line. Call the wildcard lines area 702-727-1295. All right, we're going to have to take that out. We don't allow last names on the air, sir. So
+All right, first-time caller line. Call the wildcard lines area 702-727-1295. All right, we're going to have to take that out. We don't allow last names on the air, sir. So
 
 [02:35:26] Caller 12 (Rod):  
 Oh, just Rod.
@@ -1511,7 +1511,7 @@ I see. First-
 Yeah, I don't want a pilot. I want to fly with a pilot who's epileptic.
 
 [02:43:48] Art Bell:  
-Two of us. First time caller line. You're on the air with Doctor Alexander. Hello.
+Two of us. First-time caller line. You're on the air with Doctor Alexander. Hello.
 
 [02:43:53] Caller 15:  
 Yeah. Hi. I've got a comment and a question.
@@ -1865,7 +1865,7 @@ Is that what she's got? That metal?
 Correct.
 
 [03:05:59] Art Bell:  
-I'd like to see that. All right. Well, if you get anything on it, photographs, information, send it to me. You know me. I'd even like to interview her. I mean, wouldn't that be cool? Interview somebody hit by space debris, somebody who lived to tell about it. Yikes! First time caller line, you're on the air. Good morning.
+I'd like to see that. All right. Well, if you get anything on it, photographs, information, send it to me. You know me. I'd even like to interview her. I mean, wouldn't that be cool? Interview somebody hit by space debris, somebody who lived to tell about it. Yikes! First-time caller line, you're on the air. Good morning.
 
 [03:06:22] Caller 21 (Harry):  
 All right, Art.
@@ -1934,7 +1934,7 @@ Art Bell. Oh, I know it is a conspiracy. I mean, you want to talk about conspira
 Oh hi, yeah. I'm just getting a little more of an update on this slide here. I think we're pretty lucky down here. The Folsom Dam had a gate break on it last summer, and if that would have held off until now, they had to drain the whole lake to fix it. I don't think they'd be able to do that now. But I have a question for you. Have you ever had a chance to maybe ask Tom Clancy for an interview?
 
 [03:10:16] Art Bell:  
-Yes, I have a request in to Tom Clancy. As a matter of fact, I talked to Tom about five months ago, this was before he finished his last book, and he said, "When I finish my book, we'll do an interview." He said, "I can't, I can't do two things at once. I'm working really hard on the book right now." And he's done with the book, so Tom, you owe me an interview, and I'll send him some email. And matter of fact, you know, I try. It's funny. I tried to do that earlier, but I got on AOL, and their email is closed down. I think that would be just one interesting interview. It would be all right, sir. Thank you. AOL is having some difficulty at the moment. Ever since they gave everybody $19.95 unlimited service, they've got a lot of work to do. The top nine signs of internet addiction. Nine. Your hard drive crashes. You haven't logged on for two hours. You begin to twitch. You pick up the phone and manually dial your ISP's access number. You try to hum to communicate with the modem, and you succeed. Eight. You start using smileys on your snail mail. Seven. You laugh at people with 2400 baud modems. Six. You decide to stay in college an extra year or two just for the free internet access. Five. You spend half the plane trip with your laptop on your lap, and your child in the overhead compartment. Four, you turn off your modem and get this awful empty feeling that you just unplugged a loved one. That's actually my favorite. Three, you name your children Eudora, Mozilla and Dot Com. Two, you get a tattoo that reads, "This body best viewed with Netscape Navigator 3.0 or higher." And one, you wake up at 3 a.m. to go to the bathroom and check your email on the way back to bed. First time caller line, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+Yes, I have a request in to Tom Clancy. As a matter of fact, I talked to Tom about five months ago, this was before he finished his last book, and he said, "When I finish my book, we'll do an interview." He said, "I can't, I can't do two things at once. I'm working really hard on the book right now." And he's done with the book, so Tom, you owe me an interview, and I'll send him some email. And matter of fact, you know, I try. It's funny. I tried to do that earlier, but I got on AOL, and their email is closed down. I think that would be just one interesting interview. It would be all right, sir. Thank you. AOL is having some difficulty at the moment. Ever since they gave everybody $19.95 unlimited service, they've got a lot of work to do. The top nine signs of internet addiction. Nine. Your hard drive crashes. You haven't logged on for two hours. You begin to twitch. You pick up the phone and manually dial your ISP's access number. You try to hum to communicate with the modem, and you succeed. Eight. You start using smileys on your snail mail. Seven. You laugh at people with 2400 baud modems. Six. You decide to stay in college an extra year or two just for the free internet access. Five. You spend half the plane trip with your laptop on your lap, and your child in the overhead compartment. Four, you turn off your modem and get this awful empty feeling that you just unplugged a loved one. That's actually my favorite. Three, you name your children Eudora, Mozilla and Dot Com. Two, you get a tattoo that reads, "This body best viewed with Netscape Navigator 3.0 or higher." And one, you wake up at 3 a.m. to go to the bathroom and check your email on the way back to bed. First-time caller line, you're on the air. Hi. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [03:12:39] Caller 22:  
 KQMS, Redding, California.
@@ -2078,7 +2078,7 @@ All right, well, I'll get it and get it on the air for you. Uh huh. I'll get it 
 Love you.
 
 [03:15:03] Art Bell:  
-All right, see you later. Thank you. Yeah, I wonder what her radio station would do to you, and would it be legal? First time caller line, you're on the air.
+All right, see you later. Thank you. Yeah, I wonder what her radio station would do to you, and would it be legal? First-time caller line, you're on the air.
 
 [03:15:11] Caller 23 (Sandy):  
 Hey.

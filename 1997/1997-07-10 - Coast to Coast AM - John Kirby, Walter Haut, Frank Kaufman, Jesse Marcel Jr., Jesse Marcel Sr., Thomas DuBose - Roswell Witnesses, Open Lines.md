@@ -2162,7 +2162,7 @@ Yes.
 I always wondered about that. Okay. Well, that's all I want to know. Love your program.
 
 [02:36:37] Art Bell:  
-Thank you. In other words, use up the fuel to land, and begin using the supply that was that that would have been used to take off. I mean, I'm just guessing here, and you would not be able to take off. So either way, it would be essentially a death sentence, right? I think I'm right. First time caller line, you're on the air. Hi.
+Thank you. In other words, use up the fuel to land, and begin using the supply that was that that would have been used to take off. I mean, I'm just guessing here, and you would not be able to take off. So either way, it would be essentially a death sentence, right? I think I'm right. First-time caller line, you're on the air. Hi.
 
 [02:37:01] Caller 16:  
 Hello. Hello. This is the Art Bell show?
@@ -2609,7 +2609,7 @@ Right.
 Sent them to the Smithsonian. Nothing was ever said to me much about it, but if you look, I suppose on microfiche, you can get a copy of this up on the website. It's really interesting. Can read the whole thing, but it'd take me probably 20 minutes.
 
 [02:56:04] Art Bell:  
-All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First time caller line, you're on the air. Hi.
+All right. Thank you very much for the information. Of course, I am familiar with the monster in the Grand Canyon. Everybody knows about that. First-time caller line, you're on the air. Hi.
 
 [02:56:16] Caller 25 (Scott):  
 Hi, Art Scott from Bethlehem, Pennsylvania.
@@ -3223,7 +3223,7 @@ He's he was thinking about the Big Bang and he said, "Dad, I think that time and
 But did it end at the same time before?
 
 [03:18:28] Art Bell:  
-Well, I asked him what was occurring one second before that time, and he went into deep thought and he hasn't said a word to me since. He overloaded his poor little neurons. Yeah. Thanks for the call. That's right. I expect him to come back later today with some sort of answer to that. But you know, he was thinking, and he was thinking about the Big Bang. I've got a program thanks to Richard C. Hoagland called Redshift. Boy, is it good, and it shows the Big Bang, and he was watching that on the computer, and that set him to thinking about time and the nature of time and space. And he said, I think they both began at the same time. Which was a good comment to make, but I did. I asked him, Well, then, what occurred one second before that? And he didn't. He had not much else to say. We'll see what he comes up with. First time caller line, you're on the air. Hi.
+Well, I asked him what was occurring one second before that time, and he went into deep thought and he hasn't said a word to me since. He overloaded his poor little neurons. Yeah. Thanks for the call. That's right. I expect him to come back later today with some sort of answer to that. But you know, he was thinking, and he was thinking about the Big Bang. I've got a program thanks to Richard C. Hoagland called Redshift. Boy, is it good, and it shows the Big Bang, and he was watching that on the computer, and that set him to thinking about time and the nature of time and space. And he said, I think they both began at the same time. Which was a good comment to make, but I did. I asked him, Well, then, what occurred one second before that? And he didn't. He had not much else to say. We'll see what he comes up with. First-time caller line, you're on the air. Hi.
 
 [03:19:26] Caller 32:  
 Hi, Art. I'm not calling you from the future. I'm not a traveler. I'm actually calling you from a place called the present.

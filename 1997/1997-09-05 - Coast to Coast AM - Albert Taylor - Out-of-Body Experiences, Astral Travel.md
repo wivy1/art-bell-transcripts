@@ -1142,7 +1142,7 @@ All right, I'm going to turn you over to the masses. Are you ready?
 Uh huh.
 
 [02:01:45] Art Bell:  
-All right, here they come. First time caller line, you're on the air with Albert Taylor.
+All right, here they come. First-time caller line, you're on the air with Albert Taylor.
 
 [02:01:50] Caller 1 (Keith):  
 Hello. Good morning, gentlemen.
@@ -1241,7 +1241,7 @@ Yes.
 Okay. Wildcard line, one way. Yeah, wildcard line. You're on the air with Albert Taylor. Hello.
 
 [02:05:17] Caller 2 (Dwight):  
-Hello. Hi. Hi, Art. Hi. First time caller.
+Hello. Hi. Hi, Art. Hi. First-time caller.
 
 [02:05:21] Art Bell:  
 Okay, where are you?
@@ -1436,7 +1436,7 @@ I've been getting a lot of faxes today, and as you well know, of course, Princes
 Yeah. I don't know. My mother is in her seventies. I like to think she's a good soul. She's just hanging out to help people.
 
 [02:17:25] Art Bell:  
-All right. Here comes the public again. Are you ready? All right. First time caller line. You're on the air with Albert Taylor. Hi.
+All right. Here comes the public again. Are you ready? All right. First-time caller line. You're on the air with Albert Taylor. Hi.
 
 [02:17:32] Caller 4:  
 The question I have is: about 10 years ago, I had an experience, and what I had was I fell asleep after a real rough, hard night. I just moved into a home, and I was very, very half asleep, half awake when I heard a loud noise at the back door. Well, you know how you want to get up, but you really don't. And when I finally mustered up enough energy to get up, what happened was I kind of got up pretty quick and flipped on the light, but I had no light, so I figured well, blew a bulb. I went to the back room, back door, checked my back door, and it was locked. And when I went to check the front door, it was locked. I noticed it was raining out. When I went back to my room, just before I went through the doorway, my hand reached up to the door, and going through it was solid as a rock. And when I touched it going back, it was like a marshmallow. And you know it was dry and everything, but you know my hand just kind of like a sponge. And when I thought about it a second, I jumped back because I was pretty scared. Well, what happened was I reached out again, and my hand went straight through it like smoke.
@@ -1814,7 +1814,7 @@ Here is Albert Taylor once again. Stretch run, Albert. We're almost done. Five h
 Again.
 
 [02:47:22] Art Bell:  
-Good. First time caller line. You're on the air with Albert Taylor. Hi.
+Good. First-time caller line. You're on the air with Albert Taylor. Hi.
 
 [02:47:25] Caller 10:  
 How you doing, Art?

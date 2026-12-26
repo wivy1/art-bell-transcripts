@@ -1597,7 +1597,7 @@ Paul Hill?
 Yeah, I had interviewed some people from the Apollo project, our program there.
 
 [01:47:50] Art Bell:  
-That's right. Well, he apparently collected all of this data on anomalous flying craft over the years. Worked for NASA, and then his daughter took the manuscript, and it's being published. It's all very interesting. Yes. Yes, it is. I'll see if I can pursue him as a guest, sir. Thank you very much. Yes, that was a good segment. Now the next segment of Paranormal Borderline, which runs on the UPN network, is going to have Gordon Cooper on. And Gordon Cooper is apparently going to say that he saw UFOs. He saw craft while he was in space. That's my understanding of what he's going to say. If he does, it's going to rock a lot of people. First time caller line, you're on the air.
+That's right. Well, he apparently collected all of this data on anomalous flying craft over the years. Worked for NASA, and then his daughter took the manuscript, and it's being published. It's all very interesting. Yes. Yes, it is. I'll see if I can pursue him as a guest, sir. Thank you very much. Yes, that was a good segment. Now the next segment of Paranormal Borderline, which runs on the UPN network, is going to have Gordon Cooper on. And Gordon Cooper is apparently going to say that he saw UFOs. He saw craft while he was in space. That's my understanding of what he's going to say. If he does, it's going to rock a lot of people. First-time caller line, you're on the air.
 
 [01:48:33] Caller 20 (Shannon):  
 Yeah, is this Art?
@@ -1984,7 +1984,7 @@ I know. Yeah, you've got to wonder what the ultimate taxpayer tab is for Charles
 Well, I would just urge whoever whoever his employer is to seek him out and can him.
 
 [02:10:52] Art Bell:  
-Yeah, clamp down on this guy. Take care of him for all right. Thank you very much for the call. Take care. Surely, government employees cannot have that much free time. What did I just say? That can't be true. First time caller line, you're on the air.
+Yeah, clamp down on this guy. Take care of him for all right. Thank you very much for the call. Take care. Surely, government employees cannot have that much free time. What did I just say? That can't be true. First-time caller line, you're on the air.
 
 [02:11:11] Caller 28:  
 Hi, Art. How are you doing?
@@ -2623,7 +2623,7 @@ I see.
 see the same thing.
 
 [02:35:18] Art Bell:  
-All right. Thank you very much for the call. And that is weird. It leads one to speculation about the size of a universe. In other words, you look through a microscope and you're seeing a many times magnified image of something. Well, who's to say there are not universes within universes? Can you imagine looking down and seeing a virtual globe magnified, say, 10,000 times, and then suddenly seeing upon this globe the horrible disfigurement of large thermonuclear explosions? And another one bites the dust. First time caller line, you're on the air. Going once, going. Yes, hello.
+All right. Thank you very much for the call. And that is weird. It leads one to speculation about the size of a universe. In other words, you look through a microscope and you're seeing a many times magnified image of something. Well, who's to say there are not universes within universes? Can you imagine looking down and seeing a virtual globe magnified, say, 10,000 times, and then suddenly seeing upon this globe the horrible disfigurement of large thermonuclear explosions? And another one bites the dust. First-time caller line, you're on the air. Going once, going. Yes, hello.
 
 [02:36:12] Caller 37:  
 Yes, I've got a Gabriel's Horn for Art Bell.
@@ -2938,7 +2938,7 @@ All right. Well, I appreciate the suggestions, and I'll look into them. Yep. All
 Very good.
 
 [02:46:39] Art Bell:  
-Thank you. We're having a Gabriel's Horn contest, actually, and the I will know it when I hear it. Not that I'm an expert, but I mean I've seen the movies where they represent it to be Gabriel's Horn. It's got a certain sound to it. I need that. Can't find it. So, in a moment of desperation, I have turned to you, the audience. I'm satisfied that somebody and I will give credit where credit is due. Whoever comes up with what sounds like the real thing, I'll give you credit. First time caller line, you're on the air. Hello.
+Thank you. We're having a Gabriel's Horn contest, actually, and the I will know it when I hear it. Not that I'm an expert, but I mean I've seen the movies where they represent it to be Gabriel's Horn. It's got a certain sound to it. I need that. Can't find it. So, in a moment of desperation, I have turned to you, the audience. I'm satisfied that somebody and I will give credit where credit is due. Whoever comes up with what sounds like the real thing, I'll give you credit. First-time caller line, you're on the air. Hello.
 
 [02:47:11] Caller 40 (John):  
 Hi, Bill. This is John from Albany, Oregon.
@@ -3016,7 +3016,7 @@ You don't get the job. Thank you.
 Yeah, thanks.
 
 [02:49:49] Art Bell:  
-Take care. No, that's what it was, and it was really a weird night. That was the night we were talking about remote viewing. My memory is very good about this, and we decided to try that experiment. We let the audience remotely view, and two people hit it dead on the head. Now that's impossible. Of all the things that could have been to nail down a marble image, there's a company in L.A. that produces it. By the way, it's wonderful. But to nail that down and the metal frame that held it, it was kind of a weird little frame that held it, was impossible, absolutely impossible. And yet two people did it. One did it with a fax. Just absolutely impossible. It was eerie. Gave me the heebie-jeebies. First time caller line. You're on the air.
+Take care. No, that's what it was, and it was really a weird night. That was the night we were talking about remote viewing. My memory is very good about this, and we decided to try that experiment. We let the audience remotely view, and two people hit it dead on the head. Now that's impossible. Of all the things that could have been to nail down a marble image, there's a company in L.A. that produces it. By the way, it's wonderful. But to nail that down and the metal frame that held it, it was kind of a weird little frame that held it, was impossible, absolutely impossible. And yet two people did it. One did it with a fax. Just absolutely impossible. It was eerie. Gave me the heebie-jeebies. First-time caller line. You're on the air.
 
 [02:50:41] Caller 42 (Kay):  
 I can't believe it.
@@ -3481,7 +3481,7 @@ Thank you.
 Okay, thank you.
 
 [03:08:38] Art Bell:  
-Bye-bye. I think that had more to do with devils within than without, and that's pretty sad. There is nothing I can think of that it would be more frightening than losing control of yourself. You ever thought about that? Really frightening. First time caller line, you're on the air.
+Bye-bye. I think that had more to do with devils within than without, and that's pretty sad. There is nothing I can think of that it would be more frightening than losing control of yourself. You ever thought about that? Really frightening. First-time caller line, you're on the air.
 
 [03:09:02] Caller 51 (Tom):  
 Hi, Art. This is Tom from Phoenix. How are you this evening?
@@ -3889,7 +3889,7 @@ I don't know. I may have been wrong about the year. It's may have been earlier 4
 Okay, well I'll look into it on myself and have a good morning.
 
 [03:18:08] Art Bell:  
-All right, take care. I should remember, but so many things occurred in the '40s. Allegedly, first time caller line, you're on the air. No wild card line, you're on the air. Hi.
+All right, take care. I should remember, but so many things occurred in the '40s. Allegedly, first-time caller line, you're on the air. No wild card line, you're on the air. Hi.
 
 [03:18:20] Caller 56 (Scott):  
 Hello.
@@ -3961,7 +3961,7 @@ That guy that killed all the people down in Australia, was he centered at the ce
 Oh, I'm sure he was, but I'm sure he was driven by fear.
 
 [03:20:10] Art Bell:  
-All right, sir. Thank you. I don't know, fear of what? First time caller line, hello there. Hi. Hi. You've only got time to tell America and beyond. Good night.
+All right, sir. Thank you. I don't know, fear of what? First-time caller line, hello there. Hi. Hi. You've only got time to tell America and beyond. Good night.
 
 [03:20:22] Caller 57 (Ken):  
 Ah well, this is Ken Reno saying good night, America.

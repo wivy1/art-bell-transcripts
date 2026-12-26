@@ -335,7 +335,7 @@ What I'm saying is, I think it's a great prop, and I support it 100%. But do you
 [00:36:49] Art Bell:  
 All right, all right. Thank you. Look, we don't have the money, the manpower, the resources. Right now, having them here is costing three, upwards of $4 billion. So what are you talking about? We don't have the resources. If we took $500 million and put it into border enforcement, into ejecting those who are not here legally, half a billion, I say, we would end up saving conservatively $3 billion. So I don't know what you're talking about. What we can't afford is to let it continue the way it's going right now. That's what we can't afford.
 
-On the first time caller line, you're on the air. Hi.
+On the first-time caller line, you're on the air. Hi.
 
 [00:37:28] Caller 5 (Dave):  
 Hey, Art, it's Dave calling from Portland, Oregon.
@@ -2195,7 +2195,7 @@ I'll tell you something else. Mr. Gingrich has privately assured the Clinton adm
 We sure have.
 
 [02:17:01] Art Bell:  
-Okay. Thank you very much for the call. Sure, we've got our work cut out for us. First time caller line, you're on the air.
+Okay. Thank you very much for the call. Sure, we've got our work cut out for us. First-time caller line, you're on the air.
 
 [02:17:08] Caller 39:  
 Hi, Mr. Bell.
@@ -2204,7 +2204,7 @@ Hi, Mr. Bell.
 That's me.
 
 [02:17:11] Caller 39:  
-I'm calling from Queen Creek. First time caller.
+I'm calling from Queen Creek. First-time caller.
 
 [02:17:15] Art Bell:  
 From where?

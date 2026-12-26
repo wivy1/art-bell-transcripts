@@ -1030,7 +1030,7 @@ Quite to the contrary, they are. Doctors still use mercury. In fact, the doctor 
 So he came across the border from Tijuana, and after he finished, he said, "Why don't you American doctors?" Now, this is his word privately to me. He said, "Why don't you American doctors tell the American people the truth? Why do you have to ask a person from Tijuana to come over and speak to your dental association?" And the response was, "If the American people-" Now this is his personal words to me, almost verbatim, if I can remember it correctly. He said, "If the American people knew the truth about how deadly mercury is, the American Dental Association would have so many suits on their hands that they could never handle them."
 
 [01:32:29] Art Bell:  
-All right, I promised heavy listener participation this hour. I better stick up to it. On the toll free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there. No, you're not there. On the toll free line- make that first time caller line. You're on with Lindsey Williams. Hi.
+All right, I promised heavy listener participation this hour. I better stick up to it. On the toll free line, you're on the air with Lindsey Williams. Where are you calling from, please? Hello there. No, you're not there. On the toll free line- make that first-time caller line. You're on with Lindsey Williams. Hi.
 
 [01:32:45] Caller 7:  
 Hello, all right. Hello. Make it through. Been listening to the program.

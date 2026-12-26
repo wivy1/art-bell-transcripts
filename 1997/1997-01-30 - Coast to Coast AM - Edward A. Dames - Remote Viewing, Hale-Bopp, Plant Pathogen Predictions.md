@@ -107,7 +107,7 @@ Let me put it this way: let's let's not talk about the target reference number. 
 All right, hold it right there, Ed. We'll be right back to you. Bottom of the hour already. Ed Dames is my guest. It's going to be an interesting night.
 
 [00:18:38] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:02] Art Bell:  
 Once again, here I am. Psi Tech's Ed Dames, Major Ed Dames is my guest. We've got a lot of ground to cover. We're doing the required basics, and we'll get down to it shortly. Many of you have no idea that our Senate has a bill, second time round in the Senate, that would require Treasury to issue a new money, eradicating, getting rid of our precious greenback and installing two new monies. One would be a multicolor. Well, both multicolored, really. One to use inside the U.S. and one out. The possibility of a domestic devaluation of currency lurking in the in in the. Well, what should I say? I should remote view this and no, but I think that you don't need to be a remote viewer to see that we're headed toward an economic crisis of great magnitude. As every dollar that would go for anybody's favorite social program will, in fact, soon be going to the to service the interest on our national debt. That's a true statement. The number to call to get a copy of this Senate bill for those who really want to know, and it's free and there's no obligation, is 1-800-877-9799. That's 1-800-877-9799. Back now to Major Ed Dames. Ed,
@@ -1015,7 +1015,7 @@ But when you run against the student, when you run up against, now we screen our
 All right, Ed. Hold it right there. We'll be back from the high desert. This is the American CBC network.
 
 [01:41:14] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:42:05] Art Bell:  
 Once again, here I am, Ed Dames, Major Ed Dames, Psi Tech's Ed Dames is with us. Spooky, spooky, spooky. That's what one faxer says, and he's sure right about that. Anyway, we'll get back to it in just one moment. All right, back now to Ed Dames and some very sobering, or to use this faxer's words, spooky stuff. All right, Ed, you're back on the air. This faxer goes on to say, is it possible the reason the remote viewers and time travelers hit a wall in the year 2012 and find no one after that date is that we have all gone to another time or dimension via time travel or ETs or whatever?
@@ -1366,7 +1366,7 @@ Not to me, and it's one of the reasons I've contemplated doing it. Interestingly
 Let let Mrs. Bell take the course first, and then let her tell you about it.
 
 [02:07:52] Art Bell:  
-First time caller line. You're on the air with Ed Major Ed Dames. Hi.
+First-time caller line. You're on the air with Ed Major Ed Dames. Hi.
 
 [02:07:57] Caller 4 (Robin):  
 Hi, Ed. Hi, Art.
@@ -1645,7 +1645,7 @@ This technique is very accurate.
 All right, hold on, Ed. We'll be right back.
 
 [02:22:12] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:36] Art Bell:  
 Once again, here I am, Ed Dames. Back in a moment with all the complications here in life, there are many. Back now to Major Ed Dames, and how are you doing, Major? Still awake?
@@ -1951,7 +1951,7 @@ Yes, I know.
 The Navy dumps old reactor cores in the Salmon River. The Lost River sinks, and the Lost River sinks. The plumes of radioactivity seep down into the Salmon River, so the Salmon River has become hot since oh since 1950. The Salmon River flows into the Columbia. The Columbia flows past Hanford. So if you're a child growing up along the Columbia River, you might expect some thyroid problems. So take a lot of antioxidants.
 
 [02:34:24] Art Bell:  
-Let me tell you, Ed, any- anybody who really does study what's going on with the environment right now? Really, even a shallow look and doesn't end up angry, red faced, angry is not paying attention. First time caller line, you're on the air with Ed Dames. Hi.
+Let me tell you, Ed, any- anybody who really does study what's going on with the environment right now? Really, even a shallow look and doesn't end up angry, red faced, angry is not paying attention. First-time caller line, you're on the air with Ed Dames. Hi.
 
 [02:34:41] Caller 14 (Bill):  
 Hi, I'm Bill from Washington State, and I live on the Columbia River. So great. I got a question. What's the difference between remote viewing and OBE or astral projection?
@@ -2074,7 +2074,7 @@ Is. All right. From Bellevue, Nebraska, Ed. The following: If this is to come to
 That's exactly right. That's one of the reasons we're perceiving a barren earth because of that kind of quickening. That's when you talk about a quickening, there's a specific example of what we mean of an accelerating effects. The rainforests go. It affects all kinds of things. So it's a it's this pathogen, this plant pathogen, essentially a facilitator. It is something that starts the quickening, if you will, in terms of weather effects and atmospherics.
 
 [02:45:13] Art Bell:  
-All right, first time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
+All right, first-time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [02:45:19] Caller 17:  
 Hi, Art. I'm calling from San Diego. Yes, ma'am. During your 2 o'clock break, we have a news break here, and on KFMB, they announced that JPL discovered an asteroid that's possibly on a collision course with Earth on January 10th. That was all the details they gave.
@@ -2242,7 +2242,7 @@ Well, I would think though it might thrive in ultraviolet, and I believe that's 
 There's a lot of plants that thrive in high levels of UV, but most, unfortunately, most other life forms, including insect eggs, do not live on the below the surface of the leaves. They live on top. They die, and that's why I say that this pathogen that's inbound will deliver the coup de grace because it takes out the things that are going to thrive. The rest of the food that we eat, it's eliminating the food supply for the disease. Disease being us.
 
 [02:51:29] Art Bell:  
-Ah, the disease being us. First time caller line. You're on the air with Ed Dames. Hi.
+Ah, the disease being us. First-time caller line. You're on the air with Ed Dames. Hi.
 
 [02:51:34] Caller 21:  
 Hi. Fantastic. It is such a privilege to be able to speak with you and with Major. And I can't believe that I got in. I wanted to call and mention a few things that I think it would of great importance to both of you. I know that they will be to me in the near future. In light of what Major Dames has said, I think that there are certain things that we should start. People will say hoarding, but there are things that we will have to have, I believe, to survive these years, these sorrowful years to come in the near present. And one of them is simply sulfur. Sulfur, being as you know, prior to World War II, that's what was used for wounds and to keep infection down or to stop it, basically. And it is not an antibiotic. Also, sealamels to be able to vacuum seal dry dry fruits and to dry your food to where it's still nutritious and edible.
@@ -2278,7 +2278,7 @@ The baby's dying, though, Ed. When will we begin to significantly see that start
 I think you're going to see it in Africa real fast within the next year. Massive in North America, for other reasons, Art. In North America, it's because of food products and the kinds of things that that this poor woman was talking, alluding to. But in other countries, it's simply because of starvation and hunger suppresses the immune system. Diseases are going to take off like wildfire.
 
 [02:56:55] Art Bell:  
-You're right about that. All right, first time caller line. You're on the air with Ed Dames. Hi.
+You're right about that. All right, first-time caller line. You're on the air with Ed Dames. Hi.
 
 [02:57:01] Caller 22:  
 Hi, I'm calling from West Los Angeles, and Ed, I would like to know if the techniques that a blind person would need to use for remote viewing would be any different than anyone else.
@@ -2368,7 +2368,7 @@ I think so. Was for me. In retrospect.
 Ed, stay right where you are. We'll be right back with another half hour. This is CBC. I'm Art Bell.
 
 [03:02:38] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:03:02] Art Bell:  
 Well, the following comes under the category of holy smokes, but I've got two separate fax confirmations of what that lady said a little while ago. I'll read them to you from Chris in Escondido, Art. I was a bit shocked to hear the same news announcement regarding the oncoming asteroid. I think the female KFMB news announcer said NASA scientists instead of JPL. The announcement said that the NASA scientists on January 10th discovered an asteroid on a possible collision course with Earth. They are investigating further. No more details. Wow. And the second one, Art. I just want to confirm news about the asteroid on KFMB in San Diego that the caller told you about. She told it exactly as the news did. Great show, long-time listener, at least seven years, Phyllis in San Diego County. Strange, strange times, indeed. All right, back now to Major Ed Dames. Major, an asteroid-just what we need.
@@ -2377,7 +2377,7 @@ Well, the following comes under the category of holy smokes, but I've got two se
 I wonder what it has on.
 
 [03:04:30] Art Bell:  
-We really, really, really live in strange times. First time caller line, you're on the air with Major Ed Dames. Hi.
+We really, really, really live in strange times. First-time caller line, you're on the air with Major Ed Dames. Hi.
 
 [03:04:37] Caller 24:  
 Hi. I got a question for him. I just got off work and was listening, and I don't know if he's already talked about this or not. But I was-I just bought this book by Jim Schnabel. I'd like to ask what he thinks of that. And on that, the book by Courtney Brown. I was wondering. He said there are aliens living here. Is he talking about the same as what he said in his book, The Martians?

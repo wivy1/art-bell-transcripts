@@ -312,7 +312,7 @@ Yes, and you go in the Koran, and the Koran talks about the land of Ad, A-D, and
 Yeah, let me stop you right there with Noah because maybe you will have some comment on this. We're here at the bottom of the hour, but Frank, are you aware that there are there's satellite imagery now that has people up on the side of Mount Ararat digging archaeological digs, probably uncovering. I've heard odds a hundred thousand to one that it is anything but an artificial object. In other words, they think they may have found and are digging for Noah's Ark on the south side of Mount Ararat right now. And I'd like your comments on that when we come back. So hang in there, Frank. You're listening to Dreamland. For a copy of this program, the C. Crane Company. We catalog. It's about to end tomorrow morning, so if you have not yet made it through to get it and throw away, folks, it's one you keep all year. You've got to get through it at six three. One eight hundred five two two eight eight six. This Wednesday at midnight. That's it. They're changing the plate and going directly into the second printing. So, enough said, I guess. Except the number is 1-800-864-7991. 1-800-864-7991. Right now or 24 hours a day until you can get through.
 
 [00:46:24] Art Bell:  
-Now, we're about to open the lines here, and I'm going to let you ask Frank Joseph anything you want, and I've got a couple of questions of my own. We'll get those, and then the phone numbers to get in on the show because we're opening the lines now. First time callers, area code 702-727-1222. The wildcard lines, area code 702-727-1295. Toll free, it's west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies. 1-800-825-5033.
+Now, we're about to open the lines here, and I'm going to let you ask Frank Joseph anything you want, and I've got a couple of questions of my own. We'll get those, and then the phone numbers to get in on the show because we're opening the lines now. First-time callers, area code 702-727-1222. The wildcard lines, area code 702-727-1295. Toll free, it's west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies. 1-800-825-5033.
 
 [00:47:25] Art Bell:  
 And now back to Frank Joseph. Frank, I had a question which I had asked you just prior to the break about Ararat and Noah's Ark.
@@ -471,7 +471,7 @@ No, you wouldn't.
 And so, if it could happen to Jupiter, it could certainly happen to Earth.
 
 [00:57:36] Art Bell:  
-All right, first time caller line, you're on the air with Frank Joseph and Art Bell. Hi.
+All right, first-time caller line, you're on the air with Frank Joseph and Art Bell. Hi.
 
 [00:57:40] Caller 3:  
 Yeah, I've got some to look at. Last month's Popular Science magazine. It talks about the hurricanes.
@@ -823,7 +823,7 @@ Uh-huh.
 This is Dreamland. We'll be right back.
 
 [01:21:31] Ross Mitchell (recording):  
-1-800-618-TALK. First time callers, area code 702-727-1295 in the seven zero two area code. Now again, here's Art Bell.
+1-800-618-TALK. First-time callers, area code 702-727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [01:21:42] Art Bell:  
 Okay, here I am again. Frank Joseph is my guest, author of Atlantis in Wisconsin. We've been talking about so very much, and we'll get back to it in just a second. As well as that piece separate from Comet Hale-Bopp. A couple of faxes, one of them very important. "Dear Art, What have we missed? It's 11:30 here in Ohio, and our Indians have finally beat Seattle for a 3-2 game lead. After much extra inning chat, you're finally on the air. We need to know how to get your book. What is the four-digit pin number?" Now, that's a little cryptic, but I know what it means, and it's bad news. You see, what happened is, in our newsletter, in my newsletter, they did a wonderful, wonderful ad for my new book, The Art of Talk. I mean, wonderful. It was beautiful. Only one minor problem with it: they put the wrong number in to order the book. So, my friend in Ohio, they put the the wrong number. That is, disregard that number. There is only one number that you can call to get my book, and I'm going to give it to you right now. So write it down. And I want everybody to know the number in the newsletter. I'm so sorry, is wrong. It was a comedy, a tragedy of errors, but it's wrong. And this person reminded me because when you call the wrong number, you get the little thing that says, "Give us a four digit pin number, so don't call that number, you'll go nuts. The only number to get The Art of Talk, and you better do it before Wednesday at midnight, otherwise you're not going to get a first edition. They're about gone. My publisher says it's going absolutely nuts. The only number is this one: 1-800-864-7991. You can call that right now, or keep calling until you're able to get through. 1-800-864-7991. Now I've got a fax for you, Frank. But okay, but first I really would like to. You hesitated or paused. Comet Hale-Bopp. Have you heard about it?

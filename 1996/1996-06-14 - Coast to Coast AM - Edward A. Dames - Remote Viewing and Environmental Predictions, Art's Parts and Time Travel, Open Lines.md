@@ -1885,7 +1885,7 @@ I will look. I will. I will have him back. I will ask him all these things. I ju
 Yeah, that was interesting show.
 
 [02:32:39] Art Bell:  
-Uh huh. Thank you very much for the call. Graham Hancock also is going to be on soon. Fingerprints of the Gods, Graham Hancock. This month, can't give you date yet, but it's coming up. East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone with the wind. First time caller line, you're on the air. Hello, hello,
+Uh huh. Thank you very much for the call. Graham Hancock also is going to be on soon. Fingerprints of the Gods, Graham Hancock. This month, can't give you date yet, but it's coming up. East of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone with the wind. First-time caller line, you're on the air. Hello, hello,
 
 [02:33:08] Caller 9 (Jerry):  
 Hello, hello. Can you hear me?
@@ -1918,7 +1918,7 @@ In the past, we've talked about white supremacy on the air.
 Yes.
 
 [02:33:34] Caller 9 (Jerry):  
-I'm a first time caller. I'm saying we, but I've been listening.
+I'm a first-time caller. I'm saying we, but I've been listening.
 
 [02:33:38] Art Bell:  
 Right.
@@ -2091,7 +2091,7 @@ Yeah. it
 Was funny. He just disappeared. I mean, it's like not too many people called in talked about it. It's just like poof, he was gone.
 
 [02:39:07] Art Bell:  
-Well, that's perhaps because there weren't many people there on a normal basis. If you know what I mean. Just think of it as Gabe's horn blowing for Tom in L.A. Across the valleys. All right. Listen, thank you very much. I appreciate that information. I had no idea who replaced him. First time caller line, you're on the air. Hello.
+Well, that's perhaps because there weren't many people there on a normal basis. If you know what I mean. Just think of it as Gabe's horn blowing for Tom in L.A. Across the valleys. All right. Listen, thank you very much. I appreciate that information. I had no idea who replaced him. First-time caller line, you're on the air. Hello.
 
 [02:39:35] Caller 13 (Larry):  
 Yeah, Art. How you doing?

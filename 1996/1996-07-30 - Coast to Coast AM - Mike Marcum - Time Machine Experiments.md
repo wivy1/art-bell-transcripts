@@ -1955,7 +1955,7 @@ You mean, did she leave you because she couldn't?
 Yeah.
 
 [01:10:38] Art Bell:  
-I'm lost. Understand? All right, first time caller line. You're on the air with Madman Marcum.
+I'm lost. Understand? All right, first-time caller line. You're on the air with Madman Marcum.
 
 [01:10:42] Caller 5:  
 Yes. Hi. Hi, you two. I have a question for both of you.
@@ -2497,7 +2497,7 @@ That's a good point. How about that caller?
 It seems to satisfy my. Thank you.
 
 [01:31:12] Art Bell:  
-All right, you're welcome. Thank you. First time caller line, you're on the air with Madman Marcum.
+All right, you're welcome. Thank you. First-time caller line, you're on the air with Madman Marcum.
 
 [01:31:17] Caller 13 (Dave):  
 Hi, how you doing? This is Dave from Kent.
@@ -2638,7 +2638,7 @@ That's small, all right.
 Yeah, well, it's like what would happen? It was it eventually if you if if there ain't no way to contain this thing, if you dropped it, it'd sink to the center of the earth and eventually swallow up the whole darn planet.
 
 [01:37:07] Art Bell:  
-Well, I hope that won't happen. First, yeah, first time caller line. You're on the air with Madman Marcum. Hello.
+Well, I hope that won't happen. First, yeah, first-time caller line. You're on the air with Madman Marcum. Hello.
 
 [01:37:15] Caller 17 (Chris):  
 Hi, this is Chris from Eastern Kentucky.
@@ -2775,7 +2775,7 @@ Okay.
 Madman Marcum is my guest. We will be back.
 
 [01:41:25] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:42:10] Art Bell:  
 The audience may be reminded that the Sony Corporation began in a garage in Tokyo. Madman has a garage in Saint Joseph, Missouri. There, something is destined to occur that one way or the other will change his life or even end it. And we will be there, videotaping it. All right, Madman, are you there?
@@ -3162,7 +3162,7 @@ There we are. A lot of support, Madman. Are you surprised?
 I don't have quite a bit last time. After well, when I was on the show last time, the first call was like, well, basically somebody thought I was going to write the Antarctica cookbook or something. But
 
 [01:55:02] Art Bell:  
-Yeah, well, they know better than that now. But I mean, there's a lot of support. I'm amazed. First time caller line, you're on the air with Madman Marcum.
+Yeah, well, they know better than that now. But I mean, there's a lot of support. I'm amazed. First-time caller line, you're on the air with Madman Marcum.
 
 [01:55:11] Caller 23:  
 Hello?
@@ -3234,7 +3234,7 @@ But I mean, you could this could blow you right into the twenty fifth century.
 Yeah.
 
 [01:56:45] Art Bell:  
-All right, a first time caller line. You're on the air with Madman Marcum. Hello.
+All right, a first-time caller line. You're on the air with Madman Marcum. Hello.
 
 [01:56:51] Caller 24:  
 Oh, hello.

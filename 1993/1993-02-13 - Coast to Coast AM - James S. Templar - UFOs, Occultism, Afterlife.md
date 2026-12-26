@@ -25,7 +25,7 @@ That's correct. Glad to be on in Palm Springs. All right. Is the Answer Man read
 Yes, I am.
 
 [00:04:10] Art Bell:  
-All right, Mr. Templar. Here we go. On the first time caller line, you're on the air, Coast to Coast AM with James S. Templar and Art Bell.
+All right, Mr. Templar. Here we go. On the first-time caller line, you're on the air, Coast to Coast AM with James S. Templar and Art Bell.
 
 [00:04:19] Caller 1:  
 Hello, Art.
@@ -208,7 +208,7 @@ I was fully conscious when that happened.
 And you can do it fully conscious also. You know, it depends. Some people, most of the time, people see dreams, which is the typical way of doing it because they're in a consciousness state. But this is not unusual at all. And there's certain people under pressure situations in particular tend to dream of the future and get bits and pieces. It's very hard to put these together.
 
 [00:13:45] Art Bell:  
-When I said, Mr. Templar, that I really had this experience, I really had it. I have never felt it since, and I've never felt it before. But there was no question about it. I knew what was going to happen. In fact, I was being forced by something or somebody to pay attention. I'm forced. It was as though I could not control it. It came in waves. All right, to Seattle, Washington, on the first time caller line. You're on the air. Good morning.
+When I said, Mr. Templar, that I really had this experience, I really had it. I have never felt it since, and I've never felt it before. But there was no question about it. I knew what was going to happen. In fact, I was being forced by something or somebody to pay attention. I'm forced. It was as though I could not control it. It came in waves. All right, to Seattle, Washington, on the first-time caller line. You're on the air. Good morning.
 
 [00:14:10] Caller 5:  
 Good morning. An enjoyable show so far.
@@ -385,7 +385,7 @@ Why should I believe you're in the 70 percentile group?
 Well, again, you know, none of this can be proved. But my philosophy is nothing can be proved anyway. We don't know what the common cold or acne is. So.
 
 [00:25:03] Art Bell:  
-All right. To the first time caller line, you're on the air, Coast to Coast AM with James Templar. Where are you calling from, please?
+All right. To the first-time caller line, you're on the air, Coast to Coast AM with James Templar. Where are you calling from, please?
 
 [00:25:09] Caller 7:  
 I'm in Tacoma.
@@ -703,7 +703,7 @@ All right, I joke about it, have joked about it on the show, but suppose a whole
 Again, yes, generally here. The problem is is this sphere of influence problem here again, because if you can do that as a group, you're changing the entire planet, and there are spirit guides that won't allow this to happen.
 
 [00:38:49] Art Bell:  
-All right, first time caller line, you're on the air with James Templar in Las Vegas. Hi.
+All right, first-time caller line, you're on the air with James Templar in Las Vegas. Hi.
 
 [00:38:54] Caller 12:  
 Hi, how are you doing?
@@ -800,7 +800,7 @@ And now back to James Templar. And are you there, James?
 Yes, I am.
 
 [00:46:37] Art Bell:  
-Okay, your public awaits. Some of them with little knives and guns. Yes, James. Remember, folks, our first time caller line slash east of the Mississippi River line is area code 702-385-7213. And good morning on that line. You're on the air.
+Okay, your public awaits. Some of them with little knives and guns. Yes, James. Remember, folks, our first-time caller line slash east of the Mississippi River line is area code 702-385-7213. And good morning on that line. You're on the air.
 
 [00:46:59] Caller 14:  
 I am.
@@ -833,7 +833,7 @@ All right, caller.
 Thank you.
 
 [00:47:40] Art Bell:  
-Thank you. He got in quickly because that's our first time caller line, and you can only call it one time, and then of course you've got to shift over and become a second time caller and go in the mix. But when you call that line, folks, you can get on rather quickly sometimes. Area code 702-385-7213. Let it ring until we answer. Wildcard line three. You're on the air in Las Vegas. Good morning.
+Thank you. He got in quickly because that's our first-time caller line, and you can only call it one time, and then of course you've got to shift over and become a second time caller and go in the mix. But when you call that line, folks, you can get on rather quickly sometimes. Area code 702-385-7213. Let it ring until we answer. Wildcard line three. You're on the air in Las Vegas. Good morning.
 
 [00:48:02] Caller 15:  
 Oh, hello, Mister Bell.
@@ -907,7 +907,7 @@ It does happen, though.
 It does on rare instances that there are actual physical ramifications.
 
 [00:51:54] Art Bell:  
-All right. Good morning, first time caller line. You're on the air in Las Vegas with James Templar.
+All right. Good morning, first-time caller line. You're on the air in Las Vegas with James Templar.
 
 [00:51:59] Caller 16:  
 Yes, I had a question for him.
@@ -1023,7 +1023,7 @@ It's a very human thing to do, Mr. Templar.
 You know, if the Bible works for you, great. As I said, I'm not on a tirade against Christianity.
 
 [00:57:51] Art Bell:  
-Well, I know there are going to be some that have heard it that way, and so on their behalf, I thought I'd get you. All right, to the telephones again. Then on the first time caller line, you're on the air. Good morning.
+Well, I know there are going to be some that have heard it that way, and so on their behalf, I thought I'd get you. All right, to the telephones again. Then on the first-time caller line, you're on the air. Good morning.
 
 [00:58:06] Caller 19:  
 Good morning.
@@ -1172,7 +1172,7 @@ How about warlock?
 Well, a warlock is a negative term. It generally means a liar, deceiver. It's one of those words that they perverted, like sorcery, to mean different things. Sorcery, if you look it up in Webster's, means calling up demons. All it is is a French word that means spell. You know.
 
 [01:07:25] Art Bell:  
-All right. Here we go again. First time caller line. You're on the air with James Templar and Art Bell in Las Vegas. Good morning.
+All right. Here we go again. First-time caller line. You're on the air with James Templar and Art Bell in Las Vegas. Good morning.
 
 [01:07:31] Caller 21 (Patty):  
 Good morning. This is Patty O'Neill calling from Ogden, Utah.
@@ -1210,7 +1210,7 @@ Are you an ecologist?
 Yes, I am. Very strong.
 
 [01:09:41] Art Bell:  
-Very strong. All right. On the first time caller line, you're on the air, Coast to Coast AM with James Templar. Good morning.
+Very strong. All right. On the first-time caller line, you're on the air, Coast to Coast AM with James Templar. Good morning.
 
 [01:09:47] Caller 22:  
 Hi. How are you doing?
@@ -1297,7 +1297,7 @@ So this is an interesting aspect. You're suggesting that these are indeed ancien
 This is very true, and if you read about it, most practicing quote magicians or witches or whatever you want to call them were involved in all this science. The healing of herbs and all these other things that have been proven to be effective were all mastered by these and then later lost.
 
 [01:15:07] Art Bell:  
-All right. Good morning on the first time caller line. You're on the air, Coast to Coast AM with Art Bell and James Templar.
+All right. Good morning on the first-time caller line. You're on the air, Coast to Coast AM with Art Bell and James Templar.
 
 [01:15:13] Caller 24:  
 Yes, I'd like to know Mr. Templar's thoughts on the axis shift, and why are we experiencing so many earthquakes and volcanic eruptions, and are these two things related?
@@ -1411,7 +1411,7 @@ Okay, thank you very much for the call. Sense the little tension there, Mister T
 Well, yeah, the organization has been around for a long time. I took it over approximately ten or so years ago. But the idea is that we're here to give out quality information and try and evolve the planet a little and open up some minds.
 
 [01:18:56] Art Bell:  
-And all right, first time caller line, you're on the air in Las Vegas with Art Bell and James Templar. Good morning. Where are you calling from, please?
+And all right, first-time caller line, you're on the air in Las Vegas with Art Bell and James Templar. Good morning. Where are you calling from, please?
 
 [01:19:02] Caller 26:  
 Good morning, Bremerton, Washington.
@@ -1509,7 +1509,7 @@ All right, so then all those people who have consistently told me that Ronald Re
 That's silly.
 
 [01:23:48] Art Bell:  
-Okie dokie. On the first time caller line, you're on the air with James Templar in Las Vegas. Good morning.
+Okie dokie. On the first-time caller line, you're on the air with James Templar in Las Vegas. Good morning.
 
 [01:23:54] Caller 29 (Chris):  
 Yes, my name is Chris. I'm calling from Anchorage, Alaska.
@@ -1570,7 +1570,7 @@ And before the questions even begin, if you want a copy of this show, there's be
 Yes.
 
 [01:30:09] Art Bell:  
-All right, back to the telephones we go. On the first time caller line, you're on the air. Good morning.
+All right, back to the telephones we go. On the first-time caller line, you're on the air. Good morning.
 
 [01:30:14] Caller 30:  
 Yes, I'm calling from Chula Vista.
@@ -1896,7 +1896,7 @@ Drugs, that's another big one, kind of tied to the violence. Does the world, doe
 Well, everything takes work. There's no quick fixes in the occult either. It takes work and practice and dedication. And but there are answers if you learn how to calm your body and you learn how to get off of these. You don't need the highs if you learn how to properly channel your energies. You're doing it for an escape because you're disillusioned for some reason or another.
 
 [01:46:04] Art Bell:  
-All right. Good morning on the first time caller line. You're on the air in Las Vegas with James Templar.
+All right. Good morning on the first-time caller line. You're on the air in Las Vegas with James Templar.
 
 [01:46:09] Caller 36:  
 Hi, I'm calling from Medford, Oregon.
@@ -1943,7 +1943,7 @@ You would, and this can happen with many, many people. It's not the odd situatio
 All right, we pause here while some stations join the network. So stay right there.
 
 [01:50:31] Art Bell:  
-Good morning, abductees and inductees, and whatever reason has you here. Welcome and glad you're here. If you'd like to join us, pick up a telephone. We are that close. And Mr. Templar, back to it. We go on the first time caller line. You're on the air. Where are you calling from, please?
+Good morning, abductees and inductees, and whatever reason has you here. Welcome and glad you're here. If you'd like to join us, pick up a telephone. We are that close. And Mr. Templar, back to it. We go on the first-time caller line. You're on the air. Where are you calling from, please?
 
 [01:50:46] Caller 37:  
 Reno, Nevada.
@@ -2117,7 +2117,7 @@ All right, thank you very much, caller. Well, that was the kind of caller that y
 Not really, not at all. I'm getting out information. We have people in our organization that are Christians and they believe the way that we give people technology. We hope they're based in positive. We always state to do things positive and try and change the world for the better, whether it's you're a Christian or not. Just don't harm other people. If you have a belief system, you shouldn't shove it down my throat.
 
 [01:57:37] Art Bell:  
-All right, first time caller line. You're on the air in Las Vegas with James S. Templar.
+All right, first-time caller line. You're on the air in Las Vegas with James S. Templar.
 
 [01:57:42] Caller 40:  
 Well, Art, I heard a comment at the bottom of the hour. You must have thought real interesting.
@@ -2141,7 +2141,7 @@ And what was the message?
 The message was that says your parents were both military, and so on.
 
 [01:58:11] Art Bell:  
-Oh, I know your voice. You've called all the time. You're not even a first time caller. In fact, you're a big fake. Goodbye. Mr. Templar, I've become very good with voices. Nothing psychic about it. I know his voice. He's a complete idiot. Line three, you're on the air. Good morning.
+Oh, I know your voice. You've called all the time. You're not even a first-time caller. In fact, you're a big fake. Goodbye. Mr. Templar, I've become very good with voices. Nothing psychic about it. I know his voice. He's a complete idiot. Line three, you're on the air. Good morning.
 
 [01:58:26] Caller 41:  
 Hi, Mr. Templar.
@@ -2252,7 +2252,7 @@ Yeah, after that question.
 I think anybody who's trying to do something positive deserves a pat on the back. I'm assuming they're trying to help people.
 
 [02:01:18] Art Bell:  
-Well, that's a good safe answer. Good morning, on the first time caller line, you're on the air, Coast to Coast AM with James Templar and Art Bell. Where are you calling from? Hello, ma'am. Oh. Yes.
+Well, that's a good safe answer. Good morning, on the first-time caller line, you're on the air, Coast to Coast AM with James Templar and Art Bell. Where are you calling from? Hello, ma'am. Oh. Yes.
 
 [02:01:30] Caller 42:  
 Yes, I'm calling from San Diego.
@@ -2511,7 +2511,7 @@ Perverted cretins. Well, there is power there, though you admit, though you don'
 There's power there, but I mean, there's power in all sorts of negative practices, which are not going to really do you any good, and you're going to pay more prices for that ultimately.
 
 [02:19:05] Art Bell:  
-All right, on the first time caller line, you're on the air in Las Vegas with James Templar. Where are you calling from, please?
+All right, on the first-time caller line, you're on the air in Las Vegas with James Templar. Where are you calling from, please?
 
 [02:19:10] Caller 47:  
 I'm calling from Palm Springs.
@@ -2573,7 +2573,7 @@ Again, he's tend to be very true in what he said, and I know he was a Christian 
 Thank you very much.
 
 [02:23:04] Art Bell:  
-Thank you very much for the call and good morning on the first time caller line. You're on the air in Las Vegas with James Templar.
+Thank you very much for the call and good morning on the first-time caller line. You're on the air in Las Vegas with James Templar.
 
 [02:23:10] Caller 49:  
 Hi. Hi, I'm calling from Reno.
@@ -2665,7 +2665,7 @@ All right, it sounds like that's about it, Mr. Templar. Hypocrisy?
 Well, there's hypocrisy in everybody and everything. The religions are problematic, whether they're pagan or Christian. And
 
 [02:28:07] Art Bell:  
-Well, I'll give you this: you do admit fault, and that's humility, I guess, and that's good. Good morning, on the first time caller line, you're on the air with James Templar in Las Vegas.
+Well, I'll give you this: you do admit fault, and that's humility, I guess, and that's good. Good morning, on the first-time caller line, you're on the air with James Templar in Las Vegas.
 
 [02:28:21] Caller 51 (Mark):  
 Yeah, my name is Mark. I'm from Seattle.
@@ -2731,7 +2731,7 @@ Well, good morning. If you're just joining us, you've missed a lot. James Templa
 Yes, I'm here.
 
 [02:34:33] Art Bell:  
-All right, first time caller line. You're on the air with Mr. Templar and Art Bell in Las Vegas.
+All right, first-time caller line. You're on the air with Mr. Templar and Art Bell in Las Vegas.
 
 [02:34:39] Caller 52:  
 Good morning, Mr. Bell.
@@ -3061,7 +3061,7 @@ That's right. That's pretty much the yeah slang.
 [02:50:08] Art Bell:  
 Hold on, just one moment. We'll be right back.
 
-First time caller line, you're on the air in Las Vegas with James Templar.
+First-time caller line, you're on the air in Las Vegas with James Templar.
 
 [02:51:12] Caller 58:  
 Can I give a rebuttal? I had called, you know, the first time ever. I've listened to you for years.

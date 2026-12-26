@@ -2123,7 +2123,7 @@ Uh-huh. Well, words have meaning.
 They certainly do. Words really have meaning, and I like what you said earlier. You said something about politics don't always affect what we do. Ultimately, I think that's true, and politics are getting out of.
 
 [02:37:26] Art Bell:  
-Well, what I said was that a hell of a lot of what's going on back in Washington right now is simply irrelevant to our lives. You know a lot of what they're arguing about and doing meaningless to us. Meaningless. On the other hand, when a story, thank you very much, like the one that we covered in the first hour with Chris Ruddy comes along, it demands attention. The funny part of it is that if you heard that first hour, I don't think there would be much attention at all, except for the way they have reacted. X-rays destroyed. X-rays missing. Lieutenant Colonel talks. Lieutenant Colonel gets put under virtual house arrest. Another Lieutenant Colonel gets so angry at what has happened that he joins the first lieutenant colonel in telling this story. You know that is a potential, or to me it's an indication of the kind of stonewalling that is to hide something very potentially serious, potentially even a capital crime. Now it may not be that, but their reaction is certainly very, very suspicious, isn't it? First time caller line, you're on the air. Hello.
+Well, what I said was that a hell of a lot of what's going on back in Washington right now is simply irrelevant to our lives. You know a lot of what they're arguing about and doing meaningless to us. Meaningless. On the other hand, when a story, thank you very much, like the one that we covered in the first hour with Chris Ruddy comes along, it demands attention. The funny part of it is that if you heard that first hour, I don't think there would be much attention at all, except for the way they have reacted. X-rays destroyed. X-rays missing. Lieutenant Colonel talks. Lieutenant Colonel gets put under virtual house arrest. Another Lieutenant Colonel gets so angry at what has happened that he joins the first lieutenant colonel in telling this story. You know that is a potential, or to me it's an indication of the kind of stonewalling that is to hide something very potentially serious, potentially even a capital crime. Now it may not be that, but their reaction is certainly very, very suspicious, isn't it? First-time caller line, you're on the air. Hello.
 
 [02:38:48] Caller 8 (Janina):  
 Hi, Art, this is Janina in Chicago.
@@ -2339,7 +2339,7 @@ Yeah,
 You know, and I'm tuned into it, and I have to realize when I'm tuned out of it, because I can, you know, you can use it; it can be used against you.
 
 [02:53:23] Art Bell:  
-Well, that's the hard part. I appreciate the call, sir. Thank you. That verifies, in a way, what Neil Slade was saying. The hard part is not doing it when it's not there, and that's where almost everybody fails, and that's how they build these great big casinos, right? First time caller line, you're on the air.
+Well, that's the hard part. I appreciate the call, sir. Thank you. That verifies, in a way, what Neil Slade was saying. The hard part is not doing it when it's not there, and that's where almost everybody fails, and that's how they build these great big casinos, right? First-time caller line, you're on the air.
 
 [02:53:47] Caller 14:  
 Hello. Hello.
@@ -2597,7 +2597,7 @@ Well, no, I really couldn't do that briefly.
 Oh, it's not a brief thing.
 
 [03:02:03] Art Bell:  
-No. Well, we laid it out over a period of three hours. So, no. Well, let me see. Could I do it in a nutshell? Basically, Neil Slade described a mental way for you to turn on the area of your brain that allows things like telekinesis, telepathy, those sorts of things, which Princeton University, by the way, has I believe and they believe, proven beyond any shadow of a doubt to be true, that our brains can do these things. And Neil Slade simply came up with a way for you, without invasive surgery or something like that, to be able to flip the switch that allows you to enter those areas. That's the best I can do in a nutshell. First time caller line, you're on the air. Hi.
+No. Well, we laid it out over a period of three hours. So, no. Well, let me see. Could I do it in a nutshell? Basically, Neil Slade described a mental way for you to turn on the area of your brain that allows things like telekinesis, telepathy, those sorts of things, which Princeton University, by the way, has I believe and they believe, proven beyond any shadow of a doubt to be true, that our brains can do these things. And Neil Slade simply came up with a way for you, without invasive surgery or something like that, to be able to flip the switch that allows you to enter those areas. That's the best I can do in a nutshell. First-time caller line, you're on the air. Hi.
 
 [03:02:54] Caller 18:  
 Oh, I'd like to relate an experience that I had when Lee Harvey Oswald got shot.
@@ -2609,7 +2609,7 @@ Where are you calling from, sir?
 Minneapolis.
 
 [03:03:03] Art Bell:  
-First time caller, huh?
+First-time caller, huh?
 
 [03:03:04] Caller 18:  
 Yes, sir. I've listened for quite a while.

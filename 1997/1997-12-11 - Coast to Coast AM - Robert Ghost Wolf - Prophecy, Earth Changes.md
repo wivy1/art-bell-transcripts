@@ -1049,7 +1049,7 @@ Well, we're still broadcasting. Yeah, yeah, right. Hello there. I hope we are. I
 Well, I think it's pretty much the same thing as yours. You know, it's hard for me here because where I am is not where the phone banks are, and what we're talking about with me is it's national phone banks, so one rolls over into another, and they're just getting busy signals.
 
 [02:12:37] Art Bell:  
-Okay. Well, at least we still have the radio, so let us jump in and see what people have to say. I imagine you're about to hear a very wide range of reactions. I'm interested myself, so here we go. First time caller line, you're on the air with Robert Ghost Wolf.
+Okay. Well, at least we still have the radio, so let us jump in and see what people have to say. I imagine you're about to hear a very wide range of reactions. I'm interested myself, so here we go. First-time caller line, you're on the air with Robert Ghost Wolf.
 
 [02:12:53] Caller 1:  
 Good morning, Art, and good morning, Robert.
@@ -1232,7 +1232,7 @@ How long ago, I wonder?
 Too long.
 
 [02:19:08] Art Bell:  
-Yeah, a lot of people are waking up. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hello there. Did I push the right button? See here. Yeah, I think I did. First time caller line. Let's try it here. You're on the air with Robert Ghost Wolf.
+Yeah, a lot of people are waking up. East of the Rockies, you're on the air with Robert Ghost Wolf. Hello. Hello there. Did I push the right button? See here. Yeah, I think I did. First-time caller line. Let's try it here. You're on the air with Robert Ghost Wolf.
 
 [02:19:26] Caller 5 (Gordon):  
 Hi, it's Gordon from Vegas.
@@ -1391,7 +1391,7 @@ All right. Well, yeah, that's right. It's not just a word. Does all that make se
 Yeah, it makes sense. Makes a lot of sense. You know, open their hearts, grandfather, that they might know that there is no death, only a changing of worlds. That's what we're going through. We're going through a changing of worlds now, and it really doesn't take a lot of words to speak the truth. And as I'm saying, as Dannion is saying, as a lot of people are saying, as you're saying, you know, it's inside. It's not outside. Yeah.
 
 [02:34:04] Art Bell:  
-First time caller line, you're on the air with Robert Ghost Wolf. Hi.
+First-time caller line, you're on the air with Robert Ghost Wolf. Hi.
 
 [02:34:08] Caller 9 (Rob):  
 Good morning. How you doing?

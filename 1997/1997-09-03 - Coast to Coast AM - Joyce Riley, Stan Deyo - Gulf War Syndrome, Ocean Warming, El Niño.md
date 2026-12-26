@@ -1043,7 +1043,7 @@ Well, I can tell you this, Stan. Either food or water shortages would cause lots
 Well, sorry, they just call it Bahana, meaning generically non-Hopi.
 
 [01:58:55] Art Bell:  
-I understand. First time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
+I understand. First-time caller line. You're on the air with Stan Deyo in Perth, Australia. Hello.
 
 [01:59:00] Caller 3 (Diana):  
 Hi, this is Diana, and I'm calling from Victoria, British Columbia, on Vancouver Island. And this is very interesting. By the way, Art, I want to apologize for that gentleman, so to speak, who faxed you that note. It was ridiculous, but I guess there are jerks everywhere. And Stan, we had a dreadful snowstorm in Victoria this past January, the worst in 100 years. I went out to feed the birds, and I was chest high in snow. And I'm wondering if you have any kind of knowledge about what we may expect. We had a report tonight that there were Tropical fish being caught off our island.
@@ -1466,7 +1466,7 @@ Doesn't an awful lot of our present ecology depend on seasonal change?
 Ah, well, it's a major factor in it. Yeah, things would change. Suppose rivers stopped running and we had to depend on lakes forming from condensates. You know, maybe be fairly humid. There's just a lot of change.
 
 [02:25:55] Art Bell:  
-All right, first time caller line. You're on the air with Stan Deyo. Good morning.
+All right, first-time caller line. You're on the air with Stan Deyo. Good morning.
 
 [02:25:59] Caller 10 (Mike):  
 Hi, Art.
@@ -1505,7 +1505,7 @@ Right.
 The only thing that comes to mind is a simple story. It's a you know one of the parables about the prodigal son. You know, like he had the father had two sons, and you know one of them says to his dad, "Give me my inheritance early. I want to go off and have a great time, and I don't want to follow the rules and stay here in the land and work it and do all the right things." And so off he goes, and he blows the fortune, comes back broke, hungry, sick, and the dad instead of chastising him says, "Look, I gave you the freedom to do what you wanted, and the money to do it with, and you know like the environment, and you blew it. However, you have seen the error of your ways, and you come back to me. And come, sit at my table, and let me give you everything again, and let's start over again the right way. And that's kind of the way I look at God.
 
 [02:32:26] Art Bell:  
-Okay. Now the Bible. All right. Back to the lines. First time caller, line. You're on the air with Stan Deyo in Perth, Australia. Where are you, please?
+Okay. Now the Bible. All right. Back to the lines. First-time caller, line. You're on the air with Stan Deyo in Perth, Australia. Where are you, please?
 
 [02:32:34] Caller 11 (Brian):  
 I am. My name is Brian. I'm in San Jose, California.
@@ -1550,7 +1550,7 @@ Yes, this is Randy up here in Olympia, and I'm curious if he has anything to say
 Well, let me tell you this. I've heard, you know, of rumors of the magma flow being closer to the surface there than it used to be by a long way. I have a brother that's a doctor there in Tacoma, and I had a dream last year about him telling him to get out and going and getting his family and putting him in a car. He was saying, "Oh, it won't happen, it won't happen." And I saw not only Mount Rainier but seven, sorry, six other volcanoes south of there and one north of there, all going off at the same time and blowing it stack. And we just in the dream we just managed to get him through the pass to the other side somewhere to safety in the dream. So, if that's worth anything to you, that's what happened to us.
 
 [02:36:05] Art Bell:  
-All right, we're pretty short on time. So, first time caller line, you're on the air with Stan Deyo in Perth, Australia. Good morning.
+All right, we're pretty short on time. So, first-time caller line, you're on the air with Stan Deyo in Perth, Australia. Good morning.
 
 [02:36:12] Caller 13:  
 Good morning. Thanks for taking my call. I'm calling from Phoenix, and you know it's so dry here. We're supposed to be in the middle of our so-called monsoon season. We live a little north of Phoenix, and we got about three minutes of a slight downpour, and that was it. And then we got some trickling, and by this time of year, we're supposed to have rain every day. The roads are supposed to be flooding, and I understand this is a trend that's been going on for about five years now.

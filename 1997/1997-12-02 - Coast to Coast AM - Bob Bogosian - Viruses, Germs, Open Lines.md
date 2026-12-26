@@ -483,7 +483,7 @@ Yeah, I'm sure that time travel laws would be adhered to about like campaign fin
 Exactly, but I just think that there would be just parallels. Like technology would always come back in time, and pretty soon that there wouldn't be a need for a timeline anyway.
 
 [00:33:22] Art Bell:  
-There wouldn't be one left after all the lawbreakers got done with it. First time caller line, you're on the air.
+There wouldn't be one left after all the lawbreakers got done with it. First-time caller line, you're on the air.
 
 [00:33:28] Caller 8 (Mike):  
 Hi. Hi, this is Mike from Escondido.
@@ -569,7 +569,7 @@ All right.
 Thank you.
 
 [00:37:48] Art Bell:  
-Thank you, dear. Take care. First time caller line, you're on the air. Hi.
+Thank you, dear. Take care. First-time caller line, you're on the air. Hi.
 
 [00:37:56] Caller 10:  
 Hello.

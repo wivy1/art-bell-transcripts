@@ -454,7 +454,7 @@ Then whales don't blow up easily.
 No.
 
 [00:33:47] Art Bell:  
-First time caller line, you're on the air with Walt Umenhofer.
+First-time caller line, you're on the air with Walt Umenhofer.
 
 [00:33:51] Caller 4 (John):  
 Hi, John from Milwaukee.
@@ -1890,7 +1890,7 @@ Well, wait a minute. No, no, he told the rich just the other day that he hurt th
 Their votes. He just can't beat an American style. I wish you. If you're so much fun, Doc, you might win once in a while.
 
 [02:24:35] Art Bell:  
-All right. Thanks for the call. Ha ha. God, I don't know. I don't know. It's easier talking about flying saucers. Ha know, how can you defend the absolutely indefensible, and yet bravely, Doc comes forward and tries. Absolutely incredible, just absolutely incredible. These people are incredible. They deserve awards. Some sort of award should be given to talk show callers like Doc. Unbelievable. First time caller line, you are on the air. Hello.
+All right. Thanks for the call. Ha ha. God, I don't know. I don't know. It's easier talking about flying saucers. Ha know, how can you defend the absolutely indefensible, and yet bravely, Doc comes forward and tries. Absolutely incredible, just absolutely incredible. These people are incredible. They deserve awards. Some sort of award should be given to talk show callers like Doc. Unbelievable. First-time caller line, you are on the air. Hello.
 
 [02:25:14] Caller 21:  
 Please open it.
@@ -2004,7 +2004,7 @@ Bobbie Battista. Well, pick one. You're God. You got to make a choice here.
 I think I'd go to Lou Dobbs.
 
 [02:29:10] Art Bell:  
-All right. Thank you very much for the call. Here's another thing to consider: if you're God, you'd have to figure out who to go to. I mean, if you went to Dan Rather, the conservatives would deny it. They'd be in denial. They'd say, "See, look at this liberal tripe. How can anybody believe that's really God?" But if if God went to William Buckley, imagine what Dan Rather and company would say, and all the liberals. They'd be shocked. They'd be in total denial. Well, they're in denial usually anyway, but they'd really be in denial. So, you know, I don't know who God would pick. It'd be too hard a choice. I mean, he couldn't even go to PBS. Back to the phones. First time caller line. You're on the air. Hello. Hello.
+All right. Thank you very much for the call. Here's another thing to consider: if you're God, you'd have to figure out who to go to. I mean, if you went to Dan Rather, the conservatives would deny it. They'd be in denial. They'd say, "See, look at this liberal tripe. How can anybody believe that's really God?" But if if God went to William Buckley, imagine what Dan Rather and company would say, and all the liberals. They'd be shocked. They'd be in total denial. Well, they're in denial usually anyway, but they'd really be in denial. So, you know, I don't know who God would pick. It'd be too hard a choice. I mean, he couldn't even go to PBS. Back to the phones. First-time caller line. You're on the air. Hello. Hello.
 
 [02:30:02] Caller 23 (Elwood):  
 Is it Art Bell?

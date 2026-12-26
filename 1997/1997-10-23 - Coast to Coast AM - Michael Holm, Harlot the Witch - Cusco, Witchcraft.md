@@ -116,7 +116,7 @@ It has to be that way with me also. Years before, with Cusco, I cannot say so. I
 All right, Michael, hold tight if you would please, and we'll be back to you after the bottom of the hour. We're talking with Michael Holm, Cusco's Michael Holm. What you're hearing right now from Apurimac 3 is a little song called "Pahrump, Big Water." And from Pahrump, I'm Art Bell. This is Coast to Coast AM.
 
 [00:20:31] Ross Mitchell (recording):  
-Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [00:20:57] Art Bell:  
 It is, and with Michael Holm, the man whose great mind has created the music that you're hearing right now. In fact, if you have a question for Michael, you're more than welcome to call now. You might like to know when we go on cruises and we give away various items from sponsors. When we get to the Cusco CDs, a great gasp always goes up in the audience, and a great hush falls as we read the numbers. It's absolutely enchanting music. There's no question about it, and we have here from Bavaria, and we'll let him describe where he is in Bavaria and what kind of atmosphere he lives in that allows the creation of this music in a moment. If you have questions for Michael, I think we'll do that this half hour. Now, once again, all the way back to Bavaria and Michael Holm. Michael, if you wouldn't mind, give everybody some kind of sense of what it is like where you live in Bavaria. What is it like there?
@@ -221,7 +221,7 @@ Well, that's a very good idea. So again, the same sort of suggestion, Michael. T
 Yeah, I mean maybe it's a logic. Maybe the audience knows the logic better than we at the moment. But since we are very attracting attracted to the dolphins, so we should consider not only the dolphins, the whole ocean, and maybe by digging down deeper into that idea, we will come up with something, some music. By the way, I, me personally, I was extremely excited. This time, I made a little travel from San Francisco to Mendocino and cut from the 101 to the 1 through the rainforest and through the, pardon me, through the redwoods. And this was a very, very special moment for me. Those redwoods, they really got on me. They, I felt like in God's own cathedral. It's so beautiful, and I think this could be also something that could inspire us very much.
 
 [00:28:36] Art Bell:  
-The redwoods are very, very special place, no question about it. First time caller line, you're on the air with Michael Holm in Bavaria. Hello there.
+The redwoods are very, very special place, no question about it. First-time caller line, you're on the air with Michael Holm in Bavaria. Hello there.
 
 [00:28:43] Caller 4 (Wayne):  
 Hi, Art. This is Wayne in Pocatello, Idaho. Listening to you on AM 1490 KRCD.
@@ -974,7 +974,7 @@ And will again.
 And will again. And I would just go to another time to inflict more evil damage on another people in another time frame. And I welcome it. It's like an enemy which I wanted to get to an enemy of mine, Art. I don't care. I have no mercy, and I do not want mercy on myself. I do not receive mercy because I do not have mercy. When I have an enemy, I want that enemy to go down, and I don't care how I have to do it. If I have to resort to licking a dog, I will. If I have to resort attacking them, which I am going to bring up later on about soul journeying and different things. Oh, you bet, evil people can soul journey. I have many times went in a state of sleep in different things and have left marks on my enemies, and I see fulfillment in destroying them. I don't care if it takes me 40 years and if I'm in a wheelchair, I will find them and I will see their destruction. If it's the last thing I do in my own eternity.
 
 [01:48:15] Art Bell:  
-All right, let's go to the phones. First time caller line, you're on the air with Harlot.
+All right, let's go to the phones. First-time caller line, you're on the air with Harlot.
 
 [01:48:22] Harlot the Witch:  
 Good evening.
@@ -1220,7 +1220,7 @@ In human nature, for years, you know, I can almost understand this: love one ano
 All right, I've got to ask you both to hold it right there. Interesting. We're going to break here at the top of the hour, and we'll be right back with Patsy, with Harlot. I'm Art Bell.
 
 [02:01:33] Ross Mitchell (recording):  
-Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
+Art Bell is taking your calls in the Kingdom of Nye, from east of the Rockies at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222. That's 702-727-1222. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [02:02:10] Art Bell:  
 All right, back now to Patsy or Harlot, your choice. Here she is. Patsy, two faxes, two very different reactions.
@@ -1295,7 +1295,7 @@ So then, you really regard everything God is as a lie.
 In a lie, the reason I asked that at the time, could I explain? The reason I asked that at the time was because of those words, past, present, and future, and the scripture saying that we all have a the basic freedom to choose, the freedom to live our lives as we see fit. But in the end, you are going to receive either a eternal torture or an eternal fulfillment in heaven. And I ask myself, if I'm God, in which I at times do not have no problem putting myself in God shoes, if I am God, would I have allowed this to happen this way? No, I would not have allowed it that way. And to read scripture and to see people praying and all these other things, I often wonder if it's not all from God's point of view, if God isn't the liar and the conniver, and our master Satan is the way, the truth, and the light of the world for all to follow and to have a fulfillment on earth and in His own kingdom. It's complicated. And like I said, I'm willing to dance any dance. Period. As long as one thing happens, and that is that there is no exit from the dance floor. I have called many times here locally, preachers, and I have asked simple questions. I had one preacher tell me right in this city of Salt Lake. That my questions regarding Adam and Eve, regarding Cain, and what people on Earth existed when Cain was told to leave and go into the land of Nod, whichever it was, and to there he would begin to spring forth life, and but he would be marked, marked for who? That he would be a criminal, if you will, wanted, and different things. Who was there? Who was on the planet? There had to be other life forms. I really believe there had to be, and God permitting incest, the only way that the Earth could be populated without the use of another life form on this planet was by incest, and therefore we are all descendants from the act of incest. And later down the road, when enough people got on Earth, I guess God changed his mind and all of a sudden said incest is no good. But it was good enough for him to populate the Earth.
 
 [02:12:21] Art Bell:  
-I understand. First time caller line, you're on the air with Harlot.
+I understand. First-time caller line, you're on the air with Harlot.
 
 [02:12:25] Caller 12:  
 Hi, Art.
@@ -2093,7 +2093,7 @@ Days. Well, Art, I'll let you know.
 Let me know. All right, Harlot, hold on. We'll be right back. I'm not sure somebody who's already asking for that needs Harlot's help. I think when you once you ask, the old line "You should be careful what you ask for" is probably fully enforced. From the High Desert, this is Coast to Coast AM.
 
 [02:58:29] Ross Mitchell (recording):  
-Taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
+Taking your calls on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. First-time callers may reach Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell.
 
 [02:59:12] Art Bell:  
 It is, and it's great to be here. This is a very very very disturbing kind of topic. On the one hand, because I really didn't expect what I'm getting. I don't know if that makes any sense to you or not, but it isn't what I expected. But then again, life rarely is what you expect. And we'll get back to Harlot or Patsy in a moment. Patsy.
@@ -2138,7 +2138,7 @@ You said that, yes.
 And believe you me, I will, even at the consequences of my own death, I would desecrate that place. I would virtually wait to my menstrual cycle, and when I was on my period, and I virtually would blood that place, and I would perform a most unholy dance over it. When Jesus came, that was, in my opinion, the end of everything. We are suffering from His presence on this planet yet today. The church itself is nothing more than a gossip hall of money. The church foundation, all the churches combined could solve all hunger on this planet in one day. They could do magnificent works on this planet. They do not do them. I find it hard for such a loving, compassionate belief to allow little sufferings on this planet that they could stop. They could put their assets together and stop them. But no, they let it fall on the shoulders of governments, politicians, and so forth and so on. And nothing really ever gets done. A lot of the political issues and religious issues are nothing new. They've been argued as far back as you can find a president, they're just argued in different ways, different techniques. It almost comes to the point that they don't. It kind of tells you they don't really want to solve a damn thing, because if they solve too many problems, there would be a lesser need of them. The church can consider themselves fortunate that Satan is the best friend they have ever had. They make millions off scaring people to death, virtually scaring people that we got to get to the church on time or we're going to go to hell.
 
 [03:03:39] Art Bell:  
-All right, first time caller line, you're on the air with Harlot, Patsy.
+All right, first-time caller line, you're on the air with Harlot, Patsy.
 
 [03:03:44] Caller 17:  
 Hi, Patsy.

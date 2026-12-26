@@ -1237,7 +1237,7 @@ I like to tell my little kitten story for those of you who are cat lovers out th
 I just want to know that I'm not going to have to wake up every night and make a pot of coffee.
 
 [02:09:05] Art Bell:  
-Well, just stay out from under the UPS wheels. All right, thank you very much. That was a good call on the first time caller line. You're on the air with Al Taylor. Hi.
+Well, just stay out from under the UPS wheels. All right, thank you very much. That was a good call on the first-time caller line. You're on the air with Al Taylor. Hi.
 
 [02:09:15] Caller 2 (Peter):  
 Hi, Al Taylor. This is Peter from San Francisco.
@@ -1615,7 +1615,7 @@ Looking at these dumb spackles, and I would snap myself out of it. But that was 
 Well, you know, basically, our when you begin to meditate and achieve an altered state, what you're doing is you're quieting the mind, and when you quiet the mind, it is helpful to focus in on one specific thing, and as you do, and that's what you were doing. You were looking at this possibly one or two bumps on the ceiling? I tell people that you can also do the same thing and have something manifest where you have an actual experience by focusing on maybe the number one or a triangle or a square or a circle, just something very very simple. Because when, like I said, when you quiet the mind, you do have these altered states or these experiences.
 
 [02:43:05] Art Bell:  
-All right, first time caller line, you're on the air with Al Taylor. Hi.
+All right, first-time caller line, you're on the air with Al Taylor. Hi.
 
 [02:43:08] Caller 6:  
 Good morning, Art. Good morning, Al. Good morning, show.
@@ -1873,7 +1873,7 @@ In that plane, you just know.
 Yeah, you do have an understanding of what's going on.
 
 [03:06:52] Art Bell:  
-All right, first time caller line. You're on the air with Al Taylor. Hi.
+All right, first-time caller line. You're on the air with Al Taylor. Hi.
 
 [03:06:56] Albert Taylor:  
 Another thing. Let me mention this real quick, Art. Is you can access your higher self in an instant in that state. So always, if you feel fearful, always ask for guidance from your higher self.
@@ -2290,7 +2290,7 @@ Sure.
 Well, you know, like I said, unfortunately, there's a lot of people who aren't really experiencers who have opinions on this particular subject and what really is interesting about this type of thing is it is generally motivated by fear. Now, this person may-I mean, I have had a cousin who passed away who was able to travel out of body, but just because he was able to travel out of body had nothing to do with the timing of his death. Another thing is you got to realize is that there is a plan. There's nothing happens by accident. There is a plan to this whole thing, and just because you travel out of body doesn't mean that that plan is going to be canceled out, and now you're going to die, and everyone that was supposed to benefit from your life and that you were supposed to help now has to do without. It doesn't work that way. There is higher guidance. It's not a human thing. It's more of a spiritual thing, and I would say even a God thing. There is a plan, and you have to have kind of faith in that plan. I mean, everybody, if you're whatever religion, you're going to have faith of some sort, and there is a plan. Everything happens exactly as it should.
 
 [03:35:31] Art Bell:  
-Well, I think they will understand that. First time caller line, you're on the air with Al Taylor. Hi.
+Well, I think they will understand that. First-time caller line, you're on the air with Al Taylor. Hi.
 
 [03:35:36] Caller 11 (Christy):  
 Hi, this is Christy from the Tri Cities, Washington.
@@ -2533,10 +2533,10 @@ Okay.
 May I give my last name?
 
 [03:45:31] Unknown Speaker 1 (recording):  
-First time callers, call area 702-727-1222.
+First-time callers, call area 702-727-1222.
 
 [03:45:38] Art Bell:  
-Okay. Well, no, he just disqualified himself. I didn't want a last name, and he couldn't resist. I guess first time caller line, you're on the air. How are you doing?
+Okay. Well, no, he just disqualified himself. I didn't want a last name, and he couldn't resist. I guess first-time caller line, you're on the air. How are you doing?
 
 [03:45:46] Caller 15 (Mary):  
 Fine. How are you?

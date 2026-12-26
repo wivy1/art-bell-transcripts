@@ -192,7 +192,7 @@ Or a chupacabra.
 Okay, thank you very much.
 
 [00:29:16] Art Bell:  
-Thank you. Here, first time caller line. You're on the air. Hi.
+Thank you. Here, first-time caller line. You're on the air. Hi.
 
 [00:29:20] Caller 3:  
 Hi. How are you?
@@ -273,7 +273,7 @@ And is that why you are not active?
 Yes. Because the looks I get, the talks I'm, I'm given, counsel I'm given, things like that-they're-they're-it's-it's-it's demons, and that's it. There's there's no way getting around it. You know, and it-I'm having a real problem with that, and I just thought, you know, I would.
 
 [00:32:07] Art Bell:  
-All right. Actually, it's an interesting, interesting question, dear. Thank you. You know who I'd like to talk to? How about a priest or a rabbi or somebody of the church? I wonder if somebody like that would call me. Wouldn't that be interesting? Get their official take on it. Now I know there are many takes on it, but it would be interesting to talk to somebody in the church, an official even of the church, any church, to have a bit of a discussion with us about this. That would be very interesting, I think. Very interesting. West of the Rockies, you're on the air. Hello. Hello, hello. Going once, going twice, gone. First time caller line. You're on the air. Hi.
+All right. Actually, it's an interesting, interesting question, dear. Thank you. You know who I'd like to talk to? How about a priest or a rabbi or somebody of the church? I wonder if somebody like that would call me. Wouldn't that be interesting? Get their official take on it. Now I know there are many takes on it, but it would be interesting to talk to somebody in the church, an official even of the church, any church, to have a bit of a discussion with us about this. That would be very interesting, I think. Very interesting. West of the Rockies, you're on the air. Hello. Hello, hello. Going once, going twice, gone. First-time caller line. You're on the air. Hi.
 
 [00:32:59] Caller 4:  
 Oh, hello, Art.
@@ -516,7 +516,7 @@ All right. You're done.
 Yeah, I gotta go.
 
 [00:40:47] Art Bell:  
-Goodbye. First time caller line, Merchants of Fear. First time caller line. You're on the air.
+Goodbye. First-time caller line, Merchants of Fear. First-time caller line. You're on the air.
 
 [00:40:54] Caller 8 (Jeff):  
 Hi, Mister Bell. My name is Jeff. I'm calling from Minneapolis, Minnesota.
@@ -1102,7 +1102,7 @@ Yes.
 So anyway, that's all I've got to say. I'm listening to your show and thoroughly enjoy it. Thanks a lot.
 
 [01:03:32] Art Bell:  
-Okay, sir. Take care. Houston, Texas, first time caller line. You're on the air.
+Okay, sir. Take care. Houston, Texas, first-time caller line. You're on the air.
 
 [01:03:37] Caller 16:  
 Hi, I'm calling Medford, Oregon.
@@ -3356,7 +3356,7 @@ All right. Well, thanks for the call.
 Okay. Take care.
 
 [02:20:57] Art Bell:  
-Yeah. See you later. Delivered eight thousand of them and doesn't know what the headline is. Oh well, first time caller line, you're on the air. Hello.
+Yeah. See you later. Delivered eight thousand of them and doesn't know what the headline is. Oh well, first-time caller line, you're on the air. Hello.
 
 [02:21:09] Caller 43:  
 Hi, Art. Enjoy your program.
@@ -4058,7 +4058,7 @@ Well, I'll have the answer by fax or hook or crook. I'm sure by tomorrow.
 All right, I'll be listening.
 
 [02:51:23] Art Bell:  
-All right, take care. Maybe it's a word I can't say on the air. First time caller line. You're on the air. Hello. Going once. Going twice. Hello. Oh man, you just made it. Who is this?
+All right, take care. Maybe it's a word I can't say on the air. First-time caller line. You're on the air. Hello. Going once. Going twice. Hello. Oh man, you just made it. Who is this?
 
 [02:51:39] Caller 54 (Valerie):  
 This is Valerie.

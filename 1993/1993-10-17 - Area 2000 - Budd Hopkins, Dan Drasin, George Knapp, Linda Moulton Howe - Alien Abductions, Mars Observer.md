@@ -642,7 +642,7 @@ Wow. All right, there is a full bank of lines that would like to speak with you,
 Okay.
 
 [01:01:28] Art Bell:  
-All right. On our first time caller line, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
+All right. On our first-time caller line, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
 
 [01:01:34] Caller 1:  
 Yes, I'm calling from Nye County.
@@ -1082,7 +1082,7 @@ Well, there are a very few cases like that. We do hear of that occasionally, but
 But we do have a few cases where someone. There was a very famous South American case, I believe that the place was Bebedura, but a man with a beard from his detachment of infantry had encamped, and he was gone for something like 20 minutes and came back, and he had a five days' growth of beard and so forth and so on. And the sense was that an enormous amount of time had gone by. There are very few stories of this nature, which are of course very interesting and very puzzling, but they're very far from the norm.
 
 [01:28:00] Art Bell:  
-Okay, a lot of people want to talk to you, Budd. Good evening. On the first time caller line, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
+Okay, a lot of people want to talk to you, Budd. Good evening. On the first-time caller line, you're on the air with Budd Hopkins. Good evening. Where are you calling from, please?
 
 [01:28:08] Caller 7:  
 Redding.
@@ -1091,7 +1091,7 @@ Redding.
 Redding, California. Okay. Go ahead, sir.
 
 [01:28:12] Caller 7:  
-Okay. I'm a first time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about 100 yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
+Okay. I'm a first-time caller. I'm a second time listener. I was in Ely, Nevada, on April 17 of '87. I was in a place that was working for Nevada Department of Forestry, out of the prison system. I was out in the desert. It was a clear day, and to this day, I don't know if I'll cry when I tell you this, but there was something that was about 100 yards away from me, in the desert, and it was making no noise at all. And it was flying at a slow rate of speed. It was a light tan color with like tiger stripes going across it. It made no noise at all. It stopped. It sat there, and then took off again, and I just shook. I didn't know what I seen.
 
 To this day, my father has been listening to you for a long time, and he told me maybe I should call you and ask what it was that I seen because it's bothered me since.
 

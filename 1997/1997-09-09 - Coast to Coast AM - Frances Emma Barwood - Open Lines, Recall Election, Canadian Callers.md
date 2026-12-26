@@ -230,7 +230,7 @@ And I thank you for the call.
 Thank you very much. I enjoyed talking to you.
 
 [00:32:44] Art Bell:  
-Take care. I also happen to believe more than not in reincarnation, and there are indications that there was a lot of original text about reincarnation in the Bible that it was taken out, and I believe that too. It's all about control. And if there is reincarnation, then there is, or there was thought to be, originally less control, right? Who's going to fear death if you think you're going to be back? And so people long ago took out a lot of the reincarnation stuff in the Bible. I tend to believe that's probably true. First time caller line, you're on the air. Hello. I'm sorry, I didn't push the button. Here we go. First time caller line, you're on the air. Hello there.
+Take care. I also happen to believe more than not in reincarnation, and there are indications that there was a lot of original text about reincarnation in the Bible that it was taken out, and I believe that too. It's all about control. And if there is reincarnation, then there is, or there was thought to be, originally less control, right? Who's going to fear death if you think you're going to be back? And so people long ago took out a lot of the reincarnation stuff in the Bible. I tend to believe that's probably true. First-time caller line, you're on the air. Hello. I'm sorry, I didn't push the button. Here we go. First-time caller line, you're on the air. Hello there.
 
 [00:33:36] Caller 4 (Jackie):  
 Yes. Hi. This is Jackie in Pinellas Park in St. Petersburg, Clearwater.
@@ -398,7 +398,7 @@ Horrible, horrible. So that's a big swear. All right. Okay. All right.
 Bye.
 
 [00:38:51] Art Bell:  
-Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First time caller line, you're on the air.
+Bye. No. Could that be true? Could that really be true? Now that would blow me away. Anybody else hear that? Somebody filling in for Rush. Di said, "What do you think of when you think of America?" She said, "Pahrump, Nevada." I don't know if I buy that. We'll see. First-time caller line, you're on the air.
 
 [00:39:19] Caller 7 (Bill):  
 Hi. Yes, Art.
@@ -1244,7 +1244,7 @@ It does all kinds of things for you, and you can look this up in herb books if y
 All right. Thank you very much. Something for cancer and HIV. Well, that makes sense. I mean, anything that would your immune system, whether it was cancer, HIV, or anything else. Anything that would boost your immune system would obviously assist you in fighting either one of those.
 
 [01:41:21] Art Bell:  
-East of the Rockies, you're on the air. Good morning. Well, he hung up. That was silly. After all that trouble. First time caller line, you're on the air. Hi.
+East of the Rockies, you're on the air. Good morning. Well, he hung up. That was silly. After all that trouble. First-time caller line, you're on the air. Hi.
 
 [01:41:30] Caller 18 (Sandra):  
 Hi, Art.
@@ -1952,7 +1952,7 @@ Hello. I'm calling from Vancouver.
 Vancouver, out west. Yes, sir.
 
 [02:04:57] Caller 24:  
-First time caller, and I have a question for you. Basically, on CNN a few months ago, I heard some news about an archaeological find out in Japan, off of Okinawa.
+First-time caller, and I have a question for you. Basically, on CNN a few months ago, I heard some news about an archaeological find out in Japan, off of Okinawa.
 
 [02:05:10] Art Bell:  
 You've got it. They have located what appears to be a lost civilization in the waters off Japan and Okinawa, the Ryukyu Islands, and Linda Moulton Howe is going to be reporting on that, I believe, this next week, and they've got videotape on the way.
@@ -3908,7 +3908,7 @@ All right.
 Thank you. Thank you for your time, sir.
 
 [03:16:40] Art Bell:  
-Yeah, you bet. I can't tell you where MIB headquarters is. Give me a break. I think I want to be cut down in my relative youth. I have more work to do here. Tomorrow night, Area 51 employee line is open. It is your opportunity to sing like a bird. Believe me, your opportunity to sing like a bird. It's going to be an interesting night. I've never done that. I've opened lines for everything else under the sun, but never Area 51 employees. So tomorrow night we'll do that. Wildcard line, well, fooey. First time caller line, you're on the air. Hi.
+Yeah, you bet. I can't tell you where MIB headquarters is. Give me a break. I think I want to be cut down in my relative youth. I have more work to do here. Tomorrow night, Area 51 employee line is open. It is your opportunity to sing like a bird. Believe me, your opportunity to sing like a bird. It's going to be an interesting night. I've never done that. I've opened lines for everything else under the sun, but never Area 51 employees. So tomorrow night we'll do that. Wildcard line, well, fooey. First-time caller line, you're on the air. Hi.
 
 [03:17:25] Caller 45 (Brad):  
 Hello, Art.

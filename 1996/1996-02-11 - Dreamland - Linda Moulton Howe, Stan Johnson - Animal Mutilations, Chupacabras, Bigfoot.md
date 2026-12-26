@@ -194,7 +194,7 @@ I'll be up for it.
 All right, we'll talk to you next week. Thank you very much. That's Linda Howe, of course, all the way from Philadelphia, and I thought I'd surprise her. You know, she gets a whole third hour. It's going to be a very, very interesting show next week. We'll be right back. If you suffer, take a break, and when we come back, it'll be Stan Johnson, the man who has spent part of his life with Sasquatch. He'll tell us all about it next.
 
 [00:12:53] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Arthur.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the seven zero two area code. Now again, here's Arthur.
 
 [00:13:46] Art Bell:  
 Once again, here I am.

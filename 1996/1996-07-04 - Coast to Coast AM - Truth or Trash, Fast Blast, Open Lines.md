@@ -1214,7 +1214,7 @@ It is trash.
 But the truth, there's a true part of the story. Comparator Systems did go to $2, and that guy who said you can't make money on penny stocks, he's absolutely wrong.
 
 [00:56:29] Art Bell:  
-Wrong, huh? Well, it was a. I like the story, Roger. I really, I really like the story myself. All right, my friend. Thank you. Take care. That's. I thought that was a good story. And anyway, the backup part of it, with regard to the penny stocks, was correct. Now, I should have asked him whether he actually made any money or not, or is just one of the fish that got away. First time caller line. Actually, truth or trash line. You're on the air. Well, no, you're not. Now you are. Where are you calling from?
+Wrong, huh? Well, it was a. I like the story, Roger. I really, I really like the story myself. All right, my friend. Thank you. Take care. That's. I thought that was a good story. And anyway, the backup part of it, with regard to the penny stocks, was correct. Now, I should have asked him whether he actually made any money or not, or is just one of the fish that got away. First-time caller line. Actually, truth or trash line. You're on the air. Well, no, you're not. Now you are. Where are you calling from?
 
 [00:57:02] Caller 29:  
 Hello.
@@ -4027,7 +4027,7 @@ Yeah, well, there's another one I wanted to talk to—well, actually, I wanted t
 Well, actually, we won't have to—fax it to me. That's good. We'll be back. This is CBC.
 
 [02:45:33] Art Bell:  
-All right, folks, holiday weekend. We're going to do fast blast. That means you get say about a sentence or two, so you better make it meaningful. At the most, paragraph. Then we go on to the next call. Any line you can get through on is fair game. First time callers: 702-727-1222. The wild card line: 702-727-1295. West of the Rockies: 1-800-618-8255. East of the Rockies: 1-800-825-5033. And now, away we go. East of the Rockies, you're on the air.
+All right, folks, holiday weekend. We're going to do fast blast. That means you get say about a sentence or two, so you better make it meaningful. At the most, paragraph. Then we go on to the next call. Any line you can get through on is fair game. First-time callers: 702-727-1222. The wild card line: 702-727-1295. West of the Rockies: 1-800-618-8255. East of the Rockies: 1-800-825-5033. And now, away we go. East of the Rockies, you're on the air.
 
 [02:46:12] Caller 113:  
 I just wanted to say that Bob Dole, you really blew it. I thought as a last resort, I might have had a candidate there, but when you came out and said that you didn't think cigarettes were addictive, and that you weren't part of the cigarette lobby. I had to call it quits.
@@ -4039,7 +4039,7 @@ All right, call it quits, huh? Cold turkey. I wonder. West of the Rockies, you'r
 Yeah, Doc Democrat here. You know, Clinton's going to win this election by a big shot, Art. I'm telling you, by a large margin. Thank you.
 
 [02:46:39] Art Bell:  
-That was no more Doc Democrat than the man in the Moon. First time caller line, you're on the air.
+That was no more Doc Democrat than the man in the Moon. First-time caller line, you're on the air.
 
 [02:46:45] Caller 115:  
 Art, how's it going? ADI for tomorrow. Goodbye.
@@ -4087,7 +4087,7 @@ All right, thank you. Well, actually, all of the networks reported on that fraca
 Yeah, this is Rob in Alaska, and I just wanted to say that the flute was invented before the wheel.
 
 [02:48:19] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:48:21] Caller 122:  
 Are we playing Truth or Trash, Art?
@@ -4123,7 +4123,7 @@ Well, I'll second that. West of the Rockies, you're on the air.
 Yeah, I want to wish you a happy Independence Day from Golden Gate Park in San Francisco, California.
 
 [02:48:59] Art Bell:  
-All right, first time caller line, you're on the air.
+All right, first-time caller line, you're on the air.
 
 [02:49:02] Caller 126:  
 Yeah, I just wanted to say how much I love your show and love my wife Cindy. Thanks.
@@ -4147,7 +4147,7 @@ Laser Cat. West of the Rockies, you're on the air.
 This Bob from Lake. God bless America and Happy Independence Day.
 
 [02:49:46] Art Bell:  
-Indeed. First time caller line. You're on the air.
+Indeed. First-time caller line. You're on the air.
 
 [02:49:49] Caller 130:  
 Down in Barrow, Nevada.
@@ -4189,7 +4189,7 @@ The what now? The kubakabra.
 Yeah.
 
 [02:50:48] Art Bell:  
-The kubakabra. First time caller line. You're on the air.
+The kubakabra. First-time caller line. You're on the air.
 
 [02:50:51] Caller 134:  
 What did one earthquake say to the other earthquake?
@@ -4275,7 +4275,7 @@ Actually, I do. Yes, I do. East of the Rockies, you're on the air.
 Yes, Art. I just like to tell you that I love your show. This is the first time I've ever listened to it, and I'd like for you to tell me other times that it's going to be on.
 
 [02:53:19] Art Bell:  
-Probably every now and then. Keep listening. First time caller line, you're on the air.
+Probably every now and then. Keep listening. First-time caller line, you're on the air.
 
 [02:53:24] Caller 145:  
 Bob Dole and Admiral Stockdale in '96.
@@ -4311,7 +4311,7 @@ Oh, yeah, that's right. East of the Rockies, you're on the air.
 Yes. Would you play Midnight Racer?
 
 [02:54:03] Art Bell:  
-I will do that. Yes. First time caller line, you're on the air.
+I will do that. Yes. First-time caller line, you're on the air.
 
 [02:54:07] Caller 150:  
 Yeah, that's mighty generous to call that pathetic little whining noise I keep hearing a crying wolf.
@@ -4329,7 +4329,7 @@ On. No doubt. They always do, don't they? East of the Rockies, you're on the air
 Yes. Can you please tell Stan Freberg next time he's on? I've been waiting. I've sent a self-addressed stamped envelope for the report.
 
 [02:54:39] Art Bell:  
-All right. Well, you'll be getting it. That Stanton Friedman you're talking about. First time caller line. You're on the air.
+All right. Well, you'll be getting it. That Stanton Friedman you're talking about. First-time caller line. You're on the air.
 
 [02:54:45] Caller 153:  
 Art, it's hard to get to work when you keep asking to chase chupacabras out of your car every morning.
@@ -4365,7 +4365,7 @@ Don't read Newsweek.
 Don't read the Newsweek article. I read it today, and I don't need to see the movie now.
 
 [02:55:26] Art Bell:  
-All right. Well, that's too bad if they gave it away. First time caller line, you're on the air.
+All right. Well, that's too bad if they gave it away. First-time caller line, you're on the air.
 
 [02:55:32] Caller 156:  
 Hi, Art. No matter how fast a fish swims, it never sweats. God bless America.
@@ -4401,7 +4401,7 @@ Yes,
 Revolutionary.
 
 [02:56:42] Art Bell:  
-All right, thank you. First time caller line, you're on the air.
+All right, thank you. First-time caller line, you're on the air.
 
 [02:56:45] Caller 160:  
 Hi, Art.
@@ -4431,7 +4431,7 @@ All right. Thank you. Wildcard line, you're on the air. Hello. Hello. Hello. Eve
 Against boredom, even the gods themselves struggle in vain.
 
 [02:57:25] Art Bell:  
-Indeed, they do. First time caller line, you're on the air.
+Indeed, they do. First-time caller line, you're on the air.
 
 [02:57:29] Caller 162:  
 An unsung hero is a man who knows he can't sing and doesn't.
@@ -4452,7 +4452,7 @@ It's true. They released this big bird and two other birds. You know, I guess Pr
 Yeah, the next person that calls in through the trash with a dead cat story will have a true chupacabra story to tell.
 
 [02:58:39] Art Bell:  
-That sounds like a threat. First time caller line, you're on the air.
+That sounds like a threat. First-time caller line, you're on the air.
 
 [02:58:44] Caller 165 (Jim):  
 Hi, Art. This is Jim from Harrisburg. Quick quiz: If you're inside a bathroom or if you're outside a bathroom, you're an American. What are you when you're inside a bathroom?
@@ -4470,7 +4470,7 @@ What if this was not a hypothetical question?
 Yeah, something to think about, isn't it?
 
 [02:59:07] Art Bell:  
-Yeah, it is. Thank you. First time caller line, you're on the air.
+Yeah, it is. Thank you. First-time caller line, you're on the air.
 
 [02:59:11] Caller 167:  
 You know, we all share with frogs.
@@ -4494,7 +4494,7 @@ Yes, because we have a liberal educational system, and so what else would you ex
 I just want to say happy birthday, America. You're still the greatest.
 
 [02:59:41] Art Bell:  
-Ah, yes, you are. The late great. That's what we don't want to hear. First time caller line, you're on the air.
+Ah, yes, you are. The late great. That's what we don't want to hear. First-time caller line, you're on the air.
 
 [02:59:48] Caller 170:  
 Art, under Clinton, we live in a dictatorship. If Doc Democrat and Charlie Liberal and anyone else does not believe that, tell them to write on their next tax check to the IRS that it's paid in protest, and that Bill Clinton and Hillary Clinton are two pieces of garbage. See what will happen. See if they have the guts to do that.
@@ -4560,7 +4560,7 @@ That's the dream team, huh? West of the Rockies, you're on the air.
 Hey, Art. Two things, real quick. What do you think about Carlos Castaneda? Can you get him on? And two, hemp for victory, and have a great night.
 
 [03:01:46] Art Bell:  
-Hemp for victory, huh? First time caller line, you're on the air.
+Hemp for victory, huh? First-time caller line, you're on the air.
 
 [03:01:50] Caller 178:  
 It's chupacabra, chupacabra, chupacabra. Come on, people, get it right.
@@ -4578,7 +4578,7 @@ You know, there's. That's a pretty heavy statement. East of the Rockies, you're 
 Hi. You need to tell Linda that since they didn't find that drum, that that was just a weird resynthesis of the intestineotomy of Brad Farb.
 
 [03:02:19] Art Bell:  
-I'm gonna have to think about that one. First time caller line, you're on the air.
+I'm gonna have to think about that one. First-time caller line, you're on the air.
 
 [03:02:32] Caller 181:  
 Yeah, when Cain killed Abel, his daddy looked up and said, "Oh my God, we're being quickened."
@@ -4620,7 +4620,7 @@ East of the Rockies, you're on the air.
 God bless America and happy birthday.
 
 [03:03:20] Art Bell:  
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [03:03:23] Caller 186:  
 Yeah, they fired they fired up HAARP the other day for two point three seconds, which caused the power failure and we lost all satellite feed.
@@ -4655,10 +4655,10 @@ You know, that's a very good point. We'll end the half hour on that point. A fir
 And we're just kind of goofing off this morning. It's a holiday. Most people, most of you out there, I suppose, have four days off, and we're about to get back to Fast Blast.
 
 [03:07:16] Art Bell:  
-Back to Fast Blast again. You're welcome to call on any number you can get through on. It's the only time we ever do that. First time callers, area code 702-727-1222. The wildcard lines, area code 702-727-1295. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. West of the Rockies, you're on the air.
+Back to Fast Blast again. You're welcome to call on any number you can get through on. It's the only time we ever do that. First-time callers, area code 702-727-1222. The wildcard lines, area code 702-727-1295. West of the Rockies, 1-800-618-8255. East of the Rockies, 1-800-825-5033. West of the Rockies, you're on the air.
 
 [03:07:50] Caller 191 (Larry):  
-Yeah, Larry, longtime listener, first time caller. Two quick things. How do you think the Braves are going to do this year? And when are you going to tell the baby tender story again?
+Yeah, Larry, longtime listener, first-time caller. Two quick things. How do you think the Braves are going to do this year? And when are you going to tell the baby tender story again?
 
 [03:07:58] Art Bell:  
 All right, thank you. I have no idea how the Braves are going to do. Absolutely no idea. And as for the other story, I don't know. Wild card line, you're on the air.
@@ -4673,7 +4673,7 @@ Hitler is alive and well in Miami. Hitler is alive. What does that mean? Well, e
 I don't hear any more about chupacabras. What happened?
 
 [03:08:25] Art Bell:  
-Oh, they're out there. They're out there. You'll be hearing about them or seeing them. First time caller line, you're on the air. Hello.
+Oh, they're out there. They're out there. You'll be hearing about them or seeing them. First-time caller line, you're on the air. Hello.
 
 [03:08:31] Caller 194:  
 Good morning, Trey. KMED Radio would never be the same without you.
@@ -4751,7 +4751,7 @@ Good night. West of the Rockies, you're on the air.
 Hi. Not all conservatives are stupid people, but all stupid people are conservatives.
 
 [03:10:11] Art Bell:  
-Oh, now that's mean spirited. First time caller, line. You're on the air.
+Oh, now that's mean spirited. First-time caller, line. You're on the air.
 
 [03:10:16] Caller 205:  
 Hey, Art. I've been hassled by a ghost or demon for years now, but it told me if I called you, it would fall to the phone lines to you and bother you instead. So have fun.
@@ -4769,7 +4769,7 @@ All right, thank you. East of the Rockies, you're on the air.
 Do you think Rush might actually be a secret mole or paid agent of the Democratic Party?
 
 [03:10:51] Art Bell:  
-A lot of people have been asking that lately. I wonder why. First time caller line, you're on the air.
+A lot of people have been asking that lately. I wonder why. First-time caller line, you're on the air.
 
 [03:10:56] Caller 208:  
 Yeah, Art. I was just wondering if I could get you to send out your fax number again. I had it written down and I lost it, and I had a couple things I want to send to you, sir.
@@ -4799,7 +4799,7 @@ People are consumed with that, aren't they? Wildcard line, you're on the air.
 Hey, Art, this is Anson, the angel in Missoula, and I just have a little poem for you. As green as a preacher's pocket, but not nearly as deep. Whenever I take my frog to church, God, how did that go? I
 
 [03:11:53] Art Bell:  
-Don't know. First time caller line, you're on the air. East of the Rockies, you're on the air.
+Don't know. First-time caller line, you're on the air. East of the Rockies, you're on the air.
 
 [03:12:01] Caller 213:  
 Yes, Art Charlie Liberal has you at a disadvantage since you argue from knowledge and that's limited, and he argues from ignorance and that's unlimited.
@@ -4841,7 +4841,7 @@ That's right.
 Did he use a number one or number two lens?
 
 [03:12:59] Art Bell:  
-That's disgusting. First time caller line. You're on the air.
+That's disgusting. First-time caller line. You're on the air.
 
 [03:13:03] Caller 219:  
 Hi, Art. I just have a little poem for you about the Fourth of July. Can I read it?
@@ -4871,7 +4871,7 @@ In the near distant future, yes. West of the Rockies, you're on the air.
 Yeah, for those HP Lovecraft fans out there, Cthulhu and Yog-Sothoth for President '96.
 
 [03:14:02] Art Bell:  
-All right, first time caller line. Hi,
+All right, first-time caller line. Hi,
 
 [03:14:04] Caller 222:  
 I didn't know if you talked about California making it illegal to sell lottery tickets out of their dispensers. Why don't they close down the Quick Pick ticket machines as well then?
@@ -4907,7 +4907,7 @@ East of the Rockies, you're on the air.
 Art Robert New Orleans. If Tarzan and Jane were Cajuns, what would that make Cheetah?
 
 [03:14:50] Art Bell:  
-I'm not going to answer that. First time caller line, you're on the air.
+I'm not going to answer that. First-time caller line, you're on the air.
 
 [03:14:54] Caller 227:  
 Hi. I can't help but wonder when it's over and done if we've forgotten that the Fourth of July is more than just parties and lights in the sky.
@@ -4925,7 +4925,7 @@ All right. East of the Rockies, you're on the air.
 Art, the meek has inherited the earth. Goodbye.
 
 [03:15:15] Art Bell:  
-They have it now, huh? First time caller line, your turn.
+They have it now, huh? First-time caller line, your turn.
 
 [03:15:19] Caller 230:  
 Okay, in answer to that guy's ID four question.
@@ -4961,7 +4961,7 @@ Yes.
 Do you see the Clinton Chronicles?
 
 [03:15:50] Art Bell:  
-Long ago, Sir. Thank you. First time caller line, you're on the air. Meow. Hey, I've got a better one any day of the week, and here it is. Ah, that'll set him going. Believe me. First time caller line, you're on the air.
+Long ago, Sir. Thank you. First-time caller line, you're on the air. Meow. Hey, I've got a better one any day of the week, and here it is. Ah, that'll set him going. Believe me. First-time caller line, you're on the air.
 
 [03:16:10] Caller 233:  
 Eight o'clock curfew for Bill on the Hill.
@@ -4973,7 +4973,7 @@ Thank you. West of the Rockies, you're on the air.
 If Clinton and Hillary get back in, they'll finish destroying America by appointing six Marxist Supreme Court justices.
 
 [03:16:28] Art Bell:  
-Well, there's a nice little vision. First time caller line, you're on the air.
+Well, there's a nice little vision. First-time caller line, you're on the air.
 
 [03:16:31] Caller 235 (Sean):  
 Yeah, Sean in Seattle. Figs and taxes equals butter and Teflon.
@@ -5003,7 +5003,7 @@ What do you get?
 You get a chupa that'll suck your blood, deny he ever did it. Well, I feel for you.
 
 [03:16:58] Art Bell:  
-That's I feel your pain, sir. First time caller line, you're on the air.
+That's I feel your pain, sir. First-time caller line, you're on the air.
 
 [03:17:02] Caller 238:  
 A very important government official was at a news conference about the economic decline of the United States. A reporter asked this official about why jobs were leaving and going overseas. The official began to croak out some sort of an answer, but after the first two syllables of "Well, it's this way," he coughed, wheezed, convulsed, and fell over into a crumpled heap.
@@ -5027,7 +5027,7 @@ All right, wildcard line, you're on the air.
 Hey, Art, hey Rem, imagine if he put that fish in a soup bowl.
 
 [03:17:50] Art Bell:  
-East of the Rockies, you're on the air. First time caller line, you're on the air.
+East of the Rockies, you're on the air. First-time caller line, you're on the air.
 
 [03:17:57] Caller 242:  
 Art Bell is taking calls from morons at Redial. That's Redial. First time thinkers can call Art Bell when the lines are all busy,
@@ -5105,7 +5105,7 @@ That may be so. West of the Rockies, you're on the air.
 I read in contempt. OJ did it, and the new space shuttle is real cool.
 
 [03:20:19] Art Bell:  
-Yeah, it is. X-33 to be. First time caller line, you're on the air. Again, wild card line, you're on the air.
+Yeah, it is. X-33 to be. First-time caller line, you're on the air. Again, wild card line, you're on the air.
 
 [03:20:28] Caller 255:  
 Yeah, I wish all the Turks that moved to California would go home and complain.
@@ -5123,7 +5123,7 @@ Thank you. West of the Rockies, you're on the air.
 Hi, Art. This is Mark, the astronomer up in Seattle. And people wonder whether astronomers observe UFOs. The answer is yes, very definitely. And I'd like very much to talk to you about it sometime. Do you have an email address?
 
 [03:20:50] Art Bell:  
-Yes, my email address is ArtBell at aol dot com. That's ArtBell at aol dot com. First time caller line, you're on the air.
+Yes, my email address is ArtBell at aol dot com. That's ArtBell at aol dot com. First-time caller line, you're on the air.
 
 [03:21:00] Caller 258:  
 Yeah, alcohol is the devil's urine.
@@ -5147,7 +5147,7 @@ You know, a lot of people are saying that lately. East of the Rockies, you're on
 Hi, Art. Good show.
 
 [03:21:25] Art Bell:  
-Thank you. Wildcard line, you're on the air. No, you're not. First time caller line, you're on the air.
+Thank you. Wildcard line, you're on the air. No, you're not. First-time caller line, you're on the air.
 
 [03:21:31] Caller 262:  
 This is Eleanor Roosevelt. In my first conversation with Hillary, I told her that Bob Dole was an old fart.
@@ -5189,7 +5189,7 @@ That's right.
 Now this is a hypocritical.
 
 [03:22:15] Art Bell:  
-No, no, no, it's not hypocritical at all. Actually, it's a very constant position. It's one of libertarianism. First time caller line, you're on the air.
+No, no, no, it's not hypocritical at all. Actually, it's a very constant position. It's one of libertarianism. First-time caller line, you're on the air.
 
 [03:22:24] Caller 265:  
 Well, Mister Art, you're the best thing or the worst thing for an insomniac, and two. Hey, I always wanted to say this. Happy July Fourth, number two hundred and twenty, America.
@@ -5207,7 +5207,7 @@ I bet you're not. West of the Rockies, you're on the air.
 Hey, you may have already won $1 million.
 
 [03:22:51] Art Bell:  
-I. That's right. That's what most of those envelopes say. I. I still open them. Don't you? First time caller line, you're on the air.
+I. That's right. That's what most of those envelopes say. I. I still open them. Don't you? First-time caller line, you're on the air.
 
 [03:22:59] Caller 268:  
 Wherever you go, there you are.
@@ -5309,7 +5309,7 @@ I don't have time. This is fast blast. I can't do that that fast.
 I'm sorry.
 
 [03:25:44] Art Bell:  
-We'll do that tomorrow night. First time caller line. You're on the air.
+We'll do that tomorrow night. First-time caller line. You're on the air.
 
 [03:25:47] Caller 280:  
 Good night, America.

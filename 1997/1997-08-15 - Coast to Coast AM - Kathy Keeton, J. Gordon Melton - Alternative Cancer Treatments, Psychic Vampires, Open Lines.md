@@ -626,7 +626,7 @@ Sheesh. Wow. And you'll be able to you'll be able to get the whole story. That's
 Hey, Art, you know your St. Louis audience has pretty much been wiped out.
 
 [00:29:28] Art Bell:  
-WIBV, right? We're there'll be a change there shortly. Is there anything? Do you have a question for Kathy? No, I guess not. First time caller line, you're on the air with Art Bell and Kathy Keeton. Hello.
+WIBV, right? We're there'll be a change there shortly. Is there anything? Do you have a question for Kathy? No, I guess not. First-time caller line, you're on the air with Art Bell and Kathy Keeton. Hello.
 
 [00:29:40] Caller 4:  
 Hello.
@@ -851,7 +851,7 @@ Of course. So where is the research now?
 The research is nowhere. There's no money for it. Joe Gold has got little or no money and lives on support from people like us.
 
 [00:37:30] Art Bell:  
-All right. First time caller line. You're on the air with Kathy Keeton. Good evening or morning.
+All right. First-time caller line. You're on the air with Kathy Keeton. Good evening or morning.
 
 [00:37:37] Caller 8 (Dennis):  
 Good morning. It's evening.
@@ -1669,7 +1669,7 @@ Well, I'd like to have one.
 Yes, so would I. I called the number that they showed on the TV about that, but didn't really have much to tell them. They said they probably weren't going to find it.
 
 [01:20:22] Art Bell:  
-Huh. Well, I know there is a reward out for a while. There was. Thank you. NASA wanted that great big one that flashed across the west coast, and I imagine that reward still stands, and I wonder why nobody ever finds them. They know approximately where they go down. So why are they never able to find them? I guess they simply bury themselves in earth, and unless you happen to stumble across a smoking hole in the ground, you're not going to find it. East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First time caller line, you're on the air.
+Huh. Well, I know there is a reward out for a while. There was. Thank you. NASA wanted that great big one that flashed across the west coast, and I imagine that reward still stands, and I wonder why nobody ever finds them. They know approximately where they go down. So why are they never able to find them? I guess they simply bury themselves in earth, and unless you happen to stumble across a smoking hole in the ground, you're not going to find it. East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First-time caller line, you're on the air.
 
 [01:21:08] Caller 21:  
 Yeah, hi, Art, I got a couple questions.
@@ -2314,7 +2314,7 @@ Okay, thank you for having me.
 Take care.
 
 [02:03:55] Art Bell:  
-Here is a fax from Ryan. “Dear Art,” I get a lot of like a lot of faxes like these. “I'm 14 years old, and I listen to your program almost every night. I'd call in, but I think that what I would say would be ignored because of my youth. I love your web page and your program. My only question is, when are you going to have the vampire line open? A big fan, Ryan. By the way, I'm in Baton Rouge, Louisiana. Listen on WJBO, 1150 AM.” Tonight is your night, Ryan. Here it comes. What is normally the first time caller line is hereby canceled, and I am now converting this to my vampire line. Not psychic vampires, but we're talking about the undead, those who actually drink blood, animal or human, and who claim to be immortal-that is, after all, the goal of vampirism, isn't it? So, with a good doctor, a man of the cloth, not afraid to investigate such things, why should I be? So there you have it. We will have open lines with one exception, and that is vampires only-real, immortal, blood-sucking vampires only.
+Here is a fax from Ryan. “Dear Art,” I get a lot of like a lot of faxes like these. “I'm 14 years old, and I listen to your program almost every night. I'd call in, but I think that what I would say would be ignored because of my youth. I love your web page and your program. My only question is, when are you going to have the vampire line open? A big fan, Ryan. By the way, I'm in Baton Rouge, Louisiana. Listen on WJBO, 1150 AM.” Tonight is your night, Ryan. Here it comes. What is normally the first-time caller line is hereby canceled, and I am now converting this to my vampire line. Not psychic vampires, but we're talking about the undead, those who actually drink blood, animal or human, and who claim to be immortal-that is, after all, the goal of vampirism, isn't it? So, with a good doctor, a man of the cloth, not afraid to investigate such things, why should I be? So there you have it. We will have open lines with one exception, and that is vampires only-real, immortal, blood-sucking vampires only.
 
 [02:05:39] Art Bell:  
 At area code 702-727-1222. We'll see if we can dredge up a good vampire, or should I say, dig up good vampire. So the vampire line is now officially open. Everybody else calling for any reason other than claiming to be a vampire should immediately hang up.
@@ -4150,7 +4150,7 @@ No, I think it's just more of a spiritual matter.
 Okay, well, a legal matter. Yeah, there you are. Thank you very much for the call. We're going to break here at the bottom of the hour, and we'll be right back.
 
 [03:02:10] Art Bell:  
-It absolutely is top of the morning, everybody. Remember, my first time caller line is now no longer the first time caller line, at least for the moment for tonight. Only vampires can call that line. Area code 702-727-1222. If you're a vampire, and only if.
+It absolutely is top of the morning, everybody. Remember, my first-time caller line is now no longer the first-time caller line, at least for the moment for tonight. Only vampires can call that line. Area code 702-727-1222. If you're a vampire, and only if.
 
 [03:02:43] Art Bell:  
 Got a fax here from Kurt in Minneapolis who says, “Oh my gosh, I am totally 100% freaked out about tonight's callers. I am specifically concerned about my parents who live in Sarasota, Florida.” Yes, we have an affiliate there, WKXY. “The cannibal guy was totally real. I was taken aback because of his candor, the tone and inflection of his voice. I just called my folks in Sarasota and begged them to get their Bibles and sleep with them tonight. They suggested I sober up.” Good morning, first-time caller line. Actually, vampire line. You're on the air. Are you a vampire?

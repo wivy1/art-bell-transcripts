@@ -1154,7 +1154,7 @@ Well, you're not an alien, then, sir.
 Well, I'm calling to thank you for the radio.
 
 [01:01:26] Art Bell:  
-Well, you're welcome, and you're also not a first time caller.
+Well, you're welcome, and you're also not a first-time caller.
 
 [01:01:30] Caller 14:  
 Well, I'm cheating a little bit, but I
@@ -1709,7 +1709,7 @@ Make sure your 16 pounder don't kill it, because then the feds might come down o
 [01:26:06] Art Bell:  
 All right. No thanks. No, he's not going to kill her. He's chewing her up a little bit, but that's all right. I mean, I don't get in the middle of that. If they want to have a fight, you know, I let them fight, and they've got to. You can't really keep them apart. They're going to have to work this out themselves. This is cat business, not human business. So, when they fight and they tromp around, I allow them to do all that they want.
 
-First time caller line, you're on. Oh, alien line, you're on the air.
+First-time caller line, you're on. Oh, alien line, you're on the air.
 
 [01:26:35] Caller 22:  
 Hello, I'm an alien.

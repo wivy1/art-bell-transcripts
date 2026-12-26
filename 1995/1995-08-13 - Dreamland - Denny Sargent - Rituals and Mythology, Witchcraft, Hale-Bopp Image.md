@@ -5,7 +5,7 @@
 **Topics:** Rituals and Mythology, Witchcraft, Hale-Bopp Image  
 
 [00:00:00] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:00:34] Art Bell:  
 It absolutely is, and I want to repeat this announcement. It's a really a big one. We have a new image of the Hale-Bopp comet, and I want to thank Paul again in Houston for getting it to me. Thank you, Paul. The image was obtained so that you know from Kitt Peak using a Steward Observatory 90-inch telescope. A Loral 2K times 2K CCD was exposed for 30 seconds while the telescope tracked Hale-Bopp. It is a very serious image, and we want to give credit properly to Dave Harvey and Steward Observatory.
@@ -120,7 +120,7 @@ Uh huh.
 I suspect we're kindred souls.
 
 [00:04:52] Art Bell:  
-Yeah, probably. First time caller line. You're on the air with Denny Sargent. Hi.
+Yeah, probably. First-time caller line. You're on the air with Denny Sargent. Hi.
 
 [00:04:57] Caller 2 (Diane):  
 Hi. My name is Diane. I'm calling from Moraga, California.

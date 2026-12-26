@@ -353,7 +353,7 @@ Well, I respond to that and say, well, when these people come on the air, it's h
 It is true. Wayne, hold that thought for a moment. We've got a break here at the bottom of the air, and we'll be right back. Relax, get a cup of tea or coffee or something, and we'll be right back to you, Wayne Green, publisher of 73 magazine, non-trivial guy. We'll be right back.
 
 [00:20:44] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:21:08] Art Bell:  
 Wayne Green, publisher of 73 magazine, not QST. Boy, that was mean. Is my guest, and he's kind of a wild man. We'll get back to him in just a moment. In just a moment, you'll understand how truly cruel I was to Wayne with that open that I gave him, that introduction I gave him, because I want to ask him, Wayne, what are the current classes of ham licenses that you can get?
@@ -900,7 +900,7 @@ Well, that's the kind of things I talk about in my editorial.
 All right. Well, then let's talk about them. We'll be right back. Wayne Green is my guest, editor of the Ham Magazine, 73, and we are going to get phone lines open. Everybody, be patient. I have got a fax that is going to lead Wayne into a very, very controversial area. Not that he's going to mind, because he's Wayne Green, and I'm going to issue a warning here in a moment to all of you, but we are not going to avoid it. We are going to talk about it in just a moment. Stay right there.
 
 [01:00:42] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:01:06] Art Bell:  
 Once again, here I am. My guest is Wayne Green, 73 magazine, ham radio, and much more. And we're beginning to get into the much more category. I am going to get the lines open in this half hour, so prepare thyself. All right, what we're about to talk about, I want you to know. I want to warn you right off the bat. We are not endorsing. I don't endorse. not endorsed by any legitimate medical group that I know of, and yet may be true. I'm not recommending you try it. In fact, I'm recommending you do nothing until you consult your doctor. Having said that, I'm going to read you this fax.
@@ -1597,7 +1597,7 @@ Oh sure. You have a whole networks of thousands of hams up there doing just that
 All right, so if a CB'er wants to get religion, he might even have the equipment he needs right now. We'll be back with Wayne Green in just a moment of 73 magazine.
 
 [01:35:34] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222.
 
 [01:35:54] Ross Mitchell (recording):  
 Now here again, Art Bell.

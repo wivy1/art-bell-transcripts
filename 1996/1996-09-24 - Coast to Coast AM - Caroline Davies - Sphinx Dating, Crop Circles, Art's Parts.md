@@ -812,7 +812,7 @@ Thank you very much for the call.
 Thank you.
 
 [00:57:20] Art Bell:  
-And remember this: if it does hit the Earth, I will provide live coverage. In order to be most spectacular, of course, it would have to hit this side of the Earth during the nighttime hours. That way, you could see the fireball and the tail as it trailed toward Earth, and we could talk it in. First time caller line, you're on the air. Hello.
+And remember this: if it does hit the Earth, I will provide live coverage. In order to be most spectacular, of course, it would have to hit this side of the Earth during the nighttime hours. That way, you could see the fireball and the tail as it trailed toward Earth, and we could talk it in. First-time caller line, you're on the air. Hello.
 
 [00:57:42] Caller 15 (Scott):  
 Hi there, Art.
@@ -992,7 +992,7 @@ Sure.
 And I don't remember a whole lot because I was younger. I mean, my mom and dad remembers being kind of scared because like all this time went by and all these people seemed to be there, and the meat and the stuff they cooked was like everything was cold and everything was like burnt to a crisp.
 
 [01:08:07] Art Bell:  
-That's really totally weird. All I can say is listen to my program. We have a lot of people on who do this kind of work. Can you imagine that? Going to a park, being at a picnic with your family, and one moment the coals are hot and you're getting ready, and you put food on the grill, and the next thing you know, you wake up. It's a different time of day. The food is stone cold. The fire is out, and it's burned to a crisp. And all those hours went by. You don't have the slightest idea what occurred, and that occurs to an entire family. I say again, yikes! First time caller line, you're on the air. Hi.
+That's really totally weird. All I can say is listen to my program. We have a lot of people on who do this kind of work. Can you imagine that? Going to a park, being at a picnic with your family, and one moment the coals are hot and you're getting ready, and you put food on the grill, and the next thing you know, you wake up. It's a different time of day. The food is stone cold. The fire is out, and it's burned to a crisp. And all those hours went by. You don't have the slightest idea what occurred, and that occurs to an entire family. I say again, yikes! First-time caller line, you're on the air. Hi.
 
 [01:08:46] Caller 17 (Mark):  
 Hey, Art.
@@ -1793,7 +1793,7 @@ And going, you know, "I'm going to change my life." And I have seen them change 
 Caroline, I got a call from London a few days ago from Robert Bauval, and you know he's co-author with Graham Hancock, as you well know. And he was, I'm going to use the word freaked out. He said there is some of the most dramatic news about the Sphinx and the pyramids, and incredibly dramatic news. And he wouldn't tell me what it was. Hold on, we're at the bottom of the hour here, and we'll come right back to you. Maybe you've got a hint of what it is, and we'll ask you when we come back. Or maybe you don't, and we'll hold the suspense. I don't know. Talking a little bit about the Sphinx and the pyramids at Giza. I'm Art Bell, and this is the American CBC Radio Network.
 
 [01:42:51] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:43:16] Art Bell:  
 Once again, here I am, and we will have Graham Hancock and Robert Bauval here Friday night, Saturday morning, and they will talk about the hesitate to use the word hardware aspects of the Sphinx and the pyramids, but there's more to those things, those artifacts, than just the hardware and the secrets that may lie beneath. There is the spiritual side of these things, and clearly there is something to it. Here talking mainly about that is Caroline Davies, who has participated in some of the major works documentaries done on this subject. Caroline, are you there?
@@ -1913,7 +1913,7 @@ All right, if you wouldn't mind a few questions?
 Yes.
 
 [01:51:06] Art Bell:  
-All right, good. First time caller line. You're on the air with Caroline Davies. Hi.
+All right, good. First-time caller line. You're on the air with Caroline Davies. Hi.
 
 [01:51:10] Caller 24 (Tim):  
 Yeah, this is Tim from Clear Lake, Texas. Yes, sir.
@@ -2363,7 +2363,7 @@ Yeah, sure.
 All right, good. Stay right there. Caroline Davies is my guest. We're discussing Egypt, Giza, the Sphinx, the pyramids. This is the American CBC Radio Network.
 
 [02:23:05] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:23:29] Art Bell:  
 My guest is Caroline Davies. We'll get back to her in a moment. Caroline Davies, now back. Caroline, are you there?
@@ -2402,7 +2402,7 @@ Stargate.
 Yeah.
 
 [02:25:38] Art Bell:  
-First time caller line. You're on the air with Caroline Davies. Hi.
+First-time caller line. You're on the air with Caroline Davies. Hi.
 
 [02:25:41] Caller 32 (Paul):  
 Yes. Hi. It's a real pleasure to speak with you this morning.
@@ -2528,7 +2528,7 @@ Well, the answer is we're about to go deeper. If you listen a Saturday morning t
 Yeah, I am. I mean, you know, when you had asked me before if I held the same feelings, I said, "Well, you know, I'm not as impassioned, but that certainly is massively important." And I really feel simpatico about the idea of it being done with a lot of with respect that it deserves.
 
 [02:30:27] Art Bell:  
-Exactly. All right. First time caller line, you're on the air with Caroline Davies. Hi.
+Exactly. All right. First-time caller line, you're on the air with Caroline Davies. Hi.
 
 [02:30:33] Caller 35:  
 Yeah.
@@ -2831,7 +2831,7 @@ Well, I'll tell you, then it can be your world, not mine. I don't want any part 
 Well, that's the new world, and that's why you're a talk show host.
 
 [02:45:47] Art Bell:  
-Yeah, I guess you're right. I guess you're right. Thank you. I guess it is the new world, and I'm not. I'm damn well not happy with it. I don't know about you, but a world where a six-year-old has to worry about sexual harassment charges because he kisses a girl on the cheek-that's not my kind of world. I'm really glad that I'm not coming up. I'm not six years old now. I think that's sick. I mean, I really think that's sick, personally. And if that is the world, well, maybe the caller is right. Maybe it is the world. So I'm just ever so pleased that I'm the age that I am, and not just beginning to come up. But that may be God's plan, you know, for older people. That you look at the younger people and you say, "Well, I'm glad I don't want to be young. I wouldn't want to be six now. I wouldn't want to face what they're going to face if that is the direction the world is going to go." No, thank you. On the first time caller line, you're on the air. Good morning.
+Yeah, I guess you're right. I guess you're right. Thank you. I guess it is the new world, and I'm not. I'm damn well not happy with it. I don't know about you, but a world where a six-year-old has to worry about sexual harassment charges because he kisses a girl on the cheek-that's not my kind of world. I'm really glad that I'm not coming up. I'm not six years old now. I think that's sick. I mean, I really think that's sick, personally. And if that is the world, well, maybe the caller is right. Maybe it is the world. So I'm just ever so pleased that I'm the age that I am, and not just beginning to come up. But that may be God's plan, you know, for older people. That you look at the younger people and you say, "Well, I'm glad I don't want to be young. I wouldn't want to be six now. I wouldn't want to face what they're going to face if that is the direction the world is going to go." No, thank you. On the first-time caller line, you're on the air. Good morning.
 
 [02:46:50] Caller 42:  
 Yes. Hi, Art.
@@ -3113,7 +3113,7 @@ Could be Venus.
 Yeah, that's true.
 
 [02:54:53] Art Bell:  
-Yeah. So I don't know. They don't follow you. I think they're just in the sky, and you should consider the possibility. I mean, this man sent me a computer file files of these things, and to me it looks like a star. And there was nothing more discernible than that. For all the photographs he sent me, there was not. He calls them spaceballs. I think he's seeing Venus myself. First time caller line. You're on the air.
+Yeah. So I don't know. They don't follow you. I think they're just in the sky, and you should consider the possibility. I mean, this man sent me a computer file files of these things, and to me it looks like a star. And there was nothing more discernible than that. For all the photographs he sent me, there was not. He calls them spaceballs. I think he's seeing Venus myself. First-time caller line. You're on the air.
 
 [02:55:20] Caller 47 (John):  
 Yeah. Hi, Art.
@@ -3242,7 +3242,7 @@ Mm.
 I mean, there are certain changes that look. We're talking about six years old here. We're not talking about ten or eleven or twelve or thirteen, where you might even expect prematurely some of these changes to begin to occur. But a six-year-old, and I think any reasonable person would understand that there is not the slightest, not even the slightest sexual connotation in a little peck on a cheek of one six-year-old to another. I'm telling you, this is a very, very serious deterioration socially. And if we've come to this, then trust me, we are near the end of the line. mean the end of the line.
 
 [03:01:30] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:02:09] Art Bell:  
 Six-year-olds.
@@ -3350,7 +3350,7 @@ All right.
 A silver dollar.
 
 [03:06:09] Art Bell:  
-All right, Gerhardt. Thank you. Apology accepted. Silver dollar, huh? It's the easiest silver dollar I ever made. Sorry. He spent a lot of time in California, and the economy. I'll tell you something. The American people do not turn out presidents during good economies. And this economy, I don't care how you crack it up, and unless you want to look into the future, which nobody does, they look at the present. The economy is roaring along. This president is going to be reelected. I've been trying to gently break that to people for a long time now, and I'm not going to tell you what I wish. I'm going to tell you what I think is the truth, and that's what I believe to be the truth. And I'll look forward to that silver dollar. Wildcard line, you're on the air. Hi. No, you're not. First time caller line. You're on the air. Good morning.
+All right, Gerhardt. Thank you. Apology accepted. Silver dollar, huh? It's the easiest silver dollar I ever made. Sorry. He spent a lot of time in California, and the economy. I'll tell you something. The American people do not turn out presidents during good economies. And this economy, I don't care how you crack it up, and unless you want to look into the future, which nobody does, they look at the present. The economy is roaring along. This president is going to be reelected. I've been trying to gently break that to people for a long time now, and I'm not going to tell you what I wish. I'm going to tell you what I think is the truth, and that's what I believe to be the truth. And I'll look forward to that silver dollar. Wildcard line, you're on the air. Hi. No, you're not. First-time caller line. You're on the air. Good morning.
 
 [03:07:06] Caller 51:  
 Hi, even radio. Hi, Mr. Bell.
@@ -3545,7 +3545,7 @@ Thank you.
 Pleasure talking to you. Enjoy your show immensely.
 
 [03:11:27] Art Bell:  
-Take care. First time caller line, you're on the air.
+Take care. First-time caller line, you're on the air.
 
 [03:11:31] Caller 54 (Donna):  
 Art Bell?
@@ -3659,7 +3659,7 @@ Well, she said that. No, what she said is that the age of innocence has changed.
 Well, you know when you're six years old, you learn that people... people that like you, you know, your mother, your father, your grandparents, your aunts and uncles, everybody that loves you, and what do they do? They give you kisses. You know, from the time you're born, you get kisses on the cheeks, and that's how you express affection and that you like somebody. So you know, when I was in kindergarten, that I'll never forget my very first day of school, standing in line outside the door, I saw the cutest little girl, and I wanted her to know I liked her, and so I walked up and gave her a kiss on the cheek. You know, we were friends for life. So I don't understand it.
 
 [03:14:55] Art Bell:  
-Now. You might be looking through little. They'd have to be skinnier bars, I suppose, for a six-year-old. Otherwise, they'd squeeze in between them and escape. All right, thank you very much. It's the whole thing is just stupid, just stupid. It's a burden to have to talk about, but you have to talk about it because it's real. Sorrowfully, it's real. First time caller line, you're on the air. Hi.
+Now. You might be looking through little. They'd have to be skinnier bars, I suppose, for a six-year-old. Otherwise, they'd squeeze in between them and escape. All right, thank you very much. It's the whole thing is just stupid, just stupid. It's a burden to have to talk about, but you have to talk about it because it's real. Sorrowfully, it's real. First-time caller line, you're on the air. Hi.
 
 [03:15:22] Caller 56:  
 Hi, Art Bell.

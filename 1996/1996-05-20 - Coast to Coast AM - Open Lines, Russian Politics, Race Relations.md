@@ -241,7 +241,7 @@ All right.
 Thank you very much.
 
 [00:33:19] Art Bell:  
-Right. Thank you, sir, and have a good morning. First time caller line, you're on the air. Hi.
+Right. Thank you, sir, and have a good morning. First-time caller line, you're on the air. Hi.
 
 [00:33:44] Caller 5 (Robert):  
 Hi, how are you doing, Art?
@@ -633,7 +633,7 @@ Yes, he did.
 Yeah
 
 [00:57:19] Art Bell:  
-And no I don't have it handy but but I appreciate the call sir The Brad Steiger show on Dreamland Sunday was excellent If you want a copy of it or for that matter the Mitchell Hoagland debate or anything we do with a guest or any Dreamland program you can get copies by calling 1-800-917-4278. That's 1-800-917-4278. With regard to this plan to dig up these people frozen in the tundra with the 1918 epidemic that was called, I think they called it Spanish flu, not flu at the time. At any rate, they say it will quote be done with the greatest respect and dignity, adding that extreme safety precautions will be taken so the microbe will not be unleashed again. I'm still not convinced it is what I would call a good plan. First time caller line, you're on the air. Hello.
+And no I don't have it handy but but I appreciate the call sir The Brad Steiger show on Dreamland Sunday was excellent If you want a copy of it or for that matter the Mitchell Hoagland debate or anything we do with a guest or any Dreamland program you can get copies by calling 1-800-917-4278. That's 1-800-917-4278. With regard to this plan to dig up these people frozen in the tundra with the 1918 epidemic that was called, I think they called it Spanish flu, not flu at the time. At any rate, they say it will quote be done with the greatest respect and dignity, adding that extreme safety precautions will be taken so the microbe will not be unleashed again. I'm still not convinced it is what I would call a good plan. First-time caller line, you're on the air. Hello.
 
 [00:58:27] Caller 13:  
 Yes.
@@ -2163,7 +2163,7 @@ Think I know of.
 I heard everybody talk, and it was like I look at all the other ethnic groups in America, and they talk about themselves. You know, Cinco de Mayo or Martin Luther King Day. It's like we, the black people in America, they are a people. The Mexican Americans, they are a people. Their own culture. You know, I don't see anybody in the white community saying we are a people. We have, you know, we have to recognize that. You know, we are a people in this country, whether we like it or not, and just trying to just pass it off as an individual thing. Like, well, I'm just a white individual. I've got nothing to do with anybody else except her on an individual basis. Why every other culture runs around saying we are a people? I think that's insane, and I think that's what's bringing this country down. And it's not being against anybody, in my view.
 
 [02:06:08] Art Bell:  
-All right. Well, look, there is nothing wrong with being proud of your race. Nothing wrong with it. I'm very happy being a white person. I don't have a problem with that. What I do have a problem with is the hatred in this country right now. There's more of it, not less. That's what the last couple of hours showed. And sadly, I could have gone on and on and on. Believe me, I could have gone on. There's so much hatred. There's more, not less. We are supposed to be. advancing and raising our consciousness in this country. I see. I'm sorry. Evidence that it's going the other way. What I call the quickening. And if the last two hours didn't prove it, I don't know what will. First time caller line. You're on the air. Hello.
+All right. Well, look, there is nothing wrong with being proud of your race. Nothing wrong with it. I'm very happy being a white person. I don't have a problem with that. What I do have a problem with is the hatred in this country right now. There's more of it, not less. That's what the last couple of hours showed. And sadly, I could have gone on and on and on. Believe me, I could have gone on. There's so much hatred. There's more, not less. We are supposed to be. advancing and raising our consciousness in this country. I see. I'm sorry. Evidence that it's going the other way. What I call the quickening. And if the last two hours didn't prove it, I don't know what will. First-time caller line. You're on the air. Hello.
 
 [02:07:06] Caller 32 (Beverly):  
 Hello.
@@ -2548,7 +2548,7 @@ If it doesn't change, we're all dead.
 That's true.
 
 [02:24:20] Art Bell:  
-Okay. Thanks for the car. Take care. First time caller line, you're on the Air.
+Okay. Thanks for the car. Take care. First-time caller line, you're on the Air.
 
 [02:24:27] Caller 38 (Claude):  
 Yeah. Hello, Art.
@@ -2811,7 +2811,7 @@ Yes,
 And you can tell exactly that you know we're not born with the hate. The hate is taught and passed down through the parents.
 
 [02:35:50] Art Bell:  
-Boy, it must start early. Thank you very much. It must start early because there's a lot of it out there, and it just puzzles me and saddens me knowing that there is more of it now, not less, more. For a lot of years, I thought it was getting better. Arguably, for a little while it was, I guess. But bubbling underneath, and increasingly so in the last few years, there is more and more and more and more hate. Racial, religious, economic. All the areas that are quickening. East of the Rockies, you're on the air. Argo. Yes. Ah, hi. Hi. Goodbye. First time caller line, you're on the air.
+Boy, it must start early. Thank you very much. It must start early because there's a lot of it out there, and it just puzzles me and saddens me knowing that there is more of it now, not less, more. For a lot of years, I thought it was getting better. Arguably, for a little while it was, I guess. But bubbling underneath, and increasingly so in the last few years, there is more and more and more and more hate. Racial, religious, economic. All the areas that are quickening. East of the Rockies, you're on the air. Argo. Yes. Ah, hi. Hi. Goodbye. First-time caller line, you're on the air.
 
 [02:36:43] Caller 44:  
 Hello.

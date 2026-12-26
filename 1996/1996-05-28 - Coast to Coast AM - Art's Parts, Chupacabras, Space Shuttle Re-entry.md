@@ -10,7 +10,7 @@ From the high desert in the great American Southwest, I bid you all good evening
 This is CBC.
 
 [00:21:51] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:22:15] Art Bell:  
 Yes, indeed. Good morning, everybody. I'm telling you, it's going to be a hot one, Art. This is the last straw. Taxing churches every day. Religious beliefs in America are further marginalized. Religious beliefs are ridiculed, denied, clearly de-emphasized by government schools and some media. So this guy is really angry. Doesn't want to tax churches at all. And then this, and then we're off to the telephones. Dear Art, I am a left-wing gay liberal person. I suspect the Clintons no less today than I did yesterday. I never trusted them from the beginning. They're part of the trusted political talent pool, which is much like the trusted Hollywood talent pool. Using a big star, use a big star, and you'll get a big box office hit. Use a big politician and a big amount of money, and you'll get a president. Now the saddest thing about this ugly truth is, the government, as we finally, repeatedly call it, has become as about as much has become about as insignificant as Hollywood in the lives of everyday people. That's why I listen to your show, because it rarely has anything to do with Hollywood and infrequently has anything to do with politics. If we could only go poof and change every written and spoken expression of the phrase "the government" with the phrase "we, the people," perhaps we would all realize what real democracy is. We're not in opposition to the government, but the makings of it. Sincerely, signed Timothy in Kansas City. To the phones, east of the Rockies, you're on the air. Hello.
@@ -277,7 +277,7 @@ All right, here's what I would like to do. I would like to get privately your ph
 He betcha.
 
 [00:34:55] Art Bell:  
-All right, hold on the line, please, sir, and I'll be right back to you. And we will call him and make some arrangements to get him back on the air again. But there is a man who has two children in the Freeman compound, and I'm sure he's going to be able to tell us more about it. We didn't have a particularly good phone connection, but we heard enough. And I will contact him and see about getting him on the air for an extended period of time. On the first time caller line, you're on the air. Hi.
+All right, hold on the line, please, sir, and I'll be right back to you. And we will call him and make some arrangements to get him back on the air again. But there is a man who has two children in the Freeman compound, and I'm sure he's going to be able to tell us more about it. We didn't have a particularly good phone connection, but we heard enough. And I will contact him and see about getting him on the air for an extended period of time. On the first-time caller line, you're on the air. Hi.
 
 [00:35:29] Caller 4:  
 Hi.
@@ -433,7 +433,7 @@ Yes,
 And so at first I thought it was like something from a bad sci fi movie.
 
 [00:40:46] Art Bell:  
-Well, it looks like something from a bad sci fi movie, but it is scary. It is evil. It is about the ugliest thing I've ever seen my whole life. He's talking about the photograph, the alleged photograph, of the chupacabra. By the way, we've also put it on our bulletin board. So if you don't have access to the World Wide Web, you can call our bulletin board at area code 702-727-1709, 702-727-1709. Download a photograph called Chupa. Dot gif. First time caller line, you're on the air.
+Well, it looks like something from a bad sci fi movie, but it is scary. It is evil. It is about the ugliest thing I've ever seen my whole life. He's talking about the photograph, the alleged photograph, of the chupacabra. By the way, we've also put it on our bulletin board. So if you don't have access to the World Wide Web, you can call our bulletin board at area code 702-727-1709, 702-727-1709. Download a photograph called Chupa. Dot gif. First-time caller line, you're on the air.
 
 [00:41:32] Caller 8 (Scott):  
 Hey, Art.
@@ -771,7 +771,7 @@ Well, people have always asked that question. I doubt that. I, you know, I think
 No. All right. Thanks, Art.
 
 [00:56:43] Art Bell:  
-You're welcome, sir. Take care. He refers to Richard Hoagland. First time caller line. You're on the air.
+You're welcome, sir. Take care. He refers to Richard Hoagland. First-time caller line. You're on the air.
 
 [00:56:50] Caller 14:  
 Art. Good morning.
@@ -1304,7 +1304,7 @@ Well, it may be just a matter of where you live, and you know, a little bit of a
 This is CBC.
 
 [01:25:48] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:26:13] Art Bell:  
 Once again, I seem to be here. Good morning, everybody. Good to be here. Back after three days off. Oh, you have no idea what that does to an all-night man. Two of them, I slept all night long. I don't know how I did that, but I did. So now I pay. All right. Back now to the telephones. We'll talk about anything you want. The convictions, of course, in Arkansas, big news. Perceptually, politically, how it will affect the Clintons more important at this juncture than whether there is a legal line that leads to, I think, first, if at all, the first lady and then the president. Nothing to say that is occurring, but a perceptual political problem does exist for the Clintons now, so that's big news. Lots of other things in the news we can talk about. Actually, anything that's on your mind. This is live, unscreened talk radio because this radio station cares enough to have live talk radio on. Latest of them is 3WE in Cleveland. Glad to have you guys on board this morning, east of the Rockies. You're on the air. Hi.
@@ -1385,7 +1385,7 @@ Burst the bubble and they flew back.
 Hey, is that consistent or not?
 
 [01:29:34] Art Bell:  
-If you say so, sir. Thank you, thank you very much for the call. That's the other name for them. What's being called the chupacabra is also called the goat sucker because so many goats have been killed. On the first time caller line, you're on the air. Hello.
+If you say so, sir. Thank you, thank you very much for the call. That's the other name for them. What's being called the chupacabra is also called the goat sucker because so many goats have been killed. On the first-time caller line, you're on the air. Hello.
 
 [01:29:52] Caller 24:  
 Good morning, Art.
@@ -1977,7 +1977,7 @@ Thank you, and I will. You can bet I'll pass it on to her.
 All right.
 
 [01:49:36] Art Bell:  
-All right. Okay. Take care. She was on the air Sunday night this last, from ten to eleven, and did a very good job. It's very hard. I can tell you, from being off for three days, that it takes me a little while to acclimate back into doing the show again. Try being off for three or four months and come in and do a talk show. Ooh, that's hard. That's very hard. And she came in here and did it all by herself. Had a blast. First time caller line. You're on the air. Hi.
+All right. Okay. Take care. She was on the air Sunday night this last, from ten to eleven, and did a very good job. It's very hard. I can tell you, from being off for three days, that it takes me a little while to acclimate back into doing the show again. Try being off for three or four months and come in and do a talk show. Ooh, that's hard. That's very hard. And she came in here and did it all by herself. Had a blast. First-time caller line. You're on the air. Hi.
 
 [01:50:10] Caller 33:  
 Hi, Art.
@@ -2199,7 +2199,7 @@ I thought by the way that Buchanan did just the right thing with regard to Washi
 You know, Art. You know, I can't. You know, I've invested a lot of money with Pat. I'm not going to. I'm going to do what he says. You know, but I'm going to wait to hear what he has to say. And if he doesn't support Dole, I'm not going to support Dole.
 
 [01:58:09] Art Bell:  
-All right. Thanks, Chuck. Ah, Chuck. See, I didn't want to disappoint you. I happen to agree with what Pat Buchanan just did, and I would have done the same thing. Now, I was not particularly a Buchanan supporter during the primaries, And I thought that some allegations with regard to Pat were on the money. Some he helped the press with. I mean, the press-it was already having a field day. He made it all the easier for them. But I think this move by the Dole campaign-and it is the Dole campaign-you know damn well-that you had to go on high to get that kind of order with regard to what Mr. Buchanan would have to do if he wanted to participate up in Washington. That was wrong, absolutely wrong. I'm really fed up at the moment with politics. I just-I'm fed up. I'm upset with it. I don't like the race coming up. I don't much like the candidate. No, wait a minute. Let me correct that. I don't like the candidates. And I don't know when I'm going to get energized, or even if I am going to this year. And I have been every year. I'm a political animal, I'll tell you. But I'm just, I'm just. I feel disconnected, disenfranchised. Period. Maybe that will change. First time caller line, you're on the air. Hi.
+All right. Thanks, Chuck. Ah, Chuck. See, I didn't want to disappoint you. I happen to agree with what Pat Buchanan just did, and I would have done the same thing. Now, I was not particularly a Buchanan supporter during the primaries, And I thought that some allegations with regard to Pat were on the money. Some he helped the press with. I mean, the press-it was already having a field day. He made it all the easier for them. But I think this move by the Dole campaign-and it is the Dole campaign-you know damn well-that you had to go on high to get that kind of order with regard to what Mr. Buchanan would have to do if he wanted to participate up in Washington. That was wrong, absolutely wrong. I'm really fed up at the moment with politics. I just-I'm fed up. I'm upset with it. I don't like the race coming up. I don't much like the candidate. No, wait a minute. Let me correct that. I don't like the candidates. And I don't know when I'm going to get energized, or even if I am going to this year. And I have been every year. I'm a political animal, I'll tell you. But I'm just, I'm just. I feel disconnected, disenfranchised. Period. Maybe that will change. First-time caller line, you're on the air. Hi.
 
 [01:59:52] Caller 36 (Art):  
 Hi. This is Art.
@@ -2775,7 +2775,7 @@ Well, they said that the neurologist said that apparently the way it was designe
 Well, that that depends on the fist, sir, that is delivering it. Thank you very much, but I don't buy into that for a second. That's bunk. There's plenty of black people out there have made 20 and 30 words a minute, so it just isn't true. We'll be back. You're listening to the CBC Radio Network.
 
 [02:24:43] Ross Mitchell (recording):  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:25:08] Art Bell:  
 Once again, I do appear to be here. Hi everybody, I am the All Night Monster from the High Desert. Good to be here. Somebody just sent me fifty ways to get rid of a blind date and other social catastrophes. For example, at dinner, guard your plate with fork and steak knife, so as to give the impression that you'll stab anyone, including the waiter, who might reach for it. Collect all the salt shakers from all the tables in the restaurant. Balance them in a tower on your table. Repeat every third word you say. Say. Give your claim to fame as being voted most festerous for your high school yearbook. Oh, sick! West of the Rockies, you're on the air. Hello.
@@ -3258,7 +3258,7 @@ I want to interview her. I don't know why. Actually, I would like to interview t
 I think so, but I'd have to, you know, have some visual aid. I think.
 
 [02:51:38] Art Bell:  
-All right, thank you. Well, you know, whoever the operator is, whether she's with AT&T or MCI or whatever phone company you've got, you can visualize the one who cuts you off as ugly and mean, like the meanest teacher you ever had, and then when you get through, why God bless the phone company, right? Right. First time caller line, you're on the air. Hello.
+All right, thank you. Well, you know, whoever the operator is, whether she's with AT&T or MCI or whatever phone company you've got, you can visualize the one who cuts you off as ugly and mean, like the meanest teacher you ever had, and then when you get through, why God bless the phone company, right? Right. First-time caller line, you're on the air. Hello.
 
 [02:52:00] Caller 51:  
 Hi, Art.
@@ -3605,7 +3605,7 @@ Huh.
 Well, sir, all right. A very interesting premise, but I actually disagree with you, and for that matter, so does Bob Dole. I've been to China. I've seen communist China, and I really have got to tell you a couple things. One is, much as we might like to lock them out, get tough, even cut off our relationship with China, we can't do that. We can't afford to do it, and I don't think any major country in the world right now can afford to do it, and if you had been to China, you would understand why. It's a tough pill to swallow politically, but I admire Bob Dole for actually going along with Bill Clinton with regard to China, because to do anything else would be insane.
 
 [03:04:30] Ross Mitchell (recording):  
-Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [03:04:54] Art Bell:  
 All right, I'm getting information that the shuttle has begun to deorbit. Once that process has begun, she is coming down. The shuttle will be on time and will land on runway thirty three at the Kennedy Space Center. Landing will occur during what would have been orbit one sixty one at four oh nine a.m. visible. It should be visible. This really is going to be something to see. So, if you're in Northern California, Central Nevada, Utah, Colorado, New Mexico, Oklahoma, the Texas Panhandle, or Mississippi, you're going to want to go outside any minute now. Take a transistor with you, and you may get the show of a lifetime. This really is something. I saw one of the other shuttle reentries, and oh man, it was incredible. Absolutely incredible. It began as sort of an orange blur in the western sky, and the blur got bigger and bigger and bigger, and then it began to shoot across the sky, and there was this tremendous trail that it left in the very much pre-dawn time as we have right now, and of course at the altitude the shuttle is while it's in the west, particularly, it is reflecting sunlight and it's the damnedest thing you ever saw. So if you have a little bit of extra time in the next few minutes, you better get outside and watch for the shuttle. And I want some reports, particularly from California, when the people in California begin to see it. You know it's about time. So let me hold my west of the Rockies line open for shuttle reports only. California, Northern California shuttle reports. That number would be 1-800-618-8255, 1-800-618-8255. Only if you have a reported sighting on the shuttle. How's that? East of the Rockies, you're on the air. Hello.
@@ -4005,7 +4005,7 @@ Well, we're going to be doing another one. Gordon Michael will eventually come o
 Yeah, I heard parts of it.
 
 [03:20:43] Art Bell:  
-Okay, well then you know what the story is there with regard to another Hoagland-Mitchell debate. Yes, that's in the cards, and I'll let you know when. First time caller line, you're on the air.
+Okay, well then you know what the story is there with regard to another Hoagland-Mitchell debate. Yes, that's in the cards, and I'll let you know when. First-time caller line, you're on the air.
 
 [03:20:54] Caller 64:  
 Hi, Art.

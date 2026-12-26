@@ -1879,7 +1879,7 @@ But nonetheless, Doctor Martin, my question for you is just very simply: what is
 The role of the séance is chiefly this: it lays you open to invasion, because the essence of a séance is the sitting or standing or lying down. It depends on what physical posture they take, and trying to commune, to communicate, and to commune with the spirits, and that means opening the channels of your mind and will. And if you do that, you're sitting duck.
 
 [03:14:23] Art Bell:  
-A sitting duck. All right. First time caller line. You're on the air with Doctor Malachi Martin. Hello.
+A sitting duck. All right. First-time caller line. You're on the air with Doctor Malachi Martin. Hello.
 
 [03:14:29] Caller 7 (Rita):  
 Hi. This is Rita.
@@ -2662,7 +2662,7 @@ And I presume somebody could send you email.
 Yes, they can.
 
 [03:57:52] Art Bell:  
-All right. That web page is linked on mine, so a lot of my audience will know my web page. You can go there and link immediately to Dr. Martin's. On the first time caller line, you're on the air. Hi.
+All right. That web page is linked on mine, so a lot of my audience will know my web page. You can go there and link immediately to Dr. Martin's. On the first-time caller line, you're on the air. Hi.
 
 [03:58:05] Caller 11 (Father Seraphim):  
 Yes, I'm calling from Honolulu, Hawaii.
@@ -3040,7 +3040,7 @@ I understand.
 Yeah, it hurts you to know it. So I just- No, I wouldn't tell anybody.
 
 [04:13:41] Art Bell:  
-First time caller line, you're on the air with Dr. Martin. Hello.
+First-time caller line, you're on the air with Dr. Martin. Hello.
 
 [04:13:44] Caller 14:  
 Yes, hello.
@@ -3511,7 +3511,7 @@ When you speak of channeling, there are many means of channeling. Isn't the Ouij
 Of course, of course, that's what it is.
 
 [04:25:46] Art Bell:  
-First time caller line, you're on the air with Dr. Malachi Martin. Hi.
+First-time caller line, you're on the air with Dr. Malachi Martin. Hi.
 
 [04:25:50] Caller 20 (Billy):  
 Yes, Art. Good morning.

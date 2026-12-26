@@ -358,7 +358,7 @@ Yeah. Anyway, I've got to run.
 Okay.
 
 [00:34:46] Art Bell:  
-Thank you very much for the call. I've always thought about that. Anybody in the public light does. And of course, yesterday was a pretty good example of somebody who appeared to be shot for no discernible reason by apparently a serial killer. Well, you know, life goes on. Life goes on, and no matter what you say and how you say it, I have found that somebody out there violently disagrees with you. First time caller line, you're on the air. Hi.
+Thank you very much for the call. I've always thought about that. Anybody in the public light does. And of course, yesterday was a pretty good example of somebody who appeared to be shot for no discernible reason by apparently a serial killer. Well, you know, life goes on. Life goes on, and no matter what you say and how you say it, I have found that somebody out there violently disagrees with you. First-time caller line, you're on the air. Hi.
 
 [00:35:16] Caller 5:  
 Good evening, Art.

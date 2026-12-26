@@ -1571,7 +1571,7 @@ Could be.
 It is conducting these bursts. It's conducting the electrical charges that are formed when the cosmic ray bursts hit the atmosphere, and or it is actually inducing ball lightning phenomena.
 
 [01:58:54] Art Bell:  
-Thank you, sir. All right, thank you. My pleasure. First time caller line, you're on the air with David Kagan. Hi.
+Thank you, sir. All right, thank you. My pleasure. First-time caller line, you're on the air with David Kagan. Hi.
 
 [01:59:00] Caller 8 (Joe):  
 Good morning, Art.
@@ -2681,7 +2681,7 @@ All right. Well, I'm glad you did.
 Okay.
 
 [03:02:09] Art Bell:  
-Thank you very much. I don't think French Indian counts. First time caller line, you're on the air.
+Thank you very much. I don't think French Indian counts. First-time caller line, you're on the air.
 
 [03:02:16] Caller 22 (Tamara):  
 Hi, this is Tamara from KCNR in Spanish Fork, Utah.
@@ -2970,7 +2970,7 @@ Well, it was near the front page. I am recalling, first couple pages, but—
 Was it? Out here, the Daily Oklahoman. It that's probably the biggest circulation here. It was buried on the tenth page.
 
 [03:13:16] Art Bell:  
-Tenth page. All I know is that. All right. Thank you, sir. During the night, they talked about the possible threat to mankind. I mean, there's absolutely no question about it. ABC ran it hour after hour after hour. But by the time the sun came up, that aspect of the story gone like the wind, yet another case of the disappearing story. And these stories have a habit of doing that for a multitude of reasons. Some of them innocent, some of them not so innocent, I suspect, and some of them rather dark reasons. I suspect. First time caller line, you're on the air. Hello. Going once, going twice. Are you there? Speak now, or forever hold your peace. Wildcard line, you're on the air. Hello.
+Tenth page. All I know is that. All right. Thank you, sir. During the night, they talked about the possible threat to mankind. I mean, there's absolutely no question about it. ABC ran it hour after hour after hour. But by the time the sun came up, that aspect of the story gone like the wind, yet another case of the disappearing story. And these stories have a habit of doing that for a multitude of reasons. Some of them innocent, some of them not so innocent, I suspect, and some of them rather dark reasons. I suspect. First-time caller line, you're on the air. Hello. Going once, going twice. Are you there? Speak now, or forever hold your peace. Wildcard line, you're on the air. Hello.
 
 [03:14:18] Caller 25:  
 Hello?

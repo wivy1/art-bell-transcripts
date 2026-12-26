@@ -391,7 +391,7 @@ All right.
 Howard's having a nice year.
 
 [00:34:05] Art Bell:  
-All right, take care. But there are very few movies that I will go to see in the box office, and Howard's would not be at the top of my list. As he said, I haven't even seen Mars Attacks yet. Now, everybody I've talked to thought it was a riot. Just particularly my little town getting blown up, people in my town, corrupt. Incredible, absolutely incredible. First time caller line, you're on the air.
+All right, take care. But there are very few movies that I will go to see in the box office, and Howard's would not be at the top of my list. As he said, I haven't even seen Mars Attacks yet. Now, everybody I've talked to thought it was a riot. Just particularly my little town getting blown up, people in my town, corrupt. Incredible, absolutely incredible. First-time caller line, you're on the air.
 
 [00:34:42] Caller 8 (Joe):  
 Hello, Art Bell.
@@ -451,7 +451,7 @@ Yeah,
 It's been sad.
 
 [00:36:02] Art Bell:  
-Yes, a lot of people will be up very late tonight wondering about the rivers. So we'll try and get reports as we can. With regard to 2000, for me, all right, not technically, but for me, I'm going to celebrate it when the calendar says 2000. And that may not be technically correct, but I don't care. When it says 2000, it is time to celebrate. Besides, who knows if I'll even make it to 2001? If I do, I'll celebrate again. First time caller line, you're on the air. Hi.
+Yes, a lot of people will be up very late tonight wondering about the rivers. So we'll try and get reports as we can. With regard to 2000, for me, all right, not technically, but for me, I'm going to celebrate it when the calendar says 2000. And that may not be technically correct, but I don't care. When it says 2000, it is time to celebrate. Besides, who knows if I'll even make it to 2001? If I do, I'll celebrate again. First-time caller line, you're on the air. Hi.
 
 [00:36:46] Caller 9 (Pat):  
 Hey, Art, it's Pat.
@@ -715,7 +715,7 @@ However, however, yeah, all of my mail. We opened mail for several hours today, 
 Well, I, you know, sort of hope you get it. I thought that you might be interested in seeing it. But before I, you know, sent this to you, I got to thinking of a little picture in my mind. You know, you are the king of you know talk radio, and I am sort of you know, like imagine you sitting on a throne, and you know living in a you know like a you know Frank Lloyd glass concrete structure. And then I thought of like a little moral to the whole thing, and I thought to myself, people who live in glass houses should still thrones.
 
 [00:51:00] Art Bell:  
-My! No throne. I am not the king of anything. I just do a talk show. I have wondered though what it would be like to be a king. What do you think it would be like to be royalty? Didn't I mention that on the air the other day? I think I did. To be royalty, in other words, your entire self, your persona, what you are, what you will ever be, is what you were at birth. Royal blood. You're special. You're above all others. You're royalty, blue blood. It's a concept most Americans simply can't grasp, and I really can't. Can you imagine that? From birth, you're special. People wait on you. You have man and woman servants. Your every wish is their command, and you have done nothing to deserve this, other than to be born in a certain lucky jackpot genetic way. I wonder what it's like. I bet they they really they lead miserable lives, huh? Wouldn't that be your guess? First time caller line, you're on the air.
+My! No throne. I am not the king of anything. I just do a talk show. I have wondered though what it would be like to be a king. What do you think it would be like to be royalty? Didn't I mention that on the air the other day? I think I did. To be royalty, in other words, your entire self, your persona, what you are, what you will ever be, is what you were at birth. Royal blood. You're special. You're above all others. You're royalty, blue blood. It's a concept most Americans simply can't grasp, and I really can't. Can you imagine that? From birth, you're special. People wait on you. You have man and woman servants. Your every wish is their command, and you have done nothing to deserve this, other than to be born in a certain lucky jackpot genetic way. I wonder what it's like. I bet they they really they lead miserable lives, huh? Wouldn't that be your guess? First-time caller line, you're on the air.
 
 [00:52:33] Caller 13 (Thomas):  
 Hello, yes, Art. This is Thomas from Colorado.
@@ -1153,7 +1153,7 @@ Yeah, and another thing is, why don't the cement masons and bricklayers contribu
 Well, it wouldn't be a problem if you had multiple wives because you'd send them down there, and they would- all of them would sandbag together.
 
 [01:10:42] Art Bell:  
-Your home would be cool. All right, thank you. First time caller line, you're on the air. Hello.
+Your home would be cool. All right, thank you. First-time caller line, you're on the air. Hello.
 
 [01:10:55] Caller 19:  
 Hi, this is a call from Houston.
@@ -1855,7 +1855,7 @@ Oh, you were- you called already, didn't you?
 Yes, I did.
 
 [01:32:00] Art Bell:  
-You're right. You're off. You're out of here. Goodbye. You may be still talking, but we're not hearing you. You see, first time caller line, you're on the air.
+You're right. You're off. You're out of here. Goodbye. You may be still talking, but we're not hearing you. You see, first-time caller line, you're on the air.
 
 [01:32:08] Caller 29 (William):  
 Yes, Art. This is William. I was calling in regards to all the flooding in California.
@@ -2494,7 +2494,7 @@ And then call me back.
 Okay.
 
 [01:50:48] Art Bell:  
-All right. Thank you. And have a good morning. First time caller line, you're on the air.
+All right. Thank you. And have a good morning. First-time caller line, you're on the air.
 
 [01:50:52] Caller 37:  
 Hey, how you doing?
@@ -3760,7 +3760,7 @@ Well, it's been kind of cold for a while.
 Yes, it is.
 
 [02:22:29] Art Bell:  
-That's actually bad news. It's better when you're getting a bunch of small quakes. All right, listen, that'll have to do it for tonight. Thank you very much for the call. That's our new Austin affiliate, FM, and they're carrying the whole show too. FM talk radio is really on the rise, folks. First time caller line, you're on the air.
+That's actually bad news. It's better when you're getting a bunch of small quakes. All right, listen, that'll have to do it for tonight. Thank you very much for the call. That's our new Austin affiliate, FM, and they're carrying the whole show too. FM talk radio is really on the rise, folks. First-time caller line, you're on the air.
 
 [02:22:57] Caller 46:  
 Hi, I was calling about the signal at 940.
@@ -3907,7 +3907,7 @@ I know. The question is whether Hillary would be left swinging, twisting slowly 
 Yeah.
 
 [02:30:06] Art Bell:  
-All right. Thank you very much for the call, sir. Take care. I really have wondered about that. What a position to be in-your very own wife charged with some serious offense. First time caller line. You're on the air. Hello.
+All right. Thank you very much for the call, sir. Take care. I really have wondered about that. What a position to be in-your very own wife charged with some serious offense. First-time caller line. You're on the air. Hello.
 
 [02:30:25] Caller 48 (Troy):  
 Hi, Art. This is Troy.
@@ -3943,7 +3943,7 @@ I just thought it was a low life thing to do.
 Oh, it really is, and it's a real common thing, and it happens a lot. But hopefully, you know, it's not going to be a big problem.
 
 [02:31:14] Art Bell:  
-Well, we can move large numbers of people on a moment's notice. I'm afraid that we just proved that point with my own chat room. I crashed my own chat room. I forget it said error 444, network disconnected. It just stopped, and I visualize this server out there in Southern California somewhere with smoke rising from it. First time caller line, you're on the air. Hi.
+Well, we can move large numbers of people on a moment's notice. I'm afraid that we just proved that point with my own chat room. I crashed my own chat room. I forget it said error 444, network disconnected. It just stopped, and I visualize this server out there in Southern California somewhere with smoke rising from it. First-time caller line, you're on the air. Hi.
 
 [02:31:45] Caller 49 (Chris):  
 Hi, how's it going?

@@ -579,7 +579,7 @@ Out of state toll free, it's 1-800-338-8255, 1-800-338-8255.
 
 Then we have the wild card direct dial lines. Let them ring until they're answered. Area code 702-385-7214, 7214.
 
-And finally, if you have never called at all, the first time caller line, at area code 702-385-7213, 7213. Back to our guest now, Don Berliner. Don, are you still there?
+And finally, if you have never called at all, the first-time caller line, at area code 702-385-7213, 7213. Back to our guest now, Don Berliner. Don, are you still there?
 
 [00:56:18] Don Berliner:  
 I am.
@@ -1264,7 +1264,7 @@ I don't know that acceptance is any greater. Gallup polls over the years have sh
 And now, with no well-known private organizations in the field and no admitted government interest, people don't know how to report sightings.
 
 [01:37:41] Art Bell:  
-Right. All right, Don. Let's keep moving. A lot of people want to talk to you. Good evening, on the first time caller line, you're on the air with Don Berliner.
+Right. All right, Don. Let's keep moving. A lot of people want to talk to you. Good evening, on the first-time caller line, you're on the air with Don Berliner.
 
 [01:37:50] Caller 14:  
 Hey, good evening, Don and Art.
@@ -1358,7 +1358,7 @@ Ah, I'm. Let's see. I guess it was just a. I heard the question about science. I
 Both getting old.
 
 [01:42:36] Art Bell:  
-Yeah, we're getting old. That's for sure. Good evening, on the first time caller line, you're on the air with Don Berliner.
+Yeah, we're getting old. That's for sure. Good evening, on the first-time caller line, you're on the air with Don Berliner.
 
 [01:42:42] Caller 16:  
 Here I have two quick questions, and I'll listen on the radio.

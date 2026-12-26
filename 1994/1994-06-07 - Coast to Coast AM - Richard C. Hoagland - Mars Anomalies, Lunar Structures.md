@@ -2142,7 +2142,7 @@ When would it be in their hands? In all probability.
 Oh, they will ship first class as soon as we get it in, and I'm really pushing very hard to get it in there within the next month.
 
 [01:54:12] Art Bell:  
-All right. First time caller line. You're on the air with Richard C. Hoagland. Hello. Where are you?
+All right. First-time caller line. You're on the air with Richard C. Hoagland. Hello. Where are you?
 
 [01:54:17] Caller 2 (Theodore):  
 Yes.
@@ -2234,7 +2234,7 @@ I hear you. Yes.
 Art, I gotta tell you, man, it's off the subject, but you're peddling.
 
 [01:55:25] Art Bell:  
-Well, no, no, no, no. It's not off the subject. You're not on the air. On the first time caller line, you're on the air with Richard C. Hoagland. Hello.
+Well, no, no, no, no. It's not off the subject. You're not on the air. On the first-time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [01:55:32] Caller 4:  
 Hi.
@@ -2595,7 +2595,7 @@ So you would never have one of one.
 Well, you could have one of one, but if you have more than one of one, you've got four or eight or sixteen. So somewhere out there, my bet is there are fifteen, no, fourteen other images we've got to find. You see how NASA has lied to us, and we've got absolute proof that this is not one of one.
 
 [02:13:34] Art Bell:  
-Very good, Richard. Back to the phones. Wildcard line, you're on the air with Richard C. Hoagland. Hello, where are you calling from, please? Hello there. No, you're not. First time caller line, you're on the air with Richard C. Hoagland. Hello.
+Very good, Richard. Back to the phones. Wildcard line, you're on the air with Richard C. Hoagland. Hello, where are you calling from, please? Hello there. No, you're not. First-time caller line, you're on the air with Richard C. Hoagland. Hello.
 
 [02:13:47] Caller 5 (Matt):  
 Yeah, this is Matt from Portland.

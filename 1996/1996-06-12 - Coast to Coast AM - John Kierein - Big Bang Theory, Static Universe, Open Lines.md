@@ -429,7 +429,7 @@ Okay. In this closed system model that you've created, what would they do with s
 They wipe them off, I guess.
 
 [00:55:10] Art Bell:  
-Yeah. First time caller line, you're on the air with John Kierein.
+Yeah. First-time caller line, you're on the air with John Kierein.
 
 [00:55:15] Caller 4 (Rick):  
 Hi. Hi. This is Rick in Albuquerque.
@@ -611,7 +611,7 @@ What about the concept of side by side universes?
 Well, that's those are interesting concepts. I don't know that my theories affect them one way or the other.
 
 [01:09:37] Art Bell:  
-All right, first time caller line. You're on the air with John Kierein. Kierein, I'll get it.
+All right, first-time caller line. You're on the air with John Kierein. Kierein, I'll get it.
 
 [01:09:42] Caller 8 (Matt):  
 Yeah, we got it. Good. Hi, this is Matt from Laramie, Wyoming.
@@ -935,7 +935,7 @@ Lisa. All right.
 All right. Thanks a lot.
 
 [01:47:43] Art Bell:  
-She is the radio equivalent of the MCI girl. First time caller line, you're on the air. Hello.
+She is the radio equivalent of the MCI girl. First-time caller line, you're on the air. Hello.
 
 [01:47:49] Caller 17:  
 Hi, Art.
@@ -980,7 +980,7 @@ Oh God, I wish I could. I, I have to go down to the library here. I'm not one of
 Well, listen, compu—oh, well, listen, uh, thank you for the call. Computers are coming way down, way down in cost, and I think you'll find, if you look around, even if you're not buying something new, that you can get a computer at an extremely, a reasonable rate these days. Even if you've got to buy a secondhand one, it'll work fine. And the latest stats show that one third of all U.S. homes now have computers. Can you imagine that? A third of all U.S. homes now have computers. That is remarkable. So once again, if you want to see a full scientific preliminary report, electron scanning photographs of the material, the spectrography charts, the scientific explanation for what was examined, how it was done, how the science was done, it's all up there on my web page now. The very, very interesting material is the bismuth magnesium layered materials that some scientists are now speculating could indeed have been actual energy gathering devices on the skin of a spacecraft, and the physicist that I just had on agreed that indeed that is in the realm. Very, very, very interesting. And by the way, though we are still checking, nobody that we have been able to find manufactures or has manufactured the a particular combination of bismuth magnesium that is claimed to be the skin of this spacecraft. Anyway, you go up to the web page, take a look, decide for yourself. East of the Rockies, you're on the air. Hi.
 
 [01:51:20] Caller 18:  
-Hi, Art. First time caller, but too cheap for the—
+Hi, Art. First-time caller, but too cheap for the—
 
 [01:51:25] Art Bell:  
 Where are you?
@@ -1363,7 +1363,7 @@ All right, look. If you can do that, you put them in touch with me. I'll put the
 All right.
 
 [02:08:07] Art Bell:  
-All right. Done deal. Thank you very much. First time caller line, you're on the air.
+All right. Done deal. Thank you very much. First-time caller line, you're on the air.
 
 [02:08:12] Caller 23 (Sam):  
 Yeah, Art. That was quick. I'm calling you from Reno. This is Sam. Reno, the most boring city west of the Mississippi.
@@ -1828,7 +1828,7 @@ He's coming on. This will be again. Okay. This will be new. So I advise you to l
 I really don't know. I just got numbers on there. It's between, oh God, ninety nine and something. I don't know. Eighty two.
 
 [02:27:15] Art Bell:  
-All right. Well, you've got us somewhere anyway. All right. Thank you very much for the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First time caller line, you're on the air.
+All right. Well, you've got us somewhere anyway. All right. Thank you very much for the call. And the rest of you try to imagine if this breadbasket that feeds so much of the world, including us, dries up. What would the consequences be? And according to the scientists in the report, it could happen in a very short amount of time. Actually, they say it may be happening right now. First-time caller line, you're on the air.
 
 [02:27:47] Caller 30 (Andy):  
 All right, it's Andy in L.A.
@@ -2293,7 +2293,7 @@ I say it. Say it again.
 I am not a communist.
 
 [02:46:01] Art Bell:  
-All right, thank you. We'll see how that settles in on the audience. Yeah, that's true. I was very excited in '94, even '92, but I'm not excited about this election. I'm just not. Not excited by Bob Dole. I'm not excited by Bill Clinton. I don't even see what the campaign is really going to be about. Maybe it will get exciting, but that moment has not yet arrived. I am, more or less, crushingly at the moment bored by politics. How many of you feel the same way? How many of you? I'm just bored. I don't see any, a decisively cutting, issues or difference between the candidates. With regard to things that do matter like Medicare, they're both out to lunch and lying their butts off to us. You know, it's going down in the out years anyway. no matter what they do, not tackling the really difficult issues of the economy and the debt and what it's going to do. They're not even talking about that. There is a mutually agreed pact, I believe, not to talk about the really important issues, and so I'm bored. It's absolutely boring. First time caller line, you're on the air. Hi. Going once.
+All right, thank you. We'll see how that settles in on the audience. Yeah, that's true. I was very excited in '94, even '92, but I'm not excited about this election. I'm just not. Not excited by Bob Dole. I'm not excited by Bill Clinton. I don't even see what the campaign is really going to be about. Maybe it will get exciting, but that moment has not yet arrived. I am, more or less, crushingly at the moment bored by politics. How many of you feel the same way? How many of you? I'm just bored. I don't see any, a decisively cutting, issues or difference between the candidates. With regard to things that do matter like Medicare, they're both out to lunch and lying their butts off to us. You know, it's going down in the out years anyway. no matter what they do, not tackling the really difficult issues of the economy and the debt and what it's going to do. They're not even talking about that. There is a mutually agreed pact, I believe, not to talk about the really important issues, and so I'm bored. It's absolutely boring. First-time caller line, you're on the air. Hi. Going once.
 
 [02:47:33] Caller 35 (Ron):  
 Hello.
@@ -2697,7 +2697,7 @@ Yes. Yeah. It certainly is up here.
 All right. Thank you.
 
 [03:08:56] Caller 41 (Andrew):  
-It's your first time caller, and I love listening to your show.
+It's your first-time caller, and I love listening to your show.
 
 [03:08:59] Art Bell:  
 Well, thank you.
@@ -2706,7 +2706,7 @@ Well, thank you.
 Take good care.
 
 [03:09:00] Art Bell:  
-You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First time caller line, you're on the air. Hi.
+You take care. People never like where they are. It was an epidemic disease in military service. I used to laugh at it. I loved where I was. I loved even Amarillo. I loved Amarillo Air Force Base, man. I had a blast. I had fun on Okinawa. I always found a reason to enjoy where I was, and there are so many people that never ever like where they are, never, and it never occurs to them that the grass really is not greener, and so they jump, and and then they discover, well, gee, I thought Reno was boring, or I thought Las Vegas was boring. These are not boring towns. They really aren't. It's all a matter of perspective, and there's a lot to do, believe me. I don't know a lot about Reno, but I know a lot about Las Vegas. And let me tell you, there is a lot to do. First-time caller line, you're on the air. Hi.
 
 [03:10:04] Caller 42:  
 Hi, Art.

@@ -236,7 +236,7 @@ And let me mention what that is. I mean, we know there's nine planets, but the s
 Well, that's big junk, John. I'm going to ask that you hold on. We're at the bottom of the hour, so we're going to do that break, and we'll come right back to you. My guest is John Zajac, and he's got quite a story to tell.
 
 [00:20:06] Ross Mitchell (recording):  
-From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:20:29] Art Bell:  
 It is, and this is Dreamland. I'm Art Bell. John Zajac is my guest, and he is the author of The Delicate Balance. And we're talking about extinctions and cycles and dark suns. And, John, are you there?

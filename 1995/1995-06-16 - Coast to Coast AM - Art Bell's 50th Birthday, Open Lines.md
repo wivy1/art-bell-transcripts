@@ -845,7 +845,7 @@ Almost dying will definitely ruin a vacation.
 Yeah, sure will.
 
 [01:01:52] Art Bell:  
-All right, my friend, thank you. Wow, I've heard a lot of stories about that lately, and you do have to be very careful about conflicting medications and about medical records. And if you go to a couple of doctors, both doctors have to be in sync, or you know, there always is the possibility that you will get a couple of prescriptions. You might fill them at different pharmacies or something, and you'll get a couple things, and they can be lethal. There's no. I've heard a lot of stories about that. First time caller line, you're on the air.
+All right, my friend, thank you. Wow, I've heard a lot of stories about that lately, and you do have to be very careful about conflicting medications and about medical records. And if you go to a couple of doctors, both doctors have to be in sync, or you know, there always is the possibility that you will get a couple of prescriptions. You might fill them at different pharmacies or something, and you'll get a couple things, and they can be lethal. There's no. I've heard a lot of stories about that. First-time caller line, you're on the air.
 
 [01:02:25] Caller 12 (Tony):  
 Yeah, this is Tony from Arizona.
@@ -2453,7 +2453,7 @@ Oh, thank you. Yes, indeed, it's coming up. It's all true. Well, I mean, I just 
 
 Well, let's try one more. You know, I guess the best thing to do as you get older is to treat it with humor. Humor. Who? Oh, I'm going to find the person who packed these. Here we go. Oh, now, now that's a package that's wrapped inside a package. Why would anybody fix a dent? Open them all on the air, huh? We'll find out who made me do this.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [02:20:36] Caller 33 (Ed):  
 Yeah, Art. This is Ed Nigelrock by way of San Jose.
@@ -3095,7 +3095,7 @@ Thanks. You too.
 [02:47:13] Art Bell:  
 Good night. I wonder about that sometimes. It may well be that a good year for talk radio, or maybe for me personally, won't involve necessarily bad news. But a lot of times, I do think that good talk radio means bad news. It's not a universal truth, but it's a partial truth. And when there is division and there is controversy, it feeds talk radio. Obviously, it feeds on it, and so it is going to be a good year. And I hope that doesn't mean that it's going to be a bad year from a difficult sense for America as a nation.
 
-First time caller line, you're on the air. Hi.
+First-time caller line, you're on the air. Hi.
 
 [02:47:59] Caller 43 (Lola):  
 Good morning, Art. This is Lola from Sarasota, Florida.

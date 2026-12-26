@@ -697,7 +697,7 @@ If you're calling from outside the state, toll free, it's 1-800-338-8255 1-800-3
 
 The wild card lines are area code direct dial, in other words, area code 702-385-7214, 7214.
 
-And then finally, if you have never called the program at all, feel free to use the first time caller line at area code 702-385-7213, 7213. And Ray Fowler, are you still there?
+And then finally, if you have never called the program at all, feel free to use the first-time caller line at area code 702-385-7213, 7213. And Ray Fowler, are you still there?
 
 [01:20:58] Raymond Fowler:  
 Right.
@@ -851,7 +851,7 @@ Sure.
 We ourselves are helpless to do anything about our situation. Therefore, something had to come from the outside. So you've got that mentality, that mindset, and then you've got the abductees, and you wonder whether that, you know, where you draw the line between what the abductees are allegedly told, and or whether they're part of the same mindset, and in hoping that whatever this is that happened to them, it's going to be helpful.
 
 [01:37:08] Art Bell:  
-Sure. Sure, I understand. Good evening. On our first time caller line, you're on the air with Ray Fowler. Where are you calling from, please?
+Sure. Sure, I understand. Good evening. On our first-time caller line, you're on the air with Ray Fowler. Where are you calling from, please?
 
 [01:37:16] Caller 5:  
 Ah, Henderson.
@@ -879,7 +879,7 @@ You look back at some of the news clippings of concerning what the NASA used to 
 But all of this stuff is speculation. These things happen, and you don't know the answer. I think it's very unscientific to you know to come to any specific conclusion of why they're happening. Most likely, the most probable thing is that we had problems with our last month's code, and not saying it's possible that they shut it off and so forth. But right now, that's just sheer speculation, and maybe wishful thinking on some people's part.
 
 [01:39:32] Art Bell:  
-All right. Well, there may be a lot of wishful thinking involved in this entire area, and it often sometimes a little bit separated from reality. On our first time caller line, good evening. You're on air with Ray Fowler.
+All right. Well, there may be a lot of wishful thinking involved in this entire area, and it often sometimes a little bit separated from reality. On our first-time caller line, good evening. You're on air with Ray Fowler.
 
 [01:39:44] Caller 6:  
 I'm-

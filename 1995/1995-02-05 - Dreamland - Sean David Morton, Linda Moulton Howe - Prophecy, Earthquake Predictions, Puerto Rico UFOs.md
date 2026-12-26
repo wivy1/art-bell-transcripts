@@ -148,7 +148,7 @@ They're excellent, as a matter of fact I'll mail you a report if your listeners 
 All right, we will get the address on. We're here at the bottom of the hour. Sean, stand by, and we'll see what we can do about getting photographs of this creature. Fascinating, Puerto Rico, huh? All right, we're going to pause here at the bottom of the hour. You're listening to Dreamland from the High Desert on a Sunday night, I'm Art Bell.
 
 [00:18:20] Ross Mitchell (recording):  
-From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222 or the wildcard line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:18:52] Art Bell:  
 Now once again, here I am. We're going to try and take care of the commercial continuity here at the beginning of the half hours. Fascinating about Puerto Rico, there sure have been a lot of rumors coming out of Puerto Rico. A lot of strange things going on in Puerto Rico and elsewhere in the world where currencies have been not exactly stable. Mexican currencies.
@@ -1022,7 +1022,7 @@ Which is one of your predictions. First-time- first-time-
 A major prediction.
 
 [01:29:56] Art Bell:  
-All right, all right, all right, all right. We got to go to the phones. First time caller line. You're on the air with Sean David Morton.
+All right, all right, all right, all right. We got to go to the phones. First-time caller line. You're on the air with Sean David Morton.
 
 [01:30:01] Caller 7:  
 Hello.
@@ -1146,7 +1146,7 @@ Michael Jackson?
 No, because you know whatever happens to Michael Jackson, I don't think has any real effect or bearing on the future of humanity. And the only reason I got into this in the first place was to specifically warn people about things that I saw coming up, and eventually try to help people start establishing spiritual communities and spiritual brotherhood, so that they can be ready for a lot of these things when they happen.
 
 [01:38:00] Art Bell:  
-All right, first time caller line. You're on the air with Sean David Morton. Hi.
+All right, first-time caller line. You're on the air with Sean David Morton. Hi.
 
 [01:38:04] Caller 10 (Jim):  
 Yeah, how you doing, Art?

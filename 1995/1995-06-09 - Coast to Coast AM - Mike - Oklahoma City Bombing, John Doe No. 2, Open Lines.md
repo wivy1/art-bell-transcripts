@@ -2256,7 +2256,7 @@ So, as a talk show host, you make judgments. You're making judgments all the tim
 I am a gray, Art Bell.
 
 [02:37:14] Art Bell:  
-Beep. Well, you're you're gray, sir. You're gray, all right. Actually, sir, you're downright fuzzy. First time caller line, you're on the air.
+Beep. Well, you're you're gray, sir. You're gray, all right. Actually, sir, you're downright fuzzy. First-time caller line, you're on the air.
 
 [02:37:25] Caller 26 (Charles):  
 Hi. Hi, Art Bell. This is Charles. I'm in Honolulu.
@@ -2518,7 +2518,7 @@ out there twisting, twisting in the wind by himself.
 Exactly.
 
 [02:47:01] Art Bell:  
-Uh huh. Well, so you answered your own question. I appreciate that. First time caller line, you're on the air.
+Uh huh. Well, so you answered your own question. I appreciate that. First-time caller line, you're on the air.
 
 [02:47:07] Caller 30:  
 Yes, sir. I listened to the three-hour conversation tonight. I'm calling from Oklahoma City.
@@ -3068,7 +3068,7 @@ Oh, yes, I understand that, but I think we should have nationwide primaries, and
 [03:16:48] Art Bell:  
 Yeah, there are, there- well, two clubs. Well, you know they are just the ones that happens- happen to be supported. Sir, there is nothing that stops you or anybody else from getting another club together. And indeed, Mister Ross Perot did, did in essence almost exactly that. Or, you know, you can run without club altogether. I mean that's why they call it America. At least part of the reason.
 
-First time caller line, you're on the air. Good morning.
+First-time caller line, you're on the air. Good morning.
 
 [03:17:16] Caller 40:  
 Oh, hi.
@@ -3334,7 +3334,7 @@ Let me ask you this: What's the proper procedure or protocol for dealing with a 
 [03:26:38] Art Bell:  
 You- well, if a flag is tattered, if a flag is tattered, or if a flag is in disrepair, then it is properly destroyed using that exact method. And so I very well understand your point, sir. But the acts are not the same, are they? That is, burning the flag in protest or because you're angry or whatever, and burning it because it, it is in some manner been tattered or defaced.
 
-First time caller line, you're on the air.
+First-time caller line, you're on the air.
 
 [03:27:15] Caller 45 (Christopher):  
 Hi, Art. This is Christopher. I'm calling from Dawson Creek, B.C.
