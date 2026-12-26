@@ -1580,7 +1580,7 @@ You, you, you know what I'm saying.
 I know what you're trying to find.
 
 [01:54:59] Emmanuel McLittle:  
-Two thirds of everybody that's ever lived marry their own kind. Do you think that that's crazier than the opposite? I mean, how do you explain that?
+Two-thirds of everybody that's ever lived marry their own kind. Do you think that that's crazier than the opposite? I mean, how do you explain that?
 
 [01:55:07] Caller 7:  
 I'm trying to find.

@@ -1323,7 +1323,7 @@ Two to five. All right.
 And I heard you mentioned that you're going to pick up Dreamland here.
 
 [01:32:24] Art Bell:  
-Omaha is indeed going to pick up Dreamland sometime next month. Ah. And today is twenty ninth, right? Right. Leap year twenty ninth. So next month begins tomorrow. Now that doesn't mean they're going to start tomorrow or this Sunday, but sometime I forget during the month, around two thirds of the way through the month or something, they're going to start carrying Dreamland. Yes.
+Omaha is indeed going to pick up Dreamland sometime next month. Ah. And today is twenty ninth, right? Right. Leap year twenty ninth. So next month begins tomorrow. Now that doesn't mean they're going to start tomorrow or this Sunday, but sometime I forget during the month, around two-thirds of the way through the month or something, they're going to start carrying Dreamland. Yes.
 
 [01:32:44] Caller 19 (Randy):  
 That'll be great. Hey, I think you will enjoy that that third prophecy movie though, because they had a little segment on the Philadelphia experiment.

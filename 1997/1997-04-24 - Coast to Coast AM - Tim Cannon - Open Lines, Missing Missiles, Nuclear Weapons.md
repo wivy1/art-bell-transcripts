@@ -2951,7 +2951,7 @@ And oh yes.
 I heard they evacuated the city. So.
 
 [01:56:38] Art Bell:  
-Yes, yes, yes. About three quarters of it was underwater.
+Yes, yes, yes. About three-quarters of it was underwater.
 
 [01:56:42] Caller 39 (Jeff):  
 Okay. All right. That sounds about right.

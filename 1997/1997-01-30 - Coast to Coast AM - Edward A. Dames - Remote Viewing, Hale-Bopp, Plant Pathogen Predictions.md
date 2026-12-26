@@ -1345,7 +1345,7 @@ Well, while we're on the subject, Ed, I put something very interesting on my web
 I'm familiar with the study.
 
 [02:00:13] Art Bell:  
-It's the doggonest thing, and the fact of the matter is, up to three quarters of an ounce of weight, otherwise totally unaccountable for, would be lost at the exact instant of death.
+It's the doggonest thing, and the fact of the matter is, up to three-quarters of an ounce of weight, otherwise totally unaccountable for, would be lost at the exact instant of death.
 
 [02:00:29] Ed Dames:  
 Furthermore, if you completely darken the room, you can, as many of your listeners know, see or especially people whose vision extends into the long wave long blue, they can see something flickering

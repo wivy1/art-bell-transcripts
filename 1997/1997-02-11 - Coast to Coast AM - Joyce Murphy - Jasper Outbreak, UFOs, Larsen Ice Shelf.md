@@ -2096,7 +2096,7 @@ And we don't have to have somebody die to give it a shot. So I'm all for it. I t
 Yeah, I was listening to one of your reruns, and I was wondering-you know-that would be great if someone who can control it would weigh themselves and see.
 
 [01:51:12] Art Bell:  
-And imagine this: if you knew by watching the encephalograph when they were out of body, and you could just go in, you could see the weight loss. You go in and go, wake up, and then all of a sudden, boom, three quarters of an ounce pops back. You've really got something.
+And imagine this: if you knew by watching the encephalograph when they were out of body, and you could just go in, you could see the weight loss. You go in and go, wake up, and then all of a sudden, boom, three-quarters of an ounce pops back. You've really got something.
 
 [01:51:30] Caller 19 (Angela):  
 Yep, and there you go. It'd be the soul. There's your answer. I think that would be great if someone would do that.

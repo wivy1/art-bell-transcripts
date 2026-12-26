@@ -1986,7 +1986,7 @@ Yes, and I unsolved mysteries came out and interviewed me about that.
 Well, they did?
 
 [02:03:33] Jim Berkland:  
-Yes, and I told them I didn't put any credence in it. I gave it less than one half of 1% chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
+Yes, and I told them I didn't put any credence in it. I gave it less than one-half of 1% chance of happening, and they didn't want to hear that. And I got left on the cutting room floor.
 
 [02:03:43] Art Bell:  
 Uh huh. Well, those things happen when you're not saying what they want to hear.

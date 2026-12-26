@@ -3134,7 +3134,7 @@ All right.
 Fairly sure.
 
 [03:02:59] Caller 55 (Milton):  
-I want—there's a, there's an interesting thing about it. It goes back to about 1504, I think. There's 579 listings. Oh, 1540, and two thirds of them are from 1900 on.
+I want—there's a, there's an interesting thing about it. It goes back to about 1504, I think. There's 579 listings. Oh, 1540, and two-thirds of them are from 1900 on.
 
 [03:03:13] Art Bell:  
 Mm

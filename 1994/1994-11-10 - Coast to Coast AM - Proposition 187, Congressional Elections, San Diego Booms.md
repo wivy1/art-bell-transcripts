@@ -2871,7 +2871,7 @@ Yeah, and I think the risks of that coming out outweigh the potential benefits o
 Yes, sir.
 
 [02:39:22] Caller 47:  
-I would like to see both those repealed, but if you look at the polls, at poll after poll after poll, two thirds of people support those kind of things. Lastly, I think they might squander some.
+I would like to see both those repealed, but if you look at the polls, at poll after poll after poll, two-thirds of people support those kind of things. Lastly, I think they might squander some.
 
 [02:39:31] Art Bell:  
 Well, I know, but hold on. I want to take these one at a time. Okay. If we write a crime bill that repeals the assault rifle ban, sir, and it's a good crime bill and it really does crack down on crime and does something real about crime, and at the same time, repeals that, I think the American people would go for it.

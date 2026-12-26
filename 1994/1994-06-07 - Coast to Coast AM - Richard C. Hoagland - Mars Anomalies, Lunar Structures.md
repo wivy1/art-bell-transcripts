@@ -1374,7 +1374,7 @@ Guess what, Doctor Blacic's first material of choice for building an American lu
 Glass.
 
 [01:15:56] Richard C. Hoagland:  
-Of course. You know why? First of all, because it's incredibly abundant. About two thirds of the lunar surface is silicon and oxygen, which is silicon dioxide, better known as quartz, better known as sand, better known as glass. Guys, if you apply some heat to it.
+Of course. You know why? First of all, because it's incredibly abundant. About two-thirds of the lunar surface is silicon and oxygen, which is silicon dioxide, better known as quartz, better known as sand, better known as glass. Guys, if you apply some heat to it.
 
 [01:16:12] Art Bell:  
 Right.

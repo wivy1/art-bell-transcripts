@@ -529,7 +529,7 @@ Yeah, well, we're going to classify it as a rumor until we get more confirmation
 Okay, great.
 
 [00:34:12] Art Bell:  
-All right. Why would they do that? Why would they bring people diagnosed with anthrax, and they're not even really certain of that? Colorado. Yeah, sure. Let's get some of the chickens. They've now slaughtered about three quarters of a million chickens in Hong Kong. That's a lot. They're about halfway there. That's quite a bloodbath. And maybe it won't stop this anyhow. Species jumping viruses. East of the Rockies, you're on the air. Hi. Oh, hello there. Oh, turn your radio off, sir.
+All right. Why would they do that? Why would they bring people diagnosed with anthrax, and they're not even really certain of that? Colorado. Yeah, sure. Let's get some of the chickens. They've now slaughtered about three-quarters of a million chickens in Hong Kong. That's a lot. They're about halfway there. That's quite a bloodbath. And maybe it won't stop this anyhow. Species jumping viruses. East of the Rockies, you're on the air. Hi. Oh, hello there. Oh, turn your radio off, sir.
 
 [00:34:57] Caller 9:  
 Okay. Oh, just a second.

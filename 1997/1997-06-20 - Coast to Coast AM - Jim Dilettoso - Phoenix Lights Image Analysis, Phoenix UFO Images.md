@@ -266,7 +266,7 @@ Closer to things described in the Fatima and Lourdes and Medjugorje incidents.
 How many witnesses, Jim, call it a solid object or saw a substance to it beyond lights?
 
 [00:32:39] Jim Dilettoso:  
-About one quarter of the two hundred or so reports that we have.
+About one-quarter of the two hundred or so reports that we have.
 
 [00:32:43] Art Bell:  
 That's a bunch.

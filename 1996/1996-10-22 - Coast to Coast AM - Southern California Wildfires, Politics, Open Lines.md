@@ -3387,7 +3387,7 @@ Yeah, actually, treaties are not something that Clinton or any other president c
 Right.
 
 [02:21:37] Art Bell:  
-Treaties require ratification by two thirds of the Senate if they are really treaties.
+Treaties require ratification by two-thirds of the Senate if they are really treaties.
 
 [02:21:42] Caller 46 (Roberta):  
 Exactly. Exactly, and probably the reason they haven't been ratified is because we've had Republicans in there that have been, you know, keeping a check and balance on things.

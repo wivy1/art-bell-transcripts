@@ -1400,7 +1400,7 @@ I might be a little fearful.
 Indeed.
 
 [01:44:07] Charles Cagle:  
-Well, considering it's going to kill off probably two thirds of the population of the world.
+Well, considering it's going to kill off probably two-thirds of the population of the world.
 
 [01:44:13] Caller 5:  
 Well.

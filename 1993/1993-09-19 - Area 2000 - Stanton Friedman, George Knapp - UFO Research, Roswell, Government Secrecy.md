@@ -883,7 +883,7 @@ Palm Springs. All right. Thank you. Any any
 [01:27:01] Stanton Friedman:  
 Well, there's no report of a crater associated with either the Corona or the Plains of Saint Augustine crashes. No crater. As a matter of fact, one of the things that mystified George mentioned Jesse Marcel Jr., who spoke at the Springfield conference. Jesse's a medical doctor, a pilot, serves on military aircraft accident investigative teams. His description of the wreckage is very important because he himself was shot down. As a matter of fact, he's familiar with wreckage.
 
-But one of the things that mystified his father, who was the intelligence officer for the only atomic bombing group in the world at the time, when he came across all this wreckage that led to it by the rancher out near Corona, was that there wasn't a crater. Here's this stuff strewn across an area three quarters of a mile long, and a few hundred yards wide, and there's no crater.
+But one of the things that mystified his father, who was the intelligence officer for the only atomic bombing group in the world at the time, when he came across all this wreckage that led to it by the rancher out near Corona, was that there wasn't a crater. Here's this stuff strewn across an area three-quarters of a mile long, and a few hundred yards wide, and there's no crater.
 
 So it had to be some kind of an airborne explosion of some sort, but no crater. No crater at the other place.
 

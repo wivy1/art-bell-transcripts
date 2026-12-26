@@ -4003,7 +4003,7 @@ It should be obvious by now that I am a complex, tangled mixture of a person.
 Yes, he certainly is. And if you want to know more about the man behind the microphone, call for your copy today. Call 1-800-864-7991. That's 1-800-864-7991.
 
 [03:19:44] Art Bell:  
-Hey, I saw it. I saw it. I saw it. Ha ha ha ha ha! It was about three quarters of the way across the sky here, and it was to the north, way to the north of us. But she's streaking across the sky, man. That was call toll free 1-800-618-8255. East of the Rockies, you're on the air. Good morning.
+Hey, I saw it. I saw it. I saw it. Ha ha ha ha ha! It was about three-quarters of the way across the sky here, and it was to the north, way to the north of us. But she's streaking across the sky, man. That was call toll free 1-800-618-8255. East of the Rockies, you're on the air. Good morning.
 
 [03:20:10] Caller 63:  
 Well, I bet you got to see. That's great. Thanks for joining the air.

@@ -3003,7 +3003,7 @@ Well, in terms of specifics, when I was with Walter, one of the things I did was
 Right.
 
 [03:24:15] Richard C. Hoagland:  
-And I convinced him that we could actually see the spacecraft with this electronic camera that my friend Allen Hynek had put in this observatory at that time, state of the art. We could see the spacecraft, the Apollo spacecraft, in orbit. We were able to follow the S-IVB and the Command Service Module and see the urine dumps as bright sparklies of sunlight about three quarters of the way to the moon from the Earth with this observatory,
+And I convinced him that we could actually see the spacecraft with this electronic camera that my friend Allen Hynek had put in this observatory at that time, state of the art. We could see the spacecraft, the Apollo spacecraft, in orbit. We were able to follow the S-IVB and the Command Service Module and see the urine dumps as bright sparklies of sunlight about three-quarters of the way to the moon from the Earth with this observatory,
 
 [03:24:48] Art Bell:  
 Guys. Time's up. Time, time, time.

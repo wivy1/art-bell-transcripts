@@ -1379,7 +1379,7 @@ Yes. Those are the ones that were cast out of the Heavenlies God knows how long 
 OK.
 
 [01:27:20] Frank E. Stranges:  
-One third of the angels.
+One-third of the angels.
 
 [01:27:24] Caller 7:  
 Yes, sir. And my question is how is it, uh, I'd just like you to explain or describe briefly how they could, uh, adopt physical form and manipulate things so directly in the physical realm.

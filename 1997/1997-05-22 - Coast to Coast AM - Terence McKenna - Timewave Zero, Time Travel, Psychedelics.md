@@ -395,7 +395,7 @@ Well, I don't disagree with all of that. I think there's certainly been ebb and 
 All right, you put together a computer program, which was able to trace the ebb and the flow of this novelty, and in effect chart major events in history. How many, if I might ask, hits and misses as you when you got this in final development, and then you look at each point in history. How many hits and misses were there? Any misses in the model, or did you hit each major moment in history on the nose?
 
 [00:48:53] Terence McKenna:  
-Well, by my understanding of this theory, there can be no misses. In other words, it's not a statistical theory. We're not okay if we're right two thirds of the time.
+Well, by my understanding of this theory, there can be no misses. In other words, it's not a statistical theory. We're not okay if we're right two-thirds of the time.
 
 [00:49:05] Art Bell:  
 Hear, hear.

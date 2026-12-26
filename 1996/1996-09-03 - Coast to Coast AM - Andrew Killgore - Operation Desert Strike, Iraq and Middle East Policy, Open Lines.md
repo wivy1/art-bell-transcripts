@@ -197,7 +197,7 @@ Well, I think you have to look at what happened in the invasion of Kuwait. In ot
 No argument. He's a bad guy.
 
 [00:27:00] Andrew Killgore:  
-That was sort of a vision of hell, if you can imagine it in your mind. But by that time, most of them had been put out. The sheer waste of billions and billions and billions of dollars, and the pollution of the atmosphere, was something very hard to grasp. That anyone would have done that, as he pulled out, they had mined these. They were ready to blow them up, and they did. And it, the whole point is that oil down in the Persian Gulf. It don't forget that nearly at least two thirds of all the petroleum resources in the world are down there.
+That was sort of a vision of hell, if you can imagine it in your mind. But by that time, most of them had been put out. The sheer waste of billions and billions and billions of dollars, and the pollution of the atmosphere, was something very hard to grasp. That anyone would have done that, as he pulled out, they had mined these. They were ready to blow them up, and they did. And it, the whole point is that oil down in the Persian Gulf. It don't forget that nearly at least two-thirds of all the petroleum resources in the world are down there.
 
 [00:27:45] Art Bell:  
 No question about it. We've said-

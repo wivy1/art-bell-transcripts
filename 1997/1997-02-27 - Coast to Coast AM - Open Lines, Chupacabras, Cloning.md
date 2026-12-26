@@ -361,7 +361,7 @@ Money?
 Do you think it's only money?
 
 [00:37:01] Art Bell:  
-Not only money, but there is another thing that occurs. Once a cover up begins, it's like it's like remember when you were a child and you lied, then pretty soon you had to tell another lie to cover lie number one and another lie and another lie. So once it begins, it cascades. So money is not the only reason, but it begins that way, and then lies to cover other lies. Two thirds of the records are missing. You know what they attributed to? A computer virus.
+Not only money, but there is another thing that occurs. Once a cover up begins, it's like it's like remember when you were a child and you lied, then pretty soon you had to tell another lie to cover lie number one and another lie and another lie. So once it begins, it cascades. So money is not the only reason, but it begins that way, and then lies to cover other lies. Two-thirds of the records are missing. You know what they attributed to? A computer virus.
 
 [00:37:33] Caller 6 (Derek):  
 Oh God.
@@ -1086,7 +1086,7 @@ Holy mackerel!
 But so if you have a if you said you probably next week, you're gonna have a show on that.
 
 [01:25:23] Art Bell:  
-Are yes, are you Are you surprised that two thirds of the records of Gulf War exposure are, well, seem to be missing.
+Are yes, are you Are you surprised that two-thirds of the records of Gulf War exposure are, well, seem to be missing.
 
 [01:25:37] Caller 14 (Craig):  
 No, not now. You know, I up to about a year ago was thinking this was just some kind of mass hypochondria. But with all the things that have come out, particularly about the possibility that no one thought of a biological contaminant that the troops, like I did, I was an infantryman. Well,

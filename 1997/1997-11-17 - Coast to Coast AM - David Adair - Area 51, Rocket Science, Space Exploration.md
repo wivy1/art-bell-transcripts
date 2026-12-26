@@ -1862,7 +1862,7 @@ Well, they're running a project with Dr. Robert Jahn in the PEAR lab, and for th
 Yes.
 
 [02:01:06] David Adair:  
-And what they're doing is a pilot at 1,600 miles an hour in a dogfight has no time to look at the dash. So one tenth of a second determines whether you live or die. So what he will do, he'll think, lock, fire, and the aircraft will respond to his thought waves. Symbiotic engine technology. That's a fact. We're doing it in F-22. Where they get their ideas, y'all.
+And what they're doing is a pilot at 1,600 miles an hour in a dogfight has no time to look at the dash. So one-tenth of a second determines whether you live or die. So what he will do, he'll think, lock, fire, and the aircraft will respond to his thought waves. Symbiotic engine technology. That's a fact. We're doing it in F-22. Where they get their ideas, y'all.
 
 [02:01:29] Art Bell:  
 When you testified in front of Congress and you told them all this,

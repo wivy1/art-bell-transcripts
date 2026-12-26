@@ -817,7 +817,7 @@ Yes, sir?
 When Congress approves a treaty, it becomes the supreme law of the land.
 
 [01:13:28] Caller 14:  
-Yes, sir. You and I both know that treaties, all right. Right now, it's the president's word, and the president's word, in order to become a treaty, has to be done with advice and consent and approval of two thirds of the U.S. Senate. And I think you're well aware of that.
+Yes, sir. You and I both know that treaties, all right. Right now, it's the president's word, and the president's word, in order to become a treaty, has to be done with advice and consent and approval of two-thirds of the U.S. Senate. And I think you're well aware of that.
 
 [01:13:44] Art Bell:  
 That is a treaty, yes.

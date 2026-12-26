@@ -624,7 +624,7 @@ Yes.
 I can tell you that I am aware that in the Antarctic, for example, scientists have recently reported absolute DNA changes in simple-celled organisms, which they think they attribute to the thinning ozone, the additional radiation from the sun. But they're not sure about that. What can you tell me about human DNA?
 
 [00:54:19] Gregg Braden:  
-Well, this is so fascinating, and it's so exciting to talk about this, and I'm sure it'll lead well into the next hour. One of the great mysteries in the life science, when we discovered human DNA, the map, the genetic map, back in the early 1950s, was why it appeared that so much of the human DNA went unused or was dormant. It appears that we only use about one third of the genetic potential of our 64 possibilities in the human genetic code.
+Well, this is so fascinating, and it's so exciting to talk about this, and I'm sure it'll lead well into the next hour. One of the great mysteries in the life science, when we discovered human DNA, the map, the genetic map, back in the early 1950s, was why it appeared that so much of the human DNA went unused or was dormant. It appears that we only use about one-third of the genetic potential of our 64 possibilities in the human genetic code.
 
 [00:54:53] Art Bell:  
 Oh, interesting! I didn't know that.

@@ -907,7 +907,7 @@ The other thing you need to know to complete this picture is that Leo is the emb
 Right.
 
 [01:15:27] Richard C. Hoagland:  
-Normal journeys to Mars take almost a year. This was an ultra fast mission. In fact, it's so fast that about two thirds of the way out, it passed in the night, in the dark, a few million miles away, the previous spacecraft which had been launched in November, where I actually did get to witness it, the Mars Surveyor, the replacement for Mars Observer.
+Normal journeys to Mars take almost a year. This was an ultra fast mission. In fact, it's so fast that about two-thirds of the way out, it passed in the night, in the dark, a few million miles away, the previous spacecraft which had been launched in November, where I actually did get to witness it, the Mars Surveyor, the replacement for Mars Observer.
 
 [01:15:52] Art Bell:  
 How did it do that?

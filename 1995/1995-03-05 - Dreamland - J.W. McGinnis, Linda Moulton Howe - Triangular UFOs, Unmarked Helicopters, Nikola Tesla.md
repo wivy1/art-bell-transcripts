@@ -680,7 +680,7 @@ Snakes going up. Yes. Crisscross each other.
 Yes, sir.
 
 [00:57:04] J.W. McGinnis:  
-Okay. Well, this is a caduceus coil. This was in there, and then in one half of this box was an area that was squared off, and right in the middle of it was a small Möbius strip. This is stranded wire. One circle of it was right there, and it had next to it a couple of switches. You know, for- there were three settings, as well as one switch that seemed to act as some sort of an attenuator.
+Okay. Well, this is a caduceus coil. This was in there, and then in one-half of this box was an area that was squared off, and right in the middle of it was a small Möbius strip. This is stranded wire. One circle of it was right there, and it had next to it a couple of switches. You know, for- there were three settings, as well as one switch that seemed to act as some sort of an attenuator.
 
 [00:57:33] Art Bell:  
 Okay.

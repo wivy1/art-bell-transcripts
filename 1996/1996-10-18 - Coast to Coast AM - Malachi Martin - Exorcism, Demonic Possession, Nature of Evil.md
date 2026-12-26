@@ -62,7 +62,7 @@ Yes, there is. You see, the mythology, or the legend, or the doctrine, or the te
 Doctor, the devil is the devil a fallen angel? Is that correct?
 
 [00:12:28] Malachi Martin:  
-That's the idea. That they are all fallen angels. The idea is that once upon a time, one third of the angels of God revolted against him, and were condemned to hell and became demons.
+That's the idea. That they are all fallen angels. The idea is that once upon a time, one-third of the angels of God revolted against him, and were condemned to hell and became demons.
 
 [00:12:41] Art Bell:  
 What was the purpose of that rebellion, Doctor?

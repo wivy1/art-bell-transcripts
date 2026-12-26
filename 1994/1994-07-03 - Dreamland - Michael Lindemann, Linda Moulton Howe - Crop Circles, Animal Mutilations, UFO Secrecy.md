@@ -437,7 +437,7 @@ It is as good as a plug-into-the-wall telephone. It's a portable telephone. Oper
 
 What else does it do? It gives you complete privacy because it is digital. Nobody can monitor it on a scanner. Nobody. Matter of fact, it doesn't even have the Clipper chip in it yet. It's complete privacy.
 
-Three. My telephone will go three quarters of a mile. I can go to neighbors' homes and all the rest of it. I've got good geography here for that, I'll grant you. And if you have a lot of buildings, it may lessen somewhat. But almost everybody I've talked to gets between - gets right on up to a half mile or better. Imagine that. So you can take it to neighbors' homes, that sort of thing.
+Three. My telephone will go three-quarters of a mile. I can go to neighbors' homes and all the rest of it. I've got good geography here for that, I'll grant you. And if you have a lot of buildings, it may lessen somewhat. But almost everybody I've talked to gets between - gets right on up to a half mile or better. Imagine that. So you can take it to neighbors' homes, that sort of thing.
 
 It's got all the features you would expect and demand of a portable telephone: the redials, the flashes, the holds, all the rest of that sort of thing. In fact, the DX model even has a very, very effective intercom in it.
 

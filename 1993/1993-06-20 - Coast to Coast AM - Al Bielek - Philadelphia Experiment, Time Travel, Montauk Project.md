@@ -159,7 +159,7 @@ Now that was only part of the problem. The other aspect is that high-frequency e
 Oh no, absolutely. In fact, at high enough frequencies, you literally cook as you would in a microwave oven.
 
 [00:21:00] Al Bielek:  
-Very true, and even without cooking, you have frequencies which will affect the mind and the brain, and the effect on the neurological system is not at the level of RF heating, which was the old standard in the United States. The Russians, long since, have learned better, and of course they do know better here now. But the standard used to be one tenth of a watt or 100 milliwatts per square inch was considered the threshold of heating of human tissue, and that was considered the danger point. And no consideration was given to the biological effects of much weaker fields.
+Very true, and even without cooking, you have frequencies which will affect the mind and the brain, and the effect on the neurological system is not at the level of RF heating, which was the old standard in the United States. The Russians, long since, have learned better, and of course they do know better here now. But the standard used to be one-tenth of a watt or 100 milliwatts per square inch was considered the threshold of heating of human tissue, and that was considered the danger point. And no consideration was given to the biological effects of much weaker fields.
 
 [00:21:32] Art Bell:  
 Over long term as well?
@@ -478,7 +478,7 @@ Good. So for 20 minutes, this ship disappeared. So I'm going to ask a dumb quest
 [00:47:43] Al Bielek:  
 Didn't go anywhere. As we're still there in the harbor, there was in fact even a test with somebody coming by to launch to see if they could touch the hull of the ship. Well, they were a little bit far away, but what they found was that there was a viscous-like resistant field. They couldn't even get their hand up to their elbow into it. It was resisting any attempt to penetrate it. So we're generating a field of a very unusual nature, and that field was outside the ship by a fair distance, depending on the power.
 
-And actually, what you had was a toroidal field, and the toroidal field was rotating, but it was also bisected across the donut, like you sliced the donut in half across the full diameter. One half of the field was above the waterline; the other half was below the waterline. Produced a very unusual effect because the end result of that was your rotating magnetic field was essentially unipolar above the waterline.
+And actually, what you had was a toroidal field, and the toroidal field was rotating, but it was also bisected across the donut, like you sliced the donut in half across the full diameter. One-half of the field was above the waterline; the other half was below the waterline. Produced a very unusual effect because the end result of that was your rotating magnetic field was essentially unipolar above the waterline.
 
 [00:48:42] Art Bell:  
 What happened to the biological entities, the people on board the ship?

@@ -731,7 +731,7 @@ Time travel. 500 years ago, the Earth was flat. Let's not forget that.
 Yes, it was.
 
 [01:13:37] Ed Dames:  
-Time travel is not that big a deal for advanced races out there. It isn't. And so we see this as a big conundrum, and 50 years after Roswell, which is one tenth of the time from when the world was flat, come to think of it, we it's still a conundrum. It's still a mystery to us all.
+Time travel is not that big a deal for advanced races out there. It isn't. And so we see this as a big conundrum, and 50 years after Roswell, which is one-tenth of the time from when the world was flat, come to think of it, we it's still a conundrum. It's still a mystery to us all.
 
 [01:13:58] Art Bell:  
 During your military-

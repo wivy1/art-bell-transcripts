@@ -658,7 +658,7 @@ Oh yes.
 What percentage of the people in L.A. do you think riot?
 
 [00:30:40] Robert O. Dean:  
-Oh, for God's sake, one tenth of 1%, or even less.
+Oh, for God's sake, one-tenth of 1%, or even less.
 
 [00:30:43] Art Bell:  
 Or even less.

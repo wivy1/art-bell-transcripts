@@ -1480,7 +1480,7 @@ Yes, they are.
 So I do not take the traditional Republican anti-environmental position. A lot of what the environmentalists are saying is total nutcase stuff, but a lot of it is not. And. But
 
 [01:21:00] Caller 14 (Marvin):  
-I'm talking about the hemorrhagic fever. If there was a one of these diseases that would propagate through sea life, you can see that the you know three fifths of the earth would have no borders.
+I'm talking about the hemorrhagic fever. If there was a one of these diseases that would propagate through sea life, you can see that the you know three-fifths of the earth would have no borders.
 
 [01:21:15] Art Bell:  
 Well, if we keep dumping nuclear waste into the oceans, we won't need to worry about hemorrhagic fever doing in sea life.

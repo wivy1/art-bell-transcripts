@@ -493,7 +493,7 @@ We were talking about the idea of an in-between life state, and I was referring 
 Exactly.
 
 [00:47:36] Bruce Goldberg:  
-In neurology or medicine, we refer to this as the alpha brainwave level, which has been documented since the early '50s. Well, as it turns out, what happens is that there is a rather standard scenario that occurs during the in-between life experience. But first, let me just go back to the scientific aspect of this. We can weigh the soul; it's approximately three quarters of an ounce, as was done in the early 1900s. We can photograph it. Kirlian photography, developed by the Russian researcher Kirlian in the early '40s, shows that you know you can take if the human aura or the soul that you can actually photograph.
+In neurology or medicine, we refer to this as the alpha brainwave level, which has been documented since the early '50s. Well, as it turns out, what happens is that there is a rather standard scenario that occurs during the in-between life experience. But first, let me just go back to the scientific aspect of this. We can weigh the soul; it's approximately three-quarters of an ounce, as was done in the early 1900s. We can photograph it. Kirlian photography, developed by the Russian researcher Kirlian in the early '40s, shows that you know you can take if the human aura or the soul that you can actually photograph.
 
 [00:48:09] Art Bell:  
 All right, I have a question about that. What is Kirlian photography actually taking a picture of? In other words, I can imagine that a human body would have an aura of a thermal energy around it, or even some kind of very weak electromagnetic energy. What is it photographing?
@@ -1359,7 +1359,7 @@ Could memories of a past life be just memories of a progenitor or ancestor that 
 [01:55:06] Bruce Goldberg:  
 Or suggestibility? It's a very good question, and I hear it a lot. We call that the genetic lineage theory. But let me tell you the problem here.
 
-The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was not in any way related genetically to Grace Doze. In fact, about less than one half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
+The problem with the genetic lineage theory is that number one, Ivy, who is Grace, who was Grace Doze in a past life, and this was documented by CBS, was not in any way related genetically to Grace Doze. In fact, about less than one-half of one percent of any of the regression I've ever done has anybody ever stayed in the same family, but more importantly, from my undergraduate background in biochemistry, the chromosome or DNA dies or is becomes dust when the physical body- There's no way the DNA can reincarnate because it actually it's like having a cell die. This is actually deoxyribonucleic acid, but it's actually it's impossible for the chromosomes to survive death.
 
 [01:55:54] Art Bell:  
 Well, but in a way it does, though. I mean the DNA is the messenger, but the message survives.

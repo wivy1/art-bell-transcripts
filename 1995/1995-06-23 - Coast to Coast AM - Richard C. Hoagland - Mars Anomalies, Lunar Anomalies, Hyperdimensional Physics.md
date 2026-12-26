@@ -1343,7 +1343,7 @@ You then look down towards the mirror. You turn out all the lights in the room. 
 Right.
 
 [01:22:44] Richard C. Hoagland:  
-And you are seeing the mirror illuminated by the pinhole from the candle in the can next to you. All right. And you can detect changes in the curvature of that mirror arc, accurate to within one millionth of an inch.
+And you are seeing the mirror illuminated by the pinhole from the candle in the can next to you. All right. And you can detect changes in the curvature of that mirror arc, accurate to within one-millionth of an inch.
 
 [01:23:01] Art Bell:  
 Wow.

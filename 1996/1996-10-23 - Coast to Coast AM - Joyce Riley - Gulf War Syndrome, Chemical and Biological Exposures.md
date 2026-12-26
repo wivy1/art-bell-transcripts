@@ -1481,7 +1481,7 @@ Is that out of seven hundred and seven hundred thousand troops that served durin
 Right.
 
 [01:55:58] Joyce Riley:  
-Already five hundred and fifty thousand of them have been separated from the military. Think about that, Art. Four fifths of our military have now been separated since the war,
+Already five hundred and fifty thousand of them have been separated from the military. Think about that, Art. Four-fifths of our military have now been separated since the war,
 
 [01:56:12] Art Bell:  
 And they're geographically spread out everywhere.

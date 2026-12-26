@@ -1042,7 +1042,7 @@ Exactly.
 So it's a good question. What do you feed cats?
 
 [01:05:15] Ann N. Martin:  
-My cats, and they've eaten it for seven years now, two thirds of their diet is meat-chicken, beef. I don't give them pork, any kind of meat, really. And the other third of their diet is whole grain, either whole grain cereal, brown rice, and mixed with raw vegetables, grated carrots, zucchini. They love it.
+My cats, and they've eaten it for seven years now, two-thirds of their diet is meat-chicken, beef. I don't give them pork, any kind of meat, really. And the other third of their diet is whole grain, either whole grain cereal, brown rice, and mixed with raw vegetables, grated carrots, zucchini. They love it.
 
 [01:05:42] Art Bell:  
 Got you. All right, Ann. Back to the phones. Wildcard line. You're on the air with Ann Martin.

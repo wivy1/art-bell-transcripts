@@ -1652,7 +1652,7 @@ Well, in a nutshell, what we just finished in the last segment was the fact that
 Yes.
 
 [02:12:25] Ron Nicks:  
-And about a third of it is rock, and about two thirds of it is atmosphere. Now, why they would apply a technique like they've got that is obviously highly sophisticated and worthwhile to most of the mostly the atmosphere and not to the rock when they could have lowered that frame just a little bit, indeed, and picked up those features that you can where you can see the color changes and the linearity vertical and horizontal.
+And about a third of it is rock, and about two-thirds of it is atmosphere. Now, why they would apply a technique like they've got that is obviously highly sophisticated and worthwhile to most of the mostly the atmosphere and not to the rock when they could have lowered that frame just a little bit, indeed, and picked up those features that you can where you can see the color changes and the linearity vertical and horizontal.
 
 [02:12:51] Art Bell:  
 Yes, sir.

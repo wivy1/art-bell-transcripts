@@ -594,7 +594,7 @@ Now I don't know whether I had flown into China Lake or where it was, but it cer
 Gotcha. Can you tell us what you did?
 
 [00:49:46] Dan:  
-Well, I was provided some materials and asked to identify the materials and what they were, and I was given some samples that were about 5 centimeters on a side, and and about oh, I'll convert this to inches to make it easier, about three quarters of an inch thick.
+Well, I was provided some materials and asked to identify the materials and what they were, and I was given some samples that were about 5 centimeters on a side, and and about oh, I'll convert this to inches to make it easier, about three-quarters of an inch thick.
 
 [00:50:06] Art Bell:  
 All right.
