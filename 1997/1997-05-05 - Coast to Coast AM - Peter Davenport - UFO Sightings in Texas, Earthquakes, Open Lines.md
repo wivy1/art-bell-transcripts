@@ -2862,7 +2862,7 @@ Valid? You mean like walking around?
 Is he still around?
 
 [02:34:45] Art Bell:  
-You mean alive? You're want—wanting to ask if he's—I don't know.
+You mean alive? You're wanting to ask if he's—I don't know.
 
 [02:34:48] Caller 49 (Ziggy):  
 Huh.

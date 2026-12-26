@@ -2849,7 +2849,7 @@ Not at all. I didn't believe in UFOs, and then one day, I saw one, really, reall
 And you don't bother who knows or who believes you. You know what you saw, and you know the difference doesn't make to tell anyone.
 
 [02:43:04] Art Bell:  
-Well, if I was an air- airline pilot, it would make a big difference. But I'm a radio host, so I said, "Who cares?" And I just told everybody about it. What happened to me and my wife.
+Well, if I was an airline pilot, it would make a big difference. But I'm a radio host, so I said, "Who cares?" And I just told everybody about it. What happened to me and my wife.
 
 [02:43:14] Caller 9:  
 Now I did have some what you call paranormal things happening. It would seem like in addition to the streetlight thing, but I don't know what to say about it. I'm awfully. I apologized to your guests. I ridicule them. I call them names and everything. But I'd like to apologize to them because you just don't know until it happens to you.

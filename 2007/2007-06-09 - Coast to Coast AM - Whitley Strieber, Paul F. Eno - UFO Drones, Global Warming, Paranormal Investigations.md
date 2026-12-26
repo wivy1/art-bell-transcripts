@@ -1317,7 +1317,7 @@ Hi, thank you. Yeah, I have a kind of a question and comment for your guest. He 
 All right, Paul?
 
 [02:29:34] Paul F. Eno:  
-Okay. Well, the people you mention are old friends of mine, okay? You have to under- understand that the, the term hell is not what it means today, okay? God is a consuming fire. I mean, somehow people just don't take seriously how hellish it can be to be separated from God. God was described as a consuming fire. If you hate God, if you separate yourself from God, you are in hell. It's not a literal place. What I'm saying is, they didn't believe in a literal place of fire and brimstone. They believed in hell, but as a place of separation from God, self-imposed separation from God. Okay, you can't read this stuff in English and think it's what it says in Greek. You just
+Okay. Well, the people you mention are old friends of mine, okay? You have to understand that the, the term hell is not what it means today, okay? God is a consuming fire. I mean, somehow people just don't take seriously how hellish it can be to be separated from God. God was described as a consuming fire. If you hate God, if you separate yourself from God, you are in hell. It's not a literal place. What I'm saying is, they didn't believe in a literal place of fire and brimstone. They believed in hell, but as a place of separation from God, self-imposed separation from God. Okay, you can't read this stuff in English and think it's what it says in Greek. You just
 
 [02:30:18] Art Bell:  
 All right.

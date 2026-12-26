@@ -1650,7 +1650,7 @@ Well, as I listened to really the two hours, I would guess of explanation at the
 Well, thank you. I really appreciate it.
 
 [02:50:06] Art Bell:  
-Doug, I've kept you up. It's got to be com—coming up on 6 o'clock in Florida.
+Doug, I've kept you up. It's got to be coming up on 6 o'clock in Florida.
 
 [02:50:11] Doug Ruby:  
 Richard's in bed. Can I go to bed now, Art?

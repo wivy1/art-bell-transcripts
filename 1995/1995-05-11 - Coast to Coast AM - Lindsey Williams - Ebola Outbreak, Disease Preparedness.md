@@ -463,7 +463,7 @@ Yes, that was a very startling story. That you're correct, they didn't tell us a
 Fortunately, though, that particular strain - all, let's put it in the proper medical terms. That particular mutation of Ebola undoubtedly was not contractable by human beings, and no one contracted it and died from it as a result of coming in contact with those monkeys.
 
 [00:48:59] Art Bell:  
-My understanding was they actually - I don't know how we define contract - but they tested positive for it, which means it was in their system. But I remember that 48 Hours program explaining they had a scientist on at the end who said mankind got really lucky because there was this barely detect-, detectable difference in that particular strain of Ebola, which meant that it didn't make humans sick. It didn't do to human cells what it did to monkey cells, but had that been transferred, jump species - nine out of ten of us right now might not be here.
+My understanding was they actually - I don't know how we define contract - but they tested positive for it, which means it was in their system. But I remember that 48 Hours program explaining they had a scientist on at the end who said mankind got really lucky because there was this barely detectable difference in that particular strain of Ebola, which meant that it didn't make humans sick. It didn't do to human cells what it did to monkey cells, but had that been transferred, jump species - nine out of ten of us right now might not be here.
 
 [00:49:41] Lindsey Williams:  
 That is correct. Okay, so according to Richard Preston's book, 90% of the population could be wiped out if it breaks into the human race.

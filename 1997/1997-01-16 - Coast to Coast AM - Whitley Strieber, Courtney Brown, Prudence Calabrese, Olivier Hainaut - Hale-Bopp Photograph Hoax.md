@@ -1567,7 +1567,7 @@ Well, yeah, I would like to be sure that we don't get lost in the- something tha
 Indeed,
 
 [01:37:37] Whitley Strieber:  
-Indeed. The one piece of evidence that I think we can safely remove is the claim that there may have been that there were radio signals coming from it, because that claim I don't think is supported- has been supported any- anywhere.
+Indeed. The one piece of evidence that I think we can safely remove is the claim that there may have been that there were radio signals coming from it, because that claim I don't think is supported- has been supported anywhere.
 
 [01:37:52] Art Bell:  
 Well, it's associated with the same information path that produced the fraudulent photographs.

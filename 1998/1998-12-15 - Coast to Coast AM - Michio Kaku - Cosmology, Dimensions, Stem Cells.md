@@ -1616,7 +1616,7 @@ Pegasus, because our satellites are stationary out there.
 Yes.
 
 [02:13:59] Michio Kaku:  
-Up to 20,000 miles. These are in geosynchronous orbit. They orbit 24 hours in a day. Therefore, they're stationary. And one of the stationary satellites, yes, s- sent the signal that confused this individual. Also, was picked up by Project Phoenix and confused some of our SETI people as well. Now, I would tend to discount that signal because intelligent life, as I see it, would not broadcast on one frequency. They would broadcast on all frequencies. These are called smeared signals. They would use the entire bandwidth.
+Up to 20,000 miles. These are in geosynchronous orbit. They orbit 24 hours in a day. Therefore, they're stationary. And one of the stationary satellites, yes, sent the signal that confused this individual. Also, was picked up by Project Phoenix and confused some of our SETI people as well. Now, I would tend to discount that signal because intelligent life, as I see it, would not broadcast on one frequency. They would broadcast on all frequencies. These are called smeared signals. They would use the entire bandwidth.
 
 [02:14:31] Art Bell:  
 Spread spectrum.

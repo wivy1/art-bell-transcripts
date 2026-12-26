@@ -566,7 +566,7 @@ I did. I experimented on him, and I put him on hormone replacement therapy and n
 Yes.
 
 [00:39:28] Ronald Klatz:  
-And I was amazed. I was frankly amazed how well he responded because in a matter of weeks he started getting up and getting active, and in a matter of months he had actually turned completely transformed. His hair had gone almost completely-you know-gone. The gray was completely gone. His nose had gotten mostly black again. He had cataracts. The beginnings of cataracts. Those were, you know, un-unnoticeable. He was active and healthy and you know, bouncing around like a dog who was, according to my vet, to a dog that was eight years of age.
+And I was amazed. I was frankly amazed how well he responded because in a matter of weeks he started getting up and getting active, and in a matter of months he had actually turned completely transformed. His hair had gone almost completely-you know-gone. The gray was completely gone. His nose had gotten mostly black again. He had cataracts. The beginnings of cataracts. Those were, you know, unnoticeable. He was active and healthy and you know, bouncing around like a dog who was, according to my vet, to a dog that was eight years of age.
 
 [00:40:10] Art Bell:  
 Wow.
