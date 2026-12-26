@@ -331,14 +331,17 @@ Right. I'm running the whole track backwards to hear the reversal amongst the gi
 [00:11:06] Mike Tyson (recording):  
 Yeah, we're going to have a gibberish. Get some in there, and a mouthful of it. Wasn't no we don't matter this. You know they got Money.
 
-[00:11:16] Art Bell:  
+[00:11:18] David John Oates:  
+Okay, did you-
+
+[00:11:19] Art Bell:  
 Now the only word I heard clearly out of that was money.
 
 [00:11:22] David John Oates:  
-Huh. Okay. Well, we got one more in this trend.
+Huh. Okay. Well, we got one more in this trend. Let's do-
 
 [00:11:25] Art Bell:  
-Let's do. I favor the very clear ones.
+I, I favor the very clear ones.
 
 [00:11:27] David John Oates:  
 Right. Okay. Well, we can move on to the queen and have a look at the queen's reversals.

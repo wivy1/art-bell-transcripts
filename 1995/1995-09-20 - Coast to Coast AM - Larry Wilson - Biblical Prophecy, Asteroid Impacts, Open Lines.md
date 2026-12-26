@@ -1497,65 +1497,77 @@ Anyway, hello, hello from all of us out there, Artiste and John and Tyler and al
 [02:03:10] Art Bell:  
 All right, thank you, my friend. Thank you. Anybody out there want to try to deal with this story? Huh? You got anything to say about this story? I. It's just you know I'm. It's adding to my mood. That's all I can say. I'll snap out of it. You know I'll pull myself out of it. I must tell you that you cannot expect me. I do a five-hour talk show every night. It's never the same. Rarely is it the same topic. Rarely is it the same subject. Rarely am I in the same mood. And I'm liable to be a totally different person tomorrow. But I'll tell you something right now, and I don't know what it is that is pressing in on me. I really do. It's this thing I call the quickening, and if this is not a sign of it, then I don't know what is. Of all people, Warren Christopher's grandnephew. West of the Rockies, you're on the air. Hello.
 
-[02:04:25] Caller 14 (Italian Style):  
-Yeah, this is Italian Style. I'm Portland, Oregon.
+[02:04:25] Caller 14 (Italian Stallion):  
+Yeah, this is the Italian Stallion, Portland, Oregon.
 
 [02:04:27] Art Bell:  
 How you doing?
 
-[02:04:28] Caller 14 (Italian Style):  
+[02:04:28] Caller 14 (Italian Stallion):  
 Pretty good. Do you remember three weeks ago I said there was going to be a big earthquake on the west coast?
 
 [02:04:34] Art Bell:  
 Yes, sir.
 
-[02:04:35] Caller 14 (Italian Style):  
+[02:04:35] Caller 14 (Italian Stallion):  
 Yeah, that means I'm the next next Gordon Michael Scallion, right?
 
 [02:04:39] Art Bell:  
-Oh, I don't know if you say so. You said,
+Oh, I don't know. If you say so.
 
-[02:04:41] Caller 14 (Italian Style):  
-yeah, right. Everyone's saying
+[02:04:41] Caller 14 (Italian Stallion):  
+You said, "Yeah, right, everyone's saying that." You remember?
 
 [02:04:42] Art Bell:  
-that. That'd be Gordon. That'd be Gordon Michael Scallion, wouldn't it?
+That'd be Gordon- that'd be Gordon Michael Stallion, wouldn't it?
 
-[02:04:45] Caller 14 (Italian Style):  
+[02:04:45] Caller 14 (Italian Stallion):  
 Yeah, but you said, “Oh, everyone's saying that.” I'm right. I called it right off.
 
 [02:04:50] Art Bell:  
 Well, I look. I think the earthquakes are just now going to keep coming. That's the way it's acting.
 
-[02:04:54] Caller 14 (Italian Style):  
+[02:04:54] Caller 14 (Italian Stallion):  
 But anyway, on that OJ thing last night, you were saying that how the police didn't have no right to go over the fence.
 
 [02:05:04] Art Bell:  
-I would never say “didn't have no rights.” Are
+I would never say “didn't have no rights.”
 
-[02:05:06] Caller 14 (Italian Style):  
-you said that? How are you saying that? Or
+[02:05:06] Caller 14 (Italian Stallion):  
+Or you said that- how are you saying that, or-
 
 [02:05:09] Art Bell:  
 I would say that I said that it was in my opinion a Fourth Amendment violation, and I still hold that opinion.
 
-[02:05:15] Caller 14 (Italian Style):  
-Yeah, but as you go way back in the case, even their story. I mean, the story to me, even if it was a story. I mean, they didn't know what what happened to OJ. They tried calling him. He didn't answer his phone, and you know, they didn't know whether he was got killed too, or something happened to him, or you know, they were looking out for his safety too. And I think they had every right to go over that fence.
+[02:05:15] Caller 14 (Italian Stallion):  
+Yeah, but as you go way back in the case, even their story. I mean, the story to me, even if it was a story. I mean, they didn't know what what happened to OJ. They tried calling him. He didn't answer his phone, and you know, they didn't know whether he was got killed too, or something happened to him, or you know, they were looking out for his safety too. And I think they had
+
+[02:05:38] Art Bell:  
+Yeah.
+
+[02:05:38] Caller 14 (Italian Stallion):  
+every right to go over that fence.
 
 [02:05:40] Art Bell:  
 Well, we disagree then.
 
-[02:05:42] Caller 14 (Italian Style):  
+[02:05:42] Caller 14 (Italian Stallion):  
 Yes, and another prediction.
 
 [02:05:45] Art Bell:  
 Yes.
 
-[02:05:46] Caller 14 (Italian Style):  
+[02:05:46] Caller 14 (Italian Stallion):  
 You will be the number one talk show. I mean, you are already, but you will be probably surpass Rush by next year.
 
 [02:05:57] Art Bell:  
-All righty. Thank you, my friend. That's very kind. I don't— You know, I have a really strange attitude about that. I'm I don't want to think about it. I really don't. You know, the growth of the show. There there are things I know now about the growth of the show that even scare me. So I'm not going. I'm not going to think about it. I've got enough to think about right here. Thank you. But I will say this: there are some affiliates coming on that are going to blow you away. And it is just going. It's out of control. The growth of the program here is out of control. For whatever reason, I'm happy about it. I'm not going to question it. I'm not going to think about it. I'm not going to intellectualize it to death. I'm going to avoid that, or it'll get me in trouble. So we're just going to do the program. But thank you, sir. Wildcard line, you're on the air.
+All right.
+
+[02:05:57] Caller 14 (Italian Stallion):  
+All righty?
+
+[02:05:58] Art Bell:  
+Thank you, my friend. That's very kind. I don't— You know, I have a really strange attitude about that. I'm I don't want to think about it. I really don't. You know, the growth of the show. There there are things I know now about the growth of the show that even scare me. So I'm not going. I'm not going to think about it. I've got enough to think about right here. Thank you. But I will say this: there are some affiliates coming on that are going to blow you away. And it is just going. It's out of control. The growth of the program here is out of control. For whatever reason, I'm happy about it. I'm not going to question it. I'm not going to think about it. I'm not going to intellectualize it to death. I'm going to avoid that, or it'll get me in trouble. So we're just going to do the program. But thank you, sir. Wildcard line, you're on the air.
 
 [02:06:54] Caller 15 (Gary):  
 Hi, Art. How are you doing?

@@ -764,7 +764,13 @@ We're on the same side, but only marginally. We disagree. We disagree on the eff
 Well, I do too, and I have for 15 years. I not too much. You don't. I consider this every single day. The trend curve I see is of ordinary Americans, folks that we're talking to tonight, who have the guts and the stamina and the stick-to-itiveness to be Americans, to be pioneers, to carve out new terrain and go where no one's gone before, are at the mercy of a handful of, frankly, mad magicians, elitists, who out of the one side of their mouth keep mouthing, giving lip service to the search for truth, for science, for integrity, and on the other side of their mouth they are double dealing, they are lying, they are deceiving, and they're hypocrites to the core of their being.
 
 [00:54:31] Art Bell:  
-But Richard, when you're talking to my audience and saying those things, you are preaching to the choir. If anything, I certainly have an audience that would be capable of assimilating this with, I think, the amount of disruption in their personal paradigms, they would learn to accept it because they're broad thinkers.
+But Richard, when you're talking to my audience and saying those things, you are preaching to the choir. If anything, I certainly have an audience that would be capable of assimilating this with, I think, the-
+
+[00:54:43] Richard C. Hoagland:  
+And why are-
+
+[00:54:44] Art Bell:  
+the least amount of disruption in their personal paradigms, they would learn to accept it because they're broad thinkers.
 
 [00:54:52] Richard C. Hoagland:  
 But Mr. Arthur Bell, why do you think your audience is growing by the hour?

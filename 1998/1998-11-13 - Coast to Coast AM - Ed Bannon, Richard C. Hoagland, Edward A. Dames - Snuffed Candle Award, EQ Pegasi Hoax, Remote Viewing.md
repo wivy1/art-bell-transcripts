@@ -2177,10 +2177,16 @@ Okay, Mike. I had to cut that out. We don't allow last names on the air, so-
 Right.
 
 [02:31:14] Art Bell:  
-If you would, let's try it again. You're only Mike from-
+If you would, let's try it again. You're only Mike from Nebras-
 
 [02:31:17] Caller 16 (Mike):  
-Mike from Bellevue, Nebraska. Okay. And my question is: has he looked into the implant chip as being part of the mark of the beast? I heard on your show a while back where somebody had bought groceries and they scanned the hand, and it rang up on the cash register and supposedly deducted money right from their account.
+Mike from Bellevue, Nebraska.
+
+[02:31:19] Art Bell:  
+Okay.
+
+[02:31:20] Caller 16 (Mike):  
+And my question is: has he looked into the implant chip as being part of the mark of the beast? I heard on your show a while back where somebody had bought groceries and they scanned the hand, and it rang up on the cash register and supposedly deducted money right from their account.
 
 [02:31:36] Art Bell:  
 That's right.

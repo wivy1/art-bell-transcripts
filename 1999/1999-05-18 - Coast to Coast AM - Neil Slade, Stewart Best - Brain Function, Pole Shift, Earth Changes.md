@@ -2242,10 +2242,7 @@ You know, Stan.
 Yes.
 
 [02:25:16] Art Bell:  
-It says, " Art." He actually calls me artichoke. Why he does
-
-[02:25:21] Stewart Best:  
-that?
+It says, " Art." He actually calls me artichoke. Why he does that?
 
 [02:25:22] Art Bell:  
 He says, " Ask our friend Stewart to explain the role of Satan and the fallen angels in the UFO deception."

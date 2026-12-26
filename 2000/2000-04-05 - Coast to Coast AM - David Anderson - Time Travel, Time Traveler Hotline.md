@@ -14,7 +14,7 @@ Yes.
 Hello.
 
 [00:07:37] Caller 1 (Robert):  
-Yes.
+Yes. Hello?
 
 [00:07:38] Art Bell:  
 Yes. Yes. Yes. Yes. We're here.
@@ -26,22 +26,28 @@ Yes, my name is Robert, and I am not quite a time traveler. I'm from a little bi
 Well, that's. Okay. Okay. I listen. I think that may be virtually the same thing. You claim to be from another dimension.
 
 [00:07:57] Caller 1 (Robert):  
-Yes, Senator.
+Yes, Senator. I-
 
 [00:07:58] Art Bell:  
 I'm not a senator.
 
 [00:07:59] Caller 1 (Robert):  
-Oh. Oh. Okay.
+Oh. Oh. Okay. I'm sorry.
 
 [00:08:00] Art Bell:  
-I just a little slip there. You haven't testified in front of a group lately, have you?
+I- just a little slip there. You haven't testified in front of a group lately, have you?
 
 [00:08:05] Caller 1 (Robert):  
 No. No. No. Not at all.
 
 [00:08:07] Art Bell:  
-Actually, there's no other way somebody would say yes, Senator.
+I don't know.
+
+[00:08:07] Caller 1 (Robert):  
+Actually-
+
+[00:08:08] Art Bell:  
+There's no other way somebody would say yes, Senator.
 
 [00:08:12] Caller 1 (Robert):  
 Well, actually, the one of the my original dimension, I'm from. You are a senator of Arizona.

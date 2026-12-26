@@ -2820,13 +2820,13 @@ And I got two stations. I'm down here in Eugene, Oregon, KUGN.
 No, no, no, no, no, no, KPNW.
 
 [02:50:07] Caller 22:  
-Oh, I'm sorry, KPN. You're
+Oh, I'm sorry, KPNW. You're right.
 
 [02:50:09] Art Bell:  
-right. KUGN doesn't exist. K-U-G-N doesn't exist.
+KUGN doesn't exist.
 
 [02:50:10] Caller 22:  
-Oh, I'm sorry. Followed it anyhow. I got two stations out of Spokane.
+Oh, I'm sorry. ’Polog- Anyhow, I got two stations out of Spokane.
 
 [02:50:14] Art Bell:  
 Oh yes.
