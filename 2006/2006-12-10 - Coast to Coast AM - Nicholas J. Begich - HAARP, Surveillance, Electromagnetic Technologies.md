@@ -106,13 +106,28 @@ You ought to see this. You take a good look at the webcam photo. This this new o
 Beautiful cat. Beautiful, beautiful.
 
 [00:30:15] Art Bell:  
-Yeah. All right, buddy. Very much. Well, thank you
+Yeah.
+
+[00:30:16] Caller 3 (Tim):  
+All right.
+
+[00:30:16] Art Bell:  
+All right, buddy.
+
+[00:30:16] Caller 3 (Tim):  
+Thank you very much. Well,
+
+[00:30:17] Art Bell:  
+Right.
+
+[00:30:17] Caller 3 (Tim):  
+Thank you very much.
 
 [00:30:18] Art Bell:  
-Very much. Thank you, and have a have a good night. Again, Nick Begich coming at the top of the hour. A wildcard line too. It would be Mike in Evansville, Indiana.
+Thank you, and have a- have a good night. Again, Nick Begich coming at the top of the hour. Uh, wildcard line two. It would be Mike in Evansville, Indiana. Hi.
 
 [00:30:29] Caller 4 (Mike):  
-Hi. Hi, Art. Happy holidays.
+Hi, Art. Happy holidays.
 
 [00:30:31] Art Bell:  
 Very same to you.

@@ -650,13 +650,25 @@ Yeah, not like that. Just slightly larger than ours, but slightly slanted. One w
 Friendly ghost. Yeah.
 
 [01:13:48] Tom Carey:  
-Yes. Another witness, we believe Jesse Marcel saw the bodies. That's another new Jesse Marcel senior. That's another conclusion of our book is that Jesse Marcel saw them at some point.
+Yes. Another witness, we believe Jesse Marcel saw the bodies. That's another new- Jesse Marcel senior. That's another conclusion of our book is that Jesse Marcel saw them at some point.
 
 [01:14:05] Art Bell:  
-Well, if if so, did he describe that to his son? Because I've interviewed on a number of occasions his son, and he never
+Well, if if so, did he describe that to his son? Because I've interviewed on a number of occasions his son,
 
-[01:14:13] Tom Carey:  
-No. We got we got the information from a third party, and the information was that Jesse told him that they reminded him of white rubbery figures. Now, to me, that means something like either the Pillsbury Doughboy or the Michelin Man, but white rubbery figures. And someone else, oh, another witness by the name of Marion Magruder, an Air Force pilot, night fighter pilot in World War II, described them. He saw them at Wright Patterson Air Force Base in late July, 1947, with the Air War College class. He just just described them as squiggly, so those are some of the descriptions. But they three and a half to four feet tall is pretty much described by everybody.
+[01:14:12] Tom Carey:  
+We-
+
+[01:14:12] Art Bell:  
+And he never-
+
+[01:14:12] Tom Carey:  
+We don't know. We got- we got the information from a third party. And
+
+[01:14:16] Art Bell:  
+Huh.
+
+[01:14:17] Tom Carey:  
+The information was that Jesse told him that they reminded him of white rubbery figures. Now, to me, that means something like either the Pillsbury Doughboy or the Michelin Man, but white rubbery figures. And someone else, oh, another witness by the name of Marion Magruder, an Air Force pilot, night fighter pilot in World War II, described them. He saw them at Wright Patterson Air Force Base in late July, 1947, with the Air War College class. He just just described them as squiggly, so those are some of the descriptions. But they three and a half to four feet tall is pretty much described by everybody.
 
 [01:15:15] Art Bell:  
 Okay, what about the one that was still alive? What do we know about that one, if anything?

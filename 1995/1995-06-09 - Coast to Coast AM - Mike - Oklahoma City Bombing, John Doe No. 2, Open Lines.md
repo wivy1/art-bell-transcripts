@@ -1598,7 +1598,7 @@ So in other words, they might be waiting for him to make contact and lead them f
 Or in their own investigation, possibly find you know the brains behind it, what have you, and go from there. That's all I can think on that.
 
 [01:57:48] Art Bell:  
-All- and, caller, the last question was about a shipment of ammonium nitrate.
+All right, um, and, caller, the last question was about a shipment of ammonium nitrate?
 
 [01:57:54] Caller 12 (Jimmy):  
 All right, somebody stole 3,000 pounds of ammonium nitrate fertilizer from a farm store in Oklahoma about, about two weeks ago, I think.

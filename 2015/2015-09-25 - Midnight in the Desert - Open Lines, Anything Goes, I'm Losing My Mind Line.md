@@ -725,7 +725,7 @@ Okay.
 Off in the distance, they saw something big, and they almost ran it over. So of course they slammed the brakes on.
 
 [00:48:13] Art Bell:  
-So you're in the back you're in the back seat with the kids.
+So you're in the- you're in the back- you're in the back seat with the kids?
 
 [00:48:16] Caller 9:  
 I'm the back seat.
@@ -740,13 +740,19 @@ Yep.
 All right.
 
 [00:48:18] Caller 9:  
-And it's dark, dark, dark, dark, creepy dark. And I'm thinking, okay, I wonder what it is. And he's got his headlights on, and I saw a flicker of it cross the road. He saw the whole thing cross the road. It come around really quickly too, right around to the back of the trunk. Okay. And you know the red. You know the older cars. I guess it was a tor. I don't know what you call those things. Toronado. And one of them, Toronados, that's the name,
+And it's dark, dark, dark, dark, creepy dark. And I'm thinking, okay, I wonder what it is. And he's got his headlights on, and I saw a flicker of it cross the road. He saw the whole thing cross the road. It come around really quickly too, right around to the back of the trunk.
+
+[00:48:36] Art Bell:  
+Yeah.
+
+[00:48:37] Caller 9:  
+Okay? And you know the red- You know the older cars. I guess it was a tor. I don't know what you call those things. Toronado. And one of them, Toronados, that's the name,
 
 [00:48:48] Art Bell:  
-Toronado.
+Toronado. Okay.
 
-[00:48:48] Caller 9:  
-Okay, yeah, one of them big old lights in the back, like a boat.
+[00:48:50] Caller 9:  
+Yeah, one of them big old lights in the back, like a boat?
 
 [00:48:52] Art Bell:  
 Yes.

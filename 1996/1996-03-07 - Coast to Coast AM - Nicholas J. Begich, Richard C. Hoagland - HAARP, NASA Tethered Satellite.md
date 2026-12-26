@@ -589,19 +589,31 @@ You know why?
 Well, why?
 
 [01:32:33] Richard C. Hoagland:  
-They dare not let it out. So it has to be C. Has to be C.
+They dare not let it out. So it has to be C.
 
-[01:32:38] Art Bell:  
-Nick.
+[01:32:37] Art Bell:  
+Has to be C. Nick?
 
 [01:32:38] Nicholas J. Begich:  
-Yeah, I think so too. I mean, it's the kind of thing that you know, you have people living 150 years, and when you look at it, it's the kind of thing you'd be able to hide under national security because of the economic ramifications. I mean, how can a can a government with so security, staying at 65, survive? How can you have a base of you know resources to provide for you know what would potentially be large numbers of people that just expand rapidly and continue to stay alive. I mean the whole system isn't built around 150-year life cycles.
+Yeah, I think so too. I mean, it's the kind of thing that you know, you have people living 150 years, and when you look at it, it's the kind of thing you'd be able to hide under national security because of the economic ramifications. I mean, how can a- can a government with Social Security starting at 65 survive? How can you have a base of
+
+[01:32:58] Art Bell:  
+Yeah.
+
+[01:32:58] Nicholas J. Begich:  
+Uh, resources to provide for, you know, what would potentially be large numbers of people that just expand rapidly and continue to stay alive? I mean the whole system isn't built around 150-year life cycles.
 
 [01:33:11] Richard C. Hoagland:  
-Well, but it's even worse than that. 150-year-old people. Remember, the older you get, the smarter you get. Just as you begin to figure out this whole system, you wind up peeling over. If the median age of adult wise people, voters, progressed up 20, 30, 40 years, then all the games that go on, all the money that's hidden, all the larceny, all the bribes, all the stealing, you know, in the primary season, folks, you can tell. Oh, that would have to change. Yeah, they can't live. There's no way that they would allow it out there. No, they can't.
+Well, but it's even worse than that. 150-year-old people. Remember, the older you get, the smarter you get. Just as you begin to figure out this whole system, you wind up keeling over. If the median age of adult wise people, voters, progressed up 20, 30, 40 years, then all the games that go on, all the money that's hidden, all the larceny, all the bribes, all the stealing, you know, we're in the primary season, folks, you can tell. All that would have to change.
 
-[01:33:47] Nicholas J. Begich:  
-And if you're talking about good health, which is what was described, you're talking about people that are actively engaged in the world they live in, and so you're not going to see that potential.
+[01:33:42] Nicholas J. Begich:  
+Yeah, they can't live-
+
+[01:33:43] Richard C. Hoagland:  
+There's no way that they would allow it out there. No way.
+
+[01:33:46] Nicholas J. Begich:  
+They can't. And if you're talking about good health, which is what was described, you're talking about people that are actively engaged in the world they live in, and so you're not going to see that potential.
 
 [01:33:56] Art Bell:  
 Well, the reason I ask you both this question is because the way it relates to either one of the conclusions that you two have come to, you both believe obviously that HAARP is not what they say it is. You may believe it is something different. Each of you believing it's something different, but you both agree, don't you, that it's not what they're telling us?

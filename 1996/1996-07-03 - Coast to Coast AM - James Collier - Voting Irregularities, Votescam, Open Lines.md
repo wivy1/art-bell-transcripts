@@ -4009,13 +4009,13 @@ Okay, I'm calling from Santa Monica.
 Yes, sir.
 
 [03:05:05] Caller 43:  
-I want to thank you for having a great show. A lot of nights I drive to Las Vegas. I go to the county line, and I don't stay too long, and I drive back, and it's usually late at night. And
+I want to thank you for having a great show. A lot of nights I drive to Las Vegas. I go to the county line, and I don't stay too long, and I drive back, and it's usually late at night, and, um-
 
 [03:05:18] Art Bell:  
-Sounds great
+Sounds-
 
-[03:05:19] Caller 43:  
-Entertainment.
+[03:05:18] Caller 43:  
+Great entertainment.
 
 [03:05:19] Art Bell:  
 Sounds a little nefarious to me.
@@ -4024,46 +4024,52 @@ Sounds a little nefarious to me.
 Nefarious.
 
 [03:05:22] Art Bell:  
-Driving to the county line. Now, what could he be doing? Oh,
+Driving to the county line. Now, what could he be doing?
 
-[03:05:25] Caller 43:  
-I should say the state line.
+[03:05:24] Caller 43:  
+Oh, um, I should say the state line.
 
 [03:05:27] Art Bell:  
-Oh gosh, am I
+State line.
 
-[03:05:28] Caller 43:  
-Tired? I'm thinking of going surfing, and we.
+[03:05:27] Caller 43:  
+Oh gosh, am I tired. I'm thinking of going surfing, and, uh, we-
 
 [03:05:30] Art Bell:  
-You go out to where you see the first flashing red light. To
+You go out to where you see the first flashing red light, do you?
 
 [03:05:33] Caller 43:  
-You? Well, why should I drive another hundred miles back and forth? Fifty, you know, to do the same.
+Well, why should I drive another hundred miles back and forth? Fifty, you know, to do the same thing.
 
 [03:05:38] Art Bell:  
 All right, exposed. Yes.
 
 [03:05:42] Caller 43:  
-And I wanted to make a prediction or a statement on the OJ on the OJ case, and that would be there. It's
+And I wanted to make a prediction or a statement on the OJ, uh, tri- on the OJ case, and that would be- there- I-
 
 [03:05:54] Art Bell:  
-A little a little late for predictions, isn't it?
+It's a little, a little late for predictions, isn't it?
 
 [03:05:56] Caller 43:  
-Well, this one's a prediction of the you know for the future,
+Well, this one's a prediction of the fu- you know, for the future.
 
 [03:06:00] Art Bell:  
-And
+I see.
 
-[03:06:02] Caller 43:  
-It's-I'm a prognosticator. Another reason I go to the state line, because I feel I'm a good prognosticator.
+[03:06:00] Caller 43:  
+And, uh, it's- I'm a prognosticator. Another reason I go to the state line, because I feel I'm a good prognosticator.
 
 [03:06:10] Art Bell:  
 I see.
 
 [03:06:10] Caller 43:  
-Okay, so in I figure there's about a handful of people I won't mention them that really know the truth of what happened that night, and sooner or later one of them's going to sell out and come forward with it.
+Okay, so in I figure there's about a handful of people, I won't mention them, that
+
+[03:06:16] Art Bell:  
+Yeah.
+
+[03:06:16] Caller 43:  
+Really know the truth of what happened that night, and sooner or later one of them's going to sell out and come forward with it.
 
 [03:06:24] Art Bell:  
 What difference will it make? Nobody will believe them anyway.

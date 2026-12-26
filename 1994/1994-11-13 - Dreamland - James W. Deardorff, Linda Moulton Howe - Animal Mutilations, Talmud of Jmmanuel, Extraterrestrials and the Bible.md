@@ -336,7 +336,7 @@ Well, there's- yeah, but there's a big difference, Jim. Either you're human or y
 Yes, this brings into a lot of questions, various uncertainties. We don't know if these Pleiadians are still genetically compatible with us or not, but they could well be. Whereas we know the Greys and other aliens like that must have to do a lot of genetic manipulation to make any hybridization like that work.
 
 [00:28:35] Art Bell:  
-All right. Well, how do we approach this subject? In other words, what in these teachings gives you reason to believe that they are valid versus what we find in the Bible?
+All right. Well, how do we approach this subject? In other words, what in these teachings gives you reason to believe that they are valid versus what we find in the Bible? Hmm?
 
 [00:28:50] James W. Deardorff:  
 Well, in my book, I just go through these systematically after I try to-

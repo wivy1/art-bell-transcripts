@@ -1039,12 +1039,12 @@ Well, I certainly respect his opinion, and since I don't have any hardware, I'm 
 John, at one time, can you tell the story about element 115?
 
 [01:26:21] John Lear:  
-Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very, very large explosion.
+Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And, uh, what the de- what the result of the decay is, is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very, very large explosion.
 
 And what they do is they control this explosion to create heat, and also out of this reaction they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
 [01:27:25] Art Bell:  
-At one time, and I you tell as much of the story as you can, or tell me to go fly a kite. But you had your hands on some 115, didn't you?
+At one time, um, and I- you tell as much of the story as you can, or tell me to go fly a kite. But you had your hands on some 115, didn't you?
 
 [01:27:35] John Lear:  
 Yes, Bob Lazar had his hands on some 115.

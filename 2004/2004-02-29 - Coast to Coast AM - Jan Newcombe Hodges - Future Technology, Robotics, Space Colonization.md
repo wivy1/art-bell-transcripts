@@ -632,22 +632,40 @@ Jan, you're going to have to speak up. Okay. Our phone connection is not very go
 Oh, I'm sorry.
 
 [00:48:58] Art Bell:  
-That's better. That's better.
+That's better.
+
+[00:48:58] Jan Newcombe Hodges:  
+How's this?
+
+[00:48:59] Art Bell:  
+That's better.
 
 [00:48:59] Jan Newcombe Hodges:  
 All right. Well, there was the pumping system essentially just shut down, and the water just started filling up the place. The core itself, because the reaction started just heating up, superheat, and you know the you couldn't get a straight answer from anybody there because nobody could actually get in there. Nothing like this has ever happened before.
 
+[00:49:25] Art Bell:  
+Uh-huh.
+
+[00:49:25] Jan Newcombe Hodges:  
+Uh-
+
 [00:49:26] Art Bell:  
-Huh. How did you how did you come to build the robot that went in there?
+How did-
+
+[00:49:27] Jan Newcombe Hodges:  
+And-
+
+[00:49:27] Art Bell:  
+How did you- how did you come to build the robot that went in there?
 
 [00:49:30] Jan Newcombe Hodges:  
 I was contacted by Three Mile Island personnel, and they said we have to get in there. We have to decontaminate the walls after the water is drained and allow people to get in there to do the investigation, clean up, lessons learned. The system I came up with was a little mobile robot system made entirely of stainless steel that could either be run by radio operation or umbilical cord.
 
 [00:50:01] Art Bell:  
-Huh. All right.
+Uh-huh.
 
-[00:50:02] Jan Newcombe Hodges:  
-And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, move things out of the way, go in. Basically, it went in where humans couldn't go first. It was the first entry unit.
+[00:50:01] Jan Newcombe Hodges:  
+All right. And the robot itself could be equipped with spotlights, monitoring equipment, hydrolancing to wash down walls. Had a major gripper on there; it could pick up 250 pounds worth of material, move things out of the way, go in. Basically, it went in where humans couldn't go first. It was the first entry unit.
 
 [00:50:21] Art Bell:  
 Did you operate it when it went in, Jan?

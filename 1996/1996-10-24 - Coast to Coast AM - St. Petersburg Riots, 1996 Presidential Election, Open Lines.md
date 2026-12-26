@@ -3459,19 +3459,19 @@ I'm exactly with you. I don't know. I'm not sure that it's knowable.
 Oh, most things are knowable given enough time and good science.
 
 [02:43:44] Caller 49:  
-Really? Like religion?
+Really? Like, um, religion? When I leave for work-
 
-[02:43:50] Caller 49:  
-Well, when I leave for
+[02:43:52] Art Bell:  
+Well, um, uh, the-
 
 [02:43:53] Caller 49:  
-Work every day and I and I scratch my cat on the head, do you think he has any concept of where I go and what I do?
+When I leave for work every day and I, and I scratch my cat on the head, do you think he has anything- any concept of where I go and what I do?
 
 [02:44:01] Art Bell:  
 Well, there's recent research to indicate that the answer to that is yes. Not only that, but your cat is smarter than you are, and your cat and or your dog know when you're coming home.
 
 [02:44:11] Caller 49:  
-Yes, but do you think my cat has any concept what he is, and who and what I am, and where I go, and what I do when I go to work?
+Yes, but do you think my cat has any concept of who and what he is, and who and what I am, and where I go, and what I do when I go to work?
 
 [02:44:20] Art Bell:  
 Well, I don't know about

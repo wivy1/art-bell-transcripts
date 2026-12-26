@@ -95,28 +95,52 @@ When you came on my show, was deception.
 Well, you could say deception.
 
 [00:10:21] Art Bell:  
-I did. Okay. Okay, so that was deception.
+I did.
+
+[00:10:22] The Amazing Kreskin:  
+Okay.
+
+[00:10:22] Art Bell:  
+Okay, so that was deception.
 
 [00:10:24] The Amazing Kreskin:  
-Yeah. For a reason that was
+Yeah. For-
+
+[00:10:25] Art Bell:  
+Now-
+
+[00:10:25] The Amazing Kreskin:  
+For a reason that was very-
 
 [00:10:26] Art Bell:  
-Very. But you know, there's a difference. I have a lot of people on my show. I'm usually a pretty easygoing guy, Kreskin, and I have a lot of people on my program that are visionaries and psychics. And well,
+Now- But you know, you know, there's a difference. I have a lot of people on my show. I'm usually a pretty easygoing guy, Kreskin, and I have a lot of people on my program that are visionaries and, uh, psychics. And, um-
 
 [00:10:39] The Amazing Kreskin:  
-I'm not a psychic.
+Well, I'm not a psychic.
 
 [00:10:39] Art Bell:  
-Yeah, I know you say you're a mentalist, right? I said I said you were I said you were a magician. Then you said mentalist.
+Yeah, I know you say you're a mentalist, right? I said-
+
+[00:10:42] The Amazing Kreskin:  
+I'm not a psychic.
+
+[00:10:42] Art Bell:  
+I said you were- I said you were a magician. Then you said mentalist.
 
 [00:10:45] The Amazing Kreskin:  
 Well, I am not a psychic.
 
 [00:10:46] Art Bell:  
-Uh-huh. But you, you do say you're a mentalist, right?
+Uh-huh. But-
 
-[00:10:48] The Amazing Kreskin:  
-I'm not a psychic. I'm a mentalist, but I'm not a psychic.
+[00:10:47] The Amazing Kreskin:  
+I'm not a psychic.
+
+[00:10:47] Art Bell:  
+I mean, you, you do say you're a mentalist, right?
+
+[00:10:49] The Amazing Kreskin:  
+I'm a mentalist, but I'm not a psychic.
 
 [00:10:51] Art Bell:  
 In fact, you corrected me. Anyway, so so and anyway, I have a lot of people on the program. You must understand as guests who are do claim to be psychic or visionary in one way or another, and they're honest people. And sometimes they predict things and they're wrong, but they didn't plan from the beginning to deceive. You know, and so what I think you did is really lame. I'm telling you, face to face, lame, lame, lame. Not only that, but I now understand that you have you've reneged on your deal to give $50,000. You are not giving $50,000 to charity, right?
