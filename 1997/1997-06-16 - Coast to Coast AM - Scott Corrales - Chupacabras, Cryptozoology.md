@@ -1578,7 +1578,7 @@ No, I'm.
 Well, there's been two reasons for you to have it off.
 
 [02:18:51] Caller 16:  
-All right. I watch a zombie movies, Italian zombie movies, and.
+All right. I watch a zombie movies, Italian zombie movies, and-
 
 [02:18:56] Art Bell:  
 You watch Italian zombie movies?

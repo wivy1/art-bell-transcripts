@@ -782,7 +782,7 @@ I don't.
 Basically, we have all been lynched. We are being had, and it's time the American people, you know, put a stop to it because it's obvious that certain people in the media do not care. And I must say that I was quite shocked to hear that tonight. Let me make a recommendation.
 
 [00:53:14] Art Bell:  
-Well, at first, both of you, you will recall, NASA. I was saying these were very high resolution scans, and I have word tonight that Dr. Malin is saying publicly, starting to talk about haze and cloudiness, and.
+Well, at first, both of you, you will recall, NASA. I was saying these were very high resolution scans, and I have word tonight that Dr. Malin is saying publicly, starting to talk about haze and cloudiness, and-
 
 [00:53:34] Richard C. Hoagland:  
 Art, let me stop you there. On his website, Malin insists that the Cydonia region was clear. He has put it in writing. He said we were very lucky; it was very clear. So the man is contradicting himself in many different directions.

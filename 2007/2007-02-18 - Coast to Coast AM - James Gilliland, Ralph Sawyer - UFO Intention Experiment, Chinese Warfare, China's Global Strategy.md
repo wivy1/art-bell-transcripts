@@ -1420,7 +1420,7 @@ Yeah, that's kind of what I'm elaborating on. That guy was talking last night. I
 Okay, forget that guy. You're a personal experiencer, so you tell me your experience. Are they good guys or bad guys?
 
 [02:19:17] Caller 26:  
-Well, I've experienced Grays. Is what I've experienced, and I've been on steel slabs, and I've been probed, and.
+Well, I've experienced Grays. Is what I've experienced, and I've been on steel slabs, and I've been probed, and-
 
 [02:19:26] Art Bell:  
 Oh yeah. Well, I think we heard from you just a little earlier. West of the Rockies, You're on the air.

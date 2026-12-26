@@ -2634,7 +2634,7 @@ Which is weird because Mesa is very much a part of the quickening because it has
 Yes.
 
 [02:26:42] Caller 45:  
-There's lots of drugs and lots of kids running around and stuff like that, and it's.
+There's lots of drugs and lots of kids running around and stuff like that, and it's-
 
 [02:26:47] Art Bell:  
 Does this mean only cigarettes, or can you walk down the streets of Mesa smoking a joint?

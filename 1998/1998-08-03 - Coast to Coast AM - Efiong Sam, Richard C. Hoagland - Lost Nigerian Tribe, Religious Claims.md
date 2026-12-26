@@ -2579,7 +2579,7 @@ Directly from the Scriptures. I get messages, you know, just synchronicity and t
 How do you know it's all accurate?
 
 [02:51:29] Caller 22 (Steve):  
-Because I have I've been able to I've been given some of the keys. I've been able to read some of the things that most people miss, and I know they're true because.
+Because I have I've been able to I've been given some of the keys. I've been able to read some of the things that most people miss, and I know they're true because-
 
 [02:51:40] Art Bell:  
 Why do you assume most people miss them? Why do you assume that others?

@@ -3217,7 +3217,7 @@ Yeah, I heard that on your show.
 Makes me sick.
 
 [03:04:59] Caller 40 (Alan):  
-Yeah, that's pretty scary. I'm a security officer, and I'm armed, and I work nights, but.
+Yeah, that's pretty scary. I'm a security officer, and I'm armed, and I work nights, but-
 
 [03:05:05] Art Bell:  
 You don't honestly think a gun would do any good against chupacabra?

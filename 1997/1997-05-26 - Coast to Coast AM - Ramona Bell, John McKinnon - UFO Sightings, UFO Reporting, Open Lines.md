@@ -3648,7 +3648,7 @@ And then all of a sudden it gets hushed up and we don't hear anything more about
 Well, we're treated like morons and sometimes we act that way. When I had my first sighting, a very serious sighting, about four years ago, I guess. The local newspaper came out two weeks later with this admission that Nellis Air Force Base had said, "Yes, there was a secret mission over the Pahrump Valley," which is a little valley I'm in, and it had been a C-130 aircraft, which was an utter, absolute insult to anybody's intelligence, and yet it was swallowed whole by everybody, except those that had seen it. Everybody else swallowed a secret mission, yeah, C-130, nothing special about that. So, in my estimation, that was a public relations tip of the hat to morons, or that they were treating us like morons. And frankly, to absorb it without questioning anything probably does make us morons. I was so angry about that I could have spit nails. Wildcard line. You're on the air. Hi.
 
 [03:22:00] Caller 54:  
-Hi, Art. Yeah, I had to call and.
+Hi, Art. Yeah, I had to call and-
 
 [03:22:06] Art Bell:  
 Turn your radio off, please.

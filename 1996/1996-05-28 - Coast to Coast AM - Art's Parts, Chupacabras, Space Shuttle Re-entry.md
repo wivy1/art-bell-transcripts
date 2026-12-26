@@ -1562,7 +1562,7 @@ Did you happen to catch that?
 Ah, no. I heard about it, but I didn't catch it.
 
 [01:35:25] Caller 27:  
-Because they said that they're going to release information on it in four months, and I was wondering if.
+Because they said that they're going to release information on it in four months, and I was wondering if-
 
 [01:35:29] Art Bell:  
 Who who is who is going to do that?

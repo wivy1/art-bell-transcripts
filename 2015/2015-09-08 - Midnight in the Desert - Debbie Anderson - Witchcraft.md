@@ -281,7 +281,7 @@ Yes, well, that's what I do. I don't return. I reemerge.
 Merge. And I, I think what it is, and I think I'm reflecting the sentiment of many. I think what I missed was the conversation, not so much a well-scripted, polished format, which I'm sure you have, but I just miss this type of conversation that you have with your guests and with the callers. It's almost like it's just me among millions thinking that you're, you know, you're just sitting back and having a conversation, either challenging people or agreeing with people or disagreeing.
 
 [00:21:54] Art Bell:  
-Well, I think that's how talk radio should be. It should be just a conversation. I mean, what I try to do is ask the questions that I think the people in the audience would be asking, and.
+Well, I think that's how talk radio should be. It should be just a conversation. I mean, what I try to do is ask the questions that I think the people in the audience would be asking, and-
 
 [00:22:08] Caller 1 (Sharon):  
 Exactly.

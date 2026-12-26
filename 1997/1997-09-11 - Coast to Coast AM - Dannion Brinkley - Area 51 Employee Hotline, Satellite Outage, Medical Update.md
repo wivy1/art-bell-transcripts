@@ -2603,7 +2603,7 @@ Ah, you lost it. He was just starting to like cry.
 Yeah.
 
 [02:03:19] Caller 17:  
-And the whole thing just went dead. It was when he.
+And the whole thing just went dead. It was when he-
 
 [02:03:24] Art Bell:  
 And then, how long was it before you got to hear audio again?

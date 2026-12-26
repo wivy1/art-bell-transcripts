@@ -749,7 +749,7 @@ Well, it's been about 10 years ago, and we lived in a house. My daughter was ele
 Just relax.
 
 [01:09:34] Caller 6 (Sandy):  
-Anyway, she.
+Anyway, she-
 
 [01:09:37] Art Bell:  
 Where was this?

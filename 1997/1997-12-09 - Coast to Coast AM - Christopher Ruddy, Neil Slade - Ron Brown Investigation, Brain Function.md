@@ -2372,7 +2372,7 @@ Okay.
 What's on your mind?
 
 [02:54:14] Caller 14:  
-Well, I just found on the internet. I'm listening to the internet, and I just found it, and I was kind of interested in it because.
+Well, I just found on the internet. I'm listening to the internet, and I just found it, and I was kind of interested in it because-
 
 [02:54:22] Art Bell:  
 Found what?

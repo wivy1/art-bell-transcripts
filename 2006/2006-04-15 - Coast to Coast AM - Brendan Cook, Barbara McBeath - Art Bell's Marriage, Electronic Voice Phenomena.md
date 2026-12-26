@@ -838,7 +838,7 @@ You knew that was coming.
 Well, I it wasn't a hard guess. Mausoleum. Okay, mausoleum.
 
 [00:57:22] Barbara McBeath:  
-We have them posted on the website so that people can go and.
+We have them posted on the website so that people can go and-
 
 [00:57:27] Art Bell:  
 Oh, you know, plug your website. This way, you can listen and you know, like hit it again and again and again, and really determine if you're hearing what you think you're hearing. What is your website?

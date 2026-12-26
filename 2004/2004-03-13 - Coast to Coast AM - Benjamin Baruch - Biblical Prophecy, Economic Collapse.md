@@ -2243,7 +2243,7 @@ I'm sorry.
 You said why do we believe this theory?
 
 [02:17:18] Caller 12:  
-This theory that the reason we all thought you know charged together in unity to Afghanistan to bomb poor old Afghanistan yet again was to get the evil Osama bin Laden, who's a very close family friend of the Bushes, and.
+This theory that the reason we all thought you know charged together in unity to Afghanistan to bomb poor old Afghanistan yet again was to get the evil Osama bin Laden, who's a very close family friend of the Bushes, and-
 
 [02:17:30] Art Bell:  
 Okay, well, all right, that's just a political rant, and I don't know that the Bushes are friends with Osama's at all. So, I have no. I'm sorry about that. That lady really didn't have a question to ask. She had political speech she wanted to make there, Benjamin.

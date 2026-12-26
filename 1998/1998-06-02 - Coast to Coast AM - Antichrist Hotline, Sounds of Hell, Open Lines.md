@@ -3796,7 +3796,7 @@ Huh?
 Can you give us a hint without saying the name?
 
 [02:33:58] Caller 41:  
-He's very high up in our country. Very high up in his name gives it away totally and completely, and he's been referred to as the Teflon Man, the Plastic Man. So you know who I'm talking about, and I feel like that's who it is, and it was set up for many years. There was someone before him that set it up so that he could actually ascend, and.
+He's very high up in our country. Very high up in his name gives it away totally and completely, and he's been referred to as the Teflon Man, the Plastic Man. So you know who I'm talking about, and I feel like that's who it is, and it was set up for many years. There was someone before him that set it up so that he could actually ascend, and-
 
 [02:34:31] Art Bell:  
 You're not talking about Ronald Reagan, are you?

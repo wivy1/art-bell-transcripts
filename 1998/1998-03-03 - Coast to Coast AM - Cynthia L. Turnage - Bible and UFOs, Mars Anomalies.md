@@ -320,7 +320,7 @@ Right.
 I go home.
 
 [00:15:51] Cynthia L. Turnage:  
-Right. Then the other guys, they came and they drug him out and they gave him his clothes back and they took him off the spaceship and left him and Antonio was never going to say anything about this to anyone because he didn't think anybody would believe it. But what happened was he got radiation burns somehow. I guess when he was going on board the ship or whatever. But he got so ill that he had to seek medical attention and this Dr. Fontes in Brazil studied the case. He couldn't figure out how Antonio had gotten these radiation burns, but it came to the attention of ufologists here in America, and they.
+Right. Then the other guys, they came and they drug him out and they gave him his clothes back and they took him off the spaceship and left him and Antonio was never going to say anything about this to anyone because he didn't think anybody would believe it. But what happened was he got radiation burns somehow. I guess when he was going on board the ship or whatever. But he got so ill that he had to seek medical attention and this Dr. Fontes in Brazil studied the case. He couldn't figure out how Antonio had gotten these radiation burns, but it came to the attention of ufologists here in America, and they-
 
 [00:16:29] Art Bell:  
 It didn't seem to be related to the sexual contact, did it?

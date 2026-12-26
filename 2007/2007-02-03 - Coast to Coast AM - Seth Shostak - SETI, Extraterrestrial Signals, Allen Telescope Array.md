@@ -125,7 +125,7 @@ Oh, yeah. Well.
 So if you have real power in that area, feel free to, you know, fire us an email or something. Prove to us what you can do, and we'll have you on there as a guest.
 
 [00:25:45] Caller 4 (John):  
-Oh, as a guest. Well, I was wondering if you could have people call in and.
+Oh, as a guest. Well, I was wondering if you could have people call in and-
 
 [00:25:49] Art Bell:  
 Yes, if you're a guest.

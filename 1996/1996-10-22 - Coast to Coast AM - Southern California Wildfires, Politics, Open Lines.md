@@ -2043,7 +2043,7 @@ Well, it's real close. You know, when you're near the Mystery Spot.
 Right.
 
 [01:29:10] Caller 30:  
-I love your show, Mr. Bell, and.
+I love your show, Mr. Bell, and-
 
 [01:29:12] Art Bell:  
 Is that where you're hearing us on KNRY?

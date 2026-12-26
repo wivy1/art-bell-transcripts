@@ -3146,7 +3146,7 @@ We would like you to know that we have been with you and you have not been alone
 Well, you've got a hell of a job on your hands.
 
 [02:45:58] Caller 36 (Sasha):  
-Well, we feel like you've come along physically quite well. Technologically, you are more advanced than you're able to handle. So our job is going to be to help you mentally unblock, to open your eyes to the evidence of the universe that has been blocked from you. We will now no longer be invisible. We will be with you, and.
+Well, we feel like you've come along physically quite well. Technologically, you are more advanced than you're able to handle. So our job is going to be to help you mentally unblock, to open your eyes to the evidence of the universe that has been blocked from you. We will now no longer be invisible. We will be with you, and-
 
 [02:46:21] Art Bell:  
 Will we be able to tell you from anybody else on the street?

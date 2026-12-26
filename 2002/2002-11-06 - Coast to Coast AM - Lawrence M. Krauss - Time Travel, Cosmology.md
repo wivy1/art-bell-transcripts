@@ -92,7 +92,7 @@ You know the Bible prophecy is getting all its ducks in the row before the final
 Well, let's see. Right now, sir, there's a $50 savings if you want to jump into the chip, or have the chip jump into you, I guess, more accurately. So, for that $50 to save now versus later, what do you say? You're gonna.
 
 [00:28:31] Caller 2:  
-Well, this is the test market for people because you're introducing it to people and.
+Well, this is the test market for people because you're introducing it to people and-
 
 [00:28:35] Art Bell:  
 Okay, so we're offering you this $50 discount right now. You going for it?

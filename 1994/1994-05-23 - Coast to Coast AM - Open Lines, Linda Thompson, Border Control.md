@@ -1249,7 +1249,7 @@ This is out of the Declaration.
 Oh, forget. You tell me. What is the absolute despotism you're talking about? No, don't laugh.
 
 [01:00:48] Caller 17:  
-Well, well, it's it's.
+Well, well, it's it's-
 
 [01:00:51] Art Bell:  
 It's what?

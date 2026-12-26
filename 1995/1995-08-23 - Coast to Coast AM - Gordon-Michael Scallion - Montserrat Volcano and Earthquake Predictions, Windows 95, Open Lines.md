@@ -1414,7 +1414,7 @@ I want to talk about Scallion and Clinton. First Scallion.
 All right.
 
 [02:12:42] Caller 26 (Doctor Democrat):  
-The reason this guy, let me explain why he.
+The reason this guy, let me explain why he-
 
 [02:12:44] Art Bell:  
 Who do you regard as having the greater credibility?

@@ -2178,7 +2178,7 @@ Starring Edward G. Robinson and Charles.
 Yes, yes, yes.
 
 [02:13:09] Caller 29 (Carl):  
-I remember that one scene in there where it was so such a streamlined operation, and it seemed to me to make a total, complete sense, logic. In other words, this is the way to do it because.
+I remember that one scene in there where it was so such a streamlined operation, and it seemed to me to make a total, complete sense, logic. In other words, this is the way to do it because-
 
 [02:13:21] Art Bell:  
 So you think the government could make the death trains run on time?

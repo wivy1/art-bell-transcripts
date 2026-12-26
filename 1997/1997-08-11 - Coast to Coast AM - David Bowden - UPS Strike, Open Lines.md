@@ -1403,7 +1403,7 @@ Hello.
 Yes. Yes, you. It's you, dear. Go ahead.
 
 [01:32:38] Caller 13:  
-I just want to say there's a whole bunch of different concerns and issues for our short-term part-timers, and.
+I just want to say there's a whole bunch of different concerns and issues for our short-term part-timers, and-
 
 [01:32:46] Art Bell:  
 Are you a part-timer?

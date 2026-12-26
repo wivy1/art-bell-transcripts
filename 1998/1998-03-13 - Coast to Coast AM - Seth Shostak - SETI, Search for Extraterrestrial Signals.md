@@ -53,7 +53,7 @@ That's absolutely right. So television, which of course is in the FM, does just 
 Have they done it fairly efficiently? In other words, would you need more than a pair of rabbit ears on Mars or Jupiter, or as we go on out? By the time you get to Pluto, would you need a real array? How far out could you legibly discern our TV signals?
 
 [00:07:58] Seth Shostak:  
-Well, that depends entirely on how much you know money you want to spend on the rabbit ears. A simple pair of rabbit ears isn't going to do you very much good beyond maybe the Moon, possibly Mars. But if you were at the distances of the nearest stars, you know Alpha Centauri or something, a couple of light years away, you could still, in principle and in practice, you could pick these things up. I mean, you could pick up Mister Ed at Alpha Centauri if.
+Well, that depends entirely on how much you know money you want to spend on the rabbit ears. A simple pair of rabbit ears isn't going to do you very much good beyond maybe the Moon, possibly Mars. But if you were at the distances of the nearest stars, you know Alpha Centauri or something, a couple of light years away, you could still, in principle and in practice, you could pick these things up. I mean, you could pick up Mister Ed at Alpha Centauri if-
 
 [00:08:23] Art Bell:  
 Has Mister Ed already reached Alpha Centauri?

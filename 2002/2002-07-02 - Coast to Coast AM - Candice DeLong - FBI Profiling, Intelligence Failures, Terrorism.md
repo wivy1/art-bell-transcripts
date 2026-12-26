@@ -455,7 +455,7 @@ Well, this is what I was getting at. I was unable to find anything out because o
 Really,
 
 [00:56:13] Candice DeLong:  
-I would need a subpoena and.
+I would need a subpoena and-
 
 [00:56:15] Art Bell:  
 Really, why is that privileged?

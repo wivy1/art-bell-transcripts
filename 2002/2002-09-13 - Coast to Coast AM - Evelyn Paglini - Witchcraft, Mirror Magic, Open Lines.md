@@ -578,7 +578,7 @@ Well, when you lose a job frequently, people say, "Well, you know, one door clos
 That's right, and we show you how.
 
 [00:54:49] Art Bell:  
-We're just leading them to the door, and.
+We're just leading them to the door, and-
 
 [00:54:52] Evelyn Paglini:  
 No, you send them on their way, but you send them on their way in a positive action.

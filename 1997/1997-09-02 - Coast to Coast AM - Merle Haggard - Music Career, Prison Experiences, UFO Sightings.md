@@ -758,7 +758,7 @@ Well, you know, odds are it sounds like it might be authentic. He certainly plac
 It's what I thought too, and it sounded like that, He was afraid of what was going on out there. That disturbs me. I, you know, I hear. I don't know if you hear them down on your side of the mountain, but every evening, not every evening, but about three or four times a week, at about four, three thirty or four o'clock in the afternoon, we hear these explosions, booms. Do you hear them?
 
 [01:26:05] Merle Haggard:  
-Yeah, yeah. They come across the valley and.
+Yeah, yeah. They come across the valley and-
 
 [01:26:09] Art Bell:  
 Are they coming from the direction of Area 51?

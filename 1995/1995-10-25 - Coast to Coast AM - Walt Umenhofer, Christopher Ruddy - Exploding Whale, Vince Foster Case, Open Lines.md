@@ -841,7 +841,7 @@ Nope. Just a matter of reaching across here.
 Okay. Well, I figured somewhere you'd have that. I'll tell you what. I'll tell you what.
 
 [00:49:14] Christopher Ruddy:  
-Let me let me read it. I have it right. Maybe I should look in the table of contents. And and.
+Let me let me read it. I have it right. Maybe I should look in the table of contents. And and-
 
 [00:49:23] Art Bell:  
 I'll tell you what. This is a good place. Fine. I'll take a break. It's that important. I'll just give you a couple of minutes to find it.

@@ -1063,7 +1063,7 @@ Really?
 Ah,
 
 [01:14:17] Art Bell:  
-That's interesting. I don't know that I do. You're not. You're not really far off, but I, you know, I hesitate to describe myself because.
+That's interesting. I don't know that I do. You're not. You're not really far off, but I, you know, I hesitate to describe myself because-
 
 [01:14:30] Caller 15:  
 Are you handsome?

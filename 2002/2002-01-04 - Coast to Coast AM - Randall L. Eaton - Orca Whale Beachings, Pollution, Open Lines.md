@@ -1924,7 +1924,7 @@ Okay, you just.
 What about your cat?
 
 [02:12:41] Caller 29:  
-I mean, I've always had cats. I love cats, and but oh. His name is Shamu, and he.
+I mean, I've always had cats. I love cats, and but oh. His name is Shamu, and he-
 
 [02:12:48] Art Bell:  
 Why would you name a cat with a whale's name?

@@ -614,7 +614,7 @@ It was the HIV-1 envelope gene, the AIDS virus envelope gene, spliced, allows it
 Spliced to it.
 
 [00:44:50] Leonard G. Horowitz:  
-Well, yes, that's exactly what he and his wife Nancy are talking about, and and.
+Well, yes, that's exactly what he and his wife Nancy are talking about, and and-
 
 [00:44:55] Art Bell:  
 Is there, doctor? Is there any way that could have occurred naturally?

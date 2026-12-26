@@ -2289,7 +2289,7 @@ Ah. 350-something.
 Well then, it's way wrong. We've got three, an aggregate of 360-something. 349 for Coast.
 
 [01:34:39] Tim Cannon:  
-Well, I'll print up a new copy tomorrow, a new set of books and.
+Well, I'll print up a new copy tomorrow, a new set of books and-
 
 [01:34:44] Art Bell:  
 Anyway, if he calls you and your number is what?
