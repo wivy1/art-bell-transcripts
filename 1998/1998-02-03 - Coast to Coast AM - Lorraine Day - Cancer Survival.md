@@ -328,16 +328,22 @@ We stopped and we put the hood up and looked under the hood, and I got out my wi
 Even in the case of antibiotics.
 
 [00:34:11] Lorraine Day:  
-Even in the case of antibiotics. Now, antibiotics can kill bacteria, but they do not rebuild the body. They do not repair the body. It is the immune system that repairs the body. If the patient has an immune system that works, then they can get well. I'm not saying that I would never give a patient antibiotics. I'm saying that every antibiotic has side effects. We know that, and we also know that the antibiotics aren't working very well anymore. So you have to depend on your immune system to get well from every disease. I don't care if it's Parkinson's or multiple sclerosis or cancer or fibromyalgia or chronic fatigue syndrome or hepatitis or anything. It is all the same. Disease is caused as a result of the immune system not functioning properly. Now I want to tell you this too: the AMA and every medical organization says that if anybody, especially a doctor, says that one treatment can cure many diseases, that is automatically defined as quackery. However, they all admit that there is only one system in your body that gets you well and keeps you well from every disease. So it follows that if you can rebuild your immune system naturally, not you can't do it with drugs naturally, then you can treat many different diseases because it is your immune system and your immune system only that gets you well.
+Even in the case of antibiotics. Now, antibiotics can kill bacteria, but they do not rebuild the body. They do not repair the body. It is the immune system that repairs the body. If the patient has an immune system that works, then they can get well. I'm not saying that I would never give a patient antibiotics. I'm saying that every antibiotic has side effects. We know that, and we also know that the antibiotics aren't working very well anymore. So you have to depend on your immune system to get well from every disease. I don't care if it's Parkinson's or multiple sclerosis or cancer or fibromyalgia or chronic fatigue syndrome or hepatitis or anything. It is all the same. Disease is caused as a result of the immune system not functioning properly. Now I want to tell you this too: the AMA and every medical organization says that if anybody, especially a doctor, says that one treatment can cure many diseases, that is automatically defined as quackery. However, they all admit that there is only one system in your body that gets you well and keeps you well from every disease. So it follows that if you can rebuild your immune system naturally- not- you can't do it with drugs- naturally, then you can treat many different diseases because it is your immune system and your immune system only that gets you well.
 
 [00:35:36] Art Bell:  
 I bet the AMA would like you buried somewhere very deeply.
 
 [00:35:40] Lorraine Day:  
-I'm sure they would, but the thing is, I mean, the evidence that I got well is so overwhelming. What can they say?
+I'm sure they would, but the thing is, I mean, the evidence that I got well is so overwhelming.
+
+[00:35:48] Art Bell:  
+It is.
+
+[00:35:48] Lorraine Day:  
+What can they say?
 
 [00:35:49] Art Bell:  
-It is what? What do they say?
+It is. What- what do they say?
 
 [00:35:51] Lorraine Day:  
 Well, they have not gone after me yet. Certainly, the government went after me when I was speaking about AIDS in a big way, in a very big way, to the point of making threats to me. All right, I expect that this will happen to me with this, but they're probably having committees trying to figure out how they're going to go after me. But again,

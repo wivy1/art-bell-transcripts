@@ -2083,28 +2083,46 @@ I decided I'm going to take the goods that I had stashed. I go to find them. Rem
 Your stash is gone.
 
 [01:41:16] Caller 15:  
-Not the stash, no. The landmark, everything was different. Every, I kicked up every rock. I went up and down hundreds of feet, back and forth.
+Not the stash, no. The landmark, everything was different. Every, I kicked up every rock. I went up and down hundreds of feet, back and forth for about two hours.
 
 [01:41:25] Art Bell:  
-So in other words, you are actually in a totally different physical place. So your stash jumped ahead.
+So in other words, you are actually in a totally different physical place. So your stash-
 
 [01:41:30] Caller 15:  
-Ah, you are sharp because.
+You jumped ahead. Art, you are sharp because-
 
 [01:41:32] Art Bell:  
 All right, so your stash effectively is gone. Actually, you're gone from your stash is more like it, right?
 
 [01:41:37] Caller 15:  
-Weeks about no, not about four to five days later. I come back.
+Weeks- about- no, not- about four to five days later, I come back.
 
 [01:41:41] Art Bell:  
 Yeah.
 
 [01:41:42] Caller 15:  
-And I could not figure out what happened. And by the way, at one point I asked my friend the time, and he had the time. I was paying him by the hour, and I'm very accurate at the time. Yes. And he told me a time that was approximately an hour and twenty minutes later than it should have been.
+And I could not figure out what happened. And by the way, at one point I asked my friend the time, and he had the time. Now, I was paying him by the hour, and I'm very accurate with the time.
+
+[01:41:51] Art Bell:  
+Yes.
+
+[01:41:51] Caller 15:  
+And he told me a time that was approximately an hour and twenty minutes later than it should have been.
 
 [01:41:56] Art Bell:  
-So in other words, there's a there's time that just yes, right. So you did travel enough. No, but there is one important question I do have to ask. I don't want to really get too personal, but it's imperative.
+So in other words, there's a- there's time that just-
+
+[01:41:59] Caller 15:  
+Yes. Time, and later-
+
+[01:41:59] Art Bell:  
+All right, so you did travel in-
+
+[01:42:01] Caller 15:  
+Four or five-
+
+[01:42:01] Art Bell:  
+Now, but there is one important question I do have to ask. I don't want to really get too personal, but it's imperative.
 
 [01:42:08] Caller 15:  
 I know what you're going to ask.

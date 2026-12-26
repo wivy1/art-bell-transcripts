@@ -1522,7 +1522,7 @@ Yeah. I rang to let you know that the reasons that people do not know how to mak
 Give me an example of what you're talking about.
 
 [02:28:09] Caller 22:  
-You go to a simple thing as a dentist office, and you do not have the opportunity to be able to interview the dentist, for instance. And many times you're getting people who are not qualified in dealing with human beings. They know how they're skillful in their art, but not do not know how to treat people. They feel that you must play games with them, and if you do not play games with them and you are straightforward, then you find that a needle is running into your arm in a way in which you know very well that there is a problem. You know what I mean?
+You go to a simple thing as a dentist office, and you do not have the opportunity to be able to interview the dentist, for instance. And many times you're getting people who are not qualified in dealing with human beings. They know how- they're skillful in their art, but not- do not know how to treat people. They feel that you must play games with them, and if you do not play games with them and you are straightforward, then you find that a needle is running into your arm in a way in which you know very well that there is a problem. You know what I mean?
 
 [02:28:41] Art Bell:  
 That's an interesting example.

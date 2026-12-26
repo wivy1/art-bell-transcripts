@@ -1397,9 +1397,19 @@ Okay, because you picked up a - an accent, a tribal accent there. I was trying t
 I thought so too, Brad. There is a big comet on the way called Hale-Bopp. You know about it? Could it be this blue star?
 
 [01:42:52] Brad Steiger:  
-Well, again, my wife is half Chippewa as well as being Swedish and French. So, and she has worked with shaman and medicine people of many tribes, as have I. And I love these people, and I feel at one with them. I feel these things are very much symbolic. I feel that we are in that time of great purification. Excuse me, purification is what I choose, not the end of the world, but another time of purification in which, you know, and I always hate to be doomsday at all. But as I say, not perhaps not everyone is going to make it through.
+Well, again, my wife is half Chippewa as well as being Swedish and French. So, and she has worked with shaman and medicine people of many tribes, as have I. And I love these people, and I feel at one with them. I feel these things are very much symbolic. I feel that we are in that time of great purification. Excuse me, purification is what I choose, not the end of the world, but another time of purification in which, you know, and I always hate to be doomsday at all. But as I say, not- perhaps not everyone here on Earth-
 
-Is going to make it through, but a time of purification, which my wife and I feel is coming, and maybe this comet will herald it.
+[01:43:32] Art Bell:  
+Is going to make it through.
+
+[01:43:34] Brad Steiger:  
+Is going to make it through, but a time of purification,
+
+[01:43:37] Art Bell:  
+All right.
+
+[01:43:37] Brad Steiger:  
+Which my wife and I feel is coming, and maybe this comet will herald it.
 
 [01:43:41] Art Bell:  
 All right, maybe it will herald it in. More of Brad Steiger and Dreamland in just a moment.

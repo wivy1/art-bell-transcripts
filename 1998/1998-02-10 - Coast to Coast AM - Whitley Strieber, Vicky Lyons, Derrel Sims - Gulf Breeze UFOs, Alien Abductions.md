@@ -1313,7 +1313,25 @@ My senior investigator is a beautiful example of it.
 All right. No, that makes sense. They would already know what we know. They already know it. They don't need this.
 
 [01:52:25] Derrel Sims:  
-They're interested in the way you process. You process something different than they do than other people. You're not necessarily smarter or anything like that. I don't say that at all. The second group is of two things seems to be spiritual and psychical. And in this, there again, they're not after Billy Graham. They don't want the brilliant and top people in spiritual things or the top psychics in the world, Gene Dixon or something like that. They're not interested. We're interested in how you process, as if they're looking for a neural level of how you do differently than any other person. And in the third level, has to do with physiological or psychological learning abilities, in which you're not either not taught anything, or you're taught very little. Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla Turner, dear friend of mine, was sitting out there with her husband Elton, and they were listening. This, and a lady stood up in the middle of one of my detractors. Actually, stood up in the middle of the conference and just shouted. She says, "Prove it." And I told her that I said I fit in the last two categories,
+They're interested in the way you process. You process something different than they do than other people. You're not necessarily smarter or anything like that. I don't say that at all. The second group is of two things seems to be spiritual and psychical. And in this, there again, they're not after Billy Graham. They don't want the brilliant and top people in spiritual things or the top psychics in the world, Gene Dixon or something like that. They're not interested.
+
+[01:52:54] Art Bell:  
+When you-
+
+[01:52:54] Derrel Sims:  
+They're interested in how you process, as if they're looking for a neural level of how you do differently than any other person. And in the third level, has to do with physiological or psychological learning abilities, in which you're not- either not taught anything,
+
+[01:53:15] Art Bell:  
+Mm-hmm.
+
+[01:53:15] Derrel Sims:  
+Or you're taught very little.
+
+[01:53:17] Art Bell:  
+Mm-hmm.
+
+[01:53:18] Derrel Sims:  
+Now, when I presented this theory at Bob Brown's conference years ago, Dr. Karla Turner, dear friend of mine, was sitting out there with her husband Elton, and they were listening. This, and a lady stood up in the middle of one of my detractors. Actually, stood up in the middle of the conference and just shouted. She says, "Prove it." And I told her that I said I fit in the last two categories,
 
 [01:53:44] Art Bell:  
 Which are

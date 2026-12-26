@@ -2062,7 +2062,7 @@ You know, there are it's amazing the things that you'll find out here, especiall
 It kind of sounds like the one I was in in Paris.
 
 [02:12:10] Caller 20:  
-Oh yeah! Oh yeah! But what I'm calling to tell you tonight is, there's suburbs of New Orleans called New Orleans East, and I do live in these suburbs. There's one particular suburb called Village de L'Est. Now, as story goes, from way back when Village de L'Est used to be, kind of like an Indian, not you can't really call it reservation, but the Natchez Indians used to settle on this land. It was a lot of swamp land.
+Oh yeah! Oh yeah! But what I'm calling to tell you tonight is, there's suburbs of New Orleans called New Orleans East, and I do live in these suburbs. There's one particular suburb called Village de L'Est. Now, as story goes, from way back when Village de L'Est used to be, kind of like an Indian- not- you can't really call it reservation, but the Natchez Indians used to settle on this land. It was a lot of swamp land.
 
 [02:12:40] Art Bell:  
 Right.

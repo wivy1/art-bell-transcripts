@@ -1408,6 +1408,9 @@ Professor?
 [02:05:05] Peter Ward:  
 Yeah, well that's a great point, and the big worrisome aspect of this whole global warming debate is that at least in planetary temperatures, we only have records, you know, as your listener pointed out, not just for some of the data he's talking about with CO2, but planetary temperatures is such a short termer, and that's why a number of us are trying to come at this problem from an entirely different data set, and this is why we want to look at past climate change, where we have longer time frames to look at. The rock record lets us look comfortably at millennial time scales, and we can get very good numbers from these. The ice cores, for instance, from Antarctica, you can segregate it down at a 20-year interval time, but you can go back over half million years or even longer. And from any one of these ice cores, we can get an exact reading, plus or minus a tiny little bit, of what the carbon dioxide level was, what the oxygen content was what the age of it was, and from these there's a really good and accurate record. And going back into deeper time, the stuff I work on from calcium carbonate nodules, we can work out what past CO2 levels were, and then we compare that to what the fossil record tells us. And so we, from this, we can watch CO2 go up or down. And in times when it went really fast up, when we had these big flood basalts, we have at the same time or soon after big mass extinctions. So that's the point here: is the past is saying that look, when we had really rapid carbon dioxide rises in the past, it has led to mass extinction. Those rises are very similar to the rates of rise we're seeing today. Will we have another mass extinction? Who knows? But would we be derelict in not pointing out this comparison? I think so.
 
+[02:06:53] Art Bell:  
+Caller?
+
 [02:06:53] Caller 22 (Jeff):  
 My only other comment would be that is there any chance? I mean, given the amount of data we have, can we be sure that these are all cause and effect relationships, and that we're not in fact just imposing a post hoc theory here on this? That just because certain aspects are shown at these times, these great extinctions, that they were in fact the cause and not a byproduct or an unrelated event.
 
@@ -1415,10 +1418,16 @@ My only other comment would be that is there any chance? I mean, given the amoun
 Well, sure. I mean, you're absolutely correct. You can never prove anything in science. I think you know that well. We can disprove hypotheses, and quite often, you know, those of us speak with the greatest assurance in the world, and then bang! You know, five years later, somebody comes up with something that absolutely destroys that particular paradigm, and something new has to be built.
 
 [02:07:38] Art Bell:  
-Yeah, but there's so much at stake here.
+Yeah, but there's so much at stake here, Professor.
 
 [02:07:40] Peter Ward:  
-There's a lot at stake, and we call them as we see them. Now, this isn't just me. You know, this is a pretty big fraternity of geologists and climate people, and I'm just trying to bring it all together in this book. But it's certainly not all my work. It's a lot of people's work.
+There's a lot at stake.
+
+[02:07:41] Art Bell:  
+Yeah.
+
+[02:07:41] Peter Ward:  
+And we calls 'em as we sees 'em. Now, this isn't just me. You know, this is a pretty big fraternity of geologists and climate people, and I'm just trying to bring it all together in this book. But it's certainly not all my work. It's a lot of people's work.
 
 [02:07:56] Art Bell:  
 Well, we look at what the administration is doing right now, for example, Professor, X-ing out worrisome statements by top climate scientists in this country, really the top guys, and again and again and again, going to international meetings and X-ing out language and that sort of thing. Is there some scientist that's advising in the White House on which they're basing this contrarian policy?

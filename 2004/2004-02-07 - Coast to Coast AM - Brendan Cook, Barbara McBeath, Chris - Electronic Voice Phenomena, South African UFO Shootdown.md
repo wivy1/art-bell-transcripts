@@ -191,7 +191,13 @@ It's long been thought that South Africa possesses nuclear weapons. Is that true
 It is true. We have tested it in the desert a long time ago. And the funny thing about it is, we got busted by the Weather Channel.
 
 [00:09:59] Art Bell:  
-The Weather Channel? Yeah. They detected the anomaly that was the test.
+The Weather Channel?
+
+[00:10:01] Chris:  
+Yeah.
+
+[00:10:02] Art Bell:  
+They detected the anomaly that was the test.
 
 [00:10:05] Chris:  
 That detected the anomaly in the test, and it was known through the world that we tested it.
@@ -1583,13 +1589,25 @@ I might want to put it up on the stairs.
 Oh well.
 
 [01:34:02] Art Bell:  
-That is very odd, and it's very female, and but not necessarily related at all to what you were saying or doing or anything else, right? Correct. Correct. It must make you wonder sometimes if you're not just sort of tapping in on a conversation on the other side, some ongoing conversation, some little piece of it somehow comes wafting through.
+That is very odd, and it's very female, and but not necessarily related at all to what you were saying or doing or anything else, right?
+
+[01:34:11] Brendan Cook:  
+Correct.
+
+[01:34:11] Barbara McBeath:  
+Correct.
+
+[01:34:12] Art Bell:  
+It must make you wonder sometimes if you're not just sort of tapping in on a conversation on the other side, some ongoing conversation, some little piece of it somehow comes wafting through.
 
 [01:34:23] Brendan Cook:  
 And sometimes it definitely seems like that. There's sometimes we have recorded two voices, two separate voices that almost sound like they're interacting with each other, and what's really odd about some of them is, sometimes the voices seem to be interacting with each other, but they're talking about us. One case I can remember is two male voices saying, "Shh, they're coming."
 
 [01:34:51] Art Bell:  
-Really? Okay. That was shh, right? Yes.
+Really? Okay. That was shh, right?
+
+[01:34:56] Barbara McBeath:  
+Yes.
 
 [01:34:56] Brendan Cook:  
 That's correct. Yes.
@@ -2006,7 +2024,13 @@ Interesting analogy. It really is. Okay, I'm going to listen to this one more ti
 Roger.
 
 [01:58:40] Art Bell:  
-You know, maybe I did. I was forcing myself to hear it. There was a great pause in there, right? Yeah. Yeah, there is.
+You know, maybe I did. I was forcing myself to hear it. There was a great pause in there, right?
+
+[01:58:46] Barbara McBeath:  
+Yeah.
+
+[01:58:46] Brendan Cook:  
+Yeah, there is.
 
 [01:58:47] Barbara McBeath:  
 She's pausing between each word.
@@ -2144,7 +2168,16 @@ What percentage of the EVPs do one of you go? Oh my God, did you hear that? Or s
 It's very very rare. I would. There's been the occasions, but maybe 1 or 2% would be it.
 
 [02:07:23] Art Bell:  
-Is it as rare as seeing a spirit? Yes. Yes. Fascinating. All right. Well. All right. Hold it right there. We're at the top of the hour. From the high desert in the middle of the night, the Ghost Investigating Society, GIS, is right here.
+Is it as rare as seeing a spirit?
+
+[02:07:27] Barbara McBeath:  
+Yes.
+
+[02:07:27] Brendan Cook:  
+Yes.
+
+[02:07:29] Art Bell:  
+Fascinating. All right. Well. All right. Hold it right there. We're at the top of the hour. From the high desert in the middle of the night, the Ghost Investigating Society, GIS, is right here.
 
 [02:07:50] Ross Mitchell:  
 Subscribe to After Dark. Call toll free 1-888-727-5505.
@@ -2285,10 +2318,19 @@ Yes, true. All right, all right. Number fifteen.
 In this one, Jenny was showing a lady that had accompanied us into a mausoleum. This room that had a dirt floor, and you'll hear Jenny say, "See it, and it's all dirt in here, in there." And a man's voice comes in and says, "I see."
 
 [02:18:16] Art Bell:  
-Really? Okay, here we go. Oh, that's not good. That's not good. That's a ghostly whisper. Without question, listen, whispering. I don't like whispering. Definitely whispering, wouldn't you say? Yes. Ah, gee. All of this sounds so creepy, guys. Creepy.
+Really? Okay, here we go. Oh, that's not good. That's not good. That's a ghostly whisper. Without question, listen, whispering. I don't like whispering. Definitely whispering, wouldn't you say?
+
+[02:18:53] Barbara McBeath:  
+Yes.
+
+[02:18:55] Art Bell:  
+Ah, gee. All of this sounds so creepy, guys. Creepy.
 
 [02:19:03] Barbara McBeath:  
-It's your interpretation of it. It's not creepy when you're there, really. Yeah.
+It's your interpretation of it. It's not creepy when you're there, really.
+
+[02:19:07] Brendan Cook:  
+Yeah.
 
 [02:19:09] Art Bell:  
 You know, to me, it's creepy. They're come on, they're disembodied voices from the other side. If that's not in creepy category, then what is?
@@ -2495,7 +2537,13 @@ But this is a scream of torture.
 And this one very well could be residual.
 
 [02:34:39] Art Bell:  
-Listen, listen, listen. It's torture. Clearly torture. Wow, that's torture, isn't it? Yes. Yeah. Huh.
+Listen, listen, listen. It's torture. Clearly torture. Wow, that's torture, isn't it?
+
+[02:34:58] Barbara McBeath:  
+Yes.
+
+[02:34:59] Art Bell:  
+Yeah. Huh.
 
 [02:35:03] Barbara McBeath:  
 And I would hope that it's residual and not somebody in that much anguish still there.

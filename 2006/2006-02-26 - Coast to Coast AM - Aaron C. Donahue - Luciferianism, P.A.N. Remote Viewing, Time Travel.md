@@ -1259,7 +1259,7 @@ That's Hollywood. That's wrong. Demonic possession is very, very subtle. In fact
 Really?
 
 [01:37:31] Aaron C. Donahue:  
-Only the male. Only the females possessed by the angel. The male is possessed primarily. Not sometimes females are possessed by the demon, but very-it's rare. See, it has to do with the stability of X and X. The recessive gene is very important. Only men are abducted and manipulated. Very rarely are women abducted.
+Only the male. Only the female's possessed by the angel. The male is possessed primarily. Not- sometimes females are possessed by the demon, but very-it's rare. See, it has to do with the stability of X and X. The recessive gene is very important. Only men are abducted and manipulated. Very rarely are women abducted.
 
 [01:37:49] Art Bell:  
 Isn't that fascinating? Because again, Father Martin said there are many more than you can possibly imagine who are what he called perfectly possessed. In other words, they have made their deal with the dark side. Many of them are exceptionally successful people, and they are what he called perfectly possessed. And you could pass them on the street, and he said he would know them. Most would not. But does that kind of fit in with what you just said?

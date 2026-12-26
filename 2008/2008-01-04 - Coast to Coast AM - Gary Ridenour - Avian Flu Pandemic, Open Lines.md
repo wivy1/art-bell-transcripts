@@ -1298,13 +1298,19 @@ Well, two three years ago, about three years ago, I was with a group of research
 Really,
 
 [01:51:32] Gary C. Ridenour:  
-And left my mother as an orphan. And they had they never talked much about it afterwards. And so I did some researching, and I went, " Wow, this is really hitting me now because I no never got to meet my grandparents.
+And left my mother as an orphan. And they had they never talked much about it afterwards. And so I did some researching, and I went, "Wow, this is really hitting me now because I no- never got to meet my grandparents."
 
 [01:51:48] Art Bell:  
-Doctor, was the 1918 flu the same in this in the storm that would hit the lungs? Is that same way? Yes.
+Doctor, was the 1918 flu the same in this in the storm that would hit the lungs? Is that- is- same way-
+
+[01:51:56] Gary C. Ridenour:  
+Yes.
+
+[01:51:57] Art Bell:  
+Uh-huh.
 
 [01:51:57] Gary C. Ridenour:  
-It was exactly, and that for a long time they could they didn't understand why it was happening, and when they got to the Inuits up in Canada, up in Alaska, and dug them up and got to look at the lung tissue, they went, "Son of a gun! This is the same mechanism."
+It was exactly, and that for a long time they could- they didn't understand why it was happening, and when they got to the Inuits up in Cana- up in Alaska, and dug them up and got to look at the lung tissue, they went, "Son of a gun! This is the same mechanism."
 
 [01:52:12] Art Bell:  
 That's certainly frightening.

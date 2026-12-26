@@ -1026,10 +1026,22 @@ Yeah, but what? What? What? Webster's? Who'd you go to?
 Let's see. What have I got here? It's the Random House College Dictionary.
 
 [01:10:59] Art Bell:  
-Random House College Dictionary. So what do they know?
+Random House College Dictionary.
+
+[01:11:01] Caller 14:  
+Mm-hmm.
+
+[01:11:02] Art Bell:  
+So what do they know?
 
 [01:11:03] Caller 14:  
-So what do they know? Yeah. Well, they. I asked. I was talking with my aunt. I asked her. I said, "Well, what is exactly the definition of soul?"
+So what do they know?
+
+[01:11:05] Art Bell:  
+Yeah.
+
+[01:11:05] Caller 14:  
+Well, they. I asked. I was talking with my aunt. I asked her. I said, "Well, what is exactly the definition of soul?"
 
 [01:11:11] Art Bell:  
 Yes.
@@ -2519,13 +2531,19 @@ Yes.
 A pagan is anybody who's not a Christian. Number one.
 
 [02:29:04] Art Bell:  
-Oh.
+Oh, come on.
 
 [02:29:05] Caller 30 (Ten):  
 That's according to their definition.
 
 [02:29:06] Art Bell:  
-Oh, you mean the Christian definition? Mm-hmm. Well, don't give me don't give me the Christian definition. Give me your definition.
+Oh, you mean the Christian definition?
+
+[02:29:08] Caller 30 (Ten):  
+Mm-hmm.
+
+[02:29:09] Art Bell:  
+Well, don't give me don't give me the Christian definition. Give me your definition.
 
 [02:29:14] Caller 30 (Ten):  
 My definition.
@@ -2780,10 +2798,22 @@ Was initiated about a year ago.
 About a year ago.
 
 [02:35:18] Caller 31 (Margie):  
-I used to be.
+Mm-hmm. I used to be-
 
 [02:35:21] Art Bell:  
-Look, I I have a break here. I have a break here. Can you hold on through the news? Okay. Hang in there. Just rest easy on your broom. We'll be right back.
+Look, I I have a break here.
+
+[02:35:23] Caller 31 (Margie):  
+Mm-hmm.
+
+[02:35:23] Art Bell:  
+I have a break here. Can you hold on through the news?
+
+[02:35:26] Caller 31 (Margie):  
+Mm-hmm.
+
+[02:35:27] Art Bell:  
+Okay. Hang in there. Just rest easy on your broom. We'll be right back.
 
 [02:36:50] Art Bell:  
 Good morning. It's Saturday morning. The weekend has arrived already. They really are moving. It is the quickest. They're moving faster, faster, faster. Weeks are racing by. Months and the years. Nor me. I did it even before I did this all-night talk show. Okay, dismount the broom.

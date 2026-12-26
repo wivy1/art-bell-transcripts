@@ -1266,6 +1266,9 @@ That was I thought that was a great book, and it changed my mind about a lot of 
 [01:00:48] Art Bell:  
 Well, maybe we better stop and define what an atheist is. An atheist doesn't believe in God. I always thought an atheist believed when you died, the worms crawl in, the worms crawl out.
 
+[01:00:57] Albert Taylor:  
+Mm-hmm.
+
 [01:00:57] Caller 3 (Tina):  
 I don't think that.
 
@@ -1273,7 +1276,7 @@ I don't think that.
 Then I don't think that classically you're an atheist. Albert?
 
 [01:01:02] Albert Taylor:  
-Well, not I don't believe in God sitting up there with a white beard in a nightshirt with angels singing to him all day long.
+Well, not- I don't believe in God sitting up there with a white beard in a nightshirt with angels singing to him all day long.
 
 [01:01:09] Art Bell:  
 You say her white beard?

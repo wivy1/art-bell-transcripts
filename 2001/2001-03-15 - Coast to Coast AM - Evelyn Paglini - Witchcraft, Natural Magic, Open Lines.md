@@ -497,9 +497,18 @@ A prophecy?
 Yes.
 
 [00:35:17] Art Bell:  
-You're a prophet? No. Well, you are if you're going to make a prophecy.
+You're a prophet?
+
+[00:35:18] Caller 8:  
+No, I'm not.
+
+[00:35:19] Art Bell:  
+I guess you- Well, you are if you're going to make a prophecy.
 
 [00:35:21] Caller 8:  
+A beginner.
+
+[00:35:21] Art Bell:  
 A beginner prophet.
 
 [00:35:22] Art Bell:  
@@ -539,7 +548,19 @@ Well, they claimed that they scanned every single person who went into the Super
 But they have a heck of a database of anybody that they did spray, if they did.
 
 [00:36:45] Art Bell:  
-Well, they claim, you know, they destroyed that database and the photographs. Do you believe them? No. Yeah, me either. Okay, I appreciate it, sir. First-time caller line, you're on the air. Hello.
+Well, they claim, you know, they destroyed that database and the photographs. Do you believe them?
+
+[00:36:50] Caller 9:  
+No.
+
+[00:36:51] Art Bell:  
+Yeah, me either.
+
+[00:36:52] Caller 9:  
+Okay.
+
+[00:36:53] Art Bell:  
+I appreciate it, sir. First-time caller line, you're on the air. Hello.
 
 [00:36:56] Caller 10:  
 Hey, how you doing?
@@ -1832,7 +1853,19 @@ Well, what they're doing is they are reaching you on your psyche level, on the a
 Okay.
 
 [02:12:12] Evelyn Paglini:  
-Okay. I would be very leery about attending any sacrifices or ritual that are done by the satanic organizations or any other organizations out there, because you're really opening up yourself to an awful lot of me. You got that? Mm-hmm. It's that this is not something to get involved with unless you're extremely serious and you have an awful lot of protection around you.
+Okay. I would be very leery about attending any sacrifices or ritual that are done by the satanic organizations or any other organizations out there, because you're really opening up yourself to an awful lot, honey.
+
+[02:12:30] Art Bell:  
+You got that?
+
+[02:12:31] Caller 13:  
+Mm-hmm.
+
+[02:12:32] Art Bell:  
+Mm-hmm.
+
+[02:12:32] Evelyn Paglini:  
+It's that this is not something to get involved with unless you're extremely serious and you have an awful lot of protection around you.
 
 [02:12:39] Art Bell:  
 Well, he's kind of painted himself as a, you know, at first as an impartial investigator, but quite obviously he's on the cusp of being accepted into this group, and he's obviously contemplating joining it. So, a satanic cult, I would say, look out. I'm sure you'd say the same thing.
@@ -2825,7 +2858,19 @@ But the symbology still represents the body and the blood of a sacrificial lamb.
 True, true, and if and to actually to say that it's symbolic would get you excommunicated a while back, but the point is, is that if somebody went into that and completely didn't know what was going on, they would be extremely persecuted. But you know, it's just it's perspective.
 
 [03:12:22] Evelyn Paglini:  
-Well, that's different, honey, than taking a child's life, right? Draining the child's body of blood and then dismembering it and eating it.
+Well, that's different, honey, than taking a child's life.
+
+[03:12:26] Caller 28 (Tristan):  
+Right.
+
+[03:12:27] Evelyn Paglini:  
+Draining the child's body
+
+[03:12:29] Caller 28 (Tristan):  
+Okay.
+
+[03:12:29] Evelyn Paglini:  
+of blood and then dismembering it and eating it.
 
 [03:12:31] Caller 28 (Tristan):  
 Right? Okay. The- as far as that goes, that's the second point I wanted to address. There was a book called Satanic Panic, and I forget the author's name, but you could probably do a search on it and find it. It's extremely good. It talks about how rumors get started, how they evolve psychologically, the want to believe in something malevolent or evil, it's the better safe than sorry psychological mechanism. There has been absolutely no factual, provable evidence of any of this at all, and people have done exhaustive studies on it. People continually shows like Geraldo and things like that originally broke a lot of these satanic kids are doing the satanic thing. Our government has infiltrated the cocaine or cocaine cartels and organized crime, but can't seem to crack into a bunch of teenagers in the woods doing satanic rituals and breeding farms, which nobody has ever been able to factually document. I understand it's very sensational and it's you know it's a very interesting.
@@ -2834,10 +2879,22 @@ Right? Okay. The- as far as that goes, that's the second point I wanted to addre
 All right, so in other words, you're saying it's you think it's a bunch of baloney that there is no such thing as satanic breeding farms and so on.
 
 [03:13:43] Caller 28 (Tristan):  
-If there was a woman who-
+If you- there was a woman who was very-
 
 [03:13:45] Art Bell:  
-Is very is that correct? Is that the bottom line? Okay. Bottom line, no. Evelyn, he's saying it's baloney.
+Is that correct?
+
+[03:13:46] Caller 28 (Tristan):  
+Yes. Yes.
+
+[03:13:46] Art Bell:  
+Is that the bottom line? Okay.
+
+[03:13:47] Caller 28 (Tristan):  
+Bottom line, no-
+
+[03:13:48] Art Bell:  
+Evelyn, he's saying it's baloney.
 
 [03:13:49] Evelyn Paglini:  
 Well, that's why I ask the people in your audience, who certainly were the witnesses, and those who have escaped from it and lived through it, to call. It's not just me saying it.

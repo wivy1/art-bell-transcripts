@@ -2787,10 +2787,16 @@ Well, this is Portland, Oregon, the state where even Republican politicians act 
 Hello, Art. This is Mickey. We're going to buy Chancellor Broadcasting, and then what are you going to do?
 
 [03:20:01] Art Bell:  
-Well, you know, that'll be something. Wanted to be bought by Disney.
+Well, you know, that'll be something, wouldn't it, to be bought by Disney?
 
 [03:20:06] Caller 32 (Pete):  
-Oh, man. I know. What is this world coming to? They bought ABC. Are they going to keep Peter Jennings and and what's his name on Nightline, Ted Koppel, or what are they going to do? Are they going to send? It's kind of like baseball trading, you know. They're going to trade David.
+Oh, man. I know. What is this world coming to? They bought ABC. Are they going to keep Peter Jennings and and what's his name on Nightline, Ted Koppel, or what are they going to do? Are they going to send- it's going to be-
+
+[03:20:20] Art Bell:  
+Well, you know-
+
+[03:20:20] Caller 32 (Pete):  
+Like baseball trading, you know. They're going to trade David Brinkley back to-
 
 [03:20:23] Art Bell:  
 Maybe, maybe now. Here's a mental picture for you. All right, close your eyes and see if you can imagine Ted Koppel wearing a pair of Mickey Mouse ears.

@@ -701,13 +701,19 @@ Because they're not aware of how to do it.
 Right, but is it not possible, Lori, that by telling them what's about to occur, and I believe it is, that you put so much fear in them, and they then, as a group consciousness, and I'm sorry, there are more of them than there are of you.
 
 [01:03:00] Lori Toye:  
-That is their choice. That is ultimately their choice of how they're going to deal with the information. I mean, if that were the case, then maybe we better not even turn on the news anymore.
+That is their choice. That is ultimately their choice of how they're going to deal with the information. I mean, if that were the case, then maybe we better not even turn on the news, you know, anymore.
 
 [01:03:11] Art Bell:  
-Well, sometimes I think that. Sometimes I think that.
+Well, sometimes I think that.
+
+[01:03:12] Lori Toye:  
+But we still turn it on.
+
+[01:03:13] Art Bell:  
+Sometimes I think that.
 
 [01:03:14] Lori Toye:  
-I think that I think we need to know what is happening. I think that, particularly with this type of information, that there is a duty to explain it in its totality of what it carries and the potential that it has and holds for humanity. Because not again, and I'll reiterate this, but not only does it, you know, talk about you know the sinking of California, the sinking sinking of the Pacific Northwest, you know, the change on planet Earth as we now know it, with tremendous cataclysmic change. On the other side is the potential for this whole new time.
+I think that I think we need to know what is happening. I think that, particularly with this type of information, that there is a duty to explain it in its totality of what it carries and the potential that it has and holds for humanity. Because not- again, and I'll reiterate this, that not only does it, you know, talk about you know the sinking of California, the sinking sinking of the Pacific Northwest, you know, the change on planet Earth as we now know it, with tremendous cataclysmic change. On the other side is the potential for this whole new time.
 
 [01:03:51] Art Bell:  
 What about the East Coast, Lori?

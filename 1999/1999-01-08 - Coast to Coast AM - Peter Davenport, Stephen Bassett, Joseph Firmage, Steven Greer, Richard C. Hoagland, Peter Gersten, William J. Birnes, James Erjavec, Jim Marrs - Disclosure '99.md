@@ -1322,15 +1322,33 @@ Jim. Was that you?
 Yeah, this is Jim. I wanted to ask James. Isn't it true that I understand that they have said that they have found traces of water on the moon?
 
 [02:41:40] James Erjavec:  
-Yes, they have at the poles. Well, not they're not certain it's water. It's got a hydrogen signature. It could be several things, but water is one of them.
+Yes, they have at the poles. Well, not- they're not certain it's water. It's got a hydrogen signature. It could be several things, but water is one of them.
 
 [02:41:48] Jim Marrs:  
-Well, that was an ask though, and that really intrigued me because from what I know, the moon has never had any volcanic activity or hasn't apparently has never been warm. So how do they get water?
+Well, that's what I was going to ask though.
+
+[02:41:49] James Erjavec:  
+I don't think they-
+
+[02:41:50] Jim Marrs:  
+And that really intrigues me because from what I know, the moon has never had any volcanic activity or hasn't apparently has never been warm. So how do they get water?
 
 [02:42:00] James Erjavec:  
-The standard line is that comes from comets. That's the standard line. That's the standard line for how the oceans were formed on the Earth. Is that it was cometary water that was input to the Earth?
+The standard line is that comes from comets. That's the standard line. That's the standard line for-
 
-[02:42:10] Jim Marrs:  
+[02:42:06] Jim Marrs:  
+Yeah, okay.
+
+[02:42:06] James Erjavec:  
+How the oceans were formed on the Earth, is that it was cometary water that was-
+
+[02:42:09] Art Bell:  
+Right.
+
+[02:42:09] James Erjavec:  
+Input to the Earth.
+
+[02:42:10] Art Bell:  
 That's right.
 
 [02:42:11] James Erjavec:  

@@ -661,11 +661,17 @@ All right. What are we saying when we say there are straight edges? What is the 
 [01:05:47] Ken Johnston:  
 Well, not just rounded. Some of the edges, if you happen to be in the areas where the water flow is gone, you might find some straight edges.
 
-[01:05:53] Art Bell:  
-You're going to have to You're going to have to get closer to the phone.
+[01:05:53] Richard C. Hoagland:  
+You're going to have to speak up, Ken.
+
+[01:05:54] Art Bell:  
+Ken, you're- you're going to have to get closer to the phone.
 
 [01:05:57] Ken Johnston:  
-Okay, I was saying it in the area where water, unless you're looking at the edge where the water flowed, you wouldn't necessarily get the straight edges. And then again, they're not probably not going to be parallel to another section. Okay.
+Okay, I was saying it in the area where water, unless you're looking at the edge where the water flowed, you wouldn't necessarily get the straight edges. And then again, they're not- probably not going to be parallel to another section.
+
+[01:06:09] Art Bell:  
+Okay.
 
 [01:06:10] Richard C. Hoagland:  
 What we're seeing is very interesting anomalies in the foreground, which get even more interesting as you go to the background. And again, there's a context to all this. If we didn't have this stunning leak that we're going to talk about in a few minutes, which is on the web, which is this super resolution view of the right twin peak in the frame on the horizon, about a half a mile away. If that hadn't deliberately been put out on the NASA press conference on Tuesday when they regained communication with the lander after losing it for about a day and a half between the nineteenth and twentieth, remember they had a communications problem again with the lander.

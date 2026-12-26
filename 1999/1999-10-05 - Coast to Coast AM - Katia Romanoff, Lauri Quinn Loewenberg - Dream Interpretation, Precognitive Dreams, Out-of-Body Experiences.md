@@ -485,10 +485,34 @@ Been telling you to go to the doctor.
 Many, many dream scholars do theorize that, and Carl Jung himself believed that the dreaming state was to point out areas in our physical health that need work. Cancer patients, heart disease. Many studies have been done showing that you'll dream that you're being shot in the legs repeatedly, and then the person goes to the hospital, goes to the specialist, and finds out they have cancer in the legs. So the first thing to do is to check the literal interpretation. But of course, I'm seeing the symbolic interpretation here, which is what, who, or what are you not listening to? There's something you're not hearing in your life.
 
 [00:59:21] Art Bell:  
-Probably the same stuff that had the mafia chasing me, right? Yeah. Yeah, of course.
+Probably the same stuff that had the mafia chasing me, right?
+
+[00:59:24] Katia Romanoff:  
+Yeah.
+
+[00:59:25] Art Bell:  
+Yeah, of course.
 
 [00:59:27] Lauri Quinn Loewenberg:  
-And the scissors is an interesting tool, which is pointed out in your dream, which are used to cut things. So you may be the dream may be telling you need to cut something out of your life, so it's blockage, some bad attitude.
+And the scissors
+
+[00:59:29] Art Bell:  
+Yes.
+
+[00:59:29] Lauri Quinn Loewenberg:  
+is an interesting tool, which is pointed out in your dream, which are used to cut things. So you may be the dream may be telling you need to cut
+
+[00:59:41] Art Bell:  
+In my- No, in my-
+
+[00:59:41] Lauri Quinn Loewenberg:  
+something out of your life,
+
+[00:59:43] Art Bell:  
+Yeah, but in my dream-
+
+[00:59:43] Lauri Quinn Loewenberg:  
+some blockage, some bad attitude.
 
 [00:59:45] Art Bell:  
 Yeah, but in my dream it was not a cut; it was a ream.
@@ -1349,10 +1373,16 @@ Yes. Whenever the dreaming process, especially sexual dreams,
 I can see I'm going to have to be very careful how I ask you girls questions.
 
 [01:54:55] Katia Romanoff:  
-It's about we're learning to balance the male and female polarities of our being. We all have a male and female side. So when you're dreaming of having sex with someone, your boss, even a parent, someone that seems quote inappropriate. Oh my God, I shouldn't be having sex with them. Or even this person is the same gender as you. So ah, does this mean you're a latent homosexual? No. Or lesbian? No.
+It's about we're learning to balance the male and female polarities of our being. We all have a male and female side. So when you're dreaming of having sex with someone, your boss, even a parent, someone that seems quote inappropriate. Oh my God, I shouldn't be having sex with them. Or even this person is the same gender as you. So ah, does this mean you're a latent homosexual? No.
 
-[01:55:21] Art Bell:  
-Right. Well, homosexual is supposed to be gay or lesbian. I suppose.
+[01:55:20] Art Bell:  
+Or lesbian?
+
+[01:55:21] Katia Romanoff:  
+No. Right. Well, homosexual is supposed to be gay or lesbian.
+
+[01:55:25] Art Bell:  
+I suppose.
 
 [01:55:25] Katia Romanoff:  
 Yes. And so you might even dream you're having sex with your mother or your father, it's just a merger of energies. It means you're taking within yourself qualities you associate with that person. Has nothing to do with actual sexual desire toward that person. A lot of people will email us or call us and say, "I dreamed of having sex with my boss. What the heck does that mean?" That means you're trying to emulate your boss. You're trying to
@@ -1523,7 +1553,13 @@ I'm in Fort Collins, Colorado.
 Okay.
 
 [02:00:17] Caller 8 (Jessie):  
-My name is Jessie. Okay. I want to tell you I love your show.
+My name is Jessie.
+
+[02:00:19] Art Bell:  
+Okay.
+
+[02:00:19] Caller 8 (Jessie):  
+I want to tell you I love your show.
 
 [02:00:21] Art Bell:  
 Thank you.
@@ -1547,19 +1583,34 @@ No.
 Huh. That's a classic Jungian dream that we would call that a mandala dream, a mandala dream, because you're seeing a spherical object, something round, and it's not complete. A mandala symbolizes the wholeness of self. Now this is kind of psychoanalytical talk here, but it means completing your wholeness of nature, your personality, all the way integrated. Yeah, I'm trying not to use to. So we would analyze that in psychotherapy. I would have you draw that. We would talk about that endlessly because you had one of those classic symbols. The circle means eternity. It means your soul, your higher self, all that makes you. But yet you're not completely finished. You haven't reached that wholeness. That is our goal. Our dreams help us reach that completion. So you were three quarters of the way there. That's neat that you put a percentage to it, a fraction. You're still a work in progress.
 
 [02:02:29] Caller 8 (Jessie):  
-Yeah, that was quite a long time ago I had that dream. I sort of thought of that a little bit, that that might be it. It just struck me how the image kept coming back to me, and it was like something was trying to tell me this is very significant, something that you need to think about.
+Yeah, that was quite a long time ago I had that dream. I sort of thought of that a little bit, that that might be it. It just struck me how the image kept coming back to me, and it was like something was trying to tell me this is very significant, something that you need to think about, but-
 
-[02:02:44] Katia Romanoff:  
-But exactly, whenever something's so vivid, yeah.
+[02:02:44] Lauri Quinn Loewenberg:  
+Exactly, whenever something's so vivid-
 
-[02:02:48] Caller 8 (Jessie):  
-All right.
+[02:02:47] Caller 8 (Jessie):  
+Yeah.
 
-[02:02:49] Katia Romanoff:  
-Well, there's some area of your life, all right. Some part of your personality you need to complete.
+[02:02:48] Art Bell:  
+All right, well-
 
-[02:02:52] Caller 8 (Jessie):  
-Well, sure.
+[02:02:49] Caller 8 (Jessie):  
+Thank you so much.
+
+[02:02:49] Lauri Quinn Loewenberg:  
+There's some area of your life,
+
+[02:02:51] Art Bell:  
+All right, well-
+
+[02:02:51] Lauri Quinn Loewenberg:  
+some part of your personality you need to
+
+[02:02:52] Art Bell:  
+Sure.
+
+[02:02:52] Lauri Quinn Loewenberg:  
+complete.
 
 [02:02:53] Art Bell:  
 All right, but suppose I try this argument on you, ladies, and that is that all of this is complete crapola. That we have dreams. Of course, we have dreams. We all know we have dreams, but they are not significant. They represent simply the random firing of neurons of the brain, and a dream being important to have so that we get rest or whatever. But that there is not all this importance attached to the dreams at all. That they really mean, basically, absolutely nothing.
@@ -1573,38 +1624,56 @@ That's right.
 [02:03:37] Katia Romanoff:  
 A small percentage of dream scholars do believe that, but the greater majority see the undeniable results of psychotherapy and dream work-that there is a connection-and they're trying to work this out. Talk about locking horns!
 
-[02:03:54] Caller 8 (Jessie):  
-Yeah, I mean you got to think about it. How many times have you woken up and a problem has been solved because you?
+[02:03:54] Lauri Quinn Loewenberg:  
+Yeah, I mean you got to think about it. How many times have you woken up and a problem has been solved because you slept on it?
 
 [02:04:00] Art Bell:  
 Many, many actually.
 
-[02:04:02] Caller 8 (Jessie):  
+[02:04:02] Lauri Quinn Loewenberg:  
 Right, or you wake up just feeling elated.
 
 [02:04:05] Art Bell:  
 Rarely, I'm not elated until after my second cup of coffee.
 
-[02:04:09] Caller 8 (Jessie):  
+[02:04:09] Lauri Quinn Loewenberg:  
 Oh, bless your heart.
 
 [02:04:12] Art Bell:  
 But I have had many experiences of solving problems while I sleep. No question about it.
 
-[02:04:18] Caller 8 (Jessie):  
-Yeah, where the term sleep on it comes from.
+[02:04:18] Lauri Quinn Loewenberg:  
+Yeah, that's where the term sleep on it comes from.
 
 [02:04:21] Art Bell:  
 Intractable, impossible problems the night before, and the next morning I wake up and boom, there it is-the answer.
 
-[02:04:26] Caller 8 (Jessie):  
-Right, and we've gotten many creative projects because of dreams that people have had, like the story of Frankenstein, because Mary Shelley had a nightmare, and the story of Dr. Jekyll and Mister Hyde was from a dream. Einstein.
+[02:04:26] Lauri Quinn Loewenberg:  
+Right, and we've gotten many creative projects because of dreams that people have had, like the story of Frankenstein, because Mary Shelley had a nightmare, and the story of Dr. Jekyll and Mister Hyde
+
+[02:04:41] Art Bell:  
+Mm.
+
+[02:04:42] Lauri Quinn Loewenberg:  
+was from a dream.
+
+[02:04:43] Katia Romanoff:  
+Einstein.
+
+[02:04:44] Lauri Quinn Loewenberg:  
+The sewing machine
 
 [02:04:45] Art Bell:  
 Really?
 
+[02:04:45] Lauri Quinn Loewenberg:  
+is from a dream.
+
 [02:04:45] Katia Romanoff:  
-Einstein got his theory of relativity from a dream. Yes.
+Einstein got his theory of relativity from a dream.
+
+[02:04:48] Lauri Quinn Loewenberg:  
+Yes.
 
 [02:04:49] Art Bell:  
 What?
@@ -1618,16 +1687,28 @@ Einstein.
 [02:04:51] Katia Romanoff:  
 He was inspired by a dream.
 
-[02:04:54] Caller 8 (Jessie):  
+[02:04:54] Lauri Quinn Loewenberg:  
 Yes.
 
 [02:04:54] Art Bell:  
-He came up with a theory of relativity from a dream.
+He came up with a theory of relativity
 
 [02:04:57] Katia Romanoff:  
-Yeah. Yeah, and Edison. Edison confessed also. I've never heard them. Edison. Yeah, a lot of famous people.
+Yes.
 
-[02:05:03] Caller 8 (Jessie):  
+[02:04:57] Art Bell:  
+from a dream?
+
+[02:04:58] Katia Romanoff:  
+Yes, and Edison. Edison confessed also.
+
+[02:05:00] Art Bell:  
+I've never heard them. Edison?
+
+[02:05:02] Katia Romanoff:  
+Yeah, a lot of famous people.
+
+[02:05:03] Lauri Quinn Loewenberg:  
 Thomas Edison kept a cot in his study so that when he was having a mental block, he could go to sleep and dream and, quote, "grab an idea from space."
 
 [02:05:13] Art Bell:  
@@ -1637,10 +1718,28 @@ Wow.
 Grab an idea from space.
 
 [02:05:16] Art Bell:  
-Grab an idea from space. Well, that would imply a kind of collective consciousness, would it? Yes. Would it? Yes.
+Grab an idea from space. Well, that would imply a kind of collective consciousness, would it?
+
+[02:05:22] Katia Romanoff:  
+Yes.
+
+[02:05:23] Art Bell:  
+Would it? Yes?
 
 [02:05:24] Katia Romanoff:  
-Yes, I think so. Carl Jung coined that term, the collective unconscious, and that's that blueprint of humanity that we all are interwoven together. Pretty cool. It's like a library you can tap into. It's like the internet. You just tap into it, ask your question, and your dreaming mind will answer it. But can you interpret that answer? Are you listening to that answer?
+Yes-
+
+[02:05:24] Lauri Quinn Loewenberg:  
+I think so.
+
+[02:05:26] Katia Romanoff:  
+Carl Jung coined that term, the collective unconscious, and that's that blueprint
+
+[02:05:31] Art Bell:  
+Right.
+
+[02:05:32] Katia Romanoff:  
+of humanity that we all are interwoven together. Pretty cool. It's like a library you can tap into. It's like the internet. You just tap into it, ask your question, and your dreaming mind will answer it. But can you interpret that answer? Are you listening to that answer?
 
 [02:05:52] Art Bell:  
 Yeah, I must say I lean toward your explanation more than I do my little argumentative presentation of they mean absolutely nothing. I think they do mean something, but I'm not sure we've got it all figured out. First time caller line, you're on the air with Dr. Katia and Lauri Quinn Loewenberg. Hi.

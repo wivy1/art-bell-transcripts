@@ -2178,19 +2178,52 @@ My granddad.
 Okay, there you go. Because that's who she's with.
 
 [01:55:22] Caller 6 (Carol):  
-Oh, I got chills. Oh well, thank you very much.
+Oh, I got chills.
+
+[01:55:23] James Van Praagh:  
+Mm-hmm.
+
+[01:55:24] Caller 6 (Carol):  
+Oh well, thank you very much.
+
+[01:55:26] Art Bell:  
+Thank you.
 
 [01:55:26] James Van Praagh:  
 You're very welcome, Carol.
 
 [01:55:27] Caller 6 (Carol):  
-Hey, Art, wild show last night.
+Hey, Art?
+
+[01:55:28] Art Bell:  
+Yeah.
+
+[01:55:28] Caller 6 (Carol):  
+Wild show last night.
 
 [01:55:30] Art Bell:  
-I know. Thank you, and I've got chills too just listening to all this. I'm sitting here listening very critically, and it's disconcerting, James. I'm sure you get that reaction, don't you, from a lot of people? Disconcerting, not necessarily the people you're talking to, like these people, but people who are listening to this just passionately. Mm-hmm. It's disconcerting.
+I know. Thank you, and I've got chills too just listening to all this. I'm sitting here listening very critically, and it's disconcerting, James. I'm sure you get that reaction, don't you, from a lot of people?
+
+[01:55:46] James Van Praagh:  
+Some people-
+
+[01:55:46] Art Bell:  
+Disconcerting, not necessarily the people you're talking to, like these people,
+
+[01:55:49] James Van Praagh:  
+Mm-hmm.
+
+[01:55:50] Art Bell:  
+But people who are listening to this dispassionately.
+
+[01:55:52] James Van Praagh:  
+Mm-hmm. Mm-hmm.
+
+[01:55:53] Art Bell:  
+It's disconcerting.
 
 [01:55:54] James Van Praagh:  
-You know, what happens is people who are not aware of this, not they're not exposed to this. It's a new, it's opening up a new door.
+You know, Art, what happens is people who are not aware of this, not- they're not exposed to this. It's a new, it's opening up a new door.
 
 [01:56:01] Art Bell:  
 Yeah.

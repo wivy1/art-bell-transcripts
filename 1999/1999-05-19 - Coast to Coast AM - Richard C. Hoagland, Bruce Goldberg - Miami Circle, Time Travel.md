@@ -776,7 +776,7 @@ No, no, no, no, not necessarily at all. There are parallel universes. It's like 
 Yes, but I've got to be able to wrap my mind around the concept of if you were to kill your grandfather. It, in other words, in this timeline, in this dimension, the one we all live in, Doctor Goldberg would be. We wouldn't even know about.
 
 [00:47:35] Bruce Goldberg:  
-We wouldn't. See, you're making an assumption which is unfortunately a false assumption. I don't understand why you're making.
+We wouldn't. But see, you're making an assumption which is unfortunately a false assumption. I understand why you're making it.
 
 [00:47:40] Art Bell:  
 Well, help me.

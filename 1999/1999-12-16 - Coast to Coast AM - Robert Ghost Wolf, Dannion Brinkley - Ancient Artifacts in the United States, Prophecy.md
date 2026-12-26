@@ -212,10 +212,22 @@ Yeah.
 What we were looking for was specific sites. There were 12 sites when he left.
 
 [00:14:34] Art Bell:  
-All of this was suggested in the manuscripts. Manuscripts.
+All of this was suggested in the-
+
+[00:14:37] Robert Ghost Wolf:  
+In the manuscripts.
+
+[00:14:38] Art Bell:  
+In the manuscripts, huh?
 
 [00:14:38] Dannion Brinkley:  
-Can I add one point in this, Robert? Yeah. For me, all. Thomas got in 1492, and having this piece of this artifact and the others from Egypt, and it had to be in the ground before 1492, and I can prove that.
+Can I add one point in this, Robert?
+
+[00:14:41] Robert Ghost Wolf:  
+Go ahead.
+
+[00:14:42] Dannion Brinkley:  
+For me, Art, Thomas got here in 1492, and having this piece of this artifact and the others from Egypt, and it had to be in the ground before 1492, and I can prove that.
 
 [00:14:57] Art Bell:  
 Yeah, obviously. I mean, but that can't be. So that means Dan. That means
@@ -458,7 +470,49 @@ Oh, you didn't tell me that.
 Oh, you didn't tell me that either.
 
 [00:25:54] Robert Ghost Wolf:  
-Till just now, they were given to me by an old Indian man who said to me, "Take care of these because one day they'll show you where they came from." There's the key, and I said they'll show me where they came from, and I was in the middle of Indiana in the cornfields. I wish you were there now. I hate to hear me and said, "Hey, look, we found this. We heard you on our show. We know you know what you're involved in. We know about these things. Take a look at these." And I started to take a look at it, and I realized that it was a connection to everything that I had been working on. It was like pieces of a jigsaw puzzle, yeah, being brought back. And but the amazing thing here was when I looked at these things, and I first came up and said, "Well, where did they come from? Yeah, did you get it from Greece? Right. Did you get it from Egypt? Where did they come from? Right." And they said, "No, we got them from right here." I've never seen such a collection of different writings different cultures in one place here I've never seen and they're from different periods of time. Mm-hmm.
+Till just now, they were given to me by an old Indian man who said to me, "Take care of these because one day they'll show you where they came from."
+
+[00:26:03] Dannion Brinkley:  
+There's the key.
+
+[00:26:04] Robert Ghost Wolf:  
+And I said they'll show me where they came from, and I was in the middle of Indiana in the cornfields.
+
+[00:26:09] Dannion Brinkley:  
+I wish you were there now. I hate to hear this kind of stuff, Art. Makes so much sense.
+
+[00:26:15] Robert Ghost Wolf:  
+And all of a sudden, after years, some people came over to me and said, "Hey, look, we found this. We heard you on Art's show. We know you know what you're involved in. We know about these things. Take a look at these." And I started to take a look at it, and I realized that it was a connection to everything that I had been working on. It was like pieces of a jigsaw puzzle,
+
+[00:26:36] Art Bell:  
+Yeah.
+
+[00:26:37] Robert Ghost Wolf:  
+being brought back. And but the amazing thing here was when I looked at these things, and I first came up and said, "Well, where did they come from?"
+
+[00:26:47] Art Bell:  
+Yeah.
+
+[00:26:47] Robert Ghost Wolf:  
+"Did you get it from Greece?"
+
+[00:26:48] Art Bell:  
+Right.
+
+[00:26:49] Robert Ghost Wolf:  
+"Did you get it from Egypt? Where did they come from?"
+
+[00:26:51] Art Bell:  
+Right.
+
+[00:26:51] Robert Ghost Wolf:  
+And they said, "No, we got them from right here." I've never seen such a collection of different writings different cultures in one place, you see, here. I've never seen that.
+
+[00:27:07] Dannion Brinkley:  
+And they're from different periods of time.
+
+[00:27:09] Robert Ghost Wolf:  
+Mm-hmm.
 
 [00:27:09] Dannion Brinkley:  
 There's some stuff that is Greek. Literally, you can look at it. Then it's Ruskin. Then there's Celtic stuff. Has to be maybe 900 years old. Looking at the lettering, so someone gathered this from all over the world and put it in one place.
@@ -692,10 +746,16 @@ Give them my phone number, Art, and tell them to call me just after I drink that
 Well, here's I think this will satisfy you. I hope it will, Dan. This is the fax that I just got. It says, Hey Art, it's wonderful to hear Dannion again tonight. Please, if you have the time, let him know that I went home to see my parents a couple of weeks ago. Took Saved by the Light with me for my dad to read. He's eighty three, and I believe he's getting ready to leave. He read the book from cover to cover and loved it. It opened up a lot of conversation between us, and we were able to talk about so many things and say so many things that needed saying. I took this journey specifically to say those things to Dad. Bless you, Dannion, for the help you gave us. The unsaid words have all been said, and love is clear and shining between us. For this incalculable gift, you will always be in my prayers. Aloha.
 
 [00:46:40] Dannion Brinkley:  
-Jesus Christ. You know what? Yeah. And that's what Compassion in Action is. And did I tell you today, thanks, Art? Because you put it out there, you come and save my life. You know, I was I got mad at you about that. You know how I hate people to get me up from the dead. And I apologize. But you got me up. Compassion in Action is doing that, and I am very, very proud.
+Jesus Christ. You know, Art. Yeah. And that's what Compassion in Action is. And did I tell you today, thanks, Art? Because you put it out there, you come and save my life. You know, I was I got mad at you about that. You know how I hate people to get me up from the dead. And I apologize. But you got me up. Compassion in Action is doing that, and I am very, very proud.
 
 [00:47:07] Art Bell:  
-Yeah, my only complaint is you seem to be doing the best you can to die again. Why do you always have to be right? All right, folks. Up to my website you go at `www.artbell.com`. There has been a major archaeological discovery in Middle America. We've got the photographs of the artifacts. You go look for yourselves, and you tell us what we have found. And I shouldn't say we. I don't have a thing to do with it other than I guess breaking the news to you. But as you sift through these photographs, if your mind doesn't do a couple of paradigm twists, a sort of a Linda Blair twist, then you're not looking carefully. I'm Art Bell from the High Desert. This is Coast to Coast AM. Went to Egypt when he should not have and wore himself to a frazzle, will be with us only through this next segment, and we will continue with Robert Ghost Wolf. But we wanted to have Dan on because he was verifying so much of what you're hearing about tonight. Dan, again, thank you for training to be here. You had a site you wanted to mention to the public website.
+Yeah, my only complaint is you seem to be doing the best you can to die again.
+
+[00:47:15] Dannion Brinkley:  
+Why do you always have to be right?
+
+[00:47:19] Art Bell:  
+All right, folks. Up to my website you go at `www.artbell.com`. There has been a major archaeological discovery in Middle America. We've got the photographs of the artifacts. You go look for yourselves, and you tell us what we have found. And I shouldn't say we. I don't have a thing to do with it other than I guess breaking the news to you. But as you sift through these photographs, if your mind doesn't do a couple of paradigm twists, a sort of a Linda Blair twist, then you're not looking carefully. I'm Art Bell from the High Desert. This is Coast to Coast AM. Went to Egypt when he should not have and wore himself to a frazzle, will be with us only through this next segment, and we will continue with Robert Ghost Wolf. But we wanted to have Dan on because he was verifying so much of what you're hearing about tonight. Dan, again, thank you for training to be here. You had a site you wanted to mention to the public website.
 
 [00:48:32] Dannion Brinkley:  
 Yeah, it's just Twilight Brigade. It's Danny Dannion dot com. I'm gonna get Finley, get me a website, Art.
@@ -776,13 +836,25 @@ That's yeah, that hunk. Right, and then the rod is a serpent combining upper and
 Dan, how do you imagine something like this would come out of American soil, please?
 
 [00:55:49] Dannion Brinkley:  
-I would imagine that looking at all the histories, looking at the myths and the legends, that these chambers and these places of knowledge were put in place so that when we emerge to a certain level of consciousness, we would be aware of them, like Cayce says, like all the predictions that are there, that are Nostradamus, especially Native nations, the Hopis. And look at just what I went through, Art. We just finished box four and five of where Russia is. So box seven is the environment, yeah, the environmental religion.
+I would imagine that looking at all the histories, looking at the myths and the legends, that these chambers and these places of knowledge were put in place so that when we emerge to a certain level of consciousness, we would be aware of them, like Cayce says, like all the predictions that are there, that are Nostradamus, especially Native nations, the Hopis. And look at just what I went through, Art. We just finished box four and five of where Russia is. So box seven is the environment.
 
-[00:56:31] Art Bell:  
-Okay. Then who?
+[00:56:29] Art Bell:  
+Yeah.
+
+[00:56:30] Dannion Brinkley:  
+The environmental religion. Okay?
+
+[00:56:33] Art Bell:  
+Then who?
 
 [00:56:36] Dannion Brinkley:  
-Hold on a second, Art. Can I just say this? Yeah. The environmental religion, and there would be a Russian that would come forth and create almost a religion. Well, the other day I saw Gorbachev on CNN talking about pollution and his Green Cross to save the world's environment. So I checked into the boxes of knowledge, and like I've always said, when we would truly know the war, the place of transition in time had come. Based on the things that I saw, the war would be over water. In the Middle East, it wouldn't be over anything but water.
+Hold on a second, Art. Can I just say this?
+
+[00:56:38] Art Bell:  
+Yeah.
+
+[00:56:39] Dannion Brinkley:  
+The environmental religion, and there would be a Russian that would come forth and create almost a religion. Well, the other day I saw Gorbachev on CNN talking about pollution and his Green Cross to save the world's environment. So I checked into the boxes of knowledge, and like I've always said, when we would truly know the war, the place of transition in time had come. Based on the things that I saw, the war would be over water. In the Middle East, it wouldn't be over anything but water.
 
 [00:57:10] Art Bell:  
 Sure.
@@ -1436,28 +1508,64 @@ I, you mentioned that there's a possible 12 sites. Is that in like a localized a
 North America and South America.
 
 [01:47:15] Caller 7:  
-See. I see. The Americas. What you call the Americas?
+I see. I see.
 
-[01:47:19] Robert Ghost Wolf:  
-Yes.
+[01:47:17] Art Bell:  
+The Americas.
+
+[01:47:18] Caller 7:  
+I see.
+
+[01:47:18] Robert Ghost Wolf:  
+What you call the Americas, yes.
+
+[01:47:19] Art Bell:  
+Yeah.
 
 [01:47:19] Caller 7:  
-I see. Okay. Well, are they? You know, do is there a map of some sort that you've discovered so far, or yes, or going back to oh, an actual map?
+I see. Okay. Well, are they? You know, do is there a map of some sort that you've discovered so far, or-
+
+[01:47:26] Robert Ghost Wolf:  
+Yes.
+
+[01:47:27] Art Bell:  
+Or going back to- Oh, an actual map?
 
 [01:47:29] Robert Ghost Wolf:  
 There's a map.
 
-[01:47:30] Caller 7:  
+[01:47:30] Art Bell:  
 Really?
 
+[01:47:32] Caller 7:  
+Well, the reason I ask-
+
 [01:47:32] Robert Ghost Wolf:  
-Well, it needs to have it's verbal. Although some indications in some of the locations that we went to verify the message, the written message which we had to translate from Spanish originally, the in certain locations there were maps that indicated where the other location was. Am I being clear with that? Yes. In other words, if I if we found out that one location was in place, and we would go there. It would tell us that there was another place here, and it all worked out with the written message. So it affirmed what was being said in verse, and usually this was carved in stone, and the native people would say, "Carved in the living rock." That's where the message is put.
+It's verbal.
+
+[01:47:34] Caller 7:  
+Oh, excuse me.
+
+[01:47:34] Robert Ghost Wolf:  
+Although some indications in some of the locations that we went to verify the message, the written message which we had to translate from Spanish originally, the in certain locations there were maps that indicated where the other location was. Am I being clear with that?
+
+[01:47:57] Art Bell:  
+Yes.
+
+[01:47:58] Robert Ghost Wolf:  
+In other words, if I if we found out that one location was in a specific place, and we would go there. It would tell us that there was another place here, and it all worked out with the written message. So it affirmed what was being said in verse, and usually this was carved in stone, and the native people would say, "Carved in the living rock." That's where the message is put.
 
 [01:48:20] Caller 7:  
-I see. So well,
+I see.
 
-[01:48:23] Art Bell:  
-When I see well, when I was on the air with Robert Ghost Wolf, hello.
+[01:48:22] Robert Ghost Wolf:  
+So it would endure.
+
+[01:48:23] Caller 7:  
+Well- I see. Well, when I was-
+
+[01:48:25] Art Bell:  
+On the air with Robert Ghost Wolf, hello.
 
 [01:48:27] Caller 8 (Dan):  
 Yeah, hello. Good morning, Robert. This is Dan in Virginia. There are two questions I wanted to ask you. Do you have a sense of what the purpose of the Ark of the Covenant is?

@@ -301,7 +301,13 @@ Another way is through mystical practices like meditation or the practice of mag
 I wonder how many prophets through history, John, who have had these visions involuntarily instead of being accepted by society, have ended up in loony bins.
 
 [00:32:25] John Hogue:  
-Oh, many, many, many. It's a- it's a funny similarity. I once had a mystic in India tell me that the difference on the surface between a madman and an enlightened master is on the surface not doesn't look very different because they both look like they're out of their mind. One he described as falling falling below the mind, and what he said the enlightened person transcends the mind.
+Oh, many, many, many. It's a- it's a funny similarity. I once had a mystic in India tell me that the difference on the surface between a madman and an enlightened master is on the surface not- doesn't look very different because they both look like they're out of their mind.
+
+[00:32:44] Art Bell:  
+Mm-hmm.
+
+[00:32:44] John Hogue:  
+One he described as falling falling below the mind, and what he said the enlightened person transcends the mind.
 
 [00:32:53] Art Bell:  
 I got an interesting message on Internet yesterday that I was going to hold for later in the program, but it's appropriate to read it now.

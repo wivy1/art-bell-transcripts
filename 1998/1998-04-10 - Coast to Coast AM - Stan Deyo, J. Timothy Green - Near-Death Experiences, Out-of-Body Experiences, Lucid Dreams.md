@@ -758,16 +758,16 @@ Right.
 They don't need a psychologist to tell them who they are. So what I am interested in is not an ego-building therapeutic modality, but one that goes beyond the ego, and that's when you start to get into these fascinating, ecstatic experiences.
 
 [01:24:31] Art Bell:  
-Would you suggest not so much as a crushing the ego or eliminating it, but sort of
+Would you suggest not so much as a crushing the ego or eliminating it, but sort of-
 
 [01:24:39] J. Timothy Green:  
-No,
+No, you never-
 
 [01:24:39] Art Bell:  
-Passing it by, learning how to pass by it into another.
+Passing it by, learning how to pass by it into another-
 
 [01:24:45] J. Timothy Green:  
-Absolutely. Never. It's not that you want the ego to die or to go away.
+Absolutely. You never- it's not that you want the ego to die or to go away.
 
 [01:24:50] Art Bell:  
 Uh-huh.
