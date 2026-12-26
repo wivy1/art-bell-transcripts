@@ -584,7 +584,7 @@ There is no way to judge because Al Qaeda is running an entirely new form of war
 Well, okay, Howard, we hit them really hard in Afghanistan, and of course, I don't know how hard or how effective it was, but how crippling do you think that blow was to Al Qaeda?
 
 [01:12:45] Howard Bloom:  
-Wasn't crippling, and it was crippling. Here's how it. Here's how it was crippling. A friend of mine came back from Bangladesh last week. He'd spent a month there. He's from Bangladesh, and he's Islamic. He says, "No matter what you think of George Bush, you've got to realize that over in Bangladesh right now, when people are talking about hitting somebody hard and never quitting,
+Wasn't crippling, and it was crippling. Here's how it was crippling. A friend of mine came back from Bangladesh last week. He'd spent a month there. He's from Bangladesh, and he's Islamic. He says, "No matter what you think of George Bush, you've got to realize that over in Bangladesh right now, when people are talking about hitting somebody hard and never quitting,
 
 [01:13:07] Art Bell:  
 Yes,

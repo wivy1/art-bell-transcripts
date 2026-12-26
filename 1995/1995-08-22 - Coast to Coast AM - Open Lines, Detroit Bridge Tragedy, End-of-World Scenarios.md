@@ -1158,7 +1158,7 @@ Well, well, we've had that problem for. I don't. I say, let me tell you somethin
 Yeah, They're all wet, huh?
 
 [01:31:12] Caller 15 (Charlie):  
-Well, let's put it. Let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or meteorite or something like that. Both those things are extremely unlikely.
+Well, let's put it this way: their human society is not in any. There are two things that could take society out: a full-scale nuclear war and a comet or meteorite or something like that. Both those things are extremely unlikely.
 
 As far as environmental problems, yeah, they're going to be a problem. They're going to be a serious problem into the next century. But there's nothing imminent that could take human beings out. Human beings, human society is going to be around for the next 100 years, probably. Now, whether society deteriorates and we live in a Mad Max type of society, that's possible.
 

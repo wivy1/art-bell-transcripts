@@ -173,7 +173,7 @@ Yes.
 Yeah. I know it sounds crazy, but I've actually studied this. Now, let's see. You know that I'm a Muslim.
 
 [00:28:23] Art Bell:  
-They call it. They call it the Christian identity group or movement or whatever. I mean, the whole thing doesn't make any sense.
+They call it the Christian identity group or movement or whatever. I mean, the whole thing doesn't make any sense.
 
 [00:28:32] Caller 3 (Ali):  
 Well, think of it this way. Now you know, in Islam, we believe that the idea of man being a god, being god, or a son of god, or part of god.

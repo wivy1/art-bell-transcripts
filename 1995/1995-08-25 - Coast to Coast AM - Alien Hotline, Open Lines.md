@@ -3923,7 +3923,7 @@ Good morning, Art. This is Tim calling from Pekin, Illinois.
 Yes, sir.
 
 [02:58:47] Caller 48 (Tim):  
-I know you like little phrases people say sometimes. And during one of the breaks here, the newscaster, I kind of laughed when I heard it. But I imagine the people down in Florida don't think the storms down there too funny. But he referred to the series of storms down there, the conga line of storms that are battering the coast down there. I find it. I find it kind of amusing.
+I know you like little phrases people say sometimes. And during one of the breaks here, the newscaster, I kind of laughed when I heard it. But I imagine the people down in Florida don't think the storms down there too funny. But he referred to the series of storms down there, the conga line of storms that are battering the coast down there. I find it kind of amusing.
 
 [02:59:08] Art Bell:  
 As a what? I missed it.

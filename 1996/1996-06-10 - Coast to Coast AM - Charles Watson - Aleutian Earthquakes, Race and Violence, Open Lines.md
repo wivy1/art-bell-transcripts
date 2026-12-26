@@ -1137,7 +1137,7 @@ You don't. You don't. You don't think. You don't think I wouldn't do something l
 No, it surprised me when I didn't hear a thing.
 
 [01:14:21] Art Bell:  
-All right. See you later. Of course, I would do it. Art, my name is Nathan from Bristol, Virginia, I guess it is. Yeah, listen to your show overnights on WXBQ in Bristol, Virginia. It's extremely enlightening. You should be informed of another haven for UFO sightings in a small city called Wytheville, Virginia. Is it Wytheville? I believe. At the junction of Interstates eighty-one and seventy-seven, for the past few years, there have been repeated sightings treated as local hubba by the TV stations. We've even heard a bit of it here in Bristol in 1992. I'll tell you what. I've got a. I've got a show coming up on UFOs in West Virginia, so maybe we can cover Virginia as well, east of the Rockies. You're on the air. Hi,
+All right. See you later. Of course, I would do it. Art, my name is Nathan from Bristol, Virginia, I guess it is. Yeah, listen to your show overnights on WXBQ in Bristol, Virginia. It's extremely enlightening. You should be informed of another haven for UFO sightings in a small city called Wytheville, Virginia. Is it Wytheville? I believe. At the junction of Interstates eighty-one and seventy-seven, for the past few years, there have been repeated sightings treated as local hubba by the TV stations. We've even heard a bit of it here in Bristol in 1992. I'll tell you what. I've got a show coming up on UFOs in West Virginia, so maybe we can cover Virginia as well, east of the Rockies. You're on the air. Hi,
 
 [01:15:18] Caller 10:  
 Hi, Art.

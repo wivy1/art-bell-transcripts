@@ -1481,7 +1481,7 @@ Exactly.
 That's more proof, Art, and I agree with you that this is the Holy Grail. This guy's deathbed letter.
 
 [02:15:54] Tom Carey:  
-That's just one more piece of the puzzle. It'll confirm it. It's hard to refute because we know its provenance. It's not something that you can trace back to a UFO investigator with an agenda. It's something held by General Ramey himself. And I know when I first looked at it, I got a copy of it and I looked at it, and I didn't know what it. I didn't know what it was going to say. I thought it might have something to do with, you know, the water condenser at Fort Worth was not working. Who knew what it was going to say? But the words "victims of the wreck" just jumped right out at me, and what what sort of weather balloon has victims?
+That's just one more piece of the puzzle. It'll confirm it. It's hard to refute because we know its provenance. It's not something that you can trace back to a UFO investigator with an agenda. It's something held by General Ramey himself. And I know when I first looked at it, I got a copy of it and I looked at it, and I didn't know what it was going to say. I thought it might have something to do with, you know, the water condenser at Fort Worth was not working. Who knew what it was going to say? But the words "victims of the wreck" just jumped right out at me, and what what sort of weather balloon has victims?
 
 [02:16:36] Caller 10 (Greg):  
 I thought that was fascinating. It becomes more fascinating now with this new news.

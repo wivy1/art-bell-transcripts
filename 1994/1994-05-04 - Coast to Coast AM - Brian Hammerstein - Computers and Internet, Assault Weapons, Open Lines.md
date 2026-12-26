@@ -1450,7 +1450,7 @@ So, because I called up my congressman's office here today, and that was one of 
 I would imagine that would be true. The whole thing is utter insanity. And you know, I was thinking it wasn't going to pass. Now it looks to me like it may.
 
 [01:32:01] Caller 16 (Clint):  
-I think it. I think it will end up passing.
+I think it will end up passing.
 
 [01:32:04] Art Bell:  
 Well, all of a sudden, it's got. You know, it's rolling along like a snowball downhill. And yesterday, Ronald Reagan, to my chagrin, helped it out by signing a letter endorsing it. Can you believe it?
