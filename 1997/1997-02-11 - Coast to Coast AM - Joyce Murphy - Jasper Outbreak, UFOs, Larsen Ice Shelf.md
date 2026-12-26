@@ -733,12 +733,30 @@ Almost daily?
 Yeah, we're going to talk with some air traffic controllers also who there. It's not you know anything that's a shame or anything to report this. I mean, they report it freely, so it's not anything that they're you know doing against their job or anything. But they see them almost daily over the airport, and that's a very busy airport. So I'm sure there are a lot of near collisions.
 
 [00:39:43] Art Bell:  
-Then why isn't there more news about all of that? I mean, we're having near collisions with F-16s off the east coast and elsewhere, and that's all over the news. But you have near collisions with UFOs in Mexico, and in America, you don't even hear a word about it unless you listen to this program. Listen, hang on, Joyce. We'll do some more. It's top of the hour, and my guest is Joyce Murphy from Beyond Boundaries. We've got a link to her website at www.artbell.com. Go take a look.
+Then why isn't there more news about all of that? I mean, we're having near collisions with F-16s off the east coast
 
-[00:40:33] Ross Mitchell (recording):  
+[00:39:51] Joyce Murphy:  
+Yeah.
+
+[00:39:51] Art Bell:  
+and elsewhere, and that's all over the news. But you have near collisions with UFOs in Mexico, and in America, you don't even hear a word about it
+
+[00:40:02] Joyce Murphy:  
+No.
+
+[00:40:02] Art Bell:  
+unless you listen to this program. Listen, hang on, Joyce.
+
+[00:40:05] Joyce Murphy:  
+Sure.
+
+[00:40:05] Art Bell:  
+We'll do some more. It's top of the hour, and my guest is Joyce Murphy from Beyond Boundaries. We've got a link to her website at www.artbell.com. Go take a look.
+
+[00:40:33] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:41:14] Ross Mitchell (recording):  
+[00:41:46] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
 
 [00:42:10] Art Bell:  
@@ -1065,20 +1083,32 @@ And we saw a what we thought was a meteor heading north to south, and it seemed 
 [01:01:12] Art Bell:  
 All right, well that's kind of a long shot, but look, I appreciate the report, sir. And Joyce, hold on. We'll be right back. We're going to discuss a little more about some of the UFO work that Joyce does in conjunction with Beyond Boundaries. This is CBC.
 
-[01:01:42] Ross Mitchell (recording):  
+[01:01:42] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:01:53] Art Bell (recording):  
-This is Art Bell, and you've never heard anything like it. We don't do your standard cookie cutter talk radio. What we do here is different, sometimes even bizarre, strange, cutting edge. Everybody seems to like it. The surveys are going great. Something you've never heard before, but it sure is fun. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell. What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
+This is Art Bell, and you've never heard anything like it. We don't do your standard cookie cutter talk radio. What we do here is different, sometimes even bizarre, strange, cutting edge. Everybody seems to like it. The surveys are going great. Something you've never heard before, but it sure is fun.
 
-[01:02:59] Ross Mitchell (recording):  
+[01:02:25] Unknown Speaker 2 (recording):  
+CBC, Chancellor Broadcasting Company. For the strange and unusual, it's Dreamland with Art Bell.
+
+[01:02:35] Art Bell (recording):  
+What do we discuss on Dreamland? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
+
+[01:03:16] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:03:38] Art Bell:  
 It absolutely is. Well, stranger and stranger, whatever happened in Jasper, Arkansas, definitely occurred. A lot of people got sick for an unknown reason. You're not hearing about it anywhere else, so I thought we'd air it here and see what we could dig up. My guest is Joyce Murphy, and as long as I've got her on the line, we're going to ask her some other questions as we began to last hour. But this is a puzzle. All right, back now to Joyce Murphy, of Beyond Boundaries newsletter. And Joyce, how frequently does this come out?
 
 [01:04:17] Joyce Murphy:  
-It comes out every other month, so it's actually six times a year. And the information is very fresh. We go out and cover these stories ourselves, and so we bring the news back and share it immediately as fast as we can.
+It comes out every other month, so it's actually six times a year.
+
+[01:04:21] Art Bell:  
+Oh.
+
+[01:04:21] Joyce Murphy:  
+And the information is very fresh. We go out and cover these stories ourselves, and so we bring the news back and share it immediately as fast as we can.
 
 [01:04:30] Art Bell:  
 And most of it relates to UFOs.
@@ -1516,7 +1546,13 @@ Great.
 Have a very good source there who also wants to remain anonymous, but yes, definitely the chupacabra is definitely in the high desert area of California near Victorville.
 
 [01:22:47] Art Bell:  
-Oh, just what I wanted to hear. That's not far from me.
+Oh, just what I wanted to hear.
+
+[01:22:49] Joyce Murphy:  
+Yeah.
+
+[01:22:49] Art Bell:  
+That's not far from me. Great.
 
 [01:22:51] Joyce Murphy:  
 Well, it- usually it's kind of out of its territory. It usually sticks to a more jungle-like conditions. So now it's gone to the high desert. So I don't know what's happening.
@@ -1536,7 +1572,7 @@ Well, thank you, Art.
 [01:23:10] Art Bell:  
 Take care. That's Joyce Murphy. I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:23:16] Ross Mitchell (recording):  
+[01:23:30] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:24:41] Ross Mitchell (recording):  
@@ -1728,7 +1764,7 @@ I was talking to you a minute ago.
 [01:38:10] Art Bell:  
 Oh well, you're only allowed to call one time. I appreciate the call, sir, but it is one call per customer per night. That is the rule of the show. The only one of our few hard rules, and that is that you can only call once.
 
-[01:38:26] Art Bell (recording):  
+[01:38:26] Unknown Speaker 3 (recording):  
 Call toll free 1-800-618-8255.
 
 [01:38:32] Art Bell:  
@@ -1753,7 +1789,10 @@ And I'm almost afraid to even talk about it because it's got to do with the viru
 Did you believe him?
 
 [01:39:10] Caller 15 (Mary):  
-In a weird kind of sense, in some kind of way, because I'm dealing with a bunch of stuff that involves children and viruses.
+In a weird kind of sense, in some kind of way, because I'm dealing with a bunch of stuff that involves children and-
+
+[01:39:21] Art Bell:  
+And viruses?
 
 [01:39:22] Caller 15 (Mary):  
 Yeah, and the government and
@@ -1768,13 +1807,16 @@ Yeah.
 How did you get involved in this, Mary?
 
 [01:39:32] Caller 15 (Mary):  
-Well, I've been all in this life since I've been seven years old. I've been watching, you know, the you know reading the Bible. That Bible's got a lot to do with it.
+Well, anonymously, since I've been seven years old. I've been watching, you know, the you know reading the Bible. That Bible's got a lot to do with it.
 
 [01:39:41] Art Bell:  
 Well, no, wait a minute. I don't mind discussion of the Bible, but what does that have to do with children and viruses?
 
+[01:39:50] Caller 15 (Mary):  
+Well-
+
 [01:39:50] Art Bell:  
-And your involvement? You're going to have to straighten that out.
+And your involvement? I- you're going to have to straighten me out here.
 
 [01:39:52] Caller 15 (Mary):  
 Well, I'm not involved in it. It kind of like goes with prayer and meditation, and through your dream episodes that you have. Occasionally, I'll catch them. Usually, it's gone once, once, twice, gone, or your answering machine blowing up.
@@ -1842,7 +1884,7 @@ Okay, great. So I'll stay tuned.
 [01:42:15] Art Bell:  
 All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid-'50s automobile? Maybe a decade from now. What the hell's going on out there, anyway? Anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
-[01:43:15] Ross Mitchell (recording):  
+[01:43:15] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:03] Ross Mitchell (recording):  
@@ -2134,7 +2176,13 @@ Thank you.
 Was wondering, curious if there was any word on Taylor Kramer from Ed Dames.
 
 [01:56:34] Art Bell:  
-Ah, none yet. Not yet, huh? People need not ask about this stuff, my friend. When I know, you'll know.
+Ah, none yet.
+
+[01:56:36] Caller 22:  
+Not yet, huh?
+
+[01:56:37] Art Bell:  
+People need not ask about this stuff, my friend. When I know, you'll know.
 
 [01:56:41] Caller 22:  
 Okay.
@@ -2146,10 +2194,10 @@ How's that?
 That's great. How about- are you going to be cutting your mustache soon?
 
 [01:56:46] Art Bell:  
-I no. No.
+Uh, no.
 
 [01:56:48] Caller 22:  
-Okay. Well, I was just curious if you're going to be going to California and doing another.
+No. Okay. Well, I was just curious if you're going to be going to California and doing another.
 
 [01:56:53] Art Bell:  
 No, I was no. I was going to go. They had invited me to go Tuesday and Thursday. In other words, it would have been, let's see, today and tomorrow.
@@ -2324,7 +2372,7 @@ Fantastic.
 [02:02:39] Art Bell:  
 All right, take care. It deals with different topics. Tomorrow night, for example, Whitley Strieber is going to be here, and we're going to talk about the possibility of something hitting Earth, specifically an asteroid near Earth asteroids, and we're going to talk about something very worrisome, and that is the breakup of the Larsen ice shelf in the Antarctic. It's the damnedest thing you've ever heard. I've got from Sydney, Australia. I've got a story. Deep holes, cracks several miles long are spreading through an Antarctic ice shelf, and scientists who examine them predict the shelf will soon collapse. Two years ago, the northern section of the 620-mile-long Larsen ice shelf collapsed after a period of warmer than usual temperatures. They are now suggesting that one scientist said, quote, "It will be destroyed without any doubt." This is a scientist who has spent the past seven years observing that area, and he now believes the entire ice shelf is going to. So we're going to be talking about that tomorrow. And I don't mean to unnecessarily worry you, but this is a real story, strange but true. So Whitley Strieber here tomorrow night talking about near Earth asteroids, as well as this problem, apparent problem with the Larsen ice shelf. I know, folks, if it isn't the quickening, then what in the world is it? We're going to break here at the top of the hour. I'm Art Bell from the High Desert, the apparent new home of the Chupacabra. This is CBC.
 
-[02:04:54] Ross Mitchell (recording):  
+[02:04:54] Unknown Speaker 1 (recording):  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:06:11] Ross Mitchell (recording):  
@@ -2825,7 +2873,7 @@ Well, I look. I don't. All right, thank you. I don't know for sure that the gove
 [02:24:34] Art Bell:  
 I am. We'll be right back.
 
-[02:24:46] Ross Mitchell (recording):  
+[02:24:46] Unknown Speaker 1 (recording):  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:31] Ross Mitchell (recording):  
@@ -3274,10 +3322,10 @@ Yeah. Pretty much.
 [02:44:30] Art Bell:  
 Okay. I think I've got it. I appreciate the call, sir. Seems like a lot of trouble to go through, doesn't it? All right. Well, it's the hour. We'll take a break here, and we will be back, I think. I'm Art Bell, and this is CBC.
 
-[02:44:59] Ross Mitchell (recording):  
+[02:45:03] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[02:46:29] Ross Mitchell (recording):  
+[02:46:34] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:47:01] Art Bell:  
@@ -3583,7 +3631,7 @@ For the fun of it? Not for the fun of it, but I don't. You know, I'm not sure wh
 [03:02:24] Art Bell:  
 All right, I know, I know. All right. Well, the last I heard with regard to Flight 800 is, once again, they're holding all three options open. Mechanical problems, a missile, blah blah blah. All options are being held open, according to the FBI. The story keeps changing. Well, we're going to break here. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[03:03:16] Ross Mitchell (recording):  
+[03:03:16] Unknown Speaker 1 (recording):  
 TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:03:54] Ross Mitchell (recording):  
@@ -3596,10 +3644,16 @@ That's what it is. All right. Good morning, everybody. It's great to be here. I'
 Hi, Art. Doran from Washington.
 
 [03:05:40] Art Bell:  
-Yes, sir. Okay. You're not very strong, so you're going to have to get into that phone.
+Yes, sir.
+
+[03:05:41] Caller 43 (Doran):  
+Okay.
+
+[03:05:43] Art Bell:  
+You're not very strong, so you're going to have to get into that phone.
 
 [03:05:45] Caller 43 (Doran):  
-I'm going to speak to the phone.
+Okay, let me speak into the phone then.
 
 [03:05:46] Art Bell:  
 Oh, that's good.
@@ -3617,13 +3671,31 @@ So, one thing after listening to your show, I was greatly relieved because every
 Call your name?
 
 [03:06:08] Caller 43 (Doran):  
-Call my name. It is startling, extremely startling. But what's even more strange is, many mornings I will look at the clock.
+Call my name.
+
+[03:06:09] Art Bell:  
+Mm-hmm.
+
+[03:06:10] Caller 43 (Doran):  
+It is startling, extremely startling. But what's even more strange is, many mornings I will look at the clock.
 
 [03:06:18] Art Bell:  
 Right.
 
 [03:06:19] Caller 43 (Doran):  
-Before I wake up, and this actually happened. I took a nap tonight and looked at the clock. It was 9 p.m. Then my sister called me. I woke up and looked at the clock. It was 9 p.m. So very. It happens very frequently.
+Before I wake up, and this actually happened. I took a nap tonight and looked at the clock. It was 9 p.m.
+
+[03:06:27] Art Bell:  
+Mm-hmm.
+
+[03:06:28] Caller 43 (Doran):  
+Then my sister called me. I woke up and looked at the clock. It was 9 p.m.
+
+[03:06:35] Art Bell:  
+Yeah.
+
+[03:06:37] Caller 43 (Doran):  
+So very- It happens very frequently.
 
 [03:06:41] Art Bell:  
 Well, I don't know how that exactly relates to OBEs. Thank you. I do know this. I have the ability to wake up, and I think a lot of people can do this. I can program myself to wake up exactly when I want to, to the minute. If I decide before I go to sleep I want to be up at a certain time, I wake up, I look at the clock, and it's like an internal alarm clock went off. Now I've only been able to do that as an adult. When I was a child, you couldn't get me out of bed with a stick of dynamite. I mean, I could sleep through people pounding on me, and I was always late to this or that because I would oversleep, and I-I for the life of me, alarm clocks-they meant nothing. I would either turn them off and not remember that I did it. But now, as an adult, the exact opposite. I can wake up like that on a dime. West of the Rockies, you're on the air.
