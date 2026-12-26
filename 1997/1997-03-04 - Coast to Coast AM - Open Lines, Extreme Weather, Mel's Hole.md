@@ -3817,13 +3817,19 @@ You. Turn your radio off.
 Yeah. Hi.
 
 [02:40:47] Art Bell:  
-Turn your radio.
+Turn your radio off.
 
 [02:40:49] Caller 56:  
-Okay, it's delayed on this radio. We know that. Yeah, it's freaking me out.
+Okay, it's delayed on this radio.
+
+[02:40:51] Art Bell:  
+We know that.
+
+[02:40:51] Caller 56:  
+It's freaking me out.
 
 [02:40:52] Art Bell:  
-That's why you have to turn it off.
+Yes, yeah, that's why you have to turn it off.
 
 [02:40:54] Caller 56:  
 Okay. What's up? This is my first time listening to your show. I was just calling. I'm in San Diego. I just moved out here, man.

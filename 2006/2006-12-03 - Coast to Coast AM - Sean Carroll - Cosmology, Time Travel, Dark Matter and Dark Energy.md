@@ -821,7 +821,13 @@ And in that space and time, something happened. Maybe two black holes colliding.
 It's an awful lot easier to believe that than it is to believe that something that had no mass became all the mass.
 
 [01:44:58] Sean Carroll:  
-Yeah, you have to be a little bit careful because, on the one hand, the universe doesn't care what we find easy to believe or hard to believe; it just obeys the laws of physics. But on the other hand, our laws of physics break down at that point, so it's perfectly okay to use our intuitions about what makes sense and what doesn't make sense to sort of make up plausible scenarios and then see if you can build them into respectable theories. We haven't done it yet, but it's an absolutely it's something that people are very actively trying to do at the cutting edge of cosmological research. Right?
+Yeah, you have to be a little bit careful because, on the one hand, the universe doesn't care what we find easy to believe or hard to believe; it just obeys the laws of physics.
+
+[01:45:06] Art Bell:  
+Well, yeah. That's true. Mm-hmm. That's true.
+
+[01:45:08] Sean Carroll:  
+But on the other hand, our laws of physics break down at that point, so it's perfectly okay to use our intuitions about what makes sense and what doesn't make sense to sort of make up plausible scenarios and then see if you can build them into respectable theories. We haven't done it yet, but it's an absolutely it's something that people are very actively trying to do at the cutting edge of cosmological research. Right?
 
 [01:45:33] Art Bell:  
 Yes. Is there any area of research in your field that is closing in on what exactly did happen?

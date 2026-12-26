@@ -569,7 +569,13 @@ Right, and you involve this many generals, you'd have to have files. Yes, enough
 Yes, you know that on every base there's a historical officer, and his sole job is to keep the history of what went on at the base. He collects the morning reports and makes it consolidated, and all of that sort of thing. And from what I've read at Roswell, they have all the years that Roswell was open except for 1947, and it has mysteriously disappeared.
 
 [01:18:09] Jaime Shandera:  
-Well, I spoke to General Exon about the whole situation, and I asked him point blank with something other researchers hadn't done again, and that was other researchers had said that Exon didn't mention MJ12, so therefore MJ12 didn't exist. And but they didn't ask the question. The question begged to be asked. So I asked General Exon. I said, General Exon, have you ever heard of MJ12? And he was silent for a moment, and he said, Yes, I have. That's the group that controls all the UFO material. And I said, Well, now you'd met Bond Johnson, sir. And I said, Now, did you have you seen those pictures before? The ones that were in the newspaper. Yes, I have. And then he said to me, which is kind of shocked me. He says, "Have you seen the other pictures of the closer shots of the stuff on the ground at Roswell?" And I hesitated, I said-
+Well, I spoke to General Exon about the whole situation, and I asked him point blank with something other researchers hadn't done again, and that was other researchers had said that Exon didn't mention MJ12, so therefore MJ12 didn't exist. And but they didn't ask the question. The question begged to be asked. So I asked General Exon. I said, General Exon, have you ever heard of MJ12? And he was silent for a moment, and he said, Yes, I have. That's the group that controls all the UFO material. And I said, Well, now you'd met Bond Johnson, sir. And I said, Now, did you have you seen those pictures before? The ones that were in the newspaper?
+
+[01:18:45] Art Bell:  
+Yes.
+
+[01:18:46] Jaime Shandera:  
+"Yes, I have." And then he said to me, which is kind of shocked me. He says, "Have you seen the other pictures of the closer shots of the stuff on the ground at Roswell?" And I hesitated, I said-
 
 [01:19:00] Art Bell:  
 What pictures?
@@ -674,10 +680,10 @@ Was a balloon. You're now 71 years old, right?
 That's correct.
 
 [01:27:20] Art Bell:  
-All right. Here's somebody who's written a very nasty little fax, and it reads as follows, and I'm going to read it to you just so you can respond to it, Art. How's this for a conspiracy? People in their 70s realize, in their aged wisdom, that Social Security will not support them for much longer. So, the his words, old codgers, confessing secrets of Roswell, knowing full well the youngsters will glom on to such hoaxes and will offer them spots on TV, radio talk shows, probably with lucrative results. Charlie in Houston. Now, let me say you're not getting one penny for appearing on my program, nor have I from anybody else.
+All right. Here's somebody who's written a very nasty little fax, and it reads as follows, and I'm going to read it to you just so you can respond to it, Art. How's this for a conspiracy? People in their 70s realize, in their aged wisdom, that Social Security will not support them for much longer. So, the his words, old codgers, confessing secrets of Roswell, knowing full well the youngsters will glom on to such hoaxes and will offer them spots on TV, radio talk shows, probably with lucrative results. Charlie in Houston. Now, let me say you're not getting one penny for appearing on my program.
 
-[01:28:09] J. Bond Johnson:  
-To this moment, I have made a dime out of this beyond my regular salary on the Star Telegram. So that was all, you know. Whatever has happened, I've not made a nickel out of it.
+[01:28:05] J. Bond Johnson:  
+Nor have I from anybody else. To this moment, I have made a dime out of this beyond my regular salary on the Star Telegram. So that was all, you know. Whatever has happened, I've not made a nickel out of it.
 
 [01:28:20] Art Bell:  
 What today motivates you to still come forward and talk about what really happened? Why are you doing it?
