@@ -1949,7 +1949,7 @@ I guess those are states. I don't know.
 Pennsylvania, Ohio, Virginia.
 
 [01:39:16] Caller 26 (Marty):  
-Something that sound that. I'm not really sure. I have dreams of shaking buildings, crashing glass, and.
+Something that sound that. I'm not really sure. I have dreams of shaking buildings, crashing glass, and-
 
 [01:39:26] Art Bell:  
 Is there anything that makes you know that it's going to happen in a fairly short time frame that makes you comfortable for predicting this for 2005?

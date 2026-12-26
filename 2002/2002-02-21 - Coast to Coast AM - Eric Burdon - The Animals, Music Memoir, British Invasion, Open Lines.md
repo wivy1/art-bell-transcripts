@@ -1016,7 +1016,7 @@ Yeah.
 Tons of energy. God, it's it is. It's magic. And so then, being up there, being on stage, you think it might even be a little more magical. I mean, you're projecting, right?
 
 [01:01:30] Eric Burdon:  
-Oh yeah. There are certain gigs, certain places, and at certain times, of course, that are just overwhelming. And my, when I think of the best gigs of that I've ever done. I always think of Paris, Athens. There's a club in Athens which.
+Oh yeah. There are certain gigs, certain places, and at certain times, of course, that are just overwhelming. And my, when I think of the best gigs of that I've ever done. I always think of Paris, Athens. There's a club in Athens which-
 
 [01:01:54] Art Bell:  
 You know when you're in the zone, right?

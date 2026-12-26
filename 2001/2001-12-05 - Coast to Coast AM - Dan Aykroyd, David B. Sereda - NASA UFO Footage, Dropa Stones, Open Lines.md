@@ -829,7 +829,7 @@ Yeah,
 Not a totally inexplicable.
 
 [01:08:58] Dan Aykroyd:  
-I had the FBI sort of says that the fat burns so hot that it consumes itself, and there's nothing else to consume, and then the fire's out. But again, this needs real physical, this needs real, you know, scientific inquiry. Someone has to get interested. We have to get someone who's an expert in adipose combustion, and I guess you know there's more to be studied there. But Psi Factor was fun, and we had four years in syndicated TV. That was great, and then the market completely dried up, and all of a sudden all these syndicators were producing Saturday morning programming for kids, and our dollars dried up. And but we still run on I think one of the Turner networks, TBN, I think or TBS, and so it all has a life and.
+I had the FBI sort of says that the fat burns so hot that it consumes itself, and there's nothing else to consume, and then the fire's out. But again, this needs real physical, this needs real, you know, scientific inquiry. Someone has to get interested. We have to get someone who's an expert in adipose combustion, and I guess you know there's more to be studied there. But Psi Factor was fun, and we had four years in syndicated TV. That was great, and then the market completely dried up, and all of a sudden all these syndicators were producing Saturday morning programming for kids, and our dollars dried up. And but we still run on I think one of the Turner networks, TBN, I think or TBS, and so it all has a life and-
 
 [01:09:46] Art Bell:  
 By the way, are you familiar with Philip Corso, Colonel Philip Corso?

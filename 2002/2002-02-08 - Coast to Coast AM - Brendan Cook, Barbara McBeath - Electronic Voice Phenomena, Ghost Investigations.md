@@ -958,7 +958,7 @@ I personally think that we get some of our best ones when it's cold.
 Really, so not only then do you have to traipse down to a mausoleum or a cemetery or whatever, but you probably have to do it at night because it's quiet, if for no other reason. Plus, when it's cold, this just sounds more attractive by the minute.
 
 [01:19:08] Barbara McBeath:  
-You wear your long johns and really dress warm and.
+You wear your long johns and really dress warm and-
 
 [01:19:12] Art Bell:  
 Another big request I'm getting is how do people get hold of you? I presume they can send you email.

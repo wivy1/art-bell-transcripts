@@ -2696,7 +2696,7 @@ Oh, thanks, all right,
 Mark, and I really appreciate your being here. We'll have you back again. All right.
 
 [02:34:30] Mark McLaughlin:  
-I'm going to send you a complimentary copy of our new book because.
+I'm going to send you a complimentary copy of our new book because-
 
 [02:34:34] Art Bell:  
 And the name of your book?

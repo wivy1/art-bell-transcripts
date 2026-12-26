@@ -980,7 +980,7 @@ What I saw was my let's see. My house faces to the north, and we went. My dog an
 Yes.
 
 [00:35:33] Caller 6 (Reba):  
-There was no blinking or anything like that, and.
+There was no blinking or anything like that, and-
 
 [00:35:37] Art Bell:  
 Was it going? Was it going fairly rapidly?

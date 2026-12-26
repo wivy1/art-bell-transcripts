@@ -113,7 +113,7 @@ Hospitals, factories. You know, old historical locations. Sure.
 Okay. And these locations yield more of these electronic voices than normal locations, or do you go there for just effect?
 
 [00:27:03] Brendan Cook:  
-No, it's not so much for effect. It's more that's where we're called, and I don't know if that's because people think that is haunted because it's old, or you know, they.
+No, it's not so much for effect. It's more that's where we're called, and I don't know if that's because people think that is haunted because it's old, or you know, they-
 
 [00:27:21] Art Bell:  
 The question is, what you all think? In other words, do you think these locations are more likely to give you something than I don't know somebody's happy little household with three kids?

@@ -2258,7 +2258,7 @@ Equate what?
 The CEOs selling out the corporations and such.
 
 [02:42:21] Art Bell:  
-All right. So in other words, the CEOs dumping stock and.
+All right. So in other words, the CEOs dumping stock and-
 
 [02:42:26] Gerald Celente:  
 Do I equate it to what? I didn't hear the other part of it.

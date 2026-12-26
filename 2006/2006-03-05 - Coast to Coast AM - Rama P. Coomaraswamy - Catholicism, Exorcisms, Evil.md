@@ -1664,7 +1664,7 @@ Yeah, he did. He did that that experiment with monkeys for about 20 or 30 years.
 And
 
 [01:49:31] Caller 15 (Michael):  
-Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of looked at him and you know kind of just gave him a look to my uncle and.
+Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of looked at him and you know kind of just gave him a look to my uncle and-
 
 [01:50:03] Art Bell:  
 Which Pope?

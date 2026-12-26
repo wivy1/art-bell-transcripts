@@ -344,7 +344,7 @@ Yeah, yeah, I know you heard of it, but I mean, whether you heard or not, that t
 Well, that's the rumor.
 
 [00:30:09] Caller 8:  
-Yeah. Well, they found that they had convolutions of the brain, which means advanced intelligence or old age, and they were three to four feet high, and yeah, blue eyes and.
+Yeah. Well, they found that they had convolutions of the brain, which means advanced intelligence or old age, and they were three to four feet high, and yeah, blue eyes and-
 
 [00:30:21] Art Bell:  
 Where'd you get all this?

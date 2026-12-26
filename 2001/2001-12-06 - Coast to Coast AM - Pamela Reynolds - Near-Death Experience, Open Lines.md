@@ -1106,7 +1106,7 @@ Right. So if it went, all my functions went with it.
 Holy smokes!
 
 [00:55:21] Pamela Reynolds:  
-It's a very, very dangerous procedure, and Doctor Spetzler said that he only did this and as a last-ditch effort to save a life because.
+It's a very, very dangerous procedure, and Doctor Spetzler said that he only did this and as a last-ditch effort to save a life because-
 
 [00:55:30] Art Bell:  
 He tell you how many times he had performed this previously?

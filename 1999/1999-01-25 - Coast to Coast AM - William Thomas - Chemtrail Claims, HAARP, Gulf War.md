@@ -844,7 +844,7 @@ And this. These are people that used to call me a hypochondriac. Go to doctors o
 Right.
 
 [01:19:33] Caller 7 (Lou):  
-I hurt all over all the time. I go two, three, four days without sleep and talk like a zombie most of the time. Can't lay down. The pain is so bad. But these lines, and they always run just about the same way all the time. I've never seen them crisscross like a tic-tac-toe. But they're always right beside each other. And but they stay up in the air for a long time, and then they just get wider and wider. Now the color of it, of course, it sends out the color, the clarity of it. But it is, and there's so many other things I want to talk to you about because.
+I hurt all over all the time. I go two, three, four days without sleep and talk like a zombie most of the time. Can't lay down. The pain is so bad. But these lines, and they always run just about the same way all the time. I've never seen them crisscross like a tic-tac-toe. But they're always right beside each other. And but they stay up in the air for a long time, and then they just get wider and wider. Now the color of it, of course, it sends out the color, the clarity of it. But it is, and there's so many other things I want to talk to you about because-
 
 [01:20:06] Art Bell:  
 Does that sound pretty much like what you're talking about, William?

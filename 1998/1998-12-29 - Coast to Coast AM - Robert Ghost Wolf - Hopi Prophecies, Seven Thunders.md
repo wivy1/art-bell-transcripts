@@ -1656,7 +1656,7 @@ So, prepare!
 And I say basically, keep a couple of things in mind. 1) You have to have water. Nothing can live without water. 2) You have to be warm and you have to be protected from the elements. So you have to have clothing. The other thing you have to have is food, but dry food. And food that you can plant in the ground. If you have pollution going on and you have volcanoes going on and you have manipulations of weather and artificially induced draught and floods, you're going to need things that grow fast in the ground.
 
 [02:24:38] Art Bell:  
-Do you remember when we had the Hopi on? And the Hopi said that their early crop, this last year, had burned, literally burned. And interestingly, we.
+Do you remember when we had the Hopi on? And the Hopi said that their early crop, this last year, had burned, literally burned. And interestingly, we-
 
 [02:24:49] Robert Ghost Wolf:  
 They planted 4 times. Each time, within a matter of a couple of weeks, it was burnt by draught or frost.

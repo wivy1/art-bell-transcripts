@@ -929,7 +929,7 @@ No, that's correct. I mean, I to be honest, I do believe there is a heaven. I do
 That's not.
 
 [01:00:47] Barbara McBeath:  
-They haven't proceeded where they should go. I believe that they're still stuck here in our realm for some reason and.
+They haven't proceeded where they should go. I believe that they're still stuck here in our realm for some reason and-
 
 [01:00:54] Art Bell:  
 So then you don't think you're hearing from heaven? You do think you're hearing from the dead?

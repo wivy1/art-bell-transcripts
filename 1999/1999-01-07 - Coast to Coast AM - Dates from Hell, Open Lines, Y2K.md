@@ -1888,7 +1888,7 @@ Oh, I was heartbroken.
 Oh, that-that you know that-that could truly scar a 16-year-old for life.
 
 [01:26:41] Caller 21:  
-Well, I'm thirty now, and I've survived it. I'm married happily, and.
+Well, I'm thirty now, and I've survived it. I'm married happily, and-
 
 [01:26:46] Art Bell:  
 You told your husband about this?

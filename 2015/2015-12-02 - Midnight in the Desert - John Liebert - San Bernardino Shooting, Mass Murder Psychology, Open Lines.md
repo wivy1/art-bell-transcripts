@@ -1007,7 +1007,7 @@ Yeah.
 Yeah. There's not much that going on, doctor, and I wonder why in that you know it's 94 million people or more now, so it's a big sample. Why don't they have it, and we have so much of it? Any thoughts?
 
 [01:37:04] John Liebert:  
-Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the- there's a literature out of there back in the '70s during the Vietnam War when we were again during that period of time, we were interested in violence because.
+Well, you know, if you're looking at it from the perspective of transcultural psychiatry, comparing one society and culture to another, you know, you can dial back to the Society Islands back in the- there's a literature out of there back in the '70s during the Vietnam War when we were again during that period of time, we were interested in violence because-
 
 [01:37:35] Art Bell:  
 Doctor, I'm sorry, we have a very short break. 2 minutes.

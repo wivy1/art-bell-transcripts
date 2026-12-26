@@ -1012,7 +1012,7 @@ I do. I do all the time, and the worst thing about it is I'm sitting there going
 Yeah.
 
 [01:00:25] Caller 10:  
-But I think the trick of it is, you know, I was out on the lake one time, and I was riding this boat, and.
+But I think the trick of it is, you know, I was out on the lake one time, and I was riding this boat, and-
 
 [01:00:32] Art Bell:  
 A boat. See, so you had a boat too. Oh, I'm telling you. Listen, I got. I'm sorry, I gotta go. We're here at the bottom of the hour. Boat, big new house, sold his soul. Well, tried to sell a soul. Personally, it sounds to me like ching ching sale made. I'm Art Bell.

@@ -2708,7 +2708,7 @@ Oh well, I bet I believe that.
 Anyway, what's up?
 
 [02:11:08] Caller 24:  
-Well, I've had an encounter myself in 2008 or ’09. I went up in spirit and I went into darkness, and I have encountered aliens and jinn and.
+Well, I've had an encounter myself in 2008 or ’09. I went up in spirit and I went into darkness, and I have encountered aliens and jinn and-
 
 [02:11:23] Art Bell:  
 Let me stop you right there. You said you went to darkness.

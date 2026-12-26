@@ -2138,7 +2138,7 @@ Now, little did we know that the security guys had snuck up on us, and they were
 Listening to you say things like, right,
 
 [01:53:45] Bob Lazar:  
-And they had no idea what was going on. So we're sitting there talking, and out of the out of nowhere, a sniper, not a sniper scope, a night vision scope, falls on the ground. We see this little green light fall down and roll, and it came out of nowhere. We had no idea. Anyway, the guy had dropped it, so you know they walked forward and you know made everyone go back up to the road. They called in the sheriff and.
+And they had no idea what was going on. So we're sitting there talking, and out of the out of nowhere, a sniper, not a sniper scope, a night vision scope, falls on the ground. We see this little green light fall down and roll, and it came out of nowhere. We had no idea. Anyway, the guy had dropped it, so you know they walked forward and you know made everyone go back up to the road. They called in the sheriff and-
 
 [01:54:13] Art Bell:  
 Would these have been the Wackenhut security people?

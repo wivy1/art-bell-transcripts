@@ -1132,7 +1132,7 @@ I'm telling you that the WTO came to this town, and they have talked about on ou
 Well, now hold it, hold it, slow up, slow up. Wait a minute, slow up. Visitors to this country, you may or may not be aware, do enjoy the same rights basically that we do, and that includes free speech. Actually,
 
 [02:12:07] Caller 5:  
-I was discussing that with somebody earlier. I'm glad you clarified that for me because.
+I was discussing that with somebody earlier. I'm glad you clarified that for me because-
 
 [02:12:11] Art Bell:  
 Listen, I'm going to hold you over. I've got a break coming up, so okay, stay there. Take a good deep breath, and we'll pick it up. All right?

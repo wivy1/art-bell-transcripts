@@ -2398,7 +2398,7 @@ As it is fluid, you know.
 Yeah, yeah. No, I understand, and
 
 [02:13:05] Caller 26 (James):  
-I think that it might explain like poltergeist activities and teenage girls and.
+I think that it might explain like poltergeist activities and teenage girls and-
 
 [02:13:10] Art Bell:  
 Ah, what about the fact? What about the lady I interviewed?

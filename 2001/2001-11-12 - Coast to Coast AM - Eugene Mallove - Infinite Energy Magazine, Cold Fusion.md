@@ -99,7 +99,7 @@ I thought about the idea in high school years, 30 years ago.
 Nobody's stolen your idea yet.
 
 [00:16:27] Caller 2 (Charles):  
-No, I have an expired patent on it too. It's just that everybody. Well, nobody told me. It's a big yawn, and.
+No, I have an expired patent on it too. It's just that everybody. Well, nobody told me. It's a big yawn, and-
 
 [00:16:35] George Noory:  
 Have you tried to get grant money or anything like that?

@@ -1901,7 +1901,7 @@ So I gave him the keys. They opened the car, opened the trunk, 15 pounds of mari
 15 pounds.
 
 [01:19:53] Leland Gregory:  
-15 pounds. So they put him in the back seat of the patrol car, and of course, the patrol car is mic'd, and he starts thinking about what he did, and it's just five minutes of him screaming and.
+15 pounds. So they put him in the back seat of the patrol car, and of course, the patrol car is mic'd, and he starts thinking about what he did, and it's just five minutes of him screaming and-
 
 [01:20:04] Art Bell:  
 Actually, actually, Leland, you know what? You did send that.

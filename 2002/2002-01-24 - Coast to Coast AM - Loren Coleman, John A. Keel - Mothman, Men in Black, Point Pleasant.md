@@ -1604,7 +1604,7 @@ Do you?
 I think so.
 
 [02:13:49] Art Bell:  
-That was a. It was called Mel's Hole, and.
+That was a. It was called Mel's Hole, and-
 
 [02:13:53] John A. Keel:  
 Did it get press?

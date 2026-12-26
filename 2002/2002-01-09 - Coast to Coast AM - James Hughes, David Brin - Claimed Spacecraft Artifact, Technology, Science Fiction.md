@@ -634,7 +634,7 @@ Now I didn't expect this big response, you know, but I just I put that in there 
 So that's what you would do with the money.
 
 [00:31:10] James Hughes:  
-Yeah, that's what I intended to do with the money, and.
+Yeah, that's what I intended to do with the money, and-
 
 [00:31:14] Art Bell:  
 Are you already independently wealthy?

@@ -22,7 +22,7 @@ It's all happening on the northeast side of the Olympic Peninsula, across from S
 Right.
 
 [00:04:53] Randall L. Eaton:  
-A couple of days ago, a news helicopter flying over Dungeness Bay spotted a female orca whale on a small island in the bay. And from that point forward, then they came to examine her and found a male orca that stranded himself, and they.
+A couple of days ago, a news helicopter flying over Dungeness Bay spotted a female orca whale on a small island in the bay. And from that point forward, then they came to examine her and found a male orca that stranded himself, and they-
 
 [00:05:17] Art Bell:  
 So, in other words, by the time they got there, there were not. There wasn't one, but two.

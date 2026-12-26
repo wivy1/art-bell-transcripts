@@ -1188,7 +1188,7 @@ Okay. Anyway, I looked back into his eyes. He wasn't. There was absolutely no ey
 Oh my God! Oh no!
 
 [02:09:17] Caller 6 (Daniel):  
-His eyes were telling me to get the hell out of there immediately, and yet the bottom half of his jaw smiled in relation to what I was saying. So this thing was thinking. It was a real entity of some sort, and I can't tell you, but.
+His eyes were telling me to get the hell out of there immediately, and yet the bottom half of his jaw smiled in relation to what I was saying. So this thing was thinking. It was a real entity of some sort, and I can't tell you, but-
 
 [02:09:30] Art Bell:  
 Sir, we've got to go.

@@ -128,7 +128,7 @@ That was in '07, and so he's been here since then.
 So, this is a regular thing.
 
 [00:15:51] Elaine:  
-Yeah, it is. And I've been so disappointed. Sometimes I wanted to move, but we're not able to move, and we just figure out ways to live with it. You know, it's.
+Yeah, it is. And I've been so disappointed. Sometimes I wanted to move, but we're not able to move, and we just figure out ways to live with it. You know, it's-
 
 [00:16:04] Art Bell:  
 And how do you do that?
@@ -550,7 +550,7 @@ I'm telling you, I only got out there fast. It was my bathroom, so right. So we 
 All right, if you were to describe what you saw, would it come out any differently? I mean, what did you see? Describe what you saw.
 
 [00:43:43] Sierra:  
-He had the yellow yellow eyes and a narrow head, and he had almost grayish. It seemed like skin because it was entirely one color except for the eyes and.
+He had the yellow yellow eyes and a narrow head, and he had almost grayish. It seemed like skin because it was entirely one color except for the eyes and-
 
 [00:43:53] Art Bell:  
 Skin or hair?

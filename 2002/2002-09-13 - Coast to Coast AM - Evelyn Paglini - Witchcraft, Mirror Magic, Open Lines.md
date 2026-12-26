@@ -1889,7 +1889,7 @@ Hi, Art. This is Tuesday, and I'm calling from Long Beach, California.
 Born, no doubt, on Tuesday, huh?
 
 [02:24:30] Caller 12 (Tuesday):  
-No, I was born on Sunday, but.
+No, I was born on Sunday, but-
 
 [02:24:32] Art Bell:  
 Why they call you Tuesday?

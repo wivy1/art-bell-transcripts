@@ -719,7 +719,7 @@ How? What kind of? And that firmament melted, by the way, and that's what caused
 Before, Dallas, you decided on this expedition. What were you doing in life? I mean, I want to understand somehow how you got from whatever you were doing in life to going to the North Pole to descend into a hole.
 
 [00:47:12] Dallas Thompson:  
-Well, actually, it's been a process. It started from being a young child. I learned to remove myself, kind of step outside of the aquarium, watch the process, and.
+Well, actually, it's been a process. It started from being a young child. I learned to remove myself, kind of step outside of the aquarium, watch the process, and-
 
 [00:47:25] Art Bell:  
 Bear with me for a second, Dallas. What were you doing before? Not so much as a child, but before you made this decision to have the expedition, what were you doing? Were you like an office worker? Were you in school? I mean, what?

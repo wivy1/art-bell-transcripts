@@ -653,7 +653,7 @@ I think there's a similar effect as with the psychics. That there's a lot of sel
 But doctor, let me just stop you for a second. If going by your own words, you said the hit rate is 10% to 15%. When you're talking about somebody reciting completely random things,
 
 [00:52:48] Michael Shermer:  
-No, but they're not. But they're not random. In fact, they.
+No, but they're not. But they're not random. In fact, they-
 
 [00:52:51] Art Bell:  
 So then, what are you qualifying as hits?

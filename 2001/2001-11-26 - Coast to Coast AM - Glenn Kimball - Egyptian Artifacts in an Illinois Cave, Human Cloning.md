@@ -2129,7 +2129,7 @@ I'm telling you that there's gold in them there films.
 Yeah.
 
 [02:00:26] Glenn Kimball:  
-Okay. And by the way, that is going to be licensed with Wayne May and the property owner, and there's there are contracts involved, and.
+Okay. And by the way, that is going to be licensed with Wayne May and the property owner, and there's there are contracts involved, and-
 
 [02:00:35] Art Bell:  
 Are these contracts in the works or actually signed? Done deal?

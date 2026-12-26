@@ -2359,7 +2359,7 @@ Just experience, Art, and gotta watch out. You have to really put. You've got to
 Well, we've had a few videotape and audiotape, I think, visitations from Bin Laden, or at least one major one. When did you discover you were wrong?
 
 [02:41:00] Edward A. Dames:  
-About six months ago, about six or seven months ago. That's the first time I remember. I was looking for his grave because there were some people in Special Ops Command who wanted a DNA sample? When I looked for the DNA sample, to my surprise, I had a warm body moving around, walking around. So I had to redo the session because.
+About six months ago, about six or seven months ago. That's the first time I remember. I was looking for his grave because there were some people in Special Ops Command who wanted a DNA sample? When I looked for the DNA sample, to my surprise, I had a warm body moving around, walking around. So I had to redo the session because-
 
 [02:41:27] Art Bell:  
 So you could identify where then he is?

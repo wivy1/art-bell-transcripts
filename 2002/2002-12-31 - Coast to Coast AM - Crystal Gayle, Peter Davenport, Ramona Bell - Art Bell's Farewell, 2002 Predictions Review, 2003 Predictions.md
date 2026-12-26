@@ -1142,7 +1142,7 @@ I don't. I think you know, there's a lot going on in punk rock. There's a-
 I know.
 
 [01:42:38] Caller 19 (Jeremiah):  
-There's a really good band called Against Me! out of Florida. That's really good. Just blew me away. But you know, I don't know. It just seems like you know so much stuff is all centered around MTV and.
+There's a really good band called Against Me! out of Florida. That's really good. Just blew me away. But you know, I don't know. It just seems like you know so much stuff is all centered around MTV and-
 
 [01:42:52] Art Bell:  
 You're having quite a few storms in Florida tonight, aren't you?

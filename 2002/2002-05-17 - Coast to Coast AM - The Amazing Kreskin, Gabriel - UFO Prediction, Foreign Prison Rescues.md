@@ -3077,7 +3077,7 @@ Sure.
 You mentioned that you have some specialized sniping background or some training that you received in the private sector. I thought you had made a mention about operating a .308 rifle at 1,000 yards.
 
 [02:45:18] Gabriel:  
-A .308 bolt. Yeah, it's.
+A .308 bolt. Yeah, it's-
 
 [02:45:21] Caller 7 (Derek):  
 Why don't you? Can you tell me what bullet weight you would use at that? Well, let me ask you. Let me start off at an even more obvious point. Anyone trained in the discipline of sniping can tell me in an instant what the bullet drop is going to be for their bullet. Say, 168 grain match boat tail. 400 yards. If you can tell me that.

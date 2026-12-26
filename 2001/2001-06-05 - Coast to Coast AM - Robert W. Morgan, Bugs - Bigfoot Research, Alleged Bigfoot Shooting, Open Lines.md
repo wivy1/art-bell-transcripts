@@ -148,7 +148,7 @@ Yeah, that was a name. Gobo. Yeah.
 And what can? No, I don't remember. What? What about Gobo?
 
 [00:28:44] Caller 3 (Stefan):  
-There's an alien named Gobo, and EasyBot, and the military got involved, and they're over my grandmother's house, and.
+There's an alien named Gobo, and EasyBot, and the military got involved, and they're over my grandmother's house, and-
 
 [00:28:52] Art Bell:  
 Why do you think aliens would give themselves names like people in chat rooms?

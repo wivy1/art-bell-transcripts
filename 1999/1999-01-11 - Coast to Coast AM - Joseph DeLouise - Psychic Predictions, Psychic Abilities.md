@@ -2947,7 +2947,7 @@ With that tunnel machine.
 Yes.
 
 [02:49:19] Caller 19:  
-I work for Lockheed Martin Aerodynamics, and we have a very high quality scanner. And I will on Monday. I will scan it and.
+I work for Lockheed Martin Aerodynamics, and we have a very high quality scanner. And I will on Monday. I will scan it and-
 
 [02:49:31] Art Bell:  
 Is that in fact a tunneling machine?

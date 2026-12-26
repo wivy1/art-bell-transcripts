@@ -2007,7 +2007,7 @@ Now this thing is plugged into the wall. Wait a minute! We're broadcasting.
 Yes.
 
 [02:28:14] Caller 2:  
-We really got people calling us up wanting to run ads, so we.
+We really got people calling us up wanting to run ads, so we-
 
 [02:28:18] Art Bell:  
 You were giving out. Excuse me, your phone number.
