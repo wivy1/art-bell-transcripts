@@ -643,10 +643,10 @@ Well, I'll be in Sacramento, so she can talk to me directly.
 Oh, when?
 
 [00:41:42] Joy Gilbert:  
-I'll be there in June. In
+I'll be there in June.
 
-[00:41:45] Unknown Speaker 1:  
-June.
+[00:41:45] Art Bell:  
+In June.
 
 [00:41:46] Joy Gilbert:  
 June 11th. I'll be June eleventh. I'll be speaking at East West Bookstore. So tell her to call East West Bookstore, and I'll be happy to chat with her about those perceptions.
@@ -660,7 +660,22 @@ Yeah.
 [00:42:00] Art Bell:  
 All right. Let me give the East of the Rockies line, the only one that I have not given. In addition, let me repeat my World Wide Web address. A picture of the Roswell debris, or whatever it is, the alleged debris, is up there. A pretty good, high quality scan. The Richard Hoagland photos and so much more. It's simply on the web at www.artbell.com. That's www.artbell. No spaces in there. That's A-R-T-B-E-L-L dot com. Take a look. It's all up there.
 
-Now, East of the Rockies. That is the only number not given out by our little number tape. It is 1-800-825-5033. That's 1-800-825-5033. My guest is Joy Gilbert, and Joy, if you're ready, here it comes. All right. All right. On the first time caller line, you're on the air with Joy Gilbert. Good evening. Hello. Hello. Turn your radio off. Call us toll free at 1-800-618-8255.
+Now, East of the Rockies. That is the only number not given out by our little number tape. It is 1-800-825-5033. That's 1-800-825-5033. My guest is Joy Gilbert, and Joy, if you're ready, here it comes.
+
+[00:42:55] Joy Gilbert:  
+All right.
+
+[00:42:56] Art Bell:  
+All right. On the first time caller line, you're on the air with Joy Gilbert. Good evening.
+
+[00:43:02] Caller 1 (Dina):  
+Hello.
+
+[00:43:03] Art Bell:  
+Hello. Turn your radio off.
+
+[00:43:06] Unknown Speaker 1 (recording):  
+Call us toll free at 1-800-618-8255.
 
 [00:43:12] Art Bell:  
 No, no, no. Don't give us your last name, please.
