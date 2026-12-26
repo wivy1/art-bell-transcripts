@@ -1598,7 +1598,7 @@ Up until I started listening, I also have another question for you.
 Sure.
 
 [01:35:52] Caller 27:  
-That 5 foot egg. You heard anything more on that?
+That 5-foot egg. You heard anything more on that?
 
 [01:35:55] Art Bell:  
 It was a hoax.

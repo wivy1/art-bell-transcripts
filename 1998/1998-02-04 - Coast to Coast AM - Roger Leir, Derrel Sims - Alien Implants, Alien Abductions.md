@@ -347,7 +347,7 @@ He was rather, rather amused. Well, what amazed me about the whole thing is neit
 I'm not sure I'd use the word amused.
 
 [00:28:35] Derrel Sims:  
-I was well. It got I got stunned after a while. What I found later, after the surgeries were over, and after the people had given their cases, their histories, and everything was finished with that end of it, I was rather shocked. Whenever I started comparing all the data of these two people collectively, interestingly enough, Mister Pat Parnello is almost obsessed with a remarkable intertwining of three Möbius strips. That a Möbius strip is just a like a one inch wide piece of paper about a foot long. If you glue it together in a circle like a child would, that's just a basic circle. If you put a twist in it, you have a one-sided object.
+I was well. It got I got stunned after a while. What I found later, after the surgeries were over, and after the people had given their cases, their histories, and everything was finished with that end of it, I was rather shocked. Whenever I started comparing all the data of these two people collectively, interestingly enough, Mister Pat Parnello is almost obsessed with a remarkable intertwining of three Möbius strips. That a Möbius strip is just a like a one-inch-wide piece of paper about a foot long. If you glue it together in a circle like a child would, that's just a basic circle. If you put a twist in it, you have a one-sided object.
 
 [00:29:21] Art Bell:  
 Yes.

@@ -389,7 +389,7 @@ Anyway, has yours come up yet?
 Well, the little box, the little boxes came up, Richard. They haven't filled yet. You have a lot of people hitting there, so. Okay.
 
 [00:15:32] Richard C. Hoagland:  
-Image number 6 is an aerial wide-angle that we had last night, which was taken from an airplane, probably thousand feet up or so, by Steve Alexander. Again, he's one of the premier photographers of the phenomenon over there, and we got his credit on tonight, which we didn't have on last night. So don't want to leave anybody out. And in the bottom right, you'll see the dish. This is the 25 meter, 80 foot dish of the Chilbolton Radio Telescope, which is used for all kinds of neat and jazzy things, measuring quasars and you know listening for SETI and doing other you know radio astronomy stuff.
+Image number 6 is an aerial wide-angle that we had last night, which was taken from an airplane, probably thousand feet up or so, by Steve Alexander. Again, he's one of the premier photographers of the phenomenon over there, and we got his credit on tonight, which we didn't have on last night. So don't want to leave anybody out. And in the bottom right, you'll see the dish. This is the 25 meter, 80-foot dish of the Chilbolton Radio Telescope, which is used for all kinds of neat and jazzy things, measuring quasars and you know listening for SETI and doing other you know radio astronomy stuff.
 
 [00:16:06] Art Bell:  
 By the way, I spoke briefly with Seth Shostak about a half hour before showtime. SETI's Seth.

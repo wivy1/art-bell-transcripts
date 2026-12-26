@@ -155,7 +155,7 @@ No, no, antibiotics, and they are developing resistance to certain chicken disea
 Well, I think that's a government statement, but I do know for a fact that the women with their houseplants, they were just, and they started doing it in Colombia and in Peru. You know, the word gets out. Who's got the best houseplants?
 
 [00:26:14] Art Bell:  
-Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2 foot long rats. Wildcard line, you're on the air,
+Well, if it takes birth control pills, it takes birth control pills. It's kind of tempting to try that. I wonder if you ground it up, or you just sort of stuff a pill down into the dirt. That's tempting to try. I don't know. Everything we do has consequences. Give birth control pills to plants and you get rats, 2-foot-long rats. Wildcard line, you're on the air,
 
 [00:26:41] Caller 3 (Tony):  
 Hi. How you doing, Art?
@@ -491,7 +491,7 @@ Well, it yeah, sure, over there it might be, but it has nothing to do with the U
 Okay, but it wouldn't. Would it? Would it still stick in the air? Because
 
 [00:40:21] Art Bell:  
-Now, were you to ask me, might it have something to do with the 2 foot long rats in Chile?
+Now, were you to ask me, might it have something to do with the 2-foot-long rats in Chile?
 
 [00:40:26] Caller 8 (Mary):  
 Yeah.

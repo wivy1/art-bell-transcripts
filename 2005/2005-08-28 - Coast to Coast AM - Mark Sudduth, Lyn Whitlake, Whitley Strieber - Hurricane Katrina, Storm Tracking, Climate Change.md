@@ -803,7 +803,7 @@ Lyn, I know your passion for the weather, since and it has-it's obviously as str
 You know, well, they're you know they're working as fast as they can. They can, you know, we've got research scientists working, you know, every aspect of the weather, you know. But you can only you know you can only know what you can know. I mean, you can only discover what you discover, and it just takes time.
 
 [01:16:39] Art Bell:  
-They're talking about a foot of rain and twenty-eight foot storm surge. That's on CNN right now. A twenty-eight foot storm surge
+They're talking about a foot of rain and twenty-eight-foot storm surge. That's on CNN right now. A twenty-eight-foot storm surge
 
 [01:16:47] Lyn Whitlake:  
 Immediately to the eye, right of where the eye wall makes landfall. Right, that's that. That's where it'll be.

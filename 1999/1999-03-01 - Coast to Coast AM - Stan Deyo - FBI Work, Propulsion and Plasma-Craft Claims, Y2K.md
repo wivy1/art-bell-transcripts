@@ -631,7 +631,7 @@ And I said, "What?" Beg your pardon? And he said, "Well, you're not allowed to o
 What?
 
 [01:24:30] Stan Deyo:  
-And no reason given, and they wouldn't. And I looked over in the corner. When Holly and I got married, we had a sword engraved. It's a full length, three foot long sword, the Excalibur, engraved with the marriage date and the name and all that kind of stuff.
+And no reason given, and they wouldn't. And I looked over in the corner. When Holly and I got married, we had a sword engraved. It's a full length, three-foot-long sword, the Excalibur, engraved with the marriage date and the name and all that kind of stuff.
 
 [01:24:43] Art Bell:  
 I also have one of those, by the way.

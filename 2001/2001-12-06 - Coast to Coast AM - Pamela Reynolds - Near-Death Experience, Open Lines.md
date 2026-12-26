@@ -17,7 +17,7 @@ I'm okay, sir. And you're in a truck somewhere.
 I'm in a big truck traveling through Kentucky. How are you? Let me turn that CB radio off.
 
 [00:11:09] Art Bell:  
-Okay. Well, I got to tell you, God bless you guys. You guys have saved me hours on the road. You know, I drive a big 37 foot RV from time to time, and you guys have saved my butt and kept me out of hours of traffic.
+Okay. Well, I got to tell you, God bless you guys. You guys have saved me hours on the road. You know, I drive a big 37-foot RV from time to time, and you guys have saved my butt and kept me out of hours of traffic.
 
 [00:11:22] Caller 1:  
 Well, we're just out here doing the best we can. I got a question for you. You know, you talk about what are we going to do if we catch Osama bin Laden?

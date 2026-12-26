@@ -1320,7 +1320,7 @@ You didn't hear what happened.
 What happened?
 
 [02:05:40] Caller 7 (Rob):  
-They came down to visit Washington to speak with our government because they don't like them taking pictures of Cydonia. They lifted up a 10 foot cement wall that shoots out the ground from the White House and threw their car 20 feet, nearly killed them. Both of them, both of the military defense from Japan, were in hospital. I don't know if one of them died or not, but they're critically injured.
+They came down to visit Washington to speak with our government because they don't like them taking pictures of Cydonia. They lifted up a 10-foot cement wall that shoots out the ground from the White House and threw their car 20 feet, nearly killed them. Both of them, both of the military defense from Japan, were in hospital. I don't know if one of them died or not, but they're critically injured.
 
 [02:06:00] Art Bell:  
 Are you sure of that?

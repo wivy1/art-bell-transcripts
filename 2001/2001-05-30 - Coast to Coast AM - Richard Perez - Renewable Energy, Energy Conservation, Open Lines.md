@@ -1826,7 +1826,7 @@ That's a lot.
 All right. How much investment to do this?
 
 [02:02:20] Richard Perez:  
-Oh, this is tolerably expensive. It is a bit more expensive than installing central air. You know, I don't have the exact figures. You have to get into the ground, and this you can do this in one of two ways. You can either go out to the yard and dig some six foot deep trenches, put a snail of trenches out in the yard,
+Oh, this is tolerably expensive. It is a bit more expensive than installing central air. You know, I don't have the exact figures. You have to get into the ground, and this you can do this in one of two ways. You can either go out to the yard and dig some six-foot-deep trenches, put a snail of trenches out in the yard,
 
 [02:02:42] Art Bell:  
 Yes,

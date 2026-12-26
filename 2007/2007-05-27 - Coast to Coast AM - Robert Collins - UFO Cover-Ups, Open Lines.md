@@ -2457,7 +2457,7 @@ You take care. And about this Iraq situation, I think you figured it out a long 
 No, I don't think we are.
 
 [02:32:40] Caller 40 (Stephen):  
-We wouldn't have spent $53 million on a on an embassy over there with four foot thick walls if we were planning on leaving anytime soon.
+We wouldn't have spent $53 million on a on an embassy over there with four-foot-thick walls if we were planning on leaving anytime soon.
 
 [02:32:50] Art Bell:  
 I agree with that, man, and all of you. We're not coming out of Iraq. What we might do, though, somebody said earlier, why not sort of treat it as you do the situation in Cuba? We've got Guantanamo Bay there, and otherwise Cuba is what it is, right? So I suppose it could settle into something like that. We'd still have the presence. We'd be able to project power from that. It could be a series of permanent bases in Iraq, and otherwise we could just sort of withdraw. Wildcard line, you're on the air.

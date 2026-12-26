@@ -1260,7 +1260,7 @@ Oh yeah. Look on if you get onto my web page and go to the naval feeds for wave 
 Yes.
 
 [01:31:13] Stan Deyo:  
-You will see that they will get up to something like 12 meters, or like what's it? About 36 foot wave heights in the center of these storms where the low pressure is.
+You will see that they will get up to something like 12 meters, or like what's it? About 36-foot wave heights in the center of these storms where the low pressure is.
 
 [01:31:21] Art Bell:  
 Heavens!

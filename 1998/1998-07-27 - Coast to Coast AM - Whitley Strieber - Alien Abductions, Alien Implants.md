@@ -479,7 +479,7 @@ Well, you know, I like him, even though it does take him a little while to get a
 You're digging a hole.
 
 [00:28:32] Caller 6:  
-Yeah, yeah, two level hole, a 14 foot deep hole.
+Yeah, yeah, two level hole, a 14-foot-deep hole.
 
 [00:28:35] Art Bell:  
 Really.

@@ -963,7 +963,7 @@ Into solar collectors on the roof, flat plate collectors.
 Right.
 
 [00:59:23] Richard Perez:  
-Four, four by eight foot, 4 feet wide, eight foot long panels on the roof.
+Four, four by eight foot, 4 feet wide, eight-foot-long panels on the roof.
 
 [00:59:29] Art Bell:  
 And then how does it transfer that heat to your home?

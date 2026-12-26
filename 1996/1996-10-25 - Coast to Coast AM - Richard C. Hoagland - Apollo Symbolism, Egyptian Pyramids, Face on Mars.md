@@ -1295,7 +1295,7 @@ The robot. You needed a technological age to create the technology to build a ro
 Sure.
 
 [01:35:38] Richard C. Hoagland:  
-Now, in the model that the pyramid complex and the Great Pyramid itself is a time capsule. What better place to put something of inestimable value, proving once and for all that the pyramids are not ancient tombs, but are in fact preserves of ancient knowledge from before the catastrophe that wiped out the previous high tech civilization, i.e., Atlantis. Then, at the end of that 180 foot long shaft leading toward the star Sirius.
+Now, in the model that the pyramid complex and the Great Pyramid itself is a time capsule. What better place to put something of inestimable value, proving once and for all that the pyramids are not ancient tombs, but are in fact preserves of ancient knowledge from before the catastrophe that wiped out the previous high tech civilization, i.e., Atlantis. Then, at the end of that 180-foot-long shaft leading toward the star Sirius.
 
 [01:36:13] Art Bell:  
 Let me be sure they have never opened that, that we know of, right? As

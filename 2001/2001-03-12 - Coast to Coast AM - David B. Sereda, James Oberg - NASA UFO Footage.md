@@ -522,7 +522,7 @@ Right.
 The reason being is space is about minus 273 degrees centigrade. It's freezing. Right. But as soon as you put an object in space, whether it's a satellite or your finger or a ball of water, the intense radiation from the sun destroys it. It bombards it. The water basically would be destroyed into it would separate into hydrogen and oxygen and burn off into various gases and would disappear. So the first.
 
 [00:52:17] Art Bell:  
-Wait a minute. Wait a minute, David. Again, it couldn't be in the form of water in space anyway. Now you're talking about 40 foot wide balls of water.
+Wait a minute. Wait a minute, David. Again, it couldn't be in the form of water in space anyway. Now you're talking about 40-foot-wide balls of water.
 
 [00:52:28] David B. Sereda:  
 They start at 40 feet wide. Now again, this is a very interesting debate because no one knows for certain. Later in my investigation, Dr. Louis A. Frank FedExed me an entire package of data from his discovery, and he deduces water based on what's called the atomic scattering of oxygen trails coming out of the back of these things. In other words, they kind of streak across the sky, coming into the Earth, and then in the trail, they detected oxygen, and the oxygen basically the sunlight reacts with it, and the nuclear reaction produces heat, and you get this atomic scattering of oxygen. Now, one of the most disturbing things to Dr. Louis, again, first of all, was that theoretically water couldn't have arrived here.

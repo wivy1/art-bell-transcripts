@@ -2657,7 +2657,7 @@ Yes.
 And so, no matter where you would be in any of the world's oceans, you would be able to receive the signal you need.
 
 [02:21:52] Howard Weinstein:  
-Right. Or we could bump up our VLF loop. We had several antennas on the boat. The VLF loop, of course, could be used, and that was fairly effective. If it was bumped up out of the sail or the conning tower, some people referred to it. I could receive strong VLF signals down to about 200 foot keel depth. VLF signals do penetrate water.
+Right. Or we could bump up our VLF loop. We had several antennas on the boat. The VLF loop, of course, could be used, and that was fairly effective. If it was bumped up out of the sail or the conning tower, some people referred to it. I could receive strong VLF signals down to about 200-foot keel depth. VLF signals do penetrate water.
 
 [02:22:17] Art Bell:  
 With the technology as it was when you were in, had we gone to war, would you have expected your submarine to survive?

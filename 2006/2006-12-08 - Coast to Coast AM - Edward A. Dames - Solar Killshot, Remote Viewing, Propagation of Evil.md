@@ -491,7 +491,7 @@ Hello, Art. My cat, sweetie, gives his sympathies to Dolly for her shots.
 Well, Dolly's probably reasonably happy. Dolly's with Airyn on the way to the vet. It's Abby here who's going nuts. I thought I heard what was going on out there, and I thought a right leg got ripped off or something.
 
 [01:10:45] Caller 5 (Tom):  
-Yeah, I heard that. Oh, I wanted to talk to you about last Sunday. I was holding on wild card line two when time ran out, and I wanted to talk to Sean Carroll about or about a trip I had to Zeta Reticuli. I've been abducted four times. I've had thirty visits by these five foot high gray aliens to my home, and they're nuts about my home built jet that I'm building and all the model airplanes in my shop.
+Yeah, I heard that. Oh, I wanted to talk to you about last Sunday. I was holding on wild card line two when time ran out, and I wanted to talk to Sean Carroll about or about a trip I had to Zeta Reticuli. I've been abducted four times. I've had thirty visits by these five-foot-high gray aliens to my home, and they're nuts about my home built jet that I'm building and all the model airplanes in my shop.
 
 [01:11:13] Art Bell:  
 You're building a home built. Wait, wait, You're building a home-built jet.

@@ -1784,7 +1784,7 @@ I mean, after the way it's been going, if you look at Puerto Rico to South Ameri
 Yeah, I don't sleep with my window open anymore.
 
 [01:48:36] Art Bell:  
-That would be a 20 foot jump.
+That would be a 20-foot jump.
 
 [01:48:37] Caller 22 (Mike):  
 Yeah, it makes me nervous. But I just want to say that I enjoy your show, and I have checked out a lot of the stuff with your website and also the vidian and have had a lot of fun with that stuff and I really enjoy listening.

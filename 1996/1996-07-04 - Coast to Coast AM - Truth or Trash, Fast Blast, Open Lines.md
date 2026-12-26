@@ -2096,7 +2096,7 @@ I was going down the highway and I seen this car pulled over, and so I pulled ov
 A real gentleman.
 
 [01:34:43] Caller 61 (Ron):  
-And she wanted to give me some money, and I told her no, it's okay, you know, and didn't refuse to take the money. And so she says, "Well, why don't you give me your address, and I'll send you a Christmas card." So I said, "Okay." So I gave her my address and everything. About two weeks later, this great big old truck pulls up. These guys come out and they bring out this great big old 25 inch color TV.
+And she wanted to give me some money, and I told her no, it's okay, you know, and didn't refuse to take the money. And so she says, "Well, why don't you give me your address, and I'll send you a Christmas card." So I said, "Okay." So I gave her my address and everything. About two weeks later, this great big old truck pulls up. These guys come out and they bring out this great big old 25-inch color TV.
 
 [01:35:07] Art Bell:  
 You're kidding!

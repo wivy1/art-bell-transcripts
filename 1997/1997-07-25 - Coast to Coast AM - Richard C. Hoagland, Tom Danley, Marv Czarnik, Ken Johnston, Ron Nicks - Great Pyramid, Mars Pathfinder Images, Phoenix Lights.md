@@ -515,7 +515,7 @@ Now this is important because Gantenbrink's robot measured the distance from whe
 Yes, it would have to be something like that. In fact, the echoes were strong enough where it would have to be something fairly substantial behind the door. I mean, or around the door. I don't know what's up there, but both reflections were nice and strong. So it wasn't a case of well, maybe there's a reflection, and I repeated the measurement a number of times, and it was the same.
 
 [00:50:20] Richard C. Hoagland:  
-So there's a 30 foot cavity or room behind that door, and that's the one where the tunnels, I believe, in our model, were going. And if I'm right, at the very moment we're on the air this morning, half a world away in Egypt, there is a secret ceremony presided over by some very interesting people, celebrating the close of this phoenix cycle and the dawn of the new Sothic phoenix cycle for the next 1400 years.
+So there's a 30-foot cavity or room behind that door, and that's the one where the tunnels, I believe, in our model, were going. And if I'm right, at the very moment we're on the air this morning, half a world away in Egypt, there is a secret ceremony presided over by some very interesting people, celebrating the close of this phoenix cycle and the dawn of the new Sothic phoenix cycle for the next 1400 years.
 
 [00:50:50] Art Bell:  
 All right, all right. Well, I certainly want to thank you very much, Tom, for coming on the air and relating all of this to us. Okay,

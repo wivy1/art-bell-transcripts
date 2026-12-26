@@ -530,7 +530,7 @@ Yes, I do.
 You listening to if you've been on the road?
 
 [00:41:22] Art Bell:  
-No, I look. I own a very large RV, 37 foot RV diesel, and when I'm out on the road, brother, it's the truckers who saved my butt. I can't tell you how many times. So, you don't you're preaching to the choir here, but it's going to be history. BPL is going to push it right out of the way, along with short wave and foreign broadcast, and man, we're going to look back on these as the good old days, my friend. I mean, I hope you're right about the truckers. I hope they'll be that angry.
+No, I look. I own a very large RV, 37-foot RV diesel, and when I'm out on the road, brother, it's the truckers who saved my butt. I can't tell you how many times. So, you don't you're preaching to the choir here, but it's going to be history. BPL is going to push it right out of the way, along with short wave and foreign broadcast, and man, we're going to look back on these as the good old days, my friend. I mean, I hope you're right about the truckers. I hope they'll be that angry.
 
 [00:41:51] Caller 12:  
 Well, I hope one thing the truckers will do, and if they will do this tonight, burn your phone lines up, burn it, and let's see just how mad these truck drivers can get. And

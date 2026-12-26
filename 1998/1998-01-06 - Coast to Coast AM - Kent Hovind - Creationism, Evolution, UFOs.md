@@ -335,7 +335,7 @@ Well, science could, I suppose, prove that by the repetitive burning of a seven-
 Well, that would tell you how long that candle will burn down. You know, when it'll burn out. But I want to know when it was lit.
 
 [00:32:14] Art Bell:  
-Well, could determine that almost forensically once you had determined the burn time for a 7 inch candle.
+Well, could determine that almost forensically once you had determined the burn time for a 7-inch candle.
 
 [00:32:22] Kent Hovind:  
 Okay, let's get the burn time. Suppose we watch it and find out it burns an inch an hour. Right there you go. When we walked in, we determined two scientific things: it is 7 inches tall; it is burning 1 inch every hour.

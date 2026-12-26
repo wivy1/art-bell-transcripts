@@ -2055,7 +2055,7 @@ Something cold. And I,
 Well, I think you have a lot of energy then.
 
 [02:19:44] Caller 15:  
-Yeah. Very young and fresh. And I, you know, I looked up. I opened my eyes. Now I know I wasn't asleep. You know, I've thought about this hundreds of times. I wasn't asleep. There on my ceiling, between myself and my ceiling, which was you know like a you know normal eight foot high ceiling.
+Yeah. Very young and fresh. And I, you know, I looked up. I opened my eyes. Now I know I wasn't asleep. You know, I've thought about this hundreds of times. I wasn't asleep. There on my ceiling, between myself and my ceiling, which was you know like a you know normal eight-foot-high ceiling.
 
 [02:20:05] Art Bell:  
 Yes.

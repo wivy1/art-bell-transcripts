@@ -779,7 +779,7 @@ Well, let's try San Francisco, Seattle, New York, and Washington, D.C., then.
 Oh well, that'll raise eyebrows.
 
 [01:08:13] Peter Ward:  
-Yeah. So let's try a six foot to eight foot sea level rise in these coastal cities, and you see what happens. You know, just as a an interesting little sidelight, I started asking myself because I'm writing a book proposal on what sea level rise would do to America,
+Yeah. So let's try a six-foot to eight-foot sea level rise in these coastal cities, and you see what happens. You know, just as a an interesting little sidelight, I started asking myself because I'm writing a book proposal on what sea level rise would do to America,
 
 [01:08:31] Art Bell:  
 Right?

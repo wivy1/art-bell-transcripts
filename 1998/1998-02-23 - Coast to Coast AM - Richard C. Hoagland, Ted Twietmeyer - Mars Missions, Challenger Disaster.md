@@ -1532,7 +1532,7 @@ And La Jolla, they're taking a heck of a beating.
 I know.
 
 [01:59:59] Caller 1 (June):  
-Because you got houses that had 20 foot backyards, well they're all gone, you know, and the houses are just sort of hanging on the cliff. God, well, it's a real worry because I mean we're up on the mesa out in Spring Valley. We're right below El Cajon.
+Because you got houses that had 20-foot backyards, well they're all gone, you know, and the houses are just sort of hanging on the cliff. God, well, it's a real worry because I mean we're up on the mesa out in Spring Valley. We're right below El Cajon.
 
 [02:00:15] Art Bell:  
 Oh, I know. I know where you are.

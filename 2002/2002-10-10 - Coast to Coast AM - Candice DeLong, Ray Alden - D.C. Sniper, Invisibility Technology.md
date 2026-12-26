@@ -1519,16 +1519,16 @@ Oh, that's interesting.
 It's just a question of resolution at that point. You know, if I'm 5 feet from it and it has resolution of pixel size of one foot, then that's different than pixel size of a quarter inch.
 
 [01:54:31] Art Bell:  
-If you have one foot resolution, how far away do you have to be for that object to be rendered invisible to the naked eye?
+If you have one-foot resolution, how far away do you have to be for that object to be rendered invisible to the naked eye?
 
 [01:54:42] Ray Alden:  
-I we I don't actually have the definite calculation on that, but I can tell you that a resolution of one foot would be something that would be in an urban environment where you have sharp contrast and colors possibilities. You see, if you're in the middle of the desert, one foot resolution is high resolution.
+I we I don't actually have the definite calculation on that, but I can tell you that a resolution of one foot would be something that would be in an urban environment where you have sharp contrast and colors possibilities. You see, if you're in the middle of the desert, one-foot resolution is high resolution.
 
 [01:55:04] Art Bell:  
 Yes.
 
 [01:55:04] Ray Alden:  
-If you're even a mile away in an urban setting, one foot resolution might even be fine, or even a hundred yards out in urban setting, it might be fine. It depends on what the background contrast is.
+If you're even a mile away in an urban setting, one-foot resolution might even be fine, or even a hundred yards out in urban setting, it might be fine. It depends on what the background contrast is.
 
 [01:55:19] Art Bell:  
 Yep, I see your. I see exactly what you're saying. So, desert warfare, for example, would be a real snap.

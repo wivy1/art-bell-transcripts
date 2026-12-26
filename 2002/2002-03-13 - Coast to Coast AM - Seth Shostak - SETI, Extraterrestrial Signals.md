@@ -423,7 +423,7 @@ Yeah, and you can even imp the feathers and the wing and tail feathers if they b
 Pretty neat.
 
 [00:39:41] Caller 7 (Monteen):  
-About the thirty foot wingspan though, it horned and osprey have a wing loading capacity that allows them to carry off three times their weight. So you know you don't need a thirty foot wingspan for a human. You just need a better mechanic.
+About the thirty-foot wingspan though, it horned and osprey have a wing loading capacity that allows them to carry off three times their weight. So you know you don't need a thirty-foot wingspan for a human. You just need a better mechanic.
 
 [00:39:55] Art Bell:  
 What about flying squirrels? Now, in the classic sense of the word, in the classic sense of the word, they don't fly, but they do a hell of a job of gliding.

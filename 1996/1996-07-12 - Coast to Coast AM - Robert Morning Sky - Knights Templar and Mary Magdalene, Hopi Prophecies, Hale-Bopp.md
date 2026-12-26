@@ -805,7 +805,7 @@ Might be a hot seller,
 Robert. I mean, that might be one way that my family and I can survive the you know the next few years. Obviously, my career in the public eye being gone, I can't perform there as a Native American with my theater troupe. I can't be a lecturer on the circuit, and so we do need to find a new venue. So maybe that's that's not a bad idea, Robert Morning Sky effigy. That's not
 
 [01:16:11] Art Bell:  
-Sure. You know, a full size thing that would really produce say a 6 foot flame when you got it going. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
+Sure. You know, a full size thing that would really produce say a 6-foot flame when you got it going. West of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:16:20] Caller 9 (Patrick):  
 Ah, hello, Patrick Snow. Sorry, that's the last name.

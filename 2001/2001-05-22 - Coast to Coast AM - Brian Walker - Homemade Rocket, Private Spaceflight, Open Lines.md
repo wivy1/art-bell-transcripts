@@ -1409,7 +1409,7 @@ Okay, that is the new. Those are the new forms. The capsule, as you can see, is 
 Very much, yes.
 
 [01:37:18] Brian Walker:  
-Okay, the only area where I look out of is the flat area, and that's a very that's a half inch thick laminate of polycarbonate.
+Okay, the only area where I look out of is the flat area, and that's a very that's a half-inch-thick laminate of polycarbonate.
 
 [01:37:27] Art Bell:  
 Got it.
@@ -1841,7 +1841,7 @@ All right. I'm still on the- My computer did something bad during the break, and
 The blue screen of-
 
 [02:03:10] Brian Walker:  
-I used a 22 inch diameter sewer pipe as a mandrel.
+I used a 22-inch-diameter sewer pipe as a mandrel.
 
 [02:03:15] Art Bell:  
 A sewer pipe.

@@ -247,7 +247,7 @@ I don't think so. My co-author Robert Bauval is a construction engineer. This wa
 Yes.
 
 [00:35:14] Graham Hancock:  
-But- And that's the view that is presented in all the popular texts as though it were a fact. Again, there is no evidence for that view whatsoever. It's a simple fact of construction that human labor cannot haul blocks of stone weighing tens of tons each, and some of the blocks in the pyramid weigh more than 70 tons. And there are blocks in neighboring temples that weigh more than 200 tons. That human labor simply cannot haul blocks of stone up a ramp that has an incline steeper than one in ten. And to take a one in ten ramp to the top of a 450 foot tall structure requires a ramp almost one mile in length, involving about five times as much material as is used in the Great Pyramid itself.
+But- And that's the view that is presented in all the popular texts as though it were a fact. Again, there is no evidence for that view whatsoever. It's a simple fact of construction that human labor cannot haul blocks of stone weighing tens of tons each, and some of the blocks in the pyramid weigh more than 70 tons. And there are blocks in neighboring temples that weigh more than 200 tons. That human labor simply cannot haul blocks of stone up a ramp that has an incline steeper than one in ten. And to take a one in ten ramp to the top of a 450-foot-tall structure requires a ramp almost one mile in length, involving about five times as much material as is used in the Great Pyramid itself.
 
 [00:35:59] Art Bell:  
 Wow.
@@ -749,7 +749,7 @@ Because what is concealed there was meant to be found. Because these were reposi
 Well, yes, but
 
 [01:43:47] Graham Hancock:  
-But the chambers under the Sphinx and the chamber inside the Great Pyramid were designed to contain records and tradition and information and secrets and wisdom, and these were intended to be found. You do not build a 200 foot long shaft, 8 inches wide and 8 inches high, rising at an angle of 39 degrees through a 6,000,000 ton monument, leading to a door with two handles, unless it is your intention that at some time, at the right time, when the time is right, that that door should be opened.
+But the chambers under the Sphinx and the chamber inside the Great Pyramid were designed to contain records and tradition and information and secrets and wisdom, and these were intended to be found. You do not build a 200-foot-long shaft, 8 inches wide and 8 inches high, rising at an angle of 39 degrees through a 6,000,000 ton monument, leading to a door with two handles, unless it is your intention that at some time, at the right time, when the time is right, that that door should be opened.
 
 [01:44:23] Art Bell:  
 All right. Quickly, the work of Mr. Hoagland regarding the monuments of Mars and how it relates to what we have here on Earth that we've been talking about tonight.

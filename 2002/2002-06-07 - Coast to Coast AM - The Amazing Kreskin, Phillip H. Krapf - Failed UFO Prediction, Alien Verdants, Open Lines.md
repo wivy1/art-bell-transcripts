@@ -2596,7 +2596,7 @@ Yeah, I know. This is Lou from Akron, Ohio.
 Yes, sir.
 
 [02:35:38] Caller 26 (Lou):  
-And just want you to know, I sent something to our astronomy club to you before you banned mail. We have star parties, public events at the local state park. We have our own 12 inch observatory, and we follow the space station and all the satellites very actively. In the UFO club, pretty much tape tuned. We have you at our meetings and stuff.
+And just want you to know, I sent something to our astronomy club to you before you banned mail. We have star parties, public events at the local state park. We have our own 12-inch observatory, and we follow the space station and all the satellites very actively. In the UFO club, pretty much tape tuned. We have you at our meetings and stuff.
 
 [02:35:56] Art Bell:  
 Really?

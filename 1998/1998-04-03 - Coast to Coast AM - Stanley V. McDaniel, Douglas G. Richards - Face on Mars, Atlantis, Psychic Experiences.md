@@ -923,7 +923,7 @@ That was in 1968, and over about the next oh, I would say 10 years, a number of 
 No, that makes sense. Absolutely.
 
 [01:58:43] Douglas G. Richards:  
-And so Cayce was right on target when he said that in 10,000 BC you had a large landmass. And what was interesting is that on the Florida edge of that landmass there was probably about 150 foot cliff looking down on the Gulf Stream. Now with the water 300 feet higher, the edge of that cliff is under about 130 feet of water. And so if you're looking for civilization, it would make sense that people like to be build their beach houses on the tops of cliffs, as you know, being a West Coaster.
+And so Cayce was right on target when he said that in 10,000 BC you had a large landmass. And what was interesting is that on the Florida edge of that landmass there was probably about 150-foot cliff looking down on the Gulf Stream. Now with the water 300 feet higher, the edge of that cliff is under about 130 feet of water. And so if you're looking for civilization, it would make sense that people like to be build their beach houses on the tops of cliffs, as you know, being a West Coaster.
 
 [01:59:11] Art Bell:  
 Yeah, I see them falling off every day lately.

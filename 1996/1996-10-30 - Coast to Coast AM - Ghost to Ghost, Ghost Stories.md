@@ -1115,7 +1115,7 @@ And I ran out one, you know, I went out to the front part of our signal shack, a
 In other words, you came back at it from both directions to catch whoever it was.
 
 [01:02:10] Caller 13:  
-Right, you know, and the only way, if there would have been someone up there, they would have. The only way they would have been able to get off of the bridge without being seen was to jump off of the bridge, and that would have, you know, that was like about a 20 foot drop.
+Right, you know, and the only way, if there would have been someone up there, they would have. The only way they would have been able to get off of the bridge without being seen was to jump off of the bridge, and that would have, you know, that was like about a 20-foot drop.
 
 [01:02:26] Art Bell:  
 I've got you. So it was something, but you don't know what.
@@ -1329,7 +1329,7 @@ And there's a level area right there in the road, and it's level all the way to 
 When your truck was pushed?
 
 [01:09:23] Caller 15:  
-My truck was being pushed. I'm sitting on level ground on the street, and the next thing I know, my truck is being pushed. And by the time we reach the tracks, now this is only a little 30 foot distance. I'm going at a pretty good clip, about 15 miles an hour, 20 miles an hour, and I'm wanting to put on my brakes. He says, "No, no, no, no! Don't put on your brakes." They say if you put on your brakes, that your windshield shatters. Well, I didn't want to go into the expense of buying a windshield for the truck, so I didn't. There were about five or six other cars that were there, had been there ahead of us. And the deal is, people go over there and they will put baby powder on the trunks of their cars. We made another trip.
+My truck was being pushed. I'm sitting on level ground on the street, and the next thing I know, my truck is being pushed. And by the time we reach the tracks, now this is only a little 30-foot distance. I'm going at a pretty good clip, about 15 miles an hour, 20 miles an hour, and I'm wanting to put on my brakes. He says, "No, no, no, no! Don't put on your brakes." They say if you put on your brakes, that your windshield shatters. Well, I didn't want to go into the expense of buying a windshield for the truck, so I didn't. There were about five or six other cars that were there, had been there ahead of us. And the deal is, people go over there and they will put baby powder on the trunks of their cars. We made another trip.
 
 [01:10:04] Art Bell:  
 Why do they wait? Why do they put baby powder?

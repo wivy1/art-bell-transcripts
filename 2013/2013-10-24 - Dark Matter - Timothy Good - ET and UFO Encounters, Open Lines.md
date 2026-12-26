@@ -1225,7 +1225,7 @@ Good. I've been trying to get through to you. I sent you a wormhole message, but
 Sure,
 
 [02:10:45] Caller 13 (Tom):  
-Remember that? And she said there was like eight foot praying mantises.
+Remember that? And she said there was like eight-foot praying mantises.
 
 [02:10:49] Art Bell:  
 I do recall. Yes.

@@ -3083,7 +3083,7 @@ Yeah, Wayne. Thirty-six. One thing I want to call about the moon thing, really, 
 Well, there may be some people with entrepreneurial spirit that are listening.
 
 [02:31:55] Caller 10 (John):  
-I hope so. I mean, all we need really is a manufacturer's literature, you know, from all the different manufacturers. But getting to the moon thing, and I have I'm going to have to go over it again. I've got a videotape I made way back on an Ampex one inch machine as it happened, unedited. But what's bothered me that we just now found out there's ice on the moon. That's true. Now wait a minute. We had three more flights we had scheduled, never went, and we they more or less told us, well, we know everything about the moon. It's no bother. Why should we go back?
+I hope so. I mean, all we need really is a manufacturer's literature, you know, from all the different manufacturers. But getting to the moon thing, and I have I'm going to have to go over it again. I've got a videotape I made way back on an Ampex one-inch machine as it happened, unedited. But what's bothered me that we just now found out there's ice on the moon. That's true. Now wait a minute. We had three more flights we had scheduled, never went, and we they more or less told us, well, we know everything about the moon. It's no bother. Why should we go back?
 
 [02:32:29] Art Bell:  
 That's true statement.

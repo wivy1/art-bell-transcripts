@@ -722,7 +722,7 @@ Up, crawl up the shaft on little tractor treads.
 Right.
 
 [00:56:48] Richard C. Hoagland:  
-And spotted with this closed circuit camera, this door, four. I'm sorry, 8 inch wide door in an 8 inch wide shaft extending up at about a thirty-five, forty-degree angle from the Queen's Chamber, hundreds of feet up through the pyramid, about 180 feet.
+And spotted with this closed circuit camera, this door, four. I'm sorry, 8-inch-wide door in an 8-inch-wide shaft extending up at about a thirty-five, forty-degree angle from the Queen's Chamber, hundreds of feet up through the pyramid, about 180 feet.
 
 [00:57:05] Art Bell:  
 Yes,

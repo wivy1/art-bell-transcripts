@@ -3383,7 +3383,7 @@ Well, that's as good a theory as anybody's.
 Thank you very much.
 
 [02:50:10] Art Bell:  
-You're welcome. Take care. That they have a loose relationship to us, or it may be that on planets with a reasonable gravity, that which wouldn't crush you and make you into a pancake, or that where you'd be so light you'd be taking 25 feet, 25 foot jumps into the air. But planets with similar amounts of gravity would tend to evolve creatures that would be, at least in some respects, similar to humans. I mean that makes sense. I think. West of the Rockies, you're on the air.
+You're welcome. Take care. That they have a loose relationship to us, or it may be that on planets with a reasonable gravity, that which wouldn't crush you and make you into a pancake, or that where you'd be so light you'd be taking 25 feet, 25-foot jumps into the air. But planets with similar amounts of gravity would tend to evolve creatures that would be, at least in some respects, similar to humans. I mean that makes sense. I think. West of the Rockies, you're on the air.
 
 [02:50:47] Caller 39 (Greg):  
 Hey, Art. It's Greg from Denver.

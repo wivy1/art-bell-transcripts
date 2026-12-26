@@ -35,7 +35,7 @@ So I came off the mountain. I do have up there a 128 k connect to the internet t
 Well, if it were not for the delay, I would say an internet phone. We could have done the interview by internet phone, but you have that little delay there that makes it hard. So I think we've done the right thing. Anyway, so you're off your mountain perch. By the way, Terence, what's it like living on the side of an active volcano?
 
 [00:03:25] Terence McKenna:  
-Well, it's very exciting, actually. I don't know if you've ever been out to the Big Island, but people think of Hawaii as swaying palms and endless beaches. What we have out here are lava fields and 14,000 foot mountains on this island. Two of them. One, the world's largest volcano, the world's largest mountain in terms of volume, and the other one just a hundred or so feet shorter. So they we've got quite a dramatic landscape out here.
+Well, it's very exciting, actually. I don't know if you've ever been out to the Big Island, but people think of Hawaii as swaying palms and endless beaches. What we have out here are lava fields and 14,000-foot mountains on this island. Two of them. One, the world's largest volcano, the world's largest mountain in terms of volume, and the other one just a hundred or so feet shorter. So they we've got quite a dramatic landscape out here.
 
 [00:04:03] Art Bell:  
 Is there any possibility that that volcano will actually blow?

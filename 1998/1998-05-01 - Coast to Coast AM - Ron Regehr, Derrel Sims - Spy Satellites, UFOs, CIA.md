@@ -2895,7 +2895,7 @@ It was pretty interesting. And now, Art, I know you're into amateur radio.
 I am.
 
 [02:55:39] Caller 20:  
-Well, one of the islands that I worked on there had a deep space tracking radar. They call it ALTAIR, 150 foot dish. It was a VHF deep space tracking radar. It put out seven and a half megawatts.
+Well, one of the islands that I worked on there had a deep space tracking radar. They call it ALTAIR, 150-foot dish. It was a VHF deep space tracking radar. It put out seven and a half megawatts.
 
 [02:55:53] Art Bell:  
 Mm

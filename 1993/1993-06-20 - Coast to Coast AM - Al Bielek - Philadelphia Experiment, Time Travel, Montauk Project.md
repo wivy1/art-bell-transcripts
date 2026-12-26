@@ -270,7 +270,7 @@ Right.
 [00:34:12] Al Bielek:  
 And the field was provided by four transmitters, each were pulsed at special pulse rates, which is part of the whole system, and a lot of electronics which preceded it.
 
-Now, in addition to that, you had four large conical Tesla coils. When I say a Tesla coil, not the full-blown type which one is familiar with today, with a primary and a secondary, right? But a single coil which was wound in a conical shape, narrow at the top, wide at the base. It was one inch, essentially one inch copper tubing, hollow and cooled, and it was a single turn, like a spiral, expanding, and was fed at the top and the bottom in cables from the generator.
+Now, in addition to that, you had four large conical Tesla coils. When I say a Tesla coil, not the full-blown type which one is familiar with today, with a primary and a secondary, right? But a single coil which was wound in a conical shape, narrow at the top, wide at the base. It was one inch, essentially one-inch copper tubing, hollow and cooled, and it was a single turn, like a spiral, expanding, and was fed at the top and the bottom in cables from the generator.
 
 They had two large generators, two outputs from each generator, and these were phased due to the rest of the electronic equipment, so that you had a rotating magnetic field because of the phasing of the generators and the associated electronics.
 

@@ -1577,7 +1577,7 @@ So either something's trying to tug you out of your body, or your body is trying
 Yeah, it's like a buzzing sound.
 
 [02:27:30] Stuart Wilde:  
-Yeah, let it buzz. Just go with it. And then if you're out there and you see anything really, really gruesome, because you know the whole interdimensional world, the closest interdimensional domains are sometimes very demonic or very gruesome, but they're only as powerful as you are scared. So if you're not scared of them, you know, like if you look something in the eye, like I've seen things that, like, look like twenty foot high monsters with green fangs.
+Yeah, let it buzz. Just go with it. And then if you're out there and you see anything really, really gruesome, because you know the whole interdimensional world, the closest interdimensional domains are sometimes very demonic or very gruesome, but they're only as powerful as you are scared. So if you're not scared of them, you know, like if you look something in the eye, like I've seen things that, like, look like twenty-foot-high monsters with green fangs.
 
 [02:27:54] Caller 4:  
 Yeah, I've had that experience too. Have you?

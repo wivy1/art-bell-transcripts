@@ -2387,7 +2387,7 @@ In other words, you know, like two universes over. I'm trying to figure out what
 Why would that so surprise you when our physicists now are finding that there are other dimensions and even beginning to size them and determine the size and the number of the other dimensions? These are our best scientists, and that's what they're beginning to come up with. So why doesn't it fly for you?
 
 [02:24:39] Caller 8 (George):  
-Well, I get into cosmology, you know, which deals with universes, and if we're going into multi universes, the thing is that we're not in connection with other universes. The one thing I did was I did a calculation, and I said if I took the Earth, 8,000-mile diameter, and shrunk it down to an inch, the Moon would be 2.5 feet away from the Earth at one inch diameter.
+Well, I get into cosmology, you know, which deals with universes, and if we're going into multi universes, the thing is that we're not in connection with other universes. The one thing I did was I did a calculation, and I said if I took the Earth, 8,000-mile diameter, and shrunk it down to an inch, the Moon would be 2.5 feet away from the Earth at one-inch diameter.
 
 [02:25:09] Art Bell:  
 Yes.

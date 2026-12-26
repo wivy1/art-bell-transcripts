@@ -1116,7 +1116,7 @@ Yeah, it's a hard call. There, you know, once you commit yourself, it's somethin
 Yeah.
 
 [02:10:49] Caller 15:  
-I mean, hey, we like you out there. Hey, that 5 foot egg thing-that was a joke.
+I mean, hey, we like you out there. Hey, that 5-foot egg thing-that was a joke.
 
 [02:10:54] Art Bell:  
 Well, you've got look. You know, in a lot of ways, I I admire. I have always been myself a practical joker.

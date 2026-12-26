@@ -584,7 +584,7 @@ Well, hello, Jack.
 Hi. There's two things about Princess Diana's death that I've heard only one time each on the media. The first was like within hours of the accident or death, some witness to the accident said that they heard tires screeching for five, seven seconds, which got me wondering, you know, why would somebody on a straightaway be suddenly hitting the brakes? And I was
 
 [00:58:56] Art Bell:  
-Well, the driver did. They had 90 foot skid marks, I believe, but they said that would have only slowed the car by about 20% of the total speed, which they're now talking about 110, 121 miles an hour somewhere in there. But
+Well, the driver did. They had 90-foot skid marks, I believe, but they said that would have only slowed the car by about 20% of the total speed, which they're now talking about 110, 121 miles an hour somewhere in there. But
 
 [00:59:10] Caller 9 (Jack):  
 Why would you hit the brakes if you're on a straightaway, unless there's somebody in front of you were, you know, thinking you might possibly hit. It's possible. And then what I, another thing I heard one time, the lawyer for, I had whatever the boyfriend. Well,
@@ -1280,7 +1280,7 @@ This picture, this panorama, which is a stunning panorama, is so early that the 
 Right.
 
 [01:47:14] Richard C. Hoagland:  
-And right over the edge of the rover, the solar panel of the rover, which is crouched down, it hasn't been popped up to its full 2 foot height. There is something which, for all the world, looks like. I mean, Ron calls it a motor, an electric motor, and I call it a gyro, and it's basically the same kind of thing. What it is a is a toroidal, donut-shaped structure with internal detail, fins and armature and couplings and fairings and complex geometry around it. Clearly sitting right off the edge of the panel, a few inches away from the rover panel of the lander itself.
+And right over the edge of the rover, the solar panel of the rover, which is crouched down, it hasn't been popped up to its full 2-foot height. There is something which, for all the world, looks like. I mean, Ron calls it a motor, an electric motor, and I call it a gyro, and it's basically the same kind of thing. What it is a is a toroidal, donut-shaped structure with internal detail, fins and armature and couplings and fairings and complex geometry around it. Clearly sitting right off the edge of the panel, a few inches away from the rover panel of the lander itself.
 
 [01:48:02] Art Bell:  
 Ron, is that what you see too?

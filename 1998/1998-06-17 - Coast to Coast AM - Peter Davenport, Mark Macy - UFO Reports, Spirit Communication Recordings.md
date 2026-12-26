@@ -1817,7 +1817,7 @@ With the impact still spreading, talks are to continue this morning at two strik
 KOMO News Time 1:02. Good morning. I'm Eric Kirschner with this hour's top local stories. The Asian economic crisis is hitting home. Weyerhaeuser says its second quarter profits will be well below what was predicted because of slumping demand for its wood products in Asia. The problem is particularly bad for the Federal Way based company in Japan because of a sharp drop in the housing market and the continued weakening of the yen. Air and ground crews are trying to rescue a Canadian man off of Mount Rainier. That happened yesterday morning after he broke his ankle while hiking. George Lynn has more.
 
 [02:43:30] George Lynn:  
-The hiker from Alberta, Canada, was with two friends when he broke his ankle at the 10,000 foot level. Rescue crews in the air and on land are now trying to get to the man who's said to be in stable condition. Donna Rahier with Mount Rainier National Park.
+The hiker from Alberta, Canada, was with two friends when he broke his ankle at the 10,000-foot level. Rescue crews in the air and on land are now trying to get to the man who's said to be in stable condition. Donna Rahier with Mount Rainier National Park.
 
 [02:43:43] Donna Rahier:  
 They are going to lower themselves to his location. It's going to be more of a technical rescue than they initially thought, so it's going to take longer to accomplish.

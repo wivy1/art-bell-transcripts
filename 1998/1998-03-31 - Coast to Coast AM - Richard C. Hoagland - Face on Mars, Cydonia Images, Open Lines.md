@@ -2021,7 +2021,7 @@ Yeah. Can I come and look through it?
 I don't know of anything that does that.
 
 [03:04:30] Richard C. Hoagland:  
-No, and I don't know of any reports historically. The most common anomaly that amateur astronomers with you know 6 inch telescopes or 12 inch telescopes see on the moon are these incredible sparkles of light called transient lunar phenomena.
+No, and I don't know of any reports historically. The most common anomaly that amateur astronomers with you know 6-inch telescopes or 12-inch telescopes see on the moon are these incredible sparkles of light called transient lunar phenomena.
 
 [03:04:46] Art Bell:  
 Yes.

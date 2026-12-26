@@ -200,7 +200,7 @@ Going to cause the Earth to wobble and precess, and eventually it will shift. Th
 Yes,
 
 [00:34:09] Edward A. Dames:  
-That's what's going to happen to us. That will cause probably 2,000 foot waves, and rearrange our geography quite a bit as well, take out a lot of us, but there'll still be plenty of people left to put things back together again.
+That's what's going to happen to us. That will cause probably 2,000-foot waves, and rearrange our geography quite a bit as well, take out a lot of us, but there'll still be plenty of people left to put things back together again.
 
 [00:34:21] Art Bell:  
 Well, and there's where my other question comes. The obvious question: Are there going to be safe places? And if there are going to be safe places, can you tell me where?

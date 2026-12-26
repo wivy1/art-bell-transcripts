@@ -353,7 +353,7 @@ Since you guys have a lot of time on your hands generally down there, do you eve
 Well, that is part of some of the research going on, as I understand it. They do the drilling of the ice cores. There's some camps. I know there's a multinational group that drills ice cores in several locations, and they pack them carefully in cases and keep them frozen, and then they, at various levels, check and see what was going on in the atmosphere and at the surface, because the water in the snow that was falling at the time will reflect you know what particulates were around at the time, so that's part of what's going on down here is looking back like that to see what exactly has been going on.
 
 [00:27:11] Art Bell:  
-If you could get all the way down to the 300 foot level, drill that far down, I gee I wonder have they gone that far?
+If you could get all the way down to the 300-foot level, drill that far down, I gee I wonder have they gone that far?
 
 [00:27:23] Mike:  
 They've actually gone farther. The 300 foot is just the ice shelf. That's the frozen ocean part, the frozen Ross Sea. That was what would normally be open water, but it's just so darn cold. Excuse me. It was freezing. Now over the continent itself, the ice is as much as 3 miles thick.

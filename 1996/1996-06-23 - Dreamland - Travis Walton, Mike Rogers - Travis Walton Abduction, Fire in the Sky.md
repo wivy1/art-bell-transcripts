@@ -35,7 +35,7 @@ What kind of altitude were you at?
 Okay,
 
 [00:01:53] Mike Rogers:  
-That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000 foot elevation, but this elevation we were we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
+That's pretty high. I was up in the fir country. Ponderosa pine grows all the way down to around 5,000-foot elevation, but this elevation we were we were in mixed conifer, a lot of fir, pretty dense area, and very very steep country right there on top of the rim.
 
 [00:02:09] Art Bell:  
 So you were winding your way down.

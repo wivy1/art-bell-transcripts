@@ -2315,7 +2315,7 @@ All right, I'll give you that. Now, I videotaped the LEM in both Houston and the
 This is above the ascent engine.
 
 [02:39:09] James Collier:  
-Above the ascent engine, right? It's 1 inch thick, and then there's 3 feet from the that hatch opening to the top of the ascent engine, the bell, right? Now, in the Apollo thirteen real NASA video, you will see James Lovell coming down, and there is a twelve inch silver cone coming down from the ceiling. One foot. It does not really exist in the LEM. It was a fraud, and then he dives down the length of that twelve foot cone, where the hatch is at the bottom of
+Above the ascent engine, right? It's 1 inch thick, and then there's 3 feet from the that hatch opening to the top of the ascent engine, the bell, right? Now, in the Apollo thirteen real NASA video, you will see James Lovell coming down, and there is a twelve-inch silver cone coming down from the ceiling. One foot. It does not really exist in the LEM. It was a fraud, and then he dives down the length of that twelve-foot cone, where the hatch is at the bottom of
 
 [02:39:45] Richard C. Hoagland:  
 Well, but how do you know?
@@ -2339,7 +2339,7 @@ Yeah, it isn't in there. The cone, the docking cone, is in the tunnel. The drogu
 The drogue is not the. Is not the cone.
 
 [02:40:20] James Collier:  
-There is no cone, as you see this inside. Enough. Let me finish this. He dives down. There's only 3 feet in reality, and I show you this in the video because I go and I videotape a real LM at 3 feet between the top ceiling and the top of the bell. He dives down 7 feet and he never touches the bell. His entire length of his 6 foot body and another foot of the cone. There's no question it was a fraud, none whatsoever, and no one who has ever seen it. No question.
+There is no cone, as you see this inside. Enough. Let me finish this. He dives down. There's only 3 feet in reality, and I show you this in the video because I go and I videotape a real LM at 3 feet between the top ceiling and the top of the bell. He dives down 7 feet and he never touches the bell. His entire length of his 6-foot body and another foot of the cone. There's no question it was a fraud, none whatsoever, and no one who has ever seen it. No question.
 
 [02:40:55] Richard C. Hoagland:  
 What? I happen to know that they used anamorphic lenses and that the distortion of those lenses-
@@ -2616,7 +2616,7 @@ All right, I'll tell you what. Let me go to the. We'll pass this point because I
 You mean the descent engine?
 
 [03:01:40] James Collier:  
-The descent engine, right? The four squares around it are where the fuel tanks are. The limb was put in one of the corner triangular sections. The limb was 5 feet, was 10 feet long. The car was 10 feet long. The section is 5 feet high by 6 feet wide. The corner triangular section, and only a couple of feet deep because it's a triangle, it's half a square, so it wasn't as big as the squares. Now, the limb could not fit a 10 foot car. Can't fit into a 5 foot section. Do you know how they got it in?
+The descent engine, right? The four squares around it are where the fuel tanks are. The limb was put in one of the corner triangular sections. The limb was 5 feet, was 10 feet long. The car was 10 feet long. The section is 5 feet high by 6 feet wide. The corner triangular section, and only a couple of feet deep because it's a triangle, it's half a square, so it wasn't as big as the squares. Now, the limb could not fit a 10-foot car. Can't fit into a 5-foot section. Do you know how they got it in?
 
 [03:02:23] Richard C. Hoagland:  
 Well, they folded it.
@@ -2640,7 +2640,7 @@ I know, but they're still they're circular and they have a they look like a tire
 Deformable. They're very flexible.
 
 [03:03:55] James Collier:  
-I know, but I got photos of that. They're wired. I show it in the video. I show it. NASA shows it folded, and they're not deformable. They're there and they're solid. So, I said, well, okay, they could get in, and I thought about it for a while. I studied the pictures, and I said, good Lord, there's equipment in the front of this car in the first 2.5 feet. There's heat sinks and all kinds of stuff sticking up 10 inches, filling the whole front of it. And there's a battery in the middle. I said it couldn't fold in half because it's filled with equipment. The best it could do is a 90 degree angle, forming a square U. The front folds up and it stays straight up in the air because the equipment would hit the center part of the chassis, and the back folds up and goes straight up in the air. And so I went to Houston, and I got Frank Hughes to say on the video. When you get it, you'll hear him say, "Yeah, it folded on a 90 degree angle. You're correct." And but what does that do? That leaves the tires sticking out the front 3 feet and the tires sticking out the back 3 feet. So you have a 5 foot chassis with 6 feet of tires. It wouldn't have fit into the side of that thing on a bet. And went to Houston and I asked NASA what they did. I said, "Give me any video, show me any picture, show me anything you've got showing that thing going into the side." And they said they've got nothing. And so did Boeing, and so did Grum-
+I know, but I got photos of that. They're wired. I show it in the video. I show it. NASA shows it folded, and they're not deformable. They're there and they're solid. So, I said, well, okay, they could get in, and I thought about it for a while. I studied the pictures, and I said, good Lord, there's equipment in the front of this car in the first 2.5 feet. There's heat sinks and all kinds of stuff sticking up 10 inches, filling the whole front of it. And there's a battery in the middle. I said it couldn't fold in half because it's filled with equipment. The best it could do is a 90 degree angle, forming a square U. The front folds up and it stays straight up in the air because the equipment would hit the center part of the chassis, and the back folds up and goes straight up in the air. And so I went to Houston, and I got Frank Hughes to say on the video. When you get it, you'll hear him say, "Yeah, it folded on a 90 degree angle. You're correct." And but what does that do? That leaves the tires sticking out the front 3 feet and the tires sticking out the back 3 feet. So you have a 5-foot chassis with 6 feet of tires. It wouldn't have fit into the side of that thing on a bet. And went to Houston and I asked NASA what they did. I said, "Give me any video, show me any picture, show me anything you've got showing that thing going into the side." And they said they've got nothing. And so did Boeing, and so did Grum-
 
 [03:05:30] Art Bell:  
 All right, let Richard consider that, if you would please. We're at the bottom of the hour, and we'll come back and do the stretch run. Very, very, very interesting. If you would like to get a copy of this program, and I can imagine you might want that, you can get one by calling 1-800-917-4278. That applies to any show we do with a guest here. 1-800-917-4278 from an area near Dreamland, this is Coast to Coast AM.

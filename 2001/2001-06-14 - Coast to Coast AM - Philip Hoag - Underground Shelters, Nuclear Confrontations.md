@@ -1964,7 +1964,7 @@ Hello. Hi. Yes. You know, I was listening to this. What's his name? Philip Hoag.
 Yes.
 
 [02:32:58] Caller 17:  
-And I think in every case, it seems that you have people on who, in the guise of presenting an alternative to the establishment, military industrial line, give the most extreme version of the spy mania, the ten foot tall enemy, the old snake oil that we've had throughout the Cold War, with even less pretext. Now, I wonder why you won't have somebody on from Covert Action Magazine, `covertaction.org`, or Space for Peace. They've got a, you know, `space4peace.org`, a website. People on who point out.
+And I think in every case, it seems that you have people on who, in the guise of presenting an alternative to the establishment, military industrial line, give the most extreme version of the spy mania, the ten-foot-tall enemy, the old snake oil that we've had throughout the Cold War, with even less pretext. Now, I wonder why you won't have somebody on from Covert Action Magazine, `covertaction.org`, or Space for Peace. They've got a, you know, `space4peace.org`, a website. People on who point out.
 
 [02:33:28] Art Bell:  
 Well, now look. First of all, I would have them on, and we'll have them on.

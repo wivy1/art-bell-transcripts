@@ -1155,7 +1155,7 @@ The same kind you got on your roof if you're still not bugged in the cable and y
 Sure, I've got one.
 
 [01:58:24] Richard C. Hoagland:  
-There are a few records still equipped to listen to UHF transmissions or noise or signals coming from outer space. One of them is the big 250 foot antenna at Jodrell Bank in England. Another one is the antenna at Arecibo,
+There are a few records still equipped to listen to UHF transmissions or noise or signals coming from outer space. One of them is the big 250-foot antenna at Jodrell Bank in England. Another one is the antenna at Arecibo,
 
 [01:58:40] Art Bell:  
 Right?
@@ -1173,7 +1173,7 @@ There's also an antenna which I was very fortunate to be able to literally borro
 Yes.
 
 [01:58:59] Richard C. Hoagland:  
-To the east of the big highway there, it's 150 foot antenna. It's an azimuthal antenna, meaning it swings up and down and left and right on railroad tracks. And we borrowed it years ago to try to listen in on something being emitted by an astrophysical object or something else in the rings of Saturn back during the time when Jim Warwick and I were pursuing that, pursuant to what they found on the Voyager missions back in the early 1980s. Right. So I know the facility well.
+To the east of the big highway there, it's 150-foot antenna. It's an azimuthal antenna, meaning it swings up and down and left and right on railroad tracks. And we borrowed it years ago to try to listen in on something being emitted by an astrophysical object or something else in the rings of Saturn back during the time when Jim Warwick and I were pursuing that, pursuant to what they found on the Voyager missions back in the early 1980s. Right. So I know the facility well.
 
 Well, it turns out that this facility has been part of the Mars Orbiter Mars Polar Lander project from the beginning. Part of the effort would be to pick up signals from the spacecraft and relay them in a secondary mode via UHF frequencies all the way back to Earth to the Stanford antenna located near San Francisco.
 

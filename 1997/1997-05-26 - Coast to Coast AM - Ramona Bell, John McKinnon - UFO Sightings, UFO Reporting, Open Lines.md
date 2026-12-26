@@ -1716,7 +1716,7 @@ Well, that morning at 5:30, I was watching headline news, and I just had to laug
 Right.
 
 [01:48:20] Caller 25 (Kathy):  
-And I was sickened. It's almost like is he asking for a takeover or what? And then the second one was that the UFO seen over Phoenix on March 13th was actually a 400 foot long balloon that was up there.
+And I was sickened. It's almost like is he asking for a takeover or what? And then the second one was that the UFO seen over Phoenix on March 13th was actually a 400-foot-long balloon that was up there.
 
 [01:48:34] Art Bell:  
 No, no, no, no, no, no, dear. The balloon was much later. It was a few days ago, and it was released from Albuquerque. They're totally separate incidents.

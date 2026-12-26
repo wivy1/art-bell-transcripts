@@ -206,7 +206,7 @@ The quietest period I have ever seen has been the last three weeks. We've practi
 So is this quiet good?
 
 [00:18:19] Jim Berkland:  
-No, no. It's waiting for several shoes to drop all at once. It the last big one in Southern California was 1857 when the Fort Tejon quake hit on the day of the full moon on January 9th. Why fault? The ground moved 30 feet and took a 30 foot diameter sheep corral and turned it into the letter S. Horizontal movement of 30 feet. Okay. And movement, the strain along the San Andreas suggests that we're up to about 25 feet right now, of strain relief needed, and a big quake is the way it operates down there.
+No, no. It's waiting for several shoes to drop all at once. It the last big one in Southern California was 1857 when the Fort Tejon quake hit on the day of the full moon on January 9th. Why fault? The ground moved 30 feet and took a 30-foot-diameter sheep corral and turned it into the letter S. Horizontal movement of 30 feet. Okay. And movement, the strain along the San Andreas suggests that we're up to about 25 feet right now, of strain relief needed, and a big quake is the way it operates down there.
 
 [00:19:01] Art Bell:  
 If the San Andreas moved 25 feet, what would happen?

@@ -529,7 +529,7 @@ Florida and the South has what I've called Napes for years, and what locally dif
 Really?
 
 [00:38:21] Loren Coleman:  
-Of course, there's the famous Mothman from West Virginia. In Massachusetts, for many years, you had different reports of the Dover Demon, a little, kind of 4 foot tall orange creature with a round orange head.
+Of course, there's the famous Mothman from West Virginia. In Massachusetts, for many years, you had different reports of the Dover Demon, a little, kind of 4-foot-tall orange creature with a round orange head.
 
 [00:38:37] Art Bell:  
 Oh.

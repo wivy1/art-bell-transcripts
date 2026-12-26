@@ -1532,7 +1532,7 @@ Graham, you're talking about the great flood and everything, and how it covered 
 No, I don't think that that's... There just isn't enough water on the Earth to do that. That cannot happen. But we could look at a 40 or 50 foot rise in sea level. That's not out of the question at all if Antarctica melts down. And 40 or 50 feet rise in sea level would be a catastrophic disaster for our civilization.
 
 [02:39:23] Art Bell:  
-It would be interesting to project a 50 foot raise in sea level and simply show a new map. I mean, that could be done right now, couldn't it?
+It would be interesting to project a 50-foot raise in sea level and simply show a new map. I mean, that could be done right now, couldn't it?
 
 [02:39:35] Graham Hancock:  
 Yeah. Well, it would wipe out every coastal city in the world for a start, and most of the great cities-New York, San Francisco, Tokyo, London-are pretty much coastal cities.
@@ -1547,7 +1547,7 @@ All gone.
 And you would have an utterly new map. It does not seem to me that it would be that difficult for somebody to produce.
 
 [02:39:54] Graham Hancock:  
-It can definitely be done. The geologists that I've been working with obviously with a team in Britain because that's where I'm based there at the University of Durham in the north of England. They have one of the best computer models of sea level rise in the past, but equally good models exist in geology departments in the U.S. And you know you can take that model, which looks at lowered sea level in the past and the gradual rise of sea level. I don't see any reason why it shouldn't be possible to project it forward as well, and look at what a 50 foot rise in sea level would do. I hope one day these programs are going to be available to the public because it just enables you to stand on any coastline in the world at any period in the last 20,000 years and see how it would have looked within all the best evidence,
+It can definitely be done. The geologists that I've been working with obviously with a team in Britain because that's where I'm based there at the University of Durham in the north of England. They have one of the best computer models of sea level rise in the past, but equally good models exist in geology departments in the U.S. And you know you can take that model, which looks at lowered sea level in the past and the gradual rise of sea level. I don't see any reason why it shouldn't be possible to project it forward as well, and look at what a 50-foot rise in sea level would do. I hope one day these programs are going to be available to the public because it just enables you to stand on any coastline in the world at any period in the last 20,000 years and see how it would have looked within all the best evidence,
 
 [02:40:43] Art Bell:  
 Or how it may look,

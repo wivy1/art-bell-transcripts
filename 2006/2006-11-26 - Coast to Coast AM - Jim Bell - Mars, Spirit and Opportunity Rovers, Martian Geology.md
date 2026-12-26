@@ -1355,7 +1355,7 @@ Well, what I'd really like, you know, somebody should get Steve a video camera h
 I'm even a skeptical person. There's no question about what I saw, Professor. None whatsoever. None. But what that was, of course, I'm skeptical about that. It could have been one of ours, although I sincerely doubt it. Well, listen, it has been an absolute pleasure having you here. I didn't know that you had a book out, Postcards from Mars, and you say it contains how many photographs?
 
 [02:38:52] Jim Bell:  
-It contains about 150 photos, including some large four foot wide pullouts, panoramas and a whole bunch of stories about the rover missions, what they've done, some of the people involved. Just hundreds and hundreds of people from around the world have brought these images to us and keep the rovers going every day. So you can actually just if you Google Postcards from Mars, if you go and do an internet search on Mars rovers or Pancam, you'll find a huge number of sites on the internet where you can get at the pictures and follow along the mission yourself.
+It contains about 150 photos, including some large four-foot-wide pullouts, panoramas and a whole bunch of stories about the rover missions, what they've done, some of the people involved. Just hundreds and hundreds of people from around the world have brought these images to us and keep the rovers going every day. So you can actually just if you Google Postcards from Mars, if you go and do an internet search on Mars rovers or Pancam, you'll find a huge number of sites on the internet where you can get at the pictures and follow along the mission yourself.
 
 [02:39:28] Art Bell:  
 Professor, what a pleasure it has been to have you here. You have a good night and thank you and God bless the phone system.

@@ -544,7 +544,7 @@ About to sound, excuse me. And that two planetary body comets would you say
 Yes.
 
 [00:47:17] Art Bell:  
-Are going to plow into the earth, one into the ocean, which will create a minimal 3,000 foot tidal wave.
+Are going to plow into the earth, one into the ocean, which will create a minimal 3,000-foot tidal wave.
 
 [00:47:23] Larry Wilson:  
 Yes.

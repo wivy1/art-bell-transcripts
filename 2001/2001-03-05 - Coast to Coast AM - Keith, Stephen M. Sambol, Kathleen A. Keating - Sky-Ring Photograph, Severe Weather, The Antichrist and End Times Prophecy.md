@@ -566,7 +566,7 @@ Yes, I am. I am outside, and it just looks really grim. And the gusts have, at t
 And you're already getting drifting snow.
 
 [00:24:51] Caller 1 (Jeff):  
-Yes, absolutely. That's one of the bigger stories. Usually people don't think of the drifting snow, but we're talking six foot drifts. And probably what I'll do is I'll take some pictures tomorrow and send them up to you of the different drift heights.
+Yes, absolutely. That's one of the bigger stories. Usually people don't think of the drifting snow, but we're talking six-foot drifts. And probably what I'll do is I'll take some pictures tomorrow and send them up to you of the different drift heights.
 
 [00:25:04] Art Bell:  
 I would love that. I guess as long as I'm here in a relatively warmer state of Nevada.

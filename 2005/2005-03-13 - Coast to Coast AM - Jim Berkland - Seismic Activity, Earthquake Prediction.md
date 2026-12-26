@@ -2323,7 +2323,7 @@ Is there a is that? I mean, I'm 60 miles south of Lake Erie, so I don't know. Yo
 You could have felt that easily. Yes.
 
 [02:45:08] Caller 21:  
-You know that that was the one thing, and then the other thing is I'm. I heard your other fireworks buddy call Art. I'm a pyrotechnician, and basically, we did a build a 36 inch diameter shell and fired it at a big competition up here in our area. And the gas company actually brought a seismologist in, because about 2 miles away, I guess they had an underground line running, and they were actually worried that this thing coming out of the mortar would affect 2 miles away, their gas line. Would the waves? Would there be that easily, Jim? The transmission of the force of you know it was about a 970 pound shell that we popped about 2,000 feet in the air.
+You know that that was the one thing, and then the other thing is I'm. I heard your other fireworks buddy call Art. I'm a pyrotechnician, and basically, we did a build a 36-inch-diameter shell and fired it at a big competition up here in our area. And the gas company actually brought a seismologist in, because about 2 miles away, I guess they had an underground line running, and they were actually worried that this thing coming out of the mortar would affect 2 miles away, their gas line. Would the waves? Would there be that easily, Jim? The transmission of the force of you know it was about a 970 pound shell that we popped about 2,000 feet in the air.
 
 [02:46:00] Art Bell:  
 Would that show up seismically, Jim?
