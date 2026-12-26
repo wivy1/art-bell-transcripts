@@ -740,19 +740,37 @@ That's correct. But you do, of course, have atmospheric friction, And you've got
 They've got that trouble now.
 
 [01:14:23] Douglas Mulhall:  
-That's right. And and the interesting thing is that what this guy is proposing is putting the thing on a platform in the middle of the Eastern Pacific, where you don't have a lot of air traffic, so that they can actually move base around on a floating platform. And if that sounds unreasonable, just consider that today about thirty launches a year are being done from this space platform that moves around in the Pacific all the time. Right. So it's you know the prototype for doing something like that you know actually exists.
+That's right. And and the interesting thing is that what this guy is proposing is putting the thing on a platform in the middle of the Eastern Pacific, where you don't have a lot of air traffic, so that they can actually move base around on a floating platform. And if that sounds unreasonable, just consider that today about thirty launches a year are being done from this space platform that moves around in the Pacific all the time.
+
+[01:14:50] Art Bell:  
+Right.
+
+[01:14:50] Douglas Mulhall:  
+So it's, you know, the prototype for doing something like that, you know, actually exists.
 
 [01:14:56] Art Bell:  
-Huh. Well, then I guess the you know there's no well here's somebody who says it Stephen in Thornton California says hey Art please ponder it for me with your guests this question may seem a little out there but nanotechnology seems to be endless if a tennis ball can be lined with nano clay what about a submarine couldn't couldn't you take a such a submarine once outfitted and dive to unlimited depths
+Huh. Well, then I guess the- you know, there's no- Well, here's somebody who says it. Stephen in Thornton, California, says, "Hey, Art, please ponder it for me with your guests. This question may seem a little out there, but nanotechnology seems to be endless. If a tennis ball can be lined with nanoclay, what about a submarine? Couldn't you take such a submarine, once outfitted, and dive to unlimited depths?"
 
 [01:15:24] Douglas Mulhall:  
-Yes that's a very good comparison you can also make a torpedo go you know a few hundred miles per hour instead of thirty or forty
+Yes, that's a very good comparison. And you can also make a torpedo go, you know, a few hundred miles per hour instead of thirty or forty.
 
 [01:15:33] Art Bell:  
-A few hundred miles an hour
+A few hundred miles an hour?
 
 [01:15:35] Douglas Mulhall:  
-Oh yeah there's actually and we'll get into that I guess when we talk about the Defense Advanced Research Projects Agency that is funding a lot of this research for the military but there are prototypes of torpedoes on the drawing boards today that can develop an air bubble in front of them and achieve subsonic speeds. So what, what, of course, what that suggests, and I guess we'll get into it later in the program, is that we're about to have a military upheaval as well, because of course that spells the end of the aircraft carrier, the big ship, you know, and a lot of other things that are.
+Oh yeah, there's actually- and we'll get into that, I guess, when we talk about the Defense Advanced Research Projects Agency that is funding a lot of this research for the military. But there are prototypes of torpedoes on the drawing boards today
+
+[01:15:49] Art Bell:  
+Wow.
+
+[01:15:50] Douglas Mulhall:  
+That can develop an air bubble in front of them and achieve subsonic speeds.
+
+[01:15:59] Art Bell:  
+In water?
+
+[01:16:00] Douglas Mulhall:  
+So what- of course, what that suggests, and I guess we'll get into it later in the program, is that we're about to have a military upheaval as well, because of course that spells the end of the aircraft carrier, the big ship, you know, and a lot of other things that are.
 
 [01:16:18] Art Bell:  
 And a lot of navy admirals would say, you know, the end of our ships has been forecast now for several wars, and guess what? They're still there.

@@ -348,20 +348,23 @@ How is time travel possible? Is there an actual physical mechanism that allows i
 [00:22:20] Fred Bell:  
 Well, I did some experimenting with it, and my original idea or train of thought came from physics, which is this so-called the Wilson cloud chamber, which is the way we particle physicists look at particles to see if they are what you know. We're looking for new particles with very short half-lives, which is like a time experiment. And so I was able to do some experimentation wherein you could accelerate the frequency of the human body, the electrons and protons in the human body, and actually begin to move forward in time. It was a physical effect.
 
+[00:22:56] Art Bell:  
+Forward-
+
 [00:22:57] Art Bell:  
 Forward in time.
 
 [00:22:57] Fred Bell:  
-Forward, yeah. Well, this is how I began. This is how I learned. Other than you know having been told by Eastern masters that I studied with when I was younger, but this is how I learned there wasn't any future by trying to go just like a few milliseconds or microseconds out of this illusion that we're in now, and I was successful in doing that on a couple of occasions, and
+Forward, yeah. Well, this is how I began. This is how I learned, other than, you know, having been told by Eastern masters that I studied with when I was younger. But this is how I learned there wasn't any future, by trying to go just like a few milliseconds or microseconds out of this illusion that we're in now. And I was successful in doing that on a couple of occasions, and-
 
 [00:23:20] Art Bell:  
 Into?
 
 [00:23:21] Fred Bell:  
-The future, but and and I
+The future. But- and I had help-
 
 [00:23:24] Art Bell:  
-But I just I I thought you just said it it was not possible.
+But I just- I thought you just said it was not possible.
 
 [00:23:27] Fred Bell:  
 Well, there is no future. You go into a black void. Is where you end up.
@@ -567,22 +570,22 @@ Down. I understand. Yes. Okay.
 So everything, a whole lot of stuff goes in and nothing comes out. You follow me? Okay. Then what happens is we have a very high powered laser in the tube itself becomes a very high powered laser field.
 
 [00:33:20] Art Bell:  
-Okay. And
+Okay.
 
 [00:33:20] Fred Bell:  
-So what we end up doing is we start the capacitive work. The the outside Wimshurst machine starts creating
+And so what we end up doing is we start the capacitive work. The outside Wimshurst machine starts creating-
 
 [00:33:28] Art Bell:  
-Right
+Going. Right.
 
 [00:33:28] Fred Bell:  
-A huge field. We use what's called proximity switches to create a Mobius electrostatic Biefeld-Brown effect around the entire vehicle, which isolates it from the physical plane. And then we put a huge amount of laser energy. We start moving photons off of the astral plane onto the physical plane, and at the precise moment we collapse the entire field, put all the energy into this column.
+A huge field. We use what's called proximity switches to create a Mobius electrostatic Biefeld-Brown effect around the entire vehicle, which isolates it from the physical plane. And then we put a huge amount of laser energy. We start moving photons off of the astral plane onto the physical plane, and at the precise moment we collapse the entire field, put all the energy into this column. At that moment-
 
 [00:33:54] Art Bell:  
 Holy mackerel!
 
 [00:33:56] Fred Bell:  
-Yeah, the at the moment all this energy concentrated with all these different frequencies and cycles going on, it goes to zero. There's no output at that point. It pinches through time. It actually warps time and goes. It goes on and into another space.
+Yeah, at the moment all this energy concentrated with all these different frequencies and cycles going on, it goes to zero. There's no output at that point. It pinches through time. It actually warps time and goes. It goes on and into another space.
 
 [00:34:11] Art Bell:  
 Do you have any way to control which direction it goes?
@@ -921,22 +924,34 @@ Right, right, right. I know it does. I do a lot with lasers. A lot with lasers. 
 Well, crystals amplify laser, don't they?
 
 [00:56:13] Fred Bell:  
-No, what what they do, what they do is you know they they open the the laser energy is the photon released from the astral plane and that's the way a laser that's the very nature of what a laser is which also is what we use at the time machine we use the 1 billion watt laser in the center of it and what happens is when you know
+No, what they do, what they do is, you know, they open the- The laser energy is the photon released from the astral plane. And that's the way a laser- That's the very nature of what a laser is, which also is what we use at the time machine. We use the 1 billion watt laser in the center of it. And what happens is when-
 
 [00:56:32] Art Bell:  
-You're really quite lucky you didn't fry yourself alive
+You know, you're really quite lucky you didn't fry yourself alive.
 
 [00:56:35] Fred Bell:  
-You're telling well I have some kind of a mission here I don't know what it is yet but I you know I used to race motorcycles and cars and I should have been dead by now by the things that I did in my life I just had no fear you know I just I had no fear with this thing here until I realized later what I'd done then I was kind of thought about it I mean if I'd ever stepped out of this thing when it was charged up I'd have been fried you know
+You're telling- Well, I have some kind of a mission here. I don't know what it is yet, but I, you know, I used to race motorcycles and cars, and I should have been dead by now by the things that I did in my life.
+
+[00:56:47] Art Bell:  
+Mm-hmm.
+
+[00:56:47] Fred Bell:  
+I just had no fear, you know. I just- I had no fear with this thing here until I realized later what I'd done. Then I was kind of- thought about it. I mean, if I'd ever stepped out of this thing when it was charged up, I'd have been fried, you know.
 
 [00:56:57] Art Bell:  
-Fried instantly
+Fried instantly.
 
 [00:56:58] Fred Bell:  
-Yeah you want to talk about?
+Yeah. What do you want to talk about?
 
 [00:57:02] Art Bell:  
-Is it your view that the Philadelphia Experiment absolutely did occur?
+Is it your view-
+
+[00:57:04] Fred Bell:  
+Yeah.
+
+[00:57:05] Art Bell:  
+That the Philadelphia Experiment absolutely did occur?
 
 [00:57:08] Fred Bell:  
 I'm pretty sure it did, yeah. But we didn't call it any Philadelphia Experiment at the University of Michigan. We just called it experimentation. We didn't really have a name for it, you know. The name Philadelphia Experiment came later because the Eldridge, of course,
@@ -1182,19 +1197,31 @@ And there's a lot of consciousness, I think, that's being awakening, and I was j
 All right, I call it, Doctor, the quickening, a speeding up of events.
 
 [01:06:11] Fred Bell:  
-Well, it's fairly simple. You just have to understand that how a Swiss watch works, meaning that our Earth and Sun and Solar System rotates around a central Sun, Albion, in the Pleiades every twenty seven thousand two hundred twenty seven point five years. And this during this time, we go through a couple of things. One is we go through these things they call ages. We're coming from the Piscean Age. We're going into the Aquarian Age. Now, what that means is these are 2,100-year windows, where the cell could handle a certain amount of consciousness, and that's why you see progression in our society, supposedly. 2,000 years ago, up until now, was the Piscean age, and the belief system. The Pisceans were a believing, a believer kind of consciousness, but they started a lot of religions in the last 2,000 years, and they built a lot of churches and all of that. That was in the last 2,000 years. Now we're coming into what's called the Aquarian age, where as we move around this Pleiades a little bit further, the vibratory frequency of the a cell, the molecule in the cell, is raised higher, so a higher frequency soul is starting to incarnate. Now, what that means is when you you know I always ask people I say now let's talk about consciousness for a second where let's go back 300 years ago where were all the people we didn't have 8 billion people on this planet 300 years ago where were they did they just suddenly we just created the five billion souls in the last 300 years no they were they were somewhere else they were in another space they were in the astral energies now they're coming to the physical plane
+Well, it's fairly simple. You just have to understand that how a Swiss watch works, meaning that our Earth and Sun and Solar System rotates around a central Sun, Alcyone, in the Pleiades every 27,827.5 years. And this during this time, we go through a couple of things. One is we go through these things they call ages. We're coming from the Piscean Age. We're going into the Aquarian Age.
+
+[01:06:42] Art Bell:  
+Right.
+
+[01:06:42] Fred Bell:  
+Now, what that means is these are 2,100-year windows, where the cell could handle a certain amount of consciousness, and that's why you see progression in our society, supposedly. 2,000 years ago, up until now, was the Piscean age, and the belief system. The Pisceans were a believing, a believer kind of consciousness, but they started a lot of religions in the last 2,000 years, and they built a lot of churches and all of that. That was in the last 2,000 years. Now we're coming into what's called the Aquarian age, where as we move around this Pleiades a little bit further, the vibratory frequency of the a cell, the molecule in the cell, is raised higher, so a higher frequency soul is starting to incarnate. Now, what that means is when you- You know, I always ask people, I say, "Now, let's talk about consciousness for a second."
+
+[01:07:36] Art Bell:  
+Mm.
+
+[01:07:36] Fred Bell:  
+Where- Let's go back 300 years ago. Where were all the people? We didn't have 8 billion people on this planet 300 years ago. Where were they? Did they just suddenly- We just created 5 billion souls in the last 300 years? No, they were somewhere else. They were in another space. They were in the astral energies. Now they're coming to the physical plane.
 
 [01:07:54] Art Bell:  
-So they did not suddenly simply exist in the split instant of creation right
+So they did not suddenly simply exist in the split instant of creation, you know.
 
 [01:08:01] Fred Bell:  
-Right souls grow from group oversoul so what what happens is now remember I said earlier the astral plane had a different frequency than here and it appeared to be longer
+Right, right. Souls grow from group oversouls. So what happens is, now, remember I said earlier the astral plane had a different frequency than here, and it appeared to be longer?
 
 [01:08:11] Art Bell:  
-Yes
+Yes.
 
 [01:08:12] Fred Bell:  
-It's a higher intensity so it's more energy more souls more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it diagrams a a path of actual fourth dimensional consciousness or time travel.
+Well, it's a higher intensity, so as more energy, more souls, more ideas, more idea machines like the brain are being put into one pot with being planet Earth, and as this planet Earth rotates around the Pleiades, it diagrams a a path of actual fourth dimensional consciousness or time travel.
 
 [01:08:31] Art Bell:  
 Did you know Dr. Timothy Leary?
@@ -1818,19 +1845,31 @@ That's good. I wouldn't want it devoted to me.
 Well, we do talk about you.
 
 [01:40:18] Art Bell:  
-Well, I wouldn't. I really wouldn't want it. I understand. I'm glad that it's for the topics. You know, that's much more fun. So, all right. So, if somebody wants to join your club, or come down and see you.
+Well, I wouldn't. I really wouldn't want it devoted to me.
+
+[01:40:22] Caller 9 (Tim):  
+I understand.
+
+[01:40:23] Art Bell:  
+So I'm glad that it's for the topics. You know, that's much more fun. So, all right. So, if somebody wants to join your club, or come down and see you.
 
 [01:40:31] Caller 9 (Tim):  
-Right, contact us. Our next meeting is this coming Saturday, and the phone number is area code three zero three three zero three nine six four
+Right, contact us. Our next meeting is this coming Saturday, and the phone number is area code 303.
+
+[01:40:37] Art Bell:  
+303.
+
+[01:40:39] Caller 9 (Tim):  
+964.
 
 [01:40:40] Art Bell:  
-Nine six four
+964.
 
 [01:40:41] Caller 9 (Tim):  
-Nine zero nine zero
+9090.
 
 [01:40:43] Art Bell:  
-Nine zero nine zero.
+9090.
 
 [01:40:45] Caller 9 (Tim):  
 Last last meeting we had standing room only, and we by the end of the month we'll be moved into a space two doors down with twice the space that we have now, so we'll have plenty of room to accommodate up to probably one hundred fifty, hundred seventy-five people.
@@ -2710,25 +2749,25 @@ And then when I'm up against Hood, and I can't get their signal, I pick up KOMO 
 KOMO 1000, yes, sure.
 
 [02:26:05] Caller 21 (Lonnie):  
-And
+And-
 
 [02:26:06] Art Bell:  
 All right, the only point I was trying to prove is that truckers are not stereotyped, and because you present something called a truckers network doesn't automatically mean truckers are going to go and listen to it.
 
 [02:26:16] Caller 21 (Lonnie):  
-No, that's ridiculous. You know, most of these people that put these networks together are ex-truckers, probably themselves, and you know they're from a different age. Most of your truck stops are owned by ex-truckers who are you know
+No, that's ridiculous. You know, most of these people that put these networks together are ex-truckers, probably themselves, and you know they're from a different age. Most of your truck stops are owned by ex-truckers who are, you know-
 
 [02:26:30] Art Bell:  
-Sure
+Sure.
 
 [02:26:31] Caller 21 (Lonnie):  
 In their sixties and seventies, and this is what they did, and it's just totally different today.
 
 [02:26:36] Art Bell:  
-I appreciate the input, sir. Thank you. East of the Rockies, somewhere or another, you're on the air.
+I appreciate the input, sir. Thank you. East of the Rockies, somewhere or another, you're on the air. Hi.
 
 [02:26:42] Caller 22:  
-Hi. Hello.
+Hello.
 
 [02:26:43] Art Bell:  
 Hello there.

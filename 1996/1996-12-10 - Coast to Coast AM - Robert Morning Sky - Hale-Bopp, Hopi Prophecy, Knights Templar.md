@@ -233,25 +233,31 @@ Exactly, and and I was I'm astounded. I have to tell you, Art, there are so many
 Okay.
 
 [00:33:00] Robert Morning Sky:  
-One of the prophecies says that men and women will be confused in their minds and hearts because of a mysterious fog or blanket. Now, when I first heard on your program about the HAARP project and its potential, not just altering the atmosphere and creating unusual weather conditions and circumstances,
+One of the prophecies says that men and women will be confused in their minds and hearts because of a mysterious fog or blanket. Now, when I first heard on your program about the HAARP project and its potential, not just altering the atmosphere and creating, you know, unusual weather conditions and circumstances-
 
 [00:33:32] Art Bell:  
-But because of the frequency used in HAARP, the very low frequency, which is known to affect the mental process. Sure, it's not hard to go from there. We'll be we'll be confused because of read that again because of
+But because of the frequency used in HAARP, the very low frequency, which is known to affect the mental process. Sure, it's not hard to go from there. We'll be-
+
+[00:33:42] Robert Morning Sky:  
+Precisely.
+
+[00:33:43] Art Bell:  
+We'll be confused because of- Read that again. Because of-
 
 [00:33:46] Robert Morning Sky:  
-Okay men and women will be confused in their minds and hearts because of a mysterious fog or blanket now certainly a blanket of electronic waves or particles qualifies the mysterious fog most certainly could be interpreted to be some of the end results of what this HAARP project is about so when I heard your program when I first heard about HAARP I thought oh my God here we go again
+Okay. "Men and women will be confused in their minds and hearts because of a mysterious fog or blanket." Now, certainly a blanket of electronic waves or particles qualifies. The mysterious fog most certainly could be interpreted to be some of the end results of what this HAARP project is about. So when I heard your program, when I first heard about HAARP, I thought, "Oh my God, here we go again."
 
 [00:34:14] Art Bell:  
-Right
+Right.
 
 [00:34:15] Robert Morning Sky:  
-These prophecies are being fulfilled another corollary children will be uncontrollable
+These prophecies are being fulfilled. Another corollary: children will be uncontrollable.
 
 [00:34:25] Art Bell:  
-Oh that's old news now
+Oh, that's old news now.
 
 [00:34:27] Robert Morning Sky:  
-Exactly immorality and greed will be everywhere. The
+Exactly. Immorality and greed will be everywhere. The-
 
 [00:34:34] Art Bell:  
 That might have been the '80s.

@@ -83,22 +83,46 @@ Well, that's actually a very good question because one of the questions that's g
 Right.
 
 [00:16:53] Kevin FitzGerald:  
-So the fact that this was successful in a mammary cell from a pregnant sheep that might have something to do with the technique itself. So actually, if that is the case, it may be true that you could not supply the necessary cell since you cannot become pregnant and and go into a you know a period of developing your mammary gland for lactation you know for breastfeeding you know there may be other obstacles to work out when trying it in itself from a male sheep even
+So the fact that this was successful in a mammary cell from a pregnant sheep, that might have something to do with the technique itself. So actually, if that is the case, it may be true that you could not supply the necessary cell, since you cannot become pregnant and go into a, you know, a period of developing your mammary gland for lactation, you know, for breastfeeding.
+
+[00:17:22] Art Bell:  
+Mm-hmm.
+
+[00:17:23] Kevin FitzGerald:  
+You know, there may be other obstacles to work out when trying it in a cell from a male sheep even.
 
 [00:17:29] Art Bell:  
-Well I'm not immediately sorry I can't provide all that however let us for the sake of discussion let me first establish this every cell in my body does contain does it not the the DNA that I am
+Well, I'm not immediately sorry I can't provide all that. However, let us, for the sake of discussion- Let me first establish this. Every cell in my body does contain, does it not, the DNA that I am?
 
 [00:17:51] Kevin FitzGerald:  
-Basically, yes. There are cells in our body and this is getting very, very esoteric and detailed on you but just to be accurate, there are cells in your body. For instance, your for men it would be the sperm cells that have only half the complement, right? Because they are going to be fused with egg cells, so the other half. Sure. Sure. That technically they don't. And the other is that in some of your immune system cells, genetic rearrangements occur so that they can do a particular job. You know, for make particular antibodies or whatever. And so, if you were to use one of your T cells or B cells for cloning like this, you would in fact have a sort of semi-impaired immune system. All right. So those cells you couldn't use either. But every other cell, all the other cells I can think of off the top of my head here, yes, have that full complement of genes that are available for you know recreating you.
+Basically, yes.
+
+[00:17:53] Art Bell:  
+Yes.
+
+[00:17:54] Kevin FitzGerald:  
+There are cells in our body and this is getting very, very esoteric and detailed on you but just to be accurate, there are cells in your body. For instance, your for men it would be the sperm cells that have only half the complement, right? Because they are going to be fused with egg cells, so the other half. Sure. Sure. That technically they don't. And the other is that in some of your immune system cells, genetic rearrangements occur so that they can do a particular job. You know, for make particular antibodies or whatever. And so, if you were to use one of your T cells or B cells for cloning like this, you would in fact have a sort of semi-impaired immune system.
+
+[00:18:41] Art Bell:  
+All right, but-
+
+[00:18:41] Kevin FitzGerald:  
+So those cells you couldn't use either. But every other cell, all the other cells I can think of off the top of my head here, yes, have that full complement of genes that are available for you know recreating you.
 
 [00:18:55] Art Bell:  
 Wow! So in other words,
 
 [00:18:57] Kevin FitzGerald:  
-You genetically, not you as yes,
+You genetically,
+
+[00:18:58] Art Bell:  
+So-
+
+[00:18:58] Kevin FitzGerald:  
+Not you as-
 
 [00:19:00] Art Bell:  
-Yes, yes. So that if then it is possible to use any full genetic. You're going to have to bear with me because I'm not a scientist. Sure, of course. I'm struggling along here. But if it's possible to use, say, a scraping of my skin and get the full genetic code from that, and if cloning is possible under those circumstances, then theoretically, a little scraping of my skin could provide the information that could be used to provide another me.
+Yes. Yes, yes. So that if then it is possible to use any full genetic. You're going to have to bear with me because I'm not a scientist. Sure, of course. I'm struggling along here. But if it's possible to use, say, a scraping of my skin and get the full genetic code from that, and if cloning is possible under those circumstances, then theoretically, a little scraping of my skin could provide the information that could be used to provide another me.
 
 [00:19:30] Kevin FitzGerald:  
 Yeah, genetic. Well, actually, not you because what you would end up with, as I said with the sheep, it's a delayed identical twin. So you know how much identical twins can be different, actually, in personality and likes and desires and all that sort of things. Or triplets or quadruplets, whatever, they can be genetically identical, but we could never, not that this go completely to your head, Art, but we could never make another you.
@@ -456,10 +480,10 @@ Well, that would be interesting. I'm not sure. I'm trying to. This is a good que
 It is.
 
 [01:04:30] Kevin FitzGerald:  
-Could you could you turn everything on at once? I think what we'd have to do at that point is is go to more the chemists and the biochemists and say is the structure of the cell is the shell cells machinery capable of that kind of sort of power overload you know it would be like wiring everything you know in your house together into one
+Could you- could you turn everything on at once? I think what we'd have to do at that point is go to more the chemists and the biochemists and say, "Is the structure of the cell, is the cell's machinery capable of that kind of sort of power overload?" You know, it would be like wiring everything, you know, in your house together into one switch or-
 
 [01:04:58] Art Bell:  
-I've got you, and who knows what would happen. All right, Doctor, hold on. We'll be right back to you. Another break. doctor Kevin FitzGerald from Loyola University is my guest we'll be right back if you have questions get on the phone now
+I've got you, and who knows what would happen. All right, Doctor, hold on. We'll be right back to you. Another break. Doctor Kevin FitzGerald from Loyola University is my guest. We'll be right back. If you have questions, get on the phone now.
 
 [01:06:37] Art Bell:  
 And my guest is Dr. Kevin FitzGerald from Loyola University. And I would imagine the range of questions that you could ask would be the range of disciplines that he has studied and pursued. He is a geneticist specializing in cancer research, genetic applications for cancer research, a Jesuit priest, and a bioethicist.
