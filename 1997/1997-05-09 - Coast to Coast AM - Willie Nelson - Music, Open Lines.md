@@ -739,7 +739,7 @@ Yeah. Well, I haven't been there, and I don't know why not. You know, maybe some
 Yeah, I think you were planned one time here in Roseburg, but then they canceled. You know, Roseburg's not to adapt to a really getting into big time operator operating music, you know. Yeah. But anyway, we had really enjoyed the concert, and Johnny, say hi to Willie.
 
 [00:50:48] Caller 1:  
-Hi Willie.
+Hi, Willie.
 
 [00:50:49] Willie Nelson:  
 Hi, Johnny. How are you doing?
@@ -1889,7 +1889,7 @@ Yeah, and actually, the media is way behind in giving it to us.
 That's right. That's exactly right. All right, west of the Rockies, you're on the air with Willie Nelson. Good morning. Where are you, please?
 
 [01:34:28] Caller 16 (Marsha):  
-Hi, I'm from Lake County. My name's Marsha, and hi Willie.
+Hi, I'm from Lake County. My name's Marsha, and hi, Willie.
 
 [01:34:32] Willie Nelson:  
 Hi.

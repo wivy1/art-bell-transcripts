@@ -1648,7 +1648,7 @@ No, this place down in Virginia.
 Oh, now you're breaking. You're breaking up a little bit. Okay, so no, it was way out in the middle of nowhere. Very interesting story, and the guy sounded legit to me. So there you go. I think once it opens up, once one person starts to tell a story, it'll usually bring others who suddenly get brave. It just works that way. Nick on Skype, you're on the air with Mike.
 
 [01:58:02] Caller 10 (Nick):  
-Hey Art.
+Hey, Art.
 
 [01:58:02] Art Bell:  
 Hey.

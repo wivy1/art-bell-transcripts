@@ -467,7 +467,7 @@ I was more thinking we could do a remote with you broadcasting from HAARP.
 From HAARP? You know, not in this lifetime. Look, I appreciate your call, but HAARP is not a funny thing to amateur operators. We think that they have screwed up the ionosphere. I'm quite serious about this. Now, I don't know that to be a fact, but I know pouring high energy to the ionosphere is probably a poor idea. Listen, you know what? They actually bragged that they were able to run outside, the scientists were able to run outside and look straight up and see that they were producing northern lights. I'm not kidding. Imagine that much energy that you produce northern lights. That's doing something to the ionosphere. I'm telling you right now, outside the country we go, Mark.
 
 [00:37:51] Caller 6 (Mark):  
-Yeah, hi Art.
+Yeah, hi, Art.
 
 [00:37:52] Art Bell:  
 Hello, Mark.
@@ -2606,7 +2606,7 @@ Well, thank you.
 Thank you, Michelle. Take care. She's all the way over in. She looks at Mount Fuji every day in Japan. It is really special. I think to have this international coverage, you never know how I appreciate it. We can be heard around the world, are heard around the world. Not everybody's able to participate. I mean, for example, we're listened to in Europe a lot, but it's very early, very early in the morning. I mean, people are just barely cranking awake, getting a little bit of coffee into their system by the time we're on. Let's go to Trey. Hello, Trey.
 
 [02:14:02] Caller 32 (Trey):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:14:03] Art Bell:  
 Really well.

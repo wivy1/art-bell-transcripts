@@ -362,7 +362,7 @@ All right, all right. Thank you very much, sir, for the report and take care. Yo
 Hey, Art. This is Ginger. I'm out at the site.
 
 [00:30:02] Art Bell:  
-Hey Ginger.
+Hey, Ginger.
 
 [00:30:03] Caller 6 (Ginger):  
 Yeah.

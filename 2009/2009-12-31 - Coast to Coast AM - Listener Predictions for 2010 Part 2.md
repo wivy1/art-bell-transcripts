@@ -277,10 +277,10 @@ No, no. This year, he will come out and say that he was abducted. Maybe not was 
 Well, that would be certainly major news. I would think that a major celebrity would be I don't know, very hesitant to admit something like that publicly. Okay. But you know, you never know. It's a good prediction. It's an interesting prediction, and it's number 60. Okay. Thank you. Thank you very much. That would be, you know, I've got to say, you guys are getting points for very very interesting predictions this year for next, and I mean really interesting. If I go back over them, these are just sort of different this year, and I'm not sure why. Well, last year was certainly influenced by the financial disaster. This year, I think perhaps people are freed up a little bit to think about other things, and I guess that's why it might be happening. But it is pretty cool. First time caller line, you are on the air.
 
 [00:25:48] Caller 6 (Mark):  
-Hey Art, this is Mark in San Diego.
+Hey, Art, this is Mark in San Diego.
 
 [00:25:50] Art Bell:  
-Hey Mark,
+Hey, Mark,
 
 [00:25:51] Caller 6 (Mark):  
 How you doing? Happy New Year.
@@ -1079,7 +1079,7 @@ Yeah, it would really have to be because you know the world has seen so much cri
 Okay, prediction number 78. I consider it to be highly unlikely, but it would take a biblical event to do it. So she was right on there. Now I'll put it down, number 78. World peace. World peace. I guess I shouldn't sound that way about it. I would love world peace, as would so many of you I know. But I just you know it's so so so unlikely. Wild card line, you're on the air. Good morning.
 
 [01:14:09] Caller 24 (Cornelius):  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [01:14:10] Art Bell:  
 Very well, sir. Thank you.
@@ -1660,7 +1660,7 @@ Yeah, but if we don't retaliate, it's not going to be much of a war. Just not ta
 Okay. Well, I will record that, but it seems highly unlikely to me. Oh God, you never know. It's hard to imagine Russia and China together deciding to eliminate the United States. Particularly hard to imagine China doing that, since we are their best customers, since we owe them so much money, but hey, not here to judge. I'm here to record. Okay, Wildcard Line, you're on the air. Good morning.
 
 [01:52:45] Caller 37 (Daniel):  
-Hey Art.
+Hey, Art.
 
 [01:52:46] Art Bell:  
 Yes, sir.
@@ -2014,7 +2014,7 @@ Here I am. All right. I am told that Heath Ledger indeed won an Oscar. So number
 Now, while I cannot record it, I can't help but repeat it. Hank in Ontario, up in Canada, says Al Gore becomes head of the Church of Climatology. I couldn't help that. You can fast blast me as we go on, if you wish. It's simply `coasttocoastam.com`, and then search out the fast blast opportunity. All right, back to predictions, home stretch. Let's go to a wild card line. Say good morning. You're on the air.
 
 [02:15:21] Caller 47:  
-Oh, hey Art.
+Oh, hey, Art.
 
 [02:15:22] Art Bell:  
 Hey there.

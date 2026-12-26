@@ -1701,7 +1701,7 @@ Hello. Hello.
 Going once, going twice, gone. For a wild card line, you're on the air. Hi.
 
 [01:54:20] Caller 23:  
-Hey Art, you know, there's been a lot of talk here lately about the global warming and that. I know on your program last night you were well, you've made several times a lot of points about you know it shouldn't be a political thing, you know it just is. Everything.
+Hey, Art, you know, there's been a lot of talk here lately about the global warming and that. I know on your program last night you were well, you've made several times a lot of points about you know it shouldn't be a political thing, you know it just is. Everything.
 
 [01:54:40] Art Bell:  
 I know, I know, sir, I know it is, but it shouldn't be.

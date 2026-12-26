@@ -515,7 +515,7 @@ Yeah, I can see that. I can see that a very short time frame. In other words, if
 In the normal course of events, over the history, which recorded history, which we've known. All right, the sun has been very constant. In fact, back in the early parts of the century, when the Smithsonian was actually measuring,
 
 [00:44:25] Art Bell:  
-Hey Richard, can you hold for a second?
+Hey, Richard, can you hold for a second?
 
 [00:44:27] Richard C. Hoagland:  
 Absolutely,
@@ -1717,7 +1717,7 @@ They're huge. Yep. No paleontologist now worth his salt has thought of the obvio
 Right. All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.
 
 [01:50:14] Caller 4:  
-Hi, hi Richard. Hi there. Yeah, hi Art.
+Hi, hi Richard. Hi there. Yeah, hi, Art.
 
 [01:50:18] Art Bell:  
 Yes, sir.

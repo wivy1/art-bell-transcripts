@@ -392,10 +392,10 @@ Okay. Okay. I just have something for Art.
 All right. Well, call me back when we're in open lines. Wildcard line. You're on the air with Mel. Hello.
 
 [00:17:08] Caller 3 (Dave):  
-Hi Art. This is Dave in Milwaukee.
+Hi, Art. This is Dave in Milwaukee.
 
 [00:17:09] Art Bell:  
-Hi Dave.
+Hi, Dave.
 
 [00:17:10] Caller 3 (Dave):  
 Yeah, I was listening to this. Very interesting.
@@ -2360,10 +2360,10 @@ You're welcome.
 Get a good night's sleep, if you can. Well, there. Surprise! Surprise! Surprise! This is CBC. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle, but a promise is a promise. I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters, and you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man, oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Police in New York say Samuel, it's C-A-L-L-E-A of Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, "quote I'm going to kick your ass, I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the a person if he had a weapon. Police say he replied, "Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First time caller line, you're on the air. Good morning.
 
 [01:53:28] Caller 15 (Mark):  
-Yeah, hi Art. This is Mark in Seattle.
+Yeah, hi, Art. This is Mark in Seattle.
 
 [01:53:30] Art Bell:  
-Hi Mark.
+Hi, Mark.
 
 [01:53:31] Caller 15 (Mark):  
 I had a question for you about your Cusco bumper music.

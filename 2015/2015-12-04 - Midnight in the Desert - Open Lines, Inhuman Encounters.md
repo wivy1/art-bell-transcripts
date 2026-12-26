@@ -2044,7 +2044,7 @@ Hello,
 Hello,
 
 [01:53:06] Caller 22:  
-Hi Art.
+Hi, Art.
 
 [01:53:07] Art Bell:  
 Yes,
@@ -2266,13 +2266,13 @@ I once had an encounter with an inhuman. He happens to come on after you.
 Hello, you're on the air.
 
 [02:10:52] Caller 27:  
-Hi Art. Only 7% of all historical wars are fought in the name of religion. I just want you to-I just wanted to correct you on that.
+Hi, Art. Only 7% of all historical wars are fought in the name of religion. I just want you to-I just wanted to correct you on that.
 
 [02:11:03] Art Bell:  
 Thank you. Hello, you're on the air.
 
 [02:11:06] Caller 28:  
-Hi Art. There's a new story in Canada about their drinking water being laced with moose DNA to create.
+Hi, Art. There's a new story in Canada about their drinking water being laced with moose DNA to create.
 
 [02:11:11] Art Bell:  
 Wait a minute. Laced with what?

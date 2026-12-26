@@ -569,7 +569,7 @@ I certainly do. Yeah.
 All right. Thank you very much. And West of the Rockies, you are on the air. Hello.
 
 [00:40:01] Caller 9:  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [00:40:03] Art Bell:  
 Well, I'm okay for someone who just talked to the Antichrist. How about you?

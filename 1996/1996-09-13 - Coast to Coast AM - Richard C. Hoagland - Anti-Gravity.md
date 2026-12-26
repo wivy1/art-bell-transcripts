@@ -1400,7 +1400,7 @@ Well, it's coming, it is converging, let's say. This has been a rather remarkabl
 Yes, sir. I absolutely would. That's a result I've been waiting for. Holy smokes. All right. Wild card, you're on the air with Richard C. Hoagland. Hi.
 
 [02:52:14] Caller 11 (Mike):  
-Hi Art. Mike in KEX country. I about fell out of my chair when he was talking about the opposing disks, and then I'll have a question. I want to tell you what I conceived of for a flying model. I was thinking about taking two disks, similar to a Frisbee, and rotating them in opposite directions with a high speed DC motor, but I can't believe that he was talking about that, and I would have another prototype that would actually fly using a little bit different technology, but my question was: Did they explain anything about the amount amperage or anything that that experiment with the anti-gravity was drawing with the high voltage?
+Hi, Art. Mike in KEX country. I about fell out of my chair when he was talking about the opposing disks, and then I'll have a question. I want to tell you what I conceived of for a flying model. I was thinking about taking two disks, similar to a Frisbee, and rotating them in opposite directions with a high speed DC motor, but I can't believe that he was talking about that, and I would have another prototype that would actually fly using a little bit different technology, but my question was: Did they explain anything about the amount amperage or anything that that experiment with the anti-gravity was drawing with the high voltage?
 
 [02:53:00] Art Bell:  
 Are you referring to the call we just had from Travis Taylor?

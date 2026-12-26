@@ -584,7 +584,7 @@ Well, start nagging her.
 All right. All right. Thank you, dear. There's a half hour change in Newfoundland. They're on the half hour mark. I used to laugh about that. People would call and tell me they were in a place where it wasn't eleven o'clock. It was eleven thirty. It'd be eleven o'clock here, and they'd say it's eleven thirty. Can't be. Or two thirty, or any half hour mark. Can't be. But it is true there are such time zones west of the Rockies. You're on the air.
 
 [00:39:54] Caller 12 (John):  
-Hey Art.
+Hey, Art.
 
 [00:39:55] Art Bell:  
 Hey.

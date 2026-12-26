@@ -493,7 +493,7 @@ Well, this is interesting. What what what FBI agents are going to find out? Same
 Yeah.
 
 [00:56:49] Candice DeLong:  
-There's no record that of it having been checked out. Once you return a book, there's there's not a file that lists everything Art Bell has checked out, for the last 10 years. Once you return that book in, they only keep files on books that are overdue. So, if your listening audience is concerned about the bureau finding out what they're reading, keep them from being overdue.
+There's no record that of it having been checked out. Once you return a book, there's not a file that lists everything Art Bell has checked out, for the last 10 years. Once you return that book in, they only keep files on books that are overdue. So, if your listening audience is concerned about the bureau finding out what they're reading, keep them from being overdue.
 
 [00:57:11] Art Bell:  
 So there aren't any flags. I mean, if somebody was going to a library and they were checking out a lot of books on how to build a bomb, for example, you're telling me there wouldn't be any flag issued as long as they return the books on time?
@@ -1343,7 +1343,7 @@ Yeah, I bet.
 I just at that point I had been retired 14 months, and when I saw those two towers come down, I just thought, "I just that man. I wish I was back in, and I'd be signing up to go to New York right now." My brother's with the bureau, and he was at Ground Zero doing evidence recovery work, and he can hardly even speak of it. It was so devastating.
 
 [02:15:19] Art Bell:  
-And and and now, I mean, I mean, are you satisfied with what you're doing? You're you're in the media now, talking about all of this, as opposed to being in the middle of it. How do you feel about it now?
+And and and now, I mean, I mean, are you satisfied with what you're doing? You're in the media now, talking about all of this, as opposed to being in the middle of it. How do you feel about it now?
 
 [02:15:31] Candice DeLong:  
 I love it. I love it. I was telling a friend the other day, if I'd known the last couple of years of my bureau career that what I was looking at in front of me after retirement, I would have smiled a whole lot more.

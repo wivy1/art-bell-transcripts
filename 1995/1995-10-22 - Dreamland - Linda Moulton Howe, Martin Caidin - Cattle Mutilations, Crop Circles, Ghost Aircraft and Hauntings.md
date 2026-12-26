@@ -1228,7 +1228,7 @@ Cape Coral, Florida.
 Cape Coral. All right. Welcome.
 
 [01:49:37] Caller 9:  
-Hey Art, I wonder if you guys could tell me anything about the Philadelphia Experiment.
+Hey, Art, I wonder if you guys could tell me anything about the Philadelphia Experiment.
 
 [01:49:41] Art Bell:  
 I will indeed ask.

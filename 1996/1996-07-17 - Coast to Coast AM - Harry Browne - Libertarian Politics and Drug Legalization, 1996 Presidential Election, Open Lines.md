@@ -37,7 +37,7 @@ That's right.
 I mean, Bob Dole is doing most of the work here.
 
 [00:11:57] Harry Browne:  
-Right. There's there's no explanation for Clinton's popularity or apparent popularity. You even have, when you see the polls, a very small undecided figure, which you would expect to be the case because you talk to anybody around the country, and I don't want to vote for either one of those guys.
+Right. There's no explanation for Clinton's popularity or apparent popularity. You even have, when you see the polls, a very small undecided figure, which you would expect to be the case because you talk to anybody around the country, and I don't want to vote for either one of those guys.
 
 [00:12:13] Art Bell:  
 That's right.

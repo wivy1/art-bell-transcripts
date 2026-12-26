@@ -713,10 +713,10 @@ Yes.
 Strange place, but it's an intriguing thing to live in a place as strange as this. On a final time, I think final call we can take on my Pahrump line, KNYE. You're on the air. Hello.
 
 [00:42:11] Caller 11 (Paul):  
-Hey Art, it's Paul.
+Hey, Art, it's Paul.
 
 [00:42:13] Art Bell:  
-Hey Paul.
+Hey, Paul.
 
 [00:42:13] Caller 11 (Paul):  
 Made it through.
@@ -830,7 +830,7 @@ Yeah,
 Okay. It was I was actually pulling some maps out the other day, and this was for I think the presentation in New York, and I pulled out an old map that I hadn't actually looked at for about three or four years. Just pulling out of the corner.
 
 [00:48:50] Art Bell:  
-Hey Sean.
+Hey, Sean.
 
 [00:48:50] Sean David Morton:  
 Yes.

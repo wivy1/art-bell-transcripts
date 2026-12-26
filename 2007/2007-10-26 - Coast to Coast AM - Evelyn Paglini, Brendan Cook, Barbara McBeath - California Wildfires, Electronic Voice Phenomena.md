@@ -2463,7 +2463,7 @@ Okay.
 Here we go, Corey in Stockton, California. Your turn with the GIS.
 
 [02:18:04] Caller 11 (Corey):  
-Hey Art. Yeah, I just first of all wanted to say that I was driving home from work and I started listening to your program and hearing the tortured screams in the prison. I have not had the heebie-jeebies in like that in the last couple of years since I saw a definite figure at a place where I worked.
+Hey, Art. Yeah, I just first of all wanted to say that I was driving home from work and I started listening to your program and hearing the tortured screams in the prison. I have not had the heebie-jeebies in like that in the last couple of years since I saw a definite figure at a place where I worked.
 
 [02:18:25] Art Bell:  
 Yeah, driving alone and hearing that-not good.

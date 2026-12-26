@@ -294,7 +294,7 @@ Now, I have talked with a number of people now, who have alleged to have been ab
 I know that there are many techniques of mind control, some of them which your average hypnotist is familiar with and may be very adept at, which can induce in people a frame of mind, especially under frightening or unusual circumstances, which may make them believe that something is happening to them, which is not happening in precisely the way that they are led to believe that it is occurring.
 
 [00:38:30] Art Bell:  
-All right, let's let's leave the UFO aspect of it at that. Even if the audience doesn't, when we take calls, I want to ask you about something very real. It's called Project HAARP up in Alaska, and I have photographs of the antenna arrays, and it's incredible, absolutely incredible. HAARP is getting ready to go.
+All right, let's leave the UFO aspect of it at that. Even if the audience doesn't, when we take calls, I want to ask you about something very real. It's called Project HAARP up in Alaska, and I have photographs of the antenna arrays, and it's incredible, absolutely incredible. HAARP is getting ready to go.
 
 It has two stated scientific objectives that I am aware of. One is to a irradiate the ionosphere for a really an unstated purpose, perhaps to see if they can actually affect the ionosphere with tremendous amounts of radiation. That's one. Two is to look for previously unmapped or unknown or secret, take your choice, underground tunnels and/or bases. In other words, to focus in on the earth. Is that your understanding?
 

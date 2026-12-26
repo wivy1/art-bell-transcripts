@@ -496,7 +496,7 @@ And what is your first name?
 This is Dave.
 
 [00:26:14] Art Bell:  
-Hey Dave. All right.
+Hey, Dave. All right.
 
 [00:26:15] Caller 7 (Dave):  
 Hey, man.

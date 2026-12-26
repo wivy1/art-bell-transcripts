@@ -1262,7 +1262,7 @@ That's right. The field was not detectable after a certain point.
 All right. Very quickly, line two, you're on the air with Al Bielek in Las Vegas. Where are you calling from, please? Line two. No, you're not there. Out of state. Good morning. You're on the air.
 
 [02:05:26] Caller 11:  
-Hi Art.
+Hi, Art.
 
 [02:05:27] Art Bell:  
 Hello. Where are you calling us from, sir?

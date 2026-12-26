@@ -2014,7 +2014,7 @@ Yeah. All right. One more thing.
 Yes.
 
 [02:39:25] Caller 40 (Sparkster):  
-Just for the listeners out there, there's there's an old saying: when the student is ready, the teacher will appear. And and I think that goes with belief systems throughout. Until we're breaking paradigms as we go day to day by day by day. And Robert is really true, is speaking truth, and this is up to the individual to do their research on this to find their individual truth because there is no smoking gun in any of this. And I thank you for having the show, and Robert, thanks a lot for coming on.
+Just for the listeners out there, there's an old saying: when the student is ready, the teacher will appear. And and I think that goes with belief systems throughout. Until we're breaking paradigms as we go day to day by day by day. And Robert is really true, is speaking truth, and this is up to the individual to do their research on this to find their individual truth because there is no smoking gun in any of this. And I thank you for having the show, and Robert, thanks a lot for coming on.
 
 [02:40:00] Robert Morning Sky:  
 Thank you, Sparkster. Ah, buddy.

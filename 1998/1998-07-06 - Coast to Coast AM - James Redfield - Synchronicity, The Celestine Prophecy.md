@@ -2105,10 +2105,10 @@ Okay, great. Okay, thank you very much.
 Take care. Now you've got to remember, it is packed very very carefully. East of the Rockies, you're on the air. Hi.
 
 [02:41:41] Caller 24 (Jack):  
-Hey Art, this is Jack calling you from Des Moines.
+Hey, Art, this is Jack calling you from Des Moines.
 
 [02:41:43] Art Bell:  
-Hi Jack.
+Hi, Jack.
 
 [02:41:44] Caller 24 (Jack):  
 Y2K question for you, Art.

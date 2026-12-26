@@ -1139,7 +1139,7 @@ I'm sure you do. So again, your give your website again.
 Okay, let's go to Denver, Colorado, and Jeremy, you're on the air.
 
 [02:21:20] Caller 12 (Jeremy):  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [02:21:22] Art Bell:  
 Fairly well, thank you.

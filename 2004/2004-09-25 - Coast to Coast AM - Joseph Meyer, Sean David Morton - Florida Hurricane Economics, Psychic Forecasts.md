@@ -1912,7 +1912,7 @@ That's it's been in the plan for I can't tell you how long. And I remember talki
 That's right, deserve neither. All right, west of the Rockies, you're on the air with Sean David Morton.
 
 [02:41:21] Caller 18:  
-Yeah, hi Art and Sean. Hey, I had a question. My question is kind of in all of the world religions, there's always dark side to them, and I'm kind of curious as to why mankind has this propensity to want to make Armageddon or the apocalypse come true. I've never understood that ever since I was a child.
+Yeah, hi, Art and Sean. Hey, I had a question. My question is kind of in all of the world religions, there's always dark side to them, and I'm kind of curious as to why mankind has this propensity to want to make Armageddon or the apocalypse come true. I've never understood that ever since I was a child.
 
 [02:41:41] Sean David Morton:  
 Wow. Make it come true.

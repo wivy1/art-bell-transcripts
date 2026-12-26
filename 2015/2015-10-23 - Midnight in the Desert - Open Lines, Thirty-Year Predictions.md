@@ -1809,7 +1809,7 @@ Yeah, Bob Lazar. People are always asking to have Bob Lazar on again, but you kn
 Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds me through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out of the hole. In fact, you got pretty angry when I think with the producer who put that guy on in a place. Although I remember that show, and that was pretty funny.
 
 [01:39:01] Art Bell:  
-Dave, you are breaking up pretty badly, probably in view of the internet service where you are. So I'm going to have to scoot. But thank you very, very much. You definitely go down as the first Anbar province call, and as you all you know, we have a lot of people over there. Once again, in fact, earlier today, breaking away from the great mood of Friday night, I heard that Americans are actually back in combat. I'm sorry to say, and that's how it begins. Always, that's how it began in Vietnam. Just a few advisors, and look where we went. Okay, let's go to Skype and Phil, hi Phil.
+Dave, you are breaking up pretty badly, probably in view of the internet service where you are. So I'm going to have to scoot. But thank you very, very much. You definitely go down as the first Anbar province call, and as you all you know, we have a lot of people over there. Once again, in fact, earlier today, breaking away from the great mood of Friday night, I heard that Americans are actually back in combat. I'm sorry to say, and that's how it begins. Always, that's how it began in Vietnam. Just a few advisors, and look where we went. Okay, let's go to Skype and Phil, hi, Phil.
 
 [01:39:47] Caller 22 (Phil):  
 Art, how you doing tonight?
@@ -2262,7 +2262,7 @@ I swear on my iPhone. I swear on my father's grave. I swear in the Holy Bible, i
 I'm not going to fight that. All right. Thank you very much. Here's my only worry. It is that the Ghost Radar is just an app, right? I get that. Just an app, and a Ouija board. A Ouija board is just a Ouija board. It's not the board. It's not the app. It's the intent. In other words, if you set out to locate a spirit, something from the other side, if you will, it's not the material thing that you use in that quest, but your own intent. That I think is dangerous, and so I would warn you: be careful. And that's I think why I have not used my ghost app yet. I really do have it here, but I actually, other than the first night I got it, I opened it up and I looked at it. Ghost Radar Connect, it's called, but it worries me like Ouija. It's all about intent, folks. Let's go to Scott. Hello, Scott on Skype.
 
 [02:02:01] Caller 31 (Scott):  
-Hey Art, this is Scott in San Diego.
+Hey, Art, this is Scott in San Diego.
 
 [02:02:05] Art Bell:  
 Oh yes, you know we're coming to San Diego in December on KFMB.

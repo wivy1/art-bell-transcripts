@@ -1006,7 +1006,7 @@ Well, because the if you remember that Mussolini, the Italian dictator, was conn
 And so we know these things are actual factual history. I can send you the documents proving it. You can look in the encyclopedia or a dictionary under the word concordat, and it will tell you it was a contract signed by Adolf Hitler and the Pope of Rome.
 
 [01:22:38] Art Bell:  
-Hey Jordan, do you want to leave- do you want to give out a phone number or an address for information or-
+Hey, Jordan, do you want to leave- do you want to give out a phone number or an address for information or-
 
 [01:22:43] Jordan Maxwell:  
 Yes, yes.

@@ -93,7 +93,7 @@ All right. Well, clearly, I'd be happy to do that. I'd be more than happy to do 
 By the way, the phone system here-we are experiencing. You may hear it on our lines. I've been raising hell with my phone company locally. It's kind of a little crackly sound that goes on with somebody's voice. And of course, the Nevada Bell sent somebody out here, and he said, "Sounds good to me." You know how it is, and left. It's a pretty subtle problem that they're going to have to pay attention to so Nevada Bell. I hope you're listening because we really do have a problem. Kind of a crackly sound on many of our lines, not all, just some. First time caller line, you're on the air. Hello.
 
 [00:31:39] Caller 2:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:31:42] Art Bell:  
 All right.

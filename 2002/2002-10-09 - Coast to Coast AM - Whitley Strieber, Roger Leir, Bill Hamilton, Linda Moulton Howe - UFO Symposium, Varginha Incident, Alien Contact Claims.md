@@ -668,7 +668,7 @@ No, let's go straight to Roger at this point.
 All right, straight to Roger. Roger, welcome.
 
 [01:04:09] Roger Leir:  
-Yeah, hi Art. Good to be back with you again.
+Yeah, hi, Art. Good to be back with you again.
 
 [01:04:11] Art Bell:  
 It's been a long time.

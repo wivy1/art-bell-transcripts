@@ -1206,7 +1206,7 @@ Right, I agree with that. So actually, they probably have to run either a fiber 
 That's virtually building a whole new network. So, you know, as you pointed out, it's I don't know, it's catch-22 really. Wildcard line, you're on the air with Lauren Weinstein.
 
 [02:28:58] Caller 11:  
-Hi. Hey Art, I had a quick question for your guest, a couple of quick questions, and one quick comment. I think that you know when you were talking about the phone lines or the phone companies versus the internet companies earlier, I couldn't help but draw a parallel between their old technology and the old technology of the oil companies, you know. Right now, and their animosity against people with alternative energy. But I guess that's just you know, capitalistic socialism that we live in. But I did have a couple of quick questions for Lauren. The first one was, why are the internet rates for DSL, cable, whatnot, why are they not coming down? They're going up.
+Hi. Hey, Art, I had a quick question for your guest, a couple of quick questions, and one quick comment. I think that you know when you were talking about the phone lines or the phone companies versus the internet companies earlier, I couldn't help but draw a parallel between their old technology and the old technology of the oil companies, you know. Right now, and their animosity against people with alternative energy. But I guess that's just you know, capitalistic socialism that we live in. But I did have a couple of quick questions for Lauren. The first one was, why are the internet rates for DSL, cable, whatnot, why are they not coming down? They're going up.
 
 [02:29:46] Art Bell:  
 Good point.

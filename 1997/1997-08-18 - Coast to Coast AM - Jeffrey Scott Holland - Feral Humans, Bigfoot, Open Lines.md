@@ -264,10 +264,10 @@ Oh yeah. All right, you have a good night.
 Take care, and if you listen carefully long distance, you will find us on the dial somewhere. What you need is a good radio and most of all, good antenna. Wildcard line, you're on the air. Good morning.
 
 [00:36:41] Caller 4 (Dana):  
-Hi Art, it's Dana in Wilmington, North Carolina.
+Hi, Art, it's Dana in Wilmington, North Carolina.
 
 [00:36:44] Art Bell:  
-Hey Dana.
+Hey, Dana.
 
 [00:36:45] Caller 4 (Dana):  
 Hi, a couple of quick things. I finally got your book, The Quickening.

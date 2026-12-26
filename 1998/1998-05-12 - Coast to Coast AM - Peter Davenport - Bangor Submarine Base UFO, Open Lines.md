@@ -155,10 +155,10 @@ Okay.
 All right. Thank you very much for the call. These were sent to me. Ah. You know, right now I don't want to say any more about it at all, other than just to leave them there for comment. First time caller line. You're on the air. Hello.
 
 [00:30:09] Caller 4 (Rick):  
-Hi Art. How are you? This is Rick in Seattle. Let me get my radio real quick.
+Hi, Art. How are you? This is Rick in Seattle. Let me get my radio real quick.
 
 [00:30:11] Art Bell:  
-Hi Rick. Good to have you on.
+Hi, Rick. Good to have you on.
 
 [00:30:14] Caller 4 (Rick):  
 Thanks. I you're going to have Mr. Davenport on later to talk about the Seattle thing, right?
@@ -2246,10 +2246,10 @@ Mostly in a big dome, but the one 45 degrees to the south, I guarantee Northern 
 Yes, sir. I'm sure they were, and I'm looking forward to it. Thank you very much for the assessment. All right, let me read you a couple of faxes I've got. Right. These were photographs that were sent to me two months ago, and I think I told you about them when I got them, and I told you at the time that I thought that the photographs had some sort of possibly had a national security concern about them. I don't, and I am not going to tell you who sent them to me, because he was sure he would lose his job for doing so. And so I'm simply not going, you know, based on my promise. I promised. I'm not going to say anything about it. At least here on the air. But I held them fully for at least what would you guys say, two months. And people have been bugging me. Put them up. Put them up. So finally, I did. I'm sure. A few days ago, I said I was on the verge of doing it, and of course tonight we got the news about the nuclear testing in India. So I think that probably affected my thinking on it, and I called Keith just before airtime, like about five minutes, and said put them up. I said don't, please don't suggest what the photographs are. Please just put them up and let people take a look. It's either obviously either aerial or satellite imagery. You read a couple of faxes, all right? Art, I am a nuclear scientist at the Hanford Nuclear Reservation in South Central Washington State. I've been in this field of science for the past 16 years. I have, in capitals, no doubt whatsoever, after viewing these images, that you have photos of a nuclear explosion. In my opinion, it looks like an underground test detonation. I have in my possession satellite photos of what occurred at Chernobyl, and they look very similar. Or this. Please withhold my name. Art, as an individual with a modicum of knowledge in physics, optics, and satellites, I would conclude as follows: One, image one and two appear to indicate a near-ground nuclear burst. Two, both images show signs of the refractive image of the shock wave of the detonation. Three, the resolution is poor. Four, image two has evidence of film damage and/or overexposure due to energy flux in initial milliseconds of burst. This would not be evident in a typical chemical explosion. And so forth. Another one. The two satellite photos are appear to be a small, low yield nuclear explosion, set off perhaps above ground desert terrain. Street layout is not modern. Probably over an old area of a Middle Eastern city. Leads to speculation. It is over Iraq. Speculation only. Designed to produce an electromagnetic pulse (EMP) to disrupt regional communications and electronics, a Gulf War incident? I don't have the answer to all of this, but there is some. Here's another one. I'll read another one. I've just been grabbing them as they've been coming in, Mr. Bell. I'm not involved in satellite photography per se, but my background is in photography, and I've spent some time looking at aerial photographs. For what it's worth, here is my opinion on this and that. That does indeed look like a nuclear test of some kind of like the old film of the Pacific H-bomb tests. This, on the other hand, looks not to be underground, but rather above ground. Consider the large white circular part of the photo to be not a circle, but rather a sphere, with the sun positioned in that sky toward what would be the top of the photograph. If you cast a light on a suspended sphere from such an angle, it would cast a shadow over the same shape as the dark gray area of the photograph. Possible? Question mark. So there you have it, and many more just like that. Now you see why I held these photos. East of the Rockies, you're on the air.
 
 [02:15:54] Caller 24 (Andy):  
-Hey Art, this is Andy from Laurel, Mississippi.
+Hey, Art, this is Andy from Laurel, Mississippi.
 
 [02:15:56] Art Bell:  
-Hello Andy.
+Hello, Andy.
 
 [02:15:57] Caller 24 (Andy):  
 Art, question to you and some of your listeners: Has anyone seen any Eastern European vehicles in this country, perhaps painted white at this time? Have you heard of this?

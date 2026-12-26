@@ -2805,7 +2805,7 @@ And who would have thought that one conduit to a sentient being would be the abi
 I want to remind this group one more time. All of you now, listen to me very carefully. On the 28th and the 31st of this month. That's right, last day of the year. We get to bring in the new year, as we traditionally have with your predictions. Now, I want to stress this one more time because I want a good hit rate this year. So that means that to make your prediction, you just don't grab it out of the air, yank it out of the air, and make it. I want you to sit in a comfortable, quiet place. Let your mind wander into blank areas and try to pluck a prediction for the year 2004 from it. That's going to be on the mark, and that's really your best bet for doing this and for us to get a good group of hits for next year. So I'm going to be depending on you now, and I really mean that. Take a moment out, just set aside a little time in your life to go through the process and try to imagine a major event that's going to occur next year. We'll be taking those predictions, and I expect nothing but hits. All right, let's rock. First time caller line, you are on the air with Ron "Mad Max" Fink.
 
 [02:12:05] Caller 9:  
-Hi Ron, hi Art.
+Hi Ron, hi, Art.
 
 [02:12:07] Art Bell:  
 Hi.

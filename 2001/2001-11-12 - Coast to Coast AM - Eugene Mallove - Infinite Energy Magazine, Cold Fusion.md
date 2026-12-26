@@ -66,7 +66,7 @@ Yeah, go for it.
 Okay. I had a question about those shadow people. Now I'm a new listener, so I'm you know I'm new to this. You had a conversation with a man here not too long ago, and he was saying that there is also people. There's a guy, I guess they're guys in like a black coat and a black hat. But who did it? You know what I'm talking about?
 
 [00:14:35] George Noory:  
-Well, Art Bell's the one who did the interview with the shadow people. But what we are talking about is if you look out of the corner of your eye every once in a while, you'll get a glimpse of what you think is somebody, a person. And when you turn real quickly, they're there, and then you turn away, they're gone very fast. And they call them the shadow people. I don't know, Amy. Maybe they live in a in another dimension. Who knows? But it's a fascinating theory. I'll tell you that. Let's let's go to some other callers. Let's go west of the Rockies, Charles. Where are you on Coast to Coast?
+Well, Art Bell's the one who did the interview with the shadow people. But what we are talking about is if you look out of the corner of your eye every once in a while, you'll get a glimpse of what you think is somebody, a person. And when you turn real quickly, they're there, and then you turn away, they're gone very fast. And they call them the shadow people. I don't know, Amy. Maybe they live in a in another dimension. Who knows? But it's a fascinating theory. I'll tell you that. Let's go to some other callers. Let's go west of the Rockies, Charles. Where are you on Coast to Coast?
 
 [00:15:16] Caller 2 (Charles):  
 Charles, I've invented a free energy machine.

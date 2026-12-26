@@ -859,7 +859,7 @@ The Guggenheims in their book "Hello from Heaven" of course discuss spontaneous 
 Let's go to first-time caller in Utah. Welcome to Coast to Coast. You're on the air with us. Go ahead.
 
 [01:38:49] Caller 4 (Vince):  
-Hey George, how you doing?
+Hey, George, how you doing?
 
 [01:38:50] George Noory:  
 Doing great.

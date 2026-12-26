@@ -2730,7 +2730,7 @@ Y'all be careful now.
 Y'all be careful now. That probably is what he'd say. All right. Thank you very much. East of the Rockies, you're on the air.
 
 [02:50:25] Caller 35:  
-Yeah, hi Art, calling from New York, listening on WPHT out of Philadelphia.
+Yeah, hi, Art, calling from New York, listening on WPHT out of Philadelphia.
 
 [02:50:29] Art Bell:  
 Yes, sir. The last refuge for the last hour.

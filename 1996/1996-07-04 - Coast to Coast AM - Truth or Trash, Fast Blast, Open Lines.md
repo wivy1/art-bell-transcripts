@@ -4838,7 +4838,7 @@ Did he use a number one or number two lens?
 That's disgusting. First time caller line. You're on the air.
 
 [03:13:03] Caller 219:  
-Hi Art. I just have a little poem for you about the Fourth of July. Can I read it?
+Hi, Art. I just have a little poem for you about the Fourth of July. Can I read it?
 
 [03:13:07] Art Bell:  
 If it's little.
@@ -5018,7 +5018,7 @@ Hi, this is Nick from Paradise. Hello. That's all I want to say.
 All right, wildcard line, you're on the air.
 
 [03:17:43] Caller 241:  
-Hey Art, hey Rem, imagine if he put that fish in a soup bowl.
+Hey, Art, hey Rem, imagine if he put that fish in a soup bowl.
 
 [03:17:50] Art Bell:  
 East of the Rockies, you're on the air. First time caller line, you're on the air.

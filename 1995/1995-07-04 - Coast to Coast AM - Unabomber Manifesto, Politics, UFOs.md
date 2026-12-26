@@ -1489,7 +1489,7 @@ What is your view?
 Well, I think that that's a good idea. That there's no need to desecrate that resting place of 29 sailors. And what they're talking about doing is putting a replica of the bell back down with all the names.
 
 [02:17:17] Art Bell:  
-I'm sure in their view it does. You know they're they're not intending to desecrate anything. And I'd have to think how I feel about it. I don't have a ready answer for you.
+I'm sure in their view it does. You know they're not intending to desecrate anything. And I'd have to think how I feel about it. I don't have a ready answer for you.
 
 [02:17:29] Caller 21 (Richard):  
 Mm-hmm.

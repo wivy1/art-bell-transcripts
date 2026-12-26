@@ -384,7 +384,7 @@ Yeah.
 Underway. It certainly does. Very, very quickly because we have very little time. West of the Rockies in Hilo, Hawaii. John, you're on the air.
 
 [00:38:32] Caller 5 (John):  
-Yeah, hi Art. This is John. I'm listening to you on 670 AM.
+Yeah, hi, Art. This is John. I'm listening to you on 670 AM.
 
 [00:38:37] Art Bell:  
 And their call letters are?

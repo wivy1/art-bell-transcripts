@@ -176,7 +176,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is indeed. Good morning, everybody. It is a fine morning here in the desert. Presently, about 65 degrees out there. If you've got something really cool to share with all of us, then pick up your phone, dial one of those numbers, and in a moment, we'll rock. Nuclear bomb would be really cool, wouldn't it? To have one? I was going to mount a rocket in our front yard, you know, like about a 20- or 30-foot rocket. I figured that'd get neighborhood respect, but Ramona wouldn't let me do it. First time caller line, you're on the air. Hi.
 
 [00:24:26] Caller 4 (Tom):  
-Hey Art, how you doing tonight?
+Hey, Art, how you doing tonight?
 
 [00:24:27] Art Bell:  
 I'm just fine.

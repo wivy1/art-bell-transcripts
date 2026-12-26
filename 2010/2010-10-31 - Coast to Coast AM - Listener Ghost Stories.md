@@ -1029,7 +1029,7 @@ I appreciate the story. Thank you very much. Sorry to cut you off there, but we 
 We don't have a lot of time, but Wildcard Line, you're on the air.
 
 [01:56:00] Caller 25 (Dusty):  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [01:56:02] Art Bell:  
 Pretty good. Where are you?
@@ -1056,7 +1056,7 @@ We'll get back to you in the bathtub. This is Ghost to Ghost AM. Ghost to Ghost 
 Back to the bathtub in Chattanooga.
 
 [01:57:23] Caller 25 (Dusty):  
-Hi. Hey Art. So, anyways, like I was saying, I was, you know, I was in the bathtub, you know, one night. It was just a regular night, and it was just me and my mom at home. Well, anyways, I was just relaxing in the bathtub, and I happened to look up, and in the doorway was standing this entity. Now, the only way I know how to describe it is as what you or George Noory have talked about on the show as being a shadow person. And so I was here. I am just a little kid, you know, sitting in the bathtub. And there's this thing in between. You know, it's got me boxed in to the bathroom. You know, and I'm terrified.
+Hi. Hey, Art. So, anyways, like I was saying, I was, you know, I was in the bathtub, you know, one night. It was just a regular night, and it was just me and my mom at home. Well, anyways, I was just relaxing in the bathtub, and I happened to look up, and in the doorway was standing this entity. Now, the only way I know how to describe it is as what you or George Noory have talked about on the show as being a shadow person. And so I was here. I am just a little kid, you know, sitting in the bathtub. And there's this thing in between. You know, it's got me boxed in to the bathroom. You know, and I'm terrified.
 
 [01:58:08] Art Bell:  
 And you're also naked in the bathtub.
@@ -1128,7 +1128,7 @@ And it's about 11:30, somewhere around there, because my mom had to be at work a
 Yeah, that's not-it's not a big surprise. A lot of television and radio have reported on that sort of thing, and it seems as though spirits do the same thing. And this is frightening. I admit it's frightening. They do the same thing over and over and over again. It seems more like a hellish thing than it does something you would expect on the other side. Perhaps it's true that the spirit has really gone on and is in heaven or wherever you go on the other side, but and maybe it's just some sort of echo, weird echo that's happening again and again and again. Because you certainly wouldn't want to think that once you pass to the other side, you are destined to repeat the same walk over the same road eternally. No, you wouldn't want to think about that. Okay, let's go to. That was a weird noise in here. Let's go to Chad in a truck somewhere in Pennsylvania.
 
 [02:08:47] Caller 29 (Chad):  
-Hey Art, how are you doing tonight?
+Hey, Art, how are you doing tonight?
 
 [02:08:49] Art Bell:  
 Just fine.

@@ -1630,7 +1630,7 @@ Yes, absolutely incredible.
 And that could be one of those oops things, right? That we just sort of, you know, it's reported as a freak accident, but 200. Yeah. The storm of a century, but it seems to happen every three or four years. East of the Rockies, you're on the air with Jim Larranaga and Art Bell. Hi.
 
 [02:22:35] Caller 18 (Keith):  
-Oh yes, hello Art. This is Keith from Hamilton, Ontario.
+Oh yes, hello, Art. This is Keith from Hamilton, Ontario.
 
 [02:22:37] Art Bell:  
 Yes, sir.

@@ -966,7 +966,7 @@ All right, west of the Rockies. You're on the air with Sean David Morton. Hello.
 Hello. I'm Tom calling from Kailua, Hawaii.
 
 [01:55:02] Art Bell:  
-Hey Tom.
+Hey, Tom.
 
 [01:55:02] Sean David Morton:  
 Hey, aloha.

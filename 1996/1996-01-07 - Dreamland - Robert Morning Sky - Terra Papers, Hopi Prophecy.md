@@ -1143,7 +1143,7 @@ Go ahead.
 It's area code 818-355-9339. And then our final appearance with a very honored. I'm very honored to have both Busty Taylor and Dr. Arthur Horn with me in Seattle. If people would like to catch that one, and that will be our last intensive workshop. Will be area code 206-763-3018, and thank you so much to you, to your listeners, and to you, sir, for allowing me to be with you and to express the ramblings and ravings of a renegade.
 
 [01:46:43] Art Bell:  
-Renegade. Well, let's let's get just a couple of more calls. We've got that much time. East of the Rockies, you're on the air with Robert Morning Sky. Where are you, please?
+Renegade. Well, let's get just a couple of more calls. We've got that much time. East of the Rockies, you're on the air with Robert Morning Sky. Where are you, please?
 
 [01:46:50] Caller 16 (Curtis):  
 Ah, this is Curtis from Lexington, Kentucky.

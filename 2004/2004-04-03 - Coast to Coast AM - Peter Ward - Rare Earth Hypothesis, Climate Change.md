@@ -313,7 +313,7 @@ Oh no! Actually, it's the key to everything. If we get fiber, and that originall
 West of the Rockies, call toll free 1-800-618-8255.
 
 [00:40:56] Art Bell:  
-Hey Tracy, hold on. We're not allowed to put last names on the air, so I had to bleep that out. Tracy, let's begin fresh. Your first name is Tracy, and you're where?
+Hey, Tracy, hold on. We're not allowed to put last names on the air, so I had to bleep that out. Tracy, let's begin fresh. Your first name is Tracy, and you're where?
 
 [00:41:06] Caller 7 (Tracy):  
 Portland, Oregon.

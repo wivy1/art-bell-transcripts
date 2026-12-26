@@ -730,7 +730,7 @@ Okay. I. All right,
 Thank you. See you later. Yeah, he put a jet-assisted takeoff thing on the back of his Chevy and plowed into a mountain at about the 125-foot level, which means he was airborne for quite some time. Anyway, that whole thing is up on my web page, by the way. And so, if you would like to go to my web page and download that and some of the other things, what I try to do when I read something that gets a lot of response from all of you, I try to put it on the web page. And so the jet-assisted taking off Chevrolet is up there, and you can go get it. It's `www.artbell.com`. That's `www.artbell.com`. East of the Rockies, you're on the air. Hi.
 
 [00:59:26] Caller 14:  
-Hey Art, how are you doing this morning?
+Hey, Art, how are you doing this morning?
 
 [00:59:28] Art Bell:  
 I am fine.
@@ -769,7 +769,7 @@ And of course, nobody had really paid into the liens, so the checks were natural
 Right.
 
 [01:00:42] Art Bell:  
-And so now they're held up with guns, and it's standoff. I mean, that's that's what's going on out there. It's a standoff. Federal government's not moving. Probably politically scared to death after Waco and Ruby Ridge.
+And so now they're held up with guns, and it's standoff. I mean, that's what's going on out there. It's a standoff. Federal government's not moving. Probably politically scared to death after Waco and Ruby Ridge.
 
 [01:00:58] Caller 14:  
 Yeah, but this is a little bit more advanced than the Waco,

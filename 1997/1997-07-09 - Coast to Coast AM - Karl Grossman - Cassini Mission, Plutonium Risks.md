@@ -1700,7 +1700,7 @@ Take care. From British Columbia, again, our international line. If you would li
 Well, this is from Sean in Yucca Valley. NASA, he says, by embarking on the risky Cassini mission, is simply providing millions with the opportunity to glow where no man has glowed before. Yeah, you got to be able to laugh about it. West of the Rockies, you're on the air. Hi,
 
 [02:04:00] Caller 17:  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [02:04:01] Art Bell:  
 I'm okay.

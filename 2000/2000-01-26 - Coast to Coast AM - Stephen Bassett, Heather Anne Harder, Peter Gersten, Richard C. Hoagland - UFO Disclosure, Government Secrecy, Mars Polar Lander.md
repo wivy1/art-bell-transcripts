@@ -228,7 +228,7 @@ Well,
 They take our attention off what's important.
 
 [00:27:05] Art Bell:  
-Okay, let's let's ask you straight out. If you managed to get into the debates, and you could interject as Stephen suggested ideas, which you certainly could do if you were in the debates, what ideas would you be injecting into the debates that are not there now?
+Okay, let's ask you straight out. If you managed to get into the debates, and you could interject as Stephen suggested ideas, which you certainly could do if you were in the debates, what ideas would you be injecting into the debates that are not there now?
 
 [00:27:22] Heather Anne Harder:  
 Well, certainly the idea of one law, one bill, written standard English. The whole way all the dysfunction occurs in Washington is through these four thousand page documents that go through Congress, written in legalese and garbledy gloop, with riders and attachments and pork and things changed in the last minute, so people don't even know what they're voting for. If they even tried to read it, they couldn't by putting things in standard English, plain English, with only one item per bill. Then you and I become able to be a part of that process and have a say, and and be able to hold our elected officials accountable for what they're doing in Washington.
@@ -1868,7 +1868,7 @@ He'd have to be in on it.
 How would he know? Yeah.
 
 [02:35:32] Richard C. Hoagland:  
-Hey Art.
+Hey, Art.
 
 [02:35:33] Art Bell:  
 Yes.

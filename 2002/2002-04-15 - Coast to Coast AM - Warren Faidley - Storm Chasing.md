@@ -806,7 +806,7 @@ You bet.
 Take care. It would also depend on the individual area you were in, but you can imagine when such an event occurs, that's equivalent to a category. What would it be? Three or four hurricane? Three at least, huh? First time caller line. You're on the air. Hello.
 
 [00:46:58] Caller 15 (Charles):  
-Hey Art.
+Hey, Art.
 
 [00:46:59] Art Bell:  
 Yes, sir. Charles. Where are you?

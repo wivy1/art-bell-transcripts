@@ -1229,7 +1229,7 @@ Well, it's just like the corporate greed. You know, it's like everything at the 
 Well, that'll be new. Hadn't been that way in a while now. West of the Rockies, you're on the air with Gordon-Michael Scallion. Hello.
 
 [02:41:13] Caller 11 (Greg):  
-Hi Art. Hi Gordon. I've got a question, Gordon. Now-
+Hi, Art. Hi Gordon. I've got a question, Gordon. Now-
 
 [02:41:19] Gordon-Michael Scallion:  
 Hi. What was your name?

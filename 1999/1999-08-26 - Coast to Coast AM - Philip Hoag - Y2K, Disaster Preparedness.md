@@ -1354,7 +1354,7 @@ Well, my generator's bolted down, and you know, I mean that's a possibility, and
 All right, I'll let you get off there. East of the Rockies, you're on the air with Philip Hoag. Hello.
 
 [01:19:30] Caller 3 (Alan):  
-Hello Art. Hello Philip.
+Hello, Art. Hello, Philip.
 
 [01:19:32] Philip Hoag:  
 How you doing?

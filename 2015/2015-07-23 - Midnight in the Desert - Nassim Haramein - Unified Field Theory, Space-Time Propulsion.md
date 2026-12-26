@@ -1376,7 +1376,7 @@ Right. Well, that's the thing, and that's why you know although this was thought
 Maybe it will teach us, lead us, lead the way, as it were. Mike on Skype, you're on.
 
 [02:22:48] Caller 12 (Mike):  
-Hey Art, just wanted to say, you and the team have been the most fascinating thing I've ever heard. I'm very happy to be a part of that.
+Hey, Art, just wanted to say, you and the team have been the most fascinating thing I've ever heard. I'm very happy to be a part of that.
 
 [02:22:55] Art Bell:  
 Thank you.
@@ -1427,13 +1427,13 @@ Hello.
 Yes, hi.
 
 [02:26:05] Caller 13:  
-Hi Art.
+Hi, Art.
 
 [02:26:05] Art Bell:  
 Yes.
 
 [02:26:06] Caller 13:  
-Hi Art. Oh man, this is wonderful to talk to you.
+Hi, Art. Oh man, this is wonderful to talk to you.
 
 [02:26:10] Art Bell:  
 Well, thank you.

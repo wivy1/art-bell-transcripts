@@ -549,7 +549,7 @@ I told the earlier audience, you know, I was going to try the patch. I did, and 
 West of the Rockies, you're on the air.
 
 [00:49:53] Caller 8:  
-Yeah, hi Art. I'm calling from Tempe, Arizona.
+Yeah, hi, Art. I'm calling from Tempe, Arizona.
 
 [00:49:57] Art Bell:  
 Yes, sir.

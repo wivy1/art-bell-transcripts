@@ -497,7 +497,7 @@ Well, my guess is in about a month or two.
 Oh, a month or two. All right. Well, we've got plenty of time. Thank you, Fritz. Yeah, that's a good thing about doing what I do, and that is nobody can really set me up because I'll air anything. I'll air anything, and I'll always disclaim it the way I do. I air what's interesting. I don't warranty any of it to be true, period. So what are they going to say? What can they say? I just treat you as adults, and when there's something interesting to run, I run it, and I let you decide as adults whether what you're hearing is entertaining, baloney, or sounds like the Holy Grail to you. You know that one's up to you. That's my attitude about it. So I never get set up. First time caller line, you are upon the air. Hello.
 
 [00:41:19] Caller 9 (Tim):  
-Hey Art, this is Tim listening to the Mighty 1190 KEX
+Hey, Art, this is Tim listening to the Mighty 1190 KEX
 
 [00:41:23] Art Bell:  
 In Portland. Yes sir.

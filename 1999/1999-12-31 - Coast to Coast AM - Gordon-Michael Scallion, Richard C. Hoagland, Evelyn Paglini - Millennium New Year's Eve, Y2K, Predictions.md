@@ -2003,7 +2003,7 @@ We are taking predictions for 2000. If you want to make one, come on ahead and l
 The Pentagon is reporting some sort of communication problem, and I don't know what that means, but they're looking fairly serious about it. There, whatever it is. Well, here we are anyway. Whatever it is that is happening, we'll get word to you shortly. If you're outside the country and you would like to report how it's going out there, we have a special number for you, and we are asking tonight Canadians to come in on the east or the west of the Rockies line, which you can use, leaving the international line open for great distance. And that number, you call the AT&T operator and have her call 800-893-0903. Now what's this? I see they're clapping. That's good, I guess. 800-893-0903. West of the Rockies, you're on the air. Hello.
 
 [03:23:31] Caller 9 (Tyler):  
-Hey Art, this is Tyler in Oregon.
+Hey, Art, this is Tyler in Oregon.
 
 [03:23:33] Art Bell:  
 How you doing?
@@ -4051,7 +4051,7 @@ Sure, bye.
 See you later. Well. See, she didn't even make it past the first one. My hundred's safe. East of the Rockies, you're on the air. Hello.
 
 [04:34:31] Caller 33:  
-Hey Art. Hey. All right, I think I can take the challenge. I'm 27 years old, but I've got a pretty good idea of music.
+Hey, Art. Hey. All right, I think I can take the challenge. I'm 27 years old, but I've got a pretty good idea of music.
 
 [04:34:37] Art Bell:  
 Well. All right. Fine. Here we go. And I'm. This is going to seem very repetitive, but.

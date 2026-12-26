@@ -1561,7 +1561,7 @@ Mm-hmm. And if you read the books in my guide here, you'll find that there are m
 Well, does that jive with the number of polio cases we had before the vaccine versus today's count? Yep, it does. Yep. Okay, I didn't think that was so. East of the Rockies, you're on the air with Wayne Green. Hello.
 
 [01:38:59] Caller 2 (Andy):  
-Hi Art and Mr. Green. This is Andy in Oklahoma City. Hello. Well, one concrete, one esoteric thing I want to get your guest comments on real quick.
+Hi, Art and Mr. Green. This is Andy in Oklahoma City. Hello. Well, one concrete, one esoteric thing I want to get your guest comments on real quick.
 
 [01:39:11] Art Bell:  
 All right, go ahead.

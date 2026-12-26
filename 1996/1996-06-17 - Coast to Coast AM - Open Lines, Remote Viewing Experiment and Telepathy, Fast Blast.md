@@ -1672,10 +1672,10 @@ Yeah. All right.
 All right. Thank you very much. Take care. Adios indeed. Yes. Remote viewing once again. Wildcard line, you're on the air.
 
 [01:23:26] Caller 24 (Nathan):  
-Hi Art, it's Nathan in Los Angeles.
+Hi, Art, it's Nathan in Los Angeles.
 
 [01:23:28] Art Bell:  
-Hello Nathan.
+Hello, Nathan.
 
 [01:23:30] Caller 24 (Nathan):  
 First of all, like I usually do, I want to berate KABC for not bringing on Dreamland because sometimes you can't pick up KOGO early, your first hour of the show, and I never hear what Linda Moulton Howe has to say.
@@ -3126,10 +3126,10 @@ Art, the reason why you're such a good man is because your father was marine.
 He was indeed. East of the Rockies, you're or still is. I guess you're always a marine. First time caller line, you're on the air.
 
 [02:22:43] Caller 82 (Matthew):  
-Hey Art, how's it going? This is Matthew in Hollywood.
+Hey, Art, how's it going? This is Matthew in Hollywood.
 
 [02:22:45] Art Bell:  
-Hello Matthew.
+Hello, Matthew.
 
 [02:22:46] Caller 82 (Matthew):  
 Hey, I was just thinking when that caller was asking about who God was talking to.
@@ -3380,7 +3380,7 @@ Hey, in Denver, we just had Graham Hancock here, and he had a great speech there
 All right, we'll ask him about that. First time caller line. Call us toll free at 1-800-618-8255. That's terrible. That's I can't hear that. Wildcard line, you're on the air.
 
 [02:29:15] Caller 99:  
-Hi Art.
+Hi, Art.
 
 [02:29:15] Art Bell:  
 Hi.
@@ -3526,7 +3526,7 @@ Artie.
 Yes. Artie. Thank you. Wild card line, you're on the air. Nope, guess not. First time caller line, you're on the air.
 
 [02:35:16] Caller 113:  
-Hi Art, how are you doing?
+Hi, Art, how are you doing?
 
 [02:35:17] Art Bell:  
 Okay.
@@ -3967,7 +3967,7 @@ If you want to have more fun like you had with the Ouija board, keep encouraging
 All right, the devil's playground, eh? Wildcard line, you're on the air.
 
 [02:44:26] Caller 154 (Anson):  
-Hey Art, happy birthday. This is Anson from Missoula, and in the immortal words of Mark Twain, God, please save me from your followers.
+Hey, Art, happy birthday. This is Anson from Missoula, and in the immortal words of Mark Twain, God, please save me from your followers.
 
 [02:44:34] Art Bell:  
 Yeah, we'll be right back.
@@ -3994,7 +3994,7 @@ And hi to my fellow Nolies.
 All right, boy, that's a nice accent, West of the Rockies. You're on the air.
 
 [02:46:20] Caller 156 (Scott):  
-Hey Art, this is Scott, California.
+Hey, Art, this is Scott, California.
 
 [02:46:22] Art Bell:  
 Yes, Scott.
@@ -4402,7 +4402,7 @@ Yeah, I mean, it seems like something's got to give on some other end somewhere.
 Oh no, you're absolutely right about that. She's dead right about that. Let me try this again. See if we've got it. West of the Rockies, you're on the air. Hello.
 
 [02:57:43] Caller 186 (Mark):  
-Yeah, hi Art. This is Mark, south of Seattle.
+Yeah, hi, Art. This is Mark, south of Seattle.
 
 [02:57:45] Art Bell:  
 Hi, Mark.

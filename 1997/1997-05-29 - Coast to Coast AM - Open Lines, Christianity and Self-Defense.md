@@ -3202,7 +3202,7 @@ Yes, it does, sir. I think he's probably a pretty good person.
 Oh, there's no doubt about it. Wayne Green is an original, and that brings me back to where I was a little while ago. Wayne Green has been a millionaire and then poor, and then a millionaire and poor, and he's an original person. And there are fewer originals in the world today, but we still have them, and I'm proud to be able to count myself I think as an original. And we need more originals and fewer copycats. So if I would give anybody out there, you know, getting into my business or actually any business advice, I would say, follow your instincts. Do what you think is right. Be honest with yourself, and you know sounds pretty corny, but follow your inner instincts. And if you are almost compulsive about it, you will achieve your goals. Or if you don't, you will have fought the good fight. But the odds of you achieving your goals are much better if you plunge into it and do what you know is right, despite what others may tell you. Don't copy others. Be yourself. West of the Rockies, you're on the air. Hi.
 
 [03:03:01] Caller 42 (Joseph):  
-Yeah, hey Art, this is Joseph from LA, man.
+Yeah, hey, Art, this is Joseph from LA, man.
 
 [03:03:03] Art Bell:  
 Ah, yes, man.

@@ -561,7 +561,7 @@ Mister Bell, in my mind and even out loud, I was saying the Psalm 19: Yea, thoug
 Yeah, well, you felt evil though. I know, I know the Psalm. All right. Well, thank you very much. I, cats indeed, are very sensitive to this sort of thing, perhaps even more than dogs. I think more than dogs. Cats are very sensitive to this kind of thing, and I can assure you, if that cat had been getting increasingly on edge, and then it never would have come to the point for me where the cat would have had to have clawed me and screamed and gone running back up the steps. I'd have been taking the back, taking the cat back up. I can assure you, myself. Let's go to the well. Let's see. Let's go here and say Butch in Ohio. You're on the air. Ghost to Ghost AM.
 
 [01:15:38] Caller 11 (Butch):  
-Hi Art.
+Hi, Art.
 
 [01:15:39] Art Bell:  
 Hi.

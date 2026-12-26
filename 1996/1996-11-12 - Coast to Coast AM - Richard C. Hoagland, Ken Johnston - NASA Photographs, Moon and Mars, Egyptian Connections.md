@@ -253,10 +253,10 @@ Sure.
 And there's one of them who's here right now at Enterprise here, having come up from Washington with her friend Nick. Her name is Dana Balaban. I'd like to introduce Dana Art Bell.
 
 [00:31:31] Art Bell:  
-Okay, hi Dana.
+Okay, hi, Dana.
 
 [00:31:32] Dana:  
-Hi Art.
+Hi, Art.
 
 [00:31:32] Art Bell:  
 How are you?

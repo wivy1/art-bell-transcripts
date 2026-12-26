@@ -355,7 +355,7 @@ Well, yeah, space is not a precise science, and accidents will happen. Covers a 
 And the way that they do it is most of that information, or all that information is downlinked to an area near Fresno, and it goes through four or five different stations before it ever gets to JPL or Houston.
 
 [00:37:40] Art Bell:  
-So your claim is they're they're receiving nice high resolution pictures of Mars right this minute.
+So your claim is they're receiving nice high resolution pictures of Mars right this minute.
 
 [00:37:45] John Lear:  
 No question about it. But the people at JPL and Houston honestly believe that they're not getting information because they are not part of the subterfuge, and they cannot be part of the subterfuge so that they can give completely honest information as far as they know.
@@ -1596,7 +1596,7 @@ No, zero.
 Zero? Why do you think that?
 
 [01:49:43] John Lear:  
-Well, because it's a cover up. They're they're not going to let some congressman go in there and find out what's going on.
+Well, because it's a cover up. They're not going to let some congressman go in there and find out what's going on.
 
 [01:49:51] Art Bell:  
 Yeah, I suppose at the levels all this moves, a congressperson is not much. All right, John. I'd like you to hold on. We've got a break here at the bottom of the hour, so relax for a few minutes. We'll be back to you.

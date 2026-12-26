@@ -1050,7 +1050,7 @@ That's right.
 Yeah. So anyway,
 
 [02:08:18] Dean Radin:  
-For 2012, there's there's nothing that we can do to prevent the alignment that is predicted to take place. In which case, maybe maybe it won't be like Y2K.
+For 2012, there's nothing that we can do to prevent the alignment that is predicted to take place. In which case, maybe maybe it won't be like Y2K.
 
 [02:08:28] Art Bell:  
 Cross fingers. West of the Rockies, you're on the air with Doctor Dean Radin and Art Bell. Hi.

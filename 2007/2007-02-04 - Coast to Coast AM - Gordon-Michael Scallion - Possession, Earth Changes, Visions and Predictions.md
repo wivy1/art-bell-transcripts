@@ -1211,10 +1211,10 @@ Do you mean Carolyn?
 Well, C-A-R-O-L-Y-N is how they spelled it.
 
 [02:10:59] Caller 14 (Carolyn):  
-Oh, okay. I didn't hear everything you said, but hi Art, thanks for taking my call, and hi Gordon.
+Oh, okay. I didn't hear everything you said, but hi, Art, thanks for taking my call, and hi Gordon.
 
 [02:11:05] Gordon-Michael Scallion:  
-Hi Carolyn.
+Hi, Carolyn.
 
 [02:11:07] Caller 14 (Carolyn):  
 I'd like to thank you for a wonderful show. You're really touching on a lot of subjects that are really important, and I kind of make two comments. First of all, you gave me a really important piece to a puzzle. I've been, you know, I like you and a lot of listeners kind of get messages or whatever you want to call them, and you often don't know immediately, you know, what they're really about. And just last night, I kind of had something in a dream. I'm not biblical. I don't follow any, you know, organized religion. But I got, you know, briefly this message that Jesus built four wormholes. I don't like the word wormhole because of the sci-fi implications, but what you spoke about in terms of borderline areas with souls trapped-that kind of makes a lot of sense. You know, maybe that was, you know, one of his purposes was to, you know, build exits for, you know, souls that were trapped.
@@ -1322,7 +1322,7 @@ The inhaler, the whole nine yards. That just went away in 24 hours. So to me it'
 Okay, Jim in Michigan, you're on with Gordon-Michael Scallion.
 
 [02:25:21] Caller 18 (Jim):  
-Hey Art and Gordon, I got something important to tell you. This affects your map. Project Horizon was on Tuesday night with George. Says that the galaxy is going to be passed through by our solar system. It's going to create a gravity wave. That's going to flatten everything by year 2012. I think that's what your map is talking about. It's going to move the equator up to Kansas or someplace like that.
+Hey, Art and Gordon, I got something important to tell you. This affects your map. Project Horizon was on Tuesday night with George. Says that the galaxy is going to be passed through by our solar system. It's going to create a gravity wave. That's going to flatten everything by year 2012. I think that's what your map is talking about. It's going to move the equator up to Kansas or someplace like that.
 
 [02:25:56] Gordon-Michael Scallion:  
 I'm not familiar with the Horizon Project, but as you describe it with the gravity wave, where you know there's a thing called the precession of the equinoxes, and it's a cycle that lasts about 23,000 years or so, and it's how we move from astrologically from one sign to the next, you know, from Pisces to Aquarius and so forth. And when we're at the and so if you can visualize our sun system or our Earth going through this big elliptical orbit, and when we're at the extremes of that orbit, which we are right now, there is a great pulling. Especially if you get enough planets, the slower moving planets, the outer planets, you know, the Jupiter and Saturn, and you get them on one side of the sun and the Earth and the other side of the sun at this cycle, it does produce these great intense waves. And so I have no difficulty with what you're saying as being a possibility. I don't know about the date, and I don't know about the equator portion, but I have in theory I have no difficulty with it at all.

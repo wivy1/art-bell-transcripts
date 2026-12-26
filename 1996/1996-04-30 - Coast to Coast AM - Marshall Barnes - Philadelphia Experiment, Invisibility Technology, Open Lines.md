@@ -2125,7 +2125,7 @@ Thank God that. Oh yeah, you're always doing. I didn't mean to ask you that, but
 Do you?
 
 [02:15:41] Caller 31:  
-Yeah, because it's it's like there doesn't exist a spot price on the futures market for oil or gasoline.
+Yeah, because it's like there doesn't exist a spot price on the futures market for oil or gasoline.
 
 [02:15:50] Art Bell:  
 I know. I know. It's like they sit up there in the ivory tower and they decide exactly what it's going to be and they issue an edict. Well, we're going up five cents today. Let's screw the American people some more.

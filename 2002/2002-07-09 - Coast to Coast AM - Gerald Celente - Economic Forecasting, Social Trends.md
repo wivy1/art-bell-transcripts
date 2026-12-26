@@ -280,7 +280,7 @@ I don't know. I guess I'm a survivor, and I feel as long as there's a fighting c
 All right. Well, I like your optimism. A seven. All right. Thank you. That'll pull the average for the comfort level up to be sure. So we'll give that a seven. We got a four, a two, a five, and a seven. See, our statistical sample isn't going to be big enough to mean very much. But you get the idea. And then we'll get the real expert here at the top of the hour. A wild card line. You're on the air. Hello,
 
 [00:28:30] Caller 6 (Larry):  
-Hi Art.
+Hi, Art.
 
 [00:28:31] Art Bell:  
 Hi,

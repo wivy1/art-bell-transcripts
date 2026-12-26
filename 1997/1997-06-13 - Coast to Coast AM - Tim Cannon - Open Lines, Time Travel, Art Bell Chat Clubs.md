@@ -18,10 +18,10 @@ Oh, by the way, speaking of prestigious, I've been nominated. It seems we were n
 All right, so coming up in a moment, we are going to do nothing but open lines. Now, when I do open lines, it gets oh. There is one thing that I am going to do tonight that involves time travel, and this was an idea that sort of germinated earlier in the week. I forget I had a guest on and we were doing something and we were talking about time travel, and I said, you know, that's something I have never done. Now, maybe there are time travelers out there, right? We don't know for sure one way or the other. Maybe they're out there, time travelers. So think about this. There could be people, either depending on what you believe, from our past, because maybe somebody secretly developed time travel some time ago, or the far distant future, a more likely prospect, or none at all, a distinct possibility. But I have the power to find out. I will open a line for time travelers. I intend to call it my timeline. Timeline. As a matter of fact, I think the reason I'm doing it is because, other than natural curiosity, I am so enamored of the name timeline that I can't resist. So, now I want to specify here. There's only one category of time traveler I'm going to accept, and that is time travelers who have actually traveled physically in time, not some mental process, not somebody who has claimed to have gone into a trance and gone zooming forward to whatever year or reverse. I'm talking about knob twistin', lever pullin' time travelers-you know, like in the tradition of the time machine. Only time travelers, physical time travelers, need apply. Okay. All right. Once again, I want to lay out my one special line, and woe is the person who breaks the rules, because I have a very good memory for voices. I am now establishing what I am calling my timeline, which means only time travelers need call. Now, do I mean people who have traversed a time zone in an airplane? No. Do I mean people who claim to have gone into a trance and traveled in time? No. What do I mean then? I mean people who have twisted dials, used machines, pulled levers in the finest tradition of Mr. Wells. That kind of time traveler, and I will accept applicants from either the future or the past. What do you think the odds are? The British are setting odds on this kind of thing that I can find somebody who sounds like they really are a time traveler. Now, here is what I would say to those who would say nobody is going to call because of the paradox question. They would never go on the air because of the paradox question. Announcing their presence, well, calling my program though is no problem. There's no paradox question involved because most of the people aren't going to believe it anyway. Or will they? At any rate, the fact that so many will not, no matter how sincere the apparent presentation, I think that that erases the possibility of a paradox problem. So, one could imagine that somebody out there who's a time traveler really would call up and admit to that fact. But I am going to accept only those who claim to be real time travelers. Now, away we go west of the Rockies. You're on the air. Good morning.
 
 [00:17:03] Caller 1 (Scott):  
-Yeah, hi Art. This is Scott in Denver.
+Yeah, hi, Art. This is Scott in Denver.
 
 [00:17:05] Art Bell:  
-Hi Scott. You're going to have to yell at us.
+Hi, Scott. You're going to have to yell at us.
 
 [00:17:07] Caller 1 (Scott):  
 Okay, I'm sorry. It's a 900 megahertz phone, but it's not digital. I wanted to clear up something that you were talking to Doug last night on your show.
@@ -3313,7 +3313,7 @@ All right. Thank you very much, and take care. West of the Rockies, you're on th
 KHVH Honolulu. This is Joe, Art.
 
 [03:05:15] Art Bell:  
-Hey Joe.
+Hey, Joe.
 
 [03:05:16] Caller 36 (Joe):  
 Great show, great show as usual.

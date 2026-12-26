@@ -1304,7 +1304,7 @@ I've seen the drawings. Also, in fact, Zecharia was showing that and many other 
 All right, good Linda. East of the Rockies, you're on the air with Linda Moulton Howe. Hi.
 
 [02:17:47] Caller 14:  
-Hello. Hi Art.
+Hello. Hi, Art.
 
 [02:17:48] Art Bell:  
 Hello, where are you?
@@ -1418,7 +1418,7 @@ I don't think that anybody has gotten their minds around this kind of stuff. To 
 All right, wild card line. You're on the air with Linda Moulton Howe and Art Bell. Good morning.
 
 [02:24:48] Caller 16 (Bill):  
-Yes, hi Art.
+Yes, hi, Art.
 
 [02:24:49] Art Bell:  
 Hello.
@@ -1430,7 +1430,7 @@ Hi, welcome. Welcome back. Glad to have you back on your show.
 Thank you.
 
 [02:24:53] Caller 16 (Bill):  
-Hi Linda. Hi, this is Bill in West Hartford, Connecticut. I'm an amateur astronomer, amateur scientist, and I have a question for you about the crop circles and about the lights that have been observed by a few people. And you mentioned the hypothesis of what they might be these certain lights that that seem to have expelled the nodes on the crop circles as well as made the crop circles in general. My question is, on the one hand, you say that possibly, answer may be these. They may be wavelengths or frequencies from some kind of a dimension, another dimension, whatever that may be. That's the correct scientific statement. Then you say they may be angels. Well, I don't know what an angel is. How can that be a scientific statement? I didn't hear Linda.
+Hi, Linda. Hi, this is Bill in West Hartford, Connecticut. I'm an amateur astronomer, amateur scientist, and I have a question for you about the crop circles and about the lights that have been observed by a few people. And you mentioned the hypothesis of what they might be these certain lights that that seem to have expelled the nodes on the crop circles as well as made the crop circles in general. My question is, on the one hand, you say that possibly, answer may be these. They may be wavelengths or frequencies from some kind of a dimension, another dimension, whatever that may be. That's the correct scientific statement. Then you say they may be angels. Well, I don't know what an angel is. How can that be a scientific statement? I didn't hear Linda.
 
 [02:25:35] Linda Moulton Howe:  
 No, I'm not saying that. I was describing that people who have been investigating crop formations have reached as far as a Dutch man. I said that a Dutch man in Holland who says that the lights he has seen he thinks are angels. To people, other people who say that they think they're dealing with dimensional frequencies. This is not Linda Moulton Howe's opinion. This is the opinion of people who have encountered these lights.

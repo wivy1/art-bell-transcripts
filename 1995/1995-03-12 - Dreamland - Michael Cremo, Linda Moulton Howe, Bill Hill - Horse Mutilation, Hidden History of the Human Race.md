@@ -390,7 +390,7 @@ This is showing a physical evidence for creatures a little bit higher up.
 Okay, is that, in your opinion, evidence then that those who created us of extraterrestrial origin continue to monitor not just us, but the animals and all of their creations here on Earth?
 
 [00:33:11] Michael Cremo:  
-Yes, this process of descent with modification, as far as we can see, it involves a supreme being operating through these other creatures. You could call them extraterrestrials, angels, demi-gods, spirits, whatever you want to call them. But there is some process involved. It's not an instantaneous creation in the beginning. There is some kind of descent with modification going on, some kind of - you could call it consciously directed genetic engineering of some kind, but it's, it's not the type that the scientists are currently telling us about because that's a purely random accidental process.
+Yes, this process of descent with modification, as far as we can see, it involves a supreme being operating through these other creatures. You could call them extraterrestrials, angels, demi-gods, spirits, whatever you want to call them. But there is some process involved. It's not an instantaneous creation in the beginning. There is some kind of descent with modification going on, some kind of - you could call it consciously directed genetic engineering of some kind, but it's not the type that the scientists are currently telling us about because that's a purely random accidental process.
 
 [00:34:09] Art Bell:  
 Michael, then who, who was Jesus?
@@ -480,7 +480,7 @@ Uh-huh. And that's a good place to break into evidence. If I were to ask you, Mi
 [00:44:05] Michael Cremo:  
 Right. And this is- I think we really have to pay this attention to the evidence because if we're going to- an alternative explanation to the evolutionary doctrine that is now so dominant, we have to show that that evidence is- that theory is not supported by the evidence. Otherwise, why even talk about these alternatives?
 
-So let's let's look at some discoveries that were made by some California gold miners back in the gold rush days. They were digging tunnels thousands of feet into solid rock in the sides of mountains. Now, I've talked with geologists in the state of California, and they say that this rock in these mountains is at least 10 million and as much as 50 million years old. Now, inside these tunnels, these miners were finding human skeletons. They were finding obsidian spear points. They were finding all kinds of human artifacts. These were collected together by a man named J. D. Whitney, who was the state geologist of California at the time, and he wrote a massive book about them, which was published by Harvard University in 1883.
+So let's look at some discoveries that were made by some California gold miners back in the gold rush days. They were digging tunnels thousands of feet into solid rock in the sides of mountains. Now, I've talked with geologists in the state of California, and they say that this rock in these mountains is at least 10 million and as much as 50 million years old. Now, inside these tunnels, these miners were finding human skeletons. They were finding obsidian spear points. They were finding all kinds of human artifacts. These were collected together by a man named J. D. Whitney, who was the state geologist of California at the time, and he wrote a massive book about them, which was published by Harvard University in 1883.
 
 Now, my question is, why don't we hear about these anymore? Why aren't they on display in the museums? That's right. They were suppressed. The evidence was suppressed. There was a very powerful anthropologist named William H. Holmes in Washington, D.C., at the Smithsonian Institution, that institution that's still there on the Mall in Washington, D.C. And, and here's what-
 
@@ -863,7 +863,7 @@ All right.
 It's only been around for about two or three hundred years.
 
 [01:10:43] Art Bell:  
-I understand. All right, Michael, let's, let's stay with the phones here. East of the Rockies, you're on the air with Michael Cremo. Hi.
+I understand. All right, Michael, let's stay with the phones here. East of the Rockies, you're on the air with Michael Cremo. Hi.
 
 [01:10:49] Caller 5:  
 Hello.

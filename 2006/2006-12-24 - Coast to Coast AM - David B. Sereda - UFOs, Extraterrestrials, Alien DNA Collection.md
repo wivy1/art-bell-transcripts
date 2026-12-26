@@ -221,7 +221,7 @@ Yes, last night. I think he's almost correct, but not quite. He's got 99% correc
 All right, we're gonna have to hold it right there. Maybe that's as good a guess I guess as any. However, the numbers are more than frightening. I must admit, I was shocked by yesterday's program. More than shocked, astounded, saddened, amazed that this could be going on; that the numbers could be astronomically as apocalyptic as they seem to be, and that it has not been major-and I really mean major-news that autism would have worked its way from you know one in ten thousand to one in a hundred and sixty-six births, and there has not been more news of it. And people will write and say, "Well, yes, this or that scientific journal has covered it. It is indeed a fact, but it should be in mainstream news. It should be New York Times front page news. Now, it has something to do, apparently, with some aspect of modern society, technological modern society. We don't know what aspect. Any guess is as good as any other right now. We damn well better find out. First time caller line. It's Jean in Los Angeles.
 
 [00:37:02] Caller 6 (Jean):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:37:03] Art Bell:  
 I'm okay.

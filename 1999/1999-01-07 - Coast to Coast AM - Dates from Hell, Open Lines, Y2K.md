@@ -100,7 +100,7 @@ See ya. Bye bye. This is Coast to Coast AM.
 Once again, here I am, and we are doing the date from hell line. Did you talk about your dates when you were a teen, or do you, if you are one? Is that done these days? I wouldn't know. On my date from hell line, you're on the air.
 
 [00:21:52] Caller 2 (Bob):  
-Hey Art, the blind date from hell. It's a double blind date from hell.
+Hey, Art, the blind date from hell. It's a double blind date from hell.
 
 [00:21:56] Art Bell:  
 A double blind date from hell?

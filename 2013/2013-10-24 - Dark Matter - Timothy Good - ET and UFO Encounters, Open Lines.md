@@ -1495,7 +1495,7 @@ If it ain't from here, and it did what you said, then Dave, you gotta believe.
 Yeah, I do now.
 
 [02:25:34] Art Bell:  
-Hey Dave, what's the most evil thing you've ever done?
+Hey, Dave, what's the most evil thing you've ever done?
 
 [02:25:44] Caller 17 (Dave):  
 Spiked the opposite water bottle, the opposite team's water bottle when I was in high school.

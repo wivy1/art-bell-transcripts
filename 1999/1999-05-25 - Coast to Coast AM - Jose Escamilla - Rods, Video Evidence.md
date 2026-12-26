@@ -1519,7 +1519,7 @@ And you know, we have all types of people out there, you know, tuning in. Sperm 
 Yeah, I know. First-time caller line. You're on the air with Jose Escamilla. Hello.
 
 [01:34:18] Caller 10:  
-Hi Jose. Hello. Jose, you there?
+Hi, Jose. Hello. Jose, you there?
 
 [01:34:23] Jose Escamilla:  
 Yes.

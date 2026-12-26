@@ -711,7 +711,7 @@ If he can't make decisions now, what good will he do if he is elected? Which I d
 Well, frankly, thank you. I don't really like either possibility, and I'm hoping for something else. You're on the air.
 
 [00:59:45] Caller 13 (Eric):  
-Yeah, hi Art. This is Eric in Bellingham.
+Yeah, hi, Art. This is Eric in Bellingham.
 
 [00:59:47] Art Bell:  
 Hello, Eric.
@@ -1040,7 +1040,7 @@ Right.
 Keep up the good work.
 
 [01:21:47] Art Bell:  
-Thank you, sir. They're they're really not on the verge of going in. The troops in Macedonia are there as a tripwire, and what that means is that if the Serbs come rushing across the border, anybody comes rushing across the border, and Macedonia begins to be involved, then we're saying that's our line in the sand. We will then truly be involved, and by the way, I would back that idea.
+Thank you, sir. They're really not on the verge of going in. The troops in Macedonia are there as a tripwire, and what that means is that if the Serbs come rushing across the border, anybody comes rushing across the border, and Macedonia begins to be involved, then we're saying that's our line in the sand. We will then truly be involved, and by the way, I would back that idea.
 
 We just cannot let the Serbs run wild, and begin to do a Hitler on Europe. So, you know that that part of what we're doing, I think, is appropriate. We don't want another Germany, do we? But we don't have one yet, and that's not what's going on. And so, I'm not ready for the big fight. But apparently, a lot of people back in Washington are.
 

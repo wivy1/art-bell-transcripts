@@ -2104,7 +2104,7 @@ Okay.
 It's the love that Jesus talked about as the peace that passes understanding, and interestingly, mystics of every religious persuasion have described in similar terms.
 
 [03:34:13] Caller 11 (Jim):  
-Okay. Hey Art, could you give your tapes telephone number for how to get tapes?
+Okay. Hey, Art, could you give your tapes telephone number for how to get tapes?
 
 [03:34:18] Art Bell:  
 Be glad to. It is 1-800-917-4278 of any program we do here. 1-800-917-4278.

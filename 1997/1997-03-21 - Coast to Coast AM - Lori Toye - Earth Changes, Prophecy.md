@@ -1967,13 +1967,13 @@ Well, good morning everybody. Good to be here. My guest is Lori Toye, and she is
 All right, as much as we can with Lori, we'll concentrate on the phones now. West of the Rockies, call 1-800-848-7120. That's 1-800-848-7120. Back now to Lori Toye. Lori,
 
 [02:22:02] Lori Toye:  
-Hi Art.
+Hi, Art.
 
 [02:22:03] Art Bell:  
 Hi. Okay, here we go. First time caller line. You're on the air with Lori Toye.
 
 [02:22:08] Caller 17:  
-Hi Art. Great show as always.
+Hi, Art. Great show as always.
 
 [02:22:10] Art Bell:  
 Thank you. Where are you?

@@ -910,7 +910,7 @@ I'm an Everglades enthusiast. Pretty big one. I'm there every day almost. And so
 Yes. What you're talking about is probably hotter than the, than the, the norm.
 
 [01:14:01] Caller 12:  
-Yeah, because I'm, I'm there every day. I noticed that.
+Yeah, because I'm there every day. I noticed that.
 
 [01:14:05] Stan Deyo:  
 The temperatures we normally see on the naval charts are about plus or minus 3 degrees C, or a maximum spread of about 6 degrees centigrade.
@@ -1066,7 +1066,7 @@ Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of 
 It absolutely is, and I'll tell you, this is turning into one of those magical broadcast nights. You're not going to believe it. Ron in Birmingham, Alabama, sent me a fax and says, "Dear Art, maybe in quotes, they will tell you you should mind your own bismuth."
 
 [01:21:55] Art Bell:  
-Ha ha ha ha! Cute, Ron. Now, believe it or not, let's let's make sure we've still got Stan in Australia. Stan, are you there?
+Ha ha ha ha! Cute, Ron. Now, believe it or not, let's make sure we've still got Stan in Australia. Stan, are you there?
 
 [01:22:06] Stan Deyo:  
 I am.
@@ -3516,7 +3516,7 @@ Okay, well thank you very much. Thank you. Have a nice day.
 Take care. If you can tell us what station you're on, that helps. First time caller line, you're on the air.
 
 [03:04:02] Caller 53:  
-Hi Art.
+Hi, Art.
 
 [03:04:02] Art Bell:  
 Hello. Yes sir.

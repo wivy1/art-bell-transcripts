@@ -425,10 +425,10 @@ Okay. Okay. I just have something for Art.
 All right. Well, call me back when we're into open lines. Wildcard line. You're on the air with Mel. Hello.
 
 [00:16:27] Caller 3 (Dave):  
-Hi Art. This is Dave in Milwaukee.
+Hi, Art. This is Dave in Milwaukee.
 
 [00:16:28] Art Bell:  
-Hi Dave.
+Hi, Dave.
 
 [00:16:29] Caller 3 (Dave):  
 Yeah, I was listening to this. Very interesting.
@@ -2050,10 +2050,10 @@ When he saw that. Now, how did the cat know?
 They sense these things. There's something about it. First time caller line, you're on the air with Mel. Hello.
 
 [01:20:07] Caller 16 (Scott):  
-Hey Art, this is Scott from Kirkland, Washington.
+Hey, Art, this is Scott from Kirkland, Washington.
 
 [01:20:09] Art Bell:  
-Yes, sir. Oh, hi Scott, Washington.
+Yes, sir. Oh, hi, Scott, Washington.
 
 [01:20:11] Caller 16 (Scott):  
 Yeah, not only from Kirkland, I've only been over on my side of the mountains for a little while, but born and bred in Yakima, and a graduate of Central Washington University. Cool. Been spent a lot of time in Ellensburg.
@@ -2077,7 +2077,7 @@ It is humongous.
 The Yakima Firing Center is where they did all of the training for Desert Storm. They have a bunch of satellite dishes up there that theoretically don't exist that they use for talking to satellites that aren't there, and all sorts of things. Very interesting things go on up there. And so something like this, a hole appearing within spitting distance of this military reservation, it doesn't really surprise me a whole lot that they had trucks and stuff out there in a light bulb.
 
 [01:21:43] Art Bell:  
-Hey Mel, do we know how long that hole has actually been there? I mean,
+Hey, Mel, do we know how long that hole has actually been there? I mean,
 
 [01:21:48] Mel Waters:  
 I can probably trace this hole back, you know, from, you know, actual recollections, you know, to- for a solid 40 years before I got there. And the previous owner said it was there. The next owner back before that, I don't know if anyone owned the property. I suppose I could check on that to see, you know, from the records there, if there's been any, you know, ownership of it, or was, you know, whatever. But I can trace it back for a good solid 40 years at least, you know, from, you know, the verbatim accounts from the previous owner. You know, again, I don't really know. I would venture to say that, given the nature of it, that it's been there for a very, very long time. I'm talking, you know, not just decades there. I mean, how can this thing just be there? You know, has to be ancient.

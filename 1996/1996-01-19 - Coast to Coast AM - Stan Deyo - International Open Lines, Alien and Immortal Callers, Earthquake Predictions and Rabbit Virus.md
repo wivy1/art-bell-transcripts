@@ -1328,7 +1328,7 @@ we've got a day in that city that was made famous by Hans Christian Andersen wit
 The Maasdam. I saw Paul. I, as you know, you sent me a videotape, and there's no way of conveying how beautiful this ship really is. And I've been on some pretty good ones of top lines before, but I've never in my life seen anything like the luxury on this thing.
 
 [01:30:43] Paul Niskanen:  
-Oh, she's gorgeous. She's gorgeous. But you know, one of the things about the Maasdam is that it's not stuffy on board. It's a very comfortable atmosphere. The service personnel make you feel right at home, and it's it's not at all unusual by the second or third day into the trip that they all have got your name memorized and they remember what you like for breakfast and what your favorite cocktail is in the evening. in the evening. That's really nice service.
+Oh, she's gorgeous. She's gorgeous. But you know, one of the things about the Maasdam is that it's not stuffy on board. It's a very comfortable atmosphere. The service personnel make you feel right at home, and it's not at all unusual by the second or third day into the trip that they all have got your name memorized and they remember what you like for breakfast and what your favorite cocktail is in the evening. in the evening. That's really nice service.
 
 [01:31:11] Art Bell:  
 Well, okay. What is? What are the rooms like? No, excuse me. They're cabins in a ship. Well,

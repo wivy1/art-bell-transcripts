@@ -454,7 +454,7 @@ Right. In astronomical terms, it's close, but in actuality, it's going to be ver
 That's exciting. All right, wild card line. You're on the air with Doctor Shargel.
 
 [00:26:46] Caller 2:  
-Hello. Hi Art. Hi Doctor Shargel. How are you?
+Hello. Hi, Art. Hi Doctor Shargel. How are you?
 
 [00:26:49] Lee Shargel:  
 Fine, thank you.

@@ -1636,7 +1636,7 @@ Yeah, but I've also done quite a bit of work in the Florida Everglades, pretty u
 Okay. Let's go to Skype, shall we? William, hello.
 
 [01:50:49] Caller 2 (William):  
-Hey Art, this is one of the more interesting guests you've had in quite a while.
+Hey, Art, this is one of the more interesting guests you've had in quite a while.
 
 [01:50:53] Art Bell:  
 Oh yes.
@@ -1861,7 +1861,7 @@ Hi, Art. Hi, Jill. John. Just wanted to ask Jill a couple of questions. Hey, Jil
 So yeah, in Antarctica, we used Cis-Lunar Mark V rebreathers, and that gave us you know the long times, and as well as a bit of an additional warmth for diving in that really cold water because the rebreathers themselves create a little bit of heat in the chemical reaction of the scrubbing process. I have about 7,000 dives. I honestly haven't tallied the total hours, so I'm not sure I could give you that number.
 
 [02:02:26] Caller 5 (John):  
-Right, hey Art, good show, good topic. Thanks a lot, bud. 73.
+Right, hey, Art, good show, good topic. Thanks a lot, bud. 73.
 
 [02:02:32] Art Bell:  
 Okay, take care. 73 is a ham radio term. Are you by chance a licensed ham?

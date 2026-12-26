@@ -1591,7 +1591,7 @@ Yeah, well, you know, again, I was in Japan in Tokyo in December of 2012, at the
 Okay, Steve in Indiana, your turn.
 
 [03:23:47] Caller 18 (Steve):  
-Hey Art, good to hear you back on the radio, and it's an honor to be on your show.
+Hey, Art, good to hear you back on the radio, and it's an honor to be on your show.
 
 [03:23:52] Art Bell:  
 Thank you.

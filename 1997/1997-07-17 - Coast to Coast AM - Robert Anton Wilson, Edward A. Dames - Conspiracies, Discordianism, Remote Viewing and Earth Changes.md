@@ -2560,7 +2560,7 @@ That's right. Yes.
 I'm sorry. This is Chris from Anchorage.
 
 [02:56:16] Art Bell:  
-Oh, hi Chris. Yes, yes, I recall the gentleman.
+Oh, hi, Chris. Yes, yes, I recall the gentleman.
 
 [02:56:18] Caller 29 (Chris):  
 Okay, I saw a glowing orange light. It wasn't in my home. It was outside, during a very windy, stormy night, in March. You're the first person I've told this to because I feel rather silly. This is not something I'm accustomed to having happen.

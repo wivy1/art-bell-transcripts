@@ -1492,7 +1492,7 @@ Well, I have tried to get into the show forever, and I find it rather unusual th
 Well, Art, it's true, you- I didn't know I was going to be on the show till a few hours ago, right?
 
 [01:18:52] Art Bell:  
-That's- that's correct.
+That's correct.
 
 [01:18:52] James Collier:  
 So I didn't conspire with anybody. It's all true, and if you read the book, you'll know it. I think you're doing yourself and people a disservice, ma'am, because reading is really an important thing to do. And if you read the book, Votescam: The Stealing of America, that I bothered to write, you would walk away sick to your stomach about what's going on in this country.
@@ -1690,7 +1690,7 @@ Aha, good question. That is, that's a very good question.
 Well, I hope to make the program as interesting as I can.
 
 [01:25:27] Art Bell:  
-All right. Well, let's let's dig into that one. Then it's a good point. How did we get those freshmen?
+All right. Well, let's dig into that one. Then it's a good point. How did we get those freshmen?
 
 [01:25:33] James Collier:  
 The day after they got elected, it was harder to answer than it is now because I didn't have an answer. But now,
@@ -1711,7 +1711,7 @@ Mainly Rush Limbaugh hyping
 Them. huh. All right, first time caller line. You're on the air with James Collier. Hello.
 
 [01:26:08] Caller 12:  
-Hi Art. Hi. Enjoy your show.
+Hi, Art. Hi. Enjoy your show.
 
 [01:26:09] Art Bell:  
 Thank you.

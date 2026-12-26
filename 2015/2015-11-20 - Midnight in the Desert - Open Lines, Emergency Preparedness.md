@@ -2317,7 +2317,7 @@ Oh, hi. I think people are just overly stressed, and I think we should go to a f
 Okay, I'm good with the four-day work week thing. Hello there. You're on the air. Going once. Yes.
 
 [02:23:12] Caller 45:  
-Hey Art. Yes. Just wanted to call and say that I got to talk to Art Bell,
+Hey, Art. Yes. Just wanted to call and say that I got to talk to Art Bell,
 
 [02:23:15] Caller 45:  
 And so glad you came back on the air.

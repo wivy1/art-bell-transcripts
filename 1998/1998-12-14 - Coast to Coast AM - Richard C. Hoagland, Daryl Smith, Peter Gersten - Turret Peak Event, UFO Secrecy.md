@@ -2769,7 +2769,7 @@ Sure.
 I have copies of most of it, and I don't know if anyone's continuing his work or not. There's government patents in it. There's drawings, all kinds of things in it.
 
 [02:59:17] Art Bell:  
-Hey Peter, is there any way you can file FOIA requests with regard to whether we are doing experiments with our climate or whether we have done any, or make a general inquiry, or does it have to be very specific to get an answer?
+Hey, Peter, is there any way you can file FOIA requests with regard to whether we are doing experiments with our climate or whether we have done any, or make a general inquiry, or does it have to be very specific to get an answer?
 
 [02:59:39] Peter Gersten:  
 Well, the more specific the request, the easier would be to look for the documents. If you put in a general request, then you're limited to where they look because unless you have the expertise to help you, you know, tell you to tell them where to look because they're always, you know, ignorant about where they should look in their own agency. Plus, they don't even have the level of clearance necessary to get some of this information. But what's interesting in reference to the Department of Army case, someone suggested I get a remote viewer to remote view where the Corso papers are and then make

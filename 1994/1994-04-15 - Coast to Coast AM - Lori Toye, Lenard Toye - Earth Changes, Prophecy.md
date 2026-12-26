@@ -656,10 +656,10 @@ We're going to go back to Lori Toye, and I'm going to have her briefly catch us 
 
 The first time caller line, if you'd like to call, is area code 702-727-1222. Let me repeat that: area code 702-727-1222. The wildcard direct dial lines or area code 702-727-1295. What I think we're exposing you to here is a little new age stuff. 702-727-1295.
 
-Toll free from the rest of the country. You can call at 1-800-618-8255. 1-800-618-8255. In just one moment, Lori Toye. Hi Lori.
+Toll free from the rest of the country. You can call at 1-800-618-8255. 1-800-618-8255. In just one moment, Lori Toye. Hi, Lori.
 
 [00:49:58] Lori Toye:  
-Hi Art.
+Hi, Art.
 
 [00:49:59] Art Bell:  
 Okay, Lori, it's going to happen each successive hour. We have a lot of radio stations that join us, and so there are right now a lot of new people out there right now. So I've got to be careful here and not get them lost. I gave a brief explanation, but once again, tell us if you would the brief version of how these prophecies came to you.
@@ -1809,10 +1809,10 @@ Lori, can you hold on just a moment, please? We'll be right back to you. And her
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [01:51:35] Art Bell:  
-Good morning, good morning everybody. My guest is Lori Toye, and we've been more or less burning her at the stake. And so back to her we go. Hi Lori. hi Lori.
+Good morning, good morning everybody. My guest is Lori Toye, and we've been more or less burning her at the stake. And so back to her we go. Hi, Lori. hi Lori.
 
 [01:51:45] Lori Toye:  
-Hi Art.
+Hi, Art.
 
 [01:51:45] Art Bell:  
 I have a feeling that a lot of people would do that if they could. I mean, you'd be there on a giant cross at the top of a woodpile, and they'd be lighting the fire.

@@ -883,7 +883,7 @@ Right. And then some of the profits, of course, are being made by the parent cor
 Okay, John in Colorado, you're on with Ralph.
 
 [01:52:27] Caller 15 (John):  
-Hey Art. Hey Ralph, I was just wondering how much of our federal trade deficit, or how much of our total debts, has China purchased or absorbed?
+Hey, Art. Hey, Ralph, I was just wondering how much of our federal trade deficit, or how much of our total debts, has China purchased or absorbed?
 
 [01:52:38] Ralph Sawyer:  
 Well, I've seen some estimates that you know in the significant 20, 30%. I'm not sure how these numbers are determined, and again, I'm a military expert. I'm not an expert in economics. I'm afraid I can't really give you an accurate answer here.

@@ -1851,7 +1851,7 @@ Well, see,
 That's the way it would not be in real life. The way it would be in real life is, let me out, let me out. Gas is coming, let me out, let me out, and slow fade to black. Because nobody would be let out. You've had your dinner. You've had your time on the La-Z-Boy and the music, and now it's good night. That's the way it'd be in real life. In dreams you wake up. East of the Rockies, you're on the air. Hello.
 
 [02:22:21] Caller 19:  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [02:22:23] Art Bell:  
 If you've been listening, why do you even ask? I've got a cold. I'm all congested. I glued my lip together. My nose is glued. I've got glue on my hands. Otherwise, it's a great day, sir.

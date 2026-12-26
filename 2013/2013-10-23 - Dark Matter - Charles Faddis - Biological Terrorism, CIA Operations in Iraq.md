@@ -1070,10 +1070,10 @@ Oh, I too was a fan of Twenty Four caller. It was great to watch, but
 You know, not particularly real realistic. But hey, I'm the guy that said that he liked Burn Notice, so I can't quibble about that.
 
 [03:05:50] Art Bell:  
-Okay, off to Michigan, I think. And Bill, hi Bill.
+Okay, off to Michigan, I think. And Bill, hi, Bill.
 
 [03:05:56] Caller 5 (Bill):  
-Oh, hi Art. Just a quick question: Have we actually found any deployable biological weapons with any of these terrorist groups?
+Oh, hi, Art. Just a quick question: Have we actually found any deployable biological weapons with any of these terrorist groups?
 
 [03:06:08] Art Bell:  
 Good one.

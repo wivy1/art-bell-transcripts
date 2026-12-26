@@ -2241,7 +2241,7 @@ Okay, I want to try something here, Chad.
 Okay.
 
 [02:17:14] Art Bell:  
-Just for grins, here we go. Now let's let's see what happens. What I'm doing is I'm ringing that phone booth right now. I'm going to ring. Ah, much faster. Probably not going to be anybody there now, huh?
+Just for grins, here we go. Now let's see what happens. What I'm doing is I'm ringing that phone booth right now. I'm going to ring. Ah, much faster. Probably not going to be anybody there now, huh?
 
 [02:17:26] Chad Martin:  
 No.

@@ -430,7 +430,7 @@ Hi. My name is Starla.
 Starla.
 
 [00:47:27] Sean David Morton:  
-Hi Starla!
+Hi, Starla!
 
 [00:47:28] Caller 1 (Starla):  
 Yes.
@@ -1229,7 +1229,7 @@ Good. Thanks.
 Yeah, this is Bob, KPAY, Chico.
 
 [01:44:02] Sean David Morton:  
-Hi Bob!
+Hi, Bob!
 
 [01:44:03] Art Bell:  
 Yes.

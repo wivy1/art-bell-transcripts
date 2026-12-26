@@ -53,7 +53,7 @@ Right, and again, the more emotional the person is,
 Correct, and it's extremely predictable in point of fact. In an in argument situation, you may get reversals once every two or three seconds. If you've got a public speech where someone's reading a script and they're extremely left-brained, there's not much emotion. You will get the once every thirty seconds to a minute.
 
 [00:09:17] Art Bell:  
-Hey David.
+Hey, David.
 
 [00:09:18] David John Oates:  
 Yes. Yes.

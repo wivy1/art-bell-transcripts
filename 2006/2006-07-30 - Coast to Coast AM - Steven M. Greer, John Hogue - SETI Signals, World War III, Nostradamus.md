@@ -647,7 +647,7 @@ Well, terror can I always when you've been in 30 years of prophecy work, you're 
 Well, I certainly hope you're right. With referencing what's going on right now is a little drama east of the Rockies. You're on the air with John Hogue and Art Bell. Hi,
 
 [02:06:28] Caller 2:  
-Hey Art. Hi, John. It's a pleasure to talk to you, Art. I got a comment and a question. I just have to say that your description of driving your driving escapade in Manila was outright funny. The horns and the nonstop, no one stopping. Sounds like it's
+Hey, Art. Hi, John. It's a pleasure to talk to you, Art. I got a comment and a question. I just have to say that your description of driving your driving escapade in Manila was outright funny. The horns and the nonstop, no one stopping. Sounds like it's
 
 [02:06:44] Art Bell:  
 Absolutely true, sir. Stop signs here are decoration only.
@@ -677,7 +677,7 @@ Yeah, and and it'll have some things that are similar, but it'll but it's also a
 Has a real chance. All right, east of the Rockies, you're on the air with John Hogue and Art Bell. Hi,
 
 [02:10:38] Caller 3 (Mark):  
-Hi Art. My name is Mark. I'm in South Dakota. You're talking about an American party. I'd never heard of anything about like that before. But about two months ago, for some reason, it just came up with the idea. Have has there been anything in the media about it? Because, like I said, I've never heard of it, and I just came up with it myself.
+Hi, Art. My name is Mark. I'm in South Dakota. You're talking about an American party. I'd never heard of anything about like that before. But about two months ago, for some reason, it just came up with the idea. Have has there been anything in the media about it? Because, like I said, I've never heard of it, and I just came up with it myself.
 
 [02:10:56] John Hogue:  
 I'm in the same boat. I just came up with it. It just felt like it just came to me, and I've heard many people say this, which reminds me of that there were like three or four people who were working on the theory of relativity when Einstein was working on it, and he was the first one to actually talk about it, there were several people working on evolution when Darwin was thinking about it.

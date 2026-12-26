@@ -278,7 +278,7 @@ Why? Okay, I was about to ask you what what science knows about this about the a
 The mass electronic media, the coming of MTV in the 1980s, and cell phones, and personal computers, and the internet, and PDAs, and pagers, and all of this created alterations in the environment, which, in my opinion, created alterations in the environment, and then the genome responded with mutations of its own. And because we care for these children, and we feed them, and we nurture them, and we raise them for the most part. Now, some of them are badly abused by families who, in ignorance, don't know how to take care of them, and that happens all over the world, such as the kids that are sleeping in cages in Ohio and Romania. But the the these children are being nurtured, and so they are surviving, and more and more being born, and many, you know, exhibit these savant-like behaviors. But many more have not found their niche yet. But for the ones that have, they're making you know explosive inroads within their own networking.
 
 [00:53:07] Art Bell:  
-Bill, let's let's run over these numbers again. Would you give me the years and the numbers one more time, please?
+Bill, let's run over these numbers again. Would you give me the years and the numbers one more time, please?
 
 [00:53:13] William Louis McDonald:  
 Around 1996, it was estimated that one child in every ten thousand fell into pervasive developmental disability disorder, which included autism spectrum.

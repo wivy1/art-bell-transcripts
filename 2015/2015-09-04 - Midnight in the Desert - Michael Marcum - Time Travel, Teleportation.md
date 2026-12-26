@@ -1797,7 +1797,7 @@ Yeah, I mean, as far as I could, I didn't. Like I said, I didn't physically age.
 All right, let's stay with the phone and go to next, whatever next is. Hello.
 
 [01:56:19] Caller 4 (Tom):  
-Hey Art, this is Tom from Florida. How you doing?
+Hey, Art, this is Tom from Florida. How you doing?
 
 [01:56:22] Art Bell:  
 I'm doing well, Tom. What's up?

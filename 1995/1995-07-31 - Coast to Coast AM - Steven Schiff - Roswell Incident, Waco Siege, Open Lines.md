@@ -1600,7 +1600,7 @@ Well, it sure is. All right, the east of the Rockies line now is open for everyb
 
 All right, I've got Doc Democrat on the line. He's saying that Zeliff and company are going to be embarrassed and made to look the fools tomorrow by Janet Reno, who will come storming in and rip them into little political pieces. Instead of taking Doc on myself, joyful and experienced as that might be, I'm going to hold him on a line and let one of you take him on. So let's do a debate. Subject: the subject will be the congressional hearings on Waco. The opponent will be Doc Democrat, the one and only. The opportunities to debate him coming on all the other lines. If you want to debate Doc Democrat, you think you'd be good and fiery at it, because you know how he is.
 
-It's area code 702-727-1295, or the East of the Rockies line at 1-800-825-5033. Or frankly, whatever line you can get in on, we'll move through those lines in a moment. Let's see. We know we've got Doc on one line. Let's let's see who we've got on the other. Good morning. Where are you calling from, please? You're on the air.
+It's area code 702-727-1295, or the East of the Rockies line at 1-800-825-5033. Or frankly, whatever line you can get in on, we'll move through those lines in a moment. Let's see. We know we've got Doc on one line. Let's see who we've got on the other. Good morning. Where are you calling from, please? You're on the air.
 
 [02:09:53] Caller 14 (Peter):  
 I'm calling from Kansas City, Missouri.

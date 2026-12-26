@@ -2999,7 +2999,7 @@ Good morning.
 This is Kathy in Phoenix, Arizona, and I worked in a lowly position at the Barrow Neurological Institute between 1964 and 74.
 
 [02:18:47] Pamela Reynolds:  
-Hi Kathy, you're family.
+Hi, Kathy, you're family.
 
 [02:18:50] Caller 14 (Kathy):  
 Oh, well, in a way. At the time, I'll give you a thumbnail background here to my question. At the time, I worked right next to the research lab, and someone somewhere offered a huge reward for anyone who could prove the existence of a soul. And there was much research done around the world, and there was finally a book published, and of course, no one proved anything. But it was very interesting. It was something that I would like to have you know heard more about, but never did. But my question in that respect, is when you- I didn't understand you to say that when you were out of your body, that you were actually a soul, or that you were just a conscious entity of some sort.

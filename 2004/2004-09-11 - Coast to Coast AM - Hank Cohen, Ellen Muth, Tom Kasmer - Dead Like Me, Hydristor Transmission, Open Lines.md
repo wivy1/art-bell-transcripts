@@ -8,7 +8,7 @@
 From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's 25 known time zones. All covered like a blanket by this program, Coast to Coast AM. I'm Art Bell, honored, privileged be with you through the weekend, and in a moment, what an adventure we are going to have! You know, it's not that often, I guess, that I get to be a real fan, you know, an actual fan, real fan of another show. But it's a program I've been telling you about week in and week out called Dead Like Me, and I'm a fan. I mean, there's no two ways about it. I'm a big fan. It's on Showtime, and we're going to talk with one of the stars of that program, Ellen Muth, and Hank Cohen, who is none other than like the guy in charge, president of MGM Television Entertainment, big time. All right, just very quickly here at the beginning of the program, the photograph on my webcam on the website `coasttocoastam.com` is of a frog here in the desert, in my, well, on my back porch. He's taken up residence here, and I went out and took a photograph of him last night. That is good luck, I am told. Bad luck is the storms we're having in the desert right now. Oh, we're having some wickedly, wickedly big storms, and lightning is flashing all around us out here. I have a feeling Death Valley's filling up out there. I don't know. Bad storms here in the desert, and bad storms in the Caribbean. Ivan now, nine hundred and ten millibars, nine hundred and ten millibars. That's like one of the five worst in all of history, and I'm going to put a shot up on the webcam of that after a while. But in a moment, in the first hour, we're going to talk with Hank Cohen and Ellen Muth all about a program I love. I love called Dead Like Me. Coming right up. Even from the time I began to see the previews for the program Dead Like Me on Showtime, my wife and I both said, Oh man, that's for us, right down our alley, and it would be right down your alley too if you haven't seen it yet. Trust me on this one, as I've been saying for weeks and weeks. So now here I think and I hope is Hank Cohen, who's none other than President of MGM Television Entertainment. Hey Hank.
 
 [00:03:00] Hank Cohen:  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [00:03:01] Art Bell:  
 I'm great. Where are you, Hank?
@@ -1864,7 +1864,7 @@ To talk with Art Bell, call the wildcard line at area code 775-727-1295. The fir
 Indeed, a good night under the circumstances to talk about anything you want to talk about. I'm Art Bell, and those are the portals to do it. Oh, that's too bad. My devil guy didn't stick around, and his line filled right back up again. So maybe I'll never know, but I suspect that he was not being quite level with us, although there were the aspects that caused me to hold him over, try to hold him over anyway, of the possibility of it. Now, the young lady that I had on the program that he was referring to, she was the real McCoy. She was so scary that caused my skin to crawl. And many of you, of course, will not remember that program, but this is a young lady who was devoted to Lucifer, so devoted to Lucifer that she guaranteed me she would do everything in her power to see to it that her own child went straight to hell. I mean, it was you would have had to have heard it and heard her voice to know how sincere she was. It was just, it was almost too much. First time caller line, you're on the air. Hello.
 
 [01:50:17] Caller 10:  
-Hey Art, I wanted to play a game of make believe with you.
+Hey, Art, I wanted to play a game of make believe with you.
 
 [01:50:20] Art Bell:  
 I do that every day.
@@ -2487,7 +2487,7 @@ Are you ever going to get contact by that guy ever again, or does he call you? A
 Okay. Well, that's a good question. I to which I don't have a good answer. I don't maintain contact really with any of these people, nor do I know how to contact them, so I depend on contact from people of that sort. And toward that end, the way to reach me in the modern world is the way to reach most everybody these days. Email does the trick. So if you if you're a very unusual person of that sort, and you would like to reach me, you can do so at the following addresses: Art Bell at `mindspring.com` or Art Bell at `aol.com`. Let me give those again: Art Bell at `aol.com` or Art Bell at `mindspring.com`. West of the Rockies, you're on the air. Hello.
 
 [02:24:39] Caller 22 (Greg):  
-Hey Art, this is Greg. I'm calling from Montana.
+Hey, Art, this is Greg. I'm calling from Montana.
 
 [02:24:41] Art Bell:  
 Yes, Greg.
@@ -2541,10 +2541,10 @@ Well, he used the our alphabet, which is 26 letters. A would be six, B would be 
 I wonder if the computer and the internet itself could be the Antichrist. What if the Antichrist is not actually an entity or a person or something that becomes flesh and blood, but rather a whole thing like the computer and the internet and the whole schmear? What if that what if it's the Antichrist? What if that connectivity, that virtual web, turns out to be the communications device for the Antichrist? There's a concept for you. West of the Rockies, you're on the air. Hello.
 
 [02:27:31] Caller 24 (Lindsay):  
-Yeah, hi Art. It's Lindsay from San Diego, CA.
+Yeah, hi, Art. It's Lindsay from San Diego, CA.
 
 [02:27:34] Art Bell:  
-Yes, hi Lindsay.
+Yes, hi, Lindsay.
 
 [02:27:36] Caller 24 (Lindsay):  
 How you doing, brother? How are you?

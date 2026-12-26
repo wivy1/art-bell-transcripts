@@ -1047,7 +1047,7 @@ Thank you.
 Happy New Year to you as well, sir. Thank you very, very much for the call. By the way, coming up after midnight, I am going to let my new wife, Airyn, say a few words to you. I have no idea what she'll say, but I'm going to let her say a few words of greeting in the new year. This is what her third day in the United States. She comes from a rather remote area of Mindanao, and so she went from that all her life. She's a schoolteacher, you know, and she went from that to six months in Manila, which was courtesy of me. You know, in the condominium, I took her from Manila to Manila, and I did that for a number of reasons. One of them, of course, is that I could get a broadcast line there, and that kind of helped her out a little bit in making the jump to what she has now done in coming to the United States. But my goodness, from where she was to where she is now is a remarkable change, and that's an understatement, believe me. So she's three days in the USA, and I'll be kind of interested myself to see what she has to say. Totally unplanned. We'll see what she says. She promised she would say a few words. First time caller line, Bosco in South Texas. You're on the air.
 
 [01:12:46] Caller 25 (Bosco):  
-Hey Art, happy new year.
+Hey, Art, happy new year.
 
 [01:12:49] Art Bell:  
 Same to you.
@@ -1580,7 +1580,7 @@ It's not a prediction.
 It's a thirty-day. Yeah, you need thirty. We will need thirty days of food and a barrel of water this year.
 
 [01:48:08] Art Bell:  
-All right, let's let's try this. Why will we need that?
+All right, let's try this. Why will we need that?
 
 [01:48:13] Caller 38 (Peter):  
 Because the water will turn bitter, and basically, we will have trouble getting food, and especially in the Middle East, the people in the Middle East will definitely need the food and the water.

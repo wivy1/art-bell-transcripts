@@ -356,7 +356,7 @@ All right. You mentioned a kind of a genetic memory, and I'm beginning to feel t
 Well, absolutely, and it's one of the reasons why, back in 1992, I wrote my book The Millennium Factor because we're coming to the end of so many cycles, and there's so many things that are pointing to the next 30 years as being possibly the most heroic and yet the most tragic period in the history of mankind.
 
 [00:37:01] Art Bell:  
-Sounds interesting. Let's let's hear a little bit of it. In other words, what's coming?
+Sounds interesting. Let's hear a little bit of it. In other words, what's coming?
 
 [00:37:07] Sean David Morton:  
 Okay, well let me let me do this. Let me just finish off with the information that I've got at 51 because I figured you guys would be real interested in this.
@@ -1200,7 +1200,7 @@ I'm I was stunned when I saw a lot of the stuff myself, because so much of what 
 All right, on the wild card line, you're on the air with Sean Morton. Hello.
 
 [01:50:24] Caller 5 (Gary):  
-Hi Art. Hi Sean.
+Hi, Art. Hi Sean.
 
 [01:50:27] Sean David Morton:  
 Hi. Who's this?
@@ -1209,7 +1209,7 @@ Hi. Who's this?
 This is Gary.
 
 [01:50:28] Sean David Morton:  
-Hi Gary.
+Hi, Gary.
 
 [01:50:30] Caller 5 (Gary):  
 Calling from the Electron Mudflow.
@@ -1610,7 +1610,7 @@ Excuse as to why though? How?
 Well, I can tell you that the Montel Williams show may or may not be on the air next year. Montel has a production company. He's working on a one hour drama series starring himself called The Education of Mister Waters. He really doesn't want to do the talk show thing anymore. He wants to get into acting, and he was supposedly shooting this pilot, or he had some some conflict of interest with our shooting schedule or something. That's how it was told to me.
 
 [02:06:56] Art Bell:  
-All right, well, that's that's not a very good reason not to do what he promised.
+All right, well, that's not a very good reason not to do what he promised.
 
 [02:06:59] Sean David Morton:  
 Correct. Well, who knows? Maybe we'll go next year. I don't know.

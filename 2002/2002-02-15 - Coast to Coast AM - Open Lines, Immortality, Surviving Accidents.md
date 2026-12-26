@@ -1348,7 +1348,7 @@ I hope so.
 It'll be interesting to see the choices you make. Thank you. Take care. And if we do get to it in 10 or 20 years, I may be able to be here and talk to you about how it's going. First time caller line, you're on the air. Hello.
 
 [01:24:31] Caller 17:  
-Hey Art.
+Hey, Art.
 
 [01:24:32] Art Bell:  
 Yes.

@@ -1421,7 +1421,7 @@ I don't recall how she characterized. I think she she just she didn't recognize 
 So do you do you think, Mike? There is then then obviously there is a John Doe No. 3.
 
 [01:47:00] Mike:  
-Well, the last- one of the latest reports. I don't know if it's the last report. You got to think it's three in the morning here. My mind is getting weak, but one of the latest reports from the FBI was the fact that they were looking for three to five individuals, possibly. So, there's there's really no telling how many people are actually involved in this thing. It's kind of scary to even try to put it together. To be honest with you.
+Well, the last- one of the latest reports. I don't know if it's the last report. You got to think it's three in the morning here. My mind is getting weak, but one of the latest reports from the FBI was the fact that they were looking for three to five individuals, possibly. So, there's really no telling how many people are actually involved in this thing. It's kind of scary to even try to put it together. To be honest with you.
 
 [01:47:26] Art Bell:  
 Well, the further you go, Mike, the more foreign it seems to get. Is that a fair statement?

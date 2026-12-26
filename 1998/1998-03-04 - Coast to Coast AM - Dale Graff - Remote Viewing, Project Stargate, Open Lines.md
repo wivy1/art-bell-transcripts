@@ -2165,7 +2165,7 @@ Then one one tactic would be to have lots of similar objects or things around. Y
 Oh, I get the idea, indeed. You mean like twelve Saddam Husseins?
 
 [02:53:04] Dale Graff:  
-Yeah. Yeah. In fact, I'm pretty sure that's what's what's really going on anyway.
+Yeah. Yeah. In fact, I'm pretty sure that's what's really going on anyway.
 
 [02:53:08] Art Bell:  
 Yes. Oh my. Listen, we're at a choice point here. Okay. We're at the top of the hour. I've got one more hour, and you are welcome to it if you can stay around. Your choice. Dale. Hello, Dale.

@@ -1225,7 +1225,7 @@ I mean, even I don't know. I do this program, and I've got to sit here and ask m
 Sure. Well, I've been involved in everything from above the line, what they call above the line, and below the line, and it's about money. I mean, it's. I wish it was more exciting than that, but it's not. It's about cash, and if you want to talk about manipulation and mind control, you know that's what is happening is people you know sublimate themselves when they watch professional sports or the like. I mean that's mind control.
 
 [01:16:37] Art Bell:  
-Hey Bruce,
+Hey, Bruce,
 
 [01:16:40] Bruce Rux:  
 I'm not saying that people in the industry are being mind controlled into doing this or anything like that. And especially these days when it comes to the design of aliens, I think they pretty well give everyone free reign. But it was much different back in the 1950s. There are several bits of evidence where, on the production executive level, someone who would submit a script or an alien design would have it changed at the executive level into something that looked much more like a UFO gray.

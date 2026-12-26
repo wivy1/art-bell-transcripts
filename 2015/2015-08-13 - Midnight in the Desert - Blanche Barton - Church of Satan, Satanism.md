@@ -1072,7 +1072,7 @@ Well, I'm a big advocate of materialism. What we can see, what we can feel, the 
 All right, Trey in Atlanta, Georgia, I think. Hi.
 
 [01:53:10] Caller 10 (Trey):  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [01:53:12] Art Bell:  
 Very well, thank you.

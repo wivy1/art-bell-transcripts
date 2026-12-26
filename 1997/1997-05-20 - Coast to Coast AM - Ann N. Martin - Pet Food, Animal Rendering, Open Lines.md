@@ -1757,7 +1757,7 @@ Sure, I'll talk to you, but somebody can call in, you know, maybe and help me un
 What I don't understand, thank you, is good luck to you by the way. What I don't understand is why the people who are trying to draft this law cannot do what the Supreme Court always says people should do when trying to decide these matters that are near godlike decisions that are near godlike. For God's sakes, why can't we say when there really is a verifiable danger to the mother's life should the process continue, even though it be at the last moment, that the doctor can make that decision, and that if there is not that danger and that can be medically determined, then it we're talking about murder here. Why why can't reasonable people get together and draft a reasonable law? What's what the hell is the matter with these people that we're sending back to Washington? East of the Rockies, you're on the air.
 
 [01:55:28] Caller 16 (Billy):  
-Hey Art, this is Billy in Birmingham listening on WAPI 1070.
+Hey, Art, this is Billy in Birmingham listening on WAPI 1070.
 
 [01:55:32] Art Bell:  
 Yes sir.

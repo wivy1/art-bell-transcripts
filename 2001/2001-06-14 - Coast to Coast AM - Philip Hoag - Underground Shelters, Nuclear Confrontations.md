@@ -83,7 +83,7 @@ Oh, thank you.
 Thank you, and take care. Not at the moment. We can take a lot of global warming until we decide to move the Earth. Can you imagine that the moon would be stripped away from the Earth? Now that would have pretty dire consequences if you strip our moon away. Aside from the fact that we're going to go tumbling off into space to our new location, whatever that is. To lose the moon, that would probably have very serious consequences here on Earth. Very, very serious. East of the Rockies, you're on the air. Hello.
 
 [00:27:11] Caller 2:  
-Hey Art, this is No Lift in San Antonio.
+Hey, Art, this is No Lift in San Antonio.
 
 [00:27:13] Art Bell:  
 Yes, sir.

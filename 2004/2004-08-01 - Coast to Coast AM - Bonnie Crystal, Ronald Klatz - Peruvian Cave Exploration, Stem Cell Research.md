@@ -1966,7 +1966,7 @@ Okay. Now proceed. Your name is
 Rosie.
 
 [02:24:44] Art Bell:  
-Hey Rosie. Proceed.
+Hey, Rosie. Proceed.
 
 [02:24:47] Caller 4 (Rosie):  
 Rosie.

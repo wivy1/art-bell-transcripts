@@ -1905,7 +1905,7 @@ What do you think they're presently utilizing time travel for, Al?
 Presently, time travel has been used for looking into the future to see, in terms of politics, what's going to happen. In terms of economics, what may happen, but more specifically in terms of earth changes, which everyone was looked at has been predicting, and I don't mean psychics, but even geologists, looking at it and realizing we're due for some very nasty earth changes. They were looking into the future to see what is going to happen and what does happen.
 
 [02:28:33] Art Bell:  
-Yeah, I'm still trying to figure out what's going to happen with Whitewater. All right, let's let's go back to phones quickly. On the wild card line, you're on the air with Al Bielek. Hello. Oh,
+Yeah, I'm still trying to figure out what's going to happen with Whitewater. All right, let's go back to phones quickly. On the wild card line, you're on the air with Al Bielek. Hello. Oh,
 
 [02:28:42] Caller 10 (Mike):  
 I think I've got to figure it out, Art. We're going to send Charlie back into time to the Eldridge, hopefully, and meshed into Barret.

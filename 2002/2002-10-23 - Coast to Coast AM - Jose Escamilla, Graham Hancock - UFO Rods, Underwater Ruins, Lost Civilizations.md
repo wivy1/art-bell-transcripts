@@ -281,7 +281,7 @@ Bye bye. That's Jose Escamilla on the show for many years now. I'm Art Bell. Com
 And now, here from Chicago - he's actually in this country right now, I think Chicago - here's Graham Hancock. Graham, hi.
 
 [00:42:50] Graham Hancock:  
-Hi Art, how are you doing? Nice to talk to you again.
+Hi, Art, how are you doing? Nice to talk to you again.
 
 [00:42:52] Art Bell:  
 Good, great to talk to you as well, Graham. Graham, I've been following really closely a story down off the coast of Cuba.

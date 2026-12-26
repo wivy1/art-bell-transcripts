@@ -1687,7 +1687,7 @@ People that have had multiple near death experiences, and we've encountered a nu
 Okay, first time caller line. You're on the air with Doctors Jeff Long and Tricia McGill. Hi.
 
 [01:50:42] Caller 2:  
-Yes, hi Art.
+Yes, hi, Art.
 
 [01:50:44] Art Bell:  
 Where are you, sir?

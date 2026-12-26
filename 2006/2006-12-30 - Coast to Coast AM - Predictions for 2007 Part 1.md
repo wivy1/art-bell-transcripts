@@ -537,7 +537,7 @@ The reason I predict this is because I predicted that one night several years ag
 Interesting prediction. All right, my friend, thank you very very much. That one could come true. Now I've of course hung on to despite some financial offers the `artbell.com`, and and the reason for that, of course, is because it's my name, and I'm a little, you know, I've become a little suspicious of people offering me money for that domain. It's like, what are you going to do with it? It's my name now. Obviously, some people want domains that get a lot of traffic just because they get a lot of traffic. But I've learned very carefully that you have to be very cautious what you allow to be done with your name because people will do bad things. And I'm not saying that's what would have occurred, but experience has taught me to become very careful. Now that that one could come true, I've sort of had, you know, some few some thoughts about reactivating that domain, I'm very careful to keep it registered to my name. So we shall see. We shall see. Interesting prediction because I've actually been giving it some thought. East of the Rockies, it's Donnie in Missouri.
 
 [00:55:00] Caller 15 (Donnie):  
-Yes, hi Art.
+Yes, hi, Art.
 
 [00:55:02] Art Bell:  
 Hi.
@@ -1028,7 +1028,7 @@ Number twenty five. Lucky twenty five.
 Yeah, there you go. All right. Good luck. And again, please take the time, folks, to not just rattle something off, but really think it through and think whether. Well, I guess I can't say think whether your prediction is logical because a lot of illogical things seem to occur in the world. But do try to have it be something that has come to you from your psychic center, if possible. West of the Rockies to Cole in Moses Lake, Washington. Hey.
 
 [01:27:00] Caller 26 (Cole):  
-Hi Art. Welcome home. Best wishes for a wonderful 2007 to you and Airyn. And
+Hi, Art. Welcome home. Best wishes for a wonderful 2007 to you and Airyn. And
 
 [01:27:09] Art Bell:  
 Thank you.

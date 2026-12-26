@@ -178,7 +178,7 @@ You can claim the fifth, and I won't care.
 All right, all right. I claim the Fifth Amendment against what? What is it? Protecting myself and self-incrimination, something like that, right? What a question to call up and ask somebody on the air. Good heavens to Betsy! From the High Desert in the Great American Southwest. I'm Art Bell. From Whitley Strieber's Unknown Country. Cars that fix their own dents are on the way. Now, this surely must be from the Roswell crash, right? Wouldn't it be great? Well, actually, it's going to be great because it's actually coming. We're going to have cars that, when you have a fender bender, simply snap back into shape. So I guess no getting out and yelling. All you do is get out and look, make sure it's snapped back in shape, and drive away. No more insurance companies, no more overcharging for rebending the metal the way it ought to be. Wouldn't that? That'd be really spiffy. Whole thing is done at the cellular level, I guess, and it'll be coming in the next few years. So look for it. I bet. I betcha it came from Roswell. Back with all of you and unscreened open lines in a moment. Top of the hour, Todd Standing, and we're going to be talking about Bigfoot, one of my favorite topics. Listen, this is sort of interesting. Jerry in McCook, Nebraska, says, "Hey, Art, what if the bees are just rebelling? What if they're sick of it all? What? What if they've moved their colonies into the wild, like the song says? Take this job and, yeah, well, you know. What if the bees are smart and just got tired of working for us?" Kind of doubt that one, but one never knows. Wildcard line, you are on the air. Hello. Going once. Going twice. Gone like the wind. Wildcard line, you're on the air. Hello.
 
 [00:22:15] Caller 3:  
-Hey Art, how's it going?
+Hey, Art, how's it going?
 
 [00:22:16] Art Bell:  
 It's going well.
@@ -1574,7 +1574,7 @@ Did you ever, for a moment, did you ever feel just like really disoriented, like
 You want to know something? I can't go anywhere near that spot at night, it scares the hell out of me still. But during, I mean, I tell you what, I have a farm that's about 10 miles from there, and I have alfalfa, and I have to bale it at night. And you want to know something? It scares me to go out there and bale at night because I don't know if they'll come get me.
 
 [02:14:35] Art Bell:  
-Hey Bugs, have you over these years? It's been a lot of years now. Guilt. Have you lived with a lot of guilt over that?
+Hey, Bugs, have you over these years? It's been a lot of years now. Guilt. Have you lived with a lot of guilt over that?
 
 [02:14:45] Bugs:  
 Oh yes, Art. Yes, because I don't know what I killed. I don't know if it's a human or what. And you know, I served in Vietnam. I took life because I had to protect my own, and I have no guilt for that, but this I do have a lot of guilt. My wife will tell you that, because I don't know what I killed. And you know, if I had it all to do over, no way would I pull that trigger.

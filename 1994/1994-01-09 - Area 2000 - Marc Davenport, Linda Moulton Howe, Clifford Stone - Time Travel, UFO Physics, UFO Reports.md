@@ -1105,7 +1105,7 @@ Would you think the motive would be to confuse? In other words, if you send a bu
 [01:41:30] Marc Davenport:  
 Well, I prefer to think that it's that people are not able to interpret the information that they're picking up on. You know, there are a lot of people who are clairvoyant or clairaudient and so forth, and they're able to pick up on information, and sometimes they get it right, and sometimes they don't, and they're you know they're the first to tell you that it's not really an exact science. It's not there's no there's not always a good interpretation, and I think that there is information there, whether it's coming from the collective unconscious, or whether it's coming from ETs, or whether it's coming from something else, from spirits or whatever.
 
-There is information there, but interpreting it and turning it into words and actual predictions is very, very difficult. And I think that that's that's probably more of the problem rather than than deliberate deceit. I can't see any reason for that because if they wanted to conceal themselves, they could probably just not say anything, and it would probably work just as well.
+There is information there, but interpreting it and turning it into words and actual predictions is very, very difficult. And I think that that's probably more of the problem rather than than deliberate deceit. I can't see any reason for that because if they wanted to conceal themselves, they could probably just not say anything, and it would probably work just as well.
 
 [01:42:37] Art Bell:  
 All right, we're so short on time here. We could do hours here. First time caller line, you're on the air with Marc Davenport. Where are you calling from?

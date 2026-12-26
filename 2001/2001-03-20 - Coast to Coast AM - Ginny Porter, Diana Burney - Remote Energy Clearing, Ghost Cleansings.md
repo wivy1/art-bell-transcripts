@@ -2738,7 +2738,7 @@ Oh, you bet.
 Right, take care. From Reuters News, a Ghanaian man was shot to death by a fellow villager while testing a magic spell designed to make him bulletproof, according to the official Ghana news agency. Aleobiga Aberima, 23, and around 15 other men from Lambu village, northeast of Ghana, had asked a juju man or witch doctor, if you will, to make them invisible to bullets. After smearing his body with a concoction of herbs every day for two solid weeks, our nomination for no doubt he's going to be a nominee for a Darwin Award volunteered to be shot to check and see if the spell had worked. One of the others fetched a rifle and shot him. He died instantly from a single bullet wound. First-time caller line, you're on the air.
 
 [02:38:54] Caller 21 (Dave):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:38:55] Art Bell:  
 I'm doing all right, sir.

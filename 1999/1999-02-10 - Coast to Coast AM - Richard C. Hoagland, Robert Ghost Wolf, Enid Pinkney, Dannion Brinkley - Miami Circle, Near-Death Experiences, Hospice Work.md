@@ -1869,7 +1869,7 @@ Know it's absolutely incredible. Hold on, hold on, Dan. We'll be right back. Bel
 Here I am. Good morning, everybody. Tracy in Anchorage, Alaska, writes: "Art could sit with a dying person, could he? Sure, he could. And actually, yes, he did. He sat with Dannion Brinkley." But could Art go and sit with a dying person and give to them what Dannion does, with the same assurance, the absolute assurance of what lies beyond? No, I don't think I could. Here's one other fax I want to read, and then we'll get back to biz here. "Art Bell, you know, I spent five days in a VA hospital in Ann Arbor, Michigan. The only visitor I had was Dannion Brinkley. A three-way heart bypass on 2/16/99, and we'll keep you informed of any NDEs." So there's somebody, you know, who's been visited by Dan up in Michigan. That's what he does. It's incredible. That's what he does. He had his own NDE, and since then, he's been telling everybody that he can possibly tell what it's like to die, and that it's not all over. That's what he's done. We'll be back to Dannion Brinkley in a moment.
 
 [02:20:16] Dannion Brinkley:  
-Hey Art.
+Hey, Art.
 
 [02:20:17] Art Bell:  
 I want to read you a fax I just got, and this takes basically the Hal Lindsey position, I think, fairly accurately. And I want to read it to you and get your reaction. All right?

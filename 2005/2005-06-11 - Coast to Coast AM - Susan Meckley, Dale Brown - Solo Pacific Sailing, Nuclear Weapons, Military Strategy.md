@@ -1399,7 +1399,7 @@ Oh well, you sure manage. I mean, it's like if I if I'm anywhere near, I and I'm
 That means a lot to me, Art. I mean, I've been. I mean, I don't want this turn into a mutual love society here, but I have listened to you for so long, and you're, I'm just riveted to your show. And there are certain times that when I listen to your show, it's the worst possible time because you don't want to be in a dark room, you don't want to be by yourself, you don't want to be out someplace and then listen to your show because you're scared to death the rest of the night.
 
 [01:42:23] Art Bell:  
-Hey Dale, you're like where are you? You're-
+Hey, Dale, you're like where are you? You're-
 
 [01:42:28] Dale Brown:  
 I'm up in Lake Tahoe.

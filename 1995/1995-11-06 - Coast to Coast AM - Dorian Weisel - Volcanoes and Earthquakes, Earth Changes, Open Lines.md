@@ -334,7 +334,7 @@ Thank you.
 You know the commercial, right? Here's your brain on drugs. As a matter of fact, I've got something that simulates that very well. This outside part of it. Here's your brain on drugs. It's a cigarette crinkle pack. Try it yourself. Works great. Your brain on drugs. First time caller line. You're on the air.
 
 [00:19:15] Caller 4 (Jeff):  
-Hey Art.
+Hey, Art.
 
 [00:19:15] Art Bell:  
 Hello.
@@ -853,7 +853,7 @@ A final note: if you live in a high risk area, it is better to be prepared. If t
 All right, now, Dorian, you are caught up. There it was-a sort of a fast bulletin from Scallion. And what I would like to do is find out generally whether you agree with that assessment.
 
 [00:58:36] Dorian Weisel:  
-Well, that's that's hard to place. My business really is not in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
+Well, that's hard to place. My business really is not in the futuristic, but in trying to articulate what information about currently what's going on and let individuals draw their own conclusions.
 
 [00:58:51] Art Bell:  
 All right.
@@ -944,7 +944,7 @@ Vesuvius covered itself in ash in 1906. It erupted during World War II in 1944, 
 All right. I guess what Gordon Michael Scallion is prophesizing is a total shift, a total change in the Earth's magna- magma, and do you believe that to be occurring?
 
 [01:09:04] Dorian Weisel:  
-Well, let's let's maybe refer back to your long-winded interview with him, which I did listen to and recorded and listened to over and over again. And I, from what I understand, he specifically says at the root of all this is a shift in the inner core of our planet.
+Well, let's maybe refer back to your long-winded interview with him, which I did listen to and recorded and listened to over and over again. And I, from what I understand, he specifically says at the root of all this is a shift in the inner core of our planet.
 
 [01:09:21] Art Bell:  
 That's correct.

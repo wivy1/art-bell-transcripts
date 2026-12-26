@@ -34,7 +34,7 @@ We're about to do open lines coming up in just a moment. But every now and then,
 West of the Rockies, let's do it. You're on the air. Hello.
 
 [00:11:45] Caller 1 (Daniel):  
-Hi Art.
+Hi, Art.
 
 [00:11:46] Art Bell:  
 Hi.
@@ -462,7 +462,7 @@ Here we go again. Yeah, I'm really annoyed. There are certain groups out there t
 Please, first time caller line, you're on the air. Hello.
 
 [00:34:31] Caller 5:  
-Yes, hi Art.
+Yes, hi, Art.
 
 [00:34:32] Art Bell:  
 Hi.

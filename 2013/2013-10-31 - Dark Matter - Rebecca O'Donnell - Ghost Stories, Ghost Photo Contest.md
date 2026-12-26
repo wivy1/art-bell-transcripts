@@ -781,7 +781,7 @@ Yeah, because a few of my officers worked in there for mental health when it was
 Well, you know, all right, well, you've given us - thank you very much - another story of, in my opinion, something that's been something physical that has been manipulated by something else. All the stories that we've had so far virtually have involved things physical moved by things, not physical. Six weeks of a deadbolt opening. Well, I guess we'll just have to all wonder what's up with that. Strange. New York. Back to New York and Franklin. Hello.
 
 [00:56:34] Caller 7 (Franklin):  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [00:56:36] Art Bell:  
 Just fine, thank you.

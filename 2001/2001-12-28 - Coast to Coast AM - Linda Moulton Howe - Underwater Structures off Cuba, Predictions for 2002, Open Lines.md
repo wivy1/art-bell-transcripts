@@ -1348,7 +1348,7 @@ Hi.
 This is John down in Fort Walton Beach, Florida.
 
 [01:34:02] Art Bell:  
-Yes, hi John.
+Yes, hi, John.
 
 [01:34:05] Caller 13 (John):  
 I just had a quick I guess, observance if you'd like to call it that, and then just a quick prediction if that's okay.

@@ -1727,7 +1727,7 @@ Oh, yes.
 Which of course was just the point when all the new missions kept disappearing, tried to go back and get new pictures. I think that Dan Goldin's change of heart, based on you know what he said Sunday about now 10 years to go to Mars, the men and women. Yeah, he pulled that out of somehow. Has to be occasioned by something, and let's assume that we're dealing with sober skeptical science, which from '98 to now has taken every opportunity to get for a group of scientists, some kind of team inside the agency, the best pictures to analyze, so the administrator can basically build a case for a man mission to Mars.
 
 [02:28:35] Art Bell:  
-Hey Richard, how much would it cost us to put on a man mission to Mars?
+Hey, Richard, how much would it cost us to put on a man mission to Mars?
 
 [02:28:40] Richard C. Hoagland:  
 Well, the numbers range from half a trillion, five hundred billion, right? To a guy named Lowell Wood at one of the national labs, the Lawrence Livermore Lab in California, who calculated ways to do it for between eight and ten billion. So, you know, have it. Let's say it costs a quarter of a trillion dollars. Yes. Imagine the science and technology and the wondrous heritage and history to be learned when we land in Cydonia and the astronauts find the libraries and the engineering and science of an immensely old civilization that De Palma hints about in this movie. In other words, you can't cost benefit this out because you're missing most of the reason for going, which is what's there waiting for us.

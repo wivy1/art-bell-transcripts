@@ -1218,7 +1218,7 @@ And I think he's a Republican, and I think he puts his hopes with Bob Dole.
 So he's very positive on Bob Dole.
 
 [01:29:19] Caller 22 (Ketzel):  
-Yeah, to a point, he's he's not happy with Dole's lack of excitement. I think Rush would just as soon run himself, except he really doesn't want to because he's happy where he is.
+Yeah, to a point, he's not happy with Dole's lack of excitement. I think Rush would just as soon run himself, except he really doesn't want to because he's happy where he is.
 
 [01:29:34] Art Bell:  
 Yeah, so am I. I understand how he feels.

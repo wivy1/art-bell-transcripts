@@ -43,7 +43,7 @@ Okay. So, what in the world got you into chasing ghosts?
 Well, you know, Art, that goes back almost 30 years ago to the day, August 7, 1985. One of my brothers was killed in a tragic automobile accident in Chicago, where I grew up. And very much in the beginning, my interest in the paranormal pulled me into this world. Was a spiritual journey. I was looking for an answer. I was looking for reassurance, the existence of a spirit world. You know, we were of course surrounded. My family was surrounded by friends and family that reassured us, you know, just continue to go to church and pray and know that you will be reunited with Billy someday. And that wasn't enough for me. I wanted an experience. I wanted something that would demonstrate to me the existence of a spirit world and afterlife, and would reassure me that I might be reunited not only with Billy but my other loved ones at some point. So, when I got into this 30 years ago, it was very much a spiritual journey.
 
 [00:10:08] Art Bell:  
-Hey Patrick, I'm in it for the same exact reasons. You know, I'm yeah. I'm 70 years old, right? Well, I guess you didn't know that. I am. I'm 70. So, you know, I can hear the footsteps, and I want to know if there is something else or if you know it's just wink out time. I can't think of any bigger question for all of mankind. Can you?
+Hey, Patrick, I'm in it for the same exact reasons. You know, I'm yeah. I'm 70 years old, right? Well, I guess you didn't know that. I am. I'm 70. So, you know, I can hear the footsteps, and I want to know if there is something else or if you know it's just wink out time. I can't think of any bigger question for all of mankind. Can you?
 
 [00:10:35] Patrick Burns:  
 I can't. It's the and it is indeed the oldest question, you know, of mankind. What happens after we pass on? So that was my initial brush with it was a spiritual journey. And as I tell people today, I said, you know, my goal, my gears have shifted a little bit, and now I've demonstrated to myself, I think, the existence of a spirit world. I've convinced myself, and now I try to convince others. I try to document this activity using scientific methods, or as scientific as we can be, because as I'm sure you know, we run into a problem here based on a the foundation, the cornerstone of science is the scientific method. And according to mainstream science, if you're going to present something scientifically for review, you'd better be able to repeat your results under controlled observations. And there's paranormal activity doesn't perform on command. It doesn't repeat under the stringent and strict demands and guidelines that science demands. So we're kind of left in limbo here. It's a catch-22.
@@ -1859,10 +1859,10 @@ Tom from Florida.
 Now you're on the air. I'm sorry.
 
 [01:58:44] Caller 4 (Tom):  
-Hey Art, this is Tom from Florida.
+Hey, Art, this is Tom from Florida.
 
 [01:58:46] Art Bell:  
-Hey Tom.
+Hey, Tom.
 
 [01:58:47] Caller 4 (Tom):  
 Yes. What I heard in that EVP, the last one was actually Amy. Call me Chuck. That's what I. That's what I heard. Amy, call me Chuck.
@@ -2195,7 +2195,7 @@ My alley.
 Showtime. That's it. All right, Livermore, California. I think you're on the air with Patrick. Hello.
 
 [02:14:44] Caller 11 (Jesse):  
-Hey Art, it's Jesse. And I just wanted to give you some tips on the Ghost Connect app.
+Hey, Art, it's Jesse. And I just wanted to give you some tips on the Ghost Connect app.
 
 [02:14:52] Art Bell:  
 Okay.

@@ -548,7 +548,7 @@ Well, they don't want to come out and have a trial.
 [00:53:05] Caller 8 (Bob):  
 Well,
 
-Let's have it inside, and let's let's have officials from both sides go inside that ranch, sit down, and hold a court.
+Let's have it inside, and let's have officials from both sides go inside that ranch, sit down, and hold a court.
 
 [00:53:13] Caller 9 (Steve):  
 But whose country is this anyway? Excuse me. Whose country is this anyway? Aren't they supposed to abide by the laws of this country? Isn't that what you were concerned about?
@@ -915,7 +915,7 @@ God helps those who help themselves too, and people who help themselves establis
 All right, gentlemen, that'll have to be the last word. I hope you both thought it was fair. Thank you both. Thank you. All right. Good night. There you had it. I thought that was a pretty good debate, and you may wish to comment on what you drew from it. At this hour, the word is there is a convoy that has reached the Freeman location near Jordan. We don't know what's in it. The Freemans are flying the flag upside down. Indications are something is apparently about to happen. The last word is there are two children. There is a woman inside, if not more. There are 10 people that are unaccounted for in the sense that none of the negotiators have been able to talk with them, leading to speculation they're being held against their will. That's the situation. You heard the debate. I think that guy kind of represented what the freemen are saying, and you may react as you will. West of the Rockies, you're on the air. Hello.
 
 [01:14:24] Caller 10 (Charlie):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [01:14:25] Art Bell:  
 I'm okay.
@@ -924,7 +924,7 @@ I'm okay.
 This is Charlie in Phoenix.
 
 [01:14:27] Art Bell:  
-Hi Charlie.
+Hi, Charlie.
 
 [01:14:28] Caller 10 (Charlie):  
 Hey, how's going tonight?
@@ -945,7 +945,7 @@ Not for the last half hour. I've been kind of busy. I'm working.
 I see. What can we do for you?
 
 [01:14:39] Caller 10 (Charlie):  
-Oh, not too bad. Oh, not much. Hey Art, you know, I was wondering, what are the chances of you getting Bob Ballard on the show or something just for something different?
+Oh, not too bad. Oh, not much. Hey, Art, you know, I was wondering, what are the chances of you getting Bob Ballard on the show or something just for something different?
 
 [01:14:47] Art Bell:  
 Who is Bob Ballard?

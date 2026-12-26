@@ -972,7 +972,7 @@ It wasn't English; she didn't have no idea what they were saying, but it just te
 Of course not. And so how did you adapt to it? I mean, how? Obviously, it launched you into the line of inquiry that you're doing right now, which would be regarded by many Christians as having way across the line. But I get-I guess you got pushed across the line.
 
 [01:45:23] Tom Horn:  
-Well, I'm-I'm not as concerned about what people think about me as I am in knowing what the truth is.
+Well, I'm not as concerned about what people think about me as I am in knowing what the truth is.
 
 [01:45:30] Art Bell:  
 Right.

@@ -2029,7 +2029,7 @@ They usually have their nose stuck squarely in the middle of their work, and any
 Yeah, I tend to get that way, and then I have I tend to also live quite a social life sometimes when I go off to L.A. or visiting people around the world, or I'm actually invited for lecture tours in Japan and Germany and the United Kingdom.
 
 [02:06:59] Art Bell:  
-Well, then you're you're not as much of a recluse as I imagined you might be. Kind of stuck in your lab doing this sort of thing,
+Well, then you're not as much of a recluse as I imagined you might be. Kind of stuck in your lab doing this sort of thing,
 
 [02:07:07] John Hutchison:  
 And I'm a fairly sociable character. Art, I get on some I get sidetracked. I like to get into some engineering projects and restoration of some old ham radio equipment set from radio sales or something like that. You know, or I might get an inspiration to build a cannon or something on the lathe. This sort of a

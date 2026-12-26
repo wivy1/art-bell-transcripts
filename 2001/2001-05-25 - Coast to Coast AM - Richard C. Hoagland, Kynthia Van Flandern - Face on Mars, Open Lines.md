@@ -2099,7 +2099,7 @@ No, not really.
 No, and nor is Richard arguing it's symmetrical or ever was symmetrical. He's arguing exactly the opposite. He's arguing that one side had hominid features, human-like features, and that the other side was feline in nature, kind of like a lion. So that's what he's saying, and I can even use my imagination to get to that point. I can begin to see how somebody could see that. But let me again say, again, that it requires me to make a leap that I'm not prepared to make. It's just that simple. I can't make that leap. I can't say, wow, artificiality. Whereas, interestingly, I can look at the tubes, the worms, whatever you want to call them, on Mars, and there I have no problem. I say, oh my God, those are definite signs of something artificial. Those are not sand dunes as described by NASA, but this really begins to get my blood going a little bit, and I say, there you go. This new photograph from Mars doesn't get my blood going. It sort of gives me a quieter heartbeat, and I'm not enthralled, and I don't think that I'm looking at something that was intended to be seen off planet as a something would int be intended the way Richard has suggested in the past. Something like that could be built certainly. Do I think that's it? No, I don't. East of the Rockies, you're on the air. Hello,
 
 [02:12:49] Caller 11:  
-Hi Art, how you doing?
+Hi, Art, how you doing?
 
 [02:12:50] Art Bell:  
 I'm doing all right.
@@ -2312,7 +2312,7 @@ In fact, I'll try and get the number for you. All right. Okay. Okay. Thank you v
 And I am not going to be over mourning about the loss of BBC for a long time. It's right now their North American service that's going off. The North American service of the BBC. I can never say it the way they do. I'll even miss their gardening shows. Gosh, they have a lot of gardening shows, but there's something about them. Man, I guess it's the beginning of the end, actually, of the BBC on shortwave. Period. They say as much in the article: "Shortwave radio, the once ubiquitous voice of the colonial empire, international intrigue, and Cold War propaganda, is falling victim to the rise of the internet, a medium that's cheaper to run and often more convenient for listeners. The BBC follows the Voice of America, which has already ended its shortwave broadcast to the once pivotal ideological battleground of Central Europe." So the mighty are falling of shortwave broadcasters. Now there is an upside to this, and that is, should the trend continue, why the hams are going to have some nice quiet frequencies to operate on. That's about the only bright side of this. But I will really miss the BBC. First time caller line, you're on the air. Hi.
 
 [02:23:49] Caller 13 (Mars Revealer):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:23:50] Art Bell:  
 Okay, sir.

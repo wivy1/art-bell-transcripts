@@ -360,7 +360,7 @@ All right, thanks.
 All right, take care. On my international line, you are on the air. Good morning.
 
 [00:29:32] Caller 6 (Jesse):  
-Hey Art, it's Jesse from BC again.
+Hey, Art, it's Jesse from BC again.
 
 [00:29:34] Art Bell:  
 Jesse from BC, how are you doing?

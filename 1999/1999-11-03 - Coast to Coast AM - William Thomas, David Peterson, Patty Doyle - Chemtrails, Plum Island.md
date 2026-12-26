@@ -1028,7 +1028,7 @@ Hi. This is Joy from Santa Cruz.
 Hi there.
 
 [01:48:01] Caller 5 (Joy):  
-I, William Thomas, thank you so much for doing this show, and thank you Art for bringing him on.
+I, William Thomas, thank you so much for doing this show, and thank you, Art, for bringing him on.
 
 [01:48:07] Art Bell:  
 Sure.

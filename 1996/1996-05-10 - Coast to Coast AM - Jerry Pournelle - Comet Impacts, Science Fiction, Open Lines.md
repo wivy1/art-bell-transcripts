@@ -1832,7 +1832,7 @@ Well, I guess we'll leave it alone then. That's all I wanted to talk about.
 All right. Thank you. Yeah, no particular reaction to it. He wanted to see a dream sheet. In other words, on the ballot, you would make a first choice and then other choices, second, third choices, and so forth, so that your vote would mean something. West of the Rockies, you're on the air. Hello. Goodbye. East of the Rockies, you're on the air. Hi.
 
 [01:51:51] Caller 19:  
-Hey Art, did you catch the special edition of The Abyss on the Sci-Fi Channel?
+Hey, Art, did you catch the special edition of The Abyss on the Sci-Fi Channel?
 
 [01:51:55] Art Bell:  
 No. I've got a copy of The Abyss. That's a great movie.

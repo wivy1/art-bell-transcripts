@@ -1567,7 +1567,7 @@ I did see aluminum. I did see red blood cells under the microscope. Yes, and the
 Yes, yeah. All right. Well, I appreciate it. That's pretty weird to think about, isn't it? There's been a lot of speculation about aluminum particles and experimentation with these chemtrails in an effort to cool the Earth down. That's one theory. And frankly, I like it an awful lot better than hearing about red blood cells in rain. That's probably a bad omen. Now I'm not a biologist and I'm not a scientist of any sort. But right away I know when I think about it that red blood cells in raindrops would be really bad. Somehow, really bad. First time caller line, you're on the air.
 
 [01:55:10] Caller 22:  
-Hey Art.
+Hey, Art.
 
 [01:55:11] Art Bell:  
 Hey yes.

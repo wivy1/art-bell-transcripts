@@ -3118,7 +3118,7 @@ Yes, sir.
 And I have a friend that him we list you all the time, and we debate this back and forth. And a friend of mine named Brian and I'm Morris from Factoria. And I, the reason why I don't think it's really a national security issue, is because I think they are our own ships that supposedly are so far advanced in technology. I mean, that's the theory that him and I bounce back and forth with the government.
 
 [03:10:40] Art Bell:  
-Well, all right, all right. Let's let's go with that for a second. I'm willing to accept that scenario. If they are that, Then you would think, at the very, very least, right? If they had these ships, they would not hover them over a two million area of population.
+Well, all right, all right. Let's go with that for a second. I'm willing to accept that scenario. If they are that, Then you would think, at the very, very least, right? If they had these ships, they would not hover them over a two million area of population.
 
 [03:10:57] Caller 30 (Morris):  
 Mm.

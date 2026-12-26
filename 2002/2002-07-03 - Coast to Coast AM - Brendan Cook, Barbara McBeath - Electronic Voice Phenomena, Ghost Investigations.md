@@ -1730,7 +1730,7 @@ Some kind of singing, yeah, sing song voice. Huh. Well, maybe there's a little s
 Yeah.
 
 [01:44:52] Art Bell:  
-All right, let's let's rush now because I want to get a segment in a phone call. So 22.
+All right, let's rush now because I want to get a segment in a phone call. So 22.
 
 [01:44:59] Barbara McBeath:  
 This one was quite unusual. I recorded this. You will hear me say, "Will you talk with us?" And you'll hear this yoo-hoo. Brendan also heard this on his real time, but he did not record it on his real time player.

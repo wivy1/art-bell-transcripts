@@ -1843,13 +1843,13 @@ Good morning.
 Jane from New York.
 
 [01:54:24] Art Bell:  
-Hi Jane.
+Hi, Jane.
 
 [01:54:25] Caller 19 (Jane):  
-Hi Art. Hi twins.
+Hi, Art. Hi twins.
 
 [01:54:26] Unknown Speaker 38:  
-Hi Jane.
+Hi, Jane.
 
 [01:54:26] Caller 19 (Jane):  
 I have a question concerning the West Nile-like virus. If you know what it is and what will happen with it,

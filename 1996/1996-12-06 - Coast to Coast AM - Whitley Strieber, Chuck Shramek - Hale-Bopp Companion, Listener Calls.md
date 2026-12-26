@@ -700,7 +700,7 @@ It's going to be a very stressful experience, and it will be devised that way be
 Do you feel positive about this situation?
 
 [00:46:46] Whitley Strieber:  
-Overall, yeah, a tough, difficult situation to handle, but one that, in the end, is going to have positive benefits for mankind. That's my feeling. I don't. There's certain things I don't buy into anymore. I used to. I used to really fear the idea that they were going to sort of take us over in some way. But there's no. It. It would have already happened. The problem is, if this is an invasion, they're they're not using the most valuable tool that they could possess, which would be surprise.
+Overall, yeah, a tough, difficult situation to handle, but one that, in the end, is going to have positive benefits for mankind. That's my feeling. I don't. There's certain things I don't buy into anymore. I used to. I used to really fear the idea that they were going to sort of take us over in some way. But there's no. It. It would have already happened. The problem is, if this is an invasion, they're not using the most valuable tool that they could possess, which would be surprise.
 
 [00:47:16] Caller 7 (Doug):  
 Certainly,
@@ -1060,7 +1060,7 @@ That's going to create a stir if it comes out from behind the sun and it's left 
 That'll get attention. East of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hello.
 
 [01:15:23] Caller 16:  
-Hi Art. Hi Whitley. How's it going? Yeah, I'm calling from Canada. Yes, sir. I just like to touch on a point. The astronomer you guys are talking about that is releasing this information. If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is? Well, I'm sure you'd be able to see it with the naked eye. It's
+Hi, Art. Hi Whitley. How's it going? Yeah, I'm calling from Canada. Yes, sir. I just like to touch on a point. The astronomer you guys are talking about that is releasing this information. If something were to happen that his career be discredited, or you know what, you know, you understand what I'm saying? Yeah, sure. Don't you think? Come April, when this thing is passing, that it's going to be so huge, everyone's just going to look up the night sky and there it is? Well, I'm sure you'd be able to see it with the naked eye. It's
 
 [01:15:53] Whitley Strieber:  
 Not clear that the Hale-Bopp comet is going to be that big. Remember, it's going to be very far away. We'll know by about January the 15th if you can see the comet with a tail with the naked eye on the eastern horizon, about 12 degrees above the eastern horizon, about an hour before dawn by January the 15th, then you will be able to see it with the naked eye through April.

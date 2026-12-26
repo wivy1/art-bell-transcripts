@@ -2293,7 +2293,7 @@ Yep, fingerprints, photographs, everything.
 Well, all right. Thank you very much. You have really helped me make my case. Does that sound like a horror show, or what? Even though it would catch a criminal eventually, does that sound like some kind of horror show? To grow a brainless copy of a serial killer, so you could ID the serial killer? Would we really? Do we really want to begin creating human life for these kinds of purposes? Well, it's going to be possible, and unfortunately, if it's possible, we'll probably do it. First time caller line, you're on the air.
 
 [02:22:19] Caller 35 (Joe):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:22:20] Art Bell:  
 All right, where are you?

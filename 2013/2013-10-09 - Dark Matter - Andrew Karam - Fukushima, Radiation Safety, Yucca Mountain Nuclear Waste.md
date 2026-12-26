@@ -985,7 +985,7 @@ Yeah, and I guess just with just one comment, and that's that. I will everybody 
 No, I actually would demand that myself. Okay, so there you go. All right, I think this is going to be Billy from North Carolina. We're going to try it this way. You're on the air with Andy.
 
 [01:37:07] Caller 1 (Billy):  
-Hey Andy, hey Art, glad to hear you back. It's been something that I've listened to you hit on it a minute ago, Art, when you talked about the water problem of it melting down. But you know, in scripture, it says a star fell from heaven.
+Hey Andy, hey, Art, glad to hear you back. It's been something that I've listened to you hit on it a minute ago, Art, when you talked about the water problem of it melting down. But you know, in scripture, it says a star fell from heaven.
 
 [01:37:31] Art Bell:  
 Well, the question is, we're not having a scriptural question here.

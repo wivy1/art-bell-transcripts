@@ -328,7 +328,7 @@ All right, I want to tell you something that happened here about a little over a
 Yes, very interesting because of course I've had triangle a very very close encounter with a triangle. We've had a gazillion triangle reports from all over the world, but these have all been more or less modern, and that would have been at a time when there could not possibly, possibly, have been a secret U.S. or any other country program flying a triangle that did not use conventional propulsion and flew in ways that aircraft can't fly. So, yes, that would have been well before it was remotely possible. It could have been something else that we always try to put it off on. Wildcard line, you're on the air. Hello.
 
 [00:33:24] Caller 11:  
-Yeah, hi Art. Yeah, a little bit of speculation on the bee situation.
+Yeah, hi, Art. Yeah, a little bit of speculation on the bee situation.
 
 [00:33:29] Art Bell:  
 Yes, sir.
@@ -1500,7 +1500,7 @@ I guess so. Thank you very much.
 Right, thank you. Let's go to Oh Karen in New York City. You're on with Dr. Evelyn Paglini. Hi.
 
 [02:10:10] Caller 20 (Karen):  
-Oh hi. Hi Art. Hi Dr. Paglini.
+Oh hi. Hi, Art. Hi Dr. Paglini.
 
 [02:10:12] Art Bell:  
 Hello.

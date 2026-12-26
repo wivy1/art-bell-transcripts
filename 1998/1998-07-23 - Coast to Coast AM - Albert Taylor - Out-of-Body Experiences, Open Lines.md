@@ -2153,7 +2153,7 @@ No, it's by an artist called Billy Thorpe. Album came out in the late 1970s. If 
 Okay, I appreciate the information. Thank you. Never heard of Billy Thorpe either. First time caller line. You're on the air.
 
 [02:33:04] Caller 29:  
-Hey Art, how's it going?
+Hey, Art, how's it going?
 
 [02:33:05] Art Bell:  
 It's going.
@@ -3185,7 +3185,7 @@ Oh, I see. Okay. Well, thanks. Appreciate it.
 You bet. Take care. Or even if it, you know, did take a ballistic course of some sort, but didn't make it to Israel and came back down Iran, the Iranian people probably would be very unhappy. West of the Rockies, you're on the air.
 
 [03:12:07] Caller 44:  
-Hey Art.
+Hey, Art.
 
 [03:12:08] Art Bell:  
 Hey, sir.

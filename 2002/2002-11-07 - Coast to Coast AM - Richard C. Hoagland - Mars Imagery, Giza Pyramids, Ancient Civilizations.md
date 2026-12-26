@@ -161,7 +161,7 @@ And by the way, this is the all Spanish version that I'm playing for you tonight
 Listen on the West Coast of the U.S., and I would now count myself among those of you getting slammed by this storm. We're beginning to get a pretty big storm here. It's one of the typical strong Pacific storms. It comes down from the northwest. Somebody fast blast me that hey, Art, check California weather tonight. 250,000 people without power in the San Francisco Bay Area. It wouldn't surprise me. It's really, really ripping in here on the West Coast, and some coastal areas are getting 60-plus mile-per-hour winds. That will be quite damaging. And so the weather continues to worsen. I said typical. It's really not typical. It's typically getting worse every year. First-time caller line. You're on the air. Good morning.
 
 [00:24:30] Caller 3:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:24:30] Art Bell:  
 Doing all right.

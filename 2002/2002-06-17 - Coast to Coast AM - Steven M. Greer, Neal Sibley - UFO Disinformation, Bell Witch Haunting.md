@@ -67,7 +67,7 @@ All right.
 What's been called a deception.
 
 [00:16:01] Art Bell:  
-Let's let's let's imagine a deception for a second. We had, of course, the Phoenix Lights sightings.
+Let's imagine a deception for a second. We had, of course, the Phoenix Lights sightings.
 
 [00:16:09] Steven M. Greer:  
 Yes, I was there when that happened.
@@ -280,7 +280,7 @@ So he was an older fellow.
 An older fellow.
 
 [00:49:45] Art Bell:  
-And and it just disappeared. You know, I've had when when we do ghost nights, I have had people describe dogs that weren't dogs that disappeared and did other things as well. That's that's not so unusual.
+And and it just disappeared. You know, I've had when when we do ghost nights, I have had people describe dogs that weren't dogs that disappeared and did other things as well. That's not so unusual.
 
 [00:50:03] Neal Sibley:  
 That's right. I have I have read actually many accounts of that of supposedly the way the counts accounts I read that the devil himself can take the form of a dog for whatever reason, I don't know.

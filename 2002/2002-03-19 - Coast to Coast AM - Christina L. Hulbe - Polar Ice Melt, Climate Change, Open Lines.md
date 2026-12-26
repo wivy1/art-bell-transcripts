@@ -1490,7 +1490,7 @@ Hi, Art. This is Bill in West Hartford, Connecticut. I want to ask you if, by ch
 All right, well that's pretty close, actually, to what Professor Van Flandern has been saying. It's a sort of a different theory, but basically with the same end result. And by the way, there is going to be, I should inform you now, a big news conference on Friday. We may have Richard on. We're waiting with sort of bated breath to see what they're going to announce on Friday, but there is some big news conference coming up this Friday, and Richard thinks there's going to be a release of some pretty serious information on Friday. If that is the case, depend on hearing Richard early on Friday's program in reaction to that news conference. We'll see what it is they say. A lot of people think this is slow-release aspirin. East of the Rockies, you're on the air. Hello.
 
 [02:23:42] Caller 22 (Jeremy):  
-Hey Art, this is Jeremy in Hayes.
+Hey, Art, this is Jeremy in Hayes.
 
 [02:23:43] Art Bell:  
 Yes sir.

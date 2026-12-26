@@ -3396,10 +3396,10 @@ Yes, sir. Well, I love you, and you have a good holiday.
 Thank you very much, and take care. And hopefully, we'll hear from you before the holiday. Yeah, the police. You've got to understand. The average person really does not understand the police and 911 workers. The pressure and the life and death situations that you deal with on a regular daily basis really wear on you. I mean, really wear on you. They make officers cynical. It makes dispatchers cynical, and occasionally they blow off steam. You know, even if something doesn't seem funny, to the average person, it hits somebody in law enforcement in a very different way. And it's a kind of a defensive mechanism that sometimes they laugh. First time caller line, you're on the air.
 
 [02:32:01] Caller 17 (Cynthia):  
-Hi Art. Hello. This is Cynthia from Northern California.
+Hi, Art. Hello. This is Cynthia from Northern California.
 
 [02:32:04] Art Bell:  
-Hi Cynthia.
+Hi, Cynthia.
 
 [02:32:05] Caller 17 (Cynthia):  
 And I guess it's not the right time to call, but I got through. But I want to tell you about your experiment. I tried it about the shadow people and beings and saying in the name of Art Bell be gone.

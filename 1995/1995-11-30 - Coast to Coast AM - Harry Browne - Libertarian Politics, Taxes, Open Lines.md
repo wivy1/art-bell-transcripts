@@ -1603,7 +1603,7 @@ I was intrigued with your libertarian. I've never been interested in it much bec
 He didn't say a word about the Fed, Leonard. He did hit the nail on the head, and he was the real thing. There's no question about it. Harry Browne was the real thing. If you, if you're interested in libertarianism, if you're interested in freedom, pure freedom, that's what libertarians believe in. I can't say that's what I believe in. I believe in some semblance of order. For example, believe it or not, I believe in the Federal Communications Commission. I believe that without it, there would be anarchy on the airwaves. I believe in the FDA. Certainly, there need to be reforms, but I don't want every Tom, Dick, and Harry with some drug that nobody's looked at poisoning people. No. I believe in stop signs. All right, they stop people from getting into horrible collisions. It's why we have traffic laws. In other words, I am not a libertarian. But I wanted you to be able to hear the real thing. And with Harry Browne, you heard the real thing. That was pure libertarianism. And if you've ever wondered what it is about, there it is. First time caller line, you're on the air. Hello.
 
 [02:42:57] Caller 18 (Steve):  
-Hi Art.
+Hi, Art.
 
 [02:42:58] Art Bell:  
 Hi.

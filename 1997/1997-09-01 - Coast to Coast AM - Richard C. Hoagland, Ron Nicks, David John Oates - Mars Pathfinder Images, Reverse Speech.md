@@ -80,10 +80,10 @@ And being an investigative freelance reporter, freelance, I'm trying to sift out
 Right. Well, what I don't see here, Ken, thank you, is some sort of. There are. I'm already getting email. A lot of people saying she was killed. They didn't want her around. All the rest of this. I don't buy into that. I think the paparazzi, in some way, might have been involved. The police now are holding them only, I understand, for not aiding in an accident. But instead, no doubt, like the vultures, they are picking at the bones of the dead and dying by taking photographs and not helping. To me, it seems more like a drunk driver. That's at least my take on it. All right, let me see. What am I doing here? Why is that staying on? Okay, that's better. East of the Rockies, you're on the air. Good morning. Hello there. I guess it's not better. I didn't press the right button. First time caller line. You're on the air.
 
 [00:25:24] Caller 2 (Sarah):  
-Good morning. Hi Art, this is Sarah in Kingston, Washington.
+Good morning. Hi, Art, this is Sarah in Kingston, Washington.
 
 [00:25:26] Art Bell:  
-Hello Sarah. Welcome back.
+Hello, Sarah. Welcome back.
 
 [00:25:28] Caller 2 (Sarah):  
 Thank I was really fascinated by the media and how they dealt with Diana. I was watching Saturday night, the Sunday morning BBC broadcast. 

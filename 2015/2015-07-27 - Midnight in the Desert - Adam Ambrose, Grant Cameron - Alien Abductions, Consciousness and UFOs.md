@@ -1690,7 +1690,7 @@ You rock, Art.
 Thanks. I try. Is that all you want to say? I guess that's all he wants to say. Very very kind of you. Let's try Skype. Ah, Skype. Scott on Skype.
 
 [02:28:37] Caller 16 (Scott):  
-Hey Art, can you hear me this time?
+Hey, Art, can you hear me this time?
 
 [02:28:38] Art Bell:  
 Yes.

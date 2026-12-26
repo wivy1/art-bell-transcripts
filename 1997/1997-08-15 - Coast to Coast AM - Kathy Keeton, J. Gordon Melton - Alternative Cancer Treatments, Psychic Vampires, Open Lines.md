@@ -623,7 +623,7 @@ Playhouse.
 Sheesh. Wow. And you'll be able to you'll be able to get the whole story. That's the one on the stands now. So there you are. East of the Rockies, you're on the air. Hello.
 
 [00:29:24] Caller 3:  
-Hey Art, you know your St. Louis audience has pretty much been wiped out.
+Hey, Art, you know your St. Louis audience has pretty much been wiped out.
 
 [00:29:28] Art Bell:  
 WIVV, right? We're there'll be a change there shortly. Is there anything? Do you have a question for Kathy? No, I guess not. First time caller line, you're on the air with Art Bell and Kathy Keeton. Hello.
@@ -1672,7 +1672,7 @@ Yes, so would I. I called the number that they showed on the TV about that, but 
 Huh. Well, I know there is a reward out for a while. There was. Thank you. NASA wanted that great big one that flashed across the west coast, and I imagine that reward still stands, and I wonder why nobody ever finds them. They know approximately where they go down. So why are they never able to find them? I guess they simply bury themselves in earth, and unless you happen to stumble across a smoking hole in the ground, you're not going to find it. East of the Rockies, you're on the air. Good morning. Going once, going twice, gone. First time caller line, you're on the air.
 
 [01:21:08] Caller 21:  
-Yeah, hi Art, I got a couple questions.
+Yeah, hi, Art, I got a couple questions.
 
 [01:21:10] Art Bell:  
 Fire away.
@@ -3976,7 +3976,7 @@ Well, yeah, it seems like there would be something to it. I'm sure it's 97% of i
 Well, this vampire hunter, he sounded real too.
 
 [02:55:23] Caller 34 (Michael):  
-Yeah, he had it going on there. Hey Art, have you ever had Graham Hancock on your show?
+Yeah, he had it going on there. Hey, Art, have you ever had Graham Hancock on your show?
 
 [02:55:30] Art Bell:  
 Of course, and Robert Bauval as well.

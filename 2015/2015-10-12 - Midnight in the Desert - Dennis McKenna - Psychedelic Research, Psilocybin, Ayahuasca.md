@@ -831,7 +831,7 @@ You know, for them, this reality is just-it's just accepted. Unless, well, you k
 You can say that you can put it that way. Let's go to Skype, Michelle. You're on the air.
 
 [01:30:06] Caller 2 (Michelle):  
-Oh hi Art.
+Oh hi, Art.
 
 [01:30:07] Art Bell:  
 Hi.
@@ -1396,7 +1396,7 @@ Hi. Yes.
 Okay. Good.
 
 [02:13:56] Caller 10:  
-Hi. Hi Dennis. I'm glad I had a chance to speak with you. I have a question concerning nitrous oxide, and it has been making a big comeback lately, and also some people consider it to be very similar to a psychedelic, and it can be used to enhance the effect of a psychedelic in many cases. And I'm wondering why does it do that, and why is it so addictive? As far as people just liking to do it so much, and why does it? What do you think about the current government regulations and controls over it? Should they be the way that they are, or loosen?
+Hi. Hi, Dennis. I'm glad I had a chance to speak with you. I have a question concerning nitrous oxide, and it has been making a big comeback lately, and also some people consider it to be very similar to a psychedelic, and it can be used to enhance the effect of a psychedelic in many cases. And I'm wondering why does it do that, and why is it so addictive? As far as people just liking to do it so much, and why does it? What do you think about the current government regulations and controls over it? Should they be the way that they are, or loosen?
 
 [02:14:34] Dennis McKenna:  
 I remember the question now, and I don't know what I'm going to do about this echo. But anyway, it's not really addictive. People like to do it, right? That's different. So people like to do it. It's not really addictive, and it's not really a psychedelic either. It works by a completely different mechanism, but it does seem to enhance the effects of psychedelic. Some people say it does. Probably part of it is it causes hypoxia. It causes a you know a lack of oxygen in the brain, and if you hold your breath, you know that will induce an altered state. So that's part of it. It's the psychedelic plus the hypoxia, and you know people say it enhances it. I've never found that it made much difference, but I haven't experimented with it a lot. It's a medically used gas. It's important. I mean, it's used in dentistry, right? It's used as a kind of anesthetic. So it's a medically regulated product, and in that sense, it's government regulated. But you know, it's freely available. I think it's fairly harmless.

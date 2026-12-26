@@ -63,7 +63,7 @@ So you'll finally meet him. All right, now this is open to the general public in
 Yes, I would like as many people there as possible.
 
 [00:05:18] Art Bell:  
-All right, let's let's get them there then. In Phoenix, where and when?
+All right, let's get them there then. In Phoenix, where and when?
 
 [00:05:22] Peter Gersten:  
 Well, it's 10 a.m. Monday morning, and they start promptly. So, anybody who wants to attend has to be there. I would say by 9:30. The address is on the CAUS website, and they can get there through your website or directly to the CAUS website.
@@ -2270,7 +2270,7 @@ I'm with you, though, sir. I mean, I'm really with you. I don't understand how s
 Exactly, and the Christian church will hate to hear this, but no organized religion has caused more social or structural damage to the planet than the Christian church. Now, that's not a cheap shot at the church. I don't.
 
 [02:17:54] Art Bell:  
-No, no, no. It's not. Let's let's get a response. I'm interested, Kathleen.
+No, no, no. It's not. Let's get a response. I'm interested, Kathleen.
 
 [02:17:59] Kathleen A. Keating:  
 He's right,
@@ -2762,7 +2762,7 @@ Yes. Hi. This is Steve in Dallas.
 I'm listening to you on the internet.
 
 [02:42:45] Art Bell:  
-Yes, hi Steve.
+Yes, hi, Steve.
 
 [02:42:46] Caller 11 (Steve):  
 Yeah, I don't mean to. I mean, I'm not trying to discredit her or anything.

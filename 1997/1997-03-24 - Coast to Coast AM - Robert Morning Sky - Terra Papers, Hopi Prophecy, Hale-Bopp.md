@@ -983,7 +983,7 @@ Robert Morning Sky will be right back. I'm Art Bell, and you're listening to the
 Call Art Bell toll-free. West of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:06] Art Bell:  
-Well, it is. I was trying to give some poor fellow in Miami the place where he could listen fourteen hundred on the dial in Miami, WFTL, and so we double bumped our way back. All right, here we are once again. By the way, if you want to get a copy of the program you're hearing tonight with Robert Morning Sky or any other guest appearance that we have had, you can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This will be a four hour program. Repeating, this will be a four hour program. 1-800-917-4278. Here once again is Robert Morning Sky. Hi Robert.
+Well, it is. I was trying to give some poor fellow in Miami the place where he could listen fourteen hundred on the dial in Miami, WFTL, and so we double bumped our way back. All right, here we are once again. By the way, if you want to get a copy of the program you're hearing tonight with Robert Morning Sky or any other guest appearance that we have had, you can call 24 hours a day, 1-800-917-4278. That's 1-800-917-4278. This will be a four hour program. Repeating, this will be a four hour program. 1-800-917-4278. Here once again is Robert Morning Sky. Hi, Robert.
 
 [02:01:58] Robert Morning Sky:  
 Good morning, sir.

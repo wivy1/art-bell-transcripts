@@ -555,7 +555,7 @@ Do you believe that?
 If that were the case, then we're going to have to convert from a fossil fuel economy, energy economy worldwide. You know, we have tripled our oil consumption since 1975 when I worked with Mo Udall, and that's not good for the Earth. And I think most of us at some level realize that. So in a way, it forces the issue of economics, politics, and all sorts of things. It's like a Pandora's box. It's like the UFO question, and that's why I studied the two questions in my new book in parallel, because I see the two are very related, not only in terms of technology, but in terms of the influence on us philosophically, economically, spiritually, and so forth.
 
 [01:02:48] Art Bell:  
-All right, all right. Let's let's try to get one more in here. Wildcard line, you're on the air with Doctor O'Leary. Hi.
+All right, all right. Let's try to get one more in here. Wildcard line, you're on the air with Doctor O'Leary. Hi.
 
 [01:02:53] Caller 2 (Bob):  
 Hello. This is Bob in Wichita.

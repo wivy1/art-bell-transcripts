@@ -780,7 +780,7 @@ So. We've got the face. The face, a face crop circle, the other one for you to l
 First time caller line, you're on the air.
 
 [01:53:35] Caller 1:  
-Hello. Hey Art, how you doing?
+Hello. Hey, Art, how you doing?
 
 [01:53:37] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -1971,7 +1971,7 @@ That that would seem to be pretty straightforward to me. I would seem to think t
 Yeah. Me too, sir. I appreciate the call. Thank you. Yeah. Face. And only, remotely, a human. I still think, as I look at it now, there's going to be a lot of argument about all of this, including the nature of the face. I think the person who is going to sit straight up is going to be Richard C. Hoagland, because there are feline aspects to it, as there are on the face on Mars. This is going to totally flip people out. East of the Rockies, you're on the air. Hello.
 
 [02:47:06] Caller 19 (Mary):  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [02:47:07] Art Bell:  
 I'm okay. How are you, and where are you? So

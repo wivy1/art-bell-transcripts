@@ -1220,7 +1220,7 @@ Okay, Matt. Enjoy your woundings.
 Thank you.
 
 [02:14:48] Art Bell:  
-Take care, buddy. If you want to contact us on Skype, it's `art.bell51`. That's all you have to do. Just call `art.bell51`, and away we go, and now to the state of Maine. And Scott, hi Scott.
+Take care, buddy. If you want to contact us on Skype, it's `art.bell51`. That's all you have to do. Just call `art.bell51`, and away we go, and now to the state of Maine. And Scott, hi, Scott.
 
 [02:15:05] Caller 3 (Scott):  
 Hi everybody. How you doing tonight?
@@ -1427,7 +1427,7 @@ From the area of 51, this is Dark Matter with Art Bell. To join the show, please
 That's the number. That's the way to connect. And don't forget Skype. I'm `art.bell51`. That's it. `art.bell51`. You can call with Skype just by putting that in. I don't. You don't have to be on lists or anything like that. You can just directly call `art.bell51` as Dave did. Who's on Skype right now? Dave, you're on the air with the Dream Team.
 
 [02:32:18] Caller 7 (Dave):  
-Hey Art, how's it going tonight?
+Hey, Art, how's it going tonight?
 
 [02:32:19] Art Bell:  
 It's going really well.

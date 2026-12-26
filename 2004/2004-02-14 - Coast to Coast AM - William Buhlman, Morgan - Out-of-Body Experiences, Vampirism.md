@@ -930,7 +930,7 @@ I guess I am. West of the Rockies, you're on the air with Morgan the Vampire.
 Hey, this is Kurt in Phoenix.
 
 [00:31:04] Art Bell:  
-Hello, hi Kurt.
+Hello, hi, Kurt.
 
 [00:31:06] Caller 4 (Kurt):  
 I'm on one of these stupid cell phones.
@@ -2923,7 +2923,7 @@ Okay, east of the Rockies, you're talking about it now with William Buhlman. Hel
 Hi, William.
 
 [02:25:32] Caller 12 (Anthony):  
-Hi Art.
+Hi, Art.
 
 [02:25:32] Art Bell:  
 Hi.

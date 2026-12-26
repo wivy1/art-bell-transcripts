@@ -2005,7 +2005,7 @@ This was back on 11/11. Actually, I called and spoke to you a couple weeks ago a
 Okay. All right. Thank you very much for the call and take care. I'm not sure that qualifies, and I'm not sure it doesn't. You're on Dark Matter. Hello.
 
 [02:25:36] Caller 42:  
-Hi, hey Art, it's a great show, I love it. I can't believe I'm calling, but I was in my late teens. I'm 45 now, and I'm on the subway, and I'm counting down the stops. You know, I'm paying attention. I'm getting off at the last stop in the line, and I just stopped paying attention for a little while, and then I looked up and I was I had gone back like three or four stops, and right away I kind of sat up and looked at the map that was up there and looked at the stops that I went and counted through, and I just it was just an alarming feeling, you know.
+Hi, hey, Art, it's a great show, I love it. I can't believe I'm calling, but I was in my late teens. I'm 45 now, and I'm on the subway, and I'm counting down the stops. You know, I'm paying attention. I'm getting off at the last stop in the line, and I just stopped paying attention for a little while, and then I looked up and I was I had gone back like three or four stops, and right away I kind of sat up and looked at the map that was up there and looked at the stops that I went and counted through, and I just it was just an alarming feeling, you know.
 
 [02:26:16] Art Bell:  
 Did you feel anything different?

@@ -4213,10 +4213,10 @@ Hi.
 This is Pete in Portland.
 
 [03:14:54] Art Bell:  
-Hi Pete.
+Hi, Pete.
 
 [03:14:55] Jane Bell:  
-Hi Pete.
+Hi, Pete.
 
 [03:14:55] Caller 56 (Pete):  
 I just wanted to thank you for you know having Art Bell, so we can all enjoy him too.

@@ -788,7 +788,7 @@ Hello. Hi. Hi. Hi. Hi, wife of Brad. What's your name?
 Stephanie.
 
 [00:54:00] Debbie Anderson:  
-Hi Stephanie. Please let me know what I can do for you.
+Hi, Stephanie. Please let me know what I can do for you.
 
 [00:54:04] Caller 3 (Stephanie):  
 Well, I am newly into witchcraft in this life, but it's very comfortable for me. And I've been told by other witches that I have come across that I was a dark witch in previous life, and I'm just wondering how I can do light work in this one because I find myself falling back into old patterns. If that makes sense.
@@ -1900,7 +1900,7 @@ Oh, I'm happy to get through, and my pleasure.
 Okay, well, I'm happy you got through. Thank you, Seattle. No, Denver. You're up.
 
 [01:55:21] Caller 15 (Matt):  
-Hey Art.
+Hey, Art.
 
 [01:55:22] Art Bell:  
 Hi.
@@ -2251,7 +2251,7 @@ How about if you're the Donald and you just want more?
 Then that's greed, and that is definitely wrong.
 
 [02:15:45] Art Bell:  
-I see. All right. Very, very, very, very interesting. Let's let's go to the phone and whoever is next looks like Pocatello. Hi, Pocatello, Idaho. You've got about three seconds. One, two, three. Buffalo, New York. It's your turn. Hi.
+I see. All right. Very, very, very, very interesting. Let's go to the phone and whoever is next looks like Pocatello. Hi, Pocatello, Idaho. You've got about three seconds. One, two, three. Buffalo, New York. It's your turn. Hi.
 
 [02:16:06] Caller 20 (Marlene):  
 Hi, Art. Hi, Debbie.

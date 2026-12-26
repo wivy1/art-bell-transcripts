@@ -1549,7 +1549,7 @@ You see it as black and white.
 Possibly the surrendering of one's soul is an evil thing. I I don't know that for sure. I'm asking. I I kind of feel it is.
 
 [01:43:38] Caller 18 (Peter):  
-Well, that's that's one interpretation of it. I guess you can say that. Okay, if I am evil, I'm evil.
+Well, that's one interpretation of it. I guess you can say that. Okay, if I am evil, I'm evil.
 
 [01:43:44] Art Bell:  
 Subjective.

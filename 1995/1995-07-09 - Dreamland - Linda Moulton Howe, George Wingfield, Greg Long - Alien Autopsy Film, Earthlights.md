@@ -799,7 +799,7 @@ But they didn't know if what they did was ball lightning. Is it blue? This had f
 [01:28:39] Greg Long:  
 Well, there is a problem with something following an automobile. Typically, ball lightning appears to be attracted to some metallic objects when they enter homes, and they usually explode with a very loud report. In fact, they've been known to kill people when they explode.
 
-There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've we've got a problem here though with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
+There are accounts in the UFO literature of balls that do follow automobiles for miles and miles. We've got a problem here though with the weather. Certainly, it's possible for ball lightning to enter into an automobile if there is some kind of crack between the window and the door or that kind of thing. So it has to be researched more.
 
 The the loss of time that fits the missing time phenomenon in with abductions. At the same time, perhaps there's the automobile. Although if they were driving and lost consciousness for 30 minutes, I would tend to think they would have driven off the road. So
 

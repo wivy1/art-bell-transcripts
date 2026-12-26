@@ -2792,7 +2792,7 @@ You know, it just might be worth that. What you could do, I don't know. Do you h
 I don't right now. I do not.
 
 [02:39:04] Art Bell:  
-Let's let's try it the other way around. I know you guys have an email address, right?
+Let's try it the other way around. I know you guys have an email address, right?
 
 [02:39:08] Barbara McBeath:  
 Yes.

@@ -283,7 +283,7 @@ So what you get, according to the government record, is a thousand times antenna
 All right. Question: We had all these reports of magnetic anomalies, tons of it went on for the whole night. Could the HAARP project cause such an anomaly?
 
 [00:42:28] Nicholas J. Begich:  
-You know that I've heard the same speculation, and it's possible. It would take some, you know, you know, at this power level, it would take probably a number of unique circumstances. Things would already have to be at a threshold. But let's let's talk about that because this is where the root of our concern really lies with HAARP. And if you look back historically, when you're talking magnetic anomalies,
+You know that I've heard the same speculation, and it's possible. It would take some, you know, you know, at this power level, it would take probably a number of unique circumstances. Things would already have to be at a threshold. But let's talk about that because this is where the root of our concern really lies with HAARP. And if you look back historically, when you're talking magnetic anomalies,
 
 [00:42:49] Art Bell:  
 Yes, sir.
@@ -633,7 +633,7 @@ It hits those lines of force, and what they found is it then travels those magne
 Antarctica. Next item is small indicator perhaps, but fishermen in the North Atlantic right now are reporting the doggedest thing they've ever seen. They've never seen anything like it. Fish that are normally tropical, Caribbean area type fish are showing up in the North Atlantic, and they can't figure it. They think it's got something to do with the warming of the ocean.
 
 [01:28:26] Nicholas J. Begich:  
-Okay, there's there's two ways to look at it, and there's a lot of debate about this in scientific circles in terms of what causes animals to migrate. And some people say it's a relationship to gravity. Some people say it's the sighting of the sun. Some people say it's water temperatures. There's a lot of different speculation. But the most, some of the most recent and most provoking kind of speculation, things that we've seen, is that within the brains of fish and mammals, they found that magnetite exists, which is you know, magnetic mineral. And what they're basically asserting is that perhaps that really what guides all of these biological systems in terms of direction is, in fact, magnetic lines of force. And then when those get out of whack, animals are disoriented and show up in the wrong places. Or, in the case of whales beaching on the shore, dolphins beaching on the shore, pigeons not making it back where they're supposed to go.
+Okay, there's two ways to look at it, and there's a lot of debate about this in scientific circles in terms of what causes animals to migrate. And some people say it's a relationship to gravity. Some people say it's the sighting of the sun. Some people say it's water temperatures. There's a lot of different speculation. But the most, some of the most recent and most provoking kind of speculation, things that we've seen, is that within the brains of fish and mammals, they found that magnetite exists, which is you know, magnetic mineral. And what they're basically asserting is that perhaps that really what guides all of these biological systems in terms of direction is, in fact, magnetic lines of force. And then when those get out of whack, animals are disoriented and show up in the wrong places. Or, in the case of whales beaching on the shore, dolphins beaching on the shore, pigeons not making it back where they're supposed to go.
 
 [01:29:17] Art Bell:  
 That's right.
@@ -1683,7 +1683,7 @@ The answer is yes. And everybody's asking me about that, and I've made another v
 Oh, that's another question I was going to ask. That's good.
 
 [02:45:46] Art Bell:  
-You know what? The funny thing is, though, it's going to end up being almost a second edition because I'm not going to sit there. I'll I'll read it, not word for word. In other words, I will add to it and expand on it, and that's inevitable. I mean, I just wouldn't be able to do it any other way. So it'll be almost like another edition.
+You know what? The funny thing is, though, it's going to end up being almost a second edition because I'm not going to sit there. I'll read it, not word for word. In other words, I will add to it and expand on it, and that's inevitable. I mean, I just wouldn't be able to do it any other way. So it'll be almost like another edition.
 
 [02:46:07] Caller 22 (Steve):  
 Oh, all right. right. Well, thanks, Art. It's been a pleasure talking to you.

@@ -902,7 +902,7 @@ Mm hmm. In my experience, there is one situation in which that is possible, but 
 Rare.
 
 [01:16:36] Bruce Moen:  
-That it's more typical, at least from the information I got from this fellow I interviewed. It's more typical that that his life in Thieves' Hell. He eventually began to see the futility of it all. That no matter how much he stole, it was always stolen from him, and he began to, I would say, lose some of that belief system. And at that point, the story he told was that he and the woman had eventually moved sort of to the countryside in this hell, not the inner city. And there was a knock at the door one night, and when he opened the door, here stands a man that he immediately realizes is a master thief who's who's running a game on him called Innocent Sucker.
+That it's more typical, at least from the information I got from this fellow I interviewed. It's more typical that that his life in Thieves' Hell. He eventually began to see the futility of it all. That no matter how much he stole, it was always stolen from him, and he began to, I would say, lose some of that belief system. And at that point, the story he told was that he and the woman had eventually moved sort of to the countryside in this hell, not the inner city. And there was a knock at the door one night, and when he opened the door, here stands a man that he immediately realizes is a master thief who's running a game on him called Innocent Sucker.
 
 [01:17:24] Art Bell:  
 Oh.

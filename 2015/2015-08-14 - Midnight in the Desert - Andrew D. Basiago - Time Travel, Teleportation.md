@@ -965,7 +965,7 @@ And that was undoubtedly from his teleporting in Project Pegasus.
 All right, Mark, wherever you are, you're on with my guest Andy.
 
 [02:05:11] Caller 7 (Mark):  
-Yeah, hi Art. This is Mark again in Bern, Switzerland, and I have a question for Andy.
+Yeah, hi, Art. This is Mark again in Bern, Switzerland, and I have a question for Andy.
 
 [02:05:15] Art Bell:  
 Sure.
@@ -1010,7 +1010,7 @@ All right,
 All right, short on time. Jack W on Skype. You're on the air.
 
 [02:11:15] Caller 9 (Jack W):  
-Hey Art, Mr. Basiago, I got just an easy question for you. You said earlier that you're able to spend summers traveling abroad, kind of doing your own research. Where was some place that you enjoyed going and that you would go back to if you had a chance?
+Hey, Art, Mr. Basiago, I got just an easy question for you. You said earlier that you're able to spend summers traveling abroad, kind of doing your own research. Where was some place that you enjoyed going and that you would go back to if you had a chance?
 
 [02:11:34] Andrew D. Basiago:  
 No, I think that you're confused about what we were talking about. What I was describing was that in the summer of '71 and '73, and then '72, because we accessed the summer of '73 from fall of '71, we teleported to New Mexico, spent those entire summers there, and then when we teleported back to New Jersey, they set the teleportation device in New Mexico to deliver us back about an hour after we had originally left at the beginning of that summer. So I then experienced second summers of '71,

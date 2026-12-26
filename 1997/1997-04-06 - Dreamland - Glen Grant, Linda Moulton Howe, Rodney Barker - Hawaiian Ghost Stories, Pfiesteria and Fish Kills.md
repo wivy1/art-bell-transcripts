@@ -8,7 +8,7 @@
 Now Emmy Award winning documentary producer, investigator of crop circles and animal mutilations, journalist and reporter on this program, from Philadelphia. Linda Moulton Howe. Hi.
 
 [00:00:10] Linda Moulton Howe:  
-Hi Art.
+Hi, Art.
 
 [00:00:11] Art Bell:  
 Hi there.

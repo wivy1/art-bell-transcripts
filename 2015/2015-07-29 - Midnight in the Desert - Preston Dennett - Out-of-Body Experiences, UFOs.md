@@ -1264,7 +1264,7 @@ Right. That's absolutely what happens. Yeah. There's all different kinds of ways
 Okay, those are actually pretty good tips. I appreciate it. Thank you very much. And here is Triana. I think you never know whose name is on the Skype. It could be somebody else, but it says Triana. Hello.
 
 [01:27:34] Caller 3 (Trina):  
-Hi Art. This is Trina in Chattanooga, Tennessee.
+Hi, Art. This is Trina in Chattanooga, Tennessee.
 
 [01:27:37] Art Bell:  
 Trina. Okay, you're really loud, Trina. So just back away a little bit.
@@ -2039,7 +2039,7 @@ The city of Berkeley, California, passed a law that goes into effect next month,
 Wanna take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:11:41] Art Bell:  
-And my own news guy took a shot at me. Not really. Something about cell phones. Anyway, Preston Dennett is my guest. We're discussing OBEs, and oh boy, are we ever! And he's done such a fabulous job that I really wanted to say, hey Preston, what would you like to promote? Your website? Do you have books? It was a good opportunity to tell people how to get, I don't know, hints on how to do OBEs. I'm sure you have lots of written stuff. You must. You know so much about it.
+And my own news guy took a shot at me. Not really. Something about cell phones. Anyway, Preston Dennett is my guest. We're discussing OBEs, and oh boy, are we ever! And he's done such a fabulous job that I really wanted to say, hey, Preston, what would you like to promote? Your website? Do you have books? It was a good opportunity to tell people how to get, I don't know, hints on how to do OBEs. I'm sure you have lots of written stuff. You must. You know so much about it.
 
 [02:12:18] Preston Dennett:  
 Yeah, I do actually have a book out. It's called Out-of-Body Exploring: A Beginner's Approach, and you can learn more about it on my website. And if you just Google my name, Preston Dennett, it'll take you right to my website, the actual website address.

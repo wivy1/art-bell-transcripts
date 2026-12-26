@@ -1182,7 +1182,7 @@ Okay,
 All right.
 
 [01:32:31] Caller 18 (Alice):  
-But okay, now let's let's look at this planet as a whole, the whole planet itself.
+But okay, now let's look at this planet as a whole, the whole planet itself.
 
 [01:32:37] Caller 17 (Anson):  
 Right.

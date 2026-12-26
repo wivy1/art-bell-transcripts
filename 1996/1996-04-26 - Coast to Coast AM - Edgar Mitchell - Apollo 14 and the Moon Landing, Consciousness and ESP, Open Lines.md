@@ -2196,7 +2196,7 @@ Just correct. In the book, in my book, I describe this. The classical mystical e
 [02:50:58] Art Bell:  
 All right, thank you, man.
 
-Let's let's go into this one. Let's see if you can handle this one. Have you done any thinking about the nature of the soul? Somebody asked you about life after death. In other words, are we more than the sum total of our biological parts.
+Let's go into this one. Let's see if you can handle this one. Have you done any thinking about the nature of the soul? Somebody asked you about life after death. In other words, are we more than the sum total of our biological parts.
 
 [02:51:13] Edgar Mitchell:  
 Yeah, that's where this information comes from. A way of looking at it. This is a metaphor. This is a way to look at it. Is it the sum total of our experiences can be called information? Everything before now is just the information about what we've experienced. In other words, your life is information that you remember. In other words, everything in your mind right now is just a memory from the past.

@@ -1727,7 +1727,7 @@ I wouldn't know how to respond to that. Then he goes on to say, or maybe he's ju
 Good morning. My name is Bennett. I'm calling from Warner Robins, Georgia.
 
 [01:51:46] Art Bell:  
-Well, hi Bennett. How are you?
+Well, hi, Bennett. How are you?
 
 [01:51:47] Caller 3 (Bennett):  
 Fine, sir. And concerning the gentleman on the reverse, well, the reverse tapes like you had on earlier.
@@ -1970,7 +1970,7 @@ Oh, the items on the moon.
 All right. I think that if you look carefully into it, there is something to what Mr. Hoagland says. He spent hours and hours with regard to the artifacts on the moon, and I think there is something there. Oh, do I believe him with regard to what's on the moon? I believe that he is sincerely convinced by his research. I cannot claim to be as deeply into it, nor as convinced. The Mars research is quite clear and quite compelling, and there's been a lot of scientific backup work done to what Mr. Hoagland has said, he wrote a paper on life on Europa 17 years ago, for which he has been now finally really given credit in the major media. So I guess that would be my answer. Wildcard line, you're on the air. Hello.
 
 [01:58:03] Caller 6 (Les):  
-Yeah, hi Art. My name is Les, and I'm calling from Salt Lake City, Utah.
+Yeah, hi, Art. My name is Les, and I'm calling from Salt Lake City, Utah.
 
 [01:58:06] Art Bell:  
 Yes, sir.

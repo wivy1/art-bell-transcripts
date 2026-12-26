@@ -103,7 +103,7 @@ So basically, I represent other lawyers.
 So now let's get down to it. Let's assume that your motion to suppress is thrown out, like it likely would be, and the trial begins. How in the world would you endeavor or even begin to defend this man?
 
 [00:11:11] Douglas Palaschak:  
-Well, let's, let's cut to the chase here. If the facts are as you have stated that they are, it seems to me that factually, he may be convicted. The question then is- or, or factually, it may be proved that he did the requisite acts. The question then is, should he be held as a murderer? You know, there are many people who kill, but aren't deemed to deserve the punishment of murder.
+Well, let's cut to the chase here. If the facts are as you have stated that they are, it seems to me that factually, he may be convicted. The question then is- or, or factually, it may be proved that he did the requisite acts. The question then is, should he be held as a murderer? You know, there are many people who kill, but aren't deemed to deserve the punishment of murder.
 
 [00:11:43] Art Bell:  
 Well, I do believe he's made one public statement that he is a political prisoner.

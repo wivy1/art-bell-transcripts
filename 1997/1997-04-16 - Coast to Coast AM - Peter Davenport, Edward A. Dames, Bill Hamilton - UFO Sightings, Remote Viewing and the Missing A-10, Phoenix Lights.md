@@ -1747,7 +1747,7 @@ Yeah, well, better they know than not knowing, you know.
 I appreciate the call, thank you. And again, I want to warn the audience: what you're hearing is from the general public. I have no way of verifying what that man said. I don't doubt his sincerity. Sounded sincere, but you never ever know. It's it is the nature of open line talk radio. First time caller line, you're on the air. Good morning.
 
 [02:12:50] Caller 20:  
-Hey Art, I'm calling from Colorado.
+Hey, Art, I'm calling from Colorado.
 
 [02:12:52] Art Bell:  
 Yes.

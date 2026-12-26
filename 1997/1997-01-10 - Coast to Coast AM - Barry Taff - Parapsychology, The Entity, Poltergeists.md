@@ -1474,7 +1474,7 @@ We only bring that in if a case warrants it.
 I understand. All right, Wildcard Line, you're on the air with Doctor Taff. Hello.
 
 [02:07:06] Caller 2:  
-Hi Art. Hi Doctor Taff. This is the genetically submutated human being abandoned from being nonusable from the ETS. Yeah, I believe from various books I've read, Barry, that there's a constant flow of star people of different origins that engage in warfare and simultaneous genetic experiments. 70% of the 77% of the ghost experiences, I think, are due to ET-related experiences.
+Hi, Art. Hi Doctor Taff. This is the genetically submutated human being abandoned from being nonusable from the ETS. Yeah, I believe from various books I've read, Barry, that there's a constant flow of star people of different origins that engage in warfare and simultaneous genetic experiments. 70% of the 77% of the ghost experiences, I think, are due to ET-related experiences.
 
 [02:07:35] Art Bell:  
 Well, that's what we were discussing earlier: whether there was a relationship, and the doctor apparently feels there is some kind of relationship, or if at least at the level of the energies that are utilized, correct?

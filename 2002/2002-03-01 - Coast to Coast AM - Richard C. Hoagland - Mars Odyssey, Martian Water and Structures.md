@@ -2645,7 +2645,7 @@ But you'd probably have more luck getting finding out how to get a hold of them 
 All right, I'll see what my producers can come up with. Thank you very much. Willing to consider any guest, just about. Wildcard line, you're on the air. Hello.
 
 [02:49:45] Caller 16:  
-Hey Art, you know you got to remember that this whole talk about the Brookings Institute, you know that's all speculation in theory. I mean, we really don't know why they would withhold this information.
+Hey, Art, you know you got to remember that this whole talk about the Brookings Institute, you know that's all speculation in theory. I mean, we really don't know why they would withhold this information.
 
 [02:49:57] Art Bell:  
 Yes, we do.

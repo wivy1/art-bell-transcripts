@@ -1349,7 +1349,7 @@ All right. Well, do you have a question for my guest?
 Well, yes. What is the? Are you familiar with the fact that there's been some scientific writings from the early 1700s that speak of a spiritual body and natural body, and that the spiritual body is what goes on; the natural body, of course, stays here. And there's a spiritual mind, a natural mind, and it's rather it's rather
 
 [01:59:59] Art Bell:  
-All right. Well, a lot of people, like this man, do believe, doctor, that there's, there's the mind or the brain, and then there is a separate spiritual or consciousness that you just spoke about. Is that your belief?
+All right. Well, a lot of people, like this man, do believe, doctor, that there's the mind or the brain, and then there is a separate spiritual or consciousness that you just spoke about. Is that your belief?
 
 [02:00:17] Sam Parnia:  
 Well, you see, historically, there has been the concept that there is a soul, and if you look back to, you know, whether philosophical literature or religious literature, essentially it's a concept that it's something that gives us life and that remains after we die. No one could probably describe in detail exactly what the nature of this this is, but it's a concept that we have that goes back generations and many many years, and in science today, what we're trying to understand is what is consciousness. Again, what is it that gives us life, that gives us our thoughts and our personality and who we are? And it may be that we're all describing the same concept. It's just that we're calling it different things.

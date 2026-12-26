@@ -58,7 +58,7 @@ And anyway, the other thing when you're on the telephone, cats don't know what a
 I have five of them, so close. Close your eyes and try and imagine what it's like to have five cats. Every one of them a darling, but they all well. There is something about a closed door that causes alarms go to go off in a little cat brain inside that little furry head. Alarm bells go off, and doors must not be closed. And whatever's going on on the other side of that closed door is obviously more interesting than where they are. So even though they have the entire house to roam and trouble to get in, it is that one room they must get in. In that case, my studio wild card line. You're on the air. Hello.
 
 [00:13:26] Caller 2:  
-Hey Art. Hey. I want to know. There's a lot of things I'd love to do both, but I want to know if you were to talk to somebody from the future, let's just say that's me. What would be the one science question you would absolutely want to know first and foremost?
+Hey, Art. Hey. I want to know. There's a lot of things I'd love to do both, but I want to know if you were to talk to somebody from the future, let's just say that's me. What would be the one science question you would absolutely want to know first and foremost?
 
 [00:13:40] Art Bell:  
 By what date the planet becomes uninhabitable for man?

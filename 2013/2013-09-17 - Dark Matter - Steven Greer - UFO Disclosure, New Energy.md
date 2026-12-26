@@ -1030,7 +1030,7 @@ Okay, this is not going to be a possible conversation because we just have too m
 Dark Matter, you're on the air. Hello,
 
 [02:47:53] Caller 5 (Larry):  
-Hi Art. This is Larry from Fort Lauderdale.
+Hi, Art. This is Larry from Fort Lauderdale.
 
 [02:47:56] Art Bell:  
 Hello, Larry.
@@ -1153,7 +1153,7 @@ What we want to know is where you are personally with it and what you would spea
 Okay, and you know it's an interesting question. Thank you very much, and I'll try and address it as best I can. The Luciferian agenda. Well, obviously the implication is he's talking about Lucifer, right? Lucifer controlling matters here on Earth. I don't know. I don't necessarily buy it. I think that we're pretty much controlling matters. I, you know, I said it earlier in the show tonight. These shootings that are continuing and continuing and seemingly getting more and more and more every day. You wake up and you're afraid to turn on CNN or Fox or you know whatever your preference is. Al Jazeera, actually, any one of them you turn on and suddenly there's ten or twelve people dead or, God forbid, you know, student shot or whatever. It makes one think about a Luciferian agenda, but I think it's us. Something's going wrong. It's us. Now, I also think my comment toward the beginning of the show was fair, and that is that instead of controlling guns, we need to control people who are hearing voices. Seems to me that if you've got a secret clearance in the armed services and you're going to, you know, psychiatrists or going in for help because you hear voices, that there shouldn't have to be a lot more outpatient kind of treatment. At the point you hear voices, you should be cared for until you don't hear voices any longer. This just doesn't seem complicated to me. Now I know that the people on CNN are going to rage about gun control now, just really going to have a heyday the way they did last time and every time, and it just gets more and more and more and more. But to me, it seems simple. You take care of the people who hear the voices and who seek psychological counseling and who display the kind of behavior that leads one to take a gun and to go in into a secure facility and begin killing people, and you take care of them. Dark Matter, you're on the air. Hello.
 
 [03:01:25] Caller 8:  
-Hey Art Bell. So I'm going to see maybe want to hang up. Maybe you could talk about the weather in the Philippines and what that's like. But I wanted to let I wanted to tell you a quick story.
+Hey, Art Bell. So I'm going to see maybe want to hang up. Maybe you could talk about the weather in the Philippines and what that's like. But I wanted to let I wanted to tell you a quick story.
 
 [03:01:37] Art Bell:  
 Well, I'm not in the Philippines right now, so I have no idea. But I can be fairly confident in saying that it's warm and humid, sir.
@@ -1447,7 +1447,7 @@ It was my dad.
 Yeah. Okay. Well, all right. Here's the deal, folks. I appreciate the story, but it was secondhand. You know, I know close at hand with your dad. But if you ever see one yourself, it's going to change your life. You know, I understand people joke about this and make light of it, and you know, I've heard the other radio hosts just, you know, really goofing on it. But the fact of the matter is, if you have a real experience, and I had one, your own eyes, close enough that you feel like you could touch it, it will change your life. You will go into sort of a period of shock. You will even go into denial about what you saw, but there is no question about what you saw. In my case, it was a triangle. It was immediately above my head. It was floating, not flying. It couldn't have been doing more than 45 miles an hour. It was deadly silent, so silent you could hear crickets a quarter of a mile away. It was the real McCoy, and once you have seen this, you can't go back. So I appreciate the story, but I appreciate first-person stories more. They're very impactful. Hearing stories about my brother who saw one or my dad who saw one, while interesting, not quite the same. Dark Matter, and you're on the air.
 
 [03:17:50] Caller 14 (Blair):  
-Hey Art, this is Blair in Sedona.
+Hey, Art, this is Blair in Sedona.
 
 [03:17:52] Art Bell:  
 Hey there.

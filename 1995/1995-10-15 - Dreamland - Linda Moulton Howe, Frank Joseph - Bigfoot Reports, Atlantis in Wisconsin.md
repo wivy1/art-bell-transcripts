@@ -718,7 +718,7 @@ Well, actually, that's. We don't need them though, actually, because we are, ben
 All right, people do that to me all the time. East of the Rockies, you're on the air with Frank Joseph. Hello.
 
 [01:13:49] Caller 5:  
-Oh, hi Art. I'm really enjoying Frank's show. Now, do you think any of the major earthquakes Frank lately were caused by a man-made device like HAARP? And
+Oh, hi, Art. I'm really enjoying Frank's show. Now, do you think any of the major earthquakes Frank lately were caused by a man-made device like HAARP? And
 
 [01:14:03] Art Bell:  
 Well, okay, ma'am, I think

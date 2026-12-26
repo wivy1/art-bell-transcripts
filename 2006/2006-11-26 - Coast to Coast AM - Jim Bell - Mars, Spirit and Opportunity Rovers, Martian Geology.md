@@ -418,7 +418,7 @@ By the way, just for clarification, it was kind of a shame at the top of the las
 All right, Professor Jim Bell, welcome to the program.
 
 [00:43:21] Jim Bell:  
-Hey Art, it's great to be here. It was very frustrating last week, but I'm glad we got together.
+Hey, Art, it's great to be here. It was very frustrating last week, but I'm glad we got together.
 
 [00:43:26] Art Bell:  
 It was. It's almost unimaginable, Professor, that New York hotel would not have a you know serviceable good phone line either in your room or certainly in the business area. I mean, unbelievable.

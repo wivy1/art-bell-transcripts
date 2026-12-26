@@ -3127,7 +3127,7 @@ Yeah.
 Thank you. Thank you very much for the call. There's hope. If the young people, or at least some of them, do, then there is hope. But I'm afraid that we are a receptive audience for the hollow promises of those who would give us what we are seen to want. First time caller line, you're on the air. Hello.
 
 [03:07:03] Caller 45:  
-Hey Art.
+Hey, Art.
 
 [03:07:04] Art Bell:  
 Hey, yes.

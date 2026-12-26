@@ -224,7 +224,7 @@ Well, I wish you the best of luck and hope the baby's very, very healthy there.
 I. That's the biggest hope we have too. Thank you, my friend, and take care. Let's go to gee whiz, Las Vegas, Nevada, near home. Hi there.
 
 [00:28:02] Caller 5 (Tim):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:28:03] Art Bell:  
 I'm all right, sir.
@@ -320,7 +320,7 @@ Well, you know, you're right. But what it is, Art, is there needs to be a shift 
 I think it was something about didn't Einstein say that he had no idea how World War III would be fought, but he was certain that World War IV would be fought with sticks and stones, something like that. Wildcard line, you're on the air. Hello.
 
 [00:35:15] Caller 7:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:35:17] Art Bell:  
 Just fine, sir.
@@ -1441,7 +1441,7 @@ Exactly.
 First time caller line, you're on the air with Jeffrey Wands. Good morning.
 
 [02:17:52] Caller 17 (RJ):  
-Good morning. Hi Art. How you doing?
+Good morning. Hi, Art. How you doing?
 
 [02:17:54] Art Bell:  
 Okay, sir.

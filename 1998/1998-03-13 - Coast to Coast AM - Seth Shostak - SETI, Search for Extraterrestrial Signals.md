@@ -1604,13 +1604,13 @@ Well, yeah, I'm a member of one of the atomist religions, which guess there's, b
 Oh. Now you have just lost your seat, and I guess one machine is going to have to blow up. Then maybe you get the ride. I don't know. All right, let's go to the phones. First time caller line, you're on the air with Art and Seth. Hi.
 
 [01:53:37] Caller 6 (Dave):  
-Hey Art, this is Dave in Tampa, Florida.
+Hey, Art, this is Dave in Tampa, Florida.
 
 [01:53:40] Art Bell:  
 Hi, hi there.
 
 [01:53:41] Caller 6 (Dave):  
-Hey Seth, how you doing?
+Hey, Seth, how you doing?
 
 [01:53:42] Seth Shostak:  
 Fine, Dave.

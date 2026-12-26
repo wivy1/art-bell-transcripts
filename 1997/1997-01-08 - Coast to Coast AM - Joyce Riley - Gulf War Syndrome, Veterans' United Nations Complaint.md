@@ -234,7 +234,7 @@ That's correct. So this is where we have to say, wait a minute. We've got a very
 All right, but the AIDS envelope gene doesn't get mixed up in this. Well, there's only two ways, right? One, AIDS patients did it, or it was scientifically. Is there a way to scientifically determine exactly how the AIDS envelope gene got mixed in? Because that has rather dark connotations.
 
 [00:40:09] Joyce Riley:  
-Oh, it does. And let's let's give everyone the benefit of the doubt that it was a contaminant. Let's say that the Mycoplasma incognitus could have been a contaminant of the anthrax vaccinations, which I believe is a possibility. It doesn't make any difference if it was a contaminant or if it was purposely put there.
+Oh, it does. And let's give everyone the benefit of the doubt that it was a contaminant. Let's say that the Mycoplasma incognitus could have been a contaminant of the anthrax vaccinations, which I believe is a possibility. It doesn't make any difference if it was a contaminant or if it was purposely put there.
 
 [00:40:28] Art Bell:  
 They got it.

@@ -2576,7 +2576,7 @@ Okay. Hi, my name's Lori. Calling from Clackamas, Oregon. I'm KEX 1190.
 Yes, Portland. Yes, of course.
 
 [03:27:25] Caller 8 (Lori):  
-Yeah, my question for Ed, hi Ed, nice to have you back on the air.
+Yeah, my question for Ed, hi, Ed, nice to have you back on the air.
 
 [03:27:29] Ed Dames:  
 Thank you.

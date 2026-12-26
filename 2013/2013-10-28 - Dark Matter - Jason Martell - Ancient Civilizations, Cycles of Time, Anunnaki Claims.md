@@ -30,7 +30,7 @@ Don't forget, come Thursday, Spooky Matter begins. No guests. I never ever have 
 Well, okay, here we go. I love long-form talk radio, especially one with only a couple of breaks. You know, every hour, mostly content. For over 15 years, Mr. Jason Martell has been one of the leading researchers and lecturers specializing in ancient advanced technologies. Mr. Martell's research has been featured worldwide on numerous TV networks: Discovery Channel, History Channel, Sci-Fi Channel, BBC, and others. Today, Mr. Martell is working on his next scientific recreation of ancient technology, based on data obtained from the Sumerian cuneiform cylinder seals from 3,000 BC. He is also planning several groundbreaking international research expeditions. The expeditions focus on gaining access to ancient Sumerian artifacts and other archaeological relics not currently accessible to the public. In other words, secret stuff. In addition to his research, Mr. Martell is founder of `www.booyamedia.com`. How's that for a name? B-O-O-Y-A, `booyamedia.com`, a leading mobile technology company. Here is Mister Jason Martell. Jason, welcome to Dark Matter.
 
 [00:18:11] Jason Martell:  
-Hey Art, thank you so much for having me on your show.
+Hey, Art, thank you so much for having me on your show.
 
 [00:18:14] Art Bell:  
 You're most welcome. I really am looking forward to this. I want to qualify the beginning of the show here, Jason, by saying I'm kind of a skeptic when it comes to this sort of thing. However, I am ready for you to try and convince me because I would love to believe it is so.
@@ -998,7 +998,7 @@ Yes,
 This is your old friend Mark, the webmaster.
 
 [02:17:28] Jason Martell:  
-Yes, hey Mark, the face on Mars, the second face on Mars, the man who brought that to life.
+Yes, hey, Mark, the face on Mars, the second face on Mars, the man who brought that to life.
 
 [02:17:36] Caller 2 (Mark):  
 That's correct. As well as you might recall, the two dolphins, which get very little coverage, but

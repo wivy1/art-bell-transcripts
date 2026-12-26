@@ -260,7 +260,7 @@ So I'm telling you, the advice I'm giving you is not necessarily what a real man
 Out of trouble. All right. There are a lot of people wandering about with concealed permits. Suppose you see some guy backing out of a bank. He's just robbed a bank, and by happenstance, you're there. What are your options? Can you try and stop this man? Can you use any sort of force?
 
 [00:24:16] Alexander Jason:  
-Let's let's clearly define that. You let's say you hear the bank alarm, the big bell going off, and he's running out with a money bag, and and and someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
+Let's clearly define that. You let's say you hear the bank alarm, the big bell going off, and he's running out with a money bag, and and and someone's running after, and the people in the bank are coming to say, "Stop, thief! Thief! Robbed the bank!"
 
 [00:24:29] Art Bell:  
 Right.
@@ -407,7 +407,7 @@ But on the street, you're going to have to really show. First of all, why you we
 Well, my answer would be these are mean streets and I carry a gun because I went and got a permit. That's one answer, one one situation.
 
 [00:36:17] Alexander Jason:  
-So let's let's say you got by that hurdle. Then then they're going to say, well, what happened? And they're going to look for key words, key signals in your description of what happened. If you say essentially that guy cut me off way back down the Fort Worth freeway,
+So let's say you got by that hurdle. Then then they're going to say, well, what happened? And they're going to look for key words, key signals in your description of what happened. If you say essentially that guy cut me off way back down the Fort Worth freeway,
 
 [00:36:31] Art Bell:  
 Right?
@@ -1928,7 +1928,7 @@ Oh, fine.
 This is Tim in Orlando.
 
 [02:35:01] Art Bell:  
-Yes, hi Tim.
+Yes, hi, Tim.
 
 [02:35:02] Caller 17 (Tim):  
 And I'm losing you in Charlotte, and I can't quite pick you up in Chicago anymore. But I sure like to hear the answer. Earlier tonight, he was talking about velocities, or somebody was calling, talking about velocity, ballistic, such.
@@ -2022,7 +2022,7 @@ Yes. This is Eric in Phoenix, Arizona.
 Hi there.
 
 [02:39:31] Art Bell:  
-Hi Eric.
+Hi, Eric.
 
 [02:39:32] Caller 19 (Eric):  
 Just a couple of quick points to make, and then I'll let you take over. The first is if you do have to use deadly force, whether it be in the home or out in the street. person's down on the ground. Should you continue to cover the person with your weapon, and if so, what do you do when the police arrive?

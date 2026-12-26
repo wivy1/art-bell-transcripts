@@ -1825,7 +1825,7 @@ Okay, fine.
 Amanda on Skype. Hi there.
 
 [01:53:07] Caller 1 (Amanda):  
-Hi Art. Hi Greg. Thanks for taking my call.
+Hi, Art. Hi Greg. Thanks for taking my call.
 
 [01:53:09] Art Bell:  
 Sure.

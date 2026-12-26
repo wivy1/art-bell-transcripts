@@ -1732,7 +1732,7 @@ How are you?
 Pretty good.
 
 [02:18:33] Caller 10 (Don):  
-I'd like to describe an experience I had about 10 years ago. Now I'm, I'm familiar with the concept of astral projection, but I'd like to describe something else and get your comment or opinion on it.
+I'd like to describe an experience I had about 10 years ago. Now I'm familiar with the concept of astral projection, but I'd like to describe something else and get your comment or opinion on it.
 
 [02:18:43] Art Bell:  
 Okay, it's going to have to be quick.

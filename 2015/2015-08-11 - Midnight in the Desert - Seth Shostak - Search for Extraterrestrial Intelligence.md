@@ -916,7 +916,7 @@ Wish them the best of luck.
 All right, Ken on Skype, you're on the air with Seth. Hi,
 
 [01:05:27] Caller 4 (Ken):  
-Hi Art. Good talk with Seth.
+Hi, Art. Good talk with Seth.
 
 [01:05:30] Art Bell:  
 It is yes.

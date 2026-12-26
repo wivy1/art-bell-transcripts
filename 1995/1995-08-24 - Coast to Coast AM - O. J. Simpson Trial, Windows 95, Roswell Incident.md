@@ -2415,7 +2415,7 @@ No.
 Okay, that's good. And
 
 [02:35:35] Art Bell:  
-I mean, let's let's put it this way. There's lots of people out there who hate my guts. I don't understand why,
+I mean, let's put it this way. There's lots of people out there who hate my guts. I don't understand why,
 
 [02:35:44] Caller 34 (Alan):  
 But
@@ -2514,7 +2514,7 @@ Thank you.
 You're making me an insomniac.
 
 [02:39:40] Art Bell:  
-Well, I'm sorry. I guess. Thank you. Never know what to say to that. I'm sorry. I'm hooking you to this show, and but I'm really not because we're trying to get people to listen. I mean that's what we do here. So you know the daytime hours are cool to sleep in anyway. Who needs it? I like the night. I'm invigorated by the nighttime. I always have been. I would not be the same person during the day. In fact, I'm not. During the day, I am sort of different. Is the only way I can put it. When I've expended all the energy on this program that I love doing so much, during the day I'm sort of very quiet. Different kind of person. Now there will be an exception to that this morning when I get off the air. This machine and I are going to have a serious serious discussion. Somebody do the math for me. That's about right. Two to three hundred. Let's let's do an average of 200 faxes. All right. Five days a week. That's a thousand faxes a week. Times that's fifty-two thousand faxes a year, right? Times I'm going to say almost two years. That's 104,000 faxes. That's 104,000 faxes. God, it's a lot. And I'll bet you I managed to fix it. I'll bet you. It's just a little ink jam somewhere. I'll figure it out. Hundred and four thousand faxes. Now that, ladies and gentlemen, is a testimonial. West of the Rockies, you're on the air.
+Well, I'm sorry. I guess. Thank you. Never know what to say to that. I'm sorry. I'm hooking you to this show, and but I'm really not because we're trying to get people to listen. I mean that's what we do here. So you know the daytime hours are cool to sleep in anyway. Who needs it? I like the night. I'm invigorated by the nighttime. I always have been. I would not be the same person during the day. In fact, I'm not. During the day, I am sort of different. Is the only way I can put it. When I've expended all the energy on this program that I love doing so much, during the day I'm sort of very quiet. Different kind of person. Now there will be an exception to that this morning when I get off the air. This machine and I are going to have a serious serious discussion. Somebody do the math for me. That's about right. Two to three hundred. Let's do an average of 200 faxes. All right. Five days a week. That's a thousand faxes a week. Times that's fifty-two thousand faxes a year, right? Times I'm going to say almost two years. That's 104,000 faxes. That's 104,000 faxes. God, it's a lot. And I'll bet you I managed to fix it. I'll bet you. It's just a little ink jam somewhere. I'll figure it out. Hundred and four thousand faxes. Now that, ladies and gentlemen, is a testimonial. West of the Rockies, you're on the air.
 
 [02:41:31] Caller 36:  
 Hello, Carson, California, Art.

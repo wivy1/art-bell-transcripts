@@ -3161,7 +3161,7 @@ This is, you know, these archives are 30 years old. They've existed in various p
 If we're going to clean house, we've got to start at the top. Ask Goldin to open the files. If he doesn't, get rid of him and get somebody in there that will be will live in adherence to the charter.
 
 [02:36:04] Art Bell:  
-Hey Richard, should there be a sting operation?
+Hey, Richard, should there be a sting operation?
 
 [02:36:07] Richard C. Hoagland:  
 Well, it certainly would be interesting to see what you could find if you don't go in the front door. I mean, we have tried to be somewhat circumspect in asking through other sources for negatives, and what I've been impressed with is how many different versions of the same negative we get.

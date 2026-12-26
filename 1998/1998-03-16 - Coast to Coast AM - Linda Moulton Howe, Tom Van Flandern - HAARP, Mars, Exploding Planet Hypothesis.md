@@ -1560,7 +1560,7 @@ And how to identify them.
 Okay. So how did you identify that one?
 
 [02:52:35] Caller 9:  
-Okay. It's quite an ugly one to start with. It's it's got the black crust on it.
+Okay. It's quite an ugly one to start with. It's got the black crust on it.
 
 [02:52:41] Art Bell:  
 Black crust.

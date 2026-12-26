@@ -1445,7 +1445,7 @@ Dark Matter News. I'm Leo Ashcraft. At least 87 people have died following the c
 And I'm sorry we got cut off. I realize I was right up against a break. A lot of times, I'm having so much fun with open lines, I blow breaks. So that was close. Hello.
 
 [01:15:58] Caller 19 (Nathan):  
-Hey Art.
+Hey, Art.
 
 [01:15:59] Art Bell:  
 Hey. You're back.

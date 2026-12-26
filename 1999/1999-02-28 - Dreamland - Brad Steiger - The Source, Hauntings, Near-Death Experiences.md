@@ -1174,7 +1174,7 @@ Well, as I said, it's happy exercise because it is signing them for good people 
 All right. Here we go again. We're in a final segment here. Not a lot of time. So wild card line, you're on the air with Brad Steiger. Top of the evening to you.
 
 [02:29:15] Caller 5 (Laura):  
-Hi Art.
+Hi, Art.
 
 [02:29:16] Art Bell:  
 Hi.

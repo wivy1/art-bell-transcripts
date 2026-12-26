@@ -1546,7 +1546,7 @@ Why?
 Oh, that it is.
 
 [01:54:09] Edward A. Dames:  
-Yeah. So let's let's get our priorities straight while we're around. And you know the doom and gloom stuff. Hey, there's only so many ways to die, and we're all going to die. So -
+Yeah. So let's get our priorities straight while we're around. And you know the doom and gloom stuff. Hey, there's only so many ways to die, and we're all going to die. So -
 
 [01:54:18] Art Bell:  
 Yeah, and lately, it seems like there's just an endless supply of ways. Ed, hold hold on. We're at the top of the hour, and when we get back, we will indeed get the lines open and let you talk with Major Ed Dames. On any given night, you just never know what to expect from this man, and tonight is certainly no exception. I'm Art Bell.

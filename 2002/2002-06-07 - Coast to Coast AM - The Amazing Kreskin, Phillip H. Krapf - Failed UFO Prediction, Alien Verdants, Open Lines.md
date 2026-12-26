@@ -23,7 +23,7 @@ Um, I'm fine. Well, last night, Kreskin, I took a night vision camera and pointe
 How long did you have the camera out?
 
 [00:08:07] Art Bell:  
-Oh, we had the camera until, gee whiz, past midnight. But anyway, let's let's continue. I I monitored. You know, I did an hour talking to people who were actually there who had cell phones,
+Oh, we had the camera until, gee whiz, past midnight. But anyway, let's continue. I I monitored. You know, I did an hour talking to people who were actually there who had cell phones,
 
 [00:08:18] The Amazing Kreskin:  
 Right?
@@ -1767,7 +1767,7 @@ Well, just to be safe, maybe so.
 Okay, well, maybe is right, but I don't think so. I think the most obvious explanation is the one that's probably true. And you know, I've seen the families, I've heard. recounts of the cell phone conversations and all the rest of it, and those passengers obviously intended on taking that plane down as a last resort. They knew damn well where they were headed and what their fate was going to be, and they made a group decision on that airplane. I mean, we all know that from the conversations that occurred. So, to me, the most obvious is probably the truth, and I will consider those people to be heroes until I would learn otherwise, and I don't think I will. Wildcard line, you're on the air. Hello.
 
 [01:56:06] Caller 16:  
-Hey Art. Hey yes. I'm in Honolulu, listening on KHVH.
+Hey, Art. Hey yes. I'm in Honolulu, listening on KHVH.
 
 [01:56:12] Art Bell:  
 Yes, sir.
@@ -2566,7 +2566,7 @@ Okay, I'll let somebody else call it now.
 All right. Thank you very much. Very honored. Thank you. East of the Rockies, you're on the air. Hello.
 
 [02:36:05] Caller 27:  
-Hey Art, how about a shadow person attack story?
+Hey, Art, how about a shadow person attack story?
 
 [02:36:09] Art Bell:  
 Attack story?

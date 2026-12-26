@@ -70,7 +70,7 @@ Oh yes, yes. No, this thing was cruising rather slow, rather slow, and it wasn't
 Ah, okay. Well, that's still entirely too too slow for it to have been aerodynamically navigating the sky. It wasn't doing that. The one I saw was going considerably slower than that, and to this very day, I will laugh and I'll forever laugh at what the Air Force said about it all. Our newspaper, you know, I wasn't the only one. Ramona and myself are not the only ones who saw this thing. It was reported widely, and you know, so Nellis Air Force Base had to say something. I've said this before on the air. Their response in the next week's paper was yes, yes, we admit there was a secret mission that may have overflown the Pahrump Valley. They said it was a C-130. They said, ha ha ha. What an insult! Anybody who's ever been around aircraft knows aircraft at all. A C-130 at 150 feet above your head would rattle your teeth as it flew over. This was no C-130 or any even far distant relative of the C-130. So I thought they had real guts to say something like that. I mean that's embarrassing as far as I'm concerned. A silent triangle goes over your head, floating, defying gravity, giant triangle. You watch it head out or over toward Area 51, and the Air Force says it was a C-130. Oh please! First time caller, make that wild card line. Paul in Wisconsin, you're on the air.
 
 [00:30:41] Caller 2 (Paul):  
-Yeah, hi Art, it's Paul from Greenfield.
+Yeah, hi, Art, it's Paul from Greenfield.
 
 [00:30:43] Art Bell:  
 Yes, sir.

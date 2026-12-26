@@ -239,7 +239,7 @@ Well, how come you get all these things launched, and yet you don't get a piece 
 Well, I never pay much attention to that. I get them launched, and then a major publisher comes along and says we want to buy it, and I say okay, go ahead, you buy it, and I do well.
 
 [00:26:14] Art Bell:  
-All right, let's let's see. For a man so into computers, here's a piece of email from a ham. Says, "I really like old Wayne. Read his magazine because of his editorials. He's always talking about keeping up with the latest, even fusion. We'll talk about cold fusion. But I don't see any email address in 73 Magazine. You ought to chide him about it. Why is there no email address for Wayne Green?
+All right, let's see. For a man so into computers, here's a piece of email from a ham. Says, "I really like old Wayne. Read his magazine because of his editorials. He's always talking about keeping up with the latest, even fusion. We'll talk about cold fusion. But I don't see any email address in 73 Magazine. You ought to chide him about it. Why is there no email address for Wayne Green?
 
 [00:26:36] Wayne Green:  
 Well, I don't need the aggravation. You can reach me through Design Seventy Three at AOL dot com, but don't.
@@ -362,7 +362,7 @@ This this is a minimum, and that means that some of our and what we have a numbe
 You bet. As a matter of fact, I do a lot of eighty meter, seventy five meter work. All right, Wayne, where is it going from here? Where is ham radio going from here? I imagine by this time we would have geosynchronous satellites in orbit, and all sorts of things that have not happened.
 
 [00:36:01] Wayne Green:  
-Well, of course, geosynchronous satellites cost a lot of money, and there is no source for that money for amateur radio. We do have a couple dozen satellites up there, amateur radio satellites that we can use, but they're they're not all talking with each other, making it so that we can make contacts all around the world, 24 hours a day.
+Well, of course, geosynchronous satellites cost a lot of money, and there is no source for that money for amateur radio. We do have a couple dozen satellites up there, amateur radio satellites that we can use, but they're not all talking with each other, making it so that we can make contacts all around the world, 24 hours a day.
 
 [00:36:26] Art Bell:  
 Let me do. Let me ask you a very controversial question about one of those artificial satellites, the Mir. The Mir space station now has on it a an American woman, and she is operating the Russian equipment, and it is my understanding, or there's been an allegation, that she is not a licensed ham. You know anything about that? You heard about that, Wayne?
@@ -473,7 +473,7 @@ How does that work? how How might we duplicate that experiment?
 Well, you can do it with a couple of nickels in a sodium mixture, and put a little voltage on it, and you'll find that after a while, it begins to generate a lot more heat than you can account for. And you know, you can put a thermometer in there.
 
 [00:43:27] Art Bell:  
-Well, let's let's get down to specifics. You said a couple of nickels.
+Well, let's get down to specifics. You said a couple of nickels.
 
 [00:43:30] Wayne Green:  
 Mm-hmm.

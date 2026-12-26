@@ -519,7 +519,7 @@ No, not at all. Completely different.
 Okay. First time caller line. You're on the air with Ken. Hi. Hello. First time caller line. This is your big chance. Going once, going twice, gone. Hi, Winter Haven, Florida. You are on the air.
 
 [01:25:07] Caller 2:  
-Hey Art, how are you tonight?
+Hey, Art, how are you tonight?
 
 [01:25:08] Art Bell:  
 Very well, thank you.

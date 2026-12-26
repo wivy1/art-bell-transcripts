@@ -985,7 +985,7 @@ Yes. Well, that's one example. The other is I'll give you another personal examp
 Right.
 
 [01:26:04] Edward A. Dames:  
-But there's a degree of connectedness. If you are, and and I don't know how to explain this really in terms of being connected, but if you're connected to the system, to the control system, effectively. Let's let's use the example of Pele, the famous soccer star, who would walk in, still does in Brazil, walk into hospitals where children are dying, terminally ill. Walks back out, and the children heal spontaneously. He could only attribute this to, and these are his own words, to his closer connection with God now that he has more time since he retired from soccer. Okay.
+But there's a degree of connectedness. If you are, and and I don't know how to explain this really in terms of being connected, but if you're connected to the system, to the control system, effectively. Let's use the example of Pele, the famous soccer star, who would walk in, still does in Brazil, walk into hospitals where children are dying, terminally ill. Walks back out, and the children heal spontaneously. He could only attribute this to, and these are his own words, to his closer connection with God now that he has more time since he retired from soccer. Okay.
 
 So in the scientific community, you don't talk about things like that. Those are put in the back closet. I talk about it all the time. So let me give you another personal example. As an individual who I felt was very connected, and I asked this individual to pray for the daughter of a doctor, the daughter was sent home with a grapefruit-sized tumor in her stomach. She was sent home to die. This individual began to pray every night for this little girl, and the doctor, the the father, said, "Whatever you're doing, keep on doing it. The girl, the tumor is shrinking. And in two weeks, this little girl was back in the school with no tumor. Well, I really subjected that case to to my expertise.
 
@@ -1788,7 +1788,7 @@ Yeah.
 I wonder though. Did you mention Art? Did you mention to Ed about this butt kicking photograph you've got of an alien that looks like in a military lockup?
 
 [02:26:39] Art Bell:  
-I know. All right. Let's let's mention that right now, Ed. I don't know if you have access to the web while you're on with me. I have no idea. Do you?
+I know. All right. Let's mention that right now, Ed. I don't know if you have access to the web while you're on with me. I have no idea. Do you?
 
 [02:26:47] Edward A. Dames:  
 Yes, I do.

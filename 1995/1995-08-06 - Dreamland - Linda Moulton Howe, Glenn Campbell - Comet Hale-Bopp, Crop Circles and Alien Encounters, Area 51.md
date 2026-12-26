@@ -305,7 +305,7 @@ Indeed, this is the main issue here. I think, no matter what your attitude towar
 This is a very serious accountability issue and one of the major issues that I am pursuing. I think that I came here interested in the UFO phenomena, but what I came to see that the real issue is are these human issues of government accountability and human philosophy that really have we have to get over before we can get to the UFO problem.
 
 [00:30:12] Art Bell:  
-All right. Well, let's let's consider something and its probability, Glenn. The F-117 was developed at least in part or or the majority of it up in that area, correct?
+All right. Well, let's consider something and its probability, Glenn. The F-117 was developed at least in part or or the majority of it up in that area, correct?
 
 [00:30:24] Glenn Campbell:  
 It was test from
@@ -840,7 +840,7 @@ It would, but what makes me skeptical of this is if we're talking about solely h
 While we're on the subject of budgets and very expensive aircraft, the report on the B-2 the other day was pretty pathetic from the GAO. It said the B-2 failed tests regarding whether it would be shot down, failed tests regarding whether it was even stealth. In other words, it can be seen on radar, and general generally failed most of its tests according to the GAO.
 
 [01:08:52] Glenn Campbell:  
-This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're we're trying to change here to get more accountability.
+This is an indictment of how our black budget aircraft development works. It is the sort of thing that, all UFOs aside, the reason that you cannot let the government do anything it wants with money, it has to be held accountable as the project is proceeding to make sure that the taxpayer gets it it the bang for its buck and these billions that we're spending. I think this is a symptom of exactly the the sort of thing that we're trying to change here to get more accountability.
 
 [01:09:21] Art Bell:  
 Of course, on the other hand, the F-117 is generally considered to be a big success.

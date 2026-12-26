@@ -1824,7 +1824,7 @@ Thank you.
 Thank you. Also, let me read this to you. From São Paulo, Brazil, an underground fire is smoldering and spreading underfoot in southeastern Brazil, and local firefighters are stumped over how to deal with it. Said Sergeant David Francisco de Souza, "It's complicated." He said, "We're talking about a subterranean fire, so you can saturate the land, but there's not much else you can do." It is causing headaches. It's causing nausea. Temperatures four inches below the ash-covered surface are reaching 140 degrees Fahrenheit. West of the Rockies, you're on the air.
 
 [02:40:34] Caller 11:  
-Yeah, hi Art. Hello. Say your programs keep getting so much better all the time. It's.
+Yeah, hi, Art. Hello. Say your programs keep getting so much better all the time. It's.
 
 [02:40:40] Art Bell:  
 Well, better may translate to weirder, but there's weird all around us.

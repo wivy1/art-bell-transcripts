@@ -1508,7 +1508,7 @@ So without going any more into that, and interestingly enough, the Christian asp
 All right. First time caller line, you're on the air with Gregg Braden. Good morning to you. Where are you, please?
 
 [02:13:16] Caller 4 (Aileen):  
-Hi Art, this is Aileen in Vancouver, British Columbia.
+Hi, Art, this is Aileen in Vancouver, British Columbia.
 
 [02:13:19] Art Bell:  
 Hi Amy.

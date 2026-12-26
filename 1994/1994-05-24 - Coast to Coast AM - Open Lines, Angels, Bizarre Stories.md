@@ -2577,7 +2577,7 @@ Well, I've lived all over this planet. I've worked in the same industry that you
 When I said socially irresponsible, Art, I mean I am a firm believer that of government, of the people, by the people, and for the people. I believe that that's the basic premise of the United States of America, which I love very dearly. And I'm, in fact, I'm something of a flag waver. I've been endorsed for my defense of the American flag.
 
 [02:27:12] Art Bell:  
-All right. Well, let's even throw in motherhood and apple pie and done with it? And now let's let's see what you mean by socially irresponsible.
+All right. Well, let's even throw in motherhood and apple pie and done with it? And now let's see what you mean by socially irresponsible.
 
 [02:27:18] Caller 30:  
 Well, yes. I'm calling you from Seattle. Now I've switched over in my little radio that I got from your company back there. That little port of Portavision or whatever it's called.

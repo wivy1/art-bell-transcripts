@@ -2142,7 +2142,7 @@ Yes, thank you.
 Of course, yeah, he'll always be back on. Thank you. In fact, in conjunction, no doubt, with the Mars mission. What's really cool about this Mars mission, if it makes it, now I would be cautious out there, and not too surprised if something happens to this Mars probe. The batting record isn't too good, as you know. But if things go well and it does land on Mars, we will get stereo photographs. Really cool. We will also get audio from Mars. Now that's really neat. We've never done that before, and that's of course conducive to radio. And so, if there are any sounds on the planet, there is enough atmosphere, after all, to propagate them. We'll actually be able to listen. You know what if? What if all they hear is this giant crunching sound, like somebody eating potato chips? I can't quite get the stereo camera turned around on it. Anyway, we'll get to hear Mars east of the Rockies. You're on the air. Hi.
 
 [03:10:55] Caller 22 (Bobby):  
-Hi Art.
+Hi, Art.
 
 [03:10:55] Art Bell:  
 Hello.
@@ -2151,7 +2151,7 @@ Hello.
 Bobby from Oklahoma City.
 
 [03:10:57] Art Bell:  
-Yes, hi Bobby.
+Yes, hi, Bobby.
 
 [03:10:58] Caller 22 (Bobby):  
 Hi, I'd just like to offer you an apology for the misfortune you've had.

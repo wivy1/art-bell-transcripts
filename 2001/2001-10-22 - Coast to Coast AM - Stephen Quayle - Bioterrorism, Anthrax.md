@@ -1571,7 +1571,7 @@ Exactly.
 All right, first time caller line. You're on the air with Steve Quayle. Where are you calling from, please? Hello, going once, going twice, gone. Wildcard line, you're on the air with Steve Quayle. Where are you, please?
 
 [02:42:52] Caller 20:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:42:53] Art Bell:  
 Okay.

@@ -2102,7 +2102,7 @@ Oh.
 Oh.
 
 [03:06:57] Caller 16:  
-Now you see that's that's what I didn't gather. What I kind of saw it as what he was saying was the same as what we have going on.
+Now you see that's what I didn't gather. What I kind of saw it as what he was saying was the same as what we have going on.
 
 [03:07:03] Art Bell:  
 Well, you know that the leaders, sure, the people, the leaders are going to be the first to be taken care of, but they're also preparing for massive numbers. They have massive civil defense programs roaring away over there.

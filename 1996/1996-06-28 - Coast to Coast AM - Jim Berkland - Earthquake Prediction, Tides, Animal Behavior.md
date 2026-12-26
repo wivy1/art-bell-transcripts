@@ -335,7 +335,7 @@ Absolutely.
 That's one of some fifty clues that have been used at various times by various people.
 
 [00:22:56] Art Bell:  
-All right. Well, I've I've never done it, but in one way, Jim, I'm a ham radio operator. I've been a ham since I was twelve, and so I have monitored very carefully for many years the National Bureau of Standards, WWV in Boulder, Colorado, and their report at 18 minutes after the every hour when they talk about the A index, the K index, and the solar conditions. Yes, and I have related high solar activity, solar storm activity, and sunspot activity, and I found a correlation to earthquakes.
+All right. Well, I've never done it, but in one way, Jim, I'm a ham radio operator. I've been a ham since I was twelve, and so I have monitored very carefully for many years the National Bureau of Standards, WWV in Boulder, Colorado, and their report at 18 minutes after the every hour when they talk about the A index, the K index, and the solar conditions. Yes, and I have related high solar activity, solar storm activity, and sunspot activity, and I found a correlation to earthquakes.
 
 [00:23:29] Jim Berkland:  
 Yes,
@@ -350,7 +350,7 @@ Yes, well, and you get a correlation that the pigeon fanciers won't race their p
 That's correct.
 
 [00:23:42] Jim Berkland:  
-It fouls up the pigeons. Now, how do the pigeons locate? You know, when you release them at the stadium and you have a big show, they don't fly straight home. I used to raise homing pigeons when I was in high school. I'd climb on top of a mountain and take a couple of these bedraggled birds out of my knapsack. You know, and I say, "There's home back there, five miles. I can see it way off in the distance," and they would still circle. And I said, "What's the circling bit? That's my home back there." Well, it turns out they have the magnetite behind their eyeballs, and if you have a magnetic substance and move it around in a magnetic field, such as encircles the Earth, you generate electrical impulses. So their little pea brain says, "Aha, north is this way, and this is the way it feels to fly home." But if you have disturbance in the magnetic lines, then the pigeons get disoriented, and sometimes they'll they'll sit down and not get home for days, or maybe not make it home at all on a race.
+It fouls up the pigeons. Now, how do the pigeons locate? You know, when you release them at the stadium and you have a big show, they don't fly straight home. I used to raise homing pigeons when I was in high school. I'd climb on top of a mountain and take a couple of these bedraggled birds out of my knapsack. You know, and I say, "There's home back there, five miles. I can see it way off in the distance," and they would still circle. And I said, "What's the circling bit? That's my home back there." Well, it turns out they have the magnetite behind their eyeballs, and if you have a magnetic substance and move it around in a magnetic field, such as encircles the Earth, you generate electrical impulses. So their little pea brain says, "Aha, north is this way, and this is the way it feels to fly home." But if you have disturbance in the magnetic lines, then the pigeons get disoriented, and sometimes they'll sit down and not get home for days, or maybe not make it home at all on a race.
 
 [00:24:28] Art Bell:  
 So The sun causing a great disturbance in the upper atmosphere might also affect things.

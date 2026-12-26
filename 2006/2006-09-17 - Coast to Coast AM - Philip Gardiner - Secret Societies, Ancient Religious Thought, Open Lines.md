@@ -1450,7 +1450,7 @@ Okay. Well, if he asks for spiritual protection, he should be okay. And what it 
 I didn't. I didn't have the opportunity to ask him that. But what I'll go ahead and dispense your advice: ask for spiritual help, sir, and have a good night's sleep. First-time caller line, you're on the air.
 
 [02:26:16] Caller 21 (Bill):  
-Hey Art.
+Hey, Art.
 
 [02:26:17] Art Bell:  
 Yes.

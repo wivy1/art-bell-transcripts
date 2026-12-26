@@ -2626,7 +2626,7 @@ At the bottom, or wherever.
 Wherever. All right, I think I've got it. Thank you very much. Interesting. Sounds a little like the Unabomber's manifesto. Actually, you know, in some ways, I don't know how many of you read the Unabomber's manifesto. Not a lot of people took the time to read it, but he made a lot of good points. It's just that he punctuated them poorly in a very antisocial manner. But the manifesto actually reads in a fairly interesting intellectual way. Wildcard line, you're on the air. Hello.
 
 [02:09:23] Caller 20:  
-Hey Art.
+Hey, Art.
 
 [02:09:24] Art Bell:  
 Hey.

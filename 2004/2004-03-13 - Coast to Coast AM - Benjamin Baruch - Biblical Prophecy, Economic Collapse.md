@@ -287,7 +287,7 @@ Sure. I mean, for all I know, I could be killed in a car accident tomorrow.
 Well, there is that, I suppose. All right, all right, good enough. Thank you and take care. Let's see who wrote this. This is pretty interesting. Sid in Ridgecrest, California. I have a report from the U.S. government, claims Sid. They already sent people through the time travel fog tunnel at the South Pole. It spits you out on the New Jersey Turnpike. Further studies have shown. Well, I can't read the rest of this, Sid. West of the Rockies, you're on the air.
 
 [00:31:31] Caller 7:  
-Hey Art, hi.
+Hey, Art, hi.
 
 [00:31:32] Art Bell:  
 Hi.
@@ -1577,7 +1577,7 @@ Well, that's what I've understood. I didn't check that.
 Yeah, that's going around on the internet. I haven't checked it either. But yeah, I know.
 
 [01:38:57] Benjamin Baruch:  
-You know, I'm not sure it's meaningful, but it wouldn't surprise me. At the same time, but in any event, when you look at the states that sponsor terrorism, you know, and let's let's be honest here and not pretend that, you know, the world is a friendly place. There there are nations that that are not pro-American, and some of them are major trading partners.
+You know, I'm not sure it's meaningful, but it wouldn't surprise me. At the same time, but in any event, when you look at the states that sponsor terrorism, you know, and let's be honest here and not pretend that, you know, the world is a friendly place. There there are nations that that are not pro-American, and some of them are major trading partners.
 
 [01:39:21] Art Bell:  
 One of them is Saudi Arabia.

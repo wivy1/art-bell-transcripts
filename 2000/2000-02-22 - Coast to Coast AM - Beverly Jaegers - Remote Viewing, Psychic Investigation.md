@@ -775,7 +775,7 @@ It's just a natural thing that occurs. Men have more facility with the fact, jus
 And yet, according to what you just said, the female component of any squad would be perhaps even critical to the job.
 
 [00:42:22] Beverly Jaegers:  
-Yeah, we don't eliminate them. I mean, there's there's not a sex barrier here, but the majority say two out of ten or twelve are female.
+Yeah, we don't eliminate them. I mean, there's not a sex barrier here, but the majority say two out of ten or twelve are female.
 
 [00:42:36] Art Bell:  
 And it usually takes a team of that size to go after a project. Oh, I don't know, a major murder case or something, you would apply that many people to a project like that.
@@ -1660,7 +1660,7 @@ All right.
 Really, the question I wanted to ask is: Has she ever looked at the beginning of the universe? Because they always talk about the Big Bang, and has she ever looked at the subatomic structure of matter or the time-space fabric? Because Miki Okaku and people like them working on matrix theory-they're always-they don't have a clue of how to proceed.
 
 [01:33:24] Art Bell:  
-All right. Well, boy, that's a lot of questions. A lot of questions. Let's let's let's move up to the first thing you asked about: UFOs, crop circles, all these enigmas that are out there must be fascinating targets for somebody like yourself.
+All right. Well, boy, that's a lot of questions. A lot of questions. Let's move up to the first thing you asked about: UFOs, crop circles, all these enigmas that are out there must be fascinating targets for somebody like yourself.
 
 [01:33:41] Beverly Jaegers:  
 We were asked to look into the UFO flap at Piedmont, And we saw the vehicle, or whatever you would like to term it, and bounced some energy off it to see whether there would be an intelligence inside, and no, nothing bounced.
@@ -2481,7 +2481,7 @@ Because he, I just got done reading his book. A pirate looks at fifty. He's flow
 Yeah, he does sound interesting.
 
 [02:12:17] Caller 13 (John):  
-Yeah, he's he's not your average run-of-the-mill musician.
+Yeah, he's not your average run-of-the-mill musician.
 
 [02:12:24] Art Bell:  
 Okay, I've had several on. I wouldn't mind at all.

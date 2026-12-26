@@ -2036,7 +2036,7 @@ Well, what would he? Did you ask him? All right, I wish you'd ask him. People wh
 Well, they'll get their ears ripped off and stuff like that, Bill. So, I mean, nobody is perfect. You know, there was only the one perfect one, right? And then, so nobody else is perfect. And if I guess you don't believe at all and just think it's all a bunch of hooey, then then it seems to me you're ear fodder. And too bad you don't know what that is because you weren't listening. West of the Rockies, you're on the air.
 
 [02:46:44] Caller 21 (Andrew):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:46:45] Art Bell:  
 I'm okay, sir.

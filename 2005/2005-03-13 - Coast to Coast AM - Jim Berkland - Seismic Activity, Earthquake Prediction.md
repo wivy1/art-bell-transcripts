@@ -484,7 +484,7 @@ And it happens over and over again. And I guess you know, church people and guns
 Well, I know. It's not much of a joke, really, and what's even worse is as I noted as I read it that we're all beginning to get sort of immune to hearing those kinds of things. You know, somebody walked into a church today and killed X number of people. Oh yeah, another church, huh? Wildcard line, you're on the air.
 
 [00:38:29] Caller 11:  
-Hey Art, how you doing this morning?
+Hey, Art, how you doing this morning?
 
 [00:38:30] Art Bell:  
 I'm all right, sir. Where are you?

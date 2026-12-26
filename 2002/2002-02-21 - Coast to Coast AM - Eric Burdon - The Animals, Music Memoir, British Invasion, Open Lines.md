@@ -2336,7 +2336,7 @@ I'm calling from Medina, Ohio, and listening to WTAM out of Cleveland.
 Yes, sir.
 
 [02:35:32] Caller 18:  
-Thanks for the great show, and thanks Eric for the great music.
+Thanks for the great show, and thanks, Eric, for the great music.
 
 [02:35:36] Eric Burdon:  
 Thank you. Thanks for listening.

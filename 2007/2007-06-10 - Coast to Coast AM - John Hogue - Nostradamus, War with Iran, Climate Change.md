@@ -506,7 +506,7 @@ Yes.
 The kind of I'm sure even five six years ago, you can remember how things used to work better, how just the basic functions of government used to work. How you notice how you try to call and do a basic transaction or things. There seems to be more screw ups that happen, and things that seem rather odd are just kind of taken as a given. When you know 10 years ago, if you heard a president say certain things that this current president says, he would be taken in a straitjacket, you know, or other leaders. Or it's just a very strange time.
 
 [00:53:43] Art Bell:  
-All right, let's let's begin with Iran. You believe we're about to go to war with Iran, right?
+All right, let's begin with Iran. You believe we're about to go to war with Iran, right?
 
 [00:53:50] John Hogue:  
 Yes, and and to close that that point is that what I was going to say to those people is that there is a mind plague taking place. That is the, and Iran is part of that problem because there's also a kind of madness that seems to be leading the three major protagonists in the Middle East towards a collision or a war. The leaderships of Israel, of Iran, and the United States. In this book, Nostradamus: The War with Iran, I try to look at what's underpinning this will to catharsis, and it seems that there's a lot of projections of apocalyptic tradition running in all three groups, and that is leading towards a kind of self-fulfilling prophecy. And I'm not sure the leaders are completely conscious of that, it's kind of an old habit that's reaching its culmination. And part of that problem is that we have a world that is in the psychosphere, the ecology of the psychic atmosphere, the etheric, is probably has too many people on the planet thinking and living unconsciously. That's creating a cascading effect, which is perhaps part of what that strange presence is that we all seem to feel, or that how things are getting sillier and crazier, and we don't really know why. It has something to do with what native seers have been saying that from 1990 and climaxing around 2030, this wave of madness is part of the travail that's going to come over the world and start what is called the great purification, where a lot of the old ideas will have to be surrendered to the past, and people will have to embrace new ideas and innovations, to and new ways of thinking and living and being, to create a new humanity, which is more spiritually and physically balanced, which lives by two wings of science rather than a faith-based religion: the science of the objective phenomenon, which we have in our normal science, and the science of self-observation, which is a more meditative religious sense, which is more adept to the Age of Aquarius, which we're just entering, which is a more science-based rather than faith-based era.
@@ -659,7 +659,7 @@ The table. Let's change it.
 Okay, let's talk about your prophecy with regard to Iran. How it's very short term. You're talking about this summer, very soon.
 
 [01:30:39] John Hogue:  
-Well, let's let's clarify something on that. It could happen as soon as this summer, but it could also be delayed into 2008.
+Well, let's clarify something on that. It could happen as soon as this summer, but it could also be delayed into 2008.
 
 [01:30:50] Art Bell:  
 That's still short term.
@@ -887,7 +887,7 @@ I'm in the article. I said there's two. There's if if he's mature, if he listens
 All right, here we go. Wildcard line. You're on the air with John Hogue.
 
 [02:03:31] Caller 9 (Treetop):  
-Hey Art, this is Treetop. I'm calling from Anaheim. I'm a truck driver.
+Hey, Art, this is Treetop. I'm calling from Anaheim. I'm a truck driver.
 
 [02:03:37] Art Bell:  
 Okay.

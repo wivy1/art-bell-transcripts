@@ -1018,10 +1018,10 @@ I hope it's a wonderful thing. Yeah. Well, well, I guess we'll find out. Thank y
 Exactly. We really don't have a say in the matter, considering the size of this object and obviously the technology involved is far beyond what our capabilities or even understanding is at this point.
 
 [01:31:47] Art Bell:  
-All right, let's let's keep moving. Wildcard line, you're on the air with Prudence Calabrese and Art Bell.
+All right, let's keep moving. Wildcard line, you're on the air with Prudence Calabrese and Art Bell.
 
 [01:31:51] Caller 2:  
-Hi. Hey Art. Hey Prudence. How's it going? Hey.
+Hi. Hey, Art. Hey Prudence. How's it going? Hey.
 
 [01:31:55] Art Bell:  
 Where are you, sir?
@@ -1878,7 +1878,7 @@ A whole lot of motivations. A whole lot. It's really complicated. They want more
 Wildcard line, you're on the air with Whitley Strieber and Art Bell. Hello.
 
 [02:52:03] Caller 11:  
-Hi Art, how are you?
+Hi, Art, how are you?
 
 [02:52:04] Art Bell:  
 I'm okay.

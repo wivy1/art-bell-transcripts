@@ -1547,7 +1547,7 @@ You know those tabloids aren't very kind to Osama. His picture is all over the f
 Yeah. Yeah, I doubt that's the- I doubt it's retaliation for Osama's picture appearing on there, but one never knows. All right, I appreciate the call, sir. So now that's three. We now have three people saying there may be a third outbreak, and again, he this man suggested was a Sun employee. My, my, my. East of the Rockies, you're on the air. Hello.
 
 [02:26:28] Caller 17 (Kevin):  
-Hey Art.
+Hey, Art.
 
 [02:26:29] Art Bell:  
 Yes, hello.
@@ -1634,7 +1634,7 @@ Good night. Good night. First time caller line, you're on the air. Hello.
 Yeah, this is hi Art. This John in Anchorage.
 
 [02:30:33] Art Bell:  
-Hi John.
+Hi, John.
 
 [02:30:34] Caller 19 (John):  
 I'm a longtime listener to 650 KENI.

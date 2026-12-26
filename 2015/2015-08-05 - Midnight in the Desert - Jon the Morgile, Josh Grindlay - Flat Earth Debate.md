@@ -1435,7 +1435,7 @@ Ah, that was radio gold, or as one caller said not long ago, radio platinum. If 
 We're going to open lines, and here are the numbers. The public number is area code that was some hour and a half. Area code 952-225-5278, 952-225-5278. Now we also have Skype, and I invite you to call us for free from virtually anywhere in the world by Skype. North America, America, and Canada can call by calling us at MITD51. That's you know MITD as in Midnight in the Desert, 51. People outside the United States and Canada can call by dialing MITD55, MITD55. Best way to call so everybody loves your call because you'll sound great. If you've got a, you know, an iPhone 6 or an Android of some sort, put these in so you can dial anytime you want. Because you never know when you're going to hear something that so frustrates you that if you don't call, you'll explode. The last 90 minutes were, frankly, a lot like that in every way. Evan, I'm going to put you on the air on Skype. Hello.
 
 [01:31:08] Caller 1 (Evan):  
-Hi Art. How are you doing this evening?
+Hi, Art. How are you doing this evening?
 
 [01:31:10] Art Bell:  
 Well, I'm recovering.
@@ -1558,7 +1558,7 @@ Oh, yeah. I'll clear the line so you can take the next caller. But I appreciate 
 Thank you very much for calling and take care. I had to Bunch the breaks up a little bit here. Let's go to gee, I don't know. Somewhere in California, I think, on the phone. Hi, you're on the air.
 
 [01:41:18] Caller 3:  
-Yeah, hi Art. I'm debating whether to talk about this previous segment or not because there's so much, there's so much fertile ground to plow.
+Yeah, hi, Art. I'm debating whether to talk about this previous segment or not because there's so much, there's so much fertile ground to plow.
 
 [01:41:27] Art Bell:  
 Oh, I know.

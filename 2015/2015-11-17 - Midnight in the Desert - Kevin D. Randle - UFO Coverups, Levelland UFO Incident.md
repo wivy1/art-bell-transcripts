@@ -1291,7 +1291,7 @@ Well, I just thought I'd throw it out there.
 All right, thank you very much for doing so. I'm getting word that one suspect in Paris apparently has blown herself up, indicating female, I guess, and a suspect has been shot by a sniper. So there is sure breaking news going on in Paris right now, and I guess they are closing in on those who did those awful, awful attacks, or those who are left. So far, it looks like two are dead. If the information I'm getting is accurate, which in a way is a shame, I understand that they want to they want closure on this, but if they want information, they're not going to get it from the dead. And we now apparently have two dead in ongoing in a ongoing situation in Paris. Let's continue and go to Las Vegas. You're on the air.
 
 [02:02:23] Caller 10 (Chaz):  
-Hey Art, this is Chaz calling from Las Vegas. I'm listening to 790, and I do apologize. I did not get the call letters for that station,
+Hey, Art, this is Chaz calling from Las Vegas. I'm listening to 790, and I do apologize. I did not get the call letters for that station,
 
 [02:02:32] Art Bell:  
 But that'd be KBET actually. And now there is one suspect alive. I'm hearing in an apartment building. Sorry, I'm trying to pass this on as I'm getting it. It's breaking news. Go ahead, sir.

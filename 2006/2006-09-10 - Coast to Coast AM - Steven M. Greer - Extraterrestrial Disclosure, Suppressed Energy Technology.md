@@ -164,7 +164,7 @@ Because of supposed civilian casualties, and I don't remember the other one.
 Mm-hmm. All right. I very much appreciate your call, and I'm sure that since we're in competition with that at the moment, apparently, and probably will be for about the next 15 minutes or so. I have no idea how long it's going to run. There'll be a long stream of comments. So, next wild card line, you're on the air. Hi.
 
 [00:29:30] Caller 3 (Michael):  
-Hey Art, how's it going? It's Michael from Maryland.
+Hey, Art, how's it going? It's Michael from Maryland.
 
 [00:29:33] Art Bell:  
 Hello, Michael.

@@ -331,7 +331,7 @@ I actually caught it on G4 Network when they used to be called TechTV. But you c
 All right, I will look into it. It's clear that the human race is not designed for that kind of travel, our muscles would atrophy. I believe when astronauts go up and spend what do they spend these days? Three months or more on the International Space Station, there you know everything begins to atrophy, and that's just in low Earth orbit. So obviously, with the time required to get from here to anywhere else, virtually anywhere else, and particularly out of the system, we're simply not designed for it. Now, there may be a way that human beings could be put in some sort of form of stasis, and I, you know, I think when you see most science fiction movies that show long space travel, that's exactly what's done. They're put in some little chamber and they're frozen or you know put under in some way, and I'm sure that's exactly what would have to occur. On our fourth wild card card line, John in Pittsburgh, Pennsylvania, you're on the air.
 
 [00:27:53] Caller 5 (John):  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [00:27:55] Art Bell:  
 Very well.

@@ -902,7 +902,7 @@ Actually, the decision is- Well, the decision is to stop reproduction, or else.
 Ah, now wait a minute! I got my granddaughter out there. I want her around.
 
 [00:36:16] Art Bell:  
-Hey Ken, Ken, we're at the top of the hour. How are you doing? Can you hang in?
+Hey, Ken, Ken, we're at the top of the hour. How are you doing? Can you hang in?
 
 [00:36:18] Ken Goddard:  
 Sure, this is fun.

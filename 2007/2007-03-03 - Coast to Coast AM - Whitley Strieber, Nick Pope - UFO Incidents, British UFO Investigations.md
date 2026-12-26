@@ -994,7 +994,7 @@ And that's on now. That's on the threat generally. The specifics seem to change 
 Okay, John in Illinois, you're on with Nick Pope. Good morning.
 
 [02:25:01] Caller 7 (John):  
-Hey Art. Hey Nick. I'm calling from Springfield. Hey Nick, I wanted to ask you: you heard any reports from your Navy of any unexplained sonar contacts of like craft coming in and out of the water off your coast?
+Hey, Art. Hey, Nick. I'm calling from Springfield. Hey, Nick, I wanted to ask you: you heard any reports from your Navy of any unexplained sonar contacts of like craft coming in and out of the water off your coast?
 
 [02:25:12] Nick Pope:  
 Very few. Now, partly that's because our own reporting system tends to be, and this is obviously a mistake, but it's our reporting system for UFO encounters is configured primarily at the Air Force, there have been some cases involving the Navy. Not so much a sonar report, but I'm familiar with there was a case involving a British naval exercise with other NATO countries, involving one of our ships called HMS Manchester. And this was a an exercise with that took place, I think, in Norwegian territorial waters. There was apparently a very spectacular UFO encounter. Even the former Chief of the Defence Staff, Lord Hill-Norton, who took a great interest in the UFO issue, was not able to get to the bottom of this mystery. And he was used after he left his post as Chief of the Defence Staff. He actually chaired NATO's military committee, but yeah, so some cases involving the navy, but not as many as you would expect.

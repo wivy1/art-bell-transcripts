@@ -161,7 +161,7 @@ All right.
 And we know that we have a weight and a density anomaly that we've got to explain here.
 
 [00:16:38] Art Bell:  
-Okay, that's that's better than the way I'm hearing it. One and a half times, what it ought to be.
+Okay, that's better than the way I'm hearing it. One and a half times, what it ought to be.
 
 [00:16:44] Linda Moulton Howe:  
 One point six.

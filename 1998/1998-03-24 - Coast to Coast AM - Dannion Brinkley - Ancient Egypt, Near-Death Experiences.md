@@ -425,7 +425,7 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Once again, here I am in this hour. I'm going to turn Dannion Brinkley over to you. So if you have a question for Dannion, come now, folks. We'll get him back on the air in a moment. All right, now back to Dannion Brinkley in Washington D.C. of all places.
 
 [00:39:54] Dannion Brinkley:  
-Hey Art, could I get a couple out that before we start taking questions?
+Hey, Art, could I get a couple out that before we start taking questions?
 
 [00:39:58] Art Bell:  
 Let them fly.

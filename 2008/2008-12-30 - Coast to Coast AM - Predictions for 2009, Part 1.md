@@ -1940,10 +1940,10 @@ All right?
 All right. Thank you very much for the call and take care. And that would be number 29. A wild card line. You're on the air. Good morning.
 
 [01:52:46] Caller 36 (Greg):  
-Hey Art, it's Greg from LA. I'm one of your regular dingers.
+Hey, Art, it's Greg from LA. I'm one of your regular dingers.
 
 [01:52:49] Art Bell:  
-Hey Greg,
+Hey, Greg,
 
 [01:52:50] Caller 36 (Greg):  
 I wanted to get some redemption from you from about four years ago because you did your show about December 23rd to take predictions for the following year, and my prediction at that time was about an actor of some sort or celebrity being involved with a tree accident. And when you read your predictions for that year, nothing happened that following year. However, a week after I gave you that prediction, was that Indonesian hurricane, and that supermodel was stuck in a tree.

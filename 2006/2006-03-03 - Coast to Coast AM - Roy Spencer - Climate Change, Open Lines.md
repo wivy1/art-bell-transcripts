@@ -2199,7 +2199,7 @@ Well, that's just starters. That's that's going to another thing is like a you c
 I mean, we're a Christian nation. Period. We are. Yeah, and you can see the influence all over the place. And if you travel outside the U.S., you can really see it.
 
 [02:23:10] Caller 23:  
-I bet. Yeah, I've I was stuck in a Catholic household for many many years, so I've I've had that side of it and seen so much of it that by the time I came out, I was like, "Get me the far. What is the farthest thing away from it right now?" And I'm working towards that someday. Hopefully, I'll just be out in a mountain tending my crops.
+I bet. Yeah, I've I was stuck in a Catholic household for many many years, so I've had that side of it and seen so much of it that by the time I came out, I was like, "Get me the far. What is the farthest thing away from it right now?" And I'm working towards that someday. Hopefully, I'll just be out in a mountain tending my crops.
 
 [02:23:27] Art Bell:  
 I almost hit the button. All right, all right. Thanks for calling. Yeah, take care. Well, you know, I guess it's fair to say that religions have contributed more to wars than anything else. More of the wars have been about seems like religion differences in basic faith and ideology. Yeah. West of the Rockies, you're on the air. Good morning.

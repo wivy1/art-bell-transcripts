@@ -1944,7 +1944,7 @@ Oh yeah, I've heard of. I've only read about it on Wikipedia. It's sort of funny
 All right. Well, listen. When you're ready to spill your guts completely, you call me.
 
 [01:41:24] Caller 17 (John):  
-See, here's the thing: is Edward Snowden can't come back to this country ever again, and I'm worried that if I say what I know, I'll be in the same boat. So. Yeah. Anyway, hey Art, it is really great to have you back. Thank you for coming back, and I love your show.
+See, here's the thing: is Edward Snowden can't come back to this country ever again, and I'm worried that if I say what I know, I'll be in the same boat. So. Yeah. Anyway, hey, Art, it is really great to have you back. Thank you for coming back, and I love your show.
 
 [01:41:40] Art Bell:  
 Thank you for calling, and next time, spill your guts. Let's see. North Carolina. I think you're on the air. Hello.
@@ -2140,7 +2140,7 @@ Yep, that was the part that really made it work. Was that I realized this was my
 Gotcha. That is wild. Thank you very very much. That actually was a very cool call. Any of the rest of you able to, I don't know, sort of participate in your dream in that way? That's the first I've ever heard of that. James, you're on the air. It's midnight.
 
 [01:52:05] Caller 20 (James):  
-Hey Art, how are you tonight?
+Hey, Art, how are you tonight?
 
 [01:52:07] Art Bell:  
 I'm very well, thank you.
@@ -2560,7 +2560,7 @@ And there's no sound and you see it disappear. There's no explosion, no sound, n
 Uh huh. Okay. So bottom line, why am I doing this? Bottom line, it's too early for the music. I just couldn't get past some of the details of that story and I'm not going there. Let's go to Trey. Trey, welcome to the program. You're on the air.
 
 [02:09:08] Caller 23 (Trey):  
-Hey Art.
+Hey, Art.
 
 [02:09:09] Art Bell:  
 Hey.

@@ -1738,7 +1738,7 @@ Yeah,
 Gotcha. All right, all right. Well, thank you very much. I'm not going to put that down, but only personally observed prophecy. Now, the one exception to that, of course, is the man who talked to the fellow on the you know the park bench. But I thought that was really a good one. So generally, we're looking for your personal prophecy, if possible. Wildcard line, you're on the air. Hello.
 
 [01:51:26] Caller 26 (Norton):  
-Hey Art, how are you doing tonight?
+Hey, Art, how are you doing tonight?
 
 [01:51:27] Art Bell:  
 Ah, just great.

@@ -875,7 +875,7 @@ I mean, it-
 I, I think it would be a separate individual, but it gets-
 
 [01:03:55] Caller 13:  
-I mean, twins are very much the same, and they're not always the same exactly. But if you took one and separated, and they grew up in Michigan, and you took another one and you know put it in L.A., they're they're not going to be the same.
+I mean, twins are very much the same, and they're not always the same exactly. But if you took one and separated, and they grew up in Michigan, and you took another one and you know put it in L.A., they're not going to be the same.
 
 [01:04:09] Art Bell:  
 But there have been look, I'm not giving up here because there have been some very interesting experiments with twins that have grown up in different places, and the truth is the similarities are so striking, the paths in life are so similar that it would scare you to death. Now that's a twin. That's not a clone. A clone is an exact duplicate of yourself. That's what they have done with sheep in Scotland, according to CNN. And if they can do that with sheep in Scotland, they can do it with people in Detroit, or LA, or wherever. And I really think they might be doing it right now. The fact they've done it in Scotland means it can be done. If you can do it with sheep, you can do it with humans. And what have you produced? What have you produced? There is a reasonable philosophical argument to be had about what that being is. Is it a separate entity, a soul? Does it have a soul of its own? Is the soul the only difference between clone A and clone B and clone C and clone D? I don't know. West of the Rockies, you're on the air.

@@ -2852,7 +2852,7 @@ Well, there's been this controversy about did we land on the moon or did we not?
 Right.
 
 [02:39:23] Caller 32:  
-And one of the questions that's that's being, you know, debated is is the temperature. Can the film withstand two hundred and fifty degrees Fahrenheit, and that sort of thing?
+And one of the questions that's being, you know, debated is is the temperature. Can the film withstand two hundred and fifty degrees Fahrenheit, and that sort of thing?
 
 [02:39:35] Art Bell:  
 Well, if I remember Richard, he said they designed a special film, and and that that film was in a camera, and that yes, indeed. But then I think when Richard was pressed, he as I'm trying to remember, I don't think he could. He said that film really doesn't exist today.
@@ -3725,10 +3725,10 @@ You think so too?
 Thank you. Yeah, we were with Baywatch the whole time, the whole Baywatch crew, and I won't. I won't give away the plot, but it was a big one. This was like a massive Baywatch special. I don't know, one or two hours or something. There were plenty of photo ops, believe me. West of the Rockies. You're on the air. Hello.
 
 [03:12:24] Caller 43 (Steve):  
-Hey Art, how you doing? It's Steve.
+Hey, Art, how you doing? It's Steve.
 
 [03:12:26] Art Bell:  
-Hi Steve.
+Hi, Steve.
 
 [03:12:26] Caller 43 (Steve):  
 In Phoenix, I just got finished cooking chicken and a little rigatoni. You know, listening to you gets me hungry. I don't know what it is.

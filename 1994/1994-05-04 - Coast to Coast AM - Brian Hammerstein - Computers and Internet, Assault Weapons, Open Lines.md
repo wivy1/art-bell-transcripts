@@ -2615,7 +2615,7 @@ Keep it up.
 Bye bye. Well, okay. Been on for 10 days in Green River. How about that? Two calls from Green River police officers. Two. Hear that? He's rank and file. He doesn't support this thing. Good morning, first time caller line. You're on the air.
 
 [02:18:04] Caller 34 (James):  
-Hey Art, how you doing? James J. Eugene, Oregon.
+Hey, Art, how you doing? James J. Eugene, Oregon.
 
 [02:18:07] Art Bell:  
 Howdy.

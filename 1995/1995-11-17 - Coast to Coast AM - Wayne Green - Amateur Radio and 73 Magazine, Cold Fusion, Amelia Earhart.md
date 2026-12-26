@@ -1876,7 +1876,7 @@ And my address here. If anybody has any questions, is Wayne Green, Peterborough,
 Okay, good. Wildcard line, you're on the air with Wayne Green. Hello.
 
 [01:47:31] Caller 16 (Elizabeth):  
-Hi Wayne. This is Elizabeth in Vancouver, Washington. You were talking about transmutation of particles and what is inertia and gravity. Are you by any chance working on ether theory?
+Hi, Wayne. This is Elizabeth in Vancouver, Washington. You were talking about transmutation of particles and what is inertia and gravity. Are you by any chance working on ether theory?
 
 [01:47:43] Wayne Green:  
 Well, of course that is also. Yes, we're working with that with regard to the, I guess you'd call it zero, zero-point energy. There's a lot of controversy about that, and we just don't know whether ether is full of energy or not.

@@ -1025,7 +1025,7 @@ Somebody.
 Yeah, would eat you alive, I suppose. John, just before we go to the phones you have said, and this really is very different than a lot of ufologists today, that you've come to the conclusion that while you were digging in earlier years, so that the world might know, you now don't think we ought to know, or that we have a right to know, or that it would be good for us to know, or - how do you explain that and why?
 
 [01:29:26] John Lear:  
-Well, it has to do with religion, and and no, people should not know this. This is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's there's no reason to know this. 
+Well, it has to do with religion, and and no, people should not know this. This is something that is irritating as might be. It's none of their business. There's nothing they can do to influence or modify it in any way. It's best they just go on with their lives and pay their taxes, find something they enjoy - boating, sailing, growing lawn, or something like that - and get on with their life because there's no reason to know this. 
 
 And if they knew the true ramifications of this, it would bother them. It would eventually, it would eventually result in the breakdown of society. So
 
@@ -2146,7 +2146,7 @@ Zero.
 Why do you think that?
 
 [02:23:52] John Lear:  
-Well, because it's a cover-up. They're they're not going to let some congressman go in there and find out what's going on.
+Well, because it's a cover-up. They're not going to let some congressman go in there and find out what's going on.
 
 [02:24:00] Art Bell:  
 Yeah, I suppose at the levels all this moves, a Congress person is not much. All right, John, I'd like you to hold on. We've got a break here at the bottom of the hour, so relax for a few minutes. We'll be back to you. Okay.

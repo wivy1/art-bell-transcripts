@@ -1777,7 +1777,7 @@ Yeah, exactly. Linda has determined that there perhaps are plasma probes that op
 Listen, I heard Linda interview a physicist who had not only managed to initiate but maintain a plasma ball without its losing its energy, which would defy, of course, conventional physics. So there's something there. Wildcard line, you're on the air with Bill McDonald. Hi.
 
 [02:39:27] Caller 16 (John):  
-Hey Art, Bill. This is John in Atlanta. Good morning.
+Hey, Art, Bill. This is John in Atlanta. Good morning.
 
 [02:39:30] Art Bell:  
 Good morning, John.

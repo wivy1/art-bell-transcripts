@@ -1785,7 +1785,7 @@ Hello. Hello.
 Yeah, much better. Hello.
 
 [02:08:16] Caller 8 (Jim):  
-Hey Art, how's it going?
+Hey, Art, how's it going?
 
 [02:08:18] Art Bell:  
 Fine, Jim. Go ahead and talk.

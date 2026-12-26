@@ -377,7 +377,7 @@ Yeah, all of these advances are astounding, and what it's going to mean, of cour
 Hi. Hi, Art. Hello. Hi. Steve, Northern California.
 
 [00:34:30] Art Bell:  
-Hey Steve,
+Hey, Steve,
 
 [00:34:31] Caller 8 (Steve):  
 KEX out of Oregon.

@@ -502,7 +502,7 @@ It's been an honor, sir.
 All right. Thank you so very much. By the way, I want to thank Leo Ashcraft. He is our newsman, and as you may have noticed, our news well, just a little bit different. We're doing relevant news, and one of the things that he covered that really caught my attention was consciousness. As you know, that is a eternally fascinating subject to me. And he seemed to suggest, with what he said, that consciousness is sort of the totality of our brains, right? He also seemed to suggest that it may be possible to download somebody's brain and upload it to somebody else's brain. Now, it may be too late for me; I'm seventy. But some of you may have the opportunity to be, well, perhaps downloaded and stored until the body becomes available for you, and then they would just whisk you into a new body. Let's go to the phones and say hello there. You're on the air, I think, in New York.
 
 [00:45:19] Caller 5 (Scott):  
-Yes, hey Art. Hi, it's Scott from the and hello from the Fantastic Four, your old friends.
+Yes, hey, Art. Hi, it's Scott from the and hello from the Fantastic Four, your old friends.
 
 [00:45:24] Art Bell:  
 Oh, hey buddy, how you doing?

@@ -725,7 +725,7 @@ All right, but when it is justified, yeah, I will.
 Well, there's a lot of good and evil in the world, to be sure. And in terms of going to get someone who's done evil, I would I wouldn't think there'd be any shortage of targets.
 
 [01:01:14] Evelyn Paglini:  
-No, there aren't. But you know, now let's take it on a smaller plane. Let's let's say you have a predator. I have an awful lot of my clients that are interstate truckers.
+No, there aren't. But you know, now let's take it on a smaller plane. Let's say you have a predator. I have an awful lot of my clients that are interstate truckers.
 
 [01:01:24] Art Bell:  
 Oh.

@@ -1459,7 +1459,7 @@ And you ask, where may you get hold of me? Well, how about `mindspring.com`? Tha
 Bruce?
 
 [01:36:08] Bruce Friedrich:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [01:36:09] Art Bell:  
 Okay, you're there, right?
@@ -2683,7 +2683,7 @@ Yeah, I think you're actually making a very good point, and you can buy if you d
 Well, the leanest meat is still about 30% fat and laden with cholesterol. And I would just point out, I mean, quoting from Newsweek, your web guy has just linked to Dean Ornish's book, and quoting from Newsweek, it says Doctor Ornish's work could change the lives of millions. At the end of the year, most patients reported that their chest pains had virtually disappeared. For 82%, arterial clogging had reversed. Again, that's never happened in human history before Ornish. They started to feel better almost immediately, and today they feel great. Dr. Ornish's patients are thrilled with their lives. By the standards of conventional medicine, the impossible happens. This is one doctor. From Esquire, Dr. Dean Ornish is the first clinician to offer documented proof that heart disease can be halted or even reversed simply by changing your lifestyle. Participants reduced or discontinued medications. Their chest pain diminished or disappeared. They felt more energetic, happy, and calm. They lost weight while eating more, and blockages in coronary arteries actually began to reverse. The only other person who's ever done this, also with the low-fat vegetarian diet, published in the latest issue of the American Journal of Cardiology.
 
 [02:40:30] Art Bell:  
-Hey Bruce.
+Hey, Bruce.
 
 [02:40:30] Bruce Friedrich:  
 Dr. Esselstyn at the Cleveland Clinic.

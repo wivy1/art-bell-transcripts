@@ -637,10 +637,10 @@ And we're in Monticello, Illinois.
 All right. I appreciate your call, and you definitely qualify as an eight out of ten on the scale of weirdness. Now, what I am doing this night, because I got a call earlier from Strange Universe today, and I can already see I'm on the right track here, and they're going to have a weird contest, a weird person contest, and that man definitely qualifies as an entrant. As a matter of fact, he really should enter the Strange Universe Contest, but I thought who better qualified to go out and find strange and weird people than me? And I can assure you, before the night is over, you will definitely agree with me. I do like the Orgasmatron as a name. The world is changing before our very eyes. West of the Rockies, you're on the air. Hello.
 
 [00:52:03] Caller 6 (Ken):  
-Yeah, hi Art. This is Ken in Las Vegas.
+Yeah, hi, Art. This is Ken in Las Vegas.
 
 [00:52:05] Art Bell:  
-Hi Ken.
+Hi, Ken.
 
 [00:52:06] Caller 6 (Ken):  
 Welcome back.

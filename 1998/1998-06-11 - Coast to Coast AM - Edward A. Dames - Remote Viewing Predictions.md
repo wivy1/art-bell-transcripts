@@ -1682,7 +1682,7 @@ Ya. Iodine tablets. Any method that you want to use, micro filters. You name it.
 I have seen them there, that's right. Wild Card line you're on the air with Major Ed Dames. Hi.
 
 [04:54:55] Caller 20:  
-Yes, hi Art and Major Dames. I had a question. I'm calling from the Sierra foothills, in California. One of my questions is, when you talk about the Sun spitting a solar flare, how do you feel that has a relationship to what the Bible has to say about fire from the sky and relationship to what you believe about the Sumerians coming forth therefore after?
+Yes, hi, Art and Major Dames. I had a question. I'm calling from the Sierra foothills, in California. One of my questions is, when you talk about the Sun spitting a solar flare, how do you feel that has a relationship to what the Bible has to say about fire from the sky and relationship to what you believe about the Sumerians coming forth therefore after?
 
 [04:55:40] Art Bell:  
 Well, I don't know about the Sumerians. I don't know about the Sumerian part of it but, again, sort of the same question, Ed. The relationship to what you see occurring and to what the Bible suggests about the end times.

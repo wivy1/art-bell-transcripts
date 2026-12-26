@@ -269,7 +269,7 @@ I think it will come when we either lose the three spacecraft that are going at 
 All right, we're going to get the phone shortly. But when we talked earlier on the phone, you told me about one other thing your company doesn't do. And stop me if you don't want to discuss this. But it was with regard to the drug cartels.
 
 [00:26:35] Edward A. Dames:  
-Okay, I'll comment on the rest of that, Art. There are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's that's a no win proposition for us for a couple of reasons. One is just it is unwinnable for reasons that we believe to be true, and two, it's suicidal.
+Okay, I'll comment on the rest of that, Art. There are certain missions that my remote viewing team perform as part of their military duties, as part of our military mission. When the Cold War ended, for instance, we needed a new enemy. We needed a new job. We turned our assets towards the drug war. My company does not do that. We do not prosecute that mission in house at PSI TECH. We do other things now. That's a no win proposition for us for a couple of reasons. One is just it is unwinnable for reasons that we believe to be true, and two, it's suicidal.
 
 [00:27:21] Art Bell:  
 In other words,
@@ -989,7 +989,7 @@ So in other words, it is provable scientifically that it can be done. You've cer
 We do not have a theory. We have working hypotheses. We have models that we've borrowed from many other disciplines, but we do not have a theory.
 
 [01:27:09] Art Bell:  
-All right. This could you please ask the major if, in his work, he has ever discovered that the soul exists as many probable selves which exist simultaneously. Let's let's make it more simple and ask you about the nature of the soul first.
+All right. This could you please ask the major if, in his work, he has ever discovered that the soul exists as many probable selves which exist simultaneously. Let's make it more simple and ask you about the nature of the soul first.
 
 [01:27:28] Edward A. Dames:  
 I think that the subject was broached on an earlier program. Also,

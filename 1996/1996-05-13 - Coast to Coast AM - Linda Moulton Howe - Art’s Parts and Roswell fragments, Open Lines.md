@@ -1457,7 +1457,7 @@ I just wanted to make a comment about the...
 Yes. He hung up. Brain lock. Did you hear that? Absolute brain lock. I just wanted to make a comment about. Silence. Click. Total. brain gridlock. West of the Rockies, you're on the air. Hello.
 
 [01:51:04] Caller 33 (Dave):  
-Hey Art, this is Dave from California.
+Hey, Art, this is Dave from California.
 
 [01:51:05] Art Bell:  
 Hi, Dave.
@@ -2496,7 +2496,7 @@ And I wanted to say something about Mr. Clinton.
 Yes, sir.
 
 [02:37:43] Caller 52 (Reuben):  
-I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the argument is, well, then then the other Americans should not shouldn't be running for any political office. But how many members of our Congress avoided legally avoided serving in any war for that matter?
+I there's this scene about that Mr. Clinton was well about how he didn't want to go to Vietnam, correct? But what what I say is that there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the argument is, well, then then the other Americans should not shouldn't be running for any political office. But how many members of our Congress avoided legally avoided serving in any war for that matter?
 
 [02:38:22] Art Bell:  
 Probably many.

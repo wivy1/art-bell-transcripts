@@ -1914,10 +1914,10 @@ Yes, I do believe. I believe it's evil in its own way. But other than that, you 
 All right, take care. There. Who does that sound like? Computers are evil. The internet is evil. Who's to say? Maybe, huh? Have you thought about it very much? Have you read that manifesto of the Unabomber, or even parts of it? It is, without a doubt, thought-provoking. I don't think you can read it without sitting down to do some serious questioning, and that's not to make a hero out of somebody who killed, is just to consider academically the statements made, and a lot of people, even over the weekend, very thoughtful people, George Will and others, suggested Jerry Spence, others who looked at this and talked about it, suggested these are things that many Americans may agree with these this attack on technology. First time caller line, you're on the air. Hello.
 
 [02:04:25] Caller 25 (Derek):  
-Hey Art, how you doing? This is Derek in Fremont.
+Hey, Art, how you doing? This is Derek in Fremont.
 
 [02:04:28] Art Bell:  
-Hi Derek.
+Hi, Derek.
 
 [02:04:29] Caller 25 (Derek):  
 Oh, let's change the subject just a little bit.

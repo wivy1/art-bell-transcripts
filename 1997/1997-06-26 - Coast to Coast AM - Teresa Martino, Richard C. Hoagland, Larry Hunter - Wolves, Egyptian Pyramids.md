@@ -1022,7 +1022,7 @@ Well, the first time, I'm not going to give it away too much because it's in the
 Oh, I bet it was. First time caller line, you're on the air with Teresa Martino.
 
 [01:09:41] Caller 5:  
-Hi. Yes, hi Art. How are you?
+Hi. Yes, hi, Art. How are you?
 
 [01:09:42] Art Bell:  
 Fine.

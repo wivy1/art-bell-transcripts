@@ -1121,7 +1121,7 @@ No, I'm about halfway through, but still on the alien ship, and it's quite a ple
 All right. Well, listen. Bless your heart. Thank you. Okay. Well, what happened is, oh, I don't know. It was probably about six months or so, maybe seven months before I left the United States. I was contacted by a game maker who made a game called Prey, and they asked me if I wanted to be in it. And I said, sure, why not? It had to do with, as he just mentioned, alien abduction and that sort of thing. So, I thought it would be a natural, and sure enough, they rolled in, and we put the voice tracks together quite quickly. And it see it was one of those things that was just naturally easy and naturally good. So, if you're a video game player and you bump into something called Prey, I believe that's P R E Y, you'll hear my voice. Wildcard line, you are on the air. Hi.
 
 [02:10:53] Caller 23:  
-Yeah, hi Art. Do you recall a show you did a few years ago about a mysterious returning radio signal, which was broadcast at one point and then returned. The signal returned full strength to Earth some 15 hours later. I don't remember the exact interval, but it was some time after the signal was broadcast. It returned it. Return to Earth full strength.
+Yeah, hi, Art. Do you recall a show you did a few years ago about a mysterious returning radio signal, which was broadcast at one point and then returned. The signal returned full strength to Earth some 15 hours later. I don't remember the exact interval, but it was some time after the signal was broadcast. It returned it. Return to Earth full strength.
 
 [02:11:17] Art Bell:  
 I, sir, I've actually experienced that myself. What you're talking about is called long delay echo, LDE.

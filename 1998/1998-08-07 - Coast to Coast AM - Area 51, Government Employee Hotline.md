@@ -817,7 +817,7 @@ This frequently, but let me read you yet another fax I have, and I will try maki
 Yeah.
 
 [00:36:43] Art Bell:  
-Hello Fred.
+Hello, Fred.
 
 [00:36:45] Caller 7 (Fred):  
 Yep.

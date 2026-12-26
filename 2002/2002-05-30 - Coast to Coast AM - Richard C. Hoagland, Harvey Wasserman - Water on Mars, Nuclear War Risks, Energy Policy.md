@@ -2322,7 +2322,7 @@ Hey, well, thanks for the blessing.
 Yeah, we can always use those. Yeah, we can. First time caller line, you're on the air with Harvey Wasserman. Hello.
 
 [02:29:00] Caller 5:  
-Yes, hi Art. Pleasure to speak to you.
+Yes, hi, Art. Pleasure to speak to you.
 
 [02:29:03] Art Bell:  
 Hey, our first woman of the night.

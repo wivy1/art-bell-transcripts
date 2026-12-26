@@ -1405,7 +1405,7 @@ All right. I've got a copy of the script, so I could do the same thing-give away
 I had the script a year ago, and it came across my desk at the same time you were talking about the alien autopsy.
 
 [01:41:57] Art Bell:  
-I see. All right. Well, let's let's have your general overview of how cool ID4 was.
+I see. All right. Well, let's have your general overview of how cool ID4 was.
 
 [01:42:05] Caller 22 (Joe):  
 Well, it's like this. I work in the industry and I read a lot of scripts and I go to quite a few screenings and quite often you run into this formulaic kind of seen it before, done it before kind of thing.

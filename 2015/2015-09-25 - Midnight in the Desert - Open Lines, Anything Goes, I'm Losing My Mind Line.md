@@ -2304,7 +2304,7 @@ Just call it. We're all here because we're not all there.
 All right. Thank you very much for the call and take care. Yeah, I'm losing my mind line. Let me give that out again: 575. It's been full all night. Figures, right? 575-208-7787. Let's go to Australia, and I know who this is, Jazmunda. Hi.
 
 [01:55:50] Caller 29 (Jazmunda):  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [01:55:52] Art Bell:  
 I'm well, thank you.

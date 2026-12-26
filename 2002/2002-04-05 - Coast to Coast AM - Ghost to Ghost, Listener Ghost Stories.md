@@ -19,7 +19,7 @@ Remember that story I just told you about the cop that wrote who saw what we wou
 Sure it's true that different things creep different people out. Takes a lot to really creep me out, but a couple of these photographs and one in particular totally freaks me out. Again, on my website, `artbell.com`. What's new? Second photo down at the moment. There's a woman coming right through a closed door, and she's right in the middle of it. Now this one does it for me. You know, you hear the stories, and you will tonight. People saying that these things come through walls and come through ceilings, but to get a photograph of it, this one's really creepy, folks. All right, here we go. First time caller line. You are first on Ghost to Ghost this night. Hello.
 
 [00:34:16] Caller 1:  
-Hey Art. Hey. How you doing?
+Hey, Art. Hey. How you doing?
 
 [00:34:18] Art Bell:  
 Okay, where are you?

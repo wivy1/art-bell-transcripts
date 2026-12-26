@@ -2469,7 +2469,7 @@ Oh yeah, absolutely. Okay.
 Well then, here it comes. Dark Matter, you're on the air with GIS.
 
 [02:50:45] Caller 1 (Eddie):  
-Hey Art, this is Eddie in Arizona.
+Hey, Art, this is Eddie in Arizona.
 
 [02:50:48] Art Bell:  
 Hello.
@@ -2741,7 +2741,7 @@ I mean, that's a first. Yeah. I you know what we don't know.
 Right. Good answer. When you don't know, that's the best answer. It really isn't in this field. You just can't know. Yeah. Dark Matter. You're on the air.
 
 [03:08:03] Caller 6:  
-Hi Art.
+Hi, Art.
 
 [03:08:04] Art Bell:  
 Hi.

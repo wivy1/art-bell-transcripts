@@ -2084,7 +2084,7 @@ Well, if you had a lot of people, but you take three men, they could run off a l
 Well, all right. Yes, that's something I suppose you would think about, but nobody has satisfactorily explained where, constitutionally, a man or a woman is prohibited from having more than one legal partner. Anybody have any thoughts on that? Wildcard line, you're on the air.
 
 [02:30:20] Caller 26:  
-Hey Art. Hey. You were reading my mind. I swear it. Just when you thought you heard it all, I just couldn't believe it. I was gonna call and ask, is it my imagination or is tonight's show just getting weirder and weirder by the minute?
+Hey, Art. Hey. You were reading my mind. I swear it. Just when you thought you heard it all, I just couldn't believe it. I was gonna call and ask, is it my imagination or is tonight's show just getting weirder and weirder by the minute?
 
 [02:30:33] Art Bell:  
 Oh, it absolutely is.
@@ -2561,7 +2561,7 @@ No, there's not.
 Yeah, I think I really believe that is the answer. Nobody has been able to come up with one. Now, I think a constitutional scholar might claim settled law, which I'm not very pleased with, and that basically is the concept that if a law has been in place and accepted for a long enough period of time, whether or not there is a good constitutional basis for it, it is a valid law and may be upheld. It's called settled law, and it unsettles me greatly. The Constitution is either the Constitution or it is not. The hell settled law, just because something has been wrong or unconstitutional for a protracted period of time, does not, in my mind, validate its continuance. That's just me. First-time caller line, you're on the air.
 
 [02:50:17] Caller 35 (Paul):  
-Yes, hi Art.
+Yes, hi, Art.
 
 [02:50:18] Art Bell:  
 Hello.
@@ -2810,7 +2810,7 @@ Okay. Thanks much.
 Right. You bet. I hope I gave her the right information. There's so many stations in California now that I'm trying to figure that out, but I'm pretty sure that's on KVEN in Ventura. Well, it'll take me a moment, and I'll have to do some looking, but I'm pretty sure that is the case. I might have had the call letters incorrect. First time caller line, you're on the air. Hi.
 
 [02:59:40] Caller 41 (Bob):  
-Hey Art, Bob, San Diego.
+Hey, Art, Bob, San Diego.
 
 [02:59:42] Art Bell:  
 Yes, sir.
@@ -2822,7 +2822,7 @@ Long time listener, first time caller.
 Glad to have you.
 
 [02:59:45] Caller 41 (Bob):  
-Hey Art, I was wondering if you've ever read the book *The Third Eye* by Tuesday Lobsang Rampa.
+Hey, Art, I was wondering if you've ever read the book *The Third Eye* by Tuesday Lobsang Rampa.
 
 [02:59:53] Art Bell:  
 No, but I know about the Third Eye.

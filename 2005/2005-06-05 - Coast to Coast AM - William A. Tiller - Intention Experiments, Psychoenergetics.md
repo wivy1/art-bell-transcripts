@@ -81,7 +81,7 @@ All right. Thank you very much. Dreamland, of course, has been turned over a lon
 Oh hi. This is Jim from Cupertino, California.
 
 [00:12:43] Art Bell:  
-Hey Jim.
+Hey, Jim.
 
 [00:12:44] Caller 2 (Jim):  
 I just wanted to talk a little more about the medical marijuana community. We're waiting for a Supreme Court decision to be handed down either tomorrow or possibly next Monday, and I thought maybe you'd let me do another bong hit on the air before they make it illegal.

@@ -1424,7 +1424,7 @@ All right, the Learning Channel that's coming up on Friday. My guest is Brad Ste
 This night with Brad Steiger, and he's got a very big special coming up this Friday on the Learning Channel. Check local listings. Check it out. It's going to be talking and showing you things that will back up exactly what you're hearing tonight. You know, a lot of people are saying things like you said. People have been born with tails, but they're removed in secret. I didn't say it. Actually, he says if they're removed in secret, how do we know that this really is happening? He just flat doesn't believe it, and I didn't say it was a secret. What I said was, people just don't talk very much about it. And if you'd been born with a tail and had it removed, odds are you wouldn't talk it up a lot. We'll get back to all of this and your calls with Brad Steiger in a moment.
 
 [02:07:53] Art Bell:  
-Once again, from the rumbling thunder emerges Brad Steiger. Hey Brad,
+Once again, from the rumbling thunder emerges Brad Steiger. Hey, Brad,
 
 [02:08:00] Brad Steiger:  
 I got to get one of those. What was you know, Young Frankenstein?

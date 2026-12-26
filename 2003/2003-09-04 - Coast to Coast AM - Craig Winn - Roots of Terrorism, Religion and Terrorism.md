@@ -767,7 +767,7 @@ Those words, extremely simple.
 Give me a few.
 
 [01:20:11] Craig Winn:  
-Okay, let's let's take a couple of these and and get an idea what what Muslims are actually told to believe and think.
+Okay, let's take a couple of these and and get an idea what what Muslims are actually told to believe and think.
 
 [01:20:22] Art Bell:  
 Go right ahead.

@@ -3488,7 +3488,7 @@ Right, right. Thank you.
 So there goes Keith. Now, I just want to take a couple of calls, Richard, and just like get a little reaction from the audience. That's all. All right. Let's try it. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
 [02:36:48] Caller 2 (Steve):  
-Hi Art. Hi Richard. How are you guys doing?
+Hi, Art. Hi Richard. How are you guys doing?
 
 [02:36:50] Art Bell:  
 Okay, where are you, sir?

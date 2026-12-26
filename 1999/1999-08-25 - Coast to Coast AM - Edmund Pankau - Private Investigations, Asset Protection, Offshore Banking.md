@@ -1726,7 +1726,7 @@ Hello, Art. Hello, Ed.
 Boy, I can barely hear you, sir. You're gonna have to yell.
 
 [02:03:35] Caller 6:  
-Hello Art. Hello Ed. Terrific show.
+Hello, Art. Hello Ed. Terrific show.
 
 [02:03:37] Art Bell:  
 Thank you.
@@ -1879,7 +1879,7 @@ An ounce of prevention is worth a fifth of pure.
 First-time caller line. You're on the air with Ed Pankau. Hello.
 
 [02:14:02] Caller 9 (Betty):  
-Hi Art.
+Hi, Art.
 
 [02:14:03] Art Bell:  
 Yes.
@@ -2149,7 +2149,7 @@ Wildcard line, you're on the air with Ed Pankau. Hello.
 Oh hello, this is Maria from British Columbia, Canada.
 
 [02:30:24] Art Bell:  
-Hi Maria, you're going to have to yell, yell at us. You're not too loud.
+Hi, Maria, you're going to have to yell, yell at us. You're not too loud.
 
 [02:30:27] Caller 13 (Maria):  
 Okay, I'll yell.

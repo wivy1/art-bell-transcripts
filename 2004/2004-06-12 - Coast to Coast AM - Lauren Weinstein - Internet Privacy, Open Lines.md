@@ -453,7 +453,7 @@ Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first 
 Well, all right, everybody. We're about to talk about privacy. I don't know how much of it there really is left. I guess that's what we're going to find out tonight from Lauren Weinstein. As one of the old men of the internet, Lauren has been involved with the development of the net now for decades. He began his involvement in the early '70s at the first site of the internet's ancestor, the Defense Department. It's called AR Planet, or is that A-R-P-A-N-E-T? R Planet. He created and moderates the Privacy Forum, which was founded more than 12 years ago, and co-founded PFIR, People for Internet Responsibility. Responsibility. I guess I'll have to explain that laugh. People for Internet Responsibility. There's not a lot of responsibility on the internet, frankly. Lauren is an expert regarding a wide range of privacy issues, and many other topics related to technology's impact on individuals and society. He writes and speaks about these issues in a broad variety of published and broadcast venues, and he'll be right here. Well, all right. So here is Lauren Weinstein. Lauren, welcome to the program.
 
 [00:46:30] Lauren Weinstein:  
-Yeah, hi Art. It's great to join you.
+Yeah, hi, Art. It's great to join you.
 
 [00:46:31] Art Bell:  
 Good to have you. Where are you, by the way?

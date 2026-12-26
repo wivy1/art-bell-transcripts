@@ -560,7 +560,7 @@ And he said, "I hate Mondays."
 Yeah. Well, I think he was playing off the song of the same name. Wildcard line, you're on the air. Hello. Hello. Going once, going twice, gone. East of the Rockies, you're on the air. Hello.
 
 [00:38:30] Caller 8:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:38:31] Art Bell:  
 Okay.

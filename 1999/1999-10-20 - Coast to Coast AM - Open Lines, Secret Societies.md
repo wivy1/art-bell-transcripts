@@ -2915,7 +2915,7 @@ We'll do.
 All right, take care. Wildcard line, you're on the air. Hello.
 
 [02:10:09] Caller 22:  
-Hey Art.
+Hey, Art.
 
 [02:10:10] Art Bell:  
 Hey, how's it going, man?

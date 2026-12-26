@@ -1481,7 +1481,7 @@ I think it's important. I think that it you know it's useful. I've also talked t
 All right, Wildcard line. You're on the air with Daniel Pinchbeck. Hi.
 
 [02:22:31] Caller 8 (BD):  
-Hey Art, BD in Las Vegas.
+Hey, Art, BD in Las Vegas.
 
 [02:22:33] Art Bell:  
 Yes, sir.

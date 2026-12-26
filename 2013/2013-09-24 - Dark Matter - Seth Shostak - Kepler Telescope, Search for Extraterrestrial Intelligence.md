@@ -1188,7 +1188,7 @@ Nope. There's no no not as it's defined in the usual way. Okay.
 All right, all right. Dark Matter. You're on the air with Seth. Hello.
 
 [02:16:21] Caller 2:  
-Hey Art. Hey Seth. How are y'all?
+Hey, Art. Hey Seth. How are y'all?
 
 [02:16:24] Art Bell:  
 Fine. Go ahead, sir.
@@ -1278,7 +1278,7 @@ Well, there are theoretical physicists who believe there are multi dimensions, a
 All right. I'm sorry. Dark Matter. You're on the air with Seth.
 
 [02:21:03] Caller 4:  
-Hi. Hey Seth, don't worry. Art. My question is the first part of your comments tonight. Basically, we were saying that any civilization was light years away because we can theoretically only approach the speed of light. Well, suppose they went at physics from just a slightly different angle and it blew light speed out of the water. I mean, they could be here in next week.
+Hi. Hey, Seth, don't worry. Art. My question is the first part of your comments tonight. Basically, we were saying that any civilization was light years away because we can theoretically only approach the speed of light. Well, suppose they went at physics from just a slightly different angle and it blew light speed out of the water. I mean, they could be here in next week.
 
 [02:21:34] Seth Shostak:  
 Yeah. Well, that's pretty much what the previous guy was saying. That there could be physics we don't know. That's really important in this whole question of you know getting in touch with cosmic neighbors, and if there's some way to either communicate faster than the speed of light or to travel faster than the speed of light, obviously that changes the game. But you know, people concoct physics experiments all the time to test Einstein's relativity, which says speed of you know the speed limit is the speed of light, and that's it. And he comes up a winner every time. So at this point,

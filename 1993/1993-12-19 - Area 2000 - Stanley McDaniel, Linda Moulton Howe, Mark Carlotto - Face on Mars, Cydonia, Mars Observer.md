@@ -100,7 +100,7 @@ As a result of these possibilities, that major social upheaval and psychological
 And that, Art, is from a report, 1960, the Brookings Report to NASA, right early on that already implied that if we did have information about other life forms in the universe or the solar system, that the next step might be total repression in order to save the status quo, I guess, of the scientific community. And I think this would be a very important subject to discuss with Professor McDaniel.
 
 [00:13:49] Art Bell:  
-Do you really think that would occur? Hello. Hi Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
+Do you really think that would occur? Hello. Hi, Linda. Do you really think that would occur? Do you really think that the scientific community? I'm asking, I guess, for your opinion now. Would turn its back to the degree that they would cover it up and just sort of close their eyes and deny it?
 
 [00:14:09] Linda Moulton Howe:  
 I have experienced that personally in my investigations of the animal mutilations for 15 years. I have experienced having people look at the hard data that showed that an incision in an animal was not cut with predators' teeth, that it actually was cut with high heat, and still insist that it had to be Clostridium bacteria. It is a form of denial that is not logical, but it exists, and it has happened in other sciences as well.

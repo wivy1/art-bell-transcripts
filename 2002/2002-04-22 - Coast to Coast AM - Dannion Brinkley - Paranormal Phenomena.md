@@ -2490,7 +2490,7 @@ I do look forward to talking with you another time. The- I don't have a computer
 Post Office Box nineteen nineteen Aiken, South Carolina.
 
 [02:48:59] Art Bell:  
-All right. Oh yeah. Let's let's do that right now, Dan. Give your address really slowly, would you?
+All right. Oh yeah. Let's do that right now, Dan. Give your address really slowly, would you?
 
 [02:49:06] Dannion Brinkley:  
 Okay.

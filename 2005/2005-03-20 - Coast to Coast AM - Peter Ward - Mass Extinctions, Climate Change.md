@@ -32,7 +32,7 @@ Yeah, you're right.
 Well, so I think that if you're aware of that fact that it was once there but removed, you can't just dismiss it that easily. It's man's hand that did the removal. It was not as if God came down and plucked out those words. It was man's hand that did that, and that's a pretty important thing. I mean, do we live again and again and again until we finally get it right, as the old saying goes, or is there only one shot? I don't know, but I'm you know kind of like the thing with Schiavo with no signed document. Without any signed document, I would really have to imagine it possible. We may have a life after life after life. West of the Rockies, you're on the air.
 
 [00:18:57] Caller 2 (Brian):  
-Yes, hi Art. Good evening.
+Yes, hi, Art. Good evening.
 
 [00:18:59] Art Bell:  
 Good evening.
@@ -581,7 +581,7 @@ Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 77
 It is coming up in a moment. Peter Ward. He is a professor of biology, a professor of Earth and Space Sciences, and adjunct professor of astronomy at the University of Washington in Seattle. Pretty heavy stuff, folks. He is a principal investigator of the University of Washington node of the NASA Astrobiology Institute that involves the leadership of over 25 scientists, twenty-five studying the possibility of finding life beyond our Earth. He has published more than a hundred scientific papers dealing with paleontological, zoological, and astronomical topics. In addition, he has published 12 books and has appeared in numerous television documentaries. He's senior councilor of the Paleontological Society. Was awarded an affiliate professorship at the California Institute of Technology. Well, very well qualified to comment on the possibility of finding life elsewhere. Do you think there is life elsewhere, or perhaps the question ought to be, "Will it find us?" We will ask in a moment. Peter, welcome to the show.
 
 [00:47:12] Peter Ward:  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [00:47:13] Art Bell:  
 I'm great. Where are you located, Peter?

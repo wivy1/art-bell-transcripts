@@ -86,7 +86,7 @@ Maybe I can add something here that will clarify. This is Joe. One of the things
 Would the three of you agree that it is the end of secrets as we have known them?
 
 [00:17:34] Paul H. Smith:  
-Paul, here, I wouldn't say it quite so precisely. One of the factors. Let's let's go back to the mind reading thing. One of the things you have to recall is how confusing everyone's thoughts are. Anyway, I mean we can think about one thing while we end up doing something else altogether. If we were reading Saddam Hussein's mind, you know, again not literally like that, but if we were doing that, we might pick up in the morning when he's in a bad mood and he intends to invade Kuwait tomorrow. And then later on the afternoon, he's already changed his mind and decided to do it some other time. You know, so and so it's never never quite that precise.
+Paul, here, I wouldn't say it quite so precisely. One of the factors. Let's go back to the mind reading thing. One of the things you have to recall is how confusing everyone's thoughts are. Anyway, I mean we can think about one thing while we end up doing something else altogether. If we were reading Saddam Hussein's mind, you know, again not literally like that, but if we were doing that, we might pick up in the morning when he's in a bad mood and he intends to invade Kuwait tomorrow. And then later on the afternoon, he's already changed his mind and decided to do it some other time. You know, so and so it's never never quite that precise.
 
 [00:18:13] Art Bell:  
 Oh boy, that that would be it. Must be very difficult for the remote viewer when you're dealing with a human target, which would, as you point out, change its mind.
@@ -512,7 +512,7 @@ All right, there are some real-world things going on, Lyn, that I would like to 
 Well, this is Joe. I'd like to respond with a comment, and then I'll answer it directly. These are not new phenomena. Deformed frogs, fish, that sort of thing, have been occurring as well as deformed cows, chickens, snakes, that sort of thing, across history. The media's attitude towards reporting those things has changed drastically in the last probably 10 to 15 years as a result of the public's interest in those things. In terms of what we may be seeing in the future, there's no doubt in my mind, just based on what you read in Scientific American or any other, you know, valid research reporting document that there probably are effects from the ozone depletion and chemicals in the air and the toxicity that we put into our water that we're now going to be paying dearly for for some time.
 
 [01:02:39] Art Bell:  
-Okay, but that's that's you reading the headlines the way I do. I was, I guess, I was asking more about what might have been actually remote viewed or what you might have sensed.
+Okay, but that's you reading the headlines the way I do. I was, I guess, I was asking more about what might have been actually remote viewed or what you might have sensed.
 
 [01:02:48] Lyn Buchanan:  
 Let me jump in here, if I might. It was sometime last year that the prediction was made about the frogs mutating and so forth.
@@ -1984,7 +1984,7 @@ All right, back to the many waiting phones. Wildcard line, you're on the air wit
 Howdy. I'm Michael in California. Just as a footnote, I recall the government doing considerable research on the use of mind-altering substances in the '50s, which they also abandoned at some point and now considered somewhat threatening or, for some reason, pretty penalizable. But aside from that, would you not think say that some people are more adept at becoming quality viewers and that at certain times it seems to function better than perhaps with others?
 
 [03:04:57] Art Bell:  
-Well, all right. Let's let's narrow that down to the first part of your question. The Irish government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?
+Well, all right. Let's narrow that down to the first part of your question. The Irish government indeed experimented with mind altering substances. Were there ever, or if you can't answer this, and I'd rather have the answer that you can't answer it, but were there ever attempts that you were aware to enhance the ability of a remote viewer with some sort of psychedelic chemical?
 
 [03:05:25] Lyn Buchanan:  
 I think that some experiments were tried with a medical project that was attempted on you know to see what happens physiologically with remote viewers. As far as I know, the SRI project, and I'm absolutely certain the Fort Meade operational group never did that. The feeling was, and I'm very firm about this, that anything you do to dull your mind is going to dull your results. And

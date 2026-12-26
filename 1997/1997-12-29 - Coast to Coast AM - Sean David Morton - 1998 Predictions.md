@@ -2210,10 +2210,10 @@ All right. First time caller line. You're on the air with Sean David Morton.
 Hello. Thank you. This is Chip from Kansas City.
 
 [03:02:56] Art Bell:  
-Hey Chip.
+Hey, Chip.
 
 [03:02:57] Sean David Morton:  
-Hi Chip.
+Hi, Chip.
 
 [03:02:57] Caller 20 (Chip):  
 Hello guys.

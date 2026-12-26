@@ -908,7 +908,7 @@ Again, this gets back to ancient pagan practices, and you know they call it New 
 [01:24:02] Art Bell:  
 A new label.
 
-All right, let's, let's as much as we can go to the phones. East of the Rockies, you're on the air with Michael Brown. Hi.
+All right, let's as much as we can go to the phones. East of the Rockies, you're on the air with Michael Brown. Hi.
 
 [01:24:10] Caller 5 (Darlene Miller):  
 Hi, my name is Darlene Miller, calling from New Orleans.

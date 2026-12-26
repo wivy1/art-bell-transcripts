@@ -151,7 +151,7 @@ Rubber bullets, that kind of thing.
 Well, many of them are rubber. There's other substances. Sometimes wood. Sometimes they have something called the rag or the rotating airfoil grenade, which is a like cloth that are expanding, but there's still sufficient impact. There are things, tasers, and now air taser that can be you know electrical shock to individuals. The sticky foams that you're familiar with, which is actually a fairly complex substance, so it's been around for a while, developed for something quite different. All the way up to information warfare, which we really felt spun off on its own and has taken on a life of its own independently. A lot of these things have psychological implications in convincing people that they really don't want to do the kinds of things that you're trying to stop them from doing-rioting or attacking, sniping, whatever that might be.
 
 [00:17:24] Art Bell:  
-Well, let's let's consider the Iraq War, since it is history. What kinds of informational warfare did we use against the enemy soldiers, said to number in the half million range, before the attacks really began?
+Well, let's consider the Iraq War, since it is history. What kinds of informational warfare did we use against the enemy soldiers, said to number in the half million range, before the attacks really began?
 
 [00:17:40] John B. Alexander:  
 Well, in the in Desert Storm, probably the biggest thing we did there was psychological operations, and as we saw, they turned out to be extremely effective. If you remember the pictures of tens of thousands of people surrendering-I mean, even surrendering to drones and to aid workers and anybody-they they could quit,

@@ -134,7 +134,7 @@ No one has officially called us up, if you mean, you know, on the phone and said
 Right.
 
 [00:15:25] Bryce Zabel:  
-Now that we're on the air, we are starting to get more attention, and Brent and I have had a few situations happen where we're not quite sure whether we're being scammed or whether we're being approached. And I think you would have to vote on the side of skepticism in those types of contacts, but let's let's just put it this way: our profile is rising, and with the rising profile comes some of that stuff. I've heard the Navy is not happy with the Navy being named, but I don't know that that's true.
+Now that we're on the air, we are starting to get more attention, and Brent and I have had a few situations happen where we're not quite sure whether we're being scammed or whether we're being approached. And I think you would have to vote on the side of skepticism in those types of contacts, but let's just put it this way: our profile is rising, and with the rising profile comes some of that stuff. I've heard the Navy is not happy with the Navy being named, but I don't know that that's true.
 
 [00:15:58] Art Bell:  
 Well, U.S. Naval Intelligence, in fact, was very much involved, and so I could understand that perhaps they might be a little nervous about it.
@@ -593,7 +593,7 @@ Hey, good morning. Thanks for taking the call, Art.
 Yes, sir. Where are you?
 
 [00:47:13] Caller 2:  
-I'm in Fayetteville, North Carolina, WFNC 640. Hey Bryce, got a question for you here. Unfortunately, on the as you know, on the East Coast, we had a hurricane, and our affiliate for NBC is in Wilmington, North Carolina. Their transmitter went down at precisely eight o'clock Saturday night when the premiere ran.
+I'm in Fayetteville, North Carolina, WFNC 640. Hey, Bryce, got a question for you here. Unfortunately, on the as you know, on the East Coast, we had a hurricane, and our affiliate for NBC is in Wilmington, North Carolina. Their transmitter went down at precisely eight o'clock Saturday night when the premiere ran.
 
 [00:47:29] Bryce Zabel:  
 Coincidence?

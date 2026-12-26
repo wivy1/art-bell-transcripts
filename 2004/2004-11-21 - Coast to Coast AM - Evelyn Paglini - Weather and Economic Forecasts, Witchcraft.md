@@ -88,7 +88,7 @@ The connection with terror in general. I really appreciate your time.
 All right, and I appreciate your call. There's just not a lot of evidence of- that's all. I'm sure that Saddam had his hand into whatever evil things he could, whether he was at the time a big player in terrorism that would have threatened the U.S. And that's really the key. I don't think the proof is certainly not there then. We now know that intelligence was flawed, and I don't think our experience thus far in Iraq has nailed that down at all. Do you? East of the Rockies, you're on the air. Hello.
 
 [00:18:31] Caller 2:  
-Hey Art, how's it going?
+Hey, Art, how's it going?
 
 [00:18:32] Art Bell:  
 It's going pretty well, sir. Welcome.
@@ -328,7 +328,7 @@ The gas station right in the middle.
 Huh. Yes, well, I'm sure that that was in our mix. I mean, there's no way that you cannot take Iraq's oil into account. Say what you will about the hopes of free energy and guys with little black boxes that have more output than input. They're not quite there yet, and we need oil, without question, without exception, without argument, we need oil. We've got to have it. You can bemoan our policies of not beginning to switch to other energy, you know, sources earlier, if you wish, and I do that from time to time. But the fact of the matter is, at the present time, present circumstances, we've got to have oil, and if we don't have it, this country will grind to a halt. So it is in our imminent national interest to assure the oil will keep coming. First time caller line, you're on the air.
 
 [00:35:02] Caller 7 (Tony):  
-Yes, hi Art.
+Yes, hi, Art.
 
 [00:35:03] Art Bell:  
 Hello.
@@ -337,7 +337,7 @@ Hello.
 This is Tony from Vancouver.
 
 [00:35:05] Art Bell:  
-Hey Tony.
+Hey, Tony.
 
 [00:35:06] Caller 7 (Tony):  
 You had a show on with Bill McDonald on recently.

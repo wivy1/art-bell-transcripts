@@ -272,7 +272,7 @@ But once you're not in space, what I'm trying to say is, it shouldn't be that di
 Well, it may or may not be. Certainly, a gradual propulsion would eventually get you there. You know, they talk about light sails and things like that that would get you up near the speed of light. But theoretically, so far, we don't know of a way to exceed that. And since you cannot exceed it, it would take more lifetimes than I can calculate to get to the first black hole. It would take many, many lifetimes. So, and then there's that problem of exceeding the speed of light. First-time caller line, you're on the air.
 
 [00:39:00] Caller 8:  
-Hi Art. How are you?
+Hi, Art. How are you?
 
 [00:39:01] Art Bell:  
 I'm spiffy.

@@ -63,7 +63,7 @@ Well, all right, anything goes. Open lines are just about to happen. Y'all polit
 Anyway, enough, enough, enough. Whatever you want to talk about, pick on any of these things, and I'm glad to engage you. It's open lines, and one more time, the numbers have changed. The national number and all those-they're the same. So, but the Skype stuff has changed. North America, MITD51, MITD51. You really sound good on Skype too. In the rest of the other world, it's MITD55. That's MITD55 worldwide. And if you're not supposed to be on that line, I will eject you, like a protester at a Trump rally. So, let's go to the phone. Start here and say, "Good luck to us. You're on the air."
 
 [00:24:42] Caller 1:  
-Hey Art. Hey. Great Friday night. Great Friday night. Thank you so much. Thank you. I'd like to say really quickly that if Donald Trump is elected, I hope that he can do good. And that's all I can say. As far as no fear, here's what I do. If I had no fear, I would use nano carbon fibers, modern materials like lightweight plastic, and a PVC cylinder full of helium to turn myself into a drone. To actually, before this planet is gone, people can turn on their TVs and see humans flap their wings and fly.
+Hey, Art. Hey. Great Friday night. Great Friday night. Thank you so much. Thank you. I'd like to say really quickly that if Donald Trump is elected, I hope that he can do good. And that's all I can say. As far as no fear, here's what I do. If I had no fear, I would use nano carbon fibers, modern materials like lightweight plastic, and a PVC cylinder full of helium to turn myself into a drone. To actually, before this planet is gone, people can turn on their TVs and see humans flap their wings and fly.
 
 [00:25:14] Art Bell:  
 What are you? Okay. What are you calling me on, sir?
@@ -1148,10 +1148,10 @@ The whole idea, sir, of drones. I listen. The whole idea of drones is creepy. I 
 
 Anyway, the whole concept of drones is a little freaky, or a lot freaky. Even my little drone at about 250, 300 feet of altitude. You can't see that baby, especially if it's a bright sky anywhere near the sun. Absolutely can't see it. Even against a blue sky, it's about disappeared for my old eyes. You can't definitely can't hear it. And above that, it's invisible. So most of the time, you're not going to know when a drone's over you.
 
-Now, when you take the big drones, the ones that can really spit at you, they fly really high, probably five, ten thousand feet higher. With great photography, make even 4K video look silly. So they can hang, they can loiter over an area, which they do. And then of course they can disappear you. Now you will never hear what's coming at you. It's coming probably speed of sound plus plus right. So you're never going to know that you're dead. You're never going to hear anything before you die. You're just gonna you can disappear. You're gonna cease to exist. And our president has been criticized for using too many of them. I wonder how you feel about that. It's another good question. Let's go to Skype and Brad. Hello Brad.
+Now, when you take the big drones, the ones that can really spit at you, they fly really high, probably five, ten thousand feet higher. With great photography, make even 4K video look silly. So they can hang, they can loiter over an area, which they do. And then of course they can disappear you. Now you will never hear what's coming at you. It's coming probably speed of sound plus plus right. So you're never going to know that you're dead. You're never going to hear anything before you die. You're just gonna you can disappear. You're gonna cease to exist. And our president has been criticized for using too many of them. I wonder how you feel about that. It's another good question. Let's go to Skype and Brad. Hello, Brad.
 
 [01:24:35] Caller 15 (Brad):  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [01:24:36] Art Bell:  
 I'm very well, sir.

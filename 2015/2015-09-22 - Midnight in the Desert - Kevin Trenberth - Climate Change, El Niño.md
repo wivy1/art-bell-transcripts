@@ -429,7 +429,7 @@ This is through the Clean Power Plan, and that has a goal of 32% lower emissions
 All right, Ben on Skype, you're on the air.
 
 [01:26:11] Caller 3 (Ben):  
-Yeah, hi Art.
+Yeah, hi, Art.
 
 [01:26:13] Art Bell:  
 Hi. Back away from your micro- just a little bit. You're loud.

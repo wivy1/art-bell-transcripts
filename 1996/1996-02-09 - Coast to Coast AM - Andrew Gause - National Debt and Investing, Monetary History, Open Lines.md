@@ -1329,7 +1329,7 @@ Right.
 It's a deplorable situation.
 
 [01:25:55] Art Bell:  
-All right, let's let's touch briefly on the other candidates. Fortress America, Buchanan.
+All right, let's touch briefly on the other candidates. Fortress America, Buchanan.
 
 [01:26:00] Andrew Gause:  
 Sure, the protectionist.
@@ -1832,7 +1832,7 @@ Now, this is the guy that invented the gauze pads. No, I'm just kidding.
 Frederick W. Gause, close enough.
 
 [01:52:24] Caller 18 (Gary):  
-Hi, okay, Mr. Gause. Listen, hey Art, you know I haven't been listening tonight, so I don't know what this guy's about. You run it down for me real quick.
+Hi, okay, Mr. Gause. Listen, hey, Art, you know I haven't been listening tonight, so I don't know what this guy's about. You run it down for me real quick.
 
 [01:52:32] Art Bell:  
 No, we can't, sir. It's all about money. You called in the blind. We just can't take the time to update you. We got about 11 minutes to go or less. West of the Rockies, you're on the air with Andrew Gause. Hi.
@@ -2235,7 +2235,7 @@ I know. What do you think is going to happen? You're in Iowa. That's-
 Des Moines, the capital of Iowa, yeah.
 
 [02:11:05] Art Bell:  
-Yeah, that's, that's right. So what do you think is going to happen?
+Yeah, that's right. So what do you think is going to happen?
 
 [02:11:09] Caller 24 (Steve):  
 I think Dole will probably come out number one. Unfortunately, Buchanan a good number two. Number three is anybody's guess really right now. And-

@@ -425,7 +425,7 @@ But they gave a warning that just in general, because they don't know how far th
 Okay, well then again, I'm sorry, I wouldn't change my response. There would be some obvious reason for you to be suspicious of something you had received. That's what all the warnings are about. You would see something. You would see some powder or something. What do they say? If you receive something like that, obviously wash your hands, clean up, call the U.S. Postal Service, and call the police. Call 911. But for God's sake, don't go back and touch it. That's the only thing I was saying to that lady. Don't go back and touch it after you've washed your hands. If you have reason to be suspicious, don't go back under any circumstances and touch it. It's just common sense. West of the Rockies, you're on the air.
 
 [00:30:36] Caller 9:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:30:37] Art Bell:  
 I'm doing okay.

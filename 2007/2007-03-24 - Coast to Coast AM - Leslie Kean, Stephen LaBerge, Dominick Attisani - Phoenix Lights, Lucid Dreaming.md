@@ -1071,7 +1071,7 @@ Well, that's why I said be careful about taking us too literally when we critiqu
 Okay, all right, I could come up with a million more questions, but I'm going to turn it to the audience, Joe in Salt Lake City. You're on the air with Dominick. Hi,
 
 [02:04:15] Caller 1 (Joe):  
-Hey Art. I just want to thank you for everything. You've really enriched my life. I have two questions, real quick. Just wondering, in Dominick's research, if they ever experienced two people entering the dream state, sharing a dream, coming out of it, writing down their you know observations, and then had them coincide. So that they, yeah. And then my second question.
+Hey, Art. I just want to thank you for everything. You've really enriched my life. I have two questions, real quick. Just wondering, in Dominick's research, if they ever experienced two people entering the dream state, sharing a dream, coming out of it, writing down their you know observations, and then had them coincide. So that they, yeah. And then my second question.
 
 [02:04:34] Art Bell:  
 No, wait, wait, wait, wait, wait. That's such a good one. Let's tackle that.

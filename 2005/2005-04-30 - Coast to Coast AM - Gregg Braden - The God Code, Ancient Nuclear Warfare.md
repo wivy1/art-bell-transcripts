@@ -449,7 +449,7 @@ It's off.
 Okay, good. Now you're on the air.
 
 [00:38:31] Caller 9 (Keith):  
-Hey Art, this is Keith in Greenville, Michigan.
+Hey, Art, this is Keith in Greenville, Michigan.
 
 [00:38:33] Art Bell:  
 Hello.

@@ -461,7 +461,7 @@ I know, Art. I was last time, but it's the kind of busy that I enjoy.
 All right, west of the Rockies, you're on the air with Andrew Gause. Good evening.
 
 [00:52:35] Caller 2 (Mike):  
-Good evening, hi Art. This is Mike in Seattle.
+Good evening, hi, Art. This is Mike in Seattle.
 
 [00:52:38] Art Bell:  
 Hello, Mike.

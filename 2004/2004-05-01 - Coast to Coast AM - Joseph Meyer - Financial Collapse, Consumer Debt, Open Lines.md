@@ -134,7 +134,7 @@ Okay, I'm getting you on a big, mighty 640 KFI from Los Angeles.
 Yeah, you bet. Yes, well that thing covers the. Well, KF- I'll tell you how powerful KFI is. You can hear it in Hawaii. You can hear it where I am here in Pahrump, Nevada, like a local station. You can hear it. Well, if you listen real hard, you can probably hear it from the East Coast. Wildcard line, you're on the air. Hi.
 
 [00:27:00] Caller 3 (John):  
-Hey Art, good morning.
+Hey, Art, good morning.
 
 [00:27:01] Art Bell:  
 Good morning.

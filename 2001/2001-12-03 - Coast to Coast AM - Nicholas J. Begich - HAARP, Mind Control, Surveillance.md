@@ -1196,7 +1196,7 @@ I'm all set. Let's go.
 All right, let's rock. First time caller line, you are on the air with Dr. Nick Begich, way up north in Alaska.
 
 [01:53:01] Caller 13:  
-Yeah, hi Art.
+Yeah, hi, Art.
 
 [01:53:02] Art Bell:  
 Hello.

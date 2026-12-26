@@ -137,7 +137,7 @@ Yeah, that would be my assessment. And then there are other more deadly biologic
 When I was young, a lot of the thinking was if there was a nuclear war, and I suppose this might translate to a biological assault as well. You might not want to be a survivor.
 
 [00:14:36] Philip Hoag:  
-Well, let's let's back up on that. I think that in the mainline media, we've been barraged for years with propaganda from the unilateral disarmament groups, and you know they have certain jargon like nuclear winter, like the Earth will be sterilized for 1,000 years.
+Well, let's back up on that. I think that in the mainline media, we've been barraged for years with propaganda from the unilateral disarmament groups, and you know they have certain jargon like nuclear winter, like the Earth will be sterilized for 1,000 years.
 
 [00:14:55] Art Bell:  
 Right.

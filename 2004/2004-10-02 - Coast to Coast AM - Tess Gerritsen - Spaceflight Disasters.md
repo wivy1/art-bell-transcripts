@@ -2158,7 +2158,7 @@ Right.
 And while it does get very hot, I suppose if you had a big chunk of something, conceivably within it, and you know, when they find something that falls from space, they run after it and section it and look at it and open it up. And one of these days, could we open up something we ought not?
 
 [02:28:06] Tess Gerritsen:  
-Conceivably, we could. And as I was talking about these halobacteria, which are probably would be able to survive an entry because of the fact that they enclose themselves in these little salt crystals, so they can live in the vacuum of space, and they're able to live at very very high temperatures. So it's something to think about. You know, it's there are people who think that we're the only life in the universe. Well, I think that's that's probably not true. I'm sure that there is life somewhere. All it really takes is water and carbon molecules and some nitrogen, and you could have life other places.
+Conceivably, we could. And as I was talking about these halobacteria, which are probably would be able to survive an entry because of the fact that they enclose themselves in these little salt crystals, so they can live in the vacuum of space, and they're able to live at very very high temperatures. So it's something to think about. You know, it's there are people who think that we're the only life in the universe. Well, I think that's probably not true. I'm sure that there is life somewhere. All it really takes is water and carbon molecules and some nitrogen, and you could have life other places.
 
 [02:28:45] Art Bell:  
 So you think it's probable?

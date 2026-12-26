@@ -1104,13 +1104,13 @@ Pyramid. I don't know that much about them. I mean, the structures in Peru that 
 A lot of news lately about Cusco in Peru. As a matter of fact, a wild card line. You're on the air with Sean Morton. Hi.
 
 [02:18:23] Caller 2 (John):  
-Hey Art. Good morning Art. Good morning Sean.
+Hey, Art. Good morning, Art. Good morning Sean.
 
 [02:18:26] Art Bell:  
 Hi.
 
 [02:18:26] Caller 2 (John):  
-Hey Art. This is John from Martinez, California.
+Hey, Art. This is John from Martinez, California.
 
 [02:18:28] Art Bell:  
 Yes sir.
@@ -1221,7 +1221,7 @@ Exactly right. All right, east of the Rockies, you're on the air with Sean David
 This is Jim, and I'm from Chicago.
 
 [02:41:15] Art Bell:  
-Hi Jim, how's it going in Chicago?
+Hi, Jim, how's it going in Chicago?
 
 [02:41:17] Caller 4 (Jim):  
 Oh, it's pretty good. Good, just getting a little colder again. This is a question, and please don't hang up on me because I can't hear you on the radio anymore. All right. this is about to let's deal a little bit, but there's this thing that I have a problem with when it comes to issues of paranormal prophecy, etc. Okay. And Sean, obviously you're very familiar with the Old Testament and all that. this issue of quote unquote forbidden knowledge and things that were that we could find out about, but we're supposedly meant not supposed to. And I just wondered if you had struggled with this at all, and what your take was on all that.
@@ -1317,7 +1317,7 @@ I'm calling from LA. My name is George.
 Yes, George.
 
 [02:51:05] Sean David Morton:  
-Hey George, you're right next door.
+Hey, George, you're right next door.
 
 [02:51:07] Caller 5 (George):  
 Good morning, Mister Morton.

@@ -1432,7 +1432,7 @@ And there was a lady that called earlier who said that she was in Las Vegas and 
 Yes, exactly. Of course, it happens. It happens over and over again. It is- that's what I was saying that there are at least two types of sightings reports. One is a random where anyone in the vicinity by accident can observe it, and the other is where it's targeted and only the selected person or group can see it.
 
 [01:36:20] Art Bell:  
-All right, let's, let's ask this, Doctor. What about any specific numbers? Are there more men than women abducted, or women than men? Are any areas more likely than others? Is there anything you can pin down as you start to look at all these reports?
+All right, let's ask this, Doctor. What about any specific numbers? Are there more men than women abducted, or women than men? Are any areas more likely than others? Is there anything you can pin down as you start to look at all these reports?
 
 [01:36:38] Karla Turner:  
 Not a thing.

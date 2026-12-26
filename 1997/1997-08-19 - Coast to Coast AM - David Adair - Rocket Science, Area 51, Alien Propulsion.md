@@ -1994,7 +1994,7 @@ Yeah. Yeah.
 I don't know. They would have offered me everything. I would have had labs. I would have had whatever I wanted. But my God, I don't know what kind of world we would have had.
 
 [02:38:44] Caller 7:  
-Hey Art.
+Hey, Art.
 
 [02:38:45] Art Bell:  
 Yes, sir.

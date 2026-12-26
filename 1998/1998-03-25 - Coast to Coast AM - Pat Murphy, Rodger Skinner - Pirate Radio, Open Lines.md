@@ -1456,7 +1456,7 @@ Enjoy your show a lot. Your web page is great.
 Thank you. It is. It is very different. And those of you who would like, take a look. I think you'll enjoy it. `www.artbell.com`. West of the Rockies, you're on the air. Hi.
 
 [01:08:04] Caller 14 (Eric):  
-Hey Art.
+Hey, Art.
 
 [01:08:05] Art Bell:  
 Hey, yes.
@@ -1602,7 +1602,7 @@ Correct.
 The weather is changing, my friend.
 
 [01:14:13] Caller 15 (Mel):  
-Oh no, kidding! Hey Art. By the way, I want to inject right here a little admiration particle. You've been an old friend for many years. When I was working on security post at night, and thank God you were there.
+Oh no, kidding! Hey, Art. By the way, I want to inject right here a little admiration particle. You've been an old friend for many years. When I was working on security post at night, and thank God you were there.
 
 [01:14:26] Art Bell:  
 Well, thank you.
@@ -2008,7 +2008,7 @@ Well, in what sense? I mean, you've got you mentioned Howard Stern. All right, H
 I think they let them down in a local sense.
 
 [01:36:19] Art Bell:  
-All right, we'll pick up on that dangerous little topic for me in just a moment. From the high desert, I'm Art Bell, and this is Coast to Coast AM. All right, back now to my guest Pat Murphy, a commercial broadcaster himself. Hey Pat.
+All right, we'll pick up on that dangerous little topic for me in just a moment. From the high desert, I'm Art Bell, and this is Coast to Coast AM. All right, back now to my guest Pat Murphy, a commercial broadcaster himself. Hey, Pat.
 
 [01:36:43] Pat Murphy:  
 Yes.

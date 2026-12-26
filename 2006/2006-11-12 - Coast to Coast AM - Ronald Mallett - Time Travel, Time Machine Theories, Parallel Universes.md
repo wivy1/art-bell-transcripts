@@ -62,7 +62,7 @@ They can't think of it themselves.
 Well, you know, it's first of all, apparently they have thought of it because they are to some degree doing it. Right? They are doing it, but not everybody is of an appropriate age or even sex to be put in uniform and go fight for us. I mean, if you look at the general population, how what percentage of all of us are fit to go and fight? I'm not of an age anymore, obviously, where I could go and fight, and so a lot of potential immigrants, legal or otherwise, would not be appropriate fighters. But for those that are, yes, it certainly seems like a very good idea to me-an excellent idea. Wildcard line, you're on the air without a whole lot of time. Steve in Boston.
 
 [00:19:48] Caller 2 (Steve):  
-Oh, hi Art. It's been a long time since I've been able to get on. I think I've won the lottery.
+Oh, hi, Art. It's been a long time since I've been able to get on. I think I've won the lottery.
 
 [00:19:52] Art Bell:  
 Welcome back.

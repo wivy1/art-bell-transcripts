@@ -1970,7 +1970,7 @@ Not.
 We don't record as a as well. Yes, we do actually, but we don't hold for years and years. We jettison those. That we jettison those because, of course, they're generally time sensitive, and so you can't save everything. Yes, sir. I appreciate your call. Now, what this caller is referring to, I'm not saying it doesn't exist, but the odds are against it if it was in an open line segment. This caller obviously believes that he saw an opening to another dimension. That's what this caller was referring to. And I do remember the call. Isn't that odd? After all those years, when he began to talk about the black hole's opening, all of a sudden, ba boom! I remembered. That's really strange. I wonder how many facts our brain can hold before it spills over. I mean, why would I remember that call? That must mean that I would remember hundreds or thousands of hundreds of thousands of calls. How can a brain hold all of that? Eventually, you get full. Your brain gets full, and you put a new fact in, and an old fact falls out. Right? Must happen. Or you just get old. I don't know. First-time caller line. You're on the air. Hello. Hello. Going once.
 
 [03:05:11] Caller 19:  
-Hey Art. Hey,
+Hey, Art. Hey,
 
 [03:05:11] Art Bell:  
 Yes.

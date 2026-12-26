@@ -1492,7 +1492,7 @@ All right. What what application can you imagine if you were to conjecture a bis
 Yeah, something like that. 15 layers at the micron level, yeah,
 
 [02:26:22] Stanton Friedman:  
-And that's that's not easy to do, evidently.
+And that's not easy to do, evidently.
 
 [02:26:25] Art Bell:  
 Right,

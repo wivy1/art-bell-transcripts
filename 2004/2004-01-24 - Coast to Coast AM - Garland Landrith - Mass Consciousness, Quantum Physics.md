@@ -235,7 +235,7 @@ All right. Take care. Uh huh. West of the Rockies, you're on the air. Hello.
 Oh hi, Art. This is Edna. I'm in Montrose, California, which is near L.A.
 
 [00:18:40] Art Bell:  
-Hey Edna.
+Hey, Edna.
 
 [00:18:41] Caller 5 (Edna):  
 Hey. A couple things. First, you know, there's no Tesla Museum in the United States.

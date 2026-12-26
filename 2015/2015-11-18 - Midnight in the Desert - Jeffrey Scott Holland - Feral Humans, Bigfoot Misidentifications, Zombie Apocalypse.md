@@ -857,7 +857,7 @@ Great. Okay. All right. Well, thank you very much for the call and good luck wit
 Ah, hello there. On the phone. You're on the air.
 
 [01:11:17] Caller 4:  
-Hey Art, how you doing tonight?
+Hey, Art, how you doing tonight?
 
 [01:11:18] Art Bell:  
 I am doing well, thank you. A little weird, but I'm okay.
@@ -1156,7 +1156,7 @@ Well, in the short term, I think it's going to be very dire. In the long term, I
 You're an optimist. You spend the first hour of the program talking about how people are going mad, going out of their minds, going naked, going into the woods, becoming feral, virtual zombies. And you let me add. Here's Jazmunda. I can't resist Jazmunda. You are on the air with Jeffrey Holland.
 
 [01:29:40] Caller 8 (Jazmunda):  
-Hi Art. Hi Jeffrey. I'm not sure we can leap to it being zombies at the moment. These cases of the face eating, I believe, wasn't there? But there was definitely bath salts involved in that.
+Hi, Art. Hi Jeffrey. I'm not sure we can leap to it being zombies at the moment. These cases of the face eating, I believe, wasn't there? But there was definitely bath salts involved in that.
 
 [01:29:56] Art Bell:  
 No, no, no. It seems like no. He says that that was ruled out.

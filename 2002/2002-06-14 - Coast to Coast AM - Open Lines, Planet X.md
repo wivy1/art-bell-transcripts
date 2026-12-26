@@ -101,7 +101,7 @@ You think he'd get religion?
 Well, without knowing him personally, I couldn't say that. But I think his survival instinct would kick in.
 
 [00:27:49] Art Bell:  
-All right. Well, maybe, but again, Sean says that's what he'd do. He's being honest here. He said, "I'd rape and pillage," and you know damn well there would be a percentage of people. It would be interesting to know how many, wouldn't it? That would be the rapers and the pillagers. And I appreciate the honest response, by the way, Sean, because most people are going to say other things. You know, I would I would find God and be with God. I would be with my family. I would do this, do that. Well, there's a certain percentage of people out there that wouldn't do any of that. You know, they'd get real active, and that's that's why they wouldn't tell anybody. I'm sure of it. I mean, I'm just sure of it. Wildcard line, you're on the air. Hello.
+All right. Well, maybe, but again, Sean says that's what he'd do. He's being honest here. He said, "I'd rape and pillage," and you know damn well there would be a percentage of people. It would be interesting to know how many, wouldn't it? That would be the rapers and the pillagers. And I appreciate the honest response, by the way, Sean, because most people are going to say other things. You know, I would I would find God and be with God. I would be with my family. I would do this, do that. Well, there's a certain percentage of people out there that wouldn't do any of that. You know, they'd get real active, and that's why they wouldn't tell anybody. I'm sure of it. I mean, I'm just sure of it. Wildcard line, you're on the air. Hello.
 
 [00:28:34] Caller 2:  
 Good evening. How are you this evening?
@@ -1511,7 +1511,7 @@ That never got reported.
 I know, I know. Listen, all I know. Look, first of all, again to revisit that, a lot of Y2K was overhyped, but the overhype caused them to spend billions of dollars that did remediate a whole lot of trouble that would have would no absolutely would have occurred, and there was a lot of unreported trouble, but it didn't turn out to be as big a disaster as some were forecasting. Gary North and others, good, I say good. That's great. And by the way, those of you who have saved stuff for Y two K probably can keep it in good shape because here comes Planet X maybe or here comes some people from the Middle East somewhere with bombs and dirty bombs and you know Captain Trips and all the rest of it. I mean, here we are. Either way you look at it, being prepared right now sounds like pretty good idea, doesn't it? First time caller line, you are on the air.
 
 [01:35:00] Caller 23 (Will):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [01:35:01] Art Bell:  
 Okay, sir, where are you?

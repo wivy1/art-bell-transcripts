@@ -962,7 +962,7 @@ Oh, the science was good. It's been one of the real worries, certainly, that Eur
 Okay, all right. I would very much like to just sort of fool around, take a few calls. Chad in Oklahoma, you're on with Professor Ward.
 
 [01:24:53] Caller 14 (Chad):  
-Hey Art, how are you doing?
+Hey, Art, how are you doing?
 
 [01:24:55] Art Bell:  
 I'm fine, Chad.

@@ -1012,7 +1012,7 @@ This is VR Belch.
 Yes, it is. In fact, it's actually Art Bell.
 
 [01:25:10] Caller 12:  
-Oh, hi Art.
+Oh, hi, Art.
 
 [01:25:12] Art Bell:  
 And you're actually on the air.

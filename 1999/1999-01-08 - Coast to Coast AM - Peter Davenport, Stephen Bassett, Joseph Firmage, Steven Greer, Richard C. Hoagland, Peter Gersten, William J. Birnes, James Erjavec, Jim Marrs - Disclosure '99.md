@@ -471,7 +471,7 @@ Here.
 and Doctor Steven Greer.
 
 [00:59:37] Steven Greer:  
-Yes, hi Art, glad to be here.
+Yes, hi, Art, glad to be here.
 
 [00:59:38] Art Bell:  
 So glad to have you back, Doctor. Two just quick questions from me, and they are number one: the news was racing across the net that CSETI, your organization, had been included in a list on ABC.com, an incredible list as a millennium cult.

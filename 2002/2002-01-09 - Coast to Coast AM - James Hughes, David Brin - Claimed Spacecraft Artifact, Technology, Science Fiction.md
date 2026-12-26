@@ -1773,7 +1773,7 @@ Well, this thing that flew over myself and my wife sound sound soundlessly. Soun
 I believe that there may possibly, you know, if we had anti-gravitic technology, and it was in a very early prototype phase, I believe that these engineers and scientists would be willing to keep that secret. So, if they're at a different level, my doubt about that is at a different level. It doesn't totally defy human nature, or especially American nature, to believe that the Air Force might have a fancy new technology, and that nobody's blown the whistle on it yet because they're afraid, because they're because they're a little concerned about other people getting it.
 
 [01:47:43] Art Bell:  
-All right, let's let's move back to SETI because you know something about that. SETI has been spending a great deal of time looking near the hydrogen frequency for some sort of signal because it's a pretty good marker out there, right?
+All right, let's move back to SETI because you know something about that. SETI has been spending a great deal of time looking near the hydrogen frequency for some sort of signal because it's a pretty good marker out there, right?
 
 [01:47:54] David Brin:  
 And it's very quiet. Radio waves can convey a great distance.

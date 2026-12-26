@@ -388,7 +388,7 @@ Everybody was up all night long, and it was a fun night.
 I'm sure it was. All right, thank you very much for the call and the story that I thought went somewhere. And can you imagine? Come down now, or we're going to shoot. On my "I made a deal with the devil" line, you're on the air. Hello.
 
 [00:22:26] Caller 5 (Lewis):  
-Hey Art.
+Hey, Art.
 
 [00:22:29] Art Bell:  
 Hey.
@@ -769,7 +769,7 @@ Right, thank you for making it. And again, if you have made a deal with the devi
 All right, let's go to I don't know. Let's go up here and say hi. You're on the air.
 
 [00:41:34] Caller 10:  
-Hey Art, good to talk to you, buddy.
+Hey, Art, good to talk to you, buddy.
 
 [00:41:36] Art Bell:  
 Hey.
@@ -1691,13 +1691,13 @@ A list of NASA award grants that fund technologies with the intention of transfo
 I'm sorry about the hold, the no show on hold thing, folks. We've got so much to do, so let me go overseas and say hi to Mark.
 
 [01:12:54] Caller 18 (Mark):  
-Yeah, hi Art.
+Yeah, hi, Art.
 
 [01:12:55] Art Bell:  
 Who's been very patiently waiting? Where are you, Mark?
 
 [01:12:59] Caller 18 (Mark):  
-Yeah, hi Art. This is Mark in Bern. Not only did I make a deal with the devil, I made a legally binding contractual agreement with the devil.
+Yeah, hi, Art. This is Mark in Bern. Not only did I make a deal with the devil, I made a legally binding contractual agreement with the devil.
 
 [01:13:08] Art Bell:  
 Oh my God! Well, that's a wrong expression too.

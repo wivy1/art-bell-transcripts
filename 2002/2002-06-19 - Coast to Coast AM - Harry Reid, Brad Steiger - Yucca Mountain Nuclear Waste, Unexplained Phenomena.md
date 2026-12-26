@@ -1258,7 +1258,7 @@ Mm-hmm. That's why when I see these you know giants and and I and we have in our
 [01:30:20] Art Bell:  
 My guest is Brad Steiger, and as I mentioned a moment ago, if you have any stories in this arena, we want to hear from you tonight. And it's kind of a continuation of last week when we were talking about this and or the Giants. We're open for business. Phone lines next with Brad Steiger. I'm Art Bell. This is Coast to Coast AM.
 
-Once again, from the rumbling thunder emerges Brad Steiger. Hey Brad,
+Once again, from the rumbling thunder emerges Brad Steiger. Hey, Brad,
 
 [01:31:03] Brad Steiger:  
 I gotta get one of those.

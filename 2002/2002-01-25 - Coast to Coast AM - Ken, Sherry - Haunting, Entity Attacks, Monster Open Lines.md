@@ -498,7 +498,7 @@ Okay.
 Hello,
 
 [00:33:34] Art Bell:  
-Hi Ken,
+Hi, Ken,
 
 [00:33:35] Ken:  
 Addie.

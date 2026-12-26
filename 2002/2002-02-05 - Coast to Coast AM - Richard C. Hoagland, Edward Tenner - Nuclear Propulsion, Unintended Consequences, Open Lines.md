@@ -1733,7 +1733,7 @@ Other that other caller was saying at one point he thought it was hollow. You kn
 Well, that's how we'd find out. I'm all for that. How many of you would like to see an official government project that instead of going for Mars? Sorry, Richard. Just a thought. Would endeavor to drill a large diameter hole, a very very deep into the Earth, if not all the way through. Now, what would happen if you had a hole all the way through the Earth? God, I just I have no idea what a fascinating question. It depends on what model of what you believe the Earth is made of in the core, you believe in. If you believe it's molten, then obviously something like that is not going to be immediately possible. If on the other hand you think it might be hollow, or a solid, then something like that might be possible. And the answer to his question would have to wait until we did it. West of the Rockies, you're on the air. Good morning.
 
 [01:52:52] Caller 13:  
-Ah, hi Art.
+Ah, hi, Art.
 
 [01:52:53] Art Bell:  
 Hello.

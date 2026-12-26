@@ -1097,7 +1097,7 @@ Oh yeah, makes perfect sense.
 All right, all right. Thank you very much for the call. Wildcard line, you're on with Robert Ghost Wolf.
 
 [02:14:23] Caller 2:  
-Hello, pleasure. Hi Art. Hi Robert. Calling from Indian Springs. I got a couple questions. If the Star People are privy to the coming disasters, why haven't, in your opinion, Robert, the Star People repaired or prevented the coming thunders altogether, saving them a lot of work? Then I got another question.
+Hello, pleasure. Hi, Art. Hi Robert. Calling from Indian Springs. I got a couple questions. If the Star People are privy to the coming disasters, why haven't, in your opinion, Robert, the Star People repaired or prevented the coming thunders altogether, saving them a lot of work? Then I got another question.
 
 [02:14:41] Robert Ghost Wolf:  
 They have intervened. They've intervened many times. A lot of the fireballs that we see in the sky, the green lights, the blue lights, right, that go through the sky, these have all been sent here to help us protect our atmosphere and help things.

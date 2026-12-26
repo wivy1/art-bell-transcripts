@@ -1532,7 +1532,7 @@ How under your conceptual space station would you create an emergency design pro
 All right, the thrusters would be the main component of any sort of evasive action that the station might have to take. It would be linked to a pretty extensive radar system that would be able to see out perhaps a hundred to hundred and fifty thousand miles. So you'd have some warning of what these you know what would be coming what would be coming. There actually is quite a bit of matter that zips past the Earth between the Earth and the Moon.
 
 [02:38:21] Art Bell:  
-Hey Gene, here's an issue that people would be concerned about. We are told constantly, even though we hear about a lot of air crashes and we've had a very bad time lately, that flying remains much, much safer than driving. Right. Now, people would ask: Suppose I take a shuttle flight to the station, spend a month up there, and come back. What are my chances?
+Hey, Gene, here's an issue that people would be concerned about. We are told constantly, even though we hear about a lot of air crashes and we've had a very bad time lately, that flying remains much, much safer than driving. Right. Now, people would ask: Suppose I take a shuttle flight to the station, spend a month up there, and come back. What are my chances?
 
 [02:38:50] Gene Meyers:  
 Well, there's been you know millions of airline flights over the last 50 years or so since commercial airlines got started probably 75 years by now.
@@ -1721,7 +1721,7 @@ That's the whole idea.
 I think there's that's been a kind of a mindset inside NASA for a long time, maybe 20 years or so, that they sort of want to control all of this stuff that goes on there. I don't think that they've really discovered much that's secretive. It's just that you know they're in the driver's seat, and the astronauts have got this sort of aura about them. And once you start getting tourists going up there, it's going to change the whole structure. But I do think that Dan Goldin, of all the guys that have been in the charge of NASA, Goldin is the one that is most enthusiastic about moving NASA out of this space shuttle and space station operation as quickly as Clinton Gore will let him go.
 
 [02:59:45] Art Bell:  
-Hey Gene, I just had an idea. I know how to get the astronauts behind this idea.
+Hey, Gene, I just had an idea. I know how to get the astronauts behind this idea.
 
 [02:59:51] Gene Meyers:  
 How's that?

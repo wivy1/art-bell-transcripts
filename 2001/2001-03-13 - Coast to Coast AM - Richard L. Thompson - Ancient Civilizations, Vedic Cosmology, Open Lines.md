@@ -1548,10 +1548,10 @@ Yeah. Oh God.
 I appreciate your call. Thank you. Take care. First-time caller line, you're on the air. Hi.
 
 [02:13:52] Caller 7 (Roger):  
-Hey Art, it's great to talk to you. This is Roger in Portland.
+Hey, Art, it's great to talk to you. This is Roger in Portland.
 
 [02:13:54] Art Bell:  
-Hi Roger.
+Hi, Roger.
 
 [02:13:55] Caller 7 (Roger):  
 Hi. I've got a few questions for you related to the McKenna brothers.

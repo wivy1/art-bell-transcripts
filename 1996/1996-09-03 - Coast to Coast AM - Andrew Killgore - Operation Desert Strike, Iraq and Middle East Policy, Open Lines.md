@@ -668,7 +668,7 @@ Well, your first point didn't work.
 Oh, it did because everyone knows that if you don't keep Hussein in check, he's going to continue his aggression. Next time, it's going to be a little worse. And here's the thing. My second point is.
 
 [01:07:32] Art Bell:  
-Yeah, let's let's sample your second point.
+Yeah, let's sample your second point.
 
 [01:07:35] Caller 4 (Doc Democrat):  
 President Clinton is going to have strong bipartisan support from all the experts.
@@ -2249,7 +2249,7 @@ Ah, no, no, no, Ed, he really didn't. If you want to hold on, we'll continue thi
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:37:40] Art Bell:  
-It certainly is top of the morning, everybody. Good to be here. I'm Art Bell, and we'll get back to Ed in L.A. in a moment. Back now to Ed in L.A. Ed, the way I understand the intelligence developed about Saddam's moves, we did not fully understand what he was doing until several days ago. We understood there were some troop movements going on, but we didn't really understand what he was doing. And frankly, moving troops north is not in violation of any any agreement. There's there's only an agreement with regard to aircraft in the above the 36th parallel, not ground troops.
+It certainly is top of the morning, everybody. Good to be here. I'm Art Bell, and we'll get back to Ed in L.A. in a moment. Back now to Ed in L.A. Ed, the way I understand the intelligence developed about Saddam's moves, we did not fully understand what he was doing until several days ago. We understood there were some troop movements going on, but we didn't really understand what he was doing. And frankly, moving troops north is not in violation of any any agreement. There's only an agreement with regard to aircraft in the above the 36th parallel, not ground troops.
 
 [02:38:23] Caller 25 (Ed):  
 Then why did we stop them now, or why are we?

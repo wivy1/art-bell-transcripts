@@ -2000,7 +2000,7 @@ All right. Here's the fax. Says congratulations to your guest, Pamela. If all of
 It's true, isn't it? Well, I always say that you know, Planet Earth is kind of like the rednecks of the galaxy. You know, we just have we're like bad children that are getting out of the playpen. You know. And I think that's probably why we had we've seen so much extraterrestrial intervention over the past 50 years because we are literally getting out of the cosmic playpen, and it won't be tolerated. You know, we're going to the bathroom in our backyard. You know.
 
 [02:02:58] Art Bell:  
-Hey Pamela, your guy didn't sound anything like this, did he?
+Hey, Pamela, your guy didn't sound anything like this, did he?
 
 [02:03:01] Pamela Stonebrooke:  
 I don't know. I can barely hear you over the helicopter activity.
@@ -2051,7 +2051,7 @@ Oh no, not him. I'm sorry. No, I'm talking about the helicopter.
 Oh oh oh, of course not. Yeah. I don't know what that connects to. I'm sorry. I'm sorry. I give you a headache every time. First time caller line. You're on the air with Pamela.
 
 [02:04:19] Caller 5:  
-Hey Pamela.
+Hey, Pamela.
 
 [02:04:20] Pamela Stonebrooke:  
 Yes.
@@ -2717,7 +2717,7 @@ No, bleached blonde.
 Yep, East of the Rockies. You're on the air with Pamela.
 
 [02:29:32] Caller 8 (Mike):  
-Hi. Hey Art, I was cut off a second ago.
+Hi. Hey, Art, I was cut off a second ago.
 
 [02:29:35] Art Bell:  
 Well, I don't know. It depends on what you were saying.
@@ -3032,7 +3032,7 @@ Yeah, I know she. Oh, you like the bitch song?
 Oh, I love it.
 
 [02:37:35] Art Bell:  
-All right. Well, hey Pamela, what a pleasure.
+All right. Well, hey, Pamela, what a pleasure.
 
 [02:37:37] Pamela Stonebrooke:  
 Yes, as always, Art, and thank you for all the work you do.

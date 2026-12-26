@@ -2224,7 +2224,7 @@ All right. In a lot of ways, that's an interesting question. Of course, we've ta
 It's actually fiction. It's science fiction and it's kind of sensationalism, but it can melt down quite a ways. But it wouldn't go down to the center of the earth, and there would be something to stop it. I mean, it's not that that powerful, but there are vents that volcanoes are occurring. That is the molten rock from the center of the earth that comes up through crevices in the earth, places where you have active volcanoes, and that molten rock at 2,000, 5,000 degrees, is flowing out through these fissures, and there is a certain area. If you dig deep enough anywhere on the earth, you will get to this molten rock, the magma, or what people call brimstone.
 
 [02:33:47] Art Bell:  
-Brimstone. Hey Bonnie, I said I would ask you about earthquakes. I want to ask about that. You are, after all, going into a region where there have been lots of earthquakes. I mean, what happens if you're several thousand feet, many thousand feet below the surface, and there's an earthquake, a deep one?
+Brimstone. Hey, Bonnie, I said I would ask you about earthquakes. I want to ask about that. You are, after all, going into a region where there have been lots of earthquakes. I mean, what happens if you're several thousand feet, many thousand feet below the surface, and there's an earthquake, a deep one?
 
 [02:34:06] Bonnie Crystal:  
 Well, it happened to me once.

@@ -725,7 +725,7 @@ Probably, but if it's in the short wave range of frequencies, frankly, it's so c
 Deming, New Mexico. I think you're on the air with Doctor Darling. Hi.
 
 [01:30:26] Caller 6 (Steve):  
-Yeah, you got it. It's Steve and hi Art and Doctor. You are a great guest, and it's just so easy to listen to you. And I just really, this is a great show.
+Yeah, you got it. It's Steve and hi, Art and Doctor. You are a great guest, and it's just so easy to listen to you. And I just really, this is a great show.
 
 [01:30:37] Art Bell:  
 Thank you.

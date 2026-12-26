@@ -2845,7 +2845,7 @@ I have another border thing. What's going to happen is the president and guys-th
 All right, number 115, border trouble, and that's a definite theme. God, we've had a lot of those. A lot of predictions about trouble in Mexico, South America, trouble at the border, almost so that you could, at this point, about declare it the leading trend. International line, you're on the air. Where are you calling from?
 
 [02:01:22] Caller 54 (Matt):  
-Yes, hi Art, this is Matt in Tel Aviv, Israel.
+Yes, hi, Art, this is Matt in Tel Aviv, Israel.
 
 [02:01:26] Art Bell:  
 Tel Aviv. Okay, welcome.

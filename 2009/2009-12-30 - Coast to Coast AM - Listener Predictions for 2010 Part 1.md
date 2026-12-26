@@ -1639,7 +1639,7 @@ Yep.
 Okay. Well, we'll certainly do that. Imagine looking up, and instead of seeing the sun or the moon, depending on the time of day, you see this giant looming planet. I guess by the time you saw it, it would be so affecting the orbit and so much more of the Earth that it would be pretty much end times anyway. Okay, let's go east of the Rockies and say you're on the air.
 
 [01:49:20] Caller 36:  
-Hey Art.
+Hey, Art.
 
 [01:49:21] Art Bell:  
 Hey.

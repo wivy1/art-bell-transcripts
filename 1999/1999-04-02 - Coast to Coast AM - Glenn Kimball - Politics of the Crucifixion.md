@@ -8,7 +8,7 @@
 Hello Jon.
 
 [00:00:01] Jon Voight:  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [00:00:03] Art Bell:  
 I'm just fine.

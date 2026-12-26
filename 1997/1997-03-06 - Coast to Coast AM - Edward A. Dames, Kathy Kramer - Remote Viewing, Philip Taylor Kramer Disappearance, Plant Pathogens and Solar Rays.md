@@ -448,13 +448,13 @@ Because I don't think this would be. I wouldn't even like it.
 No, that's perfect. Your suggestion is perfect. Because, yeah.
 
 [00:48:16] Art Bell:  
-All right, we'll do exactly that. I wanted to handle the question of James, and you know he's he's hot out there saying why you're lying and all the rest of it, and so I think it's. Well,
+All right, we'll do exactly that. I wanted to handle the question of James, and you know he's hot out there saying why you're lying and all the rest of it, and so I think it's. Well,
 
 [00:48:28] Edward A. Dames:  
 Everybody has to meet the Waterloo, and I think Mr. Randi’s is coming.
 
 [00:48:33] Art Bell:  
-Well, a million ninety four thousand. That's that's not bad anyway, under any circumstances. All right, on to one other thing. One of the during this videotape that I got to see, there were a whole bunch of questions, really good ones, generated. I thought some of them spewed forth in a not very friendly way, I must say, but nevertheless good questions. And one that you can settle for us right now is the following, Ed. Where is the verifiable evidence that PSI TECH can predict future geophysical events with 100% accuracy or even 20% accuracy for that matter? You've never provided us any verifiable evidence of your interviews on coast goes. In other words, a lot of people have screamed, "Give us something-an earthquake, a something or another-in the not too distant future-that you know that will help establish your credibility in that area, so you can answer that any way you want.
+Well, a million ninety four thousand. That's not bad anyway, under any circumstances. All right, on to one other thing. One of the during this videotape that I got to see, there were a whole bunch of questions, really good ones, generated. I thought some of them spewed forth in a not very friendly way, I must say, but nevertheless good questions. And one that you can settle for us right now is the following, Ed. Where is the verifiable evidence that PSI TECH can predict future geophysical events with 100% accuracy or even 20% accuracy for that matter? You've never provided us any verifiable evidence of your interviews on coast goes. In other words, a lot of people have screamed, "Give us something-an earthquake, a something or another-in the not too distant future-that you know that will help establish your credibility in that area, so you can answer that any way you want.
 
 [00:49:36] Edward A. Dames:  
 Let me start with a little one, a tiny one. I mentioned several of your shows ago that I've done that anything in the developmental stages that are in shallow water, particularly eggs, fish eggs, frog eggs, and things like that, is are mutating and dying. In fact, dying off because of increased ultraviolet levels.

@@ -1448,7 +1448,7 @@ Yeah, then that's what they want. And that's the essence of con artistry is that
 Yes, sir. I get it. Let's go to Honolulu, Hawaii. Hello.
 
 [01:57:46] Caller 6 (Nisa):  
-Hi Art.
+Hi, Art.
 
 [01:57:47] Art Bell:  
 Hi.

@@ -274,7 +274,7 @@ Get somebody on the air about Mount Rainier. I want to hear about it.
 All right, all right. I mean, what is it you want to hear? That it's going to blow up and decimate Tacoma? No more Tacoma? These are risks we live with. California earthquakes, where I am, earthquakes, volcanoes, hailstorms, jet streams coming down on deck with 100-mile-an-hour-plus winds. You know, life is full of risk. So what does your intuition tell you? You going to die in bed? Are you going to get blown 20,000 feet into the air by a volcano? Interesting. East of the Rockies, you're on the air. Good morning.
 
 [00:35:41] Caller 5 (James):  
-Hey Art, this is James in Lafayette, Indiana.
+Hey, Art, this is James in Lafayette, Indiana.
 
 [00:35:43] Art Bell:  
 How you doing?

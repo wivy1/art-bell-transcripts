@@ -1261,13 +1261,13 @@ Hello, thank you for calling the Art Bell Chat Club. If you are an Art Bell list
 Wow. Well, let's see. I'll leave a message. Cute tone. There's the tone. Hello there. This is Art Bell, and I was just checking into what this line was, and now I know. And I hope you have a grand time. Rocky Mountain News, west of the Rockies. You're on the air. Hello.
 
 [01:15:59] Caller 20 (Jerry):  
-Hi Art. My name's Jerry from Rancho Cucamonga.
+Hi, Art. My name's Jerry from Rancho Cucamonga.
 
 [01:16:02] Art Bell:  
-Hi Jerry.
+Hi, Jerry.
 
 [01:16:03] Caller 20 (Jerry):  
-Hi Art. I wanted to ask you a question. We've heard, I believe it was Reagan who first came up with the statement against Carter. Are you better off now than you were four years ago? I wanted to ask you this question, Art. I think would be interesting. How about are we freer today than we were four years ago?
+Hi, Art. I wanted to ask you a question. We've heard, I believe it was Reagan who first came up with the statement against Carter. Are you better off now than you were four years ago? I wanted to ask you this question, Art. I think would be interesting. How about are we freer today than we were four years ago?
 
 [01:16:22] Art Bell:  
 No.
@@ -3932,7 +3932,7 @@ Yeah. Well, listen. I'm afraid my program is over. How would you like the honors
 I would be- I'd be honored.
 
 [02:54:18] Art Bell:  
-You'd be honored. All right. Let's let's hear your best shot.
+You'd be honored. All right. Let's hear your best shot.
 
 [02:54:23] Caller 52 (Rick):  
 Good night, America and Canada.

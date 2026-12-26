@@ -408,7 +408,7 @@ That's right, right, and it really dissipated quickly.
 Yep. So we were lucky this time, but have to wait and see what happens.
 
 [00:27:34] Art Bell:  
-All right, thank you. Let's let's continue to try to do that. Well, we got pretty close there. If you're in the Aleutian chain, we'd love to talk to you at 1-800-618-8255. Oof. Well, without being able to forecast, Charles. Charles, as it sort of whatever is going to happen is going to happen, eh?
+All right, thank you. Let's continue to try to do that. Well, we got pretty close there. If you're in the Aleutian chain, we'd love to talk to you at 1-800-618-8255. Oof. Well, without being able to forecast, Charles. Charles, as it sort of whatever is going to happen is going to happen, eh?
 
 [00:27:59] Charles Watson:  
 Well, you know something, Art. It's been really kind of interesting what's happening on the microseismic level. When you look at April and May, seismicity worldwide just dropped. Real large earthquakes just dropped like a rock.
@@ -1086,7 +1086,7 @@ Sure, they are.
 Wouldn't surprise me at all. I'm sure they are. All right, thank you. And I also want to thank the person who sent the CIA license plate. Somebody sent me a CIA license plate for my birthday. I wonder what would happen if you put that on your car and just started driving around. You know, I mean, it looks official. It says CIA. I should go get it and read it to you, but it's a full metal license plate. Says CIA, official something or another. Do you think it would tend to get you stopped, or do you think they would leave you alone if they saw such a thing? Be fun to put it on. I don't. I probably don't have the guts to do it, but it'd be fun. First time caller line. You're on the air. Hi.
 
 [01:12:49] Caller 8:  
-Oh hey, hi Art. Great great great show. I enjoy listening to you.
+Oh hey, hi, Art. Great great great show. I enjoy listening to you.
 
 [01:12:54] Art Bell:  
 Thank you.
@@ -3469,7 +3469,7 @@ Yes, and you know, having having seen my father involved, both as you know, he w
 I know this is. You're absolutely right about that. This is a different problem. Yeah. It's the same old thing, but it's something new.
 
 [03:12:37] Caller 43 (Edward):  
-Yes, and you know what's what's bothered me greatly of late is the fact that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
+Yes, and you know what's bothered me greatly of late is the fact that I can't see any innate source. I cannot find the source of the agitation. Right. But there is. There's a lot of it happening. I can't blame it on the media, but it almost. You know, I'm not a conspiratorialist at all. Somebody is agitating it beyond what you know. These militia types are generally disorganized. I mean.
 
 [03:13:08] Art Bell:  
 Yeah.

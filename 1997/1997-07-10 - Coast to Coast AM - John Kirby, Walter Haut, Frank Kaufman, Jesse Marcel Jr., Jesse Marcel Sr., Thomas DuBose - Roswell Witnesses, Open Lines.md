@@ -1067,7 +1067,7 @@ I watched, as I have on a daily basis, the Mars, NASA news conference. It was at
 Tomorrow night, Father Malachi Martin is on, and if you have never heard Malachi, you're going to want to do that. He's really something. For now, to the phones, open lines, unscreened. Whatever you want to talk about, fair game. West of the Rockies, you're on the air.
 
 [01:38:23] Caller 1:  
-Hi Art, how are you?
+Hi, Art, how are you?
 
 [01:38:23] Art Bell:  
 Hi, I'm fine. Turn your radio off, please.
@@ -3340,7 +3340,7 @@ You see, your life would be more of a circle instead of a chop-chop line.
 That's a good point. I appreciate the call, sir. Thank you. We're woefully out of time. West of the Rockies, you're on the air. Hello. Going once, going twice. Yes, hello.
 
 [03:22:01] Caller 34 (Diane):  
-Yes, hi Art. This is Diane from California.
+Yes, hi, Art. This is Diane from California.
 
 [03:22:04] Art Bell:  
 Hello, Diane. We have only seconds. Seconds.

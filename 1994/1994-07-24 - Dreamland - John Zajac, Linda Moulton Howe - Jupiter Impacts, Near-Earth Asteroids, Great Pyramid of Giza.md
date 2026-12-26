@@ -474,7 +474,7 @@ Well, that dark body probably isn't due for, well, another couple of million yea
 Oh, good.
 
 [00:43:03] John Zajac:  
-However, that may not be the only cause for such things to occur. So it's, it's not the black body, figuratively called the Nemesis, that would necessarily cause this. But if anything's out there that far, barely held on to our sun's gravity, it too may have changed its path and so forth. So we really don't know. That's the whole mystery here, is that we have barely understood some of what's going on, understanding why it may fall out of balance. If we had a real good handle on when things would fall out and when we'd be in deep straits, that would make, make things easier. Right now, we're just barely smart enough to understand that these conditions occur and they could fall out of balance quickly.
+However, that may not be the only cause for such things to occur. So it's not the black body, figuratively called the Nemesis, that would necessarily cause this. But if anything's out there that far, barely held on to our sun's gravity, it too may have changed its path and so forth. So we really don't know. That's the whole mystery here, is that we have barely understood some of what's going on, understanding why it may fall out of balance. If we had a real good handle on when things would fall out and when we'd be in deep straits, that would make, make things easier. Right now, we're just barely smart enough to understand that these conditions occur and they could fall out of balance quickly.
 
 The - what we're talking about is whether or not mankind, with its infinite wisdom and technological abilities, would just simply send up our nukes and blast the thing out of the sky. Well, it's kind of interesting that even just recently on CBS News, and I'm talking just three days ago, they were saying, yes, this is one of the few natural disasters that, that modern science can, can prevent. We can't prevent hurricanes. Not exactly true. We could nuke those too, I know. Predict or stop earthquakes? Something we really should talk about later on. We can't do those type of things. Climatic change, but sure, big rocks flying through space. Yeah, we can blast those puppies out of the sky.
 
@@ -932,7 +932,7 @@ But you can't, you can't do that to me yet because I'm going to prove that somet
 Fine.
 
 [01:19:34] John Zajac:  
-Let's, let's go one step further. Does the number 36,524 mean anything to you?
+Let's go one step further. Does the number 36,524 mean anything to you?
 
 [01:19:41] Art Bell:  
 Nothing.

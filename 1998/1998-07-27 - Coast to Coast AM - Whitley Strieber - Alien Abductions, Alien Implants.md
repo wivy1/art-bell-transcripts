@@ -788,7 +788,7 @@ Oh yes.
 All right, thanks for the call. Good luck, I guess. West of the Rockies, you're on the air.
 
 [00:35:58] Caller 9 (Marianne):  
-Hi Art, it's Marianne in Carrizozo, New Mexico.
+Hi, Art, it's Marianne in Carrizozo, New Mexico.
 
 [00:36:01] Art Bell:  
 Hello there.

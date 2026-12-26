@@ -920,7 +920,7 @@ All right, sir. Thank you very much. So was Goldwater, and they managed to slaug
 East of the Rockies, you're on the air. Good morning.
 
 [01:46:43] Caller 9:  
-Oh, hi Art. I've got a couple things. First of all, there's a good new American special immigration issue for February 19th about the immigration of the Mexicans and the Chinese, and many of them are communists. That's interesting. It's a good issue. Second, did you hear that the train wreck in Minnesota is now suspected of being sabotaged? Oh my
+Oh, hi, Art. I've got a couple things. First of all, there's a good new American special immigration issue for February 19th about the immigration of the Mexicans and the Chinese, and many of them are communists. That's interesting. It's a good issue. Second, did you hear that the train wreck in Minnesota is now suspected of being sabotaged? Oh my
 
 [01:47:06] Art Bell:  
 God, no, I didn't. Where did you hear that? Excuse me, ma'am, where did you hear that?
@@ -1460,7 +1460,7 @@ And how can that-
 Or you wouldn't be saying the kinds of things you're saying right now, would you?
 
 [02:22:13] Caller 17:  
-Well, how could that? But another thing I don't understand is how can that Radio Free America still be outraged over mass murder? I mean, he acts like there's there's no statute limitations on murder.
+Well, how could that? But another thing I don't understand is how can that Radio Free America still be outraged over mass murder? I mean, he acts like there's no statute limitations on murder.
 
 [02:22:26] Art Bell:  
 Are you aware of some?

@@ -2098,7 +2098,7 @@ Let me finish. Do it. Thank you.
 All right. You're very welcome. He's suggesting that the writers out there take that letter from the future on my website, and you've got to sit and read it quietly and slowly, and digest it. It's pretty interesting in a lot of ways, and it would certainly make a good screenplay, wouldn't it? East of the Rockies, you're on the air. Hello.
 
 [02:49:13] Caller 10 (Keith):  
-Oh yes, hello Art.
+Oh yes, hello, Art.
 
 [02:49:15] Art Bell:  
 Hello.

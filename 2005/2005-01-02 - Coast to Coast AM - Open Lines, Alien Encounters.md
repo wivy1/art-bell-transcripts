@@ -2663,7 +2663,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Oh, doesn't music sometimes just set the mood so well? Good morning, everybody. I'm Art Bell, and if you just tuned in, you're late. We began by, I don't know, sort of beckoning with open lines and a special line for anybody who's had actual physical alien contact. And oh my, what it's brought! Well, all right, back to our first-time caller line, which is wide open this night. Hello there.
 
 [02:35:17] Caller 25 (Ron):  
-Hey Art. Okay, well as we're saying, as my two brothers, as they were heading back into shore,
+Hey, Art. Okay, well as we're saying, as my two brothers, as they were heading back into shore,
 
 [02:35:24] Art Bell:  
 You were getting deeper.

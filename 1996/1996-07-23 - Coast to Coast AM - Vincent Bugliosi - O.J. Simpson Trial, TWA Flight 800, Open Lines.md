@@ -118,7 +118,7 @@ You don't make charges though beyond incompetence. In other words,
 No, absolutely not. No, no, there are people that say, well, maybe they wanted to lose, there was a payoff or whatever. No, no, no. These are good people. They wanted to win, but they just did not know how to try try a criminal case, and what I've told you so far, we're just touching the surface.
 
 [00:17:22] Art Bell:  
-All right. Well, let's let's go back to the beginning. Remember when they began to produce the domestic abuse evidence?
+All right. Well, let's go back to the beginning. Remember when they began to produce the domestic abuse evidence?
 
 [00:17:28] Vincent Bugliosi:  
 Right.
@@ -1749,7 +1749,7 @@ Hello
 Hi this is Lynn from Kailua Hawaii
 
 [02:16:45] Art Bell:  
-Hi Lynn how are you so we jump all the way from the Virgin Islands to the Hawaiian Islands
+Hi, Lynn, how are you so we jump all the way from the Virgin Islands to the Hawaiian Islands
 
 [02:16:51] Caller 21 (Lynn):  
 I know isn't this wonderful

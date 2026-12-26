@@ -2661,7 +2661,7 @@ Yeah,
 I volunteer for a child abuse hotline about four times a month, and the rancid, disgusting pus of behavior I hear it just it saps me.
 
 [02:47:17] Art Bell:  
-Okay, here's here's another one. I mean, I mean, these are just all over the place this morning. Listen to this. Hi, Art. Here's a local news story you may want to comment on. A local man with learning disabilities is being tried for the child rape of his 15-year-old daughter. However, the girl is refusing to testify. She does not want him convicted. So, the judge has thrown her in juvenile detention, and/or under house arrest until she takes the stand. It's been about a week so far, and she is still not willing to testify. Dale, listening to KVI slash Coma.
+Okay, here's another one. I mean, I mean, these are just all over the place this morning. Listen to this. Hi, Art. Here's a local news story you may want to comment on. A local man with learning disabilities is being tried for the child rape of his 15-year-old daughter. However, the girl is refusing to testify. She does not want him convicted. So, the judge has thrown her in juvenile detention, and/or under house arrest until she takes the stand. It's been about a week so far, and she is still not willing to testify. Dale, listening to KVI slash Coma.
 
 [02:48:01] Caller 37:  
 Sad commentary.

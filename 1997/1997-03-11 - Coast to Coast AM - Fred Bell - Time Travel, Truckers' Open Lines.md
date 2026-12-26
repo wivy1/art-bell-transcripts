@@ -3538,7 +3538,7 @@ I agree. You know, there is one old trucker's network, I guess you would say, th
 I hear you. I hear you. Thank you very much for the call and the support. Look, music is all right, and you know me-I love music, but it's only good for a while, and it kind of wears on you after a while. And what will really pass the hours is talk radio. So you know, after you've musicked out, and that doesn't take very long, then you're ready for something a little more stimulating that keeps your mind going instead of just going thump thump thump. First time caller line, you're on the air. Hi.
 
 [02:56:05] Caller 46 (Kim):  
-Hey Art.
+Hey, Art.
 
 [02:56:06] Art Bell:  
 Yes. Yes.
@@ -4458,7 +4458,7 @@ I just want to compliment you on that rerun show, John Zajac. On Sunday, yes. He
 Well, you know something. Just thinking, just thinking about that is a good reason to step on a couple today. First time caller line, you're on the air. Hello.
 
 [03:24:50] Caller 62:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [03:24:51] Art Bell:  
 Okay.

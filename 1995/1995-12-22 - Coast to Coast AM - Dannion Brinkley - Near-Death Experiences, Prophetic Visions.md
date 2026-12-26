@@ -213,7 +213,7 @@ Well, that's exactly. You know, when you realize that the impact-twenty-eight mi
 Well, you didn't even get to that. How did they bring you back?
 
 [00:24:03] Dannion Brinkley:  
-Well, here's how they brought me back. I just came back. But let's let's tell this story because there's a lot of stuff in between those two. All right. All of a sudden, I'm in this ambulance, and I'm looking around inside this ambulance because I've never been in one before. People are going to be amazed, Don, at how alive you are when you're dead.
+Well, here's how they brought me back. I just came back. But let's tell this story because there's a lot of stuff in between those two. All right. All of a sudden, I'm in this ambulance, and I'm looking around inside this ambulance because I've never been in one before. People are going to be amazed, Don, at how alive you are when you're dead.
 
 [00:24:23] Unknown Speaker 1:  
 Uh huh.
@@ -324,7 +324,7 @@ I know.
 So I support Living Wills, and I talk about the issues in the book. There's some pretty cosmic stuff in *Saved by the Light*, and then, and then *At Peace in the Light*. No question about it. There are predictions of things of the future that, and I know we'll talk about it.
 
 [00:41:34] Art Bell:  
-Yeah, that's that's what's coming.
+Yeah, that's what's coming.
 
 [00:41:35] Dannion Brinkley:  
 Yeah, we save that to the end so we keep them on the line. Well,

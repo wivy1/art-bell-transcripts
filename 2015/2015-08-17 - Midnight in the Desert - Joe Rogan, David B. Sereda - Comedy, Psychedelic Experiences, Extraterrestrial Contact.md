@@ -292,7 +292,7 @@ Florida resident John Bird last year claimed to feed Bigfoot potatoes and planta
 Portions on the United States side of the range are part of the North Cascades National Park. There were reports revealing the intentions of the U.S. Army to annex part of the region as a helicopter training area, drawing criticism from the Forest Service employees for environmental ethics. I'm Leo Ashcraft. This has been Dark Matter News.
 
 [00:28:07] Art Bell:  
-Hey Joe, what's your opinion of French dressing?
+Hey, Joe, what's your opinion of French dressing?
 
 [00:28:11] Joe Rogan:  
 French dressing.

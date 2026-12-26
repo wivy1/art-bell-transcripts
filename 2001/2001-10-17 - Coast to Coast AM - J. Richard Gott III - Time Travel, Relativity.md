@@ -1756,7 +1756,7 @@ And so that means that the people on the planet that you think has done all this
 Well, it would probably cause our extinction if you're referring to the current situation. That would be my take on it, and I don't think it's exactly a physics question. So we'll pass that one up. Bomb them with love. First time caller line, you're on the air with Professor Gott. Hello.
 
 [02:09:53] Caller 13:  
-Hi Art. Hi, Professor.
+Hi, Art. Hi, Professor.
 
 [02:09:54] J. Richard Gott III:  
 Hello.

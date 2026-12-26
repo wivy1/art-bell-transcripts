@@ -586,7 +586,7 @@ London. Well, you know, just for fun, at the beginning here, Nick, it says that 
 Yeah, well, I guess there is an argument for saying that, but on the other hand, you know, I mean, any reporter will tell you that everyone has an agenda, and you know, even some Russian in a general in a base in the deep dark wastes of Siberia somewhere probably has a message he wants to get out. And you know, I've been very lucky in working for Jane’s for fifteen odd years, and I found that because of its impeccable reputation and its credentials, that I was able to get in there into some of these places at a time perhaps when others might not, and of course, doing what I do as an aerospace and defence reporter, that was fascinating for me. It was an opportunity I wasn't going to pass up, and I was extremely fortunate to be reporting on that world, particularly round about the kind of the fall of the Soviet Union, you know, a dozen odd years ago. And it was just fascinating to be in those places, talk to those people, and kind of come out with the story.
 
 [00:48:27] Art Bell:  
-Yeah. Hey Nick, I've got a straight-on question for you.
+Yeah. Hey, Nick, I've got a straight-on question for you.
 
 [00:48:32] Nick Cook:  
 Sure.

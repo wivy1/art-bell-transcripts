@@ -1948,7 +1948,7 @@ Really?
 Yeah.
 
 [01:45:56] Art Bell:  
-All right. Well, let's see what some Canadians were able to observe. Thank you. All right. Let's let's open the line. Thank you very much for Canada. Let me see. Would everybody else on the west of the Rockies line hold up for a moment during this break? I want to hear from Canada. Did anybody in Canada, maybe up in Alberta, that that would have been about seems like ground zero for an overhead pass? Anybody up there happen to catch the reentry? When you do, and when it is close, it is absolutely awesome, and of course, it depends on the final orbit. That is to say, who's going to see it? Sometimes it comes across literally right across Central California. Really, really cool. So, if you're in Canada and you saw it, call me at 1-800-825. Whoops, correction: 1-800-618-8255. Canada, 1-800-618-8255, or Alaska. Now, the Alaskans may also have been treated to quite a show. I'm glad that some of you realized the person who sent me the facts was off by about an hour, but I'm sure you went to CNN, and so many of you must have seen it. right, we'll pause here at the bottom of the hour. This is open line, unscreened live talk radio. Even I have no idea what is coming next, and I like it like that. So if you want to be the next one coming, get on the phone now.
+All right. Well, let's see what some Canadians were able to observe. Thank you. All right. Let's open the line. Thank you very much for Canada. Let me see. Would everybody else on the west of the Rockies line hold up for a moment during this break? I want to hear from Canada. Did anybody in Canada, maybe up in Alberta, that that would have been about seems like ground zero for an overhead pass? Anybody up there happen to catch the reentry? When you do, and when it is close, it is absolutely awesome, and of course, it depends on the final orbit. That is to say, who's going to see it? Sometimes it comes across literally right across Central California. Really, really cool. So, if you're in Canada and you saw it, call me at 1-800-825. Whoops, correction: 1-800-618-8255. Canada, 1-800-618-8255, or Alaska. Now, the Alaskans may also have been treated to quite a show. I'm glad that some of you realized the person who sent me the facts was off by about an hour, but I'm sure you went to CNN, and so many of you must have seen it. right, we'll pause here at the bottom of the hour. This is open line, unscreened live talk radio. Even I have no idea what is coming next, and I like it like that. So if you want to be the next one coming, get on the phone now.
 
 [01:49:12] Art Bell:  
 All right, I talked to people in Fairbanks and Anchorage during the break, and they had nothing but clouds, so they didn't see it. But it looks like as you move east a little bit, Somebody up in Alberta got a good look, and here he is. Hi there.
@@ -2853,7 +2853,7 @@ Why not?
 Well, I mean, you know, I just think it's really incredulous.
 
 [02:25:49] Art Bell:  
-Well, let's let's think about this a little bit. There's a lot of incredulous stuff, sir, that goes on, but is nevertheless true, like the coral castle that we've been hearing about this morning. Now,
+Well, let's think about this a little bit. There's a lot of incredulous stuff, sir, that goes on, but is nevertheless true, like the coral castle that we've been hearing about this morning. Now,
 
 [02:26:01] Caller 28:  
 Well, didn't you the block and tackle or something? Though, I mean,

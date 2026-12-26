@@ -776,7 +776,7 @@ And unfortunately it's there though, and the potential is growing. And if you lo
 Well, then I believe too. Wildcard line, you're on the air with Joel Skousen. Hi.
 
 [01:05:44] Caller 2 (Tim):  
-Yeah, hi Art. This is Tim. I'm in Santa Maria at KSMA Country.
+Yeah, hi, Art. This is Tim. I'm in Santa Maria at KSMA Country.
 
 [01:05:48] Art Bell:  
 Yes, Tim.

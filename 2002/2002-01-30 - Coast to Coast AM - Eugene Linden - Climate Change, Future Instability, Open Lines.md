@@ -368,7 +368,7 @@ All right. Well, that's right down the throat of what a lot of other people have
 West of the Rockies, you're on the air. Hello,
 
 [00:31:45] Caller 5:  
-Hi Art.
+Hi, Art.
 
 [00:31:46] Art Bell:  
 Hi.

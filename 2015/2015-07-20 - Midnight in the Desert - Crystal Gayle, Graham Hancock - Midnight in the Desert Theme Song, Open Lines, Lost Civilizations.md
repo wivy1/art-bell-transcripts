@@ -1249,7 +1249,7 @@ Sorry, like I say, I'm so brimming with new information. It's very difficult to 
 I can clearly hear that. All right, let's give it a try. Somewhere in California, it's midnight. You're on the air.
 
 [02:40:26] Caller 2 (Ward):  
-Yeah, hi Art. This is Ward calling in Running Springs, California, and I'm listening on 1050 AM out of Loma Linda.
+Yeah, hi, Art. This is Ward calling in Running Springs, California, and I'm listening on 1050 AM out of Loma Linda.
 
 [02:40:32] Art Bell:  
 Yes,
@@ -1390,13 +1390,13 @@ Hi.
 Hi.
 
 [02:47:59] Caller 6:  
-Hi Art.
+Hi, Art.
 
 [02:47:59] Art Bell:  
 Hello.
 
 [02:48:00] Caller 6:  
-Hi, hi Graham.
+Hi, hi, Graham.
 
 [02:48:01] Graham Hancock:  
 Hi there.

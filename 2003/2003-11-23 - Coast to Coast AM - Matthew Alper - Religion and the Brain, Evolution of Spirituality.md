@@ -209,7 +209,7 @@ Yes. Hi.
 Hi. This is Kathy from Henderson.
 
 [00:36:30] Art Bell:  
-Well, hi Kathy.
+Well, hi, Kathy.
 
 [00:36:31] Caller 4 (Kathy):  
 How are you?

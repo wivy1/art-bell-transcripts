@@ -2626,7 +2626,7 @@ And the ghost-it must have caught it off guard because it kind of snorted, laugh
 All right, Dustin on Skype. Hi.
 
 [02:06:38] Caller 8 (Dustin):  
-Hi Art. Hi, Brendan. Hi, Barbara.
+Hi, Art. Hi, Brendan. Hi, Barbara.
 
 [02:06:42] Art Bell:  
 Brendan's not here. It's Barry now. Brendan had to take off for work.
@@ -2725,7 +2725,7 @@ I-
 No, I hear you. I completely understand. Jeremy on Skype, you're on the air with GIS. Hi.
 
 [02:10:25] Caller 10 (Jeremy):  
-Hey Art. How are you doing?
+Hey, Art. How are you doing?
 
 [02:10:25] Art Bell:  
 Okay.
@@ -2809,7 +2809,7 @@ Huh, let me think. Okay, I found this on the web for are ghosts real?
 That was Siri. God, all right, Nick. Hello, you're on with the GIS.
 
 [02:13:53] Caller 12 (Nick):  
-Hey Art.
+Hey, Art.
 
 [02:13:55] Art Bell:  
 Hey.

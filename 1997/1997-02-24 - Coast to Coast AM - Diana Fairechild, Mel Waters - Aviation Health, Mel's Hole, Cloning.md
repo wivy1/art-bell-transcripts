@@ -2154,7 +2154,7 @@ When he saw that. Now, how did a cat know?
 Sense- they sense these things. There's something about it. First time caller line. You're on the air with Mel. Hello.
 
 [02:13:46] Caller 13 (Scott):  
-Hey Art, this is Scott from Kirkland, Washington.
+Hey, Art, this is Scott from Kirkland, Washington.
 
 [02:13:48] Art Bell:  
 Yes, sir.
@@ -3354,7 +3354,7 @@ Yeah, and what I've heard is that they use this they use this force. I won't get
 Well, let me let me tell you something, sir, and everybody else at the same time. I've done over the years a number of shows on cloning, and I have said that it will be possible to clone people in our lifetime, and people have told me that I'm out of my mind. Well, guess what? Science fiction just became science reality. I think it really has not dawned on people yet what has just happened, the seriousness of what has just occurred. No more science fiction. Yesterday became science reality. Don't kid yourself; we can do it now. Don't kid yourself; we have done it. First time caller line, you're on the air. Hello. All right. Yes, turn your radio off, please.
 
 [03:16:37] Caller 35:  
-I did. Hey Art, where's all your callers from around Las Vegas area that know how this stuff goes on down here?
+I did. Hey, Art, where's all your callers from around Las Vegas area that know how this stuff goes on down here?
 
 [03:16:43] Art Bell:  
 Are you in Las Vegas?
@@ -3414,7 +3414,7 @@ The real shame of the whole thing is that he was probably coming around to havin
 Yeah, no, that's absolutely right. Thank you. West of the Rockies, you're on the air. Good morning.
 
 [03:18:35] Caller 37 (Dave):  
-Blended, hi Art.
+Blended, hi, Art.
 
 [03:18:36] Art Bell:  
 Hello.

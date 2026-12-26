@@ -1823,7 +1823,7 @@ Right? Why are they still here? And so, and then too, and I don't know the answe
 Got it. All right, let us go internationally and say hello there. You're on the air with Tish. Where are you?
 
 [01:42:37] Caller 6:  
-Hello, hello Tish. I'm calling from Australia. How are you going?
+Hello, hello, Tish. I'm calling from Australia. How are you going?
 
 [01:42:39] Tish Owen:  
 We're doing quite well. And wow, thanks for calling. That's very cool.

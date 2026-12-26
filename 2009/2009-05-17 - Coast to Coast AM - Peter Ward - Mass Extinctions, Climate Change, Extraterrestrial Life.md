@@ -1099,7 +1099,7 @@ It would be. There are some Israeli scientists who think that a change of that s
 Yeah, it was certainly an asteroid from space. Look, the Alvarezes who discovered that were looking directly to see if there was a magnetic field change right at the extinction, and there wasn't.
 
 [02:23:54] Art Bell:  
-Okay, clear enough. San Diego has for us Steve with Professor Ward. Hi Steve.
+Okay, clear enough. San Diego has for us Steve with Professor Ward. Hi, Steve.
 
 [02:24:01] Caller 15 (Steve):  
 Good to hear you again, Art. Been listening since '87.

@@ -1388,7 +1388,7 @@ Yes. Well, not exactly sound like, but certainly -
 He had a wonderful brogue.
 
 [01:34:37] Art Bell:  
-Yes, but certainly the words that you say are very, very similar to his. And let's let's take some calls and see what happens. First-time caller line, you're on the air with Father Coomaraswamy.
+Yes, but certainly the words that you say are very, very similar to his. And let's take some calls and see what happens. First-time caller line, you're on the air with Father Coomaraswamy.
 
 [01:34:52] Caller 11:  
 Hi, Art.

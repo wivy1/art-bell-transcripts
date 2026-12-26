@@ -68,7 +68,7 @@ Yes.
 Well, I'll keep track of that, and in the meantime, let's switch back to what has been in the skies here. And I have with me Don Rash of Gulf Breeze, who works for Tallahassee Tool Company. He saw a lens-shaped craft March 2nd, and then on the 20th, he and his wife Cindy had a dramatic twilight sighting, and that was just this past Friday while they were driving over one of these beautiful bridges here. They are with us tonight to talk about what they saw with their own eyes, close up and personal. And I'm going to start with Don Rash, and his sighting on March 2nd. Don, tell me where were you at exactly that time when you left in your car?
 
 [00:10:01] Don Rash:  
-Well, first of all, hi Linda, hi Art.
+Well, first of all, hi, Linda, hi Art.
 
 [00:10:03] Art Bell:  
 Hi, hi there, Don.

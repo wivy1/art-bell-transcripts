@@ -1907,7 +1907,7 @@ Hi.
 Hi, Art. It's good to talk to you. This is Lauren in Medford, Oregon.
 
 [02:24:14] Art Bell:  
-Hey Lauren.
+Hey, Lauren.
 
 [02:24:15] Caller 10 (Lauren):  
 And I have a couple questions for Gerald. First of all, Gerald, I think I wanted to say I would disagree with you. If things got so bad in this country that you know we couldn't afford to you know buy food or see a doctor, we would get off you know duffs in front of the TV and there would be a revolution. I don't see us as that.

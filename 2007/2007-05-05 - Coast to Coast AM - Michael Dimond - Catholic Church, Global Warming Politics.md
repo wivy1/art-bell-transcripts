@@ -940,7 +940,7 @@ Well, that's not what the Bible says. Says, "The prayer of a just man availeth m
 All right, Louis in Las Vegas, you're on the air with Brother Dimond. Hello.
 
 [01:54:31] Caller 16 (Louis):  
-Hello. Oh yes, hi Art. How you doing? Hello, Brother Dimond.
+Hello. Oh yes, hi, Art. How you doing? Hello, Brother Dimond.
 
 [01:54:36] Michael Dimond:  
 Hi.

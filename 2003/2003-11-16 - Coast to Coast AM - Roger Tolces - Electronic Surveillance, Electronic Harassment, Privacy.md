@@ -2052,7 +2052,7 @@ Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.
 Call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:32:11] Art Bell:  
-Roger Tolces is tearing it up tonight. We're talking about bugs. That's right. The ability to listen to you, to see you, perhaps at your most private moments. The ability to electronically harass you or even make you sick. These are incredible things for an incredible world we live in now. We'll get right back to it. Hey Roger, you know those corporations we were talking about a little while ago?
+Roger Tolces is tearing it up tonight. We're talking about bugs. That's right. The ability to listen to you, to see you, perhaps at your most private moments. The ability to electronically harass you or even make you sick. These are incredible things for an incredible world we live in now. We'll get right back to it. Hey, Roger, you know those corporations we were talking about a little while ago?
 
 [02:32:44] Roger Tolces:  
 Yeah.

@@ -1019,7 +1019,7 @@ All right, Wildcard Line, you're on the air with Joyce Riley. Hello.
 Yeah, this is Joe calling you from East Los Angeles from KABC AM Radio.
 
 [01:33:28] Art Bell:  
-Yes, hi Joe.
+Yes, hi, Joe.
 
 [01:33:29] Caller 7 (Joe):  
 Yes, hi there, Riley. I'm kind of shaking up, so please forgive my voice here. But could you please give us more information on Peter Kowaja's investigation update on Ishan Barduti International with the joint venture with the U with with the United States of America? Could you please give us an update on that, Mr.

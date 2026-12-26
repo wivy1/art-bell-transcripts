@@ -35,7 +35,7 @@ All right, let me give you the numbers. With that, we can talk about anything yo
 Let us begin and say hello, Trey. You are on the air on Skype.
 
 [00:22:54] Caller 1 (Trey):  
-Hey Art, it's interesting that you brought up the shadow people.
+Hey, Art, it's interesting that you brought up the shadow people.
 
 [00:22:57] Art Bell:  
 Yeah.
@@ -95,7 +95,7 @@ Absolutely not. It's bizarre, and I don't really believe in this sort of thing. 
 Well, you know, there's nothing, like having it happen to you to make you a believer.
 
 [00:24:45] Caller 1 (Trey):  
-Exactly. Hey Art, can I give you a movie recommendation?
+Exactly. Hey, Art, can I give you a movie recommendation?
 
 [00:24:50] Art Bell:  
 You may.
@@ -1796,7 +1796,7 @@ Fair enough, Art. We're very, very happy to have you back, and I hope you have a
 Take care, bud. Yeah, I'm easy. I really am easy. I mean, I can go any way at all. If I have a guest that doesn't show up, well, you know that's life. Life goes on and all that stuff. So we'll just do whatever is fun. That's the cool thing about, I suppose, two things. One being my age, and two, doing something you love. It's not like all stops, you know, when somebody doesn't show up. I just, it's okay. What's next, Julie? Hello, Julie from somewhere.
 
 [01:56:15] Caller 22 (Julie):  
-Hey Art, thanks for taking my call. We're so glad you're back on the air.
+Hey, Art, thanks for taking my call. We're so glad you're back on the air.
 
 [01:56:18] Art Bell:  
 Thank you for making it. Where are you, Julie?

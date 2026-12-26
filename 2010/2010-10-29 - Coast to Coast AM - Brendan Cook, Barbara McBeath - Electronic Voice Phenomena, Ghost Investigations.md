@@ -1785,7 +1785,7 @@ Yeah, that's kind of how I took it.
 Well, okay, we're getting a lot of very individual comments on these recordings. I'm hoping to get some more generalized comments about what you think of the whole EVP recording thing. I mean, do you think we're you know somebody here is on crack, or do you think there's really something to it? And if so, what do you think it is? Do you think we're actually hearing voices from the other side? Jason in Santa Rosa, California? Hi, you're on the air.
 
 [02:10:30] Caller 5 (Jason):  
-Hi, hi Brendan. Hi Barbara. Hi, hello Art.
+Hi, hi Brendan. Hi Barbara. Hi, hello, Art.
 
 [02:10:36] Art Bell:  
 Hi.

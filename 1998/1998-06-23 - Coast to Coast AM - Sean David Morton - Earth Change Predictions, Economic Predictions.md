@@ -1061,7 +1061,7 @@ Hello.
 My name's Anna. I'm calling from the West Coast. In fact, I live right next to the ocean in Northern California.
 
 [01:56:23] Sean David Morton:  
-Oh, hi Anna. Yeah, that's where I'm from. It's Northern California, from Atherton.
+Oh, hi, Anna. Yeah, that's where I'm from. It's Northern California, from Atherton.
 
 [01:56:26] Caller 5 (Anna):  
 I live in Fort Bragg.

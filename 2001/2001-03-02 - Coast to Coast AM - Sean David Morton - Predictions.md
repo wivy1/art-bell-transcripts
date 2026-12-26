@@ -1583,7 +1583,7 @@ Hey, sir.
 It's Ross from Las Vegas.
 
 [02:34:31] Sean David Morton:  
-Hey Ross, buddy.
+Hey, Ross, buddy.
 
 [02:34:32] Caller 5 (Ross):  
 How you doing?
@@ -1691,7 +1691,7 @@ Sean, do you know if Nostradamus had any writings that specifically addressed an
 Don't know, but it's they're so arcane. The best thing I could do is maybe the next newsletter or so. My Nostradamus expert on this is my friend Robert Egan, who's really just devoted himself to the quatrains. Not he hasn't shown me anything recently. I haven't seen it in my own perusal of it. But you know, compared to people who are the real experts, who I would certainly bow to, would be people like John Hogue and Robert Egan. You know, I can't really answer the question. I don't really know.
 
 [02:43:16] Caller 7:  
-Okay, hey Art.
+Okay, hey, Art.
 
 [02:43:17] Art Bell:  
 Yes.

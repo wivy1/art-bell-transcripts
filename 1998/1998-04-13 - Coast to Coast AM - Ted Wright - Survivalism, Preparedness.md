@@ -2057,7 +2057,7 @@ Malachi Martin.
 That would be him. What is his situation? You said he's sick.
 
 [02:18:39] Art Bell:  
-No, it's it's not too serious. He may or may not have to go for an operation for glaucoma. It's a rather standard operation, so he's all right.
+No, it's not too serious. He may or may not have to go for an operation for glaucoma. It's a rather standard operation, so he's all right.
 
 [02:18:48] Caller 19:  
 Okay.

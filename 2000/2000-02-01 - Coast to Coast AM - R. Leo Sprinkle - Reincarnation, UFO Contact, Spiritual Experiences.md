@@ -1377,7 +1377,7 @@ Ah, well, we thought you'd be very interested in it. I know you have a fascinati
 I've got you. Well, ghosts are very important. Ghosts are the reason that I solicit ghost stories all the time. The reasons why I do more and more shows on ghosts is because obviously, if ghost stories are real. there are so many of them. If ghost stories are real, then there is a life that there is an existence of some sort that follows this one. It's simply another path to proof of life after this one. A very important it's a very important path to follow. So, I'm sure I'll get to the book, and that's my answer. That yes, I bore in on this subject for that exact reason. It's important. If ghosts are real, then the rest of all this stuff we talk about has a distinct possibility of being real. Doesn't like existence after this one. Probability of it. Wild card line, you're on the air, hi.
 
 [02:09:02] Caller 10:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:09:03] Art Bell:  
 All right.

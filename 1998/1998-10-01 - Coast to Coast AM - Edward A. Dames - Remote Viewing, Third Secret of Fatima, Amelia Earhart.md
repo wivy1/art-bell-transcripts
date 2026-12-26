@@ -1686,10 +1686,10 @@ Hi.
 I'm Barbara from Dallas.
 
 [02:07:26] Art Bell:  
-Hi Barbara.
+Hi, Barbara.
 
 [02:07:27] Caller 7 (Barbara):  
-Hi Art. How, Ed? Hi, I mean. Just wanted to tell you I'm a Roman Catholic, and I don't know if you've ever heard about Garabandal, Spain. The apparitions there.
+Hi, Art. How, Ed? Hi, I mean. Just wanted to tell you I'm a Roman Catholic, and I don't know if you've ever heard about Garabandal, Spain. The apparitions there.
 
 [02:07:39] Edward A. Dames:  
 I have, yes.

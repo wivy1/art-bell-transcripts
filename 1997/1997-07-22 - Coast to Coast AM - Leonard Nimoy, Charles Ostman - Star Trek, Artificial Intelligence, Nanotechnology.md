@@ -746,7 +746,7 @@ Hi, Gary.
 And I'm going to say that your show's on Warp Nine tonight.
 
 [00:57:53] Art Bell:  
-Thank you. Listen, hey Gary, I've got news for you guys in Chicago.
+Thank you. Listen, hey, Gary, I've got news for you guys in Chicago.
 
 [00:57:56] Caller 7 (Gary):  
 What's that?

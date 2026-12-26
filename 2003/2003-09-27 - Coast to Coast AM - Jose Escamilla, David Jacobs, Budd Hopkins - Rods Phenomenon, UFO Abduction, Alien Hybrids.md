@@ -1003,7 +1003,7 @@ Well, I'm not sure. We might indeed be, but in terms of how old this situation i
 Well, exactly. In other words, that's what I meant when I said the entire human race may be undergoing a change. You know,
 
 [01:51:19] David Jacobs:  
-Right? But but I don't think that that's that's the case. I think that only a small percentage of humans are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
+Right? But but I don't think that that's the case. I think that only a small percentage of humans are abductees. I think it's probably around 5%, maybe maybe a percent more or less.
 
 [01:51:31] Art Bell:  
 Huh.

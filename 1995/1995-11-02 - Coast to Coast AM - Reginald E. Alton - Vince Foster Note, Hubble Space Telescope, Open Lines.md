@@ -908,7 +908,7 @@ All right, a couple of faxes. Art, you're right. The president. Somebody called 
 Hi, Art. It's Ron in Memphis.
 
 [01:07:53] Art Bell:  
-Hi Ron, this to you on WMC.
+Hi, Ron, this to you on WMC.
 
 [01:07:56] Caller 11 (Ron):  
 WMC,
@@ -2921,7 +2921,7 @@ That was a computerized digital enhancement. The actual video that she had was a
 Well, the reason you can't get anybody interested is because Linda Thompson hurt herself.
 
 [03:05:50] Caller 32:  
-Well, I agree with that, but I'm saying, as an individual, let's, let's set her aside and say, yes, she's, she's a nutcase. I don't disagree with that at all. I
+Well, I agree with that, but I'm saying, as an individual, let's set her aside and say, yes, she's, she's a nutcase. I don't disagree with that at all. I
 
 [03:06:00] Art Bell:  
 Didn't say that.

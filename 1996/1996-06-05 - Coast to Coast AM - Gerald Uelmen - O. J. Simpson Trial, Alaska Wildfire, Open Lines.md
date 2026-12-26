@@ -325,7 +325,7 @@ Good morning, Art. It's an honor, Professor Uelmen. Thank you. One quick comment
 This is an interesting question. In fact, there's an extension of that question, and of course it is. Is justice equal in America in the sense that O.J. Simpson was able to get you and many others, Professor, because he had the money?
 
 [00:36:59] Gerald Uelmen:  
-Yeah, there's there's no question but that the resources that he had gave him a significant advantage. If someone is indigent and accused of a crime of this nature, of course they can come to the court and say, "Please appoint an expert to assist in my defense," and they'll get a DNA expert, but it'll be halfway to trial before they see that expert. And and I think the real advantage we had with so many lawyers was being able to get this case prepared for trial very quickly, and get our experts on board very early in the proceedings, and and that really made a difference.
+Yeah, there's no question but that the resources that he had gave him a significant advantage. If someone is indigent and accused of a crime of this nature, of course they can come to the court and say, "Please appoint an expert to assist in my defense," and they'll get a DNA expert, but it'll be halfway to trial before they see that expert. And and I think the real advantage we had with so many lawyers was being able to get this case prepared for trial very quickly, and get our experts on board very early in the proceedings, and and that really made a difference.
 
 [00:37:45] Art Bell:  
 Was he, in effect, able to purchase reasonable doubt? Is that unfair?
@@ -1184,7 +1184,7 @@ I just moved up here six months ago, so I'm not really sure where that is.
 All right,
 
 [01:52:42] Caller 16:  
-Moved up. Hey Art, one more sec. How come Charlie got the call in on that line?
+Moved up. Hey, Art, one more sec. How come Charlie got the call in on that line?
 
 [01:52:46] Art Bell:  
 What line?

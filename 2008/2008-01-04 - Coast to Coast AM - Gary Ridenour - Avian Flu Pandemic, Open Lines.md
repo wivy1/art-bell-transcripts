@@ -524,7 +524,7 @@ I'm a big cat lover. We spoke about cats over the years, and Dolly is just very 
 She is adorable. Thank you very very much. I'm going to try and squeeze one more in east of the Rockies. You're on the air.
 
 [00:38:31] Caller 15:  
-Hey Art, has anyone ever thought that Jesus' mother Mary may have been abducted?
+Hey, Art, has anyone ever thought that Jesus' mother Mary may have been abducted?
 
 [00:38:40] Art Bell:  
 No, that's one I have not heard. There of course have been some recent motion pictures suggesting all sorts of things that disturb people, but I know I hadn't heard about an abduction. That's new.

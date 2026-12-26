@@ -524,7 +524,7 @@ You bet.
 A lot of people think this is just, you know, mostly science fiction and mostly in the future. But you're saying already beginning.
 
 [00:53:12] Douglas Mulhall:  
-Right now, keep in mind, and we'll get into this later, the second part, that the stuff that's coming is really going to be the revolution, and that's called molecular nanotechnology. But let's let's just stick with these applications for a minute, so people can see, you know, what's here. I just give you another example, which is kind of strange, but something called nano clay that is used in tennis balls. And what they've done is they've coated the inside of tennis balls with these nanoscale particles that prevent air from escaping. The reason the tennis balls lose their bounce is because air leaks out of them.
+Right now, keep in mind, and we'll get into this later, the second part, that the stuff that's coming is really going to be the revolution, and that's called molecular nanotechnology. But let's just stick with these applications for a minute, so people can see, you know, what's here. I just give you another example, which is kind of strange, but something called nano clay that is used in tennis balls. And what they've done is they've coated the inside of tennis balls with these nanoscale particles that prevent air from escaping. The reason the tennis balls lose their bounce is because air leaks out of them.
 
 [00:53:47] Art Bell:  
 Really?
@@ -533,7 +533,7 @@ Really?
 Yeah. And you know, you've got this material, and oddly, I mean, air is a really tenacious substance; it wants to get out. Yes. And you know, when it's getting squashed all the time by a tennis racket, you get these tremendous pressures developing, and the air actually leaks out, and that's why tennis balls, aside from also losing some of their surface material, lose their bounce. So, what what has been developed is this nano clay that is flexible enough to take all of the pounding that goes into a tennis ball, but still retains its air tightness. And this has given much longer life to tennis balls by preventing the air from escaping. So that's no a class example of how it's in in you know the life of people who are engaged in sports.
 
 [00:54:39] Art Bell:  
-Hey Douglas, how widespread is the research into nanotechnology now. I mean, how hot a topic is it in science generally?
+Hey, Douglas, how widespread is the research into nanotechnology now. I mean, how hot a topic is it in science generally?
 
 [00:54:50] Douglas Mulhall:  
 I would say it's the topic.
@@ -911,7 +911,7 @@ You know, De Beers is not happy about it. They're going to hate this. Absolutely
 De Beers is not happy about it, and there is a journalist who's been investigating this story who walked into De Beers' offices about a month and a half ago, and they were saying, "Oh yes, we've heard about that, but it's being manufactured in such small quantities it doesn't really matter, and we can distinguish it anyways." At which point he took, reached into his pocket, pulled out a handful of these diamonds, and put them on the counter in front of these guys, and he said, "Everyone just blanched."
 
 [01:33:23] Art Bell:  
-Well, let's let's hear a little more about this. I mean, how do you make a diamond? I always thought you just compress coal. You know, if you were Superman, you grabbed a lump coal and there was a diamond, right?
+Well, let's hear a little more about this. I mean, how do you make a diamond? I always thought you just compress coal. You know, if you were Superman, you grabbed a lump coal and there was a diamond, right?
 
 [01:33:35] Douglas Mulhall:  
 Yeah, it's basically a function of, of-

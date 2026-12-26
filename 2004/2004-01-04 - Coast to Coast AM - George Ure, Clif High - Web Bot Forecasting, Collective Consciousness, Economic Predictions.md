@@ -914,7 +914,7 @@ Yeah, gotcha. I know. I know all about that.
 Well, we happen to run into some Chinese source code using our product here, and we've been sort of battling a Chinese project that's similar. And ever since we encountered them, they've been attempting to crack into my system to see just exactly where we are. My good, a ladder of supposition.
 
 [00:48:49] Art Bell:  
-Well, okay, Clif. Let's let's slow up a little bit, and we'll get to all of that, but explain if you would what a web bot is.
+Well, okay, Clif. Let's slow up a little bit, and we'll get to all of that, but explain if you would what a web bot is.
 
 [00:48:58] Clif High:  
 Well, that's really George's name for it. I always thought of it as spiders and agents. These are intelligent agents written in a programming language called Prolog, which literally is a hyphenated version of programming and logic.

@@ -2404,7 +2404,7 @@ Hi there.
 I'm calling from L.A. Mac.
 
 [02:42:15] George Carlin:  
-Hi Mac. How are you doing? I'm George.
+Hi, Mac. How are you doing? I'm George.
 
 [02:42:16] Caller 13 (Mac):  
 Old yuppieville suburb. But the comment I had was a, it's kind of weird the way humans think with the, you know, profanity and everything. It doesn't really make any sense. Like a teacher at one time brought up a good point. Like if you switch the words "crap" and "red," then it'd be perfectly fine to say, "Yeah, could you hand me that crap pen?" But you say, "Oh, yeah, I really got to take a red." The teacher yells at you.
@@ -3123,7 +3123,7 @@ You. I've listened to it actually since I say I've been listening to shortwave s
 Well, we have contemplated now for years, thank you, putting the show on shortwave, but we just haven't done it. And you know why? Because of what I just talked about. Because we don't want to get mixed up with a lot of what's on there now. That's not to say we will not eventually go on some shortwave station, but there's so much of radical radio that we just don't want to get mixed up in it. So we've had some opportunities and haven't done it. Then, of course, there's been sort of a race of technology that has overtaken shortwave. With satellite delivery, you can talk to people all over the world without any fading and the rest of that because so much has changed. Eventually, radio will come to you. Let me bitch about something while I've got the chance. You know these various television services like the Dish Service or DirecTV, I've got both of them here, and they're wonderful, but they've got like 100 music channels. I mean, you can hear Italian polka channel music 24 hours a day. And so my question is, since talk radio is the number one format in the world, how are these satellite services servicing their customers by not put putting talk having at least one channel, one channel for talk radio? I think it's an abomination. It's ridiculous. Why aren't we on these direct satellite services? Talk radio should be all over it. At least one channel. So if you next time you send in your build a dish or direct or RCA whoever you deal with, raise hell with them. Tell them how come you don't have talk radio on there? What the hell's the matter with you people? Who needs all of that music? I mean, the music is nice. It's fine, but there is this other medium. In fact, the all-consuming talk radio medium, number one right now, and you guys don't even have it. What the hell's the matter with you? Raise hell with them. West of the Rockies, you're on the air.
 
 [03:30:29] Caller 18:  
-Hi Art. You know the song you were asking about, mother and child reunion.
+Hi, Art. You know the song you were asking about, mother and child reunion.
 
 [03:30:35] Art Bell:  
 Yes.

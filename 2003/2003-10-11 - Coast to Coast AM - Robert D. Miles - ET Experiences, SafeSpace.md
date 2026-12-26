@@ -2395,7 +2395,7 @@ I'm pretty good.
 I have three questions to ask you. My first question is about the UFO occupants. Were they Nordic looking? And second question: Have you read the book about the book called *The Threat* by David Jacobs? And third question.
 
 [02:42:32] Art Bell:  
-Well, that's a lot. Let's let's start off. Were they Nordic looking?
+Well, that's a lot. Let's start off. Were they Nordic looking?
 
 [02:42:36] Robert D. Miles:  
 Not all of them. There were some Nordic meaning, I suppose, blonde and and white, and not necessarily tall.

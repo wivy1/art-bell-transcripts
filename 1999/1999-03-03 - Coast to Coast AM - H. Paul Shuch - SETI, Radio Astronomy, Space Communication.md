@@ -2647,7 +2647,7 @@ Yeah, I already have that information.
 07643\. This is for everybody else, Gary.
 
 [03:21:09] Caller 18 (Gary):  
-Okay, good. Okay, hey Art, I love your book, The Quickening.
+Okay, good. Okay, hey, Art, I love your book, The Quickening.
 
 [03:21:14] Art Bell:  
 Thank you.

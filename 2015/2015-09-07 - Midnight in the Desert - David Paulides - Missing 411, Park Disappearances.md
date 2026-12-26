@@ -1171,7 +1171,7 @@ Well, I think all these things are going to be revealed because if you notice, t
 Well, I hope you're right. I really do. Let's go to Skype and Trey in Atlanta. Hello.
 
 [02:05:42] Caller 10 (Trey):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:05:44] Art Bell:  
 Fine.

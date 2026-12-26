@@ -1092,7 +1092,7 @@ All right. Boy, boy, this is a lot, awful lot, in what you're saying. I've worke
 And boy, is I'll tell you that's one giant can of worms. First-time caller line, time short. You're on with Doctor Klimo. Hi.
 
 [02:28:12] Caller 15:  
-Hi Art. Hi, Doctor Klimo. I got to say, this is a rare opportunity. I normally work Monday through Thursday, and I get to listen to George every night. And I've tried eternally to call in, but tonight, for some reason, this is a situation that had to be.
+Hi, Art. Hi, Doctor Klimo. I got to say, this is a rare opportunity. I normally work Monday through Thursday, and I get to listen to George every night. And I've tried eternally to call in, but tonight, for some reason, this is a situation that had to be.
 
 [02:28:30] Jon Klimo:  
 Right.

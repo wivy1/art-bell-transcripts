@@ -1211,7 +1211,7 @@ Oh, absolutely. You know, when you leave your body like that, you create a space
 Okay, let's go to Skype. Jeff, you're on the air with Father Ashcraft. Hi.
 
 [01:53:25] Caller 8 (Jeff Scepter):  
-Hey Art, it's good to have you back on the air. It's awesome.
+Hey, Art, it's good to have you back on the air. It's awesome.
 
 [01:53:30] Art Bell:  
 Thank you.

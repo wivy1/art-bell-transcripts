@@ -1655,7 +1655,7 @@ Yeah.
 Whether the nation is going to come to a screaming halt, January 1, 2000, is not boring.
 
 [01:49:31] Disorder:  
-And before you start, Pete, hey Art,
+And before you start, Pete, hey, Art,
 
 [01:49:33] Art Bell:  
 Yeah,
@@ -4577,7 +4577,7 @@ You know, in the world of bumper music, you rarely get to finish one, so I thoug
 You know why I like running that? 'Cause I agree with it. You know what happened to the Republicans? What happened to the Democrats? Easy answer. They all got into bed, and then, then, then, to pile one hypocrisy upon another. As I said the other night, they probably smoked a cigarette afterwards. West of the Rockies, you're on the air. Hello.
 
 [04:34:49] Caller 44 (Reverend Chris):  
-Hey Art, this is Reverend Chris in Wenatchee, KPQ.
+Hey, Art, this is Reverend Chris in Wenatchee, KPQ.
 
 [04:34:53] Art Bell:  
 Oh, sounds like you're talking to Kenny on South Park or something. What kind of phone is that?

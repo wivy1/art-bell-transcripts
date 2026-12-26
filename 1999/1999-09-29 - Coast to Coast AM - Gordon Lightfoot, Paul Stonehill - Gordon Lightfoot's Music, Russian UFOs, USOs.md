@@ -2282,7 +2282,7 @@ See, that's not you. I could have a little more than that, but it's been great t
 That it does, all right. Thank you very much. It's all right, blah blah blah. Maybe somebody out there can help me with that. It's all right, blah blah blah. It's all right is not the title. It's part of a song. It is the traditional difficulty in finding any song. And believe me, I have spent countless hours, if not days, racking my brain, calling up people who I know who know any record and humming to them, with limited and sometimes no success at all. But it's all right. Recited to me, not sung. Blah blah blah is not going to get me there. Sorry. West of the Rockies, you're on the air. Hello.
 
 [03:04:39] Caller 18:  
-Hi Art, how you doing?
+Hi, Art, how you doing?
 
 [03:04:40] Art Bell:  
 I'm fine.

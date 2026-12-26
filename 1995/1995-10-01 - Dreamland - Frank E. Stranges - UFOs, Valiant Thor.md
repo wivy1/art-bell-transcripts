@@ -683,7 +683,7 @@ I'm here.
 Alright. good. Let's rock 'n roll. Let us begin here. East of the Rockies, you're on the air with Dr. Stranges. Hi.
 
 [00:55:39] Caller 1:  
-Good evening Art and good evening Dr. Stranges.
+Good evening, Art and good evening Dr. Stranges.
 
 [00:55:45] Frank E. Stranges:  
 Good evening.
@@ -896,7 +896,7 @@ It could have been Canadian high flying geese, as well!
 Yea, that's right. West of the Rockies, you're, would have been on the air, excuse me. Wild card line, you're on the air with Dr. Stranges. Hi.
 
 [01:07:59] Caller 3 (Rick):  
-Good evening Art. Good evening Dr. Stranges.
+Good evening, Art. Good evening Dr. Stranges.
 
 [01:08:04] Frank E. Stranges:  
 Good evening, sir.
@@ -1451,7 +1451,7 @@ Alright.
 It is absolutely incredible. Alright. East of the Rockies, you're on the air with Dr. Stranges. Hi.
 
 [01:33:07] Caller 8:  
-Hello Art.
+Hello, Art.
 
 [01:33:09] Art Bell:  
 Hello.
@@ -1556,7 +1556,7 @@ Yes, you're on the air, sir.
 Uh, this is James in Oklahoma City.
 
 [01:38:39] Art Bell:  
-Hello James.
+Hello, James.
 
 [01:38:41] Caller 9 (James):  
 Uh, I was wondering if, uh, the gentleman that he talked to that was supposedly from Venus, does he have any information about the faces on Mars?
@@ -1631,7 +1631,7 @@ Ok. Thank you.
 Alright. Thank you. Interesting. Very interesting. Wild card line, you're on the air with Dr. Stranges. Hi.
 
 [01:44:29] Caller 11:  
-Uh, hello Art. KABC, Los Angeles.
+Uh, hello, Art. KABC, Los Angeles.
 
 [01:44:33] Art Bell:  
 Yes sir.
@@ -1901,7 +1901,7 @@ We're gonna have to expand our music!
 Alright. East of the Rockies, you're on the air with Dr. Stranges. Hi.
 
 [02:03:04] Caller 14:  
-Hello Art and hello Dr. Stranges.
+Hello, Art and hello Dr. Stranges.
 
 [02:03:08] Frank E. Stranges:  
 Yes, hello.
@@ -2039,7 +2039,7 @@ Why not.
 Huh. East of the Rockies, you're on the air with Dr. Stranges. Hello.
 
 [02:09:56] Caller 16 (Sky):  
-Hello Art, this is Sky in New Orleans.
+Hello, Art, this is Sky in New Orleans.
 
 [02:10:01] Art Bell:  
 Yes sky.

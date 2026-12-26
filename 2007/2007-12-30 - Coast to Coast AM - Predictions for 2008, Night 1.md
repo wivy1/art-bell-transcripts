@@ -145,10 +145,10 @@ I'm looking forward to it. I'll be listening in the interim.
 Yeah, take care. All right, there you have it. So that's how it works. You make the prediction. I'll give it a number. Next year, we will review it for accuracy. Now, to give you a little idea, let me go through a few of these. Now I'll hold them till the bottom of the hour. I'll hold them coming out of the bottom of the hour. We'll begin reviewing some of the. Boy, you did not do well in the beginning, not well at all. Let's go to wildcard line 3. You are on the air. Hello.
 
 [00:14:36] Caller 3 (Rick):  
-Hey Art, this is Rick. I'm calling from Franklin, Tennessee, outside of Nashville, listening to 1510 WLAC.
+Hey, Art, this is Rick. I'm calling from Franklin, Tennessee, outside of Nashville, listening to 1510 WLAC.
 
 [00:14:44] Art Bell:  
-Hey Rick.
+Hey, Rick.
 
 [00:14:45] Caller 3 (Rick):  
 Hey, how are you?
@@ -524,7 +524,7 @@ Okay. Thank you.
 All right, take care. So Bugs comes out of hiding, is that correct? And leads us to Bigfoot. It was interesting. I thought when we had the Bigfoot expert on, you remember that? And luckily, Bugs decided to come out of hiding, and got on the air. And I thought our guest almost passed out. I mean, he was sort of here, suggesting that yes, Bigfoot is real, and Bigfoot needs to be protected. And as he listened to Bugs' story, I could almost see his face turning green. It really got to him. It got to the point where he almost couldn't say anything. Wildcard line 4, you are on the air. Hello,
 
 [00:34:31] Caller 10 (Rick):  
-Hi Art. This is Rick out here in Arkansas, a longtime listener.
+Hi, Art. This is Rick out here in Arkansas, a longtime listener.
 
 [00:34:35] Art Bell:  
 What part of Arkansas, Rick?

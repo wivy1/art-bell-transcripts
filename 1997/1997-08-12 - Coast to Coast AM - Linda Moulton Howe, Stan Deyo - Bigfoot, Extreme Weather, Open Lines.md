@@ -527,10 +527,10 @@ Yeah.
 All right. I appreciate the call. Thank you. And it's shades of contact. The machine. I don't care what anybody says. I liked Contact. I interviewed Budd Hopkins the other night on Dreamland, and he didn't like it. Leonard Nimoy wasn't crazy about it either. But I liked Contact. I wonder why it is that people who are actors or who are into this topic heavily seemed not to like it. I guess it depended on what level you were approaching it from. I don't know. I just I really liked it. From the Associated Press, I have here in my hot little palm the ten riskiest places to live in the United States. Do you want to hear them? Number one. Oh no, maybe I should do it the other way around, huh? Ah no, number one. Almost any place in California. Reason: earthquakes, wildfires, landslides, volcanoes, giant sea waves, smog, freeway snipers, oil spills, and future water shortages. Seattle. Reason: located only 70 miles from Mount Rainier and Glacier Peak considered active volcanoes, also subject to but not prepared for earthquakes. Coastal Alaska and Hawaii. Reason: subject to great sea waves called tsunamis. Four. North Carolina's Outer Banks. Reason: pretty obvious. Hurricanes compounded by barrier island. Difficult areas to evacuate. Five. Miami. Reason: obvious again. Hurricanes. High crime rate. Six. Louisiana. The coast. Reason: hurricanes, air and water pollution from chemical industry. Seven. Floodplains of the Mississippi and other major rivers. Reason: floods like those of 1993 in the Upper Midwest. Number eight is floodplains on smaller waterways. Reason: flash floods kill hundreds of unsuspecting people every year. Growing southern cities. Number nine. Reason: warm weather all year favors housebreakers and other criminals. Many young males, often unemployed, flock to these cities. And number ten: the neighborhood of a nuclear power plant anywhere. Reason: major accidents are rare, but have happened, and there is also the chance of terrorism. That is the list of the riskiest places to live in America. Interesting. West of the Rockies, you're on the air. Hi.
 
 [00:56:37] Caller 6 (Nick):  
-Hey Art, this is Nick from Shelton, Washington.
+Hey, Art, this is Nick from Shelton, Washington.
 
 [00:56:40] Art Bell:  
-Hi Nick.
+Hi, Nick.
 
 [00:56:41] Caller 6 (Nick):  
 Hey, I got a couple questions and a comment.
@@ -2948,7 +2948,7 @@ Well, then.
 And if he's not dead, so what? I don't care. I don't care. His music lives on.
 
 [02:48:22] Art Bell:  
-All right, let's let's just imagine for a second he's not dead.
+All right, let's just imagine for a second he's not dead.
 
 [02:48:26] Caller 26:  
 Okay.
@@ -3611,7 +3611,7 @@ You're welcome. Have a good day.
 Yeah, you too. By the way, I got a date all screwed up. I am not going to do this potential book signing in San Diego on September 25th. It's October 25th. I'm not good with dates. I'm really not good with dates. And my wife claims to be better. But we both had to be called by our publisher to be reminded that it was our anniversary. Nevertheless, she advises me I gave out a wrong date, and I did. It's October 25th in San Diego at Barnes and Noble, I think. And that came to me a very backdoor sort of way. In other words, my publisher didn't tell me that. A radio reporter told me that. So I don't know if it's true. First time caller line, you're on the air. Hello.
 
 [03:26:17] Caller 32:  
-Yeah, hi Art. How you doing?
+Yeah, hi, Art. How you doing?
 
 [03:26:19] Art Bell:  
 Okay.

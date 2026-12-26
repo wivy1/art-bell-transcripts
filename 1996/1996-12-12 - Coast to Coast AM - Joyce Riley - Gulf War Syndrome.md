@@ -1598,7 +1598,7 @@ All right, I'll do that right now.
 Standing by. All right. Hello. See, somebody, another case of somebody who doesn't have their radio nearby. All right. All right. Goodbye. East of the Rockies, you're on the air.
 
 [02:32:09] Caller 28 (Scott):  
-Hello, hey Art, how you doing?
+Hello, hey, Art, how you doing?
 
 [02:32:11] Art Bell:  
 Fine.

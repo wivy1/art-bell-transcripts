@@ -1292,7 +1292,7 @@ But you have to prove you have $300. You got to stay in the hotel and play the O
 Easy, all right. Thank you, my friend. I'll tell you, there is a direct flight. You know, I guess there wasn't at the time that I went, but let me tell you how I had to go to Portland when I went. Going up was not bad. We landed in Salt Lake City and they opened the airplane's doors and it got very cold. So it was cold up there. Boy, I'll tell you one thing. Salt Lake is a beautiful, beautiful, beautiful area. Flew over the Great Salt Lake. Man, it's weird from the air. There are areas of the Salt Lake that are purple from the air. It's really weird. At any rate, Salt Lake and then Portland. Coming home, I had to fly from Portland to Oakland, from Oakland to Los Angeles, from Los Angeles to Las Vegas. Now, as I was leaving the airport in Las Vegas, I saw a gigantic sign that said "Brand New Direct Las Vegas to Portland Service." I saw a big billboard as I as I as I came home, and I thought, but I suppose to get me there at the appropriate time, they had to pull some strings and send me here and there. And they certainly did send me here and there. Coming into Los Angeles is always a nail biter for me, and the reason for that is is that there is so much traffic. Plus, it takes you about as long to taxi once you land at LAX to the point where the airplane is going to board disgorge, and then board its new passengers. It takes as long on the ground as it did to get from Oakland to L.A. I mean, it's like we did half the trip in the air and the other half the trip on the ground as we taxied. Ridiculous! First time caller line, you're on the air. Hi.
 
 [01:31:05] Caller 22 (Matt):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [01:31:06] Art Bell:  
 Okay.
@@ -2213,7 +2213,7 @@ You say, okay, this isn't something I want, and then you set it back down exactl
 Yes. Yes, because you are. It's a very that's as as bad a question as the cat thing, but technically yes. Once you have picked up that green piece of paper, even though your motivation was less than, well, I'm not going to say it less than worthy. I mean, if I saw money in the ground, I'd pick it up. I have. What's the most money you've ever found? I found a $100 bill once. So cool. Anyway, yes. Once you have that piece of paper in your hand, to then toss it back down makes you a guilty guilt by association. Certainly, it's complicity. Definitely, I would say it is littering. But it's a hard call. First time caller line, you're on the air. Hello.
 
 [02:12:46] Caller 36 (Scott):  
-Hi Art, hang on.
+Hi, Art, hang on.
 
 [02:12:47] Art Bell:  
 All right.

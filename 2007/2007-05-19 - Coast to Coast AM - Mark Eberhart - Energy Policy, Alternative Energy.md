@@ -459,10 +459,10 @@ Five days, Art. I mean, it's this rolling line. You can't believe it. It's this 
 I assume we'll all hear about it on the news. You know, I'd like to add that he had, though he had a kind of a gruff voice, he had a remarkably good connection. He said he was calling, probably voice over IP through the internet, and it's worth noting that his connection was better than 90% of the cell phone connections we get. Isn't that interesting? Now, it too was digital. It probably carried a little more bandwidth than the average cell phone call. I'm, I'd like to petition the cell phone companies to increase the bandwidth a little bit or do whatever they have to do to get the voice quality of cell phones up at least as high as the old analog phones. Boy, that would make me happy. East of the Rockies, you're on the air.
 
 [00:30:07] Caller 11 (Chris):  
-Hey Art, this is Chris in Tennessee.
+Hey, Art, this is Chris in Tennessee.
 
 [00:30:10] Art Bell:  
-Hey Chris.
+Hey, Chris.
 
 [00:30:11] Caller 11 (Chris):  
 Hey, I just wanted to respond to the caller who was asking about the salvia. I believe that salvia divinorum is an actually naturally occurring a plant that the most potent psychedelic, naturally occurring psychedelic on Earth, and my Mayans, I think, in the Mexicans have used it the shamans for centuries, and I would relate it to like a DMT experience. It's kind of short lived, but very potent. You know, 10 or 15 minutes.

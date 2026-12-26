@@ -2558,7 +2558,7 @@ Yes, sir.
 Hey, I'd like to start doing this, and actually, I'd like to try and solve some murders. So, what do they recommend I do? Do I go to the crime scene where the body's found, or the gravesite? Where should I go?
 
 [02:49:06] Art Bell:  
-Well, let's let's ask the primary question, you two. Would this be a useful tool in solving murders? Do you think?
+Well, let's ask the primary question, you two. Would this be a useful tool in solving murders? Do you think?
 
 [02:49:15] Barbara McBeath:  
 I think it possibly could be.

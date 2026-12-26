@@ -967,7 +967,7 @@ Yes, you're correct, and there's every reason to ask these questions about these
 Very quickly, Steve in Costa Mesa, you're on the air with Dr. Rorke.
 
 [02:14:10] Caller 12 (Steve):  
-Oh, good evening, hi Art and Dr. Rorke. I've been listening to the show and when it first opened, I thought, boy, I wish I could have met Dr. Rene or is it Rene? But because the reason I'm calling is because I worked for a studio in 1969 that owned the color lab that did all the still work that came back from the moon, and that same studio also owned an optical house, in other words, a place to do special effects with film. And I remember the names of everybody and I remember the names of the companies, but I wouldn't want to say them over the air because I might get a million phone calls. I don't know.
+Oh, good evening, hi, Art and Dr. Rorke. I've been listening to the show and when it first opened, I thought, boy, I wish I could have met Dr. Rene or is it Rene? But because the reason I'm calling is because I worked for a studio in 1969 that owned the color lab that did all the still work that came back from the moon, and that same studio also owned an optical house, in other words, a place to do special effects with film. And I remember the names of everybody and I remember the names of the companies, but I wouldn't want to say them over the air because I might get a million phone calls. I don't know.
 
 [02:14:58] Stephen Rorke:  
 But I wouldn't do that.

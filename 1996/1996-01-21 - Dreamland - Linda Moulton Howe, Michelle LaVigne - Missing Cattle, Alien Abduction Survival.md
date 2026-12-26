@@ -149,10 +149,10 @@ Okay.
 All right, take care, Linda. That's Linda Moulton Howe, who is an investigative journalist, actually, an Emmy award-winning producer. And I never knew what happened after that. I only remember falling to my knees, covering my eyes, and praying. I've never forgotten all that. That was 24 years ago. From Elizabeth. Now coming up in a moment, the author of the Alien Abduction Survival Guide, with a clear implication that she was abducted, and we'll find out in just a moment. Michelle LaVigne. Michelle was, I guess, regressed by Professor John Mack. The foreword to her book is written by Marc Davenport. It should be a fascinating interview. It's coming up in just a moment. You're listening to, of course, Dreamland on a Sunday evening. I'm Art Bell. Glad to have you here. We'll be right back. Michelle. Are you there? Let's see. There. Now you should be there now.
 
 [00:16:23] Michelle LaVigne:  
-Oh hi Art.
+Oh hi, Art.
 
 [00:16:24] Art Bell:  
-Hi Michelle. How are you?
+Hi, Michelle. How are you?
 
 [00:16:25] Michelle LaVigne:  
 Oh I'm pretty good. How about yourself?
@@ -1057,7 +1057,7 @@ Right. You know, going a half tone up, a half tone down from it. But really, I d
 Theory, but it's something that you do. You get obsessed with these little things. You want to find out, you know.
 
 [01:10:36] Art Bell:  
-All right, all right. Let's let's go west of the Rockies. You're on the air with Michelle LaVigne. Hello.
+All right, all right. Let's go west of the Rockies. You're on the air with Michelle LaVigne. Hello.
 
 [01:10:41] Caller 5:  
 Oh, hello. Good evening, Mr. Bell, and to you and your guest.

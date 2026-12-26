@@ -99,7 +99,7 @@ Obviously, so you became involved with MUFON for one thing, right?
 Yeah, I'm the state director of Nebraska. I just was appointed that position. Dr. Jack Kasher just retired from the organization after 25 years. I mean, he's still a member, but I mean, he stepped down as state director.
 
 [00:17:14] Art Bell:  
-Let's let's talk about MUFON a little bit. You probably know Peter Davenport. I interview him regularly, right?
+Let's talk about MUFON a little bit. You probably know Peter Davenport. I interview him regularly, right?
 
 [00:17:21] David Pares:  
 Yes. I look at his site on a regular basis.

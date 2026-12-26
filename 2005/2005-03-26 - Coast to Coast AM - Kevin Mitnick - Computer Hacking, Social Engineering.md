@@ -692,7 +692,7 @@ Wow!
 All for marketing and advertising, and what?
 
 [01:02:39] Art Bell:  
-All right, well, that's fairly mundane. I mean, that's that's not too bad. But you also have the feeling that these data miners or keystroke things or whatever could be a lot more malignant in their intent.
+All right, well, that's fairly mundane. I mean, that's not too bad. But you also have the feeling that these data miners or keystroke things or whatever could be a lot more malignant in their intent.
 
 [01:02:50] Kevin Mitnick:  
 Oh, certainly. I mean, the adware, while it's while people don't appreciate being tracked, you know, for privacy purposes, the most insidious type of software is the real spyware, which monitors what you're doing. In fact, there was this guy in New York who went to all the different Kinko's copier establishments out in New York and installed keystroke loggers on all those computers. So anyone that would use their online banking or sign on to sensitive email from Kinko's, all all all their communications were essentially and all their keystrokes were monitored by the bad guy. And eventually, got caught because what he was doing this was for identity theft.

@@ -473,7 +473,7 @@ You can view yes, you can view. It turns out that this idea of destiny is real, 
 That away. You don't want to give it away?
 
 [00:37:39] Edward A. Dames:  
-No, no. I think that that's that's something that people need to do for themselves.
+No, no. I think that that's something that people need to do for themselves.
 
 [00:37:43] Art Bell:  
 That leaves us crawling around as maggots.
@@ -1007,7 +1007,7 @@ Something, that's just just as you might guess. Russia and China and prophecy. T
 All right, sir. Thank you very much. Thank you, and take care. East of the Rockies, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [01:23:48] Caller 3:  
-Yeah, hey Art.
+Yeah, hey, Art.
 
 [01:23:49] Art Bell:  
 Where are you, sir?

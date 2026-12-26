@@ -711,7 +711,7 @@ Yeah, and you know, when you talk about this kind of technology, let me explain 
 Doctor, just before you do one other point before I forget it, and that is that 60 Minutes made the point that these sorts of weapons are very interesting, but unfortunately, they've not yet perhaps figured out how to stop the effect from being applied to those using the weapons.
 
 [02:09:00] Nicholas J. Begich:  
-Okay, let's let's talk about the biological effect, and maybe this explains why some of our own servicemen have come back with these unexplainable disorders.
+Okay, let's talk about the biological effect, and maybe this explains why some of our own servicemen have come back with these unexplainable disorders.
 
 [02:09:11] Art Bell:  
 That's where I was headed.

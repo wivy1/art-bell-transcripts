@@ -1165,7 +1165,7 @@ At a radio station I once worked for, which I will not name, I do these things, 
 West of the Rockies, you're on the air. Good morning. Hello there. Goodbye. East of the Rockies, you're on the air. Good morning.
 
 [01:01:43] Caller 17 (Mr. Negative):  
-Yeah, hi Art. Hello, Mr. Negative here.
+Yeah, hi, Art. Hello, Mr. Negative here.
 
 [01:01:46] Art Bell:  
 Mr. Negative, what are you negative about?
@@ -2624,7 +2624,7 @@ Yes.
 Okay. Well, there you are. Yes, that's exactly what Joyce Riley said. That this appears now to be catching, and that relatives and friends of those who were there are coming down and getting ill. Now they're still arguing about chemical weapon exposure, and you don't hear our politicians even mention biological. But I think that's of more concern, particularly if it's contagious. Wildcard line, you're on the air. Hi.
 
 [01:46:04] Caller 34 (Wayne):  
-Hey Art, this is Wayne over here in Houston, man.
+Hey, Art, this is Wayne over here in Houston, man.
 
 [01:46:06] Art Bell:  
 Yes, sir.

@@ -668,10 +668,10 @@ I think that there's possibly something going on in there, or it may lead to som
 All right, sir. Well, let me know when you get out how it goes. I think he's probably suggesting the rest of us look into it. I've always been fascinated, as you know, with very deep holes in the ground, tunnels, the inside of mountains. Absolutely intrigued, but never sufficiently to go scurrying down a rope, you know, into some dark pit or something. East of the Rockies, you're on the air. Hello.
 
 [00:37:37] Caller 14 (Jim):  
-Yeah, hi Art. This is Jim from Fort Lauderdale, listening on WIOD.
+Yeah, hi, Art. This is Jim from Fort Lauderdale, listening on WIOD.
 
 [00:37:41] Art Bell:  
-Hi Jim.
+Hi, Jim.
 
 [00:37:41] Caller 14 (Jim):  
 I'm a truck driver, as you can tell.

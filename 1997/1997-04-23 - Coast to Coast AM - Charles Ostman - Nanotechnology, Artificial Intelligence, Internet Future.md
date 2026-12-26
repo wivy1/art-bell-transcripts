@@ -577,7 +577,7 @@ I'm not so sure. I'm secure about it. Charles, hold on. When we come back, nanot
 Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:00:04] Art Bell:  
-It is, and I feel a little like a three eighty six trying to listen to a pendulum. Charles Ostman races right ahead. We're going to try and slow him down a little bit here for you folks, and talk a little bit about nanotechnology. It is fascinating. All right, back now to Charles Ostman. Charles, let's try and slow it down, and let's let's give them an idea of what nanotechnology is. We've been through a pretty heavy duty session here on where the net may be going.
+It is, and I feel a little like a three eighty six trying to listen to a pendulum. Charles Ostman races right ahead. We're going to try and slow him down a little bit here for you folks, and talk a little bit about nanotechnology. It is fascinating. All right, back now to Charles Ostman. Charles, let's try and slow it down, and let's give them an idea of what nanotechnology is. We've been through a pretty heavy duty session here on where the net may be going.
 
 [01:00:42] Charles Ostman:  
 Okay, and the two do connect to each other, and that's why we've been talking. All

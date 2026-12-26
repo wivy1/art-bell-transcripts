@@ -961,7 +961,7 @@ Militia. The militias of today would be more like it.
 Militias of today. All right. Well, thank you very, very much for the call. Think about that. Imagine that. At least he's innovative. Now, you know, we have no way of knowing if he's really a time traveler, but he could be. He very well could be. It could be. There's lots of time travelers out there. So when people make these claims, and you know, he sounded at least serious. That's plausible. I mean, don't governments always use crisis to take charge? When there's some great crisis, suddenly there is what? Some kind of martial law. Some sort of somebody to take charge. So, if the world really got out of control, I suppose the UN could make its bid. Right? It's definitely a possibility. Let's try Skype. Sean, you're on midnight.
 
 [01:01:02] Caller 8 (Sean):  
-Oh wow! Hi Art. Thank you for having me on the show.
+Oh wow! Hi, Art. Thank you for having me on the show.
 
 [01:01:04] Art Bell:  
 Sure thing.

@@ -1378,7 +1378,7 @@ The volcano Montserrat is about to let go. They think in the Caribbean. If it do
 Good morning, Art. Mike in Denver.
 
 [01:25:10] Art Bell:  
-Yes, hi Mike.
+Yes, hi, Mike.
 
 [01:25:11] Caller 20 (Mike):  
 Hey, I don't know if you covered this before. I sort of get your radio program hit and miss, but in regards to the is that the conjoined twins?

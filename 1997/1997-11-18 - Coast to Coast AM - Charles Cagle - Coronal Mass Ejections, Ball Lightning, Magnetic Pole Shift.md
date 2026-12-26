@@ -1568,7 +1568,7 @@ I would like to ask your guest. Well, actually, I've written and write many book
 Okay, well that's an easy answer, and the answer is that he began to study ball lightning, and from the physics of ball lightning, he began to understand the physics of the planet that we live on and the sun that shines in our eyes for x number of hours per day, and applied all of that to his conclusions, which by the way are readily available on my website to see, and that is what I recommend that everybody go on up there who can, or go to a library and go to my website, and just click on the name Charles Cagle, and it'll take you immediately an entire page, painstakingly put together by my webmaster from material that Charles sent, and you can read about it. East of the Rockies, you're on the air with Charles Cagle. Hi.
 
 [01:54:13] Caller 10:  
-Hey Art.
+Hey, Art.
 
 [01:54:14] Art Bell:  
 Where are you?

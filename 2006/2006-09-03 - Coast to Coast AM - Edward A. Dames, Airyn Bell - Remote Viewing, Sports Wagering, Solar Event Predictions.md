@@ -1253,7 +1253,7 @@ I mentioned on your show two years ago that World War III already started. It's 
 Okay. First time caller line. Your turn with Major Ed Dames.
 
 [02:24:03] Caller 17:  
-Hi Art, hi Ed, how you guys doing?
+Hi, Art, hi Ed, how you guys doing?
 
 [02:24:06] Art Bell:  
 Okay, great.

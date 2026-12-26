@@ -24,7 +24,7 @@ Went to the grocery after the show last night, we actually went to the grocery s
 By the way, the webcam photo remains my three furry ones. My little Filipino adoptee has got a cold. Now I guess cats catch colds like anybody else, but she is sneezing. So I suppose cats like human beings getting on an airplane and having to fly from one side of the world to the other. And they really made a trip going through Europe, then all the way across. Actually, I suppose they came over the pole to get to L.A. Anyway, however they got here from Europe, and then the far Pacific, Southeast Asia. It's a long trip. And I generally get colds, no exception this time. I have one. I'm working on one right now, but she has been sneezing. So I suppose if it keeps up, off to the vet, with her we will go. All right, let us begin seeing what awaits in the night. One never knows. First time caller line, James in Kansas. You're on the air.
 
 [00:14:30] Caller 1 (James):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:14:31] Art Bell:  
 I'm quite well.

@@ -2279,7 +2279,7 @@ All right, back to the present. West of the Rockies, you're on the air with Step
 Yes, hello. This is Keith in Hamilton, Ontario.
 
 [02:33:24] Art Bell:  
-Hey there. Hi. Hey Keith, I like Hamilton and I like Ontario.
+Hey there. Hi. Hey, Keith, I like Hamilton and I like Ontario.
 
 [02:33:28] Caller 18 (Keith):  
 Oh, great! Thanks. Yeah, I have a really weird question for you.

@@ -1448,7 +1448,7 @@ I knew it too. And of course, science fiction writers always talk about the ansi
 Yeah, big one. Speaking of distances, Andy- Jazz it is, down in Australia. Hello.
 
 [02:08:33] Caller 11 (Jazz):  
-Hey Art, how are you?
+Hey, Art, how are you?
 
 [02:08:34] Art Bell:  
 I'm very well indeed, thank you.
@@ -1535,7 +1535,7 @@ Yeah, that's kind of frightening. Yeah, right. It was like a movie screen lit up
 Maybe you weren't gone long enough for that. I really appreciate the call, George, all the way from Germany. Thank you. We're developing this very international audience. Let's go to Denver. You're on the air with Loyd.
 
 [02:15:02] Caller 13 (Matt):  
-Hey Art, this is Matt, your undefeated atheist from Friday night. Part of the
+Hey, Art, this is Matt, your undefeated atheist from Friday night. Part of the
 
 [02:15:07] Art Bell:  
 Five and zero, Matt.

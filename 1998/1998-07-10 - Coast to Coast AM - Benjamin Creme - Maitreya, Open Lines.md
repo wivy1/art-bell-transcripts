@@ -3248,7 +3248,7 @@ Whatever it is, it's we're in the middle of it.
 Well, with that, I certainly agree. Thank you. We are in the middle of it, to be sure. We're in the middle of something. We're in the middle of something that is coming and coming now rapidly. I believe that with every fiber of my being. Not necessarily the end of the world. I'm not an end of the worlder, because the world is going to go on. However, whether we continue to walk upon it and twirl upon it, that's a different question entirely. West of the Rockies, you're a dial tone. You're boring. First time caller line. You're on the air. Hi. Going once. Going twice. Gone. Wildcard line. You're on the air. Good morning.
 
 [03:17:50] Caller 35 (Jeff):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [03:17:51] Art Bell:  
 Okay.
@@ -3257,7 +3257,7 @@ Okay.
 This is Jeff in Topanga Canyon, California.
 
 [03:17:54] Art Bell:  
-Hi Jeff.
+Hi, Jeff.
 
 [03:17:55] Caller 35 (Jeff):  
 I had a comment about the Antichrist.

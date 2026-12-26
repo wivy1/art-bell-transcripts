@@ -137,7 +137,7 @@ Yeah, you almost wonder because of the time factor if it might have been a healt
 I don't know. I mean, you, I suppose you could jump to some sort of conclusion like that because Johnny Carson. You know, I had no clue, and I don't think the rest of the world really did either that he was ill, emphysema. So that would have been a fairly long-term, protracted illness, I would think. But he kept it from everybody, and so it was, unless it was something like you know a healthcare worker close to him or something of that order. There shouldn't have been a hint of it, and you would have imagined Johnny would have had another 10 years easily, because he, you know, you just never heard anything. So of course it's a really big shock. Wildcard line, you're on the air. Hello.
 
 [00:26:46] Caller 4:  
-Hi Art, how you doing?
+Hi, Art, how you doing?
 
 [00:26:47] Art Bell:  
 Quite well, thank you. How are you?

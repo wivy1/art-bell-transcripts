@@ -630,7 +630,7 @@ Oh, I do, and it's funny too because we have this long-running three-year series
 Okay, let's go to the first time caller line and say good morning. You're on the air. Where are you?
 
 [01:51:25] Caller 4 (Cornelius):  
-Hey Art, how you doing there? And Dr. Peter Ward, how you doing there?
+Hey, Art, how you doing there? And Dr. Peter Ward, how you doing there?
 
 [01:51:29] Art Bell:  
 Very well.

@@ -3126,7 +3126,7 @@ Have a good day.
 Livers on the road. Yeah. Back now to open line. Anything goes, and it really does. Talk radio. International line, you're on the air. Good morning.
 
 [02:20:13] Caller 46 (Tim):  
-Hey Art, this is Tim from Calgary, Alberta.
+Hey, Art, this is Tim from Calgary, Alberta.
 
 [02:20:16] Art Bell:  
 Calgary, Alberta, another Canadian clone. How you doing?
@@ -4102,7 +4102,7 @@ Okay, thank you.
 See you later. Ah, did you hear that? That sweet little deceptive voice that applies barcodes on a daily basis. East of the Rockies, you're on the air. Hello. Hello, hello. Going once, twice, three times. Gone. Wildcard line, you're on the air. Hi.
 
 [02:51:39] Caller 61 (Jan):  
-Hey Art, how you doing? This is Jan, Las Vegas.
+Hey, Art, how you doing? This is Jan, Las Vegas.
 
 [02:51:42] Art Bell:  
 All right.

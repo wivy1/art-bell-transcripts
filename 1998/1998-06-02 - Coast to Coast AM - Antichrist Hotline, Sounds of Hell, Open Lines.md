@@ -943,7 +943,7 @@ Oh, you're not.
 No, I'm not. Well, okay. And besides, tonight we'll tell the story. I mean, we'll see. It's entirely possible the antichrist could be a woman, and that the references to he just could have been a sort of a sign of the times, where anything significant would have been a he. When you think about it, the antichrist could easily be a woman out there, maybe working in an office, a housewife, your bus driver, your school teacher, your Sunday school teacher. Anybody. Wildcard line, you're on the air. Hi.
 
 [00:56:55] Caller 14:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:56:56] Art Bell:  
 I'm okay.

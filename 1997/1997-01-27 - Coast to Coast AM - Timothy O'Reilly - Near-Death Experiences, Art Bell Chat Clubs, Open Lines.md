@@ -1777,7 +1777,7 @@ Thank you very much. Yeah, you've got to read the article. You can't just peruse
 Yes, my name is Ken. I'm in California.
 
 [02:30:45] Art Bell:  
-Hi Ken.
+Hi, Ken.
 
 [02:30:46] Caller 21 (Ken):  
 Okay, from what I heard years ago on the article that you have up on your web page, is that when the person died, they lost a specific amount of weight.

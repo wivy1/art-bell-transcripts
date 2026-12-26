@@ -914,7 +914,7 @@ Yeah.
 All right, sir. Thank you very much. Happy for you. I thought we were onto something for a moment there. The interesting thing, of course, about September 11th is that there really was nobody that I'm aware of. I mean, there were some sort of weak attempts at claims of predictions, but there really were none. And I thought it was really fair, frankly, when many people said, "Well, where were the remote viewers? Where were the psychics? Where were where was the whole group of them in one of the biggest events that's occurred? No, the biggest event, I suppose, that's occurred in our lifetime. Not a one of them caught whiff of it. We had no people calling up saying September 11th. Oh my God, something awful is going to happen. Watch out. All the rest of it. What you would have expected just simply didn't occur in or out of this forum or any other that I'm aware of. International line, you're on the air. Hello.
 
 [01:25:32] Caller 13 (Tim):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [01:25:33] Art Bell:  
 All right, sir. Where are you?

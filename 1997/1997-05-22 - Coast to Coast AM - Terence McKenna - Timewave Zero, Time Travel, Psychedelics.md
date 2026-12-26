@@ -1435,7 +1435,7 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 ea
 All right, unregulated anarchy to follow. In other words, open lines coming up. I'm Art Bell, and I know that you're going to have some reaction to the last four hours. All kinds of reaction. We'll dive in in a moment. All right. Well, that earned it. In answer to a question just posed to me in a chat room, is it Art or Ramona? It's Art, and yes, I am in a chat room right now, on America Online, and you can you're welcome to join us. Welcome to join us. It's you just get on AOL and then enter keyword Art Bell. No, go click on keyword and type in Art Bell. It'll take you to the ParaScope area, and when you get in there, click on the Grassy Knoll chat room, and boosh, you will be in there with other anarchistically bent people, including myself. West of the Rockies, you're on the air. Hello there.
 
 [02:23:56] Caller 12 (Aubrey):  
-Hi Art, how you doing?
+Hi, Art, how you doing?
 
 [02:23:57] Art Bell:  
 I'm doing.

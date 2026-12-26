@@ -2071,7 +2071,7 @@ All right, well, you're confused because you won't turn your radio off. I don't 
 Hey, Art, it's Phil in New Hampshire.
 
 [02:43:00] Art Bell:  
-Hi Phil.
+Hi, Phil.
 
 [02:43:01] Caller 15 (Phil):  
 Happy Thanksgiving.
@@ -2086,7 +2086,7 @@ And that's about it for tonight.
 All right. All righty. All right. The Northeast is absolutely short-spoken this morning. Happy Thanksgiving. Well, the very same to all of you out there, whether you plan to indulge in that foul turkiness or not. Actually, in our home, we have a choice: turkey and roast, and for me it's the roast, and I watch the others imbibe the turkey. East of the Rockies, you're on the air. Hello.
 
 [02:43:41] Caller 16:  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:43:43] Art Bell:  
 Well, reasonably well.

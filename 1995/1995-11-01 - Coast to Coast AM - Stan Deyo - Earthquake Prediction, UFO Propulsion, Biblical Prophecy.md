@@ -1393,7 +1393,7 @@ Okay.
 I know. Okay. I appreciate the call, sir. Okay, bye-bye. Thank you. First time caller line, you're on the air.
 
 [01:18:44] Caller 16 (Dominic):  
-Hey Art. Yes, my name is Dominic. I used to drive cab in Las Vegas.
+Hey, Art. Yes, my name is Dominic. I used to drive cab in Las Vegas.
 
 [01:18:48] Art Bell:  
 Oh yes,

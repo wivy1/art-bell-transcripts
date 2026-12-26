@@ -1834,10 +1834,10 @@ It is a huge, sprawling complex with multiple layers and corridors, and you can 
 Quarantined. Wildcard line, you're on the air with Richard C. Hoagland.
 
 [02:10:33] Caller 7 (Brad):  
-Ah, hi Art. This is Brad in Pulaski.
+Ah, hi, Art. This is Brad in Pulaski.
 
 [02:10:37] Art Bell:  
-Hi Brad.
+Hi, Brad.
 
 [02:10:38] Richard C. Hoagland:  
 Morning, Brad.

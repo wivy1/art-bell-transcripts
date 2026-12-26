@@ -282,7 +282,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It is indeed. Good morning. As I told you, I'm not going to try and out-expert the experts and the CNNs of the world. They're doing a very, very good job of that. I thought my job rather was to clear the decks, clear the air, and let all of you speak, and that's exactly what I'm going to do. Up with a word for us in a moment, Whitley Strieber, who would like to say something. So that's coming right up. Stay right there. All right. I'm not sure what that was. All right, everybody. I'm. You know, I think I'm in shock myself. Since early morning, my wife Ramona came in and woke me and said, "You've got to get up right away." That was shortly after eight o'clock, and since then until now, that's all I've done is watch CNN, and it absolutely puts you into a state of shock, and that is my current state. I'm assessing myself. I'm kind of in shock. Here from near San Antonio, Texas, is Whitley Strieber, Whitley old friend. Hi.
 
 [00:24:20] Whitley Strieber:  
-Hey Art.
+Hey, Art.
 
 [00:24:21] Art Bell:  
 How you doing?
@@ -612,7 +612,7 @@ A very difficult time.
 Thank you very much for your call and take care, Taiwan. And again, the way that you can make it to us internationally is to get hold of the AT&T operator, or partake of the information on my website `artbell.com`, where you can get a list of telephone numbers, access numbers worldwide, and then dial us at 800-893-0903. It is a toll free call. Open lines tonight. That's what we're doing. First time caller line. You're on the air. Hello.
 
 [00:53:25] Caller 9 (Ray):  
-Hello. Hey Art, how are you?
+Hello. Hey, Art, how are you?
 
 [00:53:27] Art Bell:  
 Well, kind of in shock. Yeah, to be honest with you.

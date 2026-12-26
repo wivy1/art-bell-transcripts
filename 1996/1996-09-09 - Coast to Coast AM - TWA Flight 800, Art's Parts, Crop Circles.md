@@ -457,7 +457,7 @@ I'm doing. Where are you calling from, sir?
 This is Bruce in New Orleans.
 
 [00:44:31] Art Bell:  
-Oh, hi Bruce.
+Oh, hi, Bruce.
 
 [00:44:32] Caller 7 (Bruce):  
 Yeah, we're picking you up tonight on on out of San Antonio.

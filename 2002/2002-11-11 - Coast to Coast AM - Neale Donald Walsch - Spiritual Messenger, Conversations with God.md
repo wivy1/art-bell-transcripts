@@ -1001,7 +1001,7 @@ Premiere Radio Networks presents Coast to Coast AM. Now, here's George Noory.
 Well, I'll tell you one thing: when Neale Donald Walsch said people wouldn't like what he had to say about a political leader, whoo, Fax Blasted big time about Bill Clinton.
 
 [02:34:33] George Noory:  
-Back to Coast to Coast. I'm George Noory with my guest Neale Donald Walsch. Neale, let's let's talk a little bit about, of course, the big answer that so many people always seem to be asking themselves, and a lot of us just can't seem to find the answer. But when you do look up into the stars, the universe, and the heavens, and we always say, "How did this happen? Why?" Did you ever have an opportunity to try to find that answer?
+Back to Coast to Coast. I'm George Noory with my guest Neale Donald Walsch. Neale, let's talk a little bit about, of course, the big answer that so many people always seem to be asking themselves, and a lot of us just can't seem to find the answer. But when you do look up into the stars, the universe, and the heavens, and we always say, "How did this happen? Why?" Did you ever have an opportunity to try to find that answer?
 
 [02:34:59] Neale Donald Walsch:  
 Do you mean how did life happen on Earth?

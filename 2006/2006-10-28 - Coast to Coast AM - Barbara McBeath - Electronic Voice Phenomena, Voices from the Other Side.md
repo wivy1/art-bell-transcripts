@@ -187,7 +187,7 @@ Well, you have to get a visa, don't you? Each six months or so?
 Okay, let me explain that to you. No, I do not. Normally, the answer to that would be yes. But what I did in anticipation of coming to the Philippines, knowing that you know I was married and I was going to be here for some time, is I joined an organization here known as the PRA, and I think that's the Philippine Retirement Authority. And so, instead of having a visa, it gives you a visa, a permanent visa. So you, it's kind of like I'm an American dash P, so I remain an American, but dash P for Filipino. And I have, I guess, it would be the equivalent of a green card for those who are residents in America. I think what I have would be equivalent to a green card. One of these days, I'll scan it and put it up on the net so you all can see it. But it virtually allows me to remain forever, if I wish, in the Philippines. It allows me multiple entrance and exits as though I were a citizen, even though, of course, I am not. No, of course, I remain an American citizen. Let's go. Let's see to the wild card line and say, Sean in New York, you're on the air.
 
 [00:28:14] Caller 4 (Sean):  
-Yeah, hi Art. I wonder if you've heard anything or know any more about the satellite that NASA sent up, the STEREO satellite, to study. That's a dual satellite to study the magnetic and particular effects of the sun when it has the coronal outbursts or whatever.
+Yeah, hi, Art. I wonder if you've heard anything or know any more about the satellite that NASA sent up, the STEREO satellite, to study. That's a dual satellite to study the magnetic and particular effects of the sun when it has the coronal outbursts or whatever.
 
 [00:28:33] Art Bell:  
 No, I wasn't even familiar with that. When was it sent up?

@@ -779,7 +779,7 @@ I've actually got a numerical, quantitative measurement further down in the pape
 Give me the reflectivity figures for some other. I don't know for wood or for iron or. Oh, all right.
 
 [00:56:59] Richard C. Hoagland:  
-Well, let's let's do Mars. The average reflectivity of Martian stuff, mesas, ground, canyons,
+Well, let's do Mars. The average reflectivity of Martian stuff, mesas, ground, canyons,
 
 [00:57:05] Art Bell:  
 Yes,

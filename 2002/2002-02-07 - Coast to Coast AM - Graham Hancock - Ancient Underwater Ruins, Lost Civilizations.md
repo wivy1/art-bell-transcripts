@@ -693,7 +693,7 @@ It is indeed Graham Hancock. Yeah, is author of the major international bestsell
 In a moment, coming up, Graham Hancock.
 
 [01:17:27] Art Bell:  
-Now here we are again. The law of unintended consequences. Two things. One, Graham appears to have been at a different number than the one I had. We'll find out about that in a moment. And check this out for cool. During the time I was reading Graham's biographical information here, I dropped a cigarette cherry squarely in my lap. Those some of you out there will know what that is. Trying to do an ear candle job on my privates or something. Now, did I remain fairly calm or what? Anybody want to check and see if there appears to be a large comet headed for Earth at the moment? These have been strange times. Hey Graham, God, good to hear your voice again.
+Now here we are again. The law of unintended consequences. Two things. One, Graham appears to have been at a different number than the one I had. We'll find out about that in a moment. And check this out for cool. During the time I was reading Graham's biographical information here, I dropped a cigarette cherry squarely in my lap. Those some of you out there will know what that is. Trying to do an ear candle job on my privates or something. Now, did I remain fairly calm or what? Anybody want to check and see if there appears to be a large comet headed for Earth at the moment? These have been strange times. Hey, Graham, God, good to hear your voice again.
 
 [01:18:12] Graham Hancock:  
 Nice to hear you too, Art. It's been a while.
@@ -1559,7 +1559,7 @@ Or how it may look. But it can be predictive as well. Absolutely.
 All right, west of the Rockies, you are on the air with Graham Hancock. Good morning.
 
 [02:40:54] Caller 20 (Jack):  
-Okay, hi Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay.
+Okay, hi, Art. Hello, and Graham. Yeah, Art for you. We had a storm. I'm in the darkness of Coos Bay. My name is Jack. I'm in the darkness of Coos Bay.
 
 [02:41:04] Art Bell:  
 Oregon.

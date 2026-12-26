@@ -1171,7 +1171,7 @@ And the final scene I shall never forget when she puts her arm around that littl
 Hello. This is Steve from Nashville, Tennessee.
 
 [02:29:12] Art Bell:  
-Hi Steve.
+Hi, Steve.
 
 [02:29:13] Caller 10 (Steve):  
 How you doing?

@@ -310,7 +310,7 @@ Could it be evolution? Could something have simply evolved?
 Go in a good direction because nobody has looked at the skull. None of the professionals have looked at the skull, and there's the photographs are now going around to the whole biological community in this country and probably abroad as well. Everybody's looking at this animal right now. So if it can be identified, it will be. But the problem is that the ones who have seen the actual skulls, can't figure out how it would work as a you know how the teeth work. It doesn't look like it could do anything. In other words, it doesn't look like something that would. It looks like something that kind of looks scary, but couldn't actually eat anything much.
 
 [00:32:10] Art Bell:  
-Hey Whitley, I wonder if this thing came out of a lab.
+Hey, Whitley, I wonder if this thing came out of a lab.
 
 [00:32:14] Whitley Strieber:  
 Look, I'll tell you what I think it is, and this is all this is my own personal opinion. I think some evil, thoughtless swine has created these creatures to make something that looks like a chupacabra in order to scare people. And I have to tell you that there are a number of places in Texas universities that have very advanced biological sciences laboratories where somebody who was really, really smart and really twisted could have done something like this.

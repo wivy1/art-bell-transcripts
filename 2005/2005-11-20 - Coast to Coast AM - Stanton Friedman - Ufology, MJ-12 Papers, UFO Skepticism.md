@@ -29,7 +29,7 @@ Art Bell. It is indeed a rare, very rare privilege lately to be here with you, a
 As promised, now to your calls to remind you that Stanton Friedman will be here at the top of the hour. Perhaps Stanton could claim the title of the grandfather now of ufology. I'm not sure I'd have to think about that, but certainly he's very close to that. So it's going to be an interesting evening, and these things are with us all over our skies. Let's see what you have to say. Uh, good evening, first-time caller line. You're on the air.
 
 [00:24:57] Caller 1 (Chris):  
-Hey Art, this is Chris from Evansville, Indiana. How are you doing tonight?
+Hey, Art, this is Chris from Evansville, Indiana. How are you doing tonight?
 
 [00:24:59] Art Bell:  
 I'm great, Chris. And you?

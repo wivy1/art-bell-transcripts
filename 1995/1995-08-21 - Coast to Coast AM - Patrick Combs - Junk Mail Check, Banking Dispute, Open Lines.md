@@ -672,7 +672,7 @@ Not exactly because it began as fun, right?
 Right, but when it went to the media, it's not something I'm trying to have fun with because I seriously want the bank to help to help me resolve this, but they're not calling.
 
 [01:03:48] Art Bell:  
-Okay, what do you want? Let's let's try that.
+Okay, what do you want? Let's try that.
 
 [01:03:51] Patrick Combs:  
 I have, Art. I have always wanted to give the money back, and I'll tell you why, because my life is far bigger than $95,000. I feel very fortunate because early on, somewhere along the line of my life, I learned principles of success that make any person feel far more valuable than $100,000. I'm sure you know this yourself, right? You would not leave the country for a hundred thousand.

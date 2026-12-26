@@ -434,7 +434,7 @@ You know that, of course.
 And that should be the way it is.
 
 [00:56:57] Art Bell:  
-All right. Well, then let's let's proceed through matters as we should, Mr. Chacon. Yes. What what can you tell us about the analysis of the, of the I don't know if you want to call it skin, or tissue samples and or what's called the blood? What, what, what, what have you found?
+All right. Well, then let's proceed through matters as we should, Mr. Chacon. Yes. What what can you tell us about the analysis of the, of the I don't know if you want to call it skin, or tissue samples and or what's called the blood? What, what, what, what have you found?
 
 [00:57:17] Harold Chacon:  
 Okay. At the beginning, I received three. How I said, there was three tissue samples and one fluid that we called blood.
@@ -1471,7 +1471,7 @@ Essentially, otherwise that is accurate.
 Yes.
 
 [02:01:33] Art Bell:  
-All right. People have been clamoring for that information. So, what I think that we need to do now is to back up, because obviously some in the audience have not heard this story. Others in the audience would no doubt like to hear it from your lips again, Doctor. So, if we can do it, let's let's do an abbreviated form of the of what happened to you.
+All right. People have been clamoring for that information. So, what I think that we need to do now is to back up, because obviously some in the audience have not heard this story. Others in the audience would no doubt like to hear it from your lips again, Doctor. So, if we can do it, let's do an abbreviated form of the of what happened to you.
 
 [02:01:59] Jonathan Reed:  
 Well, we'll do a quickie.

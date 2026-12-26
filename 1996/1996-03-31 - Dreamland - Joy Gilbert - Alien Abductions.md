@@ -684,7 +684,7 @@ No, no, no. Don't give us your last name, please.
 I'm sorry.
 
 [00:43:16] Art Bell:  
-Let's let's begin at the beginning and give us only your first name and where you're calling from.
+Let's begin at the beginning and give us only your first name and where you're calling from.
 
 [00:43:20] Caller 1 (Dina):  
 Okay, my name is Dina, and I'm from Reno, Nevada.

@@ -2402,7 +2402,7 @@ Oh, there's a ton of it. I mean, if you want to talk just about the actual video
 All right, all right. Let's continue with the calls I promised. First time caller line, on the air with the Rod Guys.
 
 [02:34:01] Caller 7:  
-Oh hi, hi Art.
+Oh hi, hi, Art.
 
 [02:34:03] Art Bell:  
 Hello.

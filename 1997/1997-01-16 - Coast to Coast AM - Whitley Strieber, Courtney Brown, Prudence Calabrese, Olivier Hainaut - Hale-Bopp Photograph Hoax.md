@@ -1593,7 +1593,7 @@ This particular photograph was never part of the controversy. It simply came, be
 I absolutely agree. All right, let us take a few phone calls here. Wildcard line, you're on the air with Art Bell and Whitley Strieber.
 
 [01:40:11] Caller 1:  
-Hey Art, hey Whitley, how's it going? Okay. Yeah, about Professor Brown here. I knew it. I said on your Malachi Martin show, I said he's got his neck out so far. He's done had it snipped off and handed over. But I knew it. I knew it too. But see, now I knew he wasn't going to commit to anything either. With as far as the pictures go, who says it's even there? He's lost to me. He's lost all his credibility, and I'm a remote sensor in a way, but I wouldn't stick my neck out as far as he did. I'd go as far as saying the Trojan swarm will hit us sometime this year. We will have one heck of a big meteor storm, but nothing as outlandish as what is what he said about the object behind Hale-Bopp.
+Hey, Art, hey, Whitley, how's it going? Okay. Yeah, about Professor Brown here. I knew it. I said on your Malachi Martin show, I said he's got his neck out so far. He's done had it snipped off and handed over. But I knew it. I knew it too. But see, now I knew he wasn't going to commit to anything either. With as far as the pictures go, who says it's even there? He's lost to me. He's lost all his credibility, and I'm a remote sensor in a way, but I wouldn't stick my neck out as far as he did. I'd go as far as saying the Trojan swarm will hit us sometime this year. We will have one heck of a big meteor storm, but nothing as outlandish as what is what he said about the object behind Hale-Bopp.
 
 [01:40:58] Whitley Strieber:  
 Well, I was treated to a lot of private conversation from Courtney and Prudence, and I have to say that it sounded extremely sincere to me. And I've been in this for so long and seen the way that the debunking and the disinformation work. It's always possible that they are victims of this thing.
@@ -1834,7 +1834,7 @@ Hi, Art. This is Dave in Northern California.
 Hi, Dave.
 
 [01:54:45] Whitley Strieber:  
-Hi Dave.
+Hi, Dave.
 
 [01:54:46] Caller 5 (Dave):  
 And I'd just like to say that I've been waiting with great anticipation following this story, and I'm really kind of let down. And I could hear in your voices when you're talking to Professor Brown that you were too. I'm afraid that listening to him and the account, and it kind of sounded to me like he was tap dancing around a lot, actually, around the issue and different things. And I'm just wondering. Really, to me, it almost sounds like it could have came from him in order to boost his work he had already done on the subject. And I don't know. I don't know the person personally, as you do, but it. I just had a real hard time with his reasoning and not bringing forth any more information.

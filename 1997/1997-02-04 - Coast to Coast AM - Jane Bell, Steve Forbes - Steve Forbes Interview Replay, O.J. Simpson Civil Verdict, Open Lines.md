@@ -4509,7 +4509,7 @@ Bye.
 Take care. Yeah, Comet so far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, "Oh my God, you probably eat cats, don't you?" And then he takes off. First time caller line. You're on the air. Hi.
 
 [02:59:34] Caller 70 (Chris):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [02:59:35] Art Bell:  
 Okay.

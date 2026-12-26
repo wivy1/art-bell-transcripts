@@ -73,7 +73,7 @@ And I called her up and I said, "Turn on the TV. The guy who disappeared on this
 There he is. All right. Thank you very much for that. Well, exactly. So he proves my point. You see, people, souls - maybe we ought to call them souls - who are abruptly terminated when even they don't expect it, don't seem able to find their way to where they ought to be going. Instead, they remain, or seem to remain, acting out as if from the damned. This surprising end to their life, like a big tape loop. I guess all we can hope for them is that it's not really them. That it's some sort of weak echo. Of an unexpected death, first time caller line. You're on the air. Hi.
 
 [00:15:09] Caller 2 (Fred):  
-Hey Art.
+Hey, Art.
 
 [00:15:10] Art Bell:  
 Hello.
@@ -1037,7 +1037,7 @@ You take care. This is Ghost to Ghost AM, and we'll be back. Remember this. Anyb
 All right, this is Ghost to Ghost AM. It is all night long, nothing but your real ghost stories. And so back to it we go. First time caller line, you're on the air. Top of the morning to you.
 
 [00:58:56] Caller 13:  
-Yes, good morning Art, and my mom says hello too. We both love your show.
+Yes, good morning, Art, and my mom says hello too. We both love your show.
 
 [00:59:01] Art Bell:  
 Hi to your mom too.

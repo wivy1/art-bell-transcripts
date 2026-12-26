@@ -116,7 +116,7 @@ Doctor, backtracking for just one second, I've never heard. How did Doctor Acker
 Got infected. I believe 1985. He was had a sex partner who was HIV positive, and that sex partner, after the affair, called Doctor Acker, told him that he was HIV positive and that Doctor Acker should get tested. And Doctor Acker lived. That's one of his traits: in denial, and so he never did get tested until it was December 18, October 8, 1987, was when he first really realized. He waited 2 years at least.
 
 [00:11:14] Art Bell:  
-I see. Fascinating. Let's let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
+I see. Fascinating. Let's backtrack before we begin talking about the origin a little bit. I've got a piece of material on you here, and it says, "Sure, AIDS came from African monkeys, but what they don't tell you is what they did to the monkeys." And I was curious what that meant.
 
 [00:11:38] Leonard G. Horowitz:  
 Well, what that means is that's exactly what I learned. What they did to the monkeys is they, and when I say they, I'm talking about now the famed or infamous Dr. Robert Gallo, the alleged discoverer of the AIDS virus
@@ -3365,7 +3365,7 @@ All right. All right. Well, we appreciate the advice. Thank you very much, Rodne
 Yes, hi, Art Bell. This is Mike. I'm calling from Evansville, Indiana.
 
 [02:53:56] Art Bell:  
-Yes, hi Mike.
+Yes, hi, Mike.
 
 [02:53:57] Caller 26 (Mike):  
 Been to your show for about oh maybe a month now, not quite a month. A great show, by the way, fascinating.

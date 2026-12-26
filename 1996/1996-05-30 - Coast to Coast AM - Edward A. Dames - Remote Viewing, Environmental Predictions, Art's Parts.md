@@ -1544,7 +1544,7 @@ That's interesting. I think so. Hard to know anymore, really.
 Dark humor. Thank you very much for the call. If you follow me, west of the Rockies, you're on the air. Hello.
 
 [02:36:37] Caller 22 (Joseph):  
-Hey Art, this is Joseph from Los Angeles.
+Hey, Art, this is Joseph from Los Angeles.
 
 [02:36:40] Art Bell:  
 Yes, sir.
@@ -1633,7 +1633,7 @@ All right, good night, Art.
 Take care. The average person does not know what we're talking about. I really don't want to go into it deeply until I'm sure of what I'm talking about, but at that point, we'll raise some serious hell. West of the Rockies, you're on the air. Hi.
 
 [02:40:15] Caller 24:  
-Hey Art.
+Hey, Art.
 
 [02:40:16] Art Bell:  
 Hello.

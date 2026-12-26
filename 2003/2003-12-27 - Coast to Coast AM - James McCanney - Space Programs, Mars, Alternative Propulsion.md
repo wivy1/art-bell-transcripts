@@ -461,7 +461,7 @@ This was back in the '73 or '74, and these guys were coming back from their two-
 Well, if there are, let us collect them in this manner. You may contact me by email. Very reliable email sources. I am `artbell@mindspring.com`. That's A-R-T-B-E-L-L, all lowercase, at `mindspring.com` or `artbell@aol.com`. Both of those addresses remain current, despite the fact that I have had them so many years now that they are on every spam list in the world. That's what happens when you have public email addresses for that period of time. West of the Rockies, you're on the air.
 
 [00:41:02] Caller 11:  
-Hello. Hey Art, how are you doing?
+Hello. Hey, Art, how are you doing?
 
 [00:41:03] Art Bell:  
 I'm all right, sir. Where are you?

@@ -794,7 +794,7 @@ Not even a nine-volt battery, huh?
 No, it has no power at all. So you know, you can look at it as something as an aesthetic piece. I didn't have much faith in it at first when it was given to me, and then I finally decided to use it. And the thing that I noticed about it was, you know, a big increase in energy. But I did notice that after I had been using it for like a week or so, that I was overenergetic, you know, and I was just at a, at a, you know, hyperactive. So really, I only use it now when I'm really drug out and you know ready to be put to bed. Then I'll put that thing over my bed, and I will get rejuvenated extremely fast with it. And-
 
 [01:04:53] Art Bell:  
-Well, that's remarkable. Let's let's keep moving here, west of the Rockies. You're on the air with J.W. McGinnis. Hi.
+Well, that's remarkable. Let's keep moving here, west of the Rockies. You're on the air with J.W. McGinnis. Hi.
 
 [01:05:06] Caller 2:  
 Hi, Art. Hi, Jay.

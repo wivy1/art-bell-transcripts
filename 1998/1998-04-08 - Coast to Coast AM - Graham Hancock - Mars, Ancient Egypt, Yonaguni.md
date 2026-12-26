@@ -221,7 +221,7 @@ To talk with Art Bell in the Kingdom of Nye from east of the Rockies. Dial 1-800
 It is indeed, and I'll tell you what-we are going on this incredible cruise next month, May 10th through the 17th. There's going to be a great debate on board. It will be Doctor Zahi Hawass, Dannion Brinkley, Graham Hancock, Robert Bauval, a Doctor Ed Krupp, and I will moderate all of this. And it's really going to be something. And of course, it's going to be a wonderful cruise. Now, at the bottom of the hour, I'll tell you how. I'll give you a number to call if you wish to come along, because we can still fit you in. I think. Come back.
 
 [00:43:29] Graham Hancock:  
-Hi Art. Yes.
+Hi, Art. Yes.
 
 [00:43:30] Art Bell:  
 Hi there.

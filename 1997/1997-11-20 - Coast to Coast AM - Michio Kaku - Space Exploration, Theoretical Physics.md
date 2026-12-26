@@ -1781,7 +1781,7 @@ And these are the present-day knowledge, anyway.
 All right. Wildcard line, you're on the air with Dr. Kaku.
 
 [03:15:22] Caller 9:  
-Hi. Good morning, hi Art, hi Dr. Kaku. Yeah. All right, I got. I want to ask you a question, real quick. How many affiliates now since you got KABC?
+Hi. Good morning, hi, Art, hi Dr. Kaku. Yeah. All right, I got. I want to ask you a question, real quick. How many affiliates now since you got KABC?
 
 [03:15:30] Art Bell:  
 You mean WABC?

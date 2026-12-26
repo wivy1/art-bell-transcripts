@@ -1229,7 +1229,7 @@ Where there's no vibration at all. It's like a Faraday cage. And I think that pl
 All right, let us begin to take some calls. I'd like to open the lines and since you know so much about the pyramids, Sphinx, and you'd be a good one qualified to answer listeners' questions. First time caller line, you're on the air with Boris Said.
 
 [02:16:19] Caller 1 (David):  
-Hello. Hi Art, this is David from Phoenix.
+Hello. Hi, Art, this is David from Phoenix.
 
 [02:16:22] Art Bell:  
 Yes, David.
@@ -2054,7 +2054,7 @@ Okay, west of the Rockies. You're on the air with Boris Said.
 Hi guys, this is Debbie. I'm from Denver.
 
 [03:16:49] Art Bell:  
-Hi Debbie,
+Hi, Debbie,
 
 [03:16:51] Caller 17 (Debbie):  
 And I'm wondering, you know, aren't you were just in Egypt and you were in that sarcophagus?

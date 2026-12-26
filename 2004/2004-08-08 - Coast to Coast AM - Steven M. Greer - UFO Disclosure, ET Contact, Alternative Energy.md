@@ -959,7 +959,7 @@ Huh.
 Right. Take care. From the cell phone. East of the Rockies, you're on the air, Coast to Coast AM with Art Bell. Howdy.
 
 [00:40:14] Caller 12 (Iris):  
-Hey Art.
+Hey, Art.
 
 [00:40:15] Art Bell:  
 Hey,

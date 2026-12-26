@@ -1367,7 +1367,7 @@ I see. So, in other words, in an effort to protect, they're opening a door.
 Exactly. Exactly. And I take issue with any company that if I install, you know, if I put their CD in my system and install some sort of product that it secretly embeds some sort of management software without my permission or consent, especially if it's really buried where I can't really see what's there.
 
 [01:45:53] Art Bell:  
-Hey Kevin, do we need laws about this, or do we have laws about this? Maybe we do, and I don't know it. In other words, if you produce a piece of software and whoever you are, and you put something in it for some commercial reason for your company, a reasonable thing I guess to do. There's no real law against that, right?
+Hey, Kevin, do we need laws about this, or do we have laws about this? Maybe we do, and I don't know it. In other words, if you produce a piece of software and whoever you are, and you put something in it for some commercial reason for your company, a reasonable thing I guess to do. There's no real law against that, right?
 
 [01:46:19] Kevin Mitnick:  
 Well, usually I think these companies are able to cover themselves and have very limited liability because in their long license agreements that you click yes to that nobody reads.

@@ -98,7 +98,7 @@ Well, the solar system is a real complicated place, and it has got a cloud of co
 And so, in other words, it is actually possible that one day an asteroid would hit, and that would be but only the beginning. In other words, there could be several successive hits.
 
 [00:09:40] Whitley Strieber:  
-Well, let's let's run down first of all a few things about how this takes place. There are two ways that that something would impact the Earth. Well, there are really three. The first one is a direct head-on impact, where the object is perpendicular to the surface and comes directly down. An object like that, there would be absolutely no warning. It could be traveling at fifty thousand miles an hour, and it would just be like a gigantic atomic bomb.
+Well, let's run down first of all a few things about how this takes place. There are two ways that that something would impact the Earth. Well, there are really three. The first one is a direct head-on impact, where the object is perpendicular to the surface and comes directly down. An object like that, there would be absolutely no warning. It could be traveling at fifty thousand miles an hour, and it would just be like a gigantic atomic bomb.
 
 [00:10:10] Art Bell:  
 We wouldn't even see it?
@@ -838,7 +838,7 @@ Yeah. And then remelted on the North Pole. The trouble is with this theory is th
 So it can happen very quickly. All right, to the phones we go. Let's see what we get. First time caller line, you're on the air with Whitley Strieber. Hello.
 
 [01:30:19] Caller 1:  
-Hey Art, I just wanted to say from everybody in Middle Tennessee, we regard you as the president of Talk Radio.
+Hey, Art, I just wanted to say from everybody in Middle Tennessee, we regard you as the president of Talk Radio.
 
 [01:30:26] Art Bell:  
 I thank you.

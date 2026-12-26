@@ -365,7 +365,7 @@ Okay.
 If Atlantis was here, along with Lemuria, and there was a great war, and they were wiped out, and there is due to be a great war, which will wipe us out, then is this world simply the home for endless and countless civilizations that will continue to make the same mistakes?
 
 [00:27:21] Wendy Lockwood:  
-No, it's this is the last you might say, Ragnarok or Armageddon. This is the last one. We're in the last. We only have about 2,000 years left in material existence of Earth. This is the last Armageddon, and it's a purification we're going to go through. And all those forces that we call the serpent race or the serpent in the garden-they're all part. They're they're the same thing. All of those forces that cause the fall of humanity from a high civilization to barbarian will be removed from Earth and sealed on a far side of the cosmos, no longer to pull us down and create ignorance and sickness and death and aging and the whole thing. All of that will be removed,
+No, it's this is the last you might say, Ragnarok or Armageddon. This is the last one. We're in the last. We only have about 2,000 years left in material existence of Earth. This is the last Armageddon, and it's a purification we're going to go through. And all those forces that we call the serpent race or the serpent in the garden-they're all part. They're the same thing. All of those forces that cause the fall of humanity from a high civilization to barbarian will be removed from Earth and sealed on a far side of the cosmos, no longer to pull us down and create ignorance and sickness and death and aging and the whole thing. All of that will be removed,
 
 [00:28:14] Art Bell:  
 And we become pure spirit beings.
@@ -1743,7 +1743,7 @@ All right, it worked. Good.
 That's amazing. So there's a couple gentlemen here that heard this on the radio and showed up here at the supermarket. This guy just wants to say hi to Art Bell. Here he is.
 
 [01:46:43] Caller 12:  
-Hey Art, I've been listening to you since the Roswell thing.
+Hey, Art, I've been listening to you since the Roswell thing.
 
 [01:46:46] Art Bell:  
 Yeah.
