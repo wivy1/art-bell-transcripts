@@ -692,7 +692,7 @@ Worth more, so in other words, as the belt begins to tighten, they're going to r
 Exactly.
 
 [01:16:10] Art Bell:  
-Okay, so predict for me in another ten, twenty years, foreseeable for most of us, what kind of gas prices, pump prices, do you think we could expect?
+Okay, so predict for me in another 10, 20 years, foreseeable for most of us, what kind of gas prices, pump prices, do you think we could expect?
 
 [01:16:22] Richard Heinberg:  
 Well, you know, I refuse to make those kinds of predictions for a number of reasons.

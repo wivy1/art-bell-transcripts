@@ -1687,7 +1687,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 It is. Good morning, everybody. We're talking about reality TV, and we're talking with Burt Kearns, who wrote a book called Tabloid Baby. That you're definitely going to want, if you want the real behind the scenes look at everything that's gone on, Tabloid Baby has got it. Believe me. And of course, his website as well, which is linked from ours. You can check it out by going to `www.artbell.com`, the guest area, and the links will be right there for you. All right. Here's one that I've got to ask. I guess I don't mind admitting it. I'm hooked. My wife is hooked. She's got a compulsion about this kind of television. I don't know tabloid television, but reality TV. What we're calling reality TV now. Temptation Island, The Mole, especially Survivor, and on and on and on. You know, each one of them, we absolutely love them. We unabashedly admit it. I don't know what the hook is, but and actually, that's the question, Burt. What in the world is the hook that gets you into shows like this and just absolutely grabs you and holds you?
 
 [01:48:05] Burt Kearns:  
-I think it's very similar to the appeal that tabloid television had ten, fifteen years ago. You are able to look over the picket fence into the house next door.
+I think it's very similar to the appeal that tabloid television had 10, 15 years ago. You are able to look over the picket fence into the house next door.
 
 [01:48:18] Art Bell:  
 Voyeuristic.

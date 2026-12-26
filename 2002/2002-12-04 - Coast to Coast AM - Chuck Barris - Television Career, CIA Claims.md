@@ -686,7 +686,7 @@ Yeah, pushes it pushes the envelope, but not for long. I mean, the Eddie, the An
 Three or four years. That's three or four years more than most people get in television.
 
 [00:39:47] Chuck Barris:  
-Yeah, I guess so. But I come from you know my the shows that I'm thinking about are shows that have gone on forever, like The Price Is Right, or oh yeah, and in the evening, you know, some of these you know great shows that have been on for ten or eleven or twelve or thirteen years.
+Yeah, I guess so. But I come from you know my the shows that I'm thinking about are shows that have gone on forever, like The Price Is Right, or oh yeah, and in the evening, you know, some of these you know great shows that have been on for 10 or 11 or 12 or 13 years.
 
 [00:40:09] Art Bell:  
 Carson.

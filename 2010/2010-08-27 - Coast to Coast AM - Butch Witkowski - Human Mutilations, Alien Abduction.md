@@ -658,7 +658,7 @@ Yep, and followed by them, it was females in the aged 30 to 40 group, and males 
 Okay, I wonder if that's the reason for the disappearance, or that's what's being studied.
 
 [01:32:36] Butch Witkowski:  
-I think that's what's being studied. I don't think that's the reason for the disappearance. There's just too many people. I mean, if we were talking about you know 100,000 over ten years, well, that's nothing. You know, that could be just people walking off.
+I think that's what's being studied. I don't think that's the reason for the disappearance. There's just too many people. I mean, if we were talking about you know 100,000 over 10 years, well, that's nothing. You know, that could be just people walking off.
 
 [01:32:51] Art Bell:  
 Okay, Butch, do you think that our government is well aware of what's going on?

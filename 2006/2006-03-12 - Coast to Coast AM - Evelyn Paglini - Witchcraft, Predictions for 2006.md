@@ -1550,7 +1550,7 @@ You can help cure a person, help heal the body.
 I know, Evelyn, but if you can influence the president of the United States, or whoever's leading the Soviet, excuse me, Russia at the moment, or China, or a world leader, then you're so dangerous you can't live.
 
 [01:29:57] Evelyn Paglini:  
-Well, there are people out there in the years past that have been trained in order to influence politicians as well as other people, and that's been done for the last thirty-five, forty years that I know of.
+Well, there are people out there in the years past that have been trained in order to influence politicians as well as other people, and that's been done for the last 35, 40 years that I know of.
 
 [01:30:14] Art Bell:  
 Yes.

@@ -2311,7 +2311,7 @@ Yes, and the difficulty we the normal public have is this: that princes in New Y
 Then I must ask you this, Father. This in the Paducah case, of course, was a 14-year-old child, and this child will be no doubt charged as a juvenile at fourteen. But if this was an older person, then how many people do you suppose, Father, go to the electric chair or are ultimately punished, receive capital punishment for something that is of demonic origin rather than human origin?
 
 [02:03:37] Malachi Martin:  
-That's difficult to answer. I know that when we did a survey of prisons, lifers and people confined for thirty, thirty-five, forty years for horrible crimes. A good one-third of them were obviously possessed.
+That's difficult to answer. I know that when we did a survey of prisons, lifers and people confined for 30, 35, 40 years for horrible crimes. A good one-third of them were obviously possessed.
 
 [02:03:58] Art Bell:  
 A good one-third.

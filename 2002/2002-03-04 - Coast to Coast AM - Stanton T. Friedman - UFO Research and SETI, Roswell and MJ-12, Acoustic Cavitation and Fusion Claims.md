@@ -1988,7 +1988,7 @@ Yeah, you don't expect these guys to break security readily, quite frankly.
 Now I know that you've had some very, very intimate conversations with astronauts. Have they ever told you that there are things that they cannot talk about because of security oaths?
 
 [02:21:12] Stanton T. Friedman:  
-They've never said that directly, but as I mentioned about Bill Anders, certainly because I had worked under security at that time for twelve, thirteen years, it certainly sounded like the kind of evasion that you give when you don't want to offend anybody, but you can't talk either.
+They've never said that directly, but as I mentioned about Bill Anders, certainly because I had worked under security at that time for 12, 13 years, it certainly sounded like the kind of evasion that you give when you don't want to offend anybody, but you can't talk either.
 
 [02:21:29] Art Bell:  
 Right.

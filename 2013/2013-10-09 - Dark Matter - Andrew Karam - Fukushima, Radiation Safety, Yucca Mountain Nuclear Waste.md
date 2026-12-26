@@ -295,7 +295,7 @@ You know, I know that there's always a temptation to let standards slide, and I 
 Okay, well let's look at Japan for a second. Now, the Daiichi plant was in an interesting place. Now I don't know what kind of oversight there was there during the, where are we going to put this nuclear plant talks, but obviously they didn't take into account, you know, an earthquake of this the magnitude that they had, and the resulting you know what would happen with the wave, at all because it got destroyed, so, you know, there's a what happened to regulation there.
 
 [00:37:11] Andrew Karam:  
-I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every 10,000 years. If the plant lifetime's a hundred years, there's maybe a 1% chance that you'll get a tsunami that size, and a 99% chance that you'll have wasted money. And it's just a tough decision to make.
+I'll tell you, I would hate to be in the position of having to design something like that, because, on the one hand, if you design the plant to withstand everything that can possibly happen. Chances are, you know, and just to take one example, say you design the plant for a tsunami that's only likely to happen once every 10,000 years. If the plant lifetime's 100 years, there's maybe a 1% chance that you'll get a tsunami that size, and a 99% chance that you'll have wasted money. And it's just a tough decision to make.
 
 [00:37:51] Art Bell:  
 Remember this argument when we get over to the Yucca Mountain talk.
@@ -754,7 +754,7 @@ Do you have answers?
 Not really, because I can talk about the science of it, but I can't talk about the social and the political sides of it. Yeah, that's and those are the more difficult questions.
 
 [01:16:53] Art Bell:  
-All right. Well, let's talk a little about the science of it. The EPA says the waste would have to stay safe for a million years. Is that right? A million years, really?
+All right. Well, let's talk a little about the science of it. The EPA says the waste would have to stay safe for 1 million years. Is that right? 1 million years, really?
 
 [01:17:06] Andrew Karam:  
 Yeah. And I
@@ -778,7 +778,7 @@ I'm sorry, I shouldn't laugh, but we can't make meaningful predictions into the 
 Yeah, well, with the geology, we can probably be fairly comfortable for the time span of maybe thousands to tens of thousands of years. I don't know that we can make a an accurate prediction about what's going to happen 1 million years from now.
 
 [01:17:50] Art Bell:  
-Ah, no, we certainly can't. That's a long time to. I mean, what sort of safety things could you put in place, assuming that I don't know in a million years we could all disappear due to some biological bug that gets us all and we could die and there could be another group of humans that would arise from the ashes of the biological devastation and they wouldn't know that it was there or would they? I mean, what could we leave a note?
+Ah, no, we certainly can't. That's a long time to. I mean, what sort of safety things could you put in place, assuming that I don't know in 1 million years we could all disappear due to some biological bug that gets us all and we could die and there could be another group of humans that would arise from the ashes of the biological devastation and they wouldn't know that it was there or would they? I mean, what could we leave a note?
 
 [01:18:21] Andrew Karam:  
 Actually, it's interesting because back in the '90s, the Department of Energy was actually trying to figure out how to answer just that question. You know, basically, if civilization fails, how are we going to make sure that our great, great, great, great grandchildren understand that they really shouldn't go there?

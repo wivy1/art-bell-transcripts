@@ -1047,7 +1047,7 @@ Right. They can write me at Gryphon Productions at `hotmail.com`. That's G-R-Y-P
 Okay. All right. You never know. I mean, there may be somebody with knowledge of a cave or something unusual that nobody knows a thing about except one or two people out there, and you never know what just might drop in your lap. Karen in Spokane, Washington, you're on the air with Peter.
 
 [02:13:37] Caller 7 (Karen):  
-Hi, Art and Peter. I was out in the woods north of Spokane about oh ten years ago, and I heard Bigfoot. I was with five other people. One of them was a Native American guide for us, and it was unlike anything I have ever heard in my life. And I heard it seven times.
+Hi, Art and Peter. I was out in the woods north of Spokane about oh 10 years ago, and I heard Bigfoot. I was with five other people. One of them was a Native American guide for us, and it was unlike anything I have ever heard in my life. And I heard it seven times.
 
 [02:13:59] Art Bell:  
 Oh well, all right. You heard it. How do you know that it was Bigfoot you were hearing?

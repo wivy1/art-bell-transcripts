@@ -989,7 +989,7 @@ White paper.
 To just kind of give a general overview of what the people can expect as the process of contact begins to take place and then does take place over the next 10 to 12 years.
 
 [01:09:39] Art Bell:  
-All right. Can you describe? Do you know the process that is going to continue because it is already underway. Obviously, you're here. So, what is going to unfold over the next ten to twelve or fifteen years? How's it going to happen?
+All right. Can you describe? Do you know the process that is going to continue because it is already underway. Obviously, you're here. So, what is going to unfold over the next 10 to 12 or 15 years? How's it going to happen?
 
 [01:09:57] Phillip H. Krapf:  
 Well, they said there is a timetable in place, and the way I understand it, I wasn't quite sure at first, but I got some confirmation. There's kind of a timetable. These ambassadors will be drawing up plans on how they intend to go about carrying out their assignments or duties. And yeah, I wish there were a better word than that. In fact, I even said that in the book. I couldn't come up with the right word besides assignment or duties because it sounds like we're being dictated to, and that's not true. This is all kind of voluntary. This is all kind of yeah, voluntary. You know, everybody's willing to do this. And they've been given these ambassadors have been given. I think three years to draw up their proposals, and that seems like a long time. But most of them are working people. They certainly can't do it at work. They have to do it in their spare time, and so forth, and so on.

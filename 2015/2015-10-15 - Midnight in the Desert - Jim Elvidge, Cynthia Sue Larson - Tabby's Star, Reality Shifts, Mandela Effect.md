@@ -237,7 +237,7 @@ And it's a really good question. Again, we don't have much to go on in terms of 
 That's true.
 
 [00:24:43] Jim Elvidge:  
-So if we use that, we would say like when would we hit type two? Maybe a thousand years out. Those are some of the-
+So if we use that, we would say like when would we hit type two? Maybe 1,000 years out. Those are some of the-
 
 [00:24:49] Art Bell:  
 All right, all right. Hold on, hold on. We're at a break point here.

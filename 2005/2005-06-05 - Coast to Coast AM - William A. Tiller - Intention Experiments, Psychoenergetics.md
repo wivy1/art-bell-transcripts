@@ -884,7 +884,7 @@ Any way, specific religious ones.
 I've got it. One last thing. These meditators that you had, where'd you get them?
 
 [00:50:44] William A. Tiller:  
-Well, my wife and I were two of them. We've been meditating for thirty-five, forty years.
+Well, my wife and I were two of them. We've been meditating for 35, 40 years.
 
 [00:50:50] Art Bell:  
 Okay.

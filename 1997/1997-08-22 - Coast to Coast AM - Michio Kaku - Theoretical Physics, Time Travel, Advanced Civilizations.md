@@ -745,7 +745,7 @@ Yeah.
 Another way for a zero-type civilization to never make it to number one.
 
 [01:29:37] Michio Kaku:  
-Mm-hmm. Which of course could be our fate. As I mentioned in my book Visions, there are probably a lot of Type Zero civilizations out there that never made it to Type One. And if we ever build a starship within maybe a hundred years and visit some of the nearby star systems, we may find dead planets. We may find planets with a greenhouse effect and with radioactive atmospheres and gigantic craters where nuclear bombs went off. We could find a lot of dead planets out there that allow their racial, sectarian, and nationalistic passions prevent them from attaining Type One status, which is really a shame because we are so close now. We're within maybe 200 years of attaining Type One status.
+Mm-hmm. Which of course could be our fate. As I mentioned in my book Visions, there are probably a lot of Type Zero civilizations out there that never made it to Type One. And if we ever build a starship within maybe 100 years and visit some of the nearby star systems, we may find dead planets. We may find planets with a greenhouse effect and with radioactive atmospheres and gigantic craters where nuclear bombs went off. We could find a lot of dead planets out there that allow their racial, sectarian, and nationalistic passions prevent them from attaining Type One status, which is really a shame because we are so close now. We're within maybe 200 years of attaining Type One status.
 
 [01:30:19] Art Bell:  
 All right, then let me take you back since we're still a zero. Mark in Richland, Washington asks, ask Dr. Kaku about a book that you wrote once called "How to Win a Nuclear War."

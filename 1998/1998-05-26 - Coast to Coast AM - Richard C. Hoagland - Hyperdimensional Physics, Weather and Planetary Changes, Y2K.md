@@ -1349,7 +1349,7 @@ The atomic clock set with national standards, et cetera, et cetera.
 That's correct.
 
 [01:35:51] Richard C. Hoagland:  
-Loses or gains one second in a million years, right?
+Loses or gains one second in 1 million years, right?
 
 [01:35:53] Art Bell:  
 Right.
@@ -1367,7 +1367,7 @@ Have you noticed that we keep adding leap seconds to that damn clock?
 Yes.
 
 [01:36:02] Richard C. Hoagland:  
-We have a clock that's supposed to be constant one second in a million years. We have added 20 seconds in the last 20 years.
+We have a clock that's supposed to be constant one second in 1 million years. We have added 20 seconds in the last 20 years.
 
 [01:36:10] Art Bell:  
 Is that nonlinear?

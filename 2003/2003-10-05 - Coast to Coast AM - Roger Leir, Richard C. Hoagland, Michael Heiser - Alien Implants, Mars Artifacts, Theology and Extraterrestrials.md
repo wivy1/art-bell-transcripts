@@ -2231,7 +2231,7 @@ minded people.
 It set a kind of a policy baseline, right?
 
 [02:06:11] Richard C. Hoagland:  
-And it recommended further studies, which we can't find. But if you look at the shape of what's happened on the Cydonia question for the last twenty, thirty years since 1976, it has all the hallmarks of a Brookings response, namely keep it covered, keep it secret, keep it dissembled, keep it deflected, don't deal with it seriously, so the culture never has to grapple with the fundamental question.
+And it recommended further studies, which we can't find. But if you look at the shape of what's happened on the Cydonia question for the last 20, 30 years since 1976, it has all the hallmarks of a Brookings response, namely keep it covered, keep it secret, keep it dissembled, keep it deflected, don't deal with it seriously, so the culture never has to grapple with the fundamental question.
 
 [02:06:37] Art Bell:  
 Well, speaking of fundamentals, I asked, do you think fundamentalism has changed much in say 40 years since Brookings? no, it hasn't.

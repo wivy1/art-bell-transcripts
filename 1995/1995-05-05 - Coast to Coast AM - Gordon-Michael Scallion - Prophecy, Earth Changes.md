@@ -758,7 +758,7 @@ A quake of between eight and nine. In in it, you know, the visions have shown me
 And that we ought to spend a second with that. It's true. You sent me a story, and so have several other people, conventional geologists have begun to make predictions, also about I believe this year.
 
 [01:10:30] Gordon-Michael Scallion:  
-Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, twenty, thirty years, something may happen because we tend to think of things over a long time period.
+Yeah, it's a rarity because the conventional methodology for geology to forecast quakes is is it's not that's not their forte. Their forte is to study it, to understand it, and to give very wide berth. You know, 20, 30 years, something may happen because we tend to think of things over a long time period.
 
 But there are there are some geologists who are concerned now by the patterns because we're seeing they're seeing their data indicating that something is happening, and more recently, geologist Charles Sammis is the one who is forecasting that a quake in the magnitude of 6, 6.5 would occur in central California, and it's interesting that his window, based on his data, corresponds to the windows of my earthquake scenario. And that was between February and I believe it was July ninth, is when he forecasted this quake would occur.
 

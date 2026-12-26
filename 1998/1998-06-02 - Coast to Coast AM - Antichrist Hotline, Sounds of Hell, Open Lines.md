@@ -637,7 +637,7 @@ Well, I mean they're constantly observing us, and of course with India and Pakis
 I know, but we aren't into martyrdom, and actually the Russians are not either. Now, when you get into nations like Pakistan, that changes.
 
 [00:38:43] Caller 9 (Fritz):  
-Well, they have a power struggle. It's like children playing with fire, and of course, the big daddy-that's the United States-and and the Europe, the nations have to come together to stop that nonsense because we've been through for twenty, thirty years the Cold War. We have to graduate and come above that level, otherwise, like Doctor says, you have the physicist said we're going to be a zero.
+Well, they have a power struggle. It's like children playing with fire, and of course, the big daddy-that's the United States-and and the Europe, the nations have to come together to stop that nonsense because we've been through for 20, 30 years the Cold War. We have to graduate and come above that level, otherwise, like Doctor says, you have the physicist said we're going to be a zero.
 
 [00:39:05] Art Bell:  
 Yeah, type. We will remain a type zero planet, sterile, no doubt at that. That was Doctor Michio Kaku. And by the way, the scientists that control the atomic clock, that clock which shows how close we are to self-destruction, I guess are having meetings right now, deciding whether to move it closer to midnight. It had backed away a little bit because of what's going on in India and Pakistan. We might get up to about two minutes or even less before midnight. Anyway, one thing's for sure: something's coming, and we're not going back.

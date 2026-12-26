@@ -2474,7 +2474,7 @@ It would seem like some of them are still there.
 There is a funny thing about prisoners. You know, there are some men who have gone to prison, and when they got out, they had been so indoctrinated into prison life that they no longer wished to be on the outside. Prison was all they knew and loved, frankly, and they would commit crimes to actually get back in prison.
 
 [02:27:14] Brendan Cook:  
-Oh yeah, yeah. I think, especially for the ones that had been locked up for thirty, forty years, I think there was a certain level of insanity that would happen.
+Oh yeah, yeah. I think, especially for the ones that had been locked up for 30, 40 years, I think there was a certain level of insanity that would happen.
 
 [02:27:26] Art Bell:  
 Perhaps.

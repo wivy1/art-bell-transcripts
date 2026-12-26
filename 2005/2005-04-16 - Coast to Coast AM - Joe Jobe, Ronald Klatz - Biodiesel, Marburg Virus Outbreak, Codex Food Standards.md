@@ -2023,7 +2023,7 @@ This has been in the environment for forever.
 I see.
 
 [02:47:32] Ronald Klatz:  
-We've just discovered it in the last oh fifteen years or so,
+We've just discovered it in the last oh 15 years or so,
 
 [02:47:34] Art Bell:  
 And we're sure that what we've discovered is only natural.

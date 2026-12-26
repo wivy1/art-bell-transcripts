@@ -205,7 +205,7 @@ Thanks.
 Let's see. I read a recent science article that indicated that, contrary to what was believed earlier, I guess our sun is considered to be a fairly stable sun as suns go. And there was some recent evidence that even stable suns seem to occasionally go berserk for reasons unknown, and not necessarily supernova, but do something so disagreeable that it could virtually sterilize planets like ours. You know, in their immediate vicinity.
 
 [00:24:16] Ramon E. Lopez:  
-There might be stars that do things like that, but I don't think that those are sun-like stars. People have been observing sun-like stars for the past thirty, forty years, and yeah, they do sometimes do strange things. And we know, for example, that other stars have magnetic activity cycles, like our sun.
+There might be stars that do things like that, but I don't think that those are sun-like stars. People have been observing sun-like stars for the past 30, 40 years, and yeah, they do sometimes do strange things. And we know, for example, that other stars have magnetic activity cycles, like our sun.
 
 [00:24:37] Art Bell:  
 Right,

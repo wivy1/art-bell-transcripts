@@ -254,7 +254,7 @@ Right.
 How did you get those call letters? I mean, you know, I have an affiliate KFI there in Los Angeles, and
 
 [00:13:29] Susan Meckley:  
-When I came to Nevada, oh, thirty years ago or whenever, that's what the at that time you had to change. I was a W2, you had to change your call to a W7, and that's what the FCC changed it to.
+When I came to Nevada, oh, 30 years ago or whenever, that's what the at that time you had to change. I was a W2, you had to change your call to a W7, and that's what the FCC changed it to.
 
 [00:13:42] Art Bell:  
 Oh, oh, so that's not a vanity call. They just gave that- Boy, talk about a stroke of luck.

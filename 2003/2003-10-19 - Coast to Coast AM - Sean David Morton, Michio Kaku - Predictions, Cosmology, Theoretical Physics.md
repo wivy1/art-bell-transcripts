@@ -1748,10 +1748,10 @@ Right, but however, the aging process, as you correctly pointed out, is going to
 Science is moving so quickly. I mean, are we prepared to live that much longer? Is society now prepared for that?
 
 [02:25:39] Michio Kaku:  
-Well, again, we're talking about ten, twenty years in the future. But you realize that the population of Europe is actually collapsing right now.
+Well, again, we're talking about 10, 20 years in the future. But you realize that the population of Europe is actually collapsing right now.
 
 [02:25:45] Art Bell:  
-But that's not that far in the future, ten, twenty years. A lot of people alive and listening to both of us right now. They can expect to make that.
+But that's not that far in the future, 10, 20 years. A lot of people alive and listening to both of us right now. They can expect to make that.
 
 [02:25:53] Michio Kaku:  
 That's right. In which case, we'll have isolated many of the genes that control the aging process. Already, about 70 human genes have been intimately linked with the aging process, and we do this very simply by scanning the genes of children, scanning the genes of middle-aged people, scanning the genes of centenarians, and looking at where error accumulates and why centenarians live so long, and by simply scanning the genes, we can already identify about 70 genes that are intimately involved with the oxidation process and with you know human well-being and metabolism. And in the future, all of us will have our genes on a CD-ROM, and by simply scanning millions, by scanning millions of these CD-ROMs with our genes on it, we'll be able to pick out the genes which control the aging process.
@@ -1997,7 +1997,7 @@ Yeah, there have been you know proposals by the military, harebrained schemes by
 Well, it's not unreasonable, is it, to presume that if they finally realized a cataclysmic change was underway, and scientists went to the president, sat down with him, and said, "Look, here's what we're facing. Lay it out for you." The president would say, "Is there anything we can do?" What would science say back to the president?
 
 [02:45:54] Michio Kaku:  
-Well, we've already told the president that they that you know we should cut back on fossil fuel burning, but that affects people's pocketbooks, and that's what you know the president does not want to do is affect people's pocketbooks. But that's what's going to take. And unfortunately, if we delay this, there's going to be a collapse 20, 30 years down the line when we gradually run out of oil, and we have to go to non renewable sources of technology. When oil prices skyrocket to the roof, and it's going to be a tremendous disruption of the world economy when we have to retool. Now we should begin the process now, rather than doing it twenty, thirty years later when we run out of oil, and we find out that we have to retool.
+Well, we've already told the president that they that you know we should cut back on fossil fuel burning, but that affects people's pocketbooks, and that's what you know the president does not want to do is affect people's pocketbooks. But that's what's going to take. And unfortunately, if we delay this, there's going to be a collapse 20, 30 years down the line when we gradually run out of oil, and we have to go to non renewable sources of technology. When oil prices skyrocket to the roof, and it's going to be a tremendous disruption of the world economy when we have to retool. Now we should begin the process now, rather than doing it 20, 30 years later when we run out of oil, and we find out that we have to retool.
 
 [02:46:39] Art Bell:  
 Well, in addition, when you look at social behavior and the behavior of nations prior to our actually running out of oil, because that's what keeps our economy going, we would have wars and the likelihood of the use of nuclear weapons and all sorts of unimaginable things before the last drop was, you know, put into the Volvo or whatever.
@@ -2015,7 +2015,7 @@ Buy ourselves more time, reduce the greenhouse gas by simply having cars more ef
 Well, how many more years before this is a big enough political issue that it would drive a campaign? There's a good, solid final question for you.
 
 [02:48:09] Michio Kaku:  
-Well, I think in ten, twenty years, it'll be obvious that Joe Sixpack is going to have his standard of living dramatically altered by having the breadbasket of the world altered, by having the weather altered, by having tropical diseases in his backyard. I think Joe Sixpack is going to suddenly realize, you know, ten, fifteen years down the line, that my God, why didn't anyone tell me about this?
+Well, I think in 10, 20 years, it'll be obvious that Joe Sixpack is going to have his standard of living dramatically altered by having the breadbasket of the world altered, by having the weather altered, by having tropical diseases in his backyard. I think Joe Sixpack is going to suddenly realize, you know, 10, 15 years down the line, that my God, why didn't anyone tell me about this?
 
 [02:48:34] Art Bell:  
 That'll be exactly the atmosphere because, as you pointed out, we don't do anything until it's in the middle of a crisis.

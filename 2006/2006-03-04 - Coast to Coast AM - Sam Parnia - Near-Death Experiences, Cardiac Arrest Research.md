@@ -1112,7 +1112,7 @@ Yes.
 Oh, I absolutely I agree with you. I wonder if since Doctor Moody's book, when patients or the relatives of patients hear that you know their relative or whatever did indeed clinically die for a period of time. We probably live in a day and age where that question would much more likely be asked, right? Since the book,
 
 [01:38:29] Sam Parnia:  
-I think generally speaking, in the last twenty-five, thirty years, there has been a trend towards more acceptance of this, and I think certainly yes, there there have been changes. When they were first described, people were much more negative about them.
+I think generally speaking, in the last 25, 30 years, there has been a trend towards more acceptance of this, and I think certainly yes, there there have been changes. When they were first described, people were much more negative about them.
 
 [01:38:47] Art Bell:  
 So relatives are more likely. Our our relatives, another kind of interesting question. Are you bound, doctor, to tell the relatives or friends of a person who has clinically died, or even that person themselves, that they did clinically die?

@@ -1928,7 +1928,7 @@ The cities around here are definitely threatened.
 Oh, incidentally, also you gave brief credit to Stephen Jay Gould. I recently read his Wonderful Life book, and that is a great review of the subject of changes in life and the catastrophism and the roulette wheel of survivals.
 
 [02:44:49] Peter D. Ward:  
-Well, Steve has been a friend of mine for about twenty, twenty-five years, and I would suspect his IQ might be about 170, 175. He is just qualitatively quicker than me and most people on Earth. He's very, very smart.
+Well, Steve has been a friend of mine for about 20, 25 years, and I would suspect his IQ might be about 170, 175. He is just qualitatively quicker than me and most people on Earth. He's very, very smart.
 
 [02:45:05] Caller 9:  
 But he's such a great read too.

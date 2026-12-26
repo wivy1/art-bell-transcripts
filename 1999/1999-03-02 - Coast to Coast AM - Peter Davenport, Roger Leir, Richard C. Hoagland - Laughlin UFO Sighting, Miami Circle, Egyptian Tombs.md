@@ -540,7 +540,7 @@ Yeah, and we both know him, and we both know that he's a sober, sane, serious gu
 Oh yes.
 
 [00:53:56] Richard C. Hoagland:  
-Oh yes. Heavily involved, among other things, in black projects over the last thirty, forty years,
+Oh yes. Heavily involved, among other things, in black projects over the last 30, 40 years,
 
 [00:54:00] Art Bell:  
 Absolutely,

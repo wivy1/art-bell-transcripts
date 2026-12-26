@@ -423,7 +423,7 @@ Well, I personally think that if there is concrete presence of extraterrestrial 
 But as things move along in evolution, wouldn't that moment when an atomic bomb detonates be a kind of marker?
 
 [01:11:37] Michio Kaku:  
-That's right. I think the detonation of atomic bomb would signal the fact that a civilization is approaching type one status. And if a probe is sitting there for a million years waiting for an intelligent species to come out of the swamp and gradually rise up this sequence, then they would the first interesting signal would be a nuclear detonation, and every nuclear detonation releases a very characteristic flash called a double flash. We have a satellite up in space called the Vela satellite, which is specifically designed to look for these double flashes, which are the fingerprint of a nuclear detonation.
+That's right. I think the detonation of atomic bomb would signal the fact that a civilization is approaching type one status. And if a probe is sitting there for 1 million years waiting for an intelligent species to come out of the swamp and gradually rise up this sequence, then they would the first interesting signal would be a nuclear detonation, and every nuclear detonation releases a very characteristic flash called a double flash. We have a satellite up in space called the Vela satellite, which is specifically designed to look for these double flashes, which are the fingerprint of a nuclear detonation.
 
 [01:12:16] Art Bell:  
 But we're looking back at Earth, I'm sure, right?

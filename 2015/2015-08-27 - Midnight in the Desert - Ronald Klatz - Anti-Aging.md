@@ -491,7 +491,7 @@ Okay.
 And so the anti aging dividend, as it exists today, if you want to choose between being an American Indian in North Dakota with free government health care versus the state of the art anti aging medicine, that dividend is about 25 years of age. So let's say you're not getting all the hormones and all the tests that you might have otherwise, you're still going to get 15, 20. You're still going to get 15 years.
 
 [00:36:36] Art Bell:  
-Fifteen, twenty years. That's a long time to extend life.
+15, 20 years. That's a long time to extend life.
 
 [00:36:41] Ronald Klatz:  
 And that's youthful lifespan. I'm not talking about stuck in a nursing home.
@@ -2113,7 +2113,7 @@ Sure.
 Thank you.
 
 [02:10:27] Ronald Klatz:  
-Well, you know, a lot of this again goes back to energy medicine. Goes back to stimulating the cells of the bodies, stimulating the nervous system of the body in very subtle ways. And we don't understand much of that in the West. You know, the Chinese seem to have a better understanding of energy medicine than we do because of their long history and you know acceptance of acupuncture. But clearly, this stuff does work, and clearly, this stuff does have a benefit. And there, you know, for people who are interested in this, you know, excuse me if I hawk my website, but `worldhealth.net`. There's probably about 100 papers online that are free for you to talk about these various aspects of energy medicine, and whether it be photonic energy, which is light, or whether it be microcurrent, or whether it be ultrasound, or whether it be magnetic nerve stimulation. This is a whole new area of medicine that will come into its own within the next ten, fifteen years, because we're just beginning to start looking at these energy technologies in a meaningful way. And when we do, we will find miraculous, miraculous results, just as you've experienced with red LED for pain.
+Well, you know, a lot of this again goes back to energy medicine. Goes back to stimulating the cells of the bodies, stimulating the nervous system of the body in very subtle ways. And we don't understand much of that in the West. You know, the Chinese seem to have a better understanding of energy medicine than we do because of their long history and you know acceptance of acupuncture. But clearly, this stuff does work, and clearly, this stuff does have a benefit. And there, you know, for people who are interested in this, you know, excuse me if I hawk my website, but `worldhealth.net`. There's probably about 100 papers online that are free for you to talk about these various aspects of energy medicine, and whether it be photonic energy, which is light, or whether it be microcurrent, or whether it be ultrasound, or whether it be magnetic nerve stimulation. This is a whole new area of medicine that will come into its own within the next 10, 15 years, because we're just beginning to start looking at these energy technologies in a meaningful way. And when we do, we will find miraculous, miraculous results, just as you've experienced with red LED for pain.
 
 [02:11:54] Art Bell:  
 Amazing stuff. Yeah. Okay, Mac on Skype. You're on the air.

@@ -404,7 +404,7 @@ Right
 Big figure.
 
 [00:37:43] Wayne Green:  
-Oh, we have some pretty good names in amateur radio. Yes, Barry Goldwater, and golly, he's been a good friend of mine for oh, thirty, forty years now.
+Oh, we have some pretty good names in amateur radio. Yes, Barry Goldwater, and golly, he's been a good friend of mine for oh, 30, 40 years now.
 
 [00:37:54] Art Bell:  
 Barry Goldwater had a very famous conversation with a with with a certain general named LeMay. You heard about that?

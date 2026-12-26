@@ -1363,7 +1363,7 @@ Yep.
 Okay, go ahead.
 
 [01:46:06] Caller 6 (Arnie B):  
-Well, I grew up in the San Francisco Bay Area. I'm 63 years old, and I used to go fishing every Friday afternoon. We used to have a great time, and I went up in the was up in Northern California, and I gotta say I never seen other than just regular critters for fifteen, twenty years.
+Well, I grew up in the San Francisco Bay Area. I'm 63 years old, and I used to go fishing every Friday afternoon. We used to have a great time, and I went up in the was up in Northern California, and I gotta say I never seen other than just regular critters for 15, 20 years.
 
 [01:46:31] Art Bell:  
 So you called to say you've never seen Bigfoot.

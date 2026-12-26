@@ -2834,7 +2834,7 @@ Well, I found without able to speak a language, not knowing where I was, disorie
 So, in other words, to make a living, you had to beat people up.
 
 [02:11:41] Caller 20 (Christopher):  
-As a matter of fact, I worked for at that time who the king of Gloucester or Glorious was his name, and found myself as a man-at-arms, and was stuck in England for the better part of twenty five years.
+As a matter of fact, I worked for at that time who the king of Gloucester or Glorious was his name, and found myself as a man-at-arms, and was stuck in England for the better part of 25 years.
 
 [02:12:02] Art Bell:  
 Good heavens to Betsy! How did you get back? You fidgeted your way back, I suppose?

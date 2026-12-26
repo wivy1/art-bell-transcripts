@@ -725,7 +725,7 @@ Well, let's park it for the time being and come back to it later on, Art.
 Alrighty.
 
 [01:11:27] Patrick Heron:  
-And move on in the discussion of the Nephilim, because according to my calculations, these Nephilim, these fallen angels, were knocking around for the best part of a thousand years, and they so infected the human race with their evil and their violence at that time that Yahweh, which is the Hebrew word for God, wiped the whole lot out in the flood of Noah, which is also recorded in the Epic of Gilgamesh and the Sumerian flood tragedy.
+And move on in the discussion of the Nephilim, because according to my calculations, these Nephilim, these fallen angels, were knocking around for the best part of 1,000 years, and they so infected the human race with their evil and their violence at that time that Yahweh, which is the Hebrew word for God, wiped the whole lot out in the flood of Noah, which is also recorded in the Epic of Gilgamesh and the Sumerian flood tragedy.
 
 [01:11:55] Art Bell:  
 Yes.

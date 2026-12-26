@@ -2705,7 +2705,7 @@ All right, sir. Strictly speaking, you are correct. There are six hundred mother
 
 However, however awful the circumstances early in her life, they don't mitigate the crime for one second. But when I finally got down to assessing whether or not the death penalty was appropriate for this 23-year-old girl, mother, ex-mother, I did look at her life, and I think that at the time she committed the crime, she was nuts, and I think a lot of people contributed to that condition. And do I think we should execute people who are really mentally deranged? No. I guess I don't. And I think there was sufficient testimony to mitigate the sentence portion of the trial, not- not the crime itself, but the sentence portion of the trial.
 
-She's going to lead a horrible life. Try and imagine thirty, forty, fifty years (her entire life, no doubt) in prison, thinking about what she has done. That is hell on earth. West of the Rockies, you're on the air. Hello.
+She's going to lead a horrible life. Try and imagine 30, 40, 50 years (her entire life, no doubt) in prison, thinking about what she has done. That is hell on earth. West of the Rockies, you're on the air. Hello.
 
 [03:15:43] Caller 30 (Greg):  
 Hello.

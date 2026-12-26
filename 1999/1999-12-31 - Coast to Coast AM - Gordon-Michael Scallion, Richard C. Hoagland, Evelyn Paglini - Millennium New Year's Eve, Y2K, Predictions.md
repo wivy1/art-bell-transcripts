@@ -4295,7 +4295,7 @@ All right. Well, listen. We'll see. Okay.
 Right.
 
 [04:37:35] Art Bell:  
-Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of fifteen years now. First time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
+Take care. I've had worse. I've got predictions that I will die. Usually, that I will be off the air. And that's been going on for the better part of 15 years now. First time caller line. You're on the air. Eventually, they'll be right. You're on the air. Hi. Hi. Yes.
 
 [04:37:54] Caller 35:  
 Hi. How are you?

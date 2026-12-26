@@ -2051,7 +2051,7 @@ Like he knew that you were about to join him.
 Yeah, something like that.
 
 [02:09:11] Art Bell:  
-But see, I always thought on the other side there would be no real time as we understand it here. So, though your brother may have been chuckling, it could still be a good fifty, sixty years before he meets up with you or you. Yeah,
+But see, I always thought on the other side there would be no real time as we understand it here. So, though your brother may have been chuckling, it could still be a good 50, 60 years before he meets up with you or you. Yeah,
 
 [02:09:23] Caller 9 (Val):  
 It could be. But he was like, I was like, when I woke up, I wasn't even scared. I wasn't even afraid because, like, I thought, okay, it sounds like him. He sounds like he's laughing and just like he's joking and just the way he used to be, like carefree and everything.

@@ -1604,7 +1604,7 @@ All right.
 I just want to know why everybody's so surprised by what's going on right now.
 
 [02:39:36] Art Bell:  
-You're obviously not. A better question would be, why are you not surprised? This has been coming on for twenty, thirty years.
+You're obviously not. A better question would be, why are you not surprised? This has been coming on for 20, 30 years.
 
 [02:39:45] Caller 14:  
 You know. I remember back in grade school, I did a study on pollution and the environment and the waters, and this is back in 1967 when they were bad then. I'm just kind of surprised why everybody's like so amazed by what's going on right now because this has been coming on for years, and just it's the pollution of the planet that's been going on for years.

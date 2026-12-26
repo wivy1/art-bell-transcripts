@@ -353,7 +353,7 @@ Right.
 One was conducted in 1991, and one was conducted in 1998, and there were substantial differences in trends between the two surveys. So this being a single data point, so to speak, would be definitely worth repeating down the road.
 
 [00:25:22] Art Bell:  
-Would it be your guess that if we were to do one in ten years, there would be a fairly major change in this particular survey, if the same questions were asked?
+Would it be your guess that if we were to do one in 10 years, there would be a fairly major change in this particular survey, if the same questions were asked?
 
 [00:25:35] Colm Kelleher:  
 Well, what we're- a lot of our research is going out and asking, interviewing high-quality eyewitnesses with respect to what they've seen, and a lot of the reports that we've been getting are consistent with item number one, which is, do you think UFOs are alien spaceships? There's a lot of the eyewitnesses that are coming to us are telling us stories that are consistent with this. So if that trend continues, you might expect that that category may increase over time.

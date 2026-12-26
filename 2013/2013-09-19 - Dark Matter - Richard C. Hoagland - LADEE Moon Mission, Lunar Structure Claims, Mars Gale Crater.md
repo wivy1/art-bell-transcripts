@@ -1785,7 +1785,7 @@ That's a very linear view. That if everything else was equal, I would say you're
 Right.
 
 [01:57:29] Richard C. Hoagland:  
-Which means there must be a bigger counterforce that keeps them from doing it. Oh, have I mentioned the bodies? Have I mentioned the various NASA personnel who've shown up dead, really, really, really dead in various places over the last thirty, forty years,
+Which means there must be a bigger counterforce that keeps them from doing it. Oh, have I mentioned the bodies? Have I mentioned the various NASA personnel who've shown up dead, really, really, really dead in various places over the last 30, 40 years,
 
 [01:57:46] Art Bell:  
 But there's only so dead you can be. But yes, go ahead. I mean, have there been that many?

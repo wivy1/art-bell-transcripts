@@ -1041,7 +1041,7 @@ Right, I understand, and I'm saying that the reason is as a coping mechanism tha
 Well, isn't the genetic code His master plan or a master plan? Whether you think it developed from you know millions of years of evolution or from God's hand, it's definitely a plan.
 
 [01:20:08] Matthew Alper:  
-Well, I don't support the notion that there's any master plan that there's some conscious entity and that the fact that humans would one day evolve to exist is part of his plan. Unless part of his plan is also that one day humans are going to be extinct, which, whether we end up killing ourselves, which is probably going to be the case, or some, you know, I mean, ultimately we can't live forever. The sun's going to go out in a billion years. I mean, there'll be all types of natural catastrophes that ultimately will lead to the not just the end of the solar system, but the galaxy, et cetera.
+Well, I don't support the notion that there's any master plan that there's some conscious entity and that the fact that humans would one day evolve to exist is part of his plan. Unless part of his plan is also that one day humans are going to be extinct, which, whether we end up killing ourselves, which is probably going to be the case, or some, you know, I mean, ultimately we can't live forever. The sun's going to go out in 1 billion years. I mean, there'll be all types of natural catastrophes that ultimately will lead to the not just the end of the solar system, but the galaxy, et cetera.
 
 [01:20:44] Art Bell:  
 We are actually getting to the point where life extension may soon, with genetic leaps and bounds, move into well, you might not live forever, but you might live until you have an accident.

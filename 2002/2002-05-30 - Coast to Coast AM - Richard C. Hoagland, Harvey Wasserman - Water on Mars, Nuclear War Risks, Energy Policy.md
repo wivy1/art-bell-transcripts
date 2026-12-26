@@ -2474,7 +2474,7 @@ Hey, Harvey, wars escalate, and if we end up having to take out Baghdad and Dama
 Well, but the problem I find, and I'm not, you know, I'm not a military guy, and this is actually kind of out of my realm. But the problem is that, you know, what do you do about suicide bombers? You take out Baghdad, you still got suicide bombers. I mean, Harvey, these are wars being waged by individuals. We got no, we have no recourse, no traditional recourse here.
 
 [02:33:16] Caller 6:  
-Harvey, the same way that the mob had a clean house every thirty, forty years, the world is getting ready for its first house clean.
+Harvey, the same way that the mob had a clean house every 30, 40 years, the world is getting ready for its first house clean.
 
 [02:33:22] Art Bell:  
 Well, I tried to make this case a little earlier. Suicide bombers, yeah, you respond conventionally, and that's what Israel has been doing. And they're saying now that homicide bombers, really, are coming to this country. And I'm sure that we will respond conventionally. But if Harvey, if somebody attacks us with a biological weapon that kills millions of Americans, I promise you, there will be no choice.

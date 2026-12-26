@@ -683,7 +683,7 @@ Oh, for 25 years of them.
 Yeah. What about your brother? It obviously he didn't take the same path you did. He took the path with his mom with no resistance. What's the story on your brother? What do you think is the story on your brother?
 
 [01:01:31] Kent Walker:  
-Kenny's case is so complicated and varied. You know, he was born with two extraordinary parents with extraordinary circumstances. He was tutored at a young age. He was much more controlled than I was. He was actually sheltered from a lot of things that I was exposed to at a young age. We illustrate a little deal in the book when I was walking out of a convenience store in Las Vegas, picked up a pack of cigarettes and a couple of groceries for the house, and he wanted this thing of silly putty, and so I put in my pocket with every intention of paying for it at the counter, and I walked out of the front door and I reached my pocket and there's this thing of silly putty, and he looks at me and he screams at me, "Kent, you stole the silly putty?" He was in tears because he thought I was going to steal this for him, and he was about ten, eleven years old at this time.
+Kenny's case is so complicated and varied. You know, he was born with two extraordinary parents with extraordinary circumstances. He was tutored at a young age. He was much more controlled than I was. He was actually sheltered from a lot of things that I was exposed to at a young age. We illustrate a little deal in the book when I was walking out of a convenience store in Las Vegas, picked up a pack of cigarettes and a couple of groceries for the house, and he wanted this thing of silly putty, and so I put in my pocket with every intention of paying for it at the counter, and I walked out of the front door and I reached my pocket and there's this thing of silly putty, and he looks at me and he screams at me, "Kent, you stole the silly putty?" He was in tears because he thought I was going to steal this for him, and he was about 10, 11 years old at this time.
 
 [01:02:21] Art Bell:  
 And you were,
@@ -1877,7 +1877,7 @@ And said Dominic says to Oscar that Sante Kimes is the most evil woman I've ever
 So you don't believe in like an external evil influencing a specific person, virtually possessing them-that sort of thing. You think?
 
 [02:16:00] Kent Walker:  
-I believe that people who are possessed allow themselves to be possessed. My mother's strength, for lack of a better word, is definitely internal. I mean, evil spirits and all that. I've heard a lot of talk about that. I don't know. I don't know. I mean, it would be a pretty exhausting process to be able to keep that inside you for forty, fifty years. I would think.
+I believe that people who are possessed allow themselves to be possessed. My mother's strength, for lack of a better word, is definitely internal. I mean, evil spirits and all that. I've heard a lot of talk about that. I don't know. I don't know. I mean, it would be a pretty exhausting process to be able to keep that inside you for 40, 50 years. I would think.
 
 [02:16:23] Art Bell:  
 Boy, I'll say. All right, east of the Rockies, you're on the air with Kent Walker. Good morning.

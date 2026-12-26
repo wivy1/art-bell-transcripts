@@ -1062,7 +1062,7 @@ That'd be interesting, but I don't think the grains are hairless.
 All right, but somewhat human is a I guess all right. Are you saying then that it's somewhat human but not fully human?
 
 [02:04:09] Caller 5:  
-No, but I think it's the way of getting people used to the arrival, the watches. I believe they're going to soon reveal themselves to everybody, and this getting everybody used to the idea of this for the you know past ten, twenty years.
+No, but I think it's the way of getting people used to the arrival, the watches. I believe they're going to soon reveal themselves to everybody, and this getting everybody used to the idea of this for the you know past 10, 20 years.
 
 [02:04:24] Art Bell:  
 Well, there's no way this is not some incredible quantum leap in all of this. If that's true, I mean, it's saying in effect, okay, here's what we look like.

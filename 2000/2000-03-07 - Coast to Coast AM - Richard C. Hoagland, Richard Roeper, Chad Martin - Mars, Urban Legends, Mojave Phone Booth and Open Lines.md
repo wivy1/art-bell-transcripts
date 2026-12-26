@@ -114,7 +114,7 @@ The Washington Times, it turns out, which never sends a reporter or an entertain
 All right, so NASA, NASA was in fact a consultant on this film, right?
 
 [00:09:27] Richard C. Hoagland:  
-More than a consultant. Again, our source, who is a nationally recognized entertainment writer, has been in the business for fourteen, fifteen years. Knows what he's doing.
+More than a consultant. Again, our source, who is a nationally recognized entertainment writer, has been in the business for 14, 15 years. Knows what he's doing.
 
 [00:09:37] Art Bell:  
 Right.
@@ -204,7 +204,7 @@ No, I. Well, okay. In other words, you said we're not playing conspiracy here.
 Well,
 
 [00:13:54] Richard C. Hoagland:  
-No. All right, all right. His name is you know we don't want to beat around the bush. His name is David Giammarco. Right. He's been in the business for fourteen, fifteen years.
+No. All right, all right. His name is you know we don't want to beat around the bush. His name is David Giammarco. Right. He's been in the business for 14, 15 years.
 
 [00:14:00] Art Bell:  
 And he is the, in fact, the editor of the National Post in Toronto.
@@ -1427,7 +1427,7 @@ My gosh!
 The gerbil story about Richard Gere.
 
 [01:39:04] Richard Roeper:  
-Yeah, it's the longest relationship of his life has been with this gerbil. Poor Richard, this story's been going around for 20 years, and you know, there are so many people where they know the nurse was in the emergency room the day he was wheeled in with this gerbil in a very uncomfortable place. And I always say, oh gosh, well then put that nurse in touch with me. And of course, once again, that nurse doesn't exist because the story never happened. But man, that story's been on for about fifteen, twenty years,
+Yeah, it's the longest relationship of his life has been with this gerbil. Poor Richard, this story's been going around for 20 years, and you know, there are so many people where they know the nurse was in the emergency room the day he was wheeled in with this gerbil in a very uncomfortable place. And I always say, oh gosh, well then put that nurse in touch with me. And of course, once again, that nurse doesn't exist because the story never happened. But man, that story's been on for about 15, 20 years,
 
 [01:39:31] Art Bell:  
 And he must seriously suffer from that. I mean, that's a terrible story.

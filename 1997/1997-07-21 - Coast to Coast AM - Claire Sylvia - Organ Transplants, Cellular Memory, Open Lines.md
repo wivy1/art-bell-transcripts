@@ -1183,7 +1183,7 @@ Well, like you know, when he left Washington, it was after that plane crashed in
 No, I mean I understand when he left Washington for New York.
 
 [01:07:23] Caller 20:  
-All right, but well, see what they don't say in the film is he, I mean, you know, the crash I'm talking about, like ten, fifteen years ago, when that plane crashed into the Potomac.
+All right, but well, see what they don't say in the film is he, I mean, you know, the crash I'm talking about, like 10, 15 years ago, when that plane crashed into the Potomac.
 
 [01:07:32] Art Bell:  
 I really don't. But you don't remember that. What is your point?

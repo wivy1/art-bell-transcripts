@@ -1721,7 +1721,7 @@ But it. But the puzzling thing was why on earth not just say what it was.
 Well, I don't know. You know, an interesting.
 
 [02:35:08] Charles Till:  
-But today, Art, it's different. I mean, you can, and anybody that has access and every library probably has them. The Nuclear Regulatory Commission reports you can get every detail of the operation of present-day reactors, and that's been true for some oh, twenty, twenty-five years. Probably.
+But today, Art, it's different. I mean, you can, and anybody that has access and every library probably has them. The Nuclear Regulatory Commission reports you can get every detail of the operation of present-day reactors, and that's been true for some oh, 20, 25 years. Probably.
 
 [02:35:28] Art Bell:  
 I see. Yes. Well, I'm going to be 60 years old this coming June, and I lived in a place called Blue Ridge Summit, Pennsylvania.

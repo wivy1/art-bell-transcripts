@@ -347,7 +347,7 @@ Right,
 It's not like they said you couldn't have done it. They just thought that there was some alternative explanation for it. After these things happen hundreds, if not thousands, of times, varying type of experiences in this area, you begin to either assume that you're, you know, having emotional problems, you're, you know, delusional, or something beyond the scope of our current understanding is occurring. And of course, I pick the latter.
 
 [00:39:34] Art Bell:  
-Well, delusional would be you're saying there's a bag on this girl, and there isn't, and then there isn't one. Then you'd have to wonder about delusional. But when there is one, then even a ten-year-old mind has got to begin to conclude, why do I know this and everybody else does not?
+Well, delusional would be you're saying there's a bag on this girl, and there isn't, and then there isn't one. Then you'd have to wonder about delusional. But when there is one, then even a 10-year-old mind has got to begin to conclude, why do I know this and everybody else does not?
 
 [00:39:52] Barry Taff:  
 Right, and so I just from that point on, I had a lot of friends, but they were kind of they kept me at an arm's length because they were kind of frightened because I'd always come up with things that I shouldn't know or shouldn't have known or couldn't have known, and you know trivial things, you know, as you're growing the minutiae of life.

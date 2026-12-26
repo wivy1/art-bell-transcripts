@@ -3224,7 +3224,7 @@ Okay. Sure.
 There are two loops. There's a primary loop and there's a secondary loop, and they're separate from each other. The primary is pressurized, and the secondary is not. How is the secondary loop going to react under low gravity or even no gravity?
 
 [03:37:26] Richard C. Hoagland:  
-Probably not. Not a real change. In other words, it's in the engineering, it's in the materials, it's in the coolant selection of the materials and the coolant. There's a lot of coolants that have been used in nuclear reactors in space, and over the last twenty, thirty years by the Russians, the Topaz reactors. We had a couple of reactors that the DOD put into orbit for reconnaissance satellites. The Russians use them for radar reconnaissance. So it's not as if this is a brand new idea. It's just a brand new idea to do it big time with NASA to take civilians to Mars.
+Probably not. Not a real change. In other words, it's in the engineering, it's in the materials, it's in the coolant selection of the materials and the coolant. There's a lot of coolants that have been used in nuclear reactors in space, and over the last 20, 30 years by the Russians, the Topaz reactors. We had a couple of reactors that the DOD put into orbit for reconnaissance satellites. The Russians use them for radar reconnaissance. So it's not as if this is a brand new idea. It's just a brand new idea to do it big time with NASA to take civilians to Mars.
 
 [03:38:04] Art Bell:  
 And you believe they have, based on that speech, for example, made that commitment or are making it internally?

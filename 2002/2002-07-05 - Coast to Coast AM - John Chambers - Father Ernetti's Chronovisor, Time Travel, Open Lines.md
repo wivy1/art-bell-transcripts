@@ -357,7 +357,7 @@ Yeah, yeah.
 When they hold news conferences and stuff.
 
 [00:51:43] John Chambers:  
-Yeah, there was a. It's a vast story. The Russian press reported about ten, fifteen years ago that there had been attempts to abduct Ernetti. Certain foreign governments. There's an awful lot of rumors, and it's just the more you get into it, on the one hand you keep wanting to dismiss it, on the other hand you cannot dismiss it. And Father Brune finally can't dismiss it. He says, Ernetti was too fine a man, he was too smart a man, he was too accomplished.
+Yeah, there was a. It's a vast story. The Russian press reported about 10, 15 years ago that there had been attempts to abduct Ernetti. Certain foreign governments. There's an awful lot of rumors, and it's just the more you get into it, on the one hand you keep wanting to dismiss it, on the other hand you cannot dismiss it. And Father Brune finally can't dismiss it. He says, Ernetti was too fine a man, he was too smart a man, he was too accomplished.
 
 [00:52:11] Art Bell:  
 Why would he make something of this scale up?

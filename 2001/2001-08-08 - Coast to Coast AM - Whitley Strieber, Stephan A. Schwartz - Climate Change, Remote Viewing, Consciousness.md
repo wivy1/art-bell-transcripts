@@ -148,7 +148,7 @@ Okay.
 For many years, there has been a mystery. Egypt is divided into two kingdoms, so-called the Old Kingdom and the New Kingdom, and there was about a 500-year period between them of chaos, and nobody ever knew why. There are a few inscriptions from that period, not many, but that would say like people or things like people are eating their children and awful stuff like that. Now, a climatologist has figured it out. A mini sudden climate change event took place then, and it destroyed the climate of Egypt. It dried up the Nile.
 
 [00:15:02] Art Bell:  
-Well, from mankind's perspective, what you call a mini change, doesn't have to be, you know, it doesn't have to be that big at all. No. Not from a total geologic full time perspective. I mean, twenty, thirty, forty years.
+Well, from mankind's perspective, what you call a mini change, doesn't have to be, you know, it doesn't have to be that big at all. No. Not from a total geologic full time perspective. I mean, 20, 30, 40 years.
 
 [00:15:18] Whitley Strieber:  
 Oh no, in terms of geologic time, I mean, these things go on for thousands of years.

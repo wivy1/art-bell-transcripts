@@ -293,7 +293,7 @@ Well, you see, this document is totally heretical to Christianity.
 I understand that. That's why I'm asking. How do you account for those differences? In other words, if one was source for the other-
 
 [00:26:12] James W. Deardorff:  
-Yes. Well, the compiler of Matthew would have had to filter out everything that was unacceptable to Christianity in the early second century. Paul's teachings had taken hold, oh, seventy years or so later in the middle of the first century, and the early Christian church then followed that route.
+Yes. Well, the compiler of Matthew would have had to filter out everything that was unacceptable to Christianity in the early second century. Paul's teachings had taken hold, oh, 70 years or so later in the middle of the first century, and the early Christian church then followed that route.
 
 The people that might have believed in Jesus's true teachings most of them ended up as Gnostics, enemies of the early church, and they didn't have any central authority or any organization, and their teachings just varied all over the place, and they didn't have anything written down that kept them going like the-
 

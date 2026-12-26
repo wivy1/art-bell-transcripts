@@ -1543,7 +1543,7 @@ And I have a date from hell with a twist.
 With a twist.
 
 [01:12:41] Caller 18:  
-Yes. A gentleman I had known for oh, ten, fifteen years asked me out on a date, and the first date he ever took me on was to a movie called Motel Hell. Have you ever seen that movie?
+Yes. A gentleman I had known for oh, 10, 15 years asked me out on a date, and the first date he ever took me on was to a movie called Motel Hell. Have you ever seen that movie?
 
 [01:12:57] Art Bell:  
 No, I haven't. But is it a Freddy Krueger kind of thing?

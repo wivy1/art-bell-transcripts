@@ -572,7 +572,7 @@ Oh yeah, my brother.
 Why do you think? Okay, why do you think? Why do you think it would jump up on top of your trailer? Now that would freak anybody out big time. Why would it do that?
 
 [00:41:14] Caller 5:  
-I don't know. That's what I kind of wondered because we've had that story of the skunk ape around here for a long time, at least twenty, thirty years that I've heard of. And well,
+I don't know. That's what I kind of wondered because we've had that story of the skunk ape around here for a long time, at least 20, 30 years that I've heard of. And well,
 
 [00:41:31] Art Bell:  
 You know, sometimes when you know, sometimes when you got a box and you've got a content, you want to eat something and it just won't come out, and you turn the box upside down and you shake it trying to get it out.

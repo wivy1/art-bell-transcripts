@@ -1346,7 +1346,7 @@ Chalabi was apparently their puppet. Yes. Now you won't read this anyplace else.
 No.
 
 [01:31:24] Howard Bloom:  
-I'm not going to bother to rewrite it up in my book because it's not going to be relevant 10 years from now, and I like my books to be around for ten to fifteen or twenty years.
+I'm not going to bother to rewrite it up in my book because it's not going to be relevant 10 years from now, and I like my books to be around for 10 to 15 or 20 years.
 
 [01:31:31] Art Bell:  
 I sure would like some other verification of that. I mean, I can see certainly in retrospect that you could put that together in your head, and it makes an awful lot of sense.

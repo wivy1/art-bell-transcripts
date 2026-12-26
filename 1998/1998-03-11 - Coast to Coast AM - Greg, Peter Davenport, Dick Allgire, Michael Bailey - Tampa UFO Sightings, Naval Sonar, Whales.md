@@ -1259,7 +1259,7 @@ Morning.
 Good morning, Dan.
 
 [01:55:49] Caller 6 (Dan):  
-I find it unusual. You know, we've probably had sonar for what fifty, sixty years.
+I find it unusual. You know, we've probably had sonar for what 50, 60 years.
 
 [01:55:55] Art Bell:  
 Oh, long time.

@@ -1077,7 +1077,7 @@ Oh, I'd say within the next 10 years we're going to see these things.
 The next 10 years. So that's not your
 
 [01:31:54] Jim Motavalli:  
-Ten, twenty years.
+10, 20 years.
 
 [01:31:55] Art Bell:  
 That's not your children. It's not your grandchildren. That's you.
@@ -1463,7 +1463,7 @@ Almost every year.
 Yeah, record here, record there. No question about it. All the time. So it's underway. Do you expect to see radically more severe storms become the norm?
 
 [02:01:26] Jim Motavalli:  
-Yes, I think that's definitely part of the climatic picture that is predicted by scientists, that's discussed in the Pentagon report. It's part of the peer-reviewed science that we will see storms like this, and we're already seeing aggravated storms and flooding, particularly in the hurricane zones. And we report this in our book, *Feeling the Heat*, when we talk about Antigua and Barbuda, which are in the hurricane zone, that they've just seen dramatic increases in hurricane activity as a result, just over the last ten, fifteen years.
+Yes, I think that's definitely part of the climatic picture that is predicted by scientists, that's discussed in the Pentagon report. It's part of the peer-reviewed science that we will see storms like this, and we're already seeing aggravated storms and flooding, particularly in the hurricane zones. And we report this in our book, *Feeling the Heat*, when we talk about Antigua and Barbuda, which are in the hurricane zone, that they've just seen dramatic increases in hurricane activity as a result, just over the last 10, 15 years.
 
 [02:02:05] Art Bell:  
 What actually made you decide to write this book?

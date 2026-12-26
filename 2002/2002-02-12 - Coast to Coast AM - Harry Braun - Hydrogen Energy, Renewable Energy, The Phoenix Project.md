@@ -1373,7 +1373,7 @@ Yes, uh huh. Simply meaning it's ultra cold.
 I know what that means. That would be a very expensive affair as well, wouldn't it?
 
 [01:25:21] Harry Braun:  
-Well, not really. It's about $3 per million BTUs to liquefy hydrogen. It's been that's another commercial process that's been around for forty, fifty years,
+Well, not really. It's about $3 per million BTUs to liquefy hydrogen. It's been that's another commercial process that's been around for 40, 50 years,
 
 [01:25:31] Art Bell:  
 And then you would use that pipeline to deliver electricity in what manner? In other words, now to deliver electricity, we have two lines or three lines, probably right. We can all look up at the poles and see the three lines. Right, some underground, but not much. Most of it is still above ground. We've got those three lines. How does a pipeline deliver electricity? It is a single entity.

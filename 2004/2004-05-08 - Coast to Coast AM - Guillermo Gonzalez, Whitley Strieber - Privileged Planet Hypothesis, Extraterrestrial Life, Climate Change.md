@@ -1017,7 +1017,7 @@ In the last few years, I've sort of undergone a change. I'm now aware of the pos
 Yeah, I know him too.
 
 [01:30:17] Art Bell:  
-And you know, eventually, Professor, SETI, in another, oh I don't know, ten, twenty, thirty, forty years, whatever, they're going to be forced to say, look, we have now surveyed the following portion of the sky, and we've been looking for signals now optically and by radio for X number of years, and well, you know, we've got to say that so far there's nothing, nothing. And they will be forced eventually to make that statement if things continue as they are right now.
+And you know, eventually, Professor, SETI, in another, oh I don't know, 10, 20, 30, 40 years, whatever, they're going to be forced to say, look, we have now surveyed the following portion of the sky, and we've been looking for signals now optically and by radio for X number of years, and well, you know, we've got to say that so far there's nothing, nothing. And they will be forced eventually to make that statement if things continue as they are right now.
 
 [01:30:51] Guillermo Gonzalez:  
 That's right, and you know that as and they have been making observations since the early 1960s, and in fact that's an empirical source of information. And they've surveyed a certain volume of space up to a certain sensitivity. And as you say, they can say we haven't detected anything up to this distance. And

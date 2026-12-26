@@ -1076,7 +1076,7 @@ Well, I don't know why. Mean, that's as we said, 35 light years away. I think th
 All of this though is based on the speed of light, right? In other words, based on the fact that they cannot travel faster than the speed of light.
 
 [01:37:19] Seth Shostak:  
-Well, there's that. There's that. But beyond that, just tuning in a signal, the guy who sent the signal doesn't know that you've tuned that in. Only if you respond to him. Now, in some sense, we have been responding with our television broadcasts, if you will, for fifty, sixty years. So, you know, they may know that we're here.
+Well, there's that. There's that. But beyond that, just tuning in a signal, the guy who sent the signal doesn't know that you've tuned that in. Only if you respond to him. Now, in some sense, we have been responding with our television broadcasts, if you will, for 50, 60 years. So, you know, they may know that we're here.
 
 [01:37:39] Art Bell:  
 So that would mean our TV signals could be 50 or 60 light years out.

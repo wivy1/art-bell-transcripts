@@ -563,7 +563,7 @@ They didn't panic. They called us to come and see what we could find, and then s
 [00:42:50] Dave Oester:  
 Yeah, but we also had had a story come to us from Ohio about a lady and her husband had moved in. I moved to Ohio from Seattle, a job transfer, and they built a new house.
 
-And while he was away on business in February of this year. They - it was freezing outside, very cold, and she was upstairs and she heard this child crying, and so she walked to the edge of stairs and she seen a this little ten- or twelve-year-old girl, she's dressed in a blue dress and a white apron, and white socks and black patent leather shoes, but she had no coat on, and so this lady called down, asked her if she wanted to have a coat, thinking it was maybe one of the neighbors' children or something.
+And while he was away on business in February of this year. They - it was freezing outside, very cold, and she was upstairs and she heard this child crying, and so she walked to the edge of stairs and she seen a this little 10- or 12-year-old girl, she's dressed in a blue dress and a white apron, and white socks and black patent leather shoes, but she had no coat on, and so this lady called down, asked her if she wanted to have a coat, thinking it was maybe one of the neighbors' children or something.
 
 [00:43:36] Art Bell:  
 Sure.

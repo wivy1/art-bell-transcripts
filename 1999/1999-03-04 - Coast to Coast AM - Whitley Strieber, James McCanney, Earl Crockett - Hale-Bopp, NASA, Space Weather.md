@@ -470,7 +470,7 @@ And it sounds like that's exactly what you're saying.
 Yeah, it does. Is that what you're saying?
 
 [00:26:17] James McCanney:  
-Absolutely. And what kind of change? The small comets, and of course the ones that we've seen and even visited recently, the last ten, twelve years, have been teeny comets. Hale-Bopp, which it's a terrible shame that in that time frame we couldn't have gotten a few spacecraft together and sent up there to look at a distance and really observe this.
+Absolutely. And what kind of change? The small comets, and of course the ones that we've seen and even visited recently, the last 10, 12 years, have been teeny comets. Hale-Bopp, which it's a terrible shame that in that time frame we couldn't have gotten a few spacecraft together and sent up there to look at a distance and really observe this.
 
 [00:26:41] Art Bell:  
 All right, we're and we didn't do that. In fact, hold on, we'll be right back. We're at the bottom of the hour. I'm Art Bell, and this is Coast to Coast AM.

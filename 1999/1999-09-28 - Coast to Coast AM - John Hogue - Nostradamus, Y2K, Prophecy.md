@@ -2083,7 +2083,7 @@ Well, I'm thumbing through the book right now because I have a whole section on 
 Wow. That doesn't mean we may. Mother
 
 [03:09:48] John Hogue:  
-Nature may not create another thing for us to deal with. That seems to always happen too. We kind of get ahead of it. New things crop up, but yes, cancer is probably within the next ten, fifteen years. Cancer, the cure will be there. AIDS, it may not be for a while longer. It may be a while before that's because of the problem with the retroviral virus continuing to change and adapt. So it may be a little while, but it'll eventually be either it'll mutate into a benign form or somebody will cure it.
+Nature may not create another thing for us to deal with. That seems to always happen too. We kind of get ahead of it. New things crop up, but yes, cancer is probably within the next 10, 15 years. Cancer, the cure will be there. AIDS, it may not be for a while longer. It may be a while before that's because of the problem with the retroviral virus continuing to change and adapt. So it may be a little while, but it'll eventually be either it'll mutate into a benign form or somebody will cure it.
 
 [03:10:31] Art Bell:  
 John, hold on. And caller, you want to hold on?

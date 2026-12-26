@@ -2600,7 +2600,7 @@ Yeah, by the way, congratulations on those awards. I'm very happy to hear about 
 Yep.
 
 [03:19:26] Caller 30 (Sherry):  
-Say someone's in there for twenty, thirty, forty, fifty years, whatever the timeline may be. Assuming they can be thawed out, cured of what was ever wrong with them.
+Say someone's in there for 20, 30, 40, 50 years, whatever the timeline may be. Assuming they can be thawed out, cured of what was ever wrong with them.
 
 [03:19:35] Art Bell:  
 Right.
