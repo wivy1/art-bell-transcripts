@@ -1735,7 +1735,7 @@ Yes,
 I'll tell you what, they, those are the guys. Those are real men.
 
 [02:01:54] Art Bell:  
-Yeah. All right. Well, here we are back to this for a second, and this is I draw you over the edge here a little bit, but you know, with Boeing working on anti gravity propulsion and with all of the UFO sightings that we have, I just wonder what your view is. Whether you think there are things in our skies. Now, I live out here in Pahrump, Nevada, near not far from Area 51, we see things in the sky here all the time that are totally, completely inexplicable. And if we've got Jane's headlines that Boeing is working on anti-gravity, then what's the government been doing out there, you know, in the desert here?
+Yeah. All right. Well, here we are back to this for a second, and this is I draw you over the edge here a little bit, but you know, with Boeing working on anti-gravity propulsion and with all of the UFO sightings that we have, I just wonder what your view is. Whether you think there are things in our skies. Now, I live out here in Pahrump, Nevada, near not far from Area 51, we see things in the sky here all the time that are totally, completely inexplicable. And if we've got Jane's headlines that Boeing is working on anti-gravity, then what's the government been doing out there, you know, in the desert here?
 
 [02:02:27] Ky Michaelson:  
 They've probably been doing a lot of things. I mean, why can't we have somebody from space come here? Why, you know, I mean, why not? I mean, it's-I don't. It sounds something very manageable and very likable that it can happen. The flying saucers or whatever, or people from other planets.

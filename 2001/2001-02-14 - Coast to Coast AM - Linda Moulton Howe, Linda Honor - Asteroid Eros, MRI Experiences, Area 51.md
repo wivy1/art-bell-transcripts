@@ -1421,7 +1421,7 @@ And he went along with it.
 I emailed him, and gave him the gist of the plan, and he said that it was possible. And.
 
 [02:28:59] Art Bell:  
-But well, I mean, they're working real hard on anti gravity and levitation, all over the world right now, and he's going to do it for your hamburger joint.
+But well, I mean, they're working real hard on anti-gravity and levitation, all over the world right now, and he's going to do it for your hamburger joint.
 
 [02:29:10] Caller 8:  
 Well, you know, the Levitron is out there.

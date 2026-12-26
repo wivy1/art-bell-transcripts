@@ -377,7 +377,7 @@ Well, it could have been. I mean, actually, as it happened when I saw it, I was 
 Right, and we're going to get to that. I'm going to press you one more time. The people that you talked to that worked at Area 51, Nick, did any of them tell you straight away that in fact there were craft there that they saw that apparently acted in a manner that would suggest they defied gravity?
 
 [00:57:23] Nick Cook:  
-I have never. No one has ever come forward and spoken to me about anti gravity specifically at Area 51. Plenty of other people have, but you know, I always have to. I always find myself operating this kind of filter technique. You know, who's the guy who's talking to me? Does he have the knowledge? Is he likely to have the knowledge? Listen, but don't jump to any conclusions. So, and I tend to take my opinion from a range of sources. I never kind of come to a judgment based on what any one person will tell me. You know, it's part, thank God, of the long-term nature of my job, that I'm able to absorb this range of opinion, only after I've done that, come to a conclusion.
+I have never. No one has ever come forward and spoken to me about anti-gravity specifically at Area 51. Plenty of other people have, but you know, I always have to. I always find myself operating this kind of filter technique. You know, who's the guy who's talking to me? Does he have the knowledge? Is he likely to have the knowledge? Listen, but don't jump to any conclusions. So, and I tend to take my opinion from a range of sources. I never kind of come to a judgment based on what any one person will tell me. You know, it's part, thank God, of the long-term nature of my job, that I'm able to absorb this range of opinion, only after I've done that, come to a conclusion.
 
 [00:58:08] Art Bell:  
 Okay, well, I mean, that's yeah. That's how intelligence works. I mean, you take little pieces to the puzzle and you try and fit them together from many different sources, right?
@@ -644,7 +644,7 @@ Right.
 And as I looked through the archive, this man's diary and his correspondence. It was clear that he was working on a program funded by the SS, run unfortunately out of the concentration camps, or at least with concentration camp labour, that was looking into a first of all a free energy device and secondly a levitational device.
 
 [01:32:36] Art Bell:  
-Here we are again, right back at the same two points: zero and anti gravity.
+Here we are again, right back at the same two points: zero and anti-gravity.
 
 [01:32:42] Nick Cook:  
 Absolutely, these two things tend to go hand in hand.

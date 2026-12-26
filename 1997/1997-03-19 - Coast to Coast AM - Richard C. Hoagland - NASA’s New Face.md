@@ -332,7 +332,7 @@ Well, it's one of the primary ones.
 I understand, but I want you to knock something down or confirm it. People are constantly calling, even some in science who have said every time we launch a shuttle we destroy quite a bit of ozone. Is that baloney or is it real?
 
 [00:33:53] Richard C. Hoagland:  
-No, it's absolutely real. It's absolutely real. It's not just the shuttle; it's any major solid fuel rocket. All right, Ariane, the Deltas. It's a major problem. Now the way you get around that problem is you stop launching shuttles with this stupid arcane backward technology, and you go to anti gravity. Okay, you apply hyperdimensional physics. Now I was very heartened the other day to see that the Final Frontier magazine, which I wanted to talk about anyway, you know, published out of the Midwest,
+No, it's absolutely real. It's absolutely real. It's not just the shuttle; it's any major solid fuel rocket. All right, Ariane, the Deltas. It's a major problem. Now the way you get around that problem is you stop launching shuttles with this stupid arcane backward technology, and you go to anti-gravity. Okay, you apply hyperdimensional physics. Now I was very heartened the other day to see that the Final Frontier magazine, which I wanted to talk about anyway, you know, published out of the Midwest,
 
 [00:34:25] Art Bell:  
 Yes,
@@ -401,7 +401,7 @@ You need an energy source. Now, I strongly believe that what we're seeing out of
 Yes,
 
 [00:40:47] Richard C. Hoagland:  
-Which shows some astonishing things cavorting around in Earth orbit that NASA's party line says are ice crystals, and all the independent analyses say are spaceships operating some kind of anti gravity technology. And those range from our own analysis to Mark Carlotto's analysis to the physicist in the University of Nebraska, John Kasher, to others that have come on board. Yeah, NASA.
+Which shows some astonishing things cavorting around in Earth orbit that NASA's party line says are ice crystals, and all the independent analyses say are spaceships operating some kind of anti-gravity technology. And those range from our own analysis to Mark Carlotto's analysis to the physicist in the University of Nebraska, John Kasher, to others that have come on board. Yeah, NASA.
 
 [00:41:17] Art Bell:  
 NASA says it's balderdash.
@@ -1649,7 +1649,7 @@ Yep. Yep. Now, the fact that this guy has got six images,
 Weird,
 
 [02:01:44] Richard C. Hoagland:  
-And he's got other images in his database, and he's listed. In other words, that's the kind of thing that real science is: independent confirmation. So we need to track this down. Let me continue. So I ran where one would look at the comet from Helsinki for reasons we'll have to explain after the next break. All right. There was it was not a random choice me picking Helsinki. It had nothing to do with the anti gravity experiments. It had nothing to do with the flying frogs. It had to do with a first person, first person witness testimony that goes back hundreds, if not a thousand or more years, relating to the significance of Helsinki and Finland to some of the questions we have raised in our various discussions over the years.
+And he's got other images in his database, and he's listed. In other words, that's the kind of thing that real science is: independent confirmation. So we need to track this down. Let me continue. So I ran where one would look at the comet from Helsinki for reasons we'll have to explain after the next break. All right. There was it was not a random choice me picking Helsinki. It had nothing to do with the anti-gravity experiments. It had nothing to do with the flying frogs. It had to do with a first person, first person witness testimony that goes back hundreds, if not a thousand or more years, relating to the significance of Helsinki and Finland to some of the questions we have raised in our various discussions over the years.
 
 [02:02:37] Art Bell:  
 And I do find it interesting that all of this research, including this story on this frog levitating, again comes from where?

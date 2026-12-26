@@ -1813,7 +1813,7 @@ That's right. But I listened the other night about the Mars face, which was fasc
 Yes, it was.
 
 [01:25:48] Caller 25:  
-And then the part about the physicist with the anti anti gravity material. That too was cool. And you know, I've been fascinated with anti gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
+And then the part about the physicist with the anti anti gravity material. That too was cool. And you know, I've been fascinated with anti-gravity for the last couple of years. And actually, you know what? I think I got a machine to do it.
 
 [01:26:07] Art Bell:  
 You have an anti-grav.
@@ -1840,7 +1840,7 @@ If the face on the moon were sticking its tongue out on Mars, how would you inte
 It's sticking my tongue out at me?
 
 [01:26:28] Art Bell:  
-Yeah. If the face on well, at all of us. I mean, if the face on Mars was sticking out its tongue, how would you interpret that? I'll let you think about that, and then you can tell us about anti gravity after the news. How's that?
+Yeah. If the face on well, at all of us. I mean, if the face on Mars was sticking out its tongue, how would you interpret that? I'll let you think about that, and then you can tell us about anti-gravity after the news. How's that?
 
 [01:26:40] Caller 25:  
 All right. All right.

@@ -379,7 +379,7 @@ Sometimes you have to wonder. You get into some of these sensitive subjects, Rob
 Yeah,
 
 [01:01:35] Art Bell:  
-You've done as a result of what you saw, and the fact that you've been, you know, then motivated to get into research about all this. You and I are going to have to disagree. I've got to take the, even though I could not be more of a believer. Ah, I guess I understand. You know, I worked with Dr. Greer and others, just about everybody in ufology for all these years, and so I'm pretty much of a believer. But I understand those who are not, and I understand what it's going to take for them to become believers. However, we're fortunate that you have the kind of credentials you do. Fortunate that you saw what you saw, and that led you into research into anti gravity. In fact, more than that, it led you into experiments with anti gravity. And I would be very, very interested in what those experiments, what you did, and what they proved.
+You've done as a result of what you saw, and the fact that you've been, you know, then motivated to get into research about all this. You and I are going to have to disagree. I've got to take the, even though I could not be more of a believer. Ah, I guess I understand. You know, I worked with Dr. Greer and others, just about everybody in ufology for all these years, and so I'm pretty much of a believer. But I understand those who are not, and I understand what it's going to take for them to become believers. However, we're fortunate that you have the kind of credentials you do. Fortunate that you saw what you saw, and that led you into research into anti-gravity. In fact, more than that, it led you into experiments with anti-gravity. And I would be very, very interested in what those experiments, what you did, and what they proved.
 
 [01:02:34] Robert Koontz:  
 Okay. Well, let me first give the listeners my website so they can look at the pictures later and then follow all this. Okay.
@@ -394,7 +394,7 @@ Sure. Sure.
 Okay. All right. All right.
 
 [01:02:51] Robert Koontz:  
-Now, with respect to the anti gravity, we don't necessarily have to believe in extraterrestrial spacecraft in order to discuss anti-gravity.
+Now, with respect to the anti-gravity, we don't necessarily have to believe in extraterrestrial spacecraft in order to discuss anti-gravity.
 
 [01:03:00] Art Bell:  
 Right.
@@ -430,13 +430,13 @@ Okay. Now, but many people get this confused. Let me just say again, it's not.
 I guess I'm one of them. I guess I'm one of them. I thought you were referring to essentially the same experiment. I guess not.
 
 [01:10:01] Robert Koontz:  
-No, no. I'm talking about now. Doctor Brown did his experiments in vacuum, so it couldn't have been. Some of his experiments were done in vacuum, so it could not have been ion wind because ion wind is caused by the flow of ions around the metallic materials under high voltage due to the presence of oxygen and hydrogen and air, basically. Okay. So now if you do that in again, if you do that in vacuum, you're not going to get the ion wind that some people have. Now, I'm not saying that the ion wind isn't a contributing factor to the lift of these objects; it probably is. But what I'm saying is there's another more fundamental effect called the Biefeld Brown effect that has to do with anti gravity. Now, this can be done fairly easily by physicists all over the world. It is not a big project; it may be a couple weeks at most or a few weeks.
+No, no. I'm talking about now. Doctor Brown did his experiments in vacuum, so it couldn't have been. Some of his experiments were done in vacuum, so it could not have been ion wind because ion wind is caused by the flow of ions around the metallic materials under high voltage due to the presence of oxygen and hydrogen and air, basically. Okay. So now if you do that in again, if you do that in vacuum, you're not going to get the ion wind that some people have. Now, I'm not saying that the ion wind isn't a contributing factor to the lift of these objects; it probably is. But what I'm saying is there's another more fundamental effect called the Biefeld Brown effect that has to do with anti-gravity. Now, this can be done fairly easily by physicists all over the world. It is not a big project; it may be a couple weeks at most or a few weeks.
 
 [01:11:03] Art Bell:  
 All right, all right. Break it down for those of us who need the simple version. When you have done this successfully, what exactly have you proven, and where do you go from that point? In other words, you've made something a little lighter. You've changed its apparent mass temporarily. What? Where can this possibly lead?
 
 [01:11:26] Robert Koontz:  
-Well, it looks like there's possible. Okay, if you hypothesize that the electron there's an electrogravitic interaction, then this experiment indicates that there is indeed a possible electrogravitic interaction, i.e., anti gravity. So my experiment and the experiments of doctors Biefeld and Brown indicates that Einstein was right about his unified field theory, at least concerning the electromagnetic interaction. In that there is a possible anti-gravitic effect. So I would say that anti-gravity. I'm convinced that anti-gravity is possible.
+Well, it looks like there's possible. Okay, if you hypothesize that the electron there's an electrogravitic interaction, then this experiment indicates that there is indeed a possible electrogravitic interaction, i.e., anti-gravity. So my experiment and the experiments of doctors Biefeld and Brown indicates that Einstein was right about his unified field theory, at least concerning the electromagnetic interaction. In that there is a possible anti-gravitic effect. So I would say that anti-gravity. I'm convinced that anti-gravity is possible.
 
 [01:12:09] Art Bell:  
 All right. Let me try this avenue with you, Bob. If you had unlimited funds, which almost no scientist has, but assuming for a moment you had unlimited funds and you could proceed from the experiment you did, attempting to get to the point where you could lift a craft off the ground and defy gravity and slowly rise and then finally leave the Earth's atmosphere, how would you proceed?

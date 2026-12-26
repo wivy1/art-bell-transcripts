@@ -347,7 +347,7 @@ But it's not a the frog is not a magnetic material. I think they also did an aco
 I know. I have the same problem with it that you do.
 
 [00:42:39] Caller 6:  
-Is that anti gravity?
+Is that anti-gravity?
 
 [00:42:41] Art Bell:  
 It would have. Yes, sure it is.
@@ -356,7 +356,7 @@ It would have. Yes, sure it is.
 I mean, there whatever that is, I think that's the most phenomenal I have heard. I mean, that's got to be.
 
 [00:42:50] Art Bell:  
-Well, maybe I'm jumping. I'm not sure that it is anti gravity. It's anti gravity in the same sense that the levitron is able to suspend in mid air.
+Well, maybe I'm jumping. I'm not sure that it is anti-gravity. It's anti-gravity in the same sense that the levitron is able to suspend in mid air.
 
 [00:43:01] Caller 6:  
 Right, but it's not the- it's not a magnetic material. I mean that.

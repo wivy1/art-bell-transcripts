@@ -313,7 +313,7 @@ Animated like Japanese animation?
 Oh, sure.
 
 [00:25:20] Caller 4 (Robert):  
-Okay, there's a series of anime that I like to point out to you called Crest of the Stars and Banner of the Stars, and it kind of goes in line with genetic Manipulation in respect that eventually, in order to travel deep space, we're going to have to change ourselves. I don't think, in our physical state, the way with the technology we have now, number one, we wouldn't live long enough, and number two, I don't think we could physically deal with the anti gravity. You know, not having any gravity.
+Okay, there's a series of anime that I like to point out to you called Crest of the Stars and Banner of the Stars, and it kind of goes in line with genetic Manipulation in respect that eventually, in order to travel deep space, we're going to have to change ourselves. I don't think, in our physical state, the way with the technology we have now, number one, we wouldn't live long enough, and number two, I don't think we could physically deal with the anti-gravity. You know, not having any gravity.
 
 [00:25:53] Art Bell:  
 No, you're exactly right. Human beings are not designed for interstellar space travel at all. We simply couldn't do it.
@@ -355,7 +355,7 @@ They just she just appeared and tried to get up and got slammed back down, and t
 Well, I'm glad you're hagless now too. I've never had anything of that sort happen to me, and I don't really want it to. That's really weird. Can you imagine waking up with some sort of anything on you, some sort of entity that doesn't appear human. Oh my God! On the no, let's go here. On the first wild card line, it's the cat lady. She's calling herself from Modesto, California. Hi.
 
 [00:30:16] Caller 6 (Cat Lady):  
-Hi. I didn't identify myself the last time, but I'm the lady that had mentioned the anti gravity forces that built the pyramids through meditation.
+Hi. I didn't identify myself the last time, but I'm the lady that had mentioned the anti-gravity forces that built the pyramids through meditation.
 
 [00:30:26] Art Bell:  
 Oh yes. Oh yes. Okay.

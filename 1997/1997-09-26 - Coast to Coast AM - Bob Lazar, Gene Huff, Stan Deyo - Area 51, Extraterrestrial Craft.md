@@ -1913,7 +1913,7 @@ All right.
 And for the record, Art, you know, Bob had a very good memory of all the major things that happened. He's talking about frequencies and thing, you know, quantum behavior and things. Things that he wanted to get into relaxation and try and reread those reports. And but you know, it was nothing like he didn't know he had worked on flying discs and suddenly remembered it. And Roger hypnosis. That's not what happened at all.
 
 [03:17:32] Art Bell:  
-All right. Well, these are random questions. Bob, somebody asked if the anti gravity field has to extend all the way to the ground in order for a saucer to fly, or if it has to simply surround the disc itself or the bottom of the disc.
+All right. Well, these are random questions. Bob, somebody asked if the anti-gravity field has to extend all the way to the ground in order for a saucer to fly, or if it has to simply surround the disc itself or the bottom of the disc.
 
 [03:17:49] Bob Lazar:  
 No, it really just has to surround the disc itself. In fact, that's how the what I was talking to that other gentleman in Australia. Yes. That is essentially what we were talking about. That the field produced around the craft is like a toroid, a big donut, essentially. However, with the bottom extended, is you know the pedestal, the effect of the emitters pointing in that direction. But the field does completely surround the craft.

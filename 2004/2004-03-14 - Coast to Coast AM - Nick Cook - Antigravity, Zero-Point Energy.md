@@ -863,7 +863,7 @@ Well, that's a long way from a V-2.
 Certainly is, but what it showed me in looking at the data from a different angle was that there was a whole history of the Second World War, a whole history of what the Germans had been doing, which was not reported in the regular mainstream history history books.
 
 [01:25:47] Art Bell:  
-All right, well then, after this break, we're at the top of the hour. We'll come back and find out exactly what the Germans were doing, the Nazis, zero point, anti gravity, and all of that. Wow, I'm Art Bell. This is Coast to Coast AM.
+All right, well then, after this break, we're at the top of the hour. We'll come back and find out exactly what the Germans were doing, the Nazis, zero point, anti-gravity, and all of that. Wow, I'm Art Bell. This is Coast to Coast AM.
 
 [01:27:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.

@@ -2124,7 +2124,7 @@ Because
 You are.
 
 [02:03:11] Art Bell:  
-Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, 75% of the gravity away. The applications for that are totally mind boggling. An anti gravity bed. Oh man. The next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
+Well, you're sweet. Thank you, dear. Good night. All right, good night. That is our ten. We call her a 10 for a good reason. Boy, that just sets your mind buzzing. An anti-gravity bed. Just imagine the applications. Many of which I wouldn't even discuss on this radio show for an anti-gravity bed. Nothing that would, of course, completely remove gravity, but anything that would take, say, 75% of the gravity away. The applications for that are totally mind boggling. An anti-gravity bed. Oh man. The next billionaire. That's who you'd have. Billion dollars, you'd make a billion easy. We'll be right back.
 
 [02:05:09] Art Bell:  
 Figure you need a little adrenaline. Just about this time of the morning, they do it. Pointer Sisters. You know how I like them. Good morning, everybody, and welcome back to Coast to Coast AM. I'm Art Bell, and I've got a word here about aliens in Vermont. It's a follow-up fax to that phone call of just a little while ago about the whole sky there.

@@ -2630,7 +2630,7 @@ I did this twice. I enjoyed it.
 I guess so.
 
 [03:02:27] Caller 25:  
-And when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti gravity. And it's really a thrill.
+And when you get to the top and you start back down, it lifts you up out of your seat about 3 or 4 inches for about three seconds, and that simulates anti-gravity. And it's really a thrill.
 
 [03:02:42] Art Bell:  
 Well, in Las Vegas, they have some similar rides.

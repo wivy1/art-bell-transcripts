@@ -2285,7 +2285,7 @@ Yeah, yeah. I question the use of anti-gravity. I mean, obviously, yes, hovering
 Lighter than air, maybe.
 
 [02:29:52] David Darling:  
-Yeah, yeah. I mean, you know, it obviously employs some propulsion system that is not in general use. Whether it's actually technically anti gravity or not, I don't know, but it's defying gravity in a sense. Yeah.
+Yeah, yeah. I mean, you know, it obviously employs some propulsion system that is not in general use. Whether it's actually technically anti-gravity or not, I don't know, but it's defying gravity in a sense. Yeah.
 
 [02:30:05] Art Bell:  
 Well, one of the main reasons that a lot of the people who are looking into this want it all to break open is because they feel we need a new energy source, and we do very desperately, don't we?
@@ -2374,7 +2374,7 @@ Now, could Art have a piece of junk, or could he have something that was its rea
 Boy, I'll cut to a whole bunch of questions. I don't know with regard to what I have. I don't know the answer to that. I don't think anybody does. It was studied like crazy for years, and I'm not going to go into all that right now. But what about the creation of things in zero gravity, Professor, that cannot be created naturally where there is gravity?
 
 [02:40:28] David Darling:  
-What we call zero gravity, for example, you know, if you're in a spacecraft in Earth orbit, really isn't zero gravity because you're still, you know, the Earth you're still in Earth gravity, right? Like you're always falling, you're always falling, you know. Totally zero gravity doesn't really exist in the sense that you're always being pulled by something. So I don't know whether zero gravity experiments have to be done. I mean, anti gravity experiments don't depend on being in space or on the Earth. It seems to me that's irrelevant. It's really a question of what we mean by anti gravity. You know, physicists sometimes mean something different than.
+What we call zero gravity, for example, you know, if you're in a spacecraft in Earth orbit, really isn't zero gravity because you're still, you know, the Earth you're still in Earth gravity, right? Like you're always falling, you're always falling, you know. Totally zero gravity doesn't really exist in the sense that you're always being pulled by something. So I don't know whether zero gravity experiments have to be done. I mean, anti-gravity experiments don't depend on being in space or on the Earth. It seems to me that's irrelevant. It's really a question of what we mean by anti-gravity. You know, physicists sometimes mean something different than.
 
 [02:41:05] Art Bell:  
 Well, let me try it for the general public. Something that would allow one to neutralize its effects.
@@ -2392,7 +2392,7 @@ Yeah,
 Yes.
 
 [02:41:18] David Darling:  
-That's really what anti gravity is. That really get that's pretty profound stuff because gravity, you know, according to Einstein, is actually a bending of space and time. So you've got to actually re-engineer space and time, which is tough. You know, that's really advanced physics.
+That's really what anti-gravity is. That really get that's pretty profound stuff because gravity, you know, according to Einstein, is actually a bending of space and time. So you've got to actually re-engineer space and time, which is tough. You know, that's really advanced physics.
 
 [02:41:34] Art Bell:  
 Indeed.

@@ -1575,7 +1575,7 @@ As I remember it, it had a picture of him and a close associate of his, who's su
 Yeah, I'm sitting here still, not exactly sure what to make of him.
 
 [01:31:38] Caller 7:  
-He was working in some kind of workshop, and it showed a picture of an anti gravity device that he had been given by the same people he mentioned, the Plutians. He seems, from what I have read, to be the second most important person around, as far as officially elected representatives of the ETs to Earth. The first being Billy Meier over in Switzerland with his contact, Semjase, the woman who appears as a beautiful blonde, and then this man Fred Bell, who appears to be the one who gave us the anti-gravity devices, thanks to the Pleiadians.
+He was working in some kind of workshop, and it showed a picture of an anti-gravity device that he had been given by the same people he mentioned, the Plutians. He seems, from what I have read, to be the second most important person around, as far as officially elected representatives of the ETs to Earth. The first being Billy Meier over in Switzerland with his contact, Semjase, the woman who appears as a beautiful blonde, and then this man Fred Bell, who appears to be the one who gave us the anti-gravity devices, thanks to the Pleiadians.
 
 [01:32:21] Art Bell:  
 So, you kind of connected.

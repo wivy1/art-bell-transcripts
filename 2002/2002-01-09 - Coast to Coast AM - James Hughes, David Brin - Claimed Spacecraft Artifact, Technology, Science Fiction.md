@@ -304,7 +304,7 @@ That's all correct. How did you and why did you decide to try and sell this for 
 Well, first of all, it's worth if it is if it represents the science of the future, then essentially its value is infinite.
 
 [00:21:35] Art Bell:  
-That's certainly true. Yes. I mean, if it's anti gravity, I mean, there's no question about it. Nine million is a pittance, absolute pittance.
+That's certainly true. Yes. I mean, if it's anti-gravity, I mean, there's no question about it. Nine million is a pittance, absolute pittance.
 
 [00:21:41] James Hughes:  
 Yeah, sure.
@@ -649,7 +649,7 @@ No. So, but this would so this would be a sudden change in your lifestyle.
 Oh yes, but I think up ideas a lot of ideas and could help the country. I believe.
 
 [00:31:40] Art Bell:  
-Well, you say in the ad bringing you know to bring America back to its greatness. So, you think that America should have anti gravity technology?
+Well, you say in the ad bringing you know to bring America back to its greatness. So, you think that America should have anti-gravity technology?
 
 [00:31:50] James Hughes:  
 I think that we should invent it. We represent all of mankind. We have always done that, and I think that
@@ -778,7 +778,7 @@ Yes, I want to give it out. And if worst comes to worst, I just won't answer the
 I see. All right.
 
 [00:36:58] James Hughes:  
-The thing is, you know, anti gravity belongs to everybody.
+The thing is, you know, anti-gravity belongs to everybody.
 
 [00:37:02] Art Bell:  
 Well, no, I've got that. I would let's give out the number. All right.

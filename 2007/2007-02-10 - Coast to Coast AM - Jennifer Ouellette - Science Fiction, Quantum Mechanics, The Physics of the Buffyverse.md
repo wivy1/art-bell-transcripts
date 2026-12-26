@@ -1570,13 +1570,13 @@ Hello. I had a question regarding anti-gravity.
 Okay.
 
 [02:01:24] Caller 9 (Jerry):  
-I know a really well friend of mine who's into physics. He was discussing me. I guess he was researching it, and I guess some research company. Like I said, I heard it through him, so I'm not familiar with anything like that. But I guess they were able to use different frequencies to, I guess, kind of create anti gravity. I don't know. Like I said, I'm not quite familiar with physics, so
+I know a really well friend of mine who's into physics. He was discussing me. I guess he was researching it, and I guess some research company. Like I said, I heard it through him, so I'm not familiar with anything like that. But I guess they were able to use different frequencies to, I guess, kind of create anti-gravity. I don't know. Like I said, I'm not quite familiar with physics, so
 
 [02:01:53] Art Bell:  
 Okay. Are you possibly referring to the experiment in which they, for example, had a mouse in mid air, that kind of thing?
 
 [02:02:03] Caller 9 (Jerry):  
-Not really. I was just pretty much he was talking to me about it. I guess it was using different frequencies to, I guess, create anti gravity.
+Not really. I was just pretty much he was talking to me about it. I guess it was using different frequencies to, I guess, create anti-gravity.
 
 [02:02:14] Jennifer Ouellette:  
 It sounds to me like you're talking about the magnetic levitation.
@@ -1591,10 +1591,10 @@ No, no, I really haven't. They've done some amazing things with that. I mean, th
 That's right.
 
 [02:02:31] Jennifer Ouellette:  
-But they actually, yeah, you can use magnetic fields and manipulate them to make them strong enough to support the weight of, say, a mouse or a frog or something. It's not anti gravity. It's not anti gravity. Has a very, very specific meaning in a physics context, and that's not what this is. It sure looks like it, but it's not.
+But they actually, yeah, you can use magnetic fields and manipulate them to make them strong enough to support the weight of, say, a mouse or a frog or something. It's not anti-gravity. It's not anti-gravity. Has a very, very specific meaning in a physics context, and that's not what this is. It sure looks like it, but it's not.
 
 [02:02:51] Art Bell:  
-Is there likely ever to be, as the name would suggest, anti gravity?
+Is there likely ever to be, as the name would suggest, anti-gravity?
 
 [02:02:57] Jennifer Ouellette:  
 Well, again, I'm no expert on this, but some might say that the dark energy that is causing the universe to accelerate in its expansion is a bit like anti-gravity. It basically is-it's a push outward as opposed to a contracting inward. So, you know, we don't actually know what that dark energy is. They prefer to call it dark energy as opposed to something like anti-gravity. But that does seem to-it does have seemed to be that same similar type of mechanism.
@@ -1990,7 +1990,7 @@ Yeah, I'm not familiar with that experiment.
 Is that a total theory, or is there any grounds to that?
 
 [02:27:24] Jennifer Ouellette:  
-I think we're getting back into the confusion of the you know what is anti gravity and what is floating because as I said, magnetic levitation is actually very real and very powerful, and you can actually do these things. But it is not anti gravity. I'm not familiar with the experiment you're describing at all. So without any idea where what your source is, I can't really respond to that.
+I think we're getting back into the confusion of the you know what is anti-gravity and what is floating because as I said, magnetic levitation is actually very real and very powerful, and you can actually do these things. But it is not anti-gravity. I'm not familiar with the experiment you're describing at all. So without any idea where what your source is, I can't really respond to that.
 
 [02:27:46] Art Bell:  
 Okay, wildcard line three, Jim. In it says Turkey. Turkey, what?

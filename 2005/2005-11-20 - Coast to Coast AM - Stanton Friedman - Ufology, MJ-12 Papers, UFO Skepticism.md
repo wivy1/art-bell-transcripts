@@ -251,7 +251,7 @@ Yeah. And I had not turned on the truck or the lights or anything because I was 
 You want to take a shot at telling me what you think was inside those craft? I mean, it was aliens?
 
 [00:40:01] Caller 4 (Dan):  
-I've always tried to be really objective about it, and I honestly can't say one way or the other whether it was aliens or human something that we've developed that's hidden. But I do know, without a doubt, in my mind, that it was either the craft was driven by either anti gravity or what you've talked about on some of your other shows with turning it into zero mass.
+I've always tried to be really objective about it, and I honestly can't say one way or the other whether it was aliens or human something that we've developed that's hidden. But I do know, without a doubt, in my mind, that it was either the craft was driven by either anti-gravity or what you've talked about on some of your other shows with turning it into zero mass.
 
 [00:40:26] Art Bell:  
 Yes.

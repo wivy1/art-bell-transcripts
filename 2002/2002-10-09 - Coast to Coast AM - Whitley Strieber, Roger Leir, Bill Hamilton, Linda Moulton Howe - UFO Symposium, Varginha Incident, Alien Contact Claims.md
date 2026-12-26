@@ -578,7 +578,7 @@ Well, you know, somebody who's out there like that. If there, if it is ETs, and 
 And they're going to be have the technology to achieve whatever they want to achieve. But that's for sure.
 
 [00:57:13] Whitley Strieber:  
-That's the interesting part here. When the Spanish showed up on the shores of Mexico, it looked to the Aztecs like their technology was unimaginably high. They had horses. They had guns. The Aztecs concluded that they were invincible gods. But the reality was, their technology was only a little bit ahead of the Aztecs, just a little bit-50 years, maybe less. Now we are on the point right now of anti gravity, there's a former aviation editor of Jane's Defence Weekly, Nick Cook.
+That's the interesting part here. When the Spanish showed up on the shores of Mexico, it looked to the Aztecs like their technology was unimaginably high. They had horses. They had guns. The Aztecs concluded that they were invincible gods. But the reality was, their technology was only a little bit ahead of the Aztecs, just a little bit-50 years, maybe less. Now we are on the point right now of anti-gravity, there's a former aviation editor of Jane's Defence Weekly, Nick Cook.
 
 [00:57:57] Art Bell:  
 I interviewed Nick.
@@ -587,10 +587,10 @@ I interviewed Nick.
 You, yeah, that's right.
 
 [00:58:00] Art Bell:  
-Yeah, he admitted it. I mean, we've got the big aerospace companies working on anti gravity.
+Yeah, he admitted it. I mean, we've got the big aerospace companies working on anti-gravity.
 
 [00:58:06] Whitley Strieber:  
-When he came on Dream, he had actually by then had in his hands an entire 47-page presentation, I believe, from Boeing internal presentation about the progress they've made on anti gravity, even while they are publicly saying they're not working on it.
+When he came on Dream, he had actually by then had in his hands an entire 47-page presentation, I believe, from Boeing internal presentation about the progress they've made on anti-gravity, even while they are publicly saying they're not working on it.
 
 [00:58:26] Art Bell:  
 Yeah.
@@ -605,7 +605,7 @@ Yeah, well, they actually they did publicly admit it and then deny it. Always a 
 Right. Well, the fear here is that they will develop something or have already developed something, and it's not going to get into the public hands of the public. And the more we keep these crucial technologies secret, the more unpleasant our experience is going to be.
 
 [00:59:02] Art Bell:  
-Yeah, but Whitley, we have to win wars, right? And if anti gravity would be something that, for example, you could hold for and then be sure of winning the next war, because there's always, always, always a next war, then it's not going to get public. I mean, if on the one hand you have the public over here and the next war over here, and you're weighing the two, I can assure you the next war wins.
+Yeah, but Whitley, we have to win wars, right? And if anti-gravity would be something that, for example, you could hold for and then be sure of winning the next war, because there's always, always, always a next war, then it's not going to get public. I mean, if on the one hand you have the public over here and the next war over here, and you're weighing the two, I can assure you the next war wins.
 
 [00:59:29] Whitley Strieber:  
 You know, Art, you could make the same case for the internal combustion engine.

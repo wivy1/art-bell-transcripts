@@ -663,7 +663,7 @@ Well, from a cultural perspective, time has developed exactly that way, Rafael. 
 Okay, Ryan in Bethlehem, Pennsylvania, your turn.
 
 [02:32:30] Caller 10 (Ryan):  
-Hey, how's it going, guys? Pleasure to be on the show. I just had a couple quick questions. My first question was on superconductivity and fluids that can contain a magnetic charge, and along with spiraling rotation, can produce anti gravity effects. Or, well, actually, I like your point you just made on gravity and dark matter. I agree with that, but some sort of effect there. And also, I like to entertain the theory of the monatomic gold theory, and I just wondered what your perspective was on that. So,
+Hey, how's it going, guys? Pleasure to be on the show. I just had a couple quick questions. My first question was on superconductivity and fluids that can contain a magnetic charge, and along with spiraling rotation, can produce anti-gravity effects. Or, well, actually, I like your point you just made on gravity and dark matter. I agree with that, but some sort of effect there. And also, I like to entertain the theory of the monatomic gold theory, and I just wondered what your perspective was on that. So,
 
 [02:33:02] Art Bell:  
 What was that last question, please?

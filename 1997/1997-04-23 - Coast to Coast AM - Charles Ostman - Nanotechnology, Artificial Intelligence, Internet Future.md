@@ -685,7 +685,7 @@ Yes, but all things have a have an event horizon.
 Correct.
 
 [01:07:15] Charles Ostman:  
-The point being that if you could contrive that as an event, it would, in a sense, allow you to neutralize the gravitational field around you. You could float. In other words, it's one of several different implementations of an anti gravity device. And lots of folks have been talking about this, and supposedly these guys in Finland claim they have done it. But they're
+The point being that if you could contrive that as an event, it would, in a sense, allow you to neutralize the gravitational field around you. You could float. In other words, it's one of several different implementations of an anti-gravity device. And lots of folks have been talking about this, and supposedly these guys in Finland claim they have done it. But they're
 
 [01:07:33] Art Bell:  
 They're talking about creating an artificial event horizon. Is that-
