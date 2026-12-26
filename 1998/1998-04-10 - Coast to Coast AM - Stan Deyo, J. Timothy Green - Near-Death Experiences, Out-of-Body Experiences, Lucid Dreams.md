@@ -56,7 +56,7 @@ Why?
 And of course, everyone's been hanging out for water. Our Perth water supply, which is for 1 million people in the city here, will probably go on restriction if we don't have a break in this drought fairly shortly. They've already made a public announcement to stand by for water restrictions. So Holly and I thought, right, you know, you don't grow much of anything hydroponics or otherwise. You don't have some water. So we went to the weather bureau here for Australia and figured out using some of their maps for 140 years of back information and figured out which areas of the country, even in the worst droughts, had water at least underground that was drinkable. And we selected that area over in Victoria, which is 3,250 kilometers from where we are at the moment.
 
 [00:11:51] Art Bell:  
-So that's going to be a very very big move for you.
+So that's going to be a very, very big move for you.
 
 [00:11:56] Stan Deyo:  
 Tell me about it. We're up to our eyeballs in boxes already. Anyway, we believe in what we're doing enough to go ahead and change our circumstance like that. We've certainly been advising and talking with hundreds and hundreds of other people on our websites and email, who are doing similar things in the United States and Canada and other countries that are online in Europe. So we're just kind of joining the rest of them.
@@ -719,7 +719,7 @@ Correct.
 What do they say?
 
 [01:18:38] J. Timothy Green:  
-Well, it's fascinating to me because there is a very small group of people who are very very interested in this.
+Well, it's fascinating to me because there is a very small group of people who are very, very interested in this.
 
 [01:18:44] Art Bell:  
 Yes.
@@ -1460,7 +1460,7 @@ Yes, it is.
 And it's very similar to the beginning of an OBE.
 
 [02:24:24] J. Timothy Green:  
-Well, all I can tell you is this: if you can allow yourself to kind of relax that fear long enough to have an OBE, the vast majority of people who have them will say that they are a very enjoyable experience. It's a very natural experience. It's amazing. See, I believe that these experiences are super physical, but they are not supernatural. I believe these experiences are very natural, and it is very very common for people to say that during this experience, even amazing transcendental experiences, that it was familiar and that it seemed natural while it was happening.
+Well, all I can tell you is this: if you can allow yourself to kind of relax that fear long enough to have an OBE, the vast majority of people who have them will say that they are a very enjoyable experience. It's a very natural experience. It's amazing. See, I believe that these experiences are super physical, but they are not supernatural. I believe these experiences are very natural, and it is very, very common for people to say that during this experience, even amazing transcendental experiences, that it was familiar and that it seemed natural while it was happening.
 
 [02:25:09] Art Bell:  
 But that's on the other side of the hill. It's getting over this hill.
@@ -1544,7 +1544,7 @@ Did a hypnotic induction on a group of people he was teaching. He was in a unive
 All right, what about the way he said he brought it on? I thought that very interesting. I've never heard anybody say before that they began all this by, in effect, giving themselves up not to God or to good, but to evil of all things. Now, I've never considered that as a path, but could it as easily be? It is a surrendering of the ego every bit as much, is it not?
 
 [02:29:28] J. Timothy Green:  
-Yeah, quite frankly, I've never looked into that. I have one story that's quite is somewhat similar to that. Man, I interviewed a lady years ago who, at age 10, her mother had died, her father had remarried. There were a number of stepchildren. She was very very upset by this whole thing. Her mother was apparently emotionally unstable, and she thought that her stepmother was going to kill her father, and so she decided to kill her stepmother.
+Yeah, quite frankly, I've never looked into that. I have one story that's quite is somewhat similar to that. Man, I interviewed a lady years ago who, at age 10, her mother had died, her father had remarried. There were a number of stepchildren. She was very, very upset by this whole thing. Her mother was apparently emotionally unstable, and she thought that her stepmother was going to kill her father, and so she decided to kill her stepmother.
 
 [02:29:57] Art Bell:  
 Wow!
@@ -1598,7 +1598,7 @@ I quite frankly think that this has the potential to revolutionize how we think 
 Here's a beautiful question for you. Do you think that it would ever be possible, as generations pass, doctor, and we begin to understand and really interface more and more and more with this realm, that in essence there will be a breakdown between there and here, a more or less complete breakdown?
 
 [02:32:36] J. Timothy Green:  
-That's a fascinating question. And quite frankly, I believe that is very very possible. I think it's possible within our lifetime.
+That's a fascinating question. And quite frankly, I believe that is very, very possible. I think it's possible within our lifetime.
 
 [02:32:46] Art Bell:  
 Really.
@@ -2267,7 +2267,7 @@ Okay, I understand exactly what you're talking about, but I'm not certain that t
 Yeah, it was. It was just so amazing, and I've told a few people about it, and I've never really met anybody who's who's actually. I mean, it was like, it was at the point where I can lay down right now and close my eyes and just think, and it was like that. But it would be like that the whole night, and it was just amazing. And it doesn't happen anymore. Now I have dreams, and I guess what you'd call normal sleep. But for a while there, I was just like completely conscious the entire night, even though I was asleep.
 
 [03:15:05] Art Bell:  
-This would have been a very very good question for the doctor.
+This would have been a very, very good question for the doctor.
 
 [03:15:08] Caller 16 (Huck):  
 I know. I was. I tried to get through, and I couldn't reach him.

@@ -110,7 +110,7 @@ It is quite a mystery, Art. And one thing I want to point out is that it appears
 No, no way in hell. No, no way in hell. No way in hell. Cannot imagine. There's only one way, and that is if, in that 13 months, our military did some very, very serious. Well, I don't know what they were up to
 
 [00:17:48] Peter Davenport:  
-This and their to their necks. I think, and the mystery is, it's the Air Force. The Navy does use shortfin pilot whales for a number of things. They're easy to train. For one thing, they're very very intelligent animals.
+This and their to their necks. I think, and the mystery is, it's the Air Force. The Navy does use shortfin pilot whales for a number of things. They're easy to train. For one thing, they're very, very intelligent animals.
 
 [00:18:00] Art Bell:  
 Oh, they were strapping forty-fives to their snouts. Maybe that was dolphins. I'm not. Peter, can you hold on? We're at the bottom of the hour.
@@ -908,7 +908,7 @@ Yeah, it was. Oh. But the thing, but what they shapeshift, and I don't know how 
 Oh my God! Then it's possible. Then you have to imagine it's possible that women who are meeting men all over the planet actually are meeting shapeshifters.
 
 [01:15:23] Pamela Stonebrooke:  
-You never know, Art. I, you know, I know, I at least I think I know that the military has been cloning for a very very long time.
+You never know, Art. I, you know, I know, I at least I think I know that the military has been cloning for a very, very long time.
 
 [01:15:32] Art Bell:  
 I don't doubt that at all.

@@ -2725,7 +2725,7 @@ Yes, sir.
 And I really, I personally don't have a story to tell you, but I live here in plantation, old defunct plantation town in Hawaii. And I live with my parents here, just moved back, and was raised basically here in a home that's over a century old, and basically a story about my mom when I was an infant.
 
 [04:34:35] Art Bell:  
-If I might, there should be a lot of Hawaiian stories because the kind of plantation you're on, very early in Hawaiian history, was stocked with workers imported from the Philippines and elsewhere that worked very very hard in those fields, and many of them died in those fields. And I would think that if there were hauntings, there would definitely be hauntings where you are.
+If I might, there should be a lot of Hawaiian stories because the kind of plantation you're on, very early in Hawaiian history, was stocked with workers imported from the Philippines and elsewhere that worked very, very hard in those fields, and many of them died in those fields. And I would think that if there were hauntings, there would definitely be hauntings where you are.
 
 [04:35:02] Caller 34 (Ken):  
 Well, the home that I live in, actually my parents' home now, apparently was occupied by one of the mill managers.
@@ -2905,7 +2905,7 @@ Maybe you had helped one or two on.
 That's what we were hoping, but that was sort of interesting. You were talking about the proactive thing, whether it was a loop or proactive. Yes. I think that some of the spirits are in a loop until something gets them out. I've had another experience I won't get to, of course, that seems to indicate the same sort of thing, and that acting that my friend and I did also seems to.
 
 [04:51:10] Art Bell:  
-Yeah, the big question is, are these soul spirits actually caught in a loop in a truly a damned loop to repeat an endless horrible death, or is it simply sort of a an echo of what did occur? Not truly a trapped soul, but just an echo. It's a very very important question.
+Yeah, the big question is, are these soul spirits actually caught in a loop in a truly a damned loop to repeat an endless horrible death, or is it simply sort of a an echo of what did occur? Not truly a trapped soul, but just an echo. It's a very, very important question.
 
 [04:51:35] Caller 36 (John):  
 Well, what our experience seems to indicate, and what a lot of other cultures around the world believe, is that that they are there, but not trapped in the sense that they don't know what to do necessarily, but they're held there. It seemed like some of them still were holding onto the war. I mean, some of them were still, you know, I'm the Norseman. Of course. Yeah.

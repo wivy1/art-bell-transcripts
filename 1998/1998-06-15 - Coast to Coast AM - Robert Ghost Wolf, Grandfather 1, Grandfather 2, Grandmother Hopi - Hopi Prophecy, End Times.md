@@ -692,7 +692,7 @@ Grandmother? What words can we share with some of the mothers that are out there
 Well, praying. First is praying, and you know to go through that path with the Creator. We have forgotten how to walk that path, so they need to get on that path to survive.
 
 [01:43:01] Art Bell:  
-Okay, that seems quite clear to me. All right then, Grandmother, thank you very very much. Thank you for coming on. And I think now that we need to go back to Grandfather because I want to ask Grandfather, he has talked to us much about the prophecy of what is coming and coming very soon. So it is a very important question, I believe, to pose. And the question is, after the purification, after the purifier, after the changes, after the war, what will the world be like? So could we ask Grandfather that? And Grandmother, you should hang up the phone so that we can hear.
+Okay, that seems quite clear to me. All right then, Grandmother, thank you very, very much. Thank you for coming on. And I think now that we need to go back to Grandfather because I want to ask Grandfather, he has talked to us much about the prophecy of what is coming and coming very soon. So it is a very important question, I believe, to pose. And the question is, after the purification, after the purifier, after the changes, after the war, what will the world be like? So could we ask Grandfather that? And Grandmother, you should hang up the phone so that we can hear.
 
 [01:43:51] Grandmother Hopi:  
 Okay.

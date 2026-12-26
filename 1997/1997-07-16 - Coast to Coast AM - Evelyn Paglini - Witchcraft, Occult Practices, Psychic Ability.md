@@ -383,7 +383,7 @@ Well, there would be those who would argue that God would say, perhaps so, but t
 The meek means that just because you have the abundance doesn't mean that you're going to get on an ego trip and that you are going to again inflict your commands or demands on another only because you have the power to do so. That's the test of the soul. God is very wise. He gives people wonderful tools, and then he sees what you do with them. We have free will. Easy to be good when you don't have the tools to do otherwise. Let me give you a tool now. Let me see what you'll do with it.
 
 [00:39:00] Art Bell:  
-Evelyn, the difference between it gets to be a very fine line. For example, I'll use myself as a case because I'm not afraid to. I am a very driven person, very very driven. I'm very very competitive. Now, I don't, I take no joy in doing anything to anybody else. However, I am driven to be the best I can be, and at times that will mean that I, in effect, ride right over somebody else's career butt. If you follow me, now I do this not out of any dislike or bad feeling for that person, I simply do it because yeah. All right, that's exactly right. That's just business.
+Evelyn, the difference between it gets to be a very fine line. For example, I'll use myself as a case because I'm not afraid to. I am a very driven person, very, very driven. I'm very, very competitive. Now, I don't, I take no joy in doing anything to anybody else. However, I am driven to be the best I can be, and at times that will mean that I, in effect, ride right over somebody else's career butt. If you follow me, now I do this not out of any dislike or bad feeling for that person, I simply do it because yeah. All right, that's exactly right. That's just business.
 
 [00:39:52] Evelyn Paglini:  
 Right, you're not deliberately envious of the individual where you want to smash him.
@@ -428,7 +428,7 @@ Yes.
 So what does somebody do when they do that?
 
 [00:49:20] Evelyn Paglini:  
-First of all, she is very very sensitive, and so what she did, and we're talking again about vibration, she used an instrument, a tool that was the coat hangers. You can use a piece of wood, whatever it is. It is you tapping into and using the tool as a vibration. And once you have walked over the land, you will pick up the actual vibration of water, and that's what she did. She was sensitive enough to tap into it, and she used an instrument, one of the tools that I always say are so wonderful and useful out there. They're there to help us, and so she did something wonderful. She found water.
+First of all, she is very, very sensitive, and so what she did, and we're talking again about vibration, she used an instrument, a tool that was the coat hangers. You can use a piece of wood, whatever it is. It is you tapping into and using the tool as a vibration. And once you have walked over the land, you will pick up the actual vibration of water, and that's what she did. She was sensitive enough to tap into it, and she used an instrument, one of the tools that I always say are so wonderful and useful out there. They're there to help us, and so she did something wonderful. She found water.
 
 [00:50:08] Art Bell:  
 She found water, and that is precisely where they drilled. I'll never forget that. All right.
@@ -530,7 +530,7 @@ And there are rooms that we all can have a temple or a sanctuary or a church. It
 What is it that the Native American peoples? Is it akin to is there something they do that is akin to the kind of you know is magic the right word is it fair to use the word magic all right natural magic is that what they do?
 
 [00:57:15] Evelyn Paglini:  
-Use herbs they use they're phenomenal with herbs they're fantastic they use animal spirits they are very very good at the shape shifting and there are not too many cultures out there that are have that ability they're extremely psychic and very spiritual
+Use herbs they use they're phenomenal with herbs they're fantastic they use animal spirits they are very, very good at the shape shifting and there are not too many cultures out there that are have that ability they're extremely psychic and very spiritual
 
 [00:57:38] Art Bell:  
 When you say shape shifting, you mean as in converting oneself, for example, to a wolf?

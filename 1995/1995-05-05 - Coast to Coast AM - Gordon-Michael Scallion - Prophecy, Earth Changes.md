@@ -1478,7 +1478,7 @@ Okay.
 [02:18:59] Gordon-Michael Scallion:  
 In in what it did, however, is it immediately started, and and other things have happened, like major quakes have been forecasted, and so the plants across the country begin to shut down like dominoes, literally shut down.
 
-Most of the plants are old and are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very very quickly as a result of this plant that they built to do that, and they've they built several of them.
+Most of the plants are old and are in trouble right now, anyways. But this kind of does it, and there's an amazing breakthrough in technology that I believe is already been is already been developed, and I think it's being used, but I think it will service for general use, and that's the way to take our nuclear stockpile, and it neutralizes it. It's an incredible technology, and I've seen a vision of that. So the nuclear waste gets gets cleaned up very, very quickly as a result of this plant that they built to do that, and they've they built several of them.
 
 The the chemicals and many of those things that's another story. I see much of the water being tainted. Most of the problems I see is that salt water leaches into freshwater systems. The water is going to be the the number one prime problem. It will be the price of gold currently, and that's what we're going to see here.
 

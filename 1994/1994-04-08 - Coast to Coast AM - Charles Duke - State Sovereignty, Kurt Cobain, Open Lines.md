@@ -3280,7 +3280,7 @@ I'm 24. I've been listening to that music ever since it started back in the '80s
 That's true. All you can do is kind of comment generally about you know his having had so much and giving up so early.
 
 [03:20:07] Caller 50:  
-Sure, but you know you never know. Heroin is a very very very hardcore drug. I mean, it's not like sitting down and having a drink or smoking a joint or something-it's like sticking a needle in your veins, and you know it's a hardcore drug.
+Sure, but you know you never know. Heroin is a very, very, very hardcore drug. I mean, it's not like sitting down and having a drink or smoking a joint or something-it's like sticking a needle in your veins, and you know it's a hardcore drug.
 
 [03:20:20] Art Bell:  
 I hear you.

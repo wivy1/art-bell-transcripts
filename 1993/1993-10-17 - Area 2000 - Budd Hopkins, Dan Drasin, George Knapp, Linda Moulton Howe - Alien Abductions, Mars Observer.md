@@ -1325,7 +1325,7 @@ I was giving a talk just recently in Connecticut, and a woman came over and said
 So why do they need to hear what you say when they should have most of the information?
 
 [01:42:43] Budd Hopkins:  
-Well, because obviously not everybody in the government, probably only a very very tiny few in the government, which is my guess on this, because need to know is the way these things operate, really know what's going on, and the rest are quite confused. And people in the government who don't know about the reality of this could be of use in helping the government help push the government towards a greater attitude of openness.
+Well, because obviously not everybody in the government, probably only a very, very tiny few in the government, which is my guess on this, because need to know is the way these things operate, really know what's going on, and the rest are quite confused. And people in the government who don't know about the reality of this could be of use in helping the government help push the government towards a greater attitude of openness.
 
 [01:43:09] Caller 12:  
 So you're saying it's like all top secret information that doesn't get doesn't go down to lower levels.
@@ -1337,7 +1337,7 @@ Oh well, listen, you can have a CIA operative. I'm sure. From I've read enough a
 Everything is in little compartments.
 
 [01:43:34] Budd Hopkins:  
-Oh, absolutely. That's the way the intelligence community works. And I'm certain that with UFO material, it has been very highly restricted to just very very narrow ranges. Otherwise, we'd have more people coming forward. Okay. I thank you for your raising the point.
+Oh, absolutely. That's the way the intelligence community works. And I'm certain that with UFO material, it has been very highly restricted to just very, very narrow ranges. Otherwise, we'd have more people coming forward. Okay. I thank you for your raising the point.
 
 [01:43:48] Art Bell:  
 Thank you. All right. Thank you, caller. And I guess that is true, isn't it? And so, do you get a lot of interest? Have you ever had government people walk up to you, Budd, and ask you questions about this?

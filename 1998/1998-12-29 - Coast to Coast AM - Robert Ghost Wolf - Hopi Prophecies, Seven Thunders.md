@@ -1239,7 +1239,7 @@ All right.
 And if we go to the, are you at the Stargate page? Two. We can go through this linearly.
 
 [01:41:05] Art Bell:  
-Okay. Listen, I'm telling you right now, there are going to be you know gazillions of people going up there very quickly, and so it's going to be very very difficult.
+Okay. Listen, I'm telling you right now, there are going to be you know gazillions of people going up there very quickly, and so it's going to be very, very difficult.
 
 [01:41:15] Robert Ghost Wolf:  
 I hear you.
@@ -2079,7 +2079,7 @@ Hi, guys. How you doing?
 All right.
 
 [03:00:09] Caller 24:  
-You know, Robert, I'm listening to you talk, and it's all very very interesting. And I hear a lot of people on our program who talk about the end of time and that we will endure. But they all of you seem to keep coming back to this fear based thing. And I just I would like to put out there that we also need to reinforce in people that we are even genetically speaking so much more. There's a physio spiritual connection in the human race that empowers us beyond any of the changes and the probabilities and possibilities of what might be happening, and if you can take masses of people away from that element of fear by empowering them with the knowledge that they can really transcend it, that not one out of a thousand people can make it, but that all of us can make it because spiritually and genetically we're wired that way.
+You know, Robert, I'm listening to you talk, and it's all very, very interesting. And I hear a lot of people on our program who talk about the end of time and that we will endure. But they all of you seem to keep coming back to this fear based thing. And I just I would like to put out there that we also need to reinforce in people that we are even genetically speaking so much more. There's a physio spiritual connection in the human race that empowers us beyond any of the changes and the probabilities and possibilities of what might be happening, and if you can take masses of people away from that element of fear by empowering them with the knowledge that they can really transcend it, that not one out of a thousand people can make it, but that all of us can make it because spiritually and genetically we're wired that way.
 
 [03:01:11] Robert Ghost Wolf:  
 We all hold that potentiality.

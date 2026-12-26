@@ -2633,7 +2633,7 @@ I. If you think that, I think you need a political examination. Bill Clinton wou
 Charlie, if I were a political prognostologist, I would pronounce you terminal.
 
 [02:03:18] Caller 26 (Charlie):  
-Well, I would say I would say if you honestly if you honestly sit there and you honestly believe that Forbes would stand any kind of a chance a of getting the nomination, which he won't, and b of beating Bill Clinton, you got you got a very very serious problem.
+Well, I would say I would say if you honestly if you honestly sit there and you honestly believe that Forbes would stand any kind of a chance a of getting the nomination, which he won't, and b of beating Bill Clinton, you got you got a very, very serious problem.
 
 [02:03:33] Art Bell:  
 Well, that's what of course that's what you really mean, and you're you're and I can always tell when I'm hitting the mark because you come in here sort of with a higher tone of voice, all concerned, laughing it off, three octaves higher than you. No,

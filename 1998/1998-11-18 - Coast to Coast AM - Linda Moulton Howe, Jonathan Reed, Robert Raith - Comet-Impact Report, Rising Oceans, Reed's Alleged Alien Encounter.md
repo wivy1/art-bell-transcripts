@@ -515,7 +515,7 @@ Well, eyelids seemed to be quite tough. The actual tissue was- the muscle tissue
 You've got to stay good and close to the phone, doctor.
 
 [01:07:13] Jonathan Reed:  
-Okay. That's anyway. I was trying to open the eyelid, and the tissue that made up the eyelid and the muscle was very very tough. Facial structure of this creature was very old-looking.
+Okay. That's anyway. I was trying to open the eyelid, and the tissue that made up the eyelid and the muscle was very, very tough. Facial structure of this creature was very old-looking.
 
 [01:07:27] Art Bell:  
 Yeah, looks old.
@@ -737,7 +737,7 @@ Right. And all the time, I kept saying, "Oh, this is a bunch of bunk. This stuff
 What kind of vehicles?
 
 [01:19:57] Jonathan Reed:  
-Dark blue vans, very very dark blue, not black, but dark blue. Either no license plates or license plates that were some type of military plate. One van followed us for about 15, 20 miles. Looked literally like a porcupine because it had so many antennas across the top of it.
+Dark blue vans, very, very dark blue, not black, but dark blue. Either no license plates or license plates that were some type of military plate. One van followed us for about 15, 20 miles. Looked literally like a porcupine because it had so many antennas across the top of it.
 
 [01:20:20] Art Bell:  
 Huh.

@@ -713,7 +713,7 @@ Not really. I think when you're referring to signature, you're referring to some
 
 For example, doing what we refer to as loop procedures that are relatively new in the last five years or so for removal of tissue in gynecologic practice. That's pretty typical. What you see again, you get application of heat and very typical kind of findings. Some of these are precisely the kind of findings that you find in the animals that have been dissected.
 
-Laser that is used in human surgery a great deal today, in fact very very commonly has a signature of its own in terms of changes that are identified microscopically and these are not found in the animals. These changes are very different because it's a different kind of heat and it over a shorter period of time apparently and at a significantly higher temperature very likely.
+Laser that is used in human surgery a great deal today, in fact very, very commonly has a signature of its own in terms of changes that are identified microscopically and these are not found in the animals. These changes are very different because it's a different kind of heat and it over a shorter period of time apparently and at a significantly higher temperature very likely.
 
 [01:13:59] Art Bell:  
 Also, I wanted to follow up. You mentioned that you took photographs of the original 1967 incident that got you involved in all this, and then did not have them developed, but alluded to the fact that years later you may have. you may have retrieved them. Is that the case?

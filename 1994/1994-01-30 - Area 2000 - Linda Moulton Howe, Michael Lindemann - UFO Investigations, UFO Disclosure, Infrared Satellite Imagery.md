@@ -752,7 +752,7 @@ All right. So now let me hit you with a really rough one, Michael. Suppose that 
 Therefore, we would like to enlist you to help us. What would you do if you got such an offer?
 
 [01:05:30] Michael Lindemann:  
-Of course, that was the dilemma that was posed very very well, I thought, in that television program Intruders on the CBS network in 1992.
+Of course, that was the dilemma that was posed very, very well, I thought, in that television program Intruders on the CBS network in 1992.
 
 [01:05:40] Art Bell:  
 Same idea.
@@ -854,13 +854,13 @@ Is it populated instead with quite ordinary, average people who have chosen the 
 Yes, that generally would be my view.
 
 [01:12:01] Michael Lindemann:  
-I choose the latter view. That does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very very dicey, and if you throw aliens in that,
+I choose the latter view. That does not actually make for a prettier picture in the short run. We must face the fact that things are going to get very, very dicey, and if you throw aliens in that,
 
 [01:12:12] Art Bell:  
 Well, that's crazier. Exactly. Okay. Now I want to do that. I want to throw aliens into it. At some point in a disintegrating social structure, would the revelation of an alien presence be possibly unifying if things were really rough?
 
 [01:12:30] Michael Lindemann:  
-My belief is that they will hope against hope that that will be its function, and that makes their job of handling the aliens so very very delicate. Yes. Because aliens can either tip us over the cliff,
+My belief is that they will hope against hope that that will be its function, and that makes their job of handling the aliens so very, very delicate. Yes. Because aliens can either tip us over the cliff,
 
 [01:12:42] Art Bell:  
 Right?

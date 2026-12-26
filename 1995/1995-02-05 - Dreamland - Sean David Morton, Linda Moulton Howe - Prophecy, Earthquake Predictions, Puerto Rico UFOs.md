@@ -25,7 +25,7 @@ However, Gordon, in his newsletters, and we do actually trade newsletters back a
 
 I do believe that the major quakes, in other words, quakes that could actually destroy entire cities or take out economic centers, are going to begin to occur in 1996 in the beginning part of 1996. And I've always contended that I've seen a substantial San Francisco quake that starts about 150 to 200 miles south of San Francisco and then moves up and destroys a pretty substantial portion of San Francisco, but not until '96.
 
-Now, what I am picking up, and I made these predictions on the NBC program The Other Side a few weeks back, is that I was getting specifically that there were that much of California specifically right now is very very hot. I feel that there is a substantial heat in between the Palm Springs in a triangle of land between Palm Springs, San Bernardino, and Barstow.
+Now, what I am picking up, and I made these predictions on the NBC program The Other Side a few weeks back, is that I was getting specifically that there were that much of California specifically right now is very, very hot. I feel that there is a substantial heat in between the Palm Springs in a triangle of land between Palm Springs, San Bernardino, and Barstow.
 
 [00:05:10] Art Bell:  
 Well, that is the area that Scallion's talking about.
@@ -41,7 +41,7 @@ The way the weather is acting up is you have a specific pattern that's also kick
 Sean, Sean, how are you relating the weather patterns to earthquakes?
 
 [00:06:59] Sean David Morton:  
-Specifically, because in Southern California, it being a desert, I've simply noticed from living here that the pattern is that you will get. We just had the massive rains, which of course soaked into the ground. We're now having a very unusual heat wave, which is beginning to dry everything out. And at the same time, when it's very hot during the day and very cold at night, the land masses are actually expanding and contracting, which makes them very very susceptible to various types of lunar movement, full moons, new moons, astronomical alignments of planets that pull on the gravity of the Earth, and specifically that particular area.
+Specifically, because in Southern California, it being a desert, I've simply noticed from living here that the pattern is that you will get. We just had the massive rains, which of course soaked into the ground. We're now having a very unusual heat wave, which is beginning to dry everything out. And at the same time, when it's very hot during the day and very cold at night, the land masses are actually expanding and contracting, which makes them very, very susceptible to various types of lunar movement, full moons, new moons, astronomical alignments of planets that pull on the gravity of the Earth, and specifically that particular area.
 
 That's what I'm picking up when I do my meditations in front of the map. That triangle near Palm Springs, San Bernardino, and up through Barstow is particularly active as far as the fault lines go. It's still reacting from the Landers quake back in 1992, and that area of the desert, even though it also got a great deal of rain, is actually expanding and contracting with the very hot days and the very cold nights, and of course the water drying out.
 
@@ -182,7 +182,7 @@ How are you doing?
 [00:20:52] Sean David Morton:  
 Pretty darn good, actually. I mean, let me see, to give you an example, the Northridge quake, the infamous October issue of the newsletter predicted the Malibu fires, the Northridge quake missed it by 10 days. I predicted that the quake would happen between the 23rd of December and the 7th of January, and it was actually the 17th.
 
-To give you an idea of a miss, I had predicted that I thought that there was going to be a 6.6 quake in Lander, specifically on the 19th of November, and instead the quake was only a 4.7, but it was still a substantial quake on the exact date in the exact location. And I've had some spectacular hits. As far as misses go, I try to be very very specific in my predictions. The visions are usually I would say 95% correct. Sometimes my interpretations of the visions, however, leave something to be desired.
+To give you an idea of a miss, I had predicted that I thought that there was going to be a 6.6 quake in Lander, specifically on the 19th of November, and instead the quake was only a 4.7, but it was still a substantial quake on the exact date in the exact location. And I've had some spectacular hits. As far as misses go, I try to be very, very specific in my predictions. The visions are usually I would say 95% correct. Sometimes my interpretations of the visions, however, leave something to be desired.
 
 [00:21:51] Art Bell:  
 All right, I would like to understand the context of your visions. When you have a vision, I take it that it comes after a period of meditation. Is that correct?
@@ -304,7 +304,7 @@ What about the immediate consequences for people, for example, in the Seattle ar
 [00:35:12] Sean David Morton:  
 Well, it'll be a lot. It'll be a lot like what happened in Mount St. Helens. I mean, obviously they're going to be under a great deal of soot. I'm not exactly sure how dangerous gases coming up out of the mountain will affect the people in Seattle. There is going to be talk about evacuating sections of Seattle. The real tragedy is that they're sleep they're at the bottom of this volcano, and Seattle has absolutely no earthquake preparedness, no volcano preparedness. They were rated in a report by the United States Geological Survey as being the least prepared city for this type of natural catastrophe in the world.
 
-And the old the Chinese have a saying that when you build your house next to a dragon, it should not matter that the dragon is sleeping. And so many of these people have built their homes in their entire city at the foot of a volcano, which is very very dangerous. And there's an old Indian legend also, which states that when little sister speaks, that big brother will answer.
+And the old the Chinese have a saying that when you build your house next to a dragon, it should not matter that the dragon is sleeping. And so many of these people have built their homes in their entire city at the foot of a volcano, which is very, very dangerous. And there's an old Indian legend also, which states that when little sister speaks, that big brother will answer.
 
 [00:36:05] Art Bell:  
 Yes.
@@ -874,7 +874,7 @@ All right, I don't want to leave Alaska out. They've had one large earthquake, a
 [01:21:09] Sean David Morton:  
 Well, Alaska's not in too horribly much danger simply because the massive Alaskan earthquake in the early part of the 1960s, when they had, I believe, it was like the 8.5 up there, has rearranged a lot of the landmass in Alaska to the point of where you know the Alaska's always going to be active. It's always going to be active because of the volcanic activity there. You're going to see hurricanes and well, I'm sorry, volcanoes and earthquakes increase all around the Pacific Rim, increasing exponentially, I believe, once again in the next five years.
 
-As far as most of Alaska goes, you have to remember that the majority of people live specifically on the coast. They are going to have some major readjustments of the tectonic platelets. They will experience probably a quake as high as a 7 to a 7.4 or so. I believe within about the next two years. But remember, Alaska has been pretty well rearranged. There's been a number of very very strong quakes in Alaska that have rearranged the tectonic platelets up there. So I don't think Alaska has a huge amount to worry about.
+As far as most of Alaska goes, you have to remember that the majority of people live specifically on the coast. They are going to have some major readjustments of the tectonic platelets. They will experience probably a quake as high as a 7 to a 7.4 or so. I believe within about the next two years. But remember, Alaska has been pretty well rearranged. There's been a number of very, very strong quakes in Alaska that have rearranged the tectonic platelets up there. So I don't think Alaska has a huge amount to worry about.
 
 [01:22:12] Art Bell:  
 All right, all right. From DJ in Phoenix, ask your guest please what he sees in the way of the status of the food supply, disease, epidemics, and nuclear detonation in the next six or seven years.
@@ -1085,7 +1085,7 @@ Well, the greatest thing for me was, I mean, I'd never seen anything like this b
 Okay, that's what you've done in the real world, but what he asked was, have you had any visions that relate to UFOs?
 
 [01:34:13] Sean David Morton:  
-Oh, the visions of it. I thought he was talking about personal experience. One of the major visions that I've had about these, and this is very very far off in the future because it comes about the year 2034 was, and this is going to be wild. These are projections that I've had, visions that I've had.
+Oh, the visions of it. I thought he was talking about personal experience. One of the major visions that I've had about these, and this is very, very far off in the future because it comes about the year 2034 was, and this is going to be wild. These are projections that I've had, visions that I've had.
 
 [01:34:33] Art Bell:  
 All right, give it to us quickly. About 30 seconds.

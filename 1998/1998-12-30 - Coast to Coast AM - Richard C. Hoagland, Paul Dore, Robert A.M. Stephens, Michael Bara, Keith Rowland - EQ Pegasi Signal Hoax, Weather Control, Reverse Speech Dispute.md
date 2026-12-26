@@ -2472,7 +2472,7 @@ Right, but they are not paying you directly. Rather, as you put it, McDonnell Do
 Exactly, they couldn't do that because I'm not civil service. I'm a contractor. I'm a NASA contractor.
 
 [01:51:57] Art Bell:  
-All right, but I think that we began with something very very important that I still think is very very important. And we've gone in some circles that I don't clearly.
+All right, but I think that we began with something very, very important that I still think is very, very important. And we've gone in some circles that I don't clearly.
 
 [01:52:09] Robert A.M. Stephens:  
 We haven't. I've answered everything directly. I've answered everything directly. I concur with your introduction, which I think is profound. Whoever that individual is, I've given full endorsement to Richard C. Hoagland and his intent.

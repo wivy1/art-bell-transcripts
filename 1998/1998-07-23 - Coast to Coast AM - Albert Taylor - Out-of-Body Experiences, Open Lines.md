@@ -587,7 +587,7 @@ I don't know. Maybe they want to confuse the bars so they don't know when to ope
 And the International Space Station, by the way, has once again been delayed. Financial reasons, I suppose. Sad to hear because it doesn't look like Mir is going to last very much longer.
 
 [00:44:30] Albert Taylor:  
-Well, they spent three times the budget that was originally projected for the space station. It's gone through numerous redesigns. I think when I was there, we were in our fourth redesign, and that was because of Clinton coming into office. So I'm really saddened by that because the first element launch should have been off like last year or maybe a year ago. And as a taxpayer and a space enthusiast, it really that's very very saddening and disappointing.
+Well, they spent three times the budget that was originally projected for the space station. It's gone through numerous redesigns. I think when I was there, we were in our fourth redesign, and that was because of Clinton coming into office. So I'm really saddened by that because the first element launch should have been off like last year or maybe a year ago. And as a taxpayer and a space enthusiast, it really that's very, very saddening and disappointing.
 
 [00:44:55] Art Bell:  
 Give you some idea. Here it is. Just cleared the wires, Cape Canaveral. The International Space Station. It slipped from 1992 to four, then 95 to 96 to 97 to 98. Now it looks like NASA's space station is delayed again.
@@ -1361,7 +1361,7 @@ Mm-hmm.
 And I was just wondering if, what Art experienced is similar to what we experienced during death. What could these negative NDEs possibly be?
 
 [01:42:32] Albert Taylor:  
-Well, one thing I you know I haven't had a near death experience, so I'm not going to even pretend to be an expert. I can just say that I have heard hundreds of accounts of near death experiences. Now, what I have my own ideas on it, and what I found out, and I'm relating it to my experiences, is in the beginning when I did travel out of the body, because I brought a lot of fear with me, a lot of things manifest in that form because your thoughts are things. So I would experience these negative situations. If a person is going on the other side or leaving the body for the first time, as usually in a near death experience, they are. Then if they're bringing some of these fearful things with them, then there's a very very good chance that they're going to have a negative encounter. But most people have a wonderful experience that is life changing, and they come back and it prompts them to do all kinds of incredible work for other people.
+Well, one thing I you know I haven't had a near death experience, so I'm not going to even pretend to be an expert. I can just say that I have heard hundreds of accounts of near death experiences. Now, what I have my own ideas on it, and what I found out, and I'm relating it to my experiences, is in the beginning when I did travel out of the body, because I brought a lot of fear with me, a lot of things manifest in that form because your thoughts are things. So I would experience these negative situations. If a person is going on the other side or leaving the body for the first time, as usually in a near death experience, they are. Then if they're bringing some of these fearful things with them, then there's a very, very good chance that they're going to have a negative encounter. But most people have a wonderful experience that is life changing, and they come back and it prompts them to do all kinds of incredible work for other people.
 
 [01:43:30] Art Bell:  
 Right.
@@ -1394,7 +1394,7 @@ Yeah, oh, definitely a major difference.
 All right, what is that difference?
 
 [01:44:54] Albert Taylor:  
-Astral projection is just that projection to the astral plane, and that is one level above the physical plane that vibrates at a higher level, but there are multiple levels beyond that. So, in order to achieve that, what I found in my case is I had to leave the astral body behind on the astral plane or close to the physical body to achieve these higher areas of consciousness or vibrational areas like the etheric plane, which is one of the highest states you can get to. Okay. Astral projection is very very limited.
+Astral projection is just that projection to the astral plane, and that is one level above the physical plane that vibrates at a higher level, but there are multiple levels beyond that. So, in order to achieve that, what I found in my case is I had to leave the astral body behind on the astral plane or close to the physical body to achieve these higher areas of consciousness or vibrational areas like the etheric plane, which is one of the highest states you can get to. Okay. Astral projection is very, very limited.
 
 [01:45:29] Art Bell:  
 Okay. What do you think, based on as limited a description as I was able to give you? What do you think I had?

@@ -47,7 +47,7 @@ Now it's mass market paperback available in all your stores.
 Okay, but I mean, Alien Rapture-that is a novel. Let me tell you what it's a novel, really. With any truth at the base of it?
 
 [00:05:02] Brad Steiger:  
-Yes, I served as the midwife for this particular work. A very very brilliant gentleman named Ed Fouche, who was with Department of Defense, worked on a lot of black projects, worked in Area 51, and so forth, came to me with a rough version of a fictionalized account of his adventures as a SEAL and as a special forces individual, and we kind of combined a lot of characters who he with whom he worked on military and black projects, and came up with, I think, a fantastically exciting novel.
+Yes, I served as the midwife for this particular work. A very, very brilliant gentleman named Ed Fouche, who was with Department of Defense, worked on a lot of black projects, worked in Area 51, and so forth, came to me with a rough version of a fictionalized account of his adventures as a SEAL and as a special forces individual, and we kind of combined a lot of characters who he with whom he worked on military and black projects, and came up with, I think, a fantastically exciting novel.
 
 [00:05:59] Art Bell:  
 Looking at planes like the TR-3B,

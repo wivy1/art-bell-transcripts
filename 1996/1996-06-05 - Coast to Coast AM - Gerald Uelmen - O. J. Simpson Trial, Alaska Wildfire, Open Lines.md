@@ -1620,7 +1620,7 @@ Well, if you have any contact information for them, pass it on.
 Now listen, don't hang up on me yet. I'm using my three minutes here. Now did you hear of Michael Talbot's book called The Holographic Universe?
 
 [02:09:47] Art Bell:  
-No, never heard of it. Thank you for the call. There is no guaranteed three minutes, so I don't know where you came up with that. That was then. This is now. That also, by the way, was a very very good movie. That Was Then, This Is Now. It's actually a movie called that. East of the Rockies. You're on the air.
+No, never heard of it. Thank you for the call. There is no guaranteed three minutes, so I don't know where you came up with that. That was then. This is now. That also, by the way, was a very, very good movie. That Was Then, This Is Now. It's actually a movie called that. East of the Rockies. You're on the air.
 
 [02:10:08] Caller 24:  
 Hey, Art Bell.
@@ -2481,7 +2481,7 @@ On this end, you can't believe it. It's the first couple times I heard it stood 
 Well, that's exactly what I intended. You see, I try to become what people keep telling me I am. They told me I was CIA, so I told them I'm CIA. They would say I'm in the Trilateral Commission, so I admit to that. Then they would tell me that I'm an internationalist and I love the Fed, so I tell them I worship at the Fed. Then they started saying I'm the devil, so I thought, Why not become the devil? You know what I mean?
 
 [02:50:53] Caller 38 (Tim):  
-Ooh, it's very very eerie on this end.
+Ooh, it's very, very eerie on this end.
 
 [02:50:58] Art Bell:  
 Yes.

@@ -1829,7 +1829,7 @@ Yes, actually, I.
 To run out of the hotel to turn the cars on.
 
 [01:54:52] Art Bell:  
-I was very very lucky, and I got an opportunity to fly the Concorde to Paris. And when it took off from Las Vegas, it also knocked a whole bunch of people right up against the fence. My friend, I want to ask you something. I'm going, as you just may have heard, we're going to be in London in August. And if you had one thing, just one day in London, what would you say that we should be sure to go go and see?
+I was very, very lucky, and I got an opportunity to fly the Concorde to Paris. And when it took off from Las Vegas, it also knocked a whole bunch of people right up against the fence. My friend, I want to ask you something. I'm going, as you just may have heard, we're going to be in London in August. And if you had one thing, just one day in London, what would you say that we should be sure to go go and see?
 
 [01:55:20] Caller 11:  
 Oh, you can see the Tower of London itself, where you can see the Crown Jewels. You can go to Buckingham Palace, to Trafalgar Square. You can get a bus or a sightseeing tour, and it goes all round London for about oh £5, which would be about $7.50.

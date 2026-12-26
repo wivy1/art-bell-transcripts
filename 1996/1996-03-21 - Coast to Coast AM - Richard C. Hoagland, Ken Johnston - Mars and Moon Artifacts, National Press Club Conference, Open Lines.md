@@ -2504,7 +2504,7 @@ I don't think Bob Dole overrides it either. Let me say, let me say, let me say, 
 So you believe it could be?
 
 [03:04:28] Caller 25 (Charlie Liberal):  
-I think it could be, but I'll tell you something. If two societies that different ever came into contact with each other, I think it would be very very awful. So I think science, the people in charge, are probably correct.
+I think it could be, but I'll tell you something. If two societies that different ever came into contact with each other, I think it would be very, very awful. So I think science, the people in charge, are probably correct.
 
 [03:04:44] Art Bell:  
 We actually agree with each other on one thing. That's good. All right, Charles. Thank you. Next time you call, be sure and point out to us all, please, the difference between any semi-automatic weapon and those banned. I'll tell you what it is. It's only cosmetic. Kind of like your argument, cosmetic.

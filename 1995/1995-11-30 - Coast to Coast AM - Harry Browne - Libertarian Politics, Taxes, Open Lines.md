@@ -1849,7 +1849,7 @@ Yeah, uh, got, I got your book.
 Oh, you've got it, huh?
 
 [02:50:54] Caller 21 (Bud):  
-Yeah, fantastic. I not only found it very very intriguing, but really comical at some points.
+Yeah, fantastic. I not only found it very, very intriguing, but really comical at some points.
 
 [02:51:00] Art Bell:  
 Well, I meant it to be.

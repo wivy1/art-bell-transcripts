@@ -407,7 +407,7 @@ Well,
 But at the same time, the Secretary of State can have a big influence on the president if he will use it.
 
 [00:47:42] Art Bell:  
-Well, yes, but you put it very very politely, Ambassador. As far as I'm concerned, our Secretary of State is a waste of a human skin. And I'm sorry to sound so rough, but I every time a big job has come along that should have been his, generally Jimmy Carter is the one who did
+Well, yes, but you put it very, very politely, Ambassador. As far as I'm concerned, our Secretary of State is a waste of a human skin. And I'm sorry to sound so rough, but I every time a big job has come along that should have been his, generally Jimmy Carter is the one who did
 
 [00:48:00] Andrew Killgore:  
 Isn't that interesting? Isn't that interesting?

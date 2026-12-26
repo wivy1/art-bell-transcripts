@@ -1336,7 +1336,7 @@ Right.
 And we became involved heavily in Korea. Yeah. I'll tell you, if I were Saddam Hussein, at about that moment, I'd go venturing right back into Kuwait again.
 
 [01:35:02] David Aikman:  
-I think you're absolutely right. I think it's a very very perilous situation, and of course, that's the kind of situation which results from a calculation by foreigners of the resolve of the American leadership, that's why it's a very, very serious issue.
+I think you're absolutely right. I think it's a very, very perilous situation, and of course, that's the kind of situation which results from a calculation by foreigners of the resolve of the American leadership, that's why it's a very, very serious issue.
 
 [01:35:19] Art Bell:  
 All right, let's just keep moving. On the wild card line, you're on the air with David Aikman. Good evening, morning.

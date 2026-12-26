@@ -494,7 +494,7 @@ Yeah, they were trying. We had a dog that we had for 11 years that did come back
 This is where people begin to think you're crazy as a loon. But I'm telling you, I'm telling everybody, it happened to me. I believe it is true.
 
 [00:39:29] Caller 8 (Lisa):  
-Oh, absolutely. He would. We would hear him on our deck at night. My daughter used to sleep out in the yard with him. She like in the summertime she would get sunbathed, and the dog would lay down beside her, and she wasn't particularly thinking of him, and she heard him breathing next to her, and it startled her. And when she rolled over, there was an imprint where the dog would have been on a white. She was laying on a white sheet on the grass, and right before he had died, he was having a problem with fleas, and there were fleas on the sheet, and there was an imprint there. It was. She didn't want to tell me about it for a while. It was very very strange, and it shook her up quite a bit.
+Oh, absolutely. He would. We would hear him on our deck at night. My daughter used to sleep out in the yard with him. She like in the summertime she would get sunbathed, and the dog would lay down beside her, and she wasn't particularly thinking of him, and she heard him breathing next to her, and it startled her. And when she rolled over, there was an imprint where the dog would have been on a white. She was laying on a white sheet on the grass, and right before he had died, he was having a problem with fleas, and there were fleas on the sheet, and there was an imprint there. It was. She didn't want to tell me about it for a while. It was very, very strange, and it shook her up quite a bit.
 
 [00:40:11] Art Bell:  
 All right, let me go straight to the bottom line.

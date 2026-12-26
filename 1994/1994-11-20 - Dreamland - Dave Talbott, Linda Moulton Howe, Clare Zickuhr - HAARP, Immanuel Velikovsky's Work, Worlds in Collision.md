@@ -452,7 +452,7 @@ Very good, sir.
 Yeah, I was interested. I heard you talking about how Venus may have entered the solar system as a comet, and I was going to say that might explain why it rotates the sun in the opposite direction of the rest of our solar system.
 
 [00:57:27] Dave Talbott:  
-Yes, the physicists who have expressed an interest in this subject, and there are some very well-trained, very competent engineers and physicists and astronomers with a strong interest in this subject. They do emphasize the anomalous rotation of Venus. It rotates reverse from the other planets, and very very slowly. That's one of a list of anomalies about Venus and so on that are very noteworthy and have gained a lot of attention from the Velikovskys.
+Yes, the physicists who have expressed an interest in this subject, and there are some very well-trained, very competent engineers and physicists and astronomers with a strong interest in this subject. They do emphasize the anomalous rotation of Venus. It rotates reverse from the other planets, and very, very slowly. That's one of a list of anomalies about Venus and so on that are very noteworthy and have gained a lot of attention from the Velikovskys.
 
 [00:57:59] Caller 1:  
 I've often wondered if there could be a series of planets on the opposite side of the sun that rotate possibly in the same gravitational plane or maybe in another gravitational plane of the sun and maybe as you know different planes of the sun rotate in opposite directions and at different speeds I believe or maybe not at different speeds but they rotate in opposite directions and they rotate separately.

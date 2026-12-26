@@ -902,7 +902,7 @@ Hi. I'd like to ask Robert a question in regards to the. Does he believe that th
 Close in planets, all right, Robert.
 
 [01:32:30] Robert Morning Sky:  
-Yes, our research and the materials that we have collected essentially support the idea that there was life on other planets. The two most obvious candidates, and I believe that time will show that there is or was life on these planets, are those that we call Venus and Mars. Certainly, the face on Mars has to be a very very strong argument for the existence of some sort of civilization on that planet.
+Yes, our research and the materials that we have collected essentially support the idea that there was life on other planets. The two most obvious candidates, and I believe that time will show that there is or was life on these planets, are those that we call Venus and Mars. Certainly, the face on Mars has to be a very, very strong argument for the existence of some sort of civilization on that planet.
 
 [01:32:57] Art Bell:  
 I take it you have followed Richard C. Hoagland's work closely.

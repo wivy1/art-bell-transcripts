@@ -851,7 +851,7 @@ Which came out of those type of research.
 Well, they understand the effects of it. They understand that,
 
 [00:59:13] John E. Haaland:  
-And it's the same thing with electricity. We understand that the light switch is going on, but believe me, no one can give you a really clear explanation of how electrons, what is really happening in electricity. So there's a lot of things that we take for granted that are very very well known and very precise, which the exact mechanism is truly still quite mysterious. And in this regard, the way remote perception is definitely has an underlying property that is that's it truly intriguing to me. And I and what the Princeton work shows is that this underlying property is the same for not only remote perception but in these other areas of affecting material or affecting what has been known now to be a random state.
+And it's the same thing with electricity. We understand that the light switch is going on, but believe me, no one can give you a really clear explanation of how electrons, what is really happening in electricity. So there's a lot of things that we take for granted that are very, very well known and very precise, which the exact mechanism is truly still quite mysterious. And in this regard, the way remote perception is definitely has an underlying property that is that's it truly intriguing to me. And I and what the Princeton work shows is that this underlying property is the same for not only remote perception but in these other areas of affecting material or affecting what has been known now to be a random state.
 
 [00:59:58] Art Bell:  
 All right, here's let me try and structure this question. In all of your studies regarding remote perception, how far above chance, if you can apply a statistic, if you can recite a statistic here, do the studies show a remote perception is capable of producing? How far above chance can you get?
@@ -980,7 +980,7 @@ Well, it usually it gets so that you recognize that science is only one attribut
 Scientists as a group, though, doctor, probably have more entrenched belief systems than even the average guy walking around the street doing a nine-five boring job.
 
 [01:16:02] John E. Haaland:  
-Oh yeah, it is a highly embedded language in science, and it's now so specialized that one group of scientists has very very difficult time communicating with another, and so that. If you're cross if you're going to cross scientific territories, you will tread in very dangerous waters trying to present a strange idea that comes out of say biology into a world of quantum physics.
+Oh yeah, it is a highly embedded language in science, and it's now so specialized that one group of scientists has very, very difficult time communicating with another, and so that. If you're cross if you're going to cross scientific territories, you will tread in very dangerous waters trying to present a strange idea that comes out of say biology into a world of quantum physics.
 
 [01:16:32] Art Bell:  
 Are you familiar with a study once done called the Brookings Report?

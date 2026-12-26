@@ -1003,7 +1003,7 @@ You would? How? Well, that means that you have to stay. Where is it you are agai
 Okay, I am in St. Paul, Minnesota.
 
 [01:38:48] Art Bell:  
-Minnesota. So, Frank, were I to do that, you would be up very very late.
+Minnesota. So, Frank, were I to do that, you would be up very, very late.
 
 [01:38:53] Frank Joseph:  
 Well, I'm used to that. I'm a nightcrawler by nature.

@@ -976,7 +976,7 @@ Well, I'd like to know myself because I've got one I can't get rid of.
 And you also occasionally have an episode where your ear will suddenly heat up, don't you?
 
 [00:46:43] Whitley Strieber:  
-Yes, that's right. It heats up and turns red. And I was very had the remarkable experience of I was in the process of describing this to a scientist who was very very interested in the subject. And while I was describing it turned on and it made a whining sound and got hot. And he watched my ear turn bright red right before his eyes.
+Yes, that's right. It heats up and turns red. And I was very had the remarkable experience of I was in the process of describing this to a scientist who was very, very interested in the subject. And while I was describing it turned on and it made a whining sound and got hot. And he watched my ear turn bright red right before his eyes.
 
 [00:47:09] Art Bell:  
 His comments?

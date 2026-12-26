@@ -215,7 +215,7 @@ Well, perhaps you could say it that way. You have to remember, there's a lot mor
 Yeah, most of the military people, for example, I was in the Air Force, and I can imagine what the attitude toward what you gentlemen did was, and I'm sure it was not fully positive in the ranks.
 
 [00:28:54] Joseph McMoneagle:  
-This is Joe. One of the a very very good example of that, since you brought up the military, there there are multi billion dollar programs which are dependent upon, in essence, plans or constructs that may be very vulnerable to functioning that may be very targetable, and if if some performances develop that shows a vulnerability based on psychic applications, then that can be very very damaging to getting an approval for a multi-billion dollar plan. So that gives you an idea of sort of the politics that might become involved.
+This is Joe. One of the a very very good example of that, since you brought up the military, there there are multi billion dollar programs which are dependent upon, in essence, plans or constructs that may be very vulnerable to functioning that may be very targetable, and if if some performances develop that shows a vulnerability based on psychic applications, then that can be very, very damaging to getting an approval for a multi-billion dollar plan. So that gives you an idea of sort of the politics that might become involved.
 
 [00:29:40] Art Bell:  
 Well, at least publicly. Now they suggested they stopped the remote viewing program altogether, and Stargate indeed has been disbanded. However, do all of you agree that the government is now doing absolutely no remote viewing work whatsoever? What do you believe?

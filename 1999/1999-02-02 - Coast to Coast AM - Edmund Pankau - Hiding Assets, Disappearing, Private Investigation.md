@@ -2543,7 +2543,7 @@ Okay, my wife and I are both disabled. We're both on Social Security. Today is c
 Yeah. In other words, how much sacrifice do you make in going to Belize? Could you live reasonably comfortably by our standards?
 
 [02:15:36] Edmund Pankau:  
-You would live very much by our standards. First off, a satellite dish solves all the television problems. You get you know all 110 channels. The hospitals. It's really interesting. Medical care in these countries is very very inexpensive because these countries run huge medical schools, and many of our American doctors don't go to Harvard or Johns Hopkins. They go to Belize U or Honduras U and get their medical degrees and come back here. So these countries have very good medical facilities on all but the most technical things, and it's either free or you know.
+You would live very much by our standards. First off, a satellite dish solves all the television problems. You get you know all 110 channels. The hospitals. It's really interesting. Medical care in these countries is very, very inexpensive because these countries run huge medical schools, and many of our American doctors don't go to Harvard or Johns Hopkins. They go to Belize U or Honduras U and get their medical degrees and come back here. So these countries have very good medical facilities on all but the most technical things, and it's either free or you know.
 
 [02:16:18] Art Bell:  
 And so for somebody like this man, and for somebody like this man and his wife, making you mind saying, sir, about what a month?

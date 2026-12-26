@@ -676,7 +676,7 @@ And have you done so to the degree Rosalie described?
 Well, the little bit that I've heard so far, I can only go on my own experience that yes, you can use it to your benefit. You can come across kindly and nicely, and we all like flattery, and basically that's what. Of course, I've never had to work with senators, so I don't know. Politicians.
 
 [01:19:06] Art Bell:  
-Now there's a very very interesting question, Rosalie, of the various career fields that are out there, from the private sector, business, banks, senators. Is there any difference to the kind of response you will get to the kind of overtures for career advancement that you propose?
+Now there's a very, very interesting question, Rosalie, of the various career fields that are out there, from the private sector, business, banks, senators. Is there any difference to the kind of response you will get to the kind of overtures for career advancement that you propose?
 
 [01:19:31] Rosalie Osias:  
 You mean in terms of how men respond, or how a woman should respond?

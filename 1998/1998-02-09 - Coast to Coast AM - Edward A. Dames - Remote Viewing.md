@@ -944,7 +944,7 @@ What is capable of doing? Can we really see an individual's face and color of ey
 Yeah. Can we see through buildings, Ed?
 
 [01:36:45] Ed Dames:  
-Well, I'm just using that as a hypothetical example. You know, our mathematicians can do some very wonderful things. For all you potential young people who are thinking about applied mathematics, I encourage you because what using very elegant algorithms, a good mathematician with a good computer can sort through all the chaos in a photograph or an acoustic signal and come up with something that's that that that is left over through and that through pattern analysis can be very very significant.
+Well, I'm just using that as a hypothetical example. You know, our mathematicians can do some very wonderful things. For all you potential young people who are thinking about applied mathematics, I encourage you because what using very elegant algorithms, a good mathematician with a good computer can sort through all the chaos in a photograph or an acoustic signal and come up with something that's that that that is left over through and that through pattern analysis can be very, very significant.
 
 [01:37:25] Art Bell:  
 All right, but whatever these things are, these fast walkers, these things that are traversing our airspace, I don't see how they can be termed not a threat to national security. They are a threat to national security. Anything that comes through our airspace that we can't control or that we don't know what it is, that's got to be a threat to our national security. Ed

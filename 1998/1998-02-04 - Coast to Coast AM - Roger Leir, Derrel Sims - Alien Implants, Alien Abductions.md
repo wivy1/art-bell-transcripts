@@ -1386,7 +1386,7 @@ Back of the hand.
 Back of the hand. Why is it all the time that he carried this that metallic objects, pins, needles, metallic fragments weren't attracted to his hand?
 
 [01:52:10] Derrel Sims:  
-The field was very very minor. The Gauss meter picks up a very very small field, but the stud finder is how he actually located the thing when he was. He runs an apartment complex area, and he was playing with a stud finder one day, and he noticed it stopped on his hand.
+The field was very, very minor. The Gauss meter picks up a very, very small field, but the stud finder is how he actually located the thing when he was. He runs an apartment complex area, and he was playing with a stud finder one day, and he noticed it stopped on his hand.
 
 [01:52:28] Art Bell:  
 Oh really?

@@ -145,7 +145,7 @@ Oh, Art. I've been interested in UFOs in the past, but not more than most ordina
 When, Chad, did the whole crop circle phenomenon begin? I mean, has it been going on forever? Is it just something that we noticed suddenly and you know have been going on for some time. Do you think, or did it have a definitive beginning?
 
 [00:28:37] Chad Deetken:  
-Well, it's very very difficult to trace it back throughout history. Although we do find occasional references to a phenomenon that appears to be similar to crop circles, but it really came into public prominence in the late '70s and early '80s. And the reason for that is because they started appearing in numbers in one particular area of the world, and that is in South Central England, in an area of Stonehenge, Avebury, Silbury megalithic monuments dating back to pre-druid times.
+Well, it's very, very difficult to trace it back throughout history. Although we do find occasional references to a phenomenon that appears to be similar to crop circles, but it really came into public prominence in the late '70s and early '80s. And the reason for that is because they started appearing in numbers in one particular area of the world, and that is in South Central England, in an area of Stonehenge, Avebury, Silbury megalithic monuments dating back to pre-druid times.
 
 During those during the early '80s, the numbers were quite minor. There were maybe three, four, five, half a dozen per year, and progressively each year we saw more and more. And Colin Andrews and Pat Delgado were one of the first researchers that started investigating this on a full time basis.
 
@@ -409,7 +409,7 @@ In the desert, which is where I am, very much in the desert. Chad, we have these
 [00:56:16] Chad Deetken:  
 Absolutely. Yes, we've looked into that. All sorts of meteorological conditions in England, in particular, because of the rain and the stiff winds they get occasionally, and the rolling hills which catch it catches the wind at odd angles. There's a lot of damage to the fields. I've seen fields that were up to 75% damaged, flattened or mostly flattened.
 
-The crop circles bear no resemblance whatsoever to any kind of wind damage that anybody has ever seen. They are like cookie cutter, stamped out, very very clean, clear, defined edges. Whereas wind damage is just what you would expect, undefined, usually very lengthy corridors where the wind touches down and then picks up again.
+The crop circles bear no resemblance whatsoever to any kind of wind damage that anybody has ever seen. They are like cookie cutter, stamped out, very, very clean, clear, defined edges. Whereas wind damage is just what you would expect, undefined, usually very lengthy corridors where the wind touches down and then picks up again.
 
 [00:57:04] Art Bell:  
 Would seem to eliminate wind. Then,
@@ -459,7 +459,7 @@ And I take it you just pick a high point and do you use night vision equipment o
 [01:00:11] Chad Deetken:  
 We do have night vision equipment, and I personally use a camera. I have a wide angle lens on it. I put it on a tripod, and I'll take time exposures from anywhere from five to minutes to half an hour, and then see what I get on the photograph the next day.
 
-In one particular incident, this is the best one I've been on. We mostly come up empty handed, but in one incident, there was a very large formation in a field, and that was in August of this year. Beautiful formation, very very spectacular, very strange anomalous effect in the lay. I had a very a powerful feeling that this field was super energized, and I wanted to go back that same night. I thought something else might happen, so I went back in my car with a friend. We parked on a hill overlooking the field. We sat there, I took pictures. We sat there until about 2:30 in the morning. It was quite cold, and we just got cold and tired, and we didn't want to leave the car running all night.
+In one particular incident, this is the best one I've been on. We mostly come up empty handed, but in one incident, there was a very large formation in a field, and that was in August of this year. Beautiful formation, very, very spectacular, very strange anomalous effect in the lay. I had a very a powerful feeling that this field was super energized, and I wanted to go back that same night. I thought something else might happen, so I went back in my car with a friend. We parked on a hill overlooking the field. We sat there, I took pictures. We sat there until about 2:30 in the morning. It was quite cold, and we just got cold and tired, and we didn't want to leave the car running all night.
 
 First thing in the morning, the daybreak, the bank showed up. There was a brand new addition to the crop circle that we had been watching.
 

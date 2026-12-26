@@ -232,7 +232,7 @@ Well, you've got to know that anybody who'll tell you how you can sneak into fir
 All right, back now to Diana Fairechild. Diana, just before we return to where we were, I was thinking about sneaking into first class. Now, if you're back in the economy section, and the airplane gets underway and actually gets into the air, can you casually sort of just wander forward into- You know, they draw a curtain in the first class. It's what I remember is a curtain is drawn. Can you go through that curtain and just sort of casually look around, find an empty seat, and plop down?
 
 [00:24:05] Diana Fairechild:  
-It's possible on some of those very very long flights where the crew gets breaks.
+It's possible on some of those very, very long flights where the crew gets breaks.
 
 [00:24:10] Art Bell:  
 Oh.
@@ -328,7 +328,7 @@ Well, the first thing is not to ring the call button for that because the flight
 Well, you're probably in that condition if you're even really enjoying the airline magazine that's there at all. No, anyway, I don't really- I'm just angry. I'm very angry.
 
 [00:31:17] Diana Fairechild:  
-I understand. I am too. I got sick. I got very very sick, and it changed my whole life. You know, I've never been the same.
+I understand. I am too. I got sick. I got very, very sick, and it changed my whole life. You know, I've never been the same.
 
 [00:31:26] Art Bell:  
 We'll certainly get to that in a moment. I was so angry that I swore for a while I was going to wear. You remember Desert Storm? You remember the ABC masks they had? Those chemical masks. I'm serious. I'm serious. I was going to get one. I was going to go on my next long trip in one of those. Now, if I got on an aircraft in a mask like that, what would happen?

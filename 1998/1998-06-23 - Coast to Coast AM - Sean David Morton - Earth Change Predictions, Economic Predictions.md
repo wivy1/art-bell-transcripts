@@ -227,7 +227,7 @@ Yes. It's and nothing he does over there is going to work out. And it's as I sai
 They've been on the verge of devaluation. They've been talking a lot about it. You think they will do it?
 
 [00:17:11] Sean David Morton:  
-Well, that's what he's trying to go over there to convince them not to do. Because if they devalue the currency there, then most of Asia will sink even further than it has, and that's the primary purpose of his trip. There's going to be a very very substantial trade in technology, military technology specifically. Of course, we've been supplying them with everything from low ground missiles to guidance systems to one of the most horrific things that we did was we gave them the entire U.S. patent database, including patents that were pending. We shipped it to them the entire CD-ROM library of all of the patents in the U.S. patent office with everything pending about two years or so ago, and I believe that there has been a very specific program by the United States, and of course everything that we give to the Israelis sell almost directly to the Chinese, and the Chinese give to the Pakistanis, which is one of the reasons why their missile program, and we're going to hopefully we'll talk about that later in the program, why their missile program and their nuclear tests have been have advanced by leaps and bounds.
+Well, that's what he's trying to go over there to convince them not to do. Because if they devalue the currency there, then most of Asia will sink even further than it has, and that's the primary purpose of his trip. There's going to be a very, very substantial trade in technology, military technology specifically. Of course, we've been supplying them with everything from low ground missiles to guidance systems to one of the most horrific things that we did was we gave them the entire U.S. patent database, including patents that were pending. We shipped it to them the entire CD-ROM library of all of the patents in the U.S. patent office with everything pending about two years or so ago, and I believe that there has been a very specific program by the United States, and of course everything that we give to the Israelis sell almost directly to the Chinese, and the Chinese give to the Pakistanis, which is one of the reasons why their missile program, and we're going to hopefully we'll talk about that later in the program, why their missile program and their nuclear tests have been have advanced by leaps and bounds.
 
 [00:18:13] Art Bell:  
 Why, Sean, do you think the president is choosing to do such a politically stupid thing and go to the very spot where democracy was crushed? Why would he do that?
@@ -257,7 +257,7 @@ Maybe I would say about thirty, yeah, and they control most of what's heard in t
 I often wonder, Sean, how I'm able to do what I do. I'm owned by one of the largest broadcasting corporations in the world.
 
 [00:19:51] Sean David Morton:  
-You know, it has a lot to do with you know these guys are they know what the people want, and I think that they you've been very very successful doing what you do, and you know I'm surprised they haven't put more restraints on what it is you're doing. But me too. You've been
+You know, it has a lot to do with you know these guys are they know what the people want, and I think that they you've been very, very successful doing what you do, and you know I'm surprised they haven't put more restraints on what it is you're doing. But me too. You've been
 
 [00:20:07] Art Bell:  
 They can't.

@@ -314,7 +314,7 @@ Good evening, Art. I know you're tired. I wish your friend well.
 Thank you. Yeah, it was a harrowing couple of days, to say the least. Anyway, Ed, give us the short 101 in just in case there's somebody out there listening who has no idea what remote viewing is. Tell us.
 
 [00:44:39] Edward A. Dames:  
-It is a very very structured way. I like to call it the syntax and the grammar for the way in which one's unconscious mind communicates information to conscious awareness while keeping imagination out of the way and one's personal analysis of what they think the answer to the question may be, out of the way.
+It is a very, very structured way. I like to call it the syntax and the grammar for the way in which one's unconscious mind communicates information to conscious awareness while keeping imagination out of the way and one's personal analysis of what they think the answer to the question may be, out of the way.
 
 [00:45:03] Art Bell:  
 In other words, you can actually see an object thousands of miles away and describe it, or even sketch it.
@@ -452,7 +452,7 @@ And the Air Force said, and in the following days, that the only thing that they
 Right.
 
 [00:52:15] Edward A. Dames:  
-So, actually, this was not. There was a false premise that individuals had that this was either government or ET. In fact, Art, it was a hoax. But a very very interesting hoax with some interesting background too. I'm going to go into how this was produced.
+So, actually, this was not. There was a false premise that individuals had that this was either government or ET. In fact, Art, it was a hoax. But a very, very interesting hoax with some interesting background too. I'm going to go into how this was produced.
 
 [00:52:38] Art Bell:  
 All right.
@@ -872,7 +872,7 @@ It is. There will be spores released as it burns up, and it will be spores relea
 And it will kill green things.
 
 [01:29:55] Edward A. Dames:  
-Will kill green things, not algae, and that's lucky. Now I've got some good news along these fronts later, but the bad news I think should be delivered first. So, you know, I've mentioned before, and everybody knows how I think how severe the winter is going to be this year, both in the northern hemisphere, very very severe.
+Will kill green things, not algae, and that's lucky. Now I've got some good news along these fronts later, but the bad news I think should be delivered first. So, you know, I've mentioned before, and everybody knows how I think how severe the winter is going to be this year, both in the northern hemisphere, very, very severe.
 
 [01:30:18] Art Bell:  
 There's no question that the climatologists and the news media out there has finally, interestingly, caught on to what's going on with the weather, and we're beginning to get some amazing reports. Now El Nino is a recurring thing, comes every four years, but this is the largest effect El Nino effect that they have ever measured. As a matter of fact, so large there is no precedent for it.

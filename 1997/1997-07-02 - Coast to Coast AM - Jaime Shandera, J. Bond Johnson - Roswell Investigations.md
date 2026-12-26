@@ -296,7 +296,7 @@ Well, this goes. This I can answer very clearly because the
 Please do
 
 [00:47:24] Jaime Shandera:  
-The very nature of the investigation as I began it in this whole thing back in 1982 with Bill Moore in this integration into the intelligence community. One of the things that's happened is the disinformation we were talking about earlier. Now disinformation is a very very important process in intelligence work. But what you find with disinformation is this: the bigger the disinformation program, the more important the subject matter. The purpose of disinformation is to protect the source of something incredibly important. So if they want to get information out about something, but they cannot allow anybody to access the source. Then they have to paint it with what Winston Churchill used to call. He had the dictum originally in the time of war: the truth is so valuable it must be protected by a bodyguard of lies. And that is the genesis of where disinformation comes from. You pack truth in, but you pack not lies out of whole cloth, but misdirection of the truth.
+The very nature of the investigation as I began it in this whole thing back in 1982 with Bill Moore in this integration into the intelligence community. One of the things that's happened is the disinformation we were talking about earlier. Now disinformation is a very, very important process in intelligence work. But what you find with disinformation is this: the bigger the disinformation program, the more important the subject matter. The purpose of disinformation is to protect the source of something incredibly important. So if they want to get information out about something, but they cannot allow anybody to access the source. Then they have to paint it with what Winston Churchill used to call. He had the dictum originally in the time of war: the truth is so valuable it must be protected by a bodyguard of lies. And that is the genesis of where disinformation comes from. You pack truth in, but you pack not lies out of whole cloth, but misdirection of the truth.
 
 [00:48:26] Art Bell:  
 Yes.
@@ -1052,7 +1052,7 @@ Well, I mean, even your portion of it, so that when you are gone, you're not mis
 Yes, again, Jaime has written the most accurate stories because he spent the most time and has detailed it out and has written the most accurate interviews of me of any of the other reporters. So his articles are out there.
 
 [02:01:02] Art Bell:  
-All right. Well, I truly, Doctor, want to thank you for staying up this late and being with us and for telling us what really did happen. It was a very very valuable couple of hours or so with you.
+All right. Well, I truly, Doctor, want to thank you for staying up this late and being with us and for telling us what really did happen. It was a very, very valuable couple of hours or so with you.
 
 [02:01:18] J. Bond Johnson:  
 Good, my pleasure.
@@ -1214,7 +1214,7 @@ Ah, Jaime, I've got to stop you and I've got to tell you I've got personal exper
 Yeah, and unfortunately, it becomes like a group mentality. Once one starts in a direction, then they all you know they all flock in that same direction.
 
 [02:13:22] Art Bell:  
-I mean, this is something I know personally from a couple of recent incidences. It's a very very sad thing, but that is not the way you proceeded to investigate. You were-
+I mean, this is something I know personally from a couple of recent incidences. It's a very, very sad thing, but that is not the way you proceeded to investigate. You were-
 
 [02:13:34] Jaime Shandera:  
 I can't do it. If I approach a situation, what has to happen for me for it to work for me is if I'm if it's an individual I'm talking with, I have to first of all qualify the individual. And it's not exactly sufficient to say, well, he was there at the right place at the right time. You have to try to get a few more things factored in, and sometimes it's very difficult to do. But secondly, then you have to qualify the statements being made. You know, the problem with like with General DuBose, people went and talked to him, and like he said to me subsequently, he said, I said, General, those were rambling recollections that when you were talking to these other people, weren't they? He's well, yeah, that's exactly what they were. I, you know, I didn't have anything to focus. I had never really gone through the whole story. I said, "Have you ever told this whole story?" He says, "No, I had never told this whole story before until there was the pictures that jogged my memory." Well, you know, if a person goes on in a court case or whatever, they're allowed to have diaries and everything so they can focus their attention and memories to exactly the time frames and what was going on.

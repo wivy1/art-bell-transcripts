@@ -1196,7 +1196,7 @@ Okay. My question to Glenn is what he thinks about Phil Klass. Some people feel 
 Oh, it's a very good question. And and on the Larry King show the other night, once again they brought forth the specter of Mr. Klass, who, Glenn, I would almost I've had him on the show and we've done debates. I would almost put him in the category of the cult of non-believers.
 
 [01:25:09] Glenn Campbell:  
-Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
+Indeed, I know him. I know him fairly well. We exchange newsletters, in fact, and I find his newsletter very, very interesting and very amusing. But Mr. Klass, I don't believe that he is a government agent. I believe that he is pursuing a viewpoint that he believes in, and his viewpoint excludes any human testimony, it's saying that if a human told you that he saw a light in the sky, or a human told you he was abducted by aliens, you have to discount it because humans are unreliable. That is his basic viewpoint, and it has a certain validity.
 
 You have to understand how this man thinks, and I think that intellectually you have to deal with his objections. They are generally well grounded.
 

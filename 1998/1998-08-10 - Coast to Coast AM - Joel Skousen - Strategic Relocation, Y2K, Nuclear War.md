@@ -47,7 +47,7 @@ Precisely.
 Meaning, hey folks, guess what? You're on your own. Is that about right?
 
 [00:03:35] Joel Skousen:  
-And one of the things that interacts with that is when you don't have organized help, organized people moving machinery, you run into a major problem with population density. That becomes the major factor affecting strategic safe places. It's the population density because when anarchy reigns or when even a small core of malicious people begin to run rampant, then things break down very very rapidly. Even good people start to panic, and then there's no place to go.
+And one of the things that interacts with that is when you don't have organized help, organized people moving machinery, you run into a major problem with population density. That becomes the major factor affecting strategic safe places. It's the population density because when anarchy reigns or when even a small core of malicious people begin to run rampant, then things break down very, very rapidly. Even good people start to panic, and then there's no place to go.
 
 [00:04:08] Art Bell:  
 I'm afraid it's true, and of course we have examples of that that we could roll through. Civilization. I tell my audience all the time, they don't realize how thin a thread what we call civilization or civilized behavior hangs by. Very small, thin thread indeed, easily broken. And I guess let us begin with, as you know, I've interviewed Gary North, and Gary North has some damn frightening things to say about what he believes is going to occur with regard to Y2K. Now, Gary says it's unavoidable. Now, if we, I guess if we lay out ahead of time how serious it potentially is going to be, then somebody might wake up and it might be not quite as serious. But frankly, Gary North says, look, it's too late. It's going to happen. Y2K is going to happen. The power grids are going to go down for a period of time, and a lot more banks, all this sort of thing. Do you agree with that assessment?
@@ -773,7 +773,7 @@ And that's the thing that's going to drive America completely through the decept
 That's why I'm listening to you.
 
 [01:05:11] Joel Skousen:  
-Selective information is it's very very insidious because we've never ever lost, it's inconceivable to Americans that we could suffer anything so devastating as a nuclear war.
+Selective information is it's very, very insidious because we've never ever lost, it's inconceivable to Americans that we could suffer anything so devastating as a nuclear war.
 
 [01:05:22] Art Bell:  
 It sure is,

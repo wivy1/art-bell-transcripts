@@ -1519,7 +1519,7 @@ Lovely show. Enjoying myself listening to that. That was one of the questions I 
 Well, I don't know if that's the most efficient. Repeaters in geosynchronous orbit are much better, aren't they, Wayne?
 
 [01:32:08] Wayne Green:  
-Oh, sure. Well, you could use laser, and that would give you a wider bandwidth to use. But using radio at microwave frequencies does a pretty good job of it, and it's a lot easier to keep to receive and transmit both ways. A laser calls for a very very accurate aiming.
+Oh, sure. Well, you could use laser, and that would give you a wider bandwidth to use. But using radio at microwave frequencies does a pretty good job of it, and it's a lot easier to keep to receive and transmit both ways. A laser calls for a very, very accurate aiming.
 
 [01:32:29] Art Bell:  
 You bet. All right, wildcard line. You're on the air with Wayne Green. Good morning.

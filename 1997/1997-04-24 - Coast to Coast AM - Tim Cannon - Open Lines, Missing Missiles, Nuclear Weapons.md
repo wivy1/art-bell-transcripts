@@ -1642,7 +1642,7 @@ Well, they weren't that much in hiding. I had them on the show.
 No, no, no. I meant around 1997, if I'm not mistaken, when Seattle had them. I think on Channel Five, they carried it for a while. A special about four years ago.
 
 [01:15:23] Art Bell:  
-It was a very very strange story indeed, and worthy of an interview. It was very interesting. I interviewed the fellows. A wildcard line. You're on the air. Hello.
+It was a very, very strange story indeed, and worthy of an interview. It was very interesting. I interviewed the fellows. A wildcard line. You're on the air. Hello.
 
 [01:15:33] Caller 25:  
 How you doing, Art?

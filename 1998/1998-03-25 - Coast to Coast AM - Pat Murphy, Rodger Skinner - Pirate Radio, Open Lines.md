@@ -818,7 +818,7 @@ It is a very strong radio station.
 Yes, of course it is.
 
 [00:37:51] Caller 5 (Hurricane Frank):  
-I just want to talk about pirate radio going to AM. I mean, AM, as you know, is very very powerful, much more powerful than FM,
+I just want to talk about pirate radio going to AM. I mean, AM, as you know, is very, very powerful, much more powerful than FM,
 
 [00:38:01] Art Bell:  
 Especially at night.

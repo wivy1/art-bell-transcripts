@@ -844,7 +844,7 @@ No.
 Is it a dumb way to go about what we're trying to do?
 
 [01:31:21] Fred Alan Wolf:  
-No no no not at all no definitely not a fraud. Now it's a very very legitimate and worthwhile work done by some very respectable and I think good scientists. No, I don't think it's a fraud at all. I mean, someone's got to do that kind of work.
+No no no not at all no definitely not a fraud. Now it's a very, very legitimate and worthwhile work done by some very respectable and I think good scientists. No, I don't think it's a fraud at all. I mean, someone's got to do that kind of work.
 
 [01:31:36] Art Bell:  
 For how much longer do you think we will be distributing information through transmitted you know transmitters, television, radio, and all the rest of it? In other words, how long do you think a civilization, as it progresses, continues to transmit in the electromagnetic spectrum?
@@ -1270,7 +1270,7 @@ No, no, no, not at a 45-degree angle. I mean, if you looked at this picture, I m
 And there it was, huh? In great relief. In other words, you could see it quite clearly.
 
 [01:49:57] Kent:  
-Oh yes, definite definitely. I mean, there is a picture. You know, Frankenstein's head is very very flat, and then there is like a headdress right there, and then you come down. You got the eyebrows there, and then you got two eye sockets there. You got the nose. You got the two holes there where the nostrils go, and then you got the mouth, and there was a, I'd say a mediocre chin on it, and then high cheekbones.
+Oh yes, definite definitely. I mean, there is a picture. You know, Frankenstein's head is very, very flat, and then there is like a headdress right there, and then you come down. You got the eyebrows there, and then you got two eye sockets there. You got the nose. You got the two holes there where the nostrils go, and then you got the mouth, and there was a, I'd say a mediocre chin on it, and then high cheekbones.
 
 [01:50:26] Art Bell:  
 Mm-hmm. And two photographs of the face.

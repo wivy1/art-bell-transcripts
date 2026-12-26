@@ -4079,7 +4079,7 @@ I haven't made up my mind yet. Probably.
 Yeah. Well, I was thinking about sending mine in too.
 
 [02:46:58] Art Bell:  
-I'm very very very angry with them, but still I view them as the only organization that can really do anything.
+I'm very, very, very angry with them, but still I view them as the only organization that can really do anything.
 
 [02:47:05] Caller 52:  
 Well, that's the way I view it too, and I joined shortly after you did for the same reasons. I figured that there's got to be somebody to around to be able to fight this en masse in Congress, and so that's one reason why I joined.

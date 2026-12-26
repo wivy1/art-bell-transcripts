@@ -53,7 +53,7 @@ All right, let's take free energy as an example because you and I have talked ab
 Exactly. Well, Art, I think in this case, what's happening now is that we're at a point of quickening, to borrow a phrase from your book. We're at a point where the Wright brothers have already flown on this one, when it comes to free energy, is it's just that the credibility hasn't gotten there yet, and so we're at this very interesting point where the concept has been demonstrated time and time again, Good Morning America, so forth. However, it's going to be another few years before the concept becomes credible to the American public.
 
 [00:10:21] Art Bell:  
-Let's roll over, Doctor. What they did on Good Morning America, not everybody saw that. It was a very very interesting demonstration, and I recall that they showed that they could, for example, cause radioactive elements such as waste to deteriorate and eventually, or even fairly rapidly, become harmless. How did they do that?
+Let's roll over, Doctor. What they did on Good Morning America, not everybody saw that. It was a very, very interesting demonstration, and I recall that they showed that they could, for example, cause radioactive elements such as waste to deteriorate and eventually, or even fairly rapidly, become harmless. How did they do that?
 
 [00:10:49] Brian O'Leary:  
 Well, this is a technology based on so-called cold fusion, which is a very interesting concept. It's one that has been explored by a number of researchers. And my sense of it is that yes, radioactive waste can be rendered harmless through this technology, and it's just a matter of time, and that's good news, of course. It's good news.

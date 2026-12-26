@@ -85,7 +85,7 @@ Right.
 It's just it's just lots and lots.
 
 [00:24:29] Art Bell:  
-Lots of water. Yeah. All right. Well, listen. Thank you. Thank you very very much for the report. Take care. And now I will open the east of the Rockies for everybody. I just wanted to get a report. Lots of rain. Those poor people. Well, it's south of them and sort of beating them to death with the circulation, just bringing rain bands over them and sitting there. Nobody knows exactly what's going to happen. Hopefully, it will not come to the mainland, but I have this awful feeling that it will. It'll build, it'll intensify, it will take aim, and it will hit the U.S. mainland. Probably. Total bummer. West of the Rockies, you're on the air. Hello.
+Lots of water. Yeah. All right. Well, listen. Thank you. Thank you very, very much for the report. Take care. And now I will open the east of the Rockies for everybody. I just wanted to get a report. Lots of rain. Those poor people. Well, it's south of them and sort of beating them to death with the circulation, just bringing rain bands over them and sitting there. Nobody knows exactly what's going to happen. Hopefully, it will not come to the mainland, but I have this awful feeling that it will. It'll build, it'll intensify, it will take aim, and it will hit the U.S. mainland. Probably. Total bummer. West of the Rockies, you're on the air. Hello.
 
 [00:25:10] Caller 2:  
 Hello.

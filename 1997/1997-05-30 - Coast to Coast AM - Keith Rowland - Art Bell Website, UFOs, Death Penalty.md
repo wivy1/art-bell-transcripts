@@ -2222,7 +2222,7 @@ Well, it's the usual cover-up.
 Yeah, and the thing that worries me the most is that a lot of people are accepting the government's denial on, you know, on UFOs and a lot of other phenomena.
 
 [02:12:50] Art Bell:  
-Well, not as much anymore. In fact, that was the subject of a program not long ago. And with regard to UFOs or any other topic, some decree that is by the government. More and more these days, people are less and less inclined to accept their word as the holy grail. As a matter of fact, it's turning around completely, and that is a very very dangerous situation. If we lose faith in the fact that our agencies, public, are lying to us, that those who are supposedly there to protect and serve are instead doing unto us, then time is short. So the erosion of confidence, the erosion of credibility in the American government is a very, very serious, profoundly serious topic indeed. West of the Rockies, you're on the air. Hello.
+Well, not as much anymore. In fact, that was the subject of a program not long ago. And with regard to UFOs or any other topic, some decree that is by the government. More and more these days, people are less and less inclined to accept their word as the holy grail. As a matter of fact, it's turning around completely, and that is a very, very dangerous situation. If we lose faith in the fact that our agencies, public, are lying to us, that those who are supposedly there to protect and serve are instead doing unto us, then time is short. So the erosion of confidence, the erosion of credibility in the American government is a very, very serious, profoundly serious topic indeed. West of the Rockies, you're on the air. Hello.
 
 [02:13:48] Caller 45 (JD):  
 Hello.

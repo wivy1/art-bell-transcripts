@@ -254,7 +254,7 @@ That is exactly what I'm saying.
 What does that suggest, by the way, about the brain? To you?
 
 [00:31:59] David John Oates:  
-Oh well, I think the brain is operating at the brain is constructing speech backwards, obviously before it does forwards. But it shows that the human brain is far more complex than what we've ever dreamed of. I think in intelligence functions are beginning from a very very early age, and I mean when you just consider the mental contortions necessary to form language both forwards and backwards, it just gives you some idea of the power of the human mind.
+Oh well, I think the brain is operating at the brain is constructing speech backwards, obviously before it does forwards. But it shows that the human brain is far more complex than what we've ever dreamed of. I think in intelligence functions are beginning from a very, very early age, and I mean when you just consider the mental contortions necessary to form language both forwards and backwards, it just gives you some idea of the power of the human mind.
 
 [00:32:29] Art Bell:  
 All right, do that one again.

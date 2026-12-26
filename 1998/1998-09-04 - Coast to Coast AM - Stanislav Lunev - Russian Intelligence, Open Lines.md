@@ -1064,7 +1064,7 @@ Yes, you're right, absolutely.
 Do you believe that the Russian military and the Russian leadership still plans to wage war against the United States?
 
 [01:25:43] Stanislav Lunev:  
-Come on, okay, I'm sorry, because it's well known for me, well known for specialists. Of course, it's not known for American public why I don't know. But let's say that recently, couple only couple months ago, Russian strategic air force command had very very big field exercises, and in time of these manoeuvring during several weeks, Russian military command trained military personnel for the future war against the United States of America.
+Come on, okay, I'm sorry, because it's well known for me, well known for specialists. Of course, it's not known for American public why I don't know. But let's say that recently, couple only couple months ago, Russian strategic air force command had very, very big field exercises, and in time of these manoeuvring during several weeks, Russian military command trained military personnel for the future war against the United States of America.
 
 [01:26:27] Art Bell:  
 All right.
@@ -1553,7 +1553,7 @@ No, it is Nevada. It is Nevada, and maybe this is even better than Star Wars, hu
 Yes, so so absolutely the same situation in Russia and same interest and attitude to unknown flying objects.
 
 [02:25:53] Art Bell:  
-Actually, in Russia there is a very very big interest in the paranormal, isn't there?
+Actually, in Russia there is a very, very big interest in the paranormal, isn't there?
 
 [02:25:58] Stanislav Lunev:  
 Yes, because Russian people who are actually sick and tired from the normal life, they're looking for something else, for something interesting to keep this interest, like support for their

@@ -407,7 +407,7 @@ Sure.
 Therefore, once you go to a higher dimension, that is hyperspace, everything becomes clear. Things become so clear. If you go to a higher dimension, then you see that what you're looking at is a crumpled sheet of paper. It folds, and two points can touch each other even if they're separated by many billions of light years. Two points can touch each other if you can simply bend the space between them.
 
 [00:47:16] Art Bell:  
-All right, then that makes this announcement by NASA today about this black hole they have discovered is literally dragging space and time around itself as it rotates. That makes that a very very important announcement. If we can find a black hole that we can get to,
+All right, then that makes this announcement by NASA today about this black hole they have discovered is literally dragging space and time around itself as it rotates. That makes that a very, very important announcement. If we can find a black hole that we can get to,
 
 [00:47:36] Michio Kaku:  
 That's right. And I think of cream, for example, that's very thick, and you have one of these power rotators that spin very rapidly inside your kitchen.
@@ -1427,7 +1427,7 @@ Yes, the use of Freon gas and CFCs, chlorofluorocarbons, was probably sufficient
 One other interesting question, and I don't know there's an answer to it, but as we experience the increase in solar cycles, this one 23, it seems as though more ejecta and more large flares hit the Earth than reasonably should hit the Earth by pure chance.
 
 [02:41:41] Michio Kaku:  
-Well, I'll have to look that up. I mean, I was not aware of the fact that there was an increase in solar cycle activity. However, it'd be very very easy for me to simply call my friends who are professional meteorologists
+Well, I'll have to look that up. I mean, I was not aware of the fact that there was an increase in solar cycle activity. However, it'd be very, very easy for me to simply call my friends who are professional meteorologists
 
 [02:41:55] Art Bell:  
 Very recent.

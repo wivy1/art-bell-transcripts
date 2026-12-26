@@ -29,7 +29,7 @@ Wow.
 So it seemed pretty obvious to me that they knew this information well before it had come out and they were putting it in the movies to either deflect people or educate them.
 
 [00:04:13] Art Bell:  
-Oh my, that's a very very serious allegation. How do you support that? I've got to ask. I mean, you say you talk about a bunch of movies and then you say and the military intelligence community or people involved in it were behind the movies. How do you know that?
+Oh my, that's a very, very serious allegation. How do you support that? I've got to ask. I mean, you say you talk about a bunch of movies and then you say and the military intelligence community or people involved in it were behind the movies. How do you know that?
 
 [00:04:29] Bruce Rux:  
 Well, it's very simply to just check their backgrounds. Those aren't secret. You can find the resumes on a lot of these people. Roger Corman's background was in hard aviation physics. He was in the V-12 officer training program for the Navy in World War II. He didn't get above the rank of apprentice seaman, but he was still connected with them. And once he left the military, he went to Europe. And most of his boasted activities, I mean, the things that he talks about quite a bit in his autobiography,
@@ -1021,7 +1021,7 @@ Are you over?
 Is Bruce Rux? They got us. Yeah. Somebody out there threw a switch, Bruce, and they got us. Now it was just a disconnect. Listen, he the caller was asking whether you thought Tim McVeigh, with regard to the Oklahoma City tragedy, might have been one of these mind control types that we talked about.
 
 [01:06:29] Bruce Rux:  
-I'm really not sure. That whole setup just really stinks to high heaven. I don't know what exactly went on there. It's like trying to figure out Waco. It's very very difficult to untangle. I personally find it very difficult to believe that that fertilizer bomb out front could have done what it was supposed to have done. I don't know whether he could have been part of something like that or not. It is possible.
+I'm really not sure. That whole setup just really stinks to high heaven. I don't know what exactly went on there. It's like trying to figure out Waco. It's very, very difficult to untangle. I personally find it very difficult to believe that that fertilizer bomb out front could have done what it was supposed to have done. I don't know whether he could have been part of something like that or not. It is possible.
 
 [01:06:52] Art Bell:  
 But you maintain, nevertheless, that given the right circumstances, somebody can be, over a period of time, with hypnosis only or hypnosis and drugs, conditioned to commit a crime like that. Or
@@ -1747,7 +1747,7 @@ Yeah, sounds good. I remember actually. I remember someone talking about it thou
 Well, when we created the show, you know, our whole goal was to see how the public would respond. You know, to something that was sort of modeled after NASA's.
 
 [01:36:26] Art Bell:  
-It was a very very slick, well done website that scared the hell out of a lot of people.
+It was a very, very slick, well done website that scared the hell out of a lot of people.
 
 [01:36:32] Caller 10 (Scott Nourse):  
 Yeah, it did, and it didn't really. I was surprised at the response that we got. I don't think I ever expected to get as many people believing it as they did.

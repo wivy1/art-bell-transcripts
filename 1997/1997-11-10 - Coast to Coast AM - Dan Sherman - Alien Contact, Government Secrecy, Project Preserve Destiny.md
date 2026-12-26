@@ -737,7 +737,7 @@ So I would receive potentiality for recall and then a number, and it was usually
 In other words, the lower the number, the more likely.
 
 [01:05:20] Dan Sherman:  
-Exactly. That's what I had. That's what I assumed over the time that I was receiving these. Another heading would be residual pain levels, which was very very difficult for me to stomach. And these were actually usually in the mid, like in the forties, thirties, and fifties, somewhere around there. Nerve response. I would receive that. I really didn't exactly know what that meant, but that was my translation of it. And also body normalization factor. And I really didn't exactly know what that meant either, but that was my translation.
+Exactly. That's what I had. That's what I assumed over the time that I was receiving these. Another heading would be residual pain levels, which was very, very difficult for me to stomach. And these were actually usually in the mid, like in the forties, thirties, and fifties, somewhere around there. Nerve response. I would receive that. I really didn't exactly know what that meant, but that was my translation of it. And also body normalization factor. And I really didn't exactly know what that meant either, but that was my translation.
 
 [01:05:59] Art Bell:  
 Normalization factor.
@@ -779,7 +779,7 @@ No. No. No, not because of the of my gray, the gray project. No. I. lot of thing
 Mm-hmm. So you've got to dance very carefully.
 
 [01:09:32] Dan Sherman:  
-Very very carefully, and it's readily apparent in the book too. It's I only speak about particular things having to do with the gray project, and I can't talk about bases. I don't mention any bases. But or anybody can go to my military records and find out where I've been stationed. And I even have a copy of my orders in there that sent me from what I call PPD Base Number One to PPD Base Number Two. And on those orders are very very very revealing information. But yet I've xed out the things that are not accessible.
+Very, very carefully, and it's readily apparent in the book too. It's I only speak about particular things having to do with the gray project, and I can't talk about bases. I don't mention any bases. But or anybody can go to my military records and find out where I've been stationed. And I even have a copy of my orders in there that sent me from what I call PPD Base Number One to PPD Base Number Two. And on those orders are very, very, very revealing information. But yet I've xed out the things that are not accessible.
 
 [01:10:15] Art Bell:  
 Well, you've got a DD two fourteen. Everybody does, right? The end.
@@ -845,7 +845,7 @@ That I can't discuss. All right. I'm sorry. I'm sorry if I'm being a little bit 
 Okay. So you got out. Prior your prior to your getting out. Other than abduction information, you mentioned something in here about Earth change information, that kind of thing. What did you? What was that about?
 
 [01:14:32] Dan Sherman:  
-I was able to contact or communicate with my alien contacts on another level as well. Now I say another level. I was able to communicate with them on the regular level in an informal way. It's just that we never did it on that level. We always did it on another level. And what I mean by level is it's sort of like a different communication plane in the intuitive categories. It's again, it's very very difficult to equate to concepts that we understand, but and I actually stumbled upon this quite by accident, and I was able to. The bottom line is, I was able to informally communicate with my alien contacts, which, by the way, I had names for. I didn't name them. I didn't call them the names, but I had names for myself. The first one I named Spock, and the second one I named Bones. So I was able to communicate with them on a little informal, on a little bit more informal basis.
+I was able to contact or communicate with my alien contacts on another level as well. Now I say another level. I was able to communicate with them on the regular level in an informal way. It's just that we never did it on that level. We always did it on another level. And what I mean by level is it's sort of like a different communication plane in the intuitive categories. It's again, it's very, very difficult to equate to concepts that we understand, but and I actually stumbled upon this quite by accident, and I was able to. The bottom line is, I was able to informally communicate with my alien contacts, which, by the way, I had names for. I didn't name them. I didn't call them the names, but I had names for myself. The first one I named Spock, and the second one I named Bones. So I was able to communicate with them on a little informal, on a little bit more informal basis.
 
 [01:15:32] Art Bell:  
 This was still while you were in the military, or after?
@@ -1235,7 +1235,7 @@ And guess what her answer was?
 I know what her answer was. I'm wondering what yours is.
 
 [01:50:47] Dan Sherman:  
-It's a very very good correlation to it, and of course they touched on the I think a lot in the spiritual aspect of equating it to it and faith and all that stuff.
+It's a very, very good correlation to it, and of course they touched on the I think a lot in the spiritual aspect of equating it to it and faith and all that stuff.
 
 [01:50:57] Art Bell:  
 Yeah.
@@ -1508,7 +1508,7 @@ Yeah, actually, that would be very-it'd be fascinating. To let you know, I have 
 To absolutely no avail.
 
 [02:19:08] Dan Sherman:  
-So I obviously came up with the conclusion that it had, there was obviously some sort of technology there that that is either alien technology or very very classified human technology or whatever I don't know.
+So I obviously came up with the conclusion that it had, there was obviously some sort of technology there that that is either alien technology or very, very classified human technology or whatever I don't know.
 
 [02:19:22] Art Bell:  
 But this is why I'm leaning toward believing your story. I think Dan, because at every opportunity, every corner where you could have told something that would be incredible or amazing or easy to say,
@@ -1787,7 +1787,7 @@ Yeah, I know.
 I know. And the caller's right. At some point, you probably should go to your mom before somebody else does.
 
 [02:35:28] Dan Sherman:  
-Yeah, I've been preached this before. I know, but it's a very very difficult thing. You know, the first person I told was my fiance at the time because we were getting married, and I thought it was important for her to know. And I was almost in tears telling her because it was so difficult to do.
+Yeah, I've been preached this before. I know, but it's a very, very difficult thing. You know, the first person I told was my fiance at the time because we were getting married, and I thought it was important for her to know. And I was almost in tears telling her because it was so difficult to do.
 
 [02:35:45] Art Bell:  
 How did she handle it?

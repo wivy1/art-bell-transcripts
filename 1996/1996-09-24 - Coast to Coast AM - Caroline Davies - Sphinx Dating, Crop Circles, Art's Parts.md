@@ -2213,7 +2213,7 @@ Right?
 And there are molecular changes that cannot be produced with men with boards and chains. Period.
 
 [02:14:49] Caroline Davies:  
-I believe that, Art, and that's what makes this very very interesting because again, you know, sort of watching this objectively, is it not possible that one of the messages? Obviously, a lot of people are interpreting these a lot of different ways, and everybody's probably got a piece of the pie. Is it possible that one of the things that these circles or glyphs are teaching us is that in this particular period of time of our history, when we're in a revolution, we're growing up, we're awakening, we're in the quickening? I've heard that term used as well. That it's also to show us that we have abilities beyond what we realize. You know, the power of the mind is extraordinary.
+I believe that, Art, and that's what makes this very, very interesting because again, you know, sort of watching this objectively, is it not possible that one of the messages? Obviously, a lot of people are interpreting these a lot of different ways, and everybody's probably got a piece of the pie. Is it possible that one of the things that these circles or glyphs are teaching us is that in this particular period of time of our history, when we're in a revolution, we're growing up, we're awakening, we're in the quickening? I've heard that term used as well. That it's also to show us that we have abilities beyond what we realize. You know, the power of the mind is extraordinary.
 
 [02:15:38] Art Bell:  
 What you are suggesting is that they may come from us.
@@ -2279,7 +2279,7 @@ Okay, the Sphinx in this particular case has been dated according to geology. Wh
 I've heard time frames as far as 10,000 BC.
 
 [02:18:06] Caroline Davies:  
-I've heard time frames beyond 200,000 years. That's why I mean I don't really know. I mean I know that it's very very ancient. It's really extraordinary when you go there in these current days and you see the exquisite craftsmanship of something like that. And
+I've heard time frames beyond 200,000 years. That's why I mean I don't really know. I mean I know that it's very, very ancient. It's really extraordinary when you go there in these current days and you see the exquisite craftsmanship of something like that. And
 
 [02:18:24] Art Bell:  
 Well, we can't even decide in this current day and age whether we're experiencing global warming or not. So, you know, it's kind of an open question when you look at weathering way back. But I guess it's the only way we can begin to.
@@ -2384,7 +2384,7 @@ Yes, sir.
 Carol, thank you, Art. It's a privilege. Carol, I just wanted to get your opinion of Akhenaten's concept of one god and how this and the pyramids relate to our concept of one God.
 
 [02:24:00] Caroline Davies:  
-Oh, that's an interesting question. I haven't studied Akhenaten deeply. However, I have been around many people that have and feel that he was a major and potent and very very important force in the direction of a history and a spiritual connection that was rather radical, you know, for Egypt at that time when Akhenaten did come along. The pyramids, as relating to do you are you saying symbolically as God or?
+Oh, that's an interesting question. I haven't studied Akhenaten deeply. However, I have been around many people that have and feel that he was a major and potent and very, very important force in the direction of a history and a spiritual connection that was rather radical, you know, for Egypt at that time when Akhenaten did come along. The pyramids, as relating to do you are you saying symbolically as God or?
 
 [02:24:39] Caller 31:  
 Well, I don't. You know, for me personally, I've always been drawn to the pyramid, and for me, there is something about the pyramid that transcends most great objects. It almost seems, from a purely spiritual, intuitive sense, that there is something infinitely universal.

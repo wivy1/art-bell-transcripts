@@ -1056,7 +1056,7 @@ I'm not sure.
 That's the scary thing. It's the same people that they're stepping on are the people that they're going to expect to, you know cover them when the shooting starts if it does start I hate to see an armed revolution in this country
 
 [01:49:35] Art Bell:  
-I would hate to see that myself and I don't rule out that possibility it unfortunately does not take that many revolutions don't take many very very small percentage of the people so it could happen it would be an awful thing truly it would be an awful thing and the militia problems have for a time now been relatively quiet and I hope it stays that way because that is the one thing sure to rip us apart very. very quickly. First time caller line, you're on the air.
+I would hate to see that myself and I don't rule out that possibility it unfortunately does not take that many revolutions don't take many very, very small percentage of the people so it could happen it would be an awful thing truly it would be an awful thing and the militia problems have for a time now been relatively quiet and I hope it stays that way because that is the one thing sure to rip us apart very. very quickly. First time caller line, you're on the air.
 
 [01:50:20] Caller 14 (Stu):  
 Yes, this is Stu in Phoenix.

@@ -422,7 +422,7 @@ Well, the Gore model, you know Al Gore, Vice President of the United States, yes
 Okay, are you saying that there are similar changes taking place on Mars on Titan?
 
 [00:34:27] Richard C. Hoagland:  
-Yes, and they're cyclic, as I point out over and over again in this paper, the hyperdimensional paper on the website, the key difference between the hyperdimensional model and all the other models is the hyperdimensional model predicts variability, very strong variability, both short term and long term. So you will have a trend where it will get very very hot for a while, then it will change and will get very very cold. The El Nino, for instance, if you've been watching the NASA site, in one week they went off the Galapagos from El Nino conditions, very warm, very desert-like conditions around the Galapagos.
+Yes, and they're cyclic, as I point out over and over again in this paper, the hyperdimensional paper on the website, the key difference between the hyperdimensional model and all the other models is the hyperdimensional model predicts variability, very strong variability, both short term and long term. So you will have a trend where it will get very, very hot for a while, then it will change and will get very, very cold. The El Nino, for instance, if you've been watching the NASA site, in one week they went off the Galapagos from El Nino conditions, very warm, very desert-like conditions around the Galapagos.
 
 [00:35:08] Art Bell:  
 Right.

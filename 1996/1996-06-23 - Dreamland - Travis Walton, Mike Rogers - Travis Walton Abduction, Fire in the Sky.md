@@ -134,7 +134,7 @@ Well, it was a really strange kind of a sound. You know, the closer I got to it,
 You were close enough to it that you should have been able to see. I really shouldn't say that. Oh, was it just a light glow, or could you perceive substance of a craft?
 
 [00:06:16] Travis Walton:  
-I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't hurt my eyes to look at it, and I could see the surface of it was very shiny and very very smooth, and you know there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was pretty scared, and I made up my mind to make a run for it. And when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
+I could. You know, I it was not so. It was not like this blinding light that you couldn't look into. I could see the surface of the object. I could see that it was giving off light. But you know how you can look at a light bulb and you can still see the surface of it. It wasn't even that bright as far as looking directly into it. It didn't hurt my eyes to look at it, and I could see the surface of it was very shiny and very, very smooth, and you know there was no mistaking this for some glowing ball of gas. This was not what I was looking at, and you know, all of us saw the same thing, and we, you know, we described the same object. But when it moved like that, I was really scared, and you know, I jumped for cover. Right, right when that happened, I got down behind a log that was sticking up there, and those guys were still yelling at me to get away from there. And you know, tension was really building. I was pretty scared, and I made up my mind to make a run for it. And when I raised up, I just felt this shock go through my body. It was just kind of a like a tingling sort of a feeling.
 
 [00:07:24] Art Bell:  
 Well, everybody's had electrical shocks, or yeah, it was kind of like that, was it?
@@ -1007,7 +1007,7 @@ That'd be the thing of nightmare for me.
 Yeah. Yeah. You know, basically, you know, I would die if if they continued any further. And my brother told me, you know, he advised me not to not to mess with it. And and I haven't.
 
 [01:09:08] Mike Rogers:  
-And there have been people that tried to get him to, myself included, but he just doesn't. He's very very reluctant.
+And there have been people that tried to get him to, myself included, but he just doesn't. He's very, very reluctant.
 
 [01:09:17] Travis Walton:  
 You know, everything that's happened to me, the onslaught of attacks from skeptics and people, and the just being treated differently. This whole thing has not been, you know, a picnic. And so you know, if I were to spontaneously remember or somehow in some other way remember other things, you know, I don't think I would want to make that public. I would probably
@@ -1199,7 +1199,7 @@ Right.
 See, the audience is supposed to think that... and that this was a murder up until, you know, a certain point. So maybe that was their reason.
 
 [01:19:10] Art Bell:  
-Well, maybe it was, but leaving out the hard and physical evidence at least later, or at some point, seems to me to be very suspicious, very very suspicious.
+Well, maybe it was, but leaving out the hard and physical evidence at least later, or at some point, seems to me to be very suspicious, very, very suspicious.
 
 [01:19:21] Travis Walton:  
 Well, this movie was far from a documentary, and you won't find that there.

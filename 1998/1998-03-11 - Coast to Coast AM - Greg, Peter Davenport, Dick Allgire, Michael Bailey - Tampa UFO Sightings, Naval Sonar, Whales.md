@@ -1322,7 +1322,7 @@ All right, done deal. In that case, both of you two, talk to a director of Green
 We're here, Art. We're ready to answer questions.
 
 [01:58:57] Art Bell:  
-All right, and again, folks, if you'll go to my website and just go down to Michael's name and click on it, it'll take you right over to their website, and it really is very very well done.
+All right, and again, folks, if you'll go to my website and just go down to Michael's name and click on it, it'll take you right over to their website, and it really is very, very well done.
 
 [01:59:09] Michael Bailey:  
 Question, Art, what is your website? We've had a few calls ourselves. What's your website?

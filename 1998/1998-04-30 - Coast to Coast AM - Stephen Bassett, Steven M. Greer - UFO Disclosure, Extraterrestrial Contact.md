@@ -848,7 +848,7 @@ Oh yeah, we need tremendous help. I mean, but I have to tell you, Shari was my c
 Of course. How, Doctor, is your health?
 
 [01:34:38] Steven M. Greer:  
-Well, you know, I have metastatic malignant melanoma, which is a very very deadly type of cancer. It's much more aggressive than the skin cancer that Congressman Schiff had, and he died a couple weeks ago. But right now, thank God, and I guess thanks to all the people who prayed for our health and what have you, I don't have any sign of the illness at all. So I'm doing very well, and you sort of get into the survivor's guilt a little bit with that, because you know when you have a close friend that that actually had cancer the same time and died so quickly, it's very difficult. But
+Well, you know, I have metastatic malignant melanoma, which is a very, very deadly type of cancer. It's much more aggressive than the skin cancer that Congressman Schiff had, and he died a couple weeks ago. But right now, thank God, and I guess thanks to all the people who prayed for our health and what have you, I don't have any sign of the illness at all. So I'm doing very well, and you sort of get into the survivor's guilt a little bit with that, because you know when you have a close friend that that actually had cancer the same time and died so quickly, it's very difficult. But
 
 [01:35:13] Art Bell:  
 But now you're the only person who knows what you know, and is that safe?

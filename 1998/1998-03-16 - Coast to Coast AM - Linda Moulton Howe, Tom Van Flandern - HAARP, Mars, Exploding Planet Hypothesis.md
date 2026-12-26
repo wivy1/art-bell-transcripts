@@ -1314,7 +1314,7 @@ There is the possibility of such a thing again. Either this year, 1998 in Novemb
 Should something of that magnitude occur, would the world's communication at jeopardy?
 
 [02:38:58] Tom Van Flandern:  
-I'd have to say yes. Even though these are very very small meteorites, there are so many of them and they're moving so fast that they can damage satellites. And I would say some of the unshielded satellites have a certainly a higher, much higher than normal probability of suffering some damage during a storm that intense.
+I'd have to say yes. Even though these are very, very small meteorites, there are so many of them and they're moving so fast that they can damage satellites. And I would say some of the unshielded satellites have a certainly a higher, much higher than normal probability of suffering some damage during a storm that intense.
 
 [02:39:27] Art Bell:  
 I depend very heavily on satellites to be here. Actually, several of them. And if any one of them were to go Ku band or C band, I would be I'd be gone.

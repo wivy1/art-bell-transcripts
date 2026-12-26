@@ -176,7 +176,7 @@ Yes.
 That is one whale of a microwave beam.
 
 [00:13:42] David Kagan:  
-Yes. You you better believe it. Now, just very very briefly, I will explain intensities here. The solar power satellite will generate a microwave beam at a power level of about 60 kilowatts per square meter. Now that's at an altitude of about 30,000 to 40,000 feet. We're talking about 60 kilowatts per square meter. Now, is it any wonder that according to the Environmental Protection Agency, according to one of their studies that they ran on this project on the impact, the terrestrial impact of the microwave beam of this intensity, they did state quite flatly. I have the document right before me at this instant that an aircraft passing through the beam at a height of thirty to forty thousand foot altitude,
+Yes. You you better believe it. Now, just very, very briefly, I will explain intensities here. The solar power satellite will generate a microwave beam at a power level of about 60 kilowatts per square meter. Now that's at an altitude of about 30,000 to 40,000 feet. We're talking about 60 kilowatts per square meter. Now, is it any wonder that according to the Environmental Protection Agency, according to one of their studies that they ran on this project on the impact, the terrestrial impact of the microwave beam of this intensity, they did state quite flatly. I have the document right before me at this instant that an aircraft passing through the beam at a height of thirty to forty thousand foot altitude,
 
 [00:14:39] Art Bell:  
 Right,

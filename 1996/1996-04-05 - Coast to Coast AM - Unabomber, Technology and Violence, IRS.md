@@ -825,7 +825,7 @@ Sure,
 And practice, and at first you're hitting all the wrong notes, and then slowly you start to be able to play, you know, Mary had a little lamb or something, and it takes a long time to become a you know.
 
 [01:03:44] Art Bell:  
-No, that's a very very good analogy. I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
+No, that's a very, very good analogy. I just wonder if one who is particularly gifted or adept, one who could play in front of a gigantic audience in New York, you know, at a major something or another, if that level of player might be able to affect the thinking of another.
 
 [01:04:06] Caller 13:  
 I will tell you that I've discussed it with people. I've heard that that has been tried and in some cases has been effective. I can't tell you from a personal experience that. I can tell you that from my experience, I was about as psychic as a stone before I tried this. But I'm a very curious person, and I'm just a normal person, you know.

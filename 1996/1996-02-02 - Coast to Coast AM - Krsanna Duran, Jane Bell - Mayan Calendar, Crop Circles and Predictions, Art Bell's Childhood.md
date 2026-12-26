@@ -792,7 +792,7 @@ They're burying it in salt.
 That's correct.
 
 [00:57:43] Krsanna Duran:  
-And salt is a very very important factor. And remember, just remember this: that if you're getting a shift in magnetics, how do you make a magnet? You run an electrical current through a piece of iron, and we are living on an iron-based planet.
+And salt is a very, very important factor. And remember, just remember this: that if you're getting a shift in magnetics, how do you make a magnet? You run an electrical current through a piece of iron, and we are living on an iron-based planet.
 
 [00:57:56] Art Bell:  
 Right.

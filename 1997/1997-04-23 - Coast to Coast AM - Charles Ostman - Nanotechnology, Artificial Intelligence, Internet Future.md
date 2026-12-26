@@ -2050,7 +2050,7 @@ Yes.
 All right. I think you got a lot out. Let him respond.
 
 [02:33:19] Charles Ostman:  
-Well, I'm very sorry. I mean, in a very very broad, generalized sense, I can sort of get the sense of the emotional sort of off the edge kind of ethic of it. Oh yes, but off the
+Well, I'm very sorry. I mean, in a very, very broad, generalized sense, I can sort of get the sense of the emotional sort of off the edge kind of ethic of it. Oh yes, but off the
 
 [02:33:30] Caller 16 (Cassandra):  
 Edge, right?

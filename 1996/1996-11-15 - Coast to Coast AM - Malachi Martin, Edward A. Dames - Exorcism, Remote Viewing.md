@@ -647,7 +647,7 @@ That's important.
 It is when we looked at the phenomenon of channeling. I already mentioned some of the characteristics that I behavioral characteristics that I observed. It became very evident to me operationally that channelers never took responsibility for their work, or their lack of success, or their lack of detail. It was always well, it was somebody else, Manny, Mo, or Jack, that did that, and it's not my fault that the information is incorrect. That was an interesting thing. Another, the most interesting aspect was, of course, that the channeler gives up one's own identity, turns their their their identity over to something unknown, something that has convinced them that it's benign in most cases.
 
 [01:02:32] Malachi Martin:  
-That is very very very important. That's where the nitroglycerin aspect comes in,
+That is very, very, very important. That's where the nitroglycerin aspect comes in,
 
 [01:02:37] Edward A. Dames:  
 And that is the essence of channeling. But technical remote viewing is essentially a mind tool where we are fully conscious and fully awake. Even in the early days of the programs where the natural psychics in the army were employed for intelligence collection purposes, that was an altered state, and there were some dangers in an altered state when we would send. I use that term loosely.
@@ -1648,7 +1648,7 @@ The archives are now under the care of a man called the Bibliothecarius, the Pap
 Oh, you would think that a place you wouldn't want to steal. If there was any place where you wouldn't want to steal, that would be that would be the place.
 
 [02:12:40] Malachi Martin:  
-Well, there was a case in my time there where a very very rich Brazilian. wanted a certain document referring back to a papal prescription in the 16th century or the 17th century, and he paid somebody and I arranged the ID and everything else so they would be accepted, and he did get in and he did attempt to steal it. He was caught. There are such things as that, but there are invaluable things there and things that have never been unearthed.
+Well, there was a case in my time there where a very, very rich Brazilian. wanted a certain document referring back to a papal prescription in the 16th century or the 17th century, and he paid somebody and I arranged the ID and everything else so they would be accepted, and he did get in and he did attempt to steal it. He was caught. There are such things as that, but there are invaluable things there and things that have never been unearthed.
 
 [02:13:13] Art Bell:  
 Ah, one can only wonder.

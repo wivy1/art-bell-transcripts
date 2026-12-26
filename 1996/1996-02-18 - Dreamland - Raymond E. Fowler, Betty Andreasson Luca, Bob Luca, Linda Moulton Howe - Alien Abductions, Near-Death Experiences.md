@@ -175,7 +175,7 @@ Not that I know of. It's never been made public that they did. What is interesti
 Mm-hmm.
 
 [00:32:51] Raymond E. Fowler:  
-It's getting very very strange this whole thing, and this paraphysical side, the other side of UFO research, is not getting too much attention, and basically because it's so bizarre. I mean, just the abduction phenomenon is so bizarre that a lot of people don't want to deal with it. But when you get to this other side, which seems to be left out of the reports, it gets really bizarre, and it's very hard to articulate, you know, myself to you and to your radio audience these things because they seem to be so far, far out. I never thought I'd ever be talking like this.
+It's getting very, very strange this whole thing, and this paraphysical side, the other side of UFO research, is not getting too much attention, and basically because it's so bizarre. I mean, just the abduction phenomenon is so bizarre that a lot of people don't want to deal with it. But when you get to this other side, which seems to be left out of the reports, it gets really bizarre, and it's very hard to articulate, you know, myself to you and to your radio audience these things because they seem to be so far, far out. I never thought I'd ever be talking like this.
 
 [00:33:31] Art Bell:  
 Okay, Raymond, where from here? How does this line of investigation now proceed? If anything, it probably gets weirder. What method of continuing investigation do you see occurring?

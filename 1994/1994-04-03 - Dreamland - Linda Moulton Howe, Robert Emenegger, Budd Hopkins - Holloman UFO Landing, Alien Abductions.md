@@ -1153,7 +1153,7 @@ More to her mother than to her. Yeah. Well, let's hope she wasn't taken. No. But
 Would you recommend somebody like that, Budd, investigate further, contact somebody, find out if, in fact, the child or the mother are both were taken?
 
 [01:22:21] Budd Hopkins:  
-Well, I certainly would. The mother has worked with a psychologist in the area. Who's very very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who could be helpful.
+Well, I certainly would. The mother has worked with a psychologist in the area. Who's very, very helpful. Has done a very good job, and since I know Tim, there is there are various people in the area, including another pediatrician and others who could be helpful.
 
 We do have quite a group. This is generally in the San Francisco area. We have some very good people out there. So he Tim has got some support, which is very helpful to him.
 
@@ -1203,7 +1203,7 @@ Sexual abuse on the part of her husband, who vehemently denied it. But she went 
 I wonder how many times Uncle Sid is in jail because of an abduction.
 
 [01:27:15] Budd Hopkins:  
-Well, I can assure you that it must have happened because I have many cases where a number of cases. One in which a woman had thought that she had been raped by her father at the age of 12, and that she had harbored these feelings all her life, never accused him, he never really changed his behavior. But the description of the rape scene, which I can't even go into, it's very very odd. There's nothing about it that sounds like a rape, but her father was present, and as we explored the experience, it seems that it was an abduction of the two of them. And at one point, he was in the ship without clothes, as she was in the ship without clothes, and things were being done to the two of them. So it was interpreted as a rape.
+Well, I can assure you that it must have happened because I have many cases where a number of cases. One in which a woman had thought that she had been raped by her father at the age of 12, and that she had harbored these feelings all her life, never accused him, he never really changed his behavior. But the description of the rape scene, which I can't even go into, it's very, very odd. There's nothing about it that sounds like a rape, but her father was present, and as we explored the experience, it seems that it was an abduction of the two of them. And at one point, he was in the ship without clothes, as she was in the ship without clothes, and things were being done to the two of them. So it was interpreted as a rape.
 
 But I can assure you that just even the questioning from what she remembered consciously had nothing about it that suggested violence. She remembered that she was lying down, that she was unable to move, that she had no clothes on whatsoever. There was no sense of any violence or struggle. She felt that something was inserted into her body. There was no sense of another figure, of another body in relation to hers, etc. That her father was standing off to one side, unmoving.
 

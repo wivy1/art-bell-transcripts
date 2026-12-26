@@ -131,7 +131,7 @@ Okay. Not too long ago, at the end of May, I received a package in the mail from
 I don't know what they are. What are the Templar?
 
 [00:13:12] Robert Morning Sky:  
-Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in less than 10 years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of the authority of the Church. Essentially, it seems as if they were contradicting the very very basic premise that they had. They
+Well, the Templar Knights were a group that were essentially formed in roughly 1200 A.D. and created to protect pilgrims in the Holy Land. These were heroic knights, warrior monk knights, is how they identify themselves. They were put together in order to protect the pilgrims from bandits and robbers, et cetera, when they were on their pilgrimage to Jerusalem to the Holy Land. They were very, very well received because, in fact, they did just that. They protected the pilgrims. They were an order that dedicated themselves to the Holy Mother Mary, and in less than 10 years, the entirety of Europe welcomed them with open arms, gave them land, castles, monies, and gifts, and they became a very, very powerful force. After a short time, they left the Holy Land and began to establish themselves in France, where they suddenly seem to have turned on the very oath that they had taken. For example, in pledging themselves to the Holy Mother Mary, suddenly they're accused of doing things like spitting on the cross and trampling on it, denying the validity of the authority of the Church. Essentially, it seems as if they were contradicting the very, very basic premise that they had. They
 
 [00:14:56] Art Bell:  
 Were seen as rebellious to the Church and religion, and blasphemous, no doubt.
@@ -394,7 +394,7 @@ Well then, how will my sins be forgiven?
 All right, that's fair enough. Straight out question.
 
 [00:47:24] Robert Morning Sky:  
-Okay, I with with the grace of respect, sir, I am not a holy man. I'm not a elder. I'm not anyone who is in a position to be able to answer a spiritual question for you. All I can do is, as an average man, say this is what research shows. Could the research be wrong? Yes, but I think if there are a multitude of sources that that say the same thing, then it's something we need to consider. The question of sin and forgiveness has to do with one's own faith and one be one's belief. And I must say that I prefer to have you know something that is very very hardcore real in front of me, and so I do not want to challenge this gentleman's faith or in any way destroy you know whatever belief system he might have. All I can say is that this is what you know the research shows, and again I am not alone in this. There are several noted authors who have come to the same conclusion with the same information. And if
+Okay, I with with the grace of respect, sir, I am not a holy man. I'm not a elder. I'm not anyone who is in a position to be able to answer a spiritual question for you. All I can do is, as an average man, say this is what research shows. Could the research be wrong? Yes, but I think if there are a multitude of sources that that say the same thing, then it's something we need to consider. The question of sin and forgiveness has to do with one's own faith and one be one's belief. And I must say that I prefer to have you know something that is very, very hardcore real in front of me, and so I do not want to challenge this gentleman's faith or in any way destroy you know whatever belief system he might have. All I can say is that this is what you know the research shows, and again I am not alone in this. There are several noted authors who have come to the same conclusion with the same information. And if
 
 [00:48:25] Art Bell:  
 All right, what I want to understand about you, Robert, is I have all my life done a lot of research with respect to religion. I have been in and out of many of them in search of. I still am, and I understand that you have done research into this. What I don't understand is how you have come to embrace this as you seem to have as an article of faith. In other words, you seem to have moved from the researcher, the guy who takes the papers and begins doing the reading and looking into all of this. You move from that across the line to faith.
@@ -595,7 +595,7 @@ Oh, I would wear that proudly, sir. Oh,
 Look. One more question, then back to the phones. It is about your fellow Native Americans. I mean, you're definitely outside the teepee on this one, and I wonder how other Native Americans that you have spoken with react to your information.
 
 [00:59:32] Robert Morning Sky:  
-Well, I was extremely surprised, but again, very very proud to just recently, just two weeks before the excuse me after the accident occurred, I had been invited to attend a gathering of elders. Based the premise of the conference was to talk about the star knowledge, about the wisdom of star beings, etc.
+Well, I was extremely surprised, but again, very, very proud to just recently, just two weeks before the excuse me after the accident occurred, I had been invited to attend a gathering of elders. Based the premise of the conference was to talk about the star knowledge, about the wisdom of star beings, etc.
 
 [00:59:54] Art Bell:  
 Yes.
@@ -973,7 +973,7 @@ I have to thank the gentleman again. I as as you at the very beginning of the pr
 Show's not over yet.
 
 [01:25:12] Robert Morning Sky:  
-Thank you, thank this gentleman very very much. I don't want to take his faith away again. All I want to do is to present the information and let the public decide you know what they want to do with it. So thank him very much.
+Thank you, thank this gentleman very, very much. I don't want to take his faith away again. All I want to do is to present the information and let the public decide you know what they want to do with it. So thank him very much.
 
 [01:25:23] Art Bell:  
 I I am Robert. I am shocked, actually shocked and surprised at the phone response, the fax response so far. I'm really shocked. First time caller line, you're on the air with Robert Morning Sky. Hello.
@@ -1119,7 +1119,7 @@ Good morning, Robert. This is Monterey Dave. An accident, I don't think.
 But my question was, have you read any of the Dead Sea Scrolls and the references in there to the darker leader during that period, and also the esoteric and the secular meanings behind all the imagery that's in the Bible,
 
 [01:39:02] Robert Morning Sky:  
-Our resources come from all over the United States. I do have a source coming out of Australia that has provided, as best as is possible, ancient interpretations, the linguistic interpretations of the Dead Sea Scrolls, and so I'm familiar with it. Again, you know, you're subject to the researcher and their interpretation of our particular phrase or or a word. So I am familiar with it. I I am very fortunate in that I have Native American background. I've worked with the Aborigines, the Maoris, other Native people throughout the planet, and that has played a very very big part in one assisting me in unraveling a lot of the prophecies that that we find around the planet, but the prophecies and the work that I had been doing up to less than two months ago supports dramatically what is in the Dead Sea Scrolls and what is occurring now. So I find myself overwhelmed with what what is coming out of all of this.
+Our resources come from all over the United States. I do have a source coming out of Australia that has provided, as best as is possible, ancient interpretations, the linguistic interpretations of the Dead Sea Scrolls, and so I'm familiar with it. Again, you know, you're subject to the researcher and their interpretation of our particular phrase or or a word. So I am familiar with it. I I am very fortunate in that I have Native American background. I've worked with the Aborigines, the Maoris, other Native people throughout the planet, and that has played a very, very big part in one assisting me in unraveling a lot of the prophecies that that we find around the planet, but the prophecies and the work that I had been doing up to less than two months ago supports dramatically what is in the Dead Sea Scrolls and what is occurring now. So I find myself overwhelmed with what what is coming out of all of this.
 
 [01:40:08] Art Bell:  
 All right, east of the Rockies, you're on the air with Robert Morning Sky. Hello.
@@ -1140,7 +1140,7 @@ Hi, Jason.
 Hi. One question I have is concerning the Knights of Malta and the knight that he's referring to. Back in Malta, they they had during that time, they had pagans which worshipped God of fertility. Does that have anything to do with this being the head of Mary, that knight that he referred to?
 
 [01:40:44] Robert Morning Sky:  
-There, there is an indirect line through Mary, is the way I would put it. One of the things that has come out in our research, and this is not just in the last two months, but in the last couple of years, is that in fact the oldest religions of men are all based on a mother goddess. There are a female-oriented religion, and the Knights of Malta, the Templar Knights, the Freemasons, all the societies. If you examine their writings very carefully. In fact, they have an orientation towards a woman, towards a goddess as opposed to a god. And so, yes, there are links from Culver Knights to the Knights of Malta back to a very very ancient religion based on a mother goddess.
+There, there is an indirect line through Mary, is the way I would put it. One of the things that has come out in our research, and this is not just in the last two months, but in the last couple of years, is that in fact the oldest religions of men are all based on a mother goddess. There are a female-oriented religion, and the Knights of Malta, the Templar Knights, the Freemasons, all the societies. If you examine their writings very carefully. In fact, they have an orientation towards a woman, towards a goddess as opposed to a god. And so, yes, there are links from Culver Knights to the Knights of Malta back to a very, very ancient religion based on a mother goddess.
 
 [01:41:35] Art Bell:  
 Wildcard line, you're on the air with Robert Morning Sky. Good morning.
@@ -1260,7 +1260,7 @@ And my first question was, since the nearest star system we know of is 4.3 light
 All right, the old speed of light question, Robert. Care to comment?
 
 [01:51:42] Robert Morning Sky:  
-All right, simple question. My very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on earthly physics and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
+All right, simple question. My very quick response is that obviously the speed of light and the technology that that we deem to be appropriate to the universe is all based on earthly physics and earthly observations. I would simply suggest that the rules which we believe apply to the universe are very, very narrow and the perspective is inaccurate and the speed of light can be exceeded whether one calls it time warp.
 
 [01:52:15] Art Bell:  
 You're suggesting that the rules may be localized.

@@ -128,7 +128,7 @@ Yes, and my best to Professor McDaniel. I think his report is going to be coming
 [00:17:01] Art Bell:  
 All right. Thank you, Linda. Good evening. That's Linda Moulton Howe. That was a good report, and it relates and makes it a kind of a neat segue to Professor McDaniel. Professor McDaniel is, of course, the author of the McDaniel Report, much discussed in scientific circles. The basis of, as a matter of fact, a couple of other shows that we've done, most notably with Richard C. Hoagland, and we'll ask him about that.
 
-Professor McDaniel has quite an extensive professional background. He's a member of the board of directors of the Alan Watts Society for Comparative Philosophy in Sausalito. Was that rather in 1972 to 1974? A member of the Society for the Advancement of American Philosophy, a member of the American Philosophical Association, a founding vice president of the board of directors of the Foundation for Critical Thinking. Professor emeritus at Sonoma State University in 1992, chairman, Department of Philosophy, Sonoma State University, 1971 through '74 and 1989 through 1992, professor of philosophy, Sonoma State University, Rohnert Park, California, 1966 through 1992, and instructor, Brooklyn College, the City University of New York, 1964 to 1966, and I should say many books and manuals published, but most notably, and I guess recently, the McDaniel Report, very very controversial report.
+Professor McDaniel has quite an extensive professional background. He's a member of the board of directors of the Alan Watts Society for Comparative Philosophy in Sausalito. Was that rather in 1972 to 1974? A member of the Society for the Advancement of American Philosophy, a member of the American Philosophical Association, a founding vice president of the board of directors of the Foundation for Critical Thinking. Professor emeritus at Sonoma State University in 1992, chairman, Department of Philosophy, Sonoma State University, 1971 through '74 and 1989 through 1992, professor of philosophy, Sonoma State University, Rohnert Park, California, 1966 through 1992, and instructor, Brooklyn College, the City University of New York, 1964 to 1966, and I should say many books and manuals published, but most notably, and I guess recently, the McDaniel Report, very, very controversial report.
 
 Here is the professor Stanley V. McDaniel. Professor McDaniel, good evening.
 
@@ -295,7 +295,7 @@ Mostly carbon dioxide.
 Carbon dioxide.
 
 [00:31:36] Stanley McDaniel:  
-And it's very very thin, but it is enough to support winds and weather.
+And it's very, very thin, but it is enough to support winds and weather.
 
 [00:31:40] Art Bell:  
 And it would be, I presume, corrosive in nature. The wind certainly would be.
@@ -619,7 +619,7 @@ Well, I don't think so, and I think there's a great deal more that can be done w
 
 In addition to that, what's very important is for other scientists who are in the fields of geology and archaeology and anthropology and so on to make independent evaluations of even the data that we currently have, so as to spread this information out among the scientific community and give it some air of legitimacy, if indeed they find it so. And that is beginning to happen a little bit, but I would encourage interested scientists to try to get involved. So I think that's an area of expansion.
 
-Dr. Carlotto has suggested that the entire surface of Mars should be subjected to the fractal analysis that he was speaking of in his interview earlier on the show, and that would be a very very fine thing to do. So there's a lot that could be done even with the Viking material.
+Dr. Carlotto has suggested that the entire surface of Mars should be subjected to the fractal analysis that he was speaking of in his interview earlier on the show, and that would be a very, very fine thing to do. So there's a lot that could be done even with the Viking material.
 
 [01:09:58] Art Bell:  
 So there's even the possibility that with the Viking material and the right science applied, you could give NASA effectively a scientific kick in the rear end.

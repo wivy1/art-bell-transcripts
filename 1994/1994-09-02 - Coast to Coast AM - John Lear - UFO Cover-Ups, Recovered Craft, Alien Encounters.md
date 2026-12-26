@@ -1209,7 +1209,7 @@ Well, I certainly respect his opinion, and since I don't have any hardware, I'm 
 John, at one time, can you tell the story about element 115?
 
 [01:38:15] John Lear:  
-Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very very large explosion. And what they do is they control this explosion to create heat, and also out of this reaction, they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
+Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very, very large explosion. And what they do is they control this explosion to create heat, and also out of this reaction, they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
 [01:39:20] Art Bell:  
 At one time, and I, you tell as much of the story as you can, or tell me to go fly a kite. But you had your hands on some 115, didn't you?
@@ -3443,7 +3443,7 @@ All right, hold it there. Let's get a response, John.
 [03:19:18] John Lear:  
 Well, George Adamski reported everything exactly as it happened. He was reported to be a hoaxer, but no, all that stuff happened to him. The photos were analyzed by friends of mine who had very good analyzing equipment, and it was true. There was one picture of him looking outside of a saucer, and that was true.
 
-Hale had a very interesting background. There was an alien that talked to that guy and led him in some of his research endeavors, and he has a very very interesting history.
+Hale had a very interesting background. There was an alien that talked to that guy and led him in some of his research endeavors, and he has a very, very interesting history.
 
 The Aurora is a Mach 15 airplane operating out of somewhere in the United States, but also goes into Machrihanish, which is in northern Scotland.
 

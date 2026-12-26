@@ -809,7 +809,7 @@ Oh, that's the start.
 Yeah, must match what we find.
 
 [01:14:09] Art Bell:  
-I've got you. That's a very very good start.
+I've got you. That's a very, very good start.
 
 [01:14:11] Derrel Sims:  
 So I don't have the problem.
@@ -1805,7 +1805,7 @@ But do you think that you have a different way of assembling information?
 Oh, absolutely. I my brain function is it amazes me because I'm my comprehensive skills are out the window and I just am constantly being bombarded with information.
 
 [02:31:19] Art Bell:  
-All right, this lady, Derrel, called last night, and Ed Dames believes that he has found a Stargate, and she was able to identify the general physical location where he found it. Very very interesting lady. East of the Rockies. You're on the air with Derrel Sims. Hi.
+All right, this lady, Derrel, called last night, and Ed Dames believes that he has found a Stargate, and she was able to identify the general physical location where he found it. Very, very interesting lady. East of the Rockies. You're on the air with Derrel Sims. Hi.
 
 [02:31:42] Caller 5:  
 Good morning, Art and Mr. Sims.

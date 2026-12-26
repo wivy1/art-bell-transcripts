@@ -1421,7 +1421,7 @@ Well, right, Steven is going to send me a machine. Do you have any advice for me
 I would say keep the machine close by you because let's say for some reason that you do go somewhere physically, it would be nice to have this machine with you so you could plug it in wherever you're at.
 
 [01:29:03] Art Bell:  
-It's a very very good point. Listen, I want to thank you. I'm going to go back to Steven, but I did want to interview you and at least ask what had happened to you. Now we know.
+It's a very, very good point. Listen, I want to thank you. I'm going to go back to Steven, but I did want to interview you and at least ask what had happened to you. Now we know.
 
 [01:29:13] Augie Nost:  
 Okay.
@@ -2024,4 +2024,4 @@ Steven Gibbs, thank you and good night.
 Yeah, thank you, Art.
 
 [02:00:15] Art Bell:  
-Well, there's Steven Gibbs, folks, from Nebraska, and when I get my machine, what would you recommend that I do after hearing all of this? I've got a lot of thinking to do about that. All right, look, I understand there is a very very serious situation going on in the Midwest, and I know there are people in trucks and cars out there stuck. And what we're going to do when we come back is open a special line for people in the Midwest who are stuck in this hellish storm that I've been hearing about. This is Coast to Coast AM.
+Well, there's Steven Gibbs, folks, from Nebraska, and when I get my machine, what would you recommend that I do after hearing all of this? I've got a lot of thinking to do about that. All right, look, I understand there is a very, very serious situation going on in the Midwest, and I know there are people in trucks and cars out there stuck. And what we're going to do when we come back is open a special line for people in the Midwest who are stuck in this hellish storm that I've been hearing about. This is Coast to Coast AM.

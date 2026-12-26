@@ -3724,7 +3724,7 @@ Okay, R, take care. Have a good one.
 See you later. I think that would be the ideal solution. I think they thought that at one time too. We are inevitably going to get into a conflict with Iran. The possibility that the terrorist bombing in Saudi Arabia, if it was foreign-sponsored, was probably sponsored by Iran, maybe Syria. Now, if we could get Syria. Iran, and Iraq into a war, then you'd really have something going, and they would all deplete each other's resources to the point where none of them would be a threat any longer, or one would conquer the other two, and then we'd really have a problem. First-time caller line slash paranoid line. You're on the air.
 
 [02:38:37] Caller 48:  
-Thank you. I I am very very worried. I have information pertaining to
+Thank you. I I am very, very worried. I have information pertaining to
 
 [02:38:47] Art Bell:  
 Turn your radio down now.

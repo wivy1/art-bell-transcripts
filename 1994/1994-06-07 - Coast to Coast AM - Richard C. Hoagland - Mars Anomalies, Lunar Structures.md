@@ -1893,7 +1893,7 @@ You will. I guarantee you will shortly.
 And the reaction from the people that you've shown all this overwhelming, overwhelming.
 
 [01:40:15] Richard C. Hoagland:  
-I'm even able to impress very very skeptical New York producers. That's how good this stuff is.
+I'm even able to impress very, very skeptical New York producers. That's how good this stuff is.
 
 [01:40:19] Art Bell:  
 So what do they come to you afterwards and say?

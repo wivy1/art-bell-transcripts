@@ -427,7 +427,7 @@ It worked. But I do have evidence on one of the NBC logs that showed that there 
 If this is an AIDS-like disease, let us address that for a moment. I understand that for a lot of what is being called the Gulf War syndrome, penicillin or large doses of antibiotics have been effective. Effective. It does not seem as though that should be the case because certainly antibiotics thrown at AIDS, totally useless.
 
 [01:02:05] Joyce Riley:  
-Okay, the effectiveness of doxycycline, which is a very very common unpatented generic antibiotic,
+Okay, the effectiveness of doxycycline, which is a very, very common unpatented generic antibiotic,
 
 [01:02:12] Art Bell:  
 Yes,

@@ -352,7 +352,7 @@ Now there are a lot of people out there who say, "Who knows what the hell this t
 All right, that's a straight-out question. Whitley, what do you think it is?
 
 [00:17:02] Whitley Strieber:  
-Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any definitive statements. Definitive statements. What do you think? Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past 50 years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of an intelligence that is very very different from ours in many respects to communicate with us and to make our make us aware of its presence.
+Hunches? That's what I can give you at this point. I cannot tell you what it is. I cannot make any definitive statements. Definitive statements. What do you think? Obviously, I have a hunch that this does have something to do with the whole gamut of strange things that we have been observing over the past 50 years, from UFOs to close encounters to crop circles and any number of other different anomalous things that appear to be an attempt on the part of an intelligence that is very, very different from ours in many respects to communicate with us and to make our make us aware of its presence.
 
 [00:17:50] Art Bell:  
 All right, Whitley, hold it right there. We'll be right back. This is CBC.

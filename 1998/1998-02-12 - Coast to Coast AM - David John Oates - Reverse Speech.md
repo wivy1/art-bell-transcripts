@@ -1403,7 +1403,7 @@ Okay.
 There were some things he said. For example, I asked him at a very critical moment in the interview, what really was going on below Mars, and Ed Dames said something is waking up. And there were some incredible moments in that interview, absolutely incredible. And everybody's been waiting for this, so that is your next assignment. Should you decide to accept it.
 
 [01:20:51] David John Oates:  
-Oh yeah, I will accept that one. There'll be a lot of people very very happy. I would say of all your guests on your program, Ed Dames is the one I get the most requests for reversals.
+Oh yeah, I will accept that one. There'll be a lot of people very, very happy. I would say of all your guests on your program, Ed Dames is the one I get the most requests for reversals.
 
 [01:21:02] Art Bell:  
 Really?

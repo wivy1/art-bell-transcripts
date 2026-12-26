@@ -2729,7 +2729,7 @@ As a toroidal type thing.
 Yeah, yeah, it could be they. They're hard to say. Well, they're interrelated upon each other, as in physics. So, I don't know what the other aspect would be on them. Is he relating it to any type of mental activity?
 
 [02:48:20] Art Bell:  
-I don't want to give this away because it's going to be very very interesting tomorrow night. You already answered my question. You'll be interested, my guest, tomorrow night. East of the Rockies, you're on the air with David Adair. Hello.
+I don't want to give this away because it's going to be very, very interesting tomorrow night. You already answered my question. You'll be interested, my guest, tomorrow night. East of the Rockies, you're on the air with David Adair. Hello.
 
 [02:48:31] Caller 13 (Robert):  
 Good evening, Art, and good evening, Mister Adair. Robert from Jacksonville, Florida.

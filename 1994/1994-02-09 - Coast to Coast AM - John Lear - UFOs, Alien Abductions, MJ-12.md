@@ -124,7 +124,7 @@ Oh, well, that's one thing that doesn't make sense. Is they don't like to fly th
 
 Also, the engines that we have, even though our technology base is about 30 years ahead of where the public thinks it is, we're kind of strapped to turbine and fan jet engines, and they do make some sound. So being at that low and that close, it would seem that they would make a noise. But it's just, I'm going to have to stick with that. It that it's a craft of ours. There's a lot of things they have. There's probably five or six airplanes that they have that the public doesn't know anything about.
 
-For instance, the F-19, which was built right along on the same assembly line as the F-117A, has been flying around for almost 12 years now. It's an Navy fighter with a delta wing planform. Very very strange looking aircraft, and the public doesn't know anything about that.
+For instance, the F-19, which was built right along on the same assembly line as the F-117A, has been flying around for almost 12 years now. It's an Navy fighter with a delta wing planform. Very, very strange looking aircraft, and the public doesn't know anything about that.
 
 [00:14:25] Art Bell:  
 Frankly, John, I had not heard that many reports of triangular UFOs. I thought mine was unique, and I came on the air and reported it.
@@ -234,7 +234,7 @@ John, there've been a couple times during your long investigative years when I k
 [00:25:28] John Lear:  
 What leads to that shutdown is it's so overwhelming. The truth of it all, the hugeness of it, the reality of it. When it hits you that it's all so real, sometimes you can't handle it.
 
-Like there have been several people that I've talked to at the test site that have worked up there, and there's very very few of them that are in to the extent where they know about the government's dealing with the extraterrestrials.
+Like there have been several people that I've talked to at the test site that have worked up there, and there's very, very few of them that are in to the extent where they know about the government's dealing with the extraterrestrials.
 
 They'll quit the program and they'll say, I don't want anything more to do with it. I don't want to hear about it. I don't want to see anything. I want to retire and live out my life in peace. It just becomes so overwhelming what's going on, and that's essentially what happened to me.
 
@@ -1039,7 +1039,7 @@ Well, I certainly respect his opinion, and since I don't have any hardware, I'm 
 John, at one time, can you tell the story about element 115?
 
 [01:26:21] John Lear:  
-Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very very large explosion.
+Yeah, element 115 is the power source for these extraterrestrial craft. We've been able to synthesize up to like 106, but there is an element on up the line that is 115, and by pumping protons into 115, it becomes 116, which immediately decays. And what the what the result of the decay is is antimatter, and when antimatter is mixed with matter, it's 100% conversion of matter to energy, which is a very, very large explosion.
 
 And what they do is they control this explosion to create heat, and also out of this reaction they pull off the gravity A wave. Without going into details, they use to propel themselves across the universe at speeds hundreds of times faster than the speed of light.
 
@@ -2210,7 +2210,7 @@ All right, hold it there. Let's get a response, John.
 [02:11:24] John Lear:  
 Well, George Adamski reported everything exactly as it happened. He was reported to be a hoaxer, but no, all that stuff happened to him. The photos were analyzed by friends of mine who had very good analyzing equipment, and it was true. There was one picture of him looking outside of a saucer, and that was true.
 
-Hale had a very interesting background. There was an alien that talked to that guy and led him in some of his research endeavors, and he has a very very interesting history.
+Hale had a very interesting background. There was an alien that talked to that guy and led him in some of his research endeavors, and he has a very, very interesting history.
 
 The Aurora is a Mach 15 airplane operating out of somewhere in the United States, but also goes into Machrihanish, which is in northern Scotland.
 

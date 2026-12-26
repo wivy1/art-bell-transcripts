@@ -1304,7 +1304,7 @@ Yeah, you build velocity slowly. The figures I've seen on the fuel requirements 
 Could you keep one of these stations consistently going between the Earth and the Moon?
 
 [02:15:07] Gene Meyers:  
-Yeah, that's that would be the most economical way to do it as far as fuel goes. You'd burn up a lot of fuel getting it up to this velocity, and then you could set it in this sort of automatic figure eight trajectory where it would go up to the Moon and swing around the back of the Moon and come back out and break out on its own, or with a very very slight expenditure of fuel, break out and head back for the Earth.
+Yeah, that's that would be the most economical way to do it as far as fuel goes. You'd burn up a lot of fuel getting it up to this velocity, and then you could set it in this sort of automatic figure eight trajectory where it would go up to the Moon and swing around the back of the Moon and come back out and break out on its own, or with a very, very slight expenditure of fuel, break out and head back for the Earth.
 
 [02:15:29] Art Bell:  
 And we just keep going around and around.

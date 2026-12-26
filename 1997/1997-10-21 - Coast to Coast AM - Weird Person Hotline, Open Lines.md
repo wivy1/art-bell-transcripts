@@ -823,7 +823,7 @@ Yeah, well, I spread them out through the day, but yeah.
 Now I know what an ultralight is, but how would you have an ultralight city?
 
 [00:58:41] Caller 8 (Gazuki):  
-You'd simply strap, you know, a sail together until you had a very very very very big parasail in the middle.
+You'd simply strap, you know, a sail together until you had a very, very, very, very big parasail in the middle.
 
 [00:58:49] Art Bell:  
 Yeah.

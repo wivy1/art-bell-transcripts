@@ -797,7 +797,7 @@ Sure.
 And this, of course, requires international cooperation. Now, I believe the chain of command is to report to various scientific societies at either before or about the same time that the announcements made to governments. But the idea is that scientists are supposed to have precedence in this. Whether or not that could be achieved is another matter.
 
 [01:16:08] Art Bell:  
-Again, in the movie Contact, the military moved in very very quickly, and I would have to imagine that it would be that way in real life because it would be considered to be a national security issue. Before anything else, it certainly would be a national security issue. Whether it turned out to be that or not in the long run, it would be that at the moment of contact.
+Again, in the movie Contact, the military moved in very, very quickly, and I would have to imagine that it would be that way in real life because it would be considered to be a national security issue. Before anything else, it certainly would be a national security issue. Whether it turned out to be that or not in the long run, it would be that at the moment of contact.
 
 [01:16:35] Albert A. Harrison:  
 Yes, and then there's concerns that one government might try to make unfair use of it, or make use of it, in ways that are contrary to another government.
@@ -1577,7 +1577,7 @@ You ran it up the academic.
 I ran it up the academic flagpole, and I have received minimal flack on it. I know there's that there are a couple of people who giggle, but that's a definite minority. I've been delighted.
 
 [02:33:46] Art Bell:  
-Well, that in itself may be a very very interesting point. I mean, it really is because I think 10 or 20 years ago,
+Well, that in itself may be a very, very interesting point. I mean, it really is because I think 10 or 20 years ago,
 
 [02:33:56] Albert A. Harrison:  
 Absolutely, absolutely, and particularly on a campus like this, no, could not have gotten away with it. And I've been shocked actually that by the degree of tolerance and interest.
@@ -1658,7 +1658,7 @@ And one of the main assumptions of the SETI community is that civilizations in t
 I agree with that scenario, Professor.
 
 [02:38:48] Albert A. Harrison:  
-Yeah, I agree with it too. And one of the phrases I think I use in the book is that we're not necessarily going to be the leaders in the dance, and that that there may be civilizations out there that are very well experienced at finding new civilizations and inducting them into the galactic club. And caller, Bob, I really appreciate your comments. They're very very meaningful to me.
+Yeah, I agree with it too. And one of the phrases I think I use in the book is that we're not necessarily going to be the leaders in the dance, and that that there may be civilizations out there that are very well experienced at finding new civilizations and inducting them into the galactic club. And caller, Bob, I really appreciate your comments. They're very, very meaningful to me.
 
 [02:39:14] Art Bell:  
 Well, he seemed to very much enjoy your book, and again, the book is After Contact: The Human Response to Extraterrestrial Life. Is it a big book, Doctor?

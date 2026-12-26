@@ -37,7 +37,7 @@ Well, that's. that's what many people have been recently discovering that we may
 All right, I'll stop you there. And those who don't know, Nightline, ABC's Nightline, did a full show on the military's revelations that they had been using remote viewers, remote viewing, doing remote viewing in an ongoing project for what, Doctor? 20 years? Something like that. Well,
 
 [00:09:34] Courtney Brown:  
-Actually, they had been using it operationally during that time period. The '80s was really when it was in its highest point. But the remote viewing studies, the scientific studies funded by the military, had been going on for as long as, as long as 30 years. The military had been deeply involved in this for a long time for very very good reasons. First of all, it did just recently come out that the military was involved in all of this, but it was one of the most highly classified secrets held by our government, basically since the Manhattan Project. And
+Actually, they had been using it operationally during that time period. The '80s was really when it was in its highest point. But the remote viewing studies, the scientific studies funded by the military, had been going on for as long as, as long as 30 years. The military had been deeply involved in this for a long time for very, very good reasons. First of all, it did just recently come out that the military was involved in all of this, but it was one of the most highly classified secrets held by our government, basically since the Manhattan Project. And
 
 [00:10:05] Art Bell:  
 I take it no doubt the Russians were involved as well.
@@ -1601,7 +1601,7 @@ But yeah,
 Thank you very much. So there is the answer, caller. All the information you need for contact is in the book, and the book is in any book, just about any bookstore.
 
 [03:13:57] Courtney Brown:  
-It's in all the bookstores. It's selling very very well, and I should also say that there eventually will be a paperback version, but that probably won't be till 1997.
+It's in all the bookstores. It's selling very, very well, and I should also say that there eventually will be a paperback version, but that probably won't be till 1997.
 
 By the way, if a bookstore is sold out, just tell them to order it; they can get it quickly.
 

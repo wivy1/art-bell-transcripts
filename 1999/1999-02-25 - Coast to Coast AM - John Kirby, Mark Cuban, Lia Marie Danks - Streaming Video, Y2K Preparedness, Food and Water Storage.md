@@ -3120,7 +3120,7 @@ Pedal Power, yes,
 It's a great little book, and it's an old but tried and true way to keep a little electricity.
 
 [02:37:46] Art Bell:  
-And another, you know, he mentioned another valuable resource, and that is the UPS that you use for a computer backup or whatever. If we experience rolling brownouts, then you would have an opportunity during the time when you had power to charge UPS, which would give you some limited, not current stuff, but you know, certainly something that would keep a light going for a while, that kind of thing. So that's a good idea. He just gave me a very very good idea.
+And another, you know, he mentioned another valuable resource, and that is the UPS that you use for a computer backup or whatever. If we experience rolling brownouts, then you would have an opportunity during the time when you had power to charge UPS, which would give you some limited, not current stuff, but you know, certainly something that would keep a light going for a while, that kind of thing. So that's a good idea. He just gave me a very, very good idea.
 
 [02:38:17] Lia Marie Danks:  
 There's a lot of very clever people out there, and I think if we can get, you know, via the internet especially people to exchanging and talking about these things, a lot of people can come up with some good ideas.

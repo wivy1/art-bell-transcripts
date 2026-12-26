@@ -4596,7 +4596,7 @@ That's right.
 Were they infected?
 
 [03:01:41] Art Bell:  
-That is a very very good question, and I don't have the answer. But the next time I have Joyce Riley on, I will ask.
+That is a very, very good question, and I don't have the answer. But the next time I have Joyce Riley on, I will ask.
 
 [03:01:47] Caller 71:  
 Yeah, I was just wondering because you know if they didn't bring the equipment back, then there was a reason for that because it was contaminated. And if it is contaminated, then these fellows would have caught too.

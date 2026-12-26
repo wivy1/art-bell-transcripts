@@ -2674,7 +2674,7 @@ And if there's turmoil now, and the loved one, see, I lost my mother four months
 Oh, but heaven gained her too, Barb.
 
 [03:02:12] Caller 7 (Barb):  
-Yeah, and yeah, and I'm glad. I'm very very happy.
+Yeah, and yeah, and I'm glad. I'm very, very happy.
 
 [03:02:16] Dannion Brinkley:  
 Oh good.

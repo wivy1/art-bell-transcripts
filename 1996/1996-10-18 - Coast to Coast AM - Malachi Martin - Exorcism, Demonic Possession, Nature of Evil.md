@@ -778,7 +778,7 @@ There are failures, where total failure, and that is calamitous, because then th
 Little slice of death.
 
 [01:42:19] Malachi Martin:  
-Yes, a little slice. And for instance, after a bad exorcism, I mean a long, health unhealthy one, you don't eat very much for a couple of weeks, and you don't sleep very deeply either. You can't. You can't. You you've been locked in combat with a very very insalubrious, unhealthy, anti-human, heating spirit that has communicated with you.
+Yes, a little slice. And for instance, after a bad exorcism, I mean a long, health unhealthy one, you don't eat very much for a couple of weeks, and you don't sleep very deeply either. You can't. You can't. You you've been locked in combat with a very, very insalubrious, unhealthy, anti-human, heating spirit that has communicated with you.
 
 [01:42:46] Art Bell:  
 For those not of faith, are there during the course of exorcisms actual physical manifestations in or near the person, or around the person, or in the room, as in the movie? Do things ever move? Do you actually?

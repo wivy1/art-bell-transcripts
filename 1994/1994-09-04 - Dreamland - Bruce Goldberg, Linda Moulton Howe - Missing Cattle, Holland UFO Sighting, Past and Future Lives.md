@@ -439,7 +439,7 @@ And that was actually quite a reliable study.
 I I've yeah I've heard of this, and so you're telling me that was a real study.
 
 [00:45:30] Bruce Goldberg:  
-Oh yeah, oh yeah. MacDougall was a very very qualified man.
+Oh yeah, oh yeah. MacDougall was a very, very qualified man.
 
 [00:45:32] Art Bell:  
 Well, what happened to that data?

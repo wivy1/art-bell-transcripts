@@ -2325,7 +2325,7 @@ Of himself?
 Of himself, but the personality of the clone took his bad side, and and the language was just terrible, cursing all the time.
 
 [01:54:10] Art Bell:  
-This is working up to a very very old joke about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
+This is working up to a very, very old joke about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
 
 [01:54:22] Caller 34 (Ben):  
 Okay, Art. I'm sorry about that. I enjoy your show, and I'm going to send you some info. I ran into an organization over 25 years ago.

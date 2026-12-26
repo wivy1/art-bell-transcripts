@@ -430,7 +430,7 @@ It does.
 Because that you it is possible and it's happened, hasn't it, Father? That exorcists have gone in, and haven't come out. They've died.
 
 [00:25:32] Malachi Martin:  
-That's right. They haven't. They've come out of it and died, or they haven't come out of it and they've died, or they've come out of it possessed, and possessed in a very very pathetic way. I mean, worn out, useless.
+That's right. They haven't. They've come out of it and died, or they haven't come out of it and they've died, or they've come out of it possessed, and possessed in a very, very pathetic way. I mean, worn out, useless.
 
 [00:25:47] Art Bell:  
 What generally is when that occurs? What does the church do?
@@ -1132,7 +1132,7 @@ All right. A non-reincarnation. Oh no.
 All right. So there is real psychic power.
 
 [01:14:01] Malachi Martin:  
-Oh, there is real psychic power. There's no doubt about that. It's a very very frightening thing when you meet it, and I've known young people, young boys and girls with it, and you have to teach them to not to use it, because it disturbs people very much, and then besides, it can also lead them onto the middle plateau, where they can run into trouble.
+Oh, there is real psychic power. There's no doubt about that. It's a very, very frightening thing when you meet it, and I've known young people, young boys and girls with it, and you have to teach them to not to use it, because it disturbs people very much, and then besides, it can also lead them onto the middle plateau, where they can run into trouble.
 
 [01:14:27] Art Bell:  
 All right. Part two of this is a separate question.

@@ -2698,7 +2698,7 @@ But yeah, it is being done.
 Interesting. I mean, if you ascribe a soul and a personality and a consciousness to an animal, then what right have we to put them down? And if we do, then why can that judgment not be made about us?
 
 [02:23:01] Albert Taylor:  
-Very true. You have a very very interesting point, and it's going to be probably battled out for quite a time to come.
+Very true. You have a very, very interesting point, and it's going to be probably battled out for quite a time to come.
 
 [02:23:06] Art Bell:  
 Yep. Oh, Wildcard Line, you're on the air with Albert Taylor. Hi.

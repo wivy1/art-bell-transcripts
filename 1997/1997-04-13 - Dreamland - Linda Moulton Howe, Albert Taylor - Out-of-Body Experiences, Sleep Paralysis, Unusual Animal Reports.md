@@ -805,7 +805,7 @@ Yeah, you're exhausted.
 I mean, I worked my butt off in that dream. Now, so can you sleep like that when you want to?
 
 [01:17:26] Albert Taylor:  
-Yeah. Oh, well. See, this is the thing that I tell people and I teach it in my class. If you travel out of body, make sure that you get you are before you leave. You get into a very very comfortable position with the physical body because when you leave the body, it doesn't move. It doesn't toss and turn like you do when you have a restless night. It stays perfectly still. So while I'm out of body, of course my body gets all the rest it needs. I come back after as long as I've been out of three hours.
+Yeah. Oh, well. See, this is the thing that I tell people and I teach it in my class. If you travel out of body, make sure that you get you are before you leave. You get into a very, very comfortable position with the physical body because when you leave the body, it doesn't move. It doesn't toss and turn like you do when you have a restless night. It stays perfectly still. So while I'm out of body, of course my body gets all the rest it needs. I come back after as long as I've been out of three hours.
 
 [01:17:54] Art Bell:  
 Well, like that.

@@ -2119,7 +2119,7 @@ Really.
 What are you going to do? Move to another location in the country?
 
 [01:27:04] Caller 12 (Theodore):  
-No, no, no. I'm staying here for right now. But you know, I'm waiting. You know, because I know that this false Messiah is coming, and that's who the Antichrist is. I want you to know that, and he's going to fool a lot of people. And I'm very very nervous, not only for being on the show, but just because of what's going to happen.
+No, no, no. I'm staying here for right now. But you know, I'm waiting. You know, because I know that this false Messiah is coming, and that's who the Antichrist is. I want you to know that, and he's going to fool a lot of people. And I'm very, very nervous, not only for being on the show, but just because of what's going to happen.
 
 I just pray that everybody takes my advice and just gets ready to meet Jesus. But before that, get ready. He's coming. He's going to try to fool the Jews mainly, but everybody else, watch out for the mark of the beast. Just general things like that.
 

@@ -1892,7 +1892,7 @@ And I've gotten many letters and many emails about this particular issue, and I'
 Well, if you're really a Y2K expert, then you ought to know the answer to that.
 
 [02:33:40] Caller 14 (Grant):  
-It's simple. It's simple, Art. You've got either a BIOS upgrade or motherboard upgrade. It's very very simple. Even though they use POSIX, which is an operating system that's you know derivative as Unix, you can still go with hardware upgrades, and it's not that hard.
+It's simple. It's simple, Art. You've got either a BIOS upgrade or motherboard upgrade. It's very, very simple. Even though they use POSIX, which is an operating system that's you know derivative as Unix, you can still go with hardware upgrades, and it's not that hard.
 
 [02:33:57] Gary North:  
 It is impossible, sir.

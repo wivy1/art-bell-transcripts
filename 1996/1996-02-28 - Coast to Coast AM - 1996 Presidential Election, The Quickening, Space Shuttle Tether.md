@@ -1781,7 +1781,7 @@ Well, I'll tell you this: Jimmy Carter has been the most active, the most succes
 That actually is true, and he has been very active. He has been very successful. There's no doubting it. The only question is, what good is our Secretary of State?
 
 [01:57:16] Caller 25 (Charlie):  
-Well, Warren Christopher, I think, has been a very good Secretary of State. I think he did a hell of a job getting those two countries in Bosnia together. Like one one of the things that impresses me about Clinton on foreign policy is the fact that the man is very very cautious, and I think that's something that you need in a president. Like he's very cautious.
+Well, Warren Christopher, I think, has been a very good Secretary of State. I think he did a hell of a job getting those two countries in Bosnia together. Like one one of the things that impresses me about Clinton on foreign policy is the fact that the man is very, very cautious, and I think that's something that you need in a president. Like he's very cautious.
 
 [01:57:37] Art Bell:  
 Well, what I want to know is how is this cautious nature you describe going to translate into the way he's going to handle the Cuban thing on the weekend?

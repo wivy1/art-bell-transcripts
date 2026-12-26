@@ -512,7 +512,7 @@ No, he does not. But no, Art, I just wanted to say it's been a pleasure listenin
 I miss being here while I was gone too.
 
 [00:33:40] Caller 5 (Dale):  
-And we're very very glad to have you back. I just want to say Godspeed and keep talking.
+And we're very, very glad to have you back. I just want to say Godspeed and keep talking.
 
 [00:33:47] Art Bell:  
 All right. Well, I guess that's what they pay me to do is talk. And weird being paid to talk. I wonder how well that's going to hold up when I get to the pearly gates. Well, son, what'd you do with your life? They paid me to talk. Paid me to talk. This is kind of cute. I just got handed a cute little globe with a computer in it and stuff like disk drives and stuff sticking out of the top of it. It's one of those things you turn upside down, and you know, there's a snowstorm. There's liquid inside. The snowstorm comes down over the computer, and on the computer screen is 01/01/00. Ha ha ha ha! You know what? I'll see if I can take a close up of this during a break on my webcam and show it to you. It's really cute. Whoever sent it, thank you. This is made in. It says made in China. How about that? Made in China. So they have a sense of humor in China about Y2K, huh? They probably enjoyed making these because they're not so dependent on computers in China, you know. So mean as much. This is really cute. I'll try and take a close-up picture of this on my webcam if I can. International line. You're on the air. Hello.

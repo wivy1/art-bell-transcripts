@@ -1480,7 +1480,7 @@ It was a bit older cat.
 It's either a year or just under a year.
 
 [01:39:43] Caller 24:  
-Oh yeah, well they're very very streetwise by then. I found these two when they were just a month old, and their mother had apparently been killed by a raccoon.
+Oh yeah, well they're very, very streetwise by then. I found these two when they were just a month old, and their mother had apparently been killed by a raccoon.
 
 [01:39:52] Art Bell:  
 Well, there you are. So see, it's going to be interesting, as you point out. This one has got to be pretty streetwise, and it's going to be interesting to see how the hierarchy stacks up. You know, watching cats is really something.

@@ -73,7 +73,7 @@ Weight on wheels, huh?
 Yeah, that's we've got a little clock in our airplane. When there's a proximity sensor in the gear, and when the gear touched down, it clocks your time on.
 
 [00:05:47] Art Bell:  
-Gotcha. All right, so you know exactly then when you landed, and exactly or very very nearly just when you saw this object.
+Gotcha. All right, so you know exactly then when you landed, and exactly or very, very nearly just when you saw this object.
 
 [00:05:55] Caller 1 (David Johnson):  
 Oh yes.

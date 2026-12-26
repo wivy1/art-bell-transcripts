@@ -280,7 +280,7 @@ Yes, it is.
 Is it blood? As we was it red?
 
 [00:16:35] Jonathan Reed:  
-It was dark, dark red, very very similar to human blood.
+It was dark, dark red, very, very similar to human blood.
 
 [00:16:41] Art Bell:  
 Okay, so now we've got dog imploded. We've got alien on the ground and apparently dead. Did you conclude? I'm sure you were in a state of shock by this time. But did you conclude you had killed this creature?
@@ -406,7 +406,7 @@ And at that point again, I felt I'm losing my mind. I've got to be losing my min
 You touched it then, didn't you?
 
 [00:25:25] Jonathan Reed:  
-Yes, I did. I stumbled up the hill toward it as I had circled it, and it was making this harmonic, very very soft tone, but it was irritating at that point. It was an irritating sound, and I wanted to see what the surface felt like. And I put my hand out and touched it, and it was very hard, like stone, like granite. It was black and it was shiny, and it almost had a depth to the surface. And it was cold, and it was cold like dry ice. In fact, as I touched it, I burned my hand. I actually felt like I had burned it, as if you touched dry ice.
+Yes, I did. I stumbled up the hill toward it as I had circled it, and it was making this harmonic, very, very soft tone, but it was irritating at that point. It was an irritating sound, and I wanted to see what the surface felt like. And I put my hand out and touched it, and it was very hard, like stone, like granite. It was black and it was shiny, and it almost had a depth to the surface. And it was cold, and it was cold like dry ice. In fact, as I touched it, I burned my hand. I actually felt like I had burned it, as if you touched dry ice.
 
 [00:26:14] Art Bell:  
 No, that's very interesting. Did you actually suffer burns that you documented at all, doctor?
@@ -3079,7 +3079,7 @@ It's a beautiful part of the country.
 Yes, and we have about six feet of snow on the ground right now, and another storm came through last night, so I have to dig out before I get to go anywhere. My question is, I was wondering. I've heard about you know you're concerned as far as the government is obviously getting into your business here. Have you tried contacting any of the say congressmen or officials who are interested in exposing this and have had difficulty on their own doing so, such as Whitley Strieber has mentioned in his books?
 
 [02:18:18] Jonathan Reed:  
-Well, politics is a very very different type of bedfellow. Everybody seems to have an agenda of their own. And again, in the book, we do talk about different sources that we went through and did talk to. But basically, what would happen is we would not get the time of day.
+Well, politics is a very, very different type of bedfellow. Everybody seems to have an agenda of their own. And again, in the book, we do talk about different sources that we went through and did talk to. But basically, what would happen is we would not get the time of day.
 
 [02:18:42] Caller 29 (Elizabeth):  
 Even from the ones who have expressed interest previously.

@@ -2445,7 +2445,7 @@ Okay. What book would you recommend since you've authored several that the neoph
 An excellent beginning book is the One Foot in Atlantis book. It's a quick read, lots of sources, lots of different takes on some of these stories that people can follow up and do the research, do the math themselves, and I think they'll come up with similar conclusions.
 
 [02:44:50] Art Bell:  
-Uh huh. All right. Well, it has been a real pleasure having you on. A very very interesting night, and it's going to be thought provoking for me for quite a while, and no doubt we'll have you back on again. It's been a pleasure.
+Uh huh. All right. Well, it has been a real pleasure having you on. A very, very interesting night, and it's going to be thought provoking for me for quite a while, and no doubt we'll have you back on again. It's been a pleasure.
 
 [02:45:01] William Henry:  
 Well, thank you very much, Art. I enjoyed it very much.

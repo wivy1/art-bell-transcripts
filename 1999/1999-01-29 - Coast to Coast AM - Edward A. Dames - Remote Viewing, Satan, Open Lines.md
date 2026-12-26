@@ -1622,7 +1622,7 @@ It may be the obverse. Also, it's the fact that the angels have they. You need t
 It's really true. It really is true. You're right.
 
 [03:28:06] Edward A. Dames:  
-I think we're on a very very primitive planet. That's my call based upon taking a look around the cosmos in this galaxy and other places. This is a very very primitive place, more than you would possibly believe.
+I think we're on a very, very primitive planet. That's my call based upon taking a look around the cosmos in this galaxy and other places. This is a very, very primitive place, more than you would possibly believe.
 
 [03:28:25] Art Bell:  
 Well, next time I want to go to Disneyland. Wildcard line, you're on the air with Major Ed Dames. Good morning. Good morning. Going once.

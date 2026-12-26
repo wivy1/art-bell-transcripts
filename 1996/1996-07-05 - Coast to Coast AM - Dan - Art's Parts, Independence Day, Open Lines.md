@@ -739,7 +739,7 @@ Diamagnetic material will basically not do that, and it won't work like a piece 
 What could you imagine the purpose of layering it with magnesium?
 
 [01:03:19] Dan:  
-Well, magnesium is a much lighter material. Yes. Bismuth is a very very heavy material. It's only you know two protons less than lead in weight basically.
+Well, magnesium is a much lighter material. Yes. Bismuth is a very, very heavy material. It's only you know two protons less than lead in weight basically.
 
 [01:03:29] Art Bell:  
 Right.
@@ -1482,7 +1482,7 @@ But the coating, the outside coating.
 Ah, the coating, because I know there's a certain type of armor called a Chobham armor, and it's used on tanks and I think on aircraft too, and it has bismuth in it as well. So it might be interesting to check that out. But I was thinking about a couple of good candidates for an independent political party: the Chupacabra for blood sucking politicians, and the Bigfoot to stamp out government corruption.
 
 [01:46:26] Art Bell:  
-Very very good, sir. I particularly like Bigfoot to stamp out government corruption. That would take big feet, all right, wouldn't it? First time caller line, you're on the air.
+Very, very good, sir. I particularly like Bigfoot to stamp out government corruption. That would take big feet, all right, wouldn't it? First time caller line, you're on the air.
 
 [01:46:36] Caller 17 (Pat):  
 Hi, Art. Pat from Canyon Country.

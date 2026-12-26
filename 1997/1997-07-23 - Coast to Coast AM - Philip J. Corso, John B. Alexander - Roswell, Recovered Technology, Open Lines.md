@@ -47,7 +47,7 @@ So your career to the point that you met the general was a very honorable and fa
 It was in combat at the time because we were fighting the war in North Africa, Sicily, and Italy. And then I joined the general. I went to Korea after that. I participated in the Korean War, and I joined MacArthur's staff over there. And I came back, and when I came back to the states, I joined President Eisenhower as one of his military aides and National Security Council at the White House. And there, my career sort of changed. I was in the White House for four years, and from there, I took command of. Battalion, the army's missile firing range at White Sands. Then I took a combat missile battalion, and I had atomic warheads even to Germany. And I became, I stayed in command 18 months, and then I became Inspector General Seventh Army. And from there I came back to the United States. And General Trudeau had reorganized research and development of the army, and he sent for me, and I joined him as his special assistant and chief of the foreign technology division.
 
 [00:13:17] Art Bell:  
-So you had a very very long military career before you met General Trudeau.
+So you had a very, very long military career before you met General Trudeau.
 
 [00:13:21] Philip J. Corso:  
 Yeah, well I met him when he was chief of Army Intelligence, and he sent me to the White House.
@@ -1115,7 +1115,7 @@ All right.
 I think I was sort of an error in there. I shouldn't have been in.
 
 [01:24:31] Art Bell:  
-All right. Since you've written your book, this is a very very important book. If you believe it changes all of our history or a great portion of our history and what we think of ourselves. Has anybody senior in government come to you since the publication of this book and told you to shut your mouth?
+All right. Since you've written your book, this is a very, very important book. If you believe it changes all of our history or a great portion of our history and what we think of ourselves. Has anybody senior in government come to you since the publication of this book and told you to shut your mouth?
 
 [01:24:50] Philip J. Corso:  
 No. No one.

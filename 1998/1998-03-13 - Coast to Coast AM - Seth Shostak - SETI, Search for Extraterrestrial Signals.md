@@ -2357,7 +2357,7 @@ Will that be possible when you get your access to Arecibo?
 It will be. Yes. Yeah. You always need somebody at the telescope, but you know there are telescope operators at all these observatories, and they can handle most of the routine stuff and take care of a lot of the repairs that are always necessary as well.
 
 [02:46:25] Art Bell:  
-It is in fact a very very romantic job that you have. Do you see the funding and the interest continuing at a level that will let you continue your romance?
+It is in fact a very, very romantic job that you have. Do you see the funding and the interest continuing at a level that will let you continue your romance?
 
 [02:46:39] Seth Shostak:  
 Well, I think so. Maybe I'm just maybe you should just call me Pollyanna. But I honestly do see that. I think that you know the public, the American public realizes. I think they're way ahead of the Congress on this sort of thing. They realize that this is the first generation that has a chance of answering this question. It's a question that everybody's interested in, and so I'm sanguine. I'm optimistic that we'll continue to get that support. I certainly hope so.

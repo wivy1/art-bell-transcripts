@@ -2780,7 +2780,7 @@ Quarter to three. So you get how much sunlight in Fairbanks now every day?
 Oh, right now it's by for tomorrow. Well, sun rises at three sixteen and will set at twelve twenty eight Saturday morning. But I just thought I'd give you a call and give you an update of what's going on up here.
 
 [02:31:24] Art Bell:  
-How much of a frontier town is Fairbanks? I saw a movie the other day called Arctic Blue. It was really cool about outside Fairbanks, and during the movie, you know, it was one of these real bush kind of guys way out. It was about a not a native Alaskan actually, but a transplant I guess early on, and he was a real rough sort. It depicted the outside area outside Fairbanks as very very wild westy sort of.
+How much of a frontier town is Fairbanks? I saw a movie the other day called Arctic Blue. It was really cool about outside Fairbanks, and during the movie, you know, it was one of these real bush kind of guys way out. It was about a not a native Alaskan actually, but a transplant I guess early on, and he was a real rough sort. It depicted the outside area outside Fairbanks as very, very wild westy sort of.
 
 [02:31:54] Caller 39 (Scotty):  
 It is in a way, in some spots because where I used to live was lived out right by the pipeline, which is only about 10 miles outside of town.

@@ -1253,7 +1253,7 @@ Well, Fermilab, that is a counter-rotating ring with protons and antiprotons. So
 It seems to me, Professor, that this is for many of us a new concept and a new fright to have. Would you be interested in debating somebody from Fermilab?
 
 [01:57:16] Paul W. Dixon:  
-I have done that out in front of Fermilab for let's see a couple of years ago. We spent six hours across the railroad tracks in Batavia. I didn't want to actually enter into Fermilab, and we had a wonderful time debating all of the fine scientists who came out of Fermilab to talk to us. So there was again. I talked even to a Dr. Johnson, the man who had constructed the ring. He had some very very good arguments.
+I have done that out in front of Fermilab for let's see a couple of years ago. We spent six hours across the railroad tracks in Batavia. I didn't want to actually enter into Fermilab, and we had a wonderful time debating all of the fine scientists who came out of Fermilab to talk to us. So there was again. I talked even to a Dr. Johnson, the man who had constructed the ring. He had some very, very good arguments.
 
 [01:57:47] Art Bell:  
 And while he bought a lot of your arguments, apparently he didn't buy them well enough, or they didn't buy them well enough because they are moving ahead, pell-mell.

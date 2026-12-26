@@ -1124,7 +1124,7 @@ Okay.
 Right. Hello, Dannion. I really enjoyed watching your movie on TV.
 
 [01:55:41] Dannion Brinkley:  
-Thank you very very much. I thought Eric did a good job.
+Thank you very, very much. I thought Eric did a good job.
 
 [01:55:45] Caller 5:  
 Yeah.

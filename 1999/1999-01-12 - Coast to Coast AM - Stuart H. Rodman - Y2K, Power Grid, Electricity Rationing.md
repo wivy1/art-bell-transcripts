@@ -2159,7 +2159,7 @@ Great,
 And that doesn't encourage you any, but distribution is our biggest problem. I also would encourage you to maybe have people take a look at some of the other sites around on the web. There was a memo that's a protocol from Great Britain that leaked out from the United Nations protocol sessions they've had about government confiscation of all manufacturing of power and distribution of power, and you can quite readily see that has a lot of us concerned in the private sector.
 
 [02:01:48] Art Bell:  
-You bet. Thank you very very much for your call.
+You bet. Thank you very, very much for your call.
 
 [02:01:51] Caller 10:  
 My call.

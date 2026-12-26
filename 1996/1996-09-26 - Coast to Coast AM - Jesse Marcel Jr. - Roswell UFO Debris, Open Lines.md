@@ -329,7 +329,7 @@ Buried by that time. When did the interest or the rush of interest come back, an
 Well, you know, not for years. No, as a matter of fact, the first interview I know that my dad officially gave to was Stan Friedman, and that was in 1978, I believe.
 
 [00:19:13] Art Bell:  
-Stan is a good friend. Oh yeah, he's a very very nice guy. Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
+Stan is a good friend. Oh yeah, he's a very, very nice guy. Very nice guy. Of course, nobody thought to take photographs or anything like that at one thirty or two o'clock in the morning.
 
 [00:19:26] Jesse Marcel Jr.:  
 No, no such thing as a Polaroid camera then, or even a camera that we had in the house.
@@ -776,7 +776,7 @@ So it's possible that that was myth.
 Oh, I didn't. I didn't witness it.
 
 [00:42:06] Art Bell:  
-You didn't witness it. Well, what I really do appreciate is you're coming on here and telling us what you did witness, and now I know, and now everybody else knows, Doctor. It has been a distinct pleasure. I know you've got a very very long day coming up.
+You didn't witness it. Well, what I really do appreciate is you're coming on here and telling us what you did witness, and now I know, and now everybody else knows, Doctor. It has been a distinct pleasure. I know you've got a very, very long day coming up.
 
 [00:42:19] Jesse Marcel Jr.:  
 It is, unfortunately. I would love to continue this for hours, but unfortunately, the hour grows late, and early morning hours are coming up to me right now. So,

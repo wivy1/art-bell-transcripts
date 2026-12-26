@@ -884,7 +884,7 @@ Yes, I actually was because they knew something about me, and I felt that well, 
 And so there are other. It would be your feeling then that there are other prominent people in what areas? Journalism, broadcasting, every,
 
 [01:00:19] Phillip H. Krapf:  
-Almost every, government, almost every field of human endeavor. You name it: government, religion, arts, science, medicine, journalism, broadcasting, perhaps. And there are a lot of people around the world now with some very very big secrets.
+Almost every, government, almost every field of human endeavor. You name it: government, religion, arts, science, medicine, journalism, broadcasting, perhaps. And there are a lot of people around the world now with some very, very big secrets.
 
 [01:00:44] Art Bell:  
 That's true. There are

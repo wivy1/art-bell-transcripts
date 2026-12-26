@@ -1843,7 +1843,7 @@ And then at the same time they removed.
 When you say surgical instrument, do you mean scalpel, some kind of tube with a sharp end on it?
 
 [02:24:54] Caller 18:  
-Yeah, felt like it felt like some sort of like a very very thin catheter, very thin glass tube or something. And it was inserted. It was jabbed basically.
+Yeah, felt like it felt like some sort of like a very, very thin catheter, very thin glass tube or something. And it was inserted. It was jabbed basically.
 
 [02:25:06] Art Bell:  
 Jabbed.

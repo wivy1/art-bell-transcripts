@@ -176,7 +176,7 @@ I spoke to someone who was present who said that the discussion was the fact the
 Well, if it was, then it's then it would constitute a crime.
 
 [00:14:55] Christopher Ruddy:  
-Well, I think it's very very serious, especially if there was something wrong here. Where, I mean, we don't know if this was a gunshot. We don't know if it was a gunshot where it went and where it was fired before the plane crashed, during the crash, after the crash. I think the bottom line, what Cogswell is trying to point out, is here you have the Secretary of Commerce, high-ranking federal official, lying dead on a table in the examination, and you see what appears to be a gunshot wound.
+Well, I think it's very, very serious, especially if there was something wrong here. Where, I mean, we don't know if this was a gunshot. We don't know if it was a gunshot where it went and where it was fired before the plane crashed, during the crash, after the crash. I think the bottom line, what Cogswell is trying to point out, is here you have the Secretary of Commerce, high-ranking federal official, lying dead on a table in the examination, and you see what appears to be a gunshot wound.
 
 [00:15:24] Art Bell:  
 Yeah.

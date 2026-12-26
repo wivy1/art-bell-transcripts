@@ -20,7 +20,7 @@ It's been hovering just above zero today, so it's cold.
 Our own upper Midwest and Northwest is getting, as a matter of fact, we're going to have to cover that. I'm sure this so far, doctor, is the worst winter in memory. It is a horrible winter. It began cold, and it's getting colder, and there's snow. Weather usually isn't snow, and freezing everywhere. It's, you know, people say, well, it's wintertime. Yeah, but boy, it's rough. It's really rough. What doctor is HAARP?
 
 [00:04:44] Nicholas J. Begich:  
-HAARP is actually stands for High Frequency Active Auroral Research Project, and it's a jointly operated project here in Alaska by the Arm or the Air Force and the Navy, and the intention is using radio frequency to create a number of upper atmospheric and ionospheric events that then can be utilized for military purposes and other purposes. But it's a very very large project. Essentially, you can view it as a large ground based Star Wars weapons technology project operating here in Alaska.
+HAARP is actually stands for High Frequency Active Auroral Research Project, and it's a jointly operated project here in Alaska by the Arm or the Air Force and the Navy, and the intention is using radio frequency to create a number of upper atmospheric and ionospheric events that then can be utilized for military purposes and other purposes. But it's a very, very large project. Essentially, you can view it as a large ground based Star Wars weapons technology project operating here in Alaska.
 
 [00:05:16] Art Bell:  
 All right, what do they say that HAARP is? Surely they don't say HAARP is SDI related or a Defense Department operation of any kind. What do they say it is?

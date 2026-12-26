@@ -185,7 +185,7 @@ Yes. Well, that could very well be. I mean, there are many prophecies that procl
 Is there reason to believe, from study of the Maya, that that will occur?
 
 [00:22:09] John Major Jenkins:  
-Well, I don't believe so. I believe that the Maya were intending their world age metaphors to be interpreted metaphorically. The idea of world ages that's very very central to the Mayan understanding of time, in that humanity has moved through these various world age cycles, and at the end of each one, there's a drastic change and transformation, and humanity must transform itself into something else in order to survive.
+Well, I don't believe so. I believe that the Maya were intending their world age metaphors to be interpreted metaphorically. The idea of world ages that's very, very central to the Mayan understanding of time, in that humanity has moved through these various world age cycles, and at the end of each one, there's a drastic change and transformation, and humanity must transform itself into something else in order to survive.
 
 [00:22:40] Art Bell:  
 Ah, see that is where I was going. In other words, is the Mayan calendar simply a very interesting old, valid way to perceive the passage of time and measure things, or is it actually suggesting that? I mean, how much suggestion is there that at the beginning or end of these cycles, drastic things occur?
@@ -248,7 +248,7 @@ So they must have been tuned into an understanding of this astronomical alignmen
 Is there any way to know more precisely, other than a time of great change, what's coming?
 
 [00:29:31] John Major Jenkins:  
-Well, it's a matter of how you think about it. I think that we are coming into a situation that we could call an encounter with our cosmic source. Now, this is a very very profound and artful event.
+Well, it's a matter of how you think about it. I think that we are coming into a situation that we could call an encounter with our cosmic source. Now, this is a very, very profound and artful event.
 
 [00:29:48] Art Bell:  
 Yes, it is an encounter with our cosmic source. You mean by that cosmic source? Read equate. Read creative creator.
@@ -305,7 +305,7 @@ Then you are telling me. I'm trying to grasp this. That in 2012 we will be in th
 Yes. Yeah. Yeah. Imagine that there's an etheric wind blowing forth from the galactic center, and the door that opens us to that etheric wind, which can offer the opportunity for growth, is the solstice doorway. So when the December solstice sun comes into convergence with the galactic center, and the Maya, by the way, were observing this convergence happening in the sky 2,000 years ago. They were observing the December solstice sun slowly moving towards the Milky Way, and they were projecting forward to the year we call 2012 and calling it a time of rare alignment.
 
 [00:35:34] Art Bell:  
-But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only, what, 100 years BC or something? Uh huh. All right, so we're talking about a 26,000-year cycle of which the Maya only had a very very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around twenty-six thousand. How could they even have mythology to deal with that?
+But all right, here's a clincher question, not clincher perhaps, but interesting. How the hell would the Maya know? I mean, their calendar is only, what, 100 years BC or something? Uh huh. All right, so we're talking about a 26,000-year cycle of which the Maya only had a very, very small portion to observe, cycles within cycles. But how would they know what would occur at the 26,000-year point, or how could they? Yeah. Even they weren't around twenty-six thousand. How could they even have mythology to deal with that?
 
 [00:36:11] John Major Jenkins:  
 Well, they were challenged to interpret it, and I think the interpretation is sort of straightforward. Like even if we don't know anything about it, if we know that the galactic center is the heart and source, the Maya called it the womb of the Great Mother.

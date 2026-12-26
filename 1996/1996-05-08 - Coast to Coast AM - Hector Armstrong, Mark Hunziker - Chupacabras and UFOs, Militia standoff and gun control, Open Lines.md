@@ -278,7 +278,7 @@ I'm not sure. I mean, the only thing that I can say is that it started in rural 
 All right. Look, we've got a link on our webpage over to your webpage, so people can very easily jump over there. Let me ask you this: What's on your homepage that people can see?
 
 [00:26:08] Hector Armstrong:  
-I have various articles from many magazines and some newspapers that detail what... that... the whole chupacabra phenomenon from the beginning, from when it became very very prevalent in the news. I have an article, for example, from a magazine called Strange Magazine, and I have an article from various other internet resources that pretty much sum up what the chupacabra is and what people have been seeing and what has been the result, which is animals being found with their blood drained, and that's one part of the page. Another part of the page deals with just like the chupacabras as a cultural phenomenon, the way people have been commercializing this, and...
+I have various articles from many magazines and some newspapers that detail what... that... the whole chupacabra phenomenon from the beginning, from when it became very, very prevalent in the news. I have an article, for example, from a magazine called Strange Magazine, and I have an article from various other internet resources that pretty much sum up what the chupacabra is and what people have been seeing and what has been the result, which is animals being found with their blood drained, and that's one part of the page. Another part of the page deals with just like the chupacabras as a cultural phenomenon, the way people have been commercializing this, and...
 
 [00:26:56] Art Bell:  
 Yeah, I think you can get a chupacabra T-shirt now, right?
@@ -2873,7 +2873,7 @@ I think he was guilty as hell.
 Okay, so he's walking free when he committed a heinous crime as he did.
 
 [02:37:50] Caller 29 (Charlie):  
-O.J. Simpson, this is a key point. This is a key point. It's very very important. O.J. Simpson gave himself up to the police. He decided, you know what?
+O.J. Simpson, this is a key point. This is a key point. It's very, very important. O.J. Simpson gave himself up to the police. He decided, you know what?
 
 [02:37:59] Caller 27 (Jay):  
 So if I give myself up to the police, no matter who the hell I've killed, I'm free to go as I wish because I've given myself up to the police, right, sir?

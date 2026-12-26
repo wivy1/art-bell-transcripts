@@ -169,7 +169,7 @@ So you have shallow breath.
 Oh, that's a panic situation.
 
 [00:20:37] Albert Taylor:  
-Yeah, right. You begin to panic. You also sometimes people describe it as the heavies. So you feel like your chest is very very heavy, or like someone something is pushing you down into the bed.
+Yeah, right. You begin to panic. You also sometimes people describe it as the heavies. So you feel like your chest is very, very heavy, or like someone something is pushing you down into the bed.
 
 [00:20:47] Art Bell:  
 But that's almost the symptom of a heart attack, isn't it?

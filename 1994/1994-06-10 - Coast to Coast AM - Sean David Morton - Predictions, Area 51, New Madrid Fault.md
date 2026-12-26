@@ -606,7 +606,7 @@ Because they think it's Canada now, because the magnetic pole has actually shift
 I had R. W. Whitfield on the program. He thought the magnetic poles would shift. There would be one very quick shift. Do you agree with that?
 
 [01:02:51] Sean David Morton:  
-It's possible. It seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes the Earth, but it's very very far off in the distant future. Well, it's like twenty.
+It's possible. It seems to be shifting very gradually now. However, it there does seem to be in in what I see in my visions. I don't see the planet flipping all the way over as many as many people see. I don't think unless there is a meteor and the visions that I've had are that there is a meteor that strikes the Earth, but it's very, very far off in the distant future. Well, it's like twenty.
 
 [01:03:16] Art Bell:  
 Do you know where it strikes?
@@ -716,7 +716,7 @@ Well, the problem is, is that is that this same source was telling me, and it wa
 I can tell you that this evening the tensions are up between North and South Korea. Both of their militaries are on heightened alert, and we're over there testing our anti-missile missile as best we can. They're exercising it like crazy, so something is about to pop.
 
 [01:10:54] Sean David Morton:  
-Well, it's oh goodness. I mean, all I can do is hope that is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very very quickly.
+Well, it's oh goodness. I mean, all I can do is hope that is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very, very quickly.
 
 [01:11:35] Art Bell:  
 All right, let's.

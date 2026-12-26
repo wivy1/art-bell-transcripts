@@ -1296,7 +1296,7 @@ I believe they would. I don't know of any reason why they want us to talk about 
 Huh. Well, the reason, one of the reasons that it would be, I think, probably difficult for whomever in the intelligence community to allow this to go on, is because nothing's going to be said that's illegal or wrong. In fact, it's been exposed quite well before by Ron and legally. The problem is that you can take legal channels, as he will prove tonight, and actually show the existence of UFOs with spy satellites. This type program can actually occur.
 
 [01:05:44] Art Bell:  
-I am, of course, very very curious about spy satellites in general. Ron, your phone is not too great on that end. It's a little bit what I would call mushy.
+I am, of course, very, very curious about spy satellites in general. Ron, your phone is not too great on that end. It's a little bit what I would call mushy.
 
 [01:05:55] Ron Regehr:  
 Okay, is this better?

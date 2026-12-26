@@ -1534,7 +1534,7 @@ Well, you guys can't out camp campaign him, and you know the only way that you c
 By the way, by the way, since obviously you and I are going nowhere but against the wall on this one, let me ask you that question. Given the probability of a Dole Clinton Powell race, how would you vote?
 
 [02:00:38] Caller 15 (Charlie Liberal):  
-Well, I told you before, I'd have a very difficult. I couldn't vote against Bill Clinton, and I would have, but I would have a very very difficult time opposing Colin Powell, you know, simply because of his race. I'd have very difficult time opposing him.
+Well, I told you before, I'd have a very difficult. I couldn't vote against Bill Clinton, and I would have, but I would have a very, very difficult time opposing Colin Powell, you know, simply because of his race. I'd have very difficult time opposing him.
 
 [02:00:54] Art Bell:  
 That's incredible. All right, thank you. We'll end it right there. I would have a difficult. Forget the issues, right? Forget the man, forget the character, forget everything else. What did he just say, Mr. Liberal Charlie? He said I would have a hard time ignoring or not voting for Colin Powell because of his race. If that isn't the most racist damn thing I've ever heard in my whole life, I would have a hard time ignoring him because of his race. Not one word about his politics, but just because of the color of his skin, oh my God, is that ever racist, Charles? Charles.

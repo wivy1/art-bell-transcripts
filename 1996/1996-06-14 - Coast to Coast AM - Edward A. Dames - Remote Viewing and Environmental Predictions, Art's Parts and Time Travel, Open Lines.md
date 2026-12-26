@@ -694,7 +694,7 @@ That was an old boy network consisting of captains of industry that did contract
 What bothers me is that of what you speak, all the first signs are already there. For example, the hurricane season last year, the unending. I watched the Weather Channel by the day, and I've watched. Weather has been a hobby of mine for years. I used to chase tornadoes, and there are tornado boxes all over the place. Tornadoes, and tornadoes, and tornadoes, as I have never seen before across North America. Again, the beginning of this, I take it.
 
 [01:20:07] Edward A. Dames:  
-Well, we're looking at first economic catastrophe here. You know, we let's face it, we're not going to have the money to be able to repair the kinds of damages that any more of these vicious storms will cause. So our economy will be shot first before our infrastructure, the rest of our infrastructure. It's going to get grim, particularly in the next four and a half to six years. We're looking at very very serious conditions environmentally.
+Well, we're looking at first economic catastrophe here. You know, we let's face it, we're not going to have the money to be able to repair the kinds of damages that any more of these vicious storms will cause. So our economy will be shot first before our infrastructure, the rest of our infrastructure. It's going to get grim, particularly in the next four and a half to six years. We're looking at very, very serious conditions environmentally.
 
 [01:20:34] Art Bell:  
 I saw somebody ask you on one of the programs that was on the videotape. I think
@@ -852,7 +852,7 @@ Now there have been very very enigmatic things happen at U.S. bases, but they re
 Well, let me tell you a little story about Gordon Cooper, the astronaut, he said that he was at Edwards Air Force Base when a military film team was filming something or another, regular duty, and they were out on a flight line and they saw a craft come down, three legs extend, the damn thing landed on the ground, they kept rolling, they had film of it. This is Gordon Cooper now, and they started moving toward this craft. It rose into the air, the three landing wheels or whatever it was extended into the craft, and it just shot straight up. Well, they had all this on film. They sent it to Washington, according to Cooper, where it disappeared for all time.
 
 [01:35:58] Edward A. Dames:  
-Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for quite a while. What aliens use are are something very very different on, and it doesn't look like that.
+Well, that sounds like one of ours. We we had we've had things like that for many years. Why do you think the the I mean really we retired the SR-71? What do you think we replaced that with? We've been testing little objects like that with tripod landing gears for quite a while. What aliens use are are something very, very different on, and it doesn't look like that.
 
 [01:36:19] Art Bell:  
 Doesn't look. It's a good point, and after all, it did come down at Edwards, which is an Air Force base.

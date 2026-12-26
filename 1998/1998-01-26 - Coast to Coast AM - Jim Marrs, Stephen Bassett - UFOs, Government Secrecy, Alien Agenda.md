@@ -1280,7 +1280,7 @@ Ah, yeah, there's something like that. Of course, you know the thing that went o
 Again, the caller is gone. So sorry about that, Jim.
 
 [02:23:02] Jim Marrs:  
-But speaking of the thing over Phoenix, Art, I'm sure you're well aware that you know the description of that thing really matches very very closely to what they described over Belgium about a year previously.
+But speaking of the thing over Phoenix, Art, I'm sure you're well aware that you know the description of that thing really matches very, very closely to what they described over Belgium about a year previously.
 
 [02:23:16] Art Bell:  
 That's correct, and in fact, something I've seen myself.

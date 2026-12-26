@@ -1343,7 +1343,7 @@ Well, I'm sorry, sir, but soon, sometime soon, you'll be able to be right back t
 Hey, I'm telling you, that's why I don't watch CNN because I don't like soap opera.
 
 [01:23:55] Art Bell:  
-All right, all right, all right, all right. Already, goodbye. It is a soap opera, but it is a real life going on right now. McGungus kind of serious, very serious, a soap opera, and it's real life, and it's a hell of a lot more exciting than anything else I've seen going on during the daytime in a long time. So there you have it. I think they were right to drop it for a couple of weeks. Got real boring. Now it's entering a very very interesting phase once again. Remember, the O.J. trial is not a short event. The O.J. trial is going to be going on for years. Wildcard line, you're on the air. Hi.
+All right, all right, all right, all right. Already, goodbye. It is a soap opera, but it is a real life going on right now. McGungus kind of serious, very serious, a soap opera, and it's real life, and it's a hell of a lot more exciting than anything else I've seen going on during the daytime in a long time. So there you have it. I think they were right to drop it for a couple of weeks. Got real boring. Now it's entering a very, very interesting phase once again. Remember, the O.J. trial is not a short event. The O.J. trial is going to be going on for years. Wildcard line, you're on the air. Hi.
 
 [01:24:34] Caller 17:  
 Radio Free America.

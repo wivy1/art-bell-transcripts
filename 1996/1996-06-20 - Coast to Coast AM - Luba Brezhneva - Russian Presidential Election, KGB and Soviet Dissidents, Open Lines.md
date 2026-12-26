@@ -504,7 +504,7 @@ Well, as far as I know, most of Russian media supported Yeltsin without any pres
 Yes, I'm absolutely agree that any any country, you know, had its own way to build the democracy, but all of them finally got the same result. They are prosperous. Most of them are prosperous, but it seems to me that Russia didn't need to imitate America, and probably it might be better to go its own course and according its own historical and psychological and economical background, and taken in into account the mentality of Russian people.
 
 [00:54:10] Art Bell:  
-Yes, I understand, Luba, that for a long time anything American in Russia was very very much in demand and still is to some extent. But there is now beginning a rebellion against some things from the West. Is that true?
+Yes, I understand, Luba, that for a long time anything American in Russia was very, very much in demand and still is to some extent. But there is now beginning a rebellion against some things from the West. Is that true?
 
 [00:54:29] Luba Brezhneva:  
 Yes, anti-American feelings are becoming, you know, more aggressive. And unfortunately, at human level, I see two reasons why Russians no longer trust Americans. First of all, most of Russian consider that West with its economic advice was pursuing the goal of make the former Soviet Union weak and poor. So and then second reason that Russia has somehow managed to borrow only the worst sides of capitalism of America. I mean that night and gambling clubs, pornography, street crime, drugs, and even child prostitution that we never had. And the common people, the average people, are sure that all these negative things come from America. Came from America. They refuse to accept the fact that there are a lot of ways to interpret freedom. Not only like that. It's their fault that they borrowed only negative things from America.
@@ -519,7 +519,7 @@ Yes, more we cannot ignore the fact that it was American, particular that was ur
 No, are they? You know, I'm going, as you know, to Moscow. What advice would you give me? Going to Moscow.
 
 [00:56:27] Luba Brezhneva:  
-Oh, please, please be careful. Don't trust people around you because a lot of criminal people will could try to get your passport, American passport, or money or whatever. And the situation there is really very dangerous. I mean, very very criminal. Be careful. I have a lot of examples when the American people came there and had a lot of problems.
+Oh, please, please be careful. Don't trust people around you because a lot of criminal people will could try to get your passport, American passport, or money or whatever. And the situation there is really very dangerous. I mean, very, very criminal. Be careful. I have a lot of examples when the American people came there and had a lot of problems.
 
 [00:56:55] Art Bell:  
 Really?
@@ -552,7 +552,7 @@ Yes, yes, yes,
 Among these children. And you understand that the most dangerous criminal people are the children because they don't have any responsibility.
 
 [00:58:10] Art Bell:  
-Well, Luba, a year ago I went to communist China. I went to Canton. I went on up into China, and I noted two things. One, somebody was always watching me. But two, it was very very safe. It was very safe. A very few people, a very little crime. Many people, of course, but very little crime. And that is what so many of the Russian people, I guess, miss, isn't it? Now many of them have no bread at all. Before they had to wait in a long line for bread.
+Well, Luba, a year ago I went to communist China. I went to Canton. I went on up into China, and I noted two things. One, somebody was always watching me. But two, it was very, very safe. It was very safe. A very few people, a very little crime. Many people, of course, but very little crime. And that is what so many of the Russian people, I guess, miss, isn't it? Now many of them have no bread at all. Before they had to wait in a long line for bread.
 
 [00:58:55] Luba Brezhneva:  
 Mm-hmm.
@@ -711,7 +711,7 @@ No, I don't know. Nobody knows what will happen next. Next, what will happen? I.
 No, no, in July. In July. If Yeltsin wins in July, or if Zyuganov wins in July, the next government will not be able to govern.
 
 [01:07:58] Luba Brezhneva:  
-Not. Oh yeah, you're right. They won't be able to rule. First of all, don't forget that we don't know how will be the end of this fighting between the struggle between Yeltsin and Zyuganov. It seems to me that we can expect very very special situation there. Yeah, if you would like to compare the this government that will help will will rise to power in July with Kerensky government, probably you are right. But Yeltsin, even right now, it seems to me that the government of Yeltsin isn't able to solve any problems at all. It's worse than Kerensky government.
+Not. Oh yeah, you're right. They won't be able to rule. First of all, don't forget that we don't know how will be the end of this fighting between the struggle between Yeltsin and Zyuganov. It seems to me that we can expect very, very special situation there. Yeah, if you would like to compare the this government that will help will will rise to power in July with Kerensky government, probably you are right. But Yeltsin, even right now, it seems to me that the government of Yeltsin isn't able to solve any problems at all. It's worse than Kerensky government.
 
 [01:08:42] Art Bell:  
 All right, wildcard line. You're on the air with Luba Brezhnev. Good morning. Hello there.
@@ -976,7 +976,7 @@ And not so comfortable with the Yeltsin government.
 Oh no, no, I even don't want to shake their hands. You know, I had this, I had the opportunity to shake a hand to the colonel of the KGB. He came. He was so excited to be introduced to me at the party, and I refused to shake his hand.
 
 [01:20:51] Art Bell:  
-All right, Luba, I want to thank you for being with us this morning. It was very very interesting, and as events come in Russia, we will call you again.
+All right, Luba, I want to thank you for being with us this morning. It was very, very interesting, and as events come in Russia, we will call you again.
 
 [01:21:02] Luba Brezhneva:  
 Thank you very much for inviting me. Sorry for my English.

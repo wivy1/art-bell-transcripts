@@ -148,7 +148,7 @@ Well, ISDN is a 64 kilobit line, which would be about six times faster than the 
 Oh my goodness, that's hard to imagine. Hard to imagine. All right, are you prepared to answer a few questions of people who want to know about computers or want to know about their computer or where they are? Another. Oh, I've got a. I've got a lot of questions. What about this new Pentium chip that promises to be so incredibly fast? What can you tell us about that?
 
 [00:17:07] Brian Hammerstein:  
-Well, the Pentium chip, of course, is very exciting. The current chips that are out, the the 60 megahertz and the the 66 megahertz are very big consumers of power and emit a great deal of heat. I've stayed away from them personally. I did not buy a Pentium system with those processors. The new Intel Pentiums that are coming out, the 90 megahertz and the 100 megahertz, are a lower power consumption and a lower heat generation. So they will be very very nice chips to have in PCs.
+Well, the Pentium chip, of course, is very exciting. The current chips that are out, the the 60 megahertz and the the 66 megahertz are very big consumers of power and emit a great deal of heat. I've stayed away from them personally. I did not buy a Pentium system with those processors. The new Intel Pentiums that are coming out, the 90 megahertz and the 100 megahertz, are a lower power consumption and a lower heat generation. So they will be very, very nice chips to have in PCs.
 
 [00:17:42] Art Bell:  
 I've been hearing about those, and the rumor is that they released the first Pentiums, and they're not releasing the ones they're just coming up with, or they're holding them back because of some licensing and sales agreement about the first ones. Is there anything to that?

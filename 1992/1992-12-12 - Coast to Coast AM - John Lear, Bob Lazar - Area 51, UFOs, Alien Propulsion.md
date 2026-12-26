@@ -3085,7 +3085,7 @@ No, there's all kinds of different craft, and some of them are just immense beyo
 You know, thank you, caller John. I'm going to add to that a little bit. I one of the things that you once said to me did cause me to kind of raise my eyebrows really high, and it was something about, and I cannot recall. It may have been a ten-kilometer spacecraft of some kind that you referred to, and that sent my eyebrows up. And in ham radio, we have a method of communication called packet, which is nothing more than a kind of a fancy way to send information. And it appears on a screen. It can be stored in a computer and recalled and sent over networks. And doggone, if there wasn't a pretty serious packet report the other day of a sighting of something that was supposedly miles long. And the moment I heard that, I remembered your comment on that gigantic spaceship.
 
 [03:54:31] John Lear:  
-Now there are some very very large ones that have been seen.
+Now there are some very, very large ones that have been seen.
 
 [03:54:36] Art Bell:  
 At line two, you're on the air, Coast to Coast AM with Art Bell and John Lear. Good morning.

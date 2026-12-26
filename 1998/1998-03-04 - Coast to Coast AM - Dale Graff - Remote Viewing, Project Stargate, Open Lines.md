@@ -1169,7 +1169,7 @@ You got it. Yeah, and I've seen a lot of instances after the fact where the PI p
 But there were certainly very strict protocols. I understand the Department of Defense protocols were extremely strict. Was there danger, Dale, to any of the participants in this program, and if so, what kind of danger?
 
 [01:42:30] Dale Graff:  
-No, absolutely not. And this is where some of the people that are being very open about this are really misleading the public. Now, the reason I'm saying that is because, as you well know, in any government organization since the late '70s, there are some very very strict human use review requirements. You got to really go through the hoops. We had to do that every year. Show exactly what we were doing, what the people were subjected to, the types of projects. I'm talking about across the board for anything that involved any question of human use that might be subject to this. You know, any stress, anything of that nature.
+No, absolutely not. And this is where some of the people that are being very open about this are really misleading the public. Now, the reason I'm saying that is because, as you well know, in any government organization since the late '70s, there are some very, very strict human use review requirements. You got to really go through the hoops. We had to do that every year. Show exactly what we were doing, what the people were subjected to, the types of projects. I'm talking about across the board for anything that involved any question of human use that might be subject to this. You know, any stress, anything of that nature.
 
 [01:43:09] Art Bell:  
 Dale, how were people recruited?

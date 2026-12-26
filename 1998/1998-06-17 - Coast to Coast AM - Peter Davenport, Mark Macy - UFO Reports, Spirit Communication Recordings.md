@@ -2357,7 +2357,7 @@ Boy. I'll tell you one that got to me the other night, Mark. We didn't have a lo
 Well, the spiritual world, is so basic and so natural to us, and we've been shut off from it by our sciences and our even our religions to some degree for so many years. That I think it's really vital that we reconnect the way we're supposed to, the way ancient cultures have been doing long before civilization came and closed down the veil.
 
 [03:35:59] Art Bell:  
-Well, your subject is extremely controversial, and the audience actually did very very well with it. I was rather surprised.
+Well, your subject is extremely controversial, and the audience actually did very, very well with it. I was rather surprised.
 
 [03:36:08] Mark Macy:  
 I was really pleased.

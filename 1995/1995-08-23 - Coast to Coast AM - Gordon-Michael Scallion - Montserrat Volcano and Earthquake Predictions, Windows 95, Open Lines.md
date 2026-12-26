@@ -764,7 +764,7 @@ I you know I watch the trial daily. I think the prosecution is in gigantic troub
 Well, I've been paying a lot of attention to it, and I just don't think that the prosecution did the homework very well on this thing. It I think they've blown it. I think it's their own fault.
 
 [01:24:10] Art Bell:  
-You know what? I really don't. I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
+You know what? I really don't. I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very, very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
 
 [01:24:42] Caller 14:  
 I agree with you, but I think that the research wasn't done. Naturally, that should have been done by the. Well,

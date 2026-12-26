@@ -2125,7 +2125,7 @@ Yes.
 It's an autographed picture of Wayne Newton.
 
 [01:43:31] Art Bell:  
-No, it isn't. Okay, thank you. Good try, autographed picture of Wayne Newton. I mean, that would be something that nobody could get, surely. I I'm. It is a very very specific item. That's all I'm willing to say. West of the Rockies, you're on the air.
+No, it isn't. Okay, thank you. Good try, autographed picture of Wayne Newton. I mean, that would be something that nobody could get, surely. I I'm. It is a very, very specific item. That's all I'm willing to say. West of the Rockies, you're on the air.
 
 [01:43:46] Caller 33 (Barbie):  
 Hi, Art. This is Barbie in Mesa.

@@ -494,7 +494,7 @@ Now we know it's a fungus, but it's a new genus of fungus. It's probably it's so
 Do you think that our scientists, when the effects begin to set in, will understand where this came from, or will they simply suggest that it, you know, is a new product of nature?
 
 [01:00:29] Edward A. Dames:  
-I think they'll simply call it a new genus of fungi. There's really no way for. I would never ask the scientific community to accept PSI TECH's etiology of this particular vector. Indeed, it was very very difficult for me as a businessman to make this kind of an announcement. You can imagine what a board of directors or even my staff thought about. But ethically, what does one do? We had this information. We knew. We stood by it, and so we put it on. I decided to put it on the streets.
+I think they'll simply call it a new genus of fungi. There's really no way for. I would never ask the scientific community to accept PSI TECH's etiology of this particular vector. Indeed, it was very, very difficult for me as a businessman to make this kind of an announcement. You can imagine what a board of directors or even my staff thought about. But ethically, what does one do? We had this information. We knew. We stood by it, and so we put it on. I decided to put it on the streets.
 
 [01:01:09] Art Bell:  
 All right, and on the streets it is in more ways than one. Now another item would be the solar precursor event. Where are we with that?
@@ -1919,7 +1919,7 @@ That's home turf for Ed.
 All right. So what I was wondering is, seeing as Ed is getting a little tired of being known as the prophet of doom and gloom, whether he's considered the possibility of using the collective power of remote viewing to focus on remote healing, particularly the kind of healing that could either help prevent or at least moderate some of the disasters that he sees coming.
 
 [03:04:08] Art Bell:  
-That's a very very good question, actually. And Edgar Cayce, the sleeping prophet, used his power to diagnose and help the ailing. There is that ability with remote viewing, isn't there, Ed?
+That's a very, very good question, actually. And Edgar Cayce, the sleeping prophet, used his power to diagnose and help the ailing. There is that ability with remote viewing, isn't there, Ed?
 
 [03:04:21] Edward A. Dames:  
 Well, as you can see on our website, we have examples of projects. We use this and to not only to help diagnostic in a diagnostic, but to identify cures and treatments, but remote healing in that sense is an what we do is passive it's a passive psychic phenomenon. Remote healing is tantamount to prayer.

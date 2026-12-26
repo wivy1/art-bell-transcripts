@@ -1295,7 +1295,7 @@ Right.
 Anyway, I don't want to stunt your story. I just couldn't resist telling you that.
 
 [02:13:07] Bob Lazar:  
-No, I'm glad you brought it up. That's actually very very interesting to me. As time went on, we tossed a little golf ball at it too, and it never did hit the sphere. It merely ricocheted off the field, which again was an impressive display.
+No, I'm glad you brought it up. That's actually very, very interesting to me. As time went on, we tossed a little golf ball at it too, and it never did hit the sphere. It merely ricocheted off the field, which again was an impressive display.
 
 [02:13:25] Art Bell:  
 Indeed. A golf ball is not in any way conductive, it has no moisture. It has no
