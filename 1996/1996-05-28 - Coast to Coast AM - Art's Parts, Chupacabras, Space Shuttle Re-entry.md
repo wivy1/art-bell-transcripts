@@ -190,7 +190,7 @@ Mm-hmm.
 And what do you? What can you tell us about what's going on inside? Do you know anything, either from the past or the present, or your trip out there? What's going on in there?
 
 [00:29:07] Caller 3 (Steve):  
-They have their own form of government. They have their own. religion that society will never accept. I believe.
+They have their own form of government. They have their own religion that society will never accept. I believe.
 
 [00:29:23] Art Bell:  
 What kind of religion is it?

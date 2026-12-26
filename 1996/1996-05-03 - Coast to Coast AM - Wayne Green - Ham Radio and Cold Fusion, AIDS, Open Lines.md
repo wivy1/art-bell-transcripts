@@ -2444,7 +2444,7 @@ Okay, I really didn't want to get into a technical conversation on twin new on C
 Okay, my turn.
 
 [01:59:12] Wayne Green:  
-And find out what's going on rather than just. going by the negative things that came out as a result of the business contacts.
+And find out what's going on rather than just going by the negative things that came out as a result of the business contacts.
 
 [01:59:22] Art Bell:  
 All right, caller.

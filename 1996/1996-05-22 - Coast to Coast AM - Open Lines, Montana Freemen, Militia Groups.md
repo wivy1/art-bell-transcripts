@@ -1173,7 +1173,7 @@ Yes.
 And that's one of the reasons I find a little bit dangerous. Anyway, it's also, as I said, historically inaccurate. They act like these states are like nearly sovereign nations. Now, as I said, this matter-some of this line of talk goes back to John C. Calhoun.
 
 [01:23:54] Art Bell:  
-Look, you and I have not been at the compound, the farmhouse. We haven't talked to the Freeman, but Charles Duke, senator from Colorado. who was the power behind the Tenth Amendment movement in Colorado, and is arguably himself sympathetic to these kinds of issues, legitimate issues, went and talked with the Freeman. He came out and said, "These people aren't patriots. These people are not mainline anything, militia or anything else, and they're hiding behind the patriot movement, and that makes it damn dangerous."
+Look, you and I have not been at the compound, the farmhouse. We haven't talked to the Freeman, but Charles Duke, senator from Colorado, who was the power behind the Tenth Amendment movement in Colorado, and is arguably himself sympathetic to these kinds of issues, legitimate issues, went and talked with the Freeman. He came out and said, "These people aren't patriots. These people are not mainline anything, militia or anything else, and they're hiding behind the patriot movement, and that makes it damn dangerous."
 
 [01:24:32] Caller 13:  
 Oh, exactly. They are they are frauds. But what I'm saying is that the talk they are using, the arguments they are using, however,
@@ -1891,7 +1891,7 @@ Oh well, that that may be so. We'll never know, I guess.
 I know, but the victim, the cutting and everything else, because I'm into forensics and the way they said that was cut, the cutting and everything. I happen to look up look up one of a.
 
 [02:09:26] Art Bell:  
-Well, there was some interesting testimony. thank you, regarding single blade slashes versus dual blade slashes and all the rest of that sort of thing. But the legacy, aside from the civil trial going on now of the whole O.J. business, is going to settle into American history pretty much the way the killing of Kennedy has. There'll be a gazillion theories for a hundred years, and nobody will ever ever know the truth. First-time caller line, you're on the air.
+Well, there was some interesting testimony, thank you, regarding single blade slashes versus dual blade slashes and all the rest of that sort of thing. But the legacy, aside from the civil trial going on now of the whole O.J. business, is going to settle into American history pretty much the way the killing of Kennedy has. There'll be a gazillion theories for a hundred years, and nobody will ever ever know the truth. First-time caller line, you're on the air.
 
 [02:10:05] Caller 28 (Brian):  
 Hi, Art. This is Brian in St. Louis.

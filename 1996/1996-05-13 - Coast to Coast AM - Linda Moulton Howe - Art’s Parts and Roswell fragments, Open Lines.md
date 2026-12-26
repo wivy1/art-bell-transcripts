@@ -1888,7 +1888,7 @@ Reptilian. Not purple, is it?
 No.
 
 [02:11:11] Caller 40 (Rick):  
-Oh, that's good. I was thinking maybe it was that dinosaur on television. the kids watch.
+Oh, that's good. I was thinking maybe it was that dinosaur on television the kids watch.
 
 [02:11:17] Art Bell:  
 Or it might be a purple people eater.

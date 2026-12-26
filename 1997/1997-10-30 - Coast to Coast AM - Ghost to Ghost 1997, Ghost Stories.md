@@ -7,7 +7,7 @@
 A railway worker, Andrei Sawoniuk, is accused of killing five Jewish civilians in Nazi-controlled Belarus during 1941. Sawoniuk is alleged to have been a member of a paramilitary police squad at the time. If the trial goes ahead, witnesses are expected to be flown in from around the globe to testify. What would have been the first ever war crimes trial in Britain last year was called off when the defendant in that case was judged unfit to plead. Dominic Waghorn, USA Radio News, London.
 
 [00:00:28] Jason Walker:  
-On Wall Street, Thursday, Dow Industrials lost 125 points, closing at 7381. Again, very heavy trading. Nasdaq was down 32 points at 1517. And through the S&P, the Nikkei averages up 270 points, or nearly 2%. Jason Walker with news on the USA Radio Network.
+On Wall Street, Thursday, Dow Industrials lost 125 points, closing at 7,381. Again, very heavy trading. Nasdaq was down 32 points at 1,517. And through the S&P, the Nikkei averages up 270 points, or nearly 2%. Jason Walker with news on the USA Radio Network.
 
 [00:00:58] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -1046,7 +1046,7 @@ In the first congressional challenge to the line-item veto, the Senate voting to
 Texas Governor George W. Bush said Thursday he has not decided whether he will run for the presidential nomination in the year 2000. Bush said any decision on whether to run would be put off until the 1998 election, in which he will seek a second term as the governor of the state of Texas. Bush, the 51-year-old son of former President George Bush, is considered one of the leading candidates for the Republican Party presidential nomination in the year 2000. Gentry Little, USA Radio News.
 
 [02:00:33] Jason Walker:  
-On Wall Street Thursday, Dow Industrials lost 125 points, closing at 7381. Very heavy trading. Meanwhile, the Nasdaq down 32 points at 1517. Jason Walker with news on the USA Radio Network.
+On Wall Street Thursday, Dow Industrials lost 125 points, closing at 7,381. Very heavy trading. Meanwhile, the Nasdaq down 32 points at 1,517. Jason Walker with news on the USA Radio Network.
 
 [02:00:59] Unknown Speaker 1 (recording):  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.

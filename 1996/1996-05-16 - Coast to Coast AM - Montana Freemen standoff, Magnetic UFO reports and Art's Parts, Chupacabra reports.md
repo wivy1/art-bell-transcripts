@@ -925,7 +925,7 @@ So you two think they should just move in?
 That's it. I don't think you know these points of order or whatever they have. They can bring it out in court. Everybody's, you know, they can have their time on the witness stand, just like anybody else who's accused of a crime.
 
 [01:11:38] Art Bell:  
-That's it. All right. Thank you. And if it was you, if it was me. we would be hauled off, and you know it. And the only reason they're not being hauled hauled off right now is because they have lots of guns, and they are threatening to use them. Not be taken alive, right? No, sir. Not going to submit to your corrupt judicial system. Will not be taken alive. That is more or less what they're saying, right? And I just don't think it's proper that we cave to those demands any more than the police or marshals would cave to such demands that I would make on a personal basis. That's the thread of my thinking on this. West of the Rockies, you're on the air. Hello.
+That's it. All right. Thank you. And if it was you, if it was me, we would be hauled off, and you know it. And the only reason they're not being hauled hauled off right now is because they have lots of guns, and they are threatening to use them. Not be taken alive, right? No, sir. Not going to submit to your corrupt judicial system. Will not be taken alive. That is more or less what they're saying, right? And I just don't think it's proper that we cave to those demands any more than the police or marshals would cave to such demands that I would make on a personal basis. That's the thread of my thinking on this. West of the Rockies, you're on the air. Hello.
 
 [01:12:35] Caller 16 (Tim):  
 Hi, Art. Nonpartisan Tim in San Diego here.

@@ -927,7 +927,7 @@ That makes sense.
 And I just I don't know. I listened to y'all talking the other night, and everybody was kind of laughing about, you know, Bigfoot. Hey, it's real, buddy.
 
 [01:03:39] Art Bell:  
-All right. Look, here's what I propose to do. I will, with your permission. get you a telephone number that you can call if you want to. Now, I'm the only one who knows how to get hold of you right now, and-
+All right. Look, here's what I propose to do. I will, with your permission, get you a telephone number that you can call if you want to. Now, I'm the only one who knows how to get hold of you right now, and-
 
 [01:03:54] Caller 11 (Bugs):  
 And you keep it that way.

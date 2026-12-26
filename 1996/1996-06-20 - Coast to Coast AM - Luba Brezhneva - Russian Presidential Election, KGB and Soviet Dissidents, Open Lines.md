@@ -507,7 +507,7 @@ I would like to be optimistic too, but you know, I'm really a pessimist. But the
 Yes.
 
 [00:52:02] Luba Brezhneva:  
-So and he didn't solve no one problem at all. He was sleeping. He you know it. He looks like a Russian bear you know who got a prey and then he went to sleep for four years for all winter. Now he was waking up and he's trying to you know to solve some problems. Believe me, I found his behavior in the current election campaign downright. unethical because using his presidential power, he has grabbed control of the powerful news media, and he. It seems to me that he has not yet started acting like a human being and stopped acting like a communist.
+So and he didn't solve no one problem at all. He was sleeping. He you know it. He looks like a Russian bear you know who got a prey and then he went to sleep for four years for all winter. Now he was waking up and he's trying to you know to solve some problems. Believe me, I found his behavior in the current election campaign downright unethical because using his presidential power, he has grabbed control of the powerful news media, and he. It seems to me that he has not yet started acting like a human being and stopped acting like a communist.
 
 [00:52:49] Caller 2 (Dmitri):  
 Well, as far as I know, most of Russian media supported Yeltsin without any pressure because they just did not want Zyuganov to get elected because if he would get elected, any free media in Russia would be over, and they certainly realized that Yeltsin was their only chance that the free market, free media in Russia would still exist after this election, and as far as his presidential campaign style is concerned, I mean that's perfectly Russian style. Americans have their own style, and Russians have their own. Don't you think so?
@@ -537,7 +537,7 @@ Oh, please, please be careful. Don't trust people around you because a lot of cr
 Really?
 
 [00:56:55] Luba Brezhneva:  
-Yes. One of my friends spent four months in the hospital. just because he had $300 in his pocket, and I don't know.
+Yes. One of my friends spent four months in the hospital just because he had $300 in his pocket, and I don't know.
 
 [00:57:07] Art Bell:  
 So better not carry large amounts of money.
@@ -1270,7 +1270,7 @@ He talks a good game. He's like he's like the guy. You know, you go and you take
 Right, but I just mean if you did have that choice, if you could have the good president, but he was going to be sleeping around and he was going to be doing these things, but he could run the country great. I mean, would you rather let that slide and let the country be run great?
 
 [01:57:40] Art Bell:  
-Yeah, I'm not such a blind moralist that I would ignore performance. because of personal flaws, with regard to a president. But I think you cannot really separate them, and the years of Clinton so far have really sort of proven that.
+Yeah, I'm not such a blind moralist that I would ignore performance because of personal flaws, with regard to a president. But I think you cannot really separate them, and the years of Clinton so far have really sort of proven that.
 
 [01:57:57] Caller 18:  
 Yeah, I I won't disagree about.
@@ -1747,7 +1747,7 @@ Yeah, I figure a show like yours is what we need for him to get on there, and I 
 Colin Powell. Yeah.
 
 [02:22:55] Art Bell:  
-Colin Powell, indeed, if he were to run, which he has squarely said he is not going to, would have a chance of being a viable independent candidate that I could support. Maybe. I mean, did we ever really learn enough about Colin Powell? But. viability is not a trivial issue. I mean, Powell is viable. Survey after survey has shown he's the only one who might be able to beat both of them. So if he were to run, I would be forced to investigate and look very carefully at Mr. Powell. So that that would be a maybe, depending on what he was all about. Will we ever know? I'll be back.
+Colin Powell, indeed, if he were to run, which he has squarely said he is not going to, would have a chance of being a viable independent candidate that I could support. Maybe. I mean, did we ever really learn enough about Colin Powell? But viability is not a trivial issue. I mean, Powell is viable. Survey after survey has shown he's the only one who might be able to beat both of them. So if he were to run, I would be forced to investigate and look very carefully at Mr. Powell. So that that would be a maybe, depending on what he was all about. Will we ever know? I'll be back.
 
 [02:24:22] Art Bell:  
 Somebody just sent me this. Art, without virtuous citizens, there is no true democracy. That's right. So what am I saying? I'm saying that my observations lead me to believe that we don't have enough virtuous citizens to sustain the republic that we've got for very much longer. What do you think this quickening thing is that I've been talking about?
