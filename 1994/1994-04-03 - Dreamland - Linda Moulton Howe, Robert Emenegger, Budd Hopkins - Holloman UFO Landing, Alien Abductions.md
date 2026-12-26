@@ -1241,13 +1241,29 @@ I have recently received a case from of again a woman, an abductee who in anothe
 There have been some objects that have been recovered from the nostril and two from the underside of different men's penises, of all things. These objects are not radio-opaque; do not have any kind of heavy metallic makeup. They're a lot of more organic elements: carbon, silicon, and so forth.
 
 [01:32:55] Art Bell:  
-I believe I don't know on what program, but I saw somebody actually holding one bud, which appeared to be triangular in shape and kind of crystalline.
+I believe I don't know on what program, but I saw somebody actually holding one, Budd-
+
+[01:32:59] Budd Hopkins:  
+Yeah.
+
+[01:32:59] Art Bell:  
+Which appeared to be triangular in shape and kind of crystalline.
 
 [01:33:03] Budd Hopkins:  
-Yeah, that's the glass-like object. We don't know much about. I mean, I've held that in my hand too. Oh, you have. Actually, I've held several of these things.
+Yeah, that's the glass-like object. We don't know much about. I mean, I've held that in my hand too.
 
-However, this is the big problem: the objects that have been recovered so far, unlike these metallic objects we have not recovered, are made of enough familiar elements, especially, as I said, silicon, carbon, and so forth, that no scientist is going to say there's no way that this object couldn't have originated on Earth. Sure.
+[01:33:08] Art Bell:  
+Oh, you have?
 
+[01:33:09] Budd Hopkins:  
+Actually, I've held several of these things.
+
+However, this is the big problem: the objects that have been recovered so far, unlike these metallic objects we have not recovered, are made of enough familiar elements, especially, as I said, silicon, carbon, and so forth, that no scientist is going to say there's no way that this object couldn't have originated on Earth.
+
+[01:33:36] Art Bell:  
+Sure.
+
+[01:33:36] Budd Hopkins:  
 Might be a bit of a problem to imagine how an object lodges on the underside of the under the skin on the underside of a man's penis, but nevertheless, it's possible to imagine an alien implant which is made of fairly neutral materials, but which is charged in such a way that it does what they needed to do. We really have no way of knowing what these objects do, why they're there, and I always use the example to show how complicated it would be to guess alien motivations.
 
 [01:34:07] Art Bell:  

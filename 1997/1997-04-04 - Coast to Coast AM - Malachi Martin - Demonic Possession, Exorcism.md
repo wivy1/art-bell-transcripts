@@ -2297,16 +2297,70 @@ Hi. My name is Bill. I'm calling from West Hartford, Connecticut.
 Okay, Bill.
 
 [02:59:15] Caller 10 (Bill):  
-I have two questions for you, Malachi. First, let me say I am an atheist and proud of it-a logical, rational, scientific-minded atheist. Yes.
+I have two questions for you, Malachi. First, let me say I am an atheist and proud of it-a logical, rational, scientific-minded atheist.
 
 [02:59:21] Malachi Martin:  
-Yes.
+Yes, yes.
 
 [02:59:22] Caller 10 (Bill):  
-Question number one. Let me form a question. I have a second question. I'll ask them both at the same time. Yes. Question number one. When you said, if I can paraphrase you, sort of paraphrase you, something like something like that, God does not want people to be robots, but to but to with free will accept Him or reject Him, free will to be good or be bad, et cetera, et cetera. That sounds to me like a good rationalization for someone who believes in, of course, as you do, in a God and a devil, et cetera, et cetera. In other words, what I'm trying to say, I'll form a question. Question number one: Isn't that a rationalized way of saying what I would say as a non-believing atheist, that it's just a natural world where there is good and evil. People are good. People are evil. Some people, some are good. Some are evil. Some are in between. That's question number one. So, in other words, when you say that God gave us free will to be good or bad, it's taking the natural world as I see it as an atheist and trying to bend it into your theology. You know, explaining it away with your theology.
+Question number one. Let me form a question. I have a second question. I'll ask them both at the same time.
+
+[02:59:26] Malachi Martin:  
+Yes.
+
+[02:59:27] Caller 10 (Bill):  
+Question number one. When you said, if I can paraphrase you, sort of paraphrase you,
+
+[02:59:32] Malachi Martin:  
+Yes, yes.
+
+[02:59:33] Caller 10 (Bill):  
+Something like something like that, God does not want people to be robots, but to but to
+
+[02:59:38] Malachi Martin:  
+Yes.
+
+[02:59:38] Caller 10 (Bill):  
+With free will accept Him or reject Him,
+
+[02:59:40] Malachi Martin:  
+Right, right.
+
+[02:59:41] Caller 10 (Bill):  
+Free will to be good or be bad, et cetera,
+
+[02:59:43] Malachi Martin:  
+Right.
+
+[02:59:43] Caller 10 (Bill):  
+Et cetera. That sounds to me like a good rationalization for someone who believes in, of course, as you do, in a God and a devil, et cetera, et cetera. In other words, what I'm trying to say, I'll form a question. Question number one: Isn't that a rationalized way of saying what I would say as a non-believing atheist, that it's just a natural world where there is good and evil. People are good. People are evil. Some people, some are good. Some are evil. Some are in between. That's question number one. So, in other words, when you put- say that God gave us free will to be good or bad,
+
+[03:00:12] Malachi Martin:  
+Mm-hmm.
+
+[03:00:12] Caller 10 (Bill):  
+It's taking the natural world as I see it as an atheist
+
+[03:00:15] Malachi Martin:  
+Mm-hmm.
+
+[03:00:16] Caller 10 (Bill):  
+And trying to bend it into your theology. You know,
+
+[03:00:18] Malachi Martin:  
+Mm-hmm. Mm-hmm.
+
+[03:00:19] Caller 10 (Bill):  
+Explaining it away with your theology. Question number-
 
 [03:00:20] Art Bell:  
-All right, all right. Number two. No, no, no. Hold up for number one. One at a time.
+All right, all right. Hold-
+
+[03:00:21] Caller 10 (Bill):  
+Number two.
+
+[03:00:22] Art Bell:  
+Hold- no, no, no. Hold up for number one. One at a time here.
 
 [03:00:24] Malachi Martin:  
 Well, number the the answer to number one is this. My comment on it is this: that we say that not because we're interpreting, but because this is the doctrine of Jesus. This is what he taught, and we follow his revelation. You can choose not to, and that's fine and dandy. I'll defend your right to not follow him and not be persecuted for it, but we followed. We give that interpretation because that was the interpretation Jesus gave.
@@ -2324,22 +2378,58 @@ I would say I would say those the person or people that wrote it. I guess.
 Okay. Okay. All right. You have a right to say that, but you're wrong. But half
 
 [03:01:13] Caller 10 (Bill):  
-Doesn't matter. I would say those human beings wrote it. So human beings made it up to begin with. Question number two regards. This is very interesting, Art, especially if you are Phil, both of you. Life on other planets. In other words, assuming the universe is teeming, as most modern day astronomers would say, teeming with life and intelligent life in the cosmos. who said that? By the way, who says in God's eyes? Tell, tell, tell me. All right,
+Doesn't matter. I would say those human beings wrote it. So human beings made it up to begin with.
+
+[03:01:17] Malachi Martin:  
+Uh-huh.
+
+[03:01:17] Caller 10 (Bill):  
+Question number two regards. This is very interesting, Art, especially if you are Phil, both of you. Life on other planets. In other words, assuming the universe is teeming, as most modern day astronomers would say, teeming with life and intelligent life in the cosmos. Your theology, where you said-
+
+[03:01:30] Malachi Martin:  
+Who says that, by the way?
+
+[03:01:31] Caller 10 (Bill):  
+Where you said
+
+[03:01:32] Malachi Martin:  
+Who- who-
+
+[03:01:33] Caller 10 (Bill):  
+That God made the cosmos, especially Earth, as if we are somehow special, quote unquote,
+
+[03:01:37] Malachi Martin:  
+Who says- who-
+
+[03:01:38] Caller 10 (Bill):  
+In God's eyes.
+
+[03:01:39] Malachi Martin:  
+Tell, tell, tell me.
 
 [03:01:40] Art Bell:  
-Hold on, caller, hold on.
+All right, hold on, caller, hold on.
 
 [03:01:42] Malachi Martin:  
-Wait a moment. You say that the modern astronomers say that the universe is teeming with intelligent life. Why astronomer says that?
+Wait a moment. You say that the modern astronomers say that the universe is teeming with intelligent life. Who- what astronomer says that?
 
 [03:01:50] Caller 10 (Bill):  
-I'm not saying they know that as a fact. They would say almost certainly is.
+I'm not saying they know that as a fact. They would say it
+
+[03:01:53] Malachi Martin:  
+They're not even saying it.
+
+[03:01:53] Caller 10 (Bill):  
+Almost certainly is.
 
 [03:01:55] Malachi Martin:  
 They're not even saying it.
 
+[03:01:57] Malachi Martin:  
+Tell me one who says it.
+
 [03:01:57] Caller 10 (Bill):  
-Tell me what he says. He's not an astronomer, Johnny. If you ask Alan Hale, he would say almost certainly we're not the only planet in the cosmos with intelligent life.
+You've had astronomers on. If you ask Alan Hale, he would say almost certainly we're not the only planet in the cosmos with intelligent life.
 
 [03:02:03] Art Bell:  
 Well, there are many astronomers who would say based on the numbers and the fact that we've discovered microbial life on Mars and blah blah that there's a good chance that there is life elsewhere. Yes. Yeah, in other words, that life is more common than not. They might say that, Father.

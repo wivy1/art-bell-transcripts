@@ -313,7 +313,13 @@ I have an awful lot of respect for Dole.
 Why?
 
 [00:32:53] Caller 4 (Dan):  
-He's shown himself to be such a statesman, really. To me, you know, he's got a lot of class. politician. Well, he is, you know. But how can you not be? You spend that much time in Washington, D.C., you're going to be, I think, you know.
+He's shown himself to be such a statesman, really. To me, you know, he's got a lot of class.
+
+[00:32:59] Art Bell:  
+Well, he's a politician.
+
+[00:33:01] Caller 4 (Dan):  
+Well, he is, you know. But how can you not be? You spend that much time in Washington, D.C., you're going to be, I think, you know.
 
 [00:33:09] Art Bell:  
 I, I, you know, I voted for Perot, and I thought he would have shake- really gone back there and shook their trees.

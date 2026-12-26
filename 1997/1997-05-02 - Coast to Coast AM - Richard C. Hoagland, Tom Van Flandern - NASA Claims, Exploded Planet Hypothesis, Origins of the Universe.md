@@ -297,10 +297,13 @@ Are you suggesting then that NASA has become so bureaucratic, so tied up in its 
 I'm not suggesting. I'm pointing out. This is a quintessential example. Europa.
 
 [00:29:58] Art Bell:  
-Okay.
+Okay. Europa.
 
 [00:30:00] Richard C. Hoagland:  
-But that's for the next several hours. A half. as you
+But that's for the next several hours.
+
+[00:30:02] Art Bell:  
+... And a half. As you well-
 
 [00:30:05] Richard C. Hoagland:  
 Well, you can break in here at any moment. You know, I don't want to monopolize.
@@ -485,13 +488,10 @@ Now, last night they mentioned the Hubble Deep Field as something that was relea
 Because of its importance.
 
 [00:49:50] Tom Van Flandern:  
-But gee, any data could be important. What they really meant is because it was so public. Right. And the problem is that there's a lot of data that isn't so public that maybe a lot of people don't know about, and the investigators have this nominal six-month period, which turns into a year, two years, or forever because there's no policing of this as nearly as I can tell. If somebody doesn't know about data that isn't being put in the public archives, the National Space Science Data Center, then then basically there's there's no no pressure put on the investigators to ever get it there.
+But gee, any data could be important. What they really meant is because it was so public. Right. And the problem is that there's a lot of data that isn't so public that maybe a lot of people don't know about, and the investigators have this nominal six-month period, which turns into a year, two years, or forever because there's no policing of this as nearly as I can tell. If somebody doesn't know about data that isn't being put in the public archives, the National Space Science Data Center, then basically there's no pressure put on the investigators to ever get it there.
 
 [00:50:35] Art Bell:  
-No, man. I asked them both. gave them an extreme example. I said suppose one of your probes went out, and just before it was destroyed, you got a clear, unambiguous picture of an alien vehicle that was about to destroy your probe. Would
-
-[00:50:52] Art Bell:  
-We hear about it? And they both sort of went silent for a moment, and then said, Well, probably not. There would be a procedure. It would go to the White House. It would go to a bunch of people. And you know, we never really got to the bottom of how long it would take for us to hear about it. But their answer was probably not. I said, do you do you still operate under the assumptions of the Brookings report? Well, no, they said. And yet, at the same time, they're saying, but you wouldn't hear about something like this right away.
+No, man. I asked them both, gave them an extreme example. I said suppose one of your probes went out, and just before it was destroyed, you got a clear, unambiguous picture of an alien vehicle that was about to destroy your probe. Would we hear about it? And they both sort of went silent for a moment, and then said, Well, probably not. There would be a procedure. It would go to the White House. It would go to a bunch of people. And you know, we never really got to the bottom of how long it would take for us to hear about it. But their answer was probably not. I said, do you do you still operate under the assumptions of the Brookings report? Well, no, they said. And yet, at the same time, they're saying, but you wouldn't hear about something like this right away.
 
 [00:51:25] Richard C. Hoagland:  
 Well, what I thought was interesting, and I want to go back to this proprietary data thing. They made a very clear case that well, the reason we don't have live data now, the problems of the contracts and this blanket period of exclusivity or monopoly for the pet scientists, notwithstanding, is that the data is now so complex that it just takes a lot longer to analyze it and to create pictures from it, which in their minds is what anybody is really looking for, and to put it out there.

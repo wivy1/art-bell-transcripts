@@ -1946,10 +1946,10 @@ Yeah.
 We should stop making it. You know what are we going to do with all that nuclear waste? We blow it out into space. You know what happened if there really were aliens? We blew our nuclear waste out into space. They would come and bomb us. So there's those piggy trashy Earthlings.
 
 [02:19:27] Art Bell:  
-Maybe they'd simply send it back our way. well,
+Maybe they'd simply send it back our way.
 
 [02:19:30] Caller 29:  
-We would deserve it too.
+Yeah, well, we would deserve it too.
 
 [02:19:32] Art Bell:  
 All right, thanks. Y'all, consider the morality of burdening our children in so many generations-more than all of recorded human history-into the future. We are selfish, aren't we? East of the Rockies, you're on the air. Hi.

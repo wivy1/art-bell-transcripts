@@ -563,19 +563,37 @@ Thank you from the bottom of my heart. I appreciate what you're saying. Second, 
 Oh, I know.
 
 [01:15:24] Dannion Brinkley:  
-Right in that area, right in that area, and I think it's in the place where the Valley of the Kings is. That there is a series of chambers there. After they found these 50 new graves, they've done sound wave tests, and there's at least seven more rooms below these rooms, and I know that one of the parts that's going to really transform our knowledge of stuff is the discovery of these records. And I don't know if it's Atlantis, but I know that history as we now record it will have to be radically changed in the next two years. I
+Right in that area, right in that area, and I think it's in the place where the Valley of the Kings is. That there is a series of chambers there. After they found these 50 new graves, they've done sound wave tests, and there's at least seven more rooms below these rooms, and I know that one of the parts that's going to really transform our knowledge of stuff is the discovery of these records.
+
+[01:15:52] Art Bell:  
+Okay.
+
+[01:15:52] Dannion Brinkley:  
+And I don't know if it's Atlantis, but I know that history as we now record it-
+
+[01:15:58] Art Bell:  
+Will change.
+
+[01:15:58] Dannion Brinkley:  
+Will have to be radically changed in the next two years.
+
+[01:16:00] Art Bell:  
+I believe it.
+
+[01:16:00] Dannion Brinkley:  
+Radically changed.
 
 [01:16:01] Art Bell:  
-Believe it. I believe it.
+I believe it. Now here's the sixty-four-thousand-dollar question. With inflation, it's much more these days. And that is, if-and you're not the only one saying it, so many are-such a revelation is found...
 
-[01:16:02] Art Bell:  
-Now here's the sixty-four-thousand-dollar question. With inflation, it's much more these days. And that is if, and you're not the only one saying it. So many are. Such a revelation is found. wouldn't it be wonderful? Well,
+[01:16:16] Dannion Brinkley:  
+Wouldn't it be wonderful?
 
-[01:16:19] Art Bell:  
-Yeah, but the question is, would those
+[01:16:17] Art Bell:  
+Well, yeah, but the question is, would those who...
 
-[01:16:30] Art Bell:  
-Status quo. Allow it to be known.
+[01:16:40] Art Bell:  
+The status quo allow it to be known?
 
 [01:16:43] Dannion Brinkley:  
 There is the fun part. Here's what I like best about our generation, the baby boomers. This is 40 to 64. We will face anything. We are not. We are able to look at it because we are evolved in a certain conscious level. Like you said, it's accelerating. We who came at this particular period in time, who entered the earth at this particular time, are the best there is at what we do. We're the best because this is a time of transition in the mental, physical, and spiritual nature of this particular section of involvement in the universe. We powerful spiritual beings. We have existed. We chose to come here, and we were chosen to come here for certain events, for certain experience, and what we call a lifetime. Period. No question. This time is the greatest time, literally, in the history of the evolution of the conscious process, physically, mentally, and spiritually. And we're here. That's every single person on this earth, and every person on here is a powerful and mighty spiritual being with destiny, hope, vision, and succeeding. And they have panoramic life reviews and how they leave this world. I I know about. I don't understand everything about birth. Don't understand everything about Earth changes, but I understand how you leave this world.

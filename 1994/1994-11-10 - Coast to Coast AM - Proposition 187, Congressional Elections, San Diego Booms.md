@@ -2681,13 +2681,13 @@ No, wait a minute. Wait, wait, wait, wait a minute, Rita.
 Yes.
 
 [02:33:19] Art Bell:  
-I live in a Democratic place too. you mean it's a Democrat place,
+I live in a Democratic place too. You mean it's a Democrat place?
 
 [02:33:25] Caller 45 (Rita):  
-right?
+Right.
 
 [02:33:25] Art Bell:  
-Yeah,
+Yeah.
 
 [02:33:27] Caller 45 (Rita):  
 But I think that I think they're finally realizing that I think we had a lot of Republicans to start with, but they were in the closet and they never admitted it. But I think it really showed at this election that there are a lot more out here than we think there are.

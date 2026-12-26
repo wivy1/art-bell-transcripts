@@ -397,13 +397,40 @@ Somewhat.
 All right. Is this then part of a continuing process of creation, or is it a result of the old Big Bang?
 
 [00:33:44] Alan Hale:  
-No. This is. the Big Bang. When we talk about Big Bang, we're actually talking about the formation of the entire universe, which it was preceded this by some time. We're talking processes which have been taking place since then of actual formation of stars, and some of the elements that we see in the gas and dust clouds in interstellar space actually are the result of older stars which have gone supernova and blew a lot of material into space and enriched the material, the gas and dust we see in space.
+No. This is- The Big Bang, when we talk about Big Bang, we're actually talking about the formation of the entire universe, which-
+
+[00:33:51] Art Bell:  
+Right.
+
+[00:33:52] Alan Hale:  
+It was- preceded this by some time. We're talking processes which have been taking place since then of actual formation of stars, and some of the elements that we see in the gas and dust clouds in interstellar space actually are the result of older stars which have gone supernova and blew a lot of material into space and enriched the material, the gas and dust we see in space.
+
+[00:34:14] Art Bell:  
+Uh-huh.
 
 [00:34:14] Alan Hale:  
-Huh. Yeah.
+Yeah.
+
+[00:34:15] Art Bell:  
+Um...
+
+[00:34:17] Alan Hale:  
+Go ahead.
 
 [00:34:17] Art Bell:  
-I've seen some pictures taken from Hubble of what appear to be the actual birthing of stars. Some of the most incredible photographs I've ever seen.
+I've seen some pictures taken from Hubble-
+
+[00:34:20] Alan Hale:  
+Mm-hmm.
+
+[00:34:21] Art Bell:  
+Of what appear to be the actual birthing of stars. Some of the most incredible photographs-
+
+[00:34:26] Alan Hale:  
+Mm-hmm.
+
+[00:34:27] Art Bell:  
+I've ever seen.
 
 [00:34:27] Alan Hale:  
 Yeah, there's that one that I call the lava lamp image. That's a real gorgeous image.

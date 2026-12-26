@@ -967,13 +967,25 @@ Sure.
 And I asked Hal Bowen Sr., I knew quite well at that time. I said, "Where did this come from?" He said, "Well, I'll see what I can find out." Came from Admiral King, who was then CNO, Chief of Naval Operations, who meant, which meant that he was in charge of the general operations of the entire fleet throughout the entire theaters of war. Now, why would a man in his position be concerned about an engineering test? It made no sense to us. I've only much later found out what it was all about, and that would take perhaps more time, even than three hours. But in any case, we were stuck with that test date, so we worked around the clock.
 
 [01:07:28] Art Bell:  
-Can I ask about your thinking at that time. von Neumann obviously knew about the biological damage. Yes. I guess you knew. You shut off the equipment.
+Can I ask about your thinking at that time? Von Neumann obviously knew about the biological damage.
+
+[01:07:36] Al Bielek:  
+Yes.
+
+[01:07:36] Art Bell:  
+I guess you knew. You shut off the equipment.
 
 [01:07:38] Al Bielek:  
-Oh yeah. Talk to him about the biological damage. We saw it ourselves.
+Oh, yes. We knew about the biological damage. We saw it ourselves.
 
 [01:07:42] Art Bell:  
-So, what sort of things were rattling about in your head as you saw another big test coming? Well. Were you scared for yourself?
+So, what sort of things were rattling about in your head as you saw another big test coming?
+
+[01:07:52] Al Bielek:  
+Well...
+
+[01:07:52] Art Bell:  
+Were you scared for yourself, for the men?
 
 [01:07:54] Al Bielek:  
 We were not at that point afraid of the consequences. We figured it was an engineering solution. But when we were hit with this drop dead date, then we did become concerned. In fact, I can say conclusively that three days before the final test of the twelfth, well, wasn't the final test, but the test of the 12th August, that many of the crew members had this gut feeling that something was drastically wrong. I did, Duncan did, and one of the other crew members, who, believe it or not, in a later incarnation wound up as my roommate in Atlanta, who's now dead also. But he, under a certain sort of peculiar circumstances, always revisiting the scene of the crime, so to speak, recalled the night of 9 August 1943 in a diner in Philadelphia where we happened to stop. This was about two years ago. The whole sequence, how terribly worried he was that night, and I was there with him.

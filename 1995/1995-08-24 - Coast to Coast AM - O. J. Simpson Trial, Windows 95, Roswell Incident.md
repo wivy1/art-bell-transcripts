@@ -1714,7 +1714,13 @@ I have no idea.
 Oh. Okay.
 
 [02:05:04] Art Bell:  
-I mean, it's an interesting theory, but you know, I have no idea. I mean, I'm not sure what answer you expected. It's an interesting theory. Mm-hmm. and as good as anybody else's.
+I mean, it's an interesting theory, but you know, I have no idea. I mean, I'm not sure what answer you expected. It's an interesting theory.
+
+[02:05:14] Caller 23:  
+Mm-hmm.
+
+[02:05:16] Art Bell:  
+And as good as anybody else's.
 
 [02:05:18] Caller 23:  
 Okay. One other thing.

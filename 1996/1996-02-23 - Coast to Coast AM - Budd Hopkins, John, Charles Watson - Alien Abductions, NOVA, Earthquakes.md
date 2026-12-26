@@ -192,7 +192,7 @@ Ah, yes. Some kind of some kind of control-mind control, emotional Control, mayb
 There you go.
 
 [00:30:39] John Velez:  
-And then my panic just subsided completely into this really. really calm state where I was completely at ease with the situation, and in fact felt like I knew these beings. I think that can be attributed to the fact that they somehow wipe your memories after these experiences happen, and that every time you see them, it's almost like you're seeing them for the first time until that recognition sets in. There was something very familiar about it at that point.
+And then my panic just subsided completely into this really calm state where I was completely at ease with the situation, and in fact felt like I knew these beings. I think that can be attributed to the fact that they somehow wipe your memories after these experiences happen, and that every time you see them, it's almost like you're seeing them for the first time until that recognition sets in. There was something very familiar about it at that point.
 
 [00:31:08] Art Bell:  
 Was there communication? Did they tell you what they wanted, or why why you, or what was about to happen, or any form of communication other than a feeling of calm?
