@@ -56,7 +56,7 @@ Well, of course, the whole problem in the United States is that the subject has 
 Oh yes
 
 [00:10:08] Steven M. Greer:  
-And doesn't want to lose his job but I will tell you that this book has 69 transcripts of their testimony that's been edited and it has government documents that support many of their stories and it ranges from brigadier generals to colonels to atomic energy commission officials to very senior FAA official who's come forward with explosive proof of these objects.
+And doesn't want to lose his job but I will tell you that this book has 69 transcripts of their testimony that's been edited and it has government documents that support many of their stories and it ranges from brigadier generals to colonels to Atomic Energy Commission officials to very senior FAA official who's come forward with explosive proof of these objects.
 
 [00:10:34] Art Bell:  
 Maybe you could give us some of the best, and you did give us some last time, but then there were some things that I think you couldn't cover until after the fact, right?

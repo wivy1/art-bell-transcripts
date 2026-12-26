@@ -113,7 +113,7 @@ The pyramid itself is believed to be, you know, some 4,000 years old. In reality
 You are so right.
 
 [00:22:08] Gordon-Michael Scallion:  
-So that particular structure is presented. If you you know, I was fortunate enough to go to Egypt. I was very fortunate enough to spend three days, literally by myself, inside of that great pyramid. I was able to do a lot of inner work. I wasn't part of a group. It just happened to work out.
+So that particular structure is presented. If you you know, I was fortunate enough to go to Egypt. I was very fortunate enough to spend three days, literally by myself, inside of that Great Pyramid. I was able to do a lot of inner work. I wasn't part of a group. It just happened to work out.
 
 [00:22:32] Art Bell:  
 Three days?

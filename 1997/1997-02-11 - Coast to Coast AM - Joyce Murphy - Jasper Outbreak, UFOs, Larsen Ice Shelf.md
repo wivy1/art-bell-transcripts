@@ -3179,7 +3179,7 @@ Antarctic.
 Yes, sir.
 
 [02:36:07] Caller 36 (Bob):  
-Well, first thing I wanted to say was that 4,400 square miles is really not really very big. The big island out here is 4,000 square miles. So, in terms of a nice,
+Well, first thing I wanted to say was that 4,400 square miles is really not really very big. The Big Island out here is 4,000 square miles. So, in terms of a nice,
 
 [02:36:22] Art Bell:  
 That's pretty big, my friend.

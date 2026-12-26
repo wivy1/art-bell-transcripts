@@ -557,7 +557,7 @@ The triangle has been very prolific, and I wonder. I once again, when you think 
 That's one good guess.
 
 [01:17:32] David B. Sereda:  
-Well, some people say that the cornerstone, the chief capstone on the great pyramid, is going to return upon their arrival, and that capstone is not only a symbol, but it may even be the shape of their some of their craft themselves, and that's where they would land. And
+Well, some people say that the cornerstone, the chief capstone on the Great Pyramid, is going to return upon their arrival, and that capstone is not only a symbol, but it may even be the shape of their some of their craft themselves, and that's where they would land. And
 
 [01:17:50] Art Bell:  
 Actually, you know, Zahi Hawass had plans to return the capstone in the year 2000.

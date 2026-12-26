@@ -2916,7 +2916,7 @@ Wow.
 Uh huh. And so.
 
 [02:13:50] Art Bell:  
-That's serious news to try and digest this morning, along with my trilateral commission membership. Well,
+That's serious news to try and digest this morning, along with my Trilateral Commission membership. Well,
 
 [02:13:55] Caller 44 (Ten):  
 You know, I'm sure that my soulmate is one of your listeners.

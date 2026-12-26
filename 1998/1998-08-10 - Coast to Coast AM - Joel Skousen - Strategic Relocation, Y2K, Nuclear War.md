@@ -419,7 +419,7 @@ And they also did not test random interaction with other security firms. They te
 Okay, this I buy the social problems that will follow, I buy. But and you know what, I even probably buy what you've been saying about Russia. But what you have said in essence is that President Clinton is a puppet whose strings are being yanked by the one world order crowd, which wants a war between Russia and the U.S. You're saying President Clinton has signed a document saying that the U.S. would absorb a first strike in the interest of peace. I find that not believable. I mean, a president would sign something that would say we would absorb the whole idea of a nuclear deterrent is that if we detect you launching, we're going to launch, and everybody's going to die. Mutual assured destruction, I believe it was called. And you're saying that's all out the window. The president has signed a document saying we would absorb a first strike.
 
 [00:39:18] Joel Skousen:  
-That's right. It occurred on December 10th when it was publicly announced, and the document was signed a few days before, and announced on national public radio. It's in their transcripts.
+That's right. It occurred on December 10th when it was publicly announced, and the document was signed a few days before, and announced on National Public Radio. It's in their transcripts.
 
 [00:39:30] Art Bell:  
 Has Russia made a similar agreement?

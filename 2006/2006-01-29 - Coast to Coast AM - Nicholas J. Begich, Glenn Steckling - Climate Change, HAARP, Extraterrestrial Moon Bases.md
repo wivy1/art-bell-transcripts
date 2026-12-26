@@ -134,7 +134,7 @@ Absolutely. In fact, the articles that ran on the story it baffled scientists he
 That's incredible.
 
 [00:15:17] Nicholas J. Begich:  
-You look at the vegetation footprint across the north slope of Alaska. It's increasing over the last 40 years dramatically when you look compare aerial photographs. And what that does, as snow cover is removed and more dark ground cover is revealed, it increases the amount of heat absorbed, which then creates a huge chain reaction in terms of adding to this problem of climate change. And we see it here first.
+You look at the vegetation footprint across the North Slope of Alaska. It's increasing over the last 40 years dramatically when you look compare aerial photographs. And what that does, as snow cover is removed and more dark ground cover is revealed, it increases the amount of heat absorbed, which then creates a huge chain reaction in terms of adding to this problem of climate change. And we see it here first.
 
 [00:15:41] Art Bell:  
 Well, all right, the glaciers in Alaska-that should certainly illustrate something to us. Over the last, I don't know how many years, how much retreat on average has there been in the glaciers? What's going on with the ice?

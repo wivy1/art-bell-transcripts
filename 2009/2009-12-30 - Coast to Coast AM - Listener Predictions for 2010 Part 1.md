@@ -1793,7 +1793,7 @@ On the international line, you're on the air. Good morning.
 Hello, right on. I'm glad I actually got through. I'm calling from the Yukon.
 
 [01:59:36] Art Bell:  
-From the oh Yukon territory.
+From the oh Yukon Territory.
 
 [01:59:37] Caller 40:  
 Yeah, I can't get through with any of the other numbers.

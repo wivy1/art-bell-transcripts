@@ -257,7 +257,7 @@ It analyzes the signals, and let me describe. I live in Eastern Washington. If I
 Right.
 
 [00:35:24] Peter Davenport:  
-However, if a disc flew down the crest of those Cascade mountains,
+However, if a disc flew down the crest of those Cascade Mountains,
 
 [00:35:30] Art Bell:  
 Okay,

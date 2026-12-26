@@ -2042,7 +2042,7 @@ You want to be abducted?
 Yeah, just for sure. Because I don't.
 
 [02:58:09] Art Bell:  
-Go to such trouble? I mean, why not just have them come down and hover over the space needle for a while? Wouldn't that be cool?
+Go to such trouble? I mean, why not just have them come down and hover over the Space Needle for a while? Wouldn't that be cool?
 
 [02:58:14] Caller 22 (Morris the Cat):  
 Ah, no. Because following every movie, every book that we supposedly had, when they come down, there's always someone that provokes them, pisses them off, shoots them, kills them, or as Independence Day. Right.

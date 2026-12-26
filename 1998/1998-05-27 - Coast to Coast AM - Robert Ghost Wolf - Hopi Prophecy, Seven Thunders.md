@@ -155,7 +155,7 @@ Well, that's a we both know where you and I and so many others know where what t
 Yes, we do.
 
 [00:24:25] Caller 3:  
-Something I thought you might find really interesting out of this is because you've been in the sarcophagus and the great pyramid.
+Something I thought you might find really interesting out of this is because you've been in the sarcophagus and the Great Pyramid.
 
 [00:24:34] Art Bell:  
 Yes.
