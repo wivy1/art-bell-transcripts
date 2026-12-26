@@ -815,7 +815,7 @@ Really?
 Yes.
 
 [01:39:08] Art Bell:  
-All right. Twenty-four hours a day.
+All right. 24 hours a day.
 
 [01:39:10] Edward A. Dames:  
 And they can- Or they can go to your website. Click over to our website. If people have an email to send me any hate mail, you're welcome to click on my name at the PSI TECH website under the contact section, and my email address is there.

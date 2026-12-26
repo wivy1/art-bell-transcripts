@@ -3332,7 +3332,7 @@ That's correct.
 Well, the reason I brought that up was, you know, when you get some of these guys who report on Area 51 being in the you know in the saucers, they say, Well, they've got no food there. Yep, they've got no water there. Right, they've got no conveniences there." Well, let me ask you something. If you could fold space and go to Australia to go to your favorite deli and get there in two minutes, would you take water? Would you take food? Would you take a bathroom with you?
 
 [03:16:49] Art Bell:  
-That's right. Listen, if only that could be, you have no idea how tired I am of spending time on 747s, eight or nine or ten or eleven hours, or if it's South Africa, eighteen hours in one direction and twenty four hours on the other, that ruins your day. Yeah, I'm just waiting for a little folding. I'm all for it.
+That's right. Listen, if only that could be, you have no idea how tired I am of spending time on 747s, eight or nine or ten or eleven hours, or if it's South Africa, 18 hours in one direction and 24 hours on the other, that ruins your day. Yeah, I'm just waiting for a little folding. I'm all for it.
 
 [03:17:14] Caller 45 (Phil):  
 I think it makes you appreciate it too. I know that eight-hour flight for you to Paris must have made you really appreciate it when you got there.

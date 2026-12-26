@@ -1035,7 +1035,7 @@ Not really. No, it has to do with somebody else, and it is the main reason that 
 All right,
 
 [01:33:39] Peter Robbins:  
-Twelve hours a day.
+12 hours a day.
 
 [01:33:40] Art Bell:  
 You've got it.

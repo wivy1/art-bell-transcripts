@@ -2112,7 +2112,7 @@ And you're saying that NEXRAD is just simply faulty, and that's why we're seeing
 Absolutely, it's horribly faulty. The exchange on Richard is probably going to want to get hold of these folks because some of the points he does bring up is extremely valid. It's just wrong data.
 
 [01:41:32] Art Bell:  
-Okay, well here's what I don't understand, and I'm confused, and Richard is confused as well. I read you this letter from this individual who validates everything in terms of this being absolutely real to the degree that if he goes public with it, he's going to get killed. He won't live another forty eight hours.
+Okay, well here's what I don't understand, and I'm confused, and Richard is confused as well. I read you this letter from this individual who validates everything in terms of this being absolutely real to the degree that if he goes public with it, he's going to get killed. He won't live another 48 hours.
 
 [01:41:53] Robert A.M. Stephens:  
 Fine, there's no question. But we're talking two different subjects.

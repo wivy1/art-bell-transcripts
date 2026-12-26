@@ -1612,7 +1612,7 @@ In other words, almost 100 miles between this gentleman's physical location and 
 They may. Those would be some flares.
 
 [01:49:43] Peter Davenport:  
-Yeah. And in addition, let it be said as well that this sighting took place. This gentleman cited the time of 8:20 p.m., and the flares were not launched until at least an hour and ten minutes later, perhaps more like an hour and a half later. And there are still people who argue passionately, who argue, attempt to argue cogently, although that doesn't work, of course, that the whole thing was caused by flares. And it is terribly alarming to me, you know. If the government can bury this one, if they can get away with this one, Art,
+Yeah. And in addition, let it be said as well that this sighting took place. This gentleman cited the time of 8:20 p.m., and the flares were not launched until at least an hour and 10 minutes later, perhaps more like an hour and a half later. And there are still people who argue passionately, who argue, attempt to argue cogently, although that doesn't work, of course, that the whole thing was caused by flares. And it is terribly alarming to me, you know. If the government can bury this one, if they can get away with this one, Art,
 
 [01:50:21] Art Bell:  
 They can bury anything.

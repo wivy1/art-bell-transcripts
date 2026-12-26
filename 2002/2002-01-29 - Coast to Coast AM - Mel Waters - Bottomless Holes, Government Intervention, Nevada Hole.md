@@ -248,7 +248,7 @@ Yes, Dave.
 Well, unlike a couple callers ago, I choose not to be lowered in that hole. But anyways, I was calling to find out if you've heard any other additional information on Mel's hole.
 
 [00:31:34] Art Bell:  
-Well, if you'll just wait fifteen minutes, Mel Waters, or twenty minutes, Mel Waters will be here, and so not only will we find out about Mel's Hole, but we'll find out about this new incredible hole that he has been led to.
+Well, if you'll just wait 15 minutes, Mel Waters, or 20 minutes, Mel Waters will be here, and so not only will we find out about Mel's Hole, but we'll find out about this new incredible hole that he has been led to.
 
 [00:31:50] Caller 4 (Dave):  
 Well, that sounds good because the last time I caught anything, it was just on the Best of Art Bell when you were probably out of town or something.

@@ -1222,7 +1222,7 @@ I have written a book and I wrote a book on Tsunami: The Underrated Hazard, and 
 I well, why would you say that some in the scientific community consider it appalling? From what point of view?
 
 [02:20:28] Ted Bryant:  
-Look, in thirty seconds or about one paragraph, I can ruin another scientist's career. And there are people who are science tends. It's not a very fair area. There are people who jealousy or people who think higher themselves.
+Look, in 30 seconds or about one paragraph, I can ruin another scientist's career. And there are people who are science tends. It's not a very fair area. There are people who jealousy or people who think higher themselves.
 
 [02:20:49] Art Bell:  
 Oh, I've heard those things myself.

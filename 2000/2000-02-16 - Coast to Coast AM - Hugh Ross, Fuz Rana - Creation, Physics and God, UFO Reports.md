@@ -281,7 +281,7 @@ No, I think that is Earth time.
 Well, if it is Earth time, then it should have been done in six Earth days.
 
 [00:29:40] Hugh Ross:  
-The Hebrew word for day, yom, can mean a long period of time, twenty four hours or approximately twelve hours. All three are listed there in the Hebrew lexicon. Also in Biblical Hebrew, there is no word for a long period of time except that word day. As in English, we have several dozen options for describing a long period of time. In Biblical Hebrew, your only option is that word yom, that's translated day in most of our English translations.
+The Hebrew word for day, yom, can mean a long period of time, 24 hours or approximately 12 hours. All three are listed there in the Hebrew lexicon. Also in Biblical Hebrew, there is no word for a long period of time except that word day. As in English, we have several dozen options for describing a long period of time. In Biblical Hebrew, your only option is that word yom, that's translated day in most of our English translations.
 
 [00:30:15] Art Bell:  
 If there was, and I'm still struggling with this prior to the Big Bang thing, if there was no time and matter and space, well, there must have been space. You're going to get silly layman's questions.

@@ -1658,7 +1658,7 @@ If you check out the website at `delphiassociates.org`, `www.delphiassociates.or
 The one we've got a link to.
 
 [02:28:08] Sean David Morton:  
-Yes, which you have a link on our bell. You can actually order the newsletter directly from the website. It's all point and click. It's very easy. We have operators actually standing by. We actually told the girls in the office that they're twenty four hours. It's a great service. They've probably got maybe 20 people standing by ready to take calls. So just to make it real easy, one phone number is 888-452-7999. That's triple eight, four fifty-two, seven, triple nine, 888-452-7999.
+Yes, which you have a link on our bell. You can actually order the newsletter directly from the website. It's all point and click. It's very easy. We have operators actually standing by. We actually told the girls in the office that they're 24 hours. It's a great service. They've probably got maybe 20 people standing by ready to take calls. So just to make it real easy, one phone number is 888-452-7999. That's triple eight, four fifty-two, seven, triple nine, 888-452-7999.
 
 [02:28:42] Art Bell:  
 And that would be answered even right now.

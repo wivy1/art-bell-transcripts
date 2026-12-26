@@ -1078,7 +1078,7 @@ Yes, let me explain what essentially what happened was interesting. Joan, a frie
 Really?
 
 [01:12:25] Michael C. Luckman:  
-I wouldn't normally, you know, I don't often call in to talk on shows, but unless I'm invited as a guest, but sometimes I do. In this case, she was pleading, so I called her up and I laid out on her in about 10 minutes. And you know how Joan is: talk, talk, talk. Well, she just kept her mouth shut for the whole ten minutes, and I proceeded as much as a person could possibly do in 10 minutes to lay out for her the extent of the cover up. She was aware of the she had she was upset because she had seen a report on CNN regarding the Washington news conference that was held by the Disclosure Project, and she saw all of these military guys up there.
+I wouldn't normally, you know, I don't often call in to talk on shows, but unless I'm invited as a guest, but sometimes I do. In this case, she was pleading, so I called her up and I laid out on her in about 10 minutes. And you know how Joan is: talk, talk, talk. Well, she just kept her mouth shut for the whole 10 minutes, and I proceeded as much as a person could possibly do in 10 minutes to lay out for her the extent of the cover up. She was aware of the she had she was upset because she had seen a report on CNN regarding the Washington news conference that was held by the Disclosure Project, and she saw all of these military guys up there.
 
 [01:13:10] Art Bell:  
 You refer to Dr. Greer's,

@@ -782,7 +782,7 @@ These are things like earthquakes, terrorist attacks, and so on - they're not pl
 Yes.
 
 [00:49:37] Dean Radin:  
-When you look at those events, and by the way, most of those are natural disasters, besides the terrorist attacks, they're mostly natural disasters, which don't tend to give a very interesting result. You can do what's called a cross-correlation analysis, where you look at the moment that the event occurs, like the beginning of an earthquake, and then you slide in time the data, so you slide forward in time, you slide backwards in time, to see if the event has something like a precursor. You know, maybe there's nothing happening at time zero, but if you start going back ten minutes, thirty minutes, an hour before the event. Maybe there's something happening before.
+When you look at those events, and by the way, most of those are natural disasters, besides the terrorist attacks, they're mostly natural disasters, which don't tend to give a very interesting result. You can do what's called a cross-correlation analysis, where you look at the moment that the event occurs, like the beginning of an earthquake, and then you slide in time the data, so you slide forward in time, you slide backwards in time, to see if the event has something like a precursor. You know, maybe there's nothing happening at time zero, but if you start going back 10 minutes, 30 minutes, an hour before the event. Maybe there's something happening before.
 
 [00:50:18] Art Bell:  
 Right.

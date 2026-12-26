@@ -134,7 +134,7 @@ So yes, it's a tight space in there, and I've now, after two weeks having had th
 In other words, he was suggesting the tumor, the out of control, the cancer, was actually part of your brain. I mean, was that a joke, or does- do the cells actually, when they're there, function as the brain functions in some way? Is that what you say?
 
 [00:10:46] Terence McKenna:  
-Well, apparently so. In other words, these doctors say it had to have been there a year or eighteen months, and in that year and eighteen months, I've noticed that I- they put- I got some bifocals. I noticed I was a little more forgetful, but I certainly didn't feel like somebody who was at risk for brain seizure.
+Well, apparently so. In other words, these doctors say it had to have been there a year or 18 months, and in that year and 18 months, I've noticed that I- they put- I got some bifocals. I noticed I was a little more forgetful, but I certainly didn't feel like somebody who was at risk for brain seizure.
 
 [00:11:11] Art Bell:  
 The seizure itself, Terence, were you- did you just pass out? Were you in convulsions? What happened?

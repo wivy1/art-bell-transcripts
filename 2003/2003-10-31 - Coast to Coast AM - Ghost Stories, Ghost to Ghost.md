@@ -931,7 +931,7 @@ Okay, so it was raining that weekend, like it can rain in Houston in the coastal
 Yes.
 
 [00:55:23] Caller 8 (Pat):  
-So I jumped up to go see what was wrong with them, but as I was getting out of the bed, I felt a cold, cold feeling just start from one side of me on my right side, and it must have taken maybe ten seconds to go half all the way through my body. It was the coldest that I've ever been in my life. It's just really hard to describe.
+So I jumped up to go see what was wrong with them, but as I was getting out of the bed, I felt a cold, cold feeling just start from one side of me on my right side, and it must have taken maybe 10 seconds to go half all the way through my body. It was the coldest that I've ever been in my life. It's just really hard to describe.
 
 [00:55:46] Art Bell:  
 And you could actually feel it moving across your body?

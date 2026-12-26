@@ -1574,7 +1574,7 @@ No, not at all. And I don't advise buying stocks and companies because I don't b
 Yeah, we'll convert that to a. Yeah, right. Darn it. Yeah, I did. I took it out, so I understand the emotion that brought on that.
 
 [02:02:17] Gerald Celente:  
-So then, what I did is, I then went to the bank, got the money out of the bank, and transferred more of that money into gold coins, because I'm watching these things. I'm an hour and forty-five minutes north of New York City. This is we're in a this is like a bomb shelter for New York City.
+So then, what I did is, I then went to the bank, got the money out of the bank, and transferred more of that money into gold coins, because I'm watching these things. I'm an hour and 45 minutes north of New York City. This is we're in a this is like a bomb shelter for New York City.
 
 [02:02:38] Art Bell:  
 Right, but Gerald, you know, if things got so bad that you could only safely trade in gold and money wasn't worth anything, if it got that to that point,

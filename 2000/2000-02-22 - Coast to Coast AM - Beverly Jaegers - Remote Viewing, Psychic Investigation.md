@@ -3143,7 +3143,7 @@ Well, fortunately, you survived that, and it sounds like a lot more. What I want
 That's right.
 
 [02:36:51] Caller 22 (Marcus):  
-I have to commend you. That first forty-five minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. 45 minutes you spent, you know, well, as polite as possible. Well, yes, it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
+I have to commend you. That first 45 minutes, I mean, you should be at the United Nations negotiating. I mean, how you diplomatically? I mean, these people. All you were asking is, does God hear prayers from other people other than Christians? And they couldn't answer the question. 45 minutes you spent, you know, well, as polite as possible. Well, yes, it was a waste of time. They couldn't just come out with yes, no, or we don't know. You know.
 
 [02:37:21] Art Bell:  
 But the fact of the matter is, in order for that to come across to you, the listener, I would like to point out, it is not necessary. to be jumping all over somebody. In fact, when you just do it calmly and reasonably, then the message couldn't come through stronger, as evidenced by your call just now.

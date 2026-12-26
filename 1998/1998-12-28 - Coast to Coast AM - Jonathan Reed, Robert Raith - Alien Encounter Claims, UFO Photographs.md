@@ -580,7 +580,7 @@ Right, I got him back in my car.
 Right.
 
 [00:36:05] Jonathan Reed:  
-I drove home to my house. It was about an hour, hour and fifteen minutes away.
+I drove home to my house. It was about an hour, hour and 15 minutes away.
 
 [00:36:11] Art Bell:  
 Now, it must have been some drive.

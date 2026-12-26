@@ -394,7 +394,7 @@ Yeah, and so yeah, they weren't happy, so they discussed that, and then, but act
 Yes,
 
 [00:33:56] Phillip H. Krapf:  
-Because it was just-we came so close. They-they said, "Okay, it's going to go ahead," and it was supposed to start at the beginning of this year. And then nineteen days later,
+Because it was just-we came so close. They-they said, "Okay, it's going to go ahead," and it was supposed to start at the beginning of this year. And then 19 days later,
 
 [00:34:06] Art Bell:  
 September,

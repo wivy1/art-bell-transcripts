@@ -884,7 +884,7 @@ I think that's a good point about the Pope. You know, if the Vatican and the Pop
 I'll be darned. Back to something we discussed sort of a few little while ago. If I were to ask you to guess, just a guess, Professor, about whether there are nuclear weapons in space, what would your guess have to be?
 
 [01:50:52] Steven Starr:  
-I don't think there are. Although I would say that you know I have no way to know that they're not. I think that the they don't really have to keep them in space because they have so many ready to go here on Earth that can hit they can hit any target they want on Earth in at least at the very most an hour and most of the time thirty minutes or less.
+I don't think there are. Although I would say that you know I have no way to know that they're not. I think that the they don't really have to keep them in space because they have so many ready to go here on Earth that can hit they can hit any target they want on Earth in at least at the very most an hour and most of the time 30 minutes or less.
 
 [01:51:14] Art Bell:  
 Usually, if we can do something, we do it, and I'll leave it. Yeah,

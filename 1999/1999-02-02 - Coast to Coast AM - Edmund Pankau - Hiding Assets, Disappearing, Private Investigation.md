@@ -1470,7 +1470,7 @@ All right, take care. That's amazing. They can really take your driver's license
 Oh yeah!
 
 [01:24:49] Art Bell:  
-Holy smokes! I had no idea they could do that. I thought a year, eighteen months, maybe, but until he's fifty.
+Holy smokes! I had no idea they could do that. I thought a year, 18 months, maybe, but until he's fifty.
 
 [01:24:57] Edmund Pankau:  
 Well, the law can really be out of sync. Look at these cases where people that had no knowledge whatsoever that their tenant was doing drugs have lose their homes and properties and everything.
