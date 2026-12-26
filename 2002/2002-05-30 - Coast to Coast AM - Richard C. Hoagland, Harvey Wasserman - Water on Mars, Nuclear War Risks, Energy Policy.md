@@ -1605,7 +1605,13 @@ That's correct,
 Basically to keep getting oil.
 
 [01:39:15] Harvey Wasserman:  
-The way to kick the butts of the Saudis is to build our own wind power. I agree, and and that's going to happen because the art bells of the world understand that this needs to happen. There is a political dimension here that will help drive the economics, but the reality is the economics are there. Wind power, which was viewed as kind of a Don Quixote, you know, tree hugger technology 20 years ago, is now literally the cheapest form of new electrical generation.
+The way to kick the butts of the Saudis is to build our own wind power.
+
+[01:39:20] Art Bell:  
+I agree.
+
+[01:39:21] Harvey Wasserman:  
+And that's going to happen because the Art Bells of the world understand that this needs to happen. There is a political dimension here that will help drive the economics, but the reality is the economics are there. Wind power, which was viewed as kind of a Don Quixote, you know, tree hugger technology 20 years ago, is now literally the cheapest form of new electrical generation.
 
 [01:39:41] Art Bell:  
 I know,

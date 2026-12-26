@@ -712,7 +712,7 @@ Oh, hello, Robert.
 Good morning.
 
 [01:07:01] Caller 8:  
-I am so glad that I finally got through the art bell show to you, because you just seem to be on my whole mental wavelength of things that I myself have been doing and studying and researching. And where I also lived in Arizona, Robert, and I'm going back there. I didn't hear the first part of the show too much, about the last half hour, because I just got off of work. But
+I am so glad that I finally got through the Art Bell show to you, because you just seem to be on my whole mental wavelength of things that I myself have been doing and studying and researching. And where I also lived in Arizona, Robert, and I'm going back there. I didn't hear the first part of the show too much, about the last half hour, because I just got off of work. But
 
 [01:07:33] Art Bell:  
 All right, do you have a question?

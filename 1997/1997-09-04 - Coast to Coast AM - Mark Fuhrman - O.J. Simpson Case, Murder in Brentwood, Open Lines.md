@@ -2126,7 +2126,7 @@ I think I'm the first person in Des Moines that's ever called you. Am I correct?
 No, no.
 
 [03:44:20] Caller 15 (Jerry):  
-I've listened to you for months now. I got. I got started from a person that works at the zoo. He says you've got to listen to this art Bell. He talks about UFOs and everything that you're interested in. We have a lot in common. I'm a mason myself.
+I've listened to you for months now. I got. I got started from a person that works at the zoo. He says you've got to listen to this Art Bell. He talks about UFOs and everything that you're interested in. We have a lot in common. I'm a mason myself.
 
 [03:44:33] Art Bell:  
 You are.
