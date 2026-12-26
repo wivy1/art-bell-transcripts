@@ -71,10 +71,10 @@ Yeah, in fact, I was went through one of those in the Alaskan earthquake in 1964
 There had there was another eight point earthquake, Doctor, north of Japan. It seems like now about a month ago, and we were hoping not to see one of this magnitude in the southern Pacific area, where this appears now to have occurred. If it's correct. At any rate, back to the subject at hand. You, we discussed what this is. It's acres of antenna, antennae, I guess, that is designed to transmit specifically a very narrow beam with incredibly strong signal to our ionosphere. Doctor, what is our ionosphere?
 
 [00:23:15] Nicholas J. Begich:  
-It is a. It can be visualized simply as a an energy bubble around the planet that keeps incoming radiations of various kinds that would be damaging to us, like X rays and cosmic rays, from entering our immediate environment where they would make life impossible on the planet. So it actually can be visualized as a protective layer. It's approximately fifty to six hundred and twenty miles above the Earth's surface, and it you know it is in fact you might consider it a naturally occurring safety shield around the planet. Would probably be the easiest way to describe.
+It is a. It can be visualized simply as a an energy bubble around the planet that keeps incoming radiations of various kinds that would be damaging to us, like X rays and cosmic rays, from entering our immediate environment where they would make life impossible on the planet. So it actually can be visualized as a protective layer. It's approximately 50 to 620 miles above the Earth's surface, and it, you know, it is in fact- you might consider it a naturally occurring safety shield around the planet. Would probably be the easiest way to describe it.
 
 [00:23:53] Art Bell:  
-Did you say fifty to six hundred and fifty miles?
+Did you say 50 to 650 miles?
 
 [00:23:58] Nicholas J. Begich:  
 Yes, above the Earth's surface.
@@ -420,10 +420,22 @@ I believe that it was suggested either there and something else I read. I've don
 Absolutely correct. In fact, we have an Air Force document cited in our book. It's called Low-Intensity Conflict and Modern Technology that has two chapters of importance. One on EMP, which we already covered, electromagnetic pulses, and the other is on biological effects of pulsed radio frequency, which is what we're talking about here today. And what that says in that document is it can not only make people ill, it can stop a heart, it can create brain entrainment to create total disorientation or or rapid and radical mood swings. It can create what they call anomalous brainwave patterns. That they that that the way they phrase it and the way they state it, you're talking about those things that hit into that sixth sense area of enhancement of abilities. The way they frame it, but the fact of the matter is, the operator of pulsed radio frequency weapons, and in this book, it was for tactical weapons, battlefield kind of weapons. What we have with HAARP is the biggest delivery system ever contemplated by man, and except in the sense it was contemplated by J. F. Gordon MacDonald, who I referenced earlier, who said if you could electronically stroke the ionosphere in just the right wave with just the right amount of energy, you could create mood swings over entire geographical regions.
 
 [01:29:15] Art Bell:  
-All right. Now, I want to backtrack with you just one second, please. You said pulsed emissions between one and twenty-two hertz. Did you say?
+All right. Now, I want to backtrack with you just one second, please. You said pulsed emissions between 1 and 22 hertz, did you say?
 
 [01:29:24] Nicholas J. Begich:  
-I said twenty twenty hertz. That's what what Heckscher said. But actually, the ability to pulse for brainwave frequency is much is a little bit bigger than that.
+I said 20. 20 hertz is-
+
+[01:29:26] Art Bell:  
+20 hertz.
+
+[01:29:26] Nicholas J. Begich:  
+That's what Heckscher said. But actually, the ability to pulse for brainwave frequency
+
+[01:29:31] Art Bell:  
+Yes.
+
+[01:29:32] Nicholas J. Begich:  
+is much- is a little bit bigger than that.
 
 [01:29:33] Art Bell:  
 All right, all right. But what I'm getting out of here is if the goal of that is to map things underground on the earth, then standing upon the ground and absorbing more radiation, arguably would be poor little electromagnetic human beings that are strolling about. In other words, it's got to go through us to get to the earth, and God knows it's got to be strong to get into the earth to do that mapping.

@@ -389,7 +389,13 @@ We are down by 70%.
 The street price of cocaine is $25 a gram.
 
 [00:39:49] Peter Gorman:  
-New York City, roughly twenty, 25%, according to New York City police, which is phenomenally high percentage. It's twenty-five bucks in a crime. God. You know somebody, it's fifteen bucks. It used to be one hundred and twenty-five for that same gram.
+New York City, roughly 20, 25%, according to New York City police, which is phenomenally high percentage. It's 25 bucks in a crime.
+
+[00:40:00] Art Bell:  
+My God.
+
+[00:40:01] Peter Gorman:  
+If you know somebody, it's 15 bucks. It used to be 125 for that same gram.
 
 [00:40:05] Art Bell:  
 That's incredible.

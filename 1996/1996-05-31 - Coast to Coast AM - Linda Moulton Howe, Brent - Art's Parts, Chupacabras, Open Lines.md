@@ -122,13 +122,19 @@ Yeah, that's right. And second, when the five little squares were weighed and me
 [00:14:44] Linda Moulton Howe:  
 And we reported that on our first report about this, and there was a very sharp listener in Denver, Pennsylvania, who faxed me and said, "If those measurements are correct, six by six by one millimeters, then and it's a 99% and above aluminum, then it should weigh 97 milligrams, not a hundred and sixty. And this was based on the fact that the density of aluminum is 2.7 grams per cubic centimeter.
 
-Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed 97 milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is 4.4 grams per cubic centimeter, and that is one point six times more dense than one would expect for more than 99% aluminum.
+Density relates to how tightly atoms are packed into a specific space, while weight measures the whole mass of something. That's what we put in a scale to weigh. Well, density is relating to how tightly the atoms are packed into a specific space. In the case of the little squares of that specific size, six by six by one millimeters, they should have weighed 97 milligrams, not a hundred and sixty. And the discrepancy in weight means that each little square's density is 4.4 grams per cubic centimeter.
+
+[00:16:03] Art Bell:  
+Wow.
+
+[00:16:04] Linda Moulton Howe:  
+And that is 1.6 times more dense than one would expect for more than 99% aluminum.
 
 [00:16:13] Art Bell:  
-Is that one point six? In other words, a hundred and sixty percent? No.
+Is that 1.6? In other words, 160%? No.
 
 [00:16:22] Linda Moulton Howe:  
-One point six times.
+1.6 times.
 
 [00:16:24] Art Bell:  
 Times.

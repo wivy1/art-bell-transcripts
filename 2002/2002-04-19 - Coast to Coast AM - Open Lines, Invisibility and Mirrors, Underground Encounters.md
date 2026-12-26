@@ -2301,10 +2301,10 @@ I'll get a really high allowance.
 Like how big?
 
 [02:24:19] Caller 2 (recording):  
-Fifty dollars each week. Fifty
+Fifty dollars each week.
 
 [02:24:21] Art Bell (recording):  
-Dollars a week?
+Fifty dollars a week?
 
 [02:24:22] Caller 2 (recording):  
 Yeah. I do so much around here.
@@ -2316,7 +2316,13 @@ Oh, what do you presently get?
 Five dollars.
 
 [02:24:28] Art Bell (recording):  
-So you don't want much then. You want a ten times boost in your allowance. Yeah. But what would you be willing to do for that?
+So you don't want much then. You want a ten times boost in your allowance.
+
+[02:24:33] Caller 2 (recording):  
+Yeah.
+
+[02:24:34] Art Bell (recording):  
+But what would you be willing to do for that?
 
 [02:24:35] Caller 2 (recording):  
 Do laundry, do the dishes, clean the living room, my brothers and sisters' bedroom.
