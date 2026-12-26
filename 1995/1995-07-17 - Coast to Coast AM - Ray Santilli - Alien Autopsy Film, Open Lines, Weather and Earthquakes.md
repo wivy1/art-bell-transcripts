@@ -3120,7 +3120,7 @@ Right. Well, that was my concern about it earlier on another radio talk show. Th
 C-SPAN 2 would be the U.S. Senate.
 
 [02:55:30] Caller 41:  
-Okay,
+Okay.
 
 [02:55:31] Art Bell:  
 And so yes, call them.

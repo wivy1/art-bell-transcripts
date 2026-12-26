@@ -774,7 +774,7 @@ Yeah.
 I know that I was once near a slaughterhouse, and there was a kind of an instinctual fear that I felt. Aside from the smell, yeah, there was a fear, and it was-it was almost like an animal fear.
 
 [00:58:28] Caller 12 (Mike):  
-Yeah,
+Yeah.
 
 [00:58:28] Art Bell:  
 And I can remember it.

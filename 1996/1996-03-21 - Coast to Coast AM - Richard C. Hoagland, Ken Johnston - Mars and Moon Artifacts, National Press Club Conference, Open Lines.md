@@ -292,7 +292,7 @@ Yes, correct.
 So this represented a significant investment of student personal resources. When he got the frames back, one of the first things he immediately noticed was what he thought was the absolutely lousy quality of this frame 4822, and he called me up and he was kind of bitching and moaning, and I asked him to look on the photograph to see if this structure we call the castle, this glittering glass thing hanging 9 miles above the moon, was present on his version of this frame.
 
 [00:30:03] Art Bell:  
-Yes,
+Yes.
 
 [00:30:03] Richard C. Hoagland:  
 And he admitted. I mean, he found it, and he was quite excited because this represented the first confirmation outside of my Goddard source that had been provided to me initially, that an average person ordering the photograph through NASA could get this frame with this structure. He then proceeded to send me the original negative after he made duplicates and prints and all that. And when we got it and compared it to our own data, we then realized that Alex Cook had made a major step forward in the investigation at that point because his frame, the Cook 4822, contained the first stereo pair of the castle, an image taken a few minutes later showing it had changed the angle and position over the surface, so we can get a 3D stereo comparison with actually how big it is and how far away it is.
@@ -1200,7 +1200,7 @@ Yes,
 Which would explain the dinosaurs. You know, quite literally because they would have been here long before Adam, obviously.
 
 [01:56:56] Art Bell:  
-Yes,
+Yes.
 
 [01:56:57] Caller 3:  
 But listen, I was looking through the Bible here, or looking through what's called a concordance, and I found references to crystal. What Here's the what if. What if these things were made by angelic beings before the you know the creation of mankind?

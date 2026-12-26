@@ -1178,7 +1178,7 @@ Sure, is why I brought Ron on first because his level of excitement was unpreced
 Well, one of the things that I've tried to do in organizing enterprise over the years is to bring a number of other people with a number of different backgrounds and disciplines and psychological perspectives to serve as a counterweight to my job, which is to push the envelope.
 
 [01:39:21] Art Bell:  
-Sure,
+Sure.
 
 [01:39:22] Richard C. Hoagland:  
 That's what leadership is all about. And so, you know, I have several tests that I run. I have you know Susan Caravan, and I make many many jokes about the Caravan test. If I can show Susan something on a screen and she recognizes it, then I know it'll fly in Poughkeepsie. Well, Ron, as a professional, you know, thirty plus years in the field, he became the professional test. If he could see this stuff and could agree with me that it was pretty damn interesting, then I knew we had something to go with.

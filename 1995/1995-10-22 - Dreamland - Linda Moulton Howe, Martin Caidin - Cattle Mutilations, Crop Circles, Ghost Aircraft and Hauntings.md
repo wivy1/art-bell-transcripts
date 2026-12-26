@@ -1348,7 +1348,7 @@ Actually, though, Martin, I do have some photographs of these UFOs supposedly in
 No, I've seen them too, Art. My point was, if the airliner was hit, there has to be a complete record of the incident that took place.
 
 [02:01:15] Art Bell:  
-That's true,
+That's true.
 
 [02:01:16] Martin Caidin:  
 And there should be photographs showing what damage was sustained or not. And look, one of the things that always gets me about these reports, and I want to make it clear, I've chased what what I call UFOs in jet fighters and other planes, and in all the reports on UFOs, and they usually report these things go off the radar screen at 4,500 miles an hour, or can be seen being tracked. But not once, not one single time, has it ever been mentioned of a sonic boom of something doing 4,500 miles an hour at low altitude, and that is flat impossible.

@@ -593,7 +593,7 @@ Yes,
 It was on John Glenn's upcoming flight.
 
 [01:27:20] Art Bell:  
-Yes,
+Yes.
 
 [01:27:21] Richard C. Hoagland:  
 But did you notice in his offhand remarks he talked about them sending him to Mars? We are going to reverse Bill Clinton, David Oates, and I, and in the next couple days or a few days we may have some interesting insights into what was going through the president's mind. Speaking of David Oates, on my birthday, which is the 25th of this month, which is two days after the final April orbits over Cydonia and photographs are taken, David and I will be at the Del Mar Hilton in Del Mar, California, which is in northern San Diego.

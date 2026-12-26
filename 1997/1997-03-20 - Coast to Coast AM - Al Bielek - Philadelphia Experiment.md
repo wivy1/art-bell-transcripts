@@ -133,7 +133,7 @@ Right,
 And according to the textbooks, the lines of force go from the north pole to the south pole, and they interconnect in a more or less linear manner, which is not true, because there is apparatus exists today to prove that the magnetic field of the north pole does not cross over and to the south pole or vice versa, there is a wall in the middle called the Bloch wall, where the two fields intermingle, and this is actually observable with the proper equipment. It's not observable by using the old tried and true method of iron filings, because what you do when you use iron filings is you magnetize each one of those little pieces of iron, and they all become magnets in a line, and they all line up like there was no external field.
 
 [00:11:39] Art Bell:  
-That's true,
+That's true.
 
 [00:11:40] Al Bielek:  
 And consequently, it does not show the true field.

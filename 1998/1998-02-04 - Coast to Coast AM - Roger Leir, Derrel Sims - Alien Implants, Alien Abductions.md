@@ -681,7 +681,7 @@ Of course.
 And also it jerks away before you feel pain.
 
 [00:52:50] Art Bell:  
-Right,
+Right.
 
 [00:52:51] Roger Leir:  
 Those are done with proprioceptors, and we have them in the finger pads. We have them in the bottom of the feet. We have them in the lips. Also, if you grab a glass with your hand, what is in your hand just crush the glass, or why don't you just simply drop it on the floor? Proprioceptors, little tiny sense organs and organs of nerves, usually located in those areas that I indicated, but remember, these objects were found virtually next to bone. They don't belong there, and the tissue surrounding these objects were just loaded with them.

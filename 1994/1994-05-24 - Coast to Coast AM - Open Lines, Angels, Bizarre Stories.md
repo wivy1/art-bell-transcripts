@@ -607,13 +607,13 @@ KNUS Denver. Yes. Hi, Jerry.
 Yeah. I called to make a couple comments on First, the part about the angels.
 
 [00:50:12] Art Bell:  
-Yes,
+Yes.
 
 [00:50:12] Caller 7 (Jerry):  
 I really believe the last lady that you just talked to, she spoke about that the angels are the foot soldiers.
 
 [00:50:22] Art Bell:  
-Right,
+Right.
 
 [00:50:22] Caller 7 (Jerry):  
 And I kind of sort of believe along that line that the God, I believe in God, believe in pretty fundamental Bible believing, I believe that God created the angels and below him and man's created below the angels, and that we are spiritual beings with a body and.
@@ -637,7 +637,7 @@ And yet, sir, a lot of the angels that appear to people come as visions of the d
 Yeah, and there's a lot of it to me that is a mystery, as it is with you.
 
 [00:51:11] Art Bell:  
-Yes,
+Yes.
 
 [00:51:12] Caller 7 (Jerry):  
 But at the same time, I really believe, from just my own digging through the Bible, that there's a there's two forces out there. If you believe like I do, and I'm a real believer in the whole conspiracy theory that there is there's a battle going on out there, and the Bible says that that it's a spiritual battle. It's not something that's fought in with our flesh and bones, but it's a spiritual thing that's going on.
@@ -972,7 +972,7 @@ All right,
 And you know, go off the deep end, arresting people or putting them on trial when they have no authority to do this.
 
 [01:08:30] Art Bell:  
-Right,
+Right.
 
 [01:08:31] Caller 11:  
 And it's kind of scary. You know, it's getting real scary, and you hear more and more people taking up this thought.

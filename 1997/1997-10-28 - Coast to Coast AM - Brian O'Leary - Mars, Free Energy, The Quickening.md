@@ -1052,7 +1052,7 @@ Hi, Nick.
 I would like to. I know you normally don't like to do this because it's sort of limited interest. This is a ham radio story. Can I tell it?
 
 [01:26:17] Art Bell:  
-Yeah,
+Yeah.
 
 [01:26:18] Caller 17 (Nick):  
 But it has a little different twist. Well, Saturday morning, Sunday morning, and Monday morning, and one night last week, I think it was Wednesday.

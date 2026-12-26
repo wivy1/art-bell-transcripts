@@ -2994,7 +2994,7 @@ Well, thank you.
 Two questions. Number one, my grandmother lives in Sumner County, Tennessee.
 
 [02:29:15] Art Bell:  
-Right,
+Right.
 
 [02:29:15] Caller 29:  
 And for years and years we've seen helicopters go by without any markings.

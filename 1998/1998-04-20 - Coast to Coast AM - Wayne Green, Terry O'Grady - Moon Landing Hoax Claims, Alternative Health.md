@@ -950,7 +950,7 @@ I can embrace the concept of reincarnation without a problem. I've never seen di
 Now, how about Dolores Cannon and her books about Nostradamus?
 
 [00:49:03] Art Bell:  
-Yep,
+Yep.
 
 [00:49:04] Wayne Green:  
 She makes an awfully good case for it. There, by the way, I did call her and talk with her, and I've read her books, and they are fascinating. Nostradamus, of course, puts the great calamity at 2028, and I notice. Have you read Mass Dreams of the Future yet?

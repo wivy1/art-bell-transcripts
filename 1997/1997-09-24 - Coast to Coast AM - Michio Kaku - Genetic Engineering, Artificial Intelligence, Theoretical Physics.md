@@ -305,7 +305,7 @@ Yes,
 And executing commands that it shouldn't execute. For example, killing humans and creating havoc, like what HAL 9000 did in the movie 2001. So you see, that I think is going to be where computers are going to go. We're going to have living spaceships, spaceships which are living. The walls will have a limited intelligence in it. You will talk to the spaceship. You see, that's the most economical way to run a spaceship.
 
 [00:32:01] Art Bell:  
-Sure,
+Sure.
 
 [00:32:02] Michio Kaku:  
 But you have to be careful that you have some kind of shut off mechanism so the mesa effect doesn't get out of control and the computer blindly carries out a command that cannot be carried out unless, of course, you kill humans who gave you the order. So there's a definite shut off mechanism that has to be put in by hand.

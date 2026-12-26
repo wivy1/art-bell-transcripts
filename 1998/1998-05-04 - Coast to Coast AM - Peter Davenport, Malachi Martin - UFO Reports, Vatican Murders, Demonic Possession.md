@@ -509,7 +509,7 @@ Hate is palpable.
 Now, now, Father, when you heard about murder hours ago in the Vatican, were you surprised?
 
 [00:47:25] Malachi Martin:  
-No,
+No.
 
 [00:47:26] Art Bell:  
 You were not surprised.

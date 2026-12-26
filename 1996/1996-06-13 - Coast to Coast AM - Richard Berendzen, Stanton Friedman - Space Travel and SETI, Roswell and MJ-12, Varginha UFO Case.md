@@ -1264,7 +1264,7 @@ Yes,
 And there are a lot of armchair theorists out there who think they don't need to go to an archive; they can write letters, and those documents are obviously fraud. They say. I think I make the case in the book that they're not obvious frauds, and that some are genuine. And it's been an exciting time with regard to MJ12 and Roswell, and that crazy big fuss about the autopsy footage, supposed autopsy footage.
 
 [02:03:14] Art Bell:  
-Yes,
+Yes.
 
 [02:03:15] Stanton Friedman:  
 And I have to say this: one of the highlights of the past year, besides finishing the book and a CD-ROM UFOs: The Real Story, and frankly, as I'm incredulous as to how much information you can put on a CD-ROM. But I actually was involved in a debate at the historic Oxford University Debating Society last October, the very same place where O.J. Simpson appeared. Months later, the only thing is I won.

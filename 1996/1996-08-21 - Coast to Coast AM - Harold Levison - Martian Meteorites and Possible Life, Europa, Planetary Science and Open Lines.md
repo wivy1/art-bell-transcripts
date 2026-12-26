@@ -943,7 +943,7 @@ Right,
 And then there are four giant planets.
 
 [01:26:29] Art Bell:  
-Yes,
+Yes.
 
 [01:26:29] Harold Levison:  
 And then there was Pluto, and that's sort of the structure of the solar system as we understood it, let's say five years ago or so.

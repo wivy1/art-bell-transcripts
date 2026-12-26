@@ -397,7 +397,7 @@ Good evening across the nation. My name is Art Bell, and my guest is Linda Moult
 Which is low in comparison to several other metals. Which, if this hypothesis were correct, that it was a shield that all these little layers were actually designed to do melting under certain conditions.
 
 [00:44:50] Art Bell:  
-Yes,
+Yes.
 
 [00:44:51] Linda Moulton Howe:  
 That might be part of the reason. But we are trying to second guess here something that is unknown, and I feel that right now it's very interesting to study more about this whole combination of the magnesium and the bismuth. And I have gotten similar faxes about these characteristics of bismuth. And it, if we are talking also about UFOs that have traditionally been associated with strong electromagnetic fields or magnetic fields or moving in magnetic fields, that something that was resistant to magnetic fields may be as necessary as something that would conduct. And so we could find in one particular spacecraft a number of different elements and different configurations that would meet a lot of different needs. And that's like looking at one spot on a giraffe. We don't know the function and the relationship of the entire giraffe. We only have spots to look at.

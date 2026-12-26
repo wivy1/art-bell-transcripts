@@ -92,7 +92,7 @@ What about one other alternative that would be financing and syndication? I'm su
 Thought of that. That will be, you know, I don't want to say last resort because that implies it's the thing you don't want to do, but that is certainly a resort. But it's the one that we'll probably get into if all else fails, because right now Hollywood is kind of doing the dance where all the poobahs and pundits gather in New York to announce the schedules, and I guess all the agents and studio executives come to wine and dine each other. And since that's happening and all the networks are announcing their schedules, I think the idea is to get the word out right now to those people and try to get on somebody else's schedule. And now, if that fails, syndication is a natural for us, and I'll tell you why. If you have a show that doesn't have any international appeal and your network pulls the plug on you, that's the end of the line.
 
 [00:10:00] Art Bell:  
-Sure,
+Sure.
 
 [00:10:00] Bryce Zabel:  
 It's not the end of the line when you have international success because we are making money per episode to make these Dark Skies episodes because people want to watch it in other countries. So all Sony, which is the producer of Dark Skies, needs to do is to find somebody else here in the United States who will pay some amount of money to put Dark Skies on their schedule, and that money plus the foreign money equals a series for a second season.

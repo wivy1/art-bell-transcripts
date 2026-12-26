@@ -951,7 +951,7 @@ Have they?
 And let's talk about that. In 1960, early 1960s, Edward Teller, who was like the father of the nuclear age, if you will, came to Alaska with the idea of detonating six thermonuclear bombs to create a bay here to excavate a bay. The University of Alaska Fairbanks, which is the same university that's supporting this project through their Geophysical Institute, supported that project. Now, anyone proposing that in 1996, they'd be laughed out of the room as totally insane.
 
 [01:53:12] Art Bell:  
-Absolutely,
+Absolutely.
 
 [01:53:12] Nicholas J. Begich:  
 And yet here they were. And the only people that stopped that project in the early '60s was the biological team that happened to be assigned to that project, who was able to raise enough of an international complaint, if you will, that they actually shut it down and didn't do it. Instead, they they made the experiments actually, unfortunately, art in your neighborhood in Nevada. Yeah. But but they didn't do it here, and it was stopped by biological scientists. And Edward Teller came to Alaska just at the beginning of the HAARP project, announcing this wonderful new weapons system that they could operate on the North Slope of Alaska.

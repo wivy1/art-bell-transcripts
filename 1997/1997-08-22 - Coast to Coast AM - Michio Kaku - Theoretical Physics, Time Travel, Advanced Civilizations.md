@@ -766,7 +766,7 @@ Right.
 And I wrote a book going through the war plans of the Pentagon, showing that yes, indeed, there, you know, I'm sure the Russians had plans, and we had plans too to fight a nuclear war.
 
 [01:30:56] Art Bell:  
-Sure,
+Sure.
 
 [01:30:56] Michio Kaku:  
 And they're declassified now, by the way. They are publicly available in national archives. So I wrote a book detailing how close we came to blowing ourselves up in several crises: the Korean War, the Vietnam War, several crises where American presidents reached for the atomic bomb and made it clear that we would use the atomic bomb in warfare. And I wrote the book because I began to realize that we may never reach Type One status. We may never reach the fraternity of stars and star systems out there, which probably do exist, but if we let our nationalistic passions get the way with us, element ninety-two may do us in, like it has probably already done in many Type Zero civilizations that reached for Type One status and never made it.

@@ -665,7 +665,7 @@ You've got a phone there, and if somebody sees something they don't understand, 
 The National UFO Reporting Hotline for UFO reports is area code 206-722-3000. And again, we're having to ask people to try to limit their calls from 8 a.m. to midnight. That's two workdays every 24-hour period.
 
 [01:04:31] Art Bell:  
-Right,
+Right.
 
 [01:04:31] Peter Davenport:  
 We're just being inundated with calls and data from 8 a.m. Pacific time to midnight Pacific time, if they would. And let me give out our address, if I may, too. Most of all, the website address. We're trying to post our data. We just updated it recently. It's one of those easy to remember website addresses. It's simply `www.ufocenter.com`.

@@ -1230,7 +1230,7 @@ Yeah, to a point, he's not happy with Dole's lack of excitement. I think Rush wo
 Yeah, so am I. I understand how he feels.
 
 [01:29:36] Caller 22 (Ketzel):  
-Yeah,
+Yeah.
 
 [01:29:38] Art Bell:  
 I just can't get excited about Bob Dole. I guess I look at things in a harder way or a more realistic way, and I watch Dole try to deal with Katie Couric yesterday unsuccessfully, and I just don't see that he's going to be able to deal with Bill Clinton at all.

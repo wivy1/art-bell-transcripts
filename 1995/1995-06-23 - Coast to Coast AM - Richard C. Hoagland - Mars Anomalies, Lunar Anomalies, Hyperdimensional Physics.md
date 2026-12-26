@@ -1730,7 +1730,7 @@ How many in a year? How many decide to take a large handgun and blow their brain
 Was this alleged suicide also by handgun?
 
 [01:42:22] Richard C. Hoagland:  
-Yes,
+Yes.
 
 [01:42:23] Art Bell:  
 It was.

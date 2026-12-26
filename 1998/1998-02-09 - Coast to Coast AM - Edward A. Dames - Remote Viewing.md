@@ -491,7 +491,7 @@ To build a machine.
 That's right. Several years before that movie came out, what PSI TECH did was began a series of remote viewing sessions on a project that we called Project Starman. And what we did was take a look at this federation that exists out there. There are several federations, but the one in this neck of the woods, which makes up several galaxies. What we did was look at what we call the Galactic Federation. I coined this term in 1985 and began to use the military team against it. I think Jim Marrs has picked up on this in several of his books.
 
 [01:01:33] Art Bell:  
-Indeed,
+Indeed.
 
 [01:01:34] Ed Dames:  
 I began looking at that, and I what I was after is the standard technologies that are used by all races. Think of the United Nations. If I were a native and that came out of a jungle somewhere on the world, Borneo or whatever, and I and my nation was admitted to the United Nations, I would wear a suit and a tie, or at least learn how to use the devices that were present in the UN, the microphones and other things, to be able to standardize the way that I behave, so that I could communicate with other others at the UN.

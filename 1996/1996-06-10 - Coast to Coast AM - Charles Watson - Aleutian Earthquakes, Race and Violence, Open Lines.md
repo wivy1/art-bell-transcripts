@@ -240,7 +240,7 @@ Yeah. Yeah. All right. And the Calaveras Fault, which is you know another offsho
 All right, I want to test your craziness quotient here. If you knew, this will be a several part question. If you knew where there was going to be a 6.0 earthquake, and you knew for sure where it was going to be, and you knew where the exact epicenter was going to be, and you were certain of this, would you go stand on the epicenter?
 
 [00:17:49] Charles Watson:  
-Yeah,
+Yeah.
 
 [00:17:49] Art Bell:  
 You would.

@@ -689,7 +689,7 @@ All right. Now, that having been said, obviously you've been talking to the elde
 There are many prophecies, many prophecies. I mean, I have two books out now that are just, you know, they're doing really well. People are getting attention from all over the world. I mean, literally all over the world. I know, and they only scratch the beginning of the prophecies that I went through, that I learned, that were given to me to hold and to express. And we are now at a point where the other prophecies, meaning that which is hidden within the Mayan records, that which is hidden within the Inca, that which has been hidden within the tribes here in North America that have been held back because of after 500 years of persecution, you learn to keep your mouth shut.
 
 [00:48:55] Art Bell:  
-Yeah,
+Yeah.
 
 [00:48:55] Robert Ghost Wolf:  
 And there are so many things in the prophecies that relate to our previously fixed agenda on what religion was and where everybody came from and how it happened that it would only result in great detrimental harm to the people who had the stories. There was also because of the persecution and the genocide that went on here in this country, and it went on all over the place. But what happened here? There were people who would speak about the prophecies, and they would literally have their eyes burned out or their tongues cut out. And we're not talking about a hundred years ago. I'm talking 30 years ago.

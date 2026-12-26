@@ -119,7 +119,7 @@ Yep.
 The other thing is I phoned you before about transistor versus tubes, and I guess I couldn't get through when Wayne Green was on.
 
 [00:28:26] Art Bell:  
-Yes,
+Yes.
 
 [00:28:27] Caller 4 (Martin):  
 But I found that for brute force. What is it? Reception. The tube ones seem to do, you know, a fairly good job, when we're not talking about...

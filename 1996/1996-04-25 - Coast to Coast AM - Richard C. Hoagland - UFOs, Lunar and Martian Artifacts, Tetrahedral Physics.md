@@ -1878,7 +1878,7 @@ With Graham Hancock and Robert Bauval. I intend to, in my three hours, because i
 Let me ask you: I've received these supposed artifacts from Roswell, Richard. If the original Big Bang theory is correct, by the way, do you subscribe to that?
 
 [02:02:47] Richard C. Hoagland:  
-No,
+No.
 
 [02:02:47] Art Bell:  
 You don't?
@@ -2019,7 +2019,7 @@ Yes,
 As you'd expect if you had this fine sifting of a material being redistributed by meteor impact from other places on the Moon, you'd expect that at some point there'd be a mantling of dust on the tops of exposed surfaces.
 
 [02:09:32] Art Bell:  
-Absolutely,
+Absolutely.
 
 [02:09:33] Richard C. Hoagland:  
 And in fact, that did not occur. We have photographs of the astronauts puzzling over the fact that that dust did not seem to be sitting on the rocks. Now that's a real weird question because you'd expect somewhere that there'd be ample concentrations of dust on tops of rocks if the moon is as old and has gone through the kind of geology process that the classical guys, the NASA guys, have claimed it's gone through. But you see, the general public, who always in America has a lack of interest in details, they never have followed the details of the mysteries. And if you don't follow details, you are forever trapped by experts who are trying to force their view of reality, distilled absent details, on you in place of the real joy of the search and the penetration of mystery to what the real answers might be.

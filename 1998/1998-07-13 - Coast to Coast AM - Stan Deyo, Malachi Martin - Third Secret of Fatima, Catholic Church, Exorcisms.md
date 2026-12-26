@@ -134,7 +134,7 @@ Well, then one must ask: Has the Vatican made an irreversible mistake? That's wh
 Yes, the Vatican has made an irreversible mistake as regards the structure of the Church, and as regards the way doctrines should be taught. Now, when we say Vatican, though, you see, Vatican is-we must understand what Vatican is. It is materially it's a golf-sized area on the bank of the River Tiber in Italy.
 
 [00:19:27] Art Bell:  
-Yes,
+Yes.
 
 [00:19:28] Malachi Martin:  
 And there resides the Pope and his officials, about four or five thousand of them. That's the Vatican, strictly speaking, and it's in Rome. It's a part of Rome, the capital of Italy. The Vatican, religiously, is this collection of officials and bureaucrats under the, technically speaking, under the direction of the Pope. Now, but what has happened is that power has been transferred from that bureaucracy and that papal organization to the bishops themselves. They make decisions which the Vatican doesn't like, but it has no longer any power to change.

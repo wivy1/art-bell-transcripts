@@ -542,7 +542,7 @@ Yes.
 Talking about this, all the web stuff, I'm pretty much kind of in the stone age as far as computers go.
 
 [00:52:34] Art Bell:  
-Yes,
+Yes.
 
 [00:52:34] Caller 8 (Lyle):  
 I do freelance artwork, and I'm sitting here right now drawing with pens and paper, which is kind of odd, I guess. But I kind of understand like what you're saying. Everybody's got a website, and I wonder when you hook up.

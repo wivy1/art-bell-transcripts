@@ -484,7 +484,7 @@ It's a you know it's like a bridge too far for me right now.
 I understand. I understand, and that's one reason why I made the call because because well, first of all, I love your show and I listen every night and all the rest of it. But I really respect you as a thinking person, you know. And from my perspective as a lesbian, I'm with my life partner.
 
 [00:46:59] Art Bell:  
-I understand,
+I understand.
 
 [00:47:00] Caller 6 (Marianne):  
 And that's normal for me. I mean, there have been gay people throughout history, not only I mean, throughout my family too. And you know, I from my perspective, I ought to be able to marry this woman. And I guess that's all I have to say.

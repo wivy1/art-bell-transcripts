@@ -1795,7 +1795,7 @@ Well, sure.
 A 100-watt FM station gets out pretty well. Now, I have an affiliate in Tampa, WFLA.
 
 [01:24:19] Pat Murphy:  
-Yeah,
+Yeah.
 
 [01:24:20] Art Bell:  
 They probably are going to be real concerned about somebody doing pirate broadcasting. Was it like a 24-hour operation?

@@ -970,7 +970,7 @@ And I think you're reaching. I think we are degenerating, but I don't know that 
 But you asked a question before about the research and the discovery of semiconductors.
 
 [01:21:56] Art Bell:  
-Yes,
+Yes.
 
 [01:21:56] Caller 8:  
 That was done through hard research. They researched many materials before they came upon the crystal silica crystal, which has a particular atomic structure, which has four holes in it, positive and negative.

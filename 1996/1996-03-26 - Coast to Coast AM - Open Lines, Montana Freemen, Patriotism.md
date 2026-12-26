@@ -566,7 +566,7 @@ Oh, I let me. Like I was saying, it's semantics. I do work on my own behalf, but
 Look, do you get a paycheck?
 
 [00:51:04] Caller 7 (Chris):  
-No,
+No.
 
 [00:51:05] Art Bell:  
 You don't get a paycheck.

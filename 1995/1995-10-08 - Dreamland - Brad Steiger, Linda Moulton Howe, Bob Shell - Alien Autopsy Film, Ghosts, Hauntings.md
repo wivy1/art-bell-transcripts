@@ -507,7 +507,7 @@ Well, I think you did, but you threw a kink in it when you talked about happy gh
 I don't have any final answers. I have to put them in categories, my friend.
 
 [00:40:35] Art Bell:  
-All right,
+All right.
 
 [00:40:35] Brad Steiger:  
 I have to say that there are those in which it seems there is a malignant energy.

@@ -425,7 +425,7 @@ And it's like we had a car stolen out front two days ago. So it's not the best n
 Well, I've got a way to keep people inside. Did you hear last hour the Bigfoot sound I played?
 
 [00:43:10] Caller 4 (Casey):  
-Oh yeah,
+Oh yeah.
 
 [00:43:11] Art Bell:  
 You did, huh? All right,

@@ -355,7 +355,7 @@ Okay,
 And I need to tell you this, and I'm going to tell you now. I was recently down in Mexico City.
 
 [00:33:12] Art Bell:  
-Yes,
+Yes.
 
 [00:33:13] Caller 5:  
 And I was hanging out with friends, and some of his friends like know some people in the media. And they told them that there are some people coming from not our planet, but another solar system, coming here to take them somewhere. I don't know. And they, everyone's telling the relatives goodbye.

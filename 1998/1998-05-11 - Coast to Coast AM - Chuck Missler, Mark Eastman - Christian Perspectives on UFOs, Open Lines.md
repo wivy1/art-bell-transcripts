@@ -1165,7 +1165,7 @@ Yes, exactly. If you take the right-handed amino acids and you put them in a mix
 Okay, with the two of you being confirmed ufologists, in other words, believing that UFOs are real, not necessarily from other star systems or planets, but rather from other dimensions.
 
 [01:31:56] Mark Eastman:  
-Yes,
+Yes.
 
 [01:31:56] Art Bell:  
 Doesn't matter. That's one of the major theories that involve UFOs in the mainstream UFO community. Very common. Then, how can you be sure that our presence is not accounted for, not by a creator as we understand in the Bible, but rather by other dimensional beings?

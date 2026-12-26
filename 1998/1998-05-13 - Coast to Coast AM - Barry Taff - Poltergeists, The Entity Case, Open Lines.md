@@ -1145,7 +1145,7 @@ That's right. You're exactly right.
 And good or bad, if they make money, they work. They keep making more. If they don't, they fail. Sci-fi has the last what more than 25 years been a really big draw at the box office. So is you know action adventure. They're not. I don't think they're making action adventure films to make us kill each other more frequently. They make them because they make money, you know, real simple. But I think the course the government takes is going to be determined by how the public responds. But also another thing is the media, and the media unfortunately has been very irresponsible in the way they've dealt with this subject matter for the last 30 years. You know, they always have their ridicule factor.
 
 [01:59:38] Art Bell:  
-I know,
+I know.
 
 [01:59:39] Barry Taff:  
 And it gets to the point of such absurdity where, like, there was a flap in Michigan back in 1995 or 94.

@@ -443,7 +443,7 @@ Hi, John. Hi.
 I caught your Ed Dames show the other night. At least the first half, when he you know gets to the good stuff.
 
 [00:41:16] Art Bell:  
-Yes,
+Yes.
 
 [00:41:16] Caller 6 (John):  
 But then I missed the last I know hour or so, and I wanted to know if any of the callers asked him about how his current theory jives with his old theory. Was there any contradiction there?

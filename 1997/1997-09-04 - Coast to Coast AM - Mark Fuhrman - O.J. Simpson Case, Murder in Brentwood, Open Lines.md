@@ -1214,7 +1214,7 @@ That's right.
 Because you're serving a function that they need, and then you have the people that are really against that, or they're actually on a polar opposite. And I'll give you an example: you have people that work the streets and people that are detectives that promote up the ranks, usually up to about captain. Those people are good supervisors and leaders, and they protect policemen and detectives that are doing good police work. And I don't mean protect them from them committing crimes or personnel complaints. What they do is is they protect them in so much as allowing them to do their job in what they're good at. In other words, keep them in positions and keep them supplied with equipment and opportunities to do their job well. You have other administrators that call that a cowboy.
 
 [02:26:29] Art Bell:  
-That's right,
+That's right.
 
 [02:26:30] Mark Fuhrman:  
 And they don't like that. And I truly believe they don't like that because they were never any good at it, and that's why they became commanders and chiefs because they went up the supervision ladder because they really couldn't cut it as street cops.

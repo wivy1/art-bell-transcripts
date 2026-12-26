@@ -1015,7 +1015,7 @@ All right, I don't know about either one of those. So
 Okay, well, it was it was the controversial zoning case that they're doing the recall about.
 
 [01:11:01] Art Bell:  
-Yes,
+Yes.
 
 [01:11:02] Frances Emma Barwood:  
 And they had their major grand opening, and we're talking major grand opening, and because it was so controversial, the mayor chose not to go.

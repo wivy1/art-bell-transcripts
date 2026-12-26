@@ -698,7 +698,7 @@ Yeah, I know. I know. It's really it's too bad because I think it threatens the 
 In regards to the rebroadcast that you just did?
 
 [01:02:35] Art Bell:  
-Yes,
+Yes.
 
 [01:02:36] Caller 7:  
 Just scary stuff to say the very least. What I'm curious about, I had called you probably about two weeks ago in regards to if you had any more information about the HAARP project, and I didn't hear the first broadcast that the gentleman had done before in regards to if there was any information if they are aware of possibly effects from the HAARP project because they had initially lit that thing off. I know. At the
@@ -2987,7 +2987,7 @@ Oh,
 See, you didn't know that, did you?
 
 [02:40:13] Caller 42 (Harbinger of Hope):  
-No,
+No.
 
 [02:40:14] Art Bell:  
 There is a special program making it easier for millionaires to come to America. Now, do you think that is A, greedy, or B, smart?

@@ -716,7 +716,7 @@ Ah, you would also think it would be enough to keep somebody who is presently al
 Well, I don't know about forever, but I see a real possibility of extending human life with this technology. That's a direction we seem to have been going during the last few years, and I'm encouraged by it. Imagine a very small machine that could just fit inside the human circulatory system and could deal with atherosclerotic plaques around coronary arteries.
 
 [01:20:15] Art Bell:  
-Sure,
+Sure.
 
 [01:20:16] Brian Shock:  
 It could clear up your bloodstream just like that, and that would go quite a ways towards improving human longevity.

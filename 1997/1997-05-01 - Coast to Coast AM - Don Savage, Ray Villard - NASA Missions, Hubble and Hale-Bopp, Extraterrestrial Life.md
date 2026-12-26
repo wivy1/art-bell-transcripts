@@ -155,7 +155,7 @@ Yes.
 And they covered a wide range of things. You know, saying that they're in some places. It depends on the cultures that you're talking about, but they would handle that kind of news in different ways.
 
 [00:18:13] Art Bell:  
-Sure,
+Sure.
 
 [00:18:13] Don Savage:  
 They're all you know, hypothesizing anything from you know this could result in world unity to you know factional fighting. Who knows?

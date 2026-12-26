@@ -1091,7 +1091,7 @@ Yes.
 I've been hardly talking about anything else. Yes, that is the centerpiece of my book. That in every and now I'm a talk host, Gregg. I've been doing this program for 14 years, and it comes down to this: in every single aspect of human endeavor, political, economic, social behavior, the weather, the environment, the ecology of the earth, and I could go on and list a million different things that events are accelerating at an exponential rate, things are going faster and faster and faster. You can say, if you wish, time is moving faster, but events are quickening.
 
 [01:40:39] Gregg Braden:  
-Yes,
+Yes.
 
 [01:40:39] Art Bell:  
 And that's where the title of my book came from. I called it The Quickening.

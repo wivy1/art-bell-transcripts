@@ -1826,7 +1826,7 @@ As a matter of fact, I have. Yes.
 Yes. Yes, you have. Oh, good. Would you like their number?
 
 [01:36:03] Art Bell:  
-No,
+No.
 
 [01:36:03] Caller 19:  
 They have a toll-free number.

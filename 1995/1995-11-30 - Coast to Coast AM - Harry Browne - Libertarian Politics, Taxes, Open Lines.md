@@ -308,7 +308,7 @@ Yes. Well,
 Look what just happened, and let me ask you quickly about Mexico. I was just down in Mazatlan a couple of weeks ago, and it was astounding how far the American dollar goes in Mexico because of their devaluation.
 
 [00:45:46] Harry Browne:  
-Yes,
+Yes.
 
 [00:45:47] Art Bell:  
 We pumped what $20 billion or more into the Mexican economy. It didn't even seem to make a tick.

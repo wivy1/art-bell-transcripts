@@ -2867,7 +2867,7 @@ Well, Senator D'Amato's sarcastic about a lot of things, but yeah, you're right.
 Yeah, in other words, it's you. You really deserve some congratulations for being on this thing, as you've been. In fact, I'm one of the guys who called in to talk to Chris Ruddy that one time.
 
 [03:02:49] Art Bell:  
-Oh yes,
+Oh yes.
 
 [03:02:49] Caller 31 (John):  
 I remember asking him about the cover up, if you want to call it that, with the driving accident. And he said it was interesting how they hushed that up so quickly. Anyway, some things are happening, and I think they're in large part due to you. So I hope you get some response from what you're doing, Art.

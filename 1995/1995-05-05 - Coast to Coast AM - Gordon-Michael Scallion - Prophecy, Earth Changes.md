@@ -929,7 +929,7 @@ Not what you're saying is going to happen.
 Right. So there is no theoretical limit to the amount of release. As you increase each point or each fractional point, the amount of energy released is phenomenal.
 
 [01:28:30] Art Bell:  
-Yes,
+Yes.
 
 [01:28:31] Gordon-Michael Scallion:  
 We're talking, we're talking things, I realize, that are totally unprecedented. You know, there's- we know in past history that we've had things like Krakatoa that created massive stuff. We know, we know with things that happened with Thera when that blew, and so we know that complete cultures were either submerged or buried under volcanic ash.

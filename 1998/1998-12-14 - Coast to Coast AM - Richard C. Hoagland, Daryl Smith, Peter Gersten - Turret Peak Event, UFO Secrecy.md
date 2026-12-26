@@ -737,7 +737,7 @@ Did you actually do that?
 Represent the CIA?
 
 [00:45:46] Art Bell:  
-Yeah,
+Yeah.
 
 [00:45:46] Peter Gersten:  
 I represented the Ground Saucer Watch in an action against the CIA. And then, because the Ground Saucer Watch didn't want to continue in the appellate process,

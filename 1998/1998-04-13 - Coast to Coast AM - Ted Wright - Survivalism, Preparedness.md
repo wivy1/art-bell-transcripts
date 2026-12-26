@@ -932,7 +932,7 @@ And so they have to buy water.
 Yes, they're buying it in. It comes in ships, just like Desert Storm. Remember how all the soldiers carried a bottle of that sparkling water with them?
 
 [01:03:52] Art Bell:  
-Of course,
+Of course.
 
 [01:03:53] Ted Wright:  
 And that's what's going to happen here because the air pollution. You see, Art, we don't talk about this. The public are not told, but the quality of the air that we all breathe.

@@ -2904,7 +2904,7 @@ Yeah, well, these are ones that people saw, sir.
 Well, this you can see blacking out the stars going across the sky. It just it blacks out whatever you can't see any actual shape to it. It just blacks out and then it's gone.
 
 [02:32:48] Art Bell:  
-Yeah,
+Yeah.
 
 [02:32:49] Caller 40 (Bill):  
 And it's a government project.

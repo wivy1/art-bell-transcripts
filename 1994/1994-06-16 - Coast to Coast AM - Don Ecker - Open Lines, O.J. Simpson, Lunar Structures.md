@@ -3487,7 +3487,7 @@ Ah, not better than, different than. His status, I suppose, demands that they be
 Well, you know something else? That lady who was killed, now she must have knew somebody. And I also heard today, it was on Geraldo, her throat was cut so severely, she was almost- had her almost- her head was almost chopped off. Now that tells me that was a strong person.
 
 [02:47:41] Art Bell:  
-Yeah,
+Yeah.
 
 [02:47:42] Caller 38:  
 And that boy put up such a terrific fight.

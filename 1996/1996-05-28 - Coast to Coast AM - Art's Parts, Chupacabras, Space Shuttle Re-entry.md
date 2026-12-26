@@ -427,7 +427,7 @@ Yes.
 And it looked like a joke, and then I had a I looked on a another computer with two hundred and fifty six colors, and I'm going, okay, this is a little bit more real.
 
 [00:40:40] Art Bell:  
-Yes,
+Yes.
 
 [00:40:42] Caller 7 (Jamie):  
 And so at first I thought it was like something from a bad sci fi movie.
@@ -3497,7 +3497,7 @@ Yes,
 I'm calling from the Tri Cities in Washington.
 
 [02:58:32] Art Bell:  
-Yes,
+Yes.
 
 [02:58:33] Caller 54:  
 And I deal with the VFW down here, and I have tried to help help people. We try to help them out, but when we run to the end of our financial support, the only person we find around here is the Salvation Army. The churches absolutely refuse to help out.

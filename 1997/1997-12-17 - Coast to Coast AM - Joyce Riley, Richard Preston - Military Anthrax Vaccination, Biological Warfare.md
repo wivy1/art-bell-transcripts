@@ -1663,7 +1663,7 @@ Well, I'm sure we'll have him on the air.
 You know, those those NASA reversals were unbelievable the last time last July, I think, when they first came out. The two guys that were on your program?
 
 [02:47:05] Art Bell:  
-Yes,
+Yes.
 
 [02:47:06] Caller 15 (Vince):  
 Those were unbelievably clear.

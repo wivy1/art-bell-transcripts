@@ -715,7 +715,7 @@ That's correct, and we don't know what kind of situation it will be for him if w
 The radio telescope signal that's being received, this is not being received by him. He's an astronomer.
 
 [01:09:33] Prudence Calabrese:  
-That's correct,
+That's correct.
 
 [01:09:34] Art Bell:  
 And so this is coming from another unidentified, but reliable source. I'll put a question mark at the end of that.

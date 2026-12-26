@@ -1422,7 +1422,7 @@ Yeah,
 And you don't have to show me the inner workings. Just show me this device hovering in air.
 
 [01:39:50] Caller 19 (Scott):  
-Absolutely,
+Absolutely.
 
 [01:39:51] Art Bell:  
 You really would do that.

@@ -1926,7 +1926,7 @@ Wasn't that a good interview?
 Oh, beautiful! And his books are incredible because the paradigm shift that he relates to in Marilyn Ferguson's work and so forth, and his own experience in the scientific community is definitely moving at a rapid pace.
 
 [02:04:35] Art Bell:  
-I agree,
+I agree.
 
 [02:04:36] Caller 28 (Roper):  
 And I can see the acceleration will pick up with the shifts in economic stability in the country and the Western world because they're all moving in lockstep. But what I wanted to add to that mysteries of the hall below the Sphinx is that there's interconnecting passageways in various rooms, and according to that book, the they connect to the three pyramids, including a Cheops, and they're just passageways that are large enough for individuals to move through, and they were supposedly used for the initiations of the priesthood. A matter of fact, the Cayce material did indicate that the Hall of Records was not directly below the Sphinx, but someplace between the Sphinx and the Nile to the east. As the sun rises at a certain time, certain alignments of the sun and the solar system would reflect something that indicated the position of the Hall of Records.

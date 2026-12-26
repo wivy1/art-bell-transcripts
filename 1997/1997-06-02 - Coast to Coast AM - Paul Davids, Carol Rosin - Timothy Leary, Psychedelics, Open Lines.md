@@ -1190,7 +1190,7 @@ Yes, I was about to ask: Are you aware? Everybody's been, you know, heavily spec
 Art, I agree. I think that the process of preparing for this fiftieth anniversary has been going on for well over a year or year and a half, and that there are some people involved who played a part in this originally, who kept things to themselves all their lives, and I think we're suddenly going to look at this in a new way, in which the debunkers, who sometimes have had the upper hand here, I think are going to lose the initiative in this matter, and those who profess it to be have been an extraterrestrial crash and the discovery, definitive discovery of intelligent extraterrestrial life, will gain the upper hand. Part of this will be helped along by a new book to be released by Colonel Corso, called *The Day After Roswell*.
 
 [01:53:02] Art Bell:  
-Oh yes,
+Oh yes.
 
 [01:53:03] Paul Davids:  
 This book is to come out in July. Colonel Corso, who was part of Eisenhower's staff, who had a distinguished and extraordinary military career, absolutely confirms that the Roswell incident was extraterrestrial. That he saw a body. That he was involved with the disposition of the pieces of the wreckage to various companies. This will break no ground, but I want to say I think we can go much farther than that. Much farther than that. And I'm looking forward to some things that will change the complexion of the way all of this is dealt with by the establishment. I'm really looking forward to that day.

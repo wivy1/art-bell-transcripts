@@ -2528,7 +2528,7 @@ It's all money-driven.
 It's an interesting time with radio and the various you know companies gobbling up lots of radio stations.
 
 [02:12:55] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [02:12:56] Caller 16:  
 I'm not sure it's all bad or all good. There, it's a two edged sword.

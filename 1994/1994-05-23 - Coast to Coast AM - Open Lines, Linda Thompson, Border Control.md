@@ -505,7 +505,7 @@ Sir. Through what means?
 Through the means of getting, you get 38 states to pass a resolution. 25 states have initiative measures whereby they can pass by getting things onto the ballot just by signatures.
 
 [00:27:29] Art Bell:  
-Yes,
+Yes.
 
 [00:27:30] Caller 7 (Bob):  
 They can get the resolution enacted for that state.
