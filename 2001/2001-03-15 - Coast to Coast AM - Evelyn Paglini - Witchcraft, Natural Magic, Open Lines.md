@@ -1271,7 +1271,7 @@ Usually, a psychic attack will come out of the blue. It will last for a specific
 Oh.
 
 [01:28:33] Evelyn Paglini:  
-It can be five years, fifteen years, or it can be just you know a few months. What is the intent of the practitioner? What are they trying to accomplish? And so you can by looking at your own life. If you're seeing that you can't keep your head above water, that everything you touch is going by the wayside, that you are being hit from every side, most likely you have someone who is sending this to you. And what you need to do is a cleansing and a protection.
+It can be 5 years, 15 years, or it can be just you know a few months. What is the intent of the practitioner? What are they trying to accomplish? And so you can by looking at your own life. If you're seeing that you can't keep your head above water, that everything you touch is going by the wayside, that you are being hit from every side, most likely you have someone who is sending this to you. And what you need to do is a cleansing and a protection.
 
 [01:29:08] Art Bell:  
 So, it would come on all at once. It would be disastrous, as opposed to a karmic repayment that would perhaps last.

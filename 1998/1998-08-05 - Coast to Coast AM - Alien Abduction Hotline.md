@@ -112,7 +112,7 @@ All right, I'm going to have to leave. Thank you very much for the report. So th
 Talk 1000 KOMO, Seattle's news, traffic, and weather station.
 
 [00:12:58] Jeff French:  
-KOMO News Time, 10:29. Good evening. I'm Jeff French with this hour's top local stories. Seattle police continue to look for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of woods without clothing. Investigators closed off several streets in the Delridge area. They brought in the canine units, but the dogs couldn't track the man. Here's police spokeswoman Christie-Lynne Bonner.
+KOMO News Time, 10:29. Good evening. I'm Jeff French with this hour's top local stories. Seattle police continue to look for a man believed to have abducted two young boys in West Seattle this afternoon. The 9 and 11-year-olds were seen by neighbors wandering out of woods without clothing. Investigators closed off several streets in the Delridge area. They brought in the canine units, but the dogs couldn't track the man. Here's police spokeswoman Christie-Lynne Bonner.
 
 [00:13:25] Christie-Lynne Bonner (recording):  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue t-shirt and gray or orange pants, shorts probably.
@@ -859,7 +859,7 @@ All right. I appreciate your call, sir. It bothers me that it's so easy to get c
 The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 
 [01:11:39] Jeff French:  
-Good evening, KOMO News Time 11:29. I'm Jeff French with a look at this hour's top local stories. Seattle police are still searching for a man believed to have abducted two young boys in West Seattle this afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators shut down several streets in the Delridge area. They brought in the canine units. Here's Police Spokeswoman Christie-Lynne Bonner.
+Good evening, KOMO News Time 11:29. I'm Jeff French with a look at this hour's top local stories. Seattle police are still searching for a man believed to have abducted two young boys in West Seattle this afternoon. The 9 and 11 year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators shut down several streets in the Delridge area. They brought in the canine units. Here's Police Spokeswoman Christie-Lynne Bonner.
 
 [01:12:05] Christie-Lynne Bonner (recording):  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue T-shirt and gray or orange pants, shorts probably.
@@ -1276,7 +1276,7 @@ Farrell was on ABC's Nightline. You're listening to ABC News.
 More traffic, more often. Reports every 6 minutes. More on KOMO News Talk 1000.
 
 [01:43:54] Eric Kirschner:  
-KOMO News Time 12:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continued to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven-year-olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christine Lynn Bonner.
+KOMO News Time 12:02. Good morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continued to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The 9 and 11-year-olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christine Lynn Bonner.
 
 [01:44:16] Christie-Lynne Bonner (recording):  
 What is described as a white male, 35 to 40 years old, six foot tall, approximately 170 pounds, with gray and black hair, wearing a blue t-shirt and gray or orange pants, shorts probably.
@@ -2074,7 +2074,7 @@ Hall of Fame broadcaster Jack Brickhouse has died in Chicago. The longtime voice
 News in the morning, stimulating talk all day on KOMO News Talk 1000.
 
 [02:42:08] Eric Kirschner:  
-KOMO News Time 1:02. Good Thursday morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continue to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The nine and eleven year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christie-Lynne Bonner says the suspect is described as a white male, thirty-five to forty years old, wearing with great black, with gray black hair, wearing a blue shirt and orange or gray shorts or pants. The boys were taken to Harborview. A KeyBank branch in Seattle's International District, is open again following a bold weekend break-in where burglars cleaned out over 200 safety deposit boxes. The thieves entered the vault by entering a crawl space and then drilling through 18 inches of reinforced concrete.
+KOMO News Time 1:02. Good Thursday morning. I'm Eric Kirschner with this hour's top local stories. Seattle police continue to search for a man believed to have abducted two young boys in West Seattle yesterday afternoon. The 9 and 11 year olds were seen by neighbors wandering out of some woods with no clothes on. Investigators closed off several streets in the Delridge area and brought in canine units. Police spokesman Christie-Lynne Bonner says the suspect is described as a white male, thirty-five to forty years old, wearing with great black, with gray black hair, wearing a blue shirt and orange or gray shorts or pants. The boys were taken to Harborview. A KeyBank branch in Seattle's International District, is open again following a bold weekend break-in where burglars cleaned out over 200 safety deposit boxes. The thieves entered the vault by entering a crawl space and then drilling through 18 inches of reinforced concrete.
 
 [02:42:54] Chris Arnold (recording):  
 This was not your garden variety bank robbery by any stretch. Certainly, it's put our company in a difficult situation.

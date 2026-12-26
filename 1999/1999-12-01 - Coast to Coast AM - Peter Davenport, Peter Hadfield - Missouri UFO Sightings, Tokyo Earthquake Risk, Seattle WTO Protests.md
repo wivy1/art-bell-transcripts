@@ -746,7 +746,7 @@ Indeed so, and my guest is Peter Hadfield, who wrote sixty seconds that will cha
 It's not actually too too far off. Mount Fuji sits on top of the fault, and it's a rather complicated fault because it comes inland, whereas most of these faults where you get ocean plates diving underneath crustal plates normally these are far out to sea. But we have a very complex geology here, and an island basically which is floating on top of this crustal plate has crashed up against the Japanese mainland and really brought brought this whole fault line inland, and it sits directly underneath Mount Fuji. Now that's one problem. The other problem is that Mount Fuji is due for an eruption anyway, and I can't say I know an awful lot about the you know the volcanism there. The only volcano that I know is tied into the earthquake zone that we're looking at is at a place called Oshima, which is an island just offshore, which is a volcanic island, and that did explode in 1986. Now that has some bearing on the tectonic activity or the seismic activity in Suruga Bay, but no one is exactly sure what it is, and likewise with Fuji, it can't be ruled out. I haven't seen any theories that tie those in, but they're in the same basic plate boundary area. It's just that the geology is a bit too vague to really know how they interact.
 
 [01:20:55] Art Bell:  
-Well, here's an obvious question you cannot answer, and that is, do you expect something of this magnitude or sort could occur in the next year, five years, ten years, hundred years?
+Well, here's an obvious question you cannot answer, and that is, do you expect something of this magnitude or sort could occur in the next year, 5 years, 10 years, 100 years?
 
 [01:21:05] Peter Hadfield:  
 Oh yeah, absolutely. How far

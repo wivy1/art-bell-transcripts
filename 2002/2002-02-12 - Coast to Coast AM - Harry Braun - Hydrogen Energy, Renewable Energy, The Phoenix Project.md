@@ -555,7 +555,7 @@ Well, no matter how heroic the medical techniques we have right now, we still ag
 Yes,
 
 [00:45:07] Harry Braun:  
-And that is all going to change probably within the next even five to ten year period. There's been so much progress in the whole area of the Human Genome Project.
+And that is all going to change probably within the next even 5 to 10 year period. There's been so much progress in the whole area of the Human Genome Project.
 
 [00:45:19] Art Bell:  
 What do you think is going now? 5 to 10 years is a pretty interesting span of time. Most of us are going to make that. So, what might happen in that period?

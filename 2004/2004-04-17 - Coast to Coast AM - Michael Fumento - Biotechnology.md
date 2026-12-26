@@ -770,7 +770,7 @@ There are very intelligent, computer-oriented people, like, as you know, Bill Jo
 Well, one has to wonder, for example, Michael, if all of the decisions at a national or even worldwide level were made completely on a logical basis, if human emotion, human jealousies, and all the things that these carbon things have were not a part of the decision making, but only logic-you know, Mr. Spock times ten-then we might have a really different world, Michael, a really different world. Who knows what a computer might design would be, as best you know, for infestations like ourselves.
 
 [01:15:07] Michael Fumento:  
-Right, which is why I like to stick with the five to ten year timeline and not go out to- not go out to 25.
+Right, which is why I like to stick with the 5 to 10 year timeline and not go out to- not go out to 25.
 
 [01:15:15] Art Bell:  
 Yes, perhaps not, but still, somebody like yourself, who looks into and reports on all of this, can't help but see where the possibilities are headed.

@@ -836,7 +836,7 @@ Well, I got there in '63, and as I was assigned to the War Room, a place we call
 Uh huh.
 
 [00:52:58] Robert O. Dean:  
-And we used to be in there on eight, ten, twelve-hour shifts, Art, and sometimes at two and three in the morning, you'd get bored, and the coffee was too dark to drink, and you'd read all the old newspapers.
+And we used to be in there on 8, 10, 12-hour shifts, Art, and sometimes at two and three in the morning, you'd get bored, and the coffee was too dark to drink, and you'd read all the old newspapers.
 
 [00:53:09] Art Bell:  
 Yes.

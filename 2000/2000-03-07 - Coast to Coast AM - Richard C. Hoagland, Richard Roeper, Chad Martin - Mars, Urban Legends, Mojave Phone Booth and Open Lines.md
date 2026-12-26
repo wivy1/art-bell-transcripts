@@ -380,7 +380,7 @@ No, no, no, no, no.
 You said that you had word that there were two endings.
 
 [00:24:39] Richard C. Hoagland:  
-This afternoon, this afternoon again, David got confirmation from Disney. This is an official Touchstone campaign, and the person who talked to David says, “I just wish we’d done it a lot earlier.” Because she, and it was a she, realized the enormous PR value of getting the entire Art Bell audience, that's been following our work for the last, you know, what, five years, eight years, ten years, whatever it is, to go and see this film to find out what the hell they buried.
+This afternoon, this afternoon again, David got confirmation from Disney. This is an official Touchstone campaign, and the person who talked to David says, “I just wish we’d done it a lot earlier.” Because she, and it was a she, realized the enormous PR value of getting the entire Art Bell audience, that's been following our work for the last, you know, what, 5 years, 8 years, 10 years, whatever it is, to go and see this film to find out what the hell they buried.
 
 [00:25:05] Art Bell:  
 Yeah, but Richard, Richard, that might be the reason for the second trailer. That might be the only reason for the second trailer.

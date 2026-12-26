@@ -2344,7 +2344,7 @@ I had a synchronicity thing happen to me today again, Art. I heard some pounding
 Oh yeah.
 
 [02:26:13] Caller 13:  
-And one other quick question then is, how come you never hear of like an eight or a ten year old in America that has this incredible psychic ability where the teacher might have to call home and say, hey, your kid's too psychic. Would you tell them to stop, you know, reading the?
+And one other quick question then is, how come you never hear of like an 8 or a 10 year old in America that has this incredible psychic ability where the teacher might have to call home and say, hey, your kid's too psychic. Would you tell them to stop, you know, reading the?
 
 [02:26:28] Art Bell:  
 Well, you know what? I'll tell you what I think about that, and Joseph, we can talk about that a little bit. I think that children are naturally psychic, and that we are the ones who literally psychologically beat it out of them.

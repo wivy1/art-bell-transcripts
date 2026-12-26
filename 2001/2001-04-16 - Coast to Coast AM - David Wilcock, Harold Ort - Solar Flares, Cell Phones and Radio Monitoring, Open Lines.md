@@ -1817,7 +1817,7 @@ Oh yes, you can. A brand new column in the magazine, the Space Monitor. Keith St
 And talk to them.
 
 [01:48:22] Harold Ort:  
-You know, and talk to them. But you know, if you sit there with your scanner and given the right time, and you can check this also on the famous Internet, you know, with various software programs, when it will be overhead. And there's usually about an eight-minute window, ten-minute window, 145.8 megahertz.
+You know, and talk to them. But you know, if you sit there with your scanner and given the right time, and you can check this also on the famous Internet, you know, with various software programs, when it will be overhead. And there's usually about an 8-minute window, 10-minute window, 145.8 megahertz.
 
 [01:48:36] Art Bell:  
 And they're actually at times crushingly strong, aren't they? Very easy to hear.
