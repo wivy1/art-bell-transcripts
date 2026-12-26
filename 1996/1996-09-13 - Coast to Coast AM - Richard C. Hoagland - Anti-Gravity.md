@@ -1181,7 +1181,7 @@ Really?
 Really.
 
 [02:42:27] Art Bell:  
-I'm getting a little tired of things published and broadcast, like the thing I sent you, where they just, they don't bother to contact you. They just sort of. They go ahead and do what they want to do.
+I'm getting a little tired of things published and broadcast, like the thing I sent you, where they just, they don't bother to contact you. They just sort of- they go ahead and do what they want to do.
 
 [02:42:42] Richard C. Hoagland:  
 Did our friend tape it? Do we know what they said? Did they spell my name right?

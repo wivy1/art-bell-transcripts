@@ -1826,7 +1826,7 @@ And since he wasn't aware of how it happened, you know, it was something he even
 Right.
 
 [02:07:37] Neil Slade:  
-It's just, you know, we all have a given sort of. Some of us get some abilities, some of us get other abilities, and there's no really rhyme or reason for any of that. You just get what you get. On the other hand, everyone can always, you know, you don't have to be born a piano player. You can sit down and practice 10 minutes a day and learn how to play the piano. And just about everyone can do that. So in the same way, we can all develop these advanced, cooperative, creative, intelligent, paranormal skills. If we practice them, we may not be born with exceptional talents. We may not get struck by lightning, but we. It looks like the research shows that we can develop these to a useful level.
+It's just, you know, we all have a given sort of- some of us get some abilities, some of us get other abilities, and there's no really rhyme or reason for any of that. You just get what you get. On the other hand, everyone can always, you know, you don't have to be born a piano player. You can sit down and practice 10 minutes a day and learn how to play the piano. And just about everyone can do that. So in the same way, we can all develop these advanced, cooperative, creative, intelligent, paranormal skills. If we practice them, we may not be born with exceptional talents. We may not get struck by lightning, but we. It looks like the research shows that we can develop these to a useful level.
 
 [02:08:30] Art Bell:  
 Fascinating. All right, east of the Rockies, you're on the air with Neil Slade. Hello.

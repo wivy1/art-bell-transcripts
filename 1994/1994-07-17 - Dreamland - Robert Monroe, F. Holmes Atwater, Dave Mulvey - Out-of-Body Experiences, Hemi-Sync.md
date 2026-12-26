@@ -124,7 +124,7 @@ He was keeping me close to my physical body because it was related to a physical
 No, sir, I don't.
 
 [00:13:06] Robert Monroe:  
-No, you're too young. Gene Autry had a thing where, in turn, he did a lot of. You know who I'm talking about?
+No, you're too young. Gene Autry had a thing where, in turn, he did a lot of- You know who I'm talking about?
 
 [00:13:18] Art Bell:  
 Oh, of course.

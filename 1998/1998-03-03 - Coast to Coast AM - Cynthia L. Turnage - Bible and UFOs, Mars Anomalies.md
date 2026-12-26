@@ -2207,7 +2207,7 @@ Yeah. Hi, Art. I'd like to talk to you and your guest about you know there's a m
 Well, that yeah, there's a lot of evidence for that. I'm not going to say either way, but I kind of lean towards that. If it's not an artificial satellite drug in from someplace else, then you know it's been turned into one.
 
 [01:51:32] Caller 20:  
-Well, I have read reports that that there have been some kinds of research or scientific work that's been done that has never been released to us that will conclusively show that underneath the surface, it is not of. What am I trying to say? It is not a natural kind. Metallic.
+Well, I have read reports that that there have been some kinds of research or scientific work that's been done that has never been released to us that will conclusively show that underneath the surface, it is not of- What am I trying to say? It is not a natural kind. Metallic.
 
 [01:51:52] Cynthia L. Turnage:  
 I've heard that it's like a big metallic ball, and it's got the dirt on top of it, and it's been like, terraformed or something to a certain degree.

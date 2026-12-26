@@ -284,7 +284,7 @@ Wouldn't they? I got your idea, but climate change, it comes slowly, and we'll b
 Well, hopefully you're right. The indications are, sir, that the rapidity of the climate change is increasing exponentially. It's getting pretty bad, and we, what you're right about one thing, we'll survive it. But we need to start making adjustments in view of how quickly it's changing, and that means adjustments in where we grow things and recognize what's happening so that we can keep feeding people. That's really important.
 
 [00:27:31] Caller 5 (James):  
-And I think, yeah, we've done that since the beginning of humanoid standing upright. We figured out on our own how to do things, and we don't need a government bureaucracy to figure it out for us. We can figure it out on our own. But what I'd like to say is that don't be scared. It's part of. It's just a part of being on this planet. As the sun changes, our atmosphere will change, and we will change with it.
+And I think, yeah, we've done that since the beginning of humanoid standing upright. We figured out on our own how to do things, and we don't need a government bureaucracy to figure it out for us. We can figure it out on our own. But what I'd like to say is that don't be scared. It's part of- it's just a part of being on this planet. As the sun changes, our atmosphere will change, and we will change with it.
 
 [00:27:56] Art Bell:  
 Yes, indeed, you're right about that. All right, thank you very much. Fear not change, folks. But on the other hand, don't keep your head in the sand, or it'll kick you in the butt while you're down there inhaling grains. East of the Rockies, you're on the air. Hello.

@@ -1738,7 +1738,7 @@ Okay,
 NASA's cut the dollars. Who did it?
 
 [02:08:20] David John Oates:  
-Yeah, he's questioning here. Yes. What happened here? Where's it gone? Okay, let me just. I'm just going to pull out some of the significant ones.
+Yeah, he's questioning here. Yes. What happened here? Where's it gone? Okay, let me just- I'm just going to pull out some of the significant ones.
 
 [02:08:30] Art Bell:  
 Well, look, we're not in that much of a hurry. I didn't mean to say we had to finish with the colonel.

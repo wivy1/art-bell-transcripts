@@ -559,7 +559,7 @@ And of course, dangers. That's absolutely true. We end up with a whole new under
 So, you think there would be enough benefits to justify going forward? A lot of people criticize the whole space program and say, what the hell has it ever done for us? Well, actually, quite a bit, hasn't it?
 
 [01:13:52] Charles Shults III:  
-Oh, absolutely. I can think of. Let's see. The last time that I took account, there were something like 150,000 products that were direct spinoffs of the space program. The advances in microcircuitry and computers, the advances in plastics, metal alloys, power sources, batteries, materials, optics, lasers. We have developed so many products, and the industries that have spun off from space research have just been amazing. Our whole way of life is based on things we've learned in the space program.
+Oh, absolutely. I can think of- Let's see. The last time that I took account, there were something like 150,000 products that were direct spinoffs of the space program. The advances in microcircuitry and computers, the advances in plastics, metal alloys, power sources, batteries, materials, optics, lasers. We have developed so many products, and the industries that have spun off from space research have just been amazing. Our whole way of life is based on things we've learned in the space program.
 
 [01:14:21] Art Bell:  
 Our whole way of life right now is, to some degree, increasingly threatened by the energy crisis that lays ahead. And it may well be that one day we're going to need some other place to hang our hat.

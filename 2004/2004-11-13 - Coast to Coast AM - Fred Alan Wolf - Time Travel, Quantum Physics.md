@@ -1138,7 +1138,7 @@ We are at the cusp of getting down to individual atomic events, and what we're f
 Yes.
 
 [01:42:44] Fred Alan Wolf:  
-So we're going into a whole other technology, and this whole other technology means that our change, that our thinking has to even go deeper and more into the quantum nature of reality, and that is introducing some surprising new insights into the relationship of the mind to these devices that we're building. And this is where I'm very excited because I think we're beginning to now really get on the brink of. Remember HAL?
+So we're going into a whole other technology, and this whole other technology means that our change, that our thinking has to even go deeper and more into the quantum nature of reality, and that is introducing some surprising new insights into the relationship of the mind to these devices that we're building. And this is where I'm very excited because I think we're beginning to now really get on the brink of- Remember HAL?
 
 [01:43:15] Art Bell:  
 Yes.

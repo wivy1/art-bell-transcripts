@@ -560,7 +560,7 @@ Yes, I believe in evolution.
 Evolution.
 
 [01:12:42] Jeanne Cavelos:  
-Let me just. Can I mention one thing?
+Let me just- Can I mention one thing?
 
 [01:12:44] Art Bell:  
 Absolutely, you can mention many things.

@@ -462,7 +462,7 @@ Well, we spoke about this, I guess, night night before last.
 Right.
 
 [00:45:50] Sean David Morton:  
-Yeah, it has a lot to do with the, well, not not, well, the atomic testing is just. All I can say is it's just it's insane. It's got to stop. It's so weakened the Earth's crust in so many different ways.
+Yeah, it has a lot to do with the, well, not not, well, the atomic testing is just- all I can say is it's just it's insane. It's got to stop. It's so weakened the Earth's crust in so many different ways.
 
 The Bolivian earthquake was unique in the fact, and as I said, we talked about this about two nights ago on your show. It's significant because of the fact that it was 400 miles down. The magnitude of the quake on the old Richter scale was an 8.1, and on what's called the FW, the surface wave centers or the FWSs, it was a I believe it came up at a 7.4. it's just the fact that on at that particular side, it's basically I believe a precursor for a much larger quake in the New Madrid region.
 

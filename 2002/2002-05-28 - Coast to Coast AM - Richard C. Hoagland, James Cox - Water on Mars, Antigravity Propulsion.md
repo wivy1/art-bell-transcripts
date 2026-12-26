@@ -833,7 +833,7 @@ If it were as you say, and we were being pushed, you would expect it to be somew
 Actually, that is true. According to geophysical data, there are maps of the gravitational field of the Earth. I tell you, it looks like a rotten apple. It's really got a lot of bumps all over the place, presumably due to variations in the density of the Earth.
 
 [00:41:48] Art Bell:  
-Okay. You are actually working on some sort of. Would it be fair to call it anti gravity? Are you working on anti or what? What would you call it?
+Okay. You are actually working on some sort of- Would it be fair to call it anti gravity? Are you working on anti or what? What would you call it?
 
 [00:42:02] James Cox:  
 Actually, Richard invented the term earlier this year. You had Richard and Gene Mallove on one night, and they mentioned the so-called Dean Drive, and Richard referred to it as quasi anti-gravity. This is a fantastic word, quasi anti-gravity. It's another word. It's not true control of gravity, but it.

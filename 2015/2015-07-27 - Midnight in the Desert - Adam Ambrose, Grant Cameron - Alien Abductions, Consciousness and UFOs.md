@@ -114,7 +114,7 @@ Yeah, by the time I saw it over the treetops, like 300 yards away, it was about 
 Okay.
 
 [00:12:45] Adam Ambrose:  
-And it had- it did this funny thing, as it got really low, it started to. It sort of. It didn't stop, but it. It did this turn to the to my right, and then swooped down. So it's not like it came straight down and landed.
+And it had- it did this funny thing, as it got really low, it started to. It sort of- it didn't stop, but it. It did this turn to the to my right, and then swooped down. So it's not like it came straight down and landed.
 
 [00:13:03] Art Bell:  
 Right.

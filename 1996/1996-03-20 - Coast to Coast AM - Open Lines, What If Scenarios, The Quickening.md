@@ -1871,7 +1871,7 @@ Yes, I do. If in other words, if the information is accurate, and I think there 
 Well, I believe him.
 
 [02:19:01] Art Bell:  
-Don't you? And it's not just. It's not just Richard. He's got people from inside NASA that are going to stand up and tell their story. Now that is news.
+Don't you? And it's not just- it's not just Richard. He's got people from inside NASA that are going to stand up and tell their story. Now that is news.
 
 [02:19:10] Caller 28 (Mitch):  
 Exactly.

@@ -247,7 +247,7 @@ Of course.
 Okay. Another time, I was sitting watching television, and I have a corner cabinet, and I looked up, and I saw the green film on the corner cabinet, and it was like green smoke, and I watched. And what is that? I'm looking. I'm trying to see if there's something from outside flashing, and there was nothing, and it went behind my cabinet. So I asked a friend, and she said that what ghosts make is they're walking.
 
 [00:33:26] Art Bell:  
-Yeah, I'd be out of. Might I ask how you manage to stay in the house? I mean,
+Yeah, I'd be out of- Might I ask how you manage to stay in the house? I mean,
 
 [00:33:33] Caller 2 (Mary Ann):  
 Well, I'll tell you because my parents both died in the house, and I believe that they are here. We, I've had an occurrence of my mother.

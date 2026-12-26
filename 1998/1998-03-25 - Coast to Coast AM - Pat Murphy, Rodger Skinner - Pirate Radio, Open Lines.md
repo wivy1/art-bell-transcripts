@@ -1451,7 +1451,7 @@ Probably one of your younger listeners. Anyway, my grandpa, he said, "Oh, listen
 But anyway, my question is, how could I get into doing this pirate radio?
 
 [01:07:20] Art Bell:  
-Yeah, I think that I have to refrain from giving you specific instructions because I really don't want to get in more trouble than I'm in already, but there are lots of. Are you? You're on the internet, right? You said you had a computer. Go to one of the search engines, Yahoo, whatever, and just enter pirate radio. And
+Yeah, I think that I have to refrain from giving you specific instructions because I really don't want to get in more trouble than I'm in already, but there are lots of- Are you? You're on the internet, right? You said you had a computer. Go to one of the search engines, Yahoo, whatever, and just enter pirate radio. And
 
 [01:07:44] Caller 13:  
 Oh yeah, I've done that before. I got a couple of.

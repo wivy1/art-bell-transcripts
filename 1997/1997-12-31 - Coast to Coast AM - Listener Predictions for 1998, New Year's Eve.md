@@ -322,7 +322,7 @@ She says that. Pretty brassy for Doctor Laura.
 Yeah, about pretty. Does she get kind of rude sometimes? But I like her. Met her?
 
 [00:26:28] Art Bell:  
-No, she's as a matter of. Let's see, have I met her? No, I have not ever met her.
+No, she's as a matter of- Let's see, have I met her? No, I have not ever met her.
 
 [00:26:32] Caller 4:  
 I want to meet her. She is so funny. Except she looked like a space alien.

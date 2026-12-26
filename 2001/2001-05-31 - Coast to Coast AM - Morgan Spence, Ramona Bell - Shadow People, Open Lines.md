@@ -1697,7 +1697,7 @@ No, I never woke up. Never woke up. I just kept. I went on to the next dream, I 
 All right. So it was a dream. You believe it was a dream?
 
 [02:28:55] Caller 8 (Sarah):  
-Yeah, I think it. It could have been some sort of. You know, it was almost like an out-of-body experience too.
+Yeah, I think it. It could have been some sort of- you know, it was almost like an out-of-body experience too.
 
 [02:29:03] Morgan Spence:  
 Well, it's difficult to say what it might be, but I can say this: it's very interesting that you had the presence of mind to hum.

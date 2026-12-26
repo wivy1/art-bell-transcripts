@@ -583,7 +583,7 @@ Got it.
 Okay.
 
 [01:20:53] Art Bell:  
-All right. That'll let people take a look. Now, with regard to the email you sent me of the convoy going into a mountain, what is the title of the email? I get a lot of. Did you send it to Mindspring?
+All right. That'll let people take a look. Now, with regard to the email you sent me of the convoy going into a mountain, what is the title of the email? I get a lot of- Did you send it to Mindspring?
 
 [01:21:03] Ryan S. Wood:  
 Yeah, I did.

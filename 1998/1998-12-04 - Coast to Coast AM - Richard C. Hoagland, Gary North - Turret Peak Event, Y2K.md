@@ -1008,7 +1008,7 @@ What the hell? And now wait a minute. Profiling, and they're going to look at an
 Yes, indeed.
 
 [00:59:31] Art Bell:  
-They're going to. What are they going to do? I mean, what are they going to do? It's your money.
+They're going to- What are they going to do? I mean, what are they going to do? It's your money.
 
 [00:59:35] Gary North:  
 Well, but if you don't report the $10,000 withdrawal, they can prosecute and they can put you in jail.

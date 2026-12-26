@@ -777,7 +777,7 @@ Well, she sent her attack dogs out, and I've had four or five formal debates now
 Well, only because, as we all know, Seth, I've also interviewed many, many times, and he actually is extremely optimistic that they will find life. However, he's also faced with the indisputable fact that they have surveyed a great deal of the sky already, and so far, other than a few moments of regrettable excitement because it didn't come true, they haven't found a damn thing.
 
 [01:20:54] Peter Ward:  
-Enrico Fermi, where are they? Well, that's exactly the case. And sooner or later, SETI has this sort of. They're in a tough bind. They have to say we're really optimistic we'll find things, but on the other hand, they have gotten money. They are looking. They haven't found anything.
+Enrico Fermi, where are they? Well, that's exactly the case. And sooner or later, SETI has this sort of- they're in a tough bind. They have to say we're really optimistic we'll find things, but on the other hand, they have gotten money. They are looking. They haven't found anything.
 
 [01:21:11] Art Bell:  
 Yes.

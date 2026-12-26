@@ -584,7 +584,7 @@ Yeah, I think it's good to be polite. I mean, you definitely feel that. I mean, 
 Yes,
 
 [01:02:50] Daniel Pinchbeck:  
-All of them were sort of. It was like they'd become the kind of cosmic cartoon superheroes of their greatest fantasies. They all had these kind of armatures around them and you know, kind of suits of multicolored, kind of prismatic, and it was just such a strange thing. It was like I, you know, I was just baffled, basically, because it just didn't seem possible that a drug could create this effect. It wasn't like all over everything. It was like each person individually was in this kind of their own separate kind of superhero or kind of cosmic deity armature.
+All of them were sort of- it was like they'd become the kind of cosmic cartoon superheroes of their greatest fantasies. They all had these kind of armatures around them and you know, kind of suits of multicolored, kind of prismatic, and it was just such a strange thing. It was like I, you know, I was just baffled, basically, because it just didn't seem possible that a drug could create this effect. It wasn't like all over everything. It was like each person individually was in this kind of their own separate kind of superhero or kind of cosmic deity armature.
 
 [01:03:22] Art Bell:  
 This is all right, Daniel. Hold on, we're at the bottom of the hour. From the High Desert in the middle of the night. Oh, this will be some trip tonight. You're listening to Coast to Coast AM. I'm Art Bell.
