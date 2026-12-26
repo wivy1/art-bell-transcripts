@@ -587,7 +587,7 @@ Yeah. Well, ironically, I got a chart about three weeks ago in the mail from my 
 You mean yesterday?
 
 [00:54:08] Caller 8:  
-Yeah, for you to get in and.
+Yeah, for you to get in and-
 
 [00:54:10] Art Bell:  
 Hey, look, 20/20 hindsight and all that stuff.

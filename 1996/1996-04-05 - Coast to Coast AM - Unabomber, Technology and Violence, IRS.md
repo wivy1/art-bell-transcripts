@@ -525,7 +525,7 @@ To another, huh?
 Uh huh. When you get to the new location,
 
 [00:49:38] Art Bell:  
-I'll tell you what, dear. I don't know where you are, but try and.
+I'll tell you what, dear. I don't know where you are, but try and-
 
 [00:49:42] Caller 9:  
 I'm from Page, California.

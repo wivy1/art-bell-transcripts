@@ -147,7 +147,7 @@ Okay, I'll just pass that.
 Okay.
 
 [00:25:58] Caller 2 (John):  
-The reason I wanted to call, I never heard this on your show before, but.
+The reason I wanted to call, I never heard this on your show before, but-
 
 [00:26:01] Art Bell:  
 See, that's really good. I make my listeners judge their own jokes before they talk. They save me the trouble. Yes. Anyway, you were saying?

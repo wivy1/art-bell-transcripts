@@ -1496,7 +1496,7 @@ I do.
 You have- all right. So then-
 
 [01:32:23] Gabriel:  
-I have one or two other people that do logistical and.
+I have one or two other people that do logistical and-
 
 [01:32:26] Art Bell:  
 So then you really more or less know, as the person who's running the operation, when you're putting somebody in a probable, less than fifty-fifty situation,

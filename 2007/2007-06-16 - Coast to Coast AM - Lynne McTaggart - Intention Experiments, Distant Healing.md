@@ -950,7 +950,7 @@ Well, we have a company we're approaching to create this, so now here's one of t
 Right?
 
 [01:31:30] Lynne McTaggart:  
-So that we could, if millions of people participated, we would have enough server power. And in the first few minutes, our server power was full. We had that many people trying to get on it all at the same time. So we'd have to get around the idea of them coming on the website. We'd have to. We could try doing something where we download and.
+So that we could, if millions of people participated, we would have enough server power. And in the first few minutes, our server power was full. We had that many people trying to get on it all at the same time. So we'd have to get around the idea of them coming on the website. We'd have to. We could try doing something where we download and-
 
 [01:31:51] Art Bell:  
 I'm talking about doing it right on the air. If you had an ecosphere, for example, where the temperature, humidity levels, pH levels, if there was water involved, and so forth and so on, all were being monitored.

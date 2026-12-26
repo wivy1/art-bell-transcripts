@@ -452,7 +452,7 @@ Oh well, I understand you may have a medical malady, but whether or not it's as 
 The only thing I have as evidence is the MRIs for where the bright spots are in the brain.
 
 [00:39:07] Art Bell:  
-Bright spots. You know, normally somebody would do an MRI on somebody and find bright spots on the brain would be tempted to take you to a neurosurgeon and.
+Bright spots. You know, normally somebody would do an MRI on somebody and find bright spots on the brain would be tempted to take you to a neurosurgeon and-
 
 [00:39:16] Caller 4 (Grace):  
 That's who did it. It was the neurosurgeon that did this.

@@ -222,7 +222,7 @@ Well, the Hitchcock lineage.
 Oh, really?
 
 [00:36:35] Caller 3 (Mark):  
-And also the Ken Russell lineage. I don't know if you've seen his films, but.
+And also the Ken Russell lineage. I don't know if you've seen his films, but-
 
 [00:36:38] George Noory:  
 I thought for a moment Hitchcock had made movies about your family or something.

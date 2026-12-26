@@ -562,7 +562,7 @@ In a sense, yes. Okay, that's fine. There are a lot of certain, but this is a ve
 We'll talk about it.
 
 [01:07:02] Charles Ostman:  
-Well, smart vehicles, smart weapons, obviously, but.
+Well, smart vehicles, smart weapons, obviously, but-
 
 [01:07:07] Art Bell:  
 Smart weapons first, probably.

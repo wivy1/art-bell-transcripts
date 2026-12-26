@@ -557,7 +557,7 @@ So I was wondering when I went into the booth.
 Okay, fine, fine, fine. What did you eat?
 
 [00:59:41] Caller 3 (Chuck):  
-Just stuff, fish I caught under rocks and streams, and.
+Just stuff, fish I caught under rocks and streams, and-
 
 [00:59:45] Art Bell:  
 This is like Survivor. All right.
@@ -1892,7 +1892,7 @@ I'm not going to say any more about it. I'm just going to ask you to.
 Oh, I'll watch it.
 
 [01:46:42] Caller 10 (Harvey):  
-To watch it and.
+To watch it and-
 
 [01:46:43] Art Bell:  
 That's my kind of movie.

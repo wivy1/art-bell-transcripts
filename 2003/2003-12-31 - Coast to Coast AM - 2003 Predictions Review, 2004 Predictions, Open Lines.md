@@ -3013,7 +3013,7 @@ No, it is.
 All right, good.
 
 [02:17:57] Caller 47 (Britta):  
-And I have a wonderful prediction for you, and.
+And I have a wonderful prediction for you, and-
 
 [02:18:01] Art Bell:  
 Wonderful as in good.

@@ -2675,7 +2675,7 @@ Oh wow, that's a tired much earlier. Larry Montz was on the other night with the
 Yes, on Dreamland.
 
 [02:16:21] Caller 38:  
-Yeah, and I just heard it last night. I didn't realize it was a repeat until today, but.
+Yeah, and I just heard it last night. I didn't realize it was a repeat until today, but-
 
 [02:16:26] Art Bell:  
 It was not a repeat. I did that yesterday.

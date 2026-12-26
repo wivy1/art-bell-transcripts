@@ -1927,7 +1927,7 @@ Mm-hmm. Yes.
 But I don't have any direct experience of it.
 
 [01:56:31] Art Bell:  
-Good enough, good answer, and I don't expect you to reach out and try and explain things that you haven't run up against, and that that would be a strange one. But the science magazine I'm reading is now suggesting there are a lot more people in this so-called locked-in state than we imagine. It's pretty horrible to contemplate. Let's go to the phones and.
+Good enough, good answer, and I don't expect you to reach out and try and explain things that you haven't run up against, and that that would be a strange one. But the science magazine I'm reading is now suggesting there are a lot more people in this so-called locked-in state than we imagine. It's pretty horrible to contemplate. Let's go to the phones and-
 
 [01:56:51] Gregory Paxson:  
 However, I do have a comment about that.

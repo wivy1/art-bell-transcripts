@@ -3153,7 +3153,7 @@ It was Mr. Hoagland's contention that they are going to take the parties in secr
 I suspect so, and I have no other reason other than just suspicion. Richard may have access to more data on that, but look, it is highly unusual to have it at Wright Pat. I mean, I just can't I can't fathom that. There's got to be something more to it. They've got to be showing them hardware or something that will tell them, look, guys, you either behave or or else what's going to happen.
 
 [03:18:21] Art Bell:  
-That's right. It just seems so unlikely. You could think of Camp David. You could think of a million other places where they might take people like this and other atmospheres, where, as you say, it wouldn't be Spartan. It would be a level or two above that. I mean, just so many other places before Wright-Patterson that many of us are suspicious and.
+That's right. It just seems so unlikely. You could think of Camp David. You could think of a million other places where they might take people like this and other atmospheres, where, as you say, it wouldn't be Spartan. It would be a level or two above that. I mean, just so many other places before Wright-Patterson that many of us are suspicious and-
 
 [03:18:45] Stan Deyo:  
 Art.

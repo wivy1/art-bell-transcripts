@@ -2206,7 +2206,7 @@ Yeah. Well.
 All right. Wildcard line, you're on the air with Burt Kearns. Good morning. Hello.
 
 [02:14:56] Caller 8 (Dolores):  
-Hello. Hi, I'm Dolores from KFAR, and.
+Hello. Hi, I'm Dolores from KFAR, and-
 
 [02:15:00] Art Bell:  
 That's way up in Fairbanks, Alaska.

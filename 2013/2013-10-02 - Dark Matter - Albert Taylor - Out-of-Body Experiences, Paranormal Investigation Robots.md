@@ -1424,7 +1424,7 @@ We do hear you. Yes.
 Definitely.
 
 [03:14:52] Caller 16:  
-Ah yes. I've been listening now for a couple weeks. I heard your guys' radio promo when I got my satellite radio and.
+Ah yes. I've been listening now for a couple weeks. I heard your guys' radio promo when I got my satellite radio and-
 
 [03:15:01] Art Bell:  
 You're kind of I guess we could say you're a new SiriusXM listener.

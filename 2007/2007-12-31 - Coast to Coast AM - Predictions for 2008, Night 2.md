@@ -1695,7 +1695,7 @@ Well, something is going to cause lightning to. It might be through a terrorist 
 Okay, well, I'll put that one down. We only allow one prediction per customer. So, lightning becoming sentient is a hell of a prediction. I'll put that down.
 
 [01:28:10] Caller 34:  
-And attacking mulattoes and.
+And attacking mulattoes and-
 
 [01:28:14] Art Bell:  
 I'm not going to add that part of it. Lightning. That's plenty. You didn't have to go beyond that. Lightning becomes sentient. It's kind of an interesting idea, isn't it? Lightning begins to become aware. Would be another way to put it. I wonder where that came from, and I wonder why he began to attach the racist sort of tail end to that. That's number 89. West of the Rockies, you're on the air. Good morning.

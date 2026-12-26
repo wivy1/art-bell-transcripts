@@ -1058,7 +1058,7 @@ He had. I could tell he was blonde. And I was about to say something to him, ask
 Yes.
 
 [01:24:42] Caller 19 (Don):  
-And just before I started to talk, he proceeded to fall on top of me, and I jumped back and.
+And just before I started to talk, he proceeded to fall on top of me, and I jumped back and-
 
 [01:24:51] Art Bell:  
 So you felt the physical presence.

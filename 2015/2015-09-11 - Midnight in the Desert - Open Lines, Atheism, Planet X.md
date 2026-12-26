@@ -780,7 +780,7 @@ Well, Planet X might be real, but there's not going to be an asteroid that kills
 Okay, so you're a Planet X believer, but not the asteroid on the 23rd. When is Planet X coming?
 
 [00:40:12] Caller 8:  
-Well, I think Planet X. Sorry, I was prepared to talk about the asteroid tonight, but.
+Well, I think Planet X. Sorry, I was prepared to talk about the asteroid tonight, but-
 
 [00:40:17] Art Bell:  
 You're getting all mixed up, sir.

@@ -1215,7 +1215,7 @@ How you doing, bud?
 I do.
 
 [01:37:00] Caller 19:  
-Okay. Now let me. I don't care about Clinton and.
+Okay. Now let me. I don't care about Clinton and-
 
 [01:37:04] Art Bell:  
 You don't care about Clinton. You don't care about the president of the U.S.

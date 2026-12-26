@@ -1949,7 +1949,7 @@ Yeah, it studies the sun and it's 1 million miles away more or less, and it's go
 Mm
 
 [02:13:20] Seth Shostak:  
-Oh, it's really QRP if you will, but.
+Oh, it's really QRP if you will, but-
 
 [02:13:22] Art Bell:  
 That means low power.

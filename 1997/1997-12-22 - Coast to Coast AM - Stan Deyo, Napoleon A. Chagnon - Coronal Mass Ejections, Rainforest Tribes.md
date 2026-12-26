@@ -158,7 +158,7 @@ I hey Art, I was listening to you last night when you had the thing on it with N
 Yes.
 
 [00:24:31] Caller 2 (Kitty):  
-You know, on the changes and.
+You know, on the changes and-
 
 [00:24:32] Art Bell:  
 That was on Dreamland, an expert on Nostradamus. Yes.

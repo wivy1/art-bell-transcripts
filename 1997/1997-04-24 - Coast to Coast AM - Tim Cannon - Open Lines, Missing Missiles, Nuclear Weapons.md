@@ -86,7 +86,7 @@ Ah, well, there was.
 You mean like where you get down under your desk and put your head down and cover the back of your neck?
 
 [00:16:36] Caller 1 (Ed):  
-Ah, yeah. It was just after Pearl Harbor in February, 1942, and.
+Ah, yeah. It was just after Pearl Harbor in February, 1942, and-
 
 [00:16:44] Art Bell:  
 Seems to me that would have been a war alert, not for UFOs.

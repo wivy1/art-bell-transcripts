@@ -1946,7 +1946,7 @@ I think. I think will be seriously possible. I there's no reason why it wouldn't
 Okay, fine, but you're not ruling out what I just said.
 
 [01:45:35] David Anderson:  
-I am not ruling out what you just said. There's no matter of fact. If any of us, it's kind of for us. It's the holy grail of space time physics to be able to actually jump into a field and.
+I am not ruling out what you just said. There's no matter of fact. If any of us, it's kind of for us. It's the holy grail of space time physics to be able to actually jump into a field and-
 
 [01:45:45] Art Bell:  
 Doctor. Okay, doctor. If I were to do that, and now we'll enter the realm of speculation, specifying that having specified that, if I sat in this chair in the field and I went three years into the future, what would you see in the chair after I left?

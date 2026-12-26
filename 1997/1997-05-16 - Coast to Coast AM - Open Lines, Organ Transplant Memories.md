@@ -1788,7 +1788,7 @@ I do not. It would have been a good question, of course, for Bryce Zabel.
 Okay.
 
 [01:51:42] Art Bell:  
-But Dark Skies, the final chapter has not been told. Go to my website and.
+But Dark Skies, the final chapter has not been told. Go to my website and-
 
 [01:51:47] Caller 22 (Doug):  
 Ooh, I'm up there every day.

@@ -2606,7 +2606,7 @@ Well, Dr. Michael Sabom, who has been on your show, and I'm sure you're familiar
 Oh yes.
 
 [01:59:03] Pamela Reynolds:  
-Wrote a book, and he investigated my case. I was very reluctant to talk about it. I thought that it was just one of many big deals that happens to everybody. But he said because of the monitoring, it bore investigation, and he went and investigated it, and lo and behold, learned that there were some real funny things going on here. And as he began to release his book, of course the news media showed up, and.
+Wrote a book, and he investigated my case. I was very reluctant to talk about it. I thought that it was just one of many big deals that happens to everybody. But he said because of the monitoring, it bore investigation, and he went and investigated it, and lo and behold, learned that there were some real funny things going on here. And as he began to release his book, of course the news media showed up, and-
 
 [01:59:37] Art Bell:  
 Prior to the operation.

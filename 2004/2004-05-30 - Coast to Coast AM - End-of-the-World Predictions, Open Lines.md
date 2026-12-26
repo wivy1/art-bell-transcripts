@@ -3568,7 +3568,7 @@ Yeah.
 Gas would be a big. Well, maybe before it's all over, a big black market item, huh?
 
 [02:46:50] Caller 49 (Kevin):  
-Sure, sure. And it's the end of the world. I think it's going to be mankind that brings ourselves down. I don't think it's going to be natural causes, or mankind will trigger a natural cause. I have an eight-year-old boy. He's my world. I love this boy to death, and.
+Sure, sure. And it's the end of the world. I think it's going to be mankind that brings ourselves down. I don't think it's going to be natural causes, or mankind will trigger a natural cause. I have an eight-year-old boy. He's my world. I love this boy to death, and-
 
 [02:47:05] Art Bell:  
 Why do I think somebody, for some reason, is going to suggest soon that we put an atomic bomb down in a fault line?

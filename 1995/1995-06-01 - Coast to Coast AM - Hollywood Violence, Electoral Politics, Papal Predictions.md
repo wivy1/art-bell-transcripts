@@ -2421,7 +2421,7 @@ Yes, by Bob Frissell, and it's available from Frog Limited Press.
 Frog Limited Press?
 
 [02:41:55] Caller 41:  
-Yeah, and it talks about the Philadelphia Experiment and the alien creatures and the fourth dimension and Egypt and Atlantis and.
+Yeah, and it talks about the Philadelphia Experiment and the alien creatures and the fourth dimension and Egypt and Atlantis and-
 
 [02:42:05] Art Bell:  
 So you could say it jumps around a lot.

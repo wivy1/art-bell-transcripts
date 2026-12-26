@@ -970,7 +970,7 @@ That includes a maid.
 Wow.
 
 [01:02:02] Edmund Pankau:  
-The food there is cheaper, especially if you eat native, and it's healthier. You eat a lot of rice. You eat a lot of fish. You don't have you know Biggie burgers, and.
+The food there is cheaper, especially if you eat native, and it's healthier. You eat a lot of rice. You eat a lot of fish. You don't have you know Biggie burgers, and-
 
 [01:02:16] Art Bell:  
 They must have Belize burgers.

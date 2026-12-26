@@ -2556,7 +2556,7 @@ Yes. And I was- I'm sorry I didn't get a chance to speak to your mom because I h
 Well, she's listening.
 
 [01:53:05] Caller 39 (Gina):  
-Okay. Well, I forget exactly how old you are, but.
+Okay. Well, I forget exactly how old you are, but-
 
 [01:53:09] Art Bell:  
 Me too.

@@ -2254,7 +2254,7 @@ Oh.
 But you should get up here and see this park sometime.
 
 [01:55:43] Art Bell:  
-Well, maybe I'll be bring a big bag of rabbits with me and.
+Well, maybe I'll be bring a big bag of rabbits with me and-
 
 [01:55:48] Caller 26 (Sean):  
 We got plenty of those.

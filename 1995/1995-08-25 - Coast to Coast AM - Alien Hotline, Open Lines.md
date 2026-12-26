@@ -2513,7 +2513,7 @@ And that the whole tribe, the whole race of the Incas was an alien race, which i
 Well, look, in another several hundred thousand years, that may be all they find of us- a couple of bones and some TVs or something.
 
 [01:50:44] Caller 27:  
-I think they find more. I think we've polluted this planet. You know, we've polluted so much, and.
+I think they find more. I think we've polluted this planet. You know, we've polluted so much, and-
 
 [01:50:51] Art Bell:  
 You may be overestimating what we're able to do to Mother Earth. Thank you. I kind of follow Rush on that. That is to say, I do believe we are polluting the Earth, and I do believe that we are hurting the Earth. But I don't think that we really have the capacity to do very much negative, other than to affect our own position here. Now, our position is rather tenuous. That of the Earth itself, I think, is pretty, pretty solid.

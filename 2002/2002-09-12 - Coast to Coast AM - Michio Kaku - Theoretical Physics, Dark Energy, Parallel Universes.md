@@ -86,7 +86,7 @@ Oh, Uncle Sam wouldn't do that to us.
 Oh, baloney! I've seen a virtual magnetic, electromagnetic blanket settle in over this valley, and I saw 2.4 gigahertz internet go to zero. The radios were suddenly copying zero. I saw my own uplink here during when I was on the air go to zero. In other words, total saturation. No signal was reaching the satellite. Nothing was coming back from the satellite. I've seen that over this valley. So your thought is a pretty good one.
 
 [00:28:01] Caller 2 (Stan):  
-Also in addition, do you remember the story about Nikola Tesla when he died? Various government-looking type people went into his hotel room and.
+Also in addition, do you remember the story about Nikola Tesla when he died? Various government-looking type people went into his hotel room and-
 
 [00:28:11] Art Bell:  
 It was the government, sir, and they confiscated everything he wrote.

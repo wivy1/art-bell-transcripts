@@ -220,7 +220,7 @@ Yeah, they have all been excommunicated. You know, we know the LDS Church or wha
 All right. Well, tell us what happened when you went to Montana. Were you able to get in? Were you able to see them? What did the FBI say? What happened?
 
 [00:30:38] Caller 3 (Steve):  
-The first time I went, they arrested Schweitzer and.
+The first time I went, they arrested Schweitzer and-
 
 [00:30:48] Art Bell:  
 I'm going to have to ask, sir. You're going to have to get good and close to the phone and speak up.

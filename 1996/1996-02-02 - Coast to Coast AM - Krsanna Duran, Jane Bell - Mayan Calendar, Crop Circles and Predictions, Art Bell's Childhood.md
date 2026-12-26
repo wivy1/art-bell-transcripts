@@ -1806,7 +1806,7 @@ Hi.
 But what's your son's favorite meal that you cook?
 
 [02:05:36] Jane Bell:  
-That's easy. He loves very plain food. Things like hamburgers and.
+That's easy. He loves very plain food. Things like hamburgers and-
 
 [02:05:42] Caller 13:  
 I just had a hamburger tonight.

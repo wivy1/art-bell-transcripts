@@ -1404,7 +1404,7 @@ Very definitely, and what we find using relativity theory is that as you get clo
 The speed of.
 
 [02:05:48] Wil McCarthy:  
-So nobody's entirely sure how this works, but.
+So nobody's entirely sure how this works, but-
 
 [02:05:50] Art Bell:  
 Speed of light. I mean, just a few moments ago you were saying it cannot happen, and now you're talking about regulating the speed of light or controlling.

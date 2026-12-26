@@ -856,7 +856,7 @@ No, there wasn't. There wasn't much in that freezer. There was a separate rack t
 Well, actually, a freezer is a logical place to put a body that you want to preserve, anyway.
 
 [01:20:34] Jonathan Reed:  
-Well, I don't know that I wanted to preserve it as much as I just wanted to get it out of my hands, and out of sight and mind for the moment. That was the logic. Again, I was not thinking very clearly. I was thinking step by step, just to get to the next point where I could calm down and not be throwing up and filling my pants, so I closed the garage door. I walked in the house and I did exactly what I said. I stood in the shower, with all my clothes on for I don't know how long, just letting the water run all over me and.
+Well, I don't know that I wanted to preserve it as much as I just wanted to get it out of my hands, and out of sight and mind for the moment. That was the logic. Again, I was not thinking very clearly. I was thinking step by step, just to get to the next point where I could calm down and not be throwing up and filling my pants, so I closed the garage door. I walked in the house and I did exactly what I said. I stood in the shower, with all my clothes on for I don't know how long, just letting the water run all over me and-
 
 [01:21:16] Art Bell:  
 Didn't even take your clothes off.

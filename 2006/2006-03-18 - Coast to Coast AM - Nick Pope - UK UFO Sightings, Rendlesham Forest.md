@@ -2170,7 +2170,7 @@ Yes, now that is an intriguing piece of film footage, not least because I believ
 Oh, that's interesting.
 
 [02:14:54] Nick Pope:  
-That's - I'm virtually certain that's something that Colin and Colin Andrews has published. Yes, that is an extremely intriguing piece of film footage. I've seen it. Of course, it was never sent to me at the Ministry of Defence. I can't recall quite when it was taken, so it's not a piece of footage that I was able to get any experts to look at, analyze, and.
+That's - I'm virtually certain that's something that Colin and Colin Andrews has published. Yes, that is an extremely intriguing piece of film footage. I've seen it. Of course, it was never sent to me at the Ministry of Defence. I can't recall quite when it was taken, so it's not a piece of footage that I was able to get any experts to look at, analyze, and-
 
 [02:15:23] Art Bell:  
 Maybe I should ask you: Did your agency, your no named agency, investigate crop circles, mutilations, that kind of thing?

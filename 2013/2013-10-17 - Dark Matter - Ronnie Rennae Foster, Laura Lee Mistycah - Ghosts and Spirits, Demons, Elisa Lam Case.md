@@ -908,7 +908,7 @@ I've watched it. I've had it done to me. It's you know I've watched up his sleev
 How does it feel to have somebody reach in and grab your liver?
 
 [01:23:11] Ronnie Rennae Foster:  
-It's so freaky because that's what this guy would do. He would reach in and he'd clean your organs and then give you herbs and.
+It's so freaky because that's what this guy would do. He would reach in and he'd clean your organs and then give you herbs and-
 
 [01:23:19] Art Bell:  
 Listen, I just went to the dentist and had deep cleaning. That was horrible, horrible. I can't even imagine what. Well.

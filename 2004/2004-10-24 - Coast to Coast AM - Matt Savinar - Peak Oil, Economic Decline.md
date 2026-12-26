@@ -245,7 +245,7 @@ Halloween. And it was originally a festival that celebrated its harvest time. So
 All right.
 
 [00:30:50] Caller 3 (Lily):  
-Between birth and.
+Between birth and-
 
 [00:30:51] Art Bell:  
 I think I've got it. All right. All right. Thank you very much. I appreciate it. Well, that gives me a lot of history of several things, but I'm not certain. Even though that's a terrible history, why modern witches? And actually, I guess Wiccans aren't. Well, aren't I? Don't know. Wiccans. Are you offended? I don't think so. I know Ramona is not. Now she. We took a picture during this last break, which I'll try and process very quickly during the next break, and I'll show you. First-time caller line. You're on the air. Hello.
