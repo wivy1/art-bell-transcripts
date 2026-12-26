@@ -83,10 +83,10 @@ Yeah, but it's a very important distinction.
 Well, it would be. Yeah.
 
 [00:13:37] Art Bell:  
-Very,
+Yeah. Very, very important.
 
 [00:13:37] Whitley Strieber:  
-Very important. We can't. We can't come down on either side. I just. I just. I. I'm hoping that there'll be something more. That basically, I'll. I know somebody who's quite good at this, who's up there in Northern California now, who has got all kinds of equipment and is just basically driving the roads all day, and hopefully he'll find this thing, and-
+We can't. We can't come down on either side. I just. I just. I. I'm hoping that there'll be something more. That basically, I'll. I know somebody who's quite good at this, who's up there in Northern California now, who has got all kinds of equipment and is just basically driving the roads all day, and hopefully he'll find this thing, and-
 
 [00:14:06] Art Bell:  
 Let me ask you this, Whitley: Has Chad come forth yet? Do we know where he is?

@@ -1104,13 +1104,19 @@ Is this Art?
 Yes. Good guess.
 
 [01:44:40] Caller 2:  
-Oh, I'm sorry, Art. First-time caller, Art. Yes, sir. I I've been listening to you the last couple of nights, and one of the things you've repeatedly mentioned, and apparently had a lot of calls on from Christians, is that that what you've been talking about doesn't is not consistent with either Christian faith or biblical model or something like that. Or
+Oh, my. I'm sorry, Art. First-time caller, Art.
+
+[01:44:43] Art Bell:  
+Yes, sir.
+
+[01:44:44] Caller 2:  
+I've been listening to you the last couple of nights, and one of the things you've repeatedly mentioned, and apparently had a lot of calls on from Christians, is that that what you've been talking about doesn't is not consistent with either Christian faith or biblical model or something like that.
 
 [01:45:02] Art Bell:  
-That it would certainly challenge a great deal of it. Here's
+Or that it would certainly challenge a great deal of it, yes.
 
 [01:45:05] Caller 2:  
-The thing: I've been an evolutionist all my life. For 46 years, I was an evolutionist, and it bothered me for years. Now you saw the special on NBC, right?
+Well, here's the thing: I've been an evolutionist all my life. For 46 years, I was an evolutionist, and it bothered me for years. Now you saw the special on NBC, right?
 
 [01:45:13] Art Bell:  
 Yes.

@@ -2157,8 +2157,8 @@ Well, the technology is advancing rapidly. It's a very prestigious science magaz
 [02:12:05] Art Bell:  
 Well, I agree with them. Thank you very much for the call, and just imagine. And it's almost upon us. We'll be right back. Keep it right there.
 
-[02:12:55] Unknown Speaker 1 (recording):  
-KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
+[02:12:50] Unknown Speaker 1 (recording):  
+The news now from KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
 
 [02:13:00] Eric Kirschner:  
 KOMO News Time 2:29. Good morning. I'm Eric Kirschner. Seattle's fire chief is in hot water, accused by the city council of not making the safety of firefighters his top priority. Several firefighters are also questioning whether Chief James Sewell is really concerned about their safety. The matter concerns the fire department's slow pace in mapping over 1,000 buildings in the city that are considered not safe. The computerized mapping program was supposed to be completed in a timely fashion following the deadly Pang warehouse fire over three years ago. Chief Sewell says he's looking into the matter.

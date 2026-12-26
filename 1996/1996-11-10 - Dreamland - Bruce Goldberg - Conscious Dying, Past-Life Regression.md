@@ -729,19 +729,19 @@ I'm not saying the level of evolution either. What I'm saying is that it's equiv
 That's fine. That's absolutely fine. But
 
 [00:47:34] Bruce Goldberg:  
-She's also fine if you're a Jew, Christian, a Muslim, or a Shintoist or a Buddhist. My point is that, but if you do that to the extent where you are going to be depressed by the negativism, for example, we have a good thing coming up. Let's talk about Millennium issues. People think that next year, you know, the UFO type. Some of them feel that next July is it for us, and the UFOs can take over. Some people feel that, of course, the cases, the the Bible, the Nostradamus, the and your friend Gordon Michael talks about the earth splitting up or the United States splitting up, and I-I tell you right now, it's going to be a Saint Patrick's Day parade on the year 2000, January 1st, because that's not going to happen. And this is the kind of mentality where people, I feel, of course, living in Los Angeles, I have patients and people who come to me that literally have panic attacks, driving their car just drive east. I don't blame them.
+She's also fine if you're a Jew, Christian, a Muslim, or a Shintoist or a Buddhist. My point is that, but if you do that to the extent where you are going to be depressed by the negativism, for example, we have a good thing coming up. Let's talk about Millennium issues. People think that next year, you know, the UFO type. Some of them feel that next July is it for us, and the UFOs can take over. Some people feel that, of course, the cases, the the Bible, the Nostradamus, the and your friend Gordon Michael talks about the earth splitting up or the United States splitting up, and I-I tell you right now, it's going to be a Saint Patrick's Day parade on the year 2000, January 1st, because that's not going to happen. And this is the kind of mentality where people, I feel, of course, living in Los Angeles, I have patients and people who come to me that literally have panic attacks, driving their car just drive east, just to try to run away from earthquakes.
 
 [00:48:19] Art Bell:  
-I don't blame them. I was just down in Los Angeles, and I can tell you, I almost had a panic attack, and I wasn't even driving.
+I don't blame them. I don't blame them. I was just down in Los Angeles, and I can tell you, I almost had a panic attack, and I wasn't even driving.
 
 [00:48:25] Bruce Goldberg:  
-Well, remember the statement that I sent you last year, and I'll say it again: there will be no earthquakes larger than a Northridge earthquake, no 7.0 or larger Richters in Los Angeles or any Southern California area between now and the year 2050, as I reported. My patients told me in past lives, future lives, and we are not going to see California floating into the water. I will I will be a landlubber for the rest of my
+Well, remember the statement that I sent you last year, and I'll say it again: there will be no earthquakes larger than a Northridge earthquake, no 7.0 or larger Richters in Los Angeles or any Southern California area between now and the year 2050, as I reported. My patients told me in past lives, future lives, and we are not going to see California floating into the water. I will I will be a landlubber for the rest of my incarnation.
 
 [00:48:46] Art Bell:  
-Income. Now let's get this straight, all right? There will be no earthquakes larger than the Northridge earthquake. We'll
+Now let's get this straight, all right? There will be no earthquakes larger than the Northridge earthquake.
 
 [00:48:54] Bruce Goldberg:  
-Round it off and say seven point zero, okay?
+Well, we'll round it off and say seven point zero, okay?
 
 [00:48:56] Art Bell:  
 Seven point. No earthquakes greater than seven point zero.
@@ -753,13 +753,13 @@ Right.
 Between now and when?
 
 [00:49:01] Bruce Goldberg:  
-Two thousand
+Two thousand and fifty.
 
-[00:49:02] Art Bell:  
-And
+[00:49:03] Art Bell:  
+Two thousand-
 
-[00:49:02] Bruce Goldberg:  
-Fifty. Two thousand.
+[00:49:03] Bruce Goldberg:  
+Fifty-four years.
 
 [00:49:04] Art Bell:  
 Fifty. Fifty-four years.

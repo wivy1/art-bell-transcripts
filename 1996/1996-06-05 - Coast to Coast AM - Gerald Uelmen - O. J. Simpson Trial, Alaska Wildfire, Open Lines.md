@@ -1629,7 +1629,13 @@ Hey, Art Bell.
 Hello.
 
 [02:10:09] Caller 24:  
-How you doing? Fine. the other night when you was having that discussion about same sex marriages.
+How you doing tonight?
+
+[02:10:10] Art Bell:  
+Fine.
+
+[02:10:13] Caller 24:  
+The other night when you was having that discussion about same sex marriages.
 
 [02:10:16] Art Bell:  
 Oh yes.
@@ -1638,10 +1644,22 @@ Oh yes.
 I've been trying to get in. I want to know. You say you really don't know which way you'd go on that if it was your family.
 
 [02:10:26] Art Bell:  
-Yeah, if it was a family member, I have no fixed easy answer for you. And you know I've thought about it since we did that show. Yeah. I still don't have a fixed, easy answer.
+Yeah, if it was a family member, I have no fixed easy answer for you. And you know I've thought about it since we did that show.
+
+[02:10:32] Caller 24:  
+Yeah.
+
+[02:10:32] Art Bell:  
+I still don't have a fixed, easy answer.
 
 [02:10:35] Caller 24:  
-Okay, well, you know, I understand that you you're not for it, really, but you no, I'm not. Okay, what if you had a daughter and she wanted you to give her away?
+Okay, well, you know, I understand that you're not for it, really, but you-
+
+[02:10:40] Art Bell:  
+No, I'm not.
+
+[02:10:41] Caller 24:  
+Okay, what if you had a daughter and she wanted you to give her away?
 
 [02:10:47] Art Bell:  
 In a in a same-sex marriage?
