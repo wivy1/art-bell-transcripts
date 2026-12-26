@@ -1106,7 +1106,7 @@ This is pretty intriguing stuff. The whole thing is really intriguing, and I wou
 Oh, most definitely. Very unusual, very challenging.
 
 [01:22:36] Art Bell:  
-Would you were you intrigued enough with all of this? You know, obviously you were to go back because you did go back on your own. But are you going to do any more follow up on any of it? Where's your head now?
+Would you were you intrigued enough with all of this? You know, obviously you were to go back because you did go back on your own. But are you going to do any more follow-up on any of it? Where's your head now?
 
 [01:22:49] William H. Doleman:  
 I think that we haven't resolved all the questions about that particular location. Uh huh. It certainly raises the question of were we in the right place? If you go and look at the literature, the little that I've done, there's a fair amount of controversy about exactly where the right place is. Now, in the 1994 Randle and Schmitt book, The Truth About the UFO Crash at Roswell, which is an update of their 1990 book. There is a photograph that says this is the debris field. And I thought, well, if we're in the same place, I should be able to find that. And in fact, I finally found there's a little. They had marked things, or somebody marked things with a rock pile. I found that rock pile. I recreated the photograph, and so that helped convince me that we were at least in the same place that they said it was.

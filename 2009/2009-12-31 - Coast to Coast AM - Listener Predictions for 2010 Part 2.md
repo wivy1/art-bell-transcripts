@@ -582,7 +582,7 @@ And I have a nagging feeling that they're going to find out that from the mid 18
 Really?
 
 [00:41:30] Caller 12 (James):  
-Yes, sir. It's kind of a. I like a remote viewing, and I've been practicing out of body things. I've been trying this OBE/RV. It's kind of a skill I like to play with. You don't get one task; you get a whole download.
+Yes, sir. It's kind of a. I like a remote viewing, and I've been practicing out-of-body things. I've been trying this OBE/RV. It's kind of a skill I like to play with. You don't get one task; you get a whole download.
 
 [00:41:48] Art Bell:  
 You know, I hate to say it, but your prediction sounds altogether pretty reasonable. I mean, there was a clamor for gold with the recent, you know, with the recent economic downturn.

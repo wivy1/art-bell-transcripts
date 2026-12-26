@@ -2328,7 +2328,7 @@ I wonder if that was actually a government sponsored announcement.
 You know, I don't know, and they didn't say. It was a quickie. It was about a 15-second one.
 
 [02:24:44] Art Bell:  
-Well, I'd sure love to know. So, if you can do a follow up, and of course, WTAM probably would answer that for us. What a fascinating thing! I wonder.
+Well, I'd sure love to know. So, if you can do a follow-up, and of course, WTAM probably would answer that for us. What a fascinating thing! I wonder.
 
 [02:24:53] Caller 36 (Sandra):  
 All right.

@@ -1441,7 +1441,7 @@ Well, I saw a lot of stuff. I worked at Lockheed for a dozen years, which is pre
 You bet.
 
 [02:39:29] Russell Targ:  
-Old fashioned aerospace.
+Old-fashioned aerospace.
 
 [02:39:30] Art Bell:  
 You bet.

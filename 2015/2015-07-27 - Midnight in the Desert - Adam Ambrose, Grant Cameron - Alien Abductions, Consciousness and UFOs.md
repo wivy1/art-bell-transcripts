@@ -638,7 +638,7 @@ Oh, absolutely. It as I said, it absolutely turned my whole life around. I mean,
 Well, actually, if you had two 180-degree shifts, you're right back where you began, right back where you started.
 
 [01:03:15] Grant Cameron:  
-I started before I got into UFOs. I was doing-I was interested in Edgar Cayce, and I was interested in near death studies. I had done a study at a hospital where I'd gone to study dying cancer patients and stuff like that, and asked all these questions about near death work. I've come right back to where I started back in the 1970s. I had no interest in UFOs, none whatsoever. The only reason I went out to see this UFO thing was because the whole town was seeing it. It was a viral story in the city where I lived, and I went out believing I wouldn't see anything, and when I saw it, I just literally could not believe what I had seen.
+I started before I got into UFOs. I was doing-I was interested in Edgar Cayce, and I was interested in near-death studies. I had done a study at a hospital where I'd gone to study dying cancer patients and stuff like that, and asked all these questions about near-death work. I've come right back to where I started back in the 1970s. I had no interest in UFOs, none whatsoever. The only reason I went out to see this UFO thing was because the whole town was seeing it. It was a viral story in the city where I lived, and I went out believing I wouldn't see anything, and when I saw it, I just literally could not believe what I had seen.
 
 [01:03:50] Art Bell:  
 Oh, I so totally get that, honest, I do, Grant. What I want you to do is hold tight. We're going to do an early break. It gives us a little more time on the other side. A religious, like an article of faith. It is that, right? How about the rest of you? Those of you who have seen something really close up, how's that affected your life? This is Midnight.
@@ -713,7 +713,7 @@ God, I would love to hear that. I would love to hear it.
 In fact, you interviewed me when we were talking about it.
 
 [01:11:27] Art Bell:  
-We could have. We could have. Too bad. I guess you didn't get an opportunity to do a follow up, did you?
+We could have. We could have. Too bad. I guess you didn't get an opportunity to do a follow-up, did you?
 
 [01:11:35] Grant Cameron:  
 Well, no, because they cut me off. I didn't even hear the answer to the question. They cut me off immediately, and then what happened was Diane Rehm, who's running the show, said, "Mr. Cheney, have you had any meetings on UFOs since you got in the White House?" And at that point, he sort of caught his ground and he said, "No, we've had no UFO meetings since I got to the White House." And I don't think he ever went on a really radio talk show after that. I mean, because the next five questions after my question about the UFOs were all on Halliburton, how he was ripping people off with Halliburton, and he was furious by the end of that show.

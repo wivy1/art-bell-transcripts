@@ -187,7 +187,7 @@ Hey, Greg or Art. It's great to hear you from the high desert again.
 Thank you.
 
 [00:27:30] Caller 5 (Greg):  
-It's indeed a hallowed place. Listen, I had a some questions on some follow up information on a couple of your regular guests. The first one would be Alex Jones.
+It's indeed a hallowed place. Listen, I had a some questions on some follow-up information on a couple of your regular guests. The first one would be Alex Jones.
 
 [00:27:42] Art Bell:  
 I've never had I've never had Alex Jones on as a guest.

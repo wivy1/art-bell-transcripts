@@ -74,7 +74,7 @@ Yeah, a jolt to let you know something's there, but beyond that, it's a killer. 
 And that might be exactly the parallel to this. I agree with you. I agree with you.
 
 [00:25:41] Caller 2 (John):  
-The other thing that was we were wondering is, first of all, has there been any follow up or any more information regarding the Chilbolton glyphs, which of course were erased from the public consciousness as soon as you know 9/11 happened.
+The other thing that was we were wondering is, first of all, has there been any follow-up or any more information regarding the Chilbolton glyphs, which of course were erased from the public consciousness as soon as you know 9/11 happened.
 
 [00:25:55] Art Bell:  
 Rest assured, my friend, I will ask Linda tonight about Chilbolton.

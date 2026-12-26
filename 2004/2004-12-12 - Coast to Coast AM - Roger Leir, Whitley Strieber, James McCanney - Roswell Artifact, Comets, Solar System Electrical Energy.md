@@ -386,7 +386,7 @@ It just literally just appeared.
 Yeah, I'm not familiar with that, but that's fine. I that should be quite a developing story, actually. All right.
 
 [00:26:45] Whitley Strieber:  
-Well, I hope it will develop as a story. It's difficult sometimes to get news out of China, but we do try hard to do it. We've got some pretty good sources there for our website. So if this develops and it's found out that it was a meteor or it wasn't, I think we'll probably be able to do follow up stories in the next few days.
+Well, I hope it will develop as a story. It's difficult sometimes to get news out of China, but we do try hard to do it. We've got some pretty good sources there for our website. So if this develops and it's found out that it was a meteor or it wasn't, I think we'll probably be able to do follow-up stories in the next few days.
 
 [00:27:03] Art Bell:  
 Well, either that or we'll get a picture of a mid level Chinese military guy holding up a piece of aluminum foil. Okay,

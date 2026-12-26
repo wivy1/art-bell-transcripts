@@ -1347,7 +1347,7 @@ Hi, Nick. How are you?
 I'm great.
 
 [02:25:32] Caller 6 (Blair):  
-Hey, I have a question and a follow up if time allows.
+Hey, I have a question and a follow-up if time allows.
 
 [02:25:35] Nicholas J. Begich:  
 Okay.

@@ -701,7 +701,7 @@ Yes, we did. ABC, if I may mention.
 You may.
 
 [00:54:17] Brad Steiger:  
-We and I didn't realize this was going to happen. We had done a number of experiments in time travel and in out of body projection. We first went on one experiment on one show, which was live on TV. So there's nothing you can do, man. It's live.
+We and I didn't realize this was going to happen. We had done a number of experiments in time travel and in out-of-body projection. We first went on one experiment on one show, which was live on TV. So there's nothing you can do, man. It's live.
 
 [00:54:36] Art Bell:  
 Yeah.

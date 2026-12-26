@@ -1518,7 +1518,7 @@ Yes.
 Was there any? Did you do any follow-up on that, or?
 
 [02:34:12] Art Bell:  
-Yes, secret follow up.
+Yes, secret follow-up.
 
 [02:34:14] Caller 12:  
 Okay. Are you going to have anything further on the show about that?

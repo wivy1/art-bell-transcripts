@@ -2832,7 +2832,7 @@ Good morning. Hi, this is Gay.
 Hi, Gay.
 
 [02:33:25] Caller 20 (Gay):  
-I'm calling from Columbia, Missouri. Okay. And I would like to ask if you ever do any follow up on any of the stories behind the voices.
+I'm calling from Columbia, Missouri. Okay. And I would like to ask if you ever do any follow-up on any of the stories behind the voices.
 
 [02:33:35] Barbara McBeath:  
 Yes, as much as possible.

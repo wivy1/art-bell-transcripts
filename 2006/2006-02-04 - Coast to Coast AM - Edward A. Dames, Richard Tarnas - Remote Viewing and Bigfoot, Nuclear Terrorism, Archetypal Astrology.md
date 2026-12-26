@@ -596,7 +596,7 @@ Yeah, I hear you. I've really got to do more interviews on out of body. I'm goin
 And now I tried to train that, of course, because that was a desirable. That was why I went to as the operations officer for the spy. You know what I wanted out of that training was to be able to train this so that we could use it for intelligence collection.
 
 [00:35:09] Art Bell:  
-Well, all I can tell you is this, Ed. I interviewed a whole bunch of people on out of body, and there were many, many confirming real world stories that yes, somebody saw me 2,000 miles from where I was. There was a conversation. I was there in a sense that they recognized, and you know, in the real world, some of this you could nail down. I mean, it does seem real. This out of body thing does seem real.
+Well, all I can tell you is this, Ed. I interviewed a whole bunch of people on out of body, and there were many, many confirming real world stories that yes, somebody saw me 2,000 miles from where I was. There was a conversation. I was there in a sense that they recognized, and you know, in the real world, some of this you could nail down. I mean, it does seem real. This out-of-body thing does seem real.
 
 [00:35:42] Edward A. Dames:  
 It's real, but we just couldn't control it for military use. That's the problem. For instance, I would say,

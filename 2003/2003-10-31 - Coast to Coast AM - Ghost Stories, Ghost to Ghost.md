@@ -310,7 +310,7 @@ No.
 But anyways, after I'd been in that house for a few years, I started experimenting with OBEs. I'd been listening to your show by then for a while and
 
 [00:18:00] Art Bell:  
-Out of body experiences.
+Out-of-body experiences.
 
 [00:18:02] Caller 2 (Eric):  
 Yes, Albert Taylor.

@@ -1993,7 +1993,7 @@ Hi, Art. I'm calling from Memphis, Tennessee. I'm a first-time caller. I hear a 
 Some might say erotic. Others would say rape. And I guess maybe it's both. You know?
 
 [02:08:13] Caller 19:  
-Well, I was wondering if you've ever heard anyone describe during astral projection, or I guess what you call an out of body experience, like have actually been murdered, you know, and being killed on an astral level. I mean, I don't know if that's possible.
+Well, I was wondering if you've ever heard anyone describe during astral projection, or I guess what you call an out-of-body experience, like have actually been murdered, you know, and being killed on an astral level. I mean, I don't know if that's possible.
 
 [02:08:30] Art Bell:  
 I don't either. No, I have never heard that, and the researchers that I've had on would all say maybe it could happen, but if it did, you would instantly return to your body.

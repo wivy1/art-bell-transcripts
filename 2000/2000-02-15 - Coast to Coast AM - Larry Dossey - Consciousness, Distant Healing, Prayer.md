@@ -1039,7 +1039,7 @@ I actually used certain gadgets, sophisticated solid-state gadgets that measured
 That's amazing, absolutely amazing. All right, east of the Rockies, you're on air with Dr. Dossey. Hi.
 
 [01:42:13] Caller 5:  
-Hi. I did research that shows evidence that there is such a thing as out of body memory, and that real looking dream characters, memory puppets recorded all the way through, and that the brain is simply a mechanism in the center of all this. This research is based on how real looking dream characters can bend the way I can bend, and they are unable to bend the same way I'm unable to bend.
+Hi. I did research that shows evidence that there is such a thing as out-of-body memory, and that real looking dream characters, memory puppets recorded all the way through, and that the brain is simply a mechanism in the center of all this. This research is based on how real looking dream characters can bend the way I can bend, and they are unable to bend the same way I'm unable to bend.
 
 [01:42:37] Art Bell:  
 All right, in other words, that our brain is a separate entity from what it is connected with. Sort of backing up, I guess what you're saying in a way, Doctor.

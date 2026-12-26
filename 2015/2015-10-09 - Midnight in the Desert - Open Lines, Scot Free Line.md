@@ -881,7 +881,7 @@ Oh, okay.
 He said that human beings could not take the truth about aliens if we knew about it. Could you take the truth?
 
 [00:57:35] Caller 11:  
-Well, that's just it. I kind of did a little bit of follow up on that Starchild thing, and it's like we'll put it this way: it's quite literally out of this world.
+Well, that's just it. I kind of did a little bit of follow-up on that Starchild thing, and it's like we'll put it this way: it's quite literally out of this world.
 
 [00:57:46] Art Bell:  
 Could you take the truth?

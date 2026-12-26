@@ -32,10 +32,10 @@ Well, I guess maybe we ought to define it first. When you say consciously die, w
 So, I introduced the concept in my first book, Past Lives, Future Lives, about the idea of accessing the higher self and using that, shall we say, exposure to the higher self to raise the quality of the soul's energy now, so people can overcome habits and phobias, and they can perceive past lives, future lives, etc. So that's called cleansing, accessing the higher self. The purpose of conscious dying, what it really is, is maintaining that connection, training the average person to maintain that connection, so they can maintain that absolute connection with the higher self at the moment of death. Even though they're perfectly safe now and they're not dying now, what they're doing is learning how to maintain that connection. So at the exact precise moment of crossing into spirit or clinical death, they can now merge with their higher self in what I call a conscious out of body experience.
 
 [00:03:25] Art Bell:  
-All right, I'm struggling to understand this. We're going to have to bring this down to earth. Are you telling me you're talking about a way to have a near death experience
+All right, I'm struggling to understand this. We're going to have to bring this down to earth. Are you telling me you're talking about a way to have a near-death experience
 
 [00:03:35] Bruce Goldberg:  
-Without the near death part? This is the part where, for example, you know how people will have
+Without the near-death part? This is the part where, for example, you know how people will have
 
 [00:03:39] Art Bell:  
 Yeah, but you're saying it is the identical experience minus the actual physical near death.
@@ -294,7 +294,7 @@ Now let me stop you again.
 Yeah.
 
 [00:21:23] Art Bell:  
-On the show, you took him back. In other words, he had a physical, originally a physical near death experience?
+On the show, you took him back. In other words, he had a physical, originally a physical near-death experience?
 
 [00:21:30] Bruce Goldberg:  
 Right. He clinically died for about four minutes.

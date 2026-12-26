@@ -866,7 +866,7 @@ Yes.
 All right, let's try it. I'm dying to hear what one of these sounds like. So let's do number 1, see what it sounds like.
 
 [00:56:11] Barbara McBeath:  
-All right, we had been contacted by a funeral director, who recently, within the last three months, started having activity in his home. He has lived in this home for several years, and this is just a recent occurrence. And he contacted us to come and do an investigation. And we, these are from the preliminary investigation. We will be going back there tomorrow to do a follow up.
+All right, we had been contacted by a funeral director, who recently, within the last three months, started having activity in his home. He has lived in this home for several years, and this is just a recent occurrence. And he contacted us to come and do an investigation. And we, these are from the preliminary investigation. We will be going back there tomorrow to do a follow-up.
 
 [00:56:42] Art Bell:  
 So let me get this straight: a funeral director began having activity in his own home, like something perhaps followed him home. Followed him, right?

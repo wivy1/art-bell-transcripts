@@ -623,7 +623,7 @@ This usually occurs in the sleeping state, and it occurs to thousands and thousa
 I understand you had a specific mission, and anything that interfered with that was just that interference.
 
 [00:54:31] Edward A. Dames:  
-That's right. Now that's not to say that we if that if we put more work into inducing out of body states that we couldn't get somebody so used to that state that they would be able to complete their military missions, we just turn to this other technique that we now call technical remote viewing because it works. If it's not broken, don't fix it type of mentality.
+That's right. Now that's not to say that we if that if we put more work into inducing out-of-body states that we couldn't get somebody so used to that state that they would be able to complete their military missions, we just turn to this other technique that we now call technical remote viewing because it works. If it's not broken, don't fix it type of mentality.
 
 [00:54:56] Art Bell:  
 Right. If I'm a major manufacturer in this country, and I'm manufacturing, you know, some electronic goody, and I have become aware that Japanese are two or three or five steps ahead of me, and I walk into your office with a bundle of cash and say, "Look here, I want to know what Mitsubishi is doing right now. Here's the money. How about it?"

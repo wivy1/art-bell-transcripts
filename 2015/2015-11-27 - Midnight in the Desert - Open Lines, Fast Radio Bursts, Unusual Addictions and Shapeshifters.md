@@ -1408,7 +1408,7 @@ I think this is could be a very exciting day to prove to us that we're not alone
 It could. We've got two big hits in the last month, Mark. Tabby's Star that remains as much a mystery as the day they announced, and now possibly a signal that they describe as big as the Wow signal from Australia.
 
 [01:11:03] Caller 14 (Mark):  
-And is there going to be some follow up news on this?
+And is there going to be some follow-up news on this?
 
 [01:11:07] Art Bell:  
 Damn well better be.

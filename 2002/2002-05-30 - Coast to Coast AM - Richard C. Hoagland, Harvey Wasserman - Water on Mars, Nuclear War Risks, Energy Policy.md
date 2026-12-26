@@ -1317,7 +1317,7 @@ Not a single of the 103 reactors in the United States that license operate could
 It could not. You're saying the containment containment would be breached.
 
 [01:14:32] Harvey Wasserman:  
-Absolutely. If not by the crash itself, then certainly by the follow up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.
+Absolutely. If not by the crash itself, then certainly by the follow-up fire of the jet fuel, which would pulverize and granulize the concrete in the containment, and would certainly knock out the cooling systems, the control systems, the backup power.
 
 [01:14:52] Art Bell:  
 Okay, so the inevitable result of that would be China Syndrome meltdown.

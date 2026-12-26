@@ -44,7 +44,7 @@ Mm-hmm.
 And where else?
 
 [00:01:11] Dannion Brinkley:  
-Well, to the Iraqi border near the Iraqi border, and illegally into Lebanon. But I had to go and look for myself. You know, after I went through that near death, the last near death experience.
+Well, to the Iraqi border near the Iraqi border, and illegally into Lebanon. But I had to go and look for myself. You know, after I went through that near death, the last near-death experience.
 
 [00:01:23] Art Bell:  
 You snuck into Lebanon?

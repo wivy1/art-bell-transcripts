@@ -2171,7 +2171,7 @@ I'd like to thank the listeners and the people that support you, the ones that c
 Mm-hmm.
 
 [02:00:25] Caller 13 (David):  
-About a year ago, you know, I heard and I've had those dreams since '79 in high school and stuff, and finally figured out what they are. And you know, I've lost a brother and a sister in my last dream that I had with them. We were driving in this car, and then it ended like I was driving. They were in the back seat, and it was like heading into a tunnel and straight onto a train or something like that and then I was upside down falling and they stayed up there and then I woke up in my bed and I found out what out of body experiences were that's pretty cool.
+About a year ago, you know, I heard and I've had those dreams since '79 in high school and stuff, and finally figured out what they are. And you know, I've lost a brother and a sister in my last dream that I had with them. We were driving in this car, and then it ended like I was driving. They were in the back seat, and it was like heading into a tunnel and straight onto a train or something like that and then I was upside down falling and they stayed up there and then I woke up in my bed and I found out what out-of-body experiences were that's pretty cool.
 
 [02:00:59] Art Bell:  
 I've never done it.

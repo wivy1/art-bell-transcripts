@@ -395,10 +395,10 @@ I wouldn't sleep for two days. So apparently, the shadow people have a sense of 
 Well, I don't know. You know, the first thing that came into my mind was I know someone is getting close to going on the other side, and I thought, oh gee, I wonder if they've already gone. But I thought I don't believe in stuff like this. But that actually happened, and I called about three people that I'm close to and told them what happened. And they said, oh gee, Louise, maybe that's let's see, what is it? Some people meditate and they say they can transform their spirit to another location or something? And I thought, oh, I don't know, but I don't want to get caught up in that realm.
 
 [00:39:09] Art Bell:  
-As in out of body travel.
+As in out-of-body travel.
 
 [00:39:10] Caller 4 (Ruth):  
-Out of body experience.
+Out-of-body experience.
 
 [00:39:11] Art Bell:  
 That's been another theory that people have had about what it might be. But if it actually, it clearly said the word "boo." Boo.

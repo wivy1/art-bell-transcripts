@@ -646,7 +646,7 @@ Uranium 235 in metallic form, a plastic-like material similar to NE 102. NE 102.
 Or they don't say.
 
 [01:29:14] Ryan S. Wood:  
-Right. Well, this is the top secret thing, and it is a preliminary technical evaluation. So, yeah, I would think that there's a dozen PhDs that would have been writing follow up reports and taking it to the next level, and we just don't have those documents.
+Right. Well, this is the top secret thing, and it is a preliminary technical evaluation. So, yeah, I would think that there's a dozen PhDs that would have been writing follow-up reports and taking it to the next level, and we just don't have those documents.
 
 [01:29:36] Art Bell:  
 One would also imagine, at least I imagine, that with the state of the world right now and how much trouble we're apparently in with our environment and the need for energy, obviously these kind of craft would be using some sort of technology that would get us out of trouble. And at some point, the need for that is going to eclipse whatever they've concocted as the need for keeping this so secret.

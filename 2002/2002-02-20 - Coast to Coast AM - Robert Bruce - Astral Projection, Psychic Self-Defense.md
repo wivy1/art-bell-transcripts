@@ -755,7 +755,7 @@ Yes, a perfectly incredible pressure on my mind. It felt like I was in a vice fr
 Oh God, that's weird.
 
 [01:08:53] Robert Bruce:  
-Yes, and I couldn't feel my hand doing it. It just happened so quickly. I resorted to even like tying my hand to my side for a while, but that didn't work. Now these episodes of loss of control and continued over the weeks to build up, and I started having blackouts. Well, not really blackouts. I was aware of what I was doing, but it was like I was pushed out of my body. And with my experience at OBE, I know I was like in an out of body state, and I could I was watching myself do things and say things that I had no control of. And what was happening? This entity was learning how to control me.
+Yes, and I couldn't feel my hand doing it. It just happened so quickly. I resorted to even like tying my hand to my side for a while, but that didn't work. Now these episodes of loss of control and continued over the weeks to build up, and I started having blackouts. Well, not really blackouts. I was aware of what I was doing, but it was like I was pushed out of my body. And with my experience at OBE, I know I was like in an out-of-body state, and I could I was watching myself do things and say things that I had no control of. And what was happening? This entity was learning how to control me.
 
 [01:09:36] Art Bell:  
 What is that? What is that like, Robert? To feel your arm or your leg or some part of your body do something you're not willing it and telling it to do. I mean, something completely, totally alien. What does that feel like?

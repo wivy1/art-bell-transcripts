@@ -1820,10 +1820,10 @@ Deep
 Pocket.
 
 [01:52:20] Art Bell:  
-They are the exact people who should be interested in this. Now, have you had any follow up to the letter from the CIA at all, or are you going to follow up?
+They are the exact people who should be interested in this. Now, have you had any follow-up to the letter from the CIA at all, or are you going to follow up?
 
 [01:52:33] Clif High:  
-We've had some follow up from them in the sense that they're still interested and they want to keep our information on file, so at least they're not round filing it.
+We've had some follow-up from them in the sense that they're still interested and they want to keep our information on file, so at least they're not round filing it.
 
 [01:52:41] Art Bell:  
 Right.

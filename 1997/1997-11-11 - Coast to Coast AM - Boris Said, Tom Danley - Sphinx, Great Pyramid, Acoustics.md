@@ -2072,7 +2072,7 @@ Yes.
 And Gregg Braden talks about that those things simulated the zero point that he sees us heading towards with the zero magnetics. Yep. And increased frequency, the space resonant frequencies. Did you feel something, maybe akin to something that we're heading towards, when you were in there?
 
 [03:17:20] Art Bell:  
-I had no great revelation, if that's what you mean. What I felt, I cannot yet put words to, but it was a sort of a jeez. What I felt, I felt in every fiber of my being, my whole body. There was no question about it. But I experienced no out of body stuff. I experienced no revelation or anything like that. But something was definitely going on. I'm sorry, that's insufficient. One day I'll figure out how to say it all.
+I had no great revelation, if that's what you mean. What I felt, I cannot yet put words to, but it was a sort of a jeez. What I felt, I felt in every fiber of my being, my whole body. There was no question about it. But I experienced no out-of-body stuff. I experienced no revelation or anything like that. But something was definitely going on. I'm sorry, that's insufficient. One day I'll figure out how to say it all.
 
 [03:17:55] Caller 17 (Debbie):  
 Well, maybe we all will. And one of the things that I'm wondering about getting into this Hall of Records, when they talk about the right people going in, Gregg also talks about being able to maintain a certain frequency level in our bodies based on emotions and that sort of thing. Right. And if maybe that was a tuning device, I like some of the ancient initiates went through that and they were tuned to things that we were going to be experiencing here and now. And if maybe that is a prerequisite to being able to enter into to that Hall of Records.

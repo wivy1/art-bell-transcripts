@@ -1018,7 +1018,7 @@ I'm in the top of the South Island.
 Okay.
 
 [01:33:56] Caller 2 (Harmony):  
-I've had quite a few out of body phenomenon in the last couple of decades, and or even more longer than that. But I had one that was particularly profound, and I thought I might share it with you. Was we were actually talking about astral projection, and my friend said, "Hey, said well, if you want to astral project, first thing you do is connect your consciousness to something that you perceive to be outside of yourself." So I was walking through the woods. This is up in Bellingham, Washington, years ago, and I thought, "Oh, I'm going to try this." And it's a beautiful day, and I see a tree, and it's about oh 20 or 30 yards away from me.
+I've had quite a few out-of-body phenomenon in the last couple of decades, and or even more longer than that. But I had one that was particularly profound, and I thought I might share it with you. Was we were actually talking about astral projection, and my friend said, "Hey, said well, if you want to astral project, first thing you do is connect your consciousness to something that you perceive to be outside of yourself." So I was walking through the woods. This is up in Bellingham, Washington, years ago, and I thought, "Oh, I'm going to try this." And it's a beautiful day, and I see a tree, and it's about oh 20 or 30 yards away from me.
 
 [01:34:37] Art Bell:  
 Yes.

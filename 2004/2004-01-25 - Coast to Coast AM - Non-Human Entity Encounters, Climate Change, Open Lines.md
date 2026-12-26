@@ -1439,7 +1439,7 @@ I was just wondering, you know, because I didn't read anything specific about wh
 Yes, that's right. No, otherwise it doesn't mention anything. But I mean, it would be the whole world.
 
 [01:32:59] Caller 19:  
-Right. Well, I'd be interested to you know hear or see a follow up on you know with more specific data as to what the global effects would be, not just the effects there in Northern Europe.
+Right. Well, I'd be interested to you know hear or see a follow-up on you know with more specific data as to what the global effects would be, not just the effects there in Northern Europe.
 
 [01:33:10] Art Bell:  
 Well, I'm sure as others pick this up now, there'll be a lot of interviews. I just can't imagine a story of this magnitude with this kind of heavyweight scientific stuff behind it wouldn't get picked up by the big networks. But maybe we ought to make a bet on that. You think? What do you think? Do you think ABC, NBC, CBS, and even CNN will pick it up?

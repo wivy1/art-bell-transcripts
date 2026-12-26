@@ -1151,7 +1151,7 @@ Was the first time that anybody came up with a clinical application out of this 
 Oh, I know.
 
 [01:57:51] J. Timothy Green:  
-And but I think he deserves credit for having come up with the first clinical application to come out of the field of near death studies. I had a friend years ago who said to me, I was so excited about you know hearing these accounts of near death experiences, and his friends that I was going to graduate school listened. And then he said, So what? So something interesting happens when you almost die. So what? And actually, I thought it was a very good question because I mean, is this just of theoretical interest or is there any actual application? And I think that there are at least two applications, and they are first of all the one that we see in shamanism. There are many people now being trained, Westerners who are being trained in these techniques, and some of them are having absolutely amazing results. And every time, going back to this, are we going to have the shift? Every time, for instance, you have a shaman who goes out and helps somebody in some way shamanically. They go, in other words, they go out of their body, they find some type of information. They come back,
+And but I think he deserves credit for having come up with the first clinical application to come out of the field of near-death studies. I had a friend years ago who said to me, I was so excited about you know hearing these accounts of near death experiences, and his friends that I was going to graduate school listened. And then he said, So what? So something interesting happens when you almost die. So what? And actually, I thought it was a very good question because I mean, is this just of theoretical interest or is there any actual application? And I think that there are at least two applications, and they are first of all the one that we see in shamanism. There are many people now being trained, Westerners who are being trained in these techniques, and some of them are having absolutely amazing results. And every time, going back to this, are we going to have the shift? Every time, for instance, you have a shaman who goes out and helps somebody in some way shamanically. They go, in other words, they go out of their body, they find some type of information. They come back,
 
 [01:59:02] Art Bell:  
 Yes,
@@ -1724,7 +1724,7 @@ Oh, he's an. He seems like a nice guy. Okay. I have a cousin who last fall had a
 Uh-huh.
 
 [02:39:25] Caller 9:  
-And had a out of body experience.
+And had a out-of-body experience.
 
 [02:39:27] J. Timothy Green:  
 Uh-huh. What happened?
@@ -1745,7 +1745,7 @@ Uh-huh. Oh my.
 Yeah, it was quite an experience for her, and she was she had almost psychic abilities for a while. Right, psychic for a while. But I was wondering if you had heard of it.
 
 [02:39:56] J. Timothy Green:  
-It's very common. For instance, when people are in the out of body state, it is very common for them to say that they were telepathic during that state. For instance, many people will say that they know what everybody around them is thinking and feeling. I once interviewed a woman who was she was 17 years old and she her throat had clogged up and she was out of her body watching people trying to resuscitate her and she said she was aware that the fireman who was trying to resuscitate her couldn't bear the idea of her dying because he had a daughter about her same age. She was later able to verify that. So during the out of body state, you have telepathy or what is called gnosis, which is a knowing that doesn't come through your senses, but also following these experiences, people like Dannion Brinkley, it's very common for them to be clairvoyant, telepathic.
+It's very common. For instance, when people are in the out-of-body state, it is very common for them to say that they were telepathic during that state. For instance, many people will say that they know what everybody around them is thinking and feeling. I once interviewed a woman who was she was 17 years old and she her throat had clogged up and she was out of her body watching people trying to resuscitate her and she said she was aware that the fireman who was trying to resuscitate her couldn't bear the idea of her dying because he had a daughter about her same age. She was later able to verify that. So during the out-of-body state, you have telepathy or what is called gnosis, which is a knowing that doesn't come through your senses, but also following these experiences, people like Dannion Brinkley, it's very common for them to be clairvoyant, telepathic.
 
 [02:40:57] Art Bell:  
 It is and was so severe, Doctor, for Dannion that to be near a group of people, particularly in a hospital setting, was impossible for him.

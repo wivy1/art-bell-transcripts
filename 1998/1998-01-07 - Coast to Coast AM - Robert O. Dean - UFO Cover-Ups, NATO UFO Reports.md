@@ -2219,7 +2219,7 @@ First-time caller line. You're on the air with Robert O. Dean.
 Hello, I'm wondering if your guest or any listeners might be aware of or possibly had any kind of contact with spiritual beings, energies within our humanities dream life, huh? I haven't heard of any people being contacted in their dreams, perhaps initially, or just contacted. Period.
 
 [02:07:20] Art Bell:  
-Well, there have been a lot of reports. I've had I don't know how many guests who talk about out of body travel. Now that winds into the remote viewing. It winds into the spiritual aspect of this whole thing, and there are a million people who would tell you stories of contact. So I'm not exactly sure where that caller was coming from, but Robert, there's stories out there we could tell until time ends.
+Well, there have been a lot of reports. I've had I don't know how many guests who talk about out-of-body travel. Now that winds into the remote viewing. It winds into the spiritual aspect of this whole thing, and there are a million people who would tell you stories of contact. So I'm not exactly sure where that caller was coming from, but Robert, there's stories out there we could tell until time ends.
 
 [02:07:47] Robert O. Dean:  
 Oh, listen, Ray Moody's got some tales to tell, and I believe her.

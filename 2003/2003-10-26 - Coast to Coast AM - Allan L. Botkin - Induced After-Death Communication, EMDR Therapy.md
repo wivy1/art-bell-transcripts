@@ -1643,7 +1643,7 @@ I think so. I think some people ask the question, "Well, gee, you know, if it's 
 No, yeah.
 
 [02:04:50] Allan L. Botkin:  
-And the answer to that is no. And to any of those who might consider suicide, I would want you to think of this: which suicide is ultimately a very selfish act, because generally, whether you've got a million friends or one friend in life or one person that cares about you, when you kill yourself, you're going to hurt those other people. And in your life review, in your near death experience, you're going to experience the hurt you caused in other people,
+And the answer to that is no. And to any of those who might consider suicide, I would want you to think of this: which suicide is ultimately a very selfish act, because generally, whether you've got a million friends or one friend in life or one person that cares about you, when you kill yourself, you're going to hurt those other people. And in your life review, in your near-death experience, you're going to experience the hurt you caused in other people,
 
 [02:05:22] Art Bell:  
 And that will not be one of the better moments.

@@ -2941,7 +2941,7 @@ I was paralyzed in a car accident about 16 years ago. Since then, I've experienc
 All right, well, that's an awful lot to serve up. So...
 
 [02:26:45] William Buhlman:  
-Okay, but I'd be happy to comment. The one, the technique that I would suggest you to learn immediately is a very simple one, but very powerful, and it's just awareness now. Use awareness now as a mantra when you're in those states like lucid dreams, train yourself to use that power phrase, and it will help to focus your awareness within your experience. Now the power of this, this applies not only to lucid dreaming but also to full blown OBEs. It helps to prolong the OBE, and it helps to control a lucid dream if that's a state you're in. Remember, all these states are connected because there is a continuum of consciousness.
+Okay, but I'd be happy to comment. The one, the technique that I would suggest you to learn immediately is a very simple one, but very powerful, and it's just awareness now. Use awareness now as a mantra when you're in those states like lucid dreams, train yourself to use that power phrase, and it will help to focus your awareness within your experience. Now the power of this, this applies not only to lucid dreaming but also to full-blown OBEs. It helps to prolong the OBE, and it helps to control a lucid dream if that's a state you're in. Remember, all these states are connected because there is a continuum of consciousness.
 
 [02:27:31] Caller 12 (Anthony):  
 Just say that to myself aloud.

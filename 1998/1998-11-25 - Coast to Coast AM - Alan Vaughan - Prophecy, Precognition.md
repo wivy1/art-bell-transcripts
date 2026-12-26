@@ -1750,7 +1750,7 @@ Your conclusions?
 Well, again, I think this is something that most people can learn to do. It's certainly oh safer and saner than going out of your body. I mean, for most people, I think that can be a little dangerous. Though some people certainly are adept at it.
 
 [02:20:07] Art Bell:  
-Aha! Aha! Finally, somebody who says that. I have interviewed. I can't tell you how many people on out of body travel. I've done a number of shows on it. I've had one experience of my own, which I will not bore you with.
+Aha! Aha! Finally, somebody who says that. I have interviewed. I can't tell you how many people on out-of-body travel. I've done a number of shows on it. I've had one experience of my own, which I will not bore you with.
 
 [02:20:23] Alan Vaughan:  
 Oh, I heard you tell it. I think the good story.

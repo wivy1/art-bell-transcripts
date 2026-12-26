@@ -2110,7 +2110,7 @@ Hello.
 Yeah. The caller, you're also back. I cut you off, so anything else?
 
 [02:12:15] Caller 12 (Roger):  
-Well, no, huh? I thought I've always thought that that would be a logical type of craft to develop, you know, something with a lighter-than-air gas in it, and I don't, I you know, I can't remember if it was an article, but I've always watched for some follow up on that article, and I've never seen anything.
+Well, no, huh? I thought I've always thought that that would be a logical type of craft to develop, you know, something with a lighter-than-air gas in it, and I don't, I you know, I can't remember if it was an article, but I've always watched for some follow-up on that article, and I've never seen anything.
 
 [02:12:39] Art Bell:  
 I must admit, I haven't either, and so Nick, you know, he's right in a way. I don't know that it would go to the kind of altitudes he was talking about geosynchronous, but certainly some kind of. I mean, we didn't really abandon the whole project after the Hindenburg, right?

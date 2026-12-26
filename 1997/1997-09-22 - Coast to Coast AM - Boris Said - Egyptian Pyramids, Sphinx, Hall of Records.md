@@ -131,7 +131,7 @@ No, I don't think it's a tomb for very simple reason. I've never found a body th
 Therefore, if it is not a tomb, what do you believe it to be?
 
 [00:29:25] Boris Said:  
-I believe that it was a scientific instrument. I believe that its sonic significance was that it would produce an altered state. I think they're doing some work at Harvard and also at Stanford, which we're trying to get our hands on at the moment. But if you subject the human body to a bombardment of certain key low vibrations or low frequencies for a week or two, it may tend to produce an altered state, make the body more accessible to healing, may even create out of body states.
+I believe that it was a scientific instrument. I believe that its sonic significance was that it would produce an altered state. I think they're doing some work at Harvard and also at Stanford, which we're trying to get our hands on at the moment. But if you subject the human body to a bombardment of certain key low vibrations or low frequencies for a week or two, it may tend to produce an altered state, make the body more accessible to healing, may even create out-of-body states.
 
 [00:29:58] Art Bell:  
 Do you want to really go out on a limb and perhaps speculate about ultimately what you think this altered state Might be, and I guess I'll just tell you where I'm driving. In other words, could the pyramids possibly, Boris, be some sort of stargate?
@@ -167,7 +167,7 @@ Well, it all depends on who you believe. I mean, yeah, that's what history tells
 Boy, that's a very good question. One might imagine that that trip would be made while what we know as the soul would still be within the body, which might suggest they might try to get them in there just prior to death.
 
 [00:32:11] Boris Said:  
-Yes, or possibly they might just put them in there when they were ready to go, and create an out of body trance and send them on their way. There have been suggestions, according to Jim Hurtak, there are some suggestions that that the pharaohs were tested on their knowledge of the universe before they were allowed access into the afterlife, and so perhaps when the pharaoh thought he was ready, he just went and got in the box, and the priests made their sounds, and away he went.
+Yes, or possibly they might just put them in there when they were ready to go, and create an out-of-body trance and send them on their way. There have been suggestions, according to Jim Hurtak, there are some suggestions that that the pharaohs were tested on their knowledge of the universe before they were allowed access into the afterlife, and so perhaps when the pharaoh thought he was ready, he just went and got in the box, and the priests made their sounds, and away he went.
 
 [00:32:42] Art Bell:  
 Let me ask you a little bit about the. You said in the beginning, if you go into the Great Pyramid and you lie in the sarcophagus and you spend time, that you will begin to enter some sort of altered state. Have you tried this yourself?

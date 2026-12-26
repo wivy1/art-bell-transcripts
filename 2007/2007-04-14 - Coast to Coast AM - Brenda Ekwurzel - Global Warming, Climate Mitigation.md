@@ -832,7 +832,7 @@ We didn't pay attention to it in the U.S. We are U.S. centric with looking at hu
 You're absolutely right. All right, John in Palm Springs, California, you're on the air.
 
 [02:08:29] Caller 15 (John):  
-Boy, are you kind to take my call, and Doctor, I survived Katrina with it over my head in New Orleans, in Mid-City, New Orleans, Louisiana, and then Rita followed me to Houston, and there I survived Rita with it over my head. I have a follow up there if you will allow me, but let me get more quickly to my question, and that is, Doctor, maybe I'm misunderstood, but I only heard quickly last hour, you mentioned I heard a fragment about some area or city, you know, considering relocation. And what was that?
+Boy, are you kind to take my call, and Doctor, I survived Katrina with it over my head in New Orleans, in Mid-City, New Orleans, Louisiana, and then Rita followed me to Houston, and there I survived Rita with it over my head. I have a follow-up there if you will allow me, but let me get more quickly to my question, and that is, Doctor, maybe I'm misunderstood, but I only heard quickly last hour, you mentioned I heard a fragment about some area or city, you know, considering relocation. And what was that?
 
 [02:09:12] Brenda Ekwurzel:  
 That was a city that is up in Alaska.

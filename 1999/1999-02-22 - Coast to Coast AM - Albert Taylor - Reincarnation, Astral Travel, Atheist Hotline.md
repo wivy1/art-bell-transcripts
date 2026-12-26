@@ -1828,7 +1828,7 @@ Yes. Hello to Art and to Mr. Taylor.
 Hello, Bob.
 
 [01:32:06] Caller 6 (Bob):  
-Yeah, I have some questions for you. You mentioned testing your the out of body experiences. I had a member of the family who used to claim out of body, and I asked him to just do something very simple. Have his wife put a little sticker at the bottom of the bed with a keyword on it, and when he got out of body, read the keyword. And he was never able to do that. And I was wondering if you've ever done something like that because, in other words, your evidence is not convincing to me.
+Yeah, I have some questions for you. You mentioned testing your the out-of-body experiences. I had a member of the family who used to claim out of body, and I asked him to just do something very simple. Have his wife put a little sticker at the bottom of the bed with a keyword on it, and when he got out of body, read the keyword. And he was never able to do that. And I was wondering if you've ever done something like that because, in other words, your evidence is not convincing to me.
 
 [01:32:41] Art Bell:  
 Yeah, a scientific piece of evidence of that kind.

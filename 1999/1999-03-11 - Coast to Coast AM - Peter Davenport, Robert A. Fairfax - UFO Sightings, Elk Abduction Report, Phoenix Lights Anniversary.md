@@ -1105,7 +1105,7 @@ What is going on, Peter?
 Yeah, I wish I knew, Art. I'm not able to say any more than the average person on the city streets what all of this means. But I am in a privileged position, of course, to be able to have an oversight of the country and what's going on. And my impression is that these sightings are becoming more overt. These things are showing themselves much more brazenly than has been the case in the past, and it's happening much more frequently. You recall the sighting that Roger Leir and I reported on the 2nd of March that we had had in Laughlin on the 27th of February.
 
 [01:15:11] Art Bell:  
-I've got a little news for you on that one. I got a lot of emails, follow up emails to that. It was seen in Arizona.
+I've got a little news for you on that one. I got a lot of emails, follow-up emails to that. It was seen in Arizona.
 
 [01:15:18] Peter Davenport:  
 Yes.

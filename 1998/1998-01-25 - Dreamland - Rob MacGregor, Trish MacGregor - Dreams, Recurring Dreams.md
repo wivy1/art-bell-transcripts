@@ -83,7 +83,7 @@ Yes, Bonnie.
 I want to know what they think about when you wake up and you can't decide whether you're dreaming, you're having an out-of-body experience, or how can you tell the difference between the two? And also, when you're waking up and you know you're waking, you think you're awake, and you're laying there trying to decide whether your eyes are open or shut because you're seeing these things so clearly. And then you finally realize your eyes are still shut, but you know they're open. It's real confusing to me in the morning.
 
 [00:07:57] Trish MacGregor:  
-Well, I think as far as the out of body thing, that's fairly easy to determine. Basically, all you have to do is try and turn around or to lay down or something. I mean, if because in an out of body state, you generally nothing is solid. So, like, try and touch something that's solid. You know, if you're OBE, your hand's going to go through whatever it is, or your feet.
+Well, I think as far as the out-of-body thing, that's fairly easy to determine. Basically, all you have to do is try and turn around or to lay down or something. I mean, if because in an out-of-body state, you generally nothing is solid. So, like, try and touch something that's solid. You know, if you're OBE, your hand's going to go through whatever it is, or your feet.
 
 [00:08:24] Art Bell:  
 You two firmly believe it's possible to go out of body.

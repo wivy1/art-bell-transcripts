@@ -969,7 +969,7 @@ Well, I don't know. I do know that our knowledge of what consciousness really is
 Stephan, is there anything in all your years of remote viewing that would suggest to you that consciousness survives physical death?
 
 [01:41:57] Stephan A. Schwartz:  
-I think there's very interesting evidence that consciousness survives physical death. I don't know that I would see it in terms of remote viewing, but for instance, the near-death experiences of children that Wayne Morris was studying up in Oregon. You know the reality. I mean, these are children that couldn't possibly know what we think about near death studies. They don't. You know, they're not reading yet.
+I think there's very interesting evidence that consciousness survives physical death. I don't know that I would see it in terms of remote viewing, but for instance, the near-death experiences of children that Wayne Morris was studying up in Oregon. You know the reality. I mean, these are children that couldn't possibly know what we think about near-death studies. They don't. You know, they're not reading yet.
 
 [01:42:24] Art Bell:  
 Right.

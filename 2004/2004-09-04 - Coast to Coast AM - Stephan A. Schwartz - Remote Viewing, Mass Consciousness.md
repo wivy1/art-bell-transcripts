@@ -2567,7 +2567,7 @@ Hey, this is Stan in Tulsa.
 Okay, Stan, how are you?
 
 [02:49:28] Caller 21 (Stan):  
-Okay, I a quick question. I'll hang up and listen on the radio. Real quick, as a remote viewer, is there a connection between remote viewing and astral projection or out of body travel?
+Okay, I a quick question. I'll hang up and listen on the radio. Real quick, as a remote viewer, is there a connection between remote viewing and astral projection or out-of-body travel?
 
 [02:49:43] Art Bell:  
 All right, good question.

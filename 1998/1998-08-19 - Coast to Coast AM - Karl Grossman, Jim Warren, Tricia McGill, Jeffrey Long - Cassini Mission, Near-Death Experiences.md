@@ -2150,7 +2150,7 @@ Yes, exactly correct. I would agree.
 But she didn't really suggest, other than the scream and the physical, whatever happened, that there was negative spiritual event either time.
 
 [02:35:22] Tricia McGill:  
-What it sounded like to me is the OBE occurred in the first event because she was not in any real what I would call severe threat of bodily death, or at least she did not perceive herself to be in that threat. So that's an OBE. The second one sounds more like she had a full blown NDE. She got to the part where she was talking to the being of light. Yes. So that is an NDE. I hope that clarifies that. Jeff, can you add anything?
+What it sounded like to me is the OBE occurred in the first event because she was not in any real what I would call severe threat of bodily death, or at least she did not perceive herself to be in that threat. So that's an OBE. The second one sounds more like she had a full-blown NDE. She got to the part where she was talking to the being of light. Yes. So that is an NDE. I hope that clarifies that. Jeff, can you add anything?
 
 [02:35:53] Jeffrey Long:  
 No, I agree. That's I agree with that. Although you know, if by our definition of NDE, it's a lucid experience associated with consciousness apart from the body, with associated with actual or threatened imminent death, and you'd have to know more about that first experience to know if that met our definition.

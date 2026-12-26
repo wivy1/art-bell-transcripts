@@ -1427,7 +1427,7 @@ Yes.
 Hi. Thanks for another great show. My question for the doctor is: I have heard about the medicinal and curative properties of sauerkraut and the enzymes in the sauerkraut. I'd heard that it had been actually fed to chickens, infecting chickens in Asia, and had cured them of the flu. And I wanted to ask the doctor if he had heard of this.
 
 [02:00:21] Gary C. Ridenour:  
-Yes, and the sale of sauerkraut in the United States went up about 14% that week. No kidding. I'm really, I'm serious. I have read about it. I've not seen any follow up on that at all. So I would save the sauerkraut for the bratwurst.
+Yes, and the sale of sauerkraut in the United States went up about 14% that week. No kidding. I'm really, I'm serious. I have read about it. I've not seen any follow-up on that at all. So I would save the sauerkraut for the bratwurst.
 
 [02:00:41] Art Bell:  
 That's amazing. I expected a solid no to that, but you had heard about that, eh?

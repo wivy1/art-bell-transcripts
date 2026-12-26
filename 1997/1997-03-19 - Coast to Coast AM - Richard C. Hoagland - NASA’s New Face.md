@@ -2222,7 +2222,7 @@ Certainly gone.
 Yeah. However, man-made mountains might survive.
 
 [02:43:17] Richard C. Hoagland:  
-Might. Man made mountains, i.e. pyramids, massive mega architecture, millions of tons of limestone, sure, carefully stacked in precise geometrical and coded mathematical configurations,
+Might. Man-made mountains, i.e. pyramids, massive mega architecture, millions of tons of limestone, sure, carefully stacked in precise geometrical and coded mathematical configurations,
 
 [02:43:31] Art Bell:  
 Maybe even faces on Mars designed to be seen from space.

@@ -29,10 +29,10 @@ Huh.
 You don't enter where there is the illusion of the material world any longer, or what the Easterners call Maya.
 
 [00:08:18] Art Bell:  
-Okay, astral projection, and that would mean out of body travel.
+Okay, astral projection, and that would mean out-of-body travel.
 
 [00:08:22] Wendy Lockwood:  
-Out of body travel.
+Out-of-body travel.
 
 [00:08:26] Art Bell:  
 All right. I've talked to many learned people who believe that's absolutely possible. Where are you traveling when you were traveling in a plane of some sort, right?

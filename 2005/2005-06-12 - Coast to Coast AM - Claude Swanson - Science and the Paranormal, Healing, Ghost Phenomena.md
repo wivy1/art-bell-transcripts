@@ -592,7 +592,7 @@ All right. Well, thank you very much. Who knows? West of the Rockies, you're on 
 Hi. I just was wondering. Actually, I was in Arizona on June 5th at 10 o'clock in Avondale. I was just wondering, did you get a lot of calls of people who actually seen the lights?
 
 [00:37:06] Art Bell:  
-No, actually, we did not. We really didn't. Now, I may not have been on the air that evening, so I can't say for sure. But I certainly haven't had follow up calls. But you must admit, have you seen the video?
+No, actually, we did not. We really didn't. Now, I may not have been on the air that evening, so I can't say for sure. But I certainly haven't had follow-up calls. But you must admit, have you seen the video?
 
 [00:37:22] Caller 15:  
 Yeah, I've seen the video. Just curious that something that bright that was filmed over there.
@@ -1288,7 +1288,7 @@ Yeah.
 Energy. That is what. Do you believe that to be true of orbs? That they're souls? You do.
 
 [01:28:40] Claude Swanson:  
-I do. I think there's a variety of different kinds of experiences, like in out-of-body experiences, for example. Keith Harary was doing an out of body experiment, trying to visit his doctor's office. While he was doing it, his doctor, who did not know this was happening, just happened to see this small little reddish orb flitting around in the office.
+I do. I think there's a variety of different kinds of experiences, like in out-of-body experiences, for example. Keith Harary was doing an out-of-body experiment, trying to visit his doctor's office. While he was doing it, his doctor, who did not know this was happening, just happened to see this small little reddish orb flitting around in the office.
 
 [01:29:02] Art Bell:  
 Really.

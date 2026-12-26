@@ -82,7 +82,7 @@ So I'm sure you've heard of information warfare-the ideas of using computer viru
 Perhaps you can help me out here. I understand that during the war with Iraq, prior to it's fairly public knowledge, I believe that prior to the first air assault, we somehow infected their air defense system computers with a virus and totally screwed it up. Is there? Can you verify that?
 
 [00:11:28] John B. Alexander:  
-I do not have any information that would support that. I believe the way we took them out was the good old fashioned way: rockets.
+I do not have any information that would support that. I believe the way we took them out was the good old-fashioned way: rockets.
 
 [00:11:38] Art Bell:  
 Okay.

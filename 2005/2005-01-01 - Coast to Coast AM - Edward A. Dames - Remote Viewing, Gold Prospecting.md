@@ -583,10 +583,10 @@ I have a couple of comments and a question. I want to ask you first. Are you by 
 No.
 
 [00:40:47] Caller 13 (Robert):  
-Okay, that answered my question. Now let me plant a seed in your train of thought. Just about an hour and a half ago, I tuned in on WLW Radio. I think it's at Cincinnati, and I caught the part of a program. The guy, the announcer, had just mentioned from a caller that I didn't hear. A caller had commented that the tsunami was man caused. Now I didn't hear any detail on that. I'm wondering if you have any follow up on that in the future or whatever,
+Okay, that answered my question. Now let me plant a seed in your train of thought. Just about an hour and a half ago, I tuned in on WLW Radio. I think it's at Cincinnati, and I caught the part of a program. The guy, the announcer, had just mentioned from a caller that I didn't hear. A caller had commented that the tsunami was man caused. Now I didn't hear any detail on that. I'm wondering if you have any follow-up on that in the future or whatever,
 
 [00:41:16] Art Bell:  
-No, I don't have any follow up, nor do I have any evidence, not even a little bit of evidence. I mean, look, I've had the normal kind of emails that you would expect somebody in my position would get, saying, "Art, I bet you know, I bet HAARP caused that earthquake," and they just won't admit all that kind of stuff. I don't think so.
+No, I don't have any follow-up, nor do I have any evidence, not even a little bit of evidence. I mean, look, I've had the normal kind of emails that you would expect somebody in my position would get, saying, "Art, I bet you know, I bet HAARP caused that earthquake," and they just won't admit all that kind of stuff. I don't think so.
 
 [00:41:37] Caller 13 (Robert):  
 I have doubts myself. That's an awful big thing to happen. It had to be take an awful lot of explosives to do that.

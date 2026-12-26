@@ -1121,7 +1121,7 @@ Well, of course, ufology roundly criticized the Peter Jennings special, and from
 I did too. I mean, you know, obviously they gave short shrift to a couple of parts of those stories. You know, Roswell. I thought they really did Stan Friedman an injustice, and I thought the on the abduction stuff, they dismissed that pretty easily. I was happy to see that there was coverage, and a lot of the tone, at least for the first part of the program, was pretty supportive that this is you know a legitimate area for inquiry. The ultimate end was not very satisfying, but I was like you, I was glad to see some attention.
 
 [02:20:47] Art Bell:  
-Well, I wonder if the feedback encouraged them to do a follow up or discouraged them from ever touching it again. We'll find out. First-time caller line, Andy in San Antonio. You're on with George.
+Well, I wonder if the feedback encouraged them to do a follow-up or discouraged them from ever touching it again. We'll find out. First-time caller line, Andy in San Antonio. You're on with George.
 
 [02:20:59] Caller 17 (Andy):  
 Hey, Art and George, I just wanted to ask George if he'd known about an attempt to recover one of the first autonomous aircraft that the U.S. developed at Roswell around the same time.

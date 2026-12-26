@@ -394,7 +394,7 @@ On the flowers. Ah, this has been a good while back. There had been some experim
 Did it work?
 
 [00:30:40] Caller 7:  
-Ah, it was working, but apparently I've never heard any follow up on it. Of course, maybe the fact was the bees were doing their thing back then, and you know it might have kind of, pardon the pun, died on the vine. But you know this may be time to resurrect some of these wild-haired thoughts, and you know we might gonna need all the help we can get.
+Ah, it was working, but apparently I've never heard any follow-up on it. Of course, maybe the fact was the bees were doing their thing back then, and you know it might have kind of, pardon the pun, died on the vine. But you know this may be time to resurrect some of these wild-haired thoughts, and you know we might gonna need all the help we can get.
 
 [00:31:00] Art Bell:  
 It may be with the bees going wherever they're going away, and with as much trouble as we are having with the world's oceans-in other words, no fish left in 50 years if nothing changes. I mean that's most of the world's food supply, isn't it? That which is pollinated on land, and then of course we've got the sea, or do we?
@@ -1805,7 +1805,7 @@ Caller, listen, we're out of time. We're out of time. Can you do me a favor?
 Yes, Art.
 
 [02:35:34] Art Bell:  
-Put it together, and this goes for everybody because you know the calls are just stacked up. So if everybody would be so kind, and you would be so kind as to put the details, everything you can think of, in an email, and get it to Todd Standing, I'd appreciate it. Todd would appreciate it. We'll let you know what the follow up is with Bugs. That's really something. And Todd, again, if you would give out your email address one more time, please clearly.
+Put it together, and this goes for everybody because you know the calls are just stacked up. So if everybody would be so kind, and you would be so kind as to put the details, everything you can think of, in an email, and get it to Todd Standing, I'd appreciate it. Todd would appreciate it. We'll let you know what the follow-up is with Bugs. That's really something. And Todd, again, if you would give out your email address one more time, please clearly.
 
 [02:36:01] Todd Standing:  
 Yeah, it's S-Y-L-V-A-N-I-C underscore com c o m at hotmail dot com.

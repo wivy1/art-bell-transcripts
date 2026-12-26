@@ -623,7 +623,7 @@ Well, look if we can imagine a situation where robots do rise up, or do make a d
 Well, I think we tend to focus on the stuff that happens. You know, there's a lot of patting yourself on the back whenever another thing from Star Trek comes true. But yeah, but I wouldn't say that just because we can imagine it, it's possible. Although normally that's an optimistic thought.
 
 [01:08:44] Art Bell:  
-And then there's a follow up question here. I mean, all this indicates that you sort of did believe that, but apparently not. The single best tip to keep in mind when fighting a robot would be.
+And then there's a follow-up question here. I mean, all this indicates that you sort of did believe that, but apparently not. The single best tip to keep in mind when fighting a robot would be.
 
 [01:08:55] Daniel H. Wilson:  
 So if you're fighting a robot, the best tip is to go for the sensors because when you're designing a robot, the sensors are always the most sensitive areas of the robot that are prone to error. So the things like cameras, you know, cameras are just relative to the rest of a robot. They're just so delicate, you know.

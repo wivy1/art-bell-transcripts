@@ -756,7 +756,7 @@ And so what you have is this structural that you have reinforced concrete, and t
 Right, but a lot of them also survived, and the reason for that is because they were blast windows. For what it's worth, out there, folks. All right, the F-16 pilot. Somebody supposedly, I guess Alex Jones supposedly interviewed a pilot who claimed that he shot down, or that he knew somebody. I'm sorry, he interviewed somebody who said he knew somebody who shot down, Flight 93. Is that correct?
 
 [01:47:06] Ben Chertoff:  
-That is, and you know, to Alex Jones's credit, he had a follow up article on this, and he wasn't sure if this was true, but it got repeated all over the internet. The first time it appeared was on the Alex Jones show with this retired Army colonel who said that he had met the guy who shot down Flight 93. And then eventually it came out on `letsroll911.org` that they named the pilot and they named him as Major Rick Gibney. And Rick Gibney is actually Lieutenant Colonel Rick Gibney, and he
+That is, and you know, to Alex Jones's credit, he had a follow-up article on this, and he wasn't sure if this was true, but it got repeated all over the internet. The first time it appeared was on the Alex Jones show with this retired Army colonel who said that he had met the guy who shot down Flight 93. And then eventually it came out on `letsroll911.org` that they named the pilot and they named him as Major Rick Gibney. And Rick Gibney is actually Lieutenant Colonel Rick Gibney, and he
 
 [01:47:40] Art Bell:  
 Is not a major at all. Not a major, Colonel. Okay.
@@ -828,7 +828,7 @@ You know, we were actually thinking of doing a follow up to this because a lot o
 Right.
 
 [01:55:26] Ben Chertoff:  
-The point was to take what we saw as the claims that were getting repeated the most, and to put them up to what they wanted, which was serious, you know, mainstream media attention and actually, you know, an actual investigation into it. So that's what we did. You know, there are new claims coming in every day, and we are thinking of doing a follow up. Where I'm not sure if we are going to be able to do that. I think it'd be a lot of fun to do that and look at some more. But I'll tell you, going through 16 of these and having all of them fall apart pretty quickly and turn out to be false, it sort of says something about probably what the rest of them are going to be.
+The point was to take what we saw as the claims that were getting repeated the most, and to put them up to what they wanted, which was serious, you know, mainstream media attention and actually, you know, an actual investigation into it. So that's what we did. You know, there are new claims coming in every day, and we are thinking of doing a follow-up. Where I'm not sure if we are going to be able to do that. I think it'd be a lot of fun to do that and look at some more. But I'll tell you, going through 16 of these and having all of them fall apart pretty quickly and turn out to be false, it sort of says something about probably what the rest of them are going to be.
 
 [01:56:08] Art Bell:  
 What about the vitriolic nature of these? So many of these people involved in this. I mean, it's just beyond the pale. I mean, what a lot of them are saying is just beyond the pale. It's incredible to me. I've never quite seen anything like it. They're so wrapped up in this, and I guess they believe that their own government really would do this to them. I think it's an amazing thing. I really do. And I'm not naive, and I don't think our government's perfect, and they've probably done some nasty stuff in the past. But I mean, on this scale, no, I don't think so. And it's very vitriolic. You have any thoughts on why it's so intense?
@@ -999,7 +999,7 @@ I haven't seen any of that. This is the most surveilled corridor in the world, a
 All right, Ben. That's a good question. Why there has been some sort of refusal? Is there video footage that exists that's being held from us?
 
 [02:07:36] Ben Chertoff:  
-Well, I'll tell you, we didn't investigate that completely. In fact, we didn't really work on that at all. We might think about doing that in a follow up article, and it's certainly something we'll.
+Well, I'll tell you, we didn't investigate that completely. In fact, we didn't really work on that at all. We might think about doing that in a follow-up article, and it's certainly something we'll.
 
 [02:07:46] Art Bell:  
 Okay, so that would be on the list.
@@ -1266,7 +1266,7 @@ Seems like that's the way you're doing the whole show here. You're not dealing w
 Well, our purpose in doing this, and I think I've said this before, but our purpose was not to tell the complete story. And what we did was we took what was repeated often. The lampstand one I've seen now since, but it's not one that's repeated very often. I'll tell you that the highway is actually many hundreds of yards away from the Pentagon. And when the plane, you know, when the plane flew in, it didn't just hit the first story. Of course, it hit the first, second, and I believe part of the third story, and that was all documented from evidence that they recovered soon thereafter.
 
 [02:30:57] Art Bell:  
-So, that's another one that, if you were to do a follow up, might be worthy of exploration.
+So, that's another one that, if you were to do a follow-up, might be worthy of exploration.
 
 [02:31:04] Ben Chertoff:  
 Sure. Yeah. I mean, unfortunately, I don't have in front of me what the flight path of the plane was, so I can't say.

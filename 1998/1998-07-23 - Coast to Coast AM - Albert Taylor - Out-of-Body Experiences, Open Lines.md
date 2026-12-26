@@ -968,7 +968,7 @@ Yes, sir.
 Sounds like you're getting ready to have another out-of-body experience sooner than you think with that weather out there.
 
 [01:23:31] Albert Taylor:  
-Oh, near death experience.
+Oh, near-death experience.
 
 [01:23:33] Art Bell:  
 Yeah, as a matter of fact, I would warn people in the Pahrump Valley and maybe Las Vegas. I don't know to be wary of flash flooding. We're getting that kind of rain.

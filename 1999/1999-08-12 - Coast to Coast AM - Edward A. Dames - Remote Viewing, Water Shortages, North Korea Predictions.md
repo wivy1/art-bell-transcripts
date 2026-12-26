@@ -1220,7 +1220,7 @@ I talked to you last time before Ed went and researched into Satan.
 Yes.
 
 [01:33:52] Caller 6:  
-And I had brought up Wilhelm Reich at that time. But what I would like to question right now, I have been doing astral projection, out of body travel, but I haven't been able to put the conscious subconscious links together. I just about died of carbon monoxide poisoning when the lady next door died in the townhouse complex. Oh, almost a year ago now. And I've gone through some massive changes. I am going to order your course. Is that going to help me develop this to the utmost?
+And I had brought up Wilhelm Reich at that time. But what I would like to question right now, I have been doing astral projection, out-of-body travel, but I haven't been able to put the conscious subconscious links together. I just about died of carbon monoxide poisoning when the lady next door died in the townhouse complex. Oh, almost a year ago now. And I've gone through some massive changes. I am going to order your course. Is that going to help me develop this to the utmost?
 
 [01:34:26] Edward A. Dames:  
 What is your goal?

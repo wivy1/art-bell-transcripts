@@ -167,7 +167,7 @@ Signs of predation of what?
 It looked initially to the ranchers that something extremely powerful had attacked the animal because the ball and socket joints had been literally ripped apart. And even with a an 87-pound calf, that is a quite a feat of strength. They thought they saw evidence of chewing on the animal, and but then when they couldn't see any sign of entrails or blood or anything around the animal, they decided something very strange had happened. And then they called NIDS in Las Vegas. Here, we were on a plane within hours, and we were standing over that animal within five or six hours of the call. And we had all of the instruments at our disposal. We had a-
 
 [00:14:47] Art Bell:  
-Was there any follow up forensic type evidence of what occurred?
+Was there any follow-up forensic type evidence of what occurred?
 
 [00:14:52] Colm A. Kelleher:  
 Yes, that essentially there were several levels of investigation. Some of them forensic. The first level of investigation was a veterinarian went through that animal inch by inch, and discovered that the ear which had been recently tagged with a very large yellow ear tag had been completely removed very close to the skull with obviously a sharp instrument. So here we had the calf that looked like it had been initially looked like had been attacked, but now we found sharp instrument had obviously been used. So in order to confirm that, the veterinarian took a sample, sent it to a veterinary pathology lab, and the veterinary pathology lab confirmed that a sharp instrument had been used on that animal.
@@ -1862,7 +1862,7 @@ Good question.
 I have worked with them, a lot of men earlier on, you know, 10 years ago, and I was able to slow the disease down, not to reverse it, but to almost stop the viruses. So that was one part of it with people who were not full blown AIDS. The other part of the work that I did was helping many people cross over. I am not afraid of death, and I am called from time to be with people who are dying.
 
 [02:20:17] Art Bell:  
-All right, but let's go back to the T cell counts. If somebody has not yet come down with full blown AIDS, and certainly 10 years ago, they would measure. If I recall correctly, they'd measure the amount of virus in the blood, right?
+All right, but let's go back to the T cell counts. If somebody has not yet come down with full-blown AIDS, and certainly 10 years ago, they would measure. If I recall correctly, they'd measure the amount of virus in the blood, right?
 
 [02:20:31] Joyce Hawkes:  
 Right. The titers. Yes.

@@ -327,7 +327,7 @@ Dustin. Yes, Dustin.
 I was calling in regards to that call you got about the guy doing some digging in the Rockies there.
 
 [00:27:54] Art Bell:  
-Oh, yeah. Of course, the guy who got cut off, who yeah did the digging and very suspicious. Has there been a follow up to that yet? No. Have I received an email from him? No. Have I received another call? No. Or any attempt of communication? Zip. Nothing. So, either the guy was messing with us, or they got him.
+Oh, yeah. Of course, the guy who got cut off, who yeah did the digging and very suspicious. Has there been a follow-up to that yet? No. Have I received an email from him? No. Have I received another call? No. Or any attempt of communication? Zip. Nothing. So, either the guy was messing with us, or they got him.
 
 [00:28:20] Caller 5 (Dustin):  
 Yeah. Can you run that on the air again?

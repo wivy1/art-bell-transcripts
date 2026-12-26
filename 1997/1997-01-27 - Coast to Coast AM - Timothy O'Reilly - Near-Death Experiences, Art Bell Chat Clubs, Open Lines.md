@@ -1705,7 +1705,7 @@ Yes, Pat.
 Yes, I was thinking about that nervousness again. The remote viewer, if he had the ability to go to a particular person who is being perfectly weighed, and then had somebody remote view to this to a person, and measure the weight as he tried to possess or enter into his body.
 
 [02:27:54] Art Bell:  
-Much easier, much easier experiment with regard to remote viewers. If remote viewing is essentially out of body travel, that that that essence of the soul or whatever, right, is traveling somewhere, actually not in the body. Then why not simply measure the remote viewer while remote viewing?
+Much easier, much easier experiment with regard to remote viewers. If remote viewing is essentially out-of-body travel, that that that essence of the soul or whatever, right, is traveling somewhere, actually not in the body. Then why not simply measure the remote viewer while remote viewing?
 
 [02:28:20] Caller 19 (Pat):  
 I believe that we're onto something there. That we can see through experiments a positive increase in weight and a negative increase in weight.

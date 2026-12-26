@@ -281,7 +281,7 @@ And stay close to the phone. They're drifting away.
 If they can't grasp or see the larger picture of what's going on, then it's very easy to get a rather fatalistic view and say, "Well, you know, we're toast at some certain."
 
 [00:21:49] Art Bell:  
-Well, based on the first half hour you just delivered to me, I'm sorry, I've got to be in the toast group. I mean, you talked about some technologies that just you know aren't going to work. You're telling me the big companies are sold on shale oil as a follow up to, you know, when the oil gets too expensive or rare or whatever is going to happen. Well, then you virtually told me it won't work.
+Well, based on the first half hour you just delivered to me, I'm sorry, I've got to be in the toast group. I mean, you talked about some technologies that just you know aren't going to work. You're telling me the big companies are sold on shale oil as a follow-up to, you know, when the oil gets too expensive or rare or whatever is going to happen. Well, then you virtually told me it won't work.
 
 [00:22:13] Charles Ostman:  
 That's a quasi political and very complicated economic sort of a choice. But let me try to address the first question because I really, when people get that frothing with rage, it's the perfect segue to kind of go into a larger view so that maybe a better, more balanced approach can be taken.

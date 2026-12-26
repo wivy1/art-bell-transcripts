@@ -1757,7 +1757,7 @@ That's a good one, all right.
 It's also the one of Aaron Donahue, one of my teachers. He and I are working on that together in our spare time.
 
 [03:33:55] Art Bell:  
-Boy, Ed, I sure would be interested in a follow up.
+Boy, Ed, I sure would be interested in a follow-up.
 
 [03:33:58] Edward A. Dames:  
 Oh, it's fascinating because it deals nothing with radio telescopes and SETI or even OSETI.

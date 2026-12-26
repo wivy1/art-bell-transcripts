@@ -256,7 +256,7 @@ So, you can. It's actually a really wonderful experience because you can have li
 Okay, the way you're talking about it leaves not much question in anybody's mind. You've been there.
 
 [00:24:09] Preston Dennett:  
-You know, I absolutely believe I have. You know, I really do. I think that we actually all have out-of-body experiences, but the trick is really remembering them. And I'm not alone with this. This is what other out of body travelers say as well.
+You know, I absolutely believe I have. You know, I really do. I think that we actually all have out-of-body experiences, but the trick is really remembering them. And I'm not alone with this. This is what other out-of-body travelers say as well.
 
 [00:24:21] Art Bell:  
 Oh, really?
@@ -775,7 +775,7 @@ Oh,
 And I peeled them off.
 
 [00:52:06] Art Bell:  
-You peeled them off. But so, in other words, you can, even though you can't move objects out of body, you can move other. Oh, dare I say it, other out of body entities.
+You peeled them off. But so, in other words, you can, even though you can't move objects out of body, you can move other. Oh, dare I say it, other out-of-body entities.
 
 [00:52:20] Preston Dennett:  
 Yes, it feels real. In fact, there's not an experience on earth that you can't duplicate, and it feels, if not real, even more real. So, yeah, you can interact with, if it's not the physical environment, an environment that's exactly like it.
@@ -1705,7 +1705,7 @@ No worries. Thank you so much, Art.
 All right. Take care. That's really neat. I mean, can you remember what you felt like at ten?
 
 [01:44:47] Preston Dennett:  
-Well, not as well as I would like, but you can connect with it through the out of body thing for sure.
+Well, not as well as I would like, but you can connect with it through the out-of-body thing for sure.
 
 [01:44:53] Art Bell:  
 Yeah, to have that fresh again would be awesome.

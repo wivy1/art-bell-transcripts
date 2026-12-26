@@ -845,7 +845,7 @@ Definitely.
 I know we're grappling in the dark here, but is it possible that what we think of as life after death and the place we go is the place where some of these beings also go?
 
 [01:25:18] Stuart Wilde:  
-Definitely. I mean, it's definitely there's a transdimensional reality out there, and perhaps after the top of the hour, I could talk to the listeners about how to have a near-death experience without having to have a road accident and go to surgery, because there's a way of actually doing it naturally. It takes time. I mean, it took me many years, but if you can entrance yourself and simulate that and stay awake, you can actually see the near death tube.
+Definitely. I mean, it's definitely there's a transdimensional reality out there, and perhaps after the top of the hour, I could talk to the listeners about how to have a near-death experience without having to have a road accident and go to surgery, because there's a way of actually doing it naturally. It takes time. I mean, it took me many years, but if you can entrance yourself and simulate that and stay awake, you can actually see the near-death tube.
 
 [01:25:44] Art Bell:  
 Are you aware, Stuart? There are people out there experimenting with drugs, which I will not name, that actually induce near death. Well, did you know about that?
@@ -917,7 +917,7 @@ Yes, I knew Robert, and I hung out with him a little bit before he died, and tha
 Yes.
 
 [01:35:46] Stuart Wilde:  
-But by listening to a metronome, you can get your brain speed down very, very low, and I learned that. I did an out of body thing with Robert Monroe maybe 20 years ago, maybe, and went on from that, and once you can do it, what happens is eventually you will see the near death tube without being in trauma surgery, because you will simulate death, but you're not actually dead. You're just lying in emotional state. You follow me?
+But by listening to a metronome, you can get your brain speed down very, very low, and I learned that. I did an out-of-body thing with Robert Monroe maybe 20 years ago, maybe, and went on from that, and once you can do it, what happens is eventually you will see the near-death tube without being in trauma surgery, because you will simulate death, but you're not actually dead. You're just lying in emotional state. You follow me?
 
 [01:36:12] Art Bell:  
 I do, but isn't that kind of tickling the tail of the tiger?

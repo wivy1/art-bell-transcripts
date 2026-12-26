@@ -1109,7 +1109,7 @@ Okay, yeah, that is correct. There was a demonstration on Good Morning America, 
 Well, you know, there's some. Actually, I stand corrected on Patterson beads. I guess the beads that I was thinking of the glass beads, which is one of the proposed approaches to storing radioactive waste, which sounds pretty good. We have a number of things on that are being considered, but again, are we move very slowly on that? But I'm unaware of any method that could reduce radioactivity. Radioactive elements decay at a well-known rate. At least the uranium, yeah, most of them, all of them do, and that's what how we can figure the half-lives. And I'm unaware of any method that would increase the rate of radioactive decay. But I'll stand corrected if it's true.
 
 [02:11:59] Art Bell:  
-Yeah, they did show it. It was on Good Morning America. It was very interesting, but then never another word about it. So we'll leave it at that, and maybe somebody will get us a follow up. Mona in New Orleans, you're on the air with Doctor Pilkey.
+Yeah, they did show it. It was on Good Morning America. It was very interesting, but then never another word about it. So we'll leave it at that, and maybe somebody will get us a follow-up. Mona in New Orleans, you're on the air with Doctor Pilkey.
 
 [02:12:12] Caller 14 (Mona):  
 Thank you. Hi, Art. Doctor Pilkey, I heard you mention that the Army Corps of Engineers won't be very happy with what you wrote in your book. I don't think that a lot of people know that they came out last June and admitted fault for the flooding that happened in New Orleans. And one thing I have found is that the Army Corps is very untouchable. There's a lot of bureaucracy involved.

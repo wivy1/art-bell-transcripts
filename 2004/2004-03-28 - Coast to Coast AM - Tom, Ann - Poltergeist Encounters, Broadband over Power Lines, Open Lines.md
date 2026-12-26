@@ -1523,7 +1523,7 @@ Thanks for the story.
 No problem.
 
 [01:33:07] Art Bell:  
-And I'll look forward to. Oh, that's interesting. And I would look forward to the follow up. Blood that much blood, but not animal, nor is it human. What does that leave? If it's not animal, it's not human. What does that leave? Wildcard line, you're on the air. Hello.
+And I'll look forward to. Oh, that's interesting. And I would look forward to the follow-up. Blood that much blood, but not animal, nor is it human. What does that leave? If it's not animal, it's not human. What does that leave? Wildcard line, you're on the air. Hello.
 
 [01:33:30] Caller 11:  
 Yes. Hi.

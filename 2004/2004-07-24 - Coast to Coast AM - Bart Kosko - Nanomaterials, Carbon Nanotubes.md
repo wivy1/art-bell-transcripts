@@ -1367,7 +1367,7 @@ The fact that we have not yet faced suicide bombers astounds me, frankly. Yeah. 
 And other than 9/11,
 
 [02:25:48] Art Bell:  
-But oh, absolutely no. I thought that would be certainly a logical follow up to 9/11, or at least one of them. One of the possibilities for terrorists, and so I'm quite surprised it has not occurred yet. So it probably will occur, as you mentioned, a big attack.
+But oh, absolutely no. I thought that would be certainly a logical follow-up to 9/11, or at least one of them. One of the possibilities for terrorists, and so I'm quite surprised it has not occurred yet. So it probably will occur, as you mentioned, a big attack.
 
 [02:26:02] Bart Kosko:  
 And if you look at the British, for example, they had years of bombings from the Irish terrorists, and they got rational after a while. Maybe they overacted at first, but they got used. They still are. We really are not used to it. I think we, it was a terrible thing that happened 9/11. I think it's great that we have the 9/11 Commission and making appropriate changes to the security structure and information sharing. And most of the proposals I saw look quite reasonable in there. But at the same time, it's not likely to prevent I think smart terrorists from creating very newsworthy events, especially if they have an incentive to do so to get us to restrict our own liberties.

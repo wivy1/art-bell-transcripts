@@ -2252,13 +2252,13 @@ You know, maybe you've got an extra suture there or something, but it sounds lik
 Okay. Throughout the years, I've been able to touch that same spot and get the same reaction. And I could do it today. I'm sure I haven't done it in a while.
 
 [03:04:50] Neil Slade:  
-Do you have an out of body feeling or experience when you do that?
+Do you have an out-of-body feeling or experience when you do that?
 
 [03:04:54] Caller 13:  
 Yes.
 
 [03:04:54] Neil Slade:  
-Yeah. Well, you know, researcher T.D. Lingo maintained for years that the paranormal experiences, including this out of body thing, were occurring in the frontal lobe's portion of the brain, specific to that area, and you know, it sounds like you're giving some pretty good supportive evidence. You know that physical stimulation of that area is producing exactly those results. Great, I like it. Yeah, keep it up.
+Yeah. Well, you know, researcher T.D. Lingo maintained for years that the paranormal experiences, including this out-of-body thing, were occurring in the frontal lobe's portion of the brain, specific to that area, and you know, it sounds like you're giving some pretty good supportive evidence. You know that physical stimulation of that area is producing exactly those results. Great, I like it. Yeah, keep it up.
 
 [03:05:29] Art Bell:  
 I hear you. All right, thank you, caller.

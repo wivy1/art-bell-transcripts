@@ -1355,7 +1355,7 @@ That's true.
 Because we're tied down in Iraq. You know, how are we going to invade Iran and Syria and Saudi Arabia? And there's been a plan to invade Saudi Arabia on the books for 30 years.
 
 [01:47:00] Art Bell:  
-You think that we had follow up plans for Iran and Syria right away or very quickly?
+You think that we had follow-up plans for Iran and Syria right away or very quickly?
 
 [01:47:07] Matt Savinar:  
 I wouldn't be surprised if we do, but I don't have any like evidence that I could present to a jury to you know to say that we had plans to invade Iran. There was a plan called UK Eyes Alpha, and you can just go onto online and Google it. And we had a plan to invade Saudi Arabia back, I think it was Nixon who created that plan. So I don't have, off the top of my head, proof that we had planned to invade Iran, you know, after Saudi Arabia. But I wouldn't.

@@ -2570,7 +2570,7 @@ Drug X, we'll call it.
 Yeah.
 
 [02:55:42] Art Bell:  
-For near death experiences.
+For near-death experiences.
 
 [02:55:44] Caller 6 (David):  
 Sure.

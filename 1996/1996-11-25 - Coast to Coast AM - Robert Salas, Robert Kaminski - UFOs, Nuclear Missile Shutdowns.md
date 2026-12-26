@@ -592,7 +592,7 @@ Uh huh. Can you imagine that this is still going on? In other words, do you thin
 Frankly, I think it has gone on for years. As a matter of fact, even around the Malmstrom, Great Falls area, there have been quite a few sightings. Even after ours, I think in 1975 there was another flap of sightings. So yes, I think this has happened since our incident.
 
 [00:36:03] Art Bell:  
-All right. One thing I never asked you was the technical follow up. In other words, I'm sure after this incident, they did as the Russians did and probably ripped things apart looking for what could be wrong.
+All right. One thing I never asked you was the technical follow-up. In other words, I'm sure after this incident, they did as the Russians did and probably ripped things apart looking for what could be wrong.
 
 [00:36:15] Robert Salas:  
 Yes.

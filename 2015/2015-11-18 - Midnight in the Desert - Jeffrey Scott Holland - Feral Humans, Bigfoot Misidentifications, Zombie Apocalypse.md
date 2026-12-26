@@ -2391,7 +2391,7 @@ I'm. I'm there. I'm here now. Yes. You just suddenly showed up.
 Yeah. I was. I was going to say thanks for taking my call, but I remember reading something. I don't remember if it was on the internet or when they did the autopsy on the guy that ate the guy's face. That they didn't find any of the guy's face in his stomach. There was something weird like that. I think I recall reading something like that. Do you remember anything like that?
 
 [02:20:34] Art Bell:  
-No, I don't because I don't remember a follow up story. But how could they not? Because they didn't find, as far as I know, they didn't find the pieces there next adjacent to the body. So then, where are the pieces?
+No, I don't because I don't remember a follow-up story. But how could they not? Because they didn't find, as far as I know, they didn't find the pieces there next adjacent to the body. So then, where are the pieces?
 
 [02:20:49] Caller 24:  
 That was the weird thing. I thought was really weird is how did he not have it in his stomach? But they didn't find it at the scene, which was which blew me away. And I was thinking, where did it go? I had the same question. You know. I mean, but

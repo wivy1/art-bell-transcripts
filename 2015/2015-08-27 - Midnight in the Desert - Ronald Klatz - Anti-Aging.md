@@ -1599,7 +1599,7 @@ And the I have a real problem with that. See, why I'm a I'm an extreme empath, a
 With my what problem?
 
 [01:42:30] Caller 4 (Anthony):  
-Out of body experience.
+Out-of-body experience.
 
 [01:42:32] Art Bell:  
 Oh, I see. That wasn't a problem. That was cool.

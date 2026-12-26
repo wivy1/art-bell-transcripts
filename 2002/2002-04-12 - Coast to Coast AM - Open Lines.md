@@ -2348,7 +2348,7 @@ Actually that didn't break up your relationship, did it?
 No, no, no, no, no, no, no. That was just a sign from God that I should have been paying attention to, but of course didn't. But the other thing too, you know, those things when you wash your hands, you put your hands under, and the water comes on. When my when I'm out of body, but conscious in the present time, I'll put my hand under there, and nothing comes out. It's like I'm not in my body, but I'm usually above my body, and I do travel, and in my dreams I travel, and I know I travel because my friends who I see in my dreams phone me.
 
 [01:48:44] Art Bell:  
-But during out of body travel, if you put your hands, which you can see, right? I mean, it's like you're in your physical body, right?
+But during out-of-body travel, if you put your hands, which you can see, right? I mean, it's like you're in your physical body, right?
 
 [01:48:51] Caller 19 (Di):  
 Oh yeah.

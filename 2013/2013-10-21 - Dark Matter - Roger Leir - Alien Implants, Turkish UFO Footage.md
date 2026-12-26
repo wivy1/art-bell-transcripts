@@ -848,7 +848,7 @@ Yeah.
 Yeah.
 
 [01:58:42] Art Bell:  
-Okay. I've got a follow up question. If we assume, for the sake of argument, that the president absolutely knows, or that all presidents have known for some time now, what rationale would the people who told the president about extraterrestrial presence what rationale would they be able to present to the president to keep that information from the American people?
+Okay. I've got a follow-up question. If we assume, for the sake of argument, that the president absolutely knows, or that all presidents have known for some time now, what rationale would the people who told the president about extraterrestrial presence what rationale would they be able to present to the president to keep that information from the American people?
 
 [01:59:14] Roger Leir:  
 Well, again. We're talking about theoretical opinion, and it's my theoretical opinion that the majority of information on ufology has now passed from government, U.S. government, or any of the other government control into the hands of huge, giant corporate world monopolies. These are industries, and I found out something also at the hearing. I thought was quite interesting. That was the Eisenhower speech, where he warned about the military-industrial complex.

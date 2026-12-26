@@ -694,7 +694,7 @@ That does seem to be true. But the ones that have the stories, the stories do se
 No, it doesn't deny it, and you make a good point about the stories being similar. Peter, there by now there have been thousands and thousands of these reports.
 
 [00:51:29] Peter Novak:  
-Near death experience.
+Near-death experience.
 
 [00:51:30] Art Bell:  
 That's right. How's how truly similar are they?

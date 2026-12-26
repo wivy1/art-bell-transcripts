@@ -637,7 +637,7 @@ So somebody has the ability to put this kind of information in human minds and k
 Richard, anything else?
 
 [02:04:01] Caller 1 (Richard):  
-Yes, just one more quick follow up, and I'm calling you from Valdosta, Georgia today.
+Yes, just one more quick follow-up, and I'm calling you from Valdosta, Georgia today.
 
 [02:04:05] Art Bell:  
 Okay.

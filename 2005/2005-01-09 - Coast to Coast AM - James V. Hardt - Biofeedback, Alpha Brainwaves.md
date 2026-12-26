@@ -1832,7 +1832,7 @@ I believe there would be a lot of benefit, and there is also benefit even if the
 Yes.
 
 [01:39:44] James V. Hardt:  
-We couldn't tell them for a year what was going on, but we did bring them back at six months and at 12 months for a follow up. We found that they were improved at six months beyond where they were in the week immediately after training, in terms of like personality profiles had improved, and at 12 months they were further improved.
+We couldn't tell them for a year what was going on, but we did bring them back at six months and at 12 months for a follow-up. We found that they were improved at six months beyond where they were in the week immediately after training, in terms of like personality profiles had improved, and at 12 months they were further improved.
 
 [01:40:02] Art Bell:  
 What do you believe the government's motivation was in providing money for this study?

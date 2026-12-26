@@ -2215,7 +2215,7 @@ Hi, Art. Roswells from the EFnet channel on EFnet again.
 Thank you.
 
 [02:55:14] Caller 27:  
-The guy that called earlier kind of stole my question, but I have a follow up on that.
+The guy that called earlier kind of stole my question, but I have a follow-up on that.
 
 [02:55:18] Art Bell:  
 Sure.

@@ -1727,7 +1727,7 @@ And glad to be on tonight. A couple of questions relating to her the ten dimensi
 Yes.
 
 [02:13:17] Caller 7 (James):  
-What does she look at with the Jewish Kabbalah, talking about the ten Sephiroth and how those may relate to that? And then I have a follow up.
+What does she look at with the Jewish Kabbalah, talking about the ten Sephiroth and how those may relate to that? And then I have a follow-up.
 
 [02:13:31] Lisa Randall:  
 You know, I think basically that has to do with the fact that we have 10 fingers, so ten comes up a lot. But I don't think it has anything to do with that. You know, one is based on string theory, which was really only thought about in the 20th century. It's just a different theory, as far as I know. But I'm not that familiar with the Kabbalah, so I could be wrong.

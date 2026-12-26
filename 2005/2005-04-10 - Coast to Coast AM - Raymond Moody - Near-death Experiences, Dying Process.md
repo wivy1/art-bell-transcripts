@@ -481,7 +481,7 @@ Well, to get you sort of reaimed in your career in this direction. It must have 
 Yes, it has been. Although, as I reflect on my career, really all of the major things in my career were pretty much set back in 1962 when I took a really fascinating course on the ancient Greek classics and learned all about these oracles of the dead, the institutions in ancient Greece where people went to actually call up the spirits of the deceased, and read Plato's reflections about near-death experiences and so on, and just sort of continued to trace those lines of thought out throughout my career, and have been become really as happens to most scholars, I think, increasing increasingly baffled about this. I mean, it one of the easiest things for me to say is I don't know.
 
 [00:58:05] Art Bell:  
-All right. Well, having said that, it's been quite a while since we talked to you last. What are the new developments in the near death world? There must have been quite some number since we last spoke. Experiments are ongoing. The experiences are ongoing. What's new?
+All right. Well, having said that, it's been quite a while since we talked to you last. What are the new developments in the near-death world? There must have been quite some number since we last spoke. Experiments are ongoing. The experiences are ongoing. What's new?
 
 [00:58:24] Raymond Moody:  
 You know, I think that the thing that's come out in recent years, because the changes in our population has been the rise of a tidal wave, really, of these empathic death experiences where the people standing beside the beds say that they have the same experience that we know of now as the near-death experience.

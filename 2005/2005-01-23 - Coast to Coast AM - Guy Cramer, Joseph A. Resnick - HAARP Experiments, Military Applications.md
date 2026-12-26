@@ -2494,7 +2494,7 @@ Okay, one discount, one non discount, and one international line on the air.
 Guy, then let me offer touché because I've discounted you a few times.
 
 [02:30:48] Guy Cramer:  
-Israeli connection, I had I'd heard in the grapevine that Israel had a heater array, secret heater array, but I've heard no follow up, no confirmation on that, and I have no knowledge that HAARP is any in any way, shape, or form being used or run by the Israelis.
+Israeli connection, I had I'd heard in the grapevine that Israel had a heater array, secret heater array, but I've heard no follow-up, no confirmation on that, and I have no knowledge that HAARP is any in any way, shape, or form being used or run by the Israelis.
 
 [02:31:06] Art Bell:  
 All right, very quickly, international line, you're on the air.

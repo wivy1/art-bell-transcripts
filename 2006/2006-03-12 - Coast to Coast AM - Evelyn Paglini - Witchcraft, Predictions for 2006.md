@@ -2297,7 +2297,7 @@ There you go.
 Yeah. Thank you.
 
 [02:07:37] Art Bell:  
-You're very welcome. What about an old fashioned Native American dream catcher?
+You're very welcome. What about an old-fashioned Native American dream catcher?
 
 [02:07:43] Evelyn Paglini:  
 Absolutely good, but I prefer on the headboard of the bed and on the inside and outside of the bedroom doors. They're lines of defense to block out evil and negativity.

@@ -251,7 +251,7 @@ Yeah, and you know, every time I pass there when I'm going north on U.S. 19 to C
 I'm not surprised, but I was pleasantly surprised when I heard it cleared itself up. Now that is fairly impressive, no matter what you believe. That's kind of impressive.
 
 [00:34:27] Caller 4 (Jackie):  
-I agree. Just one quick, in fact, two quick questions are: on Friday, just before the funeral started for Lady Di or Princess Di, you know. Our local station here in St. Petersburg cut you off with a very, very interesting guest. Because I've tried to work with out of body exercises for years. Been to the Monroe Institute Gateway Program, etc. I have met and talked with Joe McMoneagle.
+I agree. Just one quick, in fact, two quick questions are: on Friday, just before the funeral started for Lady Di or Princess Di, you know. Our local station here in St. Petersburg cut you off with a very, very interesting guest. Because I've tried to work with out-of-body exercises for years. Been to the Monroe Institute Gateway Program, etc. I have met and talked with Joe McMoneagle.
 
 [00:34:53] Art Bell:  
 Yes, oh yes,

@@ -898,7 +898,7 @@ And who would have been feeding him those blueprints? Just think for a minute. I
 God. Now that's one I hadn't heard before. So you think the Iranians virtually orchestrated the whole thing?
 
 [01:19:50] Howard Bloom:  
-It's the only credible story. I kept asking the question, "Why Iraq? Why Iraq? Why Iraq?" And then this story popped up and disappeared as rapidly as it come up. And did you ever see any American journalist follow up the story of why Chalabi was discredited, why he disappeared, why was there so little follow up on that, Art?
+It's the only credible story. I kept asking the question, "Why Iraq? Why Iraq? Why Iraq?" And then this story popped up and disappeared as rapidly as it come up. And did you ever see any American journalist follow up the story of why Chalabi was discredited, why he disappeared, why was there so little follow-up on that, Art?
 
 [01:20:09] Art Bell:  
 It's a very good point. Well, I wondered about it at the time.
@@ -1116,7 +1116,7 @@ Yeah, owning the weather.
 Yes,
 
 [01:45:19] Howard Bloom:  
-But it was only a think piece, sir, and I haven't seen any follow up to it. Now, of course, you know me; I'm in so many different fields simultaneously. There's no way I can keep track of all of them. There may have been further material, but I seriously doubt it. Because if you look at the combined energies that are going right now into environmentalism versus the combined energies that are going into taming the weather and using it for our own purposes, you'll find that one is insignificant and one is enormous. But it's the wrong one that's enormous.
+But it was only a think piece, sir, and I haven't seen any follow-up to it. Now, of course, you know me; I'm in so many different fields simultaneously. There's no way I can keep track of all of them. There may have been further material, but I seriously doubt it. Because if you look at the combined energies that are going right now into environmentalism versus the combined energies that are going into taming the weather and using it for our own purposes, you'll find that one is insignificant and one is enormous. But it's the wrong one that's enormous.
 
 [01:45:46] Art Bell:  
 Is it not possible, though, that things are being done that we don't know the first thing about?
@@ -1131,7 +1131,7 @@ Right.
 And they are as successful as they are because they don't try to keep their work secret. They try to engage as many minds like yours and mine in their work that they're doing as is humanly possible.
 
 [01:46:13] Art Bell:  
-Well, there's certainly a public side of DARPA, but I sort of wonder when they actually fall upon something that's real. Certainly, they're reaching out and tapping resources. But when they really get something hot, I wonder if we hear about the follow up.
+Well, there's certainly a public side of DARPA, but I sort of wonder when they actually fall upon something that's real. Certainly, they're reaching out and tapping resources. But when they really get something hot, I wonder if we hear about the follow-up.
 
 [01:46:30] Howard Bloom:  
 Well, you know, it's hard to know if it's really secret. Neither of us would know about it if they're doing a good job of keeping it secret. But think of one of the biggest things that they pulled off. They pulled off in the 1960s and 1970s by wiring as many intelligent people, college professors, as they possibly could into one gigantic computer system.

@@ -140,7 +140,7 @@ Wait, that's frightening. And you want to know exactly why this is going on? Bec
 Absolutely. Yeah. As of right now, they're just assuming that they were poisoned. But until they get the results, we can't really confirm anything.
 
 [00:21:30] Art Bell:  
-All right. Do us all a favor, and whoever is doing the show, when you find out what the story is, please do a follow up. Call the show and let us know. Would you?
+All right. Do us all a favor, and whoever is doing the show, when you find out what the story is, please do a follow-up. Call the show and let us know. Would you?
 
 [00:21:39] Caller 1:  
 Absolutely. I can actually even get you guys a website with a little bit more detailed information if you want, I can be put on hold and send that out for you.
