@@ -2149,7 +2149,7 @@ A fifty two share in a nine station market. That's
 That's really incredible.
 
 [02:33:17] George Carlin:  
-I was 19 years old. It was a daytime station, a thousand watts. It was called KJOE, KJO, in Shreveport. And being a daytime station, we had to get our listeners back again every morning. You know, they wander away at night.
+I was 19 years old. It was a daytime station, 1,000 watts. It was called KJOE, KJO, in Shreveport. And being a daytime station, we had to get our listeners back again every morning. You know, they wander away at night.
 
 [02:33:30] Art Bell:  
 That's right.

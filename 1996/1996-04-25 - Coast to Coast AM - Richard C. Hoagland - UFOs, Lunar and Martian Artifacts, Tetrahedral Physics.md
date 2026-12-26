@@ -2359,7 +2359,7 @@ In Tom's view, the comet is actually a group of twirling objects all orbiting ar
 Yes.
 
 [02:32:10] Richard C. Hoagland:  
-In Tom's model, as this comet comes flying into the inner solar system at over a hundred miles per second. Think of it, a hundred miles per second.
+In Tom's model, as this comet comes flying into the inner solar system at over 100 miles per second. Think of it, 100 miles per second.
 
 [02:32:21] Art Bell:  
 That's really moving.
@@ -2377,7 +2377,7 @@ And in what, 40 seconds, it could go across the country.
 Yes.
 
 [02:32:45] Richard C. Hoagland:  
-All right, 4,000 miles. Well, at a hundred miles per second, those little dust particles colliding with the solar wind, with the very tenuous outer atmosphere of the sun, in which we are all immersed of hydrogen and helium ions boiling off the sun, the corona we see during an eclipse,
+All right, 4,000 miles. Well, at 100 miles per second, those little dust particles colliding with the solar wind, with the very tenuous outer atmosphere of the sun, in which we are all immersed of hydrogen and helium ions boiling off the sun, the corona we see during an eclipse,
 
 [02:33:06] Art Bell:  
 Yes,

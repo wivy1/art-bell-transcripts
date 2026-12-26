@@ -387,10 +387,10 @@ Right. Now, now, you know, trying to dismiss any other options here, I don't kno
 Of course, it's possible. How far is Winnipeg from Toronto?
 
 [00:39:14] Caller 6:  
-Oh geez, mileage-wise, I don't know, but it's at least a thousand miles.
+Oh geez, mileage-wise, I don't know, but it's at least 1,000 miles.
 
 [00:39:19] Art Bell:  
-A thousand miles. Now that alone says something. Of course, it could have been a meteor, and that's what the scientists always say it is-a meteor. But on the other hand, it might not be either. They just always call it that because it's easy on the ear, right?
+1,000 miles. Now that alone says something. Of course, it could have been a meteor, and that's what the scientists always say it is-a meteor. But on the other hand, it might not be either. They just always call it that because it's easy on the ear, right?
 
 [00:39:50] Art Bell:  
 This is for yesterday's Brandy.

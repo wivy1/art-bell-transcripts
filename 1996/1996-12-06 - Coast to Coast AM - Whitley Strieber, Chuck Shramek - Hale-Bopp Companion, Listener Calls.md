@@ -277,7 +277,7 @@ And the scale on my picture is similar, about the same type of distance there.
 It's hard for the casual observer or the layman to know because some of them are closer zoomed in, some are farther away. Now we can talk about though we can't yet post the photograph from the top ten university astronomer, but it shows the anomalous object almost, damn near, meshed with Hale-Bopp. It's actually overlaps a little bit. It's quite remarkable. And Whitley, you've got that.
 
 [00:12:54] Whitley Strieber:  
-Yeah, right. It's right behind Hale-Bopp, inside the corona of the comet. It couldn't be very far away at all. Even probably within a hundred thousand miles of the coma.
+Yeah, right. It's right behind Hale-Bopp, inside the corona of the comet. It couldn't be very far away at all. Even probably within 100,000 miles of the coma.
 
 [00:13:05] Art Bell:  
 So it's getting to the point where we've got photographs from at least half a dozen sources, all showing this anomalous object. To me, that adds up to evidence that demands some kind of verdict,

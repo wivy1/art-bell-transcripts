@@ -959,7 +959,7 @@ Actually, it was just after. You can see the dust rising and stuff, and here's t
 Well, we all wonder. Is there anything close to it that you can compare the sizes with? Or
 
 [01:28:11] Art Bell:  
-Well, if let's put it this way, if this creature is where it looks to be with respect to the building, it would have to be like a hundred feet long. Or it's hard to even estimate. I don't know. It and it's. You know what a true prehistoric bird looks like. Birds are still kind of prehistoric. The ones we have out here in the desert, when you look at them, they look prehistoric. John. Yeah. Birds are very old. You know, they're the relatives to the dinosaurs.
+Well, if let's put it this way, if this creature is where it looks to be with respect to the building, it would have to be like 100 feet long. Or it's hard to even estimate. I don't know. It and it's. You know what a true prehistoric bird looks like. Birds are still kind of prehistoric. The ones we have out here in the desert, when you look at them, they look prehistoric. John. Yeah. Birds are very old. You know, they're the relatives to the dinosaurs.
 
 [01:28:44] John A. Keel:  
 Right. Well, that's very strange. You know, in 1975, a group of school teachers were driving in Texas, and they saw what they thought was pterodactyl. They really thought it was a pterodactyl.

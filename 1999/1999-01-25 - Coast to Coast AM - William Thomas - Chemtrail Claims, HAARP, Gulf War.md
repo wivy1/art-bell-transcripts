@@ -353,10 +353,10 @@ Yeah.
 Has a call by the Ionospheric Effects Division of the U.S. Air Force Phillips Laboratory for HAARP to reach a peak power output of-wait for this- 100 gigawatts. That's 100 billion watts.
 
 [00:33:49] Art Bell:  
-A hundred billion watts.
+100 billion watts.
 
 [00:33:53] William Thomas:  
-A hundred billion watts, according to the U.S. Air Force Technical Memorandum 195. This is 100 times the field strength that naturally occurs between ground-based antennas and the ionosphere, 35 to 500 miles overhead. I don't know if these maniacs are going to ever reach these power levels, but if they ever come close, all environmental bets are off, particularly with these coronal mass ejections, these huge solar flares impacting our ionosphere as they attempt to burn it off.
+100 billion watts, according to the U.S. Air Force Technical Memorandum 195. This is 100 times the field strength that naturally occurs between ground-based antennas and the ionosphere, 35 to 500 miles overhead. I don't know if these maniacs are going to ever reach these power levels, but if they ever come close, all environmental bets are off, particularly with these coronal mass ejections, these huge solar flares impacting our ionosphere as they attempt to burn it off.
 
 [00:34:25] Art Bell:  
 Oh, I know. We are having some massive solar flares. In fact, there was another massive one yesterday. Major solar flares. All right, William, hold on. We're at the top of the hour. Good God! You notice I plucked this one out at the appropriate moment. HBO is running the day after. But you know, really, the old nuclear scare may be really not much, because in the end, it may be the little things that get us, and they may they might be coming from our own

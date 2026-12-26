@@ -1949,7 +1949,7 @@ Now it turns out that in the end, what this was was one of a European research s
 Oh sure.
 
 [02:13:11] Seth Shostak:  
-Yeah, it studies the sun and it's a million miles away more or less, and it's got a transmitter on board which is about 10 watts.
+Yeah, it studies the sun and it's 1 million miles away more or less, and it's got a transmitter on board which is about 10 watts.
 
 [02:13:20] Art Bell:  
 Mm
@@ -1967,7 +1967,7 @@ It's low power, but 10 watts for us is a lot of power, of course.
 Sure.
 
 [02:13:28] Seth Shostak:  
-If it's only a million miles away and ten ten watts, that's a whopping signal for us, and so this signal was sort of leaking in, you know, sort of coming in the side of the telescope, coming in what are called the side lobes.
+If it's only 1 million miles away and ten ten watts, that's a whopping signal for us, and so this signal was sort of leaking in, you know, sort of coming in the side of the telescope, coming in what are called the side lobes.
 
 [02:13:40] Art Bell:  
 Right.

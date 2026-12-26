@@ -1379,7 +1379,7 @@ Well, I'll tell you the piece of metal detection equipment we use. There's only 
 It's beyond mine too. I don't have a clue how it's done, but I have actually buried things myself, just to you know to test it. I buried a gold ring, and by God, it read a gold ring 12 or 13 inches below the earth. So it does work. I'm it works.
 
 [01:29:56] Glenn Kimball:  
-Well, well, let me tell you also, Art, is it in each of these caverns? We're not talking about over a hundred feet. We're talking about less than a hundred feet below the surface.
+Well, well, let me tell you also, Art, is it in each of these caverns? We're not talking about over 100 feet. We're talking about less than 100 feet below the surface.
 
 [01:30:06] Art Bell:  
 Is there any way to determine, Glenn, whether they are naturally occurring spaces or whether they have been dug out?

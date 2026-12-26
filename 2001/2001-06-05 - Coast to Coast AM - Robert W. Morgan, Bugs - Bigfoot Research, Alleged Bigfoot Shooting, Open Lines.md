@@ -604,7 +604,7 @@ Whatever words you want doesn't matter.
 If somebody knows what I'm talking about, they can find out. But anyway, we had hunted, and we like in the flatlands. So then we took this road back up north of where I'm at now, and it swung around. It runs through ranch country. It's probably 25, 30 miles. None but ranch land.
 
 [00:50:31] Art Bell:  
-So in other words, this location is within what a hundred miles of where you are now?
+So in other words, this location is within what 100 miles of where you are now?
 
 [00:50:36] Bugs:  
 Oh, it's closer than that.
@@ -1330,7 +1330,7 @@ Six toes. On both of the creatures,
 Both of the creatures.
 
 [01:33:28] Robert W. Morgan:  
-That's an anomaly. I think. I think that's anomaly. But I'm going to take a wild guess here. You must be within a hundred miles of the Arkansas border.
+That's an anomaly. I think. I think that's anomaly. But I'm going to take a wild guess here. You must be within 100 miles of the Arkansas border.
 
 [01:33:40] Bugs:  
 No.

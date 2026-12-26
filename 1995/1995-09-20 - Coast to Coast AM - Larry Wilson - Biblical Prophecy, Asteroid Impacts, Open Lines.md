@@ -320,7 +320,7 @@ Well, there was some debate on its actual size, but some concluded that it could
 Huh.
 
 [00:28:57] Art Bell:  
-Do you know that they’re estimating comet Hale-Bopp to be anywhere on the low side, 100 miles to the high side of a thousand miles in diameter?
+Do you know that they’re estimating comet Hale-Bopp to be anywhere on the low side, 100 miles to the high side of 1,000 miles in diameter?
 
 [00:29:08] Larry Wilson:  
 That’s enormous.

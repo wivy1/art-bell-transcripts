@@ -477,10 +477,10 @@ Okay, that's what we would have around the time machine on the outside of it. We
 What kind of voltages are you talking about?
 
 [00:28:19] Fred Bell:  
-We're talking here about close to a million volts.
+We're talking here about close to 1 million volts.
 
 [00:28:23] Art Bell:  
-A million volts.
+1 million volts.
 
 [00:28:24] Fred Bell:  
 Yeah. By the way, I want to just tell everybody, I'm writing a book on this now called "The Secret Promise." So I've got this book is available pretty soon. But anyway, so now on each, now we got to go to the next phase of it. On each one of these, we've got eight surfaces we're looking at. Now forget the spinning part in the middle. We've got eight surfaces. Okay.
@@ -507,7 +507,7 @@ So we end up with maybe the seventh triangle is one tenth the size of the origin
 Gotcha.
 
 [00:29:26] Fred Bell:  
-Okay. So now these what these are going to do is these are going to one capacitor is going to charge to a voltage. There's seven times. There's 28 different ones on the top. There's 28 different ones at the bottom. Seven on each surface. Seven times four is 28. So at any particular time, one of these capacitors is going to have a very high rate of charge on it, close to a million volts, and it's going to create something which is called the Biefeld-Brown effect, which you might have probably in your other discussions.
+Okay. So now these what these are going to do is these are going to one capacitor is going to charge to a voltage. There's seven times. There's 28 different ones on the top. There's 28 different ones at the bottom. Seven on each surface. Seven times four is 28. So at any particular time, one of these capacitors is going to have a very high rate of charge on it, close to 1 million volts, and it's going to create something which is called the Biefeld-Brown effect, which you might have probably in your other discussions.
 
 [00:29:58] Art Bell:  
 Yes.
@@ -525,7 +525,7 @@ Right. I understand.
 Is there a similarity?
 
 [00:30:31] Fred Bell:  
-There is a similarity. I was in that work. I used to work in those different government facilities. I worked. I was a consultant, so I've seen. I've been around the block in that area. But basically, what I'm trying to create here now with these capacitors is a Mobius effect. This these off the I'm going to get a charge. These two rings are going to be spinning in opposite directions, creating a million volts.
+There is a similarity. I was in that work. I used to work in those different government facilities. I worked. I was a consultant, so I've seen. I've been around the block in that area. But basically, what I'm trying to create here now with these capacitors is a Mobius effect. This these off the I'm going to get a charge. These two rings are going to be spinning in opposite directions, creating 1 million volts.
 
 [00:30:53] Art Bell:  
 Right.

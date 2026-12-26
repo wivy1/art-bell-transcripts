@@ -47,7 +47,7 @@ What do you think he'd say if I said, Doctor Eastlund, is HAARP potentially scre
 I think he would. I think there's a lot that he will, you know. And in my conversations with him, clearly there's been a lot of things that he's pointed out as big caution points. And I think the approach that he's taken, even in his more recent papers, is really the suggestion to other scientists to start looking at multidisciplinary approaches to their science because often things are missed because you just don't have the training.
 
 [00:09:40] Art Bell:  
-No, I remember just before your last appearance, I think it was there was a story that there had been an aurora going on above the HAARP project, and they poured like a billion watts or whatever it is into this aurora, and the scientists were able to rush outside the building and look up and see all this sparkly, these various colored sparkles being produced by the power they were hitting the aurora with, and I thought, oh my God,
+No, I remember just before your last appearance, I think it was there was a story that there had been an aurora going on above the HAARP project, and they poured like 1 billion watts or whatever it is into this aurora, and the scientists were able to rush outside the building and look up and see all this sparkly, these various colored sparkles being produced by the power they were hitting the aurora with, and I thought, oh my God,
 
 [00:10:12] Nicholas J. Begich:  
 Right, that's exactly right. They can produce that kind of visual effect by pulse modulating the signal on the ground and having it interact.

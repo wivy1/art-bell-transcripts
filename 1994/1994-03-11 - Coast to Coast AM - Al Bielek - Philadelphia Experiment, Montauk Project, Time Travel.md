@@ -1518,7 +1518,7 @@ Yeah. The reason I say that is because that's what occurred to you. So one could
 [01:55:09] Al Bielek:  
 That is very possible. Is definitely an unknown, but as almost anything can be assumed possible.
 
-Any case, we had a four-day board of inquiry. What went wrong? I gave my report, which included the trip to the future. Nobody believed me, including Dr. von Neumann. And after all of this, the Navy said, "Well, let's try one more test. We have a lot of spares and equipment. Rip out the damaged equipment and have the ship ready for another test." And this was done in the harbor, the outer harbor, Philadelphia, in October of '43. And they decided to do the 1940 routine: put the ship on station and remove all personnel and control the equipment by remote cable for a thousand feet of it.
+Any case, we had a four-day board of inquiry. What went wrong? I gave my report, which included the trip to the future. Nobody believed me, including Dr. von Neumann. And after all of this, the Navy said, "Well, let's try one more test. We have a lot of spares and equipment. Rip out the damaged equipment and have the ship ready for another test." And this was done in the harbor, the outer harbor, Philadelphia, in October of '43. And they decided to do the 1940 routine: put the ship on station and remove all personnel and control the equipment by remote cable for 1,000 feet of it.
 
 [01:55:53] Art Bell:  
 Ah, all right, hold that, hold it right there. We're at the top of the hour. You've got 5 minutes to rest, and we'll come back and get the final experiment.
@@ -1574,7 +1574,7 @@ Will do.
 All right, now here we come, the final experiment you were going to tell us about.
 
 [02:00:21] Al Bielek:  
-Right. So in late October, late at night, they decided it was set. They put the ship on station, pulled all the personnel off, and controlled the equipment by remote control through over a thousand feet of cable. And again, the ship disappeared. Came back some 15 or 20 minutes later, and the equipment related to the invisibility test was a smoking ruin, so at which point the Navy washed the hands of everything connected with the test and says re-equip the ship for war duty. And it was so re-equipped, and from approximately January of 1944 on, it was in the normal operations of the war.
+Right. So in late October, late at night, they decided it was set. They put the ship on station, pulled all the personnel off, and controlled the equipment by remote control through over 1,000 feet of cable. And again, the ship disappeared. Came back some 15 or 20 minutes later, and the equipment related to the invisibility test was a smoking ruin, so at which point the Navy washed the hands of everything connected with the test and says re-equip the ship for war duty. And it was so re-equipped, and from approximately January of 1944 on, it was in the normal operations of the war.
 
 It was retired in 1946, put into mothballs. 1951, President Truman took the Eldridge and others out of mothballs on a agreement with the Greek Navy, and was transferred to the Greeks. They renamed it the Leon, and as we have found out with research and correspondence, the Leon is still in the Greek Navy to this day.
 

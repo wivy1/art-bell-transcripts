@@ -715,7 +715,7 @@ Yeah, we did.
 You did. What did you see?
 
 [00:57:36] Caller 15 (Sean):  
-What it was was, it's like a smooth tunnel, and well, it's that's that's a poor way to describe it. What it it's very strange. It's like a Just a pass between two mountains, and it's no more than a hundred yards long.
+What it was was, it's like a smooth tunnel, and well, it's that's that's a poor way to describe it. What it it's very strange. It's like a Just a pass between two mountains, and it's no more than 100 yards long.
 
 [00:57:53] Art Bell:  
 Well, that's the entrance. What were the beings like?
@@ -733,7 +733,7 @@ Well, I'm really not sure. I mean, that was just a story that I heard, and so su
 Well, you know what he should have done? He should have blown up the hole.
 
 [00:59:04] Caller 15 (Sean):  
-Well, it's about you know it may only be it's about a hundred yards long, but it's a good quarter of a mile across.
+Well, it's about you know it may only be it's about 100 yards long, but it's a good quarter of a mile across.
 
 [00:59:13] Art Bell:  
 Huh. Well, I mean, still enough explosive, and you just close that little puppy off, and that'll be, you know, they'll have to come up somewhere else if they're down there. As I said, if they've got to come up and steal sheep and farm animals, then it couldn't be too cool down there. But of course, we know it's not too cool down there, don't we?

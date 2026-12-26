@@ -149,7 +149,7 @@ Robert Bauval and I mean, us, the Dr. Zahi Hawass and Robert Bauval.
 Was Graham Hancock there?
 
 [00:36:34] Dannion Brinkley:  
-Oh no, no. A guy named Ahmed Fayed, who's three generations of working on the pyramids, Hartwig Hausdorf about pyramids in China. You know, we think that business in Egypt is something, Art. You should see China. They have a hundred of them, a thousand feet tall,
+Oh no, no. A guy named Ahmed Fayed, who's three generations of working on the pyramids, Hartwig Hausdorf about pyramids in China. You know, we think that business in Egypt is something, Art. You should see China. They have a hundred of them, 1,000 feet tall,
 
 [00:36:53] Art Bell:  
 Beneath the sea, off the coast of.

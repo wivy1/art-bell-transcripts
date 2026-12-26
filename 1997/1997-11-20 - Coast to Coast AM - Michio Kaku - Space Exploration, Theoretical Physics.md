@@ -107,13 +107,13 @@ Yes, there are several reasons for that. First of all, we've only probed the tin
 Ah, really?
 
 [00:18:12] Michio Kaku:  
-Our own galaxy is a hundred thousand light years across, as I said before, about a hundred thousand light years across, and we've only scanned rigorously out to about a hundred light years. I repeat, the galaxy is a hundred thousand light years across. It would take light 100,000 years to go from one end to the other, and we've only scanned rigorously to about a hundred light years from the planet Earth.
+Our own galaxy is 100,000 light years across, as I said before, about 100,000 light years across, and we've only scanned rigorously out to about 100 light years. I repeat, the galaxy is 100,000 light years across. It would take light 100,000 years to go from one end to the other, and we've only scanned rigorously to about 100 light years from the planet Earth.
 
 [00:18:38] Art Bell:  
 Not close.
 
 [00:18:38] Michio Kaku:  
-Most of the stars within a sphere a hundred light years across have been scanned from the planet Earth, and we see, as you pointed out, nothing. But that's only 0.1%, as you can tell, of the length of the galaxy. We've scanned almost nothing, nothing in comparison to the entire galaxy itself. Plus, we've looked in the wrong direction. You realize that when we scan for galaxies out there, we look for just one frequency, like on your radio dial.
+Most of the stars within a sphere 100 light years across have been scanned from the planet Earth, and we see, as you pointed out, nothing. But that's only 0.1%, as you can tell, of the length of the galaxy. We've scanned almost nothing, nothing in comparison to the entire galaxy itself. Plus, we've looked in the wrong direction. You realize that when we scan for galaxies out there, we look for just one frequency, like on your radio dial.
 
 [00:19:05] Art Bell:  
 Sure.

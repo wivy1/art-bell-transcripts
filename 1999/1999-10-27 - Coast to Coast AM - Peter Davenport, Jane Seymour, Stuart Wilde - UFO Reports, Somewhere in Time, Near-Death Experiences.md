@@ -1085,7 +1085,7 @@ Yes, yes,
 Way too obvious. That must mean that you know when I say something's coming, I'm not even sure what it is, but it must be getting closer with the number of sightings we're having. I mean I've never in my years seen anything like we're having right now.
 
 [01:45:43] Stuart Wilde:  
-No, I mean it's hundreds of thousands. I mean, it's probably millions per annum. And I was at a fire in Ireland. It was like late at night, and there was a group of seminar participants, and I was taking them on a journey through Ireland. And we were just we had this bonfire out at night, and we were kind of just meditating, and we were in trance, and then we were talking, and we were hanging out. And this UFO came over us, like very, very high up. I mean, many you know maybe a hundred thousand feet up or whatever. And he was doing all these sort of gyroscopic acrobatic moves in the sky, and he'd hovered over us for like 40 minutes.
+No, I mean it's hundreds of thousands. I mean, it's probably millions per annum. And I was at a fire in Ireland. It was like late at night, and there was a group of seminar participants, and I was taking them on a journey through Ireland. And we were just we had this bonfire out at night, and we were kind of just meditating, and we were in trance, and then we were talking, and we were hanging out. And this UFO came over us, like very, very high up. I mean, many you know maybe 100,000 feet up or whatever. And he was doing all these sort of gyroscopic acrobatic moves in the sky, and he'd hovered over us for like 40 minutes.
 
 [01:46:21] Art Bell:  
 Wow.

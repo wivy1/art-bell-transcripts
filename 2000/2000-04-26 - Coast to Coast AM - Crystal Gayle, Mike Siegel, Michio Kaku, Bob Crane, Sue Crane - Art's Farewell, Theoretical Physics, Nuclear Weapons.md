@@ -659,7 +659,7 @@ But you know, doctor, I went up on the. I have a friend who always looks at new 
 You mentioned the northern lights. Surely there is a tremendous amount of energy compression going on in our magnetosphere as we get slammed by the sun at a solar maximum. But could a romantic imagine that a radio signal, maybe a ham signal like the ones I send all the time, could suddenly traverse, if not the present linear time frame, then find a hole and make it into another dimension?
 
 [01:17:58] Michio Kaku:  
-Well, I thought about that. The Discovery Channel asked me, and it's going to be aired this Friday on their Discovery News. What would it take if the northern lights do not have enough energy? And I said, what it would take is at least a wandering black hole, a black hole that wanders in the vicinity of the Earth. Now, this was once considered to be preposterous, and yet just two months ago, three months ago, it was announced that we've now discovered two - not one, but two - wandering black holes over a thousand light years from the Earth.
+Well, I thought about that. The Discovery Channel asked me, and it's going to be aired this Friday on their Discovery News. What would it take if the northern lights do not have enough energy? And I said, what it would take is at least a wandering black hole, a black hole that wanders in the vicinity of the Earth. Now, this was once considered to be preposterous, and yet just two months ago, three months ago, it was announced that we've now discovered two - not one, but two - wandering black holes over 1,000 light years from the Earth.
 
 [01:18:32] Art Bell:  
 Holy smokes!

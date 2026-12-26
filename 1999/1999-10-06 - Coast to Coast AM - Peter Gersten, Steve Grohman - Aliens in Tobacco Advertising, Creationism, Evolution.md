@@ -1046,7 +1046,7 @@ If you were deer hunting or whatever it is, bear hunting, you've dropped that an
 Right?
 
 [01:15:31] Steve Grohman:  
-But now, if you don't change the trajectory of that bullet, you know, don't take into account that it's only going, you know, a few hundred feet or whatever yards, but move that thing out a hundred miles. Well, you don't even know a shot was fired,
+But now, if you don't change the trajectory of that bullet, you know, don't take into account that it's only going, you know, a few hundred feet or whatever yards, but move that thing out 100 miles. Well, you don't even know a shot was fired,
 
 [01:15:42] Art Bell:  
 Right?

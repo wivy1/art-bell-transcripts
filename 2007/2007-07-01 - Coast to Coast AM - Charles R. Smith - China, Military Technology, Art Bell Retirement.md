@@ -983,10 +983,10 @@ And it worked. Now, of course, this was early 1942. Yehudi was actually mounted 
 Okay, what about now? I mean, this is a lot of years later. What do you know about the technology now?
 
 [01:41:44] Charles R. Smith:  
-Isoluminescence has been taken forward into light emitting panels or arrays, very much very similar to an LED. The light emitting panels can be mounted on the sides in the literally in a conformal array around an aircraft, and you can turn the lighting in essence to match the background. And literally from a thousand feet, it will mask the airplane. Inside a thousand feet, you would actually see something - pretty much a lighted or outlined version. But outside of that, for all practical purposes, it's part of the background sky.
+Isoluminescence has been taken forward into light emitting panels or arrays, very much very similar to an LED. The light emitting panels can be mounted on the sides in the literally in a conformal array around an aircraft, and you can turn the lighting in essence to match the background. And literally from 1,000 feet, it will mask the airplane. Inside 1,000 feet, you would actually see something - pretty much a lighted or outlined version. But outside of that, for all practical purposes, it's part of the background sky.
 
 [01:42:28] Art Bell:  
-So they are there, but there are invisible, virtually invisible aircraft. You're saying from a thousand feet up?
+So they are there, but there are invisible, virtually invisible aircraft. You're saying from 1,000 feet up?
 
 [01:42:34] Charles R. Smith:  
 Yes, and they're actually at the moment they're probably operating unmanned vehicles that use make utilization of this. We had the episode with the Mexican patrol plane that ran into five what they referred to as UFOs. They could not see them with the naked eye, but they accidentally picked them up with a forward-looking infrared. And the interestingly enough, the material was immediately made available to a UFO journalist in Mexico, who of course pronounced that Marvin the Martian was visiting the Netherlands, or in this case, out by the Yucatan Peninsula, where there's virtually nothing. Well, the reality was a number of aircraft that we use perform in and around the Gulf area because we're talking about White Sands. If you lose one, you probably would want to do it over a watered-based area so nobody can go out and recover it. You can go out and find it and bring it back.
@@ -1172,7 +1172,7 @@ Well, once again, you know, we have to come to the terms of disagreement. I know
 Well, what he said was the Chinese people think they have some form of freedom, and by our standards, perhaps not. And certainly, the leadership of China is what it is. But I tried to point out it's generational.
 
 [02:03:01] Charles R. Smith:  
-When you talk about freedom, just three months ago, we had a Tibetan nun fleeing for her life, trying to get across the Himalayan mountains, shot in the back at a hundred yards by Chinese soldiers. The foreign ministry declared that that nun was attacking the PLA guys. They got it on video. It wasn't a U.S. citizen. It was a Romanian citizen who shot the video, who shows this poor woman fleeing for her life.
+When you talk about freedom, just three months ago, we had a Tibetan nun fleeing for her life, trying to get across the Himalayan mountains, shot in the back at 100 yards by Chinese soldiers. The foreign ministry declared that that nun was attacking the PLA guys. They got it on video. It wasn't a U.S. citizen. It was a Romanian citizen who shot the video, who shows this poor woman fleeing for her life.
 
 [02:03:41] Art Bell:  
 Yeah, horrible.

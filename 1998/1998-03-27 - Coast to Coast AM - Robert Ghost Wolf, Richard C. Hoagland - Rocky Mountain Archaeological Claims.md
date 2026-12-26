@@ -598,7 +598,7 @@ We are very ancient beings, and whatever was here-if we are Terrans, if we are i
 Of course, we have the photograph. Can you give us any sense of the size of the Sphinx?
 
 [01:06:55] Robert Ghost Wolf:  
-This Sphinx is sitting at least a hundred feet high. There's a lot of rubble around the bottom. A lot of rubble because most of the granite again is decomposing. There are carvings on the bottom of the Sphinx. Carvings around where the shoulder of the leg would go into where the paw was, which is no longer in existence.
+This Sphinx is sitting at least 100 feet high. There's a lot of rubble around the bottom. A lot of rubble because most of the granite again is decomposing. There are carvings on the bottom of the Sphinx. Carvings around where the shoulder of the leg would go into where the paw was, which is no longer in existence.
 
 [01:07:16] Art Bell:  
 No, when you say carvings,
@@ -697,10 +697,10 @@ There's no way that I could have made a clay sculpture in my backyard this high.
 I know that. I know it, Robert. These are genuine. I don't question it for a second. How? Give us what you think the dimensions of the Sphinx itself to be.
 
 [01:18:28] Robert Ghost Wolf:  
-Okay, you have to understand that I'm standing on the side of a mountain, or if I'm up next to the Sphinx, it's so tall it's way above my head. And so what I'm dealing with is, in my approximation, I'm going to say it's at least a hundred feet high.
+Okay, you have to understand that I'm standing on the side of a mountain, or if I'm up next to the Sphinx, it's so tall it's way above my head. And so what I'm dealing with is, in my approximation, I'm going to say it's at least 100 feet high.
 
 [01:18:43] Art Bell:  
-A hundred feet high.
+100 feet high.
 
 [01:18:44] Robert Ghost Wolf:  
 It is 60 feet wide.

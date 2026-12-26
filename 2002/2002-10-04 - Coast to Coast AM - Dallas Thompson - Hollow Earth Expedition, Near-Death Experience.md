@@ -2294,7 +2294,7 @@ I feel the flow, Dallas.
 Exactly.
 
 [01:42:10] Art Bell:  
-Yeah. So. You're going to descend into the earth in this machine, and a lot of people are asking questions about running out of gasoline and the fact that you're going to get what a hundred miles. You think you go a hundred miles down? One tank, or even further.
+Yeah. So. You're going to descend into the earth in this machine, and a lot of people are asking questions about running out of gasoline and the fact that you're going to get what 100 miles. You think you go 100 miles down? One tank, or even further.
 
 [01:42:30] Dallas Thompson:  
 Once you get past the hole, I will be navigated, so fuel won't even be. It won't be a problem. I will modify the tank, but once I actually traverse the hole, they'll navigate me.

@@ -1810,7 +1810,7 @@ It was spotty. In some places here, the power was out, and other places it wasn'
 Well, it's a good thing we kept it here. I would have had to have abandoned the place. It was 112 degrees, and we would not have lasted long.
 
 [01:55:20] Caller 33 (Cliff):  
-I myself happen to have a normal body temperature of 97, unlike most people, 98.6. I don't know how you people can live when it's a hundred degrees. Because when it's a hundred degrees here, I am totally miserable.
+I myself happen to have a normal body temperature of 97, unlike most people, 98.6. I don't know how you people can live when it's 100 degrees. Because when it's 100 degrees here, I am totally miserable.
 
 [01:55:35] Art Bell:  
 Air conditioning.

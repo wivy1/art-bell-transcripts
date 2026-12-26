@@ -263,7 +263,7 @@ Had actually found in the center.
 Yes.
 
 [00:16:23] Richard C. Hoagland:  
-Of the bone. Yeah. I mean, the femur of a T. Rex is a huge mass, weighing you know hundreds, if not a thousand pounds.
+Of the bone. Yeah. I mean, the femur of a T. Rex is a huge mass, weighing you know hundreds, if not 1,000 pounds.
 
 [00:16:31] Art Bell:  
 They find viable DNA.

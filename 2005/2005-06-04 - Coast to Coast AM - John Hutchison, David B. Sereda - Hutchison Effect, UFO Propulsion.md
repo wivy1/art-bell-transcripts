@@ -794,7 +794,7 @@ No, no, no, not really. I had to go into other areas of research and speculation
 Yes.
 
 [01:04:20] John Hutchison:  
-There was an experiment done 30 years ago in a university somewhere back east, where they did this, and this thing caused major havoc, and they dismantled. So I went on the premise that okay this thing has to be powered by maybe electrostatics. We tried all the other ways with even some of my crystal material as a cement. We tried grapefruit, and then we tried the voltaic piles. That was quite a weighty voltaic pile, getting up to a hundred volts. And then I thought, no, maybe something simple like electrostatics. So I supplied perhaps the conditions you'd find in Egypt: dry winds,
+There was an experiment done 30 years ago in a university somewhere back east, where they did this, and this thing caused major havoc, and they dismantled. So I went on the premise that okay this thing has to be powered by maybe electrostatics. We tried all the other ways with even some of my crystal material as a cement. We tried grapefruit, and then we tried the voltaic piles. That was quite a weighty voltaic pile, getting up to 100 volts. And then I thought, no, maybe something simple like electrostatics. So I supplied perhaps the conditions you'd find in Egypt: dry winds,
 
 [01:04:58] Art Bell:  
 Yes.
@@ -1631,7 +1631,7 @@ He wrote a paper on a unified field theory that was not very popular, but Einste
 David, is there enough evidence with regard to John's work to justify, I don't know, some agency of military, perhaps, or I don't know DARPA, somebody to come in with money and fund this man and see what he produces?
 
 [02:15:31] David B. Sereda:  
-I think we should put together a whole team. You know, John, myself, and you know, big hot, you know, top NASA physicists and engineers. And when I proposed that to John Schuessler and also to Alan Holt at NASA, they agreed. They said we would love to be spending money on stuff like this at NASA, but we can't get the money under the current administration. But in the black area, I believe that we are actually making a mistake in a national security sense for the risk that another country could figure this out first, and that means we lose air superiority. I mean, if you can fly craft like this and make right angle turns at a thousand miles an hour, and
+I think we should put together a whole team. You know, John, myself, and you know, big hot, you know, top NASA physicists and engineers. And when I proposed that to John Schuessler and also to Alan Holt at NASA, they agreed. They said we would love to be spending money on stuff like this at NASA, but we can't get the money under the current administration. But in the black area, I believe that we are actually making a mistake in a national security sense for the risk that another country could figure this out first, and that means we lose air superiority. I mean, if you can fly craft like this and make right angle turns at 1,000 miles an hour, and
 
 [02:16:10] Art Bell:  
 That's right,

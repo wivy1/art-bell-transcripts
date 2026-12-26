@@ -670,7 +670,7 @@ Where?
 This is Mammoth Cave. It's a big cave system in Kentucky, and it's a national park, right? But the tourist part of the cave is very big, and you can take wild caving tours that are part of the national park system there. And anyone who's really interested in getting into caving, that's a good place to start, is on one of the wild cave tours, either at Carlsbad Caverns National Park or Mammoth Cave National Park, and they have guided tours, and then they have these wild cave tours where you put on your helmet and light and go crawling through the cave in the area where the normal tourist doesn't see.
 
 [00:56:21] Art Bell:  
-All right. For me, there's no chance I would do that. Bonnie, I- you know I'm claustrophobic. I can't imagine being a hundred feet, much less 10,000 feet under the earth. I just simply in my mind I can't imagine it, and I imagine I would have a severe, severe panic attack. And I think I speak for a lot of people.
+All right. For me, there's no chance I would do that. Bonnie, I- you know I'm claustrophobic. I can't imagine being 100 feet, much less 10,000 feet under the earth. I just simply in my mind I can't imagine it, and I imagine I would have a severe, severe panic attack. And I think I speak for a lot of people.
 
 [00:56:45] Bonnie Crystal:  
 Well, I've had one of those before. I've been claustrophobic before. When I, at some time or another, in my caving experience, I have experienced that, so I know what you're talking about. It was in a situation where I was underground, and I'd been there for a long time. I was fatigued from climbing underground, and there was this one spot. It was just a body-sized tube, barely big enough to fit my body through, and I was trying to get back out of the cave.

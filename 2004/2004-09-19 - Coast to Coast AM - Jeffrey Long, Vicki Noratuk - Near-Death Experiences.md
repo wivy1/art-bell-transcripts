@@ -692,7 +692,7 @@ Yeah, no, I can understand. Art, it really takes years, I think, before you can 
 Well, in all the years that I've done this talk show, and that's a lot of years now, you know, there are a few things that really stick out that I just can never and never until my dying day will forget. And Sarah's NDE is right in the middle of that category. It was the most amazing, emotionally incredible program I think we ever did.
 
 [00:49:21] Jeffrey Long:  
-That there's no question about that, Art. That was one of the most gripping programs. This poor girl riding her bicycle home from school, hit by a car, thrown over a hundred feet, so close to death, she's actually partly paralyzed on one side of her body for the rest of her life, and yet her account was absolutely incredible. No question about that.
+That there's no question about that, Art. That was one of the most gripping programs. This poor girl riding her bicycle home from school, hit by a car, thrown over 100 feet, so close to death, she's actually partly paralyzed on one side of her body for the rest of her life, and yet her account was absolutely incredible. No question about that.
 
 [00:49:41] Art Bell:  
 It was so detailed. There was no hesitation. It was so detailed. I mean, this other side that she went through, this maze that she went through, it was amazing. Just absolutely amazing. It utterly captured me. And how are you with this now? In other words, obviously, who you are, you think this all must be true? How does a physician who is a pretty hard nosed guy get to believing that these patients are actually leaving their bodies and going elsewhere,

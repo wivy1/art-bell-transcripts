@@ -2743,10 +2743,10 @@ Just RG8, maybe? Would that be good?
 We're using RG8. If your coax run is long, you'll want to use hardline. But for a short run, RG8 is fine.
 
 [03:22:35] Caller 19 (Steve):  
-And how if I run? What would you say the limit would be? Would I need an inline amplifier if I was running more than a hundred feet from the dish to my converter?
+And how if I run? What would you say the limit would be? Would I need an inline amplifier if I was running more than 100 feet from the dish to my converter?
 
 [03:22:42] H. Paul Shuch:  
-With a hundred feet, I'd recommend you cascade a couple of LNAs. We have some amplifier modules that go after your LNA as a line driver if you need to do that.
+With 100 feet, I'd recommend you cascade a couple of LNAs. We have some amplifier modules that go after your LNA as a line driver if you need to do that.
 
 [03:22:50] Caller 19 (Steve):  
 Is what I have is an old LNA, and it looks like it takes an RG11, I believe, or PL11. Am I saying that correct?

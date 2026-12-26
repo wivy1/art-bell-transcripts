@@ -434,7 +434,7 @@ No, no, not at all.
 Not at all. Okay.
 
 [00:51:46] William R. Forstchen:  
-The figures I looked at, the descent from geosync down to the Earth's surface would take about 10 days. You'd have a reel of this that would be gradually unrolling. You're not going fast. You're pulling it out at a rate of maybe about a hundred miles an hour, and you keep it controlled, letting it out slowly, all the way down to the Earth's surface. The rocket actually would serve to boost it down, but also as a retro rocket in those final mile or so descent to the anchor point. You have a pre-assembled anchor point that you lock your cable into. Once locked into,
+The figures I looked at, the descent from geosync down to the Earth's surface would take about 10 days. You'd have a reel of this that would be gradually unrolling. You're not going fast. You're pulling it out at a rate of maybe about 100 miles an hour, and you keep it controlled, letting it out slowly, all the way down to the Earth's surface. The rocket actually would serve to boost it down, but also as a retro rocket in those final mile or so descent to the anchor point. You have a pre-assembled anchor point that you lock your cable into. Once locked into,
 
 [00:52:24] Art Bell:  
 What do you mean? Where would that be? On the? Are you talking about the ground?

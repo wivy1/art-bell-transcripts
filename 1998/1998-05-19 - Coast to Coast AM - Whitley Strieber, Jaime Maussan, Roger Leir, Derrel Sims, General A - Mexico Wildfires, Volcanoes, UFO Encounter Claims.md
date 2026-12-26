@@ -405,7 +405,7 @@ That's the very peculiar thing I was going to mention was that when you stop and
 Yes.
 
 [00:50:50] Roger Leir:  
-And once we talked about the Perseid meteorite shower in Alaska, but you know how fast they go. The other peculiar thing about this was it was not doing probably more than a hundred miles an hour. You know, if we were going originally, let's say sixty on the freeway, it wasn't going that much faster than we were.
+And once we talked about the Perseid meteorite shower in Alaska, but you know how fast they go. The other peculiar thing about this was it was not doing probably more than 100 miles an hour. You know, if we were going originally, let's say sixty on the freeway, it wasn't going that much faster than we were.
 
 [00:51:11] Art Bell:  
 Any sound?

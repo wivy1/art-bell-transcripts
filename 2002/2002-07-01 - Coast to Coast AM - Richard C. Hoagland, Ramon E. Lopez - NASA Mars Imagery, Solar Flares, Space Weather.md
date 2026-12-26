@@ -1607,7 +1607,7 @@ Yes, sir.
 I've got a question for Dr. Lopez. Considering the sun, Earth, and space as a heating system, and trying to keep the heat constant on Earth, we have to receive the same amount as we radiate into space. So, is there any way that we can measure at the present time the amount of heat that we're receiving from the sun, so that we can say that yes, it's solar heat, or our global warming is due to all these greenhouse gases, or is it or the sun heat from the sun?
 
 [02:12:44] Art Bell:  
-All right, that's a good question. In other words, Doctor, can we actually measure the amount of does that satellite out there a million miles? Does it measure how much heating effect we're getting from the sun?
+All right, that's a good question. In other words, Doctor, can we actually measure the amount of does that satellite out there 1 million miles? Does it measure how much heating effect we're getting from the sun?
 
 [02:12:56] Ramon E. Lopez:  
 There are other spacecraft that do that. We can measure pretty precisely what's called the solar constant, which isn't really constant. It does vary over the solar cycle. Right, how much light is coming out of the sun? But it's a very complicated problem. We don't know exactly how much is being reflected, and then the light that comes in, it will get absorbed, and then part of it will be radiated back into space, but at a different frequency. It goes out as infrared, and so that's where the greenhouse effect comes into play: is that certain gases will block the infrared from being radiated out. We're still not exactly sure, you know, how all of these terms work together. So, in fact, there was some really interesting work just done in the past year, looking at something called Earthshine, the light that's reflected off the Earth that then is reflected off the Moon back to Earth. Now, even during a new Moon, you can see sometimes a little bit of the Moon, or if you go out during a crescent Moon, there's the lit part, but then there's the part that's dark, but it's not completely dark. It's a little bit of light, and that's actually light that's reflecting off the Earth. So there have been studies of that showing that that actually Earth is the amount of light that Earth reflects changes a lot more than we have previously thought.
@@ -1784,7 +1784,7 @@ That's kind of amazing.
 It is. Your other question?
 
 [02:26:15] Caller 3:  
-They know why, if the surface is only 8,000 degrees, why the corona is a million degrees or whatever it is?
+They know why, if the surface is only 8,000 degrees, why the corona is 1 million degrees or whatever it is?
 
 [02:26:23] Art Bell:  
 Good. If you hadn't asked that, I would have called her. Thank you. Yes, I've been. That just puzzles the heck out of me too, doctor.

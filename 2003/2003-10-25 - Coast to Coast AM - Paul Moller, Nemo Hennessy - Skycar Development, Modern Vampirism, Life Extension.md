@@ -1061,7 +1061,7 @@ About deploying parachutes as a safety factor in the Skycar.
 Well, are you concerned about the idea or was there?
 
 [01:40:54] Caller 5:  
-Well, if it, so yeah, it fails at a thousand feet with the parachutes deploy, and
+Well, if it, so yeah, it fails at 1,000 feet with the parachutes deploy, and
 
 [01:41:00] Paul Moller:  
 Yeah, that wouldn't be a problem. The interesting thing with parachutes is if you're going forward, even at 25 miles an hour, and you pop a parachute, you've got a fairly good chance of recovering. The worst situation is sitting there hovering, and actually with a parachute, you probably can't recover under perhaps with the self deploying parachutes ballistically maybe under 150 feet would be very difficult, so you don't really want to sit around there hovering between ground level and 150 feet. But remember, we have a system that can tolerate an engine failure or a computer failure or any other failure that you can imagine, and that's the critical thing. You just don't want to spend a lot of time because you have to get out of that once you have a failure.

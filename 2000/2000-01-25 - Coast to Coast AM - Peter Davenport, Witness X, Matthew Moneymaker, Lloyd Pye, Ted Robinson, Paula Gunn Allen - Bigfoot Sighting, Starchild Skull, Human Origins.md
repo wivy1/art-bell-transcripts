@@ -668,7 +668,7 @@ And we just pulled it out right out there in the lobby.
 All right. One obvious question is questions would be where did they get skull?
 
 [00:53:29] Lloyd Pye:  
-Well, the skull had been given to them by a gentleman who had received it from the woman who found it. It goes back a ways. There's 60 to 70 years ago. A woman who was at the time a teenager was taken to Mexico, about a hundred miles southwest of Chihuahua, by her family. They were all American citizens, but they went to visit the old home folks at the old homestead, which was a small village in a mountainous kind of area.
+Well, the skull had been given to them by a gentleman who had received it from the woman who found it. It goes back a ways. There's 60 to 70 years ago. A woman who was at the time a teenager was taken to Mexico, about 100 miles southwest of Chihuahua, by her family. They were all American citizens, but they went to visit the old home folks at the old homestead, which was a small village in a mountainous kind of area.
 
 [00:53:55] Art Bell:  
 Right.
@@ -776,7 +776,7 @@ Right?
 You know there'd be a lot of people who would want to ask you questions, at least in this country.
 
 [00:57:51] Lloyd Pye:  
-Well, we're a hundred miles southwest of Chihuahua, Mexico, 60 to 70 years ago, in a small rural village where there's nobody seeing her, nobody knows what she's doing, and she brought
+Well, we're 100 miles southwest of Chihuahua, Mexico, 60 to 70 years ago, in a small rural village where there's nobody seeing her, nobody knows what she's doing, and she brought
 
 [00:58:01] Art Bell:  
 These bones back through customs.

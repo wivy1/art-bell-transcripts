@@ -1631,7 +1631,7 @@ The loup-garou.
 What's that?
 
 [01:40:41] Caller 21 (Morris):  
-Teachers have seen it. Kids all over have seen it. They say it lived under a bridge when I was living in Greene. Okay, now I moved. Oh, a hundred miles north, and yet there's still some there.
+Teachers have seen it. Kids all over have seen it. They say it lived under a bridge when I was living in Greene. Okay, now I moved. Oh, 100 miles north, and yet there's still some there.
 
 [01:40:56] Art Bell:  
 What? What? What is it?

@@ -503,7 +503,7 @@ I mean, this but this is some incredible allegation you're making. You're sugges
 [00:55:43] James McCanney:  
 Yes.
 
-And when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about a thousand megawatts of power came down, not through the lines, but around the lines, in about a 10-second period. In other words, enough power to power the entire Northeast grid system for a day.
+And when they finally drilled through electrically, that what we're talking about here, the power that came down was so much more than they ever imagined, and they had no way to control it. And about 1,000 megawatts of power came down, not through the lines, but around the lines, in about a 10-second period. In other words, enough power to power the entire Northeast grid system for a day.
 
 [00:56:12] Art Bell:  
 Good. More. Hit it all at once, and of course, at that point, things begin to trip. Breakers go, plants would go down instantly. In other words, what happened?
@@ -515,7 +515,7 @@ A tremendous, tremendous power surge, and that's the thing that nobody is talkin
 Well, you just told us, but I mean that's such an incredible allegation to make that, or you were, I mean, did somebody slip this under your door? Do you know this to be true from multiple sources? This how?
 
 [00:56:47] James McCanney:  
-Well, what it's like you enter a crime scene, and the cat with the feather in its mouth just ate the canary, and you look at the evidence and you say, what happened here? First of all, you have to determine where a thousand megawatts of power came from.
+Well, what it's like you enter a crime scene, and the cat with the feather in its mouth just ate the canary, and you look at the evidence and you say, what happened here? First of all, you have to determine where 1,000 megawatts of power came from.
 
 [00:57:05] Art Bell:  
 Right.
@@ -524,7 +524,7 @@ Right.
 And it didn't just-it just wasn't floating around the grid system for.
 
 [00:57:10] Art Bell:  
-All right. What is your source of information regarding a thousand megawatts of power being suddenly in the vicinity of the lines?
+All right. What is your source of information regarding 1,000 megawatts of power being suddenly in the vicinity of the lines?
 
 [00:57:18] James McCanney:  
 That that was a lot of this information came out like a lot of these stories came out very early in the announcements. And the fact that the that day the people operating the grid and the power station saw a tremendous amount of surge.

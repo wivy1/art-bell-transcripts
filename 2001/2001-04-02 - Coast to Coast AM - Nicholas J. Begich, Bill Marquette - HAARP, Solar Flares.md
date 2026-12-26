@@ -254,7 +254,7 @@ The other place we looked is HIPAS, which doesn't have the same operating freque
 What does HIPAS mean?
 
 [00:50:38] Nick Begich:  
-HIPAS. I forget the full acronym, but it's essentially a phased array antenna similar to HAARP, producing radio frequency. It was thought to be less capable, but with these additions, now they can get an ERP, an effective radiated power, of up to a gigawatt or a billion watts.
+HIPAS. I forget the full acronym, but it's essentially a phased array antenna similar to HAARP, producing radio frequency. It was thought to be less capable, but with these additions, now they can get an ERP, an effective radiated power, of up to a gigawatt or 1 billion watts.
 
 [00:50:54] Art Bell:  
 A lot of people out there are going. What are they talking about, doctor? If you would, let's go ahead and change phones right now. You did it before, so just go ahead and change phones, if you would, and I'll point you down. I understand that a lot of you are going. Well, what are you talking about? HIPAS, HAARP. What are these things? Well, I understand that for you know hams, they pretty much know what it's all about. Well, some hams might not. I'm fairly technically familiar with what it is. Doctor, are you there?

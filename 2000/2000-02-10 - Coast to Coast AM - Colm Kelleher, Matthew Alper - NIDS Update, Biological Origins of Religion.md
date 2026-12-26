@@ -32,7 +32,7 @@ Yeah, we sent two people out there for several days and interviewed a bunch of e
 Picked up. When you say picked up, you mean by an eyewitness? Picked
 
 [00:04:30] Colm Kelleher:  
-Up by an eyewitness just north of Chicago, just on the border of Lake Michigan, and it was traveling in a southwesterly direction. Heading southwest, the next eyewitness that has it was just north of Highland, Illinois, which is a couple of hundred miles southwest. But it was picked up northeast of Highland, traveling at exactly the same altitude in the same direction at about 4:00 a.m. So, it was traveling very, very slowly. Now this thing was festooned with bright and even blinding lights, traveling at approximately a thousand feet. It was then picked up by the first police police officer in Lebanon, again traveling southwest, coming from the northeast. The dispatch is very, very interesting because essentially we have not only do we have four different police officers as eyewitnesses, but we have police officers who are waiting to see something. In other words, they were in observe mode; they didn't walk into something and have a total surprise. So, because of that, we think it's a high quality eyewitness event. So the thing was traveling in a southwesterly direction.
+Up by an eyewitness just north of Chicago, just on the border of Lake Michigan, and it was traveling in a southwesterly direction. Heading southwest, the next eyewitness that has it was just north of Highland, Illinois, which is a couple of hundred miles southwest. But it was picked up northeast of Highland, traveling at exactly the same altitude in the same direction at about 4:00 a.m. So, it was traveling very, very slowly. Now this thing was festooned with bright and even blinding lights, traveling at approximately 1,000 feet. It was then picked up by the first police police officer in Lebanon, again traveling southwest, coming from the northeast. The dispatch is very, very interesting because essentially we have not only do we have four different police officers as eyewitnesses, but we have police officers who are waiting to see something. In other words, they were in observe mode; they didn't walk into something and have a total surprise. So, because of that, we think it's a high quality eyewitness event. So the thing was traveling in a southwesterly direction.
 
 [00:05:52] Art Bell:  
 Let's see what the eyewitnesses obviously agree on the configuration of it and the direction of it. But what did the eyewitnesses say about the size of it?
@@ -56,7 +56,7 @@ Where the fourth police officer picked it up through binoculars at about 10,000 
 Did any witnesses report sound?
 
 [00:06:54] Colm Kelleher:  
-Two of them reported a very barely audible hum. One of the police officers actually shut off his lights, shut off his vehicle engine, and shut everything down so that he could actually get out of his vehicle and listen to it. And he said that there was no sound, and that as close as the object came to him was about a thousand feet in his estimation. Now, one of the interesting things about it was the ability, apparently, to accelerate to extremely high speeds, which it did from Lebanon to about Shiloh, and apparently it covered that gap in a very, very short time. We're talking seconds, several miles, and several in a few seconds.
+Two of them reported a very barely audible hum. One of the police officers actually shut off his lights, shut off his vehicle engine, and shut everything down so that he could actually get out of his vehicle and listen to it. And he said that there was no sound, and that as close as the object came to him was about 1,000 feet in his estimation. Now, one of the interesting things about it was the ability, apparently, to accelerate to extremely high speeds, which it did from Lebanon to about Shiloh, and apparently it covered that gap in a very, very short time. We're talking seconds, several miles, and several in a few seconds.
 
 [00:07:41] Art Bell:  
 So, I'm sure you've done some calculations, or somebody did. How fast would it have been going?
@@ -82,7 +82,7 @@ Well, yeah, we do have to remember these figures are approximate. A couple of se
 Even if you took it by half.
 
 [00:09:16] Colm Kelleher:  
-Yeah. Either way, it's very, very fast. The other thing that that seems to be puzzling, if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about a thousand feet, so that's very, very low.
+Yeah. Either way, it's very, very fast. The other thing that that seems to be puzzling, if we're talking about a secret stealth black military program that that is flying a blimp, is that the craft was literally festooned with blinding lights. According to at least two of the police officers, the lights were extremely bright. It was traveling at about 1,000 feet, so that's very, very low.
 
 [00:09:45] Art Bell:  
 Our military wouldn't do that. I mean, if it's a stealth aircraft and you're flying over populated areas of the U.S., albeit some of them sparsely, you wouldn't put blinding lights on the craft, would you?

@@ -1172,7 +1172,7 @@ No, I'm not a thrill killer. I'll be honest.
 No perverse pleasure in killing.
 
 [01:14:02] Gabriel:  
-Maybe with a sniper scope at a thousand yards, because of the competition involved, kind of you and the wind and the elements, and make the shot. When you have to get up right behind somebody,
+Maybe with a sniper scope at 1,000 yards, because of the competition involved, kind of you and the wind and the elements, and make the shot. When you have to get up right behind somebody,
 
 [01:14:17] Art Bell:  
 How are you trained as a sniper?
@@ -3074,7 +3074,7 @@ Well, we'll find out because I'm hoping that I can sort of resolve in my mind th
 Sure.
 
 [02:45:03] Caller 7 (Derek):  
-You mentioned that you have some specialized sniping background or some training that you received in the private sector. I thought you had made a mention about operating a .308 rifle at a thousand yards.
+You mentioned that you have some specialized sniping background or some training that you received in the private sector. I thought you had made a mention about operating a .308 rifle at 1,000 yards.
 
 [02:45:18] Gabriel:  
 A .308 bolt. Yeah, it's.

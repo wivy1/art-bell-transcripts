@@ -3026,7 +3026,7 @@ I well, of course you know people know what my experience with it was lowering a
 Only you never did get to the bottom.
 
 [02:05:46] Mel Waters:  
-No, no, no. That's where that's when I was at that level. That was my first contact with you. That you know when I reached that point there, that's when I said I better reveal what I'm doing to the audience to find out what am I dealing with. You know, and so this whole thing started. Well, let me tell you about what had occurred. You know, we lowered that bucket of ice. We pulled it up there. We had a bucket of ice up there at the surface. That bucket of ice at the surface had melted completely. We brought up the bucket of ice from a depth of I believe it was a thousand feet. We lowered it down a thousand feet. We brought it up. The ice was unmelted. So we stuck it on the campfire there to in the metal bucket to see if we could melt it. Well, the thing caught fire, as I said.
+No, no, no. That's where that's when I was at that level. That was my first contact with you. That you know when I reached that point there, that's when I said I better reveal what I'm doing to the audience to find out what am I dealing with. You know, and so this whole thing started. Well, let me tell you about what had occurred. You know, we lowered that bucket of ice. We pulled it up there. We had a bucket of ice up there at the surface. That bucket of ice at the surface had melted completely. We brought up the bucket of ice from a depth of I believe it was 1,000 feet. We lowered it down 1,000 feet. We brought it up. The ice was unmelted. So we stuck it on the campfire there to in the metal bucket to see if we could melt it. Well, the thing caught fire, as I said.
 
 [02:06:29] Art Bell:  
 The ice caught fire.
@@ -3497,7 +3497,7 @@ They winch the sheep. Well, I don't want to get into the grisly details. The she
 Right.
 
 [02:25:46] Mel Waters:  
-Goes down a thousand feet. Bring the sheep up. Sheep is dead. They cut into the sheep. They find this huge tumor-looking sort of thing inside of it. These guys are used to eviscerating sheep, and they know this doesn't belong in there. They cut it open, and there's this thing that look. It's alive inside. It looks like a baby seal.
+Goes down 1,000 feet. Bring the sheep up. Sheep is dead. They cut into the sheep. They find this huge tumor-looking sort of thing inside of it. These guys are used to eviscerating sheep, and they know this doesn't belong in there. They cut it open, and there's this thing that look. It's alive inside. It looks like a baby seal.
 
 [02:26:07] Art Bell:  
 Yeah.

@@ -1310,7 +1310,7 @@ Well, I don't remember actually leaving or coming back. I remember waking up and
 Then, how do you know you had been anywhere?
 
 [02:11:46] Caller 6 (Alicia):  
-Well, it was in the middle of February, and I woke up with a sunburn. My husband and I both. There were a thousand miles on our odometer, and we hadn't been anywhere.
+Well, it was in the middle of February, and I woke up with a sunburn. My husband and I both. There were 1,000 miles on our odometer, and we hadn't been anywhere.
 
 [02:11:56] Art Bell:  
 Oh, on your odometer. So you had been on a trip or what?

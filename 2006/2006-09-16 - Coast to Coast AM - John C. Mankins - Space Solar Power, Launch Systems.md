@@ -845,7 +845,7 @@ The tube itself is basically just a vacuum. It's a hole in the air, so the tube 
 Got it. Why are we not proceeding with this, if it's possible and practical?
 
 [01:43:33] John C. Mankins:  
-It that to pursue it is probably again it's a little expensive and you've got to have the right business model. The MagLifter that I mentioned before is kind of a starter kit. That would be like five or ten kilometers long, five ten miles. StarTram, because you'd want to take things not just to a thousand feet per second, but all the way to orbital velocities, would have to be much, much longer. So it would be have to be a hundred or hundred and fifty miles long, and so it would cost billions of dollars to build.
+It that to pursue it is probably again it's a little expensive and you've got to have the right business model. The MagLifter that I mentioned before is kind of a starter kit. That would be like five or ten kilometers long, five ten miles. StarTram, because you'd want to take things not just to 1,000 feet per second, but all the way to orbital velocities, would have to be much, much longer. So it would be have to be a hundred or hundred and fifty miles long, and so it would cost billions of dollars to build.
 
 [01:44:05] Art Bell:  
 But basically, you could get something to orbital velocity. It's technically possible.
@@ -1265,7 +1265,7 @@ Yeah, absolutely. It's a whole there's a whole family of concepts that we descri
 How much advantage do you have by launching closer to the equator? As a matter of interest,
 
 [02:18:26] John C. Mankins:  
-If you're right on the equator, the spinning of the Earth and you launch in the direction of the spin, the spin of the Earth gives you an advantage of about a thousand feet a second. I think it's a thousand feet a second.
+If you're right on the equator, the spinning of the Earth and you launch in the direction of the spin, the spin of the Earth gives you an advantage of about 1,000 feet a second. I think it's 1,000 feet a second.
 
 [02:18:39] Art Bell:  
 That's amazing.

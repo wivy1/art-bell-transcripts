@@ -184,7 +184,7 @@ Good morning. This is Glenn from North Bend, Oregon.
 Hello, Glenn. How are you doing?
 
 [00:13:38] Caller 3 (Glenn):  
-Doing great. My little story starts about 25 years ago, 17 years old, and we used to take a shortcut through the woods, Freeport, New York, Long Island, and heading towards the shortcut, it saved me about 12 blocks, and had to go through like a marshy swamp area. About 100 yards in, it's dark. It's in the back of an old railroad station place. Had a low lit light. Could barely see. You could see 20, 30 yards or something. A hundred yards into here, I had to follow a trail along the fence. I sat down to smoke a cigarette, and I'm sitting there, 17-year-old. You know, I'm not scared of much, especially growing up in New York. All kinds of surprises.
+Doing great. My little story starts about 25 years ago, 17 years old, and we used to take a shortcut through the woods, Freeport, New York, Long Island, and heading towards the shortcut, it saved me about 12 blocks, and had to go through like a marshy swamp area. About 100 yards in, it's dark. It's in the back of an old railroad station place. Had a low lit light. Could barely see. You could see 20, 30 yards or something. 100 yards into here, I had to follow a trail along the fence. I sat down to smoke a cigarette, and I'm sitting there, 17-year-old. You know, I'm not scared of much, especially growing up in New York. All kinds of surprises.
 
 [00:14:22] Art Bell:  
 Man, when you're seventeen, you're eternal,

@@ -1241,7 +1241,7 @@ He had four three models developed working, and then the Air Force at Kirtland d
 Yes.
 
 [00:57:06] David B. Sereda:  
-And the results were classified, described as groundbreaking work on fusion power, which I had access to those reports. The reports were so stunning. They said there was no reason, no instabilities. They would attain beyond breakeven. One square meter would produce a gigawatt. That's a full-scale nuclear, you know, module. One gigawatt, a billion watts, in a square meter, and 9 grams of the fuel, which you can hold in your left hand, and that'll produce the energy of a thousand barrels of crude oil. So.
+And the results were classified, described as groundbreaking work on fusion power, which I had access to those reports. The reports were so stunning. They said there was no reason, no instabilities. They would attain beyond breakeven. One square meter would produce a gigawatt. That's a full-scale nuclear, you know, module. One gigawatt, 1 billion watts, in a square meter, and 9 grams of the fuel, which you can hold in your left hand, and that'll produce the energy of a thousand barrels of crude oil. So.
 
 [00:57:39] Art Bell:  
 All right. So what happened to this device? I mean, they confirm it virtually on a Cray computer and then what?

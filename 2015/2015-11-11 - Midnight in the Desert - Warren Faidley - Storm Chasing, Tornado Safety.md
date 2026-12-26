@@ -647,7 +647,7 @@ They do get hit a lot.
 And I guess when you're sitting watching on TV, you say to yourself, "Well, do they stay there?" Especially in those areas near Oklahoma City that seem to get hit again and again. And what is it about Oklahoma City? Any thoughts on that?
 
 [01:29:33] Warren Faidley:  
-Well, again, it's what we discussed earlier. You know, Oklahoma City went many, many, many years without a tornado strike. I forget how long. I wrote it in one of my books about how long it had gone. It was a crazy amount of time until it started getting hit, and then getting hit again and again and again. You know, most recently, Moore and the El Reno tornadoes. But again, I think a lot of it is just dependent upon where that. A lot of it's just fate. A lot of it's just you know bad luck of just having a very strong thunderstorm that produces a very you know violent tornado go through your area. You know, why couldn't it been you know a hundred miles south or a hundred miles north, where the populations are a lot lower?
+Well, again, it's what we discussed earlier. You know, Oklahoma City went many, many, many years without a tornado strike. I forget how long. I wrote it in one of my books about how long it had gone. It was a crazy amount of time until it started getting hit, and then getting hit again and again and again. You know, most recently, Moore and the El Reno tornadoes. But again, I think a lot of it is just dependent upon where that. A lot of it's just fate. A lot of it's just you know bad luck of just having a very strong thunderstorm that produces a very you know violent tornado go through your area. You know, why couldn't it been you know 100 miles south or 100 miles north, where the populations are a lot lower?
 
 [01:30:13] Art Bell:  
 Sure,

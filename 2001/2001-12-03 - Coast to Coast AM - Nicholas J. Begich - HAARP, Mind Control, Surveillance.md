@@ -1334,7 +1334,7 @@ Good evening, Mr. Dr. Begich.
 Yes, sir.
 
 [02:05:37] Caller 15:  
-Real quick question. You had said that, I guess, at the height of the HAARP, that they were looking at the ERP was going to be what a billion watts.
+Real quick question. You had said that, I guess, at the height of the HAARP, that they were looking at the ERP was going to be what 1 billion watts.
 
 [02:05:49] Nicholas J. Begich:  
 Will be yes. That's right.

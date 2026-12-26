@@ -427,7 +427,7 @@ Oh, I heard. Wait a minute.
 She was worried about going to sleep. She wanted.
 
 [00:14:52] Dan Doty:  
-I believe she said she was a hundred miles south of it.
+I believe she said she was 100 miles south of it.
 
 [00:14:54] Art Bell:  
 Oh, did she? All right. Well, close enough then.

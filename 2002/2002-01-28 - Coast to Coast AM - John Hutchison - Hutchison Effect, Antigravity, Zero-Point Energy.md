@@ -77,10 +77,10 @@ Yeah, a lot.
 That's a lot.
 
 [00:04:58] John Hutchison:  
-A lot of stuff there. And then the Tesla coil itself only was up to a million volts.
+A lot of stuff there. And then the Tesla coil itself only was up to 1 million volts.
 
 [00:05:03] Art Bell:  
-A Tesla coil at a million volts. Yeah,
+A Tesla coil at 1 million volts. Yeah,
 
 [00:05:05] John Hutchison:  
 Right, baby one.

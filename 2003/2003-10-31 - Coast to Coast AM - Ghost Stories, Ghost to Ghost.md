@@ -1558,10 +1558,10 @@ All right. So, my dad, he was kind of obsessed with death, and he passed away Ja
 Right.
 
 [01:33:01] Caller 15 (Darrell):  
-And so I'm headed home one night. I work second shift, and it's like 3 o'clock in the morning. And I lived way out in the middle of nowhere. And I'm going down the road, and I'm just feeling very frustrated. And I'm doing about a hundred miles an hour going down this road, this back road in the middle of nowhere. And I just let go the steering wheel, and I just threw my hands up in the air, and I go, "What?" Because I just had this feeling like somebody was trying to tell me something, and I just wasn't getting it or whatever.
+And so I'm headed home one night. I work second shift, and it's like 3 o'clock in the morning. And I lived way out in the middle of nowhere. And I'm going down the road, and I'm just feeling very frustrated. And I'm doing about 100 miles an hour going down this road, this back road in the middle of nowhere. And I just let go the steering wheel, and I just threw my hands up in the air, and I go, "What?" Because I just had this feeling like somebody was trying to tell me something, and I just wasn't getting it or whatever.
 
 [01:33:31] Art Bell:  
-At a hundred miles an hour, you throw your hands off the wheel and say what?
+At 100 miles an hour, you throw your hands off the wheel and say what?
 
 [01:33:35] Caller 15 (Darrell):  
 Yes. And coincidentally, I just happened to be passing a real old cemetery right at that point in time.

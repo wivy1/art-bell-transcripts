@@ -1261,7 +1261,7 @@ Right.
 And there, I as I said before, greater damage than the Northridge quake.
 
 [01:42:13] Art Bell:  
-Well, that would mean if the epicenter was a hundred miles from Los Angeles, east of that, some areas of the desert would be really devastated.
+Well, that would mean if the epicenter was 100 miles from Los Angeles, east of that, some areas of the desert would be really devastated.
 
 [01:42:23] Alan Vaughan:  
 Yeah. Yeah. The figure I got was like an eight point or maybe 7.8, something on that order. That would be huge.

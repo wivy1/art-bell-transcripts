@@ -1528,7 +1528,7 @@ I we I don't actually have the definite calculation on that, but I can tell you 
 Yes.
 
 [01:55:04] Ray Alden:  
-If you're even a mile away in an urban setting, one-foot resolution might even be fine, or even a hundred yards out in urban setting, it might be fine. It depends on what the background contrast is.
+If you're even a mile away in an urban setting, one-foot resolution might even be fine, or even 100 yards out in urban setting, it might be fine. It depends on what the background contrast is.
 
 [01:55:19] Art Bell:  
 Yep, I see your. I see exactly what you're saying. So, desert warfare, for example, would be a real snap.

@@ -1096,13 +1096,13 @@ No, no. When it was launched late, they could make it up in what they call a mid
 Okay,
 
 [01:36:49] Richard C. Hoagland:  
-In fact, they have about 93 kilograms, which is what almost 200 pounds of fuel on board, which is an extraordinary amount of fuel for this little thing, given that they're not going to be using it to slow down. Pathfinder, unlike any previous mission we have sent anywhere in the solar system, except for the Galileo probe into Jupiter, is not going to slow down when it gets to Mars. It's not going to go into orbit. It's not going to fire retro rockets. It's going to literally slam at over 15,000 miles an hour into the Martian atmosphere, and will use a heat shield and the braking effect of friction with that atmosphere to basically slow down. And from the time it enters the atmosphere, which is called entry interface, which is about a hundred thousand feet over the Martian surface, to touchdown, bouncing on those little rubber bags, those air-filled or nitrogen-filled baggies,
+In fact, they have about 93 kilograms, which is what almost 200 pounds of fuel on board, which is an extraordinary amount of fuel for this little thing, given that they're not going to be using it to slow down. Pathfinder, unlike any previous mission we have sent anywhere in the solar system, except for the Galileo probe into Jupiter, is not going to slow down when it gets to Mars. It's not going to go into orbit. It's not going to fire retro rockets. It's going to literally slam at over 15,000 miles an hour into the Martian atmosphere, and will use a heat shield and the braking effect of friction with that atmosphere to basically slow down. And from the time it enters the atmosphere, which is called entry interface, which is about 100,000 feet over the Martian surface, to touchdown, bouncing on those little rubber bags, those air-filled or nitrogen-filled baggies,
 
 [01:37:51] Art Bell:  
 Yes,
 
 [01:37:51] Richard C. Hoagland:  
-That it surrounds the spacecraft, it will literally come from a hundred thousand feet down to the surface in four minutes.
+That it surrounds the spacecraft, it will literally come from 100,000 feet down to the surface in four minutes.
 
 [01:38:00] Art Bell:  
 Wow! Oh yeah, I didn't know any of this. That's absolutely amazing. So they're got this thing slam in, much the way like a rifle bullet. That's amazing.

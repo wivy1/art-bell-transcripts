@@ -54,7 +54,7 @@ What is the best estimate of its return time?
 Well, can we go to the next question?
 
 [00:05:31] Art Bell:  
-Yes, we can. There is a comet that has been discovered by two amateur astronomers, now named Hale-Bopp. First thought to be as big as a thousand miles across, now thought to be at least a hundred miles across, with a dust cloud about it, 2.5 million kilometers wide. It's big, very, very big, out beyond the orbit of Jupiter. They have calculated its return time. Very interestingly, at about 3,600 years, is there any correlation?
+Yes, we can. There is a comet that has been discovered by two amateur astronomers, now named Hale-Bopp. First thought to be as big as 1,000 miles across, now thought to be at least 100 miles across, with a dust cloud about it, 2.5 million kilometers wide. It's big, very, very big, out beyond the orbit of Jupiter. They have calculated its return time. Very interestingly, at about 3,600 years, is there any correlation?
 
 [00:06:05] Zecharia Sitchin:  
 Probably, but let me explain why. The orbit of Nibiru, as the Sumerians called it, that other planet, which is given by them mathematically as 3,600 years, because these orbits shift. You know, even Halley's comet, which has a short period orbit of some seventy five years, is sometimes seventy five, sometimes seventy seven, because as the celestial bodies travel in our solar system and are affected by other planets, the orbital period changes slightly. So 3,600 is a mathematical number that can shift a little either way. It has a retrograde orbit. Now all the members, mostly, virtually all the members of our solar system, in due to the way they were created, orbiting from some kind of nuclear or nebular cloud around the sun and then coalescing, orbit in what we call a counterclockwise direction.
@@ -105,7 +105,7 @@ Sure is.
 [00:10:16] Zecharia Sitchin:  
 So I did get many calls from fans and others who said, "Is it Nibiru? Is it Nibiru?" Because they and I too would of course want to see Nibiru back in our own time,
 
-and I don't think it's Nibiru because Nibiru, according to all the sources, including current astronomers who call it a planet X and have been searching for it, and I deal with that too in my writings, is at least three to four times the size of Earth, and Hale-Bopp is at least, as you mentioned, a hundred miles across. At some point, the estimates went much higher. If it is a thousand miles, as I did hear too from my sources, then it is already not a comet; it's a small planet. It comes to almost match the size of some of our smaller planets, certainly some of the moons.
+and I don't think it's Nibiru because Nibiru, according to all the sources, including current astronomers who call it a planet X and have been searching for it, and I deal with that too in my writings, is at least three to four times the size of Earth, and Hale-Bopp is at least, as you mentioned, 100 miles across. At some point, the estimates went much higher. If it is 1,000 miles, as I did hear too from my sources, then it is already not a comet; it's a small planet. It comes to almost match the size of some of our smaller planets, certainly some of the moons.
 
 [00:11:20] Art Bell:  
 President,

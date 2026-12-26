@@ -137,7 +137,7 @@ Up, up where?
 In Kenai, Alaska.
 
 [00:24:10] Art Bell:  
-Kenai. Yeah, this is lady. Yeah, I've been hearing about. They reached a wind chill of a hundred degrees below zero the other day in, I guess, Interior Alaska, and that's a hundred degrees below zero. That's what, like 30 seconds for flesh turning to stone.
+Kenai. Yeah, this is lady. Yeah, I've been hearing about. They reached a wind chill of 100 degrees below zero the other day in, I guess, Interior Alaska, and that's 100 degrees below zero. That's what, like 30 seconds for flesh turning to stone.
 
 [00:24:31] Caller 3:  
 Like liquid oxygen.

@@ -1780,7 +1780,7 @@ Yeah, I think there were some real serious ones down in Florida recently, weren'
 Oh well, there was one. In fact, it was Tampa's Party Pirate in Tampa, where they used SWAT team of U.S. marshals to go in, which certainly is overkill. The guy had a 100-watt station. Most of these stations are twenty watt.
 
 [01:24:09] Art Bell:  
-That's pretty good size. A hundred watts, what on FM?
+That's pretty good size. 100 watts, what on FM?
 
 [01:24:12] Pat Murphy:  
 On FM.
@@ -1944,7 +1944,7 @@ I see. All right, tell us about Tampa now. What happened in Tampa? You said the 
 [01:32:22] Pat Murphy:  
 He was broadcasting rock and roll.
 
-Rock and roll. He had a little rock and roll station. He had a hundred watts. You could hear him probably at the most 15 miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those frequencies in the middle of two big giant stations and wasn't interfering with either one.
+Rock and roll. He had a little rock and roll station. He had 100 watts. You could hear him probably at the most 15 miles out from Tampa. Had a frequency that was not interfering with anyone. It was in one of those frequencies in the middle of two big giant stations and wasn't interfering with either one.
 
 [01:32:43] Art Bell:  
 All right, but let me take the broadcaster's side for a second. All right, there he is broadcasting rock and roll. Now 100 watts, properly at a decent altitude anyway, was going to cover Tampa very well.
@@ -2242,7 +2242,7 @@ Terrific.
 So I Rodger Skinner. Sure enough, I've got him. I've got his home number here, and I could call him and get him on the air, and I may. Now, so anyway, listen. Ideally, if you could do the rulemaking, if you could lay down the law right now, what would it be?
 
 [01:50:08] Pat Murphy:  
-If I could do it, I think I would make it one to fifty watts. Keep the height above average terrain to Under a hundred feet. I don't think it's realistic to expect hobbyists to get anything over a hundred feet.
+If I could do it, I think I would make it one to fifty watts. Keep the height above average terrain to Under 100 feet. I don't think it's realistic to expect hobbyists to get anything over 100 feet.
 
 You know.
 
@@ -2557,7 +2557,7 @@ When I did the article for Popular Communications on this, I went back to school
 Oh yes.
 
 [02:05:03] Pat Murphy:  
-And you're right. If there's a sunspot or activity is up, it will bounce for a thousand miles.
+And you're right. If there's a sunspot or activity is up, it will bounce for 1,000 miles.
 
 [02:05:09] Art Bell:  
 That's right.

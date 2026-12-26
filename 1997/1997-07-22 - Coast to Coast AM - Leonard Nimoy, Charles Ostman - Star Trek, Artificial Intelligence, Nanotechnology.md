@@ -581,7 +581,7 @@ Yeah, I said Art, you've intrigued me.
 Well, I'm intrigued too. I don't know whether I buy into all of that or not about the masonry, and so I've just given up on it, you know. And I tell people, look, I'm a 99th degree mason, and they say, you most of them go, oh my. I tell them, well, I can't talk about it. Well, there's nothing to say. I have no idea whether there's some grand scheme and plan there may be, and you may not know it either.
 
 [00:49:52] Caller 5 (Colin):  
-Yeah, this is true. Hey, you know, Art. Before I go there, there's one thing I gotta say to you, man. I've been telling like all my friends, like about you, like it's cool because like every once in a while when I'm up late at night when I'm off work, the like I get you from WLS in Chicago, which is about jeez a thousand miles.
+Yeah, this is true. Hey, you know, Art. Before I go there, there's one thing I gotta say to you, man. I've been telling like all my friends, like about you, like it's cool because like every once in a while when I'm up late at night when I'm off work, the like I get you from WLS in Chicago, which is about jeez 1,000 miles.
 
 [00:50:11] Art Bell:  
 Oh yeah. They got a big signal.

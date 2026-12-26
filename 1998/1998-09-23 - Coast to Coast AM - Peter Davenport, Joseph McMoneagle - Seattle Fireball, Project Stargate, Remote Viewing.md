@@ -499,7 +499,7 @@ Yeah, I failed to block out the call waiting.
 Do you have any sense yet from the calls you've taken of how massive this is?
 
 [00:44:43] Peter Davenport:  
-No, it's hard to say because we don't know how far away it was yet. That underscores the value of our getting written reports with maps. If people will send us an official road map, photocopy of a road map on which they indicate one where they were standing at the time of their sighting, number two, a straight line pointing in the direction they estimate they were looking. When we get those maps, we can then estimate where the object was. It could have been a mile away from them. It could have been a hundred miles away from them.
+No, it's hard to say because we don't know how far away it was yet. That underscores the value of our getting written reports with maps. If people will send us an official road map, photocopy of a road map on which they indicate one where they were standing at the time of their sighting, number two, a straight line pointing in the direction they estimate they were looking. When we get those maps, we can then estimate where the object was. It could have been a mile away from them. It could have been 100 miles away from them.
 
 [00:45:13] Art Bell:  
 Well, you've got a lot of reports to do and a lot of correlating to do.

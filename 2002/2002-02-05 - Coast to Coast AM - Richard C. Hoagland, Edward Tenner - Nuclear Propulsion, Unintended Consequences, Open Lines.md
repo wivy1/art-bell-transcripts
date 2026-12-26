@@ -278,7 +278,7 @@ Yeah, there are no treaties forbidding nuclear power for propulsion and peaceful
 Okay.
 
 [00:20:54] Richard C. Hoagland:  
-There are treaties forbidding the blowing up of little A-bombs in space. To which we, well, I mean, this administration doesn't seem to mind treaties much. Look what they've done with the SDI treaty. So, if they wanted to, you know, reinvent Orion. Remember the Orion program, which was a well, Orion was basically to propel a mission to Mars using contained nuclear explosions, not just a nuclear rocket, but a put put put put put behind the pusher plate that would accelerate you, and like a million tons could go to and from Mars. Now there are people that would obviously freak out at the idea of banging, you know, fission bombs in space to propel big spaceships. But again, spaceships.
+There are treaties forbidding the blowing up of little A-bombs in space. To which we, well, I mean, this administration doesn't seem to mind treaties much. Look what they've done with the SDI treaty. So, if they wanted to, you know, reinvent Orion. Remember the Orion program, which was a well, Orion was basically to propel a mission to Mars using contained nuclear explosions, not just a nuclear rocket, but a put put put put put behind the pusher plate that would accelerate you, and like 1 million tons could go to and from Mars. Now there are people that would obviously freak out at the idea of banging, you know, fission bombs in space to propel big spaceships. But again, spaceships.
 
 [00:21:37] Art Bell:  
 How would that work out for the occupants of the spaceship?
