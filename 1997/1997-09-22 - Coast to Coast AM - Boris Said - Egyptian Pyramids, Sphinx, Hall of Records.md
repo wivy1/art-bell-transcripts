@@ -1400,7 +1400,13 @@ Hi, David.
 Hi, David.
 
 [02:13:47] Caller 5 (David):  
-Good morning, Art, Mr. Said. Hi, Boris. Please. Okay, Boris. I'm just curious whether you were able to discern any markings on the sarcophagi lids or anywhere down in the well at all.
+Good morning, Art, Mr. Said.
+
+[02:13:49] Boris Said:  
+Hi there. Boris, please.
+
+[02:13:50] Caller 5 (David):  
+Okay, Boris. I'm just curious whether you were able to discern any markings on the sarcophagi lids or anywhere down in the well at all.
 
 [02:13:57] Boris Said:  
 There were no markings whatsoever in the well.
@@ -1418,13 +1424,25 @@ Okay, I think I've seen something like that. Okay, I guess that's about all over
 Thank you.
 
 [02:14:34] Caller 5 (David):  
-Keep it up. I'll help any way I can. I'd love to send you a tape. Okay. Good night.
+Keep it up. I'll help any way I can.
+
+[02:14:35] Boris Said:  
+I'd love to send you a tape.
+
+[02:14:37] Caller 5 (David):  
+Okay. Good night.
 
 [02:14:37] Art Bell:  
 All right. That's KFRE, of course, in Fresno. First time caller line. You're on the air with Boris Said. Hello.
 
 [02:14:43] Caller 6:  
-Hi. How you doing? I do. I just wanted to suggest, if you write a book, you might want to name it.
+Hi. How you doing?
+
+[02:14:44] Boris Said:  
+Hi there.
+
+[02:14:45] Caller 6:  
+I just wanted to suggest, if you write a book, you might want to name it-
 
 [02:14:51] Art Bell:  
 Turn your radio off, please.
@@ -1433,7 +1451,13 @@ Turn your radio off, please.
 Okay. One second, please.
 
 [02:14:53] Art Bell:  
-All right. Everybody, remember. A little phone, anyway. Close. It's very confusing. Okay. There you go. Hello, caller.
+All right. Everybody, remember-
+
+[02:14:55] Caller 6:  
+A little phone, anyway.
+
+[02:14:56] Art Bell:  
+Close. It's very confusing. Okay. There you go. Hello, caller.
 
 [02:15:04] Caller 6:  
 Yeah, I'm here.

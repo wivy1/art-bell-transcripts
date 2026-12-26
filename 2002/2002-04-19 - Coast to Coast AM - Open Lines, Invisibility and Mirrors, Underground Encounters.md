@@ -1656,10 +1656,10 @@ I was thinking maybe she might have slipped out of time temporarily when that pi
 Anything's possible, sir. And that's what I've learned. Anything.
 
 [01:48:23] Caller 21:  
-I'm sure there's people out there all over the world that can do this and have been doing it. You ever lost your keys or your wallet? Yeah, but
+I'm sure there's people out there all over the world that can do this and have been doing it. You ever lost your keys or your wallet?
 
 [01:48:33] Art Bell:  
-Don't you? Well, as a matter of fact, now that you mention it, yes.
+Yeah, but don't you- Well, as a matter of fact, now that you mention it, yes.
 
 [01:48:36] Caller 21:  
 And can't figure it out.
@@ -1772,16 +1772,22 @@ Well, I was sitting there. I was about 12 years old, and of course, you know, at
 Ah, and I remember hearing this voice, and it wasn't.
 
 [01:50:51] Art Bell:  
-Hold, hold it right there. Can you hold on through the break? Sure. All right, good. It's a good place to hang everybody up. Anyway, I remember hearing this voice. That's where we'll pick up. I'm Art Bell. This is Coast to Coast AM, raging through the nighttime. That little slice of invisibility.
+Hold, hold it right there. Can you hold on through the break?
 
-[01:51:50] Art Bell:  
-Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12, the number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505. No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.
+[01:50:53] Caller 22 (Trace):  
+Sure.
+
+[01:50:53] Art Bell:  
+All right, good. It's a good place to hang everybody up. Anyway, I remember hearing this voice. That's where we'll pick up. I'm Art Bell. This is Coast to Coast AM, raging through the nighttime. That little slice of invisibility.
+
+[01:51:50] Art Bell (recording):  
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12, the number to subscribe is 1-888-727-5505. Or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
+
+[01:52:50] Unknown Speaker 8 (recording):  
+No matter what time you catch Coast to Coast AM with Art Bell, it's always midnight in the desert.
 
 [01:52:54] Art Bell (recording):  
-Wildcard line, you're on the air,
-
-[01:52:57] Unknown Speaker 8:  
-Huh?
+Wildcard line, you're on the air. Hi.
 
 [01:52:58] Caller 23 (Anne) (recording):  
 Hello, Art. This is Anne. I want to compliment you on the beautiful song that Crystal Gayle has written and dedicated to you.
@@ -2844,7 +2850,10 @@ I can if you'd like, yes.
 I would like, yes. Stay right there, all right.
 
 [02:51:05] Caller 31 (Mark):  
-I will. Okay.
+I will.
+
+[02:51:05] Art Bell:  
+Okay.
 
 [02:51:07] Art Bell:  
 Recovered from a mile and a half below the ocean's surface. Would I like to hold on? Yes, I think I would.

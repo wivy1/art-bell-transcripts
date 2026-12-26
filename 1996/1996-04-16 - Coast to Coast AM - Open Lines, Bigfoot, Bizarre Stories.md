@@ -1573,10 +1573,10 @@ Hi, Art. This is the Italian stallion. Boy, is it raining down there?
 No, it's the wind is screaming though.
 
 [01:32:07] Caller 22 (Italian Stallion):  
-Boy, I just had to say you're just so wet tonight on this story, and these people are so naive. I mean, you're talking to a person that has a dream to have an expedition and go hunt Bigfoot and write books and stuff. And right now, I don't have the funds, but I can tell you this much: okay, the guy knew a lot about guns and stuff. I reload myself and I know and steady ballistics and stuff. Okay, so what? Yeah, he shot at it with the .243 and the .300 Weatherby. I mean, I wouldn't shoot anything that was like a beast with the .240. Well, that's what
+Boy, I just had to say you're just so wet tonight on this story, and these people are so naive. I mean, you're talking to a person that has a dream to have an expedition and go hunt Bigfoot and write books and stuff. And right now, I don't have the funds, but I can tell you this much: okay, the guy knew a lot about guns and stuff. I reload myself and I know and steady ballistics and stuff. Okay, so what? Yeah, he shot at it with the .243 and the .300 Weatherby. I mean, I wouldn't shoot anything that was like a beast with the .240, with .240.
 
 [01:32:46] Art Bell:  
-They had there, I guess. I mean, they were hunting. They were hunting various game, if you heard his explanation for profit. And so that happened to be what they had on hand. I don't find that. I don't find it unusual that there would be different caliber weapons on hand. Frankly, wild card line, you're on the air. Good morning.
+Well, that's what they had there, I guess. I mean, they were hunting. They were hunting various game, if you heard his explanation for profit. And so that happened to be what they had on hand. I don't find that. I don't find it unusual that there would be different caliber weapons on hand. Frankly, wild card line, you're on the air. Good morning.
 
 [01:33:06] Caller 23:  
 Yeah, Art.
@@ -2468,13 +2468,31 @@ I'm not. I'm talking about the Bigfoot thing. I'm not. I don't. I'm not sure whe
 I know. I mean, people look. We all know that it's done, has been done. People have done it for years. We know it is against the law, and I'm not out to render, you know, some sort of moral judgment on what he did. I'm not trying to look at the story from that point of view. I mean, that's a certainly a, you know, talk we could have. We could have a discussion about the morality of what he did, but it was a long time ago. It's a done deal. I think now, if we believe the story is true, then we should be looking at trying to get to the graves, trying to get the photographs, trying to find out if it's all real.
 
 [02:21:11] Caller 37:  
-Yeah, but I don't. I don't know. I don't actually think he'll come out, and it'd be pretty hard for him to come out and actually do something like that. And the reason why I'm saying that is, like, I wouldn't even-I am not even willing to give you my name, my personal over the telephone. I understand. I understand.
+Yeah, but I don't. I don't know. I don't actually think he'll come out, and it'd be pretty hard for him to come out and actually do something like that. And the reason why I'm saying that is, like, I wouldn't even-I am not even willing to
+
+[02:21:27] Art Bell:  
+How-
+
+[02:21:28] Caller 37:  
+Give you my name, my personal over the telephone.
+
+[02:21:29] Art Bell:  
+I understand. I understand.
+
+[02:21:31] Caller 37:  
+I know. You know what-
 
 [02:21:32] Art Bell:  
-I know, sir, sir, sir. How old are you?
+Sir, sir, sir. How old are you?
 
 [02:21:33] Caller 37:  
-How old am I? Yeah, I'm 32.
+How old am I?
+
+[02:21:34] Art Bell:  
+Yeah.
+
+[02:21:35] Caller 37:  
+I'm 32.
 
 [02:21:36] Art Bell:  
 32\. Let me tell you something about age. As you get add another 20 years, you'll begin to reflect on things that you've done in your life. And as you get older, in your 30s, this might not seem apparent, but as you enter the latter half of your life, let's say, you begin to reflect and think about things you've done earlier in your life in a way that you would not when you're 30. I'll just simply tell you that is true.

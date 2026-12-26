@@ -1166,7 +1166,7 @@ I'm the only one here. Could only be me.
 Are you kidding me? Yeah, there's no screener or nothing?
 
 [01:28:31] Art Bell:  
-Yes,
+Yes, this is-
 
 [01:28:31] Caller 15:  
 I'm sorry. It drives me insane when people call up and ask for Art Bell when they know it's not screened.
@@ -2406,7 +2406,7 @@ Yeah, I was going to tell you about that Mel's Hole.
 What about it?
 
 [02:19:26] Caller 58:  
-Well, they're just training Traying in, traying in for the black, the black hole.
+Well, they're just training, training for the black, the black hole.
 
 [02:19:41] Art Bell:  
 You okay, sir? No, I don't think he's... I don't think he's all right at all. I don't think he knew what he wanted to say or how to say it, or if he did, he was incapable of it. East of the Rockies, you're on the air. Hello.
@@ -3263,10 +3263,22 @@ I thought the same thing, and the second half was such a crushing disappointment
 Well, what I was disappointed with is that I thought they had an opportunity, rather than making a soap opera out of it, to make it into a ah I like a somewhat of a nuclear devastation film. I've seen the movies called Threads. Have you ever seen that?
 
 [02:50:53] Art Bell:  
-Oh, that look, you can't sit down and watch that very frequently, or you
+Oh, that look, you can't sit down and watch that very frequently, or you, you know-
 
 [02:50:57] Caller 69:  
-No, no, no, no, no, no, no. That's a very serious movie. Have any time around? That's right. No, I thought it was going to really be based on here's an asteroid smashing into Earth and completely wiping out the planet, except for remnants of civilizations and how people regrouped, got together, and they could have done that really, really well.
+Oh, no, no, no, no, no, no, no, no.
+
+[02:50:58] Art Bell:  
+That's a very serious movie.
+
+[02:50:59] Caller 69:  
+Don't have any sharp objects around, I'll tell you.
+
+[02:51:00] Art Bell:  
+That's right.
+
+[02:51:01] Caller 69:  
+No, I thought it was going to really be based on here's an asteroid smashing into Earth and completely wiping out the planet, except for remnants of civilizations and how people regrouped, got together, and they could have done that really, really well.
 
 [02:51:19] Art Bell:  
 I could not agree with you more, sir. Thank you for the call. That's Edmonton, Alberta, on the international line. Somehow, even though we didn't include Canada in the international line, they missed Alberta. I don't know how that happened, but people in Alberta are able to get through on the international line. But he's right. He's really right about that movie. My gosh, I was angry about that movie. The first part was so good, and the second part with the kid-how could they have done that? I understand that you need the human element, but as the caller just said, it could have been done so much better. Most of civilization would have been gone, as the caller said, but a remnant which would have pulled itself up by its bootstraps and begun anew, or even have all of civilization wiped out-you know-and we'd be nothing but future fossil fuel or something. Anything but the little kid wandering toward the center of the pit. I just couldn't believe it that they would do that. Wildcard line, you're on the air. Hi. Going once, going twice, gone. East of the Rockies, you're on the air. Hi.

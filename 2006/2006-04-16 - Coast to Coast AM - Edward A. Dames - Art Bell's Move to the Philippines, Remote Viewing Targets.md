@@ -251,7 +251,13 @@ Right.
 But I was on the phone to her, and I heard you know I would just -
 
 [00:28:07] Art Bell:  
-No, no, no, wait. I think Davao is actually south, isn't it? Yeah, it's south. Even further south.
+No, no, no, wait. I think Davao is actually south, isn't it?
+
+[00:28:11] Caller 5:  
+Yeah, it's south.
+
+[00:28:11] Art Bell:  
+Even further south.
 
 [00:28:12] Caller 5:  
 Yeah.
@@ -728,13 +734,25 @@ Yeah, in Scottsdale. And their target was General Yamashita's treasure, which wa
 Is there anything spiritually wrong with seeking targets of rich,
 
 [00:59:16] Edward A. Dames:  
-I think there's nothing spiritual about remote viewing. Remote viewing is all -
+I think it wouldn't- There's nothing spiritual about remote viewing. Remote viewing is all- It's mind-
 
 [00:59:21] Art Bell:  
 Oh, are you? Oh no, wait a minute. Are you really sure?
 
 [00:59:23] Edward A. Dames:  
-Ah, yes. Remote viewing is a mind tool. It's a mind process. It's a mind skill. It has nothing to do with spirit. What you're talking about is ethics, Art, not spirit. I think.
+Ah, yes. Remote viewing is a mind tool. It's a mind process. It's a mind skill. It has nothing to do with spirit.
+
+[00:59:31] Art Bell:  
+Well-
+
+[00:59:31] Edward A. Dames:  
+What you're talking about is ethics, Art, not spirit.
+
+[00:59:34] Art Bell:  
+Um-
+
+[00:59:35] Edward A. Dames:  
+I think.
 
 [00:59:36] Art Bell:  
 Well, no, actually, I did mean. Are there spiritual aspects to it? And you know what? Yes, there are, Ed. By your own declarations, for example, you have encountered non-human entities.
@@ -1775,7 +1793,25 @@ If the question could be more discreet and concise, then I'd be able to answer i
 All right, it's pretty concise when he says, "Do you use finding children as a means to?" Well, I, you know, it means money. If you find children, you're going to make money.
 
 [02:00:42] Edward A. Dames:  
-There's an easy way to answer that. I my time would be much better spent economically to find treasure and to go bounty hunting. I have a member of my team who's armed. He wants, he's jumping at the bit to go after a few of the big names with big money. And my team is not always happy. By we don't make any money by going after kids. We use our own funds, mostly my funds. My team members are volunteers. This the fact that we do that, and well, it's just like John Walsh. Does John Walsh make money by using America's Most Wanted to do what he does? Yes, he does. Yeah, I suppose. Why did he start it? Well, he started it because Adam, his child, was killed, murdered, and decapitated.
+There's an easy way to answer that. I my time would be much better spent economically to find treasure and to go bounty hunting. I have a member of my team who's armed. He wants, he's jumping at the bit to go after a few of the big names with big money. And my team is not always happy. By we don't make any money by going after kids. We use our own funds, mostly my funds. My team members are volunteers. This the fact that we do that, and well, it's just like John Walsh. Does John Walsh make money by using America's Most Wanted to do what he does? Yes, he does.
+
+[02:01:17] Art Bell:  
+Yeah, I suppose.
+
+[02:01:17] Edward A. Dames:  
+Why did he start it? Well, he started it because Adam, his child, was killed,
+
+[02:01:21] Art Bell:  
+Yes.
+
+[02:01:21] Edward A. Dames:  
+Murdered, and-
+
+[02:01:22] Art Bell:  
+That's right.
+
+[02:01:22] Edward A. Dames:  
+And decapitated.
 
 [02:01:23] Art Bell:  
 That's right.
@@ -1787,7 +1823,19 @@ So, ethically speaking, I feel a responsibility to, and as a father, I feel a re
 Well, money-it would, I think, be incorrect to say money is totally irrelevant.
 
 [02:01:46] Edward A. Dames:  
-I said whether or not that particular act makes money is totally irrelevant to me.
+I said whether or not
+
+[02:01:47] Art Bell:  
+Yes, yes, yes.
+
+[02:01:47] Edward A. Dames:  
+That particular act makes money
+
+[02:01:49] Art Bell:  
+Yes.
+
+[02:01:49] Edward A. Dames:  
+Is totally irrelevant to me.
 
 [02:01:50] Art Bell:  
 Well, but in the big picture, obviously, if you start nailing it, whether it's children or anything else, the money will come.
@@ -2250,13 +2298,25 @@ I, you know, I don't know. I don't teach ethics. I teach remote viewing. Now I'm
 Scary thought,
 
 [02:24:41] Edward A. Dames:  
-But it's
+But it's- Can it be done?
 
 [02:24:43] Art Bell:  
-Can it be done? I'm curious why you're asking, caller. Do you feel so affected?
+I'm curious why you're asking, caller. Do you feel so affected?
 
 [02:24:47] Caller 26:  
-No, no, no. It was just a, it was a, it was just a question because in this age of Big Brother is watching you and microchips and everything, I got to thinking. Well, if the if you can just go and remote view a target, who's to say that target could not be a person? Of course, of course, and who's to say that? They have no no no business viewing.
+No, no, no. It was just a, it was a, it was just a question because in this age of Big Brother is watching you and microchips and everything, I got to thinking. Well, if the if you can just go and remote view a target, who's to say that target could not be a person?
+
+[02:25:06] Edward A. Dames:  
+Of course. Of course it can.
+
+[02:25:07] Caller 26:  
+That-
+
+[02:25:07] Art Bell:  
+And who's to say that-
+
+[02:25:07] Caller 26:  
+I mean, that you have no no no business viewing.
 
 [02:25:09] Art Bell:  
 And who's to say there could not be remote influence? A more serious matter to consider, indeed.

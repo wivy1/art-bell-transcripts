@@ -113,7 +113,13 @@ And one of the reasons I'm calling, well, first of all, I promised you about a w
 How many times have you sent mail and not have it had it arrive at the other end as it was supposed to? I don't mean just to me, but to anybody.
 
 [00:22:45] Caller 3:  
-Last this past February, twice. I mean, I sent two for stamps by mail. You know where you order stamps through to the post office? Sure. I sent the letter to them. They lost it.
+Last this past February, twice. I mean, I sent two for stamps by mail. You know where you order stamps through to the post office?
+
+[00:22:54] Art Bell:  
+Sure.
+
+[00:22:55] Caller 3:  
+I sent the letter to them. They lost it.
 
 [00:22:57] Art Bell:  
 They lost the letter to the post office?
@@ -2459,16 +2465,28 @@ Good question. I'll second that. How about that area?
 You know, if you're up into Sandias, you have a lot of good water. Thanks. If you're up north of Taos, you have a lot of good water. The problem with a lot of New Mexico, because I lived there for close to 15 years outside of Santa Fe, and the problem with a lot of New Mexico is you have hundreds, if not thousands, of miles of underground tunnels that the government installed, and they put a lot of pollutants and whatnot that they buried in there. The trains would come in all the time at 3 o'clock in the morning, and they would dump their refuse right on the side of the road by the reservations. Or they would take it, and then trucks would come and bury it in these tunnels. And the thing is that you have a lot of radioactivity going on in the water. So you, I would say, check out your water. Have your water tested and see what it's like in the area. And also turn around and take a look at the wildlife. See if it's healthy and abundant. And what are the trees like? You know, like New Mexico's got its own unique kind of forest. You know, first time I ever saw a New Mexico forest and looked at three foot tall trees, I wondered how big the cows were. You know, but because they must be real little. But it's like check the water and check the way things are growing. If there's an abundance of wildlife, if there's an abundance of birds singing, you're probably in a safe area.
 
 [03:08:23] Art Bell:  
-All right. Well, that's a really good test to bear in mind. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there. Going? Yes, ma'am.
+All right. Well, that's a really good test to bear in mind. West of the Rockies, you're on the air with Robert Ghost Wolf. Hi. Hello there. Going-
+
+[03:08:33] Caller 20:  
+Oh.
+
+[03:08:34] Art Bell:  
+Yes, ma'am.
 
 [03:08:34] Caller 20:  
-Oh, I'm from New Mexico.
+I'm from New Mexico.
 
 [03:08:36] Art Bell:  
 All right for you.
 
 [03:08:38] Caller 20:  
-And I was wondering, all this bad stuff I heard tonight about people are going to freeze to death and they're going to get diseases and they're going to die and the government's going to go broke and we're going to be in a maelstrom, as they call it. Mm-hmm. And so, what can you do to prepare for anything like that?
+And I was wondering, all this bad stuff I heard tonight about people are going to freeze to death and they're going to get diseases and they're going to die and the government's going to go broke and we're going to be in a maelstrom, as they call it.
+
+[03:08:55] Art Bell:  
+Mm-hmm.
+
+[03:08:55] Caller 20:  
+And so, what can you do to prepare for anything like that?
 
 [03:08:58] Art Bell:  
 I guess that's a fair question. General preparation type stuff, Robert.

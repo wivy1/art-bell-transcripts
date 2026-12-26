@@ -395,7 +395,13 @@ If it stinks, you shouldn't be bringing it up because those are 10-kilowatt tran
 But isn't it interesting though that they might not understand their antenna pattern? The only you see that almost has to be because they're rushing to this company, trying to get these high altitude barium things so they can actually see what the pattern is. That means that they don't know what it is.
 
 [00:36:39] Caller 3:  
-They don't know. No, that's pretty scary. What you found out from that? Yeah, I think so. And the thing is we already know. I'll tell you something that was really weird. And I live on the Oregon coast here at Coos Bay. It'll be two weeks this coming Thursday. We had some winds out here and a little rain and all that. And all of a sudden, I live about 3 miles out of town. All of a sudden, I hear this whoom whoom whoom. And I've got some 110-, 120-foot trees out in the front, and they were bending like I've never seen them bend. And the Coast Guard was plotting the draft coming from the ocean at 125 miles an hour. And I had a about a five foot tree.
+They don't know. You know, that's pretty scary what you found out from that.
+
+[00:36:43] Art Bell:  
+Yeah, I think so.
+
+[00:36:44] Caller 3:  
+And the thing is, is we already know. I'll tell you something that was really weird. And I live on the Oregon coast here at Coos Bay. It'll be two weeks this coming Thursday. We had some winds out here and a little rain and all that. And all of a sudden, I live about 3 miles out of town. All of a sudden, I hear this whoom whoom whoom. And I've got some 110-, 120-foot trees out in the front, and they were bending like I've never seen them bend. And the Coast Guard was plotting the draft coming from the ocean at 125 miles an hour. And I had a about a five foot tree.
 
 [00:37:22] Art Bell:  
 I heard this from a couple of people, and I found it really hard to believe.

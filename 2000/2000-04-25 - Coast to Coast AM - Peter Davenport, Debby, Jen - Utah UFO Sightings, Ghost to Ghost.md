@@ -1205,7 +1205,19 @@ No kidding, but at least you know, at least it would have been more real to me b
 Well, if you'd actually seen it, you might never have been the same. Well, think about it.
 
 [01:04:14] Caller 6 (Joanne):  
-I'd have been thrilled because I like things like this. You know? Yes, I do. I love listening to your show.
+I'd have been thrilled because I like things like this. You know?
+
+[01:04:16] Art Bell:  
+Do you?
+
+[01:04:17] Caller 6 (Joanne):  
+Yes, I do.
+
+[01:04:17] Art Bell:  
+Okay.
+
+[01:04:18] Caller 6 (Joanne):  
+I love listening to your show.
 
 [01:04:19] Art Bell:  
 All right, well then you're going to love this. Thank you. Listen to this. It's an animal ghost story. We get some of these. This is from Diane in Wheeling, Illinois. Several times a year, I take my German Shepherd Heidi with me to visit my mother in northern Wisconsin. On one of those visits, my mother had just acquired a dog named Jiggs. He was a lovable and extremely gentle dog. He was almost as large as Heidi, but had a very muscular build. He had very short white hair and sort of resembled a large boar. Jiggs loved Heidi immediately, but she did not return his admiration. He tried to be friendly and always behaved like a gentleman. He was happy to just be allowed to sit next to her or follow her. Through the years and many visits, Heidi gradually became more friendly toward Jiggs, and it was obvious that he was thrilled. One night, in late summer, not too long after a visit, I got into bed to go to sleep. Heidi was already in her place with her head on the pillow. I had just drifted into that twilight sleep when something awakened me. I sat up, I looked at the top of the wall, and I saw a huge white mist appear, and saw it was in the shape of Jiggs. He was coming through the wall, then floated down toward Heidi and me. Upon settling on the bed between us, he evaporated. Oh yes. The next morning, my mom called to tell me that Jiggs had died the night before. At the exact time I saw him, he'd been attacked by a bear. He made it home just before he died. That's from Diane. Thanks, Diane. Wildcard line, you're on the air. Hi.
