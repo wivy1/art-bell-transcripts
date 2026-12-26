@@ -673,13 +673,13 @@ You're familiar with the idea that comets produce meteor showers. The comet goes
 Correct.
 
 [01:07:39] Ed Dames:  
-Well, the meteor showers that will be associated with Hale-Bopp are going to be of a very interesting type because they're bringing in a plant pathogen,
+Well, the meteor showers that will be associated with Hale-Bopp are going to be of a very interesting type because they're bringing in a plant pathogen, an engineered plant pathogen.
 
 [01:07:53] Art Bell:  
 An engineered plant pathogen.
 
 [01:07:56] Ed Dames:  
-An engineered plant pathogen. Mm-hmm. And that plant pathogen will strike down, will actually lay a swath across initially equatorial Africa, and it will quickly infect anything that's green, beginning with trees. And the equatorial region will act as an incubator. And this pathogen, and we're still looking at the biochemistry of it, will spread like wildfire, just like out of a science fiction book, The Andromeda Strain or what have you, and will start to eliminate everything that's green. We think it goes after the nitrogen fixation mechanism in the plants, but we need to do more work on this, and we will.
+Mm-hmm. And that plant pathogen will strike down, will actually lay a swath across initially equatorial Africa, and it will quickly infect anything that's green, beginning with trees. And the equatorial region will act as an incubator. And this pathogen, and we're still looking at the biochemistry of it, will spread like wildfire, just like out of a science fiction book, The Andromeda Strain or what have you, and will start to eliminate everything that's green. We think it goes after the nitrogen fixation mechanism in the plants, but we need to do more work on this, and we will.
 
 [01:08:37] Art Bell:  
 It will kill everything.
@@ -1066,7 +1066,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am, Ed Dames, Major Ed Dames, Psi Tech's Ed Dames is with us. Spooky, spooky, spooky. That's what one faxer says, and he's sure right about that. Anyway, we'll get back to it in just one moment. All right, back now to Ed Dames and some very sobering, or to use this faxer's words, spooky stuff. All right, Ed, you're back on the air. This faxer goes on to say, is it possible the reason the remote viewers and time travelers hit a wall in the year 2012 and find no one after that date is that we have all gone to another time or dimension via time travel or ETs or whatever?
 
 [01:43:06] Ed Dames:  
-Do you want me to answer that? Mm-hmm. This deals with what in-house we call the discontinuity. I we we've used topical search terms like the rapture, the quickening, things like that. But I've mentioned this before that remote viewers run up against a point where things change dramatically and globally, and it is all at once. And I can give you my best guess about what that is, because we've explored it. We geophysical parameters, biophysical parameters, trying to discern what the heck is happening. And that we have a working hypothesis now, and the working hypothesis, and it's that only, by the way, it may be something that's truly beyond our ken, is that time changes, that there is an event that that is global, that something happens to the world that makes all the event timelines change.
+Do you want me to answer that?
+
+[01:43:08] Art Bell:  
+Mm-hmm.
+
+[01:43:10] Ed Dames:  
+This deals with what in-house we call the discontinuity. I we we've used topical search terms like the rapture, the quickening, things like that. But I've mentioned this before that remote viewers run up against a point where things change dramatically and globally, and it is all at once. And I can give you my best guess about what that is, because we've explored it. We geophysical parameters, biophysical parameters, trying to discern what the heck is happening. And that we have a working hypothesis now, and the working hypothesis, and it's that only, by the way, it may be something that's truly beyond our ken, is that time changes, that there is an event that that is global, that something happens to the world that makes all the event timelines change.
 
 [01:44:12] Art Bell:  
 That's the spiritual event.
@@ -1342,7 +1348,19 @@ I'm familiar with the study.
 It's the doggonest thing, and the fact of the matter is, up to three quarters of an ounce of weight, otherwise totally unaccountable for, would be lost at the exact instant of death.
 
 [02:00:29] Ed Dames:  
-Furthermore, if you completely darken the room, you can, as many of your listeners know, see or especially people whose vision extends into the long wave long blue, they can see something flickering above the body, and that's not the salt. the soul. That's an angel.
+Furthermore, if you completely darken the room, you can, as many of your listeners know, see or especially people whose vision extends into the long wave long blue, they can see something flickering
+
+[02:00:42] Art Bell:  
+Yes.
+
+[02:00:42] Ed Dames:  
+above the body,
+
+[02:00:44] Art Bell:  
+Yes.
+
+[02:00:44] Ed Dames:  
+and that's not the soul. That's an angel.
 
 [02:00:47] Art Bell:  
 That's an angel.
@@ -1351,7 +1369,13 @@ That's an angel.
 That's an angel. It's angel that's transporting the soul away.
 
 [02:00:53] Art Bell:  
-Really? Uh huh. Well, this study would seem to indicate that. I mean, weight is mass. Has to be mass, doesn't it?
+Really?
+
+[02:00:54] Ed Dames:  
+Uh huh.
+
+[02:00:56] Art Bell:  
+Well, this study would seem to indicate that. I mean, weight is mass. Has to be mass, doesn't it?
 
 [02:01:04] Ed Dames:  
 It would appear to be.

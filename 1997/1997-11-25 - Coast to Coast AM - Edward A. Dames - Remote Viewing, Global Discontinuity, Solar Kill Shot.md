@@ -56,7 +56,13 @@ I'm calling from WWSC, Glens Falls, New York.
 Okay.
 
 [00:23:32] Caller 2:  
-And I want to tell you what I think is the problem with the rats in Chile. What? Huh? I grew up there. I was raised there. I was educated there. I went to Santiago High School there.
+And I want to tell you what I think is the problem with the rats in Chile.
+
+[00:23:38] Art Bell:  
+What?
+
+[00:23:39] Caller 2:  
+Huh? I grew up there. I was raised there. I was educated there. And I went to Santiago High School there.
 
 [00:23:47] Art Bell:  
 Well, rats are the last thing you want to find in Chile. I usually have crackers.
@@ -872,10 +878,28 @@ I think we would go after the batteries, the firing batteries. But I, it's possi
 Mm-hmm. Do you have any sense at all of what lies ahead with regard to Iraq?
 
 [01:14:26] Edward A. Dames:  
-I think just as a gut feeling, I have not remote viewed the Iraqi situation. Mm-hmm. We're busy on other things. We're going to talk about momentarily, but I agree with you. I think we'll provoke a reason to expend a lot of munitions and this time hit them a little bit harder.
+I think just as a gut feeling, I have not remote viewed the Iraqi situation.
+
+[01:14:31] Art Bell:  
+Mm-hmm.
+
+[01:14:32] Edward A. Dames:  
+We're busy on other things that we're going to talk about momentarily, but I agree with you. I think we'll provoke a reason to expend a lot of munitions and this time hit them a little bit harder.
 
 [01:14:45] Art Bell:  
-Well, it'll be interesting. I think 7 to 10 days, probably somewhere around there. We're getting ready to challenge them. I think we're doing it all on our own timetable, and we know exactly what we're going to do. Mm-hmm. I tend to agree. All right. Are there any projects in the interim since we last talked, major remote viewing projects other than the discontinuity?
+Well, it'll be interesting. I think 7 to 10 days, probably somewhere around there. We're getting ready to challenge them. I think we're doing it all on our own timetable, and we know exactly what we're going to do.
+
+[01:14:55] Edward A. Dames:  
+Mm-hmm.
+
+[01:14:56] Art Bell:  
+Um-
+
+[01:14:56] Edward A. Dames:  
+I tend to agree.
+
+[01:14:57] Art Bell:  
+All right. Are there any projects in the interim since we last talked, major remote viewing projects other than the discontinuity?
 
 [01:15:05] Edward A. Dames:  
 We've dropped almost all of our initiative projects. In fact, we've dropped every one. We had a small project that that was very interesting because it lends itself to illustrating our module two tapes, and we're going to put that up on the website. And that deals with looking at the nature of. Are you familiar with the botched Mossad assassination attempt on the Hamas leader?
@@ -1031,22 +1055,34 @@ I hope it's not going to be one of my last programs.
 No, it won't be. But it may be one of my last programs with you. So I'm going to loosen up a little bit more than I have.
 
 [01:29:55] Art Bell:  
-All right. Well, that's good. I guess. I know. Again, under your personal history, listed ominously Beverly Hills as your location for one more month, and I asked you about that part of the show, and you said, "I'm packing now."
+All right. Well, that's good. I guess. I know, again, under your personal history, you listed ominously Beverly Hills as your location for one more month, and I asked you about that prior to the show, and you said, "I'm packing now."
 
-[01:30:10] Edward A. Dames:  
+[01:30:09] Edward A. Dames:  
 That's correct.
 
-[01:30:11] Art Bell:  
-You're packing. Mm-hmm. Okay.
+[01:30:10] Art Bell:  
+You're packing.
+
+[01:30:10] Edward A. Dames:  
+Mm-hmm.
+
+[01:30:12] Art Bell:  
+Okay.
 
 [01:30:13] Edward A. Dames:  
 Well, I told you I would last year.
 
 [01:30:14] Art Bell:  
-I know. I know. And so you're going to be gone, and you're going to Polynesia. I beg your pardon?
+I know. I know. And so you're going to be gone, and you're going to-
+
+[01:30:20] Edward A. Dames:  
+Polynesia.
+
+[01:30:22] Art Bell:  
+I beg your pardon?
 
 [01:30:22] Edward A. Dames:  
-Polynesia. That's where Project Starman is centered. For most of my work now will be on the internet, teaching, technical remote viewing. I'm there, part of everyday teaching, and all of our work will be centered on Project Starman.
+Polynesia. That's where Project Starman is centered. For most of my work now will be on the internet, teaching technical remote viewing. I'm there part of every day teaching, and all of our work will be centered on Project Starman.
 
 [01:30:42] Art Bell:  
 Rough place to go, Polynesia. Project Starman is an effort to establish contact with others.

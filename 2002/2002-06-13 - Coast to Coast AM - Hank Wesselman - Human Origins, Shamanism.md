@@ -93,10 +93,52 @@ I drive a semi truck. I have for 30 years. I'm like 56 years old. I'm not insane
 Of course.
 
 [00:22:14] Caller 1:  
-I went out there and I walked through the junk cars and I looked. You know, I finally found what I needed, but I didn't have you know I didn't have the tools to get it out. So I had to go back to the house get the tools. When I came back, it was like getting late in the afternoon. So I went out there. I started taking the radiator out, and about maybe seventy-five to eighty, maybe even a hundred feet away from me, it was just starting to get pitch dark. And then I seen like a glow out in the ah, you know, just out in the junkyard. Okay. What is that? Uh huh. You know, so I eased over there, got a little bit closer, and you could, like, see the—it was like the glow was like if you take those little teeny things, you know, those little rods you break into and they put a light out.
+I went out there and I walked through the junk cars and I looked. You know, I finally found what I needed,
+
+[00:22:19] Art Bell:  
+Mm.
+
+[00:22:19] Caller 1:  
+but I didn't have you know I didn't have the tools to get it out.
+
+[00:22:23] Art Bell:  
+Mm.
+
+[00:22:24] Caller 1:  
+So I had to go back to the house get the tools. When I came back, it was like getting late in the afternoon.
+
+[00:22:28] Art Bell:  
+Mm.
+
+[00:22:29] Caller 1:  
+So I went out there. I started taking the radiator out, and about maybe seventy-five to eighty, maybe even a hundred feet away from me, it was just starting to get pitch dark.
+
+[00:22:40] Art Bell:  
+Mm.
+
+[00:22:40] Caller 1:  
+And then I seen like a glow out in the ah, you know, just out in the junkyard.
+
+[00:22:45] Art Bell:  
+Okay.
+
+[00:22:45] Caller 1:  
+I said, "What is that?"
+
+[00:22:47] Art Bell:  
+Uh huh.
+
+[00:22:48] Caller 1:  
+You know, so I eased over there, got a little bit closer, and you could, like, see the—it was like the glow was like if you take those little teeny things, you know, those little rods you break into and they put a light out.
 
 [00:23:02] Art Bell:  
-Yes. Light light sticks.
+Yes. Light-
+
+[00:23:04] Caller 1:  
+Now that's about-
+
+[00:23:04] Art Bell:  
+Light sticks.
 
 [00:23:05] Caller 1:  
 Yeah, that's about what the light was. It wasn't real bright. It was like a light stick or something like that.

@@ -176,7 +176,19 @@ So I called my travel agent. I said, "Is there a flight so-and-so?" He said, "Ye
 Well, Doctor Hawass rules that area with an iron hand, and for somebody to do what they did for you would be just incredible.
 
 [00:25:35] Gordon-Michael Scallion:  
-I don't know. There were lines when I came back down the descending passageway. There were lines there waiting to get in. I mean, they didn't close the pyramid for me by any means. They just just whatever room I was into, he simply allowed me to be in that room. Uh huh. But while I was in there, you know, all the imagery of the purpose of that structure. Now they were, you know, current Egyptology says that they are tombs, and as you know, it's anything that's other than a certain date that they have placed on it, and whose tomb it was. There's no room. I mean, there's no room for any form of mysticism or occultism at all with Egyptian authorities. But in my particular case, when I was there, it was really clear what it was, and the structure was built as a giant observatory.
+I don't know. There were lines when I came back down the descending passageway. There were lines there waiting to get in. I mean, they didn't close the pyramid for me by any means. They just just whatever room I was into, he simply allowed me to be in that room.
+
+[00:25:49] Art Bell:  
+Uh huh.
+
+[00:25:51] Gordon-Michael Scallion:  
+But while I was in there, you know, all the imagery of the purpose of that structure. Now they were, you know, current Egyptology says that they are tombs, and as you know, it's anything that's other than a certain date that they have placed on it,
+
+[00:26:09] Art Bell:  
+Mm-hmm.
+
+[00:26:09] Gordon-Michael Scallion:  
+and whose tomb it was. There's no room. I mean, there's no room for any form of mysticism or occultism at all with Egyptian authorities. But in my particular case, when I was there, it was really clear what it was, and the structure was built as a giant observatory.
 
 [00:26:31] Art Bell:  
 Observatory. All right, hold it right there, Gordon. As a giant observatory. Now, where have I heard that before? Echoes of guests past. A giant observatory. Something with which to observe the stars. Something to launch spirits. Not a burial ground, indeed. I'm Art Bell. My guest is Gordon Michael Scallion, and we're here early on New Year's Eve as the new year races toward the Atlantic coast.
@@ -4970,10 +4982,16 @@ Well, wait about another 41 minutes or so.
 Oh, there is some more going now.
 
 [04:59:46] Art Bell:  
-Yep, I heard it
+Yep, I heard it.
 
 [04:59:47] Caller 40:  
-Over the hills of Makiki. Mm-hmm. We're right between Kuhio Avenue and Kalakala with.
+Over the hills of Makiki.
+
+[04:59:49] Art Bell:  
+Mm-hmm.
+
+[04:59:49] Caller 40:  
+We're right between Kuhio Avenue and Kalakala with.
 
 [04:59:52] Art Bell:  
 Are the, are the trade winds?
@@ -4994,10 +5012,7 @@ Well, then you're going to get a lot of smoke.
 Oh yes, sir. Yes, sir. It's going to be like fog every year, but this year is supposed to be worse.
 
 [05:00:07] Art Bell:  
-Well, listen. Good luck to you.
-
-[05:00:08] Art Bell:  
-Do you want to make a prediction?
+Well, listen. Good luck to you. Do you want to make a prediction?
 
 [05:00:11] Caller 40:  
 I predict that they're going to outlaw fireworks in Hawaii next year.
@@ -5180,7 +5195,13 @@ I know they do that. All right. Thank you very much for the call and stay warm. 
 Now, I've been in those kinds of temperatures a couple of times. I lived in Anchorage and occasionally, you know, like a couple of weeks during the year in Anchorage, it'll dip down to those sorts of temperatures. I believe I saw 54 degrees below zero in Anchorage, and I saw 70 below in the Yukon. And that scared me. It's like you don't stop the car, you know, you just keep going. And those were the days on the Alcan Trail when, you know, you could go a couple of hundred miles between gas stations, and you were always hoping the next one was going to be open. Scary stuff. West of the Rockies, you're on the air.
 
 [05:05:48] Caller 43:  
-Hi, Art. Hello. Hi, Art. I am your winner. I can win.
+Hi, Art.
+
+[05:05:50] Art Bell:  
+Hello.
+
+[05:05:51] Caller 43:  
+Hi, Art. I am your winner. I can win.
 
 [05:05:55] Art Bell:  
 Oh no, you can't.
@@ -5195,9 +5216,21 @@ Who is Dick Bartley's Quiz Man?
 Oh, you've never heard it? Dick Bartley runs a syndicated old oldies show called American Gold, and he has a contest called The Quiz Man, where he plays just a couple of beats of three oldies.
 
 [05:06:15] Art Bell:  
-Yeah. And if you name all three, you… But you got to do my whole CD here. Uh huh. You really think you're up to that, huh?
+Yeah.
 
-[05:06:26] Caller 43:  
+[05:06:16] Caller 43:  
+And if you name all three, you… a prize.
+
+[05:06:19] Art Bell:  
+Yeah, but you got to do my whole CD here.
+
+[05:06:21] Caller 43:  
+Uh huh.
+
+[05:06:22] Art Bell:  
+You really think you're up to that, huh?
+
+[05:06:24] Caller 43:  
 I really do.
 
 [05:06:26] Art Bell:  
@@ -5207,16 +5240,79 @@ All right.
 Listening to it over the phone might make it a little harder, but you know.
 
 [05:06:30] Art Bell:  
-It might. But I mean, you'll hear it pretty well. You ready? Uh huh. All right. Okay, here we go.
+It might. But I mean, you'll hear it pretty well. You ready?
 
-[05:06:36] Caller 43:  
+[05:06:33] Caller 43:  
+Uh huh.
+
+[05:06:33] Art Bell:  
+All right. Okay, here we go.
+
+[05:06:41] Caller 43:  
 Ricky Nelson, "Travelin' Man."
 
 [05:06:42] Art Bell:  
-That's right. That's uh, that's one. Oh, you're playing older stuff now. Okay, yeah, here we go. Well, rock-a-bye baby in the streetcar. And that is? Rock-a-bye baby, but I have no idea who it's by. No, that's sufficient. You're right. It's rockabye baby. I thought you'd blow that one for sure. Yeah, because either gave you the title right away. Yes. Little Peggy March, "I Will Follow Him." You're scaring me, sir. All right, all right. "Happy Birthday, Sweet Sixteen," Neil Sedaka. Oh man, I'm going to have to hang up on you. You're going to be sick. Talk too much, talk too much, Joe. Good shot, anyway, sir. Ah.
+That's right. That's uh, that's one.
 
-[05:07:50] Caller 43:  
-If you had kept on with the '60s stuff, it would have been no, no problem.
+[05:06:46] Caller 43:  
+Oh, you're playing older stuff now.
+
+[05:06:49] Art Bell:  
+Okay, yeah, here we go.
+
+[05:06:56] Art Bell:  
+And that is?
+
+[05:06:57] Caller 43:  
+Oh. Rock-a-bye baby, but I have no idea who it's by.
+
+[05:07:01] Art Bell:  
+No, that's sufficient. You're right. It's rockabye baby. I thought you'd blow that one for sure.
+
+[05:07:06] Caller 43:  
+Yeah, because these are kind of old.
+
+[05:07:07] Art Bell:  
+Gave you, gave you the title right away, yeah.
+
+[05:07:09] Caller 43:  
+Yeah. Little Peg March, "I Will Follow Him."
+
+[05:07:14] Art Bell:  
+You're scaring me, sir. All right, all right.
+
+[05:07:19] Caller 43:  
+"Happy Birthday, Sweet Sixteen," Neil Sedaka.
+
+[05:07:23] Art Bell:  
+Oh man, I'm going to have to hang up on you.
+
+[05:07:31] Caller 43:  
+Art?
+
+[05:07:32] Art Bell:  
+Huh?
+
+[05:07:33] Caller 43:  
+Oh. Ah, you got me, Art.
+
+[05:07:38] Art Bell:  
+Really?
+
+[05:07:39] Caller 43:  
+Yeah, I-
+
+[05:07:39] Art Bell:  
+You're going to be sick.
+
+[05:07:40] Caller 43:  
+Ah. "Talk Too Much," Joe, Joe-
+
+[05:07:46] Art Bell:  
+Good shot, anyway, sir.
+
+[05:07:48] Caller 43:  
+Ah. If you had kept on with the '60s stuff, it would have been no, no problem.
 
 [05:07:54] Art Bell:  
 Well, I know, but I was beginning to see my hundred fluttering away.

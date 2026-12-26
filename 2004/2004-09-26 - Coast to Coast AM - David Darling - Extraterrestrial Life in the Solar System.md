@@ -2033,7 +2033,31 @@ Well, maybe so, but all right, professor. I'll tell you something. I saw a craft
 Right.
 
 [02:19:40] Art Bell:  
-I saw that. Millions of Americans have seen it. Something's up there doing that. Mm-hmm. So I guess it's not so much of a surprise. Governments really can keep secrets. They kept the secret of the atom bomb. They kept the secret of the F-117 and a lot of other aircraft while they were under development. Mm-hmm. So I saw a program I don't know the other day on Discovery I think it was on what we've got right now that we don't talk much about. Well, then you've got to imagine what do we have really in the real secret, you know, area 51s of the world.
+I saw that. Millions of Americans have seen it. Something's up there doing that.
+
+[02:19:44] David Darling:  
+Mm-hmm.
+
+[02:19:45] Art Bell:  
+So I guess it's not so much of a surprise. Governments really can keep secrets. They kept the secret of the atom bomb. They kept the secret of the F-117 and a lot of other aircraft while they were under development.
+
+[02:19:56] David Darling:  
+Mm-hmm.
+
+[02:19:57] Art Bell:  
+So I saw a program I don't know the other day on Discovery I think it was on what we've got right now that we don't talk much about.
+
+[02:20:05] David Darling:  
+Mm.
+
+[02:20:06] Art Bell:  
+Well, then you've got to imagine what do we have really in the real secret, you know,
+
+[02:20:12] David Darling:  
+Yeah.
+
+[02:20:12] Art Bell:  
+area 51s of the world.
 
 [02:20:14] David Darling:  
 Yeah. Yeah. Well, you know, that's true. That's true. I mean, yeah. Obviously, they're further ahead than anything we does out in the open. That's quite clear. I mean, the stealth aircraft, you know, suddenly appeared from you know the shadows.
@@ -2502,10 +2526,16 @@ Yeah, there's a gray area there, you know, after the war when when a lot of UFO 
 That's okay. All right, let's try this. West of the Rockies. You're on the air with Professor Darling. Hello.
 
 [02:48:22] Caller 22:  
-Hi, Art. Great to talk to you. I have a question about Venus and the viability of terraforming. Since it's mostly carbon dioxide, could you drop like a bunch of algae on it and have that like start creating oxygen? Huh. And also
+Hi, Art. Great to talk to you. I have a question about Venus and the viability of terraforming. Since it's mostly carbon dioxide, could you drop like a bunch of algae on it and have that like start creating oxygen?
+
+[02:48:34] Art Bell:  
+Huh.
+
+[02:48:35] Caller 22:  
+And also the, um-
 
 [02:48:36] Art Bell:  
-The. And well, I would think Mars would be a more likely terraforming candidate, but it is a good question anyway, Professor.
+And well, I would think Mars would be a more likely terraforming candidate, but it is a good question anyway, Professor.
 
 [02:48:43] David Darling:  
 Yeah, Venus is an incredibly hostile environment. You know that surface temperature is way up there. You know, you drop algae on there, you'd have fried algae before they would have chance to. But you may genetically engineer something. You know, that could survive, say, in the atmosphere, and convert it. Terraforming is going to be a reality on Mars and Venus and many other planets eventually. Whether that's a good thing or not, considering the mess we're making of our own planet,
