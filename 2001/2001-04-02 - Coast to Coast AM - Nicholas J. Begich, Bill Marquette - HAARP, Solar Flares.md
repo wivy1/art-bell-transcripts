@@ -1136,13 +1136,16 @@ Turn the radio up right now. All right. Here we go. Here it comes. Well, there y
 I turned it down.
 
 [02:14:24] Art Bell:  
-Put your wife on the phone.
+All right. Put your wife on the phone.
 
 [02:14:25] Caller 5 (Kevin):  
 Okay, hold on.
 
-[02:14:27] Art Bell:  
-Hello. Yeah. Now, if you were to hear that in the woods, and believe me, this is authenticated as a sound of a Bigfoot recorded in the woods. What do you think?
+[02:14:27] Caller 6:  
+Hello?
+
+[02:14:28] Art Bell:  
+Yeah. Now, if you were to hear that in the woods, and believe me, this is authenticated as a sound of a Bigfoot recorded in the woods. What do you think?
 
 [02:14:37] Caller 6:  
 Well, I'd probably be pooping bricks.
@@ -1160,7 +1163,13 @@ Well, at least you used to, huh?
 Yeah. No, we still will. Now, just tell you, if you hear that sound, you be sure to wake me up.
 
 [02:14:59] Art Bell:  
-I appreciate the call. Thank you. All right, thank you. Right. Wildcard line, you're on the air. Hello.
+I appreciate the call. Thank you.
+
+[02:15:02] Caller 5 (Kevin):  
+All right, thank you.
+
+[02:15:03] Art Bell:  
+Right. Wildcard line, you're on the air. Hello.
 
 [02:15:06] Caller 7 (Carol):  
 Hi, Art. This is Carol in Sacramento.

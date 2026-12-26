@@ -1234,31 +1234,64 @@ You say you remote-viewed your own death. You said you can't visualize what ange
 Yes, yes, to some degree, yes. Wow. Soul, a soul is like an amorphous, scintillating light that's tended by something like bees, and those bees appear to be. I don't know what they are actually. They might be angels, but it seems it's like a scintillating body of light, and it's different for different people.
 
 [02:25:30] Caller 9 (John):  
-Think he'd be quite fascinated if you read some of the later works of Castaneda. He goes into great detail in describing what the energy body or the luminous cocoon, as he describes it, surrounds each living thing. It's very interesting.
+Think he'd be quite fascinated if you read some of the later works of Castaneda. He goes into great detail in describing what the energy body or the luminous cocoon, as he describes it, surrounds each living thing. It's very interesting. He might be interested in looking at that.
 
-[02:25:48] Art Bell:  
-He might be interested. Okay, then I'll pick it up based on your recommendation. All right. Thanks. Thank you very much, sir. East of the Rockies. Good morning. You're on the air with Major Ed Dames.
+[02:25:48] Ed Dames:  
+Okay, then I'll pick it up based on your recommendation.
+
+[02:25:51] Caller 9 (John):  
+Okay.
+
+[02:25:51] Art Bell:  
+All right.
+
+[02:25:52] Caller 9 (John):  
+Thanks.
+
+[02:25:53] Art Bell:  
+Thank you very much, sir. East of the Rockies. Good morning. You're on the air with Major Ed Dames.
 
 [02:25:59] Caller 10 (Mike):  
-Hi. I got a question for Ed. Hi, Art. My name is Mike from Boca Raton, Florida.
+Hi. I got a question for Ed. Hi, Art. My name is Mike from Boca Raton, Florida. I'm sorry.
 
 [02:26:03] Art Bell:  
-I'm sorry. Hi, Mike.
+Hi, Mike.
 
 [02:26:05] Caller 10 (Mike):  
 Are you guys familiar with the West Memphis Three at all?
 
 [02:26:10] Art Bell:  
-I'm not. No, I guess we're not.
+I'm not.
+
+[02:26:10] Ed Dames:  
+I am not.
+
+[02:26:10] Art Bell:  
+No, I guess we're not.
 
 [02:26:11] Caller 10 (Mike):  
 Okay. There were three young men in Memphis, Tennessee, that were arrested for three murders of three seven or eight year old boys, and they had a documentary on HBO about it about four years ago, and they redid a documentary this month, and there was so many holes in the evidence that you know it just looked, you know that I mean I don't know how these guys got convicted, and there's all kinds of websites and everything out there for them, and I was wondering if you know if Ed was at all familiar with it, would you ever consider remote viewing that incident to see if those guys really did do it?
 
 [02:26:54] Ed Dames:  
-It would serve no useful purpose because law enforcement sometimes when they have but law enforcement has agendas. Good example is, I mean, our company busted our backs on the JonBenet Ramsey murder, and we know that a photographer did. It was a photographer that gained entry to that house, and we attempted to track the photographer's present position and describe it. We passed that information to every D.A. that was connected with it, all the police departments, the FBI, the father, and so unless we have a cooperative, we have cooperative law enforcement agencies at every level. You know, I'm not going to get involved. Right, it's beating your head against the wall.
+It would serve no useful purpose because law enforcement sometimes when they have but law enforcement has agendas. Good example is, I mean, our company busted our backs on the JonBenet Ramsey murder, and we know that a photographer did. It was a photographer that gained entry to that house, and we attempted to track the photographer's present position and describe it. We passed that information to every D.A. that was connected with it, all the police departments, the FBI, the father, and so unless we have a cooperative, we have cooperative law enforcement agencies at every level. You know, I'm not going to get involved.
+
+[02:27:42] Caller 10 (Mike):  
+Right.
+
+[02:27:42] Ed Dames:  
+It's beating your head against the wall.
+
+[02:27:46] Caller 10 (Mike):  
+Okay.
 
 [02:27:46] Art Bell:  
-Okay. All right. All right. Thank you. Thank you. West of the Rockies. You're on the air with Major Ed Dames. Good morning.
+All right.
+
+[02:27:46] Caller 10 (Mike):  
+All right. Thank you.
+
+[02:27:47] Art Bell:  
+Thank you. West of the Rockies. You're on the air with Major Ed Dames. Good morning.
 
 [02:27:50] Caller 11:  
 Yeah, Art.

@@ -3412,7 +3412,13 @@ Ah, let me see. My guest coming this week is going to be Dr. Bruce Goldberg, aut
 Sounds interesting.
 
 [03:18:05] Art Bell:  
-Oh, it's going to be. All right. Thank you. Thank you, sir. Bye bye. Let's see. Very quickly, we'll go to the toll free line. You're on the air with John Lear. Good morning.
+Oh, it's going to be. All right.
+
+[03:18:06] Caller 46 (Matt):  
+Thank you.
+
+[03:18:07] Art Bell:  
+Thank you, sir. Bye bye. Let's see. Very quickly, we'll go to the toll free line. You're on the air with John Lear. Good morning.
 
 [03:18:15] Caller 47 (Philip):  
 Yes, this is Philip calling from Champaign, Illinois.

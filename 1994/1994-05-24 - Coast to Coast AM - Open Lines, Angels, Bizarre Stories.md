@@ -1849,7 +1849,7 @@ But so listen on the. Where are you, by the way?
 Oh, from I'm actually between Los Angeles and San Diego, but I get KOGO.
 
 [01:52:36] Art Bell:  
-Oh, KOGO. I'll tell you that that station just rages right up the coast.
+Oh, KOGO. I'll tell you that that station just rages right up the coast. All right.
 
 [01:52:40] Caller 23:  
 I love it.
@@ -2158,7 +2158,7 @@ So that's exactly what I'm doing. I would hope that maybe if you come across any
 All right, I've got to run, but I really appreciate your call. Thank you.
 
 [02:01:56] Caller 25 (Ron):  
-Thanks for your time, Mark.
+Thanks for your time, Art. Bye.
 
 [02:01:58] Art Bell:  
 Right, it was a good call, and what to say to that man? I know what a lot of people, religious types, would say. They'd say, "Oh, but you're looking in all the wrong places." That's what they'd say. But you see, I'd be doing just exactly what that man is doing. I'd be fighting to get my legs back, going everywhere, talking to everybody, following whatever story I could up, and doing you know, fighting right to the end. So you may have comment on what he said. Very interesting. I would follow many of the same roads, despite warnings and pleadings from those who would counsel otherwise.
@@ -3375,13 +3375,22 @@ The other solution I have is we're cutting down 100-year-old trees to make toile
 Well, first, you need a government with a reasonable policy about hemp.
 
 [03:07:00] Caller 38:  
-Well, low THC hemp, you'd have to smoke a bale of it to get high. I don't think anyone's going to go through that.
+Well, low THC hemp, you'd have to smoke a bale of it to get high.
+
+[03:07:03] Art Bell:  
+No, I understand.
+
+[03:07:03] Caller 38:  
+I don't think anyone's going to go through that.
 
 [03:07:05] Art Bell:  
 I understand, but it's not going to be grown until the entire government thing on hemp is changed, and I'm a firm believer that it should be.
 
 [03:07:14] Caller 38:  
-Thank you. Thank you.
+Thank you.
+
+[03:07:14] Art Bell:  
+Thank you. Mm-hmm.
 
 [03:07:18] Art Bell:  
 Thank you. There was an article in the Wall Street Journal, about a year ago, that suggested that hemp, if fully exploited in the economy, would raise about $500 billion a year. $500 billion a year in revenues. The industry would create that sort of revenue. That's a lot of money, and I really think that we should change our attitude about it. On the toll-free line, you're on the air. Hello.

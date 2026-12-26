@@ -1964,13 +1964,19 @@ All right, let's see again what's on the line here. First-time caller, line. You
 Is this me?
 
 [02:59:24] Art Bell:  
-Oh well, only you know that for sure. But it sounds like you, yes.
+Oh well, only you know that for sure. But it sounds like you, yes. Uh huh.
 
 [02:59:27] Caller 12 (Nasser):  
-Uh huh. First of all, I love your show and happy belated birthday.
+First of all, I love your show and happy belated birthday.
 
 [02:59:31] Art Bell:  
-Thank you. Thank you. I'm glad it's over. Okay. Where are you?
+Thank you. Thank you. I'm glad it's over.
+
+[02:59:33] Caller 12 (Nasser):  
+Okay.
+
+[02:59:34] Art Bell:  
+Where are you?
 
 [02:59:35] Caller 12 (Nasser):  
 I'm in San Antonio, Texas.
@@ -2363,7 +2369,19 @@ Yeah, I think there is a spiritual renaissance going on in the world right now. 
 Thank you very much for the opportunity. I really enjoyed it.
 
 [03:36:36] Art Bell:  
-We'll have you back again. Thank you. Take care, Mark. Okay, that's Mark Macy from INIT. If you want to know more about it, go to my website and go down and click on the link by Mark Macy's name. Anybody out there thinks that there might be another side and that communication from it might be possible? That for them to get to us, they have to become as individual from the collective as we have to become collective from the individual. Pretty fascinating concept. In the dead of night from the high desert, this is Coast to Coast.
+We'll have you back again.
+
+[03:36:38] Mark Macy:  
+Thank you.
+
+[03:36:38] Art Bell:  
+Take care, Mark.
+
+[03:36:39] Mark Macy:  
+Okay, Art.
+
+[03:36:40] Art Bell:  
+That's Mark Macy from INIT. If you want to know more about it, go to my website and go down and click on the link by Mark Macy's name. Anybody out there thinks that there might be another side and that communication from it might be possible? That for them to get to us, they have to become as individual from the collective as we have to become collective from the individual. Pretty fascinating concept. In the dead of night from the high desert, this is Coast to Coast.
 
 [03:39:42] Joe Vaughn:  
 From ABC News. I'm Joe Vaughn. Louise Woodward is hoping to close the door behind her now and resume a normal life in England, the former au pair convicted in the U.S. for killing an eight-month-old boy in her care returned to her homeland during the night. ABC's Linda Albin is here with us live now from the village of Elton, where Woodward finally has been reunited with her family. Linda.
@@ -3179,7 +3197,13 @@ Well, all I would say is be cautious. There have been really amazing, encouragin
 Let's hope so.
 
 [04:24:22] Art Bell:  
-Thank you. Thank you. Take care. Wildcard line, you're on the air. Hi. Going once. Going twice. Gone, huh? East of the Rockies, you're on the air. Hello there.
+Thank you.
+
+[04:24:23] Caller 30:  
+Thank you.
+
+[04:24:23] Art Bell:  
+Take care. Wildcard line, you're on the air. Hi. Going once. Going twice. Gone, huh? East of the Rockies, you're on the air. Hello there.
 
 [04:24:34] Caller 31:  
 Hello.
@@ -3299,10 +3323,22 @@ There's going to be enough satellites up there that we're all going to be able t
 That sounds like a good idea to me. I got a question for you. I sent it just puts you on the lookout for it. I sent you up actually through TRN was one, and it was a FedEx, another package, because I asked you one time about a lady that I know that is has a best-selling book here in the U.S. about the use of women as experiments on steroidal hormones, and used to send you the stuff. So I got in touch with the company and had them send you some stuff up, and I also had them send you because I didn't really know if it made it through, so I had them send you another package too, mate. That's through the post. So if you see a book and a bunch of stuff in there, have a look at it.
 
 [04:29:51] Art Bell:  
-I'll be watching for it, my friend. Thank you. Thanks, Black Box. Take care. Okay, east of the Rockies, you're on the air, hi.
+I'll be watching for it, my friend. Thank you.
+
+[04:29:54] Caller 33 (Mark):  
+Thanks, mate. Bye.
+
+[04:29:54] Art Bell:  
+Take care. Okay, east of the Rockies, you're on the air, hi.
 
 [04:32:45] Caller 34 (Rob):  
-Hi, all right. Hello, great to talk to you.
+Hi, Art.
+
+[04:32:46] Art Bell:  
+Hello.
+
+[04:32:46] Caller 34 (Rob):  
+Great to talk to you.
 
 [04:32:47] Art Bell:  
 Where are you?

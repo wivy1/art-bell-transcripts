@@ -1328,7 +1328,13 @@ Yes. Questions for your guests. So then the government can send someone into the
 Well, in terms of that, they were part and parcel of the Montauk Project, so that they were in this sense aiding and abetting the project. They were assisting in terms of the Montauk Project in terms of the more standardized time travel. That was not alien technology. That was homegrown technology here on Earth. The Germans prior to the end of World War II had functioning time machines. Dr. Neumann had one in the laboratory in '44, and the work that's been done since then after the war was over, has important and strictly homegrown technology that is Earth technology, and in a larger sense, there has been contributions by aliens because of the agreement and the treaty that was made in 1954 with Eisenhower.
 
 [02:09:14] Art Bell:  
-All right, caller. Thank you. Thank you. Out of state, very quickly. You're on the air with Al Bielek in Phoenix.
+All right, caller.
+
+[02:09:15] Caller 13:  
+Thank you.
+
+[02:09:15] Art Bell:  
+Thank you. Out of state, very quickly. You're on the air with Al Bielek in Phoenix.
 
 [02:09:20] Caller 14:  
 Good morning. I had a question about the '38-'39 death ray tests.

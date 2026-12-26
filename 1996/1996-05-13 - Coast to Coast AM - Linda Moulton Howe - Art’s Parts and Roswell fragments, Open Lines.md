@@ -2113,7 +2113,13 @@ I do have... I'm using it here, yes. Uh-huh.
 Huh. Okay, well, we'll keep trying.
 
 [02:24:58] Art Bell:  
-All right. Thank you. Thank you. Take care. So there you are. 1-800-438-0060. East of the Rockies, you're on the air.
+All right. Thank you.
+
+[02:24:59] Caller 45:  
+Thank you.
+
+[02:24:59] Art Bell:  
+Take care. So there you are. 1-800-438-0060. East of the Rockies, you're on the air.
 
 [02:25:11] Caller 46 (Sean):  
 Yes, hi.

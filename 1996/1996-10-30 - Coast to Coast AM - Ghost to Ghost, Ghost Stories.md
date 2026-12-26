@@ -684,7 +684,13 @@ Well, there's a good reason for that, you see. That's because these things are r
 Oh, I knew when she told me. I knew she was telling me the truth.
 
 [00:43:15] Art Bell:  
-She didn't lie. I appreciate your call. Thank you. Now you tell me, was he projecting that, or was it something within him? I don't know. I'm not sure. And I'm not sure that was a ghost either. That may have been closer to pure evil. Wildcard line, you're on the air. Good morning.
+Mm-hmm.
+
+[00:43:16] Caller 8 (Laura):  
+She didn't lie.
+
+[00:43:17] Art Bell:  
+I appreciate your call. Thank you. Now you tell me, was he projecting that, or was it something within him? I don't know. I'm not sure. And I'm not sure that was a ghost either. That may have been closer to pure evil. Wildcard line, you're on the air. Good morning.
 
 [00:43:38] Caller 9 (Diane):  
 Hi, Art.
@@ -2305,7 +2311,13 @@ Yes.
 a foggy image or anything. It was.
 
 [02:01:41] Art Bell:  
-I understand. Something was there, sir. Something was there. Thank you very much for the call. Vermont is kind of a, you know, all of New England for that matter is a little bit older. Goes back to the beginning of our country, and there's a lot of history. Let me put it that way. Thank you very much. Thank you. You take care. West of the Rockies, you're on the air. Good morning.
+I understand. Something was there, sir. Something was there. Thank you very much for the call. Vermont is kind of a, you know, all of New England for that matter is a little bit older. Goes back to the beginning of our country, and there's a lot of history. Let me put it that way. Thank you very much.
+
+[02:01:59] Caller 25:  
+Thank you.
+
+[02:02:00] Art Bell:  
+You take care. West of the Rockies, you're on the air. Good morning.
 
 [02:02:05] Caller 26 (Johnny):  
 Good morning, Art. This is Johnny from Hawaii Kai.
@@ -3818,7 +3830,13 @@ Hi, Mike.
 This is a story about demons.
 
 [03:09:06] Art Bell:  
-Demons. Lucifer. Yes.
+Demons.
+
+[03:09:07] Caller 45 (Mike):  
+Lucifer.
+
+[03:09:07] Art Bell:  
+Yes.
 
 [03:09:08] Caller 45 (Mike):  
 And angels.
@@ -3830,7 +3848,13 @@ All right.
 And it's a true story.
 
 [03:09:11] Art Bell:  
-Well, we don't have a lot of time, so lay it out.
+Well, we don't have a lot of time,
+
+[03:09:12] Caller 45 (Mike):  
+I understand.
+
+[03:09:13] Art Bell:  
+so lay it out.
 
 [03:09:14] Caller 45 (Mike):  
 About a year prior to my sister's death in 1980, my younger sister, she had a couple strokes at my parents' house, and she was incoherent for about a month. She would just babble and she would just stare straight forward. And after she came out of that, we asked her, "Do you remember anything about the time that you were in that state?" And she said, "I remember a half man, half goat - goat-type demon, and it came at me up in the room." She stayed in my parents' room during this time.

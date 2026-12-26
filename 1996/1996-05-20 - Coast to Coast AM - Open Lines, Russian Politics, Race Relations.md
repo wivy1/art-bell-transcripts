@@ -208,16 +208,40 @@ Yes, I did. Thank you.
 There you are.
 
 [00:32:03] Caller 4:  
-I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away than absolutely necessary to reduce their cost to make maximum
+I wanted to find out if there's any relevance in Arco Advanced Power Technologies with their involvement, or they had been involved early on in the HAARP project, that the purpose of their being involved more than anything else was to sell oil to the HAARP project because it would involve only having to sell oil directly right there in Alaska rather than having to transport it any further away
+
+[00:32:34] Art Bell:  
+Mm-hmm.
+
+[00:32:34] Caller 4:  
+than absolutely necessary to reduce their cost to make maximum profit.
 
 [00:32:37] Art Bell:  
-Profit. The last word I heard on HAARP was that it had been at least temporarily shut down. Right. I'm not sure that's accurate, but that's what I heard.
+The last word I heard on HAARP was that it had been at least temporarily shut down.
+
+[00:32:44] Caller 4:  
+Right.
+
+[00:32:44] Art Bell:  
+Now, I'm not sure that's accurate, but that's what I heard.
 
 [00:32:47] Caller 4:  
 Yeah, the last that I had heard is that funding had been froze, but they had still gone ahead with testing in that. So where the money or funds came from, or whether they had funds left over in reserve from what had been approved and given to them in prior time is the only thing I could figure, or whether private interest behind it is actually funding it to accelerate their program.
 
 [00:33:14] Art Bell:  
-Yes, I'm not sure, and I can't tell you about Arco. I see. All right. Thank you very much. Thank you, sir, and have a good morning. First time caller line, you're on the air. Hi.
+Yes, I'm not sure, and I can't tell you about Arco.
+
+[00:33:17] Caller 4:  
+I see.
+
+[00:33:18] Art Bell:  
+All right.
+
+[00:33:19] Caller 4:  
+Thank you very much.
+
+[00:33:19] Art Bell:  
+Right. Thank you, sir, and have a good morning. First time caller line, you're on the air. Hi.
 
 [00:33:44] Caller 5 (Robert):  
 Hi, how are you doing, Art?
@@ -804,7 +828,13 @@ Yeah. So, but I just think that's incredible. I mean, you know, normally if you'
 Yep. Well, that makes two of us.
 
 [01:06:03] Caller 15 (Mike):  
-All right. Thank you very Much. Bye.
+All right. Well, thank-
+
+[01:06:03] Art Bell:  
+Thank you very much.
+
+[01:06:04] Caller 15 (Mike):  
+Bye.
 
 [01:06:04] Art Bell:  
 Take care. Yes, very interesting indeed. And I want to know more about that craft. East of the Rockies, you're on the air. Top of the morning. Hello.
