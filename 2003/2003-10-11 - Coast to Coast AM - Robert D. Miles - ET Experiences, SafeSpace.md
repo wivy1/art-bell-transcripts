@@ -1233,7 +1233,7 @@ Okay.
 And I'm sorry that I admitted that detail.
 
 [01:28:50] Art Bell:  
-That's all right. I did. I mean, I don't expect you to hit everything. It's just that there was a question out of the blue. That's a good one too. Yeah. All right. So now presumably you've just landed on Jupiter. Small point here, but you know Jupiter. Well, Jupiter. It's such a big place, Robert. It's just so big that the gravity alone would turn you into jelly if you were on Jupiter. So, describe what happened. I guess when when when the craft comes down, it lands. It said we're about. She said we're about to land. The landing occurs. Anything special there? And then what?
+That's all right. I did. I mean, I don't expect you to hit everything. It's just that there was a question out of the blue. That's a good one too. Yeah. All right. So now presumably you've just landed on Jupiter. Small point here, but you know Jupiter. Well, Jupiter. It's such a big place, Robert. It's just so big that the gravity alone would turn you into jelly if you were on Jupiter. So, describe what happened. I guess when the craft comes down, it lands. It said we're about. She said we're about to land. The landing occurs. Anything special there? And then what?
 
 [01:29:31] Robert D. Miles:  
 Nothing special on the landing. Disembarked down a rampway. Looked back, and a beautiful saucer-shaped craft that I was getting out of. Probably 150 feet in diameter.

@@ -398,7 +398,7 @@ Oh my God!
 That's how quickly the technology is moving along.
 
 [00:57:31] Art Bell:  
-Well, all right. Let's try and get a sense of what this technology could mean. You, you, you gave as perhaps a perfect example our DNA structure, and our DNA structure, from again from our point of view, is filled with flaws. If you were able to take a nanobiological combination little machine and send it in there to I don't know get rid of cancer.
+Well, all right. Let's try and get a sense of what this technology could mean. You gave as perhaps a perfect example our DNA structure, and our DNA structure, from again from our point of view, is filled with flaws. If you were able to take a nanobiological combination little machine and send it in there to I don't know get rid of cancer.
 
 [00:58:02] Douglas Mulhall:  
 Well, actually, let's start with the medical side and let's talk about what a lot of the some of the products that are advertised on your programs talk about, and that is combating aging and the diseases-

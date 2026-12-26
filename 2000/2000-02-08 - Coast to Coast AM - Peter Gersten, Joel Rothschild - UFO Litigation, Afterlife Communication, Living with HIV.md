@@ -1122,7 +1122,7 @@ No, it's not killing me, and I haven't had a serious opportunistic infection in 
 Well, then maybe Albert's message was specifically for you. Maybe he was looking down a timeline and saw that you could live a productive life. Bingo. And so, hence the words.
 
 [01:38:08] Joel Rothschild:  
-You got it, and and and there you have it. It wasn't meant to be a book, and it wasn't meant for other people. These messages and these signals were really specific to me. In the way that it came into being into a book and to sharing this, is that things would happen with friends, like a hummingbird landing on me, and friends said you got to write this. Everybody said you got to write this. You got to write this. So of course this is very personal experience. It wasn't meant to be shared. It wasn't meant for a radio show or a television show.
+You got it, and there you have it. It wasn't meant to be a book, and it wasn't meant for other people. These messages and these signals were really specific to me. In the way that it came into being into a book and to sharing this, is that things would happen with friends, like a hummingbird landing on me, and friends said you got to write this. Everybody said you got to write this. You got to write this. So of course this is very personal experience. It wasn't meant to be shared. It wasn't meant for a radio show or a television show.
 
 [01:38:34] Art Bell:  
 I got you.

@@ -1187,7 +1187,7 @@ You probably scared Ed Dames.
 I don't know. I didn't ask him if.
 
 [01:42:53] Art Bell:  
-I don't know. I'm just sitting here listening intently, and I mean, I, I, I can see that if you were doing this, then you would have worried Ed. You would have worried me. That's this is pretty dark stuff, and you know full well the average Christian reaction to the what I've been hearing here is you're dealing, communicating with remote viewing demons, and you know they will do the worst. They're the trickiest. They will lead you down the wrong path. That's what their demons are.
+I don't know. I'm just sitting here listening intently, and I mean, I can see that if you were doing this, then you would have worried Ed. You would have worried me. That's this is pretty dark stuff, and you know full well the average Christian reaction to the what I've been hearing here is you're dealing, communicating with remote viewing demons, and you know they will do the worst. They're the trickiest. They will lead you down the wrong path. That's what their demons are.
 
 [01:43:26] Aaron C. Donahue:  
 Yeah, that's what they. I'd like to liberate the demons from that that false impression,

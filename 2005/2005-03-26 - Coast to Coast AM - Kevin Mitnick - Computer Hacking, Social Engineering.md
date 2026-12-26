@@ -1457,7 +1457,7 @@ Right. Exactly.
 The government did your PR campaign.
 
 [01:53:17] Kevin Mitnick:  
-The government did the PR campaign, which I absolutely had no control of, and a lot of people know my name today because of it. But I rather be known today based on my my my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
+The government did the PR campaign, which I absolutely had no control of, and a lot of people know my name today because of it. But I rather be known today based on my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
 
 [01:53:37] Art Bell:  
 Yeah, but you know it, and I know it, Kevin. On your tombstone, if they were telling the truth, they'd say Kevin the Hacker Mitnick. I mean, people get typecast, and you definitely are

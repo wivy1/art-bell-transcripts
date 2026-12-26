@@ -1149,7 +1149,7 @@ In the placenta that we just throw away after the birth,
 Right.
 
 [01:46:05] Ronald Klatz:  
-And people are taking those stem cells now and and and just dropping, you know, dripping them into individuals through an IV for a shotgun approach for rejuvenation.
+And people are taking those stem cells now and just dropping, you know, dripping them into individuals through an IV for a shotgun approach for rejuvenation.
 
 [01:46:16] Art Bell:  
 And what are the early reports?

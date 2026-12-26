@@ -896,7 +896,7 @@ What I found out though is that when you're packing them into the body of the ro
 Yeah,
 
 [01:09:12] Art Bell:  
-They hit each other, and and and when they do, you know, the entire thing goes off.
+They hit each other, and when they do, you know, the entire thing goes off.
 
 [01:09:19] Ky Michaelson:  
 Yeah, I I don't I don't want to see over the air the right way to do it. But you were right on the right track.

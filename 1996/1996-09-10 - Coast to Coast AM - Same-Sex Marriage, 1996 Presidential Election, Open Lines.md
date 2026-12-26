@@ -1624,7 +1624,7 @@ Thank you, Art. How you doing?
 All right. Struggle. You know, really struggling with this in a lot of ways.
 
 [02:21:27] Caller 24:  
-Well, and I appreciate your dilemma, and I, I, I think that it's wonderful that so many of the people that are calling in are really struggling too.
+Well, and I appreciate your dilemma, and I think that it's wonderful that so many of the people that are calling in are really struggling too.
 
 [02:21:36] Art Bell:  
 Well, they ought to be.
