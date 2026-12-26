@@ -169,18 +169,40 @@ Yes,
 And then they will stay dormant through the cold weather, and nobody knows what the hell is going to happen when the weather gets warm again. And it could be either better or it could be far worse. We got that warning from Linda.
 
 [00:24:59] William Thomas:  
-The officials of New York City and state would agree with her. They're very concerned. Also, they're concerned the birds will fly into warmer climates to the south and continue to incubate that virus throughout the winter in warmer regions. And now, Patty Doyle and I have just learned that Plum Island is a bio level biohazard level five lab. Five, only such lab in the United States.
+The officials of New York City and state would agree with her. They're very concerned. Also, they're concerned the birds will fly into warmer climates to the south and continue to incubate that virus throughout the winter in warmer regions. And now, Patty Doyle and I have just learned that Plum Island is a bio level- biohazard level five lab.
+
+[00:25:26] Art Bell:  
+Five?
+
+[00:25:26] William Thomas:  
+It is the only such lab in the United States.
 
 [00:25:28] Art Bell:  
-Five. I have never heard of a five.
+Five! Bio-
 
-No, I haven't either. Four was like the worst, like Ebola. They would have in a level four lab, right? That's
+[00:25:29] William Thomas:  
+I have never heard of a five.
+
+[00:25:31] Art Bell:  
+No, I haven't either. Four was like the worst, like Ebola. They would have in a level four lab, right?
 
 [00:25:38] William Thomas:  
-Right. That's outbreak and Preston's hot zone book and people wearing spacesuits. Yeah, yeah, yeah. Being careful not to prick their fingers because these pathogens in a level four have no known antidote. All
+That's right. That's Outbreak and Preston's Hot Zone book and people-
+
+[00:25:41] Art Bell:  
+Yeah.
+
+[00:25:41] William Thomas:  
+Wearing spacesuits, and-
+
+[00:25:42] Art Bell:  
+Yeah, yeah, yeah.
+
+[00:25:43] William Thomas:  
+Being careful not to prick their fingers because these pathogens in a level four have no known antidote.
 
 [00:25:49] Art Bell:  
-Right, we're probably going to have to get Patty Doyle on, but in a minute I think we're going to get the guest we have on. On the on the on the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
+All right, we're probably going to have to get Patty Doyle on, but in a minute I think we're going to get the guest we have on. On the on the on the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
 
 [00:26:08] Art Bell:  
 Are you listening? Well,

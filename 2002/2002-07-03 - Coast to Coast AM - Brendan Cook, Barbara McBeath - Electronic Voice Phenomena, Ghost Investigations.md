@@ -602,7 +602,10 @@ Yes. The reason that we go out at night most of the time is for our infrared equ
 Plus, you probably have day jobs, huh?
 
 [00:52:28] Barbara McBeath:  
-Yes. Most of us do. There's one that works nice, but it's more quiet. The hubbub of the day is gone, and it's more quiet at that time, and so there's less interruption, and it you know we're able to use our infrared equipment in the dark better. It doesn't work during the day, but just to strictly record for EVP, you can do that any hour of the day. You don't have to wait for the sun to go down and go into a graveyard. You can take a stroll at noon.
+Yes. Most of us do. There's one that works nights, but it's more quiet. The hubbub of the day is gone, and it's more quiet at that time, and so there's less interruption, and it you know we're able to use our infrared equipment in the dark better. It doesn't work during the day, but just to strictly record for EVP, you can do that any hour of the day. You don't have to wait for the sun to go down and go into a graveyard. You can take a stroll at noon.
+
+[00:53:01] Art Bell:  
+Mm-hmm.
 
 [00:53:02] Art Bell:  
 Ah, the implication being then, graveyards are good because the spirits of the dead hang around their old bodies.

@@ -1786,17 +1786,38 @@ Okay.
 [02:16:57] Caller 19 (Doctor Independent):  
 Three things are what's wrong with our country. One third of it is the Democrat hierarchy. One third of it is the hierarchy of the Republican Party, and the third, the other third is the voter who won't go out and vote. That's what's wrong with our country.
 
+[02:17:12] Caller 19 (Doctor Independent):  
+Now-
+
 [02:17:12] Art Bell:  
-Now, while we're on that subject, I've got to go do that today. We've got primaries here today, and so we had
+While we're on that subject-
+
+[02:17:14] Caller 19 (Doctor Independent):  
+Yes.
+
+[02:17:15] Art Bell:  
+I've got to go do that today. We've got primaries here today, and so-
 
 [02:17:20] Caller 19 (Doctor Independent):  
-Them here today. A
+Yep, we had them here today.
 
 [02:17:21] Art Bell:  
-Little later today, I've got to go out and and and vote. Actually, that's wrong. That was yesterday. I'm sorry. That was yesterday. Well, now yesterday, yes.
+A little later today, I've got to go out and- and- and vote. Actually, that's wrong. That was yesterday. I'm sorry. That was yesterday.
+
+[02:17:29] Caller 19 (Doctor Independent):  
+Yeah.
+
+[02:17:29] Art Bell:  
+Well, now yesterday, yes.
 
 [02:17:31] Caller 19 (Doctor Independent):  
-Now is yesterday. Tomorrow is tomorrow.
+Now it's yesterday. Tomorrow's-
+
+[02:17:32] Art Bell:  
+Yeah.
+
+[02:17:32] Caller 19 (Doctor Independent):  
+Tomorrow.
 
 [02:17:32] Art Bell:  
 Two hours and twenty some odd minutes.

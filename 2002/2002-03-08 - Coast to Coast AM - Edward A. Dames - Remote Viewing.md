@@ -103,13 +103,13 @@ Hi again. I watched the Maury Povich show today, and they were talking about gho
 Oh.
 
 [00:28:28] Caller 3 (Maureen):  
-And I think yes, and they did some EVP.
+And hauntings, yes, and they did some EVP.
 
 [00:28:33] Art Bell:  
 Oh, did they?
 
 [00:28:34] Caller 3 (Maureen):  
-Yes, and I I I taped the show and I put transferred it onto my cassette tape.
+Yes, and I I I taped the show and I put- transferred it onto my cassette tape.
 
 [00:28:40] Art Bell:  
 Right.

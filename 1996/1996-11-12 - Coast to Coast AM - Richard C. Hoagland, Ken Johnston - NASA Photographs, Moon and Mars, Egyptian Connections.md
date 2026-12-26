@@ -304,10 +304,10 @@ It it was incredible. I at first when we got there, you know, the press was all 
 You bet.
 
 [00:34:23] Dana:  
-And and excitement that just started to come up in everyone. I know it did in me. And I was like taking pictures. Of course, it was you know my video camera and still pictures, and I think I used my whole roll of film just on the first, I mean, when it just left the ground. I've never experienced anything like that, and it was.
+And and excitement that just started to come up in everyone. I know it did in me. And I was like taking pictures. Of course, it was you know my video camera and still pictures, and I think I used my whole roll of film just on the first, I mean, when it just left the ground. I've never experienced anything like that. And it was-
 
 [00:34:46] Art Bell:  
-No, I can understand how the press, after the event, after the thing is finally gone, becomes a small dot and then is finally gone. Suddenly, their attention would turn toward what it's going to do, and Richard and Ken would represent a definite hook, an angle for anybody in the press with regard to something beyond the physicality of the launch. And so I understand how they would turn their attention suddenly to Richard.
+Well, I can understand how the press, after the event, after the thing is finally gone, becomes a small dot and then is finally gone. Suddenly, their attention would turn toward what it's going to do, and Richard and Ken would represent a definite hook, an angle for anybody in the press with regard to something beyond the physicality of the launch. And so I understand how they would turn their attention suddenly to Richard.
 
 [00:35:18] Dana:  
 Yeah, I really think if they, we wouldn't have had the Richard wouldn't have had his poster and information there that they probably would have just filmed it and then left and gone to the press conference and it would not have had the impact that it did with the press definitely.

@@ -1282,13 +1282,31 @@ Once again, here I am. My guests at the moment: Doctor Jonathan Reed, Robert Rai
 Atlanti.
 
 [01:50:47] Art Bell:  
-I'm sorry, A T A T L A N T I. Right. Yeah. And you've been in MUFON for how long?
+I'm sorry, A-T-
+
+[01:50:48] Shawn Atlanti:  
+Pretty close.
+
+[01:50:49] Art Bell:  
+A-T-L-A-N-T-I, right?
+
+[01:50:50] Shawn Atlanti:  
+Yeah, yeah.
+
+[01:50:51] Art Bell:  
+And you've been in MUFON for how long?
 
 [01:50:53] Shawn Atlanti:  
 Oh, about 11 years.
 
 [01:50:55] Art Bell:  
-11 years in MUFON. All right. So you've been interfaced with all of this evidence, a lot of which the public has not seen, specifically the videotape.
+11 years in MUFON. All right. So you've been interfaced with all of this evidence-
+
+[01:51:00] Shawn Atlanti:  
+Yeah.
+
+[01:51:00] Art Bell:  
+A lot of which the public has not seen, specifically the videotape.
 
 [01:51:04] Shawn Atlanti:  
 That's correct.
@@ -1303,37 +1321,49 @@ Well, it's very impressive. Yeah, it's very impressive. I think it's real, and I
 And have you brought it to other MUFON members?
 
 [01:51:30] Shawn Atlanti:  
-Well, there were some MUFON members in the audience. The local section director was there, and I think the other section director was there also. And there were a number of MUFON members in the audience. I did talk. I did call Walt Andrus today, though. Oh,
+Well, there were some MUFON members in the audience. The local section director was there, and I think the other section director was there also. And there were a number of MUFON members in the audience. I did talk- I did call Walt Andrus today, though. Okay.
 
 [01:51:47] Art Bell:  
-Walt Andrus, really?
+Oh, Walt Andrus, really?
 
 [01:51:47] Shawn Atlanti:  
-Yes. And told him I was going to be on the program.
+Yes. And told him I was going to be on the program, and-
 
 [01:51:50] Art Bell:  
 Kind of the founding father of MUFON.
 
 [01:51:52] Shawn Atlanti:  
-Right. And he said that he did not endorse the story at this point in time. Okay.
+Right. And he said that he did not endorse the story at this point in time. Okay. Well-
 
 [01:51:57] Art Bell:  
 Has he seen the evidence?
 
 [01:51:58] Shawn Atlanti:  
-No, he hasn't. And that's the problem. A lot of people haven't seen the evidence, the video, I know, and everything. And now you're having a lot of this analyzed, the photos and everything. And like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
+No, he hasn't. And that's the problem. A lot of people haven't seen the evidence, the video-
+
+[01:52:05] Art Bell:  
+I know.
+
+[01:52:05] Shawn Atlanti:  
+And everything. And now you're having a lot of this analyzed, the photos and everything. And like I said, I saw the photos of the obelisk. Also, I saw side angles and close ups to that it's not a prop or anything.
 
 [01:52:17] Art Bell:  
 No.
 
 [01:52:18] Shawn Atlanti:  
-No. Or or there's not a string hanging down and all the rest of those.
+No. Or or there's not a string hanging down and-
 
-[01:52:21] Art Bell:  
+[01:52:20] Art Bell:  
 No.
 
+[01:52:20] Shawn Atlanti:  
+All the rest of those.
+
+[01:52:21] Art Bell:  
+No, none of that.
+
 [01:52:22] Robert Raith:  
-None of that. It's clearly a three dimensional object.
+It's clearly a three-dimensional object.
 
 [01:52:24] Art Bell:  
 Clearly. And the negatives are valid. Now, I suppose people will say, well, maybe okay, fine. You've got the negatives, so they are real pictures. But maybe it was a prop, sort of like a movie prop or something.

@@ -2892,16 +2892,22 @@ How long have you been around?
 How long have I been around? Since 1919.
 
 [02:39:16] Art Bell:  
-1919. Mm hmm. And and yet you sound, well, like you might be in your thirties.
+1919?
+
+[02:39:17] Caller 41:  
+Mm-hmm.
+
+[02:39:18] Art Bell:  
+And y- and yet you sound, well, like you might be in your thirties.
 
 [02:39:22] Caller 41:  
 No, I'm seventy-seven.
 
 [02:39:24] Art Bell:  
-You're seventy-seven.
+You're seventy-seven?
 
 [02:39:25] Caller 41:  
-Mm
+Mm-hmm.
 
 [02:39:26] Art Bell:  
 How do you know you're immortal?

@@ -1210,7 +1210,13 @@ I don't have a timeline on it. I know that it's that it will occur a collapsing 
 And there are yeah, there are many that say what will happen is the magnetic field will collapse, and for a period of time, short or long, nobody really knows. There will be essentially no magnetic field. It'll be neutral, and then it will switch. Do you have any sense of whether there'll be a period of time in between, or whether it'll be a very quick process?
 
 [01:36:57] Edward A. Dames:  
-I don't have a sense for that, Art. Okay, but but we do we do have an idea that it is it is going to happen. Our guess, though, is around 2010. That's just a guess.
+I don't have a sense for that, Art.
+
+[01:37:00] Art Bell:  
+Okay.
+
+[01:37:00] Edward A. Dames:  
+But- but we do, we do have an idea that it is it is going to happen. Our guess, though, is around 2010. That's just a guess.
 
 [01:37:10] Art Bell:  
 2010\. All right. East of the Rockies, you're on the air with Major Ed Dames. Hi.
@@ -1228,64 +1234,175 @@ I'm in Erie, Pennsylvania.
 Okay.
 
 [01:37:18] Caller 6:  
-It's always hard to tell if it's you that's next or not. I know. How can you tell me how to notice whether that you're next
+It's always hard to tell if it's you that's next or not.
+
+[01:37:22] Art Bell:  
+I know.
+
+[01:37:23] Caller 6:  
+How can you tell me how to notice whether that you're next or-
 
 [01:37:27] Art Bell:  
-Or? Well, the only thing you can go by is you notice when I push the button, you hear a noise, a little noise. That means it's you. Okay,
+Well, the only thing you can go by is you notice when I push the button, you hear a-
+
+[01:37:31] Caller 6:  
+That noise?
+
+[01:37:32] Art Bell:  
+A little noise.
+
+[01:37:33] Caller 6:  
+Yeah.
+
+[01:37:34] Art Bell:  
+That means it's you.
 
 [01:37:36] Caller 6:  
-I'll keep that in mind. I had two questions. One, I hate to dig up what we've already covered, but the question-I don't know-I forget his name. The question earlier was asked about the disc, the Schiffer disc on Mars. Oh,
+Okay. I'll keep that in mind. I had two questions. One, I hate to dig up what we've already covered, but the question-I don't know-I forget his name. The question earlier was asked about the disc, the Schiffer disc on Mars.
 
 [01:37:58] Art Bell:  
-Major Ed Dames.
+Oh, Major Ed Dames.
 
 [01:37:58] Caller 6:  
-Yeah, yeah. Okay, and and what about it? And the guy asked about whether NASA was aware of that or not, and and if so, yes. How come they're not revealing this, yes, and that kind of got glossed over.
+Yeah.
+
+[01:37:59] Art Bell:  
+Yeah. Okay, and- and what about it?
+
+[01:38:02] Caller 6:  
+And the guy asked about whether NASA was aware of that or not, and- and if so-
+
+[01:38:12] Art Bell:  
+Yes.
+
+[01:38:12] Caller 6:  
+How come they're not revealing this?
+
+[01:38:15] Art Bell:  
+Yes.
+
+[01:38:15] Caller 6:  
+And that kind of got glossed over.
 
 [01:38:19] Art Bell:  
 Well, not exactly. I think Ed more or less said no, but his comment about NASA was that he had never seen such arrogance. Is that about right, Ed?
 
 [01:38:29] Edward A. Dames:  
-Here's the picture. Remember, I mentioned about the Soviets. They had additional photos that they did not release to the public. They're aware of this other vehicle. I'll call a vehicle this object that rose up from the surface of Mars. The thing that flashed that particle beam into the Phobos two spacecraft was in orbit around Mars. It was a long cylindrical vehicle, cylindrical object. The thing that rose up from the surface of Mars was a sand dollar shape, very large, maybe uh 20 meters across sand dollar shaped object uh the russians have had photos of that and they communicated these ideas uh to NASA now put yourself in a position of a NASA scientist or administrator what would you do nothing what can you do what would you think would you go to the american people and say well the russians said this or they have this photography and you know you there's nothing nothing that you would do. But they just keep on keeping on.
+Here's the picture. Remember, I mentioned about the Soviets. They had additional photos that they did not release to the public. They're aware of this other vehicle. I'll call a vehicle this object that rose up from the surface of Mars. The thing that flashed that particle beam into the Phobos two spacecraft was in orbit around Mars. It was a long cylindrical vehicle, cylindrical object. The thing that rose up from the surface of Mars was a sand dollar shape, very large, maybe uh 20 meters across sand dollar shaped object uh the russians have had photos of that and they communicated these ideas uh to NASA now put yourself in a position of a NASA scientist or administrator what would you do nothing what can you do what would you think would you go to the american people and say well the russians said this or they have this photography and you know you there's nothing nothing that you would do.
+
+[01:39:32] Art Bell:  
+But they-
+
+[01:39:32] Edward A. Dames:  
+You would just keep on keeping on.
 
 [01:39:33] Art Bell:  
 Yeah, but obviously somebody then at NASA knows something more.
 
 [01:39:37] Edward A. Dames:  
-There are individuals at NASA to do yes.
+There are individuals at NASA that do, yes.
 
 [01:39:40] Art Bell:  
 Oh, there was.
 
 [01:39:40] Edward A. Dames:  
-But that's not politically correct to suggest that. Again, we hark back to the end. That's the UFO enigma. No, no government in the world is going to say that they don't know, because governments are supposed to have all the answers. People, when they run to the government, they run with the expectation that the government will know and be able to help them. The last answer in the world that a citizen of a country like the United States wants to hear from their leaders, scientific or political, is we don't know.
+But that's not politically correct to suggest that. Again-
+
+[01:39:43] Art Bell:  
+I know.
+
+[01:39:44] Edward A. Dames:  
+We hark back to the same old bugbear about the- and that's the UFO enigma. No, no government in the world is going to say that they don't know, because governments are supposed to have all the answers. People, when they run to the government, they run with the expectation-
+
+[01:40:05] Art Bell:  
+That's right.
+
+[01:40:05] Edward A. Dames:  
+That the government will know and be able to help them.
+
+[01:40:07] Art Bell:  
+That's-
+
+[01:40:08] Edward A. Dames:  
+The last answer in the world that a citizen of a country like the United States wants to hear from their leaders, scientific or political, is we don't know.
 
 [01:40:18] Art Bell:  
-Actually, you never you never hear that. You really never hear that. That's right. Why do you say maybe the closest they've come to it? But even at that, there have been all sorts of assurances. Caller, does that answer question?
+Actually, you never- you never hear that.
+
+[01:40:20] Edward A. Dames:  
+That's right.
+
+[01:40:20] Art Bell:  
+You really never hear that.
+
+[01:40:21] Edward A. Dames:  
+That's right.
+
+[01:40:21] Art Bell:  
+Y2K may be the closest they've come to it, but even at that, there have been all sorts of assurances. Caller, does that answer your question?
 
 [01:40:30] Caller 6:  
-Yeah, that does. I have another quick one, if I could. Go. just pertaining the idea. I hate to sound conspiratorial, but to me. No problem. Or paranoid, but to me paranoia is just nothing but including all possibilities in your thought processes. And my mind immediately goes to well, because Ed was talking earlier about there's a certain threshold at which a certain the collective comes to a consensus, so to speak. Yes. And there's a certain threshold at which it's not known or you can't you can't view it be that Ed could come on, or anybody could come on your show, or whose ever show, and say and suggest something, and then that might kind of subliminally, the indication,
+Yeah, that does. I had another quick one, if I could.
+
+[01:40:33] Art Bell:  
+Go.
+
+[01:40:35] Caller 6:  
+Just pertaining the idea. I hate to sound conspiratorial, but to me-
+
+[01:40:41] Art Bell:  
+No problem.
+
+[01:40:42] Caller 6:  
+Or paranoid, but-
+
+[01:40:44] Art Bell:  
+No prob-
+
+[01:40:44] Caller 6:  
+To me paranoia is just nothing but including all possibilities in your thought processes. And my mind immediately goes to well, because Ed was talking earlier about there's a certain threshold at which a certain- the collective comes to a consensus, so to speak.
+
+[01:41:08] Art Bell:  
+Yes.
+
+[01:41:08] Caller 6:  
+And there's a certain threshold at which it's not known or you can't- you can't view that. So couldn't it be that Ed could come on, or anybody could come on your show, or whose ever show, and say and suggest something, and then that might kind of subliminally-
+
+[01:41:28] Art Bell:  
+You mean a sug-
+
+[01:41:29] Caller 6:  
+The indication-
 
 [01:41:30] Art Bell:  
-Suggestion injected into the subconscious.
+A suggestion injected into the subconscious.
 
 [01:41:33] Caller 6:  
-Yeah, and then everybody, so everybody starts thinking along those lines. Oh yeah, that's going to happen, whether they know it or not. Yeah,
+Yeah, and then-
+
+[01:41:33] Art Bell:  
+Collective-
+
+[01:41:34] Caller 6:  
+Everybody- so everybody starts thinking along those lines. Oh yeah, that's going to happen, whether they know it or not. Yeah,
 
 [01:41:38] Art Bell:  
-Oh no, it's a tremendous question. Ed, a sort of a subliminal thought injected into the collective unconscious, possible? Well,
+Oh no, it's a tremendous question. Ed, a sort of a subliminal thought injected into the collective unconscious, possible?
 
 [01:41:48] Edward A. Dames:  
-I mean that's really in terms of memes and paradigms. I'm familiar with the concept of a meme, a modern concept. A meme is an idea, true or false, right or wrong, that gets started and picks up speed, and then it becomes the paradigm, the given. And so, how those things affect society and social steering is really up to people and the culture. And there's a lot of factors involved. Catastrophe theory or state space analysis is a good way to analyze the trajectory of memes and how they evolve into to paradigms. Whether or not those kinds of things eventuate in actions or behaviors is problematic. If they do, we can remote
+Well, I mean that's really in terms of memes and paradigms. Are you familiar with the concept of a meme? A modern concept. A meme is an idea, true or false, right or wrong, that gets started and picks up speed, and then it becomes the paradigm, the-
 
-[01:42:33] Art Bell:  
-View
+[01:42:06] Art Bell:  
+Yes.
 
-[01:42:33] Edward A. Dames:  
-It.
+[01:42:06] Edward A. Dames:  
+Given. And so, how those things affect society and social steering is really up to people and the culture. And there's a lot of factors involved. Catastrophe theory or state space analysis is a good way to analyze the trajectory of memes and how they evolve into to paradigms. Whether or not those kinds of things eventuate in actions or behaviors is problematic. If they do, we can remote view it.
 
-[01:42:33] Art Bell:  
-I'm not sure that answered my question. If somebody wanted to inject into the collective unconscious concept that oh hell I don't know, the sun is going to explode and wipe out Earth or whatever some some major something like that. Would that
+[01:42:34] Art Bell:  
+Oh.
+
+[01:42:37] Art Bell:  
+I'm not sure that answered my question. If somebody wanted to inject into the collective unconscious a concept that, oh hell, I don't know, the sun is going to explode and wipe out Earth or whatever, some- some major something like that. Would that-
 
 [01:42:59] Edward A. Dames:  
 We can discriminate in technical remote viewing between an idea and a physic just in the idea itself.
