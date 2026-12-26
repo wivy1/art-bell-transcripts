@@ -1001,7 +1001,7 @@ First time caller line, you're on the air.
 Yeah. How you doing, Art?
 
 [01:43:47] Art Bell:  
-I should call this instead of coast to coast from cell to cell.
+I should call this instead of Coast to Coast from cell to cell.
 
 [01:43:51] Caller 7:  
 Ah, no doubt. This is a payback for all the yeah downgrading of cell phones. It's coming back to haunt you.

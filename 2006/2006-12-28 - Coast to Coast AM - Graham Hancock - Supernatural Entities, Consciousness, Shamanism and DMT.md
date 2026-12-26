@@ -351,7 +351,7 @@ Hello, Art. Tom begged me not to be repetitive like everybody, but in my heart, 
 Thank you.
 
 [00:38:33] Caller 9 (Richard):  
-I called because a couple of weeks ago, you spoke of the now global availability of coast to coast through the internet and everything. But I tried that night to call you and say, Art, I think I was ahead of the curve. I used to work. I was a technical operations manager for one of the major television networks, and I did a lot of broadcasts from overseas. And I could always talk my satellite operators into taking a spare audio channel and piping you to me wherever I was-St. Petersburg, Moscow, Kuwait, you name it.
+I called because a couple of weeks ago, you spoke of the now global availability of Coast to Coast through the internet and everything. But I tried that night to call you and say, Art, I think I was ahead of the curve. I used to work. I was a technical operations manager for one of the major television networks, and I did a lot of broadcasts from overseas. And I could always talk my satellite operators into taking a spare audio channel and piping you to me wherever I was-St. Petersburg, Moscow, Kuwait, you name it.
 
 [00:39:17] Art Bell:  
 Well, we have some hours now on the Armed Forces Network, which gets it to Iraq and all of these out-of-the-way places. Well, well.

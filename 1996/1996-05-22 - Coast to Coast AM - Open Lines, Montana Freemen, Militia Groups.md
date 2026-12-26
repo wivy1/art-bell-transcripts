@@ -1355,7 +1355,7 @@ And I'd like to apologize too to all the people that when I got on the phone, th
 I know. I thank you, my friend, and I hope you make it through. Yeah, we're going to have. Let me promote this again because it is important. He was on 60 Minutes this last Sunday. It was actually all things considered with Kevorkian, with the story on Russia, and the story on the man who wrote the Turner Diaries. One of the best 60 Minutes programs in probably the last year or two. This Turner Diaries thing. Unbelievable. So I'm going to have Dr. Pierce on. I talked with Dr. Pierce earlier today, and I asked what I thought of his book, and I told him honestly what I thought of his book. But I said that will not preclude you're getting a fair interview, and by that I mean that I'm not going to rip him apart. I'm going to let him say what he wants to say, and you might have a hint if you saw the 60 Minutes program of what he believes. And we will listen fairly because that's what I do on this program. And despite what my own personal circumstance may be or the way I feel, I will do that as you must have learned by now for anybody. We'll be right back.
 
 [01:40:00] Art Bell:  
-And now you're on the air, coast to coast, AM with Art Bell. Where are you, please?
+And now you're on the air, Coast to Coast, AM with Art Bell. Where are you, please?
 
 [01:40:08] Caller 17 (Doctor):  
 I'm in Vancouver.

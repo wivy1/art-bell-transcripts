@@ -29,7 +29,7 @@ It has. It's been I think over a decade since we've done a program together, and
 Oh yes.
 
 [00:10:50] Peter Davenport:  
-Over the course of a decade or so, maybe a little bit less. But we did some really, really interesting programs by my measure. The one that stands out in my mind is the night of the Phoenix Lights. I was on that on coast to coast with you. You were getting calls. I was getting calls. We had no idea what had happened.
+Over the course of a decade or so, maybe a little bit less. But we did some really, really interesting programs by my measure. The one that stands out in my mind is the night of the Phoenix Lights. I was on that on Coast to Coast with you. You were getting calls. I was getting calls. We had no idea what had happened.
 
 [00:11:12] Art Bell:  
 Starting to compare notes, and we're going holy mackerel, Something big's going on here.

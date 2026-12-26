@@ -20,7 +20,7 @@ No, they really are. So that's why I'm here, and that's what's coming in the spr
 Oh yes.
 
 [00:01:39] Linda Moulton Howe:  
-And as I was watching the sun go down this afternoon on this beautiful Willamette River in Portland, I began to think about the fact that the Egyptians used to bring greenery into their homes at the winter solstice to encourage the gods to renew the vigor of the new planting cycle. And it wasn't until the 1600s that the ancient December rituals for birth and renewal were joined to celebrate Christ's birth, and Christmases began. And I've been thinking back over the past 12 months of stories that I've reported on Dreamland and coast to coast since last December, 12 months ago, that comet.
+And as I was watching the sun go down this afternoon on this beautiful Willamette River in Portland, I began to think about the fact that the Egyptians used to bring greenery into their homes at the winter solstice to encourage the gods to renew the vigor of the new planting cycle. And it wasn't until the 1600s that the ancient December rituals for birth and renewal were joined to celebrate Christ's birth, and Christmases began. And I've been thinking back over the past 12 months of stories that I've reported on Dreamland and Coast to Coast since last December, 12 months ago, that comet.
 
 [00:02:21] Art Bell:  
 It oh the comet.

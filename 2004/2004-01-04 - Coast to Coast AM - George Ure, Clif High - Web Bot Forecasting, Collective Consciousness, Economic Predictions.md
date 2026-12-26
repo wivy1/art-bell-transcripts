@@ -626,7 +626,7 @@ Okay. My other complaint is because I'm in Canada.
 Yes.
 
 [00:34:21] Caller 8 (Max):  
-It is so hard to go and listen to coast to coast. Like there, it's very hard to go and find a Canadian station to listen to the show.
+It is so hard to go and listen to Coast to Coast. Like there, it's very hard to go and find a Canadian station to listen to the show.
 
 [00:34:30] Art Bell:  
 Yes.

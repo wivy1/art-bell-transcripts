@@ -686,7 +686,7 @@ It scars your sensibilities and take the opportunity to tune out now. Dr. Evelyn
 I have personal reasons to understand that Evelyn Paglini is the real thing. Ramona was a protege; she was very much involved, and therefore, I know a great deal about Evelyn that you don't. And I'm telling you, she's a real McCoy. Here she is, Evelyn Paglini. Evelyn, welcome to the program.
 
 [00:40:04] Evelyn Paglini:  
-Thank you so much. It's always a pleasure to be with you, Art, and coast to coast.
+Thank you so much. It's always a pleasure to be with you, Art, and Coast to Coast.
 
 [00:40:08] Art Bell:  
 Good to have you. Really good to have you. Would you please, if it's, I mean, I call you a witch. I don't know if that's appropriate or not.

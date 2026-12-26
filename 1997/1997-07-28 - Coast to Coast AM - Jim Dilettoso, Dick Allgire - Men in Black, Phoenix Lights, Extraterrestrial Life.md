@@ -977,7 +977,7 @@ Oh, you did. I love it. Thank you.
 Thank you. I'll see you later.
 
 [01:08:07] Art Bell:  
-Yeah, that was a definite milk. Ah, gee. All right. We talked about we had a dreamland. I said this earlier on communication with animals yesterday, and I suppose that's what's driving me to this. And I never have quite gotten it down the way I want it. That is, and I've tried a show on communicating with animals, and one of these days I'm going to get the right person. It's all going to click. It was very interesting, and it was very provocative, and raised a lot of provocative questions. But it still wasn't quite the show I wanted. East of the Rockies, you're on the air. Hello.
+Yeah, that was a definite milk. Ah, gee. All right. We talked about we had a Dreamland. I said this earlier on communication with animals yesterday, and I suppose that's what's driving me to this. And I never have quite gotten it down the way I want it. That is, and I've tried a show on communicating with animals, and one of these days I'm going to get the right person. It's all going to click. It was very interesting, and it was very provocative, and raised a lot of provocative questions. But it still wasn't quite the show I wanted. East of the Rockies, you're on the air. Hello.
 
 [01:08:44] Caller 19:  
 How's it going, Art?

@@ -1768,7 +1768,7 @@ Oh yes.
 Would it actually be fatal? I mean, would we crash somewhere? I mean, just in the universe,
 
 [02:07:18] Art Bell:  
-Room around. Give you a rush? Is some room temperature for all of us, ma'am? Yes. Being knocked out of orbit would be very bad. The ecology on Earth that supports mankind, the temperatures, the weather, the whole shebang here, is dependent on our distance from the sun. Now, should that be changed radically, we would either boil or freeze-one of the two. But it would not take a great many degrees of change to send us all to room temperature. Believe me. Not to mention the impact of anything large enough to actually knock us out of orbit. No, that-that would not be good, man. Not good. Not good. You're on the air, coast to coast, AM with Art Bell. Hi.
+Room around. Give you a rush? Is some room temperature for all of us, ma'am? Yes. Being knocked out of orbit would be very bad. The ecology on Earth that supports mankind, the temperatures, the weather, the whole shebang here, is dependent on our distance from the sun. Now, should that be changed radically, we would either boil or freeze-one of the two. But it would not take a great many degrees of change to send us all to room temperature. Believe me. Not to mention the impact of anything large enough to actually knock us out of orbit. No, that-that would not be good, man. Not good. Not good. You're on the air, Coast to Coast, AM with Art Bell. Hi.
 
 [02:08:11] Caller 25:  
 Hey, Art. How you doing?

@@ -1648,7 +1648,7 @@ Hello, this is Fritz from Phoenix.
 Hi, Fritz.
 
 [02:11:30] Caller 6 (Fritz):  
-Uri, or better said, Mister Ambassador, it is such a pleasure to hear you on coast to coast on the Art Bell Show.
+Uri, or better said, Mister Ambassador, it is such a pleasure to hear you on Coast to Coast on the Art Bell Show.
 
 [02:11:37] Uri Geller:  
 Thank you.

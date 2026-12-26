@@ -1077,7 +1077,7 @@ That's what our push is.
 Hold it right there. A professor, David Pares, is my guest, and if you're following this, you're very, very excited. Even if you're not, and you're kind of following it, you understand the implications. I'm sure of what you're being told. We'll be right back.
 
 [01:56:42] Ross Mitchell (recording):  
-Midnight in the desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
+Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know, to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:56:57] Art Bell:  
 Professor David Pares is my guest. He's developing a warp drive, or maybe we should say he has developed a warp drive, and he's trying to get a working model that would demonstrate beyond any anybody's reasonable question that he has done exactly what he says he can do or has done. In other words, get to the next level, and the next level is that level where people are going to go, "My God," and it's also the level where they're going to begin to knock on his door. And I'm sure, well, I'm sure you have anticipated. If it hasn't happened already, at that point it will happen. And then how will you deal with the the DARPs and the NASAs, or are have you already had a call?

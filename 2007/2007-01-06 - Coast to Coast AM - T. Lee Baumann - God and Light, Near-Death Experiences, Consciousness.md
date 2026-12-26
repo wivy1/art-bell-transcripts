@@ -1422,7 +1422,7 @@ Oh, you're very kind. I absolutely have no idea. My comfort level is so untenabl
 All right. Well, good luck with the struggle, Doctor. Thank you for being here, and have a good night.
 
 [02:36:17] T. Lee Baumann:  
-It has been a pleasure to be on coast to coast. Thank you, Art.
+It has been a pleasure to be on Coast to Coast. Thank you, Art.
 
 [02:36:20] Art Bell:  
 Take care, my friend. And that's it for this night. However, tomorrow night, Lynne McTaggart will be here, and we'll be talking about the live. Well, the Force, actually, the Force. So, good night, all from the high desert and the great American Southwest. Till tomorrow.

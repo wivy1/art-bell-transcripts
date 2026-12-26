@@ -94,7 +94,7 @@ I had just put a post on the Fantastic Forum asking about the mission to Mars an
 I'm going to tell you what I am going to. Yeah, I'm going to tell you what I believe, and I hope I'm wrong. I think they were great, wondrous things for President Bush to have said, but I don't think he thought for one second that any of it was going to get funded.
 
 [00:16:43] Caller 2 (TJ):  
-And as for the coast to coast community being a community, it's definitely community. I've been a listener for several years, sir.
+And as for the Coast to Coast community being a community, it's definitely community. I've been a listener for several years, sir.
 
 [00:16:49] Art Bell:  
 Sure, sure it is.

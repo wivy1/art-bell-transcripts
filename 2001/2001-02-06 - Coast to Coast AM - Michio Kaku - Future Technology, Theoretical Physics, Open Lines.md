@@ -461,7 +461,7 @@ It's in the next month, I think.
 The next month.
 
 [00:34:07] Caller 6:  
-Yeah. And just before I go, I just-if you got any plans to do a ghost to ghost before Halloween.
+Yeah. And just before I go, I just-if you got any plans to do a Ghost to Ghost before Halloween.
 
 [00:34:13] Art Bell:  
 Oh, of course.
@@ -476,7 +476,7 @@ You know, I've been missing that. It's been a long time since I've done it. We'l
 I love scaring myself silly.
 
 [00:34:21] Art Bell:  
-So do I. So do I. All right, done deal. We'll do a ghost to ghost. Yes, ghost to ghosts are a blast, and it's because people do like to be scared. He had it right. I like to get myself scared too. And a lot of times when I do it, I turn the lights down in here, and some of the stories just scare the you know what out of you. And there's a good reason for it. It's because I completely believe that ghosts are real. I completely believe that, there are ghosts. There are entities. And I began to consider something interesting earlier today. Somebody sent me a fax about invisible people. Invisible people. Now I don't know whether he meant actual people who are invisible, which is one possibility, or whether he meant entities that perhaps at one time were people and are invisible to us, nevertheless able to observe us. Either way, it's kind of freaky, isn't it? West of the Rockies, you're on the air. Good morning.
+So do I. So do I. All right, done deal. We'll do a Ghost to Ghost. Yes, ghost to ghosts are a blast, and it's because people do like to be scared. He had it right. I like to get myself scared too. And a lot of times when I do it, I turn the lights down in here, and some of the stories just scare the you know what out of you. And there's a good reason for it. It's because I completely believe that ghosts are real. I completely believe that, there are ghosts. There are entities. And I began to consider something interesting earlier today. Somebody sent me a fax about invisible people. Invisible people. Now I don't know whether he meant actual people who are invisible, which is one possibility, or whether he meant entities that perhaps at one time were people and are invisible to us, nevertheless able to observe us. Either way, it's kind of freaky, isn't it? West of the Rockies, you're on the air. Good morning.
 
 [00:35:24] Caller 7 (Vince):  
 Hi.

@@ -123,7 +123,7 @@ Why are they calling you?
 There, I was calling the numbers on the that were given on the air.
 
 [00:11:45] Art Bell:  
-The coast to coast numbers.
+The Coast to Coast numbers.
 
 [00:11:46] Caller 2:  
 By George, yeah.

@@ -1542,7 +1542,7 @@ Yeah, but you know, we've been talking about you know the way things go. I've tu
 Let's
 
 [01:49:00] Caller 23:  
-Get the key in. Talk about some of the things. By the way, your dreamland on nanotechnology is rockin' my world, and everyone else is like you know.
+Get the key in. Talk about some of the things. By the way, your Dreamland on nanotechnology is rockin' my world, and everyone else is like you know.
 
 [01:49:07] Art Bell:  
 Well, in February, we're going to come out with a big issue of the newsletter devoted to nanotechnology and a lot of photographs.

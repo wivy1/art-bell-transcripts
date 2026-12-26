@@ -595,7 +595,7 @@ Was it in fact human skin?
 No. No. No. There's got it's got some differences.
 
 [01:03:42] Art Bell:  
-All right. When we get back, we will explore those differences. Everybody, hold on. You're going to have to be listening very carefully tonight because we're going to be presenting a great deal of information that you're going to want to assimilate and check out. Remember, this is something you can either believe and embrace as the facts unfold before you, or dismiss. That's up to you. It all comes from the same place, coast to coast. AM. Stay right where you are.
+All right. When we get back, we will explore those differences. Everybody, hold on. You're going to have to be listening very carefully tonight because we're going to be presenting a great deal of information that you're going to want to assimilate and check out. Remember, this is something you can either believe and embrace as the facts unfold before you, or dismiss. That's up to you. It all comes from the same place, Coast to Coast. AM. Stay right where you are.
 
 [01:05:14] Ross Mitchell (recording):  
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

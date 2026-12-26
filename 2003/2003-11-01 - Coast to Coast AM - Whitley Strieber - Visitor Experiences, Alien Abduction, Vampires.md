@@ -56,7 +56,7 @@ Yes, yes. That is a definitive word, Mike.
 Well, tenured. Why are they allowing it happen? Well, because it would be politically. Let's see what's the right word. Inadvisable to take action that would do something about it because it would whack the economy a big one right in the slaps. But so then they don't do it. I mean they don't do what's politically unwise. They are tenured, but they're not entirely safe. And if they get us angry, well, you saw it happen in California when they raised the registration thing. Out goes the governor.
 
 [00:25:09] Caller 1 (Butch):  
-Yeah, and you know we don't count. Gosh, you know it's really too bad, Art. You made a valid point. You know I'm going to get off the phone so some more coast to coast listeners can get on this issue.
+Yeah, and you know we don't count. Gosh, you know it's really too bad, Art. You made a valid point. You know I'm going to get off the phone so some more Coast to Coast listeners can get on this issue.
 
 [00:25:24] Art Bell:  
 Okay, thank you. God bless you. Yeah, thank you very much. Well, that's the answer. Why don't they do something about it? Well, because doing something about it would mean disruption of the economy, and the one thing that presidents and senators and congressmen get elected for is when, well, you know, when the economy is good, the president gets the credit. When the economy is bad, he gets blamed, and that goes for the rest of them too. So, will they do something that is wise but politically dangerous? Well, what do you think? West of the Rockies, you're on the air. Top of the morning.

@@ -498,7 +498,7 @@ How are you doing tonight, Art?
 All right. How are you?
 
 [00:33:39] Caller 8:  
-I'm doing well. Listen, this is a little bit out of the realm for coast to coast, but I did want your expert opinion on who do you think is going to be in the Super Bowl this year?
+I'm doing well. Listen, this is a little bit out of the realm for Coast to Coast, but I did want your expert opinion on who do you think is going to be in the Super Bowl this year?
 
 [00:33:49] Art Bell:  
 New England. New England and I don't know. You're really pushing me here. Maybe. Did you see Indianapolis play today?

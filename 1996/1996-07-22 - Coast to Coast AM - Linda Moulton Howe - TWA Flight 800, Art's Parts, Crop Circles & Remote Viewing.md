@@ -1670,7 +1670,7 @@ If they had that, they'd have been showing it over and over and over again.
 I would think so too, but I haven't seen it again. And and I just thought when you brought it up, I said, "Well, I saw that on TV myself, and why haven't they reshown that?"
 
 [01:34:02] Art Bell:  
-All right, sir. I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, coast to coast, am with Art Bell. Good morning.
+All right, sir. I appreciate the call, but I think you're wrong. I really do. If they had a picture of the explosion of that airliner, I guarantee by now you would have seen it until you thought your head would explode. No, I don't believe so. The photograph they did have might because it was dark in the background. You might have thought that you were seeing something in the air, but indeed it was burning debris on the ground. Now, if I'm wrong about that, fine. Somebody come on along and tell me so. But I'm-I believe that's correct. You're on the air, Coast to Coast, AM with Art Bell. Good morning.
 
 [01:34:38] Caller 23 (Ken):  
 Good morning, Art. Hi. How in the world are you?
@@ -1772,7 +1772,7 @@ No, no. The the no. You've got to quit while you're ahead. Besides, I'm at a bre
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:39:07] Art Bell:  
-Once again, I do seem to be here. Good morning, everybody. It is great to be here, actually, and great to be alive, huh? Let's go to the international line. Ah, the international line. You're on the air, coast to coast, am with Art Bell. Where are you calling from, please?
+Once again, I do seem to be here. Good morning, everybody. It is great to be here, actually, and great to be alive, huh? Let's go to the international line. Ah, the international line. You're on the air, Coast to Coast, AM with Art Bell. Where are you calling from, please?
 
 [01:39:25] Caller 24:  
 How you doing? I'm calling from Kokkola, Finland. It's pretty close to the northern Sweden and Finnish border. I listened to your show back when I'm home in the states, and I thought I'd give you a call when I got over here on vacation with my wife.

@@ -445,7 +445,7 @@ What's your reaction then to Ben Rich's statement that they're 70 years ahead of
 All right, guys, hold tight, hold tight. We'll get to that. We'll be right back. This is midnight.
 
 [00:52:27] Ross Mitchell (recording):  
-Midnight in the desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
+Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [00:52:39] Art Bell:  
 All right, we had a little audio glitch. Sorry about that, everybody. I think everybody heard it, but it quickly got back. So, anyway, we're rocking and rolling.

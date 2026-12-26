@@ -2860,7 +2860,7 @@ Art, we had Richard C. Hoagland there. Let that sink in. You know, and and along
 The only ungodly thing, Art, is they made me get up at seven o'clock on a Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
 
 [02:45:03] Michael Heiser:  
-Well, we wanted to show. Look, it's not the Christians who have this interest that are shutting the, you know, the the non you know Christians out or the non, you know, evangelicals or whatever label you want. It usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to coast is one of the few shows that will even have me on. Hey, it is it is the other side that tends to be closed minded, and I appreciated what Richard said earlier about. There, there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing.
+Well, we wanted to show. Look, it's not the Christians who have this interest that are shutting the, you know, the the non you know Christians out or the non, you know, evangelicals or whatever label you want. It usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to Coast is one of the few shows that will even have me on. Hey, it is it is the other side that tends to be closed minded, and I appreciated what Richard said earlier about. There, there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing.
 
 [02:45:42] Richard C. Hoagland:  
 That's the thing.

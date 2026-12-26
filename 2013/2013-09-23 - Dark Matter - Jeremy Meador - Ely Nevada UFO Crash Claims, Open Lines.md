@@ -1130,7 +1130,7 @@ If you go to the site that's near McGill and Cherry Creek, there are rocks simil
 Okay, we're having trouble with our connection now. You still there? No, we've lost Jeremy again. So sorry about that, Jeremy. I think we're going to call it at this point, and we're going to go to unscreened open lines. So go ahead and back there in Washington, open up the lines, and we'll give out the number, and we'll just go to unscreened open lines. Now, obviously, we just had a youngster on the air, and a very enthusiastic youngster on the air. He's been looking at this for some time. I think probably he's on to something. I don't know what. I do know that the physical evidence should be examined. There should be people who would go and speak to the witnesses and get some sort of description of what the creatures looked like, there would need to be a very great deal of follow-up to all of this for us to get it right. So I'm going to open up the lines right now, and we're just going to take some open line calls, and you can talk about anything you want to talk about. If you want to comment on what Jeremy said, you're welcome to do it. Now I will specify right at the top here that Jeremy didn't quite have it together in the sense that he kind of, I don't know, jumped around a little bit in the story, which made it difficult to understand on top of the bad line. But there's something here. Obviously, there's something here. So if you'd like to call us, if you'd like to get on the air, remember: if you want to wish me well, wish me back. It's Roswells, please. The number is 855-REAL-UFO. That's 855-732-5836. And with that in mind, let's do it.
 
 [01:52:03] Art Bell:  
-Unscreened, open lines. Dark matter, you're on the air.
+Unscreened, open lines. Dark Matter, you're on the air.
 
 [01:52:06] Caller 1 (Teresa Freilicher):  
 I'm a little bit distorted. Hello, my name is Teresa Freilicher.
@@ -1289,7 +1289,7 @@ I don't know what you mean. How do I not dispute what's going on? What do you me
 Oh, oh no, sorry. Like it's between pyramids and all this other stuff. It's this ancient alien thing. Doesn't that make complete sense?
 
 [02:01:53] Art Bell:  
-Only if you put it in context. What are you saying? He's gone. I think he knew what he wanted to say. He just couldn't figure out how to say it. Dark matter. You're on the air.
+Only if you put it in context. What are you saying? He's gone. I think he knew what he wanted to say. He just couldn't figure out how to say it. Dark Matter. You're on the air.
 
 [02:02:07] Caller 4:  
 Hi. I don't know what you mean. How do I not dispute what's going on with Laswell's art, Laswell? One thing about all these different crafts, and there's a lot of different descriptions, but if these aliens can come across hundreds of thousands of light years, couldn't they have the technology to navigate to our atmosphere? Why are they always crashing?
@@ -1307,7 +1307,7 @@ Entirely possible, sure.
 Hey, very, very good shows. I really enjoyed last week. Yet that professor was incredible. There, so keep up the good work, Art. Thanks you.
 
 [02:03:07] Art Bell:  
-All right, thank you very much, and take care. Of course, we had a couple of professors on, so I would assume that you're perhaps talking about Doctor Kaku. Dark matter, you're on the air. Hello.
+All right, thank you very much, and take care. Of course, we had a couple of professors on, so I would assume that you're perhaps talking about Doctor Kaku. Dark Matter, you're on the air. Hello.
 
 [02:03:20] Caller 5:  
 Hello. Is this the screener?
@@ -1397,7 +1397,7 @@ Well, there's nothing like having your own experience, and according to surveys,
 Yep, and we checked the papers and the news the next day. There was nothing reported, so my buddy and I we decided. Well, maybe we'll just sit on this and keep it to ourselves, and not tell nobody about it.
 
 [02:14:21] Art Bell:  
-Probably a wise decision. Thank you very much. Another thing that I would like to complain about or make note of, and that is that you know, with social media now, everybody's on Facebook, right? Everybody's twitting about Twitter. All of these different, or on the computer, and when you're on the computer, when you're on Facebook, when you're doing the social media thing, you're not looking up, and that's one of the main reasons that people don't see UFOs. Take our sky here in Nevada, very clear, On any given night, you can see the Milky Way from one horizon all the way to the other horizon. It's that clear, millions of stars. And if you sit outside and spend a little less time on Facebook or your computer or whatever you're doing, and actually look up, you're going to see something. Now, it may not be as dramatic as some of what you've heard about here, but you're going to see something. You'll just have to wait for a while. It may turn out to be a satellite. It may turn out to be an airplane. It may turn out to be something strange, and you may see a UFO. But one thing's for sure: if you're on Facebook, you're not going to see it. Dark matter, you're on the air. Hello. Hello. Going once. Going twice. Gone. Dark matter, you're on the air. Hello.
+Probably a wise decision. Thank you very much. Another thing that I would like to complain about or make note of, and that is that you know, with social media now, everybody's on Facebook, right? Everybody's twitting about Twitter. All of these different, or on the computer, and when you're on the computer, when you're on Facebook, when you're doing the social media thing, you're not looking up, and that's one of the main reasons that people don't see UFOs. Take our sky here in Nevada, very clear, On any given night, you can see the Milky Way from one horizon all the way to the other horizon. It's that clear, millions of stars. And if you sit outside and spend a little less time on Facebook or your computer or whatever you're doing, and actually look up, you're going to see something. Now, it may not be as dramatic as some of what you've heard about here, but you're going to see something. You'll just have to wait for a while. It may turn out to be a satellite. It may turn out to be an airplane. It may turn out to be something strange, and you may see a UFO. But one thing's for sure: if you're on Facebook, you're not going to see it. Dark Matter, you're on the air. Hello. Hello. Going once. Going twice. Gone. Dark Matter, you're on the air. Hello.
 
 [02:16:09] Caller 7 (Tony):  
 Yes. Am I on the air?
@@ -1523,7 +1523,7 @@ Yeah. It's a little hard to hear, but I heard it.
 Pull me. Yeah. And then in that last part, my friend saying you bore me. This crazy thing is that this cemetery is extremely old, very, very extremely old. I want to say we found graves going back to the 1700s, late 1700s. On that, it's always scared me. Hearing this voice, it always gives me chills. I'm always been somewhat of a skeptic, but at the same time, a believer. I guess you could say you could catch me in the middle, depending that if evidence is there. And I'm glad I actually found this evidence.
 
 [02:20:36] Art Bell:  
-I'm glad you did too, and I'm glad you played it for us. Probably would have been better, you know, of course, directly coming over. But I could hear it. EVP has a long, rich history. I have some friends that we're going to have on the show. They have some family difficulty right now, but they're going to come on the show, and they've been playing EVP for years for me, and all it requires is a recorder. I guess you can use your phone; it doesn't matter if it's digital or if it's tape. And what you do is take it with you to, if you have the cojones for it, into a graveyard or a haunted place, and you let it run. And if you're lucky, I mean, that's what you want, and you're lucky, you will hear a voice telling you something. Now, I don't know where this comes from. What I do know is that it goes all the way back to Alexander Graham Bell. He was investigating this. He had voices that appeared on his recording mechanisms. And frankly, they're very, very scary sometimes. So, if you want to play around with this kind of thing, it's better than Ouija board, and more fun to play with. You just start a recording going in a place that you think might be haunted, and see what you get. Dark matter, you're on the air. Hi.
+I'm glad you did too, and I'm glad you played it for us. Probably would have been better, you know, of course, directly coming over. But I could hear it. EVP has a long, rich history. I have some friends that we're going to have on the show. They have some family difficulty right now, but they're going to come on the show, and they've been playing EVP for years for me, and all it requires is a recorder. I guess you can use your phone; it doesn't matter if it's digital or if it's tape. And what you do is take it with you to, if you have the cojones for it, into a graveyard or a haunted place, and you let it run. And if you're lucky, I mean, that's what you want, and you're lucky, you will hear a voice telling you something. Now, I don't know where this comes from. What I do know is that it goes all the way back to Alexander Graham Bell. He was investigating this. He had voices that appeared on his recording mechanisms. And frankly, they're very, very scary sometimes. So, if you want to play around with this kind of thing, it's better than Ouija board, and more fun to play with. You just start a recording going in a place that you think might be haunted, and see what you get. Dark Matter, you're on the air. Hi.
 
 [02:22:09] Caller 8:  
 Yeah. Hey, Art. How you doing?
@@ -1553,7 +1553,7 @@ You know, I wonder. You know, I wonder. I wonder what it is about a mirror that 
 Yeah, yeah, I'm not sure, and I've stayed at her house before, and like, and it's just a small one bedroom apartment, you know, and in the hallway between her room to the bathroom, I've seen you know dark figures like, you know, shoot across the little entrance to get into the hallway, the little doorway. So I don't know what it was, but it's weird that that crashed. And then I called her, and she got woken up by footsteps walking by her bed, and there was nobody there. You know, so I'm it was kind it scared me. You know, so I couldn't go to sleep.
 
 [02:24:17] Art Bell:  
-I understand completely. Thank you. What is it? I'm sure somebody out there can help with this. What is it about mirrors, even staring into them, that seems to heighten the paranormal possibilities? Anybody have any ideas? I suppose we could talk about looking into your own soul, self-examination. I really don't know, but there is something about mirrors, isn't there? Somebody out there will know. Hello there, dark matter. You're on the air.
+I understand completely. Thank you. What is it? I'm sure somebody out there can help with this. What is it about mirrors, even staring into them, that seems to heighten the paranormal possibilities? Anybody have any ideas? I suppose we could talk about looking into your own soul, self-examination. I really don't know, but there is something about mirrors, isn't there? Somebody out there will know. Hello there, Dark Matter. You're on the air.
 
 [02:24:51] Caller 9:  
 Yes. Can we talk about shadow people?
@@ -1634,7 +1634,7 @@ And you were how old then?
 This was when I was like eight and nine years old, and a force was making me come down to the store, making me going down the steps, and I couldn't stop myself. And I turned my back, looking at my cousin, and he's sitting there just looking at me. And I'm going down the step. I got so close to the thing. His eyes was pearly white, was pearly black. I can see my own reflection off the guy. I remember this stuff always vividly to this very moment because can't nobody had nobody helped me with like what's going on. And anyway, and he.
 
 [02:33:41] Art Bell:  
-And I'm afraid I'm listen I there's no way I'm going to be able to give you closure in a situation like that. I'm sorry that happened to you, but in terms of my giving you closure, not going to happen. That sounds like the sort of thing that you would run by, you know, a hypnotist who would regress you and try and find out what actually happened. I had a sister who sleepwalked, and it was really scary and really eerie, and kind of dangerous. I wonder how many of the rest of you have had family members who sleepwalk. It's eerie. It really, really is eerie to see somebody sort of because they're in I don't know a trance-like state. And you don't know what to do-to wake them up, to not wake them up. Usually, the best thing is try to get them back to bed without waking them, if you're able to do it. But you know, most times you really have to. Hello, dark matter. You're on the air. Hello.
+And I'm afraid I'm listen I there's no way I'm going to be able to give you closure in a situation like that. I'm sorry that happened to you, but in terms of my giving you closure, not going to happen. That sounds like the sort of thing that you would run by, you know, a hypnotist who would regress you and try and find out what actually happened. I had a sister who sleepwalked, and it was really scary and really eerie, and kind of dangerous. I wonder how many of the rest of you have had family members who sleepwalk. It's eerie. It really, really is eerie to see somebody sort of because they're in I don't know a trance-like state. And you don't know what to do-to wake them up, to not wake them up. Usually, the best thing is try to get them back to bed without waking them, if you're able to do it. But you know, most times you really have to. Hello, Dark Matter. You're on the air. Hello.
 
 [02:34:47] Caller 11 (Jim):  
 Hey, this is Jim.
@@ -1658,7 +1658,7 @@ The mirrors,
 Yeah, the mirrors, and we no longer live there, and we no longer have any problems like that. But the whole entire time we lived there, my kids were terrified to stay in a two-back bedroom.
 
 [02:36:13] Art Bell:  
-I wonder what it is about mirrors. All right, well, listen, thank you very, very much for the story. I'm not sure what to make out of it. Glowing feet, and I guess that's all there was. No body, glowing feet, and out of a mirror again. There's something about a mirror, and I'm trying to remember. You know, I've over the years I've interviewed people about this, and there is something about a mirror, and I know one of you will come up with it. I can't recall it just offhand dark matter. You're on the air.
+I wonder what it is about mirrors. All right, well, listen, thank you very, very much for the story. I'm not sure what to make out of it. Glowing feet, and I guess that's all there was. No body, glowing feet, and out of a mirror again. There's something about a mirror, and I'm trying to remember. You know, I've over the years I've interviewed people about this, and there is something about a mirror, and I know one of you will come up with it. I can't recall it just offhand Dark Matter. You're on the air.
 
 [02:36:47] Caller 12:  
 How you doing, Art?
@@ -1880,7 +1880,7 @@ All right, I'll tell you what. The next time you go up there, ask about this. Al
 I will. I will definitely.
 
 [02:46:51] Art Bell:  
-Yep. All right. Sorry. Thank you very much. Please do that. In other words, if you really do frequent the area and know people up there, then by all means, to say, Hey, listen, I wonder if you know anybody who knows about a crash, a UFO crash that was said to have occurred here back in 1952. In other words, don't come at it, you know, kind of like you're an MIB or something. Just you know, kind of casually say, "What do you know?" Dark matter, you're on the air.
+Yep. All right. Sorry. Thank you very much. Please do that. In other words, if you really do frequent the area and know people up there, then by all means, to say, Hey, listen, I wonder if you know anybody who knows about a crash, a UFO crash that was said to have occurred here back in 1952. In other words, don't come at it, you know, kind of like you're an MIB or something. Just you know, kind of casually say, "What do you know?" Dark Matter, you're on the air.
 
 [02:47:22] Caller 15 (Levi):  
 Hi, Art.
@@ -2012,7 +2012,7 @@ You sure about that?
 Ah, yes, sir. Absolutely.
 
 [02:55:56] Art Bell:  
-Makes it easier to listen to, then. Okay, thank you very much for the call. Have a good night. Now, you wanted to hear it. There have been many who say that's baloney, and it's hogwash, and it's made up, and it's this and it's that. But it is what it is. Same recording from years ago. It was a legit wire story, and it may be so much hogwash, or maybe not. You decide. Dark matter, you're on the air. Hello.
+Makes it easier to listen to, then. Okay, thank you very much for the call. Have a good night. Now, you wanted to hear it. There have been many who say that's baloney, and it's hogwash, and it's made up, and it's this and it's that. But it is what it is. Same recording from years ago. It was a legit wire story, and it may be so much hogwash, or maybe not. You decide. Dark Matter, you're on the air. Hello.
 
 [02:56:31] Caller 17 (Ward):  
 Hello, Art. Hi. This is Ward calling from Running Springs, California.
@@ -2054,7 +2054,7 @@ Appreciate the call, sir.
 Thank you, Art.
 
 [02:57:56] Art Bell:  
-Thank you, and take care. I've always been ill disposed to red eyes, red glowing eyes. As a matter of fact, there was a story of a chupacabra. I think it turned out to be a dog. I'm not really sure, but part of the description of what this guy saw, he shot what he thought was a chupacabra, and they're still arguing, I think, about what it was. But it had red, glowing eyes. Don't like red eyes. Dark matter, you're on the air. Hello.
+Thank you, and take care. I've always been ill disposed to red eyes, red glowing eyes. As a matter of fact, there was a story of a chupacabra. I think it turned out to be a dog. I'm not really sure, but part of the description of what this guy saw, he shot what he thought was a chupacabra, and they're still arguing, I think, about what it was. But it had red, glowing eyes. Don't like red eyes. Dark Matter, you're on the air. Hello.
 
 [02:58:39] Caller 18:  
 Hi, Art. Welcome back. Thank you. Mega Roswells to you.
@@ -2111,7 +2111,7 @@ Yeah.
 Interesting road. Interesting road indeed. From witchcraft and dabbling, as he put it, to Catholicism. You know, as unlikely a road as that sounds like. I get it. In other words, if you dabble enough, and you get into dark areas to the degree that you become a believer in things dark and things, dare I say it, evil, then I would think at some point in your life you would turn from that what you would think would save you, does that make sense? Certainly does to me. Prove one, and you've proven the other. Kind of like Richard's white bird.
 
 [03:01:40] Art Bell:  
-Hello there, dark matter, and you have arrived.
+Hello there, Dark Matter, and you have arrived.
 
 [03:01:44] Caller 19 (Mike):  
 All right.
@@ -2333,7 +2333,7 @@ I believe it.
 About a half a dozen things. No,
 
 [03:17:05] Art Bell:  
-I believe it, and probably more than that-things about her life and the rest of what might come along with something like that. You can do that. You might try it. Pick up an object that belongs to somebody else and just have some quiet time. You know, in this day and age, we don't have much quiet time. As I mentioned earlier, we have the internet, we have Facebook, we have a million different things to occupy our minds, and we have very little downtime, very little quiet time. But if you want to try an experiment, you want to have some fun. If this kind of thing for you is fun, then give it a shot. Pick up an object of somebody else that belongs to somebody else. Don't be seen marching away with it. But if you can do it reasonably, hold on to something and see what you get. It requires, as I mentioned, quiet time. Dark matter. You're on the air. Hi,
+I believe it, and probably more than that-things about her life and the rest of what might come along with something like that. You can do that. You might try it. Pick up an object that belongs to somebody else and just have some quiet time. You know, in this day and age, we don't have much quiet time. As I mentioned earlier, we have the internet, we have Facebook, we have a million different things to occupy our minds, and we have very little downtime, very little quiet time. But if you want to try an experiment, you want to have some fun. If this kind of thing for you is fun, then give it a shot. Pick up an object of somebody else that belongs to somebody else. Don't be seen marching away with it. But if you can do it reasonably, hold on to something and see what you get. It requires, as I mentioned, quiet time. Dark Matter. You're on the air. Hi,
 
 [03:18:08] Caller 23 (Mike):  
 Mega Roswell. Art Bell.
@@ -2402,7 +2402,7 @@ From the area of 51, this is Dark Matter with Art Bell. To join the show, please
 This is really cool. Somebody has wormholed me. That doesn't sound right, does it? Somebody has sent me a message through the wormhole, which says, "Is it because of the entanglement theory, that holding objects can tell you things?" What a really cool thought! Is it because of entanglement? Now remember, what do we know about entanglement? We know it's quantum theory. We know that if two objects are made familiar to each other-particles, electrons-which flip and flop, they can then be separated. First, they have to be together, but then they can be separated. Well, by as much distance as you would care to put between them, and they will flip and flop in unison that point forward and forever more. So this person is saying, is it because of that entanglement theory, if you project it, that holding objects can tell you things? Is that fascinating or what?
 
 [03:24:16] Art Bell:  
-Dark matter, you're on the air. Hello. Hi. Hi.
+Dark Matter, you're on the air. Hello. Hi. Hi.
 
 [03:24:21] Caller 25:  
 It's you. Yes. Oh my heavens! I have been waiting to talk to you for probably 10 years about this story.

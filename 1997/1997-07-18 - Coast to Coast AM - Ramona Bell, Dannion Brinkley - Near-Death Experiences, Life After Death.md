@@ -119,7 +119,7 @@ Oh no, we wouldn't be having this conversation if there was one going on now.
 Yeah, that's a good question, Dannion. Do you stay clear of phones during all thunderstorms? Absolutely.
 
 [00:07:47] Dannion Brinkley:  
-I've learned my lesson about it. You know, when you start out, Art, I never had any inkling toward anything mystical or all the stuff that's on coast to coast or Dreamland. I'm a guy from South Carolina. I will be 47 years old on Sunday, and when I think back to look how long, when you look at your birthday and realize that 21 years ago this September, I was minding my own business, being a complete jerk like I'd spent my entire life. Always thinking I knew it all, and I decided to talk on the telephone, and it was thundering, and I decided.
+I've learned my lesson about it. You know, when you start out, Art, I never had any inkling toward anything mystical or all the stuff that's on Coast to Coast or Dreamland. I'm a guy from South Carolina. I will be 47 years old on Sunday, and when I think back to look how long, when you look at your birthday and realize that 21 years ago this September, I was minding my own business, being a complete jerk like I'd spent my entire life. Always thinking I knew it all, and I decided to talk on the telephone, and it was thundering, and I decided.
 
 [00:08:22] Art Bell:  
 Actually, don't skip over all that, Dannion. You're moving too fast. Okay. You said you were a complete jerk. You were in the service. You were. You were a bad guy. I once asked you, and you told me, you had to kill some people, huh?

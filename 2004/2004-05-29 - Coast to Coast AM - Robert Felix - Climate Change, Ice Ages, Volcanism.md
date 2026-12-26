@@ -1763,7 +1763,7 @@ Hello, Art.
 Yes, sir.
 
 [02:25:42] Caller 12 (Brent):  
-Art and Robert, it's Brent calling from Winnipeg. We're doing a bit of a coast to coast party here with me and my buddy Norm.
+Art and Robert, it's Brent calling from Winnipeg. We're doing a bit of a Coast to Coast party here with me and my buddy Norm.
 
 [02:25:48] Art Bell:  
 Okay, ask Norm to turn the radio off.

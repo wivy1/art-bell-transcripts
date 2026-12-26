@@ -14,7 +14,7 @@ Good morning.
 Hi.
 
 [00:18:23] Caller 1:  
-Is this coast to coast?
+Is this Coast to Coast?
 
 [00:18:23] Art Bell:  
 It is absolutely, and you're on the air.

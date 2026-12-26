@@ -284,7 +284,7 @@ Yeah, 2006, and there are some celebrations throughout the world. But when is th
 Actually, you know, I've heard they're working on a movie about Tesla. Now, I don't know any of the details, but I've heard very strong rumors they're actually doing it.
 
 [00:26:56] Caller 4 (Edson):  
-Oh, great! Well, he was such a you know a genius and people. Some people say that he was an alien, or had some type of alien influence, or something like that. But his genius, you know, made our modern world radio, radio control, and there should be some. Wow, maybe a Tesla roundtable. Maybe the coast to coast could have a Tesla roundtable.
+Oh, great! Well, he was such a you know a genius and people. Some people say that he was an alien, or had some type of alien influence, or something like that. But his genius, you know, made our modern world radio, radio control, and there should be some. Wow, maybe a Tesla roundtable. Maybe the Coast to Coast could have a Tesla roundtable.
 
 [00:27:23] Art Bell:  
 Well, what would be interesting to do, I think, with Tesla would be to separate fact from fiction. Tesla is reputed to have done many things that I think he has not done. He's done many. He did many wonderful things, many amazing things, and of course, many things we'll never know about because the government rushed in and took everything. You know, all his documentation and work, and so we're free then to imagine just about anything. And you know, he's attributed with making buildings shake and cities shake and earthquakes. And I think not all of that is true. So what would be of real value, if it could be done, and if we could get the right people, would be to validate what Tesla actually did do, and separate the myth and the man. First-time caller line, you're on the air. Hi.
@@ -1697,7 +1697,7 @@ Yeah, isn't that an interesting aspect of all of this?
 Well, Yeah.
 
 [02:00:45] Peter Davenport:  
-I've on coast to coast in years past. I've played that tape of my conversation with the U.S. Air Force airmen who called the National UFO Reporting Center about eight hours after the Phoenix Lights event began. And it's clear that the Air Force was thrown into a tizzy over all of this.
+I've on Coast to Coast in years past. I've played that tape of my conversation with the U.S. Air Force airmen who called the National UFO Reporting Center about eight hours after the Phoenix Lights event began. And it's clear that the Air Force was thrown into a tizzy over all of this.
 
 [02:01:07] Art Bell:  
 Over their own flares.

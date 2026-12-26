@@ -1186,7 +1186,7 @@ Good morning, Mr. Bell.
 Good morning.
 
 [01:32:46] Caller 16:  
-Before we start, I'd like to say one thing. After 15 years of coast to coast, it's about time you got around to us.
+Before we start, I'd like to say one thing. After 15 years of Coast to Coast, it's about time you got around to us.
 
 [01:32:52] Art Bell:  
 Well, I know it is one of those things that I and I don't know how I've overlooked you suckers, but apparently, I have, and that is now over. As you can see, this morning we're doing vampires, and so tell us about it. You claim you are a vampire, right?

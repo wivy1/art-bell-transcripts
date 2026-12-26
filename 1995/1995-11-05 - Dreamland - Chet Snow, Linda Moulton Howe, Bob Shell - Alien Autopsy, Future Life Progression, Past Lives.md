@@ -975,7 +975,7 @@ I have to admit, I've not.
 Nope, nor have I.
 
 [01:21:55] Caller 6:  
-Oh, very interesting book. You, everybody, should definitely read this book. It's written by a retired military officer who is anonymous. And I was listening to your coast to coast program on KABC. I believe it was either Thursday or Friday.
+Oh, very interesting book. You, everybody, should definitely read this book. It's written by a retired military officer who is anonymous. And I was listening to your Coast to Coast program on KABC. I believe it was either Thursday or Friday.
 
 [01:22:10] Art Bell:  
 In Los Angeles,

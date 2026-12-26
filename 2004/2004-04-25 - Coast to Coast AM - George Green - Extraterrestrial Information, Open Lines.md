@@ -179,7 +179,7 @@ All right. Well, we're going to have to hold it right there. I'm afraid. So ther
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [00:23:16] Art Bell:  
-Yes, that's Sean Hogan, and he sang that just for us, all of us. It's all about coast to coast, and it's actually quite good. Conspiracy Radio by Sean Hogan. Conspiracy Radio.
+Yes, that's Sean Hogan, and he sang that just for us, all of us. It's all about Coast to Coast, and it's actually quite good. Conspiracy Radio by Sean Hogan. Conspiracy Radio.
 
 [00:23:47] Art Bell:  
 A couple of station keeping matters here. If your radio station does not carry the full program both Saturday and Sunday of Coast to Coast AM, why you just might want to call up and have a talk with them tomorrow. Generally asking for the program director is a good move, and saying, "Hey, what's up with that? What have you got that's more interesting than Coast for Saturday and Sunday?" There is no answer to that, so you know, just have a nice little talk with them. And item two, if you want to communicate with me in any manner at all, I have two email addresses that you may use: `artbell@mindspring.com`. That's A-R-T-B-E-L-L altogether at `mindspring.com`, or `artbell@aol.com`. East of the Rockies, you are on the air. Hello.

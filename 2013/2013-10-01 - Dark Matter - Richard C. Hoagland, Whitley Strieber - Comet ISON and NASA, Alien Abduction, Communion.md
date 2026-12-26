@@ -1359,7 +1359,7 @@ It turns on. Yeah. What do you feel or what senses do you...
 You hear a whining noise in the ear, and a ear turns gets hot and turns bright red.
 
 [02:27:52] Art Bell:  
-All right, hold tight, hold tight, stay right there. So, you know, the surgeon came on and told me all about it. That's pretty strong evidence in my mind, along with Doctor Roger Leir. I mean, very, very strong evidence. This is just strange stuff. But then again, this is dark matter.
+All right, hold tight, hold tight, stay right there. So, you know, the surgeon came on and told me all about it. That's pretty strong evidence in my mind, along with Doctor Roger Leir. I mean, very, very strong evidence. This is just strange stuff. But then again, this is Dark Matter.
 
 [02:29:34] Ross Mitchell (recording):  
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.

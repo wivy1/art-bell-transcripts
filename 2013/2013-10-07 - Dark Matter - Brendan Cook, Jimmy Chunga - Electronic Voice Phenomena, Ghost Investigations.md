@@ -2644,7 +2644,7 @@ Do that.
 Hey, you want to know something too? I'm going to throw you kind of a curveball here, Art. This goes back to you know back in the days of vaudeville when they were trying to find ways to amplify voices in theaters, they would use copper wiring that would run down through the perimeter of a theater, and they would try to find. I don't know how much you know about this, but you know actors would report hearing voices, picking up EVP off of this copper wiring, out of this reaction in theaters. And so you know the reports of EVPs and this phenomena going on goes way back to before there was any sort of electrified sound. And it would you know challenge yourself. Go read this stuff and grab a tape recorder and go out to a cemetery and just try it on your own. And when you do that, it's like somebody opening up the window shade to an entirely different world. When you know yourself that there was nobody there with you, and yet you have
 
 [02:58:25] Art Bell:  
-All right, all right. Dark matter, you're on the air with the GIS. Hi.
+All right, all right. Dark Matter, you're on the air with the GIS. Hi.
 
 [02:58:30] Caller 2:  
 Yes, hello, Art. It's a great honor to speak with you and your guests. I want to reference a couple things from Whitley Strieber's book, *The Key*, in regards to the why the dead come through as children. The one thing, the one reference is the acts of life affect the appearance of the dead in every tiny detail. Everything is imprinted upon the soul.
@@ -2763,7 +2763,7 @@ How I that's how I started this. Was
 You know one thing that I've worked really hard on, Art, is teaching Brendan. You know, it's you know to answer this guy's question. Yes, you can get it back. You can get it back very very easily. And one of the things that that I want to try and just kind of really really impress upon people is that you know if you think that you don't have the ability to do this, first of all, everybody does. Some people have more ability, or they're more in tune and can do it easier. But you know, go back to Marlon Perkins' Wild Kingdom, or watching you know animals in the wild on National Geographic or something. Have you ever noticed how you'll have a pack of you know impala or antelope and they'll all bolt and dart at the same time? Sure. And you know as mammals we're on this earth as mammals as animals, just like you know everything else in the kingdom, and we're blessed, or we are genetically imbued, whatever you want to call it, with certain sensitivities and certain instincts that we arrogantly devolve as we age. And those sensitivities can very easily come back. And I have found that the more investigating you do, the more in tune you become with the spirit world, and the easier it becomes over time to feel this stuff. And even Brendan, you know, the guy who I've seen objects thrown at him, I've seen things hit him in the head, lights, and you know, I've seen attacks on this man, and Brendan will dismiss it as though it's nothing. Even he, the eternal skeptic, is starting to come around and come to me and say, "You know what? I'm really feeling uncomfortable. You know, what is this that I'm feeling?"
 
 [03:06:57] Art Bell:  
-We've got people to talk to. Dark matter, you're on the air with the GIS. Hi.
+We've got people to talk to. Dark Matter, you're on the air with the GIS. Hi.
 
 [03:07:01] Caller 5:  
 Hello.

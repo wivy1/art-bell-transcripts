@@ -964,7 +964,7 @@ And the mission is set at Cydonia.
 Yeah, I know of all things. Well, where also for a movie? I mean, they know where the public's interest is. They're not fools.
 
 [01:42:34] Richard C. Hoagland:  
-Well, they certainly know where the coast to coast audience interest is.
+Well, they certainly know where the Coast to Coast audience interest is.
 
 [01:42:37] Art Bell:  
 Well, no, even the larger audience, Richard. I mean, what do you expect? Are they going to land on some red barren rock strewn nowhere, or are they going to land where something extraordinary might occur? If you're making a movie,
@@ -2358,7 +2358,7 @@ You know, Art, with all due respect to you, you have an extraordinary reach. You
 So again, let me give my little caveat. When you call in, and I really mean this, or when you're in an audience and the screener comes to you and asks what you're going to ask, which they will, before you get on the air or as you're sitting there waiting to ask a question, tell them you want to talk about campaign finance reform. Tell them you want to talk about social security funds. Tell them you want to talk about a tax cut, health care, anything. Lie. Do what they do, and then when you get the microphone, ask the question you want to ask. Now I've never asked my audience to do this before, but I think it's a reasonable tactic to get to the truth.
 
 [03:03:05] Richard C. Hoagland:  
-Well, as Emily Dickinson, one of my favorite poets, used to say, she said, "Art tell all the truth, but tell it slant." And so, folks of coast to coast, just tell the truth when you get on the air, but slant it a bit so you can get on the air.
+Well, as Emily Dickinson, one of my favorite poets, used to say, she said, "Art tell all the truth, but tell it slant." And so, folks of Coast to Coast, just tell the truth when you get on the air, but slant it a bit so you can get on the air.
 
 [03:03:21] Art Bell:  
 That's right. You've got to get your foot in the door, and that will do it. Otherwise, trust me, if you give them this question up front, they'll slam the door on you, and you'll never get in. That's a little inside tip, and it's an honest one, Richard. As always, what a pleasure to have you on. Wild ideas, to be sure, but that's what you've always been about. So I wouldn't expect anything else. It's been a definite pleasure, Richard. You have a good night, and when you're ready with the rest of what's coming in a few days, you let me know.

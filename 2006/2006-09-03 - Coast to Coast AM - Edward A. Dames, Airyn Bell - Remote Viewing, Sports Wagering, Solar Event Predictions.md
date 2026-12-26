@@ -1070,7 +1070,7 @@ Hello.
 Hello.
 
 [02:13:33] Caller 12:  
-Hi. I heard that Mr. Ed Dames was the most credible of all the coast to coast guests, so it is a real pleasure to speak with you. I was wondering if you had plans to remote view the next presidential election because I'm 38 years old, and every single president has been a Clinton or a Bush, and I was wondering if that was going to keep going on.
+Hi. I heard that Mr. Ed Dames was the most credible of all the Coast to Coast guests, so it is a real pleasure to speak with you. I was wondering if you had plans to remote view the next presidential election because I'm 38 years old, and every single president has been a Clinton or a Bush, and I was wondering if that was going to keep going on.
 
 [02:13:56] Edward A. Dames:  
 That's interesting. That's something we would do in the advanced workshop. That would be a fun type project there, because my team and I are two other than the fun stuff like the like we've talked about on the show heretofore. Frankly, that is so boring. I think I'd shoot myself before I would take on a project. It's so boring to remote view the next person, but other students, my students, like it. So we teach them how to do that.

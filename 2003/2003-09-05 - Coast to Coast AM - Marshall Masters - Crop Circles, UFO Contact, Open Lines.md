@@ -2058,7 +2058,7 @@ Yeah.
 I don't know. I've heard so many stories over years of what appear to be steps into other dimensions, or time slips, or little things that seem out of place that happen in just regular course of life. A lot of people probably don't even notice or don't pay attention, and then every now and then somebody does, and boom, you catch it.
 
 [02:04:47] Caller 23 (Teresa):  
-Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a coast to coast listener has had the same experience.
+Yeah, this nothing ever you know happened to us like that before. This was just a one-time occurrence, and we both saw. If it had just been one of us, it would be different. But you know, having both seen it, and you know, everybody just saying, "No, there's only been one." We're just wondering, you know, maybe maybe a Coast to Coast listener has had the same experience.
 
 [02:05:06] Art Bell:  
 Oh, that you can depend on. Thank you very much.

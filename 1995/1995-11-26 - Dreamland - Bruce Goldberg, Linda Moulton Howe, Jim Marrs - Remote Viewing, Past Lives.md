@@ -146,7 +146,7 @@ Oh, what we can do remote viewing would make a difference. But see, remote viewi
 All right, I want to ask you a question. Sure. I have because of the nature of the work I do. I do Dreamland Sunday nights. Then I do an all night show during the week.
 
 [00:14:38] Bruce Goldberg:  
-Coast to coast.
+Coast to Coast.
 
 [00:14:39] Art Bell:  
 That's right. All right. When I get off the air at 4 a.m. Pacific time on coast, the adrenaline's pumping. You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night, and so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business. Right. I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares, frankly. Mm-hmm. and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
@@ -158,7 +158,7 @@ Well, also because of the latency. More importantly than that, yes, that's true.
 Well, that's right. Yes. Right.
 
 [00:15:53] Bruce Goldberg:  
-So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do coast to coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
+So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's the way the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:16:13] Art Bell:  
 No, that's true.
@@ -388,7 +388,7 @@ Oh, what we can do remote viewing. What makes a difference? But see, remote view
 All right, I want to ask you a question. Sure. I have, because of the nature of the work I do, I do Dreamland Sunday nights. Then I do an all night show during the week.
 
 [00:44:29] Bruce Goldberg:  
-Coast to coast.
+Coast to Coast.
 
 [00:44:29] Art Bell:  
 That's right. All right. When I get off the air at 4:00 a.m. Pacific time on Coast, the adrenaline's pumping. You know, I've been drinking coffee, sitting here and smoking cigarettes, doing politically incorrect stuff all night, and so I'm pretty hyped up. About two hours later, I generally try to go to sleep to get a couple, two or three hours sleep, so I'm up during the middle of the day and I can conduct a little bit of normal business. Right. I have discovered this particular period of sleep is very troubled, subject to constant dreaming and nightmares. Frankly, and then my sleep later in the day is just fine. Now, I take it that I'm in and out of a very shallow area of sleep because no doubt of the chemicals in my body, all the coffee.
@@ -400,7 +400,7 @@ Well, also because of the latency. More importantly than that, yes, that's true.
 Well, that's right. Yes. All right.
 
 [00:45:44] Bruce Goldberg:  
-So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's where the problem. Secondly, you have to superimpose when you do coast to coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
+So that's only at the most two complete sleep cycles. That's one, one and a half. That's the worst part. You get your most rest when you go into your third or fourth sleep cycle, not the first, the second one. So that's where the problem. Secondly, you have to superimpose when you do Coast to Coast, which is basically a news show. You're not exactly dealing with the all positive hour, you know.
 
 [00:46:03] Art Bell:  
 No, that's true.

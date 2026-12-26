@@ -376,7 +376,7 @@ Saw
 The Chatsworth
 
 [00:42:15] Ed Sherwood:  
-The last time we were on coast to coast a few months ago. We actually mentioned this, and we received a very interesting email from a lady a few miles from us who witnessed the same object I just described. So there are definitely other witnesses. We haven't received, you know, lots of mail confirming lots and lots of witnesses, but there must be because, as you said, this is a very populated area. In fact, it's the complete opposite to what I'm used to as a location for witnessing these type of events, and it's been very challenging to do these sky watches and to film these objects simply because we're right in the middle of a very built-up area, and nothing is you know it's seen by everybody. We've had lots of people pull up, including the police, and ask us what are we doing. And but amazing things have been happening.
+The last time we were on Coast to Coast a few months ago. We actually mentioned this, and we received a very interesting email from a lady a few miles from us who witnessed the same object I just described. So there are definitely other witnesses. We haven't received, you know, lots of mail confirming lots and lots of witnesses, but there must be because, as you said, this is a very populated area. In fact, it's the complete opposite to what I'm used to as a location for witnessing these type of events, and it's been very challenging to do these sky watches and to film these objects simply because we're right in the middle of a very built-up area, and nothing is you know it's seen by everybody. We've had lots of people pull up, including the police, and ask us what are we doing. And but amazing things have been happening.
 
 [00:43:12] Art Bell:  
 All right, you have in order to appear tonight on Coast, you've put up a number of photographs on the website, a whole bunch of them. In fact, I think you've got several pages of them, don't you?
@@ -889,7 +889,7 @@ Howdy.
 I have a little ghost story for you.
 
 [01:57:43] Art Bell:  
-Oh, we usually reserve those for ghost to ghost. But if it's a good one,
+Oh, we usually reserve those for Ghost to Ghost. But if it's a good one,
 
 [01:57:49] Caller 10 (John):  
 Well, it's kind of hard to get a hold of you. I've been trying since like 2001.

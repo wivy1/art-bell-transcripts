@@ -158,7 +158,7 @@ Could be.
 But getting pushed in the back is really a serious thing by an invisible force. How long has this kind of thing been going on, pray tell?
 
 [00:26:38] Caller 1:  
-Well, see, the other day I was listening to your show and you was doing ghost to ghost. I don't know if it was a replay or live.
+Well, see, the other day I was listening to your show and you was doing Ghost to Ghost. I don't know if it was a replay or live.
 
 [00:26:43] Art Bell:  
 That was live.

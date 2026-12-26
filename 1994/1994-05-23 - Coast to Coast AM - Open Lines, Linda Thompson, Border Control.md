@@ -2552,7 +2552,7 @@ Well, you've said it all. Thank you very much for the call. Yeah, the ruling eli
 On the wild card line, you're on the air. Hello.
 
 [01:56:03] Caller 34:  
-Hi, Art. I was just thinking about that show you had on coast to coast with John Lear last year.
+Hi, Art. I was just thinking about that show you had on Coast to Coast with John Lear last year.
 
 [01:56:09] Art Bell:  
 Ah, sir, you're going to have to speak up. I can't hear you.
@@ -2564,7 +2564,7 @@ Sorry. Do you remember that program you had with John Lear last year?
 I've done a number of programs with John Lear, sir.
 
 [01:56:16] Caller 34:  
-I think it was the last one on coast to coast, though.
+I think it was the last one on Coast to Coast, though.
 
 [01:56:18] Art Bell:  
 Yes.

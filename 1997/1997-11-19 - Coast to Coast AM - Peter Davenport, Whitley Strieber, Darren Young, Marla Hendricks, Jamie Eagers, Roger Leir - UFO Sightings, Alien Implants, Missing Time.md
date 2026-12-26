@@ -89,7 +89,7 @@ Okay, good.
 All right.
 
 [00:08:41] Peter Davenport:  
-Well, yes, we're in the same boat, Art. We've been receiving probably hundreds of email requests every day about the data, and I apologize. I haven't been able to respond to all of them, but there could be no better way to answer many of them than over coast to coast. And I'm really delighted to have an opportunity this soon. A lot has happened, and if we have a few extra seconds towards the end of the report, I'd like to play about a 15-second cut.
+Well, yes, we're in the same boat, Art. We've been receiving probably hundreds of email requests every day about the data, and I apologize. I haven't been able to respond to all of them, but there could be no better way to answer many of them than over Coast to Coast. And I'm really delighted to have an opportunity this soon. A lot has happened, and if we have a few extra seconds towards the end of the report, I'd like to play about a 15-second cut.
 
 [00:09:07] Art Bell:  
 Oh, we do.
