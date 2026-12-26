@@ -3109,19 +3109,31 @@ My name is Gary. I'm from Las Vegas.
 All right, Gary.
 
 [02:12:16] Caller 86 (Gary):  
-All right. So I pulled into a supermarket to pick up some items for a barbecue that I'm on the call. And as I pulled into a parking space, there was a lady in the car next to me. Looked like she was she was asleep. I paid no attention to it. I just went in to get my shopping.
+All right. So I pulled into a supermarket to pick up some items for a barbecue I was having on the Fourth. And as I pulled into a parking space, there was a lady in the car next to me. Looked like she was she was asleep. I paid no attention to it. I just went in to get my shopping.
 
 [02:12:31] Art Bell:  
 Sure.
 
 [02:12:31] Caller 86 (Gary):  
-And I came back out, and the woman was still in the car, but she was screaming. She was holding the back of the head, back of her head, and she said, " Somebody shot me in the back of the head, in my head. Please help." So I had a cell phone with me, so I called 911, and the cops came. And the paramedics came soon after that. They and they couldn't get in the door. She wouldn't open the door. She was holding the back of the head with both hands. She screamed, " Somebody shot me! Somebody shot me!" So the cops tried to get in the car, and then the paramedics tried to get in the car, and finally they somebody punched the window, the the force their way in, and they got to the woman, and the examiner, and all of a sudden the cops and the paramedics started laughing. What's the matter? What's the matter? You know. So she said, " Well, evidently she had done some shopping, came back out, and and she remembered that she had left. Yeah, forgotten something. Went back into the store, but to get to get the thing that she forgot, and she had a couple quarters left. That she played a couple of games on the slot machine.
+And I came back out, and the woman was still in the car, but she was screaming. She was holding the back of the head, back of her head, and she said, " Somebody shot me in the back of the head, in my head. Please help." So I had a cell phone with me, so I called 911.
+
+[02:12:48] Art Bell:  
+Yeah.
+
+[02:12:48] Caller 86 (Gary):  
+And the cops came. And the paramedics came right soon after that. And they couldn't get in the door. She wouldn't open the door. She was holding the back of the head with both hands. She screamed, " Somebody shot me! Somebody shot me!" So the cops tried to get in the car, and then the paramedics tried to get in the car, and finally they- somebody punched the window to force their way in, and they got to the woman, and they examined her, and all of a sudden the cops and the firemen started laughing.
+
+[02:13:18] Art Bell:  
+Laughing?
+
+[02:13:18] Caller 86 (Gary):  
+What's the matter? What's the matter? You know. So she said- Well, evidently she had done some shopping, came back out, and and she remembered that she had left. Yeah, forgotten something. Went back into the store, but to get to get the thing that she forgot, and she had a couple quarters left, so she played a couple of games on the slot machine.
 
 [02:13:38] Art Bell:  
 Yeah.
 
 [02:13:38] Caller 86 (Gary):  
-And then she got back in the car, and then as soon as she called the door, she heard a bang. Something hit her in the back of the head, and she blacked out. Next thing she remembered, she woke up, and she felt this oozing in the back of her head. So she covered the back of her head with both hands, and she she was screaming, " I can feel my brains coming out of my head." The cops, you know, went and got her and tried to help her.
+And then she got back in the car, and then as soon as she closed the door, she heard a bang. Something hit her in the back of the head, and she blacked out. Next thing she remembered, she woke up, and she felt this oozing in the back of her head. So she covered the back of her head with both hands, and she she was screaming, " I can feel my brains coming out of my head." The cops, you know, went and got her and tried to help her.
 
 [02:14:03] Art Bell:  
 Yeah.

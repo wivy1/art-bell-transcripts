@@ -1471,10 +1471,22 @@ Yes, of course.
 Yeah.
 
 [01:33:41] Art Bell:  
-And the the smile to the crime. Yeah. Yeah.
+Yeah.
+
+[01:33:41] Caller 20:  
+And he's laughing and he-
+
+[01:33:41] Art Bell:  
+And the smile to the cry.
+
+[01:33:44] Caller 20:  
+Yeah.
+
+[01:33:44] Art Bell:  
+Yeah. Mm-hmm.
 
 [01:33:45] Caller 20:  
-As pitiful.
+That's pitiful.
 
 [01:33:46] Art Bell:  
 Well, that's political, sir.

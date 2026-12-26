@@ -1130,10 +1130,10 @@ So you're not selling them?
 No, I'm not selling them. No.
 
 [01:16:47] Art Bell:  
-And you're all
+And you're-
 
 [01:16:47] Wayne Green:  
-I am is a reporter.
+All I am is a reporter.
 
 [01:16:50] Art Bell:  
 And so you're just you've got the materials. You provide schematics, that kind of thing, free of charge, I guess.
@@ -1624,6 +1624,9 @@ Yep.
 [01:36:32] Wayne Green:  
 Well, I'm not saying that.
 
+[01:36:33] Art Bell:  
+Sheesh.
+
 [01:36:33] Wayne Green:  
 I'm saying this book says that, and convinced me.
 
@@ -1634,22 +1637,22 @@ And convinced you? Well, so then you're saying it.
 I'm saying the book convinced me.
 
 [01:36:40] Art Bell:  
-There's a slight
+Um, all right.
 
 [01:36:43] Wayne Green:  
-Difference there. I'm a reporter.
+There's a slight difference there. I'm a reporter.
 
 [01:36:45] Art Bell:  
-I see. All right, all right. Let's take a few calls just for the fun of it. That's just
+I see. All right, all right. Let's take a few calls just for the fun of it.
 
 [01:36:49] Wayne Green:  
-Some of the books that I found that are fascinating.
+That's just some of the books that I've found that are fascinating.
 
 [01:36:51] Art Bell:  
-All right, and I've
+All right. What-
 
 [01:36:52] Wayne Green:  
-Got a bunch of them that are just really wonderful.
+And I've got a bunch of them that are just really wonderful.
 
 [01:36:54] Art Bell:  
 All right, well, we'll get that info on the air. West of the Rockies, you're on the air with Wayne Green.

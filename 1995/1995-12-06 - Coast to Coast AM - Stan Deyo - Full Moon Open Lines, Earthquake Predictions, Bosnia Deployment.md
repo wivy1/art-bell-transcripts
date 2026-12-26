@@ -1684,37 +1684,52 @@ Yes, the fourth least snowiest winter we've had on record.
 How how cold is it right now?
 
 [01:58:59] Caller 29 (Anti-Extremist):  
-Oh, I don't know exactly. Probably about I don't know, probably at least ten below or so. I'm
+Oh, I don't know exactly. Probably about I don't know, probably at least ten below or so. I'm not sure.
 
 [01:59:04] Art Bell:  
-Not sure. Ten below zero, twenty below something like that.
+Ten below zero, twenty below something like that.
 
 [01:59:06] Caller 29 (Anti-Extremist):  
 Maybe twenty below. Yeah.
 
 [01:59:07] Art Bell:  
-You know, but a lot of people in Anchorage, the way I remember it, there's a lot of parties that start going on.
+You know,
 
-[01:59:13] Unknown Speaker 2:  
-Oh
+[01:59:08] Caller 29 (Anti-Extremist):  
+But-
+
+[01:59:08] Art Bell:  
+A lot of people in Anchorage, the way I remember it, there's a lot of parties that start going on.
+
+[01:59:13] Caller 29 (Anti-Extremist):  
+Oh yeah.
 
 [01:59:14] Art Bell:  
-Yeah. Oh yeah.
+Oh yeah.
 
 [01:59:14] Caller 29 (Anti-Extremist):  
-Well.
-
-[01:59:15] Caller 29 (Anti-Extremist):  
-Just call me the anti-extremist.
+Well, just call me the anti-extremist.
 
 [01:59:21] Art Bell:  
 You're an anti-extremist.
 
 [01:59:22] Caller 29 (Anti-Extremist):  
-No, I am the anti-extremist. The
+No, I am the anti-extremist.
 
 [01:59:24] Art Bell:  
-Anti, as like in the the anti-christ.
+The anti-
+
+[01:59:24] Caller 29 (Anti-Extremist):  
+As opposed to-
+
+[01:59:25] Art Bell:  
+As, like in-
+
+[01:59:26] Caller 29 (Anti-Extremist):  
+As opposed-
+
+[01:59:26] Art Bell:  
+Like in the, the Antichrist?
 
 [01:59:28] Caller 29 (Anti-Extremist):  
 As opposed to what's his name, Doctor Democrat, and what's his name, Liberal, whatever the heck.
@@ -1724,6 +1739,9 @@ Charlie.
 
 [01:59:39] Caller 29 (Anti-Extremist):  
 Charlie, liberal, yeah.
+
+[01:59:40] Art Bell:  
+Hmm.
 
 [01:59:40] Caller 29 (Anti-Extremist):  
 This is the anti-extremist because they are the extremists. And I do want to say something about the stealth aircraft, but first I want to respond to those Democrats that have called. They've been in power so long, and they do not like losing power.

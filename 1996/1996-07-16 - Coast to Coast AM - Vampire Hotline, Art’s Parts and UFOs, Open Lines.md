@@ -787,19 +787,19 @@ And there's not even four floors to the place. It's a little small place on a co
 Huh.
 
 [01:15:32] Caller 13 (Robert):  
-It's not big enough to be something like that. Now a bunch of strange people hang out. Oh, no,
+It's not big enough to be something like that. Now a bunch of strange people hang out there.
 
 [01:15:36] Art Bell:  
-No, no. Wait a minute. This is no rap on the place. This is simply where he met that person. That's all.
+Oh, no, no, no. Wait a minute. This is no rap on the place. This is simply where he met that person. That's all.
 
 [01:15:41] Caller 13 (Robert):  
-Well, I don't believe that for a heartbeat. I mean, I go down there. I live here. I go in the quarter all the time. trying
+Well, I don't believe that for a heartbeat. I mean, I go down there. I live here. I go in the quarter all the time.
 
 [01:15:46] Art Bell:  
-To tell
+So you're trying to tell me you do think it's a place?
 
-[01:15:46] Caller 13 (Robert):  
-Me you do think it's a place? No, they could. Not for vampires, it wouldn't be.
+[01:15:49] Caller 13 (Robert):  
+No, they could- Not for vampires, it wouldn't be.
 
 [01:15:51] Art Bell:  
 Oh,

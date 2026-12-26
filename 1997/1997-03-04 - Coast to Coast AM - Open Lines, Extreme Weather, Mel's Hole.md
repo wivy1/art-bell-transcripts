@@ -3875,13 +3875,19 @@ Yes.
 Without Peer. All right.
 
 [02:45:39] Caller 58 (Peerless):  
-And and I have some comments about the the whole.
+And I have some comments about the hole.
 
 [02:45:45] Art Bell:  
 Mel's hole.
 
 [02:45:46] Caller 58 (Peerless):  
-Yeah, it's only about let's say 150 miles away from me here, and I know of two other gigantic holes like that right around here.
+Yeah, it's only about let's say 150 miles away from me here.
+
+[02:45:50] Art Bell:  
+Uh-huh.
+
+[02:45:50] Caller 58 (Peerless):  
+And I know of two other gigantic holes like that right around here.
 
 [02:45:54] Art Bell:  
 Do you know of them personally?
