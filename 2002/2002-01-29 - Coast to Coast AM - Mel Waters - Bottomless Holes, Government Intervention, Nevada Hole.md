@@ -347,7 +347,13 @@ No, this-
 If you will email it to me, I will screen it and we'll get it up. Now, you- how big are the handprints and the footprints?
 
 [00:33:49] Caller 5:  
-Well, see the handprint, we actually- what we've been doing is raking the area in a circle, and they try to stay away from the raked area. And one tried- actually reached over, put its hand down next to the edge of the raked area, and we were able to get that impression.
+Well, see the handprint, we actually- what we've been doing is raking the area in a circle.
+
+[00:33:55] Art Bell:  
+Right.
+
+[00:33:56] Caller 5:  
+And they try to stay away from the raked area. And one tried- actually reached over, put its hand down next to the edge of the raked area, and we were able to get that impression.
 
 [00:34:04] Art Bell:  
 Right, got that. How big a hand is it compared to-

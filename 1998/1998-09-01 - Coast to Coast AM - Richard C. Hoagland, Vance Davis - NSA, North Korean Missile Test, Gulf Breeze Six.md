@@ -1234,16 +1234,22 @@ What was it called?
 Unbroken Promises.
 
 [01:16:17] Art Bell:  
-I thought so. Do you have a copy?
+I thought so.
 
-[01:16:19] Vance Davis:  
-I believe.
+[01:16:18] Vance Davis:  
+Do you have a copy, I believe, Art?
 
 [01:16:19] Art Bell:  
-What we're going to do is put a link up on our web page to Unbroken Promises. You haven't said a word to me. Keith Rowland, my webmaster called and said, "Hey, did he write a book called Unbroken Promises?" I said, "I'll ask." So the answer is you did. So we'll put a link up. Now here's one more fact. Then we're going to phones without fail. Art, I read an article about the Gulf Breeze Six, and in that article, it was mentioned that when they were arrested, a Satanic Bible was found in their possession. Sorry, that's fine. If that's the answer, fine. So the answer is no, huh?
+What we're going to do is put a link up on our web page to Unbroken Promises. You haven't said a word to me. Keith Rowland, my webmaster called and said, "Hey, did he write a book called Unbroken Promises?" I said, "I'll ask." So the answer is you did. So we'll put a link up. Now here's one more fax. Then we're going to phones without fail. Art, I read an article about the Gulf Breeze Six, and in that article, it was mentioned that when they were arrested, a Satanic Bible was found in their possession. Sorry, that's fine. If that's the answer, fine. So the answer is no, huh?
 
 [01:17:06] Vance Davis:  
-We had, in fact, our one of the reports too from the from people that thought they knew what they were talking about. You got to remember, we're in solitary confinement and talk to no one that we were there to meet Jesus Christ coming down in a UFO. This is how ridiculous it got.
+We had, in fact, our one of the reports too from the from people that thought they knew what they were talking about. You got to remember, we're in solitary confinement
+
+[01:17:14] Art Bell:  
+Yeah, I understand.
+
+[01:17:15] Vance Davis:  
+and talk to no one that we were there to meet Jesus Christ coming down in a UFO. This is how ridiculous it got.
 
 [01:17:22] Art Bell:  
 Okay, so the answer straight out is no.

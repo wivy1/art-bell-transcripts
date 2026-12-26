@@ -1363,7 +1363,7 @@ Yeah, and then the other thing was being so windy. You think if there was a fire
 You know what you got to wonder, Barb?
 
 [02:22:30] Caller 20 (Barb):  
-Huh? Weird.
+Huh? Weird. What's that, Art?
 
 [02:22:31] Art Bell:  
 Yeah, you know what you got to wonder. You know, you've got to wonder, Barb. If you had been sitting in the chair,
@@ -1378,7 +1378,7 @@ Would you be part of the ashes?
 My husband said he loves you.
 
 [02:22:43] Art Bell:  
-I heard that. Thank you both very much, and you do have to wonder about that. We don't know what causes spontaneous human combustion. I never really considered the possibility that it was the chair. West of the Rockies, Chad. You're on the air in Arizona.
+Yeah, I heard that. Thank you both very much, and you do have to wonder about that. We don't know what causes spontaneous human combustion. I never really considered the possibility that it was the chair. West of the Rockies, Chad. You're on the air in Arizona.
 
 [02:23:04] Caller 21 (Chad):  
 Yes, sir. George Noory had Stephen Quayle on a couple nights ago, and they were talking. They were talking about the smell in New York City, and one of the things they discussed was the possibility of pockets of methane gas coming out of the Atlantic Ocean, and they discussed that this phenomenon was occurring worldwide, so to speak. And I was under the impression that the smell you get with natural gas or methane is a chemical additive so that you can detect it because it's supposed to be an odorless gas. And no,

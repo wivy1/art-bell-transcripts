@@ -499,7 +499,19 @@ I suppose.
 Okay. Now, I'm saying that at any given moment of our life, that's what our experience is. What we are in relationship with, the kind of thoughts, the kind of feelings, and more specifically, the kind of energy that those thoughts and feelings are coming out of.
 
 [00:46:30] Art Bell:  
-Let's say you keep talking in such generalities that I have a hard time relating to it, Guy. Let's say that you are not an author, and that you're working in an office and you go into work in the morning, and your boss, because there has been a personality conflict, says, Guy, you're fired. You're out of here. Here's your pink slip. Today you're gone. Now, if you have been doing a good job and there is no reason for your being canned other than the fact that he doesn't like the way the cut of your nose or something, how do you handle that, Guy?
+Let's say you keep talking in such generalities that I have a hard time relating to it, Guy. Let's say that you are not an author,
+
+[00:46:39] Guy Finley:  
+Yes.
+
+[00:46:40] Art Bell:  
+and that you're working in an office and you go into work in the morning, and your boss, because there has been a personality conflict, says, Guy, you're fired. You're out of here. Here's your pink slip. Today you're gone. Now, if you have been doing a good job and there is no reason for your being canned other than the fact that he doesn't like the way the cut of your nose or something,
+
+[00:47:04] Guy Finley:  
+Yes.
+
+[00:47:05] Art Bell:  
+how do you handle that, Guy?
 
 [00:47:06] Guy Finley:  
 All right. What I'm saying about being in relationship. Now, watch. Here are two completely different scenarios. Scenario one, and I have a feeling, Art, that this would we're describing what maybe what Art would do. I would get, my nose would get crooked, I'd start to fume, I would feel that an injustice had been done to me, I would go and I would tell other people what an idiot this guy is, what he just did. In short, I would do what I have always done in situations where I feel an injustice has been done to me, which is to lash out in one form or another towards what I think is causing me this pain. That's one way. At that moment that I'm doing those things, Art, look at what I'm in relationship with. Look at what my experience is. I am not only poisoning and punishing myself with these energies that I am accepting as mine and embracing, but anyone that runs into me, anybody that I talk to, I am throwing all this out at them in an effort to get rid of the pain. Now, the single point I want to make about that approach to life is that that keeps happening and happening and happening because the nature that meets those moments like that can't do anything different than that. That it's full arsenal.

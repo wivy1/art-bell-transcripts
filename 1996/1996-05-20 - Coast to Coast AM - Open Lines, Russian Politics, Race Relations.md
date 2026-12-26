@@ -1944,7 +1944,7 @@ All right. And your debate partner is going to be Shirley. And Shirley, where ar
 I'm in Oregon, also.
 
 [01:51:45] Art Bell:  
-Two Oregon callers. You heard what Dale believes. The air belongs to the two of you. Subject: the subject matter in the Turner diaries.
+Okay, two Oregon callers. You heard what Dale believes. The air belongs to the two of you. Subject: the subject matter in the Turner diaries.
 
 [01:51:55] Caller 29 (Shirley):  
 Go ahead, Dale.

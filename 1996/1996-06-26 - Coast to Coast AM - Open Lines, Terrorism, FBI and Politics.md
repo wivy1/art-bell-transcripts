@@ -927,16 +927,40 @@ And they made a big deal out of it. However, they got into a little bit of a jam
 Well, it's beginning to get in an obviously very gray area. But if you can prove that a landlord is part of the setup,
 
 [01:10:19] Caller 15:  
-No, no. This they never proved that the landlords were part of the setup or anything like that. All they did was prove that drugs were being dealt out of there, and they didn't evict the tenants. Now, can you imagine evicting a drug dealer? Would you want to do it? I would. Are you asking?
+No, no. This they never proved that the landlords were part of the setup or anything like that. All they did was prove that drugs were being dealt out of there, and they didn't evict the tenants. Now, can you imagine evicting a drug dealer? Would you want to do it? I would think-
 
-[01:10:38] Art Bell:  
-Do I think it should be done? The answer is no. No.
+[01:10:37] Art Bell:  
+Are you asking, do I think it should be done? The answer is yes.
 
-[01:10:40] Caller 15:  
-Yes. I think it should be done. But would you want to go to the house and say, "Hey, I'm going to throw you out. You're a drug dealer." No, I'd want the cops to do it. That's right, and that's whose responsibility it is. Right. And and they not only have the responsibility to evict them, but to arrest them. And they're negating their responsibility in the St. Louis area, anyway, because they're blaming it all on the landlords and they're bulldozing the homes. And the fact of the matter is, they have the responsibility if they know they're dealing drugs.
+[01:10:39] Caller 15:  
+No, no. Yes. I think it should be done. But would you want to go to the house and say, "Hey, I'm going to throw you out. You're a drug dealer."
+
+[01:10:46] Art Bell:  
+No, I'd want the cops to do it.
+
+[01:10:48] Caller 15:  
+That's right, and that's whose responsibility it is.
+
+[01:10:50] Art Bell:  
+Right.
+
+[01:10:50] Caller 15:  
+And and they not only have the responsibility to evict them, but to arrest them. And they're negating their responsibility in the St. Louis area, anyway,
+
+[01:11:00] Art Bell:  
+Mm-hmm.
+
+[01:11:01] Caller 15:  
+because they're blaming it all on the landlords and they're bulldozing the homes. And the fact of the matter is, they have the responsibility if they know they're dealing drugs.
 
 [01:11:10] Art Bell:  
-Yeah, I hear you. Why don't they arrest? It is a shifting of responsibility. I understand what you're saying. And it gets into a very gray area. I think, though, that as a general rule, landlords have not lost buildings because tenants have been dealing drugs when they were not aware of it. Now, if they were aware of it, or worse yet, part of it, then they deserve to lose those buildings, in my opinion. 
+Yeah, I hear you.
+
+[01:11:10] Caller 15:  
+Why don't they arrest them?
+
+[01:11:11] Art Bell:  
+It is a shifting of responsibility. I understand what you're saying. And it gets into a very gray area. I think, though, that as a general rule, landlords have not lost buildings because tenants have been dealing drugs when they were not aware of it. Now, if they were aware of it, or worse yet, part of it, then they deserve to lose those buildings, in my opinion. 
 
 Video anomalies. Do people on Nightline never blink? I'm very interested in that. I don't know why. Do they have a blink eraser on Nightline, so that all the people, or perhaps just those they wish to look particularly honest, are never seen to blink? Maybe even they can take. Maybe they can even take care of flinches. Video anomalies. There are many. Given a little time, I'm sure I. 
 
@@ -1207,7 +1231,7 @@ Dear Art, in the past few days, most of the conservative talk show hosts have be
 
 Try to turn it around. If Dole were the president and he were running for re-election, and Clinton's accusations were Dole's, would you vote Democrat? Well, yeah, sure, I might. I mean, if Dole were president and he had been doing all the things that Clinton has been doing, then yes, sure, I might vote Democrat. You never know. 
 
-You know who I think would make a damn good president? Nunn. You want to talk about a Democrat be a good president? Sam Nunn. Now, why aren't the good people running? And I even extend that into the Republican Party. There's lots of good people we could have had run. I'm not saying Dole's bad person. He's not. It's just that we could have run a lot of good people, a lot of good people, and they just didn't run. So it's kind of like Dole got it because of tenure or something. I don't know. I'm just I'm turned off to politics. I'm sorry. Today I've really had it. I've really had it. I mean, what went on yesterday in the hearing room was laughable, pathetic. The way it was covered was laughable and pathetic, and the surveys that followed it were laughable and pathetic. Both of those words working for each category: laughable and pathetic. It is laughable indeed that this president, charged with, in fact, seen to be doing all the things he is doing, remains the choice of the people by not a small margin, but by a large one. If that changes, I will be the first person to show you the sound of one hand at least clapping. But I haven't seen that yet, and I see nothing to applaud about east of the Rockies, you're on the air.
+You know who I think would make a damn good president? Sam Nunn. You want to talk about a Democrat be a good president? Sam Nunn. Now, why aren't the good people running? And I even extend that into the Republican Party. There's lots of good people we could have had run. I'm not saying Dole's bad person. He's not. It's just that we could have run a lot of good people, a lot of good people, and they just didn't run. So it's kind of like Dole got it because of tenure or something. I don't know. I'm just I'm turned off to politics. I'm sorry. Today I've really had it. I've really had it. I mean, what went on yesterday in the hearing room was laughable, pathetic. The way it was covered was laughable and pathetic, and the surveys that followed it were laughable and pathetic. Both of those words working for each category: laughable and pathetic. It is laughable indeed that this president, charged with, in fact, seen to be doing all the things he is doing, remains the choice of the people by not a small margin, but by a large one. If that changes, I will be the first person to show you the sound of one hand at least clapping. But I haven't seen that yet, and I see nothing to applaud about east of the Rockies, you're on the air.
 
 [01:36:02] Caller 19 (Cindy):  
 Hello, Art, Cindy, in Kansas City, Missouri.

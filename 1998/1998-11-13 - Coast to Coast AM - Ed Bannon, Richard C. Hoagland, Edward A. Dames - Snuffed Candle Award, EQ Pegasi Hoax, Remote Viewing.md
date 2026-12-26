@@ -368,7 +368,7 @@ Well, we saw a posting a few days ago on some website, and unfortunately, when I
 That's true.
 
 [00:23:15] Richard C. Hoagland:  
-Someone faxed me, and I got more intrigued because they had seen something similar. Then I, you know, forwarded some material over to Peter Gersten, who runs CAUS.
+Then someone faxed me, and I got more intrigued because they had seen something similar. Then I, you know, forwarded some material over to Peter Gersten, who runs CAUS.
 
 [00:23:25] Art Bell:  
 Right.
@@ -650,7 +650,7 @@ Well, I don't even worry about midgets. Okay, this is serious stuff because if w
 Well, now be nice. I like midgets. I said intellectual midgets. These people stand tall, but they don't. They're not represented that way in gray matter.
 
 [00:39:00] Richard C. Hoagland:  
-I understand.
+Okay, I understand.
 
 [00:39:01] Art Bell:  
 So anyway, what a mess! I mean, what a mess! What else can go wrong? What's next, locusts? I presume.

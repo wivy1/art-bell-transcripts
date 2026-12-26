@@ -1178,11 +1178,20 @@ Okay, and so do the second part of the question is the planet Sirius? How does i
 [01:43:02] Art Bell:  
 All right.
 
+[01:43:03] Caller 17:  
+Thanks.
+
 [01:43:04] Robert Morning Sky:  
-Our research has suggested that the planet Nebiru, in fact, is not a planet as portrayed by again, with all respects to Mr. Sitchin, Nebiru is another type of heavenly body that, and I believe Mr. Sitchin has gone on record. Someone I can correct me if I've made a mistake, but I believe he's gone on record as saying that that hailbop, I believe he said, is a harbinger of Nibiru. Yes, he did.
+Our research has suggested that the planet Nebiru, in fact, is not a planet as portrayed by again, with all respects to Mr. Sitchin, Nebiru is another type of heavenly body that, and I believe Mr. Sitchin has gone on record. Someone I can correct me if I've made a mistake, but I believe he's gone on record as saying that that hailbop, I believe he said, is a harbinger of Nibiru. I'm not-
 
 [01:43:32] Art Bell:  
-I interviewed him, and that is exactly what he said.
+Yes, he did. I interviewed him, and that is
+
+[01:43:34] Robert Morning Sky:  
+Yes.
+
+[01:43:34] Art Bell:  
+exactly what he said.
 
 [01:43:35] Robert Morning Sky:  
 Yes, and he this this is a harbinger of Nibiru, and and my understanding, and unfortunately, I wish I had more contact with the gentleman. I I am not sure when he suggests the return of Nibiru occurs, but in a book that we published a few months ago called Prophecy, in it we link the Blue Star Kachina, the Mesopotamian goddess, the sun disk of the Egyptians, and Nibiru. We have an entire linguistic study on Nibiru and how, in fact, the term Nibiru is what gave birth to the term Nephilim, which is obviously a biblical term referring to the sons of the gods of long ago, and so I hesitate almost to mention it in the very very brief time. But Nibiru I suggest is linked with the Hale-Bopp comet, which is linked with Hopi prophecies, which ties in dramatically well with Mister Sitchin's work. I do not disagree with virtually anything he says. What we do disagree on are just minor interpretations of some old words.

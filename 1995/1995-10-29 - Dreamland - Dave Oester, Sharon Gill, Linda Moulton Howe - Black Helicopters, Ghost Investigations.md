@@ -123,7 +123,13 @@ Morphing machines? Yeah. Well, if they are morphing machines, if there's anybody
 And for Dreamland listeners interested in the books and documentary productions that I have done on these various kinds of phenomena, I now have a toll free number: 800-707-9993. That's 800-707-9993.
 
 [00:11:56] Art Bell:  
-All right, now very quickly, Linda, I've got something I want you to hear. All right. I believe that I've got it cued up correctly. If not, we'll find out shortly. After Linda Moulton Howe's chilling Bigfoot sound, which I have had great deals of fun with, during this last week, a second Bigfoot scream was submitted to me, and it comes, of course, across the telephone. We're waiting for the tape, as Linda's did, I might add. But I thought this one also quite chilling and a good precursor to what we're doing, and I wanted to get Linda's reaction. So here it is, Bigfoot number two. There it was. What did you think of that one, Linda?
+All right, now very quickly, Linda, I've got something I want you to hear.
+
+[00:11:59] Linda Moulton Howe:  
+Sure.
+
+[00:12:00] Art Bell:  
+All right. I believe that I've got it cued up correctly. If not, we'll find out shortly. After Linda Moulton Howe's chilling Bigfoot sound, which I have had great deals of fun with, during this last week, a second Bigfoot scream was submitted to me, and it comes, of course, across the telephone. We're waiting for the tape, as Linda's did, I might add. But I thought this one also quite chilling and a good precursor to what we're doing, and I wanted to get Linda's reaction. So here it is, Bigfoot number two. There it was. What did you think of that one, Linda?
 
 [00:12:58] Linda Moulton Howe:  
 Where is that one supposed to be from?

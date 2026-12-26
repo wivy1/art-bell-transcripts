@@ -128,7 +128,7 @@ I'll tell you what I feel. My gut feeling about Area 51 and that area where we c
 All right.
 
 [00:13:03] Jordan Maxwell:  
-And so I'm fascinated by that place, and what you know, and I really don't know what, what to say about the military part of it. That was one of the things that was frightening me, really and legitimately scaring me, is I wasn't really too worried about what we were seeing in the sky as much as I was what maybe the military was going to come down on our heads, and we were out in the middle of nowhere, and they could take us away, and we'd never be found.
+And so I'm fascinated by that place, and what you know, and I really don't know what, what to say about the military part of it. That was one of the things that was frightening me, really and legitimately scaring me, is I wasn't really too worried about what we were seeing in the sky as much as I was what maybe the military was going to come down on our heads, and we were out in the middle of nowhere, and they could take us away, and we'd never be found before-
 
 [00:13:32] Art Bell:  
 Actually, I think they have a civilian security service up there.

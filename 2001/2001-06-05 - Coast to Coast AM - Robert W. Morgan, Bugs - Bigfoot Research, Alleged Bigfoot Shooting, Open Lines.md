@@ -1951,7 +1951,7 @@ Yeah. My question was going to be, what were the lights of Charlie, Vietnam, at 
 Yeah, early on, when he was telling the story, early on, I have a computer board I watch here with Fast Blast, and they were coming in. They were very judgmental.
 
 [02:00:55] Robert W. Morgan:  
-Oh yeah,
+Oh yeah, sure.
 
 [02:00:56] Art Bell:  
 As you can imagine. But I mean, look, you could sit here and pour judgmentally over what he did, and it's not going to change anything. I wanted to give the story as it was laid out, and that's how he gave it to us. Right, wrong, or whatever, it happened.
@@ -3313,7 +3313,7 @@ Hey, Art. Let me get serious for a moment. We have been talking about Echelon on
 Oh, sure.
 
 [03:21:41] Caller 19 (Art):  
-They know who Bugs is right now. They know who I am.
+Say, they know who Bugs is right now. They know who I am.
 
 [03:21:44] Art Bell:  
 If they want to know, they know.

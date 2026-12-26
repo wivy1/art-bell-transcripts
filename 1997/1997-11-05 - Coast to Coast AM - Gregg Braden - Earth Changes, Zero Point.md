@@ -745,10 +745,16 @@ How do you know they knew?
 As we go back into these texts, Art, it's very very clear as they state to us the calendars. For example, we begin with the calendars. Some of the calendars, the Mayan calendar began over 18,000 years ago. The Egyptian calendar over 39,000 years ago. The Chinese calendar, Tibetan calendar, and the prophecies, which certainly are not scientific, and the prophecies are very interesting. They all point to this time in history. They all converge now. And one of the things I found so interesting, Art, is if technology allowed for building systems of timekeeping, 18,000 years ago through the Mayan system, for example, why did they stop now? Why didn't they build a new calendar from this point forward? And it was interesting. I asked, spent some time in South America a couple of years ago, and asked a Peruvian holy man the same question, and he laughed at me. And he said, "Don't even try to build a new way of keeping time." He says, "Because your world will never look at time the same again, and you will not be the same people at the end of this period in history." So, as we're looking, whether we're talking about Dead Sea Scrolls or the Nag Hammadi Library or the Essene traditions or the Egyptian or the Mayan or the Tibetan, there they describe this time in history at the ending of the calendars. The Dead Sea Scrolls are actually so clear that they actually are describing the phenomenon that we're seeing now. They talk about changes in weather pattern, changes in the sun that we haven't gotten into tonight, changes in lunar patterns, and so many of them reference the fact that the changes are occurring within our bodies as well.
 
 [01:08:37] Art Bell:  
-I have seen some recent scientific reports about changes in the sun. What's happening? What have you heard? All of this is very recent news.
+I have seen some recent scientific reports about changes in the sun.
 
-[01:08:47] Gregg Braden:  
-Very well, researchers. I again, I met with a group of researchers in northern Colorado about three and a half months ago, and it was a closed conference, so there were no audiences, and for that reason, the researchers were not risking tenured professorships,
+[01:08:42] Gregg Braden:  
+Mm-hmm.
+
+[01:08:43] Art Bell:  
+What's happening? Now, what have you heard? All of this is very recent news. Very.
+
+[01:08:48] Gregg Braden:  
+Well, researchers. I again, I met with a group of researchers in northern Colorado about three and a half months ago, and it was a closed conference, so there were no audiences, and for that reason, the researchers were not risking tenured professorships,
 
 [01:09:02] Art Bell:  
 I hear you.
