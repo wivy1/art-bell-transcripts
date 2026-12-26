@@ -193,7 +193,7 @@ I mean, like you answer the phone and they say, "Is your mom home, please?"
 Yeah, is my mom home? Is my dad? Can my dad come to the phone? Yeah.
 
 [00:31:43] Art Bell:  
-Well, I'm glad you enjoy the show. It is never the same on any night.
+Yeah. Well, I'm glad you enjoy the show. It is never the same on any night.
 
 [00:31:48] Caller 3 (Don):  
 No, it isn't, and I love every minute of it.

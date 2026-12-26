@@ -375,16 +375,16 @@ All right. Yeah. Yeah. Let me try this angle of attack. In the investigations th
 [00:42:13] John Altshuler:  
 I can't give you percentages, but out of the ones that have been currently unexplained, that have not been predator or surgical behavior or other natural causes, I would make a off-the-cuff guess probably somewhere around 50%.
 
-There have been a number of cases where there's not been anything identified or anything unusual, no unusual light, and other situations that have been rather unusual lights that are unexplained. The observation of unmarked helicopters is going.
+There have been a number of cases where there's not been anything identified or anything unusual, no unusual light, and other situations where there have been spotted unusual lights that are unexplained, the observation of unmarked helicopters and so on.
 
 [00:42:53] Art Bell:  
 That's a high percentage.
 
 [00:42:55] John Altshuler:  
-Are you saying very high? Yes.
+I would say it's fairly high, yes.
 
-[00:43:02] Art Bell:  
-I'm trying to decide where to go from here with you. I guess I will go here. A related field, doctor, is this crop circle phenomenon. And in that phenomenon, a number of researchers are discovering molecular changes in the crops that have been bent down in these crop circles, associated with high heat, which they speculate may be produced by microwave energy, and or that they are able to nearly or closely duplicate with microwave energy. Is there any indication at all that that the sort of cuts that have been made or high heat that's been applied to the animals is of the same nature?
+[00:42:57] Art Bell:  
+Mm-hmm. I'm trying to decide where to go from here with you. I guess I will go here. A related field, doctor, is this crop circle phenomenon. And in that phenomenon, a number of researchers are discovering molecular changes in the crops that have been bent down in these crop circles, associated with high heat, which they speculate may be produced by microwave energy, and or that they are able to nearly or closely duplicate with microwave energy. Is there any indication at all that that the sort of cuts that have been made or high heat that's been applied to the animals is of the same nature?
 
 [00:43:58] John Altshuler:  
 Now, you've obviously been doing some reading. The answer is again very difficult, and I can tell you very quickly why. If you take tissue that is alive in any animal, be it a cat, a dog, a human, a horse, a pig, doesn't really matter. The changes that occur in the tissue due to heat are virtually the same.

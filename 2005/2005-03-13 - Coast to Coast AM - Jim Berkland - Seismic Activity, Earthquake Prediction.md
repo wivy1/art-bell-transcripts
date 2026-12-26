@@ -1837,13 +1837,13 @@ The first one is I'd like him to explain further about the idea that the core of
 Okay.
 
 [02:17:08] Caller 14:  
-And secondly, sorry, I'm going to listen off air. I've been waiting a while. And secondly, the fact or my understanding, is that sonic booms cause approximately 2.7 magnitude readings on seismometers. Can you explain how that? Okay.
+And secondly, sorry, I'm going to listen off air. I've been waiting a while. And secondly, the fact or my understanding, is that sonic booms cause approximately 2.7 magnitude readings on seismometers. Can you explain how that, and-
 
-[02:17:26] Art Bell:  
-All right. We'll attack both of them. Thank you. The core of the Earth first, I guess. Okay.
+[02:17:25] Art Bell:  
+Okay. All right. We'll attack both of them. Thank you. The core of the Earth first, I guess.
 
 [02:17:30] Jim Berkland:  
-Well, they discovered in the 1930s through seismic waves that there is a solid inner core.
+Okay. Well, they discovered in the 1930s through seismic waves that there is a solid inner core.
 
 [02:17:39] Art Bell:  
 Iron, isn't it? Thought to be nickel iron. Yeah.

@@ -1177,16 +1177,22 @@ Is this little 22 pound rover with two TV cameras, color, and some other gadgets
 Right.
 
 [01:41:58] Richard C. Hoagland:  
-When the thing goes from under a thousand feet up down to the surface, down to the desert in that four minutes, and after the parachutes are popped, and after the retro rockets briefly fire, and it then free falls. The last, let me look at my graph here. It free falls from oh, what is it, 30 meters up, right? Which is what 90 feet, a hundred feet. Right. It bounces on these bags, these air bags that are surrounding it, and bounces, and they're claiming that it will take probably five or six minutes to stop bouncing. All right.
+When the thing goes from thous- hundred thousand feet up down to the surface, down to the desert in that four minutes, and after the parachutes are popped, and after the retro rockets briefly fire, and it then free falls. The last, let me look at my graph here. It free falls from oh, what is it, 30 meters up, all right? Which is what, 90 feet, a hundred feet.
+
+[01:42:22] Art Bell:  
+Right.
+
+[01:42:23] Richard C. Hoagland:  
+It bounces on these bags, these air bags that are surrounding it, and bounces, and they're claiming that it will take probably five or six minutes to stop bouncing. All right.
 
 [01:42:41] Art Bell:  
 All right.
 
 [01:42:43] Richard C. Hoagland:  
-It's not retro rockets like Viking. This thing is literally surrounded by very heavy dacron baggies filled with nitrogen that are explosively filled after it separates from the parachute. It'd be fun. It'd be kind of
+It's not retro rockets like Viking. This thing is literally surrounded by very heavy dacron baggies filled with nitrogen that are explosively filled after it separates from the parachute and after the retro rockets cut out.
 
-[01:42:56] Art Bell:  
-Fun to see, actually.
+[01:42:55] Art Bell:  
+It'd be fun. It'd be kind of fun to see, actually.
 
 [01:42:58] Richard C. Hoagland:  
 What?

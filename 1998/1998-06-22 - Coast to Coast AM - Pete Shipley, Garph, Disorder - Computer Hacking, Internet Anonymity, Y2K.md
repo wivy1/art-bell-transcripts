@@ -1034,7 +1034,13 @@ I'm trying to say is, I mean, to be honest, I mean, I'm in my mid-thirties. When
 Mm
 
 [01:21:17] Pete Shipley:  
-I terrorized my high school. I think I lit off a few firecrackers in the bathrooms at times. Yeah. A lot of us have. Does that make me a bad person? No.
+I terrorized my high school. I think I lit off a few firecrackers in the bathrooms at times.
+
+[01:21:22] Art Bell:  
+Mm-hmm.
+
+[01:21:22] Pete Shipley:  
+Yeah. A lot of us have. Does that make me a bad person? No.
 
 [01:21:25] Art Bell:  
 No.
@@ -2960,10 +2966,7 @@ That sounds like things like power grids are controlled by embedded systems.
 Yeah, exactly.
 
 [03:07:35] Garph:  
-Yeah. And wait, Pete, you have experience with embedded systems, right? Yeah.
-
-[03:07:43] Art Bell:  
-Pete.
+Yeah. And wait, Pete, you have experience with embedded systems, right? Do you? Pete?
 
 [03:07:44] Pete Shipley:  
 Huh.
@@ -3029,13 +3032,16 @@ Okay.
 At the Plaza.
 
 [03:08:46] Caller 15:  
-Oh, cool. All right. Well, my question is regarding phreaking. Actually, every now and then, in the background, when you guys are talking, I hear what I perceive to be a quarter tone.
+Oh, cool. All right. Well, my question is regarding phreaking. Actually, every now and then, in the background, when you guys are talking, I hear what I perceive to be a quarter tone. That's the one.
 
-[03:08:57] Disorder:  
-That's the one. Oh, me. I don't know what you're talking about.
+[03:08:58] Disorder:  
+Oh, me. I don't know what you're talking about.
+
+[03:09:01] Caller 15:  
+Okay.
 
 [03:09:01] Pete Shipley:  
-Okay. That was an that's a bit that's been an inside joke we've been playing all along all night.
+That was an that's a bit that's been an inside joke we've been playing all along all night.
 
 [03:09:05] Caller 15:  
 Oh really? Okay.
@@ -3073,14 +3079,20 @@ Sure. That didn't come through, Pete. Well, yes, there is a threat. That remains
 [03:10:11] Art Bell:  
 Is there any way to prevent it? In other words, you guys
 
-[03:10:14] Garph:  
-Hire people who know what they're doing with the military. I know somebody who has done quite a bit of wardialing in the area. Actually, why don't you talk about this, Sid? Yeah.
+[03:10:14] Pete Shipley:  
+Hire people who know what they're doing with the military. I know somebody who has done quite a bit of wardialing in the area. Actually, why don't you talk about this, Dis?
 
 [03:10:25] Disorder:  
-Speaking of today, that same person who's been doing this big wardialing effort for the past few years.
+Yeah, speaking of today, that same person who's been doing this big wardialing effort for the past few years.
 
 [03:10:30] Art Bell:  
-Wait, wait a minute. War dialing. Hold it. What's war dialing?
+Wait, wait a minute. War dialing.
+
+[03:10:31] Disorder:  
+I'll explain that.
+
+[03:10:31] Art Bell:  
+Hold it, hold it, hold it. What's war dialing?
 
 [03:10:33] Disorder:  
 I'll explain it. It is sequentially dialing phone numbers, looking for other computer systems.

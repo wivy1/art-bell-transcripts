@@ -377,7 +377,7 @@ Yeah.
 To think of a spirit lingering and then probably pushing really hard to be able to beg you apparently to see that person. Right. Could you tell if it was male or female or child or what?
 
 [00:37:22] Patrick Burns:  
-It sounds like it might be male. And at this location, you're going to hear a number of EVP recordings tonight that I have made in front of this location. This is where this is my grand finale on my tour. This is where we end the tour each night, and it is it's just off the hook. It is just unbelievable in terms of the voices that we get here. We get male voices, we get female voices, and a lot of them they seem to be the same voices. You know, it's not the same one that will communicate with me every night, but the female voices seem to be the same female voices coming through. The male voices seem to be have similar characteristics as well.
+It sounds like it might be male. And at this location, you're going to hear a number of EVP recordings tonight that I have made in front of this location. This is where this is my grand finale on my tour. This is where we end the tour each night, and it is it's just off the hook. It is just unbelievable in terms of the voices that we get here. We get male voices, we get female voices, and a lot of them they seem to be the same voices. You know, it's not the same one that will communicate with me every night, but the female voices seem to be the same female voices coming through. The male voices seem to be have similar characteristics as well that come through.
 
 [00:38:04] Art Bell:  
 Do you get children?
@@ -2153,7 +2153,13 @@ John, hello there, John. You're on the air. Extinguish your device, please. Are 
 Yes. Hello. I have a question for your guest. I was wondering if he has ever experimented with taking an EVP field recording and listening to it in reverse to see if there are any EVPs that can be picked up when it's being played backwards instead of forwards.
 
 [02:12:33] Patrick Burns:  
-Absolutely. Yes.
+Absolutely.
+
+[02:12:33] Caller 10 (John):  
+And-
+
+[02:12:34] Patrick Burns:  
+Yes.
 
 [02:12:34] Caller 10 (John):  
 Oh, really? Okay.

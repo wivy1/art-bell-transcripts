@@ -769,13 +769,19 @@ Big problem.
 Forget it. Yeah.
 
 [01:02:48] Edward A. Dames:  
-Very very extremely difficult. That's why your laser platforms were developed and those kinds of things. Not a killer years. All right. So what we needed, what we had to develop, okay. Again, I'm talking hypothetically. Is something that that could stop a missile on the boost phase or while it's still in the launcher? Right.
+Very very extremely difficult. That's why your laser platforms were developed and those kinds of things. Battlefield lasers.
+
+[01:02:54] Art Bell:  
+Okay.
+
+[01:02:55] Edward A. Dames:  
+All right. So what we needed, what we had to develop, okay. Again, I'm talking hypothetically. Is something that that could stop a missile on the boost phase or while it's still in the launcher? Right.
 
 [01:03:07] Art Bell:  
 Well, that was what Star Wars was part of. What it was all about.
 
 [01:03:11] Edward A. Dames:  
-Part. But Star Wars was a long time ago, and albeit, it takes a long time for technology to mature. So Star Wars is just now maturing, but actually, some of the original concepts there, the technologies changed and evolved. But let me let me continue with my hypothesis. No
+Part. But Star Wars was a long time ago, and albeit, it takes a long time for technology to mature. So Star Wars is just now maturing, but actually, some of the original concepts there, the technologies changed and evolved. But let me let me continue with my hypothesis.
 
 [01:03:28] Art Bell:  
 By all means.

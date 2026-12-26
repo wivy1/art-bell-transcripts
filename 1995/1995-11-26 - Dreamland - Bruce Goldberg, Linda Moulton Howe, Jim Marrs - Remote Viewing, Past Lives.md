@@ -1336,7 +1336,13 @@ Yeah, but you have a weird schedule.
 You're violating every rule in the world of biology, neurology here.
 
 [01:48:42] Art Bell:  
-I know. I know. It'll probably get me. West of the Rockies, you're on the air with Dr. Goldberg. Hi. Hi. Where are you calling from?
+I know. I know. It'll probably get me. West of the Rockies, you're on the air with Dr. Goldberg. Hi.
+
+[01:48:46] Caller 12:  
+Hi.
+
+[01:48:47] Art Bell:  
+Where are you calling from?
 
 [01:48:48] Caller 12:  
 San Diego.
@@ -1345,7 +1351,10 @@ San Diego.
 San Diego. All right.
 
 [01:48:50] Caller 12:  
-Yes. Through your studies, what is the most unusual dreams that you have encountered, and what made you get into the field of dreams? All right.
+Yes. Through your studies, what is the most unusual dreams that you have encountered, and what made you get into the field of dreams?
+
+[01:48:58] Art Bell:  
+All right.
 
 [01:48:58] Bruce Goldberg:  
 Well, the most unusual dreams were the light people that I mentioned earlier about people who were pure light as extraterrestrials, and this was their first life on Earth. They were so restricting and so difficult for the patient that I investigated those a lot further. And about 5% of my regressions are light people regressions. Their dreams themselves were simply came up as a subsequent side effect to doing the past life regressions with my patients in the waking state or the hypnotic level. Only after I started doing it, developed the practice, that people start saying, you know, Doctor, I had this weird dream of me, and it looked like I was in a Greek outfit, and during the you know the Battle of Troy here and then I started correlating the dreams, the sneak previews, and then of course doing a lot of reading research with the pre-cognitive dreams, the out-of-body experiences, near-death experiences, the idea of psychic dreams, if you will, pre-cognitive as we call them, and the idea of lucid dreaming, which is a whole other topic too. That also came up as a result of doing the work. You really can't do this field and be an expert and not deal with dreams because it's part of everything. Any psychotherapist if they don't deal with dreams in some way, they're just missing the boat.

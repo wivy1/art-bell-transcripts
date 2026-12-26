@@ -623,16 +623,16 @@ There's probably a Marcy Park near you.
 Yeah.
 
 [01:37:16] Art Bell:  
-Yeah. East of the Rockies, you're on the air with Robert Morning Sky. Hello. Yes,
+Yeah. East of the Rockies, you're on the air with Robert Morning Sky. Hello.
 
 [01:37:21] Caller 2:  
-Art.
+Yes, Art?
 
 [01:37:22] Art Bell:  
-Yes, where are you, please? Yes.
+Yes, where are you, please?
 
-[01:37:24] Caller 2:  
-Thank you. I'm in Central New Jersey.
+[01:37:23] Caller 2:  
+Yes. Thank you. I'm in Central New Jersey.
 
 [01:37:26] Art Bell:  
 Okay.

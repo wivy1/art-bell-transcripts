@@ -234,13 +234,13 @@ Right,
 And so the public sector is out there with their hand out, and that's why they're supporting Clinton.
 
 [00:29:57] Art Bell:  
-I see.
+I see. You think-
 
 [00:30:00] Caller 4 (Ben):  
 Does that make sense? Yeah.
 
 [00:30:01] Art Bell:  
-Yes, but do you think that accounts for the twenty-one point difference?
+Yes, but I- do you think that accounts for the twenty-one point difference?
 
 [00:30:06] Caller 4 (Ben):  
 Well, I don't know about that. And could I make another point?
@@ -3181,7 +3181,7 @@ Well, I just it's just I noticed you usually say thanks for calling, and
 Well, I'm I I hope people don't regard that as rude. I don't know what else to say,
 
 [03:10:06] Caller 46 (Jeff):  
-But you know, like I said, when I called, I just had something else to say, and then I got disconnected, and that was just.
+But you know, like I said, when I called, I just had something else to say, and then I got disconnected, and that was just how I felt.
 
 [03:10:16] Art Bell:  
 Well, what is what is it you want to say? Go ahead.

@@ -1760,16 +1760,40 @@ And all just because you're teaching people to levitate.
 Well, to them, you know, this is sacred stuff that I'm teaching. It's
 
 [03:10:22] Art Bell:  
-So they, as far as they're concerned, you should not be charging people, right? I see.
+So they, as far as they're concerned, you should not be charging people.
+
+[03:10:26] Red Elk:  
+That's right.
+
+[03:10:27] Art Bell:  
+I see.
 
 [03:10:28] Red Elk:  
-Well, and you know, it's all it's okay that the medicine man gets paid when they come to him.
+That's right.
+
+[03:10:28] Art Bell:  
+Well, and, you know,
+
+[03:10:29] Red Elk:  
+And yet it's all- It's okay that the
+
+[03:10:32] Art Bell:  
+Person's got to live.
+
+[03:10:33] Red Elk:  
+Medicine man gets paid when they come to him.
 
 [03:10:35] Art Bell:  
-Yeah,
+Yeah.
 
 [03:10:36] Red Elk:  
-And well, I've got thousands coming to me, and they can't afford to come here, and they want to learn. I have never seen. I didn't know there were so many people that wanted to grow spiritually, and I'm only one man. I've asked for help from the medicine people, and you know, shoot, no, they're going to let their ego control them. They're going to let the ways, if the world goes on as probable.
+And-
+
+[03:10:36] Art Bell:  
+That's a good point.
+
+[03:10:36] Red Elk:  
+Well, I've got thousands coming to me, and they can't afford to come here, and they want to learn. I have never seen. I didn't know there were so many people that wanted to grow spiritually, and I'm only one man. I've asked for help from the medicine people, and you know, shoot, no, they're going to let their ego control them. They're going to let the ways, if the world goes on as probable.
 
 [03:11:03] Art Bell:  
 So then you don't-

@@ -1331,7 +1331,13 @@ Besides, who's in heaven?
 Besides, who's in heaven? Yeah.
 
 [02:21:17] Patrick Heron:  
-I don't think there are. I think we're the only show that's going on at the moment. The only show in the world.
+I don't think there are. I think we're the only show that's going on at the moment.
+
+[02:21:21] Art Bell:  
+The only show in town.
+
+[02:21:21] Patrick Heron:  
+That's my personal belief.
 
 [02:21:21] Art Bell:  
 Well, maybe your personal belief is bolstered a little bit by the fact that so far, SETI hasn't found anybody.
@@ -1382,7 +1388,7 @@ The which?
 The Sanhedrin.
 
 [02:23:00] Patrick Heron:  
-What the Sanhedrin? Yeah.
+Oh, the Sanhedrin, yeah.
 
 [02:23:02] Caller 13:  
 Yes. Well, I found an article, January 12, 2005, in the Jerusalem Post, claiming that they want to claim a king for Israel. And I don't know if you've been aware of this or this has been brought to your knowledge at all, but you can go to Google and just type in David scion, and it'll bring up the article for you.

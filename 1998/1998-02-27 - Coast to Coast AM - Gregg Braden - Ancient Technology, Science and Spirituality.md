@@ -1405,25 +1405,46 @@ Christianity.
 Fundamentalist. A fundamentalist Christian, right?
 
 [01:45:35] Caller 2 (Nancy):  
-And the point I think that that you have not gotten across to Hoagland and the rest is that it is not so much the creation part of it, but it is the fact of Jesus coming to Earth and being the only salvation. You know that when that part of it comes in, and anything that you attempt to read, if you're seeking truth, which we were, that doesn't run in that vein. And I mean, book burning-what a terrible thing! And when I look back on it and think that we allowed them to do this, it scares me to death. Because my husband and I are voracious readers, and then we're listening to your program. So obviously, you know where we are in our heads. But who? Yes.
+And the point I think that that you have not gotten across to Hoagland and the rest is that it is not so much the creation part of it, but it is the fact of Jesus coming to Earth and being the only salvation. You know that when that part of it comes in, and anything that you attempt to read, if you're seeking truth, which we were, that doesn't run in that vein. And I mean, book burning-what a terrible thing! And when I look back on it and think that we allowed them to do this, it scares me to death. Because my husband and I are voracious readers, and then we're listening to your program. So obviously, you know where we are in our heads. But-
+
+[01:46:20] Gregg Braden:  
+Who, who-
+
+[01:46:21] Caller 2 (Nancy):  
+It, it- Yes.
 
 [01:46:22] Gregg Braden:  
 Who are we speaking to? What's your name?
 
 [01:46:24] Caller 2 (Nancy):  
-My whole name, my last.
+My whole name, my last name?
 
 [01:46:25] Art Bell:  
 No, no. Just give us your first name.
 
-[01:46:27] Caller 2 (Nancy):  
+[01:46:26] Gregg Braden:  
+Just your first name.
+
+[01:46:26] Caller 2 (Nancy):  
+Nancy. Nancy.
+
+[01:46:28] Art Bell:  
 Nancy.
 
+[01:46:28] Caller 2 (Nancy):  
+Yes.
+
 [01:46:28] Gregg Braden:  
-Nancy. Nancy. What I'd like to say, I've had people speak to me about the same thing, and what I, first of all, I'll say that I would never choose to convince or persuade anyone of anything because that's not what this is all about. We're simply offering possibilities, and when we go back into those original texts, pre-1,700 years ago, they're very much aligned with everything that we're saying now. It's only after the distortions of 1,700 years ago, and then later in the fifteenth century.
+Nancy. What I'd like to say, I've had people speak to me about the same thing, and what I, first of all, I'll say that I would never choose to convince or persuade anyone of anything because that's not what this is all about. We're simply offering possibilities, and when we go back into those original texts, pre-1,700 years ago, they're very much aligned with everything that we're saying now. It's only after the distortions of 1,700 years ago, and then later in the fifteenth century.
 
 [01:47:00] Art Bell:  
-You know, Gregg, I don't think that either Nancy nor myself are arguing with you with regard to your belief in an ancient civilization, or for that matter, a lot of the rest of the stuff that you've said. What we're saying is that we believe that a good 20% or less or more, whatever you want to assign percentage-wise, of people would not be able to begin to accept it. Would regard this as from the devil. Absolutely. And there would be violence on a scale that you can't imagine at this time.
+You know, Gregg, I don't think that either Nancy nor myself are arguing with you with regard to your belief in an ancient civilization, or for that matter, a lot of the rest of the stuff that you've said. What we're saying is that we believe that a good 20% or less or more, whatever you want to assign percentage-wise, of people would not be able to begin to accept it. Would regard this as from the devil.
+
+[01:47:29] Caller 2 (Nancy):  
+Absolutely.
+
+[01:47:30] Art Bell:  
+And there would be violence on a scale that you can't imagine at this time.
 
 [01:47:35] Gregg Braden:  
 You know where I see that changing, Art, is for people.

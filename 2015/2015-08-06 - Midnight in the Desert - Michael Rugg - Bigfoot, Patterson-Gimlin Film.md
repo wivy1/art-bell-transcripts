@@ -1515,8 +1515,11 @@ And so, when you saw it, what sort? Go ahead and tell us what it was doing.
 [01:54:28] Caller 9 (John):  
 Mainly it looked like it was observing us. It was looking at us and watching what we were doing. And it was never violent, except one time, if you could call it violent, they started throwing rocks at us down on the creek. We were having a little cookout, little party type deal,
 
-[01:54:45] Michael Rugg:  
-Huh? Mm-hmm.
+[01:54:45] Art Bell:  
+Huh.
+
+[01:54:46] Michael Rugg:  
+Mm-hmm.
 
 [01:54:47] Caller 9 (John):  
 And it started, rocks started sailing through the top of the trees.
@@ -1530,8 +1533,17 @@ No, just a bunch of boys sitting around laughing and talking, roasting the weeni
 [01:54:58] Art Bell:  
 That's kind of like loud music.
 
-[01:55:00] Caller 9 (John):  
-Well, this is one of the things that started having rocks.
+[01:55:00] Michael Rugg:  
+Well, this is one of the things that-
+
+[01:55:01] Caller 9 (John):  
+We started-
+
+[01:55:04] Art Bell:  
+Mike-
+
+[01:55:04] Caller 9 (John):  
+We started having rocks-
 
 [01:55:05] Art Bell:  
 Okay, hold on. Yeah, I hear you, Mike. Have there been other reports of these creatures throwing rocks?

@@ -230,10 +230,10 @@ But if we have hard information that their radiation pattern is not as expected,
 Then it's even worse. It's just magnified by ten, because now we don't even- they're not even controlling.
 
 [00:24:15] Art Bell:  
-Well, the risk factor magnifies by ten easily, maybe
+Well, the risk factor magnifies by ten easily, maybe a lot more.
 
 [00:24:17] Nicholas J. Begich:  
-A lot more. Maybe more. Who knows? Yeah.
+Yeah. Maybe more. Who knows? Yeah.
 
 [00:24:20] Art Bell:  
 So, do you think you could get to them? Do you think they would give you a response to that question?

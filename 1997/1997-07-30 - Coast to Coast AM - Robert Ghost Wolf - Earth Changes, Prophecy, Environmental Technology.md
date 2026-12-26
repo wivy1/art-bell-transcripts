@@ -1095,10 +1095,10 @@ Everybody was in a panic.
 Oh yeah, yeah. But they miscalculated a little bit, and it just missed us that time. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.
 
 [03:11:12] Caller 7:  
-Hey,
+Hey, how you doing?
 
 [03:11:12] Art Bell:  
-How you doing? All right.
+All right.
 
 [03:11:13] Caller 7:  
 Okay, I've got a question for him. It seems like you're posing a lot of questions, and I think the answer here is spiritual love for everybody and everything. And it just doesn't seem that's been expressed from you as the answer to what's happening.
@@ -1926,10 +1926,16 @@ Hi, and I'm just too excited to finally get through. But I wanted to ask a pract
 Oh, that's a hard question.
 
 [04:43:03] Robert Ghost Wolf:  
-Why can't you sing and dance? Well, you know, let me just share a story with you. Want to share with
+Well, why can't you sing and dance?
+
+[04:43:04] Caller 20 (Gale):  
+Well-
+
+[04:43:04] Robert Ghost Wolf:  
+You know, let me just share a story with you. Want to share- Want to hear a story?
 
 [04:43:08] Caller 20 (Gale):  
-Me a story? Yeah.
+Yeah.
 
 [04:43:10] Robert Ghost Wolf:  
 Okay, it's like there was this warrior and this warrior was standing by the side of a river, and he was a great warrior and he had killed many people and he was very brave and had all sorts of whatever that they wear to show how brave he was and how good he was at his prowess, you know, of slaughtering people. And he came up to a being who was down, trounced over, leaning and drinking some water from the river, and he raised up his sword and he was all set to lock the guy's head off, you know. And the guy turned around and looked at him and had absolutely no judgment and nothing but love coming out of his eyes. And in that moment, in that one moment, see, the conquest was completely taken away from the warrior because the attitude was, "Take me if that's your will." If you don't charge the situation, you won't be charged. You can walk right through a ghetto on a Friday night at two o'clock in the morning, and if you're not charged with the energy and you're not walking in judgment, you'll walk right through that. I wouldn't suggest people try it.

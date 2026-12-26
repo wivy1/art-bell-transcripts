@@ -670,7 +670,13 @@ It fits. You know, it fits. There's a physicist named Dr. Jack Sarfatti who's a 
 You carried cameras up there. Did you ever catch anything that you could air?
 
 [01:27:51] George Knapp:  
-No. Well, we've got stuff that we can air. But if you're asking me, do I ever catch anything anomalous on camera? No.
+No. Well, we've got stuff that we can air. But if you're asking me, do I ever catch anything anomalous on camera?
+
+[01:27:56] Art Bell:  
+Mm-hmm.
+
+[01:27:57] George Knapp:  
+No.
 
 [01:27:57] Art Bell:  
 Yes.

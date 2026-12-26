@@ -2357,22 +2357,22 @@ Well, he might be- I'd be glad to have him on if somebody wants to put me in tou
 I'll see if I can get you his address.
 
 [02:58:42] Art Bell:  
-All right. Thank you. I'm a big advocate. And all you can do is, if you believe in something strongly enough, you take individual action. You know, and despite what people think, I don't make a great deal of money doing what I'm doing. I've intentionally not sought it out. I've gone for other things, and so I took a substantial amount of money, more than I should have, and more than, no doubt, will be returned to me for a significant amount of time, and did it because I do believe in it. Solar power and wind power are absolutely real. They're only two alternatives, but they're absolutely real. They work. I've got it here. I know. So I have a sort of a dual-track thought about the whole thing, and one is, I realize that in the short term we must have oil, we must have coal, we may even be forced to drill in ANWR. A conversion of a nation's energy supply is not going to be an immediate thing, so we've got to continue to meet our demands in the short term. What bothers me is that in the long term, we have decided to put our head in the sand, and we've cut the funding for alternative fuel research in half. Now that's just plain nutsoid, as far as I'm concerned, absolutely nutty. But it's what's going on. Wildcard line, you're on. Whoops, would have been. Make it the first-time caller line. You're on the air. Hello.
+All right. Thank you. I'm a big advocate. And all you can do is, if you believe in something strongly enough, you take individual action. You know, and despite what people think, I don't make a great deal of money doing what I'm doing. I've intentionally not sought it out. I've gone for other things, and so I took a substantial amount of money, more than I should have, and more than, no doubt, will be returned to me for a significant amount of time, and did it because I do believe in it. Solar power and wind power are absolutely real. They're only two alternatives, but they're absolutely real. They work. I've got it here. I know. So I have a sort of a dual-track thought about the whole thing, and one is, I realize that in the short term we must have oil, we must have coal, we may even be forced to drill in ANWR. A conversion of a nation's energy supply is not going to be an immediate thing, so we've got to continue to meet our demands in the short term. What bothers me is that in the long term, we have decided to put our head in the sand, and we've cut the funding for alternative fuel research in half. Now that's just plain nutsoid, as far as I'm concerned, absolutely nutty. But it's what's going on. Wildcard line, you're on. Whoops, would have been. Make it the first-time caller line. You're on the air. Hello. Hello?
 
 [03:00:28] Caller 24 (Sam):  
-Hello? Yes.
+Oh, yes, yes.
 
 [03:00:29] Art Bell:  
-Yes. Yes. Turn your radio off, please.
+Yes. Turn your radio off, please.
 
 [03:00:31] Caller 24 (Sam):  
-Yes. Yes.
+Um, yes. Yes, yes.
 
 [03:00:34] Art Bell:  
 Yes.
 
 [03:00:34] Caller 24 (Sam):  
-Yes. Hello.
+Hello.
 
 [03:00:35] Art Bell:  
 Yes. Hello.

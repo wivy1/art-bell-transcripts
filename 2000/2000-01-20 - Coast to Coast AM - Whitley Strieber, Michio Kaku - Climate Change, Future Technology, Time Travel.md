@@ -195,7 +195,13 @@ That's right. In fact, you know, as you know, the Department of Defense original
 That figures.
 
 [00:19:33] Michio Kaku:  
-And that's why we did not put into place all these checks and balances. People wonder where is the cop on the block on the internet? Where is the white pages? It was.
+And that's why we did not put into place all these checks and balances. People wonder where is the cop on the block on the internet? Where's the white pages?
+
+[00:19:41] Art Bell:  
+It was ne-
+
+[00:19:41] Michio Kaku:  
+Yellow pa-
 
 [00:19:41] Art Bell:  
 It was never designed.

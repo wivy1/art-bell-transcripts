@@ -2425,7 +2425,13 @@ That's all right. I'm glad things are doing well, and I'm back in Phoenix. Actua
 Yeah.
 
 [03:07:18] Caller 21 (Steve):  
-How's Gordon? Michael Gordon doing? Is he Gordon-Michael Scallion? Yeah.
+How's Gordon, Michael Gordon doing? Is he-
+
+[03:07:21] Art Bell:  
+Gordon-Michael Scallion?
+
+[03:07:22] Caller 21 (Steve):  
+Yeah.
 
 [03:07:23] Art Bell:  
 Well, I imagine he's sort of shaking his head, yes. Right now, about now.

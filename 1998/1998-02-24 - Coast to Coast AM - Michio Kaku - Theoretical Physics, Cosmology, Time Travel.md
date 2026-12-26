@@ -947,7 +947,13 @@ That's right.
 Forward and back in time, doctor.
 
 [01:13:56] Michio Kaku:  
-Well, easier to go backwards, but possible to go forwards as well. Now Stephen Hawking used to laugh at this idea. He's since changed his mind, but he used to laugh at this idea by saying, "Well, I don't see any tourists from the future visiting my office." Right.
+Well, easier to go backwards, but possible to go forwards as well. Now Stephen Hawking used to laugh at this idea. He's since changed his mind, but he used to laugh at this idea by saying, "Well, I don't see any tourists from the future visiting my office."
+
+[01:14:10] Art Bell:  
+Right.
+
+[01:14:10] Michio Kaku:  
+I mean, where are these people?
 
 [01:14:10] Art Bell:  
 Where are the time travelers? Right.

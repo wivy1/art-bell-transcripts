@@ -870,10 +870,16 @@ I don't need to go into a manhole. Manhole would be a good suggestion for somebo
 But it still doesn't explain a cataclysmic weather event wiping you out.
 
 [00:45:38] Caller 10 (Cody):  
-How does it not explain a cataclysmic weather event wiping you out? Well, it's science. There's so much evidence to show that that is that we're on the cusp of something like that happening right now. To say that that's not going to happen. What? Okay.
+How does it not explain a cataclysmic weather event wiping me out?
+
+[00:45:43] Caller 8:  
+Well, it's science.
+
+[00:45:43] Caller 10 (Cody):  
+There's so much evidence to show that that is that we're on the cusp of something like that happening right now. To say that that's not going to happen-
 
 [00:45:52] Art Bell:  
-Well, I can't stand it. What is the evidence? The evidence.
+What? Okay. Well, I can't stand it. What is the evidence? The evidence.
 
 [00:45:56] Caller 10 (Cody):  
 What is the evidence?
@@ -882,7 +888,7 @@ What is the evidence?
 Yes.
 
 [00:45:57] Caller 10 (Cody):  
-Tons and
+There's tons and-
 
 [00:45:58] Art Bell:  
 Just give me some of it.

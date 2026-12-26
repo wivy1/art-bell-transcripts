@@ -476,13 +476,19 @@ Let's try this again. Hell with the desert answers. Hell with the desert answers
 Yeah, I sensed some of that when I watched him.
 
 [00:27:45] David John Oates:  
-Yeah, and that's what I got from that reverse. And since it's been on the site, I've got several emails about people who have actually seen this as literally referring to the current crisis in Iraq, and saying, "Is he going to divert the attention by doing something to Iraq?" See desert answers. Maybe that is a way out for him to divert attention. So there's, yeah, I don't really know which way to call it. And this is where you get down to the interpretation side of reverse speech, which still needs, you know, except for the very blatant reversals, that the whole interpretation side still needs some serious looking. Sure. Okay, let's continue.
+Yeah, and that's what I got from that reverse. And since it's been on the site, I've got several emails about people who have actually seen this as literally referring to the current crisis in Iraq, and saying, "Is he going to divert the attention by doing something to Iraq?" See desert answers. Maybe that is a way out for him to divert attention. So there's, yeah, I don't really know which way to call it. And this is where you get down to the interpretation side of reverse speech, which still needs, you know, except for the very blatant reversals, that the whole interpretation side still needs some serious looking at.
+
+[00:28:25] Art Bell:  
+Sure.
+
+[00:28:26] David John Oates:  
+Okay, let's continue.
 
 [00:28:28] Bill Clinton (recording):  
 Hardly anyone's ever been subject to the level of the of attack I had.
 
 [00:28:33] David John Oates:  
-Okay. Now this one says now winning a lover. Now this is present tense reversal. There's given the succession of allegations about Clinton. Is he in the process of finding someone else? No winning. No winning. No winning. You hear that one? Okay.
+Okay. Now this one says now winning a lover. Now this is present tense reversal. There's given the succession of allegations about Clinton. Is he in the process of finding someone else? No winning. No winning. No winning. You hearing that one okay?
 
 [00:28:54] Art Bell:  
 Yes, I did. I heard another voice.
@@ -500,13 +506,31 @@ That's what's his name, Jim Lehrer.
 Yes. Uh huh.
 
 [00:29:02] David John Oates:  
-That's his voice over the top of it. I see. Let's just. But I wanted to play. It's such a significant reversal. Let's just do it again. Sure. Do that one more time. No winning. No winning. No winning. Winning a lover. Okay. Now the next reversal. Button your seatbelt for this one. Okay. This gets pretty down and nasty and dirty. I can play it on the air. Doesn't use any of the standard illegal words, but it's really a very a trashy reversal that occurs straight afterwards. The reversal, winning a lover. Bearing in mind the allegations of Paula Jones about him demanding oral sex. Let's run up forward.
+That's his voice over the top of it. I see. Let's just. But I wanted to play. It's such a significant reversal. Let's just do it again. Sure. Do that one more time. No winning. No winning. No winning.
+
+[00:29:15] Art Bell:  
+Winning a lover.
+
+[00:29:16] David John Oates:  
+Okay. Now the next reversal. Button your seatbelts for this one.
+
+[00:29:21] Art Bell:  
+Okay.
+
+[00:29:22] David John Oates:  
+This gets pretty down and nasty and dirty. I can play it on the air. Doesn't use any of the standard illegal words, but it's really a very a trashy reversal that occurs straight afterwards. The reversal, winning a lover. Bearing in mind the allegations of Paula Jones about him demanding oral sex. Let's run up forward.
 
 [00:29:47] Bill Clinton (recording):  
 It's very difficult, you know. One of the things that that people learn is you can charge people with all kinds of things. It's almost impossible to prove your innocence.
 
 [00:29:57] David John Oates:  
-Innocence about what? And backwards he says, make her swallow, you trash, and easy roll. Now is that a roll in the hay, as in lay, or this is something easy? Just swallow, please. I don't know. So here it is: make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. You hearing that one? Okay.
+Innocence about what? And backwards he says, make her swallow, you trash, and easy roll. Now is that a roll in the hay, as in lay, or this is something easy? Just swallow, please.
+
+[00:30:10] Art Bell:  
+I don't know.
+
+[00:30:11] David John Oates:  
+So here it is: make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. Make her swallow, you trash, and easy roll. You hearing that one okay?
 
 [00:30:21] Art Bell:  
 Yes, I am.

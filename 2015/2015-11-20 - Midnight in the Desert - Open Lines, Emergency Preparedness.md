@@ -1996,7 +1996,13 @@ I went back inside. I was scared. And Art, I called my mom.
 You called your mom?
 
 [02:10:58] Caller 25 (Jerry):  
-I called my mom. She came down there. We started reading the Bible and praying all night long till the sun came up. Really? Yes.
+I called my mom. She came down there. We started reading the Bible and praying all night long till the sun came up.
+
+[02:11:05] Art Bell:  
+Really?
+
+[02:11:06] Caller 25 (Jerry):  
+Yes.
 
 [02:11:08] Art Bell:  
 Well, I guess most people do that.

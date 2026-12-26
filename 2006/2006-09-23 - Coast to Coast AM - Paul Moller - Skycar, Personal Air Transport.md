@@ -62,7 +62,7 @@ Morning. I was just curious. Now I get the impression from your response to the 
 Oh, I'm sure that's true. I mean, everybody that isn't that what makes life interesting? You know, I'm for example, I'm one of those who thinks that all this President Bush ordered the planes to fly into our buildings stuff is baloney. George, I think, has another view of it, and we differ on many things. But you know, that's what it's all about. I mean, we all have different views.
 
 [00:25:47] Caller 2:  
-My question relates to something that George mentioned. I would have preferred to ask him this question, but it has to do with the mobile phones or cell phones. And there was something that he read, and then he posted it on the website, the Coast website, the next day. And I checked it out, and most of the things didn't work or didn't work well. And I was just curious.
+My question relates to something that George mentioned. I would have preferred to ask him this question, but it has to do with the mobile phones or cell phones. And there was something that he read, and then he posted it on the website, the Coast website, the next day. And I checked it out, and most of the things didn't work or didn't work well. And I was just curious what happened-
 
 [00:26:11] Art Bell:  
 First of all, I was the one who read that. Not George.
@@ -80,7 +80,13 @@ Yes.
 And I also believe that the Nokia extra battery thing also works.
 
 [00:26:35] Caller 2:  
-From what research I was able to do, it seemed like that was- I don't know if you want me to mention the website but the one that deals with urban legends and the like. Yeah, `snopes.com`. They seem to determine that that one was- well, although it did produce the 15-digit code, it really didn't amount to anything because of the delay.
+From what research I was able to do, it seemed like that was- I don't know if you want me to mention the website but the one that deals with urban legends and the like.
+
+[00:26:46] Art Bell:  
+Yeah.
+
+[00:26:46] Caller 2:  
+`snopes.com`. They seem to determine that that one was- well, although it did produce the 15-digit code, it really didn't amount to anything because of the delay.
 
 [00:26:58] Art Bell:  
 No, that's not true. That's an - that's a specific 15-digit code.

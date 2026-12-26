@@ -95,10 +95,16 @@ Yeah.
 The overwhelming majority of them are much, much smaller than a grain of sand. Occasionally, there are sizable ones, and Linda brought that out in her report on Dreamland. But it appears to me, for a host of technical reasons, that I'd prefer not to reveal to our audience quite yet. It appears to me that we're dealing with something other than just the classic rock coming in from space.
 
 [00:11:46] Art Bell:  
-All right. All right. Do you want to go ahead with that audio report? Yeah.
+All right. All right. Do you want to go ahead with that audio report?
 
 [00:11:51] Peter Davenport:  
-Is there enough time? Let me play just about 20 or 30 seconds of what was reported to us just about two and a half hours ago by this young woman out in Colorado Springs, regarding what she had to say, and I don't know how long it goes. Art, it's unedited.
+Yeah, let me-
+
+[00:11:51] Art Bell:  
+Is there enough time?
+
+[00:11:51] Peter Davenport:  
+Let me play just about 20 or 30 seconds of what was reported to us just about two and a half hours ago by this young woman out in Colorado Springs, regarding what she had to say, and I don't know how long it goes. Art, it's unedited.
 
 [00:12:05] Art Bell:  
 That's all right.
@@ -935,13 +941,19 @@ Yes, you did.
 Oh, you mean my name? No.
 
 [01:34:15] Art Bell:  
-No, anybody's last name. Just say...
+No, anybody's last name.
+
+[01:34:16] Caller 1:  
+Oh.
+
+[01:34:16] Art Bell:  
+Just say...
 
 [01:34:17] Caller 1:  
-I apologize.
+No, I apologize.
 
 [01:34:17] Art Bell:  
-That's quite all right.
+That's quite all right. What's going on?
 
 [01:34:19] Caller 1:  
 Oh, what's going on? Oh, I seen the spaceship December the 3rd, 1989, in Lockheed when I was working there. Right now I'm
@@ -1052,22 +1064,34 @@ No, no, no, no, no! Oh, no, no, no! No, what they're doing is actually they're b
 You know, there are several things that cops do that just drive me absolutely out.
 
 [01:39:28] Caller 3 (Paul):  
-Oh, it's incredible!
+Oh, it's incredible! I mean-
 
 [01:39:30] Art Bell:  
-I mean, one of them is what you just mentioned: run the lights and run the light, right?
+One of them is what you just mentioned: run the lights and run the light,
 
 [01:39:36] Caller 3 (Paul):  
-Right? Oh, yeah.
+Mm-hmm.
+
+[01:39:36] Art Bell:  
+Right?
+
+[01:39:36] Caller 3 (Paul):  
+Right. Oh, yeah.
 
 [01:39:37] Art Bell:  
-But there's one other that really makes me crazy. I mean, that
+But there's one other that really makes me crazy. I mean, our-
 
 [01:39:42] Caller 3 (Paul):  
-Jack up the price of coffee.
+That jack up the price of coffee?
 
 [01:39:44] Art Bell:  
-No, okay. Our speed limit here on the open highways is 70 miles an hour. Now, tell me why a cop who is not chasing somebody or does not have his lights and siren going should be going past you like a tornado, doing probably about ninety five.
+Our- No.
+
+[01:39:45] Caller 3 (Paul):  
+Okay.
+
+[01:39:45] Art Bell:  
+Our speed limit here on the open highways is 70 miles an hour. Now, tell me why a cop who is not chasing somebody or does not have his lights and siren going should be going past you like a tornado, doing probably about ninety five.
 
 [01:40:03] Caller 3 (Paul):  
 Well, because they can. Who's you know who's policing the police? You know, but I don't have anything bad to say about them. But I mean, no, I know what you're saying.

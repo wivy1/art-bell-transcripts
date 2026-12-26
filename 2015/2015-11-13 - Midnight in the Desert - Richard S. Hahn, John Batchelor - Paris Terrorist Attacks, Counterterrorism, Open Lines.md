@@ -1076,13 +1076,31 @@ Yeah, I don't pick it up very well at my house, but when you know when it does f
 Well, we try. We pride ourselves on audio, on very very clear audio, and I think we've achieved it.
 
 [01:38:29] Caller 12 (Phantom):  
-Yeah, and the stuff going on in Paris, you know, I sleep during the day, so I got up. I'm you know I'm just finding out about what's going on. Right. Has any of the terrorist organizations taken credit? Yeah.
+Yeah, and the stuff going on in Paris, you know, I sleep during the day, so I got up. I'm you know I'm just finding out about what's going on.
+
+[01:38:42] Art Bell:  
+Right.
+
+[01:38:43] Caller 12 (Phantom):  
+Has any of the terrorist organizations-
+
+[01:38:46] Art Bell:  
+Taken credit?
+
+[01:38:47] Caller 12 (Phantom):  
+Yeah.
 
 [01:38:48] Art Bell:  
-No. The last I heard, ISIS is celebrating all over the internet, but they have yet to officially claim credit. And there could be a lot of reasons for that. It could be that. Have operatives in Paris that are loose. It could be other attacks are planned and they're waiting. So they have said things like " be patient," like " we're going to take credit," just hang in there.
+No. The last I heard, ISIS is celebrating all over the internet, but they have yet to officially claim credit. And there could be a lot of reasons for that. It could be that they still have operatives in Paris that are loose. It could be other attacks are planned and they're waiting. So they have said things like " be patient," like " we're going to take credit," just hang in there.
 
 [01:39:13] Caller 12 (Phantom):  
-That's kind of scary when they say " be patient" like that. Yes, because you don't know what they're going to do if they're going to attack next.
+That's kind of scary when they say " be patient" like that.
+
+[01:39:16] Art Bell:  
+Yes.
+
+[01:39:17] Caller 12 (Phantom):  
+Because you don't know what they're going to do if they're going to attack next.
 
 [01:39:22] Art Bell:  
 Well, just think if it had been earlier in your life, you'd have really had a bird's eye view of all this. I got to run, but thank you very very much for the call. And yes, you can listen to our shows, folks, through the internet when you want them. You get actually two benefits by joining the Time Travelers Group. I rarely do an ad for this, but here it is. Benefit number one: you can download the show on our RSS feed. They're really cool, and just listen when you want to on your phone, tablet, whatever, computer, all of that. So every single show is about an hour after it's done is up there on the RSS feed for you. That's one thing. Second thing is you get the benefit of the wormhole, so you can send messages to me, either positive or negative. I tend to read more of the negative ones than the positive ones, just because I don't know why, but they catch my eye, and for some reason, I want to address them in Hollywood, Florida. I guess you're on the air.
@@ -1196,22 +1214,40 @@ Well, good good evening, Art.
 Good evening, sir. Turn your device off, please.
 
 [01:46:14] Caller 15 (Spike):  
-My device,
+My device?
 
 [01:46:14] Art Bell:  
-Yeah, whatever it is, what radio? Yes.
+Yeah, whatever it is.
+
+[01:46:15] Caller 15 (Spike):  
+You mean my radio?
+
+[01:46:16] Art Bell:  
+What- Radio, yes.
 
 [01:46:18] Caller 15 (Spike):  
 Okay, I hate doing that to you, but it's off.
 
 [01:46:22] Art Bell:  
-You're not doing that to me. When you're on the phone, it feeds back, so it's not good to have on when you're actually on the air.
+You're not doing that to me.
+
+[01:46:23] Caller 15 (Spike):  
+There we go.
+
+[01:46:24] Art Bell:  
+When you're on the phone, it feeds back, so it's not good to have on when you're actually on the air.
 
 [01:46:29] Caller 15 (Spike):  
-Well, I'm sorry about that. I'm a first-time caller and a long-time listener. I've got it right.
+Well, I'm sorry about that. I'm a first-time caller and a long-time listener.
 
-[01:46:34] Art Bell:  
-So, but you may have noticed that when you get on the line, you automatically begin hearing, you know, the audio from the show. So at that point, you can turn your radio down.
+[01:46:33] Art Bell:  
+I've got it. Right. So-
+
+[01:46:34] Caller 15 (Spike):  
+I love you.
+
+[01:46:35] Art Bell:  
+But you may have noticed that when you get on the line, you automatically begin hearing, you know, the audio from the show. So at that point, you can turn your radio down.
 
 [01:46:44] Caller 15 (Spike):  
 Okay. Well, it was I could listen to you on the phone, and then it would come on the radio. That was cool. But anyway, I'm an ex-vet, right? I'm an ex-combat vet, right? And I'm tempered by war and disciplined by a hardened bittersweet. When I got out of the military, I commanded a 15-man fire team, and we guarded nuclear weapons, warheads, components. I even guarded the president of the United States. My call sign was Spike. S-P-I-K-E.

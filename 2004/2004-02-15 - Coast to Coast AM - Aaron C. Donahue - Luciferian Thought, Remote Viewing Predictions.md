@@ -2062,31 +2062,73 @@ Aaron, first of all, a few truths and then a question. Yeah, Jesus said Lucifer'
 Okay, well hold it. Okay, pause. Let's get some kind of answer here. Okay, that that Satan can't tread on that ground. What about that, Aaron?
 
 [02:40:02] Aaron C. Donahue:  
-Well, what I have to say overall is this: Did not Christ? Did you know your Bible? You know your scripture. So do I. Christ said, "It's best to know thine enemy." I know it quite well. Let me put it this way: Christ himself. Yeah, Christ himself said, "Refer to himself as the morning star." Did he not?
+Well, what I have to say overall is this: Did not Christ? Did you know your Bible? You know your scripture. So do I. Christ said, "It's best to know thine enemy." I know it quite well. Let me put it this way: Christ himself-
+
+[02:40:12] Caller 17:  
+Satan knows the Bible extremely well.
+
+[02:40:14] Aaron C. Donahue:  
+Yeah, Christ himself said- referred to himself as the morning star. Did he not?
 
 [02:40:19] Caller 17:  
 That was in a statement. He said, "I am the morning star."
 
 [02:40:22] Aaron C. Donahue:  
-Okay, what is the morning star? Right.
+Okay, what is the morning star?
 
 [02:40:23] Caller 17:  
-Okay, I know the morning star also
+Right. Okay, I know the morning star also means-
 
 [02:40:25] Aaron C. Donahue:  
-Means Venus. What is Venus? Okay, and it's
+Venus. What is Venus?
 
 [02:40:27] Caller 17:  
-The god. The planet of love.
+Okay, Venus is the god-
+
+[02:40:27] Aaron C. Donahue:  
+In Latin? Lucifer.
+
+[02:40:28] Caller 17:  
+That's the planet of love.
 
 [02:40:30] Aaron C. Donahue:  
-Okay, to you maybe, but if you go and if you go back from Hebrew, your own Bible, which you need to learn. I don't mean to be crass.
+Okay, to you maybe, but if we go and-
+
+[02:40:32] Caller 17:  
+Oh, sure.
+
+[02:40:33] Aaron C. Donahue:  
+If you go back from Hebrew, your own Bible, which you need to learn. I don't mean to be crass. I really-
 
 [02:40:38] Caller 17:  
-No, no, I'm always learning. But it's just that you're making some statements about the Bible that are only half true. You need to look at what the Bible really saying. Do you know it's by the Holy Spirit?
+No, no, I'm always learning.
+
+[02:40:38] Aaron C. Donahue:  
+I must apologize for that. But it's just that you're making some statements about the Bible that are only half true. You need to look at what the Bible's really saying.
+
+[02:40:45] Caller 17:  
+No, it's not. It was guided by-
+
+[02:40:48] Aaron C. Donahue:  
+Do you know what-
+
+[02:40:48] Caller 17:  
+It was guided by the Holy Spirit, remember?
 
 [02:40:49] Art Bell:  
-Ma'am, Aaron, stop. Slow up, ma'am. Okay. Go ahead and ask one more question.
+Ma'am, Aaron-
+
+[02:40:51] Aaron C. Donahue:  
+Sorry.
+
+[02:40:52] Art Bell:  
+Stop. Slow up, ma'am.
+
+[02:40:54] Caller 17:  
+Okay.
+
+[02:40:54] Art Bell:  
+Ask- Go ahead and ask one more question.
 
 [02:40:57] Caller 17:  
 Okay.

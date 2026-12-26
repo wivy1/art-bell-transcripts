@@ -1351,7 +1351,13 @@ Phoenix, huh? All right.
 And I'm not sure what the station number is.
 
 [01:09:46] Art Bell:  
-Well, that's KFYI. Okay. Anyway, no doubt you're calling with a prediction.
+Well, that's KFYI.
+
+[01:09:48] Caller 19 (Daryl):  
+Okay.
+
+[01:09:49] Art Bell:  
+Anyway, no doubt you're calling with a prediction.
 
 [01:09:52] Caller 19 (Daryl):  
 Yes.

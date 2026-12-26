@@ -325,10 +325,7 @@ Not all of them. I'm absolutely sure that they'll never, never will get rid of a
 Yes.
 
 [00:39:51] Luba Brezhneva:  
-And I remember how how was concerned about this the China, the government of my uncle and my uncle personally. And because of this, they they decided, they made a decision to spend a lot of money, huge money, on this road rail railroad and sorry line.
-
-[00:40:14] Luba Brezhneva:  
-You remember? Yes.
+And I remember how how was concerned about this the China, the government of my uncle and my uncle personally. And because of this, they they decided, they made a decision to spend a lot of money, huge money, on this road, rail, railroad, I'm sorry, line. You remember, yes?
 
 [00:40:15] Art Bell:  
 Yes.
@@ -340,7 +337,7 @@ Yes. But and I asked him why it's stupid. Why we don't need this? And I remember
 Yeah.
 
 [00:40:34] Luba Brezhneva:  
-But when we'll start to love each other, okay? We'll deliver our missiles just in China, in southern China. It will use it this railroad line. So, and you know, it's true because in some way he was right because for centuries China has had designs on the east part of Russia.
+But when we'll stop to love each other, okay? We'll deliver our missiles just in China, inside of China. It will use it this railroad line. So, and you know, it's true because in some way he was right because for centuries China has had designs on the east part of Russia.
 
 [00:40:57] Art Bell:  
 Yes, indeed they did, Luba. We are at the top of the hour. I would like to let some of my listeners ask you questions when we come back. Would that be okay?

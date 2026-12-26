@@ -158,10 +158,10 @@ Small to zero. I mean, this data, as you know, is shared freely and has been sha
 Don't they trust our photographs?
 
 [00:07:29] Richard C. Hoagland:  
-Well, that does raise an interesting set of ideas, doesn't it? Yes.
+Well, that does raise an interesting set of ideas, doesn't it?
 
 [00:07:33] Art Bell:  
-Yeah.
+Yes. Yeah.
 
 [00:07:34] Richard C. Hoagland:  
 Now, one of our listeners faxed me a couple of days ago, and I don't remember their names, but someone heard a news story apparently from Japan, either the day of the launch or a day after the launch. You know, it was kind of a translation over the Japanese video of the launch.
