@@ -1274,7 +1274,7 @@ Yeah, for the period of time that I am actually from in free flight, as I stop a
 Oh, no kidding. Well, okay. For about how long do they estimate?
 
 [01:38:52] Brian Walker:  
-Well, that depends on the. That depends. There's a lot there that's kind of unknown at this point, just because, for instance, the rocket's going to consume 90 pounds of fuel per second, and so as it is going to be putting out 12,000 pounds of thrust.
+Well, that depends on the- that depends. There's a lot there that's kind of unknown at this point, just because, for instance, the rocket's going to consume 90 pounds of fuel per second, and so as it is going to be putting out 12,000 pounds of thrust.
 
 [01:39:07] Art Bell:  
 And at the fastest, how fast will you be going?

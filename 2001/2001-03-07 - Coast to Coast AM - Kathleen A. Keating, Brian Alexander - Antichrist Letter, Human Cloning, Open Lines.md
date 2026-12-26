@@ -1058,7 +1058,7 @@ Well, if you could manage to get Michael Jordan to give up his cells, you could 
 You don't. I've been told you don't need much. They say eventually scrapings from under the fingernail would do it, or skin scrapings, or maybe a lock of hair, or whatever.
 
 [01:10:31] Brian Alexander:  
-Well, hair probably won't do it. You need a. You need at least the hair root. Actually, all cells are not created equal when it comes to cloning. There are two preferred cell types. One of these cumulus cells that I spoke about earlier. Another one is fibroblast cells, which is sort of a general name for skin cells and skin related cells.
+Well, hair probably won't do it. You need a- you need at least the hair root. Actually, all cells are not created equal when it comes to cloning. There are two preferred cell types. One of these cumulus cells that I spoke about earlier. Another one is fibroblast cells, which is sort of a general name for skin cells and skin related cells.
 
 [01:10:52] Art Bell:  
 So skin would do it, or a root of the hair.
@@ -4523,7 +4523,7 @@ Well,
 Well, that was a time, you know, when Hale-Bopp was crossing our sky, of course, and it was visit very visible to the naked eye.
 
 [03:31:40] Caller 42:  
-Right, right, and I was like, well, that's kind of strange that you know these two things happen. And so the next night, you know, I could see that I saw something similar again, and I look through the binoculars and can totally see. It's like a. It was like a silver, you know, pyramid-shaped craft.
+Right, right, and I was like, well, that's kind of strange that you know these two things happen. And so the next night, you know, I could see that I saw something similar again, and I look through the binoculars and can totally see. It's like a- it was like a silver, you know, pyramid-shaped craft.
 
 [03:32:00] Art Bell:  
 No, no. Wait a minute. Was there the next night too?

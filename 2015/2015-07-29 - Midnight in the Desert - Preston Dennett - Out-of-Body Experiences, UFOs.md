@@ -1993,7 +1993,7 @@ Well, no, I was afraid, and that was the thing. But Albert, you know, was saying
 Oh no!
 
 [02:03:45] Caller 9:  
-And then, like I say, as soon as you roll out, that's gone. That's the scariest part. Once you get to that point, that's as bad as. From there on, it's just really cool. Then you can. I've been on the. I've stood on the moon, Art, and looked at the Earth, and picked up a handful of. It was like beach sand.
+And then, like I say, as soon as you roll out, that's gone. That's the scariest part. Once you get to that point, that's as bad as. From there on, it's just really cool. Then you can. I've been on the- I've stood on the moon, Art, and looked at the Earth, and picked up a handful of. It was like beach sand.
 
 [02:04:06] Preston Dennett:  
 I did the same thing. Did the same darn thing.

@@ -895,7 +895,7 @@ Well, there are international. Actually, it was picked up. Well, at that time, w
 Yes, yes. The question was, what did they do to be able to see a 117?
 
 [01:11:56] Joseph A. Resnick:  
-They hit it with a. They hit it with 16.25 gigahertz. That's the general frequency. For example, if you're flying in a commercial aircraft, the fuselage of that air platform is being hit with 16.25. So,
+They hit it with a- they hit it with 16.25 gigahertz. That's the general frequency. For example, if you're flying in a commercial aircraft, the fuselage of that air platform is being hit with 16.25. So,
 
 [01:12:12] Art Bell:  
 So you're saying they hit it with standard radar?

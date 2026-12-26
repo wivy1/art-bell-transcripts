@@ -263,7 +263,7 @@ No, no, no. Let me tell you this. All right. So, I walked to the window.
 Yes.
 
 [00:37:48] Caller 4:  
-And there, what was what I saw was a. It was about the size of the moon.
+And there, what was what I saw was a- it was about the size of the moon.
 
 [00:37:55] Art Bell:  
 Yes.
@@ -1544,7 +1544,7 @@ She's great, and you know, and you've had some great people on this week. My, I 
 Oh yes, that was a great interview.
 
 [02:17:38] Sean David Morton:  
-Holy cow! I hope you have him back to talk about the. They didn't really talk about the Ark of the Covenant, but I've been contending this since 1993 that it's just interesting that here in California, the last big earthquake we had, for example, which was October of '99, was a big quake out in near Landers. It was actually I think Hector. I think was the actual name of the place.
+Holy cow! I hope you have him back to talk about the- they didn't really talk about the Ark of the Covenant, but I've been contending this since 1993 that it's just interesting that here in California, the last big earthquake we had, for example, which was October of '99, was a big quake out in near Landers. It was actually I think Hector. I think was the actual name of the place.
 
 [02:18:02] Art Bell:  
 Right.

@@ -761,7 +761,7 @@ Negative energies from computers. In other words, you change from Microsoft to s
 That's a good one. They seem to some of the off-planet energies come in through the circuitry and the technology.
 
 [00:49:24] Art Bell:  
-You know, that just might be. I mean, there are people I know that have. There's really no answer, at the end of the day, for what's wrong with their computer. It's just a. It's destined to be, an evil computer, and when I say evil, I mean it will continue to do, upside down, awful things, driving its owner to thoughts of suicide. You know, it really gets that bad. If you're into computers, occasionally you can get a computer that, despite all the best logic in the world, is doing things that are unaccountable.
+You know, that just might be. I mean, there are people I know that have. There's really no answer, at the end of the day, for what's wrong with their computer. It's just a- it's destined to be, an evil computer, and when I say evil, I mean it will continue to do, upside down, awful things, driving its owner to thoughts of suicide. You know, it really gets that bad. If you're into computers, occasionally you can get a computer that, despite all the best logic in the world, is doing things that are unaccountable.
 
 [00:50:03] Diana Burney:  
 People say they have gremlins in their computer or it's possessed. We hear that a lot.

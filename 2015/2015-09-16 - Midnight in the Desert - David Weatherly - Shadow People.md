@@ -510,7 +510,7 @@ You can go to my blog, which is `twocrowsparanormal.blogspot.com`, and I'm prett
 I am on the way. This is what I mean. I can't be objective about this. It freaked me out so badly that. Okay. Yeah, looking at Strange Intruders.
 
 [01:05:50] David Weatherly:  
-Yeah, what you'll see is just towards the. You'll see dead center at the bottom is the face of a black-eyed child, and right beside that, sort of over his shoulder is a shadow figure with his hand reaching out towards you.
+Yeah, what you'll see is just towards the- you'll see dead center at the bottom is the face of a black-eyed child, and right beside that, sort of over his shoulder is a shadow figure with his hand reaching out towards you.
 
 [01:06:04] Art Bell:  
 Okay, it was like that, short of the hand, but it really was like that. And again, I could see through it. I would say it blocked 60 or 70% of what was behind it. It was a well lit room. So anyway, listen, folks. Once you've seen this, you can't unsee it. So there you go. That's pretty close to what I saw, but not the hand.

@@ -2222,7 +2222,7 @@ I'm on my way to Oklahoma City. Hello, Mr. Red Elk.
 Hello, my friend.
 
 [03:42:13] Caller 5 (Levi):  
-I have a. I've come across a theory that I put together as I went down the highway, compiling a bunch of information that I've gathered up. One that we're all made out of the same stuff. The same stuff that's in the table in front of you is the same stuff that's in you.
+I have a- I've come across a theory that I put together as I went down the highway, compiling a bunch of information that I've gathered up. One that we're all made out of the same stuff. The same stuff that's in the table in front of you is the same stuff that's in you.
 
 [03:42:32] Red Elk:  
 And yes, it's all mind stuff. God's mind stuff. His brain.

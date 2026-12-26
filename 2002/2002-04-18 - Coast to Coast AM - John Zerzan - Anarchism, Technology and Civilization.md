@@ -1355,7 +1355,7 @@ It's nothing to do with blowing up abortion clinics.
 I understand, John, but I'm just saying that property damage is property damage, and sometimes attendant with property damage is human damage.
 
 [02:15:06] John Zerzan:  
-It's possible. It's possible. I think it's been avoided so far. For example, the Earth Liberation Front, they've they burned down a lot of buildings and so on, but no one has been injured, much less killed, in all of these various arsons and so on. So they, you know, but that's that. It's not a. It's not just an academic question. It's a real question of what if people get hurt. I mean, if a cop attacks you and you defend yourself and the cop gets hurt, well, that what about that? I mean, these are the questions that come up.
+It's possible. It's possible. I think it's been avoided so far. For example, the Earth Liberation Front, they've they burned down a lot of buildings and so on, but no one has been injured, much less killed, in all of these various arsons and so on. So they, you know, but that's that. It's not a- it's not just an academic question. It's a real question of what if people get hurt. I mean, if a cop attacks you and you defend yourself and the cop gets hurt, well, that what about that? I mean, these are the questions that come up.
 
 [02:15:45] Art Bell:  
 And you're right there. In other words, you since you advocate this, you are going to perhaps even have to deal with such a question, aren't you?
@@ -1559,7 +1559,7 @@ How would I have stopped it in the '40s in the U.S.?
 Yes.
 
 [02:36:39] John Zerzan:  
-I don't know. I might have. I might have. I don't know. I'm not the. I'm not a conscientious objector. I'm not a pacifist, so I mean, I would have perhaps ended up in the military. I see. I don't know.
+I don't know. I might have. I might have. I don't know. I'm not the- I'm not a conscientious objector. I'm not a pacifist, so I mean, I would have perhaps ended up in the military. I see. I don't know.
 
 [02:36:51] Art Bell:  
 That's interesting. But other than that, you know, I'll move on from that. Other than that, for example, today, you don't see the need for a military. Yes.

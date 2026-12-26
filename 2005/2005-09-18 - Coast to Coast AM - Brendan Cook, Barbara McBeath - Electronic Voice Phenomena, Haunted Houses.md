@@ -1703,7 +1703,7 @@ Oh, that can't be good.
 He broke my neck.
 
 [02:00:36] Art Bell:  
-Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The way he said it, or the way - I'm sorry - the way she said it. Clearly, a woman's voice. It was almost in a. It was almost as if somebody had been interrogating her, and she, in disgust, there was a kind of a disgust in her voice. If you listen carefully, do listen carefully. Kind of a disgust in her voice. Here you go.
+Oh God, that's clear. Too clear. I agree. That is, it is very disturbing. The way he said it, or the way - I'm sorry - the way she said it. Clearly, a woman's voice. It was almost in a- it was almost as if somebody had been interrogating her, and she, in disgust, there was a kind of a disgust in her voice. If you listen carefully, do listen carefully. Kind of a disgust in her voice. Here you go.
 
 [02:01:13] Brendan Cook (recording):  
 Oh, that can't be good.

@@ -2336,7 +2336,7 @@ Oh, it's been tremendous. I, matter of fact, I devoted an entire chapter just to
 Sure.
 
 [01:50:20] William Buhlman:  
-One of them that hits me particularly was a. It was a platoon that was ambushed, in the delta, and they were hit by a severe attack of mortars, and the entire platoon was decimated. And the bottom line was they were the, they were all. I think there was only three survivors, if I remember right, from this one story, out of this company. And the only reason the one survived is that he was knocked back from the blast of, and of course he received shrapnel.
+One of them that hits me particularly was a- it was a platoon that was ambushed, in the delta, and they were hit by a severe attack of mortars, and the entire platoon was decimated. And the bottom line was they were the, they were all. I think there was only three survivors, if I remember right, from this one story, out of this company. And the only reason the one survived is that he was knocked back from the blast of, and of course he received shrapnel.
 
 [01:50:58] Art Bell:  
 Right.

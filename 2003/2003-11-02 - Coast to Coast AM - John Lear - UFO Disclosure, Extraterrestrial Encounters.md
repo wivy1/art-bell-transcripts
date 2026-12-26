@@ -206,7 +206,7 @@ So you think he-that was his motive. He was coming to you privately at that poin
 Right.
 
 [00:32:47] Art Bell:  
-So it was just a. It was just because you're friends.
+So it was just a- it was just because you're friends.
 
 [00:32:49] John Lear:  
 That's right.
@@ -1196,7 +1196,7 @@ Okay. Well,
 He won't give me any answers.
 
 [02:17:51] Art Bell:  
-Well, thank you very much for the call. That's a. It is an interesting question in a way, John. Almost everybody who does the kind of stuff that you did with Bob and others, and is aware of the kind of information you have. Everybody writes a book, but you're not going to do it, huh?
+Well, thank you very much for the call. That's a- it is an interesting question in a way, John. Almost everybody who does the kind of stuff that you did with Bob and others, and is aware of the kind of information you have. Everybody writes a book, but you're not going to do it, huh?
 
 [02:18:06] John Lear:  
 Well, let me answer it this way. I once proposed, after while, this thing was going on with Bob Lazar, a little thing we could do to harass Area 51. He said, "John, we've tickled that dragon enough."

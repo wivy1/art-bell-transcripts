@@ -2574,7 +2574,7 @@ Okay, and with what kind of radiation are you looking at? Is it like we've alrea
 Were not pointed our way? Thank goodness.
 
 [02:20:41] Art Bell:  
-Yeah. Thank God. It might have been even more than that. Scientists aren't quite sure. It sent the scales right, actually, right off the. It went right off the scale of the satellites that were up there to measure the largest possible thing that could ever occur on the sun, and they were wrong by a factor of quite a bit. And that was a shot across the bow, correct, Ed?
+Yeah. Thank God. It might have been even more than that. Scientists aren't quite sure. It sent the scales right, actually, right off the- it went right off the scale of the satellites that were up there to measure the largest possible thing that could ever occur on the sun, and they were wrong by a factor of quite a bit. And that was a shot across the bow, correct, Ed?
 
 [02:21:00] Edward A. Dames:  
 Correct, correct. Now we're looking at heat, mostly heat. We're not looking at the protons. When I say they're coming down to the deck, means that they're going to heat up the Earth's atmosphere. So we're looking at heat. A lot of problems with desiccation, no water.

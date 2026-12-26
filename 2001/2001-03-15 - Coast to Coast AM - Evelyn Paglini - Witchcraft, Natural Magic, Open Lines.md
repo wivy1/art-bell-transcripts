@@ -914,7 +914,7 @@ By the way, do you know that it's true that if you put black salt in little ball
 Yes.
 
 [01:03:36] Art Bell:  
-This is one of the. This is just one of the ways that you can set up a shield of protection. Now, does that mean that if somebody is psychically attacking you, that it's going to be just sort of like a Star Trek shield? It's going to bounce off this shield and not affect you. That's the idea.
+This is one of the- this is just one of the ways that you can set up a shield of protection. Now, does that mean that if somebody is psychically attacking you, that it's going to be just sort of like a Star Trek shield? It's going to bounce off this shield and not affect you. That's the idea.
 
 [01:03:55] Evelyn Paglini:  
 That is correct. Now you can add a mirror or a reflection, or what we call a boomerang. So therefore, if it is being sent to you, it is repelled back to the sender. Now that's another ritual, but that also is another form of a shield of protection.

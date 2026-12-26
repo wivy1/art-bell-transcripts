@@ -1794,7 +1794,7 @@ Millions.
 Millions.
 
 [02:06:56] Art Bell:  
-All right, then hold on. We're at the. We're near the top of the hour, Evelyn. So hold tight and take a little bit of a break. And what I am going to do is, I am going to ask the audience, please, as Evelyn suggested, so that you might understand how real this is. I'm going to restrict the phone lines to those who have been attacked, whether it's current or it's in the past or whatever. But if you have actually been attacked in the manner that we have been discussing tonight, I want to hear from you. Otherwise, just sit back and listen. We'll recite the phone numbers for you when we come back, and we'll open the lines, and it should be something.
+All right, then hold on. We're at the- we're near the top of the hour, Evelyn. So hold tight and take a little bit of a break. And what I am going to do is, I am going to ask the audience, please, as Evelyn suggested, so that you might understand how real this is. I'm going to restrict the phone lines to those who have been attacked, whether it's current or it's in the past or whatever. But if you have actually been attacked in the manner that we have been discussing tonight, I want to hear from you. Otherwise, just sit back and listen. We'll recite the phone numbers for you when we come back, and we'll open the lines, and it should be something.
 
 [02:07:52] Art Bell:  
 Oh, me too. You know that voice, don't you? That's Crystal. From the high desert, this is Coast to Coast AM.

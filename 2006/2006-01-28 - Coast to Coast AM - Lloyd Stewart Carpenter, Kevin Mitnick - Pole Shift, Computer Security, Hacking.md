@@ -65,7 +65,7 @@ Well, don't worry about that, Art, because there won't be money.
 Yeah, I get like, I do get the picture. Okay, I guess I can understand that. Now, for our society, America-I mean, to some degree, the hell with everybody else-America is more dependent than any other nation on the face of the earth in electronic communication. I mean, we are virtually at this point basing our entire economy on it, Lloyd. So we'd be wiped. Now, from that point of view, I mean, the people living out in the jungle somewhere in a village, they'd probably go, "Oh." But here in America, everything's electrical. You know, everything.
 
 [00:10:09] Lloyd Stewart Carpenter:  
-You're right, but you know, there's. It's like a. It's like the preacher says about the Bible. I didn't write the book. I'm just telling you what's going to happen. And what's happening here is that there are certain anomalies in our solar system and on our Earth that have got scientists startled, have got researchers busily writing down what's happening, and a lot of people wondering how quick it might happen.
+You're right, but you know, there's. It's like a- it's like the preacher says about the Bible. I didn't write the book. I'm just telling you what's going to happen. And what's happening here is that there are certain anomalies in our solar system and on our Earth that have got scientists startled, have got researchers busily writing down what's happening, and a lot of people wondering how quick it might happen.
 
 [00:10:33] Art Bell:  
 Okay, well I'm one of them, and that's my next question. In other words, what gives you some clue or some feeling, because you obviously have it, that it's more likely to happen sooner than later? What are the signs?

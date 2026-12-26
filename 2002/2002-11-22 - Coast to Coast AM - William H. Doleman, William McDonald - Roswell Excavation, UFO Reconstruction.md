@@ -1031,7 +1031,7 @@ Presumably not for the reasons that we discussed earlier.
 Exactly.
 
 [01:18:43] William H. Doleman:  
-So I don't. But I had a. You have to admit, I had a tremendous irony on my hand, but I found a furrow and I found a balloon. They were 100 yards apart.
+So I don't. But I had a- you have to admit, I had a tremendous irony on my hand, but I found a furrow and I found a balloon. They were 100 yards apart.
 
 [01:18:51] Art Bell:  
 Yeah, yeah.

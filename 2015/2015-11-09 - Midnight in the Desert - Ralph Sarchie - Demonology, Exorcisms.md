@@ -113,7 +113,7 @@ Well, I was off duty, and I saw some guy running from a location. I live right a
 Oh God!
 
 [00:16:28] Ralph Sarchie:  
-And you know, I immediately charged him, and I knocked him over a. There was a little chain to keep people off the grass, and I knocked him over that. And he fell down, and when I went to jump on top of him, he fired one shot, and it just so happened that it went between the trunk of my body and my right arm, and it just grazed my arm. And the second shot went into the ground. And they taught us in the academy to, if somebody grabs your weapon, is to grab the cylinder and the hammer and just hold it, and the gun cannot fire. It was a revolver at the time.
+And you know, I immediately charged him, and I knocked him over a- there was a little chain to keep people off the grass, and I knocked him over that. And he fell down, and when I went to jump on top of him, he fired one shot, and it just so happened that it went between the trunk of my body and my right arm, and it just grazed my arm. And the second shot went into the ground. And they taught us in the academy to, if somebody grabs your weapon, is to grab the cylinder and the hammer and just hold it, and the gun cannot fire. It was a revolver at the time.
 
 [00:17:09] Art Bell:  
 Sure.

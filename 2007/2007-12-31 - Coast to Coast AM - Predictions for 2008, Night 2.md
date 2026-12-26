@@ -2334,7 +2334,7 @@ Okay. Mad Man Marcum will appear on Coast to Coast again sometime this year, and
 We've never heard a word from him, as you know.
 
 [02:00:04] Caller 48 (Chris):  
-Well, if he's going to listen, he's probably going to listen on a. You'd think he'd listen on a night like tonight, somewhere, somewhere.
+Well, if he's going to listen, he's probably going to listen on a- you'd think he'd listen on a night like tonight, somewhere, somewhere.
 
 [02:00:09] Art Bell:  
 Well, you would think so if he's in our time.

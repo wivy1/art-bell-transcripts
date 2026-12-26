@@ -1704,7 +1704,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 Way out on the edge with Dr. Garland Landrith, but you know what? Not only is this out on the edge, I think it's also right on the mark. There's something to all this-the power of consciousness, single, collective-and we'll discuss that aspect of it. Both singly and collective, it's an incredible power. Lactation for IQ. Alrighty, here we are once again, Doctor. A lot of avenues I want to go down. I know you did investigation into crime and automobile accidents. What kind of investigation in those areas did you do?
 
 [01:50:18] Garland Landrith:  
-Well, the what we did, the first study that I did actually was in 1976, and we looked at the population of the. We took a bunch of cities and we found out the crimes and the crime, of course, is crime rates are reported to the FBI on an annual basis.
+Well, the what we did, the first study that I did actually was in 1976, and we looked at the population of the- we took a bunch of cities and we found out the crimes and the crime, of course, is crime rates are reported to the FBI on an annual basis.
 
 [01:50:37] Art Bell:  
 Yes.

@@ -304,7 +304,7 @@ Oh, you're right. You got to have your generator ready.
 That's it.
 
 [00:24:51] Caller 5:  
-You know. But any rate, look here. You said a. You said something very prophetic last night. I don't know if you remember this now. We were sitting around playing poker. We're down in Uvalde, getting ready for a fishing tournament that may or may not go on. But you said something about the computers taking over. How the computers will be our enemy.
+You know. But any rate, look here. You said a- you said something very prophetic last night. I don't know if you remember this now. We were sitting around playing poker. We're down in Uvalde, getting ready for a fishing tournament that may or may not go on. But you said something about the computers taking over. How the computers will be our enemy.
 
 [00:25:10] Art Bell:  
 Well, and you know, actually, what I said was, wouldn't it be something if computers and the internet really represented the antichrist?

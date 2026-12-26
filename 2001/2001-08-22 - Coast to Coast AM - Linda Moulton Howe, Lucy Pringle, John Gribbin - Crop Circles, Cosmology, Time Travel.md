@@ -3060,7 +3060,7 @@ Well, I'm looking forward to. I'm going to be near a computer on Saturday, so I'
 Oh, you haven't seen these yet?
 
 [03:31:30] Caller 33 (Steve):  
-No, I just saw a very brief picture of it on television, and they just did a. It was just a short piece. You couldn't even really get a good look at it. It was just. It was there and it was gone.
+No, I just saw a very brief picture of it on television, and they just did a- it was just a short piece. You couldn't even really get a good look at it. It was just. It was there and it was gone.
 
 [03:31:40] Art Bell:  
 Oh, CNN Headline News was running a really long piece when they when it first happened. When they first got the video, and they did almost a 10-minute piece on it.

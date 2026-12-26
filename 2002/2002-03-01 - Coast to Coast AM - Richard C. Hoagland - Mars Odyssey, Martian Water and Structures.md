@@ -2639,7 +2639,7 @@ He's a former police chief and a real brain. He's got a PhD and stuff.
 Yes.
 
 [02:48:52] Caller 15:  
-Anyway, he's really, really cool. He's got one of the. He's one of the people that wrote an essay in W. F. Buckley Jr.'s symposium he had on.
+Anyway, he's really, really cool. He's got one of the- he's one of the people that wrote an essay in W. F. Buckley Jr.'s symposium he had on.
 
 [02:49:03] Art Bell:  
 Was that when Buckley did his flip?

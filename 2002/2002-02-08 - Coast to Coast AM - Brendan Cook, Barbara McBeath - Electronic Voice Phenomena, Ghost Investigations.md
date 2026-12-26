@@ -1678,7 +1678,7 @@ No, there. I have never had anything to cause concern take place. Ah, there they
 Okay. Ah, the final one we have on this CD is coming up now, and where did you get this?
 
 [02:04:43] Brendan Cook:  
-Well, this was in a. It's a separate cemetery than the last one, and it was recorded by Barbara. And I mean, the voice comes in and it just says, "Always breaking it."
+Well, this was in a- it's a separate cemetery than the last one, and it was recorded by Barbara. And I mean, the voice comes in and it just says, "Always breaking it."
 
 [02:04:56] Art Bell:  
 Ah, so this voice. Ah, it was not responding to something you said.

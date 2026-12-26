@@ -1659,7 +1659,7 @@ Yes, there would.
 Do you have any idea what it might be? I mean, is it something hitting? Some sort of rock from space?
 
 [01:13:41] Caller 29 (Ann):  
-No, no, no. It's a seismic event from. It's just a. It's a natural, earth seismic event.
+No, no, no. It's a seismic event from. It's just a- it's a natural, earth seismic event.
 
 [01:13:49] Art Bell:  
 Uh-huh. All right, got it. Number 93. Some sort of seismic event will happen, changing the course of the Rio Grande River, causing a great dispute between Mexico and the U.S. Wildcard line, you're on the air. Hi.

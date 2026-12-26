@@ -2259,7 +2259,7 @@ Wow!
 But it just shows you that people on this planet are starting to do large ventures to move fresh water or to accommodate needs.
 
 [02:22:40] Art Bell:  
-I'd like your comments on the. You've heard, of course, of the space elevator.
+I'd like your comments on the- you've heard, of course, of the space elevator.
 
 [02:22:46] James McCanney:  
 Yes.

@@ -1802,7 +1802,7 @@ It's not simply that they have a track record, but that the trial just previous 
 Now, many remote viewers would argue with you. They would make statements like, "Given you know a full bore project with all the remote viewers involved, the accuracy can be up as high as 100%."
 
 [02:14:48] Dean Radin:  
-There is no good laboratory evidence that that is true. The laboratory evidence strongly suggests that even the best in the world are really hot about 30% of the time. And the interesting thing is that they don't know when they're not hot. Obviously, if they knew when they weren't hot, they can just not do the. They just skip it that day.
+There is no good laboratory evidence that that is true. The laboratory evidence strongly suggests that even the best in the world are really hot about 30% of the time. And the interesting thing is that they don't know when they're not hot. Obviously, if they knew when they weren't hot, they can just not do the- they just skip it that day.
 
 [02:15:08] Art Bell:  
 Just discard that information. Right. Uh huh.

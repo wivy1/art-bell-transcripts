@@ -656,7 +656,7 @@ It's fear. It's fear of the unknown.
 Well, yes.
 
 [01:01:27] Edward A. Dames:  
-Okay, get this. Then let me further illustrate this point. Because we were a human use body, the remote viewing team was an experiment. Nobody knew what would happen to remote viewers if they applied themselves using these methods and techniques, regardless of the outcome militarily, in terms of a support tool. So we had to have an. We had to have various oversight committees, and we had to have a psychologist, a village shrink, oversee us to make sure we didn't go off the deep end. Right.
+Okay, get this. Then let me further illustrate this point. Because we were a human use body, the remote viewing team was an experiment. Nobody knew what would happen to remote viewers if they applied themselves using these methods and techniques, regardless of the outcome militarily, in terms of a support tool. So we had to have an- we had to have various oversight committees, and we had to have a psychologist, a village shrink, oversee us to make sure we didn't go off the deep end. Right.
 
 [01:01:57] Art Bell:  
 Well, yes.

@@ -2513,7 +2513,7 @@ Yeah, my apologies.
 It's all right.
 
 [01:56:39] Caller 21 (Brian):  
-Art, I have the. I've been blessed with the gift of being able to have time stop for me.
+Art, I have the- I've been blessed with the gift of being able to have time stop for me.
 
 [01:56:47] Art Bell:  
 Oh. Have time stop for you? When time stops for, now, but by that do you mean that everything else around you stops and you are able to continue to observe, or what?

@@ -242,7 +242,7 @@ Yeah, but that's just what they call it. That's just what they label it. It's no
 Okay, but if it's not exactly perpetual, then it's not perpetual.
 
 [00:33:17] Caller 4:  
-Yeah, we're not. What we're talking about is just an alternative to fuel right now. You know, if we look at some of the things they're doing, I believe Switzerland is contracting them for a city car that uses their principles along with a. It's a hybrid of that and an electric car. Something about putting the signal back into an electric coil and then sending the signal back into the engine itself. I don't know how valid this is, but I find it fascinating. And any kind of feedback on that would be wonderful from you.
+Yeah, we're not. What we're talking about is just an alternative to fuel right now. You know, if we look at some of the things they're doing, I believe Switzerland is contracting them for a city car that uses their principles along with a- it's a hybrid of that and an electric car. Something about putting the signal back into an electric coil and then sending the signal back into the engine itself. I don't know how valid this is, but I find it fascinating. And any kind of feedback on that would be wonderful from you.
 
 [00:33:49] Art Bell:  
 All right, I appreciate the call. I'm fascinated by the whole field, but I, you know, I've said this for years. Send me a toy, send me a little toy that runs perpetually, and I'll be a believer. Just a little toy, anything at all that runs perpetually, that draws its energy from the atmosphere, from the ozone, from anything at all, from zero point. Any of these claimed eternally moving free energy machines, if they're really out there, bring it on. I'll tell the world. Wildcard line, you're on the air.

@@ -728,7 +728,7 @@ Hi. I was calling to talk about Roswell, New Mexico. I lived there for almost 14
 Really,
 
 [01:17:18] Caller 10 (Anne):  
-Really. There's a lot of strange things not just in Roswell. There's a place called La Luz Canyon, and they have a. There's an underground city there that the government has going on.
+Really. There's a lot of strange things not just in Roswell. There's a place called La Luz Canyon, and they have a- there's an underground city there that the government has going on.
 
 [01:17:31] Art Bell:  
 How do you know about that?

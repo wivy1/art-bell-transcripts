@@ -845,7 +845,7 @@ I don't know. Obviously, in the billions, but I. I have no idea. It depends what
 Good point.
 
 [01:40:01] David Darling:  
-I suppose there were fewer people back in the long ago, but obviously it's in the. It's obviously in the billions. I don't have a figure off the top of my head.
+I suppose there were fewer people back in the long ago, but obviously it's in the- it's obviously in the billions. I don't have a figure off the top of my head.
 
 [01:40:11] Art Bell:  
 How many?

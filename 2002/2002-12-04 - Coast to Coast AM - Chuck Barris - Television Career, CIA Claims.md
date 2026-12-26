@@ -1805,7 +1805,7 @@ Yeah, the Unknown Comic.
 Yeah, that was hilarious. Oh, he was great. Who was it?
 
 [01:52:51] Chuck Barris:  
-It was. It was a. He's still around. The name is Murray Langston, and the reason he wore the bag was he was a comic in L.A. and he was trying to make his way a career, and he was too ashamed to come on the Gong Show. Huh? He didn't want his buddies to know that he was doing the show, so he put a. He created an act where he could come on with a sack on his head, and he was hysterical. He was really a funny guy, and he could never take that sack off his head, so he never was really known.
+It was. It was a. He's still around. The name is Murray Langston, and the reason he wore the bag was he was a comic in L.A. and he was trying to make his way a career, and he was too ashamed to come on the Gong Show. Huh? He didn't want his buddies to know that he was doing the show, so he put a- he created an act where he could come on with a sack on his head, and he was hysterical. He was really a funny guy, and he could never take that sack off his head, so he never was really known.
 
 [01:53:22] Caller 4:  
 And when he did, he always had a sack underneath it.

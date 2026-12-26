@@ -1117,7 +1117,7 @@ I don't think I did.
 Did you cause it or did you simply observe the immediate future? Was it a precognitive thing, or don't you worry a little bit, Zeph, that you caused it?
 
 [01:37:39] Zeph Daniel:  
-Well, there's been a lot of things similar to that, and also positive things that I don't think I'm. I consciously sat there, like say, you know, like a witch might do, and like you know, take a voodoo or take a do a ritual to get something to happen. I didn't do that. It was like a. It was just this quick. I don't know, almost spiritual indignation. It was just this is going to happen, and it did.
+Well, there's been a lot of things similar to that, and also positive things that I don't think I'm. I consciously sat there, like say, you know, like a witch might do, and like you know, take a voodoo or take a do a ritual to get something to happen. I didn't do that. It was like a- it was just this quick. I don't know, almost spiritual indignation. It was just this is going to happen, and it did.
 
 [01:38:07] Art Bell:  
 And sounds a little curious, you know. I mean,

@@ -2920,7 +2920,7 @@ Oh, there's no question about it. We have not yet been brainwashed into ignoring
 Exactly.
 
 [02:43:37] Caller 35:  
-However, what I was and I know I don't have time to go through my whole big list, but just to give you an idea of the things that we went through in our house, we have to get the. I'm a Catholic, and we have to get the church involved in this. And I have never told this story to any radio show or anything. In fact, I'm not even. I'm using my middle name because
+However, what I was and I know I don't have time to go through my whole big list, but just to give you an idea of the things that we went through in our house, we have to get the- I'm a Catholic, and we have to get the church involved in this. And I have never told this story to any radio show or anything. In fact, I'm not even. I'm using my middle name because
 
 [02:43:57] Art Bell:  
 That's fine. But we don't have a lot of time, so tell it to us.

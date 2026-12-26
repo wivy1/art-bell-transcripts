@@ -766,7 +766,7 @@ Of course, I interview the head of SETI all the time.
 Yes, and but that's not equal to SETI, the search for extraterrestrial intelligent life. There's intelligence out there. It runs the projection booth, Art. It's in our neighborhood. It's not living.
 
 [01:07:55] Art Bell:  
-It's okay. Well, not living in the sense that we are alive, but nevertheless, it represents a. It must represent some sort of something that we regard as a consciousness because it's taking actions.
+It's okay. Well, not living in the sense that we are alive, but nevertheless, it represents a- it must represent some sort of something that we regard as a consciousness because it's taking actions.
 
 [01:08:11] Edward A. Dames:  
 No, it's not a life form.

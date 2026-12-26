@@ -879,7 +879,7 @@ Electromagnetic radiation,
 Whatever kind of radiation. But you know, Stephan, maybe they don't have the right kind of cage. I mean, that's to block radiation that man knows about and maybe the radiation.
 
 [00:57:47] Stephan A. Schwartz:  
-Yes, well, that's the point. Yes, I agree with you. That's it. It's not happening at the. It's not happening in the electromagnetic spectrum.
+Yes, well, that's the point. Yes, I agree with you. That's it. It's not happening at the- it's not happening in the electromagnetic spectrum.
 
 [00:57:55] Art Bell:  
 Right.
@@ -2414,7 +2414,7 @@ Most people. The reason remote viewing continues to grow is that just like this 
 Yeah.
 
 [02:41:24] Stephan A. Schwartz:  
-Most people who try it, how whatever form they do it with, the first time have a sufficiently positive effect that it demonstrates its reality to them, and they pursue it. That's why it's becoming a. That's why I say it's like a modern mental martial art.
+Most people who try it, how whatever form they do it with, the first time have a sufficiently positive effect that it demonstrates its reality to them, and they pursue it. That's why it's becoming a- that's why I say it's like a modern mental martial art.
 
 [02:41:40] Art Bell:  
 Well, you're certainly correct. I mean, it wouldn't be growing exponentially if there was nothing to it. Yeah. That's right. That's right.

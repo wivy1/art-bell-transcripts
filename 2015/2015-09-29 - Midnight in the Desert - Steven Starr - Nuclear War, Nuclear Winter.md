@@ -416,7 +416,7 @@ No, not you know the they all produce, and there's no such thing as a clean nucl
 Right.
 
 [00:53:54] Steven Starr:  
-It can have a. It causes other diseases besides radiation, besides leukemia and cancer, I spent a year helping to translate a study that was done in Belarus. That was done after the Chernobyl nuclear power plant blew up.
+It can have a- it causes other diseases besides radiation, besides leukemia and cancer, I spent a year helping to translate a study that was done in Belarus. That was done after the Chernobyl nuclear power plant blew up.
 
 [00:54:10] Art Bell:  
 Oh yes.
@@ -650,7 +650,7 @@ I've talked to him about it. He said that you know one high altitude nuclear det
 Right.
 
 [01:24:18] Steven Starr:  
-And that would release an enormous amount of radioactivity. Just one, you know, nuclear power plants produce a lot more of the long-lived isotopes than nuclear detonations do. For example, one nuclear spent fuel pool has more cesium one thirty-seven in it than all the atmospheric weapons tests combined released. You know, over 1,000 tests. And so, and we have a hundred of those pools scattered around the United States. When I did my studies on this, I was looking at the. There's an exclusion map of around the destroyed Chernobyl power plant. There's about 1,100 square miles where they call it a radioactive exclusion zone where people aren't allowed to live. And when I was looking at the map one day, I realized that the key for that map was based on how much cesium-137 was in the soil. And they describe that in terms of becquerels. And I'm not going to give, but what it amounted to was that less than about 1.2 grams of cesium-137 contained enough radioactivity to make a square mile uninhabitable for a couple centuries. You know, an American dime weighs you know like just two or three grams. I think it's 2.7 grams. So less than half the weight of a dime of cesium one thirty seven. If you make it into an aerosol or smoke and spread it over a square mile, you can't live there for 100 years.
+And that would release an enormous amount of radioactivity. Just one, you know, nuclear power plants produce a lot more of the long-lived isotopes than nuclear detonations do. For example, one nuclear spent fuel pool has more cesium one thirty-seven in it than all the atmospheric weapons tests combined released. You know, over 1,000 tests. And so, and we have a hundred of those pools scattered around the United States. When I did my studies on this, I was looking at the- there's an exclusion map of around the destroyed Chernobyl power plant. There's about 1,100 square miles where they call it a radioactive exclusion zone where people aren't allowed to live. And when I was looking at the map one day, I realized that the key for that map was based on how much cesium-137 was in the soil. And they describe that in terms of becquerels. And I'm not going to give, but what it amounted to was that less than about 1.2 grams of cesium-137 contained enough radioactivity to make a square mile uninhabitable for a couple centuries. You know, an American dime weighs you know like just two or three grams. I think it's 2.7 grams. So less than half the weight of a dime of cesium one thirty seven. If you make it into an aerosol or smoke and spread it over a square mile, you can't live there for 100 years.
 
 [01:25:39] Art Bell:  
 My God!

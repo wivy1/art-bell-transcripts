@@ -1541,7 +1541,7 @@ Well, I don't know if it's going to be that wide sweeping, but I think this part
 Well, you mentioned earlier, as I've listened to the phone calls, that you, on the one hand, you feel that the United States needs to take a broad, broad sweep at the evil forces. On the other hand, you're saying, well, collateral damage, yes, innocent people are going to be killed, but at the same time, you know, what are we going to do? I mean, evil, innocent people are going to be killed regardless of what we do.
 
 [02:17:09] Art Bell:  
-Yes, but it should not be our intent in the response that we have to kill innocent civilians. That's all I've been saying. It should not be an. It should not be central to our intent. Central to their intent in what they did to us was to kill as many innocent civilians as possible. We don't need to do that.
+Yes, but it should not be our intent in the response that we have to kill innocent civilians. That's all I've been saying. It should not be an- it should not be central to our intent. Central to their intent in what they did to us was to kill as many innocent civilians as possible. We don't need to do that.
 
 [02:17:26] Caller 21:  
 Right. I agree. That should not be the intent. Obviously, any God-fearing people on this planet is going to assume that that is not the intent. However, this is war.

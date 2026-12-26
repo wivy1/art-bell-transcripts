@@ -1297,7 +1297,7 @@ Hi, this is Brittany. I'm 20 years old, and I have really bad panic attacks, and
 Okay, these are personal questions, and I do not like to get into personal questions on the air. If you have a paranormal question or a pest question about magic,
 
 [02:10:11] Caller 12 (Brittany):  
-Okay. My mother, when she was like two or three years old, she was in her bed, and there was a. She claimed to have seen a Bigfoot, and he came up to her window, and nobody in the house would wake up. And she said she saw him, and no one in the house would wake up. Her dad wouldn't wake up. She said he always wakes up for her, and that night he didn't wake up. And the next night, the next day, they looked out of the window, and there were. Well, they looked out in the yard. It had been raining. There were these big, giant footprints, like Bigfoot. Do you know what that was?
+Okay. My mother, when she was like two or three years old, she was in her bed, and there was a- she claimed to have seen a Bigfoot, and he came up to her window, and nobody in the house would wake up. And she said she saw him, and no one in the house would wake up. Her dad wouldn't wake up. She said he always wakes up for her, and that night he didn't wake up. And the next night, the next day, they looked out of the window, and there were. Well, they looked out in the yard. It had been raining. There were these big, giant footprints, like Bigfoot. Do you know what that was?
 
 [02:11:03] Evelyn Paglini:  
 Well, no, no, ma'am, I don't. I'm sorry.
@@ -1471,7 +1471,7 @@ Wow, and I'm curious as to the earthquakes you mentioned of what magnitude, and 
 No, there is Northern California, and I do not want to mention the magnitude again because you're holding back the energy. I'm sorry, it's where I come from. In other words, I don't want to give it force. If I say it's going to be a 6.2 or 6.7, I don't want. I want it to be a 5.4, and so I'm not going to put it out there. When I really know it and I can't get away from it, then I'll say it, but until that time, I've got to try to diminish it.
 
 [02:23:05] Art Bell:  
-Boy, he's got such a. He had such a very good point, though.
+Boy, he's got such a- he had such a very good point, though.
 
 [02:23:07] Evelyn Paglini:  
 Oh, he does. And something was announced.

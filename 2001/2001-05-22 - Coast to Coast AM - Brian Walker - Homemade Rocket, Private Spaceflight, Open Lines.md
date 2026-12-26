@@ -1457,7 +1457,7 @@ Well, I will deploy the first parachute at around probably around 60,000 feet is
 That'll be an interesting switch over for you.
 
 [01:41:01] Brian Walker:  
-It just yeah, it's a series of little stays that allow, over a period of about three seconds, the capsule goes from pointing one direction to pointing the other direction. Then that allows a nice, very, very clean deployment of the main parachute, which is quite large in its pack, and it is basically a. It's about a 600-square-foot ram-air wing, like a skydiver uses.
+It just yeah, it's a series of little stays that allow, over a period of about three seconds, the capsule goes from pointing one direction to pointing the other direction. Then that allows a nice, very, very clean deployment of the main parachute, which is quite large in its pack, and it is basically a- it's about a 600-square-foot ram-air wing, like a skydiver uses.
 
 [01:41:25] Art Bell:  
 From the moment you launch until the moment you touch down, what roughly would you calculate would be the total flight time?

@@ -139,7 +139,7 @@ Really, really bizarre. Okay, so then we go on, and I'm like, "Nah, nah, nah," b
 Got about 30 seconds, sir.
 
 [00:38:35] Caller 1:  
-Oh, I'm sorry. I'm sorry. We go around to the. We make the first pass of the first floor, and then we notice that we couldn't find the staircase. So we start going through again. The second time through, I this is the weirdest thing. We heard. I mean, this is like it sounds like a classic haunting type of thing, but I swear it sounded like, you know, like a large metal-handled door, and something swinging closed.
+Oh, I'm sorry. I'm sorry. We go around to the- we make the first pass of the first floor, and then we notice that we couldn't find the staircase. So we start going through again. The second time through, I this is the weirdest thing. We heard. I mean, this is like it sounds like a classic haunting type of thing, but I swear it sounded like, you know, like a large metal-handled door, and something swinging closed.
 
 [00:39:04] Art Bell:  
 Yeah.

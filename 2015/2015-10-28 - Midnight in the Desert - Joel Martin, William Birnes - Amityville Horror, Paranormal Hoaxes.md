@@ -635,7 +635,7 @@ No, I don't. I really don't. I know he was there, and I remember him being a nic
 Yeah, I actually managed to finish doing a show last week after somebody fired four shots outside my studio with a rifle. Ah! I'm in a very rural area, so it can be done. But anyway, I understand your situation. Listen, there were, I am told, a number of other very, very strange deaths associated with nearly everybody close to this whole thing. Yes?
 
 [00:46:19] Joel Martin:  
-Yes, I'll give you some of the. I'll go very quickly and give you some of the names. The night of the murders, I came home just drained. I was so tired because I had worked all day, and then this.
+Yes, I'll give you some of the- I'll go very quickly and give you some of the names. The night of the murders, I came home just drained. I was so tired because I had worked all day, and then this.
 
 [00:46:30] Art Bell:  
 I don't want to- hold on. I don't want to break this up because we've got a break coming up, and I want to get the whole story-the Amityville hoax. Now, what comes after? I think starting with the interview that Joel did with Weber continues in a very bizarre way, and we'll get to that. Believe me, we'll get to that. Then we'll get down to biz. This is Midnight in the Desert. I'm Art Bell.

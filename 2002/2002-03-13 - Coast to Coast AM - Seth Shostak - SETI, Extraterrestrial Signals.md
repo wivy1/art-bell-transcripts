@@ -2000,7 +2000,7 @@ There was one in Great Britain at Chilbolton.
 Chilbolton Observatory. And it had like a little man.
 
 [02:40:22] Art Bell:  
-Oh, it was. It was. Hey, listen. It was the. It was allegedly the signal that SETI once sent sent out, it was allegedly the answer to that, and there were very clear photographs at Chilbolton, Doctor.
+Oh, it was. It was. Hey, listen. It was the- it was allegedly the signal that SETI once sent sent out, it was allegedly the answer to that, and there were very clear photographs at Chilbolton, Doctor.
 
 [02:40:42] Seth Shostak:  
 Yeah, well, indeed, and in fact, we discussed this on your show, Art.

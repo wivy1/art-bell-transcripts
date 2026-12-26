@@ -717,7 +717,7 @@ Really? Maybe one of my web gurus back there can get it quickly posted up on the
 Okay, that would. I'd be happy to look at that. Yeah,
 
 [01:28:20] Art Bell:  
-It's really a. It does look like a skull. It really does.
+It's really a- it does look like a skull. It really does.
 
 [01:28:24] Jim Bell:  
 Cool. You know, I once in a while I'll get emails from folks who say, oh, you know, I saw this funny shape in this image, and you know, did you guys look at that? You know, we are looking at all the images, of course, and there is ambiguity, I think, in a lot of these things, especially when you get right down to the limit of resolution of the camera or the microscope. So, I personally haven't seen anything that I would say, "Oh, that's a skull," or "That's a femur," or "That's a you know a piece of whatever, bacterial strand," or you know, I haven't seen anything like that. Others claim they have. I just haven't been convinced.

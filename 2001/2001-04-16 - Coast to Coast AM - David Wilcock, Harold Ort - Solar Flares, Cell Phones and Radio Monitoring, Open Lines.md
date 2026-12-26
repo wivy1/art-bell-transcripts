@@ -3116,7 +3116,7 @@ Yes, and from where I'm living, the radio station is maybe about four long block
 Right.
 
 [02:59:29] Caller 13 (Lloyd):  
-About 2, 3 in the morning, I- there's noise coming from the radio that wakes me up. Now the station is off air. It's dialed in, really, you know, pretty tight, nice and clear, and everything like that. So there's no overlapping of any sort, and I hear this very strange sound. It's sort of like a. It sounded to me as if it was, you know, huge building of sorts. A lot of like hissing and pipe-type sounds, you know. And all of a sudden, there's this voice, a very deep and guttural type of sound, almost, well, deeper than what your announcer is when he gives you the numbers, you know, for the call.
+About 2, 3 in the morning, I- there's noise coming from the radio that wakes me up. Now the station is off air. It's dialed in, really, you know, pretty tight, nice and clear, and everything like that. So there's no overlapping of any sort, and I hear this very strange sound. It's sort of like a- it sounded to me as if it was, you know, huge building of sorts. A lot of like hissing and pipe-type sounds, you know. And all of a sudden, there's this voice, a very deep and guttural type of sound, almost, well, deeper than what your announcer is when he gives you the numbers, you know, for the call.
 
 [03:00:08] Art Bell:  
 Anything deeper than my announcer is biblical.

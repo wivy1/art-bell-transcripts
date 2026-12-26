@@ -805,7 +805,7 @@ Right there. There is if you put an optic in front of a pixel, so you have an em
 Yes.
 
 [01:06:20] Ray Alden:  
-There'll be a. There will be a place that you can stand in front of that optic, and you can see that pixel.
+There'll be a- there will be a place that you can stand in front of that optic, and you can see that pixel.
 
 [01:06:25] Art Bell:  
 Yes.

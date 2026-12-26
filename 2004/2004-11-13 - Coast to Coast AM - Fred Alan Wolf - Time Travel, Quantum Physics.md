@@ -697,7 +697,7 @@ The thing would just sit there.
 Or would the machine itself physically be transported?
 
 [01:14:37] Fred Alan Wolf:  
-No, no. The way it's been thought about is you have to build a. You have to get some really dense matter. I mean, you know, I'm talking really super dense. So, and you'd have to build a hollowed-out sphere. You have to sit inside that sphere.
+No, no. The way it's been thought about is you have to build a- you have to get some really dense matter. I mean, you know, I'm talking really super dense. So, and you'd have to build a hollowed-out sphere. You have to sit inside that sphere.
 
 [01:14:57] Art Bell:  
 Yes.

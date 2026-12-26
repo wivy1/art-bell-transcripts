@@ -212,7 +212,7 @@ Don't try that. The easiest way to do this is with a syringe. You want to take j
 Well. We were all right. We were using egg yolks and she was hard-boiling eggs, and then putting it together with this mash that we made out of birdseed.
 
 [00:30:29] Caller 3:  
-Yeah, now that's where you really want to stop you there. Birdseed will, in the long run, kill these birds. They're not seed eaters, and they don't have a. They actually don't have a crop like a lot of your birds.
+Yeah, now that's where you really want to stop you there. Birdseed will, in the long run, kill these birds. They're not seed eaters, and they don't have a- they actually don't have a crop like a lot of your birds.
 
 [00:30:42] Art Bell:  
 We did feed it a couple of bugs, and it liked that.

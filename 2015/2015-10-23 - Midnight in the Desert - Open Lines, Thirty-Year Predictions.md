@@ -815,7 +815,7 @@ You got to ask him about the story behind his signed Luke Skywalker picture. He'
 Seriously.
 
 [00:54:23] Caller 9 (Michelle):  
-And there's a. It's a really funny story.
+And there's a- it's a really funny story.
 
 [00:54:25] Art Bell:  
 You are aware, right, that Luke is not in the trailers for the new?

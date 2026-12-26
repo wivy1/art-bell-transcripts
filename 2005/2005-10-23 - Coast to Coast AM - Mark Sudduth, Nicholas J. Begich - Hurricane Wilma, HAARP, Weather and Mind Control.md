@@ -1171,7 +1171,7 @@ Really,
 And as long as ARCO would have waived at that time their privacy restrictions, he would have talked openly, and it would have put everyone on the spot about how open this project was, and you know that follow-on hearing didn't happen.
 
 [02:08:26] Art Bell:  
-But you know, as you said earlier, maybe we can get Dr. Eastlund on, and we can have that one on the. It would be wonderful to have him on the radio and just sort of take hours and see if we can unwind him a little bit.
+But you know, as you said earlier, maybe we can get Dr. Eastlund on, and we can have that one on the- it would be wonderful to have him on the radio and just sort of take hours and see if we can unwind him a little bit.
 
 [02:08:39] Nicholas J. Begich:  
 He's a really good guy, you know, and he's got a good way of explaining you know the science behind his ideas, and you know he's got a lot of good stuff. And

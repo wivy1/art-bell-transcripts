@@ -1699,7 +1699,7 @@ I'm absolutely up for it. I would like to say one thing.
 Yes.
 
 [01:44:21] Debbie Anderson:  
-About reincarnation, especially, we do reincarnate. I believe, at least in my tradition, as groups, and I have. I'm a. I'm a witch. I'm an attorney. I'm also a big Art Bell fan, and as such, I've been very nervous today. And I just want to thank the group Art Bell fans under cover of the night for having been so supportive of me today and letting me chat with them and telling me, you know, being caring and warm and kind. It's a great Facebook group, and they have given me so much support, and I'm so grateful for them.
+About reincarnation, especially, we do reincarnate. I believe, at least in my tradition, as groups, and I have. I'm a- I'm a witch. I'm an attorney. I'm also a big Art Bell fan, and as such, I've been very nervous today. And I just want to thank the group Art Bell fans under cover of the night for having been so supportive of me today and letting me chat with them and telling me, you know, being caring and warm and kind. It's a great Facebook group, and they have given me so much support, and I'm so grateful for them.
 
 [01:45:04] Art Bell:  
 As a general rule, Debbie, and these must be a great group of people, you know, fans and so forth. But as a general rule, I recommend always against reading chat boards while you're doing a radio program because there will be trolls, and there will be people who will come along and attempt to unnerve you, and you're better off reading them after you've done the show.
@@ -2098,7 +2098,7 @@ Even if you knew that person was guilty,
 Yeah, it doesn't. The guilt or innocence does not matter. Does not enter into it.
 
 [02:04:42] Art Bell:  
-I know that's a. It's a tough concept for some people to digest. But that is a job of an attorney caller. That's all there is to it.
+I know that's a- it's a tough concept for some people to digest. But that is a job of an attorney caller. That's all there is to it.
 
 [02:04:50] Caller 16 (Torch):  
 Well, I'm just saying, like if if they will to say kill your wife or rape your daughter, I'm sure you'd feel different about it.
