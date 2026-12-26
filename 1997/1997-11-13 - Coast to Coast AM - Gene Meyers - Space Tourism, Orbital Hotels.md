@@ -476,7 +476,7 @@ Right. Now, of course, if you wanted a bigger cabin, you know, a double, or if y
 Oh, of course,
 
 [00:59:58] Gene Meyers:  
-You know these type of people going up first, and that's good. Those people, you know, might be willing to pay. What do you think? $500,000 each to be one of the first thousand people that goes aboard a station like that.
+You know these type of people going up first, and that's good. Those people, you know, might be willing to pay. What do you think? $500,000 each to be one of the first 1,000 people that goes aboard a station like that.
 
 [01:00:09] Art Bell:  
 You could depend on it.

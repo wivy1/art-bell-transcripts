@@ -1317,7 +1317,7 @@ Yeah. There's a bunch of material on that. As a matter of fact, Mr. Gore talked 
 Is, to be honest, though, that's no different than the French.
 
 [01:17:33] John A. Nolan:  
-Oh no, that's no different than the French. But the interesting part is that at Lourdes now there are twenty three hundred people.
+Oh no, that's no different than the French. But the interesting part is that at Lourdes now there are 2,300 people.
 
 [01:17:39] John A. Nolan:  
 And what are they collecting?

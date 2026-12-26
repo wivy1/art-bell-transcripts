@@ -515,7 +515,7 @@ Yeah, I'm alive to tell you that I can do it.
 Are you going to fly in it?
 
 [01:11:38] Caller 5 (Tom):  
-Yes. What happens is, is you go down the runway at five mile an hour first to see if the brakes and the steering work, and you increasingly go down the runway till you can lift it off the ground an inch, and then you come off the power and put it down, and you're counting runway lights while you're doing that so you know how long it takes to stop. So you do this about twenty-five, thirty times, and then you open it up to see if it's going to kill you, and you carefully check this out, and you go around the pattern one time.
+Yes. What happens is, is you go down the runway at five mile an hour first to see if the brakes and the steering work, and you increasingly go down the runway till you can lift it off the ground an inch, and then you come off the power and put it down, and you're counting runway lights while you're doing that so you know how long it takes to stop. So you do this about 25, 30 times, and then you open it up to see if it's going to kill you, and you carefully check this out, and you go around the pattern one time.
 
 [01:12:04] Art Bell:  
 Okay, we we've got a bad phone connection here. So so you've been abducted any number, you've been abducted any number of times, huh?

@@ -2730,7 +2730,7 @@ Stan, can you? The latest I've got on Hale-Bopp, which is a gigantic, I guess co
 At the moment, that's where it seems to be stuck. Again, at the NASA links at JPL and at Enki, wherever we're diving in to grab the comet pictures, things have slowed down there. In the last week, we can get in to most of them. We're not denied access, but things have slowed down. There's been a lot of talk about why it appeared to change course, and it was bad data in the beginning, so that's why they think it was, and all this kind of stuff. But there is something very unusual about this comet, and it is doing as you're saying; it is spiraling, it's thrown off a piece. But at the moment, everything's going quiet on it. And if you could see the history of the data pages, you'd realize it- it's- it's going slow for some reason.
 
 [02:30:18] Art Bell:  
-And one other item, it has never, you know, our American press has always had a thing on comets. I mean, ABC, NBC, CBS, CNN, they all pick up stories on comets. And here we've got something roughly ten or twenty times the size of Halley's Comet, and there has not been one word.
+And one other item, it has never, you know, our American press has always had a thing on comets. I mean, ABC, NBC, CBS, CNN, they all pick up stories on comets. And here we've got something roughly 10 or 20 times the size of Halley's Comet, and there has not been one word.
 
 [02:30:39] Stan Deyo:  
 Well, the mass, though, but it's actually, I think they said a thousand. Sorry, a hundred. What is it? A hundred. Hundred, I think the mass they said might be a thousand times that of Halley's Comet.

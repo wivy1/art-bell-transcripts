@@ -805,7 +805,7 @@ And I didn't even know how to shoot a gun.
 Huh.
 
 [00:44:26] Caller 8 (Peggy):  
-But anyway, I was so terrified after. Oh, this happened. Oh, I would say twenty, thirty times.
+But anyway, I was so terrified after. Oh, this happened. Oh, I would say 20, 30 times.
 
 [00:44:33] Art Bell:  
 Oh God! Is it your presumption that these children and this and or this woman who had killed them and then committed suicide was coming back to the house? I mean, is that where we're going here?

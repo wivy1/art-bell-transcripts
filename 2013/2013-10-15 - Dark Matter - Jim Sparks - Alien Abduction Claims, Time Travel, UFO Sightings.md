@@ -576,7 +576,7 @@ Okay.
 That's my guess.
 
 [01:57:50] Art Bell:  
-All right. Now you have told this story a number of times. My question would be: of those thousand people, you would think that one or two or ten would come forward and say, "You know what? I was there. I was in that craft. I was in that group. I saw those pictures." In other words, what has become of these people?
+All right. Now you have told this story a number of times. My question would be: of those 1,000 people, you would think that one or two or ten would come forward and say, "You know what? I was there. I was in that craft. I was in that group. I saw those pictures." In other words, what has become of these people?
 
 [01:58:20] Jim Sparks:  
 They. This is what I know them to do. By you know, of all the years being pulled and seeing different things go on, is they take the memory away, and just leave the message that they impart in your mind.

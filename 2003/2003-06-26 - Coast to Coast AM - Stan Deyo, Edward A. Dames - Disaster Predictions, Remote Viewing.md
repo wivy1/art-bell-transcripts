@@ -65,7 +65,7 @@ It is, and I think you've probably noticed that the sunspot activity, well, the 
 Also going nuts.
 
 [00:18:14] Stan Deyo:  
-Oh, like ten to twenty times greater than normal.
+Oh, like 10 to 20 times greater than normal.
 
 [00:18:16] Art Bell:  
 Yes, it affects shortwave. So I watch it on a daily basis, and we have been in storm for just an unrelenting period of time. I mean, the sun is just really going berserk. Yes,

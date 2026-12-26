@@ -203,7 +203,7 @@ When they draw those connections, when they see how corrupted the process has be
 It's that bad? We don't have in effect a democracy.
 
 [00:38:30] Roger Morris:  
-I don't think so. I think it's a special interest republic. The hundred thousand lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to your hometown, Las Vegas, to get massive support from the gambling industry and others. There are special interests like that lining up to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
+I don't think so. I think it's a special interest republic. The 100,000 lobbyists of K Street in Washington really run the Congress of the United States. They elect presidents. You know, both these candidates, the Democrat and the Republican, are going to your hometown, Las Vegas, to get massive support from the gambling industry and others. There are special interests like that lining up to back and ultimately to buy both parties, both candidates for the presidency. This I don't think is a democracy reflective of its people. I think it's very much an oligarchy which is owned by a few special interests.
 
 [00:39:09] Art Bell:  
 So, Roger, if a miracle occurred and Clinton lost the election, say this stuff got hot enough and he lost the election. If we got Bob Dole, in your view, not much would change.

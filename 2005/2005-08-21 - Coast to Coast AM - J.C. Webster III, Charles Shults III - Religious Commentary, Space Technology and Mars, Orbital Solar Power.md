@@ -2639,7 +2639,7 @@ Hi. Earlier, you stated that it was a fallacy that microwave ovens can bring abo
 All right.
 
 [01:56:48] Charles Shults III:  
-Okay. Actually, what I stated was that I'd never seen anybody with a pacemaker die in exposure to a microwave oven. It's true that a leaky oven can have negative biological effects. We that it can harm you. But the figure you quoted, one quarter the density of what's in a microwave oven, actually is incorrect. What I quoted was one quarter the density of sunlight, and the microwave oven energy is about fifty times more intense. So what we would be dealing with in the power beam would be one two hundredth, or just 0.5%, of the power density of a microwave oven, not one fourth.
+Okay. Actually, what I stated was that I'd never seen anybody with a pacemaker die in exposure to a microwave oven. It's true that a leaky oven can have negative biological effects. We that it can harm you. But the figure you quoted, one quarter the density of what's in a microwave oven, actually is incorrect. What I quoted was one quarter the density of sunlight, and the microwave oven energy is about 50 times more intense. So what we would be dealing with in the power beam would be one two hundredth, or just 0.5%, of the power density of a microwave oven, not one fourth.
 
 [01:57:23] Art Bell:  
 All right. So her concerns about the effects of microwave on biology-

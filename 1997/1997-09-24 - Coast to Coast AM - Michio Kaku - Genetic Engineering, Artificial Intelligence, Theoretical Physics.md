@@ -59,7 +59,7 @@ And the tips of it, you know, those plastic tips that prevent the fraying of you
 Yes,
 
 [00:08:01] Michio Kaku:  
-That's your telomeres, and when your plastic tips get shorter and shorter, then it's like a fuse of a time bomb. The cell disintegrates and dies when that plastic tip of the chromosome disappears. But you see, telomerase allows you to control the age. Instead of dying when the fuse gets too small, like a time bomb, you can make the fuse get bigger. For example, cancer cells have the capability of doing this. Now, this has enormous implications because we can now delay the death of a cell. Cells usually divide about sixty, seventy times, and then they go kaput. They just die on you, right?
+That's your telomeres, and when your plastic tips get shorter and shorter, then it's like a fuse of a time bomb. The cell disintegrates and dies when that plastic tip of the chromosome disappears. But you see, telomerase allows you to control the age. Instead of dying when the fuse gets too small, like a time bomb, you can make the fuse get bigger. For example, cancer cells have the capability of doing this. Now, this has enormous implications because we can now delay the death of a cell. Cells usually divide about 60, 70 times, and then they go kaput. They just die on you, right?
 
 [00:08:38] Art Bell:  
 Yes.

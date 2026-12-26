@@ -1178,7 +1178,7 @@ Well, as far as a day-to-day lethal, or just the actual op, I don't know. I don'
 That's a lot of missions still, where your life is at risk. How many? You form teams. You said right.
 
 [01:15:09] Gabriel:  
-Yes, they're usually six-man teams or thirteen-man teams.
+Yes, they're usually 6-man teams or 13-man teams.
 
 [01:15:12] Art Bell:  
 Okay. How do you find these men? How do you know these men are loyal to you? How do you test them?

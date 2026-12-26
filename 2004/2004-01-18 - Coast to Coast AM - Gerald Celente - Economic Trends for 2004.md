@@ -1334,7 +1334,7 @@ Well, that doesn't matter. You're looking rational now.
 Yes, but what are we going to do with all these people that we drafted?
 
 [01:45:50] Gerald Celente:  
-Well, you know, look, you know, you think that this problem in Iraq, for instance, is going to be solved with the amount of troops that you have there? And let's just do the numbers. What do you have about when you get down to it? But sixty thousand personnel that are really militarily equipped.
+Well, you know, look, you know, you think that this problem in Iraq, for instance, is going to be solved with the amount of troops that you have there? And let's just do the numbers. What do you have about when you get down to it? But 60,000 personnel that are really militarily equipped.
 
 [01:46:05] Art Bell:  
 Actually, we just cut the number back quite severely. I believe. Look, we're at the bottom of the hour. Hold on for a moment. I think I heard that we just cut the number by I don't know 25 or 30% or something like that in Iraq. From the high desert in the middle of the night, you never know what to expect. I'm Art Bell, serving it up.

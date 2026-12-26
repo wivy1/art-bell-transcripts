@@ -467,7 +467,7 @@ Yeah, heard about our work and invited us to conduct a workshop up at Big Sur. A
 M-5000.
 
 [00:44:57] Robert Monroe:  
-The reason that if we had five thousand different subjects that we could test, we would have a wonderful base for data.
+The reason that if we had 5,000 different subjects that we could test, we would have a wonderful base for data.
 
 [00:45:04] Art Bell:  
 Of course.

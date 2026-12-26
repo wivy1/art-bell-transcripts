@@ -1541,7 +1541,7 @@ Absolutely not.
 I see.
 
 [01:29:52] Candice DeLong:  
-Which also told me that we were dealing with someone pretty young and unsophisticated. And over the course of the next six hours, you know, I got, I had. I had ten female agents that we gave them all handy talkies. Actually, they were sitting at their desks in the FBI office, and I was at the switchboard, radio switchboard, and I'm calling out, you know, Candy Mama to Deidre.
+Which also told me that we were dealing with someone pretty young and unsophisticated. And over the course of the next six hours, you know, I got, I had. I had 10 female agents that we gave them all handy talkies. Actually, they were sitting at their desks in the FBI office, and I was at the switchboard, radio switchboard, and I'm calling out, you know, Candy Mama to Deidre.
 
 [01:30:12] Art Bell:  
 Oh my God!

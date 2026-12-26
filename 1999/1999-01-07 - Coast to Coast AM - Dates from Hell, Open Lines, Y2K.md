@@ -2269,7 +2269,7 @@ So I was number one. I was shocked. So I'm like, ooh, all right. Well, about tha
 Fast on your feet, at least.
 
 [01:44:58] Caller 26:  
-Yeah, I was trying, but she paged me ten or eleven times.
+Yeah, I was trying, but she paged me 10 or 11 times.
 
 [01:45:03] Art Bell:  
 Oh.

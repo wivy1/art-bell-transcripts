@@ -623,7 +623,7 @@ Ninety-three million miles, and they only have the satellite a million miles out
 That's right. It's what we call a local gravitational minimum, so you can set something there and it'll more or less stay there.
 
 [00:49:13] Art Bell:  
-That's incredible. So then, the sun's mass is that much bigger. As a matter of fact, the explosion today-they say that was thirty times, thirty times the diameter of the Earth.
+That's incredible. So then, the sun's mass is that much bigger. As a matter of fact, the explosion today-they say that was 30 times, 30 times the diameter of the Earth.
 
 [00:49:27] Ramon E. Lopez:  
 That's right. It was pretty huge. That's a pretty large fraction of the sun because the sun is about a hundred Earths across. So that's a very, very large prominence, and it is really quite spectacular.

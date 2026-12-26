@@ -529,7 +529,7 @@ Oh yeah.
 My God! All right, so you kiss this backside of a woman, and then what?
 
 [00:57:00] Philip Gardiner:  
-Well, then it's all - it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's thirteen times a year you go along. Everything seems to run around thirteens, so it's 13 times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
+Well, then it's all - it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's 13 times a year you go along. Everything seems to run around thirteens, so it's 13 times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
 
 [00:57:23] Art Bell:  
 All right, if you could describe those to some degree at least, I really I mean, this is Templar Knights, or is it Knights of the Temple? Or is there a difference here, or is it the same group?

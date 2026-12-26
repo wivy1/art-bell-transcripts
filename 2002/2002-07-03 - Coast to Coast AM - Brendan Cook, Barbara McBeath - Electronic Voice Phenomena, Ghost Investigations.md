@@ -1454,7 +1454,7 @@ Well, it was right directly after that.
 Yeah, obviously. Yeah, yeah, yeah. All right, hold on, you two. We'll be right back. I'm going to check with Keith and see if he got what I sent him. This is one weird story coming out of a one weird story out of Montana, and we've got photographs to go with it too. So I'll see if Keith has received yet, is in the process of sending. This is live radio and internet interactive at its very best. We managed to get this up tonight. You've never seen anything quite like this, or maybe you'll be able to explain it quickly, easily, and we'll dispatch this as nothing. But right now, to me, it's as weird as what we're hearing tonight.
 
 [01:32:56] Art Bell:  
-Even cyberspace is kind of weird sometimes, isn't it? it? I mean, I've sent this to Keith ten, twelve times, and it just it disappears in the ether. Flat disappears. Really weird stuff. All right, now back to my guests, and back to more EVP. We've got a little more to go before we can get to phone calls because we've got a pretty good list tonight. So number seventeen, I guess, is what's coming up next.
+Even cyberspace is kind of weird sometimes, isn't it? it? I mean, I've sent this to Keith 10, 12 times, and it just it disappears in the ether. Flat disappears. Really weird stuff. All right, now back to my guests, and back to more EVP. We've got a little more to go before we can get to phone calls because we've got a pretty good list tonight. So number seventeen, I guess, is what's coming up next.
 
 [01:33:23] Brendan Cook:  
 All right, this one, Art, was recorded in the warden's house of the prison.

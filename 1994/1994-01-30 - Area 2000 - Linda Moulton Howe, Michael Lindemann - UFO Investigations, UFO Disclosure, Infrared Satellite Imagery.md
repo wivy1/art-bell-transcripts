@@ -250,7 +250,7 @@ If you call them in the morning, there are 50 books to be given to the first fif
 Yeah. Yeah. I, I am grateful that the Bigelow Foundation is there and that they can do this because I would welcome feedback from those 50 people who get this book. I really would like to know.
 
 [00:21:10] Art Bell:  
-No, why don't we make that? Why don't we make that a condition? Fifty lucky people are going to be required to feedback a little bit to Linda.
+No, why don't we make that? Why don't we make that a condition? 50 lucky people are going to be required to feedback a little bit to Linda.
 
 [00:21:17] Linda Moulton Howe:  
 All right, that's a deal.

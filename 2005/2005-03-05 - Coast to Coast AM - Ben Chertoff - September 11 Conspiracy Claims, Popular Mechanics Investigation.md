@@ -594,7 +594,7 @@ What happened - I know it's. I mean, it really did weaken it, and it's a combina
 So, no mainstream people you talked to at all went along with this planted explosives theory.
 
 [01:34:59] Ben Chertoff:  
-No, none whatsoever. We talked to-I mean, in terms of structural engineers and even explosives experts. I mean, we talked to had to be at least thirty top structural engineers, those who had worked on the investigation and those completely independent of the investigation. We couldn't find one person who would believe that they were
+No, none whatsoever. We talked to-I mean, in terms of structural engineers and even explosives experts. I mean, we talked to had to be at least 30 top structural engineers, those who had worked on the investigation and those completely independent of the investigation. We couldn't find one person who would believe that they were
 
 [01:35:19] Art Bell:  
 Not one.

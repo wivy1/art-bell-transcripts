@@ -203,7 +203,7 @@ Yes.
 Oh, I hang my head.
 
 [00:16:20] Seth Shostak:  
-Well, there you have it, and it was in the time of budget reduction, and of course, SETI is an it's kind of an appealing target for budget reduction because it's and you don't have you know three thousand aerospace workers who will be out of a job the next day. It's a very small program, so it's kind of a painless target in some sense.
+Well, there you have it, and it was in the time of budget reduction, and of course, SETI is an it's kind of an appealing target for budget reduction because it's and you don't have you know 3,000 aerospace workers who will be out of a job the next day. It's a very small program, so it's kind of a painless target in some sense.
 
 [00:16:40] Art Bell:  
 How big was the program prior to the cancellation?

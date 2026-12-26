@@ -361,7 +361,7 @@ Prosecutors have charged Columbia HCA officials with cheating Medicare in an ind
 Two regional Columbia officials and one headquarters executive each face charges of conspiracy and making false statements. The fraud indictment marks phase one of the government's sweeping investigation of Medicare and Medicaid overbilling. The first criminal defendants were named within two weeks of a dramatic seven-state raid of 35 Columbia and affiliated sites on July 16th. According to the indictment, Robert Whiteside, J. Jarrell, and Michael Neve conspired to overbill Medicare by requesting reimbursement for capital expenses. John Becker, USA Radio News, Washington.
 
 [00:56:56] Unknown Speaker 2:  
-Senator Fred Thompson says he won't cooperate with the White House on campaign fundraising, the White House revealed Wednesday that an Asian tycoon who gave the DNC hundreds of thousands of laundered dollars visited the White House at least ten times from 1994 to 1996. This is U.S.A. Radio News.
+Senator Fred Thompson says he won't cooperate with the White House on campaign fundraising, the White House revealed Wednesday that an Asian tycoon who gave the DNC hundreds of thousands of laundered dollars visited the White House at least 10 times from 1994 to 1996. This is U.S.A. Radio News.
 
 [00:57:46] Unknown Speaker 2:  
 Of a strike by New Jersey state prison guards is over after Governor Christie Whitman agreed to buy them protective vests. The officers had threatened a walkout when one of their colleagues was stabbed to death by a prisoner with a homemade knife. This guard at Northern State Prison in Newark is unhappy that it took a death to get the state to act.
@@ -1574,7 +1574,7 @@ Ambassador Richard Holbrooke, who brokered the agreement that ended the Bosnian 
 A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of '96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of '95 in Paris. Jon Decker, USA Radio News, Washington.
 
 [03:56:54] Unknown Speaker 2:  
-The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least ten times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
+The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least 10 times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
 
 [03:57:45] Unknown Speaker 2:  
 NASA says astronaut Wendy Lawrence will not replace Michael Foale aboard the Russian Mir space station in September. NASA's John Lawrence, who is no relation, says she's too small for the suit to be used in the spacewalk to fix one of Mir's modules.

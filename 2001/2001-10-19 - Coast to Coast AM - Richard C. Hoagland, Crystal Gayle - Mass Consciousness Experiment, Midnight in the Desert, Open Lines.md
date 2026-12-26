@@ -475,7 +475,7 @@ All right. I couldn't believe it. I didn't know this was coming, Crystal. I had 
 Well, we wanted it kept secret, and you know, Mike Loudermilk, who's my guitar player, you know, we got together and started this, and it was just something we wanted to do.
 
 [00:50:29] Art Bell:  
-Well, you know, I have listened to it about twenty times since you were here today, at least twenty times, and I have never heard anything that so well captures the exactly. It captures everything. It captures the place where I live, this strange desert, perfectly. It captures the mood of the show, perfectly. How did all that happen?
+Well, you know, I have listened to it about 20 times since you were here today, at least 20 times, and I have never heard anything that so well captures the exactly. It captures everything. It captures the place where I live, this strange desert, perfectly. It captures the mood of the show, perfectly. How did all that happen?
 
 [00:50:55] Crystal Gayle:  
 Well, from listening, and you know, just being part of it. I mean, you bring in everybody. You bring everybody a part of your show. So I think just feeling the emotion of your show, it all came together.

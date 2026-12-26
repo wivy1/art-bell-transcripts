@@ -918,7 +918,7 @@ It's just been out a few months. I have just after 38 years I wrote it, and a mo
 Do you believe your book makes a case?
 
 [02:12:47] Derrel Sims:  
-I think that it indicates that there, in fact, is plenty of evidence around, and that it shows abductees and other people how to find their own evidence and process a lot of their own stuff. You don't need 40 scientists and thirty other people to tell you what to do or how to think. All you need is good directions, and the directions are in the book.
+I think that it indicates that there, in fact, is plenty of evidence around, and that it shows abductees and other people how to find their own evidence and process a lot of their own stuff. You don't need 40 scientists and 30 other people to tell you what to do or how to think. All you need is good directions, and the directions are in the book.
 
 [02:13:06] Art Bell:  
 All right, let's go to the international line all the way to Mexico. You're on with Derrel Sims. Hi.

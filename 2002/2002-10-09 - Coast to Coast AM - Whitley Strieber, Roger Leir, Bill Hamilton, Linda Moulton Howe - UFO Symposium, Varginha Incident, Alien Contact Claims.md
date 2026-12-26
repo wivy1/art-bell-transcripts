@@ -1157,10 +1157,10 @@ Okay, so let's get back to the hospital.
 Yeah.
 
 [01:34:48] Roger Leir:  
-Okay, so here we have this being, and came in as I said with a compound fracture of the leg. Now, naturally, when someone tells me of a medical condition, I want to know more about it. So I asked them to describe the bone. They said that the bone was very similar to ours, similar in color and covered with a periosteal cover covering as our bone is. However, that their bone was cavitated. It had numerous holes, like we see pathologically when we look at osteoporotic bone. But in the case of this being what it did was, it gave more strength to the bone, and they said it was had the tensile strength of about ten times of what a human bone. And so, therefore, to produce this fracture, it had to have quite a bit of trauma.
+Okay, so here we have this being, and came in as I said with a compound fracture of the leg. Now, naturally, when someone tells me of a medical condition, I want to know more about it. So I asked them to describe the bone. They said that the bone was very similar to ours, similar in color and covered with a periosteal cover covering as our bone is. However, that their bone was cavitated. It had numerous holes, like we see pathologically when we look at osteoporotic bone. But in the case of this being what it did was, it gave more strength to the bone, and they said it was had the tensile strength of about 10 times of what a human bone. And so, therefore, to produce this fracture, it had to have quite a bit of trauma.
 
 [01:35:45] Art Bell:  
-Well, that already sounds like bad news for our Marines. Ten times the strength.
+Well, that already sounds like bad news for our Marines. 10 times the strength.
 
 [01:35:51] Roger Leir:  
 Yeah.
@@ -1169,7 +1169,7 @@ Yeah.
 Okay.
 
 [01:35:53] Roger Leir:  
-Ten times the strength. Holes or cavities, color similar to ours, and then of course I had to ask about the blood. I said, you know, what color is the blood? Is it blue? Is it yellow? Is it pink? What is it? Surprising to hear, they told me the blood was very, very similar to our blood, a red in color. But when they look at it through the microscope, we have a number of you know cellular structures in the blood: red cells and white cells, and part of the white cells are these very small little cell called platelets. And they said that the platelet count was extremely high, much, much, much higher than ours, and that the blood would almost clot immediately when it came out of the blood vessels. And they didn't know that whether it was had to do with the platelets or whether that our oxygen atmosphere had an effect on it clotting, but it clotted almost immediately.
+10 times the strength. Holes or cavities, color similar to ours, and then of course I had to ask about the blood. I said, you know, what color is the blood? Is it blue? Is it yellow? Is it pink? What is it? Surprising to hear, they told me the blood was very, very similar to our blood, a red in color. But when they look at it through the microscope, we have a number of you know cellular structures in the blood: red cells and white cells, and part of the white cells are these very small little cell called platelets. And they said that the platelet count was extremely high, much, much, much higher than ours, and that the blood would almost clot immediately when it came out of the blood vessels. And they didn't know that whether it was had to do with the platelets or whether that our oxygen atmosphere had an effect on it clotting, but it clotted almost immediately.
 
 [01:36:50] Art Bell:  
 Very good point. Yeah.

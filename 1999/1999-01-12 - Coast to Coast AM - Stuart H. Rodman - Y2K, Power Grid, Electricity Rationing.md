@@ -2573,7 +2573,7 @@ And it took them a while to realize this. But then that's when the emergency res
 No, I exactly understand what you're saying, and people will become innovative and fix things themselves. Some of that absolutely is going to go on, but I think the operative question is for the average citizen: what should they prepare for? A short, sort of a short period of disruption and problems, or what?
 
 [02:25:42] Caller 17 (Larry):  
-They should prepare exactly the way everybody is telling us to prepare. Maybe not going too crazy, but the water, the food, the cash, the self-sufficiency. But there's this notion that this gigantic, like the power company, is just-they're going to sit there. They're not going to sit there. If they have a generator that's turning, but they have a switch that's open, you know as well as I do, they'll find a way to put that together. And there's ten thousand more people on, and we'll learn one hell of a lesson from all this. But I don't think that we're going to be down for like months and months and starving.
+They should prepare exactly the way everybody is telling us to prepare. Maybe not going too crazy, but the water, the food, the cash, the self-sufficiency. But there's this notion that this gigantic, like the power company, is just-they're going to sit there. They're not going to sit there. If they have a generator that's turning, but they have a switch that's open, you know as well as I do, they'll find a way to put that together. And there's 10,000 more people on, and we'll learn one hell of a lesson from all this. But I don't think that we're going to be down for like months and months and starving.
 
 [02:26:12] Art Bell:  
 I hope that's exactly correct.
@@ -2822,7 +2822,7 @@ Well, we have some sponsors that sell that kind of equipment, and product. You k
 Yeah, I've heard about a sort of thing.
 
 [02:39:48] Art Bell:  
-Flashlights that work twenty times longer than others-that sort of thing. But no official list. We'll be getting one, I'm sure, and we're going to just keep. I'm going to continue to explore these areas until I figure out how real, and it's going to kind of unfold as the year goes on. I frankly don't know.
+Flashlights that work 20 times longer than others-that sort of thing. But no official list. We'll be getting one, I'm sure, and we're going to just keep. I'm going to continue to explore these areas until I figure out how real, and it's going to kind of unfold as the year goes on. I frankly don't know.
 
 [02:40:11] Caller 20 (Troy):  
 Right.

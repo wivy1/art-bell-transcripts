@@ -779,7 +779,7 @@ Yeah,
 We didn't even notice that it had just barely missed us until two days after it.
 
 [01:54:37] Douglas Mulhall:  
-And the reason for that, Art, is that it's still too expensive to put thousands and thousands of small satellites into space, carbon nanotubes may allow us to do that in several ways. The first one is that because carbon nanotubes are thirty times up to thirty times stronger than steel, NASA, who I know is not the favorite of a lot of your guests on the show, but NASA and a number of other space organizations have started to do the engineering feasibility studies on building a space elevator or a space cable, which I know you've discussed before.
+And the reason for that, Art, is that it's still too expensive to put thousands and thousands of small satellites into space, carbon nanotubes may allow us to do that in several ways. The first one is that because carbon nanotubes are 30 times up to 30 times stronger than steel, NASA, who I know is not the favorite of a lot of your guests on the show, but NASA and a number of other space organizations have started to do the engineering feasibility studies on building a space elevator or a space cable, which I know you've discussed before.
 
 [01:55:14] Art Bell:  
 Oh, there's a new story about that out of Seattle. There's going to be a conference up in Seattle on this space elevator. Now that

@@ -1360,7 +1360,7 @@ I have not heard of any cutting back of funds in Japan. No.
 What about the sixth international conference and the failures there? Have you heard of that?
 
 [01:26:06] Wayne Green:  
-No, I have not heard of the failures. They have not been reported. I have heard, of course, that pardon me, that Patterson was there with Dennis Cravens demonstrating their cell, and as they have demonstrated at conferences here in the United States, showing that it is generating about one thousand times more heat out than the energy going into it. And up to four thousand times now.
+No, I have not heard of the failures. They have not been reported. I have heard, of course, that pardon me, that Patterson was there with Dennis Cravens demonstrating their cell, and as they have demonstrated at conferences here in the United States, showing that it is generating about 1,000 times more heat out than the energy going into it. And up to 4,000 times now.
 
 [01:26:35] Art Bell:  
 Okay, first-time caller line.

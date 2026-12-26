@@ -235,7 +235,7 @@ See, you're easy to get hold of.
 Well, there you are.
 
 [00:33:43] Caller 4 (Mark):  
-This is just only the second time it rang, and it probably only redial twelve, thirteen times.
+This is just only the second time it rang, and it probably only redial 12, 13 times.
 
 [00:33:48] Art Bell:  
 Well, it's like, it's kind of like a lottery.

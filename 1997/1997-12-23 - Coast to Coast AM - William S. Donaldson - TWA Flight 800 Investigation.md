@@ -233,7 +233,7 @@ Right.
 So I said, all right, I'm going to do the calculations. Except instead of using the 60 pounds per square inch in the tank, like the NTSB scientists were saying was the maximum, I'm going to arbitrarily assume that it's 600 pounds per square inch in the tank.
 
 [00:31:59] Art Bell:  
-Ten times more.
+10 times more.
 
 [00:31:59] William S. Donaldson:  
 Right. 10 times the pressure, and I'm going to compute what the overpressure would be on that static port, 70 feet up the side of the airplane, near the nose.
