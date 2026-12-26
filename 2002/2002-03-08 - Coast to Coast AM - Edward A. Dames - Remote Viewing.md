@@ -1852,8 +1852,12 @@ Yes.
 Okay. Now, did you? This is going kind of be off the wall. But did you view this thing as being reptilian in any way?
 
 [02:24:16] Edward A. Dames:  
-No, it wasn't reptilian.
+No.
 
+[02:24:17] Caller 10 (Ria):  
+It wasn't reptilian?
+
+[02:24:19] Edward A. Dames:  
 No.
 
 [02:24:19] Caller 10 (Ria):  
@@ -1878,7 +1882,13 @@ Yeah. Yeah.
 But it looks like it could freeze my soul.
 
 [02:24:55] Art Bell:  
-Yeah, yeah, yep, yep, yep. First time caller line. You're on the air with Major Ed Dames. Hello. Oh, hello. Yes, sir. Where are you?
+Yeah, yeah, yep, yep, yep. First time caller line. You're on the air with Major Ed Dames. Hello.
+
+[02:25:00] Caller 11 (Rick):  
+Oh, hello.
+
+[02:25:01] Art Bell:  
+Yes, sir. Where are you?
 
 [02:25:02] Caller 11 (Rick):  
 Yes, this is Rick, north of the border in the Great White North.

@@ -3319,7 +3319,13 @@ It does happen, all right. Sometimes it depends on the person, though. Sometimes
 If there is a particularly violent reaction, then it might have more meaning, might it?
 
 [04:19:42] Malachi Martin:  
-That's right. It might have that. Yes, it would if it is a particularly violent reaction. And as a Catholic, I often met that in my youth, when there was much more prejudice against Catholics. I'd get a very violent reaction from people, but people are funny, you know.
+That's right. It might have, Art. Yes, it would if it is a particularly violent reaction.
+
+[04:19:48] Art Bell:  
+Mm-hmm.
+
+[04:19:48] Malachi Martin:  
+And as a Catholic, I often met that in my youth, when there was much more prejudice against Catholics. I'd get a very violent reaction from people, but people are funny, you know.
 
 [04:20:01] Art Bell:  
 Oh, they are. There was a TV show named that, I think.

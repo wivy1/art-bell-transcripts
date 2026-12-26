@@ -1133,13 +1133,19 @@ Right.
 And it was an amazing experience. And these ceremonies were incredibly visionary. The music was incredibly beautiful. It was the most profound connection to kind of sacredness that I ever experienced.
 
 [01:57:21] Art Bell:  
-But on the one hand, Daniel, earlier you told me that no matter what, pretty much people are going to have the same life-altering experience. For example, with DMT. So, but on the other hand, you seem to be sort of looking down your nose a little bit at those who don't participate in the traditional aspect of it, but just pop it and have the experience.
+But on the one hand, Daniel, earlier you told me that no matter what, pretty much people are going to have the same life-altering experience. For example, with DMT. So, but on the other hand, you seem to be sort of looking down your nose a little bit at those who don't participate in the traditional aspect of it, but just pop it and have the experience. If-
 
 [01:57:49] Daniel Pinchbeck:  
-No, no, no, no, no! I'm not certainly not looking down my nose at anyone. Well, and I can and I started as somebody who you know had popped the stuff to have the experience, and I think that's you know, especially in our culture where we have no traditional basis, that's kind of where you start.
+No, no, no, no, no! I'm not- certainly not looking down my nose at anyone.
+
+[01:57:52] Art Bell:  
+Well-
+
+[01:57:53] Daniel Pinchbeck:  
+And I can- and I started as somebody who you know had popped the stuff to have the experience, and I think that's you know, especially in our culture where we have no traditional basis, that's kind of where you start.
 
 [01:58:02] Art Bell:  
-But if you have this common wonderful experience, then what difference does it make? I'm trying.
+But if you have this common wonderful experience, then what difference does it make? I'm trying to-
 
 [01:58:07] Daniel Pinchbeck:  
 I don't think the DMT experience is frankly that wonderful. It scares the bejesus out of you. You know, I mean, I think that the okay the more guided tours, kind of, you know, I mean, what happens with a lot of people is they have one or two very violent and volatile psychedelic experiences, and then close the door on the whole subject because it's just something they don't want to deal with ever again, you know. Whereas if we integrated, you know, the subject better into our culture, or if people go and had, you know, experiences in these other traditions, it would be a much easier landing and a much safer ride. And the healing and the positive aspects might predominate over the kind of you know psychic bungee cord jumping kind of aspect, which I think is pretty trivial. You know, I mean,

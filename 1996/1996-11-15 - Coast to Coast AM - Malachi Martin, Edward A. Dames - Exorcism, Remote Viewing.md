@@ -1936,7 +1936,7 @@ Yes.
 and wants to know now, same process?
 
 [02:22:27] Malachi Martin:  
-Same process, but be childlike. Not you must be childlike in your trust, as you would with somebody who loves you dearly.
+Same process, but be childlike. Not- You must be childlike in your trust, as you would with somebody who loves you dearly.
 
 [02:22:34] Caller 4 (Tim):  
 Ask him as a father, in other words.

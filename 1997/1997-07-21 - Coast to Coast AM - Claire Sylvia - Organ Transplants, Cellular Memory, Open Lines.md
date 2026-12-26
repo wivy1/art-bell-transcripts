@@ -2191,7 +2191,13 @@ A spiritual thing.
 In yeah, in releasing the trauma that that has that the organs have experienced from the moment the impact of death before those releasing that before they are the organs are placed into the recipient.
 
 [02:15:49] Art Bell:  
-Well, that's another thing. If we talk about the spiritual world for a moment, and you talk to people who've researched ghosts and so forth and so on, frequently spirits that appear to be trapped on Earth are those of people who died tragically and quickly. In effect, not they don't even know they're dead. I imagine this young man had probably a head trauma that killed him.
+Well, that's another thing. If we talk about the spiritual world for a moment, and you talk to people who've researched ghosts and so forth and so on, frequently spirits that appear to be trapped on Earth are those of people who died tragically and quickly. In effect, they don't even know they're dead.
+
+[02:16:12] Claire Sylvia:  
+Uh-huh.
+
+[02:16:13] Art Bell:  
+I imagine this young man had probably a head trauma that killed him.
 
 [02:16:17] Claire Sylvia:  
 Yes,
@@ -2203,7 +2209,13 @@ He probably died instantly.
 Yes,
 
 [02:16:20] Art Bell:  
-And so in effect, if we're to believe there is a spirit beyond, and I do, then he perhaps did not even know he was dead. That's right. Yeah. So, I'm not saying that you were haunted, but I'm saying that it is more likely in that sort of case, I would imagine, that there would be more of the spirit left. It must have been. It must have been. Did it scare you at times?
+And so in effect, if we're to believe there is a spirit beyond, and I do, then he perhaps did not even know he was dead. Could that-
+
+[02:16:31] Claire Sylvia:  
+That's right. Yeah.
+
+[02:16:33] Art Bell:  
+So, I'm not saying that you were haunted, but I'm saying that it is more likely in that sort of case, I would imagine, that there would be more of the spirit left. It must have been. It must have been. Did it scare you at times?
 
 [02:16:50] Claire Sylvia:  
 It was. It was very frightening times. It was. It was so many things. It was such a roller coaster at the beginning. It was. I was very depressed. I was very confused. It's a whole identity crisis. It's like, who am I now? There was no medical history. That that stopped me in my tracks, walking down the street one day, thinking I had. When I came back home, I had to have my medical records sent from Yale to back up here to Mass General, and then I thought, well, wait a minute, what do I need those records for? I don't have a medical history. I don't have that old hole in my heart. I used to have a murmur in my old heart, and then I thought, well, wait a minute, I don't have that heart anymore.

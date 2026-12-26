@@ -1071,7 +1071,7 @@ Well, it sounded realistic. I guess I'm just concerned with the responsibility o
 Well, if you were out in the woods and you saw something down on its haunches and it was gigantic and hairy, I guess based on that much, I mean, that's not a human being in your estimation. So, you know, I don't know what to think here, and I'm not sure how to proceed. But it sounds to me like they may have shot two Bigfoot.
 
 [01:11:06] Caller 13 (Ron):  
-Uh huh. Well, that's the impression I got. I guess I just don't see it being very responsible sportsmen out there shooting at something that you don't have identified-it didn't sound like it was being a threat to him at the time.
+Uh huh. Well, that's the impression I got. I guess I just don't see this being very responsible sportsmen out there shooting at something that you don't- haven't identified. It didn't sound like it was being a threat to him at the time.
 
 [01:11:21] Art Bell:  
 Well, look, a lot, a lot of sportsmen. Yeah, but sir, wait a minute, wait a minute, wait a minute. A lot of sportsmen take down game that is not a threat to them.

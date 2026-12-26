@@ -1069,7 +1069,7 @@ I first of all, I don’t believe in demons. But yes to your first question, it 
 That's an invasion of privacy.
 
 [01:42:53] Albert Taylor:  
-Well, yeah, it can be. It can be. Yes, exactly. But you know, hopefully people won't do that. But yes, there aren't no any limitations. But you can actually do that. So you can go to another person's. If you have the capability of traveling OBE, you can go to anyone's house and you can interact with them while they're in the dream state.
+Well, yeah, it can be. It can be. Yes, exactly. But you know, hopefully people won't do that. But yes, there aren't any limitations. But you can actually do that. So you can go to another person's. If you have the capability of traveling OBE, you can go to anyone's house and you can interact with them while they're in the dream state.
 
 [01:43:12] Art Bell:  
 Good Lord, then there is as negative a side to OBE as there is a positive side, isn't there?

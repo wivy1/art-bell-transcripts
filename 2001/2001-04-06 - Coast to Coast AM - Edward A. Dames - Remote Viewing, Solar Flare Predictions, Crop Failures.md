@@ -1250,7 +1250,7 @@ Okay. Now it shouldn't be it shouldn't you shouldn't have to make too much of a 
 Okay.
 
 [01:34:57] Edward A. Dames:  
-So that we could take it into the woods, and not let's not only make it portable, let's make it invisible. Let's put a shield around it.
+So that we could take it into the woods, and let's not only make it portable, let's make it invisible. Let's put a shield around it.
 
 [01:35:04] Art Bell:  
 Right.

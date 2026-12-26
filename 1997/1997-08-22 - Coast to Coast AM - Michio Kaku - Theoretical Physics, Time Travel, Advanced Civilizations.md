@@ -404,10 +404,10 @@ They're actually invisible, right? People often ask the question, "How do you kn
 Okay, so that is how we discovered them.
 
 [00:55:57] Michio Kaku:  
-That's right, and twelve of them have now been discovered definitively. By the way, not no ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about 30,000 light years from us, there probably is a black hole, and also there's fountains of antimatter. By the way, okay.
+That's right, and twelve of them have now been discovered definitively, by the way. No ifs, ands, or buts, okay, and we now suspect that in the Milky Way galaxy, which is just a hop, skip, and a jump, right, the center of our Milky Way galaxy, about 30,000 light years from us, there probably is a black hole, and also there's fountains of antimatter, by the way.
 
 [00:56:20] Art Bell:  
-Before we get to what is a black hole? A black hole is, I thought, a collapsed star
+What- Okay, before we get to- what is a black hole? A black hole is, I thought, a collapsed star
 
 [00:56:25] Michio Kaku:  
 Or galaxy. That's right.

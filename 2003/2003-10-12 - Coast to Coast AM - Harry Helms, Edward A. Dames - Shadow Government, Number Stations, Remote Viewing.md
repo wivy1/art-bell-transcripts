@@ -1388,7 +1388,7 @@ They're not going to let us do that because all that costs money, and we're not 
 Yes.
 
 [01:41:32] Edward A. Dames:  
-So, if our wheat crop goes, we have no nothing to export and nothing to eat, and we can't afford now to put anything into space.
+So, if our wheat crop goes, we have nothing to export and nothing to eat, and we can't afford now to put anything into space.
 
 [01:41:40] Art Bell:  
 You're saying they have a weapon that, if deployed, would kill all our wheat?
@@ -1397,10 +1397,10 @@ You're saying they have a weapon that, if deployed, would kill all our wheat?
 Yes. That is why it's so highly classified.
 
 [01:41:51] Art Bell:  
-Your
+Your problem. Yeah.
 
 [01:41:51] Edward A. Dames:  
-Problem. Yeah. Now, do we have weapons like that? I'm not going to go into that because that's that I'm an American. But I'm just saying, this is a world without secrets. my world, and I'm showing you what we can do with it. Now this telegraphs the extent to which they're willing to go, and you bet it. Of course, if they launch that, and somehow we found out that they did, and we wouldn't, because they would do it very clandestinely and surreptitiously. But if we found out they did, all hell would come down on them very quickly. In terms of nuclear weapons,
+Now, do we have weapons like that? I'm not going to go into that because that's that I'm an American. But I'm just saying, this is a world without secrets. my world, and I'm showing you what we can do with it. Now this telegraphs the extent to which they're willing to go, and you bet it. Of course, if they launch that, and somehow we found out that they did, and we wouldn't, because they would do it very clandestinely and surreptitiously. But if we found out they did, all hell would come down on them very quickly. In terms of nuclear weapons,
 
 [01:42:25] Art Bell:  
 You think that if we found out they killed our wheat, we'd respond with nuclear weapons?

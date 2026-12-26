@@ -1092,24 +1092,34 @@ And I certainly don't mind those sort of things.
 What is it that you didn't like about it?
 
 [01:45:48] Caller 17:  
-Well, it opens like the build up is good,
+Well, it opens like the build up is good.
 
 [01:45:52] Art Bell:  
-And it
+Yeah.
 
 [01:45:53] Caller 17:  
-Kept so I I certainly didn't have a hard time sitting there watching it. But like when it when it's all said and done, you sort of go.
+And it kept- so I certainly didn't have a hard time sitting there watching it.
+
+[01:45:56] Art Bell:  
+Yeah.
+
+[01:45:56] Caller 17:  
+But like when it's all said and done, you sort of go.
 
 [01:46:00] Art Bell:  
 Well, now don't don't give away the answer.
 
 [01:46:01] Caller 17:  
-No, I'm not.
+No, I'm not. I'm not.
 
-I'm not. I'm one of those sort of people. Yeah, I don't
+[01:46:02] Art Bell:  
+But you were- you-
+
+[01:46:02] Caller 17:  
+I'm not one of those sort of people.
 
 [01:46:04] Art Bell:  
-Allow that. I mean, those people ought to be shot.
+Yeah, I don't allow that. I mean, those people ought to be shot.
 
 [01:46:06] Caller 17:  
 I agree. I had a friend who told me the end of the movie The War of the Roses before I saw it.

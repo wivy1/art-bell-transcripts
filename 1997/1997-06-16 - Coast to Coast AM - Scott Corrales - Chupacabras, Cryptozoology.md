@@ -1626,13 +1626,19 @@ This is Jerry from Nashville. I'm a black person, and I read *Ghost Wolf* manusc
 Would you turn your radio off, please?
 
 [02:21:44] Caller 17 (Jerry):  
-I sure will. I think probably what he's president is getting at is just sort of moving forward, recreating our thoughts throughout this manuscript. You know, he speaks of different meetings and.
+I sure will.
+
+[02:21:45] Art Bell:  
+Mm-hmm.
+
+[02:21:46] Caller 17 (Jerry):  
+I think probably what he's president is getting at is just sort of moving forward, recreating our thoughts throughout this manuscript. You know, he speaks of different meetings and.
 
 [02:21:58] Art Bell:  
 Isn't that a beautiful manuscript?
 
 [02:22:00] Caller 17 (Jerry):  
-All it is. It is. It's just lovely. But I don't think. I mean, I certainly don't require an apology. But I just think that perhaps you know, I guess, impression that we need to change the direction, and so we just need to start somewhere. You know, even with the Indians, you know, just the people that probably the people that did this are not no longer here. But it's just a way of starting. You know, I'm on my prayer bones all the time, asking for forgiveness for anything I've done with people. You know, and.
+Oh, it is. It is. It's just lovely. Uh-huh. But I don't think. I mean, I certainly don't require an apology. But I just think that perhaps you know, I get the impression that we need to change the direction, and so we just need to start somewhere. You know, even with the Indians, you know, just the people that probably the people that did this are no longer here. But it's just a way of starting. You know, I'm on my prayer bones all the time, asking for forgiveness for anything I've done with people. You know, and.
 
 [02:22:29] Art Bell:  
 But everything relate. In other words, every group has done something to another group. Blacks were here, and they helped in many cases fight against the Native Americans.

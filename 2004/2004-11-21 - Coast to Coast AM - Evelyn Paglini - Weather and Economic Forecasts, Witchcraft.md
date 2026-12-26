@@ -1515,7 +1515,7 @@ So that really resonated with me. An ancient legend, huh?
 It's an ancient legend. We also believe that there are beings as well as machines that are on the moon.
 
 [01:53:31] Art Bell:  
-Well, they're pretty hardy. There's no not any air to speak of there, and it looks like kind of a desolate place. But maybe not in the dimension in which they reside. First time caller line, you're on the air with Dr. Evelyn Paglini. Good morning.
+Well, they're pretty hardy. There's not any air to speak of there, and it looks like kind of a desolate place. But maybe not in the dimension in which they reside. First time caller line, you're on the air with Dr. Evelyn Paglini. Good morning.
 
 [01:53:46] Caller 11 (Jesse):  
 Good morning, blessed be, Doc, and Art. I'm Jesse from Red Bay, Alabama.
