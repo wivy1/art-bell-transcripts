@@ -2010,7 +2010,7 @@ This is Magna Carta stuff. Come on, how many hundreds of years ago was that? Wha
 Well, let me understand. Do you believe in the First Amendment?
 
 [02:13:11] Caller 25 (Jim):  
-Of course, absolutely.
+Of course, absolutely. I voted today.
 
 [02:13:12] Caller 24 (Bob):  
 How many hundreds of years ago was that?
@@ -2022,19 +2022,34 @@ Pardon?
 How many hundreds of years ago was that law?
 
 [02:13:18] Caller 25 (Jim):  
-Well, I don't know. Who knows? Why don't we go back? You know, 10,000 years to the cavemen.
+Well, I don't know. Who knows? Why don't we go back, you know, 10,000 years to the- to the cavemen?
 
 [02:13:23] Caller 24 (Bob):  
-Wait a minute. You're making the case that there's several laws in the United States. There's a
+Wait a minute. You- you're, you're making the case that there's several laws in the United States.
 
 [02:13:27] Caller 25 (Jim):  
-Constitution that everything needs to be based
+There's a Constitution that everything needs to be based on.
+
+[02:13:29] Caller 24 (Bob):  
+Excuse me, one moment.
 
 [02:13:30] Caller 24 (Bob):  
-Give you a chance to talk here. You're saying that there's several laws, and that these patriots are going out and researching these old archaic laws, and that somehow those laws are bad. But but the government's
+Well, I'll give you a chance to talk here. You're saying that there's several laws, and that these patriots are going out and researching these old archaic laws, and that somehow those laws are bad, but- but the government's new laws-
 
 [02:13:40] Caller 25 (Jim):  
-New laws bad. I'm just saying that they're bringing up some kind of foundation that really isn't relevant to today. You know, I mean, that people say the same thing about the Constitution, but I also look at that as if it's just the.
+I'm not saying they're bad. I'm just saying that they're- they're bringing up some kind of foundation that really isn't relevant to today.
+
+[02:13:47] Caller 24 (Bob):  
+Well, how do you know that? Have you researched-
+
+[02:13:47] Caller 25 (Jim):  
+You know, I mean, that people say the same thing about the-
+
+[02:13:49] Caller 24 (Bob):  
+Excuse me.
+
+[02:13:49] Caller 25 (Jim):  
+Constitution, but I also look at that as if it's just the- the base.
 
 [02:13:52] Caller 24 (Bob):  
 Have you researched their side? Have you opened up the books and seen what they have read?
@@ -2043,16 +2058,40 @@ Have you researched their side? Have you opened up the books and seen what they 
 The Magna Carta?
 
 [02:13:57] Caller 24 (Bob):  
-No, not the Magna Carta. Have for example, excuse me, for example, seven people got up in court today and made their own court decisions, and you and Art Bell disagree with that, correct?
+No, not the Magna Carta. Have- For example-
+
+[02:14:00] Caller 25 (Jim):  
+What book?
+
+[02:14:01] Caller 24 (Bob):  
+Excuse me. For example, seven people got up in court today and made their own court decisions, and you and Art Bell disagree with that, correct?
 
 [02:14:10] Caller 25 (Jim):  
-Well, if they were on the side of the Freemen, yes. I don't know about art, but I will say if they're in a court telling.
+Well, if they were on the side of the Freemen, yes. I don't know about Art, but I, I will say, if they- if they're in a court telling-
+
+[02:14:16] Caller 24 (Bob):  
+Well, let me ask you this, then.
 
 [02:14:18] Caller 24 (Bob):  
-Let me ask you, where does law come from?
+Well, let me ask you, where does law come from?
 
-[02:14:21] Caller 25 (Jim):  
-Government. Well, I believe I believe the government is the people. Ah, well, what were those seven people? Were they cornucopia? Were they cannibals? Well, I heard there were a hundred FBI men in the courtroom. Oh, I wonder how they would have voted.
+[02:14:21] Caller 24 (Bob):  
+Government?
+
+[02:14:22] Caller 25 (Jim):  
+Well, I believe, I believe the government is the people.
+
+[02:14:25] Caller 24 (Bob):  
+Ah! Well, what were those seven people? Were they cornucopia? Were- were they cantaloupes?
+
+[02:14:30] Caller 25 (Jim):  
+Well, I heard there were a hundred FBI men in- in the courtroom.
+
+[02:14:33] Caller 24 (Bob):  
+Oh!
+
+[02:14:33] Caller 25 (Jim):  
+I wonder how they would have voted.
 
 [02:14:34] Caller 24 (Bob):  
 There you have it. There's law. A guy with a gun that gets paid by a government. No.
@@ -2711,37 +2750,55 @@ Yeah.
 Well, that's something.
 
 [02:39:30] Caller 28:  
-Yeah. Got a question.
+Yeah. Got a question. What was the attendance there?
 
-[02:39:31] Art Bell:  
-What was the attendance there? About. Well, it was probably over three thousand, but not everybody got in. I was actually a
+[02:39:34] Art Bell:  
+About- Well, it was probably over three thousand, but not everybody got in. I, I was actually-
 
 [02:39:40] Caller 28:  
-Lot of people up there.
+Yeah, I know. There was a lot of people up there.
 
 [02:39:41] Art Bell:  
-I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that had me signing from twelve noon until 8:30 at night, sir. Oh boy! I didn't quit until 8:30 at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when that occurred, and that kept me going straight on without break except once. Yeah, until
+I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that- and that had me signing from twelve noon until 8:30 at night, sir.
+
+[02:39:55] Caller 28:  
+Oh boy!
+
+[02:39:56] Art Bell:  
+I didn't quit until 8:30 at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when that occurred, and that kept me going straight on without break except once.
+
+[02:40:14] Caller 28:  
+Yeah.
+
+[02:40:15] Art Bell:  
+Until eight- 8:30.
 
 [02:40:15] Caller 28:  
-You were almost up to you when you took your first break. I figured you had to go in, go out, and have a cigarette.
+We were almost up to you when you took your first break.
+
+[02:40:18] Art Bell:  
+Yeah.
+
+[02:40:18] Caller 28:  
+I figured you had to go in- go out and have a cigarette.
 
 [02:40:20] Art Bell:  
 I went down and wolfed down a hamburger, some fries, and a chocolate shake, and a cigarette.
 
 [02:40:25] Caller 28:  
-Yeah, me, my wife made somebody really happy up there. Is you know, you in the book you gave the photocopy of your picture and then also we she got the little five by seven
+Yeah. Me- my wife made somebody really happy up there, is, you know, you- in the book you gave the photocopy of your picture, and then also we- she got the little five by seven.
 
 [02:40:35] Art Bell:  
 Oh, yes.
 
 [02:40:36] Caller 28:  
-She gave somebody the photocopy of it because you signed your picture for
+She gave somebody the pic- the photocopy of it because you signed her picture for her.
 
 [02:40:40] Art Bell:  
 Oh, that was nice.
 
 [02:40:41] Caller 28:  
-Is other question for you you might remember I had asked you up there have you ever tried elk meat or deer
+Is, um, other question for you. You might remember I had asked you up there, have you ever tried elk meat or deer?
 
 [02:40:49] Art Bell:  
 No.

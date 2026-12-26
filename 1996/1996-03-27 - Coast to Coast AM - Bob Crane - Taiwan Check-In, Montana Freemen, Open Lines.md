@@ -1775,7 +1775,19 @@ Well, it could well have been.
 Could have been?
 
 [02:13:11] Caller 15:  
-I can't say that it was, but do you? But one thing we'd know for sure: we know it wasn't fraud if we counted the ballots at the precincts. Uh huh. And -
+I can't say that it was, but it could-
+
+[02:13:13] Art Bell:  
+Do you- do you-
+
+[02:13:13] Caller 15:  
+But one thing we'd know for sure: we'd know it wasn't fraud if, if we counted the ballots at the precincts.
+
+[02:13:20] Art Bell:  
+Uh-huh.
+
+[02:13:21] Caller 15:  
+And-
 
 [02:13:21] Art Bell:  
 Well, in a lot of states, sir, and localities, they were so counted.
@@ -1790,13 +1802,34 @@ In a lot of states and localities, they were so counted.
 They should be counted everywhere that way.
 
 [02:13:31] Art Bell:  
-Well, but if the allegations, and I know exactly where you're coming from, and you know I know, if your allegations were had any substance to them, then in many many areas where they were in fact hand counted, there should have been at least a very significantly different outcome, or an outcome that would have shown more votes for how many places for Patrick Buchanan for Patrick Buchanan many many well what percentage I couldn't give you a percentage no I know that but they should be a hundred percent
+Well, but if the allegations- and I know exactly where you're coming from, and you know I know- if your allegations were- had any substance to them, then in many, many areas where they were in fact hand counted, there should have been at least a very significantly different outcome, or an outcome that would have shown more votes for Patrick-
+
+[02:13:54] Caller 15:  
+How many places are they- are they hand counted?
+
+[02:13:55] Art Bell:  
+For Patrick Buchanan. For Patrick Buchan- Many. Many.
+
+[02:13:59] Caller 15:  
+Well, what percentage?
+
+[02:14:01] Art Bell:  
+I couldn't give you a percentage. Many. I-
+
+[02:14:03] Caller 15:  
+No.
+
+[02:14:03] Art Bell:  
+I know that-
+
+[02:14:03] Caller 15:  
+No, you couldn't, but they should be a hundred percent.
 
 [02:14:07] Caller 15:  
 Well they should be you don't put them in a machine and say the machine that our corporate politicians will make sure everything comes out right
 
 [02:14:18] Art Bell:  
-Tell me something you think Pat Buchanan was cheated out of the nomination by vote fraud, sir.
+Tell me something. You think Pat- Pat Buchanan was cheated out of the nomination by vote fraud, sir?
 
 [02:14:25] Caller 15:  
 I think Patrick Buchanan is as phony as the rest of them.
@@ -1918,19 +1951,19 @@ Look, I've called in the past, and I've said yes. If someone is collecting a lar
 Oh, Charles! Oh, Charles of the people at Waco got what they deserved.
 
 [02:21:01] Caller 18 (Charlie Liberal):  
-Oh, you know something. You know.
+Oh, you know something- You know something-
 
 [02:21:03] Art Bell:  
 I mean, you wanted examples. I could go on.
 
 [02:21:05] Caller 18 (Charlie Liberal):  
-You know something. Those there are people when people decide to declare war on the government, let's not forget they were the guys who blew up those federal buildings. They were the guys like Glenda Thomas who decided
+You know something? Those- there are people- when people decide to- to declare war on the government, let's not forget, those- they were the guys who blew up those federal buildings. They were the guys like Glenda Thomas who decided-
 
 [02:21:18] Art Bell:  
-That's Thompson Thompson
+That's Thompson. Thompson, Charles.
 
 [02:21:20] Caller 18 (Charlie Liberal):  
-Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those radicals in the South were trying to blame the Federals. This is not the Federal's fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are these guys are right now in that building refusing to come out. But they are the ones who said they're going to hey, you know what? Let's go out and start killing federal killing officials in in this in their state. All right, said that they would be in that building right now.
+Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those- when those radicals in the South were trying to blame the Federals. This is not the Federals' fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are- these guys are right now in that building refusing to come out. But they are the ones who said they're going to- "Hey, you know what? Let's go out and start killing federal- killing officials in- in this- in their state." All right, said that they would be in that building right now.
 
 [02:21:58] Art Bell:  
 Charles, I really can't do this. I know too much of your history. Stay right where you are. I'll find somebody for you here. I just can't do it. I can't do it.
@@ -3311,22 +3344,25 @@ Hello.
 I'm happy to hear you on, and I think you've been putting on a pretty good show tonight with all the radicalism that's been going on. You've been a leveling force. And one thing is you got to notice is that you know people want to label you know Charlie's a result of the kind of actions you hear on the other side because there's such radicalism there, and all you've been hearing tonight is extremism, and you're the only one that's been riding so so-called the fence, and very logically because number one militias are concerned with keeping order. Ah, these guys. Number one, would you militia people want someone driving around with your daughter without a driver's license?
 
 [03:23:34] Art Bell:  
-Militias are not
+Militias are not-
 
 [03:23:36] Caller 36:  
-okay. It has nothing to do with militias.
+Okay. It has nothing to do with militias.
+
+[03:23:38] Art Bell:  
+Militias-
 
 [03:23:39] Art Bell:  
-Militias are to keep an eye on our constitutional form of government and
+Militias are to keep an eye on our constitutional form of government, and-
 
 [03:23:44] Caller 36:  
 Well, the peace of this country.
 
 [03:23:46] Art Bell:  
-And everybody ought
+And everybody ought-
 
 [03:23:47] Caller 36:  
-This doesn't have anything to do with it, these guys
+And this doesn't have anything to do with it. These guys-
 
 [03:23:48] Art Bell:  
 Every, everybody ought to be keeping an eye on what the government does.

@@ -249,13 +249,19 @@ Yeah, you did. You did.
 What we do is we point out something very interesting that the and the remote viewing supports this thesis. Those areas where crop circles have been produced,
 
 [00:27:43] Art Bell:  
-Right?
+Right.
 
 [00:27:44] Edward A. Dames:  
-That the center mass for those areas are the best are the safest areas.
+That the center mass for those areas-
+
+[00:27:45] Art Bell:  
+Are safe.
+
+[00:27:46] Edward A. Dames:  
+Are the best- are the safest areas, yes.
 
 [00:27:47] Art Bell:  
-Yes. And so that answers presumably the whole question about crop circles. These are marks placed there by extraterrestrial something or extras. Let's just call
+And, and so that answers presumably the whole question about crop circles. These are marks placed there by extraterrestrial something or extras. Let's just call
 
 [00:27:59] Edward A. Dames:  
 A higher intelligence
@@ -321,13 +327,13 @@ Yes.
 It'll help you find other human beings to communicate with if you're cut off. It'll help you know which medicines or which natural medicines to do if a member of your family is hurt or you are. That's what we use it for now.
 
 [00:31:37] Art Bell:  
-Where will you be when it hits the fan, Ed?
+Where will you be when- when it hits the fan, Ed?
 
 [00:31:43] Edward A. Dames:  
-I don't know. I will probably be in Eastern Europe because of personal reasons, but I'll want to be in any case next to the people I love, and my I've considered strongly Whitefish, Montana, because I know that's as I've mentioned before on your show that's
+I don't know. I will probably be in Eastern Europe because of personal reasons, but I'll want to be, in any case, next to the people I love. And my- I, I've considered strongly Whitefish, Montana, because I know that's- as, as I've mentioned before on your show, that's-
 
 [00:31:59] Art Bell:  
-Yes
+Yes.
 
 [00:31:59] Edward A. Dames:  
 That's a very good survival spot.
@@ -1310,16 +1316,16 @@ Well, you know, like the ozone layer was only discovered. You know that it was b
 That's right.
 
 [01:19:26] Jim Bell:  
-I mean, there's probably ten things going on that we have we don't even know about yet. But it's like we you know that's what happens is maybe part of our malady as human creatures is we get stuck there and what I'm trying to say you know let's not get stuck there. Let's go to the next level. Let's you know as long as we as long as we're kicking and breathing you know like if we were you know attacked by you know some people in our community we you know definitely would defend ourselves and
+I mean, there's probably ten things going on that we haven't- we don't even know about yet. But it's like we- you know, that's what happens, is maybe part of our malady as human creatures is we get stuck there. And, and what I'm trying to say, you know, let's not get stuck there. Let's go to the next level. Let's- you know, as long as we- as long as we're kicking and breathing, you know, like if, if we were, you know, attacked by, you know, some, some people in our community, we, you know, definitely would defend ourselves and-
 
 [01:19:54] Art Bell:  
-Yes
+Yes.
 
 [01:19:55] Jim Bell:  
-You know do all those kinds of things and
+You know, do all those kinds of things, and-
 
 [01:19:56] Art Bell:  
-Going to the next level, Jim, is going to absolutely require either a plan like yours that is so obviously profitable that people just do it because people do what saves them money.
+Going to the next level, Jim, is going to be- is going to absolutely require either a plan like yours that is so obviously profitable that people just do it because people do what saves them money.
 
 [01:20:09] Jim Bell:  
 Yeah.
@@ -1994,28 +2000,28 @@ Well, you're probably partially right. A lot of the conflict comes from very, yo
 I don't think that's really true, you know, because I think you know, say we weren't, say we hadn't gone to war, and we would have treated, you know, what happened in 9/11 as a criminal act, and we would have done the investigation and arrested, you know, people when we got them, you know, like we did in Sarajevo and places like that, you know, like I mean, once they really got down to doing the legal thing and trying in absentia and all that, I mean, we you know we haven't tried Osama bin Laden in absentia. We haven't even tried now that we have Saddam Hussein. We haven't even tried him. You know, I thought it was a, you know, as tragic as 9/11 was, it would have been a wonderful thing if we would have actually used that opportunity to show how a con a country run on a constitution with a free society, you know, that's run under law, you know, treats crime instead of we seemed, you know, like politically we sort of we regress to the very same tactics that the people we you know call so evil are you know using. And the other thing is that if we would have just left it alone, we were already winning the war just through you know television and I Love Lucy and music and all the cultural things that were happening. What we did is we created the environment where we where say the individual allies in these countries were, you know, were subdued or less enthusiastic, and we emboldened the you know the radicals.
 
 [01:59:09] Art Bell:  
-Yes, but Jim, those radicals seem to believe that we should.
+Yes, but Jim, those radicals seem to believe that we should-
 
 [01:59:15] Jim Bell:  
-But they had no power before, you know,
+But they had no power before, you know, before-
 
 [01:59:17] Art Bell:  
-Jim, that we should be converted or killed. Now that's a very
+Jim, that, that, that we should be converted or killed. Now that's, that's a very-
 
 [01:59:23] Jim Bell:  
-There's you know there are Christian fundamentalists in this country that would you know say you know I don't there maybe some of them have done some terrorist things, but and I'm not trying to blame anybody or anything like that. But it's you know people hold you know hold strong views but usually those views manifest you know in any kind of organized way you know once agitated, and if we were doing if we were doing
+But I think that's a- There's, you know, there, there are Christian fundamentalists in, in this country that, that would, you know, say, you know, I, I don't- there- maybe some of them have done some terrorist things, but, but- and I'm not trying to blame anybody or anything like that. But it's, you know, people hold, you know, hold strong views, but usually those views manifest, you know, in any kind of organized way, you know, once they're agitated. And if, if we were- if we were doing- if we were doing-
 
 [01:59:49] Art Bell:  
-Well, you're right about that. We're certainly
+Well, you're right about that. We're certainly agitating.
 
 [01:59:51] Jim Bell:  
-You know promoting democracy, really promoting democracy around the world. All these years, I don't think most of these conflicts wouldn't even exist.
+Promoting, you know, promoting democracy, really promoting democracy around the world all these years, I don't think most of these conflicts wouldn't even exist.
 
 [01:59:57] Art Bell:  
-Yeah, we are agitating, Jim. There's no question about that. We're making it worse, but it was already bad, and certainly Islamic fundamentalism is growing amazingly. Grow,
+Yeah, we are agitating, Jim. There's no question about that. We're making it worse, but it was already bad, and certainly Islamic fundamentalism is, is growing, amazingly growing.
 
 [02:00:09] Jim Bell:  
-But we push the youth. I mean, instead of the youth wanting freedom and rock and roll and latest clothes and all that, now they have a reason to you know become suicide bombers.
+But we- but we pushed the youth. I mean, instead of the youth wanting freedom and rock and roll and latest clothes and all that, now they have a reason to you know become suicide bombers.
 
 [02:00:18] Art Bell:  
 All right, a lot of people want to talk to you, so let me do that. East of the Rockies, you're on the air with Jim Bell. Hi.
@@ -2027,13 +2033,13 @@ Yeah, thank you for taking my call, Art.
 You bet.
 
 [02:00:28] Caller 4:  
-Yeah, caller earlier made a statement about China. They're having like rolling blackouts and
+Yeah, the- your caller earlier had made a statement about China. They're having, like, rolling blackouts and, and that.
 
 [02:00:35] Art Bell:  
 Yes.
 
 [02:00:36] Caller 4:  
-Well, I honestly believe that's one of the main reasons everything was orchestrated and why we're in Iraq is to keep their war machines down. War machines will always run on fossil fuel in our lifetime. If we have every house with solar panels, that would be great. I'm all for that, but our war machines will not run on solar energy
+Well, I honestly believe that, that's one of the main reasons everything was orchestrated and why we're in Iraq, is to keep their war machines down. War machines will always run on fossil fuel in our lifetime. If we have every house with solar panels, that would be great. I'm all for that, but our war machines will not run on solar energy.
 
 [02:00:59] Art Bell:  
 Yet.

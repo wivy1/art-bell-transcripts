@@ -92,25 +92,52 @@ The fuel rods actually dampen.
 But I'm not using it in different sense of the word. Actually, you know that. In essence, everything is going. You're you efficient. I'm talking fusion. I'm talking the the everything is going into critical mass.
 
 [00:10:56] Art Bell:  
-Yeah, it's a very hard time right now. There's no question about it. And and in order to for me anyway, I you know to me for me to mentally handle this, I almost have to get light about it. I don't know why. It's just it's too the magnitude of it is
+Yeah, it's a very hard time right now. There's no question about it. And and in order to for me anyway, I you know to me for me to mentally handle this, I almost have to get light about it. I don't know why. It's just- it's too- the magnitude of it is-
 
 [00:11:12] Stephen Quayle:  
 Too horrifying.
 
 [00:11:13] Art Bell:  
-Too horrifying to contemplate, and so I sort of cop an attitude about it. I guess.
+Too horrifying to contemplate, and so I, I sort of cop an attitude about it, I guess.
 
 [00:11:17] Stephen Quayle:  
-Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download nuclear war survival skills written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Crescent, Kearny. Yeah. It's all low tech stuff, and it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland, Finland, all of the Scandinavian countries do, but why don't we? What
+Right. Well, I think the best way to deal with it is people really, you know, like again, you know, they can download Nuclear War Survival Skills, written by a physicist, written by a guy that worked at Oak Ridge Laboratories, Cresson Kearny.
+
+[00:11:28] Art Bell:  
+Yeah.
+
+[00:11:28] Stephen Quayle:  
+It's all low-tech stuff, and it, it gives them a feel for what can happen. I think also the thing that people need to recognize is that this is serious. This is no longer, you know, hi, turn on channel seven, hear about the nuclear war that may be happening, and then go watch the baseball game. I think people have to prioritize what they're saying, and I think our country, the United States, is really, really missing the boat here because they could be telling people, look, the world's changed. You know, you remember the '60s? You know, that we should have an active civil defense program nationally, like Switzerland,
+
+[00:11:59] Art Bell:  
+Mm.
+
+[00:11:59] Stephen Quayle:  
+Finland,
+
+[00:12:00] Art Bell:  
+Mm.
+
+[00:12:00] Stephen Quayle:  
+All of the, all of the Scandinavian countries do, but why don't we? Russia and China do.
 
 [00:12:03] Art Bell:  
-About the old saying that if a major war occurred, let's say the worst happened, we and the Russians were to back India, China backs Pakistan, we get mixed it up with them a little bit, and so a lot of people have said, well, I would rather not survive a major nuclear war, and the survivors would be the sorry ones. What about that attitude? There's a lot of that out there, you know.
+What about the old saying that if a major war occurred, let's say the worst happened, we and the Russians were to back India, China backs Pakistan, we get- mix it up with them a little bit, and so a lot of people have said, "Well, I would rather not survive a major nuclear war, and the survivors would be the sorry ones." What about that attitude? There's a lot of that out there, you know.
 
 [00:12:25] Stephen Quayle:  
-Well, sure, that attitude though, you know, generally the people that say that won't end up at Ground Zero, and I think it's kind of an escape. It's easier to make that statement than to prepare. I think if the people would think about when I say preparing, look, the bottom line is that we've talked about this on your show before. People have got to know this that that under current, not only this administration but previous administrations, no effort or expense was made on civil defense, civilian defense. We even see that in the hurricanes when you know FEMA and the government agencies try and get in there and help, they're basically too late and and and it takes them too long to get what's needed. It won't do people any good to have potassium iodide, you know, stuck in different cities around the country if there's a terrorist attack in this country and all transportation comes to a halt. You know, the point that I'm trying to make is this: is that again, and I agree with you. You've almost got to be almost a little bit sarcastic, cynical, and and and kind of gloss it over because we're talking about some pretty dramatic things, and the dramatic things that can take place over there can affect us here. And the question is, will any of the Muslim terrorists in Pakistan, in conjunction with the Muslim terrorists, and I'm only saying because they've made the statement, Al Qaeda are terrorists. They are making the statement that we're going to get it. Did you see that article two days ago that Al Qaeda said, "Get ready, we're going to
+Well, sure, that attitude though, you know, generally the people that say that won't end up at Ground Zero, and I think it's kind of an escape. It's easier to make that statement than to prepare. I think if the people would think about- when I say preparing, look, the bottom line is, is that we've talked about this on your show before. People have got to know this, that, that under the current- not only this administration but previous administrations, no effort or expense was made on civil defense, civilian defense. We even see that in the hurricanes when you know FEMA and the government agencies try and get in there and help, they're basically too late and and and it takes them too long to get what's needed. It won't do people any good to have potassium iodide, you know, stuck in different cities around the country if there's a terrorist attack in this country and all transportation comes to a halt. You know, the point that I'm trying to make is this: is that again, and I agree with you. You've almost got to be almost a little bit sarcastic, cynical, and and and kind of gloss it over because we're talking about some pretty dramatic things, and the dramatic things that can take place over there can affect us here. And the question is, will any of the Muslim terrorists in Pakistan, in conjunction with the Muslim terrorists, and I'm only saying because they've made the statement, Al Qaeda are terrorists. They are making the statement that we're going to get it. Did you see that article two days ago that Al Qaeda said, "Get ready, we're going to get it"?
+
+[00:13:43] Art Bell:  
+Yes.
 
 [00:13:44] Art Bell:  
-Get it." Oh yes. How how did you come up with the? I mean, from twelve million to a hundred and something million. How do you make that jump?
+Oh yes.
+
+[00:13:45] Stephen Quayle:  
+And-
+
+[00:13:46] Art Bell:  
+How- how did you come up with the- I, I mean, from twelve million to a hundred and something million. How do you make that jump?
 
 [00:13:52] Stephen Quayle:  
 Well, you make that jump when you figure out that the first twelve million number was pretty much based on assuming that there was a 10% usage of weapons.
@@ -119,16 +146,28 @@ Well, you make that jump when you figure out that the first twelve million numbe
 Yeah.
 
 [00:14:03] Stephen Quayle:  
-And then the deal is U.S. Air Force using that that specific computer program. That's how they came up with it. Okay, those are the U.S. Air Force's numbers, not mine. So if you just take, like I said, you take the three cities, Delhi, Bombay, and Karachi. There's, you know, there's 38 million people right there, and you know we can't do the little map of blast for them. But the point being is, is that when you do, you know, just project the average yield. By the way, the average yield on a Pakistani warhead is considered to be about 35 kilotons. Okay, and the deal is, is that India claims
+And then the deal is U.S. Air Force using that that specific computer program. That's how they came up with it. Okay, those are the U.S. Air Force's numbers, not mine. So if you just take, like I said, you take the three cities, Delhi, Bombay, and Karachi. There's, you know, there's 38 million people right there.
+
+[00:14:19] Art Bell:  
+Hmm.
+
+[00:14:19] Stephen Quayle:  
+And, and, and, you know, we can't do the little map of blast for them. But the point being is, is that when you do, you know, just project the average yield. By the way, the average yield on a Pakistani warhead is considered to be about 35 kilotons, okay?
+
+[00:14:34] Art Bell:  
+Hmm.
+
+[00:14:34] Stephen Quayle:  
+And the deal is, is that India claims-
 
 [00:14:38] Art Bell:  
-That's what 35 times the size of Hiroshima Nagasaki, right?
+That's what, 35 times the size of Hiroshima, Nagasaki, right?
 
 [00:14:42] Stephen Quayle:  
-Well, Hiroshima Nagasaki, there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and and Nagasaki. See where the bombs are exploded. You know, you're saying surface burst. Surface burst is obviously on the surface. An airburst actually does more damage. The surface burst produces more fallout, and so you know
+Well, Hiroshima, Nagasaki, there's, there's, there's different varying opinions, but let's just say this: it's a good solid three to five times that size because Hiroshima was one yield, and, and Nagasaki- See, where the bombs are exploded, you know, you're saying surface burst. Surface burst is obviously on the surface of the Earth. An airburst actually does more damage. The surface burst produces more fallout, and so, you know, I would guess that pretty much-
 
 [00:15:04] Art Bell:  
-I would guess pretty much. How do you kill more people with a surface burst or an airburst?
+Well, how do you- how do you, how do you kill more people, with a surface burst or an airburst?
 
 [00:15:09] Stephen Quayle:  
 Probably in the density of population, the way it is, you know, either one's going to accomplish it because you're talking about some of these cities are so densely populated. It really won't make any difference.
@@ -1064,28 +1103,37 @@ I would agree that that that specific incident you're talking about, I don't wan
 That was just the worst, but I mean, there there might be somebody else who believes that if you kill somebody and cannibalize them and eat them, you take on the power of their soul, and so that is their belief system. Therefore, that's what they get.
 
 [01:28:20] Bruce Moen:  
-And and in that specific case, what they may get is to upon death enter an area populated entirely by people who share that belief Who who are running around killing and cannibalizing people? You may end up living in a, you might call a cannibal's hell, a place where
+And, and in that specific case, what they may get is to, upon death, enter an area populated entirely by people who share that belief, who, who are running around killing and cannibalizing people. You may end up living in a, in a, in a- you might call a cannibal's hell, a place where-
 
 [01:28:40] Art Bell:  
-Where where it's truly an eye for an eye.
+Where- where it's truly an eye for an eye?
 
 [01:28:42] Bruce Moen:  
-We were you yeah we yeah
+There we were- You- Yeah, we-
 
-[01:28:44] Art Bell:  
-Teeth are hard to eat. Well, I don't intellectually find what you're saying to be well maybe maybe it is maybe there is that sort of justice then. That's
+[01:28:46] Bruce Moen:  
+Yeah, teeth are hard to eat.
+
+[01:28:50] Art Bell:  
+Well, I, I don't intellectually find what you're saying to be- Well, maybe, maybe it is. Maybe there is that sort of justice, then.
 
 [01:29:05] Bruce Moen:  
-That's how I view it. I mean, what better place for a thief than a place
+That's- that's how I view it. I mean, what better place for a thief than a place-
 
-[01:29:10] Art Bell:  
-In Danethieves
+[01:29:09] Art Bell:  
+Than- in a den of thieves, yeah.
 
 [01:29:11] Bruce Moen:  
 Populated entirely by thieves?
 
-[01:29:14] Art Bell:  
-Right, all right then. All right then, let's think about this. Where does an atheist go?
+[01:29:13] Art Bell:  
+Mm-hmm.
+
+[01:29:14] Bruce Moen:  
+Um-
+
+[01:29:15] Art Bell:  
+All right, all right then. All right then, let's think about this. Where does an atheist go?
 
 [01:29:22] Bruce Moen:  
 You know, in some ways, atheists may be in a good position.
@@ -1646,13 +1694,19 @@ Thank you, Art.
 Right, that was just chance. That wasn't set up or anything else. That's amazing. So there's somebody who did it, Bruce. Bruce, I understand that you would like to have people attend your seminars, but have you told us enough in the program tonight so that people can try this with some hope of success based on what you've told us?
 
 [02:10:24] Bruce Moen:  
-Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is very good. But there are more things to know. Things like our beliefs can affect how we perceive over there and what we perceive over there. There are a number of certainly in a two-day seminar. There's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality, can cause us to can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and and make contact
+Well, Art, there there is quite a bit more to it. Certainly, as Jenny just described, she, you know, she hadn't been to the seminar when she attempted this, and she got her verification right away, which is, which is very good. But there are more things to know. Things like our beliefs can, can affect how we perceive over there and what we perceive over there.
+
+[02:10:52] Art Bell:  
+Mm-hmm.
+
+[02:10:53] Bruce Moen:  
+There are a number of- Certainly, in a two-day seminar there's more than just a little bit of imagination. There are a number of concepts and ideas that that I've come to understand through the years of doing this, including things like beliefs, including things like the nature of the way we perceive in non-physical reality can cause us to- can cause a lot of inaccuracy to creep in in what we're doing. So, I would say yes, people could certainly use that method and, and make contact.
 
 [02:11:29] Art Bell:  
-And go explore
+And go explore.
 
 [02:11:30] Bruce Moen:  
-And go explore. There's more to know about.
+And go explore. There's more to know about-
 
 [02:11:34] Art Bell:  
 Where do you hold these seminars, by the way?
