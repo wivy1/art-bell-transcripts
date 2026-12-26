@@ -1296,7 +1296,13 @@ It is indeed. In a moment, we'll jump into open lines. Whether you want to talk 
 All right, I've got one more little item just before we go to the lines. Here it is. This is from Pravda. Now, Pravda is the was certainly the official arm of the Soviet government, and is still really sort of the official arm of the Russian government. And they write as follows: This is unbelievable. I know, but it's from Pravda. It's an expert. Expert. A spy satellite can monitor a person's every movement, even when the target is indoors or deep in the interior of a building, or traveling rapidly down a highway in a car in any kind of weather, cloudy, rainy or stormy, there is no place to hide on the face of the earth. It takes just three satellites to blanket the world with detection capacity. Now get this: besides tracking a person's every action and relaying the data to a computer screen on Earth, amazing powers of satellites include, brace yourself, reading a person's mind, monitoring conversations, manipulating electronic instruments, and physically assaulting someone with a laser beam. Remote reading of someone's mind through satellite technology is quite bizarre, yet it is being done. It is a reality at present, not some futuristic dystopia. To those who might disbelieve my description of satellite surveillance, I'd simply cite a tried and true Roman proverb: "Time reveals all things." So that's part of a first-person Russian testimony about what satellites are capable of doing. Now, most of it I could understand. The reading the mind thing from satellite, I'm still working on a little bit, as I imagine you are too. That's straight from Pravda. West of the Rockies, you're on the air. Good morning.
 
 [02:14:57] Caller 1 (Christine):  
-Good morning, Art. Hi there. My name is Christine. I'm calling from Seattle, Washington.
+Good morning, Art.
+
+[02:14:58] Art Bell:  
+Hi there.
+
+[02:14:58] Caller 1 (Christine):  
+My name is Christine. I'm calling from Seattle, Washington.
 
 [02:15:01] Art Bell:  
 Hello, Christie.
@@ -1326,7 +1332,7 @@ And-
 Healing, positive white light, that's what I need.
 
 [02:15:32] Caller 1 (Christine):  
-That's. I just wanted
+That's- I just wanted to voice that.
 
 [02:15:34] Art Bell:  
 That and occasional painkillers.
@@ -1773,13 +1779,25 @@ And I understand that. I think that we'll get to it eventually.
 Yeah, that's something I'd really like to hear about, actually.
 
 [02:34:25] Art Bell:  
-And if he gives me the word, even now, anytime, I will turn all of that over to Robert W. Morgan. Yeah, and away we go.
+And if he gives me the word, even now, anytime, I will turn all of that over to Robert W. Morgan.
+
+[02:34:31] Caller 7:  
+Yeah.
+
+[02:34:32] Art Bell:  
+And away we go.
 
 [02:34:33] Caller 7:  
 Right on, right on.
 
 [02:34:34] Art Bell:  
-Okay. Okay. Thank you. All right. Thank you, sir. And take care. No, I understand that. And if you don't think about it really hard, those of you who heard the show with Bugs, and imagine the next day and the following day and the following week talking the thing over with your wife and realizing that your entire life could be turned upside down. Wives sometimes have a different way of looking at things than guys. First-time caller line, you're on the air. Good morning.
+Okay?
+
+[02:34:35] Caller 7:  
+Okay, thank you.
+
+[02:34:36] Art Bell:  
+All right. Thank you, sir. And take care. No, I understand that. And if you don't think about it really hard, those of you who heard the show with Bugs, and imagine the next day and the following day and the following week talking the thing over with your wife and realizing that your entire life could be turned upside down. Wives sometimes have a different way of looking at things than guys. First-time caller line, you're on the air. Good morning.
 
 [02:35:05] Caller 8 (Maria):  
 Good morning, Art.

@@ -610,7 +610,13 @@ Yes, Leonard.
 Please, please bear with me. I'm writing. Emergency.
 
 [00:23:50] Art Bell:  
-No, no, no. Emerging. Emerging. Emerging.
+No, no, no. Emerging.
+
+[00:23:52] Caller 6:  
+Emerging.
+
+[00:23:53] Art Bell:  
+Emerging.
 
 [00:23:54] Caller 6:  
 Okay. Emerging

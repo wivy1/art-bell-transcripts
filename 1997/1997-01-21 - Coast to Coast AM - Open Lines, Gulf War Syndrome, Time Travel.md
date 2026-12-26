@@ -903,7 +903,13 @@ Well-
 When they said they had signals, and they said he was going to come forward and have a news conference.
 
 [00:37:21] Caller 14:  
-Well, you know, when you first started talking about that photo, with you know, and there was this mysterious astronomer that they didn't you didn't know his name when I first heard that. Still don't. I had this feeling that it was all phony. It was just a kind of a-
+Well, you know, when you first started talking about that photo, with you know, and there was this mysterious astronomer that they didn't you didn't know his name. When I first heard that,
+
+[00:37:31] Art Bell:  
+Still don't.
+
+[00:37:32] Caller 14:  
+I had this feeling that it was all phony. It was just a kind of a-
 
 [00:37:35] Art Bell:  
 Maybe you remote viewed it.

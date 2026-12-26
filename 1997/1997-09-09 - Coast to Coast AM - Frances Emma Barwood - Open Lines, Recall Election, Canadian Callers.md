@@ -3131,10 +3131,10 @@ Yeah,
 She never looked up, and I said, "Look, Mom, I found this airplane. I found this airplane." She goes, "Does it belong to you?" And I said, "No."
 
 [02:45:47] Art Bell:  
-Well,
+Well-
 
 [02:45:48] Caller 33:  
-she said, "Well, put it back where you got it." So I went out in the porch. I let go of it, and it flew away.
+She said, "Well, put it back where you got it." So I went out in the porch. I let go of it, and it flew away.
 
 [02:45:53] Art Bell:  
 Is that a true story?

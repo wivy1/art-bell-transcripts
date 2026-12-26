@@ -2141,7 +2141,7 @@ Yes, sir.
 By the way, did you get my message? I called into CBC Radio today, leave message for you on how to get a hold of Sean Morton.
 
 [02:40:15] Art Bell:  
-I don't have it yet, but I'm sure it'll get to me.
+No, I don't have it yet, but I'm sure it'll get to me.
 
 [02:40:17] Caller 12:  
 Okay, he claims to have met Al.

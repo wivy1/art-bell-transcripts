@@ -1422,7 +1422,13 @@ What do you mean?
 Well, because like Friday you wasn't in, and Monday.
 
 [02:09:17] Art Bell:  
-Oh, you mean I'm not on on Monday? That's right. Well, there's a reason, Fat Sir. I'm not on Mondays and Fridays. I'm on Tuesday, Wednesday, and Thursday.
+Oh, you mean I'm not on on Monday? That's right. Well, there's a reason for that, sir. I'm not on Mondays and Fridays. I'm on-
+
+[02:09:23] Caller 10:  
+Oh.
+
+[02:09:23] Art Bell:  
+Tuesday, Wednesday, and Thursday.
 
 [02:09:24] Caller 10:  
 Well, my roommate, he's a very diehard fan of yours, and he says hi. His name's Richard.

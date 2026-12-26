@@ -2501,7 +2501,7 @@ This is Frank.
 Frank?
 
 [02:40:15] Art Bell:  
-Yes, Frank. I'm the screener before the engineer. You've got to talk to get to Art.
+Yes, Frank. I'm the screener before the engineer you've got to talk to to get to Art.
 
 [02:40:20] Caller 20:  
 Ah, I finally got through. Yeah, I've been listening to.
@@ -2543,64 +2543,70 @@ Well, I don't know. I think that a healthy portion of them do, but you know, the
 Yeah.
 
 [02:41:37] Art Bell:  
-You want to pass this on to Harry the engineer?
+You want me to pass this on to Harry the engineer?
 
 [02:41:42] Caller 20:  
 Sure.
 
 [02:41:42] Art Bell:  
-Okay, just a moment. Here is Harry the engineer. Hello.
+Okay, just a moment. Here is Harry the engineer.
 
 [02:41:50] Caller 20:  
-Hi.
+Hello.
 
-[02:41:52] Harry:  
-I was told you had something pretty good for Art.
+[02:41:50] Art Bell:  
+Hi. I was told you had something pretty good for Art.
 
 [02:41:56] Caller 20:  
 Well, I don't know if it's any good. It's just a question that I've had that it's a topic that he's never addressed on his show in the time I've been listening.
 
-[02:42:03] Harry:  
+[02:42:03] Art Bell:  
 What would that be, sir?
 
 [02:42:04] Caller 20:  
 The question of what government, or I don't even know if it's government forces, but what kind of propaganda might exist about cigarette smoking because of some wish that we don't smoke as much.
 
-[02:42:22] Harry:  
+[02:42:22] Art Bell:  
 Secret smoking, right?
 
 [02:42:23] Caller 20:  
 What's that?
 
-[02:42:24] Harry:  
+[02:42:24] Art Bell:  
 You said secret smoking.
 
 [02:42:25] Caller 20:  
 Cigarette smoking, yeah.
 
-[02:42:25] Harry:  
+[02:42:25] Art Bell:  
 Yeah, Masons, sir.
 
 [02:42:28] Caller 20:  
 Ah, that's what the last guy I spoke to said.
 
-[02:42:30] Harry:  
-You really want to take this to Art, all the way to Art?
+[02:42:30] Art Bell:  
+Yeah. You really want to take this to Art, all the way to Art?
 
 [02:42:33] Caller 20:  
 Well, I don't know. I'm not sure if it's actually that interesting of a question. I just- I've never heard him talk about-
 
-[02:42:41] Harry:  
+[02:42:41] Art Bell:  
 Material. We're going to pass it on to him then. All right.
 
 [02:42:46] Caller 20:  
-Well, I mean, if it's an interesting enough question, sure.
+Well, I mean, if it's an interesting enough question.
 
 [02:42:53] Art Bell:  
-We'll pass it on. Thank you. Wildcard line, you're on the air. Hello.
+Sure. We'll pass it on. Thank you. Wildcard line, you're on the air. Hello.
 
 [02:42:57] Caller 21:  
-Hi. Hello. How are you tonight?
+Hi.
+
+[02:42:58] Art Bell:  
+Hello.
+
+[02:42:58] Caller 21:  
+How are you tonight?
 
 [02:42:59] Art Bell:  
 I'm all right.
@@ -2612,7 +2618,7 @@ I think I need to turn down my radio.
 Prime Directive.
 
 [02:43:04] Caller 21:  
-I know that was. You're honorary.
+I know. That was- You're ornery.
 
 [02:43:07] Art Bell:  
 I know.
@@ -2621,7 +2627,13 @@ I know.
 You are.
 
 [02:43:08] Art Bell:  
-I mean, you can take so much, and then you can't take any more for a while. So that's the way I get. You know, I get it off my chest that way.
+I mean, you can take so much, and then you can't take any more for a while.
+
+[02:43:12] Caller 21:  
+Yeah, yeah, yeah, yeah.
+
+[02:43:13] Art Bell:  
+So that's the way I get. You know, I get it off my chest that way.
 
 [02:43:15] Caller 21:  
 It's cute. I had a dream that I have to tell you about.

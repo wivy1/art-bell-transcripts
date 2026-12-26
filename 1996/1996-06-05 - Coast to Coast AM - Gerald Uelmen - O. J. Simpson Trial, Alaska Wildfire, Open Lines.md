@@ -3188,37 +3188,37 @@ All right.
 [03:15:52] Art Bell:  
 Thank you, my friend. Take care. It is that, isn't it? And it is what I do. I sit here with coffee and cigarettes and count flowers on the wall and callers on the phone. It's kind of a parody. It's he's exactly right. Hit that right on the head. Yeah, a lot of calls from Nashville. Things come in waves. A first-time caller line. You're on the air. Hi.
 
-[03:16:21] Caller 48:  
-Yeah, hi there. How you doing?
+[03:16:21] Caller 48 (Sean):  
+Yeah, hi, Art. How you doing?
 
 [03:16:22] Art Bell:  
 Okay. Where are you?
 
-[03:16:24] Caller 48:  
+[03:16:24] Caller 48 (Sean):  
 I'm Sean Morgan.
 
 [03:16:26] Art Bell:  
 All right. Well, you're on the air.
 
-[03:16:28] Caller 48:  
+[03:16:28] Caller 48 (Sean):  
 Yeah, I was. I'd like to throw a little twist into this climatological change that's going on that Major Dane talked about.
 
 [03:16:35] Art Bell:  
 Yes.
 
-[03:16:36] Caller 48:  
+[03:16:36] Caller 48 (Sean):  
 I met a gentleman from New Zealand who's got a patent on a chemical that absorbs UV rays, and it's something you put on clothing. And he was predicting in the next 10 years that we will be running around at night.
 
 [03:16:54] Art Bell:  
 Well, wait a minute. Now let's back up a little bit. UV rays don't penetrate clothing. UV rays are a danger to exposed skin, not clothed skin. So why would you put anything to protect yourself from them on clothing?
 
-[03:17:08] Caller 48:  
+[03:17:08] Caller 48 (Sean):  
 Actually, he was saying that rays can get through clothing that cause cancer. I'm not sure exactly it's UV rays, but there's something in the sunlight that can penetrate through the clothes and cause cancer.
 
 [03:17:23] Art Bell:  
 Well, X rays and such can certainly penetrate clothing, but it's my understanding the UV rays are what we have to worry about, and I'm not a scientist, but I don't think they penetrate clothing.
 
-[03:17:36] Caller 48:  
+[03:17:36] Caller 48 (Sean):  
 Well, well, anyhow, that wasn't my what what he was predicting is the ozone is going to get so bad, it's to the point where we're going to be working at night and sleeping during the daytime because of exposure to the sun and the degradation of the atmosphere.
 
 [03:17:52] Art Bell:  

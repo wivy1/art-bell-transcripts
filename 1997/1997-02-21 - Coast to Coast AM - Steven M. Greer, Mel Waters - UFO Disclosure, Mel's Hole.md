@@ -2078,8 +2078,14 @@ You are Mel?
 [02:34:30] Caller 21:  
 I put that thing on the newsgroup, alt.fan.art-bell.
 
+[02:34:35] Art Bell:  
+You did?
+
+[02:34:36] Caller 21:  
+I was-
+
 [02:34:37] Art Bell:  
-You did? All right, if you're really Mel, there's a way you can prove it.
+All right, if you're really Mel, there's a way you can prove it.
 
 [02:34:39] Caller 21:  
 How's that?

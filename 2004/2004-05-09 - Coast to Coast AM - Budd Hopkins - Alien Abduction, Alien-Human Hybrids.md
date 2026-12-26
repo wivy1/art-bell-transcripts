@@ -1180,10 +1180,16 @@ Ah, yeah.
 Why anonymous?
 
 [02:03:09] Caller 13:  
-I have an interesting story for you that I haven't shared.
+I have an interesting story for you that I haven't shared, and-
 
 [02:03:13] Art Bell:  
-Must be told anonymously, so they won't get you. Okay, go ahead.
+Must be told anonymously, so they won't get you.
+
+[02:03:15] Caller 13:  
+Yes.
+
+[02:03:16] Art Bell:  
+Okay, go ahead.
 
 [02:03:17] Caller 13:  
 Several years ago, I had an experience with a friend of mine. We were both interested in UFOs, and we were up late one night and went to bed about one. And I was kind of inviting this experience because I was very curious about it for a long time now, good, bad, or indifferent. And for better or worse, I finally got to sleep about three or four in the morning and had an experience where I was with a being, let's say that looked kind of leathery brown, large head, kind of like turtle skin, and it was basically asking me about the sexual experience. And there was another male human present, and I can't really. It was blurry, and I said, you know, I am kind of consenting to this, and I will, you know, go along with this. But they asked if I mind if this other person was there, and I said no. So they politely told this person, you know, whatever, and I don't really. There were some other details that I couldn't remember, but the next day I was so excited about it was so weird that I couldn't really tell anybody about it except for a friend of mine, an uncle, a relative of mine, and I called him up the next day, and we got together that evening for dinner, and I said, you know, I got to tell you about something, and he cut me off, and we got distracted, and he says, you know, I got to tell you something. Last night, he couldn't get to sleep, and he had a dream that I was with him, and that I was going to have a sexual experience with an alien, and he was telling me not to do it.
