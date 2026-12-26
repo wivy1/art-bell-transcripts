@@ -389,7 +389,7 @@ There I go.
 It's actually the recent proliferation of the popularity of zombies that has got me rethinking feral humans once again. There is a book called Fever Rising by Joe Morey.
 
 [00:40:11] Art Bell:  
-Yeah,
+Yes.
 
 [00:40:12] Jeffrey Scott Holland:  
 And you should probably get him on your show. He and other bloggers and authors have gradually, in the past two or three years, been pointing to hydrogen sulfide and methane as the culprits behind a modern day zombie outbreak.
@@ -836,16 +836,16 @@ I'm actually running through my mixer and shotgun microphone.
 Well, unmix some of it. Turn it down.
 
 [01:10:30] Caller 3 (Barry):  
-Okay,
+Okay. I will do that.
 
 [01:10:31] Art Bell:  
 Too loud. Turn it down.
 
 [01:10:34] Caller 3 (Barry):  
-Well, anyway,
+Well, anyway-
 
 [01:10:35] Art Bell:  
-Turn it down, Barry. Some more.
+Turn, turn it down, Barry. Some more.
 
 [01:10:38] Caller 3 (Barry):  
 Sent you an article from Science Magazine regarding the fact that one of the great losses of world life is a result of hydrogen sulfide. So you never know.

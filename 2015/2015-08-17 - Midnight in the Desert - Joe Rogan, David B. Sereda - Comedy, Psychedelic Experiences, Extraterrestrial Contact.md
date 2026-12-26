@@ -1191,10 +1191,10 @@ It is very interesting. I'll give you that.
 The builder knew the speed of light.
 
 [01:36:12] Art Bell:  
-Okay,
+Okay, we had-
 
 [01:36:12] David B. Sereda:  
-We had 5.151 megahertz square. So what does that frequency do? Why did the Egyptians make such a massive crystal oscillator, and we make tiny ones?
+5.151 megahertz square. So what does that frequency do? Why did the Egyptians make such a massive crystal oscillator, and we make tiny ones?
 
 [01:36:23] Art Bell:  
 Yeah.
@@ -1203,7 +1203,19 @@ Yeah.
 Because when you get that many electrons in a massive semiconductor oscillating, you can open up a vortex wormhole. I believe.
 
 [01:36:34] Art Bell:  
-Well, that's of reach yet, but we've got two other sounds here, right? What are they?
+Well, that's of reach yet, but-
+
+[01:36:37] David B. Sereda:  
+Yeah.
+
+[01:36:37] Art Bell:  
+We've got two other sounds here, right?
+
+[01:36:40] David B. Sereda:  
+Mm-hmm.
+
+[01:36:40] Art Bell:  
+What are they?
 
 [01:36:40] David B. Sereda:  
 We have Vega. Can you see Vega?
@@ -1534,16 +1546,28 @@ Yeah.
 What was it doing?
 
 [02:04:48] David B. Sereda:  
-I believe, and I've had this experience where I actually met Anubis in a lucid dream when I was pulsing pyramid frequencies in my body, and he told me, you know, with an oscillator that size, what it actually does is see. We use oscillators to tune to send two radio waves to communicate with each other, but it's not the frequency that's the communication. It's our voices and that and the guy's horn who just played his horn. It went through. It vibrated and it got encoded on the radio wave. And when it got here, we disassembled it and we played the sound back at instantly.
+I believe, and I've had this experience where I actually met Anubis in a lucid dream when I was pulsing pyramid frequencies in my body, and he told me, you know, with an oscillator that size, what it actually does is see. We use oscillators to tune to send two radio waves to communicate with each other, but it's not the frequency that's the communication. It's our voices and that and the guy's horn who just played his horn. It went through. It vibrated and it got encoded on the radio wave. And when it got here, we disassembled it-
+
+[02:05:21] Art Bell:  
+Okay.
+
+[02:05:21] David B. Sereda:  
+And-
+
+[02:05:22] Art Bell:  
+We u-
+
+[02:05:22] David B. Sereda:  
+Played the sound back at instantly, right? So-
 
 [02:05:24] Art Bell:  
-Right. So we use oscillators to establish the frequency that is then amplified and used for two-way communication.
+We use oscillators to establish the frequency that is then amplified and used for two-way communication, right?
 
 [02:05:31] David B. Sereda:  
-Right.
+Two-way communication.
 
 [02:05:32] Art Bell:  
-Two-way communication. Receivers, transmitters.
+Receivers, transmitters.
 
 [02:05:33] David B. Sereda:  
 But the frequency itself is not the communication. The communication is sound and pictures, which is modulated onto the radio wave. So, but that only travels at the speed of light.
@@ -1552,7 +1576,13 @@ But the frequency itself is not the communication. The communication is sound an
 Absolutely,
 
 [02:05:45] David B. Sereda:  
-The quantum function is faster. So, what I'm saying is, if you send the frequency of a distant star or planet into a quantum level vibration, then The quantum function will send the signal to that star faster than the speed of light, and that's how I believe the only way we're ever going to make ET contact is when we go in this direction.
+The quantum function is faster. So, what I'm saying is, if you send the frequency of a distant star or planet-
+
+[02:05:52] Art Bell:  
+Yes.
+
+[02:05:53] David B. Sereda:  
+Into a quantum level vibration, then the quantum function will send the signal to that star faster than the speed of light, and that's how I believe the only way we're ever going to make ET contact is when we go in this direction.
 
 [02:06:06] Art Bell:  
 Oh, you might be right about that. I, you know, I don't know honestly whether we're ever going to make ET contact, but if we do, we're going to need something that goes really fast, and I think that's going to happen at the quantum level. So I agree with that. I just

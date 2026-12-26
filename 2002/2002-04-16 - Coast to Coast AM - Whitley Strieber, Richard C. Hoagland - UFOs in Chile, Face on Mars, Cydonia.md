@@ -2540,10 +2540,16 @@ Current maybe microbial life on Mars.
 Whatever, but I mean, water almost guarantees you to find something.
 
 [02:47:06] Richard C. Hoagland:  
-That's right. Well, Odyssey, a few months ago, a couple months ago, gave us this stunning confirmation that Mars is dripping.
+That's right. Well, Odyssey, a few months ago, a couple months ago, gave us this stunning confirmation-
+
+[02:47:14] Art Bell:  
+Of water.
+
+[02:47:14] Richard C. Hoagland:  
+That Mars is dripping.
 
 [02:47:15] Art Bell:  
-Yep,
+Yep.
 
 [02:47:16] Richard C. Hoagland:  
 There is water all over the damn planet, mostly around the south pole where it's frozen and it's cold. But as we predicted in not only the tidal paper we produced, but also in the fifth edition, I was actually going through my prologue to the fifth edition of Monuments, and I found out that I actually predicted in Monuments that Odyssey would find water on Mars in these two locations.

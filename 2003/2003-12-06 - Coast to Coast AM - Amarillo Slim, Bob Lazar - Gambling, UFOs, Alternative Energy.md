@@ -1043,10 +1043,10 @@ That was the impetus for going on the news.
 Yeah, yeah, and the famous or infamous Channel Eight thing.
 
 [01:15:52] Bob Lazar:  
-Yeah,
+Mm-hmm.
 
 [01:15:53] Art Bell:  
-You wanted to tell everybody about that because, of course, not everybody in the rest of the country either recalls or knew about what happened with regard to that. Explain exactly how that came down.
+Yeah, um, you wanted to tell everybody about that because, of course, not everybody in the rest of the country either recalls or knew about what happened with regard to that. Explain exactly how that came down.
 
 [01:16:07] Bob Lazar:  
 Well, I'm wondering how far I should go back. Well, essentially, after I left the project, and it wasn't really voluntary, but I'm trying to remember exactly what happened, and I think, in fact, I think it was John. That interview took place at John Lear's house.

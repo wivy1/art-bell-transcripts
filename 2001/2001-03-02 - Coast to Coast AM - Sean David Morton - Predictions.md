@@ -1364,13 +1364,13 @@ Oh yes, I'm doing all that.
 Well, the thing you got to do about the chicken soup is you got to take the garlic cloves and grind them up into there. I mean, fresh garlic, none of this artificial garlic tablets, but the real thing. And I also might mention that I did buy some of that HGH. Yes. HGH. Yes. And I'm 51 years old, and it works.
 
 [02:18:35] Art Bell:  
-Yes,
+Yes.
 
 [02:18:36] Caller 2 (Christopher):  
-Telling you, it works. I know.
+Telling you, it works.
 
-[02:18:37] Art Bell:  
-I know.
+[02:18:36] Art Bell:  
+I know. I know. I know.
 
 [02:18:38] Caller 2 (Christopher):  
 So.

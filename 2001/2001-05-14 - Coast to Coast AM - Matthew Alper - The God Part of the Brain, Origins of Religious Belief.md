@@ -359,16 +359,28 @@ You'd probably find that they don't have a very active temporal lobe, which is w
 Right.
 
 [00:49:08] Matthew Alper:  
-These are the words of Dostoevsky. You all healthy people can't imagine the happiness which we epileptics feel during the second before our attack. That was the first physiological evidence that scientists had that made them that led them to believe that maybe religiosity is somehow originating within the brain. Then they found that certain people, when exposed to religious words or icons, just like some people, if they're exposed to flashing lights, it will trigger their seizure.
+These are the words of Dostoevsky. You all healthy people can't imagine the happiness which we epileptics feel during the second before our attack. That was the first physiological evidence that scientists had that made them that led them to believe that maybe religiosity is somehow originating within the brain. Then they found that certain people, when exposed to religious words or icons, just like some people, if they're exposed to flashing lights-
+
+[00:49:34] Art Bell:  
+Yeah.
+
+[00:49:34] Matthew Alper:  
+It will trigger their seizure.
 
 [00:49:35] Art Bell:  
-Indeed,
+Indeed.
 
 [00:49:36] Matthew Alper:  
-Temporal lobe epileptics. If you expose them to certain religious icons or language, it triggers off their experience.
+Temporal lobe epileptics. If you expose them to certain religious icons or language, it triggers off their experience, their seizure.
 
 [00:49:42] Art Bell:  
-Okay, but again, let us stay away from the epileptics for a moment and just discuss. Let's discuss you, for example.
+Okay, but again, let us stay away from the epileptics for a moment-
+
+[00:49:46] Matthew Alper:  
+Okay. Okay.
+
+[00:49:47] Art Bell:  
+And just discuss- let's discuss you, for example.
 
 [00:49:49] Matthew Alper:  
 Okay,

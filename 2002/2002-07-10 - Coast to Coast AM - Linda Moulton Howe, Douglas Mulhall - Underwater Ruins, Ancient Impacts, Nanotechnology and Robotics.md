@@ -401,10 +401,16 @@ That's how quickly the technology is moving along.
 Well, all right. Let's try and get a sense of what this technology could mean. You, you, you gave as perhaps a perfect example our DNA structure, and our DNA structure, from again from our point of view, is filled with flaws. If you were able to take a nanobiological combination little machine and send it in there to I don't know get rid of cancer.
 
 [00:58:02] Douglas Mulhall:  
-Well, actually, let's start with the medical side and let's talk about what a lot of the some of the products that are advertised on your programs talk about, and that is combating aging and the diseases of aging.
+Well, actually, let's start with the medical side and let's talk about what a lot of the some of the products that are advertised on your programs talk about, and that is combating aging and the diseases-
+
+[00:58:17] Art Bell:  
+Yes.
+
+[00:58:17] Douglas Mulhall:  
+Of aging.
 
 [00:58:18] Art Bell:  
-Indeed,
+Indeed.
 
 [00:58:19] Douglas Mulhall:  
 One of the major causes of aging is calcification. That is calcium forming in parts of the body where it's not supposed to, and that can include everything from arteriosclerosis, that is heart disease, where you get these calcium buildups in the body, and then in reaction to those calcium buildups, the body forms its own layer over those buildups to try and fence them off, thereby creating these blockages in arteries and veins.

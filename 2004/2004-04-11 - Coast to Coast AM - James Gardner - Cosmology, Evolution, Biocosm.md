@@ -1088,16 +1088,22 @@ It's even more than that. It's the ability to take a fertilized egg and edit the
 Let's take a more interesting one. How about something that would genetically predispose that same infant to an IQ of say three or four times what we have right now?
 
 [01:24:32] James Gardner:  
-Right, that and that's I think that is going to happen. That will happen after you get the sort of you know the technologies available to essentially correct for disease.
+Right, that and that's I think that is going to happen. That will happen after you get the sort of you know the technologies available to essentially correct
+
+[01:24:45] Art Bell:  
+Yes.
+
+[01:24:45] James Gardner:  
+For disease.
 
 [01:24:46] Art Bell:  
-Yes,
+Yes.
 
 [01:24:47] James Gardner:  
-I think that's going to happen, and then the great dilemma will be, I think, and I think that's going to be. Should we or shouldn't we?
+I think that's going to happen, and then the great dilemma will be, I think, and I think that's going to be relatively-
 
 [01:24:55] Art Bell:  
-And I'm curious. Are you? Would you at that moment be a proponent of go ahead, let's do it?
+Should we or shouldn't we? And I'm curious. Are you- would you at that moment be a proponent of go ahead, let's do it?
 
 [01:25:02] James Gardner:  
 Within limits and with safeguards. The safeguards are how do you make how do you possibly preserve that as an option with some degree of access for the less well off?

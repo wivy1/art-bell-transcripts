@@ -202,13 +202,19 @@ And why did Michael wish to speak to you just to get it right? Was that the idea
 Actually, the impression that I had was this sounds a little crass, but he was really ticked off that he woke up dead.
 
 [00:14:18] Art Bell:  
-Yeah,
+Yeah.
 
 [00:14:19] Caller 1 (Virginia):  
 He was not happy.
 
 [00:14:21] Art Bell:  
-I can imagine. I know. Yes, indeed.
+I can imagine.
+
+[00:14:23] Caller 1 (Virginia):  
+I know.
+
+[00:14:23] Art Bell:  
+Yes, indeed.
 
 [00:14:24] Caller 1 (Virginia):  
 It sounds kind of bad to say that.

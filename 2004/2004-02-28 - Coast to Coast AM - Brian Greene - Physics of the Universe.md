@@ -1609,10 +1609,16 @@ Yes,
 And we could go on and on into what seems like the paranormal, that they are all charlatans?
 
 [02:04:27] Brian Greene:  
-Yes, that would be my view. However, I would also put a footnote to it.
+Yes, that would be my view.
+
+[02:04:29] Art Bell:  
+Uh-huh. I thought perhaps, yes.
+
+[02:04:29] Brian Greene:  
+However, I would also put a footnote to it.
 
 [02:04:31] Art Bell:  
-Yes,
+Yes.
 
 [02:04:32] Brian Greene:  
 I am willing to be proven wrong.

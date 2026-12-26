@@ -1246,10 +1246,16 @@ I can see stunning rectilinear, geometric, very weird, artificial-looking things
 Richard, do you think the photographs of the face are still in another drawer?
 
 [01:03:47] Richard C. Hoagland:  
-You know, I don't know. There was supposed to be a very high resolution sequence right down the western side of that bench, that platform that it sits on, where we know there's interesting stuff.
+You know, I don't know. There was supposed to be a very high resolution sequence right down the western side of that bench, that platform that it sits on-
+
+[01:03:56] Art Bell:  
+Yes.
+
+[01:03:56] Richard C. Hoagland:  
+Where we know there's interesting stuff.
 
 [01:03:58] Art Bell:  
-Yes,
+Yes.
 
 [01:03:59] Richard C. Hoagland:  
 His targeting is amazing, and for some reason the sequencing of the whole spacecraft went awry just as that critical photograph was taken, and it ostensibly never made it to Earth.

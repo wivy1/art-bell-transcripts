@@ -1439,10 +1439,16 @@ It rose from how-
 You mean something was? It looked, in other words, it looked like something intended to lock to it from above.
 
 [00:55:39] Mel Waters:  
-Exactly, something would be lowered onto it and locked into place.
+Exactly, something would be lowered onto it and-
+
+[00:55:42] Art Bell:  
+Wow!
+
+[00:55:42] Mel Waters:  
+Locked into place.
 
 [00:55:43] Art Bell:  
-Okay,
+Okay.
 
 [00:55:44] Mel Waters:  
 But the Basques tell me that this property or this hole here has been there for all of their experience, and they have been there since the 1800s, just the way it is, but the same hole on not their land. They don't own this land, Art. This is probably government, U.S. government land.

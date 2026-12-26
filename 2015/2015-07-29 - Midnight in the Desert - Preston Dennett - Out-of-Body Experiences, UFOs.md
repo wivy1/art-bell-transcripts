@@ -1891,10 +1891,16 @@ Oh, your first show I listened to was the night Chuck Harder. You were talking a
 Oh, man, that was a long time ago. Sure, I remember.
 
 [01:58:12] Caller 9:  
-A long time ago, but I had my father had passed away, and my mother was an invalid, and my sister lived with her, and she used to go to work really early in the morning, and I used to get up and drive over to my mother's, and what I found out was it was interrupted sleep was causing it, but I had you had Albert Taylor on one night.
+A long time ago, but I had my father had passed away, and my mother was an invalid, and my sister lived with her, and she used to go to work really early in the morning, and I used to get up and drive over to my mother's, and what I found out was it was interrupted sleep was causing it, but I had-
+
+[01:58:33] Art Bell:  
+Yep.
+
+[01:58:33] Caller 9:  
+You had Albert Taylor on one night.
 
 [01:58:34] Art Bell:  
-That's right,
+That's right.
 
 [01:58:35] Caller 9:  
 And he was describing it, and I had had the vibration thing a couple of times, and it you feel like you're going to die. I mean, it's a frightening thing.

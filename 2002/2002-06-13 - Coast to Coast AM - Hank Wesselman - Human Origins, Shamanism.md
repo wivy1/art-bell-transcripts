@@ -304,10 +304,10 @@ Physically.
 I see. Well, she matches up with like Mark Hazlewood.
 
 [00:28:37] Art Bell:  
-Yeah,
+Yeah, he- she does.
 
 [00:28:37] Caller 3 (Paul):  
-But she does. Is a little bit nutty in the sense that she was almost gleeful that all this destruction is coming.
+But she then is a little bit nutty in the sense that she was almost gleeful that all this destruction is coming.
 
 [00:28:43] Art Bell:  
 Well, I'm not sure that I'd use the word gleeful. I would say zest-filled presentation.
@@ -978,10 +978,16 @@ Well, you know,
 I'm listen. I'm with you. You know, the science is pretty hard, and you know, it does appear that's the way it was. It really does appear that way. I don't see how it can be denied. I, you know, but I mean, you can't tamper with faith. There, on the other hand, well, you can, I guess, if you have an 18-hour plane flight. I, all right, look, we came here to talk about other things anyway, and so I have a series of questions. One about transformational community. What, what are, what's the transformational community, and what is that?
 
 [01:02:02] Hank Wesselman:  
-Well, you know, there's something very interesting going on in Western society. There's a general awakening. You could call it a spiritual awakening, which is happening among a very disparate group of people. These are people who are found in every walk of life, in every community. This is a sort of a-you could call it a cultural revitalization movement in which a large number of people are aware of the fact that our old story isn't working so well anymore, and that we need to write a new story.
+Well, you know, there's something very interesting going on in Western society. There's a general awakening. You could call it a spiritual awakening, which is happening among a very disparate group of people. These are people who are found in every walk of life, in every community. This is a sort of a-you could call it a cultural revitalization movement in which a large number of people are aware of the fact that our old story isn't working so well anymore-
+
+[01:02:31] Art Bell:  
+Mm-hmm.
+
+[01:02:31] Hank Wesselman:  
+And that we need to write a new story.
 
 [01:02:33] Art Bell:  
-Yeah,
+Yeah.
 
 [01:02:34] Hank Wesselman:  
 There's a book published by Paul Ray and Sherry Anderson, which has been called *The Cultural Creatives*. I don't know if you've ever had Paul and Sherry on.
@@ -2181,10 +2187,16 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 So in a sense, you see the Matrix is real. The concept is fascinating, and the probability is that it's real, and that may mean that, in essence, those of us who play some certain games only ever see the Matrix, never see anything else. That would probably amount to about half of us, and the other half, well, they probably think it's pure rubbish. I guess all I could say in my life is, I have had occasional fast, uninvited glimpses of the grid-very short, very brief, very unexpected-and and that's all. But then, you see, I can understand that there may be some out there who literally can exist almost entirely. That that certainly would be something to imagine entirely outside of this matrix and within the grid. There probably are people like that. I'm certainly not one of them. Professor Hank Wesselman is almost one of them here, but you know, you get grounded enough to sit here and talk to us, right?
 
 [02:21:42] Hank Wesselman:  
-Right. You know, the grid is very important because it takes us into the third level. The grid exists between the physical world and the third level, which is the spirit world.
+Right. You know, the grid is very important because it takes us into the third level. The grid exists between the physical world-
+
+[02:21:52] Art Bell:  
+Uh-huh.
+
+[02:21:52] Hank Wesselman:  
+And the third level, which is the spirit world.
 
 [02:21:54] Art Bell:  
-Yes,
+Yes.
 
 [02:21:55] Hank Wesselman:  
 And this is what happened to me out in Africa. I began to perceive the spirit world through the grid, but I had no idea what I was experiencing in those days. You know, I wasn't ready. But in the '80s, I had a whole series of these visionary experiences. I began to vision, very much like traditional shamans, and it seemed to be a completely spontaneous affair that was triggered, that was double-clicked by lovemaking, lovemaking with my wife, and we talked about this when we conversed back in January.

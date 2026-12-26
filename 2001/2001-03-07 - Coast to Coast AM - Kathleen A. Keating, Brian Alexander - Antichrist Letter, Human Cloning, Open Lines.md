@@ -1778,13 +1778,19 @@ No, but they have to eat too, and they have to eat too. And basically, they're i
 Why? Because they only eat Canadians?
 
 [01:40:59] Caller 18:  
-No, they'll eat any. They'll eat any goat.
+No, they'll eat any. They'll eat any goat. But, uh-
 
 [01:41:02] Art Bell:  
-That's why chupacabra means goat sucker. Right, and they suck the blood right out of a goat. All of the blood.
+Yeah. That's why chupacabra means goat sucker.
+
+[01:41:06] Caller 18:  
+Right.
+
+[01:41:06] Art Bell:  
+And they suck the blood right out of a goat. All of the blood.
 
 [01:41:10] Caller 18:  
-Right,
+Right.
 
 [01:41:11] Art Bell:  
 But this is not a pet quality. Now I grant you they have to eat too, but it's not a pet quality.
@@ -1793,7 +1799,19 @@ But this is not a pet quality. Now I grant you they have to eat too, but it's no
 Yeah.
 
 [01:41:18] Art Bell:  
-Well, and the same for Bigfoot. They smell poorly. I've been told. They make obnoxiously horrible sounds.
+Yeah.
+
+[01:41:18] Caller 18:  
+Well-
+
+[01:41:18] Art Bell:  
+And the same for Bigfoot. They smell poorly, I've been told.
+
+[01:41:23] Caller 18:  
+Right.
+
+[01:41:23] Art Bell:  
+They make obnoxiously horrible sounds.
 
 [01:41:25] Caller 18:  
 Right.

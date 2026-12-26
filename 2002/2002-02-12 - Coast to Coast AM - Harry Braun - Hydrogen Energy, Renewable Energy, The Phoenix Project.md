@@ -609,10 +609,16 @@ And that's all we're talking about is change.
 Uh huh. Well, but again, I now circle back to my argument about change. Surely, natural selection has played a big part in evolution. Wouldn't you agree with that?
 
 [00:47:41] Harry Braun:  
-Absolutely,
+Absolutely.
 
 [00:47:42] Art Bell:  
-You would. Absolutely. So then, if natural selection is perverted in some way, maybe that's a wrong word.
+You would.
+
+[00:47:43] Harry Braun:  
+Absolutely.
+
+[00:47:43] Art Bell:  
+So then, if natural selection is perverted in some way, maybe that's a wrong word.
 
 [00:47:49] Harry Braun:  
 Well, it's now becoming biocybernetic selection.

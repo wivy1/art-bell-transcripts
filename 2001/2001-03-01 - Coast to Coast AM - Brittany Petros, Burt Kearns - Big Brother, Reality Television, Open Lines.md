@@ -253,10 +253,16 @@ Kind of. Yeah. Animal rights things.
 There were some fairly cruel things said about CBS, and that's when they began to edit. They switched the camera off, you guys, and took us to the chicken cam.
 
 [00:17:25] Brittany Petros:  
-Oh, that's right. Yeah, I was really mad because they took forever to take that chicken.
+Oh.
+
+[00:17:26] Art Bell:  
+That's right.
+
+[00:17:27] Brittany Petros:  
+Yeah, I was really mad because they took forever to take that chicken.
 
 [00:17:30] Art Bell:  
-Yeah,
+Yeah, that's-
 
 [00:17:31] Brittany Petros:  
 We were in the room forever.
@@ -2635,19 +2641,31 @@ All right. Sorry about that.
 That's all right. Medical problems.
 
 [02:40:30] Caller 13:  
-Yes, exactly. You know, I was talking to my girlfriend about this, and I kind of liken television addiction to trying to quit smoking cigarettes. I've had more success trying to quit smoking than I've had trying to quit watching television.
+Yes, exactly. You know, I was talking to my girlfriend about this, and I kind of liken television addiction to trying to quit smoking cigarettes. I've had more success trying to quit smoking than I've had trying to quit watching TV.
 
 [02:40:46] Art Bell:  
-Yes,
+Yes.
 
 [02:40:47] Caller 13:  
-And patch for television. Far fewer people, I think, attempt to quit watching television than actually try to quit cigarettes, and they both seem to be about as addictive.
+And-
+
+[02:40:47] Burt Kearns:  
+No patch for television.
+
+[02:40:49] Caller 13:  
+Far fewer people, I think, attempt to quit watching television than actually try to quit cigarettes, and they both seem to be about as addictive.
 
 [02:40:55] Art Bell:  
 Yeah, where are the Surgeon General warnings, huh?
 
 [02:40:57] Caller 13:  
-Yeah, exactly, exactly. So I would encourage everybody to take a look at that book. I'm not sure if it's still in print, but again, it's called "Four Arguments for the Elimination of Television." It's pretty interesting. All right, and it's from a guy named Jerry Mander. So thanks for letting me talk to you guys.
+Yeah, exactly, exactly. So I would encourage everybody to take a look at that book. I'm not sure if it's still in print, but again, it's called "Four Arguments for the Elimination of Television." It's pretty interesting.
+
+[02:41:08] Art Bell:  
+All right.
+
+[02:41:08] Caller 13:  
+And it's from a guy named Jerry Mander. So thanks for letting me talk to you guys.
 
 [02:41:13] Art Bell:  
 You're very welcome. Burt, you do a lot of television. Do you watch TV?

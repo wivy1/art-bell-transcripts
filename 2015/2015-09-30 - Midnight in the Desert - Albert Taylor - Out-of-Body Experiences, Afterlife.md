@@ -807,16 +807,28 @@ So you're honestly, honestly, honestly telling me that you would stand there wit
 Well, I may run at the last minute, but I can tell you this: I've been on some paranormal investigations where some really scary stuff happened.
 
 [01:13:34] Art Bell:  
-Yes,
+Yes. Yes.
 
 [01:13:35] Albert Taylor:  
-And I was the one standing there with literally my a couple members of my team ran out of the location that we were in fear, screaming, and I stayed there filming. I'm just curious about this these type of things, and I want to know. So you know, there's a lot of people who are curious. People want to go to Mars, and they don't care if they come back because they want to know what it feels like.
+And I was the one standing there with literally my- a couple members of my team ran out of the location that we were-
+
+[01:13:43] Art Bell:  
+Uh-huh.
+
+[01:13:43] Albert Taylor:  
+In fear, screaming, and I stayed there filming. I'm just curious about this- these type of things, and I want to know.
+
+[01:13:50] Art Bell:  
+Mm.
+
+[01:13:50] Albert Taylor:  
+So you know, there's a lot of people who are curious. People want to go to Mars, and they don't care if they come back because they want to know what it feels like.
 
 [01:13:57] Art Bell:  
-Would you do that, by the way? One way ticket to Mars?
+Would you, would you do that, by the way? One way ticket to Mars?
 
 [01:14:00] Albert Taylor:  
-Gotta be run. No, I want a return trip. I wouldn't even go on the shuttle after I learned all the things I learned about it. So no.
+No. Gotta be run. No, I want a return trip. I wouldn't even go on the shuttle after I learned all the things I learned about it. So no.
 
 [01:14:06] Art Bell:  
 Wait a minute. Wait, wait, wait, wait. You wouldn't go on the shuttle in view of all the things you have learned?
