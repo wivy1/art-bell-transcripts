@@ -1044,19 +1044,31 @@ Suicidal, yeah. But Harvey, but
 There's no reason to use a tactical nuclear weapon.
 
 [01:03:48] Art Bell:  
-Well, there might be if if we're attacked and millions of people die in a biological attack, Harvey. Who's going to attack us with that? Who all? Are you serious? To
+Well, there might be if if we're attacked and millions of people die in a biological attack, Harvey.
+
+[01:03:53] Harvey Wasserman:  
+But who's going to attack us with that?
+
+[01:03:54] Art Bell:  
+Who? Oh. Are you se-
 
 [01:03:56] Harvey Wasserman:  
-Be a terrorist group,
+It'd be a terrorist group, right?
 
 [01:03:57] Art Bell:  
-Right? Are you serious?
+Are you serious?
 
 [01:03:58] Harvey Wasserman:  
 Well, it would be a terrorist group.
 
 [01:03:59] Art Bell:  
-Sure it would be a terrorist group, but where do you think where do you think it would come from, though?
+Sure it would be a terrorist group, but where do you think -
+
+[01:04:00] Harvey Wasserman:  
+So what good is a nuclear weapon -
+
+[01:04:01] Art Bell:  
+Where do you think it would come from, though?
 
 [01:04:03] Harvey Wasserman:  
 Well, what good is a nuclear weapon against a terrorist group? That's the point. I mean, it doesn't make any sense. The

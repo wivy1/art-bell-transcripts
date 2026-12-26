@@ -1274,7 +1274,7 @@ Is mass producible, et cetera, et cetera, et cetera.
 Right. Right. Right.
 
 [02:13:55] Charles Ostman:  
-Now, there's a lot of this already going on. Is it hidden away? Yes. Obviously, a lot of military applications, which are fairly obvious. Think about it. But the point is, at that threshold, one could then have a linear accelerator which would require almost no energy to run or very little. Then all of a sudden, you could in fact turn lead into gold and do so very easily.
+Now, there's a lot of this already going on. Is it hidden away? Yes. Obv- there's a lot of military applications, which are fairly obvious. Think about it. But the point is, at that threshold, one could then have a linear accelerator which would require almost no energy to run or very little. Then all of a sudden, you could in fact turn lead into gold and do so very easily.
 
 [02:14:15] Art Bell:  
 So you dig a piece of lead, put it in the machine, punch the buttons, and out comes a bar of gold.

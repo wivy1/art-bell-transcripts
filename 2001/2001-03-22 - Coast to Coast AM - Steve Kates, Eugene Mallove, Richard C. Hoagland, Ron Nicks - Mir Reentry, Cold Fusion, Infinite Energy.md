@@ -1118,13 +1118,7 @@ Oh, sure, he wants the machine. This is the real thing. This is just like Park o
 Yes.
 
 [02:00:23] Eugene Mallove:  
-Right. The same thing could have been said of the Wright brothers.
-
-[02:00:26] Richard C. Hoagland:  
-And in fact, it was.
-
-[02:00:27] Eugene Mallove:  
-After the astronomer Newman.
+Right. The same thing could have been said of the Wright brothers. And in fact, it was. After the astronomer Newman -
 
 [02:00:30] Art Bell:  
 Well, they eventually did it. I mean, they flew.
