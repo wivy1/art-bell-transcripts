@@ -1063,7 +1063,7 @@ No, the biosphere of the planet.
 Even worse.
 
 [01:15:00] Elton Elliott:  
-I mean, I mean, you could do it with oxygen. You could do it with hydrogen, or what have you. I mean, you know, that's the danger in terms of see, we don't need to create something like like Terminator Two, okay? I mean, the two creatures in there. We don't have to create anything like a robot or something. Just create small invisible machines that disassemble your enemies atom by atom, molecule by molecule.
+I mean, I mean, you could do it with oxygen. You could do it with hydrogen, or what have you. I mean, you know, that's the danger in terms of see, we don't need to create something like Terminator Two, okay? I mean, the two creatures in there. We don't have to create anything like a robot or something. Just create small invisible machines that disassemble your enemies atom by atom, molecule by molecule.
 
 [01:15:20] Art Bell:  
 All right. Somebody sent a fax here. It says, please comment on this. Reference 1986, a book apparently called Engines of Creation.

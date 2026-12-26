@@ -1466,7 +1466,7 @@ All kinds of damage.
 Yes.
 
 [02:25:24] Art Bell:  
-So even even if you are making a bunch of money and you've got a bunch of numbered accounts in Switzerland, you wouldn't talk about it.
+So even if you are making a bunch of money and you've got a bunch of numbered accounts in Switzerland, you wouldn't talk about it.
 
 [02:25:31] Lyn Buchanan:  
 No, I wouldn't.

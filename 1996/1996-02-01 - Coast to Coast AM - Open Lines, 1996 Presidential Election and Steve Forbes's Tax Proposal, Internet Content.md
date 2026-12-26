@@ -3577,7 +3577,7 @@ All right, and you are not comfortable with the idea of pornography being passed
 I agree with that. Where the parents don't want it to happen, I think that should be a parental decision. is my view on that.
 
 [02:48:42] Art Bell:  
-Oh, I think society has an interest, even even beyond the parents, if they're unwilling to take that responsibility. Children.
+Oh, I think society has an interest, even beyond the parents, if they're unwilling to take that responsibility. Children.
 
 [02:48:48] Caller 35:  
 One of the things you have to look at is that culturally, different cultures have really different views.

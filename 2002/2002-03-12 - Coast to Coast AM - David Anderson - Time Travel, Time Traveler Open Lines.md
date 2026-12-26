@@ -938,7 +938,7 @@ Basically, yeah.
 Any difference at all?
 
 [00:30:38] Caller 5:  
-Well, there'd be differences like okay, like that one guy. You know, you'd be like the senator, or you know, different senators, different congressmen, at different times. You know, little things, but basically, even even if we lost lost the First World War, in some dimensions, it ended up almost the same. There's different points of history that just absolutely have to happen.
+Well, there'd be differences like okay, like that one guy. You know, you'd be like the senator, or you know, different senators, different congressmen, at different times. You know, little things, but basically, even if we lost lost the First World War, in some dimensions, it ended up almost the same. There's different points of history that just absolutely have to happen.
 
 [00:31:00] Art Bell:  
 Well, what about Canada and Mexico? And you know, I take it there is a Canada, there is a Mexico.

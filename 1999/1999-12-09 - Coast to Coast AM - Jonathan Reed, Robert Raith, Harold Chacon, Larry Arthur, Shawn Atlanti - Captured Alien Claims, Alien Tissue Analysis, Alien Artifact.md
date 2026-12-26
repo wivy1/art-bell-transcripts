@@ -1800,7 +1800,7 @@ So that I could. Well, at the time we were being followed in cars. We were being
 Okay.
 
 [02:25:09] Jonathan Reed:  
-And I just divided it up. Gary said he would take some. I would take some. I took some to some other people, and basically stored it away. Well, this was before they went through my house, and they also also took what was in my house.
+And I just divided it up. Gary said he would take some. I would take some. I took some to some other people, and basically stored it away. Well, this was before they went through my house, and they also took what was in my house.
 
 [02:25:25] Art Bell:  
 So that which was stored away is that which I have now.

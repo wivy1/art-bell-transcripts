@@ -608,7 +608,7 @@ I'm going to do it. I'm going to do it, Ky. All right. So so so then you actuall
 Yeah, that's the what that's Rocket Man Enterprise. We also sell rocket kits and things like that. And you know, the amateur rocketry is really a great hobby. You know, we're a little you know a little bit above that with our course with our space shot stuff, but there's got to be fifteen, twenty thousand people that belong to a couple of organizations here in the United States. One is NAR, and the other one is Tripoli. And one of the neat things about is these both these organizations is nobody's ever been killed in 15 years, you know, launching rockets.
 
 [00:55:48] Art Bell:  
-Yeah, speaking of getting killed, Ky, there's another another fellow I've interviewed twice now in Oregon calls himself Rocket Man.
+Yeah, speaking of getting killed, Ky, there's another fellow I've interviewed twice now in Oregon calls himself Rocket Man.
 
 [00:55:55] Ky Michaelson:  
 Yeah.

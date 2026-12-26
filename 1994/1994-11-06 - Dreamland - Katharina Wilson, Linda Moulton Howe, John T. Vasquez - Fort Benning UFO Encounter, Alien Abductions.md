@@ -1567,7 +1567,7 @@ I think the hardest thing is the mental wounds. You know, the anxiety, the const
 Yes.
 
 [01:58:01] Katharina Wilson:  
-You know, the best we can, even though all this other stuff is going on. And the people that are successful at getting beyond that, like like myself and a lot of other people, shouldn't be blamed or looked upon with suspicion because we've gotten through it. You know, we should, I think we should, you know, be commended for our strength and that we're willing to move on and willing to share our information.
+You know, the best we can, even though all this other stuff is going on. And the people that are successful at getting beyond that, like myself and a lot of other people, shouldn't be blamed or looked upon with suspicion because we've gotten through it. You know, we should, I think we should, you know, be commended for our strength and that we're willing to move on and willing to share our information.
 
 [01:58:24] Art Bell:  
 Have you been abducted since your book?

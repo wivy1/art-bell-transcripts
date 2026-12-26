@@ -1271,7 +1271,7 @@ Well, you see, part of the deal here was not to get anybody upset.
 Well, that certainly definitely doesn't upset me.
 
 [01:30:51] Seth Shostak:  
-No, no. Of course, there are stars, you know, sort of along the path. It maybe it'll intercept, and you never know whether they're, you know, maybe interstellar spacecraft or something that are listening. And I don't know. But even even though it was aimed at this very distant object, it still caused a fairly strong reaction from the astronomer royal, which is the number one astronomer in Great Britain.
+No, no. Of course, there are stars, you know, sort of along the path. It maybe it'll intercept, and you never know whether they're, you know, maybe interstellar spacecraft or something that are listening. And I don't know. But even though it was aimed at this very distant object, it still caused a fairly strong reaction from the astronomer royal, which is the number one astronomer in Great Britain.
 
 [01:31:13] Art Bell:  
 Yes.

@@ -783,7 +783,7 @@ That's right.
 These are people who didn't need UFOs to feel complete or special. They were already accomplished. They were already they already had the recognition. They already had the job. They didn't need UFOs. So to me, one of the most impressive things going in was the quality of the people who have made it their business to look into this. One of the most impressive things about it. People have a very wrong idea that most of the people associated with this subject or who are taken in by this subject are you know airheads, weird beings, and stuff. Nothing could be further from the truth. These are among the most capable people.
 
 [01:20:56] Art Bell:  
-Well, even even in my career field, Michael, I do a regular weekday show, as you know, that deals mostly with very terrestrial topics.
+Well, even in my career field, Michael, I do a regular weekday show, as you know, that deals mostly with very terrestrial topics.
 
 [01:21:04] Michael Lindemann:  
 Yeah.

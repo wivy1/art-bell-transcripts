@@ -421,7 +421,7 @@ Going office to office and getting their gold chip, you know, ticket punched. Ri
 All the meteorite, yes. Right. Life.
 
 [00:40:03] Richard C. Hoagland:  
-And look at what did not happen around the gold card. What I found remarkable was that that pre-dawn morning, when there even just rumors that that these guys at NASA Johnson had submitted a paper to Science magazine. I got calls from Fox. I got calls from CNN. I got calls from the BBC, and I wound up being a very busy boy that day, including NBC until like like midnight, and I was on with the players, the creme de la creme. I was on Richard Berendzen. I was on with one of the co-discoverers of the rock. You know, I was on on Talkback Live. I mean, I was on for that 12-hour period, non-stop, in equal footing with the rest of the discussion.
+And look at what did not happen around the gold card. What I found remarkable was that that pre-dawn morning, when there even just rumors that that these guys at NASA Johnson had submitted a paper to Science magazine. I got calls from Fox. I got calls from CNN. I got calls from the BBC, and I wound up being a very busy boy that day, including NBC until like midnight, and I was on with the players, the creme de la creme. I was on Richard Berendzen. I was on with one of the co-discoverers of the rock. You know, I was on on Talkback Live. I mean, I was on for that 12-hour period, non-stop, in equal footing with the rest of the discussion.
 
 [00:40:51] Richard C. Hoagland:  
 And what I found extraordinary was how limited and narrowly held the discussion was in terms of what it might mean if there was life in a rock that had come from Mars. You follow?

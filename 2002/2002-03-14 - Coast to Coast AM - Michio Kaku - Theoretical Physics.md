@@ -440,7 +440,7 @@ Now think of a DNA molecule. A DNA molecule is not zeros and ones. It's ATCG. Ri
 Right.
 
 [00:28:59] Michio Kaku:  
-And he did a calculation that that a computer that rivaled the power of a computer. And so we know that you can in fact compute on DNA molecules. It's been established for the last five six years. Okay. The other possibility is the ultimate computer, the computer beyond all computers. The ultimate computer is the quantum computer, and this is where entanglement comes in. Quantum computers compute on atoms, individual atoms. Let's say I have a string of atoms, like like pearls on a string,
+And he did a calculation that that a computer that rivaled the power of a computer. And so we know that you can in fact compute on DNA molecules. It's been established for the last five six years. Okay. The other possibility is the ultimate computer, the computer beyond all computers. The ultimate computer is the quantum computer, and this is where entanglement comes in. Quantum computers compute on atoms, individual atoms. Let's say I have a string of atoms, like pearls on a string,
 
 [00:29:33] Art Bell:  
 Right?

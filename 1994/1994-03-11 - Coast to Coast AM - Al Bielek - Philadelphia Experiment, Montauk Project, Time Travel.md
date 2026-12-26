@@ -128,7 +128,7 @@ Yes, indeed, you have the right to pursue happiness. No guarantee of it.
 That's correct, and I think the civility comes in with this. In the way people are today, we have not been too many people have not been taught. Those that were taught, are forgetting. It's just the responsibilities we have as people, responsibility with moral, ethical values.
 
 [00:18:59] Art Bell:  
-To me, it seems we're not being civil to each other, even even in the small ways or in the large ways. Civility has almost gone by the board.
+To me, it seems we're not being civil to each other, even in the small ways or in the large ways. Civility has almost gone by the board.
 
 [00:19:09] Caller 1:  
 Right, and I, but I, I can't. You know, I am obviously not able to verbalize it very well. But I'm thinking that civility, education, and the responsibility that we either do or do not have for our own actions anymore. I think that all plays into the formulas together somehow.

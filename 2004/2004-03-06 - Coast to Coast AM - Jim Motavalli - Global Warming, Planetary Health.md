@@ -607,7 +607,7 @@ We have done that. It's possible that Kyoto could go into effect without the Uni
 Right.
 
 [00:57:21] Jim Motavalli:  
-But even even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78% above the Kyoto goals. Korea is supposed to be 233% above, Brazil 150% above. So, these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
+But even with a number of nations endorsing the treaty, the actual carbon dioxide emissions from most of the industrialized countries is far above what would be necessary for them to meet Kyoto goals. If you look, for instance, at Mexico, in 2010, it's projected to be 78% above the Kyoto goals. Korea is supposed to be 233% above, Brazil 150% above. So, these are emerging industrial powers that are drastically increasing their carbon dioxide emissions from manufacturing, from adding cars to the road, from burning coal, all the different things that contribute to.
 
 [00:58:04] Art Bell:  
 Well, I mean it's true. At one time, not very long ago, the United States was the leading and one of the only truly industrialized nations. And now, well, some years ago, I visited China, and that'll scare you to death. I mean, they've got 40 miles of factories I drove past, and semis going back and forth, and the air would make our air look pristine. It was awful.

@@ -2973,7 +2973,7 @@ Uh huh.
 So you ran some of the early early weapons that Israel cut loose on our word. Is that correct?
 
 [02:59:49] John Lear:  
-Yeah, we didn't. I never made a flight. Like I say, the first airplane in got shot down. The Mossad, who was running the operation, didn't want to send the 707 in, which I was flying. So they canceled the operation later. I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran. So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load or give Turkey every other load that went in in permission for flying over their airspace.
+Yeah, we didn't. I never made a flight. Like I say, the first airplane in got shot down. The Mossad, who was running the operation, didn't want to send the 707 in, which I was flying. So they canceled the operation later. I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran. So they didn't have to go around another country like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load or give Turkey every other load that went in in permission for flying over their airspace.
 
 [03:00:33] Art Bell:  
 All right, just thought I'd get that out. On the toll-free line, you're on the air with John Lear. Where are you calling from, please?

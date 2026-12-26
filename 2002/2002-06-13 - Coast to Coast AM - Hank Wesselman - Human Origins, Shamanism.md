@@ -1346,7 +1346,7 @@ Yeah, it's warm.
 All of this probably contributed,
 
 [01:26:20] Art Bell:  
-But you know, it doesn't matter. Whatever it is, it got you into altered states, and you don't think it was any specific hallucinogenic. In other words, you know, you knew enough about your diet to know you weren't ingesting hallucinogenics, even even if by accident.
+But you know, it doesn't matter. Whatever it is, it got you into altered states, and you don't think it was any specific hallucinogenic. In other words, you know, you knew enough about your diet to know you weren't ingesting hallucinogenics, even if by accident.
 
 [01:26:34] Hank Wesselman:  
 Something was double clicking my program, and it wasn't hallucinogens.

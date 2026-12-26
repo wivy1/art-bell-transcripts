@@ -166,7 +166,7 @@ Yep. Wow. Okay. Now I don't know what they're protesting, and I don't know what 
 right?
 
 [00:20:06] Art Bell:  
-And scientists, I just really don't know what they're going to do. They're going to stand at the gate, and maybe maybe somebody at the base will fly something for them. That that could make their day certainly.
+And scientists, I just really don't know what they're going to do. They're going to stand at the gate, and maybe somebody at the base will fly something for them. That that could make their day certainly.
 
 [00:20:21] Caller 2 (Jack):  
 They could pass over everybody and shoot them with a beam or something.

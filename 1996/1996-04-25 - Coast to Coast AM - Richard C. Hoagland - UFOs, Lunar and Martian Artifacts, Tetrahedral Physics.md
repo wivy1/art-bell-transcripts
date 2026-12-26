@@ -2154,7 +2154,7 @@ Do you feel that it will be I'm saying soon, within a year or two, that it will 
 Yes, I know exactly where you're going, and it really is kind of a good question, Richard. You take a lot of shots. I take a lot of shots. That lady, if she starts telling her stories, is going to take a lot of shots. I could speak for myself, but I'd rather hear what you say. You take a lot of shots. I mean, the Washington Post, lots of big ones have taken shots at you. You should be riddled with holes by now. I'm sure you are in a way.
 
 [02:18:43] Richard C. Hoagland:  
-Yeah, I have to be careful when I drink water. I leak all all over the carpet.
+Yeah, I have to be careful when I drink water. I leak all over the carpet.
 
 [02:18:48] Art Bell:  
 Exactly. How do you keep going? And are there moments when you get discouraged and depressed, and where you feel like you're fighting an uphill battle that you can't get, you know, you're not going to prevail in?

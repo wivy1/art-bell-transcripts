@@ -629,7 +629,7 @@ I do that all the time,
 And of course, that means that they won't find it either. And then later, they forget about it. If they give themselves a suggestion, "I'm going to put this where nobody else will find it," but I'll be able to remember where it is, then they've given themselves a suggestion. They'll be able to recall where they put it.
 
 [00:59:50] Art Bell:  
-So, even even in that apparent conscious state, you can do that.
+So, even in that apparent conscious state, you can do that.
 
 [00:59:55] Leo Sprinkle:  
 Oh yes, people all the time would tell themselves lousy things or good things. They'll tell themselves, "I'm so miserable that I deserve a bad grade, or I'm such a poor student, or I deserve to get sick."

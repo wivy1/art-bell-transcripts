@@ -220,7 +220,7 @@ Not that I know of.
 Really? Yeah. Really. So, in other words, these reports then most of the time just sort of happen and get get buried,
 
 [00:16:29] Joe:  
-And all all of our recorded tapes, unless there's an incident, are erased every 15 days. So it's not like you can come back a few weeks later and look it up.
+And all of our recorded tapes, unless there's an incident, are erased every 15 days. So it's not like you can come back a few weeks later and look it up.
 
 [00:16:42] Art Bell:  
 Oh, you don't record it right then. Too late.

@@ -20,7 +20,7 @@ Well, I think ought that the president, President Clinton, felt he had to act, h
 Political.
 
 [00:08:30] Andrew Killgore:  
-Yeah, sure. I mean, even if it weren't, if there weren't a presidential election going on, he probably probably would have done the same thing. I expect.
+Yeah, sure. I mean, even if it weren't, if there weren't a presidential election going on, he probably would have done the same thing. I expect.
 
 [00:08:40] Art Bell:  
 Had to act.
@@ -860,7 +860,7 @@ And I don't understand what the end game is.
 But from a sociological point of view, domestically, what that does is raise questions in the American mind. And having the American people have to question what is it that we're doing is not good. It's the kind of thing that that led to a lot of the war protests during the Vietnam War.
 
 [01:15:07] Art Bell:  
-Well, that's true. In other words, we ought to be able to understand clearly why we're doing what we're doing, even even though we're doing it fairly safely at the moment. You know, launching cruise missiles from a safe distance.
+Well, that's true. In other words, we ought to be able to understand clearly why we're doing what we're doing, even though we're doing it fairly safely at the moment. You know, launching cruise missiles from a safe distance.
 
 [01:15:22] Caller 6:  
 Well, that brings us to another point, though.

@@ -290,7 +290,7 @@ But they're sharing this because it's part of what we do, you know, to put this 
 That's right.
 
 [00:29:19] Brad Steiger:  
-Others see like like a hooded master type face, and then others just see the glowing ball itself.
+Others see like a hooded master type face, and then others just see the glowing ball itself.
 
 [00:29:27] Art Bell:  
 That's also correct. Many see that now.

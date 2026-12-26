@@ -1972,7 +1972,7 @@ Yeah, we didn't. I never made a flight. Like I say, the first airplane in got sh
 
 Later, I think it was like six months, six or eight months later, they ran it with another airline that was out of oh somewhere like NASA or NASAR or some place like that, and ran it from the Persian Gulf, like Dubai or one of those countries, directly into Iran.
 
-So they didn't have to go around another country like like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load, or give Turkey every other load that went in permission for flying over their airspace.
+So they didn't have to go around another country like we did, Turkey. We had to go through Turkish airspace, and the deal was that we would drop every other load, or give Turkey every other load that went in permission for flying over their airspace.
 
 [02:03:37] Art Bell:  
 All right, just thought I'd get that out on the toll-free line. You're on the air with John Lear. Where are you calling from, please?

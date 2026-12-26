@@ -11,7 +11,7 @@ From the High Desert in the Great American Southwest. I bid you all good evening
 Pleasure to be here, Art.
 
 [00:04:45] Art Bell:  
-All right, thanks. So how in the world did you get involved in redoing? I mean, even the decision to redo such a classic movie like like H.G. Wells' Time Machine.
+All right, thanks. So how in the world did you get involved in redoing? I mean, even the decision to redo such a classic movie like H.G. Wells' Time Machine.
 
 [00:04:58] Arnold Leibovit:  
 Well, I guess you know everything starts from the beginning, and I guess it was the two magic words, and that was George Pal.

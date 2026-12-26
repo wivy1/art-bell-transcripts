@@ -418,7 +418,7 @@ Which are opposites, and that's the problem with the East. So again, when I was 
 Right.
 
 [00:32:43] Michio Kaku:  
-Creative people, people that are entrepreneurs, the young geniuses like like the young Einstein, these people would not do well in Asia at all. They would stick out, and that's frowned upon in the Asian education system. 
+Creative people, people that are entrepreneurs, the young geniuses like the young Einstein, these people would not do well in Asia at all. They would stick out, and that's frowned upon in the Asian education system. 
 
 So that's why I think the United States will continue the lead in computer power in computer technology for quite a while, because even though our educational system is one of the worst in the world, it does import a lot of foreign scientists, and it also has a lot of very top, very bright entrepreneurs that keep things going.
 

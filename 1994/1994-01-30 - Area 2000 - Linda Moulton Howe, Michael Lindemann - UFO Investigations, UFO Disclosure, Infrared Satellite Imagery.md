@@ -558,7 +558,7 @@ Right. Schiff thinks there's a cover up. I was in Schiff's office the other day 
 Is that there's a cover up.
 
 [00:47:49] Michael Lindemann:  
-Because there's a cover up. We see cover up is becoming almost you know like politically correct stuff to go after, and I think Schiff had a lot of persuasion from his constituency. I mean, down there in Albuquerque, every every second person, you know, believes in Roswell or knows somebody who knows who was there.
+Because there's a cover up. We see cover up is becoming almost you know like politically correct stuff to go after, and I think Schiff had a lot of persuasion from his constituency. I mean, down there in Albuquerque, every second person, you know, believes in Roswell or knows somebody who knows who was there.
 
 [00:48:09] Art Bell:  
 Sure.

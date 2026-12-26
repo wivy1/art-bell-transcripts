@@ -1157,7 +1157,7 @@ Not using WEP because of the no because of the implementation of the protocol be
 Yes.
 
 [01:33:47] Kevin Mitnick:  
-Then you could take the output from this program and run it through another program called WebCrack, and basically derive the Web key. And so, for any companies that are running, you know, with Web enabled, those are also also easily hacked. Yes. So what you have to do is you have to treat your wireless access point as basically a completely untrusted entity, and you know, run VPN over it.
+Then you could take the output from this program and run it through another program called WebCrack, and basically derive the Web key. And so, for any companies that are running, you know, with Web enabled, those are also easily hacked. Yes. So what you have to do is you have to treat your wireless access point as basically a completely untrusted entity, and you know, run VPN over it.
 
 [01:34:13] Art Bell:  
 Well, all right. I'll tell you this. I, in my own personal situation, I have, for example, a wireless network in my home. I think a lot of people do now. I, mine is not that protocol. It's not eight hundred two eleven B. It's something else, which I won't say. But it's something else, less likely to perhaps be attacked, but certainly not impossible. So,

@@ -496,7 +496,7 @@ Yeah.
 Legal drugs and open borders are looking better every day, aren't they?
 
 [00:39:07] Art Bell:  
-Well, even even if you assume that what they say is correct, and we were to reach a balanced budget in five years, what they don't tell you is we have a $5 trillion debt. And if they managed to reach a balanced budget in five years, that would simply mean at that point they had stopped adding
+Well, even if you assume that what they say is correct, and we were to reach a balanced budget in five years, what they don't tell you is we have a $5 trillion debt. And if they managed to reach a balanced budget in five years, that would simply mean at that point they had stopped adding
 
 [00:39:29] Caller 9:  
 To the deficit.

@@ -2719,7 +2719,7 @@ Actually, you not only mentioned both, but this is kind of a riddle. I don't mea
 What is the device that looks at?
 
 [02:59:53] Charles Ostman:  
-Okay, there's two different flavors, if you will. There's the STM and the AFM. The AFM is an atomic force microscope, and the STM is a scanning tunneling electron microscope. In both case, well, okay, I have to differentiate now. In the case of the STM, imagine if you will a conical shaped tip, almost like like a needle that you use for playing a phonograph record,
+Okay, there's two different flavors, if you will. There's the STM and the AFM. The AFM is an atomic force microscope, and the STM is a scanning tunneling electron microscope. In both case, well, okay, I have to differentiate now. In the case of the STM, imagine if you will a conical shaped tip, almost like a needle that you use for playing a phonograph record,
 
 [03:00:16] Art Bell:  
 Old

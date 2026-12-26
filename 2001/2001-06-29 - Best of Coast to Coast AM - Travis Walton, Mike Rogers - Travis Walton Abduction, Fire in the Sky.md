@@ -1680,7 +1680,7 @@ Right, but she did have an awful hard time with the community, and she was in a 
 Well, I'm sorry. Are you still in touch with your children?
 
 [01:38:26] Mike Rogers:  
-Oh yeah. As a matter of fact, eventually I got real close to my family. I've been close to my children, especially all all along. But it's not like my family was taken away from me. We've always lived in the same town.
+Oh yeah. As a matter of fact, eventually I got real close to my family. I've been close to my children, especially all along. But it's not like my family was taken away from me. We've always lived in the same town.
 
 [01:38:46] Art Bell:  
 What do you both think now, Mike? Do you think your family completely buys the story?

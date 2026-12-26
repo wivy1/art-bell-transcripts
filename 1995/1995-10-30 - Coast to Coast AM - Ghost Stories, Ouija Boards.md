@@ -445,7 +445,7 @@ Well, you know, I think I just heard that a few minutes ago. My wife's eight and
 Oh, well, I hope she stays that way.
 
 [00:43:54] Caller 4 (Casey):  
-Yeah. Matter of fact, we were almost going to have the baby today, being being Halloween, but we're going to have it tomorrow.
+Yeah. Matter of fact, we were almost going to have the baby today, being Halloween, but we're going to have it tomorrow.
 
 [00:44:03] Art Bell:  
 Well, I hope I didn't bring anything premature. So.

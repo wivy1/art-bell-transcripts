@@ -827,7 +827,7 @@ It almost gave me a heart attack because that also happened to me, and I know yo
 Oh, I know.
 
 [00:59:54] Caller 2 (Jason):  
-And number two, the caller that had just called in and talked about the man in Florida, you need to look that up. I'm sure there's going to be other callers that know his name, but it's something like like Ralph Buten or Ralph Sumlight. In Search Of did a an expose on him.
+And number two, the caller that had just called in and talked about the man in Florida, you need to look that up. I'm sure there's going to be other callers that know his name, but it's something like Ralph Buten or Ralph Sumlight. In Search Of did a an expose on him.
 
 [01:00:11] Art Bell:  
 And so, how did they determine he moved the stones?

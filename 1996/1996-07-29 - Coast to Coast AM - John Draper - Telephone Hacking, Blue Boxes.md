@@ -2632,7 +2632,7 @@ Go online in '97 or '98. Yeah, yeah. Well, okay. Well, this is something I was t
 That's a good question. There's a logistical problem in that, and it would take one heck of a lot of mass storage.
 
 [01:50:23] Art Bell:  
-I suppose it would, but we are getting to the age where a lot of mass storage-truly gigantic amounts of storage. I mean, even even in the private home computer market, it's getting pretty incredible. So imagine what our government could do.
+I suppose it would, but we are getting to the age where a lot of mass storage-truly gigantic amounts of storage. I mean, even in the private home computer market, it's getting pretty incredible. So imagine what our government could do.
 
 [01:50:39] John Draper:  
 Yeah, and the superfast computer he was talking about would probably make it almost feasible to pack shorter key sizes of PGP.

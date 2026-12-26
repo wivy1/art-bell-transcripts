@@ -3497,7 +3497,7 @@ You're right. There is no logic there. I read an FBI statistic. I believe it was
 That's right.
 
 [02:54:54] Caller 48 (Keith):  
-So you know, even even if it did stop some crime, which it's not going to stop any, you know, the hypocrisy that they think that someone's going to some criminal is going to stop you, you know, stop committing crime simply because he doesn't have an assault rifle at his disposal, which most crimes aren't committed with in the first place, is ludicrous.
+So you know, even if it did stop some crime, which it's not going to stop any, you know, the hypocrisy that they think that someone's going to some criminal is going to stop you, you know, stop committing crime simply because he doesn't have an assault rifle at his disposal, which most crimes aren't committed with in the first place, is ludicrous.
 
 [02:55:15] Art Bell:  
 Yep.

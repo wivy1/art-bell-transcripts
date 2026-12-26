@@ -247,7 +247,7 @@ It's and about 90,000 children are disappeared.
 Yes, of course.
 
 [00:29:59] Luba Brezhneva:  
-So about 19,000 children, like like Polly Klaas, are disappeared. Some of them are sold to different countries as a young prostitute, and some of them are just killed.
+So about 19,000 children, like Polly Klaas, are disappeared. Some of them are sold to different countries as a young prostitute, and some of them are just killed.
 
 [00:30:16] Art Bell:  
 I saw on sixty minutes, and I'm sure you saw it a couple of weeks ago, I think, two or three weeks ago, a story about Russia and how really bad it is, and they were saying this is a country that is dying.
