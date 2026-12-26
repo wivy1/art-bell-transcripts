@@ -266,43 +266,61 @@ All right. So, imagine the stage being set. The Army knows the Germans have util
 Yes.
 
 [00:51:03] William J. Birnes:  
-But people who reported being taken from their homes called the police. Well, that's a federal crime. So the police would turn it over to the FBI. So the FBI must spook the hell out of General Hoover. The FBI begins compiling reports in an organized way on abductions. They're not saying alien abductions. They're not saying UFOs. They're not saying flying saucers. At this point, the FBI doesn't know what the hell's going on there.
+But people who reported being taken from their homes called the police. Well, that's a federal crime. So the police would turn it over to the FBI. So the FBI must spook the hell out of J. Edgar Hoover. The FBI begins compiling reports in an organized way on abductions. They're not saying alien abductions. They're not saying UFOs. They're not saying flying saucers.
 
-[00:51:31] Art Bell:  
-No one knows what's going on.
+[00:51:28] Art Bell:  
+In other words, at this point, the FBI doesn't know what the hell's going on. They're investigating.
 
-[00:51:33] William J. Birnes:  
-That's the whole point. All right. This is a complete crowd of unknowing.
+[00:51:31] William J. Birnes:  
+Nobody knows what's going on. That's the whole point.
+
+[00:51:34] Art Bell:  
+All right.
+
+[00:51:34] William J. Birnes:  
+This is a complete cloud of unknowing.
 
 [00:51:36] Art Bell:  
 All right, Mr. Birnes. We're at the top of the hour. Everybody gets to rest for a while. We'll recoup and start again after the news. Stay right there. Colonel Philip J. Corso retired. William J. Birnes and Linda Moulton Howe are my guests from Roswell.
 
-[00:54:09] Russ Rothman:  
-USA Radio Network News. This is Russ Rothman. A Delta Airlines jetliner's landing gear collapsed in the runway after it landed at Albuquerque International Airport about 5 p.m. Mountain Time. An airline spokesman says there were minor injuries. The plane was taken off the runway immediately. The airport is open for business as usual. The Mars probe, the Pathfinder, is doing an excellent job on the Mars surface. Rob Manning says sending and receiving data is great. We have data from the rover. This means that the communications between the rover and lander seem to be working. Very well. Meanwhile, the crew aboard Shuttle Columbia are doing just what everyone else is doing, watching the pictures from Mars. Astronaut Mike Gernhardt talked to Mission Control in Houston.
+[00:54:09] Russ Rossman:  
+USA Radio Network News. This is Russ Rossman. A Delta Airlines jetliner's landing gear collapsed in the runway after it landed at Albuquerque International Airport about 5 p.m. Mountain Time. An airline spokesman says there were minor injuries. The plane was taken off the runway immediately. The airport is open for business as usual. The Mars probe, the Pathfinder, is doing an excellent job on the Mars surface. Rob Manning says sending and receiving data is great.
 
-[00:54:55] Mike Gernhardt:  
-Watching this with the crew aboard a space shuttle orbiting the Earth is a great example of how robots and humans can work together. With the Pathfinder leading the way for humans to follow its footsteps sometime in the hopefully near future.
+[00:54:37] Rob Manning (recording):  
+We have data from the rover. This means that the communications between the rover and lander seem to be working very well.
 
-[00:55:13] Russ Rothman:  
-Now, a 27-year-old man is being questioned for shooting off fireworks that set the San Bernardino National Forest on fire. 2,400 acres already charred. Containment not expected until Monday. There were some evacuations.
+[00:54:47] Russ Rossman:  
+Meanwhile, the crew aboard Shuttle Columbia are doing just what everyone else is doing, watching the pictures from Mars. Astronaut Mike Gernhardt talked to Mission Control in Houston.
 
-[00:55:26] Debbie Hyde Sato:  
+[00:54:55] Mike Gernhardt (recording):  
+Watching this with the crew aboard a space shuttle orbiting the Earth is a great example of how robots and humans can work together. With the Pathfinder leading the way for humans to come in its footsteps sometime in the hopefully near future.
+
+[00:55:13] Russ Rossman:  
+Elsewhere, a 27-year-old man is being questioned for shooting off fireworks that set the San Bernardino National Forest on fire. 2,400 acres already charred. Containment not expected until Monday. There were some evacuations.
+
+[00:55:26] Debbie Hyde Sato (recording):  
 Evacuations happened yesterday with 37 homes, and they've all returned home and there's no further threat to them either.
 
-[00:55:32] Russ Rothman:  
+[00:55:32] Russ Rossman:  
 Forest Fire Information Officer Debbie Hyde Sato. This is USA Radio News. Exit polls in Mexico City give the mayoral election to leftist leader Cardenas, possibly a landslide. And if so, it's going to send a major message to the ruling PRI. A possible loss as well in the lower house. In the U.S., two major investigative committees get into gear this week in Congress. Tennessee's Senator Fred Thompson looking into the DNC, taking millions of dollars from overseas donors.
 
 [00:57:03] Fred Thompson (recording):  
 I think it's important that the committee lay out the facts that it can, give depth and perception the facts that are already on the record, and paint a picture.
 
-[00:57:11] Russ Rothman:  
+[00:57:11] Russ Rossman:  
 Thompson was on ABC this week. His probe starts Tuesday. And in the House, Indiana Republican Dan Burton's committee is looking into foreign contributions.
 
 [00:57:19] Dan Burton (recording):  
 We believe that there's a real possibility that China and the Riadys and the Lippo Group were helping set our foreign policy regarding Vietnam and other things, and that's something we can't tolerate. This country should be run by Americans and not by foreign policy and foreign interests.
 
-[00:57:34] Russ Rothman:  
-Burton was on Fox News Sunday. This is USA Radio News. There's more information on the tainted donated blood in several states: Arkansas, Oklahoma, Louisiana, Alabama, Mississippi, and Texas. The CDC is concerned that the blood may be infected with a tick-borne illness. Dr. Stephen Graves is at St. Edward Mercy Medical Center in Arkansas, and he says symptoms need to be recognized as early as possible. Was donated by 385 U.S. servicemen and women at Fort Chaffee, Arkansas, over the past six weeks. In South Lebanon today, as battleguerrillas and the Israeli troops traded artillery rounds and Israeli airstrikes hit several encampments, in the West Bank town of Hebron it was quiet today after a full week of violent protests. Infighting in the prime minister's camp continues as well. This is USA Radio
+[00:57:34] Russ Rossman:  
+Burton was on Fox News Sunday. This is USA Radio News. There's more information on the tainted donated blood in several states: Arkansas, Oklahoma, Louisiana, Alabama, Mississippi, and Texas. The CDC is concerned that the blood may be infected with a tick-borne illness. Dr. Stephen Graves is at St. Edward Mercy Medical Center in Arkansas, and he says symptoms need to be recognized as early as possible.
+
+[00:58:30] Stephen Graves (recording):  
+Affects the bone marrow... and some of the cells that are produced in the bone marrow, the red blood cells... white blood cells, can be affected...
+
+[00:58:42] Russ Rossman:  
+The blood was donated by 385 U.S. servicemen and women at Fort Chaffee, Arkansas, over the past six weeks. In South Lebanon today, Hezbollah guerrillas and the Israeli troops traded artillery rounds and Israeli airstrikes hit several encampments, in the West Bank town of Hebron it was quiet today after a full week of violent protests. Infighting in the prime minister's camp continues as well. This is USA Radio News.
 
 [01:00:33] Ross Mitchell (recording):  
 We continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. First-time callers, area code 702-727-1222, or the Wild Card line at area code 702-727-1295. Now again, here's Art Bell.
@@ -827,7 +845,19 @@ About one minute, Linda.
 Chief of Research and Development in the Pentagon. I envision expeditions, development of the proposal to establish a lunar outpost to be of critical importance to the United States Army of the future. This evaluation is apparently shared by the Chief of Staff in view of his expeditious approval and enthusiastic endorsement of initiation of the study, which said there is a requirement for a manned military outpost on the Moon. The lunar outpost is required to develop and protect potential United States interests on the Moon, to develop techniques in Moon-based surveillance of the Earth and space, in communications relay, and in operations on the surface of the Moon to serve as a base for exploration of the Moon, for further exploration into space, and for military operations on the Moon if required, and to support scientific investigations on the moon.
 
 [01:51:01] Art Bell:  
-When we come back, we'll have... Linda, I need to understand. Did the colonel say that we actually did that, went to the Moon?
+All right, now-
+
+[01:51:02] Linda Moulton Howe:  
+When we come back, we'll have...
+
+[01:51:03] Art Bell:  
+Linda, I need to understand.
+
+[01:51:05] Linda Moulton Howe:  
+Yeah.
+
+[01:51:05] Art Bell:  
+Did the colonel say that we actually did that, went to the Moon?
 
 [01:51:08] Linda Moulton Howe:  
 Oh, no.
@@ -836,48 +866,54 @@ Oh, no.
 Or only that it was proposed based on the technology we were developing or trying to develop?
 
 [01:51:14] Linda Moulton Howe:  
-Yeah, General Trudeau wanted this done, and this was all drawn up as a plan, and it was going forward like an extension of General Trudeau's getting these artifacts. I understand.
+Yeah, General Trudeau wanted this done, and this was all drawn up as a plan, and it was going forward like an extension
 
-[01:51:25] Art Bell:  
-I understand. I'm glad.
+[01:51:21] Art Bell:  
+Okay.
+
+[01:51:22] Linda Moulton Howe:  
+Of General Trudeau's getting these artifacts into the industrial complex.
+
+[01:51:24] Art Bell:  
+I understand. I understand. I'm glad-
 
 [01:51:27] Linda Moulton Howe:  
-Suddenly, it was the rug was pulled out from under them.
+And suddenly, it was the rug was pulled out from under them.
 
 [01:51:30] Art Bell:  
 Okay. I've got it. Thank you, Linda. And my guests are Colonel Philip J. Corso retired, and William J. Birnes, as well as of course Linda Moulton Howe. I'm Art Bell. What a night, huh, folks? Just the right weekend for this. This is CBC.
 
-[01:54:12] Russ Rothman:  
-USA Radio Network News. This is Russ Rothman. For the past 68 years, Mexico's ruling Institutional Revolutionary Party has controlled the lower house of Congress. Two television polls and other exit polls tonight say that's coming to an end. The polls are giving the conservative left-wing groups about 55% of the vote. And in Mexico City, the first mayoral election is apparently going to a left winger, possibly in a landslide. The opposition has now since given up. The Mars robot, beginning its activities on the red planet, deployed its stereo camera.
+[01:54:12] Russ Rossman:  
+USA Radio Network News. This is Russ Rossman. For the past 68 years, Mexico's ruling Institutional Revolutionary Party has controlled the lower house of Congress. Two television polls and other exit polls tonight say that's coming to an end. The polls are giving the conservative left-wing groups about 55% of the vote. And in Mexico City, the first mayoral election is apparently going to a left winger, possibly in a landslide. The opposition has now since given up. The Mars robot, beginning its activities on the red planet, deployed its stereo camera.
 
-[01:54:47] Rob Manning:  
+[01:54:47] Rob Manning (recording):  
 We have data that says that the software commanded the ramp, the camera release, which means that's very likely the camera is now fully deployed.
 
-[01:54:57] Russ Rothman:  
+[01:54:57] Russ Rossman:  
 Flight Director Rob Manning in Pasadena, California, and American University astronomer Richard Berendzen told ABC's this week the Pathfinder is like making a movie.
 
-[01:55:08] Richard Berendzen:  
+[01:55:08] Richard Berendzen (recording):  
 The total cost of this mission is about the same as the cost of making the film Waterworld.
 
-[01:55:13] Russ Rothman:  
+[01:55:13] Russ Rossman:  
 In a tragic event at Yosemite National Park, a 35-year-old man fell off a 594-foot waterfall and he's presumed dead.
 
-[01:55:23] Al Nash:  
-We believe that he died in the fall over the waterfall.
+[01:55:23] Al Nash (recording):  
+We believe that he died in the fall over the waterfalls.
 
-[01:55:28] Russ Rothman:  
+[01:55:28] Russ Rossman:  
 Park spokesman Al Nash. They began a search last night. It continued this morning. They concluded it about noon today. This is USA Radio News. Convicted spy Jonathan Pollard is trying to put a spy swap together involving the U.S., Israel, and Russia, and of course it would result in his release.
 
 [01:56:50] Jon Decker:  
 According to Jonathan Pollard's attorney, Pollard would be released in exchange for a Russian scientist imprisoned in the U.S. for spying. Israel in turn would free seven Russian spies. Pollard, a former U.S. Navy analyst, was caught in 1985 for passing military secrets to Israel and is serving a life sentence in the U.S. Pollard is said to be hopeful that such an arrangement could be made, but he's apprehensive that the Israelis would not favor such a deal. Jon Decker, USA Radio News, Washington.
 
-[01:57:17] Russ Rothman:  
+[01:57:17] Russ Rossman:  
 In Northern Ireland, hundreds of Orange Protestants, protected by thousands of troops and police, were allowed to march through the Catholic sector, and that set off demonstrations and protests. Some 200 protesters had to be dragged away by police, and a bomb was thrown at a police station in Belfast. You're listening to USA Radio News. The Senate Governmental Affairs Committee is scheduled to start its probe into allegations of financial impropriety in the 1996 Democrat campaign race. With a major question being, did the Democratic National Committee accept illegal foreign campaign contributions? Tennessee Republican Senator Fred Thompson chairs the committee. He appeared on ABC's This Week program.
 
 [01:58:31] Fred Thompson (recording):  
-Clearly, if you've got questions of foreign involvement, foreign illegal foreign participation in our electoral process, you've got a serious problem on your hands.
+Clearly, if you've got questions of foreign involvement, foreign illegal foreign participation in our electoral process, you've got a serious problem on your hands. I don't care what you call it.
 
-[01:58:42] Russ Rothman:  
+[01:58:42] Russ Rossman:  
 And in the House, the Governmental Reform and Oversight Committee continues to probe the financial illegality in campaign financing. Indiana's Republican Dan Burton heads up that committee. Lawmakers returned to Capitol Hill Monday, ending a week-long July 4th holiday break. The Republican leadership in the House believes the long-awaited tax cut bill for middle Americans will be finalized in seven to ten days. This is the USA Radio Network.
 
 [02:00:32] Ross Mitchell (recording):  

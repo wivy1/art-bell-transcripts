@@ -449,52 +449,61 @@ What do you think is the source of this information? In other words, when we sep
 We believe there's only one source. Or, Jim, you want to dive first?
 
 [00:52:00] Jim Fregia:  
-Well, as you're certainly aware, there are many references to dreams in the Bible. Well, I don't think God stopped talking to people simply because we stopped writing a Bible. I think we're still getting messages from a higher source. Now, exactly what this higher source is, nobody knows for sure. Where did Edgar Cayce? You're familiar with him, I'm sure. Of course. Where did he get his information? God only knows, but it came to him, and there are so many other instances of this sort that we just simply do not understand.
+Well, as you're certainly aware, there are many references to dreams in the Bible. Well, I don't think God stopped talking to people simply because we stopped writing a Bible. I think we're still getting messages from a higher source. Now, exactly what this higher source is, nobody knows for sure. Where did Edgar Cayce- You're familiar with him, I'm sure.
+
+[00:52:22] Art Bell:  
+Of course.
+
+[00:52:23] Jim Fregia:  
+Where did he get his information? God only knows, but it came to him, and there are so many other instances of this sort that we just simply do not understand.
 
 [00:52:32] Art Bell:  
 All right, we'll pick up on this exact point when we come back. Relax, you've got several minutes. It is the Dream Team, Pat and Jim Fregia. I'm Art Bell from the High Desert. This is Dreamland.
 
-[00:55:04] Russ Rothman:  
-Radio Network News. This is Russ Rothman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some 200,000 members. Teamsters Matt Witt says the members voted 95% to strike if needed.
+[00:55:04] Russ Rossman:  
+USA Radio Network News. This is Russ Rossman. The race against the clock is underway. Teamsters and UPS negotiators are at the table trying to iron out a new contract and avoid a strike for tonight at midnight Eastern Time by some 200,000 members. Teamsters Matt Witt says the members voted 95% to strike if needed.
 
-[00:55:21] Matt Witt:  
-They're prepared to stay out as long as it takes. Nobody likes to strike, but this company made $1 billion in profits last year and they can afford to provide good full-time jobs and pensions. This UPS worker is in Louisville and hoping there won't be a strike.
+[00:55:21] Matt Witt (recording):  
+They're prepared to stay out as long as it takes. Nobody likes to strike, but this company made $1 billion in profits last year and they can afford to provide good full-time jobs and pensions.
 
-[00:55:36] UPS Worker:  
+[00:55:33] Russ Rossman:  
+This UPS worker is in Louisville and hoping there won't be a strike.
+
+[00:55:36] Unknown Speaker 1 (recording):  
 I just don't see them doing a strike this huge since it's nationwide. He just sometimes it just seems like it just wouldn't happen.
 
-[00:55:44] Russ Rothman:  
+[00:55:44] Russ Rossman:  
 And to give the union added strength, the union representing UPS pilots says it will honor the Teamsters strike and will refuse to work at all. Teamster President Ron Carey says there will be a strike tonight if there is no agreement. Elsewhere, apparently one of the two suspects in the New York City subway bomb plot entered the U.S. from Canada in June. Abu Mezer applied for asylum. Officials say his case was routine and he was released on bond. Whatcom County Sheriff Dale Brandland doesn't think too much of the immigration law.
 
-[00:56:11] Dale Brandland:  
+[00:56:11] Dale Brandland (recording):  
 I think the head of the border patrol station here is extremely frustrated by his inability to do the job. But even when they catch somebody, they can't do anything with them. They're they give them 60 days to leave the country. Well, what a joke that is.
 
-[00:56:24] Russ Rothman:  
+[00:56:24] Russ Rossman:  
 That Canadian station is in upstate Washington state. This is USA Radio News. More wildfires hit Southern California. The worst of the blazes, one in San Diego County, should be contained late tonight. Some 500 acres with 11 homes has been scorched. Forestry spokesman Glenn Jenkins says the firefighters have had their work cut out for them.
 
-[00:57:45] Glenn Jenkins:  
+[00:57:45] Glenn Jenkins (recording):  
 Large boulders, trees, steep terrain. The problem was getting to all the dwellings with the apparatus to all the numerous homes that were within all the brush and chaparral area.
 
-[00:57:56] Russ Rothman:  
+[00:57:56] Russ Rossman:  
 Jenkins says that Lake Wolford fire was deliberately set and they have found the device that was used. Meanwhile, another hot day for residents of Southern California. A record 97 hit Saturday in downtown L.A. In Sherman Oaks, Peppy Davis had to get his baby son out of the sun.
 
-[00:58:10] Peppy Davis:  
+[00:58:10] Peppy Davis (recording):  
 Hot, really hot, too hot. This guy is cranky and he wants to go home now.
 
-[00:58:16] Russ Rothman:  
+[00:58:16] Russ Rossman:  
 And Israel remains tense after receiving threats of more terrorist bombings. The nation was on a heightened alert today after a demand was made for the release of all Palestinian prisoners. This is USA Radio News. Professional baseball's Hall of Fame got new inductees today in Cooperstown, New York. Two of the four were posthumous awards. Joanne Fox, the widow of former White Sox second baseman Nellie Fox, thanked the fans of her late husband.
 
 [00:59:13] Joanne Fox (recording):  
 I wish to thank Nellie's fans throughout the country who passionately believe Nellie deserved the baseball's highest honor, to be inducted into national into the National Baseball Hall of Fame.
 
-[00:59:25] Russ Rothman:  
+[00:59:25] Russ Rossman:  
 Stella Wells, the daughter of the late Willie Wells, a shortstop for 20 seasons in the Negro Leagues, thanked the writers.
 
 [00:59:31] Stella Wells (recording):  
 I never dreamed I would have this opportunity to the privilege of being here today to honor and recognize of my father as a member of the Baseball Hall of Fame. Give me and my family and friends great pride and joy.
 
-[00:59:45] Russ Rothman:  
-And the other two inductees, former Dodger manager Tommy Lasorda and knuckleball pitcher for the Braves, Yankees, Indians, and Blue Jays, Phil Niekro. This is Russ Rothman on the USA Radio Network.
+[00:59:45] Russ Rossman:  
+And the other two inductees, former Dodger manager Tommy Lasorda and knuckleball pitcher for the Braves, Yankees, Indians, and Blue Jays, Phil Niekro. This is Russ Rossman on the USA Radio Network.
 
 [01:02:19] Ross Mitchell (recording):  
 Of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, one eight hundred six one eight T A L K. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, seven two seven one two nine five, even the seven zero two area code. Now again, here's Art Bell.
@@ -503,28 +512,67 @@ Of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, to
 Once again, here I am, Dreamland into dreams tonight with the Dream Team, Pat and Jim Fregia, and we'll get back to them. And of course, yes, we will allow them to interpret some dreams for you. And I would ask, when we do open the lines, that you hold your dreams to a sort of a brief explanation, you know, of what you have dreamt. When we do open the lines, the East of the Rockies line is 1-800-618-8255. No, that's the West of the Rockies line. East of the Rockies is 1-800-825-5033. That's the only one not given in the little voicer there. 1-800-825-5033. In 1907, President Teddy Roosevelt commissioned a famous artist to design the most beautiful gold coin in all history. As I said, I think Friday in ancient times they probably didn't commission artists to do this. They just cut off their heads if they didn't. In any case, this commission produced the Saint-Gaudens Double Eagle. North American Trading has bought a whole group of these coins, and is selling them to you at cost. On the face of it, that would seem to be madness because they would go broke. These have nearly, of course, one ounce of pure gold in them, and this is a very good time to buy gold. These particular coins are graded as MS62 by PCGS. Now, why in the world would they sell coins at cost, it go broke. Well, the idea is the one potato chip theory. Once you have held one of these coins in your hand, you will want more. The one restriction is one per family, and they really, really mean that. They're four hundred and forty-five dollars each plus nine dollars shipping. The number to call, North American Trading. Remember, I said and I mean, one per family is 1-800-359-4255. That's 1-800-359-4255. Now, Levitron. Levitron is the single most amazing device on the market in America, maybe the world today. A game, a puzzle, a toy. It actually levitates in midair for minutes at a time. I said levity. Now that means it hangs in midair, actually spins in midair. It comes with an instructional video. It features the inventor. That video comes free, and you're going to need that video, by the way. Otherwise, you're going to go into the unsure halls of madness trying to make it work. To order, call 1-800-275-2877. And now you can fly higher, you can fly longer, with the brand new Super Levitron and the incredible Levitron Perpetuator. The Super Levitron uses rare earth magnets to fly twice as high. The Perpetuator keeps your Levitron going on and on. The original Levitron, $35 plus shipping. The Super Levitron, $53 plus shipping. The first edition of the Levitron Perpetuator has already sold out, but they have begun taking reservations for the production edition, due shortly. So, if you want to play with the toy of the future, that would be Levitron, like a child's top, but it's not. And yes, it does hover in midair. It's really an amazing sight. You've got to see one to believe it. The number to call again is 1-800-275-2877 Levitron. Are you overweight? Would you like to lose an average 8 to 10 pounds in the next month? We know that fiber helps sweep fat out of the digestive tract like a broom, reducing the amount of fat your body stores as excess weight. Well, let me tell you about a revolutionary fiber, chitosan. It's a natural fiber that comes from shellfish. It not only sweeps fat but also absorbs up to ten times more fat than other fibers. You can get this fiber in a formula called Chitoslim. Slim is effective because you can lose weight without changing your eating habits, and there are no stimulants. It's a gentle, effective way to lose excess weight. Here's the special offer: when you order a 90-day supply of Chitoslim, you'll get an antioxidant moisturizing cream absolutely free. Call 1-800-557-4627. It's guaranteed to work or your money back, and it's not available in stores. So call 1-800-557-4627. That's 1-800-557-4627. You've got nothing to lose but the fat. That's right. All right. Pat and Jim Fregia have authored a book, of course, called Know Your Dreams, Know Yourself, and we will tell you, perhaps toward the end of this hour, how to get that book. So get a pencil and paper. My book, The Quickening, is now available nationally. Thank goodness. Means I don't have to give out numbers anymore. But generally, at all Barnes and Noble bookstores, and so forth, and so on, Walden Books, Barnes and Noble superstores, blah blah blah. Whatever, just go into a good bookstore and ask for it, if you will. It's called The Quickening, and it's by Art Bell, and I think you will. I would like to say enjoy, but this book is not a book to enjoy. Exactly. It's a warning. It's a- it's an important book, so I would urge you to read it if you get the opportunity. Also, on my website right now, several new items, including a very, very interesting stock game that I would love for you to play. I just found out about it last week, and so you go up and take a look. It's on my website at `www.artbell.com`. Now, back to my guests and our discussion of dreams. Pat and Jim Fregia. Pat and Jim, you're back on the air again, and we tackled what I consider to be one of the ultimate questions before the top of the hour. That was if we have precognition in our dreams, what is the source of that information, which I think you replied, there is only one source, and that is God. Is that correct?
 
 [01:09:50] Jim Fregia:  
-That's correct. Except, like I say, I'm not suggesting that there's an old man with white whiskers and all that stuff. I think there's a source, though. There's a
-
-[01:10:00] Pat Fregia:  
-Spiritual source, and as Jung suggested, I think we're all tuned into it. I don't think it's unique for anybody.
+That's correct. Except, like I say, I'm not suggesting that there's an old man with white whiskers and all that stuff. I think there's a source, though. There's a spiritual source, and as Jung suggested, I think we're all tuned into it. I don't think it's unique for anybody.
 
 [01:10:06] Art Bell:  
-Do you believe that in our universe, I too believe there is a maker, a creator, a force. I don't put a name to it. But I also believe there is the opposite. In other words, there is good. There is evil. There is the atom bomb. There is radiation to cure cancer. For every good, there seems to be an evil. Therefore, there must be an evil force as well. And how can we be sure that the source of the information in our dreams isn't from, well, you know, the other guy?
+Mm-hmm. Do you believe that in our universe, I too believe there is a maker, a creator, a force. I don't put a name to it. But I also believe there is the opposite. In other words, there is good. There is evil.
+
+[01:10:27] Jim Fregia:  
+Yeah.
+
+[01:10:27] Art Bell:  
+There is the atom bomb. There is radiation to cure cancer. For every good, there seems to be an evil.
+
+[01:10:34] Jim Fregia:  
+Yeah.
+
+[01:10:34] Art Bell:  
+Therefore, there must be an evil force as well. And how can we be sure that the source of the information in our dreams isn't from, well, you know, the other guy?
 
 [01:10:48] Pat Fregia:  
 I think by the product.
 
 [01:10:51] Art Bell:  
-By
+By the product?
 
 [01:10:51] Pat Fregia:  
-The product, right? Absolutely. By the outcome of what there is. You know, if you are feeding the ego, for example, if you are self-serving, then you have a real good clue of where that source is coming from. If you are helping others, if you are being told that this is a call to prayer, or that there's an opportunity to change an event, or a warning about something that you might be in a position to help, or, for example, you're given a self-awareness dream that tells you quit gossiping. You know, your teeth are going to fall out. Quit having a bad attitude. Your hair is going to look matted and tangled and ugly. You know, you can tell by the source, from which source it comes.
+Right. Right, absolutely. By the outcome of what there is. You know, if you are feeding the ego, for example,
+
+[01:11:01] Art Bell:  
+Mm-hmm.
+
+[01:11:02] Pat Fregia:  
+If you are self-serving,
+
+[01:11:03] Art Bell:  
+Mm-hmm.
+
+[01:11:04] Pat Fregia:  
+Then you have a real good clue of where that source is coming from. If you are helping others, if you are being told that this is a call to prayer, or that there's an opportunity to change an event, or a warning about something that you might be in a position to help, or, for example, you're given a self-awareness dream that tells you quit gossiping. You know, your teeth are going to fall out.
+
+[01:11:28] Art Bell:  
+Mm-hmm.
+
+[01:11:29] Pat Fregia:  
+Quit having a bad attitude. Your hair is going to look matted and tangled and ugly. You know, you can tell by the source, from which source it comes.
 
 [01:11:38] Art Bell:  
 Okay. I'm told though he comes with trickery. At any rate, you mentioned monsters. Would a monster dream be coming from the positive source or the negative source?
 
 [01:11:55] Pat Fregia:  
-That's a tough thing. That's a tough thing. You know, you're dealing with individual dreams here. You have some very good questions. Yes, you do. Sorry, we don't have better answers. But let's can we say it this way, Art? There is an inner side, a yin and a yang side to each of us.
+That's a tough thing. That's a tough thing. You know, you're dealing with individual dreams here.
+
+[01:11:58] Jim Fregia:  
+You have- You have some very good questions.
+
+[01:12:02] Pat Fregia:  
+Yes, you do.
+
+[01:12:02] Jim Fregia:  
+Sorry, we don't have better answers.
+
+[01:12:04] Pat Fregia:  
+But let's- can we say it this way, Art? There is an inner side, a yin and a yang side to each of us.
 
 [01:12:11] Art Bell:  
 You're here.
@@ -533,19 +581,43 @@ You're here.
 I mean, most of us are not black and white. We're polka dot and plaid.
 
 [01:12:15] Art Bell:  
-All right. Well, your recommendation for a monster dream was to turn around and face the monster. Sure. Here is an actual recording of a monster. This is of a yeti. Now, I ask if in your dream you heard this coming toward you. That is an actual recording of a yeti. If you heard that coming toward you in your dream, would you turn around and face that guy?
+All right. Well, your recommendation for a monster dream was to turn around and face the monster.
 
-[01:12:50] Pat Fregia:  
-I think it'd be a good time to wake up and go to the bathroom. It all is illusion in this world.
+[01:12:21] Pat Fregia:  
+That's right.
+
+[01:12:21] Art Bell:  
+Here is an actual recording of a monster. This is of a yeti. Now, I ask if in your dream you heard this coming toward you. That is an actual recording of a yeti. If you heard that coming toward you in your dream, would you turn around and face that guy?
+
+[01:12:50] Jim Fregia:  
+I think it'd be a good time to wake up and go to the bathroom.
+
+[01:12:57] Art Bell:  
+Yeah.
+
+[01:12:57] Pat Fregia:  
+If all is illusion in this world, I-
 
 [01:12:59] Art Bell:  
 Not necessarily, not necessarily in that order either.
 
-[01:13:04] Pat Fregia:  
-If all is illusion, and I would really have to muster up my inner strength. I have faced a tiger that I saw across the room, and knowing that it was real, knowing that it was in the room, and it was not an illusion, and it took every bit of strength I could muster to open my eyes and face it and ask it what it wanted.
+[01:13:02] Pat Fregia:  
+Yeah. If all is illusion, and I would really have to muster up my inner strength. I have faced a tiger that I saw across the room, and knowing that it was real, knowing that it was in the room, and it was not an illusion, and
+
+[01:13:19] Art Bell:  
+Mm.
+
+[01:13:19] Pat Fregia:  
+It took every bit of strength I could muster to open my eyes and face it and ask it what it wanted.
 
 [01:13:25] Art Bell:  
-Well, what did it want?
+Well,
+
+[01:13:25] Pat Fregia:  
+So-
+
+[01:13:26] Art Bell:  
+What did it want?
 
 [01:13:28] Pat Fregia:  
 It was there to test my strength, and I almost lost. I'll grant you that one. But what I'm saying, this yin and yang within us. If we have this negative factor within us, most of the time these monsters are our own devils. These are our own weaknesses. These are our own guilt from past that are there to haunt us and to torment us.
@@ -964,38 +1036,38 @@ I agree with you completely, Art.
 [01:53:10] Art Bell:  
 Interesting. All right, you two, stand by. We'll come back and do another hour of dream interpretation and discussion of these sorts of events, fascinating stuff, huh? And when you scratch the surface of dream interpretation a little bit, there's a lot more there, a lot more there. From an area in the high desert near Area 51, which many people call Dreamland, this is Dreamland.
 
-[01:55:57] Russ Rothman:  
-USA Radio Network News. This is Russ Rothman. Negotiators for UPS and Teamsters have broken off talks, and now it appears a strike is imminent against the nation's largest parcel distribution company. Some 200,000 workers, plus UPS pilots, are said to be going out at twelve oh one a.m. Eastern Monday morning. That after UPS management turned down the latest union offer, Teamsters president Ron Carey said that at this point it's a waste of time. Turning to Israel, Prime Minister Benjamin Netanyahu says they have new threats from various terrorist groups.
+[01:55:57] Russ Rossman:  
+USA Radio Network News. This is Russ Rossman. Negotiators for UPS and Teamsters have broken off talks, and now it appears a strike is imminent against the nation's largest parcel distribution company. Some 200,000 workers, plus UPS pilots, are said to be going out at twelve oh one a.m. Eastern Monday morning. That after UPS management turned down the latest union offer, Teamsters president Ron Carey said that at this point it's a waste of time. Turning to Israel, Prime Minister Benjamin Netanyahu says they have new threats from various terrorist groups.
 
-[01:56:32] Israeli Official:  
+[01:56:32] Benjamin Netanyahu (recording):  
 We also have received what could be bogus or real threats by the Hamas movement to have more bombings or certain extortionist demands, and their from them are not met by us. We take everything seriously, and we are unfortunately prepared for the worst.
 
-[01:56:52] Russ Rothman:  
+[01:56:52] Russ Rossman:  
 Meanwhile, the first round of talks between North and South Korea, the U.S. and China, are set to begin.
 
 [01:56:56] Jon Decker:  
 The initial round of preparatory talks among the four countries will cover procedural matters for the proposed negotiations, including the dates, venue, and agenda. The U.S. has said it will consider reducing its 37,000 troops in South Korea or redeploying them when and if a permanent peace framework is agreed upon between the two Koreas. North Korea, however, is pressing for action to be taken before a peace treaty is worked out. Jon Decker, USA Radio News, Washington.
 
-[01:57:22] Russ Rothman:  
-This is USA Radio News. The CIA is investigating another possible source of chemical exposure that might have harmed American troops during the Gulf War. USA's Tony Lawn has more.
+[01:57:22] Russ Rossman:  
+This is USA Radio News. The CIA is investigating another possible source of chemical exposure that might have harmed American troops during the Gulf War. USA's Connie Lawn has more.
 
-[01:58:34] Tony Lawn:  
-The CIA wants to learn if American troops were exposed to low levels of mustard gas after Allied warplanes bombed a depot containing poison-filled rockets. Iraqi officials have recently told inspectors that their country stored hundreds of rockets filled with mustard gas. Earlier, the Pentagon admitted that as many as 100,000 American soldiers may have been exposed to sarin gas at another destroyed site. Tony Lawn, USA Radio News, Washington.
+[01:58:34] Connie Lawn:  
+The CIA wants to learn if American troops were exposed to low levels of mustard gas after Allied warplanes bombed a depot containing poison-filled rockets. Iraqi officials have recently told inspectors that their country stored hundreds of rockets filled with mustard gas. Earlier, the Pentagon admitted that as many as 100,000 American soldiers may have been exposed to sarin gas at another destroyed site. Connie Lawn, USA Radio News, Washington.
 
-[01:59:04] Russ Rothman:  
+[01:59:04] Russ Rossman:  
 Two Russian cosmonauts are ready for Tuesday's launch to replace the crew on board the Mir space station. The replacements have been specifically trained to repair that stricken ship. In Australia, 10 people remain missing in that landslide tragedy at a ski resort near Sydney. Nine are confirmed dead. One man was rescued. This is USA Radio News. Just then, the Republican majority in the House was sent into a spiraling division by its opposition, the Senate is headed in the same direction over the Clinton administration's nomination of a Republican for ambassador to Mexico. William Weld was in constant opposition with GOP Senator Jesse Helms, chairman of Foreign Relations. Weld insulted Helms by accusing him of using ideological extortion to prevent him from a hearing. Added to that, now Boston Globe columnist Mike Barnicle told ABC this week what he believes Weld is after.
 
 [02:00:23] Mike Barnicle (recording):  
 I think he's probably after the year 2000 and those presidential primaries, and to see whether he can drag the Republican Party away from, you know, its absurd positions on most social issues back to the middle of the road where most of the country is.
 
-[02:00:36] Russ Rothman:  
+[02:00:36] Russ Rossman:  
 Again, at the top of the news, it now appears UPS Teamsters members will strike. Teamster President Ron Carey.
 
-[02:00:41] Ron Carey:  
+[02:00:41] Ron Carey (recording):  
 Our membership is prepared and will be prepared as of twelve o' one to strike this company.
 
-[02:00:48] Russ Rothman:  
-This is Russ Rothman on the USA Radio Network.
+[02:00:48] Russ Rossman:  
+This is Russ Rossman on the USA Radio Network.
 
 [02:02:18] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
