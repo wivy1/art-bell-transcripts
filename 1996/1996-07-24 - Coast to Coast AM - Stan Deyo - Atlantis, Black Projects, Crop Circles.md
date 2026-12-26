@@ -1308,10 +1308,28 @@ I'm down here around Sunrise Plantation.
 All right. Welcome to the program. You're on the air with Stan Deyo in Australia.
 
 [01:34:02] Caller 20:  
-Stan, hi. Hi. I'm a new listener. I've been listening for a few weeks since this show came down to the station. Anyway, I have something here. I got in the mail some time ago. I just had to go through a lot of stuff to get it. And this is something really hot. This is super hot art. I mean, it's either one of the hottest things to come along, or you're just gonna one of the biggest frauds of all time. Have you ever heard of something called the Zon? Zon Network, or I throw some names out.
+Stan, hi.
+
+[01:34:04] Stan Deyo:  
+Hi.
+
+[01:34:05] Caller 20:  
+I'm a new listener. I've been listening for a few weeks since this show came down to the station. Anyway, I have something here. I got in the mail some time ago. I just had to go through a lot of stuff to get it. And this is something really hot. This is super hot, Art. I mean, it's either one of the hottest things to come along, or you're just gonna one of the biggest frauds of all time. Are you-
+
+[01:34:26] Art Bell:  
+All right.
+
+[01:34:26] Caller 20:  
+Have you ever heard of something called the Zon, the Zon Network?
+
+[01:34:32] Stan Deyo:  
+No.
+
+[01:34:32] Caller 20:  
+Or may I throw some names out?
 
 [01:34:34] Art Bell:  
-No,
+No.
 
 [01:34:35] Caller 20:  
 Mark Hamilton.
@@ -1320,37 +1338,37 @@ Mark Hamilton.
 What What is the network, sir?
 
 [01:34:39] Caller 20:  
-It's something. They're saying this is something that's been supposedly banned in other countries, and there and it's and according to this, they're trying to get rid of it in the United States, and it's there's a lot of stuff in here. There's a guy. These names mean anything, Jeff. No,
+It's something. They're saying this is something that's been supposedly banned in other countries, and there and it's and according to this, they're trying to get rid of it in the United States, and it's there's a lot of stuff in here. There's a guy. These names mean anything? Jeff-
 
 [01:34:58] Art Bell:  
-No, no, John. Give us names. Just tell us what is it.
+No, no, no, don't give us names. Just tell us, what is it?
 
 [01:35:02] Caller 20:  
-It's something called Neo-Tech Zon, Zon.
+It's something called Neo-Tech Zon, Zon, Zon discovery.
 
 [01:35:06] Art Bell:  
-Right, but but what?
-
-[01:35:07] Art Bell:  
-Yeah, but what is it, sir? I mean,
+Right, but what- Yeah, but what is it, sir? I mean-
 
 [01:35:11] Caller 20:  
-It says okay. I'll try to put this in the best perspective I can here. Okay,
+It says- Okay. I'll try to put this in the best perspective I can here.
+
+[01:35:17] Art Bell:  
+Okay.
 
 [01:35:18] Caller 20:  
-Says the power that Zon delivers to the ordinary person staggering, too staggering for comfort. No, I'm not going to read all that.
+Says the power that Zon delivers to the ordinary person staggering, too staggering for comfort. No, I'm not going to read all that. Let me see-
 
 [01:35:24] Art Bell:  
-Well, don't don't read anything. I mean, is this a some sort of concentration meditation thing that will give you power? Is that the idea?
+All right, well, don't, don't read anything. I mean, is this a some sort of concentration meditation thing that will give you power? Is that the idea?
 
 [01:35:32] Caller 20:  
-Yeah. Well, it says it says this is they they originate out of Henderson, Nevada, right in your backyard. There,
+Yeah. Well, it says it says this is they they originate out of Henderson, Nevada, right in your backyard there.
 
 [01:35:38] Art Bell:  
-Of course,
+Of course.
 
 [01:35:39] Caller 20:  
-It says, and then there's a thing printed by says the ad hoc committee to halt the publication and circulation in America of a subversive literature called Zon.
+It says- And then there's a thing printed by- It says, "The ad hoc committee to halt the publication and circulation in America of a subversive literature called Zon."
 
 [01:35:48] Art Bell:  
 Well, we still look. We still have the First Amendment here in America. Well, what what about that down in Australia, Stan? Can you print anything, or are there things banned in Australia?

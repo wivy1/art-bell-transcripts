@@ -1827,10 +1827,40 @@ Well, of course, there's extensive testing going on. They've been to Carnegie. I
 Yes.
 
 [01:49:43] Art Bell:  
-You do. All right. Well, go up to my web page. There's a big article up there about Art's Parts. I mean, you won't believe it. It's entitled "Talk Show Host Hiding Saucer Parts." Okay. You're going to love it. So go up there and take a look. Also, I will give you another update, and that is the parts. Incredibly, the parts found are now in possession of the Roswell Museum. Have been tested, and they've done electron scanning microscope work on them, and there are 16 layers. Now, that's something Linda Moulton Howe said, but I got the those photographs are now up on my website also. And so, if you want to see, you know, it's amazing that the parts that were sent to me and the parts that were sent to New Mexico have that in common: mine, bismuth, magnesium, and zinc, somewhat considerably more rare elements, but both of them layered in a very similar manner, or actually dissimilar, but the layering itself is similar, and that is amazing. And so, we've got those electron scanning microscope photographs up there, as well as the ones of my parts, of course. So, my parts, just parts, arts, parts, whatever you want to call them. And you ought to take a look at that. It's this layering business is amazing. Call us toll free at 1-800-618-8255. But hold it, hold it, Tom. You're not allowed to give your last name on the air. Turn your radio off, Tom. That's number one. Okay, I got it all. And number two, please don't give us your last name. Just your first name, Tom, in Nashville, right? No, Madisonville, Kentucky. Boy, I missed that one by a mile. Okay, well, you're on the air. Okay. Proceed. Okay. Who am I talking to? A robot. A robot. To speak to Art Bell, say, Art Bell now. Okay, Mister Art,
+You do. All right. Well, go up to my web page. There's a big article up there about Art's Parts. I mean, you won't believe it. It's entitled "Talk Show Host Hiding Saucer Parts." Okay. You're going to love it. So go up there and take a look. Also, I will give you another update, and that is the parts. Incredibly, the parts found are now in possession of the Roswell Museum. Have been tested, and they've done electron scanning microscope work on them, and there are 16 layers. Now, that's something Linda Moulton Howe said, but I got the those photographs are now up on my website also. And so, if you want to see, you know, it's amazing that the parts that were sent to me and the parts that were sent to New Mexico have that in common: mine, bismuth, magnesium, and zinc, somewhat considerably more rare elements, but both of them layered in a very similar manner, or actually dissimilar, but the layering itself is similar, and that is amazing. And so, we've got those electron scanning microscope photographs up there, as well as the ones of my parts, of course. So, my parts, just parts, arts, parts, whatever you want to call them. And you ought to take a look at that. It's this layering business is amazing. Call us toll free at 1-800-618-8255. But hold it, hold it, Tom. You're not allowed to give your last name on the air. Turn your radio off, Tom. That's number one.
 
-[01:51:41] Caller 24 (Tom):  
-I've got interest in this stuff you've been talking about, outer space stuff. What have you been talking about here on this show here?
+[01:51:14] Caller 24 (Tom):  
+Okay, I got it off.
+
+[01:51:15] Art Bell:  
+And number two, please don't give us your last name. Just your first name, Tom, in Nashville, right?
+
+[01:51:21] Caller 24 (Tom):  
+No, Madisonville, Kentucky.
+
+[01:51:23] Art Bell:  
+Boy, I missed that one by a mile. Okay, well, you're on the air.
+
+[01:51:26] Caller 24 (Tom):  
+Okay.
+
+[01:51:28] Art Bell:  
+Proceed.
+
+[01:51:29] Caller 24 (Tom):  
+Okay. Who am I talking to?
+
+[01:51:33] Art Bell:  
+A robot.
+
+[01:51:34] Caller 24 (Tom):  
+A robot.
+
+[01:51:35] Art Bell:  
+To speak to Art Bell, say, "Art Bell now."
+
+[01:51:40] Caller 24 (Tom):  
+Okay, Mister Art, I've got interest in this stuff you've been talking about, outer space stuff. What have you been talking about here on this show here?
 
 [01:51:53] Art Bell:  
 Well, how can you be interested if you're not sure what we're talking about?
@@ -1842,7 +1872,13 @@ Well, cause I'm a dumb old boy from Kentucky.
 Well, people in Kentucky can still think, can't they?
 
 [01:52:03] Caller 24 (Tom):  
-Well, I'm trying to think, trying to get get to where you're at. No, is this a lost satellite or what? What's he picked up here?
+Well, I'm trying to think, trying to get get to where you're at.
+
+[01:52:08] Art Bell:  
+No.
+
+[01:52:09] Caller 24 (Tom):  
+Is this a lost satellite or what? What's he picked up here?
 
 [01:52:13] Art Bell:  
 Is it what?
@@ -1857,7 +1893,13 @@ What outfit is in museum? I'm not sure what you mean.
 Well, Art been talking about, been discussing with these people about what he's found.
 
 [01:52:33] Art Bell:  
-Oh, you mean the parts? Yeah, the parts. All right. Well, look, just briefly. All right, fine. Briefly, and I mean briefly. What happened is it's been I don't know six months now ago or seven or eight whatever it is a long time ago. Somebody sent me some metal metal fragments that are alleged to have been from the Roswell crash of 1947 or Socorro, and actually that is one thing I don't identify, and that is the actual crash site specified in the letters for good reason. But they sent me all these metal pieces, and we have had them ever since then. We have been trying to determine what the hell they are. The ones sent me were bismuth and magnesium. Bismuth is a very strange element, and magnesium and layered. Nobody can duplicate it. Nobody knows what it is, and so forth and so on. So this has been ongoing now for months and months, and we put it through every conceivable test except a few left that we have yet to do, and we have let contrary to what it says in that. I said, you know, why would they write something like that? Talk show host hiding saucer parts. I couldn't. I picked that up earlier today, you know, out of the mail, and I looked at that and said, oh my God, look, it's a tabloid. But you know, now I'm told it isn't a tabloid. It's tabloid-like, anyway. Talk show host hiding saucer parts. Give me a break. Where would they get something like that? We have been so public with this, intentionally been so public with it. I mean, every result, every scientific result that we've received has been publicized up there for everybody to see. We've documented carefully every step we've taken, and you get a headline like that. Talk show host hiding saucer parts. That's really insulting. So I mean, you know, and in a nutshell, without giving you the specifics, which would take all night, I'm not going to do it. I'm not going to bore the audience to death with that. That's the gist of it. I've got these parts, and testing continues. So there. All right. By the way, this guy who wrote this article, sticking in my craw, this Nick Kelly, guest column, Nick Kelly, talk show host hiding saucer parts, Nick Kelly. I'd like to talk to Nick Kelly. Nick, I'd like to talk to you. Some expression you got there on your face, bud. I'm getting a lot of requests to repeat this, so I'm going to repeat it. It is a summary of the world. It's not very frequent that you can read something like this or ever get something like this, and I will put it up on the web. Everybody's asking me to do that. If we could shrink the Earth's population to a village, a Hillary village of about one-not about, but precisely 100 people-with all existing human ratios remaining the same, it'd look like this. There would be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. Now that puts it in perspective for you, doesn't it? 57 Asians, man, would we be a minority? 51 would be female, 49 male. 70 non-white, 30 white. 70 non-Christian, 30 Christian. 50% of the entire world's wealth would be in the hands of only six people, and all six of those would be citizens of the United States of America. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer malnutrition. One would be near death. One near birth. One would have only one would have a college education. No one would own a computer. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. Isn't that cool? And a good friend of mine, Jerry Luhine, sent that to me by email, and I thought you would enjoy that. Incidentally, my email address is `artbell@aol.com`. `Artbell@aol.com`. If you would like to send me a fax, you can do so by dialing area code 702-727-8499. 702-727-8499. Never, ever more than three pages, because it goes into memory first. Anything in excess of three pages is dumped before it prints. East of the Rockies, you're on the air. Hi. Hello.
+Oh, you mean the parts?
+
+[01:52:36] Caller 24 (Tom):  
+Yeah, the parts.
+
+[01:52:37] Art Bell:  
+All right. Well, look, just briefly. All right, fine. Briefly, and I mean briefly. What happened is it's been I don't know six months now ago or seven or eight whatever it is a long time ago. Somebody sent me some metal metal fragments that are alleged to have been from the Roswell crash of 1947 or Socorro, and actually that is one thing I don't identify, and that is the actual crash site specified in the letters for good reason. But they sent me all these metal pieces, and we have had them ever since then. We have been trying to determine what the hell they are. The ones sent me were bismuth and magnesium. Bismuth is a very strange element, and magnesium and layered. Nobody can duplicate it. Nobody knows what it is, and so forth and so on. So this has been ongoing now for months and months, and we put it through every conceivable test except a few left that we have yet to do, and we have let contrary to what it says in that. I said, you know, why would they write something like that? Talk show host hiding saucer parts. I couldn't. I picked that up earlier today, you know, out of the mail, and I looked at that and said, oh my God, look, it's a tabloid. But you know, now I'm told it isn't a tabloid. It's tabloid-like, anyway. Talk show host hiding saucer parts. Give me a break. Where would they get something like that? We have been so public with this, intentionally been so public with it. I mean, every result, every scientific result that we've received has been publicized up there for everybody to see. We've documented carefully every step we've taken, and you get a headline like that. Talk show host hiding saucer parts. That's really insulting. So I mean, you know, and in a nutshell, without giving you the specifics, which would take all night, I'm not going to do it. I'm not going to bore the audience to death with that. That's the gist of it. I've got these parts, and testing continues. So there. All right. By the way, this guy who wrote this article, sticking in my craw, this Nick Kelly, guest column, Nick Kelly, talk show host hiding saucer parts, Nick Kelly. I'd like to talk to Nick Kelly. Nick, I'd like to talk to you. Some expression you got there on your face, bud. I'm getting a lot of requests to repeat this, so I'm going to repeat it. It is a summary of the world. It's not very frequent that you can read something like this or ever get something like this, and I will put it up on the web. Everybody's asking me to do that. If we could shrink the Earth's population to a village, a Hillary village of about one-not about, but precisely 100 people-with all existing human ratios remaining the same, it'd look like this. There would be 57 Asians, 21 Europeans, 14 from the Western Hemisphere, North and South, and eight Africans. Now that puts it in perspective for you, doesn't it? 57 Asians, man, would we be a minority? 51 would be female, 49 male. 70 non-white, 30 white. 70 non-Christian, 30 Christian. 50% of the entire world's wealth would be in the hands of only six people, and all six of those would be citizens of the United States of America. 80 would live in substandard housing. 70 would be unable to read. 50 would suffer malnutrition. One would be near death. One near birth. One would have only one would have a college education. No one would own a computer. When one considers our world from such an incredibly compressed perspective, the need for both tolerance and understanding becomes glaringly apparent. Isn't that cool? And a good friend of mine, Jerry Luhine, sent that to me by email, and I thought you would enjoy that. Incidentally, my email address is `artbell@aol.com`. `Artbell@aol.com`. If you would like to send me a fax, you can do so by dialing area code 702-727-8499. 702-727-8499. Never, ever more than three pages, because it goes into memory first. Anything in excess of three pages is dumped before it prints. East of the Rockies, you're on the air. Hi. Hello.
 
 [01:57:48] Caller 25:  
 I'm calling from San Antonio again, and I wanted to talk to you about flight 800.

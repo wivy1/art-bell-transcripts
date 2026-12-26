@@ -520,16 +520,22 @@ Exactly. But something is there. We all know that something's there. We're alrea
 All right, west of the Rockies, you're on the air with Doctor Shargel. Hi.
 
 [00:30:04] Caller 4:  
-Oh, hello, Art. Hello. It's really a pleasure talking with you. You're the greatest talk show host ever, as far as I know.
+Oh, hello, Art.
+
+[00:30:05] Art Bell:  
+Hello.
+
+[00:30:06] Caller 4:  
+It's really a pleasure talking with you. You're the greatest talk show host ever, as far as I'm concerned.
 
 [00:30:10] Art Bell:  
-I don't know about that.
+I don't know about that. Well, thank you.
 
 [00:30:11] Caller 4:  
-Well, I do. Well, anyway, I have a couple questions, Doctor. First one. This is more directed to Art than to you, Doctor. Do you believe that the thing that's happening on the 5th of December in Egypt may give us an opportunity to communicate with this interstellar craft that's hanging out up there? That's a possibility.
+I do. Well, anyway, I have a couple questions, Doctor. First one. This is more directed to Art than to you, Doctor. Do you believe that the thing that's happening on the 5th of December in Egypt may give us an opportunity to communicate with this interstellar craft that's hanging out up there? Do you think that's a possibility?
 
 [00:30:28] Art Bell:  
-It's purely speculative, sir. I have no idea.
+That's purely speculative, sir. I have no idea.
 
 [00:30:30] Caller 4:  
 Okay. Now you said that the communication on this thing is on the K band, and your satellite dish that you get your signals back and forth, so that you can communicate with all the different affiliates in the program.

@@ -2073,7 +2073,7 @@ Well, you were talking about the baby,
 Right?
 
 [02:09:03] Caller 28:  
-Right. Reno Gazette Journal: It's a miracle baby for Reno area couple. After 20 minutes, a technician arrived for the stillbirth process and saw the baby was moving. Pronounced dead by two doctors. So I just thought you'd like to hear something else is going on this side of the.
+Right. Reno Gazette Journal: It's a miracle baby for Reno area couple. After 20 minutes, a technician arrived for the stillbirth process and saw the baby was moving. Pronounced dead by two doctors. So I just thought you'd like to hear something else is going on this side of the world.
 
 [02:09:21] Art Bell:  
 All right, let me give you yet another one, dear Art. If, as you said, the baby was 16 weeks premature and was stillborn, then we may have just discovered the precise moment the soul enters the body. Great news for all of the pro-choice crowd. Roy in Loveland, Colorado.
@@ -2082,10 +2082,10 @@ All right, let me give you yet another one, dear Art. If, as you said, the baby 
 This baby was 2 pounds 5 ounces, and shows it in an incubator. So I didn't get the whole article read here for you. Let's see, 10 weeks premature.
 
 [02:09:48] Art Bell:  
-10 weeks. But I mean, how can anything? I don't care, premature, anything dead for three and a quarter hours come to life. Well,
+10 weeks. But I mean, how can anything, I don't care, premature, anything dead for three and a quarter hours come to life?
 
 [02:09:59] Caller 28:  
-I heard after 20 minutes. After five minutes, your brain dead.
+Well, Art, after 20 minutes, after five minutes, you're brain dead.
 
 [02:10:02] Art Bell:  
 People have come. Yeah, that's right. At room temperature, you're doggone right. I've heard of cases where people, for up to an hour, have come out of freezing water and survived. But not at room temperature. Not for 20 minutes. Not for three hours.
