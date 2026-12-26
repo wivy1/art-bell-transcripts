@@ -339,7 +339,7 @@ Well, like I said, this happened about sometime in December of 1997. I was back 
 I did that in Alaska. I understand.
 
 [00:26:22] Caller 3:  
-Okay, so that's what I was doing. I went out, started my car, the headlights came on, and she had like some pine trees, you know, off to the side of her house that my headlights were hitting. And as I was getting ready to step out of my car, I saw movement in the pine trees. Now this was like two in the morning, so it was very dark, and snow all, you know, thick snow on the ground.
+Okay, so that's what I was doing. I went out, started my car, the headlights came on, and she had like some pine trees, you know, off to the side of her house that my headlights were hitting. And as I was getting ready to step out of my car, I saw movement in the pine trees. Now this was like 2 in the morning, so it was very dark, and snow all, you know, thick snow on the ground.
 
 [00:26:47] Art Bell:  
 Right.

@@ -984,7 +984,7 @@ Seven to ten.
 Saturday and Sunday?
 
 [01:15:49] Art Bell:  
-Seven to ten Pacific time. Sunday.
+7 to 10 Pacific time. Sunday.
 
 [01:15:52] Caller 7:  
 And not on Saturday?

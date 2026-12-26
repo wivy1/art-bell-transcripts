@@ -59,7 +59,7 @@ I am just fine.
 Well, I'm glad.
 
 [00:06:18] Ramona Bell:  
-You know, you know, I'll be home at twelve thirty tomorrow afternoon.
+You know, you know, I'll be home at 12:30 tomorrow afternoon.
 
 [00:06:20] Art Bell:  
 All right.

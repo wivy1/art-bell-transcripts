@@ -1924,7 +1924,7 @@ Okay, this was told to me by three of the other drivers at where I work at. They
 Yes, sir.
 
 [03:02:20] Caller 18:  
-And this has happened. Okay, I'll just go into my story. One guy told me, it's running west, going towards Kansas City, going towards Hannibal, Missouri. And it was night time, about three in the morning, on a Friday night. And as he drove along the road, he noticed a car on the side with no lights on at all whatsoever. Right. So he just kind of noticed it, and go about another mile and a half, two miles, he noticed a couple walking, like a girl, like in a long blue chiffon dress, and a guy walking in a tuxedo on the side of the road. So he thought, well, maybe I should stop and see if he needs help. The only thing is, their car back there.
+And this has happened. Okay, I'll just go into my story. One guy told me, it's running west, going towards Kansas City, going towards Hannibal, Missouri. And it was night time, about 3 in the morning, on a Friday night. And as he drove along the road, he noticed a car on the side with no lights on at all whatsoever. Right. So he just kind of noticed it, and go about another mile and a half, two miles, he noticed a couple walking, like a girl, like in a long blue chiffon dress, and a guy walking in a tuxedo on the side of the road. So he thought, well, maybe I should stop and see if he needs help. The only thing is, their car back there.
 
 [03:02:56] Art Bell:  
 Sure.

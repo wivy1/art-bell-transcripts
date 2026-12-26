@@ -1801,7 +1801,7 @@ You agree with me?
 I agree completely. Incidentally, Art, I have now gotten into my notes and I'm going to be at Borders, 3700 Torrance Boulevard, from four to six.
 
 [01:53:58] Art Bell:  
-Four to six in the afternoon?
+4 to 6 in the afternoon?
 
 [01:53:59] Whitley Strieber:  
 On Saturday, the 18th in Los Angeles. That's going to be my appearance.

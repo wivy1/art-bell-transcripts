@@ -44,7 +44,7 @@ Which is the, as I understand it, the only rail crossing south of Chattanooga, I
 Why in the world? Why in the world have you stayed?
 
 [00:11:54] Caller 1 (Scott):  
-My parents opted to stay. My dad did anyway. My mom was actually on her way out with one of the people that lived down the street from them, and they got as far as Kenner, as about maybe four o'clock, and curfew was going to end up being five or six p.m. So they actually had to turn around and come back home. Their neighbor, which actually live a mile away from me, exactly from my driveway to their driveway, their neighbor is a guy who's a contractor, and he had to come back too. So at least there's somebody there to look after them. There's only one other family on the street here, and me and my buddy, and that's it.
+My parents opted to stay. My dad did anyway. My mom was actually on her way out with one of the people that lived down the street from them, and they got as far as Kenner, as about maybe four o'clock, and curfew was going to end up being 5 or 6 p.m. So they actually had to turn around and come back home. Their neighbor, which actually live a mile away from me, exactly from my driveway to their driveway, their neighbor is a guy who's a contractor, and he had to come back too. So at least there's somebody there to look after them. There's only one other family on the street here, and me and my buddy, and that's it.
 
 [00:12:30] Art Bell:  
 What are your expectations as you see this monster headed toward you? I'm wondering what your.
@@ -2141,7 +2141,7 @@ Yeah. Well, to be honest with you, on Friday, yeah, went to work, came home, I k
 Yes. Oh, I'm sure many were. I live in the overnight hours. It's a very good point. I, of course, knew about it, but a lot of people would have been just like yourself, you know, getting up at what? What time of day do you normally get up?
 
 [02:59:55] Caller 12 (Tom):  
-Well, I normally get up about five in the morning. For you know, so even on the weekends I get up early just out of habit. But you know, I just I don't turn on the TV. You know, the only thing I just turn the TV on to watch the news and weather mostly.
+Well, I normally get up about 5 in the morning. For you know, so even on the weekends I get up early just out of habit. But you know, I just I don't turn on the TV. You know, the only thing I just turn the TV on to watch the news and weather mostly.
 
 [03:00:12] Art Bell:  
 And bang, there it was, headed right at you. So what did you do? You just packed up and took off right then, or did you what?

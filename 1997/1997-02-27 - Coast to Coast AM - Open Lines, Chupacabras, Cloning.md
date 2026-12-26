@@ -2789,7 +2789,7 @@ Okay. Good. Sorry about that.
 You was one of the good people who didn't promise. That's
 
 [02:33:01] Caller 64 (JJ):  
-But I immediately, beginning at six a.m. when your show ends here, began an investigation of my own, and from the looks of it, I'm guessing that this is probably going to become a buried story. It's going to be forgotten by the by, you know, by the media.
+But I immediately, beginning at 6 a.m. when your show ends here, began an investigation of my own, and from the looks of it, I'm guessing that this is probably going to become a buried story. It's going to be forgotten by the by, you know, by the media.
 
 [02:33:20] Art Bell:  
 I shall not let that happen because I talk. I've got a friend there who is a reporter at blah blah blah blah TV station, and he's sending me a videotape, and I'm going to take a still from it, put it up on the website.

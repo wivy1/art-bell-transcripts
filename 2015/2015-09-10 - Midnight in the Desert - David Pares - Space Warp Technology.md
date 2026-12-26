@@ -1290,7 +1290,7 @@ Bidirectional flow of energy from ground to space, space to ground, right? All o
 Yeah, sure.
 
 [02:09:30] David Pares:  
-I was always the little boy, you know, the little kid, you know, and tagging along, get away, get away. You know, anyway, but that was a banner day of October 15th at six fifteen p.m. That's when we had our first positive results. So
+I was always the little boy, you know, the little kid, you know, and tagging along, get away, get away. You know, anyway, but that was a banner day of October 15th at 6:15 p.m. That's when we had our first positive results. So
 
 [02:09:47] Art Bell:  
 Well, let that be in the history books.

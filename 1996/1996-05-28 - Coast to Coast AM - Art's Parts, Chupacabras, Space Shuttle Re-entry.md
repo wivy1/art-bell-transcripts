@@ -984,7 +984,7 @@ Ah, well, ah, boy, that was something else. I'll tell you.
 Well, it sounded like it was, and on the news, it you know was quite a big thing too.
 
 [01:09:42] Art Bell:  
-Thousands of people came. I was signing books from twelve noon till eight thirty at night.
+Thousands of people came. I was signing books from twelve noon till 8:30 at night.
 
 [01:09:46] Caller 17 (Betty):  
 Writer's cramp.
@@ -2292,7 +2292,7 @@ Correct.
 Oh, okay.
 
 [02:03:34] Caller 37 (Sheldon):  
-It's on Saturday night, nine to eleven Pacific time.
+It's on Saturday night, 9 to 11 Pacific time.
 
 [02:03:37] Art Bell:  
 I see.

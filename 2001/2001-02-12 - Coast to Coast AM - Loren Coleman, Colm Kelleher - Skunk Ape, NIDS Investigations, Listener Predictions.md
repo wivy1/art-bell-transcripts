@@ -1340,7 +1340,7 @@ Well, yeah, 15 minutes or so, you know.
 Okay, another 15 minutes. Then normally during the day, correct?
 
 [02:57:37] Colm Kelleher:  
-Yeah, it's open from eight a.m. till nine p.m. every day, and then on Saturdays it's eight a.m. to five p.m. But there's messaging system so that an investigator will get back to anybody who calls any time, any, you know, seven, seven twenty, twenty-four.
+Yeah, it's open from 8 a.m. till 9 p.m. every day, and then on Saturdays it's 8 a.m. to 5 p.m. But there's messaging system so that an investigator will get back to anybody who calls any time, any, you know, seven, seven twenty, twenty-four.
 
 [02:57:58] Art Bell:  
 Twenty-four seven, yes.

@@ -2636,7 +2636,7 @@ All right. Now, listen, everybody. He has made Brian has made a very unusual off
 It's a quarterly, yes.
 
 [03:22:32] Art Bell:  
-Quarterly, free of charge, free, free, free. All you've got to do is call during the day, nine to five Pacific time, 1-800-367-2228, and you're going to be sending a lot of these out, Brian.
+Quarterly, free of charge, free, free, free. All you've got to do is call during the day, 9 to 5 Pacific time, 1-800-367-2228, and you're going to be sending a lot of these out, Brian.
 
 [03:22:53] Brian Shock:  
 Well, I hope so. I hope to spread this information around a little bit more widely. We really depend on the kindness of the media, interviewers such as yourself, to popularize this subject.

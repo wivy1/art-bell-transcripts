@@ -2529,7 +2529,7 @@ Houston is next door to Wasilla, so as it's wrapping around the area, it all dep
 Well, I would guess we've got a lot of listeners tonight because they're sure not sleeping. I wouldn't be.
 
 [02:52:33] Caller 39 (Carl):  
-No, not in this area. I've never seen traffic like this this time of night. We were driving down from Denali Park, and from the fire on east all the way through Wasilla, Palmer, and east of there where I live, the traffic is quite incredible. And this is at one in the morning here.
+No, not in this area. I've never seen traffic like this this time of night. We were driving down from Denali Park, and from the fire on east all the way through Wasilla, Palmer, and east of there where I live, the traffic is quite incredible. And this is at 1 in the morning here.
 
 [02:52:52] Art Bell:  
 What are the winds like now?

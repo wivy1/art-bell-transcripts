@@ -362,7 +362,7 @@ Yeah, she's a 10-year-old. She showed it to me actually.
 She women. She's 10 years old.
 
 [00:41:21] Caller 8:  
-Yeah, it was about seven thirty in the evening, about two weeks ago, and it was a large rectangular object flying about jet altitude, maybe a little bit higher. And I was just wondering if maybe anyone else had ever had seen it. It was down in Tennessee.
+Yeah, it was about 7:30 in the evening, about two weeks ago, and it was a large rectangular object flying about jet altitude, maybe a little bit higher. And I was just wondering if maybe anyone else had ever had seen it. It was down in Tennessee.
 
 [00:41:38] Art Bell:  
 Oh, sir, listen, my own sighting that I had with my wife was of a triangular object, not as far away. So you know, there's no question about it. These triangles, whatever the hell they are, they're flying in our skies. They might be our triangles, or they might be somebody else's triangles, but triangles they are. Make no mistake about it, and they are flying in our skies and flying in the skies of Europe, Scandinavia, all over the world. These triangles have been reported hundreds, no, make that thousands of times. These flying triangles. They make no noise. They don't fly as in aerodynamic flight. They float as in defying gravity or defying air. You know, people said, well, they're balloons of some kind. I don't think so. I had one go right over my head. There was nothing balloon-like about it at all. It actually looked rather metallic and real heavy, and not real likely to float at about 30 miles an hour. Float is a you know an understatement. What that thing did was to defy gravity, and they're really out there. I'm Art Bell from the High Desert. This is Coast to Coast AM.

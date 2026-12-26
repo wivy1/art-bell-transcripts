@@ -1585,7 +1585,7 @@ It is Halloween today. Last night it was Halloween here.
 Ah, that's right. Yes, that's right. It's afternoon there.
 
 [02:40:11] Caller 18 (Bill):  
-Yeah, see, it is Saturday evening, roughly about four thirty in the afternoon.
+Yeah, see, it is Saturday evening, roughly about 4:30 in the afternoon.
 
 [02:40:17] Art Bell:  
 Well, it must be that must be pretty rough because it's twelve forty-five here, so it must be something forty-five there.

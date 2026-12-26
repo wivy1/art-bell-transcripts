@@ -298,7 +298,7 @@ Well, that's not original, but it's
 No. It's pretty good, actually, Stan. Listen, my friend, I know that you're eating. What time is it there now, anyway?
 
 [00:26:41] Stan Deyo:  
-Oh, it's three forty in the afternoon. I just was late getting to it today. We've been working on Holly's new book, and I, doing the editing while she's doing the writing, and I got carried away with a section and forgot to eat.
+Oh, it's 3:40 in the afternoon. I just was late getting to it today. We've been working on Holly's new book, and I, doing the editing while she's doing the writing, and I got carried away with a section and forgot to eat.
 
 [00:26:51] Art Bell:  
 We will. I'm going to let you get to your eating then, and take care of yourself, my friend. Please send me email, Holly. Let me know how he's doing, or Stan, if you can peck away, peck away. Let me know how you're doing, and we'll get you on the air. We need to talk about climate change, and we should. So as soon as you're up to it.

@@ -188,7 +188,7 @@ And one of the biggest problems.
 Also, they're really hungry. We're talking like five or six times a day, and we're talking nine, eight, nine worms at a time.
 
 [00:29:28] Caller 3:  
-Okay, couple things. Yeah, honestly, at this age, you probably want to be feeding them no later than every hour. Probably starting at well, likely not all day, probably like in a 12-hour stretch, maybe from nine in the morning till nine at night.
+Okay, couple things. Yeah, honestly, at this age, you probably want to be feeding them no later than every hour. Probably starting at well, likely not all day, probably like in a 12-hour stretch, maybe from 9 in the morning till 9 at night.
 
 [00:29:44] Art Bell:  
 Yeah.

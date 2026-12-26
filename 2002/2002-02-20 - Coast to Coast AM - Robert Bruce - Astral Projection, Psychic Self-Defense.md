@@ -530,7 +530,7 @@ Okay. Well, welcome to the program. It certainly is great to have you. I guess i
 Yeah, great to talk to you too, mate. It's about 3 p.m. here.
 
 [00:46:23] Art Bell:  
-About three in the afternoon.
+About 3 in the afternoon.
 
 [00:46:24] Robert Bruce:  
 Yes.

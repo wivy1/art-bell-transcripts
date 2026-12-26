@@ -608,7 +608,7 @@ How many? How many? Well, it won't take that many. As you point out, we lost one
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:18:13] Art Bell:  
-A special marathon New Year's Eve edition. We're about 25 minutes now from the arrival of the new millennium on the East Coast. Times Square is packed, as are many other cities up and down the East Coast, and we shall see. I've got Gordon Michael Scallion here. A rare opportunity to interview Gordon, and we will continue with that in a moment. Also, a very rare opportunity for you to call the C. Crane Company right now. They are there on New Year's Eve, and they're going to be there until midnight Pacific time. Midnight Pacific time, three a.m. in the East. They're actually there right now. So far, we have advertised the Zeit atomic clock. These are all special sales tonight only $59.95. The BayGen Classic Radio, you know the BayGen with a light $109.95, and now the Sangean ATS-909 AM/FM shortwave radio. Now you were hearing Gordon a few moments ago talking about the increasing sunspot cycle. Indeed, it's getting really wild out there on shortwave, and I mean wild. And the best shortwave radio in the world, the best portable, without any doubt, is the ATS-909. Normally, $259.95. Tonight, $239.95. It covers everything from below broadcast band to thirty megahertz, in continuous coverage. Superb selectivity and sensitivity. And it's just it it's a. It comes with a shortwave antenna. By the way, it really works. AC adapter, carrying case, 1-year warranty. This is the big one with regard to shortwave. You'll find me frequently on 3885 lower sideband, you'll hear me with the Sangean. Believe me. So tonight only $239.95, C. Crane Company on duty. That's where they're going to bring in the new year. That's their company. So call them at 1-800-522-8863. You can call them right now because they're there right now for any of the items I've mentioned. 1-800-522-8863.
+A special marathon New Year's Eve edition. We're about 25 minutes now from the arrival of the new millennium on the East Coast. Times Square is packed, as are many other cities up and down the East Coast, and we shall see. I've got Gordon Michael Scallion here. A rare opportunity to interview Gordon, and we will continue with that in a moment. Also, a very rare opportunity for you to call the C. Crane Company right now. They are there on New Year's Eve, and they're going to be there until midnight Pacific time. Midnight Pacific time, 3 a.m. in the East. They're actually there right now. So far, we have advertised the Zeit atomic clock. These are all special sales tonight only $59.95. The BayGen Classic Radio, you know the BayGen with a light $109.95, and now the Sangean ATS-909 AM/FM shortwave radio. Now you were hearing Gordon a few moments ago talking about the increasing sunspot cycle. Indeed, it's getting really wild out there on shortwave, and I mean wild. And the best shortwave radio in the world, the best portable, without any doubt, is the ATS-909. Normally, $259.95. Tonight, $239.95. It covers everything from below broadcast band to thirty megahertz, in continuous coverage. Superb selectivity and sensitivity. And it's just it it's a. It comes with a shortwave antenna. By the way, it really works. AC adapter, carrying case, 1-year warranty. This is the big one with regard to shortwave. You'll find me frequently on 3885 lower sideband, you'll hear me with the Sangean. Believe me. So tonight only $239.95, C. Crane Company on duty. That's where they're going to bring in the new year. That's their company. So call them at 1-800-522-8863. You can call them right now because they're there right now for any of the items I've mentioned. 1-800-522-8863.
 
 [01:22:02] Art Bell:  
 Well,
@@ -1278,7 +1278,7 @@ What time? What time, sir, is it now in Israel?
 It is eight nineteen here.
 
 [02:42:53] Art Bell:  
-Eight nineteen in the morning.
+8:19 in the morning.
 
 [02:42:55] Caller 4:  
 In the morning.
@@ -1632,7 +1632,7 @@ It really was one. And everybody's saying, "Oh, we're making such a big deal of 
 You're right.
 
 [03:01:13] Richard C. Hoagland:  
-And that other thought today was we're all diverse, we're all different, but we're really all fundamentally the same. I mean, it was it was extraordinary, absolutely extraordinary to watch this. And tomorrow morning, for those who missed it, apparently Sam Donaldson on ABC from eight to eleven Eastern Time is going to have 3 hours of the highlights, the best of the best of the transition today.
+And that other thought today was we're all diverse, we're all different, but we're really all fundamentally the same. I mean, it was it was extraordinary, absolutely extraordinary to watch this. And tomorrow morning, for those who missed it, apparently Sam Donaldson on ABC from 8 to 11 Eastern Time is going to have 3 hours of the highlights, the best of the best of the transition today.
 
 [03:01:38] Art Bell:  
 Did you see the Eiffel Tower?
@@ -2297,7 +2297,7 @@ All right, my friend. Thank you.
 Thank you very much. Happy New Year.
 
 [03:30:52] Art Bell:  
-Good day, mate. That's Melbourne, Australia, where it's what six at night and well into the end of the New Year. Can't hear you, Boris.
+Good day, mate. That's Melbourne, Australia, where it's what 6 at night and well into the end of the New Year. Can't hear you, Boris.
 
 [03:31:06] Art Bell:  
 Speak up. What did you say is in the air? First-time caller line, you're on the air. Hello.

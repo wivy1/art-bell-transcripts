@@ -1391,7 +1391,7 @@ And we know this. Psychologists know it. We've known it in science forever. And 
 You know what? We're done. The show is over. There's nothing I can do about it. We could go on and on. You're way back in the East Coast, right?
 
 [02:23:33] Neil deGrasse Tyson:  
-I am. Yeah, three in the morning here, but that's fine. It's just night.
+I am. Yeah, 3 in the morning here, but that's fine. It's just night.
 
 [02:23:36] Art Bell:  
 Thank you so much. It's been an honor having you on the show. StarTalk.

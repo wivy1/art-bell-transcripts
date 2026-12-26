@@ -2069,7 +2069,7 @@ Thank you.
 Thank you. Thank you. Take care.
 
 [02:34:43] Carla Wills-Brandon:  
-We had a man who was 105 years old who lived next door, and for a while after he passed, every night at two or three in the morning, the alarm would go off, even when the thing was disconnected. And both of my husband and I are convinced that it was him being a trickster.
+We had a man who was 105 years old who lived next door, and for a while after he passed, every night at 2 or 3 in the morning, the alarm would go off, even when the thing was disconnected. And both of my husband and I are convinced that it was him being a trickster.
 
 [02:35:03] Art Bell:  
 All right. I guess I've got to follow up on this, and I guess I will follow up on it. I said to you earlier, I sure wish I could do that, and I wish I could have a visit from my father, who I, you know, I didn't, I wasn't there. I was going to be there. I was all set to get on the plane, but as I told you earlier, he passed away. How? You said there's a way to do it. Yeah. There's a way to do it. Elucidate, please.

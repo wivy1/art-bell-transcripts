@@ -2218,7 +2218,7 @@ Hi. I just want to thank you for making me believe my husband is not nuts. He st
 Yeah.
 
 [02:28:04] Caller 31 (Donna):  
-And he would come home telling me these bizarre stories, and I would look at him like he was crazy. And now I'm like hooked, and I'm staying up till two thirty in the morning on a school night listening to you.
+And he would come home telling me these bizarre stories, and I would look at him like he was crazy. And now I'm like hooked, and I'm staying up till 2:30 in the morning on a school night listening to you.
 
 [02:28:14] Art Bell:  
 Now that you should not be doing.

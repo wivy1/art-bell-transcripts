@@ -37,7 +37,7 @@ Signing books at 7 a.m. Must be interesting.
 You're on an author tour, which means that you're here and there and everywhere. Like if today it's today, it must be right. Must be Denver.
 
 [00:06:23] Whitley Strieber:  
-Yes. Monday, I'm going to be in. Let's see, San Francisco. I think I'm going to be at Booksmith at like seven in the evening also. And I'm going to be oh I'm going to be on Politically Incorrect later in the week, which should be quite incorrect. Interesting to do that.
+Yes. Monday, I'm going to be in. Let's see, San Francisco. I think I'm going to be at Booksmith at like 7 in the evening also. And I'm going to be oh I'm going to be on Politically Incorrect later in the week, which should be quite incorrect. Interesting to do that.
 
 [00:06:45] Art Bell:  
 Ah, you're something else. You actually, you love doing this, don't you?

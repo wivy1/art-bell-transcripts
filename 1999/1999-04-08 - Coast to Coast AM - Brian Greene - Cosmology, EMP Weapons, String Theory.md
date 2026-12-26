@@ -401,7 +401,7 @@ It's one of the easy to remember website addresses. It's simply www.ufocenter.co
 All right, and if you do happen to look out your window and see a mothership hovering above your house now, then you should call, right?
 
 [00:38:46] Peter Davenport:  
-That is correct. We're grateful for any information we get, and our hotline telephone number in Seattle is area code 206-722-3000. That number again is area code 206-722-3000, and we operate usually from eight a.m. to midnight. People, some people find it hard to believe we actually sleep up here, but we do. But for recent sightings, we'll take calls at any time. We prefer them eight to midnight. And one thing I would request: people would go outside on the next clear night they have in their area and look to the west in the early evening. They'll see a star or a planet. Please don't report that to us.
+That is correct. We're grateful for any information we get, and our hotline telephone number in Seattle is area code 206-722-3000. That number again is area code 206-722-3000, and we operate usually from 8 a.m. to midnight. People, some people find it hard to believe we actually sleep up here, but we do. But for recent sightings, we'll take calls at any time. We prefer them eight to midnight. And one thing I would request: people would go outside on the next clear night they have in their area and look to the west in the early evening. They'll see a star or a planet. Please don't report that to us.
 
 [00:39:33] Art Bell:  
 All right, good enough, Peter. We've got it. Thank you, my friend. We'll do another report soon.

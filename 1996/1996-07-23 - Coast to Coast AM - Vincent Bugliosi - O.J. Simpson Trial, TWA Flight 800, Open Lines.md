@@ -436,7 +436,7 @@ Okay. All right. Here now. There were fourteen uniformed officers that arrived a
 That's right.
 
 [00:54:46] Vincent Bugliosi:  
-These murders happened around. oh well, there's a division of a window, but but somewhere somewhere between ten fifteen and ten thirty five p.m. on the evening of June the twelfth,
+These murders happened around. oh well, there's a division of a window, but but somewhere somewhere between 10:15 and 10:35 p.m. on the evening of June the twelfth,
 
 [00:54:57] Art Bell:  
 Correct.

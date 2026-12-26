@@ -1166,7 +1166,7 @@ Yeah. So it was very, very frightening. I called Joey Reynolds' people later tha
 It's creepy, all right.
 
 [00:57:10] Leland Gregory:  
-It was very creepy. I went to do Joey's show and he was kind of surprised that I was there. Really? Apparently, his producer forgot the subject matter that I was going to do. Of course, I didn't do any of that. He opened up the phone lines and we stayed on the line the air from two to five in the morning, just taking calls from New Yorkers and stuff like that.
+It was very creepy. I went to do Joey's show and he was kind of surprised that I was there. Really? Apparently, his producer forgot the subject matter that I was going to do. Of course, I didn't do any of that. He opened up the phone lines and we stayed on the line the air from 2 to 5 in the morning, just taking calls from New Yorkers and stuff like that.
 
 [00:57:31] Art Bell:  
 Yeah, I just canceled everything. And for weeks, I canceled everything. I just there was it was not possible to do anything else. No, it just wasn't. It wasn't possible for me. I couldn't do it. I couldn't do it. I mean, that's all there was, and I was. I think the whole nation got glued to CNN.

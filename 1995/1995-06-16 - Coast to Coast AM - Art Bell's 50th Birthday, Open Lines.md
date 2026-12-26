@@ -3119,7 +3119,7 @@ Two to seven.
 Yes.
 
 [02:48:19] Art Bell:  
-That's absolutely. I love being on to seven in the morning. I mean, that's during the week, for example, when people are beginning to get up and they're in the shower, and we're almost a morning show there.
+That's absolutely. I love being on to 7 in the morning. I mean, that's during the week, for example, when people are beginning to get up and they're in the shower, and we're almost a morning show there.
 
 [02:48:28] Caller 43 (Lola):  
 Right. Right. All night, all morning.

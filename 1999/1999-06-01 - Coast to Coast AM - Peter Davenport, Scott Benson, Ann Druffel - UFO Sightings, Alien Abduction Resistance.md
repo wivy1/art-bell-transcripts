@@ -2229,7 +2229,7 @@ Yes, I was wondering if you might have heard of something similar to what I've e
 Right.
 
 [02:09:13] Caller 16:  
-And the doll case was open. Several things had been looked through, and about two weeks earlier, before this occurred, I heard a very loud sonic boom, almost like something had maybe crashed near the house. And several nights after I heard that sonic boom, my dad woke me up at like two or three in the morning and showed me and my mom this UFO that was hanging out over these trees.
+And the doll case was open. Several things had been looked through, and about two weeks earlier, before this occurred, I heard a very loud sonic boom, almost like something had maybe crashed near the house. And several nights after I heard that sonic boom, my dad woke me up at like 2 or 3 in the morning and showed me and my mom this UFO that was hanging out over these trees.
 
 [02:09:49] Art Bell:  
 Oh boy!

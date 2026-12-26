@@ -2702,7 +2702,7 @@ Right off. It's about a block or two off the strip.
 Yeah.
 
 [02:36:36] Tim Cannon:  
-And it's going to be at six p.m. I believe. Again, I apologize for not having the facts right in front of me. And Don is the representative there. The chat club number in Las Vegas is area code 702-593-7476.
+And it's going to be at 6 p.m. I believe. Again, I apologize for not having the facts right in front of me. And Don is the representative there. The chat club number in Las Vegas is area code 702-593-7476.
 
 [02:36:56] Art Bell:  
 Don't call that now, folks.

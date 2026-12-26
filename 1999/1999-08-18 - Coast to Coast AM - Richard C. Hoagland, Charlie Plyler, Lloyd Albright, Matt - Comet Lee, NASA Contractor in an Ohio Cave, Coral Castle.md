@@ -2395,7 +2395,7 @@ I'm in Toronto, Canada.
 Toronto. All right. Interesting night, huh?
 
 [02:19:38] Caller 1:  
-It sure is. I tell you, and I've got to be up at eight in the morning, but I couldn't go to bed.
+It sure is. I tell you, and I've got to be up at 8 in the morning, but I couldn't go to bed.
 
 [02:19:42] Art Bell:  
 Sorry about that.

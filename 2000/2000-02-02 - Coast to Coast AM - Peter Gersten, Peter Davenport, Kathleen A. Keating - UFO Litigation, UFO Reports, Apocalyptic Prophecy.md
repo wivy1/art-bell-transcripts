@@ -84,7 +84,7 @@ Four eight zero six zero nine ninety one twenty.
 Wow.
 
 [00:06:01] Peter Gersten:  
-The only thing I ask is that you be reasonable and call within the hours of nine a.m. to five p.m. Arizona time.
+The only thing I ask is that you be reasonable and call within the hours of 9 a.m. to 5 p.m. Arizona time.
 
 [00:06:09] Art Bell:  
 All right. And you'd like to have people show up, obviously, to view this, to show interest, to impress the court with the fact that a lot of people are interested, huh?

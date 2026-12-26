@@ -1535,7 +1535,7 @@ Yes, and I seen a green light down in that area.
 You did.
 
 [01:49:37] Caller 15 (Buddy):  
-Yes, I did. It's approximately between nine and nine thirty in the evening.
+Yes, I did. It's approximately between 9 and 9:30 in the evening.
 
 [01:49:42] Art Bell:  
 Have you reported this to Peter Davenport?

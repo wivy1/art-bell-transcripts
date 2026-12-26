@@ -517,7 +517,7 @@ Sam Farha.
 That's right, you and Sam. When it's right down to you and Sam, my God, the size of the bets, and sometimes on TV it looks like you guys are just so tired of playing poker. It's been going on so many days. It's been relentless at the final table. It's almost like you're willing to bet. You know, don't let this go on and on and on. Let's get it over with. Go ahead, make a bet.
 
 [00:41:06] Chris Moneymaker:  
-I think we finished like three a.m. I was so dead by the time we were done. I didn't want to see cards for a month.
+I think we finished like 3 a.m. I was so dead by the time we were done. I didn't want to see cards for a month.
 
 [00:41:13] Art Bell:  
 Really?
@@ -1967,4 +1967,4 @@ Well, maybe they will, Timothy Good. It has been a pleasure, as always, to have 
 Thank you very much indeed, Art.
 
 [02:54:05] Art Bell:  
-And good night, my friend. And don't forget, folks, set those VCRs and whatever it is you've got Thursday, eight o'clock, seven Central, ABC, UFOs, prime time, ABC with Peter Jennings. I'm Art Bell from the high desert. It is coming up on two a.m. here in the wet desert. Good night.
+And good night, my friend. And don't forget, folks, set those VCRs and whatever it is you've got Thursday, eight o'clock, seven Central, ABC, UFOs, prime time, ABC with Peter Jennings. I'm Art Bell from the high desert. It is coming up on 2 a.m. here in the wet desert. Good night.

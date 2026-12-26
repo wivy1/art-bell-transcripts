@@ -1936,7 +1936,7 @@ Yeah.
 With an end result of,
 
 [02:58:28] John Hogue:  
-Well, it made me like sometimes in around three a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
+Well, it made me like sometimes in around 3 a.m. If I'm working, sometimes you can just sort of that barrier between the conscious and the unconscious is not so strong with me anymore. I can.
 
 [02:58:43] Art Bell:  
 That's right.

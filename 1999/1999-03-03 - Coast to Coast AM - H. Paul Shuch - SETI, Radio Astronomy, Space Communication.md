@@ -2410,7 +2410,7 @@ I'm Kevin. I'm in Jacksonville, Florida.
 All right.
 
 [03:08:55] Caller 17 (Kevin):  
-And we lost your show at five this morning.
+And we lost your show at 5 this morning.
 
 [03:08:57] Art Bell:  
 Oh, sorry to hear it.
@@ -2683,7 +2683,7 @@ Listening to you, courtesy of C Band WTN out of Nashville.
 Hey, hey, hey.
 
 [03:21:30] Caller 19 (Steve):  
-Yeah, they shut off our feed at five a.m. for the local news, so I just run over here real quick and get the last hour of your show.
+Yeah, they shut off our feed at 5 a.m. for the local news, so I just run over here real quick and get the last hour of your show.
 
 [03:21:35] Art Bell:  
 Well, they have morning shows, yes.

@@ -389,7 +389,7 @@ That's a tough one. I mean, I know without trying to be wild and extravagant, I 
 Your phone's cutting out, honest. Do you have call?
 
 [00:51:41] Peter Gorman:  
-I, it's probably somebody trying to come through, and I apologize. I don't usually get calls at three fifteen in the morning.
+I, it's probably somebody trying to come through, and I apologize. I don't usually get calls at 3:15 in the morning.
 
 [00:51:47] Art Bell:  
 Okay.

@@ -2902,7 +2902,7 @@ And participate. You didn't know that, huh?
 No.
 
 [02:08:17] Art Bell:  
-Yeah, one to four in the afternoon Pacific time.
+Yeah, 1 to 4 in the afternoon Pacific time.
 
 [02:08:20] Caller 33 (Phyllis):  
 One to four.

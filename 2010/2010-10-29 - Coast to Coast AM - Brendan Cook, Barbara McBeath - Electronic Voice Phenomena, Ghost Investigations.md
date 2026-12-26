@@ -1149,7 +1149,7 @@ Wasn't a child's headstone, was it?
 No, no. Actually, it was an old man's headstone. I remember I noted that on the recorder whose headstone I was putting it on. But for some reason, you just hear this baby crying.
 
 [01:22:24] Art Bell:  
-All right, here it comes, number ten. Oh, good Lord! Oh my goodness! Are you sure that there wasn't a baby? It was one in the morning. It seems unlikely, but God, that sounds like a baby crying. Really does.
+All right, here it comes, number ten. Oh, good Lord! Oh my goodness! Are you sure that there wasn't a baby? It was 1 in the morning. It seems unlikely, but God, that sounds like a baby crying. Really does.
 
 [01:23:03] Barbara McBeath:  
 There was just the four of us in this cemetery. Barry wasn't with us at that time, but there was just four of us in there.

@@ -1544,13 +1544,13 @@ Then comes, even though my background is from Finland, I have to admit that on a
 We will be at very northern latitudes. Yeah. At that time of year, what should we expect? Is there a lot of light during the day, or?
 
 [01:41:18] Paul Niskanen:  
-Well, we'll be after midsummer by a month or so, but nevertheless, you can expect it to be light until ten or eleven at night.
+Well, we'll be after midsummer by a month or so, but nevertheless, you can expect it to be light until 10 or 11 at night.
 
 [01:41:26] Art Bell:  
 Really.
 
 [01:41:27] Paul Niskanen:  
-And then probably about four in the morning, it'll start getting light again.
+And then probably about 4 in the morning, it'll start getting light again.
 
 [01:41:31] Art Bell:  
 Really, so there's a lot to see.
@@ -1709,7 +1709,7 @@ Right.
 So if they can't get through, they should keep trying to call until they do.
 
 [01:49:32] Paul Niskanen:  
-That's right. Beginning at nine a.m. Pacific Coast Time.
+That's right. Beginning at 9 a.m. Pacific Coast Time.
 
 [01:49:36] Art Bell:  
 On the weekend.
@@ -1718,7 +1718,7 @@ On the weekend.
 That's right.
 
 [01:49:37] Art Bell:  
-Nine a.m. Pacific Coast Time. All right. Give the three numbers, Paul.
+9 a.m. Pacific Coast Time. All right. Give the three numbers, Paul.
 
 [01:49:41] Paul Niskanen:  
 The number to focus on for the is 800-848-7120.

@@ -382,7 +382,7 @@ By myself.
 By yourself.
 
 [00:33:49] Caller 7:  
-Three in the morning.
+3 in the morning.
 
 [00:33:50] Art Bell:  
 Oh my God!

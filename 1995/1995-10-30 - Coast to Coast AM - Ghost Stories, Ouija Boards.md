@@ -1235,7 +1235,7 @@ Well, I sure do because I was on the road. I was playing with a band in Saginaw,
 Ah, yes.
 
 [01:33:48] Caller 13:  
-I was playing at the Fordney Hotel, and I finished the job about two thirty in the morning, and I went up and I had a couple of beers, and I laid down, and all of a sudden, you know, I woke up and I was at the top of the stairs. We were staying on the second floor of the hotel,
+I was playing at the Fordney Hotel, and I finished the job about 2:30 in the morning, and I went up and I had a couple of beers, and I laid down, and all of a sudden, you know, I woke up and I was at the top of the stairs. We were staying on the second floor of the hotel,
 
 [01:34:07] Caller 13:  
 And all of a sudden, I felt a arm around me, and it was like I heard a, "Hey, brother, go back to your room. You got to go to sleep."
@@ -3206,7 +3206,7 @@ Oh, pretty good. But that one did scare me.
 Oh boy. Oh boy.
 
 [03:06:44] Caller 35 (Mary):  
-I can just imagine that. If mine scared me, that one scared me more. Now this happened when I was about eighteen, nineteen. It was about three thirty in the morning, I guess, and it was wintertime.
+I can just imagine that. If mine scared me, that one scared me more. Now this happened when I was about eighteen, nineteen. It was about 3:30 in the morning, I guess, and it was wintertime.
 
 [03:06:58] Art Bell:  
 Kind of like about now.

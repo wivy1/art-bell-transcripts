@@ -275,7 +275,7 @@ It was floating like that.
 Uh huh.
 
 [00:16:41] Caller 3 (Carl):  
-It was about one thirty in the morning, and I had gone out to check our guineas. We have a guinea fowl here on the farm, and the coyotes and the hoot owls are eating the guineas up at night. So I took my flashlight and go out and check every so many hours in the evening.
+It was about 1:30 in the morning, and I had gone out to check our guineas. We have a guinea fowl here on the farm, and the coyotes and the hoot owls are eating the guineas up at night. So I took my flashlight and go out and check every so many hours in the evening.
 
 [00:16:56] Art Bell:  
 Okay, so all in all, what do you think you saw?

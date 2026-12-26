@@ -1179,7 +1179,7 @@ You- yeah, that's right. You see, spirits that lose their lives unexpectedly, as
 [01:18:21] Caller 17:  
 Well, the second story has to do with a place in Tennessee called Cookeville, and that happened this summer. We moved into a trailer park into a little trailer, and it was really clean. It was a nice little trailer. No air conditioning, though.
 
-It was when it was real hot. And the first night, I got up to go to the restroom. It was about one or two in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about two in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my friend about it,
+It was when it was real hot. And the first night, I got up to go to the restroom. It was about 1 or 2 in the morning. The bathroom. I stepped on and through the living room, and of course we had the windows open and everything. There was an alley by the trailer, and I heard a girl laughing, and I thought, 'What in the world?' You know, about two in the morning. I looked out and I didn't see anybody, so I went to the bathroom and then I come on back. And the next morning I was telling you know my friend about it,
 
 [01:18:58] Art Bell:  
 Right?

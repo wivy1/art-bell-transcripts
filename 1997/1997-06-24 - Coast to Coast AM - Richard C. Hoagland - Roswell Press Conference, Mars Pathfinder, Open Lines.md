@@ -926,7 +926,7 @@ Completely round.
 I think it would have been the planet Venus.
 
 [01:22:33] Art Bell:  
-No, not a chance. No. No. This was eleven in the morning, and the planet Venus rarely takes off south at a speed that I could estimate to be in the tens of thousands of miles per hour. I've never seen Venus do that. Have you?
+No, not a chance. No. No. This was 11 in the morning, and the planet Venus rarely takes off south at a speed that I could estimate to be in the tens of thousands of miles per hour. I've never seen Venus do that. Have you?
 
 [01:22:58] Caller 12:  
 No, but I know that sometimes when it's bright, really bright, it'll shine even in the daytime.

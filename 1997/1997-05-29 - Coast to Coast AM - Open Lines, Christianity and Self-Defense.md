@@ -2053,7 +2053,7 @@ Actually, I lose hours.
 You lose hours.
 
 [02:03:25] Caller 27:  
-I lose hours every the nights that it generally happens about this time, which is why I wanted to call around two to three a.m. I don't know. I just i find myself the next morning, nine ten. I'm not asleep. I'll find myself walking around.
+I lose hours every the nights that it generally happens about this time, which is why I wanted to call around 2 to 3 a.m. I don't know. I just i find myself the next morning, nine ten. I'm not asleep. I'll find myself walking around.
 
 [02:03:43] Art Bell:  
 Wait a minute. Wait a minute. You said it occurs between two and three.

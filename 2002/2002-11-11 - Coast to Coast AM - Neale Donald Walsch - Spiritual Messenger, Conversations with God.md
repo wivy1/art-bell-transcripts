@@ -159,7 +159,7 @@ Good morning, George. This is Tom out of Oklahoma.
 Tough weather in Oklahoma all the time, isn't it?
 
 [00:21:02] Caller 2 (Tom):  
-Yes, yes. This year has been pretty, pretty slow, though. I think in our area around Tulsa, we only had five tornadoes, and usually it's over fifty or sixty. And this happened in '99 when we had a couple of bad ones. I was in my truck, and I was in northern Oklahoma. It's three in the morning, and it's severe lightning, raining everything. And I know the storm's coming because it's starting to rain real hard and heavy.
+Yes, yes. This year has been pretty, pretty slow, though. I think in our area around Tulsa, we only had five tornadoes, and usually it's over fifty or sixty. And this happened in '99 when we had a couple of bad ones. I was in my truck, and I was in northern Oklahoma. It's 3 in the morning, and it's severe lightning, raining everything. And I know the storm's coming because it's starting to rain real hard and heavy.
 
 And I'm trying to find a spot to pull over, which up there in the South Plains is flatter than flat. You know, nowhere to hide from. And I got the scanner on, and it says, "If you're in the town of Cherokee or Highway 11 and 8, take cover now. There's a tornado on the ground," and it's pitch dark, and the rain is just coming at you, one direction, then it switches into another direction. And I'm talking about the most fearful thing is not knowing where it's coming from.
 

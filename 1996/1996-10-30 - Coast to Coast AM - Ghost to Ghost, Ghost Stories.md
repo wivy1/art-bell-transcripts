@@ -1171,7 +1171,7 @@ We don't really talk much like that.
 No, it's not odd. It invites it. Anyway, go ahead.
 
 [01:03:52] Caller 14 (Tom):  
-Okay, so the time rolled around and it was about four in the afternoon, and I went to my civil procedure class here, which is kind of a boring class, which is how to run a trial and do discovery, that kind of stuff.
+Okay, so the time rolled around and it was about 4 in the afternoon, and I went to my civil procedure class here, which is kind of a boring class, which is how to run a trial and do discovery, that kind of stuff.
 
 [01:04:06] Art Bell:  
 Sure.

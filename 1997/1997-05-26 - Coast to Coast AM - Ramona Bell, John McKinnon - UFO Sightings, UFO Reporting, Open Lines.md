@@ -2808,7 +2808,7 @@ Yeah.
 Turn it off.
 
 [02:30:12] Caller 40 (D Man):  
-Yeah. I had a experience happen about one year ago, sometime about this time of the year, in fact, and that's when I started listening to you. By the way, because it was strange and unusual, but I was out outside about two in the morning, and I'm in the military. I've seen all kinds of things: flash and flares and missiles and all kinds of stuff. You know, almost every type of plane, jet, helicopter there is. I've never seen anything so fast, and it was pretty darn close too. And well, it was green. The it was the brightest green light I've ever seen.
+Yeah. I had a experience happen about one year ago, sometime about this time of the year, in fact, and that's when I started listening to you. By the way, because it was strange and unusual, but I was out outside about 2 in the morning, and I'm in the military. I've seen all kinds of things: flash and flares and missiles and all kinds of stuff. You know, almost every type of plane, jet, helicopter there is. I've never seen anything so fast, and it was pretty darn close too. And well, it was green. The it was the brightest green light I've ever seen.
 
 [02:31:08] Art Bell:  
 Count yourself among the millions.
@@ -2919,7 +2919,7 @@ WCHB in Detroit, 1200. 1200. Right, and they are due to increase power to 25,000
 Okay. What time would you be starting over there?
 
 [02:34:32] Art Bell:  
-Well, and it's a three-hour difference. Detroit is East Coast, so it's two in the morning.
+Well, and it's a three-hour difference. Detroit is East Coast, so it's 2 in the morning.
 
 [02:34:38] Caller 41 (Mark):  
 Okay. Yeah. So, okay, great. All right. And one more thing: the guy you had on your show the other just past weekend, Sean.

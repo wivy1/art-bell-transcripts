@@ -2906,7 +2906,7 @@ Right.
 Are you able to hear him over the phone?
 
 [02:43:04] Art Bell:  
-Yes, he's listening to you right now. KVI went to the morning show, I suppose, at five a.m. Anyway, you're on the air with Mister Templar.
+Yes, he's listening to you right now. KVI went to the morning show, I suppose, at 5 a.m. Anyway, you're on the air with Mister Templar.
 
 [02:43:11] Caller 55:  
 Well, it's about reincarnation. I wanted to know a couple of things. One, if he believes that if we come back, can we come back as other beings, other than human, like animals or something? And also, supposing something were to happen to the Earth and all life was to cease to exist, where would all the spirits go since they couldn't come back?

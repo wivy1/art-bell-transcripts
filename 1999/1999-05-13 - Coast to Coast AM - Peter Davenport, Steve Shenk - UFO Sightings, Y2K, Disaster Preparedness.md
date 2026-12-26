@@ -380,10 +380,10 @@ Yep, our mailing address in Seattle, Washington, is P.O. Box 45623. The next lin
 All right. Have you ever been awakened at about two or three in the morning with just a cascade of calls from something hot going on somewhere?
 
 [00:38:45] Peter Davenport:  
-Regrettably, I have, Art, and I wish it were not the case. To be honest, I usually turn the phone off about midnight or one o'clock in the morning. I was beginning to suffer severely from sleep deprivation, and we prefer to take calls between about eight a.m. and midnight, if people can arrange it.
+Regrettably, I have, Art, and I wish it were not the case. To be honest, I usually turn the phone off about midnight or one o'clock in the morning. I was beginning to suffer severely from sleep deprivation, and we prefer to take calls between about 8 a.m. and midnight, if people can arrange it.
 
 [00:39:05] Art Bell:  
-So if something were to come down and eat Hoboken at three a.m., we might not hear about it till the next day.
+So if something were to come down and eat Hoboken at 3 a.m., we might not hear about it till the next day.
 
 [00:39:11] Peter Davenport:  
 And since Hoboken may deserve it, who knows? I apologize to those folks in New Jersey, but no, we welcome any information, and it's always a privilege to be here. I think you're to be commended, Art, for covering this subject so extensively.

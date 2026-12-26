@@ -1583,7 +1583,7 @@ He, and I had an extraordinary set of exchanges.
 Uh huh. I bet.
 
 [01:31:22] Richard C. Hoagland:  
-Because and this is all on videotape. You know, what I had planned to do is to for all those people that wanted the tapes of that conference, which is 13 hours, I think it's 10 or 12 tapes, something like that. I hope to get them to everybody by Christmas, and as you know, the flu got me instead, and so we're a month behind. But it was an extraordinary day that went from like nine in the morning till almost midnight.
+Because and this is all on videotape. You know, what I had planned to do is to for all those people that wanted the tapes of that conference, which is 13 hours, I think it's 10 or 12 tapes, something like that. I hope to get them to everybody by Christmas, and as you know, the flu got me instead, and so we're a month behind. But it was an extraordinary day that went from like 9 in the morning till almost midnight.
 
 [01:31:48] Art Bell:  
 How'd it go with Hugh Ross?

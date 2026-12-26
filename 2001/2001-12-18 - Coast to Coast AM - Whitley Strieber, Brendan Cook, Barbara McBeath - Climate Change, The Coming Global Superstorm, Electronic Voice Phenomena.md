@@ -438,10 +438,10 @@ But there's obviously more to it that we are probably to know sometime in the fu
 Well, somebody takes a tremendous interest in our not knowing too much about the past. For example, a good friend of mine found out quite by accident that there is very heavy duty classified information of some kind about the Nazca lines. Now, what possible? Why would something made allegedly made by Indians using kites thousands a thousand years ago be of any? Why would it have to be classified?
 
 [00:40:26] Art Bell:  
-I don't know. To hear more about this and other things, Whitley, we're at the end of the hour. You do Dreamland, which airs Saturday, I think, from six to ten Pacific time, right?
+I don't know. To hear more about this and other things, Whitley, we're at the end of the hour. You do Dreamland, which airs Saturday, I think, from 6 to 10 Pacific time, right?
 
 [00:40:36] Whitley Strieber:  
-It airs Saturday night, six to ten Pacific time, and through `unknowncountry.com`, it's available on the internet. And this Saturday, we're gonna do the Journey of the Soul.
+It airs Saturday night, 6 to 10 Pacific time, and through `unknowncountry.com`, it's available on the internet. And this Saturday, we're gonna do the Journey of the Soul.
 
 [00:40:47] Art Bell:  
 Oh, I've been doing a lot on that lately. Fascinating subject, Whitley Strieber. As always, thank you, brother. Thank you for being here.

@@ -2549,10 +2549,10 @@ So
 you are four time zones away from me.
 
 [03:26:07] Caller 20 (Steve):  
-Yeah, yeah, it's kind of feels like feels every bit of it too when you get on at two in the morning here.
+Yeah, yeah, it's kind of feels like feels every bit of it too when you get on at 2 in the morning here.
 
 [03:26:15] Art Bell:  
-That's right. That's when I begin is two in the morning.
+That's right. That's when I begin is 2 in the morning.
 
 [03:26:17] Caller 20 (Steve):  
 That's right. Yeah. So it's a slug to stay up for it, but we love it.

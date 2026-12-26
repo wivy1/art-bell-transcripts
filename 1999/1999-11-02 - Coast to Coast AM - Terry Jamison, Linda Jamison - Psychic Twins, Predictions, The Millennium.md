@@ -3245,7 +3245,7 @@ Right. I was running a store. I was helping people build a business up.
 Yes.
 
 [02:53:15] Caller 43:  
-And the store got busted into around two in the morning or so. I figure. Anyway, the people didn't wake me up when they broke into the store. I constantly told the owners to come at night time, take the money, and put it in the night deposit. Either that or make arrangements with the local police department. So
+And the store got busted into around 2 in the morning or so. I figure. Anyway, the people didn't wake me up when they broke into the store. I constantly told the owners to come at night time, take the money, and put it in the night deposit. Either that or make arrangements with the local police department. So
 
 [02:53:39] Art Bell:  
 They tried to hang this on you.

@@ -3113,7 +3113,7 @@ Well, that's the thing. You know, there are earthquakes in California every day,
 Well, that's a good question in itself. Where where do where do we generally become aware? In other words, you get a one point five.
 
 [03:07:48] Jim Berkland:  
-I was awakened with a one point nine. I put an ad in the paper, and everyone that responded, there were six other people, all felt it. It was about two a.m. So you know, you had to be very quiet, and you had to be within 5 miles of it to feel it.
+I was awakened with a one point nine. I put an ad in the paper, and everyone that responded, there were six other people, all felt it. It was about 2 a.m. So you know, you had to be very quiet, and you had to be within 5 miles of it to feel it.
 
 [03:08:01] Art Bell:  
 Ah, so we but at beginning what at about three or so.

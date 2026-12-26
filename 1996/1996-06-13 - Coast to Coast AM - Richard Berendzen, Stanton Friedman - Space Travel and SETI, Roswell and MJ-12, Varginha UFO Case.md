@@ -11,7 +11,7 @@ From the high desert and the Great American Southwest, I bid you all good mornin
 I'm in Northern Virginia. I'm looking out my window right now at the dome of the U.S. Capitol.
 
 [00:04:56] Art Bell:  
-Aha, the very seat of power. Well, wonderful, and of course it is after two a.m. back there. So, I understand you're a night person.
+Aha, the very seat of power. Well, wonderful, and of course it is after 2 a.m. back there. So, I understand you're a night person.
 
 [00:05:07] Richard Berendzen:  
 Well, I am. This is pushing it, but yes. Glad to be with you.
@@ -1899,7 +1899,7 @@ And it's, again, I want to thank you for being with me. It's what? What time is 
 It's about seven thirty-eight.
 
 [02:58:25] Art Bell:  
-Seven thirty-eight in the morning. Four time zones, huh?
+7:38 in the morning. Four time zones, huh?
 
 [02:58:28] Stanton Friedman:  
 Yep.

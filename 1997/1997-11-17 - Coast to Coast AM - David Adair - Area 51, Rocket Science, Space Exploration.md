@@ -2459,7 +2459,7 @@ Oh, they're going to play you on Saturday and Sunday.
 Well, no, I don't. No, I don't know that, but I know I'm better than dead air.
 
 [02:36:34] Caller 9 (Scott):  
-They have dead air from about midnight on Saturday night to six in the morning.
+They have dead air from about midnight on Saturday night to 6 in the morning.
 
 [02:36:38] Art Bell:  
 I'm at least better than dead air.

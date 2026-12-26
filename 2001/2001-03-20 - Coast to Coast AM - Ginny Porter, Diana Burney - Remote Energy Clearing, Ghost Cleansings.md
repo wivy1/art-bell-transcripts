@@ -2642,7 +2642,7 @@ Yeah. Okay. I just wanted to tell you about what happened here.
 What happened?
 
 [02:33:53] Caller 19:  
-Well, I was walking down the road at about one in the morning, and now there's a bunch of condos and stuff built there. But it used to be a big pasture, and I'm walking down the road there about between midnight and one in the morning, and a couple of glowing red eyes in the middle of this pasture.
+Well, I was walking down the road at about 1 in the morning, and now there's a bunch of condos and stuff built there. But it used to be a big pasture, and I'm walking down the road there about between midnight and one in the morning, and a couple of glowing red eyes in the middle of this pasture.
 
 [02:34:11] Art Bell:  
 Glowing red eyes in the middle of a pasture.

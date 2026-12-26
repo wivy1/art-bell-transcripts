@@ -1195,7 +1195,7 @@ Well, give or take a half hour or so. It might not be right on the money, but ri
 What time is that?
 
 [01:22:28] Caller 17 (John):  
-Nine Eastern time, Eastern where I am. It's set. That would be 7 p.m. Afghanistan time.
+9 Eastern time, Eastern where I am. It's set. That would be 7 p.m. Afghanistan time.
 
 [01:22:35] Art Bell:  
 Gotcha.

@@ -2783,7 +2783,7 @@ No, sir. I'm sitting at a payphone. Been dialing you for about an hour.
 Oh my gosh. Well, you better get back on the road.
 
 [02:44:23] Caller 25:  
-No, I ain't got to be there up here till Santa Cruz till six thirty in the morning. But I always listen to your show, and me and my wife usually used to argue about who would get to drive while your show was on, and we settled that. She went and got her local job back at the house, and I drive the truck at night now.
+No, I ain't got to be there up here till Santa Cruz till 6:30 in the morning. But I always listen to your show, and me and my wife usually used to argue about who would get to drive while your show was on, and we settled that. She went and got her local job back at the house, and I drive the truck at night now.
 
 [02:44:36] Art Bell:  
 Well, I maintain, and I have for a long time, that a lot more truckers listen to us than they do to these so-called truckers networks.

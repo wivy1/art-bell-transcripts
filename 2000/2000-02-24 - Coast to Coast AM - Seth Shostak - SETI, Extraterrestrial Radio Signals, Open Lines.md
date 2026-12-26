@@ -2894,7 +2894,7 @@ I think that was at your end, not at mine.
 Yeah, it was. I can't let you make all the sounds. Well, you know, these shows they go so quickly, and there's so much. How long are you going to be down there? I'm down here for another week. For about another week, huh? Another week. How many times a year are you down there? Twice. Twice a year for what? A couple of weeks each time? Typically two three weeks. What actually takes you down there? Are you reviewing what's being done? What work are you doing when you're there?
 
 [03:19:14] Seth Shostak:  
-Well, my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from six to midnight, and then we have a second shift from midnight to six a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.
+Well, my principal job when I'm here is to be, you know, one of the observers. I actually sit at the telescope. Usually, my shift is from six to midnight, and then we have a second shift from midnight to 6 a.m. And you sit here and you know watch what's going on. It's pretty much automated, but in the case of the signal, of course, you need human intervention.
 
 [03:19:35] Art Bell:  
 You bet. By the way, what time is it now in Puerto Rico?

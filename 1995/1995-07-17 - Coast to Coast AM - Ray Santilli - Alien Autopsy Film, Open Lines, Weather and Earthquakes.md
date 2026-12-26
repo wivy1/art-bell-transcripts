@@ -1620,7 +1620,7 @@ No, not really.
 Oh, okay. Well, usually you've got to have more violence. Each new episode has got to be wilder than the last to work. We'll be back.
 
 [01:42:06] Art Bell:  
-This is a kick in the pants. I just talked to Ray Santilli in London during this last break. In an hour, about two thirty Pacific time, we're going to interview Ray Santilli. Get ready. Who, who, you say, is Ray Santilli? Well, he is the guy who's got the Roswell film that is causing so much stir, and well it should. So, that's what I mean when I say what we do here on the air is unpredictable, spontaneous, and I just do it when I can do it.
+This is a kick in the pants. I just talked to Ray Santilli in London during this last break. In an hour, about 2:30 Pacific time, we're going to interview Ray Santilli. Get ready. Who, who, you say, is Ray Santilli? Well, he is the guy who's got the Roswell film that is causing so much stir, and well it should. So, that's what I mean when I say what we do here on the air is unpredictable, spontaneous, and I just do it when I can do it.
 
 And I talked to Ray. He said, "Well, I got a little interview to do here now." I said, "Well, how about in an hour?" He said, "Okay, let's do it." So in an hour, I'm going to call Ray Santilli, if we can get through, and we're going to talk to him about the Roswell film, and maybe break through some of the rumor and myth and find out exactly what this guy has. God, I'm looking forward to that. So that's about an hour from now, and that's the way things frequently occur on this program.
 

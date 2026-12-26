@@ -1596,7 +1596,7 @@ Yes, I heard a man calling from here earlier.
 That's right. KFH.
 
 [01:51:57] Caller 24:  
-Yes, I'm wondering how we can hear you longer. We get you from one to four in the morning.
+Yes, I'm wondering how we can hear you longer. We get you from 1 to 4 in the morning.
 
 [01:52:05] Art Bell:  
 Well, what do they do at four o'clock?

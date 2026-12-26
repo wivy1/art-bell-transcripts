@@ -1055,7 +1055,7 @@ Yes. I had one little experience myself. Since it's such a short one, this is on
 But I don't like red eyes.
 
 [00:54:24] Caller 5 (Bill):  
-It was a cold February morning. It was three a.m. in the morning, and it had just fresh fallen snow. No leaves on the tree. It was cold.
+It was a cold February morning. It was 3 a.m. in the morning, and it had just fresh fallen snow. No leaves on the tree. It was cold.
 
 [00:54:32] Art Bell:  
 Yeah.
@@ -2348,7 +2348,7 @@ Let me think. Our washer and dryer was down in the basement, so my daughters and
 And what'd you do with this house?
 
 [02:15:44] Caller 17 (Cheryl):  
-Oh well, we only lived there about I don't know, three or four months maybe. My daughters and my sister's children they went to the Catholic school around the corner. There was a Catholic church there, and finally it started getting really bad. Just horrible things kept happening. Oh, my husband was a trucker and he'd leave like at two or three in the morning, and I would start hearing these someone walking up and down the stairs, coming up and down the stairs. Finally, I would have him wake me up and he take me downstairs and I'd sleep in the sunroom because it was the only, what I called the clean room. You know, it was the safest room. My daughters started spending the night at their friends a lot. There would be a form that would be now this house had all new everything in it, new carpet and everything. And there'd be this form that looked like a person laying in a fetal position, and there'd be a black stain on the carpet, and then it would go away. Finally, my sister and I couldn't take anymore, so we went to the Hall of Records and we checked out the house and we found out that the lady had bought the house and she'd refurbished it. I won't give any names here, of course, that wouldn't be right.
+Oh well, we only lived there about I don't know, three or four months maybe. My daughters and my sister's children they went to the Catholic school around the corner. There was a Catholic church there, and finally it started getting really bad. Just horrible things kept happening. Oh, my husband was a trucker and he'd leave like at 2 or 3 in the morning, and I would start hearing these someone walking up and down the stairs, coming up and down the stairs. Finally, I would have him wake me up and he take me downstairs and I'd sleep in the sunroom because it was the only, what I called the clean room. You know, it was the safest room. My daughters started spending the night at their friends a lot. There would be a form that would be now this house had all new everything in it, new carpet and everything. And there'd be this form that looked like a person laying in a fetal position, and there'd be a black stain on the carpet, and then it would go away. Finally, my sister and I couldn't take anymore, so we went to the Hall of Records and we checked out the house and we found out that the lady had bought the house and she'd refurbished it. I won't give any names here, of course, that wouldn't be right.
 
 [02:16:54] Art Bell:  
 Thank you.

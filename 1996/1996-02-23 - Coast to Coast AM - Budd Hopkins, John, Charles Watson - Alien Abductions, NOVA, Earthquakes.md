@@ -171,7 +171,7 @@ Okay, I didn't. It wasn't. It wasn't like a disc or what I saw was an intense li
 Over a rooftop. All right. Nevertheless, Brooklyn is a very populated area.
 
 [00:28:49] John Velez:  
-It was late. I was coming home from a dinner party. It was about two in the morning, and the streets were fairly deserted.
+It was late. I was coming home from a dinner party. It was about 2 in the morning, and the streets were fairly deserted.
 
 [00:28:56] Art Bell:  
 All right.

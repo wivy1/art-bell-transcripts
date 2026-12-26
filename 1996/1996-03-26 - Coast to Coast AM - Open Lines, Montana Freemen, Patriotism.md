@@ -462,7 +462,7 @@ Okay, that that would be good. I had a friend of mine punch up the you know pres
 Well, you might have him get some photographs as well.
 
 [00:39:52] Caller 6 (Steve):  
-That's what I'm interested in. I saw John Holliman from CNN. He came on CNN last night about two thirty in the morning, and he was going to have a live event with the space shuttle that has just joined up with the Mir.
+That's what I'm interested in. I saw John Holliman from CNN. He came on CNN last night about 2:30 in the morning, and he was going to have a live event with the space shuttle that has just joined up with the Mir.
 
 [00:40:07] Caller 6 (Steve):  
 Yeah, with the Mir. And I thought to myself, Wow, he's going to you know break some news that you know Richard Hoagland's put on here. I thought, Oh boy, here here we go. And then he's you know, but I thought that was sort of anticlimactic because I thought for sure that maybe he had some news here.
@@ -2675,7 +2675,7 @@ What was the attendance there? About. Well, it was probably over three thousand,
 Lot of people up there.
 
 [02:39:41] Art Bell:  
-I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that had me signing from twelve noon until eight thirty at night, sir. Oh boy! I didn't quit until eight thirty at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when that occurred, and that kept me going straight on without break except once. Yeah, until
+I know. I know. I was actually able to sign for about, I think, twenty-one hundred and some odd people, and that had me signing from twelve noon until 8:30 at night, sir. Oh boy! I didn't quit until 8:30 at night. So what the people who got the doors closed on them did not understand, or were the hundreds and hundreds of people that were still inside when that occurred, and that kept me going straight on without break except once. Yeah, until
 
 [02:40:15] Caller 28:  
 You were almost up to you when you took your first break. I figured you had to go in, go out, and have a cigarette.

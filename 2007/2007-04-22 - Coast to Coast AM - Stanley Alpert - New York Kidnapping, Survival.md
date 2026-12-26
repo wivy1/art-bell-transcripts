@@ -1036,7 +1036,7 @@ Well, the third bank robbery where they held people at the bank. At least this i
 So anyway, they talked the leader out of the idea of taking you to the bank.
 
 [01:42:00] Stanley Alpert:  
-They talk him out of it. So, at that point, his plan at that point was to actually take me back to where he'd gotten me that morning at about nine in the morning, and he told me that's what he was going to do. He ends and but then hour after hour went by, and the leader of the gang doesn't come back, and nobody who's guarding me has any idea what happened or why he's not coming back to return me. And as you can imagine, I was petrified. There's nothing like being told you're going to get released,
+They talk him out of it. So, at that point, his plan at that point was to actually take me back to where he'd gotten me that morning at about 9 in the morning, and he told me that's what he was going to do. He ends and but then hour after hour went by, and the leader of the gang doesn't come back, and nobody who's guarding me has any idea what happened or why he's not coming back to return me. And as you can imagine, I was petrified. There's nothing like being told you're going to get released,
 
 [01:42:38] Art Bell:  
 Right,

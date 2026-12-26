@@ -1697,7 +1697,7 @@ I mean I was flooded, and of course Artist First just loved it, so they invited 
 Right.
 
 [02:36:39] Robert W. Morgan:  
-And so far, for whatever reason, each Tuesday night, and it's between nine and ten Eastern Time, I have had a marvelous audience. I'm not as charming as you are, nor am I as good looking, but I try hard.
+And so far, for whatever reason, each Tuesday night, and it's between 9 and 10 Eastern Time, I have had a marvelous audience. I'm not as charming as you are, nor am I as good looking, but I try hard.
 
 [02:36:56] Art Bell:  
 Not good looking. I don't go on television. So, so you do a show, I take it, about Bigfoot?

@@ -2198,7 +2198,7 @@ Come running through, limping. Honestly, I never believed in ghosts. And I had a
 Right.
 
 [04:19:34] Caller 27:  
-Which would be one a.m.
+Which would be 1 a.m.
 
 [04:19:35] Art Bell:  
 Right. Thirteen. Well, no, no, no. Thirteen times would be thirteen hundred.

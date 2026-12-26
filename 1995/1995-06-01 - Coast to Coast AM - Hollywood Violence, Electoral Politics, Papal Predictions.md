@@ -2646,7 +2646,7 @@ That's me.
 Yeah, we got to switch over at what is it, one o'clock?
 
 [02:50:58] Art Bell:  
-One a.m.
+1 a.m.
 
 [02:50:59] Caller 45 (Archie):  
 Yeah, I think we ought to be honest with the public about this Baby Richard and Baby Jessica deal case.

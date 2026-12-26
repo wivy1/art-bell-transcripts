@@ -1009,7 +1009,7 @@ This happened approximately about 11 years ago.
 Yes, Tom.
 
 [01:01:06] Caller 9 (Tom):  
-It's around three in the morning. I was coming home from a party with a friend. We're driving down Roberts Road, and I know you're thinking Resurrection Mary, but this has nothing to do with Resurrection Mary.
+It's around 3 in the morning. I was coming home from a party with a friend. We're driving down Roberts Road, and I know you're thinking Resurrection Mary, but this has nothing to do with Resurrection Mary.
 
 [01:01:16] Art Bell:  
 Okay.
@@ -1816,7 +1816,7 @@ Because I don't know. I listened to the show and kind of like all the ghost talk
 So tell me what happened to you.
 
 [01:49:37] Caller 18 (Brian):  
-All right, the other night, right? I was listening to the show. It was like four in the morning. Phone rang. One ring, then I hear a voice out of the.
+All right, the other night, right? I was listening to the show. It was like 4 in the morning. Phone rang. One ring, then I hear a voice out of the.
 
 [01:49:49] Art Bell:  
 First time caller is area code 775-727-1222. All right. Well, he used some language that we cannot use on the air, so that's it for him. I understand that you're involved in the stories that you're telling, but if you use language that's not airable, well, then you won't be on the air. Wildcard line, you're on the air. Hello.
@@ -2020,7 +2020,7 @@ I did.
 So one more chance. You do it again. You're out of here forever. Eternity. All right.
 
 [02:02:03] Caller 18 (Brian):  
-Ain't gonna happen again. What happened was the phone had rang at four in the morning. Rang one time, and I believe the ghost. Have you ever heard of ghosts haunting people in their dreams?
+Ain't gonna happen again. What happened was the phone had rang at 4 in the morning. Rang one time, and I believe the ghost. Have you ever heard of ghosts haunting people in their dreams?
 
 [02:02:15] Art Bell:  
 Well, I don't know what's the deal with it ringing one time.

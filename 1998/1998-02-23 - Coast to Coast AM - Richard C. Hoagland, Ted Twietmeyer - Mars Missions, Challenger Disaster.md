@@ -1982,7 +1982,7 @@ Sure.
 The fact that the pad monitoring system, which includes those explosive bolt firings at liftoff, was deliberately disabled, raises profound and serious questions about everything we've been told about Challenger. Everything.
 
 [02:38:35] Caller 9 (Denise):  
-And the other quick comment I want to make is I don't I'm not able to turn in until like one in the morning, California time. And I you had mentioned a friend of yours having a stroke or something. Yes. And this kind of goes back to something I'd heard on a rebroadcast of your show. In fact, it was November 2nd about I don't remember what it was specifically magnetic changes and you had had a prior guest I think it was Sean David Morton talked about more brain injuries coming about.
+And the other quick comment I want to make is I don't I'm not able to turn in until like 1 in the morning, California time. And I you had mentioned a friend of yours having a stroke or something. Yes. And this kind of goes back to something I'd heard on a rebroadcast of your show. In fact, it was November 2nd about I don't remember what it was specifically magnetic changes and you had had a prior guest I think it was Sean David Morton talked about more brain injuries coming about.
 
 [02:39:03] Art Bell:  
 Yeah, oh yes.

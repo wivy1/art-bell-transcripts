@@ -575,7 +575,7 @@ It's dark in here. It's dark in here.
 Oh, that was obviously a child saying, very clearly saying, it's dark in here.
 
 [00:40:08] Barbara McBeath:  
-Yes, and there was no children. This was like five in the morning. This building is that's now a museum used to be a barracks.
+Yes, and there was no children. This was like 5 in the morning. This building is that's now a museum used to be a barracks.
 
 [00:40:16] Art Bell:  
 Oh brother, it's dark in here. Why would a child after death? You know, I guess goes to the nature of what a lot of people think about God, but why would a child be subjected to something that would be scary for it? Or, I'm sure you don't have the answers to this, but these are the questions that I ask as I listen to something like that.

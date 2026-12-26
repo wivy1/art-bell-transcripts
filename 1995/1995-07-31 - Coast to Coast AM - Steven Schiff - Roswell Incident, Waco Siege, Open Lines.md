@@ -1536,7 +1536,7 @@ Five hours.
 Are they? Do they carry the whole show, or do they just?
 
 [02:05:33] Art Bell:  
-Well, I believe that there you'll get four hours of the show. Okay. From two to six in the morning, your time.
+Well, I believe that there you'll get four hours of the show. Okay. From 2 to 6 in the morning, your time.
 
 [02:05:40] Caller 12:  
 Oh well, I'll certainly try to listen. I I I goodness gracious, I don't know what to say. Well, but I am I are you you're nationwide, take it, of course? And

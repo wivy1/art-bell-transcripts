@@ -103,7 +103,7 @@ That's true.
 What time is it there, by the way?
 
 [00:21:42] Stan Deyo:  
-It's two thirty-seven in the afternoon on Friday, on Friday, and I can tell you it's sunny. You'll have a good Friday.
+It's 2:37 in the afternoon on Friday, on Friday, and I can tell you it's sunny. You'll have a good Friday.
 
 [00:21:48] Art Bell:  
 Well, if the weather pattern's old. Listen now. How many years did you work on these kind of craft?

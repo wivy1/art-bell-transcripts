@@ -760,7 +760,7 @@ Yep, glad that they made that smart choice to get me on the air.
 Thank you.
 
 [00:57:15] Caller 9:  
-That way, I don't have to wait till two in the morning.
+That way, I don't have to wait till 2 in the morning.
 
 [00:57:17] Art Bell:  
 Right.

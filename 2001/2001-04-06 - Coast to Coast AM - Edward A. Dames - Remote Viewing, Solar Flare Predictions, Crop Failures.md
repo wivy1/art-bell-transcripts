@@ -257,7 +257,7 @@ Hello, Art. Hello. This is Mike from Alberta, Canada.
 How you doing, Mike?
 
 [00:26:08] Caller 4 (Mike):  
-Not bad. Listening on KOMO tonight, and we can also get you on QR77, but it's not till one in the morning.
+Not bad. Listening on KOMO tonight, and we can also get you on QR77, but it's not till 1 in the morning.
 
 [00:26:16] Art Bell:  
 Ah.

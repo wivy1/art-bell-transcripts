@@ -1424,7 +1424,7 @@ I don't, I don't believe that at all. My husband and I in the ’80s used to go 
 Well, then that would have been close to the position that Mare Crisium.
 
 [02:23:40] Caller 3 (Julia):  
-Okay, and we tried to get somebody at the college. We're trying to get anybody, and it's like one in the morning, and nobody's answering. And we're like, we've got to get somebody to see this. And of course, nobody saw it, and we didn't have a setup to get a picture of it or anything. And I was so disappointed. And about a half an hour later, it was completely gone.
+Okay, and we tried to get somebody at the college. We're trying to get anybody, and it's like 1 in the morning, and nobody's answering. And we're like, we've got to get somebody to see this. And of course, nobody saw it, and we didn't have a setup to get a picture of it or anything. And I was so disappointed. And about a half an hour later, it was completely gone.
 
 [02:24:00] Don Ecker:  
 Well, I would have to say I greatly am I'm really upset. I didn't see that.

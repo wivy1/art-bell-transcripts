@@ -3113,7 +3113,7 @@ That's right. Yes, sir.
 They're not carrying your show right now.
 
 [03:02:19] Art Bell:  
-Well, no, they carry it from eleven o'clock at night to three in the morning, sir.
+Well, no, they carry it from 11 o'clock at night to 3 in the morning, sir.
 
 [03:02:24] Caller 26:  
 Right, and then they're supposed to carry Dreamland on.
@@ -3167,7 +3167,7 @@ Oh, but that's still, believe me, that's a lot more than we had on before.
 Yes, I realize that, and I appreciate that.
 
 [03:03:49] Art Bell:  
-They, you see, they have a contractual obligation to go to another program at three a.m. in the morning. Now, right. Maybe one day that will change, but for now, to get be able to get Dreamland on and to be able to get, let's see, one, two, three, four hours of the program every night is a great improvement.
+They, you see, they have a contractual obligation to go to another program at 3 a.m. in the morning. Now, right. Maybe one day that will change, but for now, to get be able to get Dreamland on and to be able to get, let's see, one, two, three, four hours of the program every night is a great improvement.
 
 [03:04:08] Caller 26:  
 I totally agree with you. I have one of an idea on the alien thing. If you would like to hear it,

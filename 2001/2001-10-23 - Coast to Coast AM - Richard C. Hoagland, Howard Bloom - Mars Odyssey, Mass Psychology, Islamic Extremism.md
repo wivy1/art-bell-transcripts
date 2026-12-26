@@ -2046,7 +2046,7 @@ Yes, Howard. I was wondering where you come up with all of your information.
 Good, good question.
 
 [02:59:40] Howard Bloom:  
-Sharon, intensive research, extremely intensive research, curiosity that won't quit. I mean, it's terrible sometimes. At three in the morning, when I know I should be eating dinner and getting ready for bed, you know, three o'clock is relatively late. There are a zillion little questions that I love to pursue. So I pursue these things through vast volumes of books, through vast volumes of magazines, and through an internet system that I've worked out that provides me with a virtual library that is almost beyond belief. But it's the intensity, the concentration. You could do it too.
+Sharon, intensive research, extremely intensive research, curiosity that won't quit. I mean, it's terrible sometimes. At 3 in the morning, when I know I should be eating dinner and getting ready for bed, you know, three o'clock is relatively late. There are a zillion little questions that I love to pursue. So I pursue these things through vast volumes of books, through vast volumes of magazines, and through an internet system that I've worked out that provides me with a virtual library that is almost beyond belief. But it's the intensity, the concentration. You could do it too.
 
 [03:00:19] Caller 5 (Sharon):  
 Oh, you have some fabulous things that you have come up with. Just listening to you tonight has just been amazing. Listening. Yeah, I know. I could. I probably could do it too if I had the things to do it and the willpower to get off my butt and do it. But yeah, it would be wonderful to dig into some of this stuff and all the information you had on the airplanes just fascinated me.

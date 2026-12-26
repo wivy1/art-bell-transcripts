@@ -520,7 +520,7 @@ My name is Jim, and I'm in Mesa, Arizona.
 All right, Jim.
 
 [01:04:20] Caller 2 (Jim):  
-I have two things relating to, I guess they're balls of light. One, one was an instance where my wife and I and a friend of ours were driving in a car on Interstate 40, like two in the morning, and there was no other cars on the road. We were in the desert in California, approaching Arizona.
+I have two things relating to, I guess they're balls of light. One, one was an instance where my wife and I and a friend of ours were driving in a car on Interstate 40, like 2 in the morning, and there was no other cars on the road. We were in the desert in California, approaching Arizona.
 
 [01:04:41] Art Bell:  
 Yes.

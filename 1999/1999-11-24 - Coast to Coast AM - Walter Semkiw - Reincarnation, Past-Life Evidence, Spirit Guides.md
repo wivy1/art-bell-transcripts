@@ -2364,7 +2364,7 @@ Okay.
 Now we are the number one radio show in Las Vegas. Survey after survey after survey, including this last one, number one.
 
 [02:52:48] Caller 20:  
-Okay. The thing I like about you being on one hundred five one is I actually get your program all the way from eight p.m. till three in the morning.
+Okay. The thing I like about you being on one hundred five one is I actually get your program all the way from 8 p.m. till 3 in the morning.
 
 [02:52:56] Art Bell:  
 Oh, I know.

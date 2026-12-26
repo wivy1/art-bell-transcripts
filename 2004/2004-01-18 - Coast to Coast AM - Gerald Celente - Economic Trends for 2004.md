@@ -545,10 +545,10 @@ Good morning. Thank you for having me.
 It is morning where you are. You're in New York, right?
 
 [00:46:03] Gerald Celente:  
-It's about two in the morning.
+It's about 2 in the morning.
 
 [00:46:04] Art Bell:  
-Two in the morning, and so you're wide awake enough to be doing this.
+2 in the morning, and so you're wide awake enough to be doing this.
 
 [00:46:07] Gerald Celente:  
 Oh yeah.

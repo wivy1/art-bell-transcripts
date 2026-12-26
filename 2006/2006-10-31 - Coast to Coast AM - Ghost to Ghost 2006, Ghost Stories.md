@@ -517,7 +517,7 @@ So then I didn't know what to do. I was going to scream. I didn't, but then I di
 Yes, yes, yes.
 
 [01:08:26] Caller 9 (Beatrice):  
-So then, finally, he gets the bag and he goes out the door, and goes and meets his friend, I guess. And I got up and I called the police, and they, you know, they came around and stuff and looked, but there wasn't anybody there. So in the morning, because this was like it one or two in the morning. So in the morning, the deadbolt on my well, it wasn't a deadbolt; it was like a the chain lock.
+So then, finally, he gets the bag and he goes out the door, and goes and meets his friend, I guess. And I got up and I called the police, and they, you know, they came around and stuff and looked, but there wasn't anybody there. So in the morning, because this was like it 1 or 2 in the morning. So in the morning, the deadbolt on my well, it wasn't a deadbolt; it was like a the chain lock.
 
 [01:08:55] Art Bell:  
 Oh, of course, yes.
