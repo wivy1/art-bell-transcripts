@@ -285,10 +285,10 @@ Are they going to let you be the guy who removes his finger from the dike and st
 [00:25:34] Peter Gersten:  
 Well, I would think so. I would in choreographing this script before I came into this 3D reality. I would think that that would be part of the script I would do for myself. In auditioning for the role of the UFO lawyer, I think that was one of the you know things I had to audition for. So with my creativity and imagination, sure, I would program that into my cosmic computer program when I came down here and became the UFO lawyer. Why not?
 
-Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Rowland. It's unbelievable, and you are a main co-conspirator in this whole
+Why not? To me, and you're part of it. If it wasn't for you, Cause wouldn't be where it is today, and we wouldn't have those people in the courtroom. Because it was in January of 1998, after being on your program, that I resurrected Cause and made it an internet organization with a website that is now you know, with the same web wizard Keith Rowland. It's unbelievable, and you are a main co-conspirator in this whole thing.
 
 [00:26:22] Art Bell:  
-Thing. God, I hate that language. Main co-conspirator. Yeah, I guess I am. Well, I hope that it results in something. Anything. What is the most likely, or in order of likelihood, what are the most prominent possibilities of resolution here or next step?
+God, I hate that language. Main co-conspirator. Yeah, I guess I am. Well, I hope that it results in something. Anything. What is the most likely, or in order of likelihood, what are the most prominent possibilities of resolution here or next step?
 
 [00:26:51] Peter Gersten:  
 As you mentioned, there's plenty evidence out there that the object exists-reliable, responsible, credible evidence.
@@ -300,10 +300,10 @@ Sure.
 But that's not the issue. The issue is, separate and aside from whether the object exists, is whether a reasonable search. That's the law. All they have to do is a reasonable search, not an exhaustive search. A reasonable search. So the question is, and they have to accept. The judge has to accept the affidavits from the DOD in good at face value. In other words, unless I can raise an issue of bad faith, then they're presumed to have good faith, and the lawsuit's dismissed. So I'm hoping that that this SD Form 472, as well as the other arguments I made about the predisposition of the DOD prior to any appeal on my part, they they they ignored my initial appeal. They saw Citizens Against UFO Secrecy, and that was enough to send me a denial without even doing a search. So hopefully my arguments were persuasive, and if they were, then the court can do several things. And it wasn't until I suggested that they not rule that the judge not rule on the motion until 90 days and allow me to assist the agency in trying to find the documents. And if I can't get any closer in 90 days, come in and dismiss it. What's the sense? They say they can't find it. I don't can't tell them where to look. Dismiss it. He started making notes. He started writing a little bit for the first time. So I don't know. I'm very hopeful. He was very receptive.
 
 [00:28:24] Art Bell:  
-So you gave him what you really did was give him an
+So you gave him what you really did was give him an out.
 
 [00:28:26] Peter Gersten:  
-Out. Exactly.
+Exactly.
 
 [00:28:27] Art Bell:  
 Uh huh.
@@ -697,19 +697,19 @@ Right.
 Yeah.
 
 [01:07:51] Joel Rothschild:  
-Okay. Year after he dies, I'm in a thrift store, going through a bunch of old books. I found I find a book called The Wealth of Friendship from 1878, compilation of quotes. Take buy it for a buck. Take it home. Reading it. Get to the middle of the book. There's a bookmark, acid etched and stuck on the page. One quote in the entire book was underlined: "Meeting is the beginning of parting." Is it a coincidence? You tell me.
+Okay. Year after he dies, I'm in a thrift store, going through a bunch of old books. I found I find a book called The Wealth of Friendship from 1878, compilation of quotes. Take buy it for a buck. Take it home. Reading it. Get to the middle of the book. There's a bookmark, acid etched and stuck on the page. One quote in the entire book was underlined: "Meeting is the beginning of parting." Is it a coincidence?
 
 [01:08:22] Art Bell:  
-I I I
+Um...
 
-[01:08:24] Joel Rothschild:  
-Had
+[01:08:22] Joel Rothschild:  
+You tell me. I had...
 
 [01:08:24] Art Bell:  
-To me it would not be no
+To me it would not be, no. To me it would not be.
 
 [01:08:26] Joel Rothschild:  
-To me it would not be. I had so many events like that.
+I had so many events like that.
 
 [01:08:29] Art Bell:  
 Impossible.
@@ -951,16 +951,16 @@ What is your email address?
 It's a book for all at AOL.
 
 [01:27:45] Art Bell:  
-A book for number
+A book for all?
 
 [01:27:46] Joel Rothschild:  
-Four. A book for
+Number four. A book for all.
 
 [01:27:48] Art Bell:  
-All. Oh, the number four.
+Oh, the number four. Okay.
 
 [01:27:49] Joel Rothschild:  
-Okay. Yeah, at AOL or `joelrothschild.com`. I have a website.
+Yeah, at AOL or `joelrothschild.com`. I have a website.
 
 [01:27:53] Art Bell:  
 Okay, `abook4all@aol.com`.
@@ -969,19 +969,19 @@ Okay, `abook4all@aol.com`.
 Right.
 
 [01:27:58] Art Bell:  
-Okay. There's
+Okay.
 
 [01:28:00] Joel Rothschild:  
-Also another one. `onegoodbook@aol.com`
+There's also another one. `onegoodbook@aol.com` also. Got a couple...
 
 [01:28:04] Art Bell:  
-Also. One good book?
+One good book?
 
 [01:28:04] Joel Rothschild:  
-Yeah.
+Yeah. O-N-E, one good book.
 
 [01:28:05] Art Bell:  
-Oh, any one good book? Oh, okay. Actually, you spell it out there.
+Oh, okay. Actually, you spell it out there.
 
 [01:28:08] Joel Rothschild:  
 Yeah, that's easier.
@@ -990,10 +990,16 @@ Yeah, that's easier.
 All right.
 
 [01:28:10] Joel Rothschild:  
-But all
+But...
 
 [01:28:11] Art Bell:  
-Right, you said you had begun to form some opinions yourself on the nature of the chronology of how it might happen.
+All right, you said you had begun to form some opinions yourself on the...
+
+[01:28:16] Joel Rothschild:  
+Yeah, I do.
+
+[01:28:17] Art Bell:  
+On the nature of the chronology of how it might happen.
 
 [01:28:20] Joel Rothschild:  
 Well, now we're really we're going down a road with less documentation,
@@ -1316,16 +1322,22 @@ So
 Anyway, after that, needless to say, we were very close friends.
 
 [01:54:56] Art Bell:  
-Wow, that's an amazing story. And he referenced one other story. I don't
+Wow, that's an amazing story. And he referenced one other story.
 
 [01:55:00] Joel Rothschild:  
-Remember which
+I don't remember which one.
 
 [01:55:01] Art Bell:  
-One. I don't either. I heard him say something about. He said the pregnant woman. Then he said something else as well. I wish you could tell that story. So there must be a lot of stories in your book.
+Yeah, I don't either. I heard him say something about. He said the pregnant woman. Then he said something else as well. I wish you could tell that story. So there must be a lot of stories in your book.
 
 [01:55:11] Joel Rothschild:  
-Well, there was a good year and a half of psychic events, and you know, involving other people as well. Oh, he said the car accident. Yeah, that's it. Okay, the car accident. About a year after Albert died, I was in my new building, and a bunch of us went out on a Saturday night, and I'm sober, and so I was the designated driver, and we're on La Cienega and Santa Monica Boulevard, which is a huge intersection. and about 90 feet before the intersection, I heard Albert's voice say, "Stop the car!" So I slammed on the brakes. Everybody practically had whiplash in the car. Anyway, a few cars passed us. Needless to say, there was a huge accident. One of those great big semi trucks hit a car. Somebody was killed at the scene.
+Well, there was a good year and a half of psychic events, and you know, involving other people as well. Oh, he said the car accident.
+
+[01:55:18] Art Bell:  
+Yeah, that's it.
+
+[01:55:19] Joel Rothschild:  
+Okay, yeah, the car accident. About a year after Albert died, I was in my new building, and a bunch of us went out on a Saturday night, and I'm sober, and so I was the designated driver, and we're on La Cienega and Santa Monica Boulevard, which is a huge intersection. and about 90 feet before the intersection, I heard Albert's voice say, "Stop the car!" So I slammed on the brakes. Everybody practically had whiplash in the car. Anyway, a few cars passed us. Needless to say, there was a huge accident. One of those great big semi trucks hit a car. Somebody was killed at the scene.
 
 [01:56:00] Art Bell:  
 Wow!
@@ -1418,13 +1430,7 @@ Hi, this is Jeremy in Burlington, Vermont.
 Hello, Jeremy. How you doing?
 
 [02:03:26] Caller 4 (Jeremy):  
-Pretty good.
-
-[02:03:27] Art Bell:  
-About
-
-[02:03:28] Caller 4 (Jeremy):  
-A year and a half ago or so, I discovered that I actually had this somewhat of a psychic ability. Pretty much, a friend told me, you know, you got to listen to these signals, pretty much like what your guest was saying. And I was wondering, now since I have these, I can pick up on these things. Would I actually be able to communicate with somebody who's already passed away, or is that along the same lines as that? I'm relatively new to this.
+Pretty good. About a year and a half ago or so, I discovered that I actually had this somewhat of a psychic ability. Pretty much, a friend told me, you know, you got to listen to these signals, pretty much like what your guest was saying. And I was wondering, now since I have these, I can pick up on these things. Would I actually be able to communicate with somebody who's already passed away, or is that along the same lines as that? I'm relatively new to this.
 
 [02:03:49] Joel Rothschild:  
 Asking me?
@@ -1856,10 +1862,10 @@ I wonder if that's a universal truth or an individual truth.
 It's my truth, so it's probably individual. I mean, I don't. I mean, we we we do. You know, we would take an animal out of pain that we wouldn't take a human being out of.
 
 [02:33:37] Art Bell:  
-Yes, we
+Yes, we would.
 
 [02:33:37] Joel Rothschild:  
-Would. I've seen some horrible deaths from cancer and from AIDS, and protracted and long and very ugly. And and I've also seen some deaths where people went a long period of time in their suffering, and was in the room with them when they died, and there was this amazing sense of peace and transition.
+I've seen some horrible deaths from cancer and from AIDS, and protracted and long and very ugly. And and I've also seen some deaths where people went a long period of time in their suffering, and was in the room with them when they died, and there was this amazing sense of peace and transition.
 
 [02:33:58] Art Bell:  
 Have you ever, being with a dying person, and I talk to a lot of people who are with dying people, have you ever actually felt something at the exact moment of transition, at the moment of physical death? Have you ever?
@@ -1962,19 +1968,22 @@ Great question. We one of the strangest things in our relationship is that there
 For no reason at all, and you just run into each other.
 
 [02:39:55] Joel Rothschild:  
-We constantly were having these synchronicities where we were running into each other and odd events like that during our lifetime, during during his lifetime when he was, you know. Yeah, and in
+We constantly were having these synchronicities where we were running into each other and odd events like that during our lifetime, during during his lifetime when he was, you know, here.
 
 [02:40:06] Art Bell:  
-Los Angeles, that's pretty synchronistic. Yeah,
+Yeah, and in Los Angeles, that's pretty synchronistic.
 
 [02:40:08] Joel Rothschild:  
-Yeah, that's pretty key. Lankershim Boulevard in Sun Valley, when you know I live in West Hollywood and he lived in L.A.
+Yeah.
+
+[02:40:09] Caller 16:  
+Yeah, that's pretty key.
+
+[02:40:09] Joel Rothschild:  
+Yeah. Lankershim Boulevard in Sun Valley, when you know I live in West Hollywood and he lived in L.A.
 
 [02:40:15] Caller 16:  
-I
-
-[02:40:15] Joel Rothschild:  
-Really appreciate that.
+I really appreciate that.
 
 [02:40:17] Art Bell:  
 All right, well I really appreciate your call, sir. Thank you. `Amazon.com` has your book.
@@ -1986,12 +1995,16 @@ Mm-hmm. Selling well there.
 Selling well, and I guess selling it's a good deal for people. I tell them that I've got a book up there too, and you can get like a 30% discount or something.
 
 [02:40:36] Joel Rothschild:  
-Yep, they've already put it on sale. It's a brand new book, and they've got it on
+Yep, they've already put it on sale. It's a brand new book, and they've got it on sale.
 
 [02:40:40] Art Bell:  
-Sale.
+Oh, they do it right away, actually,
 
-Oh, they do it right away, actually, from day one. So, did you birth this book with trepidation? Did you? Were you wondering how it would be received?
+[02:40:42] Joel Rothschild:  
+Yeah.
+
+[02:40:42] Art Bell:  
+From day one. So, did you birth this book with trepidation? Did you? Were you wondering how it would be received?
 
 [02:40:51] Joel Rothschild:  
 Wow! Can you imagine, Art? Do you know what it's like to tell the whole world you have AIDS? It's got to be, you know, if you can imagine how scary it is. I mean, and then to then to talk about these things. Yeah, I mean, tremendous trepidation.
@@ -2480,7 +2493,19 @@ So I believe that you are the only other person I have ever heard say this.
 Well, that's lots of people. I think have had it. Sir, lots of people don't say it.
 
 [03:07:39] Caller 23 (Don):  
-Okay. What did you see? At some, at the midpoint, it should have been shown something.
+Okay. What did you see? At some...
+
+[03:07:43] Art Bell:  
+It's not so much...
+
+[03:07:43] Caller 23 (Don):  
+At the midpoint...
+
+[03:07:45] Art Bell:  
+It's not...
+
+[03:07:45] Caller 23 (Don):  
+You should have been shown something.
 
 [03:07:47] Art Bell:  
 No.
@@ -2489,16 +2514,22 @@ No.
 You weren't.
 
 [03:07:48] Art Bell:  
-No. I was. What did you see?
+No.
+
+[03:07:49] Caller 23 (Don):  
+I was.
+
+[03:07:51] Art Bell:  
+What did you see?
 
 [03:07:52] Caller 23 (Don):  
 I don't want to divulge that.
 
 [03:07:55] Art Bell:  
-You don't want
+You don't want to divulge it?
 
 [03:07:56] Caller 23 (Don):  
-to divulge it on your program.
+On your program.
 
 [03:07:58] Art Bell:  
 Why not?

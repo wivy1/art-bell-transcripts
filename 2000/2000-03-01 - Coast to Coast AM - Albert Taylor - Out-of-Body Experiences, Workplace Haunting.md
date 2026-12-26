@@ -533,10 +533,10 @@ Well, like I said, he'll find another one. Well, if he's lucky, he's you know he
 Now, if everything that happened to him had happened to you, and you were in there with those big machines, what would you do?
 
 [00:39:01] Caller 3:  
-Oh, I'd have quit before. I mean, the first first chance I had. I
+Oh, I'd have quit before. I mean, the first first chance I had. I mean...
 
 [00:39:06] Art Bell:  
-Mean, so that would mean that tonight he's got special danger because he's considering, you know, telling the boss that's it. I don't want to wake up crushed or whatever. Wait till crushed. Reminds me of a James Bond movie, you know, where somebody's tied down and the drill motor is slowly coming down toward the eyeball, right? I don't know exactly if it was James Bond, but James Bondish wild card line. You're on the air. Hi.
+So that would mean that tonight he's got special danger because he's considering, you know, telling the boss that's it. I don't want to wake up crushed or whatever. Wake up crushed. Reminds me of a James Bond movie, you know, where somebody's tied down and the drill motor is slowly coming down toward the eyeball, right? I don't know exactly if it was James Bond, but James Bondish wild card line. You're on the air. Hi.
 
 [00:39:38] Caller 4 (Fritz):  
 Hello, dear Art. This is Fritz.
@@ -778,10 +778,10 @@ Yeah. No, I was at Lockheed.
 Lockheed.
 
 [00:56:15] Albert Taylor:  
-Lockheed
+Lockheed Skunk Works.
 
 [00:56:15] Art Bell:  
-Skunk Works. Sorry about that.
+Sorry, sorry about that.
 
 [00:56:17] Albert Taylor:  
 And I've always been, like I said, I I love things that fly, and I love spacecraft. So I left there and I went to the B one bomber program, right when I think President Reagan revised it.
@@ -1728,7 +1728,13 @@ Thank you, Art. You know, Art, I was thinking. You know, you asked me if I. How 
 Well, all right. Here, here. Let's try this approach. When you finally physically die, your soul takes, basically at least for a period of time, a one-way trip, and they all leave at Gate H, right? Now, how do you know? I mean, we've had reports of these really weird vehicles diving into the ocean. How do you know that your vehicle, when you get on at Gate H, is going up versus, you know,
 
 [01:47:36] Albert Taylor:  
-Versus going down the subterranean route?
+Versus going down...
+
+[01:47:39] Art Bell:  
+Yeah.
+
+[01:47:39] Albert Taylor:  
+The subterranean route?
 
 [01:47:41] Art Bell:  
 That's right.
@@ -1737,13 +1743,19 @@ That's right.
 Well,
 
 [01:47:42] Art Bell:  
-I mean, there's
+I mean, if life...
 
 [01:47:43] Albert Taylor:  
-A lot of reasons. If life, if
+There's a lot of reasons.
+
+[01:47:44] Art Bell:  
+If life here...
+
+[01:47:44] Albert Taylor:  
+There's a lot of reasons.
 
 [01:47:45] Art Bell:  
-Life way up there is good and here it's almost hell, then I mean, just figure it out for yourself. You go further down, what do you get? Real hell.
+If life way up there is good and here it's almost hell, then I mean, just figure it out for yourself. You go further down, what do you get? Real hell.
 
 [01:47:53] Albert Taylor:  
 Okay, the the one that convinces me me personally, and not and not that I try to convince anyone else because you can't do that with this kind of information. I mentioned in my book in the chapter a relative encounter, and that is, see, I never believed in ghosts and things like that until I started having these experiences, and then I started having experiences with an aunt of mine who died back in 1982. And I really doubted if it was if it were really her, and eventually I came to accept that it really was whatever was left of what she was, and was something else.
@@ -1863,10 +1875,10 @@ Well, people who have taken LSD in negative circumstances have extremely negativ
 Yeah, you can because you're open to extreme emotional levels, be it fear or love, and when you get into a fear mode, which most of us set off with that foot first, unfortunately, that that sets the tone for the experience, and when that happens, all of a sudden your imagination, because that's something that you really have to control in the out of body experience, because you can really have a negative experience if your imagination runs amok.
 
 [01:53:34] Art Bell:  
-But see, what you're really preaching, though, Al, is I
+But see, what you're really preaching, though, Al, is...
 
 [01:53:37] Albert Taylor:  
-Hope I'm not preaching.
+Well, I hope I'm not preaching.
 
 [01:53:38] Art Bell:  
 Well, well, you know, just saying. What you're really saying is that look, if you have a bad experience, it's all in your head. There's no such real thing as a bad experience. In other words, not really. If if you had have had a bad experience, it's because you brought it on yourself, or because the conditions were bad. There is no such thing as a real bad experience.
@@ -1947,10 +1959,10 @@ Oh Yeah.
 So the five senses automatically we know they don't tell us everything. Even scientists are admitting that 90% of the matter in space is dark matter and something that we can't detect now.
 
 [02:00:20] Art Bell:  
-That's true. They
+That's true. They are.
 
 [02:00:20] Albert Taylor:  
-Are. So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kit and caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
+So there are far more things out there than our puny little five senses can tell us, and through the out of body experience, that's tapping into that sixth or seventh area, and the experience brings on a knowing. It's not about belief because I wasn't a believer. Believe me, I wasn't a believer at all. I didn't buy into any of this stuff, but through the experiences, it has changed my awareness and it has let me know that I took the whole kit and caboodle. I bet the farm on what the five senses were telling me, and I was wrong.
 
 [02:00:51] Art Bell:  
 Bet the farm. Well, look, I fail to understand how you can believe in a creator, how you can believe in angelic beings, and the basic goodness of all that is without belief. There's a ying, there's a yang, there's a good, there's a bad, there's a creator, there's probably an enemy of the creator. I mean, why wouldn't all of that follow that if there's one, there would be the other? Because in every other aspect of life, or even what we know about death, there is both,
@@ -2070,19 +2082,25 @@ Yeah. Oh, tell me about it. Now, can you imagine Hitler's panoramic past life re
 Well, you don't honestly believe Dahmer sprouted wings, do you?
 
 [02:11:33] Albert Taylor:  
-No, I don't think so. But I would hope not. That's not how you get them.
+No, I don't think so. But...
+
+[02:11:36] Art Bell:  
+Well, so then...
+
+[02:11:36] Albert Taylor:  
+I would hope not. That's not how you get them.
 
 [02:11:39] Art Bell:  
 So then he's in Dahmerville, right?
 
 [02:11:41] Albert Taylor:  
-Which
+I...
 
 [02:11:41] Art Bell:  
-Is is sending in.
+Which is synonym for...
 
 [02:11:42] Albert Taylor:  
-I would say he's at the extreme low vibrational level of the astral plane. Extremely low.
+Yeah, I would say he's at the extreme low vibrational level of the astral plane. Extremely low.
 
 [02:11:48] Art Bell:  
 Extremely low.
@@ -2571,16 +2589,16 @@ Hi, Al. Hi, Art. Hello. Oh, this is great. Get a make a short experience and fin
 Watcher guide, definitely makes sense. Each one of us has this thing that is looking out for our well-being. Kind of like we're the kids playing in the sandbox, and the teacher is standing over the yard, making sure we don't hurt ourselves. Every one of us. I didn't believe it, but everybody who's had these kind of beyond the physical experiences reports a presence or some being of some sort being there.
 
 [02:40:57] Art Bell:  
-But but something that you would more likely call an angel or a watcher. I would
+But but something that you would more likely call an angel or a watcher.
 
 [02:41:01] Albert Taylor:  
-Say that because
+I would say that because
 
 [02:41:02] Art Bell:  
-I don't think of it as a ghost or a
+These are just words.
 
 [02:41:03] Albert Taylor:  
-Deceased person.
+I don't think of it as a ghost or a deceased person.
 
 [02:41:04] Art Bell:  
 These are just words, not somebody who has been on Earth previously, right?
@@ -2589,10 +2607,19 @@ These are just words, not somebody who has been on Earth previously, right?
 Right. Correct.
 
 [02:41:08] Art Bell:  
-So like a used soul dealer.
+So like a used...
+
+[02:41:08] Caller 8:  
+And this person...
+
+[02:41:09] Art Bell:  
+A used soul dealer.
+
+[02:41:11] Albert Taylor:  
+Correct.
 
 [02:41:11] Caller 8:  
-Yeah. This person had died a Taylor. Person had died a rather unfortunate death, and I have been very unhappy about her death for a long time. And I all of a sudden feel a lot better now.
+Yeah. This person had died a rather unfortunate death, and I have been very unhappy about her death for a long time. And I all of a sudden feel a lot better now.
 
 [02:41:22] Albert Taylor:  
 But you know, she has not just ceased to exist.
@@ -3004,10 +3031,22 @@ Well, if they're going to come and fool you and be full of light and sweet words
 I know because
 
 [03:06:11] Art Bell:  
-Because of
+Because of what?
 
 [03:06:12] Caller 14 (Andrew):  
-What? You have experienced the power of the Holy Spirit, which comes from God. There's a difference between that and the creepy crawly feeling you get up the back of your neck when you see one of those in the dark. There's a big difference, and you-I've never gotten the feeling that I've had when I've experienced the Holy Spirit, when I've seen demons. And I see demons often. I-I can see that. Just like your guests can see things. If you're open to the spirit world, you can see things. Well, that's a given.
+When you've experienced the power of the Holy Spirit, which comes from God...
+
+[03:06:16] Art Bell:  
+Mm.
+
+[03:06:17] Caller 14 (Andrew):  
+There's a difference between that and the creepy crawly feeling you get up the back of your neck when you see one of those in the dark. There's a big difference, and you-I've never gotten the feeling that I've had when I've experienced the Holy Spirit, when I've seen demons. And I see demons often. I-I can see that. Just like your guests can see things. If you're open to the spirit world, you can see things.
+
+[03:06:37] Albert Taylor:  
+Well, I...
+
+[03:06:37] Caller 14 (Andrew):  
+And that's a given.
 
 [03:06:38] Albert Taylor:  
 I understand. You know, and and this is the difference between what you're sharing with me and what I'm sharing with you is that it's not something I read. It has nothing to do with what someone told me because I didn't believe in any of the stuff. I'm not what you would say a relig a religious person in any way, shape, or form. I'm a scientist, and that's where I've been for a lot, a lot of years. The and and I looked at this as just an experiment, and that's it. I had no idea that it was going to change me spiritually, which it has. It has made me more aware of who I am and brought me closer to the God that I truly, truly believe in. So, as a result of that, if you look at the you know they say even if they say you will be judged by the fruits of your labor, if you look at the impact that it's had on me, I get letters from a lot of wonderful people who are out there discovering who they really are, and they're using this knowledge to go out and assist other people, and to really do things like like Dannion, for instance, where he's involved in hospice programs, where he believes that no one should die alone. I can't see that being a negative thing. Me myself, I'm I've been involved in the hospice, and I've been involved in feeding the homeless. I can't see that as a negative thing.
@@ -3181,10 +3220,16 @@ Something was on my front lawn. There was something parked out on the front lawn
 You should be talking to Whitley.
 
 [03:19:16] Caller 16 (Steve):  
-I'm beginning to think so. I'm not sure whether these things were, you know, like the strange thing was. All of a sudden, I woke up again, and I'm sitting up in the bed next to my wife, and I'm going, "Where the hell was I just now? " There
+I'm beginning to think so. I'm not sure whether these things were, you know, like the strange thing was. All of a sudden, I woke up again, and I'm sitting up in the bed next to my wife, and I'm going, "Where the hell was I just now?"
+
+[03:19:29] Albert Taylor:  
+Ah.
+
+[03:19:29] Art Bell:  
+Mm-hmm.
 
 [03:19:30] Albert Taylor:  
-Wasn't any mud on your shoes, was there?
+There wasn't any mud on your shoes, was there?
 
 [03:19:32] Caller 16 (Steve):  
 No. Not that I can remember. And for the musical suggestion, or when you get a doomsayer on there, Eve of Destruction, was it Sergeant Barry Sadler or Standler? I'm not sure the name.

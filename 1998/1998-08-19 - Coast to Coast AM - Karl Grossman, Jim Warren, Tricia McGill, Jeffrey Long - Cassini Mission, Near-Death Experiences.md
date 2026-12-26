@@ -53,7 +53,7 @@ That's right. Oh, by the way, Karl, before we move forward, since you mentioned 
 Oh, well, that's the irony. This is Monday when Jim called me, and what I was working on then Monday was work on August 18th, Tuesday which was, well not a day before yesterday, but essentially yesterday, depending on your time zone. That's exactly a year before the flyby.
 
 [00:08:28] Art Bell:  
-So it's
+So it's one...
 
 [00:08:28] Karl Grossman:  
 On August 18th of 1999. Cassini, with its 72.3 pounds of plutonium dioxide, is NASA isn't stopped, and there's a big effort now to try to stop NASA, and people should join in. In my judgment, isn't stopped. They're going to have this Cassini probe come hurtling back at the Earth for a gravity assist maneuver.
@@ -692,10 +692,16 @@ Okay, since we don't have our website up, they can write to us at NDERF. I mean,
 N- no, slower. N D
 
 [01:00:29] Tricia McGill:  
-E R F
+E R F.
 
 [01:00:30] Art Bell:  
-E R F yes.
+E R F.
+
+[01:00:31] Tricia McGill:  
+Mm-hmm.
+
+[01:00:31] Art Bell:  
+Yes.
 
 [01:00:32] Tricia McGill:  
 NDERF, P.O. Box 36543, Las Vegas, Nevada 89133.
@@ -1169,16 +1175,16 @@ Yes, I am.
 All right, Doctor McGill. We're about to talk about this very controversial new drug, which we are going to call Drug X. We're not going to call it anything else. But before we do, you said you had an NDE. You wanted to describe that in itself is very controversial, and people. I guess you better brace yourselves for what you're about to hear, Doctor.
 
 [01:39:33] Tricia McGill:  
-Well, okay. I'm going to try to put this as tactfully as possible. But a NDE was reported to me several years ago. This gentleman was quite high up in his church's order, if you follow me, he
+Well, okay. I'm going to try to put this as tactfully as possible. But a NDE was reported to me several years ago. This gentleman was quite high up in his church's order, if you follow me.
 
 [01:39:47] Art Bell:  
-Was a minister.
+He was a minister.
 
 [01:39:48] Tricia McGill:  
-Well, actually, he was.
+Well, actually, he was... Yeah, even above that.
 
 [01:39:51] Art Bell:  
-Yeah, even about that, you can say what he was. Was he a bishop or something?
+Yeah, you can say what he was. Was he a bishop or something?
 
 [01:39:56] Tricia McGill:  
 In the Catholic Church, yes. Okay, you forced me to say it. I was going to try to be very vague, but yes, he was. He was quite high up, and he just thought he was automatically going to have this wonderful, you know, life review, and that he was just going to be ushered directly right into the throne of heaven, so to speak.
@@ -2681,13 +2687,19 @@ Thank you. The whole issue. Thank you. That is true.
 My opinion.
 
 [03:04:58] Art Bell:  
-I've had clerics on here who have fully admitted to me that in fact man made that decision.
+I've had clerics on here who have fully admitted to me that in fact man made that decision. Man...
 
 [03:05:06] Tricia McGill:  
-Man. Man.
+Man.
 
 [03:05:07] Art Bell:  
-Made the decision to take the references out to reincarnation.
+Made the decision
+
+[03:05:07] Tricia McGill:  
+Absolutely.
+
+[03:05:08] Art Bell:  
+To take the references out to reincarnation.
 
 [03:05:11] Tricia McGill:  
 Exactly, because you know why?

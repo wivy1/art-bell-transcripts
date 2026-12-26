@@ -425,13 +425,13 @@ I peripherally looked at it, turned it over to my staff who deals with these kin
 Sure.
 
 [00:45:29] Elizabeth Clare Prophet:  
-And I decided to just quit it. You know, I don't have to hear about these things. I certainly was concerned, very concerned about this event happening. However,
+And I decided to just quit it. You know, I don't have to hear about these things. I certainly was concerned, very concerned about this event happening, however.
 
 [00:45:39] Art Bell:  
-Of course, there's no
+Of course. I...
 
 [00:45:40] Elizabeth Clare Prophet:  
-Question about that.
+There's no question about that.
 
 [00:45:41] Art Bell:  
 All right. So that the audience might understand and I might understand. I read a lot of the Heaven's Gate material, and frankly, there is not a lot of difference in terms of what they believed regarding planes of existence and some of what you talk about. What is the difference between the path that they took and the path that you are on?
@@ -536,16 +536,16 @@ Well, they may be right.
 Yes.
 
 [00:55:26] Art Bell:  
-Or perhaps everybody is the victim. They've decided that at least some of them, no doubt, the elite shall survive. And to some degree, then it is fair to say that what you have built in Montana is your own, what your ex-husband, your former husband, told you to do. To
+Or perhaps everybody is the victim. They've decided that at least some of them, no doubt, the elite shall survive. And to some degree, then it is fair to say that what you have built in Montana is your own, what your ex-husband, your former husband, told you to do.
 
 [00:55:52] Elizabeth Clare Prophet:  
-Build a to build our shelters, to be prepared to survive. So many people today in the United States say, "Well, why should we do anything? Because we don't want to be here. We don't want to. We don't want to be in a world that's that's had a Holocaust and all of this fallout on our heads, on our houses, on our people. So we're not going to worry about building shelters. We're not going to worry about the future
+To build our shelters, to be prepared to survive. So many people today in the United States say, "Well, why should we do anything? Because we don't want to be here. We don't want to. We don't want to be in a world that's that's had a Holocaust and all of this fallout on our heads, on our houses, on our people. So we're not going to worry about building shelters. We're not going to worry about the future
 
 [00:56:16] Art Bell:  
-Because
+Mm-hmm.
 
 [00:56:18] Elizabeth Clare Prophet:  
-We don't want to be around.
+Because we don't want to be around."
 
 [00:56:19] Art Bell:  
 Wouldn't want to be in a world with a bunch of dying people and radiation all over the place-that sort of thing.
@@ -731,16 +731,16 @@ I had a question when you were talking about suicide and the souls being stuck, 
 Well, if you want to have children and you can have children, it's important to pray to God and ask God and His angels to intercede in your behalf and to give you a soul who is compatible with your family and whom God wishes to place there.
 
 [01:13:09] Art Bell:  
-In other
+In other words...
 
 [01:13:09] Elizabeth Clare Prophet:  
-Words, I would put it in the hands of God rather than to volunteer for such and such a soul that you really do not even know. God assigns the souls that He sends to us, and He does a very good job of it. So we should take what He sends us in terms of our bearing our children.
+I would put it in the hands of God rather than to volunteer for such and such a soul that you really do not even know. God assigns the souls that He sends to us, and He does a very good job of it. So we should take what He sends us in terms of our bearing our children.
 
 [01:13:28] Art Bell:  
-All right, we talked, Elizabeth, about cloning, and you said that a clone may well not have a soul because that's given by God, not man. That's
+All right, we talked, Elizabeth, about cloning, and you said that a clone may well not have a soul because that's given by God, not man.
 
 [01:13:38] Elizabeth Clare Prophet:  
-True.
+That's true.
 
 [01:13:38] Art Bell:  
 Therefore, is science a blessing as well as a great danger for us? Is there a danger in the path we're on right now, scientifically?
@@ -1057,11 +1057,8 @@ What I what in other words, what I was saying a moment ago, Elizabeth, I don't m
 [01:35:55] Elizabeth Clare Prophet:  
 That's right.
 
-[01:35:55] Art Bell:  
-It's
-
 [01:35:55] Caller 5 (Chris):  
-All the same.
+It's all the same.
 
 [01:35:56] Art Bell:  
 It's all the same. So we really I think have no argument. Do you agree, Elizabeth?
@@ -1136,16 +1133,16 @@ So there you are, sir.
 That's great. So I can see how that would work perfect for me. But what about when I apply it for like nuclear war and stuff like that? Like I don't want it to happen.
 
 [01:38:32] Art Bell:  
-In other words, what can you do to prevent what seems to be?
+In other words, what can you do to prevent what seems to be...
 
 [01:38:35] Caller 6 (Russell):  
-Is it easy because like?
+Is it easy because, like...
 
 [01:38:36] Art Bell:  
-What seems to be the? Much
+What seems to be the inevitable?
 
 [01:38:37] Caller 6 (Russell):  
-Greater.
+I'm becoming so much greater?
 
 [01:38:38] Art Bell:  
 All right. What can he do?
@@ -1433,16 +1430,16 @@ Well, thank you. Now that struck me as somebody who didn't really want to listen
 Okay, let me tell you right now.
 
 [01:57:07] Art Bell:  
-San
+San Diego?
 
 [01:57:08] Elizabeth Clare Prophet:  
-Diego. San Diego, April 12 and and 13.
+San Diego, April 12 and and 13.
 
 [01:57:11] Art Bell:  
 Right.
 
 [01:57:12] Elizabeth Clare Prophet:  
-Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50 off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April 15th and Thursday the 17th in Los Angeles at UCLA, and that's $7 admission fee for the evening for students and professors and whoever else wants to come.
+Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50% off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April 15th and Thursday the 17th in Los Angeles at UCLA, and that's $7 admission fee for the evening for students and professors and whoever else wants to come.
 
 [01:57:58] Art Bell:  
 All right, and your book *Reincarnation: The Missing Link in Christianity* is available Barnes and Noble, just about every place across the country. Is that right? All right, it has been a pleasure having you on. I really want to thank you and let us do it again someday.
