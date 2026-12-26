@@ -502,11 +502,17 @@ All right, hold the story right there. We're at the top of the hour. Rest, relax
 [00:53:46] Jennifer Kinsey:  
 USA Radio Network News. Jennifer Kinsey. Russian space officials say they may delay vital repairs to the Mir space station until a new crew arrives. Officials already delayed the risky repair work once because Mir's Russian commander is suffering from a heart problem. The crew has been working overtime since Thursday, trying to get power back on the craft after a crew member accidentally unplugged a vital cable. NASA manager Frank Culbertson says the crew has a lot of catch-up work to do.
 
-[00:54:27] Frank Culbertson:  
+[00:54:27] Frank Culbertson (recording):  
 There are a number of activities that were delayed, normal maintenance and replacement of components that they do over a continuing basis that they will be busy with today and tomorrow to catch up on since they will not be doing some of the EVA preps.
 
 [00:54:43] Jennifer Kinsey:  
-Hurricane Danny should make landfall again Saturday morning as it moves along the Gulf Coast. The storm took two lives early Friday when it hit the coast of Louisiana. A forecaster at the National Hurricane Center says the storm has changed direction. We're still holding, having hurricane warnings out from Grand Isle, Louisiana, to Destin, Florida, but they could be extended to cover more of western Florida panhandle. The storm poses a threat to Mississippi, Alabama, and Florida. Oklahoma City bombing suspect Terry Nichols is accusing federal prison authorities of violating his constitutional rights. He says prison officials are copying his mail and turning it over to investigators. USA Radio News.
+Hurricane Danny should make landfall again Saturday morning as it moves along the Gulf Coast. The storm took two lives early Friday when it hit the coast of Louisiana. Fiona Horsfall of the National Hurricane Center says the storm has changed direction.
+
+[00:54:56] Fiona Horsfall (recording):  
+We're still holding, having hurricane warnings out from Grand Isle, Louisiana, to Destin, Florida, but they could be extended to cover more of western Florida panhandle.
+
+[00:55:06] Jennifer Kinsey:  
+The storm poses a threat to Mississippi, Alabama, and Florida. Oklahoma City bombing suspect Terry Nichols is accusing federal prison authorities of violating his constitutional rights. He says prison officials are copying his mail and turning it over to investigators. USA Radio News.
 
 [00:56:26] Jennifer Kinsey:  
 The continuing problems aboard the space station Mir have triggered concerns over cooperation with the Russians and expenses in manned space flights in general. U.S. A. Connie Lawn has more.
@@ -520,7 +526,7 @@ Flight attendants working in smoky aircraft cabins face more exposure to cancer-
 [00:57:55] Jennifer Kinsey:  
 If your name is Linda, why aren't you in Davenport, Iowa, this weekend with all the other Lindas? It's the tenth annual get together of the group Linda involved in Network Development Association. Friday's concert was a fundraiser for the Quad Cities chapter of Gilda's Club, an activity center for cancer patients and their families. Chairwoman Linda Swafford says everyone is having a great time.
 
-[00:58:18] Linda Swafford:  
+[00:58:18] Linda Swafford (recording):  
 Right now it's like mass confusion. It's like a family getting back together on a reunion. We have a great time.
 
 [00:58:24] Jennifer Kinsey:  
@@ -932,9 +938,15 @@ Sure thing. Absolutely. Just it's because no one's going to know about it but us
 I'll tell you what. I'm going to advise the audience. I'll hold tight, Dannion, at the top of the hour. I'm going to advise the audience. Like get a piece of paper or something. This is going to be a really good deal. So we'll get you the details on this. Both books. These are two monstrous books. Saved by Light, millions and millions. At Peace in the Light, and he's talking about both books. So we'll get to the details on that. Go get a pencil and a piece of paper. Dannion Brinkley is my guest. There's more to come. This is CBC.
 
 [01:53:59] Jennifer Kinsey:  
-USA Radio Network News. This is Jennifer Kinsey. Hurricane Danny is still swirling in the Gulf Coast. In the last few hours, torrential rains and whipping winds have been lashing the coast from Mississippi to Florida. The storm's slow but erratic path could make for a big mess in Alabama and Florida. There's a possibility of 10 to 20 inches, and locally that could be higher. And in addition to that, wherever the storm comes ashore, there could be a four to five feet above normal storm surge. The storm is expected to come ashore again early Saturday morning near Alabama's border with Florida. A reception Friday in New York brought together the family members of victims on board TWA Flight 800 with the volunteers who searched for their bodies. Arielle Becker sent a heartfelt thank you to the people who spend day and night searching for victims.
+USA Radio Network News. This is Jennifer Kinsey. Hurricane Danny is still swirling in the Gulf Coast. In the last few hours, torrential rains and whipping winds have been lashing the coast from Mississippi to Florida. The storm's slow but erratic path could make for a big mess in Alabama and Florida.
 
-[01:54:51] Arielle Becker:  
+[01:54:16] Fiona Horsfall (recording):  
+There's a possibility of 10 to 20 inches, and locally that could be higher. And in addition to that, wherever the storm comes ashore, there could be a four to five feet above normal storm surge.
+
+[01:54:27] Jennifer Kinsey:  
+The storm is expected to come ashore again early Saturday morning near Alabama's border with Florida. A reception Friday in New York brought together the family members of victims on board TWA Flight 800 with the volunteers who searched for their bodies. Arielle Becker sent a heartfelt thank you to the people who spend day and night searching for victims.
+
+[01:54:51] Arielle Becker (recording):  
 You reached out to us. You became our hands, our eyes, our hearts. When we couldn't be there, you were there for us. And every one of us thanks you from the bottom of our hearts.
 
 [01:55:04] Jennifer Kinsey:  
@@ -952,7 +964,7 @@ House and Senate negotiators are trying to get things moving on a balanced budge
 [01:57:55] Jennifer Kinsey:  
 The man who discovered the comet that slammed into Jupiter 3 years ago has died. Astronomer Eugene Shoemaker died in a car accident Friday in Australia. Shoemaker and teammate David Levy discovered Shoemaker-Levy nine, an asterisk comet that broke up as it approached Jupiter. Edward Bowell, acting director at the observatory where Shoemaker was based, says the astronomer's contributions made a big difference in space science.
 
-[01:58:22] Edward Bowell:  
+[01:58:22] Edward Bowell (recording):  
 Nowadays we receive pictures from Mars from the Pathfinder mission, where a robot is looking for rocks And perhaps that mission wouldn't have happened without Gene and his great forward-looking thoughts on the way planetary science could develop.
 
 [01:58:42] Jennifer Kinsey:  
@@ -1353,13 +1365,13 @@ All right, Dannion, we're at the top of the hour. Hang tight. We'll be right bac
 [02:53:58] Jennifer Kinsey:  
 USA Radio Network News. This is Jennifer Kinsey. Packing winds up to 75 miles an hour, Hurricane Danny is making its way across the Gulf Coast. Hurricane warnings are posted from Mississippi to the Florida Panhandle, while residents are preparing for the worst. Dennis Payne, manager of a beachfront restaurant in Pensacola, Florida, says the whole community is ready for whatever the storm may bring.
 
-[02:54:21] Dennis Payne:  
+[02:54:21] Dennis Payne (recording):  
 After Opal, we just really came together as community, and it's constantly reflected any time anything comes up on this island.
 
 [02:54:29] Jennifer Kinsey:  
 The storm is expected to make landfall sometime Saturday morning near the Florida-Alabama border. Republican leaders are pressing House and Senate negotiators to get going on a final tax bill. The bill will include the first tax cut for Americans in 16 years. Senate Minority Leader Daschle wants to expand that tax cut.
 
-[02:54:47] Tom Daschle:  
+[02:54:47] Tom Daschle (recording):  
 We want those at the very top to benefit, but we don't want them to be the only beneficiaries. We want that beneficiary scale, that that array of benefits to be every bit as evident for somebody making $20,000 as someone making $200,000.
 
 [02:55:05] Jennifer Kinsey:  
@@ -1374,7 +1386,7 @@ A minor radiation leak and a new reactor at the world's largest nuclear power pl
 [02:57:55] Jennifer Kinsey:  
 Family members of the people who died on TWA Flight Eight Hundred gave a big thank you to all the people who supported them during their search for victims. Family and friends gathered in Long Island for a reception to honor the volunteers. New York City Police Diver Keith Duval was one of the volunteers who came.
 
-[02:58:13] Keith Duval:  
+[02:58:13] Keith Duval (recording):  
 They're really interested in you know how we're actually handling it, but it's actually role reversal. You know we were there to support them, and they had the more difficult aspect of the whole entire tragedy, and we were just there as support.
 
 [02:58:26] Jennifer Kinsey:  
@@ -1876,13 +1888,13 @@ Dannion, watch it. Hold tight. Top of the hour. This is CBC.
 [03:53:54] Jennifer Kinsey:  
 USA Radio Network News. This is Jennifer Kinsey. Hurricane Danny is expected to make landfall sometime Saturday morning near the Alabama-Florida border. Robert Moore and his family decided Orange Beach near the border wasn't the place to stay for a long weekend.
 
-[03:54:14] Robert Moore:  
+[03:54:14] Robert Moore (recording):  
 Unfortunate, but it doesn't look like things are going to get better here just for three days. No use spending them in the room.
 
 [03:54:22] Jennifer Kinsey:  
 A storm already hit shore in Louisiana, taking two lives. In the last few hours, torrential rains and high winds have whipped the coast of Mississippi and Florida. Vital repairs needed on the space station Mir may have to wait. Russian officials are thinking about putting off the risky repair work until a new crew arrives. This after the current crew accidentally unplugged a vital cable, shutting off all power to Mir. NASA's Frank Culbertson says the final decision will be made in a couple of days.
 
-[03:54:51] Frank Culbertson:  
+[03:54:51] Frank Culbertson (recording):  
 Actual amount of the delay will be determined next Monday. They have their own flight readiness review next Monday morning, and at that time they will announce when the EVA will occur.
 
 [03:55:02] Jennifer Kinsey:  
@@ -1900,7 +1912,7 @@ Former tobacco industry leaders who blew the whistle on the industry are questio
 [03:57:55] Jennifer Kinsey:  
 Prosecutors in California have filed child abuse charges against the mother of a 13-year-old girl who died from heart failure. Authorities say the 680 pound teenager was living in filth before she passed away. Police say the mother did nothing to curb her daughter's weight, but a neighbor of the family says the girl's mother did try to help her exercise.
 
-[03:58:15] Neighbor of the family:  
+[03:58:15] Unknown Speaker 1 (recording):  
 My mom used to take her to the pool, like help her exercise or whatever. You know, afterwards she just stopped doing it.
 
 [03:58:22] Jennifer Kinsey:  

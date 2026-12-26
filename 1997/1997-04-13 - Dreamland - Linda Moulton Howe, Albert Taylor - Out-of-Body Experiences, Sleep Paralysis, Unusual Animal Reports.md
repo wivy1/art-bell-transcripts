@@ -107,7 +107,13 @@ Well, it would be extraordinary, and as the NTSB guy said there is no precedent.
 Oh, I do too.
 
 [00:18:41] Linda Moulton Howe:  
-Well, and now we go to December on Thursday, December 12th at five thirty-eight in the morning, about 15 miles southwest of the Long Island town of Easthampton, a Saudi Arabian Airlines pilot at twelve thousand feet, very near where TWA eight hundred exploded, saw a quote green flare that seemed to be a steady point source of light, which means it was not a streak. And now the March 17th, 1997 incident surfaces in which four different flight crews saw a rocket or missile-like object moving over heavily populated New York City. If someone knows what this was, they aren't talking. The Federal Bureau of Investigation has interviewed all the pilots and crews in each of these sightings that I've mentioned, and about the multiple flight crew reports on March 17, James Kallstrom, the FBI's chief investigator of the TWA 800 explosion, said, "Quote, obviously anything that anyone sees in the sky, we're going to take seriously and we're going to look at it. The FBI and NTSB, working together, don't have any reason to think that those were missiles." Unquote. So, what looks like a missile flying over Manhattan and Long Island? An FAA spokesman said it is clear that airline and other pilots are paying more attention to the skies in the New York area, and the possibility that a missile of some sort from an unknown source was responsible for that explosion in July has not been ruled out. And now we are at at least eight pilots and crew since July 17th, 1996, who have reported missiles or rocket like objects or green lights or green flares on the east coast. And I would welcome any information from our listeners about any of these particular incidents, if they have any, or any other similar sightings that have not been reported. And my fax number is area code two one five four nine one nine eight four two. At area code two one five four nine one nine eight four two, and my mailing address is post office box three hundred in Jamison, Pennsylvania, PA, code one eight nine two nine. That's post office box three hundred, Jamison, Pennsylvania one eight nine two nine. And Art, you might get something else too on coast to coast or anything. I think that there is something very strange. Is seems to be building up as a pattern here.
+Well, and now we go to December on Thursday, December 12th at five thirty-eight in the morning, about 15 miles southwest of the Long Island town of Easthampton, a Saudi Arabian Airlines pilot at twelve thousand feet, very near where TWA eight hundred exploded, saw a quote green flare that seemed to be a steady point source of light, which means it was not a streak. And now the March 17th, 1997 incident surfaces in which four different flight crews saw a rocket or missile-like object moving over heavily populated New York City. If someone knows what this was, they aren't talking. The Federal Bureau of Investigation has interviewed all the pilots and crews in each of these sightings that I've mentioned, and about the multiple flight crew reports on March 17, James Kallstrom, the FBI's chief investigator of the TWA 800 explosion, said, "Quote, obviously anything that anyone sees in the sky, we're going to take seriously and we're going to look at it. The FBI and NTSB, working together, don't have any reason to think that those were missiles." Unquote. So, what looks like a missile flying over Manhattan and Long Island? An FAA spokesman said it is clear that airline and other pilots are paying more attention to the skies in the New York area, and the possibility that a missile of some sort from an unknown source was responsible for that explosion in July has not been ruled out. And now we are at at least eight pilots and crew since July 17th, 1996, who have reported missiles or rocket like objects or green lights or green flares on the east coast. And I would welcome any information from our listeners about any of these particular incidents, if they have any, or any other similar sightings that have not been reported. And my fax number is area code 215-491-9842.
+
+[00:20:44] Art Bell:  
+Mm-hmm.
+
+[00:20:45] Linda Moulton Howe:  
+At area code 215-491-9842, and my mailing address is post office box three hundred in Jamison, Pennsylvania, PA, code one eight nine two nine. That's post office box three hundred, Jamison, Pennsylvania one eight nine two nine. And Art, you might get something else too on coast to coast or anything. I think that there is something very strange. Is seems to be building up as a pattern here.
 
 [00:21:21] Art Bell:  
 Oh, I agree. I think is there some way to check Linda and reference pilot reports of those sorts of things in other geographic areas?
@@ -418,7 +424,13 @@ I think it possibly could, but I don't think it is. It was in my lifetime or eve
 Okay,
 
 [00:50:11] Art Bell:  
-You are familiar, are you not, with the ascended masters business,
+You are familiar, are you not, with the ascended masters
+
+[00:50:14] Albert Taylor:  
+Mm-hmm.
+
+[00:50:15] Art Bell:  
+Business?
 
 [00:50:15] Albert Taylor:  
 Somewhat, yes.
@@ -480,7 +492,7 @@ Still not even.
 [00:54:20] Ron Claiborne:  
 At a church service today in Hard Hit Ada, Minnesota, the strain, the stress of a difficult week could be seen on the faces, could be heard in the voices.
 
-[00:54:29] Unknown Speaker 9:  
+[00:54:29] Unknown Speaker 9 (recording):  
 The flood came, flowed past my door. I did not ask why. I asked for strength. I asked for help. She gave it to me.
 
 [00:54:40] Ron Claiborne:  
@@ -586,13 +598,49 @@ Guys. Right. He's going to get it anyway. That that particular prayer I think ki
 Well, having said that, before the top of the hour, we never. You know, I'm coming back to it. I said, did you ever have a bad experience? And you said yes. And you said, but it was my own fault. So tell us about that, please.
 
 [01:08:17] Albert Taylor:  
-Well, I can tell you about. I mean, mine wasn't that bad. What I imagined, I imagined something ominous. The first thing, this is how it happened. I came out of the body. I rose above the body, and I, I sensed there was another being or entity in the room. I couldn't see it, but I could definitely feel it. And you have more senses than the five senses you have in the physical body. Okay. So upon sensing this entity in the room, which I found out later was my guide, I started projecting all kinds of things on it. All kinds of ideas started whipping through my head. You know, I'm a product of Hollywood, so I started thinking about all the horror movies that I'd seen, and just thinking about it, I started projecting this image on my particular guide, so of course what I saw, which was very very scary and frightening, basically was something that I projected. It caused me to have so much fear that I went back into the body. So and so what what I did is to prove that that's what I was doing is I would experiment while out of the body at later dates on creating things. I think of something and it would immediately I could perceive it or Albert it would appear
+Well, I can tell you about. I mean, mine wasn't that bad. What I imagined, I imagined something ominous. The first thing, this is how it happened. I came out of the body. I rose above the body, and I, I sensed there was another being or entity in the room. I couldn't see it, but I could definitely feel it. And you have more senses than the five senses you have in the physical body. Okay. So upon sensing this entity in the room, which I found out later was my guide, I started projecting all kinds of things on it. All kinds of ideas started whipping through my head. You know, I'm a product of Hollywood, so I started thinking about all the horror movies that I'd seen, and just thinking about it, I started projecting this image on my particular guide, so of course what I saw, which was very very scary and frightening, basically was something that I projected. It caused me to have so much fear that I went back into the body. So and so what what I did is to prove that that's what I was doing is I would experiment while out of the body at later dates on creating things. I
+
+[01:09:20] Art Bell:  
+What-
+
+[01:09:20] Albert Taylor:  
+Think of something and it would immediately I could perceive it or
+
+[01:09:23] Art Bell:  
+Albert.
+
+[01:09:23] Albert Taylor:  
+It would appear.
 
 [01:09:24] Art Bell:  
-Albert yes what did you see
+Albert.
+
+[01:09:24] Albert Taylor:  
+Yes.
+
+[01:09:24] Art Bell:  
+What did you see?
 
 [01:09:26] Albert Taylor:  
-Ah come on I tell you it was this dark large scary figure I I you know things that nightmares are made of even you may even want to say the bookie man I remember it but I perceived it and I also thought it was coming after me but all of this was because I was projecting Like I said, when you leave the body, all of a sudden you are a genie. If you don't realize that, you can scare yourself, and happens to a lot of people. But once you really understand that you have that capability, even if you begin to scare yourself and you know that what's going on, you can stop it and change the whole experience.
+Ah.
+
+[01:09:27] Art Bell:  
+Come on.
+
+[01:09:28] Albert Taylor:  
+I'd say it was this dark large scary figure I I you know things that nightmares are made of even you may even want to say the boogeyman.
+
+[01:09:38] Art Bell:  
+I remember him.
+
+[01:09:39] Albert Taylor:  
+It- but I perceived it and I also thought it was coming after me but all of this was because I was projecting Like I said, when you leave the body, all of a sudden you are a genie. If you don't realize that, you can scare yourself, and happens to a lot of people. But once
+
+[01:09:54] Art Bell:  
+Huh.
+
+[01:09:54] Albert Taylor:  
+You really understand that you have that capability, even if you begin to scare yourself and you know that what's going on, you can stop it and change the whole experience.
 
 [01:10:03] Art Bell:  
 All right. Let us ask about a little test here.
@@ -930,7 +978,19 @@ Congratulations.
 It's going like crazy.
 
 [01:34:20] Art Bell:  
-One eight hundred for Albert's book, Soul Traveler. 1-800-220-2289. Nine. Correct. Are you ready? Are you ready for some people?
+One eight hundred for Albert's book, Soul Traveler. 1-800-220-2289.
+
+[01:34:27] Albert Taylor:  
+Eight, nine.
+
+[01:34:28] Art Bell:  
+Correct?
+
+[01:34:28] Albert Taylor:  
+Right.
+
+[01:34:29] Art Bell:  
+Are you ready? Are you ready for some people?
 
 [01:34:31] Albert Taylor:  
 Yeah, I just wanted to mention one thing. Last time I was on the show, you wanted I mentioned about my show Beyond Belief, the television show.
@@ -1229,25 +1289,58 @@ No, it was actually a good dream.
 Good.
 
 [01:46:21] Caller 4 (John):  
-It was amazing. It's a mysterious dream. I'm trying to still put together a quick footnote here that relates to it. My father had passed away from cancer in 1979. Since that time, I've been on a my own personal quest to try to communicate in some form, or to just, as we all would like, from loved ones that passed away, to have faith that he is still around or still knows I'm here. And you know, naturally, I like that you know knowledge that I would one day be united with him. I've had maybe a dozen dreams about him in my life, and some of which I've written down. You know, conversations on paper napkins quickly in the middle of the night in a sweat. Okay. Yeah, this one, he appeared and invited me and my sisters to join him for dinner at a restaurant where we used to gather when we were kids down in Sarasota, Florida. And I had on his clothes were a translucent color. His golf clothes. He loved golf. He always said heaven was one big golf course. Is a little sense of humor, but anyway, his facial expression was so clear, and I was so nervous in my dream. I said, "Dad, I need to order a beer. This is unbelievable." He says, "No, no, you don't need that. Just an iced tea will do." And he ordered an iced tea and an orange juice for my sister. And we went on talking. I said, "Dad, this is unbelievable. You don't know what you're doing to my faith." Now, one of the and he
+It was amazing. It's a mysterious dream. I'm trying to still put together a quick footnote here that relates to it. My father had passed away from cancer in 1979. Since that time, I've been on a my own personal quest to try to communicate in some form, or to just, as we all would like, from loved ones that passed away, to have faith that he is still around or still knows I'm here. And you know, naturally, I like that you know knowledge that I would one day be united with him. I've had maybe a dozen dreams about him in my life, and some of which I've written down. You know, conversations on paper napkins quickly in the middle of the night in a sweat. Okay. Yeah, this one, he appeared and invited me and my sisters to join him for dinner at a restaurant where we used to gather when we were kids down in Sarasota, Florida. And I had on his clothes were a translucent color. His golf clothes. He loved golf. He always said heaven was one big golf course. Is a little sense of humor, but anyway, his facial expression was so clear, and I was so nervous in my dream. I said, "Dad, I need to order a beer. This is unbelievable." He says, "No, no, you don't need that. Just an iced tea will do." And he ordered an iced tea and an orange juice for my sister. And we went on talking. I said, "Dad, this is unbelievable. You don't know what you're doing to my faith." Now, one of the-
 
 [01:47:44] Albert Taylor:  
-Appeared to be in the prime of his life too. I would imagine
+And he appeared to be in the prime of his life too, I would imagine.
 
 [01:47:47] Caller 4 (John):  
-He was. Yeah, yeah, he was just 46. I was 18.
+He was. Yeah.
+
+[01:47:47] Albert Taylor:  
+Mm.
+
+[01:47:48] Caller 4 (John):  
+Yeah, he was just 46. I was 18.
 
 [01:47:50] Unknown Speaker 10:  
 Wow.
 
 [01:47:50] Caller 4 (John):  
-And you know, it's been difficult, but we still have our faith. And in any event, a quick footnote here: I had conversations with a priest in the mid '80s about this. We became friends. We talked philosophically for hours, and I've always wondered this. He always said the priest that he could, because of the mysteries of God and the universe, that he could actually call the presence of my father into the room at any given time. He says you're simply not ready, though. He always said that, and I almost I've been. Excuse me, a priest told you that? Yeah, he actually did. I haven't told too many people that.
+And you know, it's been difficult, but we still have our faith. And in any event, a quick footnote here: I had conversations with a priest in the mid '80s about this. We became friends. We talked philosophically for hours, and I've always wondered this. He always said the priest that he could, because of the mysteries of God and the universe, that he could actually call the presence of my father into the room at any given time.
+
+[01:48:16] Albert Taylor:  
+Mm-hmm.
+
+[01:48:17] Caller 4 (John):  
+He says you're simply not ready, though. He always said that, and I almost- I've been-
+
+[01:48:22] Art Bell:  
+Excuse me, a priest told you that?
+
+[01:48:24] Caller 4 (John):  
+Yeah, he actually did. I haven't told too many people that.
+
+[01:48:26] Albert Taylor:  
+Hmm.
 
 [01:48:27] Caller 4 (John):  
-He honestly did, and I've never been able to gather exactly what he meant by that. Well, apparently, apparently, he meant that he could summon
+He honestly did, and I've never been able to gather exactly what he meant by that.
 
-[01:48:36] Art Bell:  
-From the plane that we're talking about tonight. It is the same plane, I believe. Is it not, Albert?
+[01:48:32] Art Bell:  
+Well,
+
+[01:48:32] Caller 4 (John):  
+Whether he-
+
+[01:48:32] Art Bell:  
+Apparently, apparently, he meant that he could summon from the plane that we're talking about tonight.
+
+[01:48:38] Albert Taylor:  
+Yes.
+
+[01:48:39] Art Bell:  
+It is the same plane, I believe. Is it not, Albert?
 
 [01:48:41] Albert Taylor:  
 Yeah, but you know, see, like I said, it's not some place that's off in the distance. It's here and it's right here, and it permeates the physical. So, I would say that most mediums and people that are able to communicate, you know, through clairvoyance or clairaudience, they perceive the person that's there. All right.
@@ -1259,13 +1352,37 @@ All right.
 But here is going to be around you anyway.
 
 [01:49:02] Art Bell:  
-Yeah, but here in the sense that, for example, everybody who's listening to this radio program right now on AM or FM or whatever is listening to something they cannot see. Radio waves, AM, FM-they're all around us.
+Yeah, but here in the sense that, for example, everybody who's listening to this radio program
+
+[01:49:07] Albert Taylor:  
+Mm-hmm.
+
+[01:49:07] Art Bell:  
+Right now on AM or FM or whatever is listening to something they cannot see.
+
+[01:49:13] Albert Taylor:  
+Mm-hmm.
+
+[01:49:13] Art Bell:  
+Radio waves, AM,
+
+[01:49:15] Albert Taylor:  
+Right.
+
+[01:49:15] Art Bell:  
+FM-they're all around us.
 
 [01:49:17] Albert Taylor:  
 Right.
 
 [01:49:17] Art Bell:  
-But we don't know that unless we have a specific electronic device to be able to pick them up. Very specific indeed. Otherwise, we would no more know they're there than the man in the moon.
+But we don't know that unless we have a specific electronic device to be able to pick them up. Very specific indeed.
+
+[01:49:25] Albert Taylor:  
+Right.
+
+[01:49:25] Art Bell:  
+Otherwise, we would no more know they're there than the man in the moon.
 
 [01:49:28] Albert Taylor:  
 Exactly.
@@ -1309,8 +1426,8 @@ Today, my my whole mindset was never make a bogey. If I didn't make a bogey, the
 [01:52:46] Joe Vaughn:  
 That was from the CBS telecast in which Tiger Woods became the first African American and the first Asian American to put on the green jacket of the Masters champion. In the dining room of the Augusta National Golf Club, the meaning was not lost on Isaac Lee, who waits on a mostly white crowd.
 
-[01:53:01] Unknown Speaker 11:  
-You somewhat get tied up and feeling depressed, like maybe you're less than a person, you know, because this is a former plantation, you know that. So I mean, in to see someone black that rides the cage, man, that's just awesome.
+[01:53:01] Isaac Lee (recording):  
+You somewhat get tied up and feeling depressed, like maybe you're less than a person, you know, because this is a former plantation, you know that. So I mean, and to see someone black that rise to the occasion, man, that's just awesome.
 
 [01:53:15] Joe Vaughn:  
 First place was worth $486,000. The FAA's grounded a charter airline, Great American Airways, which operates nine DC nine jets out of Reno, Nevada. The federal agency accused Great American of a number of record-keeping violations, including falsification of training records and load manifest documents. A two-year-old girl is the latest victim of gang warfare in Los Angeles. Little Priscilla Gutiérrez was sitting in a car with her parents in South Los Angeles Saturday night when a gun battle erupted between rival gangs around her. The car was caught in the crossfire and a bullet went through the little girl's torso. Her father was wounded in the hand. You're listening to ABC News.
@@ -1318,8 +1435,8 @@ First place was worth $486,000. The FAA's grounded a charter airline, Great Amer
 [01:54:54] Joe Vaughn:  
 The Air Force concentrated search efforts in three spots in the Rockies Sunday, where they had reason to suspect that a missing A ten Thunderbolt jet might have gone down when it disappeared nearly two weeks ago. Air Force Lieutenant General Frank Campbell says the search teams found nothing, but he's not discouraged.
 
-[01:55:11] Frank Campbell:  
-The look at the search is a process. Obviously, we want to find the pilot and the plane. That's our primary goal. But as we do this and we methodically rule out areas, we are also proceeding along in our process.
+[01:55:11] Frank Campbell (recording):  
+To look at the search as a process. Obviously, we want to find the pilot and the plane. That's our primary goal. But as we do this and we methodically rule out areas, we are also proceeding along in our process.
 
 [01:55:22] Joe Vaughn:  
 If the weather is favorable, they plan to return to one of the sites to continue searching Monday morning. An encouraging word for the chair for a change from the Justice Department, that the violent crime rate is down sharply.
@@ -1328,7 +1445,7 @@ If the weather is favorable, they plan to return to one of the sites to continue
 It is the biggest drop in violent crime since the Justice Department survey began 24 years ago. The violent crime rate plunged more than 12% between 1994 and 95. The study found dramatic declines for crimes such as rape, robbery, and assault, and other offenses, theft, and household burglary. Murder was not included in the report. The Justice Department survey found the greatest decrease in violent crime took place in the nation's suburbs. One of the reasons for the drop, experts cite a baby boom generation aging past the prime years for committing crimes. Deborah Weiner, ABC News, Washington.
 
 [01:56:10] Joe Vaughn:  
-Pope John Paul II has returned home to the Vatican following his historic weekend visit to Warthorn, Sarajevo. This is ABC News.
+Pope John Paul II has returned home to the Vatican following his historic weekend visit to war-torn Sarajevo. This is ABC News.
 
 [01:56:47] Joe Vaughn:  
 For the ABC Information Network, I'm Joe Vaughn.
@@ -1356,7 +1473,7 @@ Buy Levitron from this ad. I mean, it is available elsewhere, but we've got it a
 
 You can fly even longer and higher with the incredible Levitron Perpetuator and the awesome new Super Levitron. Now I've flown my regular Levitron, but I've not yet. I just got my new Super Levitron, so want to try that one. The perpetuator keeps your Levitron going darn near forever, and the Super Levitron uses very rare, a very rare mineral, iron boron magnet to fly. Get this, twice as high as the original. So get the most amazing technology currently available on our planet by calling 1-800-275-2877. One more time, that's 1-800-275-2877.
 
-[02:02:11] Unknown Speaker 12:  
+[02:02:11] Unknown Speaker 11 (recording):  
 You hear a lot of new and wild stuff listening to Art Bell. Now you can read about that stuff in After Dark, the official Art Bell newsletter. This color newsletter covers the juiciest and most delicious subjects that get talked about right here in the middle of the night. And it showcases the best of Art Bell's website. The newsletter captures the highlights from art shows and delivers them to your mailbox every month. After Dark contains color pictures, text from Art's hot interviews, how to order taped copies of Art's hot interviews, and much more. Subscribe today by calling toll free 1-800-917-4278. You'll get sixteen sizzling pages and twelve monthly issues for only thirty nine ninety five. For and a little more, call right now 1-800-917-4278 and start your collection of After Dark newsletters. Call toll free 1-800-917-4278. Call right now.
 
 [02:03:08] Art Bell:  
@@ -1570,13 +1687,19 @@ Yeah. Good evening, Art, Mister Taylor.
 Hello.
 
 [02:13:15] Caller 8:  
-All right, you need an encore presentation of this gentleman and Elizabeth Clare Prophet. Prophet. I think the two of them would just burn the radio line.
+All right, you need an encore presentation of this gentleman and Elizabeth Clare
+
+[02:13:22] Art Bell:  
+Prophet.
+
+[02:13:22] Caller 8:  
+Prophet. I think the two of them would just burn the radio line.
 
 [02:13:26] Art Bell:  
 Well, you know, a lot of my guests. When you think about it, range from Catholic priests to people who claim to remote view to people who soul travel, like Albert Taylor, and I have reason to believe they're all moving in the same plane.
 
-[02:13:42] Unknown Speaker 13:  
-Yeah,
+[02:13:42] Albert Taylor:  
+Yeah.
 
 [02:13:42] Art Bell:  
 Albert.
